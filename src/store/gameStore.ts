@@ -1,0 +1,442 @@
+/**
+ * The game store. It joins the quest runner (pure logic) to the review
+ * system, the local save and the scene. Screens read `view` and call `dispatch`.
+ */
+import { create } from 'zustand';
+import { indexContent, requireContent, type ContentIndex } from '@/content';
+import type { Quest, Reward, TaskType, WordId, ZoneFile } from '@/content/schema';
+import type {
+  Collectible,
+  LearnerRepo,
+  MasteryState,
+  PlayerProfile,
+  PlayerSettings,
+  QuestProgress,
+  Rating,
+  WordProgress,
+} from '@/engine/contracts';
+import { RATING_VALUE } from '@/engine/contracts';
+import {
+  createQuestRun,
+  currentView,
+  questReducer,
+  resumeQuestRun,
+  type QuestAction,
+  type QuestContext,
+  type QuestEvent,
+  type QuestRunState,
+  type QuestView,
+} from '@/engine/questRunner';
+import { nextQuest } from '@/engine/unlocks';
+import { masteryState, villageColourLevel } from '@/learner/mastery';
+import { createProgress, recordLookup, reviewProgress } from '@/learner/srs';
+import { checkAnswer } from '@/services/answerChecker';
+
+export type GamePhase = 'loading' | 'door' | 'quest' | 'error';
+
+/** A one-time signal for the screens (audio, scene effects). */
+export type GameSignal =
+  | { id: number; type: 'audio_cue'; what: 'prompt' | 'answer'; rate: 'normal' | 'slow' }
+  | { id: number; type: 'word_restored'; wordId: WordId }
+  | { id: number; type: 'quest_completed'; questId: string };
+
+export interface GameDeps {
+  repo: LearnerRepo;
+  now?: () => Date;
+  uuid?: () => string;
+  random?: () => number;
+}
+
+export interface GameState {
+  phase: GamePhase;
+  error: string | null;
+  profile: PlayerProfile | null;
+  progress: Record<WordId, WordProgress>;
+  questProgress: QuestProgress[];
+  collectibles: Collectible[];
+  /** The quest to offer at the door. null = all ready quests are complete. */
+  nextQuestId: string | null;
+  /** true = a saved quest run exists and can continue. */
+  canResume: boolean;
+  questId: string | null;
+  view: QuestView | null;
+  signals: GameSignal[];
+
+  init(deps: GameDeps): Promise<void>;
+  /** Reads all player data again (after sync changed the local copy). */
+  reload(): Promise<void>;
+  startQuest(questId?: string): Promise<void>;
+  dispatch(action: QuestAction): void;
+  leaveQuest(): void;
+  saveSettings(patch: Partial<PlayerSettings>): Promise<void>;
+  takeSignals(): GameSignal[];
+  masteryOf(wordId: WordId): MasteryState;
+  villageColour(): number;
+  /** Resolves when all pending saves are written. */
+  flush(): Promise<void>;
+}
+
+const REWARD_TO_COLLECTIBLE: Partial<
+  Record<Reward['kind'], (reward: Reward) => Pick<Collectible, 'kind' | 'itemId'> | null>
+> = {
+  map_piece: (r) => (r.kind === 'map_piece' ? { kind: 'map_piece', itemId: r.regionId } : null),
+  postcard: (r) => (r.kind === 'postcard' ? { kind: 'postcard', itemId: r.postcardId } : null),
+  tool_card: (r) => (r.kind === 'tool_card' ? { kind: 'tool_card', itemId: r.grammarId } : null),
+  open_room: (r) => (r.kind === 'open_room' ? { kind: 'room', itemId: r.roomId } : null),
+  restore_place: (r) => (r.kind === 'restore_place' ? { kind: 'room', itemId: r.placeId } : null),
+};
+
+interface Runtime {
+  deps: Required<GameDeps>;
+  content: ContentIndex;
+  zone: ZoneFile;
+  coreWordIds: WordId[];
+  run: QuestRunState | null;
+  ctx: QuestContext | null;
+  sessionId: string | null;
+  sessionStartedAt: string | null;
+  queue: Promise<void>;
+  signalId: number;
+}
+
+let rt: Runtime | null = null;
+
+function runtime(): Runtime {
+  if (!rt) throw new Error('The game store is not ready. Call init() first.');
+  return rt;
+}
+
+/** Saves run in order, one after the other. A failed save does not stop the next one. */
+function enqueue(job: () => Promise<unknown>): void {
+  const r = runtime();
+  r.queue = r.queue.then(job).then(
+    () => undefined,
+    (error: unknown) => console.error('Save failed', error),
+  );
+}
+
+export const useGameStore = create<GameState>((set, get) => {
+  function signal(make: (id: number) => GameSignal): void {
+    const r = runtime();
+    r.signalId += 1;
+    set((s) => ({ signals: [...s.signals, make(r.signalId)] }));
+  }
+
+  function setProgress(next: WordProgress): void {
+    set((s) => ({ progress: { ...s.progress, [next.wordId]: next } }));
+    enqueue(() => runtime().deps.repo.putWordProgress(next));
+  }
+
+  function review(wordId: WordId, rating: Rating, taskType: TaskType, correct: boolean): void {
+    const r = runtime();
+    const now = r.deps.now();
+    const before = get().progress[wordId] ?? createProgress(wordId, now);
+    const wasColoured = masteryState(get().progress[wordId], now) !== 'new';
+    setProgress(reviewProgress(before, rating, now));
+    enqueue(() =>
+      r.deps.repo.addReview({
+        id: r.deps.uuid(),
+        wordId,
+        taskType,
+        rating: RATING_VALUE[rating],
+        correct,
+        reviewedAt: now.toISOString(),
+      }),
+    );
+    if (correct && !wasColoured) signal((id) => ({ id, type: 'word_restored', wordId }));
+  }
+
+  function completeQuest(event: Extract<QuestEvent, { type: 'quest_completed' }>): void {
+    const r = runtime();
+    const nowIso = r.deps.now().toISOString();
+    const old = get().questProgress.find((q) => q.questId === event.questId);
+    const row: QuestProgress = {
+      questId: event.questId,
+      status: 'completed',
+      bestAccuracy: Math.max(old?.bestAccuracy ?? 0, event.accuracy),
+      completedAt: old?.completedAt ?? nowIso,
+      updatedAt: nowIso,
+    };
+    const questProgress = [...get().questProgress.filter((q) => q.questId !== row.questId), row];
+    const have = new Set(get().collectibles.map((c) => `${c.kind}:${c.itemId}`));
+    const earned: Collectible[] = [];
+    for (const reward of event.rewards) {
+      const item = REWARD_TO_COLLECTIBLE[reward.kind]?.(reward);
+      if (!item || have.has(`${item.kind}:${item.itemId}`)) continue;
+      have.add(`${item.kind}:${item.itemId}`);
+      earned.push({ ...item, unlockedAt: nowIso });
+    }
+    set({
+      questProgress,
+      collectibles: [...get().collectibles, ...earned],
+      nextQuestId: nextQuest(r.zone, questProgress)?.id ?? null,
+    });
+    enqueue(() => r.deps.repo.putQuestProgress(row));
+    for (const item of earned) enqueue(() => r.deps.repo.addCollectible(item));
+    if (r.sessionId && r.sessionStartedAt) {
+      const session = {
+        id: r.sessionId,
+        startedAt: r.sessionStartedAt,
+        endedAt: nowIso,
+        newWords: event.newWords.length,
+        reviewedWords: event.reviewedWords.length,
+        accuracy: event.accuracy,
+      };
+      enqueue(() => r.deps.repo.putSession(session));
+    }
+    signal((id) => ({ id, type: 'quest_completed', questId: event.questId }));
+  }
+
+  function apply(events: QuestEvent[]): void {
+    const r = runtime();
+    for (const event of events) {
+      switch (event.type) {
+        case 'word_introduced':
+          if (!get().progress[event.wordId]) {
+            setProgress(createProgress(event.wordId, r.deps.now()));
+          }
+          break;
+        case 'word_reviewed':
+          review(event.wordId, event.rating, event.taskType, event.correct);
+          break;
+        case 'word_lookup': {
+          const now = r.deps.now();
+          setProgress(
+            recordLookup(get().progress[event.wordId] ?? createProgress(event.wordId, now), now),
+          );
+          break;
+        }
+        case 'setting_changed': {
+          const patch =
+            event.setting === 'playerName'
+              ? { playerName: event.value }
+              : { addressForm: event.value };
+          const profile = get().profile;
+          if (profile) set({ profile: { ...profile, ...patch } });
+          enqueue(() => r.deps.repo.saveProfile(patch));
+          break;
+        }
+        case 'quest_completed':
+          completeQuest(event);
+          break;
+        case 'audio_cue':
+          signal((id) => ({ id, type: 'audio_cue', what: event.what, rate: event.rate }));
+          break;
+        default:
+          break;
+      }
+    }
+  }
+
+  function saveResume(): void {
+    const r = runtime();
+    const run = r.run;
+    const resume = run && !run.finished ? { questId: run.questId, runState: run } : null;
+    const profile = get().profile;
+    if (profile) set({ profile: { ...profile, settings: { ...profile.settings, resume } } });
+    set({ canResume: resume !== null });
+    enqueue(() => r.deps.repo.saveProfile({ settings: { resume } }));
+  }
+
+  function buildContext(quest: Quest): QuestContext {
+    const r = runtime();
+    const settings = get().profile?.settings;
+    return {
+      quest,
+      words: r.content.words,
+      letters: r.content.letters,
+      checkAnswer,
+      zone: quest.zone,
+      settings: settings
+        ? { englishHints: settings.englishHints, captions: settings.captions }
+        : undefined,
+      knownWordIds: new Set(Object.keys(get().progress)),
+    };
+  }
+
+  async function load(): Promise<void> {
+    const r = runtime();
+    const [profile, words, questProgress, collectibles] = await Promise.all([
+      r.deps.repo.getProfile(),
+      r.deps.repo.getAllWordProgress(),
+      r.deps.repo.getAllQuestProgress(),
+      r.deps.repo.getCollectibles(),
+    ]);
+    const progress: Record<WordId, WordProgress> = {};
+    for (const row of words) progress[row.wordId] = row;
+    set({
+      profile,
+      progress,
+      questProgress,
+      collectibles,
+      nextQuestId: nextQuest(r.zone, questProgress)?.id ?? null,
+      canResume: Boolean(profile.settings.resume),
+    });
+  }
+
+  return {
+    phase: 'loading',
+    error: null,
+    profile: null,
+    progress: {},
+    questProgress: [],
+    collectibles: [],
+    nextQuestId: null,
+    canResume: false,
+    questId: null,
+    view: null,
+    signals: [],
+
+    async init(deps) {
+      try {
+        const checked = requireContent();
+        const zoneBundle = checked.bundle.zones.find((z) => z.dirZone === 1);
+        if (!zoneBundle?.zone) throw new Error('Zone 1 content is missing.');
+        rt = {
+          deps: {
+            repo: deps.repo,
+            now: deps.now ?? (() => new Date()),
+            uuid: deps.uuid ?? (() => crypto.randomUUID()),
+            random: deps.random ?? Math.random,
+          },
+          content: indexContent(checked),
+          zone: zoneBundle.zone.data,
+          coreWordIds: (zoneBundle.words?.data.words ?? [])
+            .filter((w) => w.core !== false)
+            .map((w) => w.id),
+          run: null,
+          ctx: null,
+          sessionId: null,
+          sessionStartedAt: null,
+          queue: Promise.resolve(),
+          signalId: 0,
+        };
+        await load();
+        set({ phase: 'door', error: null });
+      } catch (error) {
+        set({ phase: 'error', error: error instanceof Error ? error.message : String(error) });
+      }
+    },
+
+    async reload() {
+      if (!rt || get().phase === 'quest') return;
+      await rt.queue;
+      await load();
+    },
+
+    async startQuest(questId) {
+      const r = runtime();
+      const saved = get().profile?.settings.resume ?? null;
+      const id = questId ?? saved?.questId ?? get().nextQuestId;
+      const quest = id ? r.content.quests.get(id) : undefined;
+      if (!quest) return;
+
+      const ctx = buildContext(quest);
+      const resumed = saved?.questId === quest.id ? resumeQuestRun(saved.runState, ctx) : null;
+      r.ctx = ctx;
+      r.sessionId = r.deps.uuid();
+      r.sessionStartedAt = r.deps.now().toISOString();
+
+      if (resumed?.ok) {
+        r.run = resumed.state;
+      } else {
+        const profile = get().profile;
+        const started = createQuestRun(ctx, {
+          playerName: profile?.playerName ?? null,
+          addressForm: profile?.addressForm ?? null,
+          seed: Math.floor(r.deps.random() * 2 ** 31),
+        });
+        r.run = started.state;
+        apply(started.events);
+        const done = get().questProgress.some(
+          (q) => q.questId === quest.id && q.status === 'completed',
+        );
+        if (!done) {
+          const row: QuestProgress = {
+            questId: quest.id,
+            status: 'in_progress',
+            bestAccuracy: null,
+            completedAt: null,
+            updatedAt: r.sessionStartedAt,
+          };
+          set((s) => ({
+            questProgress: [...s.questProgress.filter((q) => q.questId !== row.questId), row],
+          }));
+          enqueue(() => r.deps.repo.putQuestProgress(row));
+        }
+      }
+      saveResume();
+      set({ phase: 'quest', questId: quest.id, view: currentView(r.run, ctx) });
+    },
+
+    dispatch(action) {
+      const r = runtime();
+      if (!r.run || !r.ctx) return;
+      const result = questReducer(r.run, action, r.ctx);
+      if (result.ignored) return;
+      r.run = result.state;
+      apply(result.events);
+      saveResume();
+      if (result.state.finished) {
+        r.run = null;
+        r.ctx = null;
+        set({ phase: 'door', questId: null, view: null });
+      } else {
+        set({ view: currentView(result.state, r.ctx) });
+      }
+    },
+
+    leaveQuest() {
+      const r = runtime();
+      // The run stays saved in the profile, so the player can continue later.
+      r.run = null;
+      r.ctx = null;
+      set({ phase: 'door', questId: null, view: null });
+    },
+
+    async saveSettings(patch) {
+      const r = runtime();
+      const profile = get().profile;
+      if (profile) set({ profile: { ...profile, settings: { ...profile.settings, ...patch } } });
+      enqueue(() => r.deps.repo.saveProfile({ settings: patch }));
+      await r.queue;
+    },
+
+    takeSignals() {
+      const signals = get().signals;
+      if (signals.length > 0) set({ signals: [] });
+      return signals;
+    },
+
+    masteryOf(wordId) {
+      return masteryState(get().progress[wordId], runtime().deps.now());
+    },
+
+    villageColour() {
+      const r = runtime();
+      return villageColourLevel(r.coreWordIds, get().progress, r.deps.now());
+    },
+
+    async flush() {
+      if (rt) await rt.queue;
+    },
+  };
+});
+
+/** For tests: forget the runtime and all state. */
+export function resetGameStore(): void {
+  rt = null;
+  useGameStore.setState({
+    phase: 'loading',
+    error: null,
+    profile: null,
+    progress: {},
+    questProgress: [],
+    collectibles: [],
+    nextQuestId: null,
+    canResume: false,
+    questId: null,
+    view: null,
+    signals: [],
+  });
+}

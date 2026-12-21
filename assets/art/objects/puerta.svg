@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 540" width="270" height="540">
+  <!-- Placeholder art. Rosa's door (la puerta). Palette: src/ui/tokens.css -->
+  <path d="M0 540V70Q0 0 70 0H200Q270 0 270 70V540Z" fill="#7b5234"/>
+  <path d="M22 540V78Q22 22 78 22H192Q248 22 248 78V540Z" fill="#1f6f78"/>
+  <path d="M135 22H192Q248 22 248 78V540H135Z" fill="#3a4a78" opacity="0.16"/>
+  <rect x="131" y="22" width="8" height="518" fill="#3a4a78" opacity="0.35"/>
+  <g fill="#ffe9b8" opacity="0.2">
+    <rect x="42" y="100" width="72" height="150" rx="12"/>
+    <rect x="156" y="100" width="72" height="150" rx="12"/>
+    <rect x="42" y="300" width="72" height="200" rx="12"/>
+    <rect x="156" y="300" width="72" height="200" rx="12"/>
+  </g>
+  <circle cx="160" cy="275" r="11" fill="#e2c36b"/>
+  <circle cx="160" cy="275" r="5" fill="#a88b5e"/>
+  <rect x="0" y="526" width="270" height="14" fill="#a88b5e"/>
+</svg>

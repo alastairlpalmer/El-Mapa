@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250">
+  <!-- Placeholder art. The table (la mesa). -->
+  <rect x="62" y="60" width="26" height="170" rx="8" fill="#7b5234"/>
+  <rect x="312" y="60" width="26" height="170" rx="8" fill="#7b5234"/>
+  <rect x="62" y="60" width="26" height="170" rx="8" fill="#3a4a78" opacity="0.35"/>
+  <rect x="312" y="60" width="26" height="170" rx="8" fill="#3a4a78" opacity="0.35"/>
+  <rect x="24" y="50" width="32" height="200" rx="10" fill="#7b5234"/>
+  <rect x="344" y="50" width="32" height="200" rx="10" fill="#7b5234"/>
+  <rect x="20" y="36" width="360" height="46" rx="10" fill="#7b5234"/>
+  <rect x="20" y="36" width="360" height="46" rx="10" fill="#3a4a78" opacity="0.2"/>
+  <rect x="0" y="0" width="400" height="44" rx="16" fill="#b98b5a"/>
+  <rect x="14" y="8" width="372" height="10" rx="5" fill="#ffe9b8" opacity="0.45"/>
+  <circle cx="200" cy="62" r="7" fill="#e2c36b"/>
+</svg>

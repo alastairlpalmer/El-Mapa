@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-320 -180 2560 1440" width="2560" height="1440">
+  <!-- Placeholder. The hall: wall, window opening, beams, key hook, tiled floor. Painted complete behind every object. -->
+  <path fill-rule="evenodd" d="M-320 -180H2240V660H-320ZM150 190Q150 170 170 170H310Q330 170 330 190V480H150Z" fill="#f6efe2"/>
+  <rect x="-320" y="560" width="2560" height="100" fill="#3f5e9a" opacity="0.85"/>
+  <rect x="-320" y="548" width="2560" height="14" fill="#d8bc8a"/>
+  <rect x="-320" y="-180" width="2560" height="244" fill="#7b5234"/>
+  <rect x="-320" y="20" width="2560" height="8" fill="#3a4a78" opacity="0.3"/>
+  <rect x="-320" y="58" width="2560" height="10" fill="#3a4a78" opacity="0.3"/>
+  <rect x="130" y="150" width="220" height="350" rx="24" fill="none" stroke="#d8bc8a" stroke-width="22"/>
+  <g stroke="#2f3338" stroke-width="8" stroke-linecap="round">
+    <path d="M210 172V478M270 172V478M152 270H328M152 380H328"/>
+  </g>
+  <rect x="112" y="494" width="256" height="22" rx="8" fill="#a88b5e"/>
+  <rect x="1196" y="146" width="56" height="12" rx="6" fill="#7b5234"/>
+  <path d="M1224 158V176Q1224 186 1234 184" fill="none" stroke="#2f3338" stroke-width="7" stroke-linecap="round"/>
+  <rect x="-320" y="660" width="2560" height="600" fill="#c4623a"/>
+  <rect x="-320" y="660" width="2560" height="22" fill="#7b5234"/>
+  <g stroke="#9a4526" stroke-width="5" opacity="0.7">
+    <path d="M-320 760H2240M-320 880H2240M-320 1030H2240"/>
+    <path d="M-200 682L-320 1260M60 682L-120 1260M320 682L200 1260M580 682L520 1260M840 682L840 1260M1100 682L1160 1260M1360 682L1480 1260M1620 682L1800 1260M1880 682L2120 1260M2140 682L2240 900"/>
+  </g>
+  <rect x="640" y="690" width="660" height="74" rx="37" fill="#7a8450"/>
+  <rect x="664" y="700" width="612" height="54" rx="27" fill="none" stroke="#e2c36b" stroke-width="7"/>
+  <g fill="#3a4a78" opacity="0.28">
+    <ellipse cx="960" cy="704" rx="210" ry="13"/><ellipse cx="1275" cy="704" rx="92" ry="10"/><ellipse cx="1450" cy="704" rx="64" ry="9"/>
+  </g>
+</svg>

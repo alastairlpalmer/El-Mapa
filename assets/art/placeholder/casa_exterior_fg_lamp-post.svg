@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 1000" width="200" height="1000">
+  <!-- Placeholder. Foreground lamp post. Dark and simple. -->
+  <circle cx="100" cy="112" r="96" fill="#ffb45e" opacity="0.18"/>
+  <rect x="88" y="170" width="24" height="830" rx="8" fill="#2f3338"/>
+  <rect x="66" y="930" width="68" height="70" rx="12" fill="#2f3338"/>
+  <path d="M62 70H138L126 164H74Z" fill="#ffb45e"/>
+  <path d="M50 70Q100 14 150 70Z" fill="#2f3338"/>
+  <rect x="64" y="160" width="72" height="16" rx="6" fill="#2f3338"/>
+  <path d="M62 70L74 164M138 70L126 164M100 70V164" stroke="#2f3338" stroke-width="6"/>
+</svg>

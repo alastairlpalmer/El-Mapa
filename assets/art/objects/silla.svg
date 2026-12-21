@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 300" width="170" height="300">
+  <!-- Placeholder art. The chair (la silla). -->
+  <rect x="112" y="150" width="18" height="140" rx="7" fill="#7b5234"/>
+  <rect x="112" y="150" width="18" height="140" rx="7" fill="#3a4a78" opacity="0.35"/>
+  <rect x="14" y="0" width="22" height="300" rx="9" fill="#7b5234"/>
+  <rect x="100" y="0" width="22" height="170" rx="9" fill="#7b5234"/>
+  <rect x="30" y="18" width="76" height="26" rx="9" fill="#b98b5a"/>
+  <rect x="30" y="62" width="76" height="22" rx="9" fill="#b98b5a"/>
+  <rect x="30" y="102" width="76" height="22" rx="9" fill="#b98b5a"/>
+  <rect x="6" y="150" width="158" height="34" rx="12" fill="#c4623a"/>
+  <rect x="16" y="156" width="138" height="8" rx="4" fill="#ffe9b8" opacity="0.35"/>
+  <rect x="140" y="170" width="22" height="130" rx="9" fill="#7b5234"/>
+  <rect x="30" y="232" width="116" height="14" rx="6" fill="#7b5234"/>
+</svg>

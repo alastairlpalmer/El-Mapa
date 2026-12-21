@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
+  <!-- Placeholder art. Picture: a baker (la panadera). No text. -->
+  <circle cx="160" cy="34" r="24" fill="#3a2a22"/>
+  <path d="M66 320V214Q66 150 130 150H190Q254 150 254 214V320Z" fill="#f6efe2"/>
+  <path d="M112 320V196H208V320Z" fill="#c4623a"/>
+  <path d="M120 196V160M200 196V160" stroke="#c4623a" stroke-width="12"/>
+  <rect x="142" y="120" width="36" height="42" rx="12" fill="#b97f5c"/>
+  <circle cx="160" cy="92" r="46" fill="#b97f5c"/>
+  <path d="M112 86Q112 42 160 42Q208 42 208 86Q186 62 160 62Q134 62 112 86Z" fill="#3a2a22"/>
+  <path d="M114 70Q160 40 206 70" fill="none" stroke="#1f6f78" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="144" cy="98" r="5" fill="#3a2a22"/><circle cx="178" cy="98" r="5" fill="#3a2a22"/>
+  <path d="M142 114Q161 130 180 114" fill="none" stroke="#3a2a22" stroke-width="4" stroke-linecap="round"/>
+  <rect x="22" y="250" width="276" height="20" rx="8" fill="#7b5234"/>
+  <g fill="#e2c36b">
+    <rect x="40" y="206" width="110" height="48" rx="24"/>
+    <rect x="170" y="206" width="110" height="48" rx="24"/>
+  </g>
+  <g stroke="#b98b5a" stroke-width="6" stroke-linecap="round">
+    <path d="M70 218L82 240M95 218L107 240M120 218L132 240"/>
+    <path d="M200 218L212 240M225 218L237 240M250 218L262 240"/>
+  </g>
+  <circle cx="44" cy="262" r="18" fill="#b97f5c"/><circle cx="276" cy="262" r="18" fill="#b97f5c"/>
+</svg>

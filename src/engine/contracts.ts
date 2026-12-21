@@ -1,0 +1,143 @@
+/**
+ * Shared contracts for Phase 1. Every module imports its cross-module types
+ * from this file. Change a contract only with the owner of the other side.
+ */
+import type { TaskType, WordId } from '@/content/schema';
+
+// --- Answer checker (src/services/answerChecker.ts) -------------------------
+
+/** `correct_with_note`: accepted, but the game shows the correct form. */
+export type Verdict = 'correct' | 'correct_with_note' | 'almost' | 'wrong';
+
+export type AnswerNote =
+  /** "esta" for "está": accepted in Zone 1. */
+  | 'missing_accent'
+  /** "mesa" for "la mesa": accepted (UX decision D21). */
+  | 'missing_article';
+
+export interface CheckResult {
+  verdict: Verdict;
+  /** Set when verdict is `correct_with_note`. */
+  note?: AnswerNote;
+  /** The accepted answer that the input matched or came nearest to (original spelling). */
+  expected: string;
+}
+
+export interface CheckOptions {
+  /** Speech answers are compared with more tolerance. Default: 'typed'. */
+  mode?: 'typed' | 'speech';
+  /** Zone 1 accepts a missing accent with a note. Default: 1. */
+  zone?: number;
+}
+
+export type CheckAnswer = (
+  input: string,
+  accepted: string[],
+  options?: CheckOptions,
+) => CheckResult;
+
+// --- Spaced repetition (src/learner/srs.ts, mastery.ts) ---------------------
+
+/** "Easy" is not used (UX decision D16). */
+export type Rating = 'again' | 'hard' | 'good';
+
+/** Numbers stored in review_log.rating (FSRS values). */
+export const RATING_VALUE: Record<Rating, 1 | 2 | 3> = { again: 1, hard: 2, good: 3 };
+
+export type MasteryState = 'new' | 'learning' | 'known' | 'mastered' | 'fading';
+
+/** One row per word. Mirrors the `word_progress` table. All dates are ISO strings. */
+export interface WordProgress {
+  wordId: WordId;
+  /** The ts-fsrs card, as plain JSON (dates as ISO strings). */
+  fsrsState: Record<string, unknown>;
+  dueAt: string;
+  stability: number;
+  lookups: number;
+  updatedAt: string;
+}
+
+/** One answer. Mirrors the `review_log` table. Append-only. */
+export interface ReviewLogEntry {
+  id: string; // uuid made on the client
+  wordId: WordId;
+  taskType: TaskType;
+  rating: 1 | 2 | 3 | 4;
+  correct: boolean;
+  reviewedAt: string;
+}
+
+// --- Player data (src/store, src/services/sync.ts) --------------------------
+
+export type AddressForm = 'm' | 'f';
+
+export interface PlayerSettings {
+  newWordsPerDay: number; // 5–30, default 15
+  englishHints: 'always' | 'onRequest';
+  audioRate: number; // 1 or 0.75
+  captions: 'afterAnswer' | 'always';
+  reducedMotion: boolean;
+  highContrast: boolean;
+  textSize: 'small' | 'standard' | 'large';
+  /** Where the player stopped in a quest, so that a reload or a second device can resume. */
+  resume?: { questId: string; runState: unknown } | null;
+}
+
+export interface PlayerProfile {
+  playerName: string | null;
+  addressForm: AddressForm | null;
+  settings: PlayerSettings;
+  updatedAt: string;
+}
+
+export type QuestStatus = 'available' | 'in_progress' | 'completed';
+
+export interface QuestProgress {
+  questId: string;
+  status: QuestStatus;
+  bestAccuracy: number | null;
+  completedAt: string | null;
+  updatedAt: string;
+}
+
+export type CollectibleKind = 'map_piece' | 'postcard' | 'tool_card' | 'room';
+
+export interface Collectible {
+  kind: CollectibleKind;
+  itemId: string;
+  unlockedAt: string;
+}
+
+export interface SessionRecord {
+  id: string; // uuid made on the client
+  startedAt: string;
+  endedAt: string | null;
+  newWords: number;
+  reviewedWords: number;
+  accuracy: number | null;
+}
+
+/**
+ * Local-first store. Every write goes to IndexedDB first and into the outbox.
+ * The sync service sends the outbox to Supabase when the player is signed in and online.
+ */
+export interface LearnerRepo {
+  getProfile(): Promise<PlayerProfile>;
+  saveProfile(
+    patch: Partial<Omit<PlayerProfile, 'settings' | 'updatedAt'>> & {
+      settings?: Partial<PlayerSettings>;
+    },
+  ): Promise<PlayerProfile>;
+  getAllWordProgress(): Promise<WordProgress[]>;
+  getWordProgress(wordId: WordId): Promise<WordProgress | undefined>;
+  putWordProgress(progress: WordProgress): Promise<void>;
+  addReview(entry: ReviewLogEntry): Promise<void>;
+  getAllQuestProgress(): Promise<QuestProgress[]>;
+  putQuestProgress(progress: QuestProgress): Promise<void>;
+  getCollectibles(): Promise<Collectible[]>;
+  addCollectible(collectible: Collectible): Promise<void>;
+  putSession(session: SessionRecord): Promise<void>;
+  getSessions(): Promise<SessionRecord[]>;
+}
+
+export type SyncStatus = 'local' | 'idle' | 'syncing' | 'offline' | 'error';
