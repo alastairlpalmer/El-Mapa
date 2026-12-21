@@ -1,0 +1,6 @@
+# Studio settings (same keys as the Claude Code Game Studios template).
+name: El Mapa del Tiempo
+engine: web
+starter: phaser
+modes:
+  rigor: standard

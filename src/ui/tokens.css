@@ -1,0 +1,283 @@
+/* ==========================================================================
+   El Mapa del Tiempo — design tokens
+   Source of truth: design/art/art-bible.md (DRAFT v0.1, waiting for owner approval).
+   Do not change a value here without changing the art bible.
+   After any colour change, run: node design/art/contrast-check.mjs
+
+   How to use the switches (put the attributes on the <html> element):
+     data-contrast="high"                 high-contrast theme   (art bible 4.6)
+     data-text-size="small" | "large"     text size, 3 sizes    (art bible 11.3)
+     data-motion="reduced"                reduced motion        (art bible 12.4)
+
+   Fonts (art bible 11.1). Install and import these packages in the app entry:
+     @fontsource-variable/atkinson-hyperlegible-next
+     @fontsource-variable/caveat
+     @fontsource-variable/fraunces
+   ========================================================================== */
+
+:root {
+  /* ---- Interface colours (art bible 4.4) -------------------------------- */
+  --color-bg: #fbf6ec; /* page background, warm paper */
+  --color-surface: #fffdf8; /* panels: dialogue, task, summary */
+  --color-surface-raised: #ffffff; /* cards, word tiles, inputs */
+  --color-surface-sunken: #f3ebdc; /* wells, accent bar tray */
+  --color-text: #2a2420; /* body text and all Spanish lines */
+  --color-text-muted: #574d44; /* English hints, captions, labels */
+  --color-border: #85766a; /* outlines that carry meaning (3:1 or more) */
+  --color-border-soft: #d9cdbb; /* decorative dividers only */
+  --color-accent: #1b5e66; /* primary action: the teal of Rosa's door */
+  --color-accent-hover: #154b52; /* hover and pressed */
+  --color-accent-bg: #e2f1f1; /* selected option background */
+  --color-on-accent: #ffffff; /* label on a primary button */
+  --color-link: #1b5e66;
+
+  /* Gold of restored words (art bible 4.3) */
+  --color-gold: #e8b33a; /* gold letters, coins, mastered mark */
+  --color-gold-glow: #ffe08a; /* glow around gold letters (effect only) */
+  --color-gold-deep: #6b4700; /* gold text and outlines on light surfaces */
+  --color-gold-bg: #fff4d6; /* reward and mastered background */
+
+  /* Feedback (art bible 4.4). Always with an icon and text. Wrong is orange, not red. */
+  --color-correct: #135730; /* text */
+  --color-correct-bg: #e3f4e7;
+  --color-correct-mark: #288f50; /* tick icon and border */
+  --color-wrong: #803800; /* text */
+  --color-wrong-bg: #ffeed8;
+  --color-wrong-mark: #c46508; /* hint icon and border */
+
+  /* Focus ring: 2 rings, so it is visible on every background (art bible 4.4) */
+  --color-focus: #1d4fd8; /* outer ring */
+  --color-focus-inner: #ffffff; /* inner ring */
+
+  /* Dark scrim and overlays (art bible 8.4) */
+  --color-night: #1b2440; /* solid dark panel behind captions and gold words */
+  --color-on-night: #fffdf8;
+  --color-scrim: rgba(27, 36, 64, 0.25); /* focus mode dim over the scene */
+  --color-scrim-strong: rgba(27, 36, 64, 0.6); /* behind modal objects (letter, notebook) */
+
+  /* Objects in the interface kit (art bible 10) */
+  --color-letter: #f4e9d0; /* letter paper */
+  --color-ink: #2b2a4a; /* Rosa's blue-black ink */
+  --color-seal: #b32a35; /* wax seal */
+  --color-diary: #f7efdc; /* notebook page */
+  --color-leather: #6b4226; /* notebook cover */
+  --color-leather-dark: #4a2c17;
+  --color-coin-gold: #d9a520; /* 10, 20, 50 cent coins; centre of 2 euro, ring of 1 euro */
+  --color-coin-silver: #c9ccd1; /* centre of 1 euro, ring of 2 euro */
+  --color-coin-copper: #b5673c; /* 1, 2, 5 cent coins */
+
+  /* ---- Sepia "faded" palette (art bible 4.2). Never behind text the player must read. */
+  --color-sepia-100: #f1e6d2;
+  --color-sepia-200: #dccbad;
+  --color-sepia-300: #bfa884;
+  --color-sepia-400: #9a8463;
+  --color-sepia-500: #74624a;
+  --color-sepia-600: #4e4233;
+  --color-sepia-outline: #5f564b; /* outline of a New object */
+  --color-sepia-grey: #b8b1a6; /* fill grey of a New object */
+
+  /* ---- Zone 1 Villaluz palette (art bible 4.1) -------------------------- */
+  --color-villaluz-whitewash: #f6efe2;
+  --color-villaluz-whitewash-shade: #b9c3d6; /* whitewash in shadow */
+  --color-villaluz-indigo: #3f5e9a; /* painted base band on walls (añil) */
+  --color-villaluz-terracotta: #c4623a;
+  --color-villaluz-terracotta-dark: #9a4526;
+  --color-villaluz-stone: #d8bc8a; /* church and fountain stone */
+  --color-villaluz-stone-dark: #a88b5e;
+  --color-villaluz-iron: #2f3338;
+  --color-villaluz-geranium: #d1343f;
+  --color-villaluz-olive: #7a8450;
+  --color-villaluz-olive-dark: #56613a;
+  --color-villaluz-wheat: #e2c36b;
+  --color-villaluz-earth: #b98b5a;
+  --color-villaluz-door: #1f6f78; /* Rosa's door */
+  --color-villaluz-wood: #7b5234;
+  --color-villaluz-sun: #ffd27a; /* warm key light */
+  --color-villaluz-sun-pale: #ffe9b8;
+  --color-villaluz-shadow: #5b6fa3; /* cool blue shadow */
+  --color-villaluz-shadow-deep: #3a4a78;
+  --color-villaluz-lamp: #ffb45e; /* streetlamps and interior lamps */
+  /* Sky by time of day: top and horizon (art bible 6.2) */
+  --color-villaluz-sky-morning-top: #9ccbea;
+  --color-villaluz-sky-morning-horizon: #fce6c8;
+  --color-villaluz-sky-afternoon-top: #4f9bd9;
+  --color-villaluz-sky-afternoon-horizon: #bfe1f5;
+  --color-villaluz-sky-evening-top: #6c7fb8;
+  --color-villaluz-sky-evening-horizon: #f7b267;
+  --color-villaluz-sky-night-top: #101b3a;
+  --color-villaluz-sky-night-horizon: #2a3a6b;
+
+  /* ---- Typography (art bible 11) ---------------------------------------- */
+  --font-ui:
+    'Atkinson Hyperlegible Next Variable', 'Atkinson Hyperlegible Next', 'Atkinson Hyperlegible',
+    system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-hand: 'Caveat Variable', 'Caveat', 'Segoe Print', 'Bradley Hand', cursive;
+  --font-title: 'Fraunces Variable', 'Fraunces', Georgia, 'Times New Roman', serif;
+
+  /* Type scale. 1rem = 16 px at the default text size. */
+  --text-xs: 0.8125rem; /* 13 px: legal and meta text only */
+  --text-sm: 0.875rem; /* 14 px: captions, labels */
+  --text-md: 1rem; /* 16 px: English interface text */
+  --text-base: var(--text-md);
+  --text-es: 1.125rem; /* 18 px: minimum for every Spanish line */
+  --text-lg: 1.25rem; /* 20 px: Spanish dialogue line, buttons */
+  --text-xl: 1.5rem; /* 24 px: word on a word card, panel titles */
+  --text-2xl: 2rem; /* 32 px: screen titles, the restored word */
+  --text-hand: 1.625rem; /* 26 px: handwriting in letters (never smaller) */
+  --text-title: 2.75rem; /* 44 px: game title, zone names */
+
+  --leading-tight: 1.2; /* titles */
+  --leading-snug: 1.35; /* buttons, tiles, one-line labels */
+  --leading-normal: 1.5; /* body text and Spanish lines */
+  --leading-loose: 1.7; /* letters and notebook pages */
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-bold: 700;
+
+  --tracking-normal: 0;
+  --tracking-wide: 0.02em; /* small labels */
+  --measure: 60ch; /* maximum line length */
+
+  /* ---- Spacing: 4 px base (art bible 10.1) ------------------------------ */
+  --space-1: 0.25rem; /* 4 px */
+  --space-2: 0.5rem; /* 8 px */
+  --space-3: 0.75rem; /* 12 px */
+  --space-4: 1rem; /* 16 px */
+  --space-5: 1.5rem; /* 24 px */
+  --space-6: 2rem; /* 32 px */
+  --space-7: 3rem; /* 48 px */
+  --space-8: 4rem; /* 64 px */
+
+  /* ---- Shape (art bible 7 and 10.1): round and soft --------------------- */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+  --border-width: 2px;
+  --border-width-strong: 3px;
+  --focus-ring: 0 0 0 2px var(--color-focus-inner), 0 0 0 5px var(--color-focus);
+
+  /* ---- Shadows: cool blue, never grey or black (art bible 6.1) ---------- */
+  --shadow-sm: 0 1px 2px rgba(58, 74, 120, 0.18);
+  --shadow-md: 0 4px 12px rgba(58, 74, 120, 0.2);
+  --shadow-lg: 0 12px 32px rgba(58, 74, 120, 0.28);
+  --shadow-glow-gold: 0 0 16px rgba(255, 224, 138, 0.8);
+
+  /* ---- Motion (art bible 12). Nothing is faster than 150 ms. ------------ */
+  --motion-fast: 150ms; /* hover, press, focus */
+  --motion-base: 250ms; /* panels, tiles, feedback */
+  --motion-slow: 400ms; /* scene dim, object open */
+  --motion-scene: 600ms; /* scene change */
+  --motion-restore: 1000ms; /* colour restoration spread */
+  --motion-fade: 150ms; /* the simple fade used by reduced motion */
+  --motion-distance: 12px; /* maximum travel of an interface element */
+  --ease-out: cubic-bezier(0.22, 0.8, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.45, 0, 0.25, 1);
+  --ease-linear: linear;
+
+  /* ---- Touch and layout (art bible 10.1) -------------------------------- */
+  --touch-min: 44px;
+  --touch-gap: 8px;
+  --panel-max-width: 720px;
+
+  /* ---- Z layers (art bible 8.1: the interface is the top scene layer) ---- */
+  --z-scene: 0; /* Phaser canvas: sky to effects */
+  --z-world-label: 10; /* names of tapped things in the scene */
+  --z-scrim: 100; /* focus mode dim */
+  --z-panel: 200; /* dialogue and task panels */
+  --z-sticky: 300; /* accent bar */
+  --z-object: 400; /* letter, notebook, map zoom */
+  --z-modal: 500; /* settings, confirmations */
+  --z-toast: 600; /* short messages */
+  --z-gear: 700; /* the single fixed icon */
+  --z-cinematic: 800; /* signature moments */
+  --z-skip: 900; /* the skip button is always on top */
+}
+
+/* ==========================================================================
+   High contrast (art bible 4.6)
+   ========================================================================== */
+[data-contrast='high'] {
+  --color-bg: #ffffff;
+  --color-surface: #ffffff;
+  --color-surface-raised: #ffffff;
+  --color-surface-sunken: #f2f2f2;
+  --color-text: #000000;
+  --color-text-muted: #2b2b2b;
+  --color-border: #000000;
+  --color-border-soft: #4d4d4d;
+  --color-accent: #003a42;
+  --color-accent-hover: #00262c;
+  --color-accent-bg: #e6f7f9;
+  --color-on-accent: #ffffff;
+  --color-link: #003a42;
+  --color-gold: #ffd34d;
+  --color-gold-deep: #5c3d00;
+  --color-gold-bg: #fff8e1;
+  --color-correct: #0a4d27;
+  --color-correct-bg: #f0fff3;
+  --color-correct-mark: #0a4d27;
+  --color-wrong: #6b2e00;
+  --color-wrong-bg: #fff6e8;
+  --color-wrong-mark: #8f3f00;
+  --color-focus: #0033cc;
+  --color-focus-inner: #ffffff;
+  --color-night: #0b1226;
+  --color-on-night: #ffffff;
+  --color-scrim: rgba(11, 18, 38, 0.45);
+  --color-scrim-strong: rgba(11, 18, 38, 0.8);
+  --color-letter: #fffdf5;
+  --color-ink: #14132b;
+  --color-diary: #fffdf5;
+  --color-leather: #4a2c17;
+  --border-width: 3px;
+  --border-width-strong: 4px;
+  --focus-ring: 0 0 0 3px var(--color-focus-inner), 0 0 0 7px var(--color-focus);
+  --shadow-sm: 0 0 0 1px #000000;
+  --shadow-md: 0 0 0 2px #000000;
+  --shadow-lg: 0 0 0 3px #000000;
+}
+
+/* ==========================================================================
+   Text size: 3 sizes (art bible 11.3). The attribute must be on <html>,
+   because rem units follow the root font size.
+   Spanish lines stay at 18 px or more in every size.
+   ========================================================================== */
+:root[data-text-size='small'] {
+  font-size: 93.75%; /* 1rem = 15 px */
+  --text-es: 1.2rem; /* 18 px */
+  --text-lg: 1.3334rem; /* 20 px: the dialogue line does not shrink */
+}
+
+:root[data-text-size='large'] {
+  font-size: 125%; /* 1rem = 20 px; Spanish lines = 22.5 px */
+}
+
+/* ==========================================================================
+   Reduced motion (art bible 12.4): every transition becomes a short fade.
+   No travel, no parallax, no particles. 150 ms stays the lower limit.
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  :root:not([data-motion='full']) {
+    --motion-fast: 150ms;
+    --motion-base: 150ms;
+    --motion-slow: 150ms;
+    --motion-scene: 150ms;
+    --motion-restore: 150ms;
+    --motion-distance: 0px;
+    --ease-out: linear;
+    --ease-in-out: linear;
+  }
+}
+
+[data-motion='reduced'] {
+  --motion-fast: 150ms;
+  --motion-base: 150ms;
+  --motion-slow: 150ms;
+  --motion-scene: 150ms;
+  --motion-restore: 150ms;
+  --motion-distance: 0px;
+  --ease-out: linear;
+  --ease-in-out: linear;
+}

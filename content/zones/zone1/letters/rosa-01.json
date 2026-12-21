@@ -1,0 +1,87 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.letter-rosa-01",
+  "zone": 1,
+  "from": "rosa",
+  "title": {
+    "en": "Rosa’s first letter"
+  },
+  "lines": [
+    {
+      "es": "Hola, {g:querido|querida} {playerName}:",
+      "en": "Hello, dear {playerName}:"
+    },
+    {
+      "es": "Estoy bien.",
+      "en": "I am well."
+    },
+    {
+      "es": "La casa es para ti.",
+      "en": "The house is for you."
+    },
+    {
+      "es": "Mira el mapa.",
+      "en": "Look at the map."
+    },
+    {
+      "es": "Un beso,",
+      "en": "A kiss,"
+    },
+    {
+      "es": "Rosa",
+      "en": "Rosa"
+    }
+  ],
+  "glosses": [
+    {
+      "text": "Hola",
+      "en": "hello",
+      "word": "z1.hola"
+    },
+    {
+      "text": "querido",
+      "en": "dear (to a man)"
+    },
+    {
+      "text": "querida",
+      "en": "dear (to a woman)"
+    },
+    {
+      "text": "Estoy bien",
+      "en": "I am well",
+      "word": "z1.estoy-bien"
+    },
+    {
+      "text": "La casa",
+      "en": "the house",
+      "word": "z1.la-casa"
+    },
+    {
+      "text": "es",
+      "en": "is"
+    },
+    {
+      "text": "para ti",
+      "en": "for you",
+      "word": "z1.para-ti"
+    },
+    {
+      "text": "Mira",
+      "en": "look",
+      "word": "z1.mira"
+    },
+    {
+      "text": "el mapa",
+      "en": "the map",
+      "word": "z1.el-mapa"
+    },
+    {
+      "text": "Un beso",
+      "en": "a kiss (a warm way to end a letter)"
+    },
+    {
+      "text": "Rosa",
+      "en": "Rosa, your great-aunt"
+    }
+  ]
+}

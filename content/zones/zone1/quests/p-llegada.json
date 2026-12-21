@@ -1,0 +1,445 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.p-llegada",
+  "zone": 1,
+  "title": {
+    "es": "La llegada",
+    "en": "The arrival"
+  },
+  "place": "casa",
+  "minutes": 8,
+  "requires": [],
+  "newWords": [
+    "z1.hola",
+    "z1.adios",
+    "z1.si",
+    "z1.no",
+    "z1.gracias",
+    "z1.soy",
+    "z1.el-cartero",
+    "z1.la-carta",
+    "z1.para-ti",
+    "z1.estoy-bien",
+    "z1.la-casa",
+    "z1.mira",
+    "z1.el-mapa",
+    "z1.la-puerta",
+    "z1.la-mesa",
+    "z1.la-silla",
+    "z1.la-lampara",
+    "z1.la-llave"
+  ],
+  "steps": [
+    {
+      "kind": "setting",
+      "id": "z1.p.s0.1",
+      "setting": "playerName",
+      "en": "What is your name?"
+    },
+    {
+      "kind": "setting",
+      "id": "z1.p.s0.2",
+      "setting": "addressForm",
+      "en": "How should characters talk to you?",
+      "options": [
+        {
+          "value": "m",
+          "examples": ["querido", "bienvenido", "encantado"]
+        },
+        {
+          "value": "f",
+          "examples": ["querida", "bienvenida", "encantada"]
+        }
+      ]
+    },
+    {
+      "kind": "narration",
+      "id": "z1.p.s0.3",
+      "scene": "casa.outside",
+      "introduces": ["z1.la-casa"],
+      "en": "You arrive in Villaluz. This is Tía Rosa’s house. Rosa disappeared one year ago."
+    },
+    {
+      "kind": "task",
+      "id": "z1.p.s1",
+      "type": "dialogue_choice",
+      "introduces": ["z1.hola", "z1.adios"],
+      "prompt": {
+        "speaker": "javi",
+        "es": "¡Hola!",
+        "en": "Hello!"
+      },
+      "instruction": "Answer Javi.",
+      "options": [
+        {
+          "es": "¡Hola!",
+          "en": "Hello!",
+          "correct": true
+        },
+        {
+          "es": "¡Adiós!",
+          "en": "Goodbye!",
+          "correct": false
+        }
+      ],
+      "words": ["z1.hola"],
+      "hint": "Javi says hello. Say the same to him."
+    },
+    {
+      "kind": "task",
+      "id": "z1.p.s2",
+      "type": "listen_choose",
+      "introduces": ["z1.soy", "z1.el-cartero"],
+      "prompt": {
+        "speaker": "javi",
+        "es": "Soy Javi. Soy el cartero.",
+        "en": "I am Javi. I am the postman."
+      },
+      "instruction": "Who is Javi? Choose the picture.",
+      "options": [
+        {
+          "image": "art/objects/cartero.svg",
+          "en": "a postman",
+          "correct": true
+        },
+        {
+          "image": "art/objects/panadera.svg",
+          "en": "a baker",
+          "correct": false
+        }
+      ],
+      "words": ["z1.soy", "z1.el-cartero"],
+      "hint": "Look at his bag. It is full of letters."
+    },
+    {
+      "kind": "task",
+      "id": "z1.p.s3",
+      "type": "say_repeat",
+      "introduces": ["z1.la-carta", "z1.para-ti", "z1.gracias"],
+      "prompt": {
+        "speaker": "javi",
+        "es": "Una carta para ti.",
+        "en": "A letter for you."
+      },
+      "instruction": "Thank Javi. Say it or type it.",
+      "say": {
+        "es": "Gracias.",
+        "en": "Thank you."
+      },
+      "answer": ["Gracias."],
+      "words": ["z1.la-carta", "z1.para-ti", "z1.gracias"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.p.s4",
+      "type": "dialogue_choice",
+      "prompt": {
+        "speaker": "javi",
+        "es": "¡Adiós!",
+        "en": "Goodbye!"
+      },
+      "instruction": "Answer Javi.",
+      "options": [
+        {
+          "es": "¡Adiós!",
+          "en": "Goodbye!",
+          "correct": true
+        },
+        {
+          "es": "¡Hola!",
+          "en": "Hello!",
+          "correct": false
+        }
+      ],
+      "words": ["z1.adios"],
+      "hint": "Javi is leaving. Say goodbye."
+    },
+    {
+      "kind": "letter",
+      "id": "z1.p.s5.1",
+      "letter": "z1.letter-rosa-01",
+      "introduces": ["z1.estoy-bien", "z1.mira", "z1.el-mapa"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.p.s5.2",
+      "type": "read_choose",
+      "letter": "z1.letter-rosa-01",
+      "instruction": "Read the letter. Tap a word to see its meaning.",
+      "question": {
+        "en": "What does Rosa want?"
+      },
+      "options": [
+        {
+          "en": "Look at the map",
+          "correct": true
+        },
+        {
+          "en": "Sell the house",
+          "correct": false
+        }
+      ],
+      "words": ["z1.estoy-bien", "z1.la-casa", "z1.mira", "z1.el-mapa"],
+      "hint": "Read the line with “el mapa” again."
+    },
+    {
+      "kind": "task",
+      "id": "z1.p.s6.1",
+      "type": "listen_choose",
+      "scene": "casa.hall",
+      "prompt": {
+        "speaker": "radio",
+        "es": "A, casa.",
+        "en": "The sound “a”, as in “casa” (house).",
+        "audioOnly": true
+      },
+      "instruction": "Tap the vowel you hear.",
+      "options": [
+        {
+          "es": "a",
+          "correct": true
+        },
+        {
+          "es": "e",
+          "correct": false
+        },
+        {
+          "es": "i",
+          "correct": false
+        },
+        {
+          "es": "o",
+          "correct": false
+        },
+        {
+          "es": "u",
+          "correct": false
+        }
+      ],
+      "words": ["z1.la-casa"],
+      "hint": "Listen again. Each Spanish vowel has one sound, and it never changes."
+    },
+    {
+      "kind": "task",
+      "id": "z1.p.s6.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "radio",
+        "es": "E, mesa.",
+        "en": "The sound “e”, as in “mesa” (table).",
+        "audioOnly": true
+      },
+      "instruction": "Tap the vowel you hear.",
+      "options": [
+        {
+          "es": "a",
+          "correct": false
+        },
+        {
+          "es": "e",
+          "correct": true
+        },
+        {
+          "es": "i",
+          "correct": false
+        },
+        {
+          "es": "o",
+          "correct": false
+        },
+        {
+          "es": "u",
+          "correct": false
+        }
+      ],
+      "words": [],
+      "hint": "Listen again. Each Spanish vowel has one sound, and it never changes."
+    },
+    {
+      "kind": "task",
+      "id": "z1.p.s6.3",
+      "type": "listen_choose",
+      "introduces": ["z1.si"],
+      "prompt": {
+        "speaker": "radio",
+        "es": "I, sí.",
+        "en": "The sound “i”, as in “sí” (yes).",
+        "audioOnly": true
+      },
+      "instruction": "Tap the vowel you hear.",
+      "options": [
+        {
+          "es": "a",
+          "correct": false
+        },
+        {
+          "es": "e",
+          "correct": false
+        },
+        {
+          "es": "i",
+          "correct": true
+        },
+        {
+          "es": "o",
+          "correct": false
+        },
+        {
+          "es": "u",
+          "correct": false
+        }
+      ],
+      "words": ["z1.si"],
+      "hint": "Listen again. Each Spanish vowel has one sound, and it never changes."
+    },
+    {
+      "kind": "task",
+      "id": "z1.p.s6.4",
+      "type": "listen_choose",
+      "introduces": ["z1.no"],
+      "prompt": {
+        "speaker": "radio",
+        "es": "O, no.",
+        "en": "The sound “o”, as in “no” (no).",
+        "audioOnly": true
+      },
+      "instruction": "Tap the vowel you hear.",
+      "options": [
+        {
+          "es": "a",
+          "correct": false
+        },
+        {
+          "es": "e",
+          "correct": false
+        },
+        {
+          "es": "i",
+          "correct": false
+        },
+        {
+          "es": "o",
+          "correct": true
+        },
+        {
+          "es": "u",
+          "correct": false
+        }
+      ],
+      "words": ["z1.no"],
+      "hint": "Listen again. Each Spanish vowel has one sound, and it never changes."
+    },
+    {
+      "kind": "task",
+      "id": "z1.p.s6.5",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "radio",
+        "es": "U, uno.",
+        "en": "The sound “u”, as in “uno” (one).",
+        "audioOnly": true
+      },
+      "instruction": "Tap the vowel you hear.",
+      "options": [
+        {
+          "es": "a",
+          "correct": false
+        },
+        {
+          "es": "e",
+          "correct": false
+        },
+        {
+          "es": "i",
+          "correct": false
+        },
+        {
+          "es": "o",
+          "correct": false
+        },
+        {
+          "es": "u",
+          "correct": true
+        }
+      ],
+      "words": [],
+      "hint": "Listen again. Each Spanish vowel has one sound, and it never changes."
+    },
+    {
+      "kind": "task",
+      "id": "z1.p.s7.1",
+      "type": "name_object",
+      "introduces": ["z1.la-puerta"],
+      "instruction": "Say or type the name to bring back the colour.",
+      "word": "z1.la-puerta",
+      "objectId": "hall.puerta",
+      "words": ["z1.la-puerta"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.p.s7.2",
+      "type": "name_object",
+      "introduces": ["z1.la-mesa"],
+      "instruction": "Say or type the name to bring back the colour.",
+      "word": "z1.la-mesa",
+      "objectId": "hall.mesa",
+      "words": ["z1.la-mesa"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.p.s7.3",
+      "type": "name_object",
+      "introduces": ["z1.la-silla"],
+      "instruction": "Say or type the name to bring back the colour.",
+      "word": "z1.la-silla",
+      "objectId": "hall.silla",
+      "words": ["z1.la-silla"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.p.s7.4",
+      "type": "name_object",
+      "introduces": ["z1.la-lampara"],
+      "instruction": "Say or type the name to bring back the colour.",
+      "word": "z1.la-lampara",
+      "objectId": "hall.lampara",
+      "words": ["z1.la-lampara"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.p.s7.5",
+      "type": "name_object",
+      "introduces": ["z1.la-llave"],
+      "instruction": "Say or type the name to bring back the colour.",
+      "word": "z1.la-llave",
+      "objectId": "hall.llave",
+      "words": ["z1.la-llave"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.p.s8",
+      "type": "name_object",
+      "instruction": "Say or type the name of Rosa’s map.",
+      "word": "z1.el-mapa",
+      "objectId": "hall.mapa",
+      "words": ["z1.el-mapa"],
+      "hint": "Rosa’s letter says: “Mira ...”."
+    },
+    {
+      "kind": "summary",
+      "id": "z1.p.s9",
+      "en": "{newWordCount} new words. Come back tomorrow to keep them bright."
+    }
+  ],
+  "passAccuracy": 0.7,
+  "rewards": [
+    {
+      "kind": "restore_place",
+      "placeId": "casa.hall"
+    },
+    {
+      "kind": "map_piece",
+      "regionId": "villaluz"
+    }
+  ]
+}

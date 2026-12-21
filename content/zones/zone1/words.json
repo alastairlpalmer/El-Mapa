@@ -1,0 +1,169 @@
+{
+  "review": "not_reviewed",
+  "zone": 1,
+  "words": [
+    {
+      "id": "z1.hola",
+      "es": "hola",
+      "en": "hello",
+      "partOfSpeech": "other",
+      "zone": 1,
+      "tags": ["greetings"]
+    },
+    {
+      "id": "z1.adios",
+      "es": "adiós",
+      "en": "goodbye",
+      "partOfSpeech": "other",
+      "zone": 1,
+      "tags": ["greetings"]
+    },
+    {
+      "id": "z1.si",
+      "es": "sí",
+      "en": "yes",
+      "partOfSpeech": "other",
+      "zone": 1,
+      "tags": ["basics"]
+    },
+    {
+      "id": "z1.no",
+      "es": "no",
+      "en": "no",
+      "partOfSpeech": "other",
+      "zone": 1,
+      "tags": ["basics"]
+    },
+    {
+      "id": "z1.gracias",
+      "es": "gracias",
+      "en": "thank you",
+      "partOfSpeech": "other",
+      "zone": 1,
+      "tags": ["basics", "polite"]
+    },
+    {
+      "id": "z1.soy",
+      "es": "soy",
+      "en": "I am",
+      "partOfSpeech": "verb",
+      "zone": 1,
+      "tags": ["introductions", "ser"]
+    },
+    {
+      "id": "z1.el-cartero",
+      "es": "el cartero",
+      "en": "the postman",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "image": "art/objects/cartero.svg",
+      "zone": 1,
+      "tags": ["people", "jobs"]
+    },
+    {
+      "id": "z1.la-carta",
+      "es": "la carta",
+      "en": "the letter",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "image": "art/objects/carta.svg",
+      "zone": 1,
+      "tags": ["letters"]
+    },
+    {
+      "id": "z1.para-ti",
+      "es": "para ti",
+      "en": "for you",
+      "partOfSpeech": "chunk",
+      "zone": 1,
+      "tags": ["basics"]
+    },
+    {
+      "id": "z1.estoy-bien",
+      "es": "estoy bien",
+      "en": "I am well",
+      "partOfSpeech": "chunk",
+      "zone": 1,
+      "tags": ["feelings", "estar"]
+    },
+    {
+      "id": "z1.la-casa",
+      "es": "la casa",
+      "en": "the house",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "image": "art/objects/casa.svg",
+      "zone": 1,
+      "tags": ["house"]
+    },
+    {
+      "id": "z1.mira",
+      "es": "mira",
+      "en": "look",
+      "partOfSpeech": "verb",
+      "zone": 1,
+      "tags": ["commands"]
+    },
+    {
+      "id": "z1.el-mapa",
+      "es": "el mapa",
+      "en": "the map",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "image": "art/objects/mapa.svg",
+      "zone": 1,
+      "tags": ["house", "map"],
+      "note": "“El mapa” is masculine, but it ends in -a."
+    },
+    {
+      "id": "z1.la-puerta",
+      "es": "la puerta",
+      "en": "the door",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "image": "art/objects/puerta.svg",
+      "zone": 1,
+      "tags": ["house"]
+    },
+    {
+      "id": "z1.la-mesa",
+      "es": "la mesa",
+      "en": "the table",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "image": "art/objects/mesa.svg",
+      "zone": 1,
+      "tags": ["house", "furniture"]
+    },
+    {
+      "id": "z1.la-silla",
+      "es": "la silla",
+      "en": "the chair",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "image": "art/objects/silla.svg",
+      "zone": 1,
+      "tags": ["house", "furniture"]
+    },
+    {
+      "id": "z1.la-lampara",
+      "es": "la lámpara",
+      "en": "the lamp",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "image": "art/objects/lampara.svg",
+      "zone": 1,
+      "tags": ["house", "furniture"]
+    },
+    {
+      "id": "z1.la-llave",
+      "es": "la llave",
+      "en": "the key",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "image": "art/objects/llave.svg",
+      "zone": 1,
+      "tags": ["house"]
+    }
+  ]
+}

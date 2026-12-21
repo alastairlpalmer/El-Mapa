@@ -1,0 +1,1039 @@
+/**
+ * Cross-file checks on parsed content. Pure functions, browser-safe (no node imports).
+ *
+ * Input: a ContentBundle (see `parse.ts` for how it is built from JSON files).
+ * Output: a list of issues with file, JSON path, rule name and message.
+ * An "error" stops the build. A "warning" is printed only.
+ */
+import type {
+  GrammarFile,
+  Letter,
+  Postcard,
+  Quest,
+  Step,
+  Task,
+  WordsFile,
+  ZoneFile,
+} from './schema';
+import { isCultureQuestId, stepPrefixForQuest, zoneOfId } from './schema';
+import { renderSpanish } from './template';
+
+// ---------------------------------------------------------------------------
+// Types
+// ---------------------------------------------------------------------------
+
+export type Severity = 'error' | 'warning';
+
+export interface ContentIssue {
+  severity: Severity;
+  /** Path of the content file, e.g. "content/zones/zone1/words.json". */
+  file: string;
+  /** JSON path inside the file, e.g. "steps[3].options". Empty = the whole file. */
+  path: string;
+  /** Short rule name, e.g. "unknown-word". */
+  rule: string;
+  message: string;
+}
+
+/** Parsed data plus the file it came from. */
+export interface Sourced<T> {
+  file: string;
+  data: T;
+}
+
+export interface ZoneBundle {
+  /** Zone number from the folder name (zone1 -> 1). */
+  dirZone: number;
+  zone?: Sourced<ZoneFile>;
+  words?: Sourced<WordsFile>;
+  quests: Sourced<Quest>[];
+  letters: Sourced<Letter>[];
+  postcards: Sourced<Postcard>[];
+  /**
+   * Kinds of files in this zone that exist but did not pass their schema.
+   * Checks that depend on them are skipped, so one error is not reported 50 times.
+   */
+  broken?: ('zone' | 'words' | 'quests' | 'letters' | 'postcards')[];
+}
+
+export interface ContentBundle {
+  zones: ZoneBundle[];
+  grammar?: Sourced<GrammarFile>;
+  /** true = powers.json exists but did not pass its schema. */
+  grammarBroken?: boolean;
+}
+
+export interface ValidateOptions {
+  /**
+   * Optional: tells if an asset file ("art/objects/mesa.svg") exists.
+   * A missing asset is only a warning, because art comes after content.
+   */
+  assetExists?: (assetPath: string) => boolean;
+}
+
+/** Maximum number of new words one step (one screen) may introduce. */
+export const MAX_NEW_WORDS_PER_STEP = 3;
+
+// ---------------------------------------------------------------------------
+// Text helpers
+// ---------------------------------------------------------------------------
+
+/**
+ * Makes two texts comparable: lower case, no punctuation, single spaces.
+ * Accents and ñ are kept. Used for tiles, model answers and glosses.
+ */
+export function normalizeText(text: string): string {
+  return text
+    .toLowerCase()
+    .replace(/[¿?¡!.,;:"“”«»…()]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function tokens(text: string): string[] {
+  const normalized = normalizeText(text);
+  return normalized === '' ? [] : normalized.split(' ');
+}
+
+/**
+ * true if the answer can be built from the tiles: each tile used at most once,
+ * tiles kept whole, punctuation and capitals ignored. Extra tiles are allowed.
+ */
+export function tilesCanFormAnswer(tiles: readonly string[], answer: string): boolean {
+  const target = tokens(answer);
+  const tileTokens = tiles.map(tokens);
+  const used = tileTokens.map(() => false);
+
+  const fits = (tile: string[], at: number): boolean =>
+    tile.length > 0 &&
+    at + tile.length <= target.length &&
+    tile.every((token, offset) => token === target[at + offset]);
+
+  const build = (at: number): boolean => {
+    if (at === target.length) return true;
+    for (const [index, tile] of tileTokens.entries()) {
+      if (used[index] || !fits(tile, at)) continue;
+      used[index] = true;
+      if (build(at + tile.length)) return true;
+      used[index] = false;
+    }
+    return false;
+  };
+
+  return target.length > 0 && build(0);
+}
+
+function containsSequence(haystack: readonly string[], needle: readonly string[]): number[] {
+  const starts: number[] = [];
+  if (needle.length === 0) return starts;
+  for (let at = 0; at + needle.length <= haystack.length; at += 1) {
+    if (needle.every((token, offset) => token === haystack[at + offset])) starts.push(at);
+  }
+  return starts;
+}
+
+// ---------------------------------------------------------------------------
+// Small accessors
+// ---------------------------------------------------------------------------
+
+function isTask(step: Step): step is Task {
+  return step.kind === 'task';
+}
+
+/** Word ids that a task practises: `words`, plus the task's own word fields. */
+export function practisedWords(task: Task): string[] {
+  const ids = [...task.words];
+  if (task.type === 'name_object') ids.push(task.word);
+  if (task.type === 'match_pairs') ids.push(...task.pairs);
+  return [...new Set(ids)];
+}
+
+function baseName(file: string): string {
+  const name = file.split('/').pop() ?? file;
+  return name.replace(/\.json$/, '');
+}
+
+// ---------------------------------------------------------------------------
+// Main entry
+// ---------------------------------------------------------------------------
+
+export function validateContent(
+  bundle: ContentBundle,
+  options: ValidateOptions = {},
+): ContentIssue[] {
+  const issues: ContentIssue[] = [];
+  const add = (severity: Severity, file: string, path: string, rule: string, message: string) => {
+    issues.push({ severity, file, path, rule, message });
+  };
+  const error = (file: string, path: string, rule: string, message: string) =>
+    add('error', file, path, rule, message);
+  const warn = (file: string, path: string, rule: string, message: string) =>
+    add('warning', file, path, rule, message);
+
+  // ---- Global indexes and duplicate ids ----------------------------------
+
+  const firstSeen = new Map<string, string>();
+  const claim = (kind: string, idValue: string, file: string, path: string): boolean => {
+    const key = `${kind}:${idValue}`;
+    const earlier = firstSeen.get(key);
+    if (earlier !== undefined) {
+      error(
+        file,
+        path,
+        'duplicate-id',
+        `duplicate ${kind} id "${idValue}" (first used in ${earlier})`,
+      );
+      return false;
+    }
+    firstSeen.set(key, path === '' ? file : `${file} at ${path}`);
+    return true;
+  };
+
+  const wordZone = new Map<string, number>();
+  const wordHasImage = new Map<string, boolean>();
+  const questIds = new Set<string>();
+  const letterById = new Map<string, Letter>();
+  const postcardIds = new Set<string>();
+  const toolCardIds = new Set<string>();
+  const powerIds = new Set<string>();
+
+  const anyBroken = (kind: NonNullable<ZoneBundle['broken']>[number]) =>
+    bundle.zones.some((z) => z.broken?.includes(kind));
+  const wordsComplete = !anyBroken('words');
+  const questsComplete = !anyBroken('quests');
+  const lettersComplete = !anyBroken('letters');
+  const postcardsComplete = !anyBroken('postcards');
+  const grammarComplete = bundle.grammarBroken !== true;
+
+  for (const zone of bundle.zones) {
+    if (zone.words) {
+      const { file, data } = zone.words;
+      if (data.zone !== zone.dirZone) {
+        error(
+          file,
+          'zone',
+          'zone-mismatch',
+          `"zone" is ${data.zone} but the file is in zone${zone.dirZone}/`,
+        );
+      }
+      data.words.forEach((word, index) => {
+        const path = `words[${index}]`;
+        if (claim('word', word.id, file, `${path}.id`)) {
+          wordZone.set(word.id, word.zone);
+          wordHasImage.set(word.id, word.image !== undefined);
+        }
+        if (word.zone !== data.zone) {
+          error(
+            file,
+            `${path}.zone`,
+            'zone-mismatch',
+            `word "${word.id}" has zone ${word.zone} in a file for zone ${data.zone}`,
+          );
+        }
+        if (zoneOfId(word.id) !== word.zone) {
+          error(
+            file,
+            `${path}.id`,
+            'zone-mismatch',
+            `word id "${word.id}" must start with "z${word.zone}."`,
+          );
+        }
+        for (const [field, asset] of [
+          ['image', word.image],
+          ['audio', word.audio],
+        ] as const) {
+          if (asset !== undefined && options.assetExists && !options.assetExists(asset)) {
+            warn(
+              file,
+              `${path}.${field}`,
+              'missing-asset',
+              `asset file "${asset}" does not exist yet`,
+            );
+          }
+        }
+      });
+    }
+    for (const { file, data } of zone.quests) {
+      if (claim('quest', data.id, file, 'id')) questIds.add(data.id);
+    }
+    for (const { file, data } of zone.letters) {
+      if (claim('letter', data.id, file, 'id')) letterById.set(data.id, data);
+    }
+    for (const { file, data } of zone.postcards) {
+      if (claim('postcard', data.id, file, 'id')) postcardIds.add(data.id);
+    }
+  }
+
+  if (bundle.grammar) {
+    const { file, data } = bundle.grammar;
+    data.powers.forEach((power, index) => {
+      if (claim('grammar power', power.id, file, `powers[${index}].id`)) powerIds.add(power.id);
+    });
+    data.toolCards.forEach((card, index) => {
+      if (claim('tool card', card.id, file, `toolCards[${index}].id`)) toolCardIds.add(card.id);
+    });
+    data.toolCards.forEach((card, index) => {
+      if (!powerIds.has(card.power)) {
+        error(
+          file,
+          `toolCards[${index}].power`,
+          'unknown-grammar',
+          `grammar power "${card.power}" does not exist`,
+        );
+      }
+    });
+  }
+
+  /** Quest ids listed in any zone file (ready or planned). */
+  const listedQuests = new Map<string, 'planned' | 'ready'>();
+  for (const zone of bundle.zones) {
+    for (const entry of zone.zone?.data.quests ?? []) listedQuests.set(entry.id, entry.status);
+  }
+  const questKnown = (questId: string) => questIds.has(questId) || listedQuests.has(questId);
+
+  const checkWord = (file: string, path: string, wordId: string) => {
+    if (wordsComplete && !wordZone.has(wordId)) {
+      error(file, path, 'unknown-word', `word "${wordId}" is not in any words.json`);
+    }
+  };
+
+  // ---- Per zone ------------------------------------------------------------
+
+  /** word id -> quest id that lists it in newWords */
+  const newWordOwner = new Map<string, string>();
+
+  for (const zone of bundle.zones) {
+    const zoneFile = zone.zone;
+    const zoneBroken = zone.broken?.includes('zone') === true;
+    const zoneLabel = `content/zones/zone${zone.dirZone}`;
+
+    if (!zoneFile && !zoneBroken) {
+      error(`${zoneLabel}/zone.json`, '', 'missing-file', 'every zone folder needs a zone.json');
+    }
+    if (!zone.words && !zone.broken?.includes('words')) {
+      error(`${zoneLabel}/words.json`, '', 'missing-file', 'every zone folder needs a words.json');
+    }
+
+    const characters = new Set(zoneFile?.data.characters.map((c) => c.id) ?? []);
+    const checkSpeaker = (file: string, path: string, speaker: string) => {
+      if (zoneFile && !characters.has(speaker)) {
+        error(
+          file,
+          path,
+          'unknown-speaker',
+          `speaker "${speaker}" is not in the "characters" list of ${zoneFile.file}`,
+        );
+      }
+    };
+
+    if (zoneFile) checkZoneFile(zone, zoneFile);
+
+    for (const quest of zone.quests) checkQuest(zone, quest, checkSpeaker);
+    for (const letter of zone.letters) checkLetter(zone, letter, characters);
+    for (const postcard of zone.postcards) {
+      checkFileId(postcard.file, postcard.data.id, 'postcard');
+      checkZoneField(postcard.file, postcard.data.id, postcard.data.zone, zone.dirZone);
+      checkAsset(postcard.file, 'image', postcard.data.image);
+    }
+  }
+
+  detectRequireCycles();
+
+  return issues;
+
+  // ---- Helpers (function declarations are hoisted) ---------------------------
+
+  function checkAsset(file: string, path: string, asset: string | undefined) {
+    if (asset !== undefined && options.assetExists && !options.assetExists(asset)) {
+      warn(file, path, 'missing-asset', `asset file "${asset}" does not exist yet`);
+    }
+  }
+
+  function checkZoneField(file: string, idValue: string, zoneField: number, dirZone: number) {
+    if (zoneField !== dirZone) {
+      error(
+        file,
+        'zone',
+        'zone-mismatch',
+        `"zone" is ${zoneField} but the file is in zone${dirZone}/`,
+      );
+    }
+    if (zoneOfId(idValue) !== zoneField) {
+      error(file, 'id', 'zone-mismatch', `id "${idValue}" must start with "z${zoneField}."`);
+    }
+  }
+
+  /** The file name must be the id without its prefix: z1.p-llegada -> p-llegada.json */
+  function checkFileId(file: string, idValue: string, kind: 'quest' | 'letter' | 'postcard') {
+    const afterZone = idValue.slice(idValue.indexOf('.') + 1);
+    const expected = kind === 'quest' ? afterZone : afterZone.replace(/^(letter|postcard)-/, '');
+    if (baseName(file) !== expected) {
+      error(
+        file,
+        'id',
+        'file-name',
+        `the file for ${kind} "${idValue}" must be named "${expected}.json"`,
+      );
+    }
+  }
+
+  function checkZoneFile(zone: ZoneBundle, zoneFile: Sourced<ZoneFile>) {
+    const { file, data } = zoneFile;
+    if (data.zone !== zone.dirZone) {
+      error(
+        file,
+        'zone',
+        'zone-mismatch',
+        `"zone" is ${data.zone} but the file is in zone${zone.dirZone}/`,
+      );
+    }
+    if (data.id !== `z${data.zone}`) {
+      error(file, 'id', 'zone-mismatch', `"id" must be "z${data.zone}"`);
+    }
+    const seenCharacters = new Set<string>();
+    data.characters.forEach((character, index) => {
+      if (seenCharacters.has(character.id)) {
+        error(
+          file,
+          `characters[${index}].id`,
+          'duplicate-id',
+          `duplicate character id "${character.id}"`,
+        );
+      }
+      seenCharacters.add(character.id);
+    });
+
+    const filesById = new Map(zone.quests.map((q) => [q.data.id, q]));
+    const seenEntries = new Set<string>();
+    data.quests.forEach((entry, index) => {
+      const path = `quests[${index}]`;
+      if (seenEntries.has(entry.id)) {
+        error(file, `${path}.id`, 'duplicate-id', `quest "${entry.id}" is listed twice`);
+      }
+      seenEntries.add(entry.id);
+      if (zoneOfId(entry.id) !== data.zone) {
+        error(
+          file,
+          `${path}.id`,
+          'zone-mismatch',
+          `quest id "${entry.id}" must start with "z${data.zone}."`,
+        );
+      }
+      entry.requires.forEach((required, r) => {
+        if (required === entry.id) {
+          error(file, `${path}.requires[${r}]`, 'unknown-quest', 'a quest cannot require itself');
+        } else if (!questKnown(required)) {
+          error(
+            file,
+            `${path}.requires[${r}]`,
+            'unknown-quest',
+            `required quest "${required}" does not exist`,
+          );
+        }
+      });
+      const questFile = filesById.get(entry.id);
+      if (entry.status === 'ready' && !questFile && questsComplete) {
+        error(
+          file,
+          `${path}.status`,
+          'missing-quest-file',
+          `quest "${entry.id}" is "ready" but has no file in quests/`,
+        );
+      }
+      if (entry.status === 'planned' && questFile) {
+        warn(
+          file,
+          `${path}.status`,
+          'quest-status',
+          `quest "${entry.id}" has a file (${questFile.file}) but is still "planned"`,
+        );
+      }
+      if (questFile) {
+        const quest = questFile.data;
+        if (quest.title.es !== entry.title.es || quest.title.en !== entry.title.en) {
+          warn(
+            questFile.file,
+            'title',
+            'zone-list-mismatch',
+            `title is not the same as in ${file}`,
+          );
+        }
+        if (quest.place !== entry.place) {
+          warn(
+            questFile.file,
+            'place',
+            'zone-list-mismatch',
+            `place "${quest.place}" is not the same as in ${file} ("${entry.place}")`,
+          );
+        }
+        const a = [...quest.requires].sort().join(',');
+        const b = [...entry.requires].sort().join(',');
+        if (a !== b) {
+          error(
+            questFile.file,
+            'requires',
+            'zone-list-mismatch',
+            `"requires" is not the same as in ${file}`,
+          );
+        }
+      }
+      if ((entry.kind === 'culture') !== isCultureQuestId(entry.id)) {
+        error(
+          file,
+          `${path}.kind`,
+          'culture',
+          'kind "culture" and a "c<number>-" quest id must go together',
+        );
+      }
+    });
+
+    for (const quest of zone.quests) {
+      if (!seenEntries.has(quest.data.id)) {
+        error(
+          quest.file,
+          'id',
+          'unlisted-quest',
+          `quest "${quest.data.id}" is not in the "quests" list of ${file}`,
+        );
+      }
+    }
+
+    const unlock = data.unlock;
+    if (unlock.zone !== data.zone) {
+      error(file, 'unlock.zone', 'zone-mismatch', `the unlock rule must be for zone ${data.zone}`);
+    }
+    if (!seenEntries.has(unlock.bossQuest)) {
+      error(
+        file,
+        'unlock.bossQuest',
+        'unknown-quest',
+        `boss quest "${unlock.bossQuest}" is not in the "quests" list`,
+      );
+    }
+    if (unlock.listeningCheck === null) {
+      warn(
+        file,
+        'unlock.listeningCheck',
+        'open-decision',
+        'the listening check quest is not decided yet (null)',
+      );
+    } else if (!questKnown(unlock.listeningCheck)) {
+      error(
+        file,
+        'unlock.listeningCheck',
+        'unknown-quest',
+        `listening check quest "${unlock.listeningCheck}" does not exist`,
+      );
+    }
+  }
+
+  function checkQuest(
+    zone: ZoneBundle,
+    sourced: Sourced<Quest>,
+    checkSpeaker: (file: string, path: string, speaker: string) => void,
+  ) {
+    const { file, data: quest } = sourced;
+    checkFileId(file, quest.id, 'quest');
+    checkZoneField(file, quest.id, quest.zone, zone.dirZone);
+
+    // requires
+    quest.requires.forEach((required, index) => {
+      if (required === quest.id) {
+        error(file, `requires[${index}]`, 'unknown-quest', 'a quest cannot require itself');
+      } else if (!questKnown(required) && (questsComplete || zone.zone)) {
+        error(
+          file,
+          `requires[${index}]`,
+          'unknown-quest',
+          `required quest "${required}" does not exist`,
+        );
+      }
+    });
+
+    // culture lessons
+    const isCulture = isCultureQuestId(quest.id);
+    if (isCulture && !quest.culture) {
+      error(
+        file,
+        'culture',
+        'culture',
+        'a culture lesson (quest id "c<number>-...") needs "culture" with a rights value and at least one source',
+      );
+    }
+    if (!isCulture && quest.culture) {
+      error(
+        file,
+        'culture',
+        'culture',
+        'only culture lessons (quest id "c<number>-...") can have "culture"',
+      );
+    }
+    if (quest.culture && quest.culture.sources.length === 0) {
+      error(file, 'culture.sources', 'culture', 'a culture lesson needs at least one source');
+    }
+
+    // newWords
+    const newWords = new Set<string>();
+    quest.newWords.forEach((wordId, index) => {
+      const path = `newWords[${index}]`;
+      if (newWords.has(wordId))
+        error(file, path, 'duplicate-id', `"${wordId}" is listed twice in newWords`);
+      newWords.add(wordId);
+      checkWord(file, path, wordId);
+      const zoneOfWord = wordZone.get(wordId);
+      if (zoneOfWord !== undefined && zoneOfWord !== quest.zone) {
+        error(
+          file,
+          path,
+          'new-word-zone',
+          `new word "${wordId}" belongs to zone ${zoneOfWord}, not to this quest's zone ${quest.zone}`,
+        );
+      }
+      const owner = newWordOwner.get(wordId);
+      if (owner !== undefined && owner !== quest.id) {
+        error(
+          file,
+          path,
+          'new-word-twice',
+          `"${wordId}" is already a new word of quest "${owner}"`,
+        );
+      } else {
+        newWordOwner.set(wordId, quest.id);
+      }
+    });
+
+    // steps
+    const prefix = stepPrefixForQuest(quest.id);
+    const introduced = new Set<string>();
+    const practised = new Set<string>();
+    const warnedEarly = new Set<string>();
+
+    quest.steps.forEach((step, index) => {
+      const path = `steps[${index}]`;
+      claim('step', step.id, file, `${path}.id`);
+      if (prefix !== undefined && !step.id.startsWith(prefix)) {
+        error(
+          file,
+          `${path}.id`,
+          'step-id-prefix',
+          `step id "${step.id}" must start with "${prefix}" (quest "${quest.id}")`,
+        );
+      }
+
+      // New words on this step (the "3 new words per screen" rule).
+      const introduces = step.introduces ?? [];
+      if (introduces.length > MAX_NEW_WORDS_PER_STEP) {
+        error(
+          file,
+          `${path}.introduces`,
+          'max-new-words',
+          `a step can introduce a maximum of ${MAX_NEW_WORDS_PER_STEP} new words (this one has ${introduces.length})`,
+        );
+      }
+      introduces.forEach((wordId, i) => {
+        const p = `${path}.introduces[${i}]`;
+        checkWord(file, p, wordId);
+        if (!newWords.has(wordId)) {
+          error(
+            file,
+            p,
+            'introduces-not-new',
+            `"${wordId}" is introduced here but is not in the quest's newWords`,
+          );
+        }
+        if (introduced.has(wordId)) {
+          warn(
+            file,
+            p,
+            'introduced-twice',
+            `"${wordId}" was already introduced by an earlier step`,
+          );
+        }
+        introduced.add(wordId);
+      });
+
+      const used: string[] = [];
+      if (step.kind === 'line') {
+        checkSpeaker(file, `${path}.speaker`, step.speaker);
+        checkAsset(file, `${path}.audio`, step.audio);
+        (step.words ?? []).forEach((wordId, i) => {
+          checkWord(file, `${path}.words[${i}]`, wordId);
+          used.push(wordId);
+        });
+      } else if (step.kind === 'note') {
+        if (step.toolCard !== undefined && grammarComplete && !toolCardIds.has(step.toolCard)) {
+          error(
+            file,
+            `${path}.toolCard`,
+            'unknown-grammar',
+            `tool card "${step.toolCard}" is not in content/grammar/powers.json`,
+          );
+        }
+      } else if (step.kind === 'letter') {
+        checkLetterRef(file, `${path}.letter`, step.letter);
+      } else if (isTask(step)) {
+        checkTask(file, path, step, checkSpeaker);
+        for (const wordId of practisedWords(step)) {
+          practised.add(wordId);
+          used.push(wordId);
+        }
+      }
+
+      for (const wordId of used) {
+        if (newWords.has(wordId) && !introduced.has(wordId) && !warnedEarly.has(wordId)) {
+          warnedEarly.add(wordId);
+          warn(
+            file,
+            path,
+            'used-before-introduced',
+            `new word "${wordId}" is used here before any step introduces it`,
+          );
+        }
+      }
+    });
+
+    quest.newWords.forEach((wordId, index) => {
+      if (!practised.has(wordId)) {
+        error(
+          file,
+          `newWords[${index}]`,
+          'new-word-not-practised',
+          `new word "${wordId}" is not practised by any task in this quest`,
+        );
+      }
+      if (!introduced.has(wordId)) {
+        error(
+          file,
+          `newWords[${index}]`,
+          'new-word-not-introduced',
+          `new word "${wordId}" is not in the "introduces" list of any step`,
+        );
+      }
+    });
+
+    // rewards
+    quest.rewards.forEach((reward, index) => {
+      const path = `rewards[${index}]`;
+      if (reward.kind === 'tool_card' && grammarComplete && !toolCardIds.has(reward.grammarId)) {
+        error(
+          file,
+          `${path}.grammarId`,
+          'unknown-grammar',
+          `tool card "${reward.grammarId}" is not in content/grammar/powers.json`,
+        );
+      }
+      if (reward.kind === 'grammar_power' && grammarComplete && !powerIds.has(reward.powerId)) {
+        error(
+          file,
+          `${path}.powerId`,
+          'unknown-grammar',
+          `grammar power "${reward.powerId}" is not in content/grammar/powers.json`,
+        );
+      }
+      if (reward.kind === 'postcard' && postcardsComplete && !postcardIds.has(reward.postcardId)) {
+        error(
+          file,
+          `${path}.postcardId`,
+          'unknown-postcard',
+          `postcard "${reward.postcardId}" does not exist`,
+        );
+      }
+      if (
+        reward.kind === 'friend' &&
+        zone.zone &&
+        !zone.zone.data.characters.some((c) => c.id === reward.characterId)
+      ) {
+        error(
+          file,
+          `${path}.characterId`,
+          'unknown-speaker',
+          `character "${reward.characterId}" is not in ${zone.zone.file}`,
+        );
+      }
+    });
+  }
+
+  function checkLetterRef(file: string, path: string, letterId: string) {
+    if (lettersComplete && !letterById.has(letterId)) {
+      error(file, path, 'unknown-letter', `letter "${letterId}" does not exist`);
+    }
+  }
+
+  function checkTask(
+    file: string,
+    path: string,
+    task: Task,
+    checkSpeaker: (file: string, path: string, speaker: string) => void,
+  ) {
+    task.words.forEach((wordId, i) => checkWord(file, `${path}.words[${i}]`, wordId));
+    if (task.prompt) {
+      checkSpeaker(file, `${path}.prompt.speaker`, task.prompt.speaker);
+      checkAsset(file, `${path}.prompt.audio`, task.prompt.audio);
+    }
+
+    if ('options' in task) {
+      if (!task.options.some((option) => option.correct)) {
+        error(
+          file,
+          `${path}.options`,
+          'options-correct',
+          'at least one option must have "correct": true',
+        );
+      }
+      if (task.options.every((option) => option.correct)) {
+        warn(
+          file,
+          `${path}.options`,
+          'options-correct',
+          'every option is correct, so the player cannot make a mistake',
+        );
+      }
+      task.options.forEach((option, i) => {
+        if ('image' in option) checkAsset(file, `${path}.options[${i}].image`, option.image);
+      });
+    }
+
+    switch (task.type) {
+      case 'name_object':
+        checkWord(file, `${path}.word`, task.word);
+        break;
+      case 'read_choose':
+        if (task.letter !== undefined) checkLetterRef(file, `${path}.letter`, task.letter);
+        break;
+      case 'say_repeat': {
+        const model = normalizeText(task.say.es);
+        if (!task.answer.some((accepted) => normalizeText(accepted) === model)) {
+          error(
+            file,
+            `${path}.answer`,
+            'answer-model',
+            'the accepted answers must include the "say" text',
+          );
+        }
+        checkAsset(file, `${path}.say.audio`, task.say.audio);
+        break;
+      }
+      case 'build_sentence':
+        task.answer.forEach((accepted, i) => {
+          if (!tilesCanFormAnswer(task.tiles, accepted)) {
+            error(
+              file,
+              `${path}.answer[${i}]`,
+              'tiles-form-answer',
+              `the tiles cannot form the answer "${accepted}"`,
+            );
+          }
+        });
+        break;
+      case 'match_pairs':
+        task.pairs.forEach((wordId, i) => {
+          checkWord(file, `${path}.pairs[${i}]`, wordId);
+          if (task.matchWith === 'image' && wordHasImage.get(wordId) === false) {
+            error(
+              file,
+              `${path}.pairs[${i}]`,
+              'pair-needs-image',
+              `word "${wordId}" has no image, so it cannot be matched with a picture`,
+            );
+          }
+        });
+        if (new Set(task.pairs).size !== task.pairs.length) {
+          error(file, `${path}.pairs`, 'duplicate-id', 'a word is used twice in "pairs"');
+        }
+        break;
+      case 'pay_coins':
+        if (task.wallet && !canPay(task.wallet, task.priceCents)) {
+          error(
+            file,
+            `${path}.wallet`,
+            'cannot-pay',
+            `the coins in "wallet" cannot make the exact price of ${task.priceCents} cents`,
+          );
+        }
+        break;
+      default:
+        break;
+    }
+  }
+
+  function checkLetter(zone: ZoneBundle, sourced: Sourced<Letter>, characters: Set<string>) {
+    const { file, data: letter } = sourced;
+    checkFileId(file, letter.id, 'letter');
+    checkZoneField(file, letter.id, letter.zone, zone.dirZone);
+    checkAsset(file, 'audio', letter.audio);
+    if (zone.zone && !characters.has(letter.from)) {
+      error(
+        file,
+        'from',
+        'unknown-speaker',
+        `character "${letter.from}" is not in ${zone.zone.file}`,
+      );
+    }
+
+    // Each line in both address forms, as tokens. The player's name is one token.
+    const NAME = 'playername';
+    const renderings = letter.lines.flatMap((line) =>
+      (['m', 'f'] as const).map((addressForm) =>
+        tokens(renderSpanish(line.es, { playerName: NAME, addressForm })),
+      ),
+    );
+    const covered = renderings.map((line) => line.map((token) => token === NAME));
+
+    const seenGloss = new Set<string>();
+    letter.glosses.forEach((gloss, index) => {
+      const path = `glosses[${index}]`;
+      const needle = tokens(gloss.text);
+      const key = needle.join(' ');
+      if (seenGloss.has(key))
+        error(file, `${path}.text`, 'duplicate-id', `"${gloss.text}" has two glosses`);
+      seenGloss.add(key);
+      if (gloss.word !== undefined) checkWord(file, `${path}.word`, gloss.word);
+      let found = false;
+      renderings.forEach((line, lineIndex) => {
+        for (const start of containsSequence(line, needle)) {
+          found = true;
+          const flags = covered[lineIndex];
+          if (flags) needle.forEach((_, offset) => (flags[start + offset] = true));
+        }
+      });
+      if (!found) {
+        error(
+          file,
+          `${path}.text`,
+          'gloss-not-in-letter',
+          `"${gloss.text}" does not appear in the letter`,
+        );
+      }
+    });
+
+    const missing = new Set<string>();
+    renderings.forEach((line, lineIndex) => {
+      line.forEach((token, at) => {
+        if (covered[lineIndex]?.[at] !== true) missing.add(token);
+      });
+    });
+    if (missing.size > 0) {
+      warn(
+        file,
+        'glosses',
+        'gloss-missing',
+        `no gloss for: ${[...missing].join(', ')} (the player cannot tap these words to see the meaning)`,
+      );
+    }
+  }
+
+  function detectRequireCycles() {
+    const requires = new Map<string, { file: string; ids: string[] }>();
+    for (const zone of bundle.zones) {
+      for (const entry of zone.zone?.data.quests ?? []) {
+        requires.set(entry.id, { file: zone.zone?.file ?? '', ids: entry.requires });
+      }
+      for (const quest of zone.quests) {
+        requires.set(quest.data.id, { file: quest.file, ids: quest.data.requires });
+      }
+    }
+    const state = new Map<string, 'visiting' | 'done'>();
+    const reported = new Set<string>();
+    const visit = (questId: string, trail: string[]): void => {
+      const current = state.get(questId);
+      if (current === 'done') return;
+      if (current === 'visiting') {
+        const cycle = [...trail.slice(trail.indexOf(questId)), questId];
+        const key = [...cycle].sort().join('|');
+        if (!reported.has(key)) {
+          reported.add(key);
+          error(
+            requires.get(questId)?.file ?? '',
+            'requires',
+            'requires-cycle',
+            `quests require each other in a circle: ${cycle.join(' -> ')}`,
+          );
+        }
+        return;
+      }
+      state.set(questId, 'visiting');
+      for (const next of requires.get(questId)?.ids ?? []) {
+        if (next !== questId && requires.has(next)) visit(next, [...trail, questId]);
+      }
+      state.set(questId, 'done');
+    };
+    for (const questId of requires.keys()) visit(questId, []);
+  }
+}
+
+/** true if some of the coins add up to exactly the price (each coin used once). */
+export function canPay(wallet: readonly number[], priceCents: number): boolean {
+  const reachable = new Set<number>([0]);
+  for (const coin of wallet) {
+    for (const sum of [...reachable]) {
+      if (sum + coin <= priceCents) reachable.add(sum + coin);
+    }
+  }
+  return reachable.has(priceCents);
+}
+
+// ---------------------------------------------------------------------------
+// Summary (used by the check script)
+// ---------------------------------------------------------------------------
+
+export interface ContentSummary {
+  zones: number;
+  words: number;
+  questsReady: number;
+  questsPlanned: number;
+  steps: number;
+  tasksByType: Record<string, number>;
+  letters: number;
+  postcards: number;
+  grammarPowers: number;
+  toolCards: number;
+  filesReviewed: number;
+  filesNotReviewed: number;
+}
+
+export function summarizeContent(bundle: ContentBundle): ContentSummary {
+  const summary: ContentSummary = {
+    zones: bundle.zones.length,
+    words: 0,
+    questsReady: 0,
+    questsPlanned: 0,
+    steps: 0,
+    tasksByType: {},
+    letters: 0,
+    postcards: 0,
+    grammarPowers: bundle.grammar?.data.powers.length ?? 0,
+    toolCards: bundle.grammar?.data.toolCards.length ?? 0,
+    filesReviewed: 0,
+    filesNotReviewed: 0,
+  };
+  const countReview = (review: 'reviewed' | 'not_reviewed') => {
+    if (review === 'reviewed') summary.filesReviewed += 1;
+    else summary.filesNotReviewed += 1;
+  };
+  if (bundle.grammar) countReview(bundle.grammar.data.review);
+  for (const zone of bundle.zones) {
+    if (zone.zone) {
+      countReview(zone.zone.data.review);
+      const fileIds = new Set(zone.quests.map((q) => q.data.id));
+      summary.questsPlanned += zone.zone.data.quests.filter((q) => !fileIds.has(q.id)).length;
+    }
+    if (zone.words) {
+      countReview(zone.words.data.review);
+      summary.words += zone.words.data.words.length;
+    }
+    summary.questsReady += zone.quests.length;
+    for (const { data } of zone.quests) {
+      countReview(data.review);
+      summary.steps += data.steps.length;
+      for (const step of data.steps) {
+        if (isTask(step)) {
+          summary.tasksByType[step.type] = (summary.tasksByType[step.type] ?? 0) + 1;
+        }
+      }
+    }
+    summary.letters += zone.letters.length;
+    summary.postcards += zone.postcards.length;
+    for (const { data } of [...zone.letters, ...zone.postcards]) countReview(data.review);
+  }
+  return summary;
+}

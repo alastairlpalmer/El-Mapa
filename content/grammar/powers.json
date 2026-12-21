@@ -1,0 +1,107 @@
+{
+  "review": "not_reviewed",
+  "powers": [
+    {
+      "id": "la-voz",
+      "name": {
+        "es": "La Voz",
+        "en": "The voice"
+      },
+      "grammar": "Present tense, ser and estar, el/la/un/una, hay",
+      "zone": 1,
+      "description": "The player can talk and act in the present."
+    },
+    {
+      "id": "el-mando",
+      "name": {
+        "es": "El Mando",
+        "en": "The command"
+      },
+      "grammar": "Imperative (commands), giving directions",
+      "zone": 2,
+      "description": "The player gives directions to a travel companion and to animals."
+    },
+    {
+      "id": "el-manana",
+      "name": {
+        "es": "El Mañana",
+        "en": "Tomorrow"
+      },
+      "grammar": "ir a + infinitive (“voy a viajar”)",
+      "zone": 2,
+      "description": "The player plans routes on the map."
+    },
+    {
+      "id": "el-ayer",
+      "name": {
+        "es": "El Ayer",
+        "en": "Yesterday"
+      },
+      "grammar": "Preterite (completed past)",
+      "zone": 2,
+      "description": "The player travels to fixed moments in the past and tells what happened."
+    },
+    {
+      "id": "el-recuerdo",
+      "name": {
+        "es": "El Recuerdo",
+        "en": "The memory"
+      },
+      "grammar": "Imperfect (past habits and descriptions)",
+      "zone": 3,
+      "description": "The player sees how a place “used to be” and describes it."
+    },
+    {
+      "id": "el-futuro",
+      "name": {
+        "es": "El Futuro",
+        "en": "The future"
+      },
+      "grammar": "Simple future tense",
+      "zone": 3,
+      "description": "The player makes predictions that open new paths."
+    },
+    {
+      "id": "el-deseo",
+      "name": {
+        "es": "El Deseo",
+        "en": "The wish"
+      },
+      "grammar": "Present subjunctive (“Quiero que...”, “Ojalá...”)",
+      "zone": 4,
+      "fullZone": 5,
+      "description": "Magic: wishes and requests change the world."
+    },
+    {
+      "id": "el-si",
+      "name": {
+        "es": "El Si",
+        "en": "The “if”"
+      },
+      "grammar": "Conditional and “si” clauses",
+      "zone": 6,
+      "description": "Alternative histories: “Si Rosa no hubiera...” (If Rosa had not...)"
+    }
+  ],
+  "toolCards": [
+    {
+      "id": "tu-usted",
+      "title": {
+        "en": "tú and usted"
+      },
+      "power": "la-voz",
+      "zone": 1,
+      "status": "planned",
+      "summary": "“Usted” is the polite “you” for older people and strangers."
+    },
+    {
+      "id": "gender",
+      "title": {
+        "en": "Gender: el and la"
+      },
+      "power": "la-voz",
+      "zone": 1,
+      "status": "planned"
+    }
+  ]
+}

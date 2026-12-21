@@ -1,0 +1,187 @@
+{
+  "review": "not_reviewed",
+  "id": "z1",
+  "zone": 1,
+  "name": {
+    "es": "Villaluz",
+    "en": "Villaluz"
+  },
+  "cefr": "A1",
+  "description": "An invented village in Castilla, Spain. Present day.",
+  "characters": [
+    {
+      "id": "javi",
+      "name": "Javi",
+      "kind": "person",
+      "role": {
+        "en": "The postman. Brings Rosa’s letters.",
+        "es": "el cartero"
+      }
+    },
+    {
+      "id": "tomas",
+      "name": "Don Tomás",
+      "kind": "person",
+      "role": {
+        "en": "An old man in the plaza. Rosa’s friend."
+      }
+    },
+    {
+      "id": "carmen",
+      "name": "Carmen",
+      "kind": "person",
+      "role": {
+        "en": "The baker.",
+        "es": "la panadera"
+      }
+    },
+    {
+      "id": "lucia",
+      "name": "Lucía",
+      "kind": "person",
+      "role": {
+        "en": "Carmen’s daughter, 10 years old."
+      }
+    },
+    {
+      "id": "pilar",
+      "name": "Doña Pilar",
+      "kind": "person",
+      "role": {
+        "en": "The mayor.",
+        "es": "la alcaldesa"
+      }
+    },
+    {
+      "id": "rosa",
+      "name": "Tía Rosa",
+      "kind": "person",
+      "role": {
+        "en": "The player’s great-aunt. She disappeared one year ago."
+      }
+    },
+    {
+      "id": "radio",
+      "name": "Radio",
+      "kind": "object",
+      "role": {
+        "en": "The old radio in the hall of La Casa."
+      }
+    }
+  ],
+  "quests": [
+    {
+      "id": "z1.p-llegada",
+      "kind": "prologue",
+      "title": {
+        "es": "La llegada",
+        "en": "The arrival"
+      },
+      "place": "casa",
+      "requires": [],
+      "status": "ready"
+    },
+    {
+      "id": "z1.q1-plaza",
+      "kind": "main",
+      "title": {
+        "es": "En la plaza",
+        "en": "In the plaza"
+      },
+      "place": "plaza",
+      "requires": ["z1.p-llegada"],
+      "status": "planned"
+    },
+    {
+      "id": "z1.q2-panaderia",
+      "kind": "main",
+      "title": {
+        "es": "La panadería",
+        "en": "The bakery"
+      },
+      "place": "panaderia",
+      "requires": ["z1.q1-plaza"],
+      "status": "planned"
+    },
+    {
+      "id": "z1.q3-llave",
+      "kind": "main",
+      "title": {
+        "es": "La llave de Rosa",
+        "en": "Rosa’s key"
+      },
+      "place": "casa",
+      "requires": ["z1.q2-panaderia"],
+      "status": "planned"
+    },
+    {
+      "id": "z1.q4-familia",
+      "kind": "main",
+      "title": {
+        "es": "La familia de Lucía",
+        "en": "Lucía’s family"
+      },
+      "place": "casa-carmen",
+      "requires": ["z1.q3-llave"],
+      "status": "planned"
+    },
+    {
+      "id": "z1.q5-mercado",
+      "kind": "main",
+      "title": {
+        "es": "El mercado",
+        "en": "The market"
+      },
+      "place": "mercado",
+      "requires": ["z1.q4-familia"],
+      "status": "planned"
+    },
+    {
+      "id": "z1.q6-reloj",
+      "kind": "main",
+      "title": {
+        "es": "El reloj de la plaza",
+        "en": "The plaza clock"
+      },
+      "place": "torre-reloj",
+      "requires": ["z1.q5-mercado"],
+      "status": "planned"
+    },
+    {
+      "id": "z1.q7-carta",
+      "kind": "main",
+      "title": {
+        "es": "Una carta para Rosa",
+        "en": "A letter for Rosa"
+      },
+      "place": "casa",
+      "requires": ["z1.q6-reloj"],
+      "status": "planned"
+    },
+    {
+      "id": "z1.boss-fiesta",
+      "kind": "boss",
+      "title": {
+        "es": "La Fiesta del Pueblo",
+        "en": "The village festival"
+      },
+      "place": "plaza",
+      "requires": [
+        "z1.q1-plaza",
+        "z1.q2-panaderia",
+        "z1.q3-llave",
+        "z1.q4-familia",
+        "z1.q5-mercado",
+        "z1.q6-reloj",
+        "z1.q7-carta"
+      ],
+      "status": "planned"
+    }
+  ],
+  "unlock": {
+    "zone": 1,
+    "bossQuest": "z1.boss-fiesta",
+    "minKnownShare": 0.8,
+    "listeningCheck": null
+  }
+}
