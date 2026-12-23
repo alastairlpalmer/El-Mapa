@@ -16,6 +16,7 @@ const PICTURES: Record<number, string> = {
   2: 'art/zone2/albergue_mid_base.webp',
   3: 'art/zone3/puerta_mid_base.webp',
   4: 'art/placeholder/z4_lago_mid_base.svg',
+  5: 'art/placeholder/z5_biblioteca_mid_base.svg',
 };
 
 /** How the new place arrives. The other zones use the page. */

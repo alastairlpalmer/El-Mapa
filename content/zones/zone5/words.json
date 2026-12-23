@@ -1,0 +1,873 @@
+{
+  "review": "not_reviewed",
+  "zone": 5,
+  "words": [
+    {
+      "id": "z5.la-estanteria",
+      "es": "la estantería",
+      "en": "the bookshelf",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 5,
+      "tags": ["library"]
+    },
+    {
+      "id": "z5.la-novela",
+      "es": "la novela",
+      "en": "the novel",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 5,
+      "tags": ["library", "books"]
+    },
+    {
+      "id": "z5.el-titulo",
+      "es": "el título",
+      "en": "the title",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 5,
+      "tags": ["books"]
+    },
+    {
+      "id": "z5.el-autor",
+      "es": "el autor",
+      "en": "the author",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la autora"],
+      "zone": 5,
+      "tags": ["books", "people"]
+    },
+    {
+      "id": "z5.abro",
+      "es": "abro",
+      "en": "I open",
+      "partOfSpeech": "verb",
+      "zone": 5,
+      "tags": ["books"]
+    },
+    {
+      "id": "z5.la-tinta",
+      "es": "la tinta",
+      "en": "the ink",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 5,
+      "tags": ["books"]
+    },
+    {
+      "id": "z5.se-borra",
+      "es": "se borra",
+      "en": "it fades away, it is wiped out",
+      "partOfSpeech": "verb",
+      "zone": 5,
+      "tags": ["books"]
+    },
+    {
+      "id": "z5.desaparece",
+      "es": "desaparece",
+      "en": "it disappears",
+      "partOfSpeech": "verb",
+      "zone": 5,
+      "tags": ["story"]
+    },
+    {
+      "id": "z5.la-pagina",
+      "es": "la página",
+      "en": "the page",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 5,
+      "tags": ["books"]
+    },
+    {
+      "id": "z5.el-personaje",
+      "es": "el personaje",
+      "en": "the character (in a story)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 5,
+      "tags": ["books", "story"]
+    },
+    {
+      "id": "z5.el-lector",
+      "es": "el lector",
+      "en": "the reader",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la lectora"],
+      "zone": 5,
+      "tags": ["books", "people"]
+    },
+    {
+      "id": "z5.el-poema",
+      "es": "el poema",
+      "en": "the poem",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 5,
+      "tags": ["books"]
+    },
+    {
+      "id": "z5.me-encanta",
+      "es": "me encanta",
+      "en": "I love (it)",
+      "partOfSpeech": "chunk",
+      "zone": 5,
+      "tags": ["feelings", "likes"]
+    },
+    {
+      "id": "z5.cierro",
+      "es": "cierro",
+      "en": "I close",
+      "partOfSpeech": "verb",
+      "zone": 5,
+      "tags": ["books"]
+    },
+    {
+      "id": "z5.entrar",
+      "es": "entrar",
+      "en": "to go in, to enter",
+      "partOfSpeech": "verb",
+      "zone": 5,
+      "tags": ["story"]
+    },
+    {
+      "id": "z5.el-caballero",
+      "es": "el caballero",
+      "en": "the knight",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 5,
+      "tags": ["books", "people"]
+    },
+    {
+      "id": "z5.el-escudero",
+      "es": "el escudero",
+      "en": "the squire (a knight’s helper)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 5,
+      "tags": ["books", "people"]
+    },
+    {
+      "id": "z5.el-burro",
+      "es": "el burro",
+      "en": "the donkey",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 5,
+      "tags": ["animals"]
+    },
+    {
+      "id": "z5.el-caballo",
+      "es": "el caballo",
+      "en": "the horse",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 5,
+      "tags": ["animals"]
+    },
+    {
+      "id": "z5.la-aventura",
+      "es": "la aventura",
+      "en": "the adventure",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 5,
+      "tags": ["story"]
+    },
+    {
+      "id": "z5.valiente",
+      "es": "valiente",
+      "en": "brave",
+      "partOfSpeech": "adj",
+      "zone": 5,
+      "tags": ["describe"]
+    },
+    {
+      "id": "z5.el-gigante",
+      "es": "el gigante",
+      "en": "the giant",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 5,
+      "tags": ["story"]
+    },
+    {
+      "id": "z5.luchar",
+      "es": "luchar",
+      "en": "to fight",
+      "partOfSpeech": "verb",
+      "zone": 5,
+      "tags": ["story"]
+    },
+    {
+      "id": "z5.no-creo-que",
+      "es": "no creo que",
+      "en": "I do not think that",
+      "partOfSpeech": "chunk",
+      "zone": 5,
+      "tags": ["subjunctive", "opinions"]
+    },
+    {
+      "id": "z5.sean",
+      "es": "sean",
+      "en": "(that) they are (ser)",
+      "partOfSpeech": "verb",
+      "zone": 5,
+      "tags": ["subjunctive"]
+    },
+    {
+      "id": "z5.dudo-que",
+      "es": "dudo que",
+      "en": "I doubt that",
+      "partOfSpeech": "chunk",
+      "zone": 5,
+      "tags": ["subjunctive", "opinions"]
+    },
+    {
+      "id": "z5.imagino",
+      "es": "imagino",
+      "en": "I imagine",
+      "partOfSpeech": "verb",
+      "zone": 5,
+      "tags": ["story"]
+    },
+    {
+      "id": "z5.la-realidad",
+      "es": "la realidad",
+      "en": "reality",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 5,
+      "tags": ["story"]
+    },
+    {
+      "id": "z5.loco",
+      "es": "loco",
+      "en": "mad, crazy",
+      "partOfSpeech": "adj",
+      "alternatives": ["loca"],
+      "zone": 5,
+      "tags": ["describe"]
+    },
+    {
+      "id": "z5.el-viento",
+      "es": "el viento",
+      "en": "the wind",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 5,
+      "tags": ["weather"]
+    },
+    {
+      "id": "z5.pobre",
+      "es": "pobre",
+      "en": "poor",
+      "partOfSpeech": "adj",
+      "zone": 5,
+      "tags": ["describe"]
+    },
+    {
+      "id": "z5.el-amo",
+      "es": "el amo",
+      "en": "the master (old word)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 5,
+      "tags": ["books", "people"]
+    },
+    {
+      "id": "z5.el-ciego",
+      "es": "el ciego",
+      "en": "the blind man",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la ciega"],
+      "zone": 5,
+      "tags": ["people"]
+    },
+    {
+      "id": "z5.el-hambre",
+      "es": "el hambre",
+      "en": "hunger",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 5,
+      "tags": ["body", "feelings"]
+    },
+    {
+      "id": "z5.astuto",
+      "es": "astuto",
+      "en": "clever, cunning",
+      "partOfSpeech": "adj",
+      "alternatives": ["astuta"],
+      "zone": 5,
+      "tags": ["describe"]
+    },
+    {
+      "id": "z5.el-racimo",
+      "es": "el racimo",
+      "en": "the bunch (of grapes)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 5,
+      "tags": ["food"]
+    },
+    {
+      "id": "z5.la-uva",
+      "es": "la uva",
+      "en": "the grape",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 5,
+      "tags": ["food"]
+    },
+    {
+      "id": "z5.una-a-una",
+      "es": "una a una",
+      "en": "one by one",
+      "partOfSpeech": "chunk",
+      "zone": 5,
+      "tags": ["story"]
+    },
+    {
+      "id": "z5.de-dos-en-dos",
+      "es": "de dos en dos",
+      "en": "two at a time",
+      "partOfSpeech": "chunk",
+      "zone": 5,
+      "tags": ["story"]
+    },
+    {
+      "id": "z5.de-tres-en-tres",
+      "es": "de tres en tres",
+      "en": "three at a time",
+      "partOfSpeech": "chunk",
+      "zone": 5,
+      "tags": ["story"]
+    },
+    {
+      "id": "z5.enganar",
+      "es": "engañar",
+      "en": "to trick, to deceive",
+      "partOfSpeech": "verb",
+      "alternatives": ["me has engañado"],
+      "zone": 5,
+      "tags": ["story"]
+    },
+    {
+      "id": "z5.el-truco",
+      "es": "el truco",
+      "en": "the trick",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 5,
+      "tags": ["story"]
+    },
+    {
+      "id": "z5.me-da-pena-que",
+      "es": "me da pena que",
+      "en": "it makes me sad that",
+      "partOfSpeech": "chunk",
+      "zone": 5,
+      "tags": ["subjunctive", "feelings"]
+    },
+    {
+      "id": "z5.tengas",
+      "es": "tengas",
+      "en": "(that) you have",
+      "partOfSpeech": "verb",
+      "zone": 5,
+      "tags": ["subjunctive"]
+    },
+    {
+      "id": "z5.me-molesta-que",
+      "es": "me molesta que",
+      "en": "it annoys me that",
+      "partOfSpeech": "chunk",
+      "zone": 5,
+      "tags": ["subjunctive", "feelings"]
+    },
+    {
+      "id": "z5.comas",
+      "es": "comas",
+      "en": "(that) you eat",
+      "partOfSpeech": "verb",
+      "zone": 5,
+      "tags": ["subjunctive"]
+    },
+    {
+      "id": "z5.la-rima",
+      "es": "la rima",
+      "en": "the rhyme; a short poem",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 5,
+      "tags": ["books", "poetry"]
+    },
+    {
+      "id": "z5.el-verso",
+      "es": "el verso",
+      "en": "the line of a poem",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 5,
+      "tags": ["books", "poetry"]
+    },
+    {
+      "id": "z5.la-golondrina",
+      "es": "la golondrina",
+      "en": "the swallow (a bird)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 5,
+      "tags": ["animals", "poetry"]
+    },
+    {
+      "id": "z5.el-balcon",
+      "es": "el balcón",
+      "en": "the balcony",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 5,
+      "tags": ["house"]
+    },
+    {
+      "id": "z5.volveran",
+      "es": "volverán",
+      "en": "they will come back",
+      "partOfSpeech": "verb",
+      "zone": 5,
+      "tags": ["future"]
+    },
+    {
+      "id": "z5.el-nido",
+      "es": "el nido",
+      "en": "the nest",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 5,
+      "tags": ["animals"]
+    },
+    {
+      "id": "z5.el-amor",
+      "es": "el amor",
+      "en": "love",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 5,
+      "tags": ["feelings"]
+    },
+    {
+      "id": "z5.el-corazon",
+      "es": "el corazón",
+      "en": "the heart",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 5,
+      "tags": ["body", "feelings"]
+    },
+    {
+      "id": "z5.enamorado",
+      "es": "enamorado",
+      "en": "in love",
+      "partOfSpeech": "adj",
+      "alternatives": ["enamorada"],
+      "zone": 5,
+      "tags": ["feelings"]
+    },
+    {
+      "id": "z5.echo-de-menos",
+      "es": "echo de menos",
+      "en": "I miss (someone, something)",
+      "partOfSpeech": "chunk",
+      "zone": 5,
+      "tags": ["feelings"]
+    },
+    {
+      "id": "z5.la-poesia",
+      "es": "la poesía",
+      "en": "poetry",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 5,
+      "tags": ["books", "poetry"]
+    },
+    {
+      "id": "z5.me-alegra-que",
+      "es": "me alegra que",
+      "en": "I am glad that",
+      "partOfSpeech": "chunk",
+      "zone": 5,
+      "tags": ["subjunctive", "feelings"]
+    },
+    {
+      "id": "z5.estes",
+      "es": "estés",
+      "en": "(that) you are (estar)",
+      "partOfSpeech": "verb",
+      "zone": 5,
+      "tags": ["subjunctive"]
+    },
+    {
+      "id": "z5.siento-que",
+      "es": "siento que",
+      "en": "I am sorry that",
+      "partOfSpeech": "chunk",
+      "zone": 5,
+      "tags": ["subjunctive", "feelings"]
+    },
+    {
+      "id": "z5.te-vayas",
+      "es": "te vayas",
+      "en": "(that) you leave",
+      "partOfSpeech": "verb",
+      "zone": 5,
+      "tags": ["subjunctive"]
+    },
+    {
+      "id": "z5.la-princesa",
+      "es": "la princesa",
+      "en": "the princess",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 5,
+      "tags": ["books", "people"]
+    },
+    {
+      "id": "z5.el-suspiro",
+      "es": "el suspiro",
+      "en": "the sigh",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 5,
+      "tags": ["feelings"]
+    },
+    {
+      "id": "z5.la-fresa",
+      "es": "la fresa",
+      "en": "the strawberry",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 5,
+      "tags": ["food"]
+    },
+    {
+      "id": "z5.palido",
+      "es": "pálido",
+      "en": "pale",
+      "partOfSpeech": "adj",
+      "alternatives": ["pálida"],
+      "zone": 5,
+      "tags": ["describe"]
+    },
+    {
+      "id": "z5.aburrido",
+      "es": "aburrido",
+      "en": "bored; boring",
+      "partOfSpeech": "adj",
+      "alternatives": ["aburrida"],
+      "zone": 5,
+      "tags": ["feelings"]
+    },
+    {
+      "id": "z5.sueno",
+      "es": "sueño",
+      "en": "I dream; the dream",
+      "partOfSpeech": "verb",
+      "zone": 5,
+      "tags": ["story"]
+    },
+    {
+      "id": "z5.el-principe",
+      "es": "el príncipe",
+      "en": "the prince",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 5,
+      "tags": ["books", "people"]
+    },
+    {
+      "id": "z5.el-consejo",
+      "es": "el consejo",
+      "en": "the piece of advice",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 5,
+      "tags": ["advice"]
+    },
+    {
+      "id": "z5.te-aconsejo-que",
+      "es": "te aconsejo que",
+      "en": "I advise you to",
+      "partOfSpeech": "chunk",
+      "zone": 5,
+      "tags": ["subjunctive", "advice"]
+    },
+    {
+      "id": "z5.salgas",
+      "es": "salgas",
+      "en": "(that) you go out",
+      "partOfSpeech": "verb",
+      "zone": 5,
+      "tags": ["subjunctive"]
+    },
+    {
+      "id": "z5.es-mejor-que",
+      "es": "es mejor que",
+      "en": "it is better that",
+      "partOfSpeech": "chunk",
+      "zone": 5,
+      "tags": ["subjunctive", "advice"]
+    },
+    {
+      "id": "z5.hagas",
+      "es": "hagas",
+      "en": "(that) you do",
+      "partOfSpeech": "verb",
+      "zone": 5,
+      "tags": ["subjunctive"]
+    },
+    {
+      "id": "z5.es-importante-que",
+      "es": "es importante que",
+      "en": "it is important that",
+      "partOfSpeech": "chunk",
+      "zone": 5,
+      "tags": ["subjunctive", "advice"]
+    },
+    {
+      "id": "z5.escuches",
+      "es": "escuches",
+      "en": "(that) you listen",
+      "partOfSpeech": "verb",
+      "zone": 5,
+      "tags": ["subjunctive"]
+    },
+    {
+      "id": "z5.pienses",
+      "es": "pienses",
+      "en": "(that) you think",
+      "partOfSpeech": "verb",
+      "zone": 5,
+      "tags": ["subjunctive"]
+    },
+    {
+      "id": "z5.el-capitulo",
+      "es": "el capítulo",
+      "en": "the chapter",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 5,
+      "tags": ["books"]
+    },
+    {
+      "id": "z5.ya",
+      "es": "ya",
+      "en": "already; now",
+      "partOfSpeech": "other",
+      "zone": 5,
+      "tags": ["time"]
+    },
+    {
+      "id": "z5.habia-desaparecido",
+      "es": "había desaparecido",
+      "en": "it had disappeared",
+      "partOfSpeech": "verb",
+      "zone": 5,
+      "tags": ["pluperfect"]
+    },
+    {
+      "id": "z5.habia-cerrado",
+      "es": "había cerrado",
+      "en": "I had closed, she had closed",
+      "partOfSpeech": "verb",
+      "zone": 5,
+      "tags": ["pluperfect"]
+    },
+    {
+      "id": "z5.nadie",
+      "es": "nadie",
+      "en": "nobody",
+      "partOfSpeech": "other",
+      "zone": 5,
+      "tags": ["people"]
+    },
+    {
+      "id": "z5.la-mancha",
+      "es": "la mancha",
+      "en": "the stain",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 5,
+      "tags": ["things"]
+    },
+    {
+      "id": "z5.la-sombra",
+      "es": "la sombra",
+      "en": "the shadow",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 5,
+      "tags": ["things"]
+    },
+    {
+      "id": "z5.mientras-tanto",
+      "es": "mientras tanto",
+      "en": "meanwhile",
+      "partOfSpeech": "chunk",
+      "zone": 5,
+      "tags": ["story", "connectors"]
+    },
+    {
+      "id": "z5.por-eso",
+      "es": "por eso",
+      "en": "that is why",
+      "partOfSpeech": "chunk",
+      "zone": 5,
+      "tags": ["story", "connectors"]
+    },
+    {
+      "id": "z5.habia-visto",
+      "es": "había visto",
+      "en": "I had seen, she had seen",
+      "partOfSpeech": "verb",
+      "zone": 5,
+      "tags": ["pluperfect"]
+    },
+    {
+      "id": "z5.al-final",
+      "es": "al final",
+      "en": "in the end",
+      "partOfSpeech": "chunk",
+      "zone": 5,
+      "tags": ["story", "connectors"]
+    },
+    {
+      "id": "z5.el-borrador",
+      "es": "el borrador",
+      "en": "the draft",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 5,
+      "tags": ["books"]
+    },
+    {
+      "id": "z5.cuando-escribas",
+      "es": "cuando escribas",
+      "en": "when you write",
+      "partOfSpeech": "chunk",
+      "zone": 5,
+      "tags": ["subjunctive", "time"]
+    },
+    {
+      "id": "z5.volvera",
+      "es": "volverá",
+      "en": "it will come back",
+      "partOfSpeech": "verb",
+      "zone": 5,
+      "tags": ["future"]
+    },
+    {
+      "id": "z5.cuando-termines",
+      "es": "cuando termines",
+      "en": "when you finish",
+      "partOfSpeech": "chunk",
+      "zone": 5,
+      "tags": ["subjunctive", "time"]
+    },
+    {
+      "id": "z5.al-principio",
+      "es": "al principio",
+      "en": "at the start",
+      "partOfSpeech": "chunk",
+      "zone": 5,
+      "tags": ["story", "connectors"]
+    },
+    {
+      "id": "z5.luego",
+      "es": "luego",
+      "en": "then, later",
+      "partOfSpeech": "other",
+      "zone": 5,
+      "tags": ["story", "connectors"]
+    },
+    {
+      "id": "z5.finalmente",
+      "es": "finalmente",
+      "en": "finally",
+      "partOfSpeech": "other",
+      "zone": 5,
+      "tags": ["story", "connectors"]
+    },
+    {
+      "id": "z5.queria-que",
+      "es": "quería que",
+      "en": "I wanted (someone) to, he wanted (someone) to",
+      "partOfSpeech": "chunk",
+      "zone": 5,
+      "tags": ["subjunctive", "wishes"]
+    },
+    {
+      "id": "z5.fuera",
+      "es": "fuera",
+      "en": "(that) he went, (that) it was",
+      "partOfSpeech": "verb",
+      "zone": 5,
+      "tags": ["subjunctive"]
+    },
+    {
+      "id": "z5.el-compositor",
+      "es": "el compositor",
+      "en": "the composer",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la compositora"],
+      "zone": 5,
+      "tags": ["culture", "music"],
+      "core": false
+    },
+    {
+      "id": "z5.la-melodia",
+      "es": "la melodía",
+      "en": "the melody, the tune",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 5,
+      "tags": ["music"],
+      "core": false
+    },
+    {
+      "id": "z5.lento",
+      "es": "lento",
+      "en": "slow",
+      "partOfSpeech": "adj",
+      "alternatives": ["lenta"],
+      "zone": 5,
+      "tags": ["music", "describe"],
+      "core": false
+    },
+    {
+      "id": "z5.suave",
+      "es": "suave",
+      "en": "soft, gentle",
+      "partOfSpeech": "adj",
+      "zone": 5,
+      "tags": ["music", "describe"],
+      "core": false
+    },
+    {
+      "id": "z5.el-piano",
+      "es": "el piano",
+      "en": "the piano",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 5,
+      "tags": ["music"],
+      "core": false
+    }
+  ]
+}

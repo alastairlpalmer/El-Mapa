@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-320 -180 2560 1440" width="2560" height="1440">
+  <!-- Placeholder. Ink engraving style. The library of Rosa’s house: tall bookshelves, a table with an open book and an ink pot. -->
+  <rect x="-320" y="-180" width="2560" height="1440" fill="#efe6d2"/>
+  <path d="M-320 -120H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 -30H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 60H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 150H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 240H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 330H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 420H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 510H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 600H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 690H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 780H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 870H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 960H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 1050H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 1140H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 1230H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <rect x="-200" y="0" width="600" height="760" fill="none" stroke="#2a2420" stroke-width="14"/>
+  <rect x="1520" y="0" width="600" height="760" fill="none" stroke="#2a2420" stroke-width="14"/>
+  <path d="M-200 190H400M-200 380H400M-200 570H400M1520 190H2120M1520 380H2120M1520 570H2120" stroke="#2a2420" stroke-width="10"/>
+  <rect x="-320" y="760" width="2560" height="500" fill="#cdbf9f"/>
+  <path d="M760 700H1160L1120 760H800Z" fill="#2a2420"/>
+  <path d="M800 690Q960 640 1120 690" fill="none" stroke="#2a2420" stroke-width="8"/>
+</svg>

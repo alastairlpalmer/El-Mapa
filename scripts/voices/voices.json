@@ -104,6 +104,34 @@
     "diego": {
       "voice": 5,
       "speed": 0.95
+    },
+    "aurora": {
+      "voice": 0,
+      "speed": 0.9
+    },
+    "quijote": {
+      "voice": 6,
+      "speed": 0.88
+    },
+    "sancho": {
+      "voice": 5,
+      "speed": 1
+    },
+    "lazaro": {
+      "voice": 5,
+      "speed": 1.1
+    },
+    "ciego": {
+      "voice": 6,
+      "speed": 0.9
+    },
+    "poeta": {
+      "voice": 5,
+      "speed": 0.95
+    },
+    "princesa": {
+      "voice": 1,
+      "speed": 0.95
     }
   }
 }

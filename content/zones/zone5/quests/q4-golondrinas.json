@@ -1,0 +1,544 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.q4-golondrinas",
+  "zone": 5,
+  "title": {
+    "es": "Volverán las golondrinas",
+    "en": "The swallows will return"
+  },
+  "place": "sevilla",
+  "minutes": 14,
+  "requires": ["z5.q3-lazarillo"],
+  "newWords": [
+    "z5.la-rima",
+    "z5.el-verso",
+    "z5.la-golondrina",
+    "z5.el-balcon",
+    "z5.volveran",
+    "z5.el-nido",
+    "z5.el-amor",
+    "z5.el-corazon",
+    "z5.enamorado",
+    "z5.echo-de-menos",
+    "z5.la-poesia",
+    "z5.me-alegra-que",
+    "z5.estes",
+    "z5.siento-que",
+    "z5.te-vayas"
+  ],
+  "passAccuracy": 0.7,
+  "rewards": [
+    {
+      "kind": "friend",
+      "characterId": "poeta"
+    },
+    {
+      "kind": "postcard",
+      "postcardId": "z5.postcard-becquer"
+    },
+    {
+      "kind": "restore_place",
+      "placeId": "libro.biblioteca"
+    }
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z5.q4.s1",
+      "scene": "libro.poesia",
+      "en": "The page turns grey and blue. A quiet street in Seville in the evening. Small birds fly to a balcony. A young man with dark hair writes in a notebook."
+    },
+    {
+      "kind": "line",
+      "id": "z5.q4.s2",
+      "speaker": "poeta",
+      "es": "Soy Gustavo Adolfo Bécquer. Escribo poemas cortos: rimas.",
+      "en": "I am Gustavo Adolfo Bécquer. I write short poems: rhymes.",
+      "introduces": ["z5.la-rima"],
+      "words": ["z5.el-poema", "z1.escribo"]
+    },
+    {
+      "kind": "note",
+      "id": "z5.q4.s2.1",
+      "en": "Gustavo Adolfo Bécquer (1836–1870) was a poet from Seville. His “Rimas” (published 1871) are short poems about love, dreams and memory. They are in the public domain."
+    },
+    {
+      "kind": "task",
+      "id": "z5.q4.s2.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "poeta",
+        "es": "Escribo rimas.",
+        "en": "I write rhymes.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "He writes short poems",
+          "correct": true
+        },
+        {
+          "en": "He writes letters",
+          "correct": false
+        },
+        {
+          "en": "He writes novels",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z5.la-rima"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.q4.s3",
+      "speaker": "poeta",
+      "es": "Cada línea de un poema es un verso.",
+      "en": "Each line of a poem is a verse line.",
+      "introduces": ["z5.el-verso"],
+      "words": ["z5.el-poema"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.q4.s4",
+      "speaker": "poeta",
+      "es": "Mira las golondrinas en el balcón.",
+      "en": "Look at the swallows on the balcony.",
+      "introduces": ["z5.la-golondrina", "z5.el-balcon"],
+      "words": ["z1.mira"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q4.s4.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "poeta",
+        "es": "Las golondrinas.",
+        "en": "The swallows.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Swallows, small birds",
+          "correct": true
+        },
+        {
+          "en": "Butterflies",
+          "correct": false
+        },
+        {
+          "en": "Flowers",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z5.la-golondrina"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.q4.s5",
+      "speaker": "poeta",
+      "es": "Volverán las oscuras golondrinas en tu balcón sus nidos a colgar.",
+      "en": "The dark swallows will return to hang their nests on your balcony.",
+      "introduces": ["z5.volveran", "z5.el-nido"],
+      "words": ["z5.la-golondrina", "z5.el-balcon"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q4.s5.1",
+      "type": "read_choose",
+      "prompt": {
+        "speaker": "poeta",
+        "es": "Volverán las oscuras golondrinas / en tu balcón sus nidos a colgar.",
+        "en": "The dark swallows will return / to hang their nests on your balcony."
+      },
+      "question": {
+        "en": "What will the swallows do?"
+      },
+      "options": [
+        {
+          "en": "Come back and make their nests",
+          "correct": true
+        },
+        {
+          "en": "Fly away for ever",
+          "correct": false
+        },
+        {
+          "en": "Sing in the street",
+          "correct": false
+        }
+      ],
+      "instruction": "Read. Then choose.",
+      "instructionEs": "Lee. Después, elige.",
+      "words": ["z5.volveran", "z5.el-nido"]
+    },
+    {
+      "kind": "note",
+      "id": "z5.q4.s5.2",
+      "en": "Rima LIII. Volverán is the future of volver (you know volveré). In poems the word order can change: “sus nidos a colgar” = “a colgar sus nidos” (to hang their nests)."
+    },
+    {
+      "kind": "line",
+      "id": "z5.q4.s6",
+      "speaker": "poeta",
+      "es": "Es un poema de amor. Mi corazón está triste.",
+      "en": "It is a love poem. My heart is sad.",
+      "introduces": ["z5.el-amor", "z5.el-corazon"],
+      "words": ["z2.triste"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q4.s6.1",
+      "type": "fill_gap",
+      "prompt": {
+        "speaker": "poeta",
+        "es": "¿De qué es el poema?",
+        "en": "What is the poem about?"
+      },
+      "text": "Es un poema de ___.",
+      "en": "It is a love poem.",
+      "answer": ["amor"],
+      "instruction": "Say it is a love poem.",
+      "instructionEs": "Di de qué es el poema.",
+      "words": ["z5.el-amor"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.q4.s7",
+      "speaker": "poeta",
+      "es": "Estoy enamorado. Echo de menos a una persona.",
+      "en": "I am in love. I miss someone.",
+      "introduces": ["z5.enamorado", "z5.echo-de-menos"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z5.q4.s7.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "poeta",
+        "es": "Echo de menos a una persona.",
+        "en": "I miss someone.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "He misses someone",
+          "correct": true
+        },
+        {
+          "en": "He meets someone",
+          "correct": false
+        },
+        {
+          "en": "He forgets someone",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z5.echo-de-menos"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.q4.s8",
+      "speaker": "poeta",
+      "es": "¿Qué es poesía? ¿Y tú me lo preguntas? Poesía... eres tú.",
+      "en": "What is poetry? And you ask me? Poetry... is you.",
+      "introduces": ["z5.la-poesia"],
+      "words": []
+    },
+    {
+      "kind": "note",
+      "id": "z5.q4.s8.1",
+      "en": "These are the last lines of Rima XXI. In Spanish, “eres tú” (it is you) is very common in songs and poems."
+    },
+    {
+      "kind": "task",
+      "id": "z5.q4.s8.2",
+      "type": "match_pairs",
+      "matchWith": "en",
+      "pairs": [
+        "z5.la-golondrina",
+        "z5.el-balcon",
+        "z5.el-nido",
+        "z5.el-verso",
+        "z5.el-corazon",
+        "z5.el-amor"
+      ],
+      "instruction": "Match each word to its meaning.",
+      "instructionEs": "Une cada palabra con su significado.",
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z5.q4.s9",
+      "speaker": "poeta",
+      "es": "Me alegra que estés aquí.",
+      "en": "I am glad that you are here.",
+      "introduces": ["z5.me-alegra-que", "z5.estes"],
+      "words": []
+    },
+    {
+      "kind": "note",
+      "id": "z5.q4.s9.1",
+      "en": "More feelings with the subjunctive: me alegra que estés aquí (I am glad you are here), siento que te vayas (I am sorry you are leaving). estás → estés, te vas → te vayas.",
+      "toolCard": "subjuntivo-emociones"
+    },
+    {
+      "kind": "task",
+      "id": "z5.q4.s9.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "poeta",
+        "es": "Me alegra que estés aquí.",
+        "en": "I am glad that you are here.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "He is glad you are here",
+          "correct": true
+        },
+        {
+          "en": "He is sorry you are here",
+          "correct": false
+        },
+        {
+          "en": "He wants you to leave",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z5.me-alegra-que", "z5.estes"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.q4.s10",
+      "speaker": "poeta",
+      "es": "Siento que te vayas tan pronto.",
+      "en": "I am sorry that you are leaving so soon.",
+      "introduces": ["z5.siento-que", "z5.te-vayas"],
+      "words": ["z3.pronto"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q4.s10.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "poeta",
+        "es": "Siento que te vayas.",
+        "en": "I am sorry that you are leaving.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "He is sorry you are leaving",
+          "correct": true
+        },
+        {
+          "en": "He is glad you are leaving",
+          "correct": false
+        },
+        {
+          "en": "He feels cold",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z5.siento-que", "z5.te-vayas"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q4.s11.1",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "poeta",
+        "es": "Hola, amigo.",
+        "en": "Hello, friend."
+      },
+      "text": "Me alegra que ___ aquí.",
+      "en": "I am glad that you are here.",
+      "answer": ["estés", "estes"],
+      "instruction": "Tell Bécquer you are glad that he is here.",
+      "instructionEs": "Di que te alegras de verle.",
+      "words": ["z5.me-alegra-que", "z5.estes"],
+      "hint": "estar → estés"
+    },
+    {
+      "kind": "task",
+      "id": "z5.q4.s11.2",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "poeta",
+        "es": "Me voy a Madrid.",
+        "en": "I am going to Madrid."
+      },
+      "text": "Siento que te ___.",
+      "en": "I am sorry that you are leaving.",
+      "answer": ["vayas"],
+      "instruction": "Tell Bécquer you are sorry that he is leaving.",
+      "instructionEs": "Di que lo sientes.",
+      "words": ["z5.siento-que", "z5.te-vayas"],
+      "hint": "irse → te vayas"
+    },
+    {
+      "kind": "task",
+      "id": "z5.q4.s11.3",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "poeta",
+        "es": "¿Qué harán las golondrinas?",
+        "en": "What will the swallows do?"
+      },
+      "tiles": ["Las", "golondrinas", "volverán", "al", "balcón.", "nido", "vayas"],
+      "answer": ["Las golondrinas volverán al balcón."],
+      "en": "The swallows will come back to the balcony.",
+      "instruction": "Say the swallows will come back to the balcony. Tap the words in order.",
+      "instructionEs": "Di qué harán las golondrinas. Toca las palabras en orden.",
+      "words": ["z5.la-golondrina", "z5.volveran", "z5.el-balcon"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q4.s11.4",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "poeta",
+        "es": "¿Cómo estás?",
+        "en": "How are you?"
+      },
+      "tiles": ["Echo", "de", "menos", "a", "mi", "familia.", "más", "amor"],
+      "answer": ["Echo de menos a mi familia."],
+      "en": "I miss my family.",
+      "instruction": "Say you miss your family. Tap the words in order.",
+      "instructionEs": "Di que echas de menos a tu familia. Toca las palabras en orden.",
+      "words": ["z5.echo-de-menos", "z1.la-familia"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q4.s11.5",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "poeta",
+        "es": "Escribo un verso para ti.",
+        "en": "I am writing a line of poetry for you.",
+        "audioOnly": true
+      },
+      "answer": ["Escribo un verso para ti."],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z5.el-verso"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q4.s11.6",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "poeta",
+        "es": "Estoy enamorado de una chica de Sevilla.",
+        "en": "I am in love with a girl from Seville.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "He is in love",
+          "correct": true
+        },
+        {
+          "en": "He is angry",
+          "correct": false
+        },
+        {
+          "en": "He is ill",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z5.enamorado"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q4.s11.7",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "poeta",
+        "es": "¿Qué es poesía?",
+        "en": "What is poetry?"
+      },
+      "text": "Poesía... eres ___.",
+      "en": "Poetry... is you.",
+      "answer": ["tú", "tu"],
+      "instruction": "Answer like Bécquer: say poetry is you.",
+      "instructionEs": "Responde como Bécquer.",
+      "words": ["z5.la-poesia"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q4.s11.8",
+      "type": "dialogue_choice",
+      "check": true,
+      "prompt": {
+        "speaker": "poeta",
+        "es": "¿Te gusta mi rima?",
+        "en": "Do you like my rhyme?"
+      },
+      "options": [
+        {
+          "es": "Sí, me encanta porque es triste y bonita.",
+          "en": "Yes, I love it because it is sad and beautiful.",
+          "correct": true
+        },
+        {
+          "es": "Sí, me encanta que es triste.",
+          "en": "Yes, I love that it is sad. (Wrong verb form.)",
+          "correct": false
+        },
+        {
+          "es": "No sé. Tengo hambre.",
+          "en": "I do not know. I am hungry.",
+          "correct": false
+        }
+      ],
+      "instruction": "Give a kind opinion, with a reason.",
+      "instructionEs": "Da una opinión amable, con una razón.",
+      "words": ["z5.me-encanta", "z4.porque", "z5.la-rima"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q4.s11.9",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "poeta",
+        "es": "Adiós.",
+        "en": "Goodbye."
+      },
+      "say": {
+        "es": "Me alegra que estés aquí.",
+        "en": "I am glad that you are here."
+      },
+      "answer": ["Me alegra que estés aquí."],
+      "instruction": "Say it: I am glad you are here.",
+      "instructionEs": "Dilo: me alegra que estés aquí.",
+      "words": ["z5.me-alegra-que", "z5.estes"]
+    },
+    {
+      "kind": "summary",
+      "id": "z5.q4.s12",
+      "en": "{newWordCount} new words. You read Bécquer’s swallows, and you can say you are glad or sorry. The library walls get their colour back."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.postcard-becquer",
+  "zone": 5,
+  "title": {
+    "es": "Bécquer y Sevilla",
+    "en": "Bécquer and Seville"
+  },
+  "fact": {
+    "en": "Gustavo Adolfo Bécquer was born in Seville in 1836 and died in Madrid in 1870, aged 34. His friends published his “Rimas” after his death. Many Spanish children learn “Volverán las oscuras golondrinas” at school."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Gustavo_Adolfo_B%C3%A9cquer",
+    "https://www.cervantesvirtual.com/"
+  ],
+  "image": "art/placeholder/postcard-becquer.webp"
+}
