@@ -147,6 +147,7 @@ export function SettingsPanel({
           ]}
           onChange={(v) => save({ audioRate: v })}
         />
+        <p className="muted">{C.voicesMadeBy}</p>
 
         <h3 className="settings__group">{C.learning}</h3>
         <div className="setting">

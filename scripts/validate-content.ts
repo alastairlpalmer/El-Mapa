@@ -8,6 +8,9 @@
 import { loadContent } from '../src/content/load';
 import type { ContentIssue } from '../src/content/validate';
 import { summarizeContent } from '../src/content/validate';
+import voiceFiles from '../src/content/voiceFiles.json';
+import { findVoiceFile, type VoiceFiles } from '../src/content/voiceKey';
+import { collectVoiceLines } from '../src/content/voiceLines';
 
 const verbose = process.argv.includes('--verbose');
 
@@ -44,6 +47,16 @@ if (!verbose && assetWarnings.length > 0) {
   );
 }
 
+const voiceLines = collectVoiceLines(content.bundle);
+const noVoice = voiceLines.filter(
+  (line) => findVoiceFile(voiceFiles as VoiceFiles, line.text, line.speaker) === null,
+);
+if (noVoice.length > 0) {
+  console.log(`\n${noVoice.length} Spanish lines have no voice file. Run "npm run voices".`);
+  if (verbose)
+    for (const line of noVoice) console.log(`  ${line.speaker || 'narrator'}: ${line.text}`);
+}
+
 const summary = summarizeContent(content.bundle);
 const taskTypes = Object.entries(summary.tasksByType)
   .sort(([a], [b]) => a.localeCompare(b))
@@ -56,6 +69,9 @@ console.log(`  Files read:      ${content.fileCount}`);
 console.log(`  Zones:           ${summary.zones}`);
 console.log(`  Words:           ${summary.words}`);
 console.log(`  Quests:          ${summary.questsReady} ready, ${summary.questsPlanned} planned`);
+console.log(
+  `  Voice files:     ${voiceLines.length - noVoice.length} of ${voiceLines.length} lines`,
+);
 console.log(`  Steps:           ${summary.steps} (${taskTotal} tasks)`);
 console.log(`  Tasks by type:   ${taskTypes === '' ? '-' : taskTypes}`);
 console.log(`  Letters:         ${summary.letters}`);

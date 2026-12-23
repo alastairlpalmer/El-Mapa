@@ -14,7 +14,7 @@ export interface LetterPaperProps {
 /** Rosa's letter on paper. Every word is a button (screens.md S4). */
 export function LetterPaper({ letter, currentLine, showEnglish, onLookup }: LetterPaperProps) {
   const current = currentLine === null ? null : letter.lines[currentLine];
-  const sound = current ?? { speak: letter.speak };
+  const sound = { speak: (current ?? letter).speak, speaker: letter.from };
   const hidden = letter.totalLines - letter.lines.length;
   return (
     <article className="letter" aria-label={COPY.dock.letterName}>
