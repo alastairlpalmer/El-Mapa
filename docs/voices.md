@@ -15,7 +15,7 @@ again: it keeps the finished files.
 
 ## Install the tools
 
-You need Python 3.11, `ffmpeg`, and 8 GB of free memory.
+You need Python 3.11, `ffmpeg`, and 12 GB of free memory.
 
 ```sh
 python3.11 -m venv ~/.venvs/voices && source ~/.venvs/voices/bin/activate

@@ -2,6 +2,7 @@
 
 Run:  npm run voices            only the new and changed lines
       npm run voices -- --all   every line again
+      npm run voices -- --check listen to every file, and list the ones that sound wrong
 
 Guide: docs/voices.md
 """
@@ -102,6 +103,29 @@ def write_mp3(path, samples, rate, speed):
     part.rename(path)  # a stopped run leaves no half file
 
 
+def score_of(line, heard):
+    return difflib.SequenceMatcher(None, plain(spoken(line["text"])), plain(heard)).ratio()
+
+
+def read_mp3(path, rate=16000):
+    raw = subprocess.run(
+        ["ffmpeg", "-loglevel", "error", "-i", str(path), "-f", "s16le", "-ar", str(rate), "-ac", "1", "-"],
+        check=True, capture_output=True).stdout
+    return np.frombuffer(raw, "<i2") / 32768, rate
+
+
+def check_all(lines, index):
+    asr, bad = make_asr(), 0
+    for line in lines:
+        path = OUT / f"{index[line['key']]}.mp3"
+        heard = hear(asr, *read_mp3(path)) if path.exists() else "no file"
+        score = score_of(line, heard)
+        if score < GOOD:
+            bad += 1
+            print(f"  {score:.2f}  {line['speaker'] or 'narrator'}: {line['text']!r}  heard: {heard!r}  {path.name}")
+    print(f"{bad} of {len(lines)} files to check by ear")
+
+
 def make_group(tts, asr, voice, group):
     """Makes the lines of one voice. A line that sounds wrong gets a new take; the best stays."""
     best = {}
@@ -115,8 +139,7 @@ def make_group(tts, asr, voice, group):
                     continue
                 samples = tidy(sound, tts.rate)
                 heard = hear(asr, samples, tts.rate)
-                want = plain(spoken(line["text"]))
-                score = difflib.SequenceMatcher(None, want, plain(heard)).ratio()
+                score = score_of(line, heard)
                 if name not in best or score > best[name][0]:
                     best[name] = (score, heard)
                     write_mp3(OUT / f"{name}.mp3", samples, tts.rate, voice["speed"])
@@ -127,6 +150,7 @@ def make_group(tts, asr, voice, group):
 def main():
     args = argparse.ArgumentParser()
     args.add_argument("--all", action="store_true", help="make every file again")
+    args.add_argument("--check", action="store_true", help="only listen to the files")
     args = args.parse_args()
     voices = json.loads((HERE / "voices.json").read_text())
     lines = json.loads(subprocess.run(
@@ -142,6 +166,8 @@ def main():
         index[line["key"]] = name
         if args.all or not (OUT / f"{name}.mp3").exists():
             todo.append((line, voice, name))
+    if args.check:
+        return check_all(lines, index)
     print(f"{len(lines)} lines, {len(todo)} to make")
 
     weak = []
