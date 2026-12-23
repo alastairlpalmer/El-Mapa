@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-320 -180 2560 1440" width="2560" height="1440">
+  <!-- Placeholder. Clean modern style. A small radio studio at night: a desk, two microphones, screens and a red ON AIR light. -->
+  <rect x="-320" y="-180" width="2560" height="1440" fill="#1f2638"/>
+  <rect x="200" y="160" width="700" height="380" rx="16" fill="#3a5a8a"/>
+  <rect x="1020" y="160" width="700" height="380" rx="16" fill="#3a5a8a"/>
+  <circle cx="960" cy="80" r="40" fill="#e2403a"/>
+  <rect x="-320" y="620" width="2560" height="640" fill="#4a4f5c"/>
+  <rect x="500" y="560" width="920" height="80" fill="#2a2e38"/>
+  <path d="M760 560V460M1160 560V460" stroke="#c8ccd4" stroke-width="16"/>
+</svg>

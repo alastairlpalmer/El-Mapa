@@ -1,0 +1,527 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.q2-registro",
+  "zone": 6,
+  "title": {
+    "es": "¿Tú o usted?",
+    "en": "Tú or usted?"
+  },
+  "place": "emisora",
+  "minutes": 14,
+  "requires": ["z6.q1-radio"],
+  "newWords": [
+    "z6.tio",
+    "z6.currar",
+    "z6.mola",
+    "z6.la-reunion",
+    "z6.vale",
+    "z6.guay",
+    "z6.el-jefe",
+    "z6.el-correo",
+    "z6.estimado",
+    "z6.le-escribo-para",
+    "z6.quedo-a-la-espera",
+    "z6.atentamente",
+    "z6.un-saludo",
+    "z6.que-fuerte",
+    "z6.disculpe"
+  ],
+  "passAccuracy": 0.7,
+  "rewards": [
+    {
+      "kind": "friend",
+      "characterId": "leo"
+    }
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z6.q2.s1",
+      "scene": "hoy.estudio",
+      "en": "The studio is small and full of cables. A young sound technician with headphones waves at you."
+    },
+    {
+      "kind": "line",
+      "id": "z6.q2.s2",
+      "speaker": "leo",
+      "es": "¡Hola, tío! Soy Leo, el técnico. ¿Eres el nuevo?",
+      "en": "Hi, mate! I am Leo, the technician. Are you the new one?",
+      "introduces": ["z6.tio"],
+      "words": []
+    },
+    {
+      "kind": "note",
+      "id": "z6.q2.s2.1",
+      "en": "Tío and tía mean uncle and aunt. Young people in Spain also use them for \"mate\" or \"man\". It is very informal: with friends only."
+    },
+    {
+      "kind": "task",
+      "id": "z6.q2.s2.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "leo",
+        "es": "¡Hola, tío!",
+        "en": "Hi, mate!",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "A friendly hello",
+          "correct": true
+        },
+        {
+          "en": "A formal greeting",
+          "correct": false
+        },
+        {
+          "en": "A question about his uncle",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z6.tio"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.q2.s3",
+      "speaker": "leo",
+      "es": "Aquí curramos mucho, pero la emisora mola.",
+      "en": "We work a lot here, but the station is cool.",
+      "introduces": ["z6.currar", "z6.mola"],
+      "words": ["z6.la-emisora"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q2.s3.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "leo",
+        "es": "La emisora mola.",
+        "en": "The station is cool.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "The station is cool",
+          "correct": true
+        },
+        {
+          "en": "The station is old",
+          "correct": false
+        },
+        {
+          "en": "The station is closed",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z6.mola"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.q2.s4",
+      "speaker": "leo",
+      "es": "¿Vienes a la reunión a las once? Vale, guay.",
+      "en": "Are you coming to the meeting at eleven? OK, great.",
+      "introduces": ["z6.la-reunion", "z6.vale", "z6.guay"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z6.q2.s4.1",
+      "type": "fill_gap",
+      "prompt": {
+        "speaker": "leo",
+        "es": "¿Nos vemos a las once?",
+        "en": "See you at eleven?"
+      },
+      "text": "___, a las once.",
+      "en": "OK, at eleven.",
+      "answer": ["Vale"],
+      "instruction": "Say OK, at eleven. Be informal.",
+      "instructionEs": "Di que sí, de manera informal.",
+      "words": ["z6.vale"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.q2.s5",
+      "speaker": "leo",
+      "es": "La jefa es Marta. Con ella, mejor de usted al principio.",
+      "en": "The boss is Marta. With her, better use usted at the start.",
+      "introduces": ["z6.el-jefe"],
+      "words": ["z5.al-principio"]
+    },
+    {
+      "kind": "narration",
+      "id": "z6.q2.s6",
+      "en": "Marta gives you a task: write an email to the Ministry of Culture. You need an interview with the minister."
+    },
+    {
+      "kind": "line",
+      "id": "z6.q2.s7",
+      "speaker": "marta",
+      "es": "Es un correo formal. Empieza así: «Estimada señora ministra».",
+      "en": "It is a formal email. Start like this: “Dear Minister”.",
+      "introduces": ["z6.el-correo", "z6.estimado"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z6.q2.s7.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "marta",
+        "es": "Estimada señora ministra.",
+        "en": "Dear Minister.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "A formal start to a letter",
+          "correct": true
+        },
+        {
+          "en": "An informal goodbye",
+          "correct": false
+        },
+        {
+          "en": "A greeting for a friend",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z6.estimado"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.q2.s8",
+      "speaker": "marta",
+      "es": "Después: «Le escribo para pedirle una entrevista».",
+      "en": "Then: “I am writing to you to ask for an interview”.",
+      "introduces": ["z6.le-escribo-para"],
+      "words": ["z6.la-entrevista"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.q2.s9",
+      "speaker": "marta",
+      "es": "Al final: «Quedo a la espera de su respuesta. Atentamente».",
+      "en": "At the end: “I look forward to your answer. Yours sincerely”.",
+      "introduces": ["z6.quedo-a-la-espera", "z6.atentamente"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z6.q2.s9.1",
+      "type": "read_choose",
+      "prompt": {
+        "speaker": "marta",
+        "es": "Estimada señora ministra: Le escribo para pedirle una entrevista en directo en Radio Tiempo. Quedo a la espera de su respuesta. Atentamente, Marta Ruiz.",
+        "en": "Dear Minister: I am writing to you to ask for a live interview on Radio Tiempo. I look forward to your answer. Yours sincerely, Marta Ruiz."
+      },
+      "question": {
+        "en": "What does Marta want?"
+      },
+      "options": [
+        {
+          "en": "A live interview with the minister",
+          "correct": true
+        },
+        {
+          "en": "A new job at the ministry",
+          "correct": false
+        },
+        {
+          "en": "Tickets for a concert",
+          "correct": false
+        }
+      ],
+      "instruction": "Read. Then choose.",
+      "instructionEs": "Lee. Después, elige.",
+      "words": ["z6.estimado", "z6.le-escribo-para", "z6.quedo-a-la-espera"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.q2.s10",
+      "speaker": "marta",
+      "es": "A Leo puedes escribirle «Un saludo». A la ministra, no: «Atentamente».",
+      "en": "To Leo you can write “Un saludo”. To the minister, no: “Atentamente”.",
+      "introduces": ["z6.un-saludo"],
+      "words": ["z6.atentamente"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.q2.s11",
+      "speaker": "leo",
+      "es": "¡Qué fuerte! ¿Una entrevista con la ministra?",
+      "en": "No way! An interview with the minister?",
+      "introduces": ["z6.que-fuerte"],
+      "words": ["z6.la-entrevista"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.q2.s12",
+      "speaker": "marta",
+      "es": "Disculpe, ¿es el Ministerio de Cultura? Llamo de Radio Tiempo.",
+      "en": "Excuse me, is that the Ministry of Culture? I am calling from Radio Tiempo.",
+      "introduces": ["z6.disculpe"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z6.q2.s12.1",
+      "type": "match_pairs",
+      "matchWith": "en",
+      "pairs": ["z6.vale", "z6.mola", "z6.guay", "z6.currar", "z6.estimado", "z6.atentamente"],
+      "instruction": "Match each word to its meaning.",
+      "instructionEs": "Une cada palabra con su significado.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z6.q2.s13.1",
+      "type": "dialogue_choice",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "Escribe el principio del correo.",
+        "en": "Write the start of the email."
+      },
+      "options": [
+        {
+          "es": "Estimada señora ministra:",
+          "en": "Dear Minister:",
+          "correct": true
+        },
+        {
+          "es": "¡Hola, tía!",
+          "en": "Hi, mate! (Too informal.)",
+          "correct": false
+        },
+        {
+          "es": "Querida Marta:",
+          "en": "Dear Marta: (Wrong person, and too personal.)",
+          "correct": false
+        }
+      ],
+      "instruction": "Choose the right start for the minister.",
+      "instructionEs": "Elige el principio correcto para la ministra.",
+      "words": ["z6.estimado", "z6.el-correo"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q2.s13.2",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "¿Para qué escribes?",
+        "en": "Why are you writing?"
+      },
+      "text": "Le ___ para pedirle una entrevista.",
+      "en": "I am writing to you to ask for an interview.",
+      "answer": ["escribo"],
+      "instruction": "Write, formally, that you are writing to ask for an interview.",
+      "instructionEs": "Escribe para qué escribes, de usted.",
+      "words": ["z6.le-escribo-para"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q2.s13.3",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "¿Cómo terminas?",
+        "en": "How do you end?"
+      },
+      "tiles": ["Quedo", "a", "la", "espera", "de", "su", "respuesta.", "tu", "mola"],
+      "answer": ["Quedo a la espera de su respuesta."],
+      "en": "I look forward to your answer.",
+      "instruction": "End the formal email: say you look forward to the answer. Tap the words in order.",
+      "instructionEs": "Termina el correo formal. Toca las palabras en orden.",
+      "words": ["z6.quedo-a-la-espera"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q2.s13.4",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "¿Y la firma?",
+        "en": "And the signature?"
+      },
+      "text": "___, Marta Ruiz.",
+      "en": "Yours sincerely, Marta Ruiz.",
+      "answer": ["Atentamente"],
+      "instruction": "Write the formal ending before the name: Yours sincerely, Marta Ruiz.",
+      "instructionEs": "Escribe la palabra formal antes de tu nombre.",
+      "words": ["z6.atentamente"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q2.s13.5",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "leo",
+        "es": "¿Te gusta la emisora?",
+        "en": "Do you like the station?"
+      },
+      "text": "Sí, tío, ¡___ mucho!",
+      "en": "Yes, mate, it is really cool!",
+      "answer": ["mola"],
+      "instruction": "Answer Leo informally: yes, mate, it is really cool!",
+      "instructionEs": "Responde a Leo de manera informal.",
+      "words": ["z6.mola", "z6.tio"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q2.s13.6",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "leo",
+        "es": "¿Qué haces hoy?",
+        "en": "What are you doing today?"
+      },
+      "tiles": ["Hoy", "curro", "mucho,", "tío.", "atentamente", "disculpe"],
+      "answer": ["Hoy curro mucho, tío."],
+      "en": "I am working a lot today, mate.",
+      "instruction": "Tell Leo, informally, that you are working a lot today. Tap the words in order.",
+      "instructionEs": "Dile a Leo, de manera informal, que hoy trabajas mucho. Toca las palabras en orden.",
+      "words": ["z6.currar", "z6.tio"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q2.s13.7",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "Disculpe, ¿podría hablar con la ministra?",
+        "en": "Excuse me, could I speak to the minister?",
+        "audioOnly": true
+      },
+      "answer": ["Disculpe, ¿podría hablar con la ministra?"],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z6.disculpe", "z6.podria"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q2.s13.8",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "leo",
+        "es": "La reunión es a las once, ¿vale?",
+        "en": "The meeting is at eleven, OK?",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "The meeting is at eleven",
+          "correct": true
+        },
+        {
+          "en": "The meeting is cancelled",
+          "correct": false
+        },
+        {
+          "en": "The meeting was yesterday",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z6.la-reunion", "z6.vale"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q2.s13.9",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "leo",
+        "es": "¡Qué fuerte! La jefa quiere hablar contigo.",
+        "en": "No way! The boss wants to talk to you.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "The boss wants to talk to you",
+          "correct": true
+        },
+        {
+          "en": "The boss is on holiday",
+          "correct": false
+        },
+        {
+          "en": "The boss is angry with Leo",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z6.que-fuerte", "z6.el-jefe"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q2.s13.10",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "Un saludo, Marta.",
+        "en": "Best wishes, Marta.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "A friendly end to a message",
+          "correct": true
+        },
+        {
+          "en": "A formal start",
+          "correct": false
+        },
+        {
+          "en": "A question",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z6.un-saludo"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q2.s13.11",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "leo",
+        "es": "¿Y qué dices de la emisora?",
+        "en": "And what do you say about the station?"
+      },
+      "say": {
+        "es": "La emisora mola, tío.",
+        "en": "The station is cool, mate."
+      },
+      "answer": ["La emisora mola, tío."],
+      "instruction": "Say it, informally: the station is cool.",
+      "instructionEs": "Dilo, informal: la emisora mola.",
+      "words": ["z6.mola", "z6.tio"]
+    },
+    {
+      "kind": "summary",
+      "id": "z6.q2.s14",
+      "en": "{newWordCount} new words. You can switch from tú to usted: “tío, mola” with Leo, “Estimada señora ministra” in an email."
+    }
+  ]
+}

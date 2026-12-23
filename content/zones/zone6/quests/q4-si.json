@@ -1,0 +1,506 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.q4-si",
+  "zone": 6,
+  "title": {
+    "es": "El Si",
+    "en": "The If"
+  },
+  "place": "archivo",
+  "minutes": 15,
+  "requires": ["z6.q3-noticias"],
+  "newWords": [
+    "z6.el-archivo",
+    "z6.la-grabacion",
+    "z6.la-cinta",
+    "z6.si-tuviera",
+    "z6.iria",
+    "z6.la-maquina-del-tiempo",
+    "z6.si-pudiera",
+    "z6.haria",
+    "z6.seria",
+    "z6.viajaria",
+    "z6.si-no-hubiera",
+    "z6.habria",
+    "z6.no-estarias",
+    "z6.tendrias",
+    "z6.cambiaria"
+  ],
+  "passAccuracy": 0.7,
+  "rewards": [
+    {
+      "kind": "grammar_power",
+      "powerId": "el-si"
+    },
+    {
+      "kind": "tool_card",
+      "grammarId": "condicional"
+    },
+    {
+      "kind": "tool_card",
+      "grammarId": "si-clausulas"
+    }
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z6.q4.s1",
+      "scene": "hoy.archivo",
+      "en": "After the show, Leo takes you down to the basement: the archive. Old tapes, boxes and dust."
+    },
+    {
+      "kind": "line",
+      "id": "z6.q4.s2",
+      "speaker": "leo",
+      "es": "Este es el archivo. Aquí guardamos todas las grabaciones desde 1950.",
+      "en": "This is the archive. Here we keep all the recordings since 1950.",
+      "introduces": ["z6.el-archivo", "z6.la-grabacion"],
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z6.q4.s3",
+      "speaker": "leo",
+      "es": "Mira esta cinta. Pone «Rosa, 1975».",
+      "en": "Look at this tape. It says “Rosa, 1975”.",
+      "introduces": ["z6.la-cinta"],
+      "words": ["z1.mira"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q4.s3.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "leo",
+        "es": "Una cinta de 1975.",
+        "en": "A tape from 1975.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "A tape from 1975",
+          "correct": true
+        },
+        {
+          "en": "A book from 1975",
+          "correct": false
+        },
+        {
+          "en": "A photo from 1975",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z6.la-cinta"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.q4.s4",
+      "speaker": "leo",
+      "es": "Si tuviera una máquina del tiempo, iría a 1975.",
+      "en": "If I had a time machine, I would go to 1975.",
+      "introduces": ["z6.si-tuviera", "z6.iria", "z6.la-maquina-del-tiempo"],
+      "words": []
+    },
+    {
+      "kind": "note",
+      "id": "z6.q4.s4.1",
+      "en": "El Si, the last power. To imagine something: si + imperfect subjunctive, then the conditional. tengo → si tuviera (if I had). voy → iría (I would go). Tuviera is like fuera, which you know.",
+      "toolCard": "condicional"
+    },
+    {
+      "kind": "task",
+      "id": "z6.q4.s4.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "leo",
+        "es": "Si tuviera una máquina del tiempo, iría a 1975.",
+        "en": "If I had a time machine, I would go to 1975.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "If he had a time machine, he would go to 1975",
+          "correct": true
+        },
+        {
+          "en": "He has a time machine",
+          "correct": false
+        },
+        {
+          "en": "He went to 1975",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z6.si-tuviera", "z6.iria"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.q4.s5",
+      "speaker": "leo",
+      "es": "Si pudiera, haría un programa sobre el pasado.",
+      "en": "If I could, I would make a programme about the past.",
+      "introduces": ["z6.si-pudiera", "z6.haria"],
+      "words": ["z2.el-pasado", "z6.el-programa"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q4.s5.1",
+      "type": "fill_gap",
+      "prompt": {
+        "speaker": "leo",
+        "es": "¿Qué harías tú?",
+        "en": "What would you do?"
+      },
+      "text": "Si pudiera, ___ un viaje.",
+      "en": "If I could, I would make a journey.",
+      "answer": ["haría", "haria"],
+      "instruction": "Say that if you could, you would make a journey.",
+      "instructionEs": "Di qué harías si pudieras.",
+      "words": ["z6.si-pudiera", "z6.haria"],
+      "hint": "hacer → haría"
+    },
+    {
+      "kind": "line",
+      "id": "z6.q4.s6",
+      "speaker": "leo",
+      "es": "Sería genial. Viajaría a todas las épocas.",
+      "en": "It would be great. I would travel to every age.",
+      "introduces": ["z6.seria", "z6.viajaria"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z6.q4.s6.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "leo",
+        "es": "Viajaría a todas las épocas.",
+        "en": "I would travel to every age.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "He would travel to every age",
+          "correct": true
+        },
+        {
+          "en": "He travels every day",
+          "correct": false
+        },
+        {
+          "en": "He travelled last year",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z6.viajaria"]
+    },
+    {
+      "kind": "narration",
+      "id": "z6.q4.s7",
+      "en": "Leo puts the tape in an old machine. A voice comes out: Rosa’s voice, younger."
+    },
+    {
+      "kind": "line",
+      "id": "z6.q4.s8",
+      "speaker": "rosa",
+      "es": "Si estás oyendo esto, es que has encontrado el mapa.",
+      "en": "If you are hearing this, it means you have found the map.",
+      "words": ["z1.el-mapa"]
+    },
+    {
+      "kind": "note",
+      "id": "z6.q4.s8.1",
+      "en": "Not every si is imagined. Si + present for real things: si estás oyendo esto (if you are hearing this). Si + imperfect subjunctive for imagined things: si tuviera."
+    },
+    {
+      "kind": "line",
+      "id": "z6.q4.s9",
+      "speaker": "rosa",
+      "es": "Si no hubiera encontrado el mapa, no habría viajado nunca.",
+      "en": "If I had not found the map, I would never have travelled.",
+      "introduces": ["z6.si-no-hubiera", "z6.habria"],
+      "words": ["z1.el-mapa"]
+    },
+    {
+      "kind": "note",
+      "id": "z6.q4.s9.1",
+      "en": "For a past that did not happen: si + hubiera + -ado, then habría + -ado. Si no hubiera encontrado el mapa, no habría viajado. This is the hardest form in the game. First, learn to understand it.",
+      "toolCard": "si-clausulas"
+    },
+    {
+      "kind": "task",
+      "id": "z6.q4.s9.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "rosa",
+        "es": "Si no hubiera encontrado el mapa, no habría viajado.",
+        "en": "If I had not found the map, I would not have travelled.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "She travelled because she found the map",
+          "correct": true
+        },
+        {
+          "en": "She never found the map",
+          "correct": false
+        },
+        {
+          "en": "She lost the map",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z6.si-no-hubiera", "z6.habria"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.q4.s10",
+      "speaker": "rosa",
+      "es": "Y si yo no hubiera dejado el mapa, tú no estarías aquí.",
+      "en": "And if I had not left the map, you would not be here.",
+      "introduces": ["z6.no-estarias"],
+      "words": ["z6.si-no-hubiera", "z1.el-mapa"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.q4.s11",
+      "speaker": "rosa",
+      "es": "Tendrías otra vida. Pero yo no cambiaría nada.",
+      "en": "You would have another life. But I would not change anything.",
+      "introduces": ["z6.tendrias", "z6.cambiaria"],
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z6.q4.s12",
+      "speaker": "rosa",
+      "es": "Escúchame bien: estoy en el presente. Búscame en Radio Tiempo, el 31 de diciembre, en directo.",
+      "en": "Listen to me carefully: I am in the present. Look for me at Radio Tiempo, on 31 December, live.",
+      "words": ["z6.en-directo"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q4.s12.1",
+      "type": "match_pairs",
+      "matchWith": "en",
+      "pairs": [
+        "z6.el-archivo",
+        "z6.la-grabacion",
+        "z6.la-cinta",
+        "z6.la-maquina-del-tiempo",
+        "z6.iria",
+        "z6.haria"
+      ],
+      "instruction": "Match each word to its meaning.",
+      "instructionEs": "Une cada palabra con su significado.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z6.q4.s13.1",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "leo",
+        "es": "¿Adónde irías?",
+        "en": "Where would you go?"
+      },
+      "text": "Si tuviera una máquina del tiempo, ___ a Toledo.",
+      "en": "If I had a time machine, I would go to Toledo.",
+      "answer": ["iría", "iria"],
+      "instruction": "Say that if you had a time machine, you would go to Toledo.",
+      "instructionEs": "Di adónde irías con una máquina del tiempo.",
+      "words": ["z6.si-tuviera", "z6.iria"],
+      "hint": "ir → iría"
+    },
+    {
+      "kind": "task",
+      "id": "z6.q4.s13.2",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "leo",
+        "es": "¿Y si tuvieras dinero?",
+        "en": "And if you had money?"
+      },
+      "text": "Si ___ dinero, viajaría por el mundo.",
+      "en": "If I had money, I would travel around the world.",
+      "answer": ["tuviera"],
+      "instruction": "Say that if you had money, you would travel around the world.",
+      "instructionEs": "Imagina. Completa la frase.",
+      "words": ["z6.si-tuviera", "z6.viajaria", "z4.el-mundo"],
+      "hint": "tener → tuviera"
+    },
+    {
+      "kind": "task",
+      "id": "z6.q4.s13.3",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "leo",
+        "es": "¿Cómo sería?",
+        "en": "What would it be like?"
+      },
+      "tiles": ["Sería", "genial", "viajar", "en", "el", "tiempo.", "es", "iría"],
+      "answer": ["Sería genial viajar en el tiempo."],
+      "en": "It would be great to travel in time.",
+      "instruction": "Say it would be great to travel in time. Tap the words in order.",
+      "instructionEs": "Di que sería genial. Toca las palabras en orden.",
+      "words": ["z6.seria"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q4.s13.4",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "rosa",
+        "es": "Escúchame.",
+        "en": "Listen to me."
+      },
+      "tiles": [
+        "Si",
+        "no",
+        "hubiera",
+        "dejado",
+        "el",
+        "mapa,",
+        "no",
+        "estarías",
+        "aquí.",
+        "estás",
+        "iría"
+      ],
+      "answer": ["Si no hubiera dejado el mapa, no estarías aquí."],
+      "en": "If I had not left the map, you would not be here.",
+      "instruction": "Say Rosa's words: if I had not left the map, you would not be here. Tap the words in order.",
+      "instructionEs": "Di lo que dice Rosa del mapa. Toca las palabras en orden.",
+      "words": ["z6.si-no-hubiera", "z6.no-estarias"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q4.s13.5",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "rosa",
+        "es": "Yo no cambiaría nada.",
+        "en": "I would not change anything.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "She would not change anything",
+          "correct": true
+        },
+        {
+          "en": "She would change everything",
+          "correct": false
+        },
+        {
+          "en": "She changed the map",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z6.cambiaria"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q4.s13.6",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "rosa",
+        "es": "Tendrías otra vida.",
+        "en": "You would have another life.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "You would have another life",
+          "correct": true
+        },
+        {
+          "en": "You have another life",
+          "correct": false
+        },
+        {
+          "en": "You had another life",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z6.tendrias"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q4.s13.7",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "leo",
+        "es": "Si pudiera, haría un programa sobre Rosa.",
+        "en": "If I could, I would make a programme about Rosa.",
+        "audioOnly": true
+      },
+      "answer": ["Si pudiera, haría un programa sobre Rosa."],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z6.si-pudiera", "z6.haria"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q4.s13.8",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "leo",
+        "es": "Rosa está en el presente.",
+        "en": "Rosa is in the present."
+      },
+      "text": "Yo la ___ en la radio.",
+      "en": "I would look for her on the radio.",
+      "answer": ["buscaría", "buscaria"],
+      "instruction": "Say you would look for Rosa on the radio. Use the conditional.",
+      "instructionEs": "Di qué harías ahora. Usa el condicional.",
+      "words": ["z6.viajaria"],
+      "hint": "buscar → buscaría"
+    },
+    {
+      "kind": "task",
+      "id": "z6.q4.s13.9",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "leo",
+        "es": "¿Qué le dirías a Rosa?",
+        "en": "What would you say to Rosa?"
+      },
+      "say": {
+        "es": "Si pudiera, hablaría con Rosa.",
+        "en": "If I could, I would talk to Rosa."
+      },
+      "answer": ["Si pudiera, hablaría con Rosa."],
+      "instruction": "Say it: if I could, I would talk to Rosa.",
+      "instructionEs": "Dilo: si pudiera, hablaría con Rosa.",
+      "words": ["z6.si-pudiera"]
+    },
+    {
+      "kind": "summary",
+      "id": "z6.q4.s14",
+      "en": "{newWordCount} new words. You have El Si, the last power: you can imagine what would happen. Rosa’s old tape says she is in the present."
+    }
+  ]
+}
