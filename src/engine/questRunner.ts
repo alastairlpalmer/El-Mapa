@@ -1440,6 +1440,11 @@ export type ResponseView =
       accentBar: boolean;
       /** fill_gap: the sentence around the input. */
       gap: { before: string; after: string; width: number } | null;
+      /**
+       * fill_gap: the English meaning of the full sentence. It always shows
+       * when the gap is the whole text (recall: English to Spanish).
+       */
+      meaning: string | null;
       /** say_repeat: the player's line. */
       model: {
         es: string;
@@ -1972,6 +1977,10 @@ function taskView(
       gap:
         task.type === 'fill_gap'
           ? { ...gapParts(task, values), width: gapWidth(anyText ? [] : answers) }
+          : null,
+      meaning:
+        task.type === 'fill_gap' && (english || task.text.trim() === '___')
+          ? renderEnglish(task.en, { playerName: values.playerName })
           : null,
       model:
         task.type === 'say_repeat'
