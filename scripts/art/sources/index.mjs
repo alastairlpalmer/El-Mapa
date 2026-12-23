@@ -6,6 +6,9 @@ import { wordArt } from './words.mjs';
 import { zone2Art } from './zone2.mjs';
 import { zone2People } from './zone2-people.mjs';
 import { zone2Words } from './zone2-words.mjs';
+import { zone3Art } from './zone3.mjs';
+import { zone3People } from './zone3-people.mjs';
+import { zone3Words } from './zone3-words.mjs';
 
 /** Every painted image of the game. A new zone adds its own list here. */
 export const ART = [
@@ -17,4 +20,7 @@ export const ART = [
   ...zone2Art,
   ...zone2People,
   ...zone2Words,
+  ...zone3Art,
+  ...zone3People,
+  ...zone3Words,
 ];

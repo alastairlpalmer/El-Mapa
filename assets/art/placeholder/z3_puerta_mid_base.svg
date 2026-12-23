@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-320 -180 2560 1440" width="2560" height="1440">
-  <!-- Placeholder. Toledo: a great gate with a horseshoe arch in a stone wall, the river Tajo below. -->
-  <rect x="-320" y="-180" width="2560" height="1440" fill="#e9c98a"/>
-  <rect x="-320" y="120" width="2560" height="620" fill="#c9a46a"/>
-  <path d="M760 740V420Q760 240 960 240Q1160 240 1160 420V740Z" fill="#5a3e24"/>
-  <path d="M800 740V430Q800 290 960 290Q1120 290 1120 430V740Z" fill="none" stroke="#d4a017" stroke-width="16"/>
-  <rect x="-320" y="740" width="2560" height="520" fill="#4f7f8f"/>
-</svg>

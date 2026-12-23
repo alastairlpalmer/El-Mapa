@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 490" width="230" height="490">
-  <!-- Placeholder. Gonzalo, a young apprentice in a blue cape. Basic shapes, no text. -->
-  <rect x="78" y="270" width="34" height="200" rx="14" fill="#3a3330"/>
-  <rect x="120" y="270" width="34" height="200" rx="14" fill="#3a3330"/>
-  <path d="M50 120H182L200 400H32Z" fill="#2e5e8b"/>
-  <rect x="100" y="90" width="30" height="40" rx="10" fill="#d9a882"/>
-  <circle cx="116" cy="60" r="40" fill="#d9a882"/>
-  <path d="M76 50Q116 -10 156 50" fill="#2b1d12"/>
-</svg>

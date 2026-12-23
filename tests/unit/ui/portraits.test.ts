@@ -7,7 +7,8 @@ describe('portraits', () => {
   it('have every face of every speaker as a file', () => {
     const zone1 = ['javi', 'carmen', 'tomas', 'pilar', 'paco', 'ines', 'lucia', 'radio'];
     const zone2 = ['iker', 'txuri', 'maite', 'andres', 'elena', 'martin'];
-    for (const id of [...zone1, ...zone2]) {
+    const zone3 = ['raquel', 'yusuf', 'pedro', 'leonor', 'gonzalo', 'sara'];
+    for (const id of [...zone1, ...zone2, ...zone3]) {
       const faces = portraitFaces(id);
       expect(faces?.rest, id).toBeTruthy();
       for (const path of Object.values(faces ?? {}))
