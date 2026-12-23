@@ -16,6 +16,7 @@ function engineWith(rects: { current: ObjectRects }): SceneEngine {
     setSafeRect: () => undefined,
     highlightObject: () => undefined,
     setSpeaking: () => undefined,
+    setPlayer: () => undefined,
     react: () => undefined,
     getObjectRects: () => rects.current,
     getSceneId: () => 'casa.hall',

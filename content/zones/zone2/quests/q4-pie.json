@@ -357,11 +357,11 @@
         "en": "How are you?"
       },
       "instruction": "You walked 30 kilometres. Tell her.",
-      "tiles": ["Estoy", "cansado.", "Me", "duele"],
-      "answer": ["Estoy cansado."],
+      "tiles": ["Estoy", "cansado.", "cansada.", "Me", "duele"],
+      "answer": ["Estoy {g:cansado|cansada}."],
       "en": "I am tired.",
       "words": ["z2.estoy-cansado"],
-      "hint": "A woman can also say “estoy cansada”."
+      "hint": "The ending is about you: a man says -o, a woman says -a."
     },
     {
       "kind": "task",

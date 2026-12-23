@@ -15,7 +15,8 @@
 | Favours (side quests)        | Two in each zone (12). Built and tested. Spanish not checked: see `native-check/favours.md`. |
 | Rosa's lantern (night game)  | Built and playable. See `docs/lantern.md`.                                                   |
 | Los recados (messenger game) | Built and playable. See `docs/messages.md`.                                                  |
+| The player's character       | Built and playable. See `docs/character.md`.                                                 |
 
 Next action: the owner plays Zone 1 and Zone 2 (`gate-checks/phase-2.md`, `phase-3.md`, `phase-5.md`). Phase 4 needs a Claude API key (`docs/ai-feedback.md`).
 
-Note: the Phase 0 profile form is now in Settings, under "Account".
+Note: the name and the form of address are on the "Your character" screen (home, "You").

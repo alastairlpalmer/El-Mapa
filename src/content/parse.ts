@@ -10,6 +10,7 @@ import {
   LanternFileSchema,
   MessagesFileSchema,
   LetterSchema,
+  PlayerFileSchema,
   PostcardSchema,
   QuestSchema,
   WordsFileSchema,
@@ -97,6 +98,12 @@ export function parseContentFiles(files: RawContentFiles, rootLabel = 'content')
     if (relPath === 'messages/messages.json') {
       const data = parse(file, MessagesFileSchema, raw);
       if (data) bundle.messages = { file, data };
+      continue;
+    }
+
+    if (relPath === 'player/player.json') {
+      const data = parse(file, PlayerFileSchema, raw);
+      if (data) bundle.player = { file, data };
       continue;
     }
 

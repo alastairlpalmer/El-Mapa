@@ -264,7 +264,7 @@
       "kind": "line",
       "id": "z2.q6.s7",
       "speaker": "martin",
-      "es": "Cuéntame tu viaje, peregrino.",
+      "es": "Cuéntame tu viaje, {g:peregrino|peregrina}.",
       "en": "Tell me about your journey, pilgrim.",
       "introduces": ["z2.el-viaje"],
       "words": ["z2.el-peregrino"]

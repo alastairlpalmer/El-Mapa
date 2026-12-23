@@ -784,12 +784,44 @@ export const MessagesFileSchema = z.strictObject({
 });
 
 // ---------------------------------------------------------------------------
+// The player's own character
+// ---------------------------------------------------------------------------
+
+/** One choice. `line` is what the character says about it: the player hears and reads it. */
+export const LookOptionSchema = z.strictObject({
+  /** The id in src/player/look.ts and in the file names of assets/art/player/. */
+  id: z.string().regex(/^[a-z0-9]+$/),
+  es: SpanishTextSchema,
+  en: EnglishTextSchema,
+  line: z.strictObject({ es: SpanishTextSchema, en: EnglishTextSchema }),
+  /** A keepsake: the player gets it at the end of this zone. */
+  zone: z.number().int().min(1).max(6).optional(),
+});
+
+export const PlayerFileSchema = z.strictObject({
+  review: ReviewStatusSchema,
+  /** The forms of address, `m` and `f`. */
+  address: z.array(LookOptionSchema).length(2),
+  parts: z
+    .array(
+      z.strictObject({
+        id: z.string().regex(/^[a-zA-Z]+$/),
+        title: LocalizedSchema,
+        options: z.array(LookOptionSchema).min(2),
+      }),
+    )
+    .min(1),
+});
+
+// ---------------------------------------------------------------------------
 // Types
 // ---------------------------------------------------------------------------
 
 export type Message = z.infer<typeof MessageSchema>;
 export type Stamp = z.infer<typeof StampSchema>;
 export type MessagesFile = z.infer<typeof MessagesFileSchema>;
+export type LookOption = z.infer<typeof LookOptionSchema>;
+export type PlayerFile = z.infer<typeof PlayerFileSchema>;
 
 export type LanternPlace = z.infer<typeof LanternPlaceSchema>;
 export type LanternSecret = z.infer<typeof LanternSecretSchema>;

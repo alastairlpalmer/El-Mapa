@@ -94,6 +94,8 @@ export interface PlayerSettings {
   lantern?: LanternSave;
   /** Los recados, the messenger game. */
   messages?: MessagesSave;
+  /** The look of the player's character. Missing = the player did not make one yet. */
+  character?: CharacterLook;
 }
 
 export interface MessagesSave {
@@ -105,6 +107,18 @@ export interface MessagesSave {
   clean: string[];
   /** Stories in the album that the player opened. */
   storiesRead: number;
+}
+
+/** One choice id for each part. The choices are in src/player/look.ts. */
+export interface CharacterLook {
+  skin: string;
+  hair: string;
+  hairColour: string;
+  beard: string;
+  glasses: string;
+  outfit: string;
+  outfitColour: string;
+  keepsake: string;
 }
 
 export interface LanternSave {

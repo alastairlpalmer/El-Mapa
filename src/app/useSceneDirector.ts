@@ -6,6 +6,8 @@
 import { useEffect, useRef } from 'react';
 import type { ObjectVisualState } from '@/scenes/types';
 import { sceneController, useSceneStore } from '@/scenes/sceneStore';
+import { lookKey, lookLayers } from '@/player/look';
+import { usePlayerLook } from '@/player/usePlayer';
 import { useGameStore } from '@/store/gameStore';
 import { playSpanish, useVoice } from '@/ui/audio';
 import { objectOfWord, wordObjectEntries } from '@/ui/contentLookup';
@@ -46,6 +48,30 @@ export function useSceneDirector(): void {
   useEffect(() => {
     void sceneController.setScene(sceneId).catch((error: unknown) => console.error(error));
   }, [sceneId]);
+
+  // The player is at home between the quests.
+  const look = usePlayerLook();
+  const inHall = atHome && phase === 'door' && night === null;
+  useEffect(() => {
+    if (!inHall) {
+      sceneController.setPlayer(null);
+      return;
+    }
+    const { behind, face, front } = lookLayers(look);
+    sceneController.setPlayer({
+      key: lookKey(look),
+      behind,
+      front,
+      faces: {
+        rest: face('rest'),
+        blink: face('blink'),
+        talkA: face('talk-a'),
+        talkO: face('talk-o'),
+        happy: face('happy'),
+        puzzled: face('puzzled'),
+      },
+    });
+  }, [look, inHall]);
 
   useEffect(() => {
     sceneController.setReducedMotion(reducedMotion);

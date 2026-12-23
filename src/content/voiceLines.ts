@@ -77,5 +77,11 @@ export function collectVoiceLines(bundle: ContentBundle): VoiceLine[] {
     add(message.to, messages?.thanks.es);
   }
   for (const stamp of messages?.stamps ?? []) add('rosa', stamp.rosa.es);
+  for (const option of [
+    ...(bundle.player?.data.address ?? []),
+    ...(bundle.player?.data.parts ?? []).flatMap((part) => part.options),
+  ]) {
+    add('', option.line.es);
+  }
   return [...lines.values()];
 }

@@ -47,6 +47,9 @@ function fakeEngine(): FakeEngine {
     setSpeaking: (id) => {
       engine.calls.push(`speaking:${id}`);
     },
+    setPlayer: (sprite) => {
+      engine.calls.push(`player:${sprite?.key ?? 'null'}`);
+    },
     react: (id, mood) => {
       engine.calls.push(`react:${id}:${mood}`);
     },
@@ -67,6 +70,24 @@ describe('scene controller', () => {
     controller.setSpeaking('javi');
     controller.react('javi', 'happy');
     expect(engine.calls).toEqual(['speaking:javi', 'react:javi:happy']);
+  });
+
+  it('keeps the player until the engine is ready', () => {
+    const controller = createSceneController();
+    const face = 'face.webp';
+    const faces = {
+      rest: face,
+      blink: face,
+      talkA: face,
+      talkO: face,
+      happy: face,
+      puzzled: face,
+    };
+    controller.setPlayer({ key: 'look-1', behind: [], faces, front: [] });
+    const engine = fakeEngine();
+    controller.attach(engine);
+    controller.setPlayer(null);
+    expect(engine.calls).toEqual(['player:look-1', 'player:null']);
   });
 
   it('keeps commands that come before the engine is ready, and sends them in order', () => {

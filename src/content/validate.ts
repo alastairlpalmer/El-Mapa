@@ -9,6 +9,7 @@ import type {
   GrammarFile,
   LanternFile,
   MessagesFile,
+  PlayerFile,
   Letter,
   Postcard,
   Quest,
@@ -63,6 +64,7 @@ export interface ContentBundle {
   grammar?: Sourced<GrammarFile>;
   lantern?: Sourced<LanternFile>;
   messages?: Sourced<MessagesFile>;
+  player?: Sourced<PlayerFile>;
   /** true = powers.json exists but did not pass its schema. */
   grammarBroken?: boolean;
 }
@@ -973,7 +975,11 @@ export function validateContent(
       }
       case 'build_sentence':
         task.answer.forEach((accepted, i) => {
-          if (!tilesCanFormAnswer(task.tiles, accepted)) {
+          // Both forms of address need their tiles.
+          const forms = (['m', 'f'] as const).map((addressForm) =>
+            renderSpanish(accepted, { playerName: '', addressForm }),
+          );
+          if (!forms.every((form) => tilesCanFormAnswer(task.tiles, form))) {
             error(
               file,
               `${path}.answer[${i}]`,
@@ -1171,6 +1177,7 @@ export function summarizeContent(bundle: ContentBundle): ContentSummary {
   if (bundle.grammar) countReview(bundle.grammar.data.review);
   if (bundle.lantern) countReview(bundle.lantern.data.review);
   if (bundle.messages) countReview(bundle.messages.data.review);
+  if (bundle.player) countReview(bundle.player.data.review);
   for (const zone of bundle.zones) {
     if (zone.zone) {
       countReview(zone.zone.data.review);
