@@ -61,13 +61,15 @@ export interface PickInput {
   neverTogether: readonly (readonly WordId[])[];
   /** Words that the background of this place already shows. */
   painted?: readonly WordId[];
+  /** The zone of the place. The other things in the dark come from it, when there are enough. */
+  zone?: number;
   now: Date;
   seed: number;
 }
 
 /** Things with a picture that the player met. Due words first, then the weakest. */
 export function lanternWords(
-  input: Omit<PickInput, 'seed' | 'neverTogether' | 'painted'>,
+  input: Omit<PickInput, 'seed' | 'neverTogether' | 'painted' | 'zone'>,
 ): WordProgress[] {
   const now = input.now.getTime();
   const due = (p: WordProgress) => (new Date(p.dueAt).getTime() <= now ? 0 : 1);
@@ -105,7 +107,9 @@ export function createRound(input: PickInput): Round | null {
   add(seededShuffle(ranked.slice(0, POOL), `lantern:${input.seed}`), TARGETS);
   add(ranked, TARGETS);
   const targets = [...things];
-  add(seededShuffle(ranked, `lantern-more:${input.seed}`), TARGETS + DECOYS);
+  const more = seededShuffle(ranked, `lantern-more:${input.seed}`);
+  const isLocal = (id: WordId) => input.words.get(id)?.zone === input.zone;
+  add([...more.filter(isLocal), ...more], TARGETS + DECOYS);
   if (things.length < MIN_WORDS) return null;
   return {
     phase: 'find',

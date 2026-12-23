@@ -60,7 +60,7 @@ export function App() {
       {phase === 'quest' && <QuestScreen />}
       <WordReward />
 
-      {phase !== 'loading' && !settingsOpen && (
+      {phase !== 'loading' && !settingsOpen && !lantern && (
         <button
           type="button"
           className="gear"

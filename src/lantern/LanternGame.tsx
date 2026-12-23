@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import type { LanternFile, LanternPlace, LanternSecret } from '@/content';
 import { useGameStore } from '@/store/gameStore';
+import { assetUrl } from '@/ui/asset';
 import { playSpanish, stopSpanish } from '@/ui/audio';
 import { bookContent } from '@/ui/contentLookup';
 import { Icon } from '@/ui/icons';
@@ -12,6 +13,10 @@ import {
   NO_LIGHTS,
   openPlaces,
   openSecrets,
+  placePicture,
+  placesByZone,
+  zoneName,
+  zoneOf,
 } from '@/lantern/lanternData';
 import { useLanternStore } from '@/lantern/lanternStore';
 import { startNight } from '@/lantern/nightSound';
@@ -32,6 +37,7 @@ function newRound(file: LanternFile, place: LanternPlace): { seed: number; round
     leaveOut: file.leaveOut,
     neverTogether: file.neverTogether,
     painted: place.painted ?? [],
+    zone: zoneOf(place),
     now: new Date(),
     seed,
   });
@@ -115,21 +121,18 @@ export function LanternGame() {
             <p>{C.intro}</p>
             {purse}
             <h2>{C.choose}</h2>
-            <ul className="lantern-places">
-              {places.map((place) => (
-                <li key={place.scene}>
-                  <button
-                    type="button"
-                    className="lantern-place"
-                    data-place={place.scene}
-                    onClick={() => start(place)}
-                  >
-                    <span lang="es">{place.name.es}</span>
-                    {place.name.en !== place.name.es && <small>{place.name.en}</small>}
-                  </button>
-                </li>
-              ))}
-            </ul>
+            {placesByZone(places).map((group) => (
+              <section key={group.zone} aria-labelledby={`lantern-zone-${group.zone}`}>
+                <h3 id={`lantern-zone-${group.zone}`} className="lantern-zone" lang="es">
+                  {zoneName(group.zone)}
+                </h3>
+                <ul className="lantern-places">
+                  {group.places.map((place) => (
+                    <PlaceButton key={place.scene} place={place} onStart={() => start(place)} />
+                  ))}
+                </ul>
+              </section>
+            ))}
             {places.length < file.places.length && (
               <p className="muted">{C.more(file.places.length - places.length)}</p>
             )}
@@ -203,6 +206,21 @@ export function LanternGame() {
         <Notebook secrets={file.secrets} lights={save.lights} onClose={() => setNotebook(false)} />
       )}
     </>
+  );
+}
+
+function PlaceButton({ place, onStart }: { place: LanternPlace; onStart: () => void }) {
+  const picture = placePicture(place);
+  return (
+    <li>
+      <button type="button" className="lantern-place" data-place={place.scene} onClick={onStart}>
+        {picture && <img src={assetUrl(picture)} alt="" loading="lazy" />}
+        <span className="lantern-place__name">
+          <span lang="es">{place.name.es}</span>
+          {place.name.en !== place.name.es && <small>{place.name.en}</small>}
+        </span>
+      </button>
+    </li>
   );
 }
 
