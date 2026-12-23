@@ -1,0 +1,502 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.q5-princesa",
+  "zone": 5,
+  "title": {
+    "es": "La princesa está triste",
+    "en": "The princess is sad"
+  },
+  "place": "palacio",
+  "minutes": 14,
+  "requires": ["z5.q4-golondrinas"],
+  "newWords": [
+    "z5.la-princesa",
+    "z5.el-suspiro",
+    "z5.la-fresa",
+    "z5.palido",
+    "z5.aburrido",
+    "z5.sueno",
+    "z5.el-principe",
+    "z5.el-consejo",
+    "z5.te-aconsejo-que",
+    "z5.salgas",
+    "z5.es-mejor-que",
+    "z5.hagas",
+    "z5.es-importante-que",
+    "z5.escuches",
+    "z5.pienses"
+  ],
+  "passAccuracy": 0.7,
+  "rewards": [
+    {
+      "kind": "friend",
+      "characterId": "princesa"
+    },
+    {
+      "kind": "tool_card",
+      "grammarId": "subjuntivo-consejos"
+    }
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z5.q5.s1",
+      "scene": "libro.palacio",
+      "en": "The ink turns to gold. A palace garden with fountains. A young princess sits alone. She does not smile."
+    },
+    {
+      "kind": "line",
+      "id": "z5.q5.s2",
+      "speaker": "aurora",
+      "es": "La princesa está triste... ¿qué tendrá la princesa?",
+      "en": "The princess is sad... what can be wrong with the princess?",
+      "introduces": ["z5.la-princesa"],
+      "words": ["z2.triste"]
+    },
+    {
+      "kind": "note",
+      "id": "z5.q5.s2.1",
+      "en": "The first line of “Sonatina” by Rubén Darío (Nicaragua, 1867–1916), from “Prosas profanas” (1896). Public domain. Darío changed poetry in Spanish. «¿Qué tendrá...?» uses the future to guess: what can be wrong with her?"
+    },
+    {
+      "kind": "line",
+      "id": "z5.q5.s3",
+      "speaker": "aurora",
+      "es": "Los suspiros se escapan de su boca de fresa.",
+      "en": "The sighs escape from her strawberry mouth.",
+      "introduces": ["z5.el-suspiro", "z5.la-fresa"],
+      "words": ["z2.la-boca"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q5.s3.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "aurora",
+        "es": "Un suspiro.",
+        "en": "A sigh.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "A sigh",
+          "correct": true
+        },
+        {
+          "en": "A song",
+          "correct": false
+        },
+        {
+          "en": "A smile",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z5.el-suspiro"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.q5.s4",
+      "speaker": "princesa",
+      "es": "Estoy pálida y aburrida. Todos los días son iguales.",
+      "en": "I am pale and bored. Every day is the same.",
+      "introduces": ["z5.palido", "z5.aburrido"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z5.q5.s4.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "princesa",
+        "es": "Estoy aburrida.",
+        "en": "I am bored.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "She is bored",
+          "correct": true
+        },
+        {
+          "en": "She is busy",
+          "correct": false
+        },
+        {
+          "en": "She is angry",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z5.aburrido"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.q5.s5",
+      "speaker": "princesa",
+      "es": "Sueño con un príncipe que viene de lejos.",
+      "en": "I dream of a prince who comes from far away.",
+      "introduces": ["z5.sueno", "z5.el-principe"],
+      "words": ["z2.lejos"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.q5.s6",
+      "speaker": "princesa",
+      "es": "¿Qué hago? Necesito un consejo.",
+      "en": "What do I do? I need some advice.",
+      "introduces": ["z5.el-consejo"],
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z5.q5.s7",
+      "speaker": "aurora",
+      "es": "Te aconsejo que salgas al jardín.",
+      "en": "I advise you to go out to the garden.",
+      "introduces": ["z5.te-aconsejo-que", "z5.salgas"],
+      "words": ["z4.el-jardin"]
+    },
+    {
+      "kind": "note",
+      "id": "z5.q5.s7.1",
+      "en": "Advice also uses the subjunctive: te aconsejo que salgas (I advise you to go out), es mejor que hagas algo (it is better that you do something), es importante que escuches (it is important that you listen). sales → salgas, haces → hagas, escuchas → escuches, piensas → pienses.",
+      "toolCard": "subjuntivo-consejos"
+    },
+    {
+      "kind": "task",
+      "id": "z5.q5.s7.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "aurora",
+        "es": "Te aconsejo que salgas al jardín.",
+        "en": "I advise you to go out to the garden.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "She advises her to go out to the garden",
+          "correct": true
+        },
+        {
+          "en": "She tells her to sleep",
+          "correct": false
+        },
+        {
+          "en": "She asks her to cry",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z5.te-aconsejo-que", "z5.salgas"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.q5.s8",
+      "speaker": "aurora",
+      "es": "Es mejor que hagas algo nuevo cada día.",
+      "en": "It is better that you do something new every day.",
+      "introduces": ["z5.es-mejor-que", "z5.hagas"],
+      "words": ["z3.cada-dia"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q5.s8.1",
+      "type": "fill_gap",
+      "prompt": {
+        "speaker": "princesa",
+        "es": "¿Me quedo aquí sentada?",
+        "en": "Shall I stay sitting here?"
+      },
+      "text": "Te aconsejo que ___ al jardín.",
+      "en": "I advise you to go out to the garden.",
+      "answer": ["salgas"],
+      "instruction": "Advise her to go out.",
+      "instructionEs": "Aconséjale salir.",
+      "words": ["z5.te-aconsejo-que", "z5.salgas"],
+      "hint": "salir → salgas"
+    },
+    {
+      "kind": "line",
+      "id": "z5.q5.s9",
+      "speaker": "aurora",
+      "es": "Y es importante que escuches tu corazón.",
+      "en": "And it is important that you listen to your heart.",
+      "introduces": ["z5.es-importante-que", "z5.escuches"],
+      "words": ["z5.el-corazon"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q5.s9.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "aurora",
+        "es": "Es importante que escuches.",
+        "en": "It is important that you listen.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "It is important that she listens",
+          "correct": true
+        },
+        {
+          "en": "It is important that she sleeps",
+          "correct": false
+        },
+        {
+          "en": "It is not important",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z5.es-importante-que", "z5.escuches"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.q5.s10",
+      "speaker": "princesa",
+      "es": "Tienes razón. No quiero que pienses que estoy loca.",
+      "en": "You are right. I do not want you to think I am mad.",
+      "introduces": ["z5.pienses"],
+      "words": ["z4.tienes-razon", "z4.quiero-que", "z5.loco"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q5.s10.1",
+      "type": "match_pairs",
+      "matchWith": "en",
+      "pairs": [
+        "z5.la-princesa",
+        "z5.el-suspiro",
+        "z5.la-fresa",
+        "z5.aburrido",
+        "z5.palido",
+        "z5.el-principe"
+      ],
+      "instruction": "Match each word to its meaning.",
+      "instructionEs": "Une cada palabra con su significado.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z5.q5.s11.1",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "princesa",
+        "es": "No hago nada.",
+        "en": "I do nothing."
+      },
+      "text": "Es mejor que ___ algo.",
+      "en": "It is better that you do something.",
+      "answer": ["hagas"],
+      "instruction": "Say it is better that she does something.",
+      "instructionEs": "Dile que es mejor hacer algo.",
+      "words": ["z5.es-mejor-que", "z5.hagas"],
+      "hint": "hacer → hagas"
+    },
+    {
+      "kind": "task",
+      "id": "z5.q5.s11.2",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "princesa",
+        "es": "No sé qué siento.",
+        "en": "I do not know what I feel."
+      },
+      "text": "Es importante que ___ tu corazón.",
+      "en": "It is important that you listen to your heart.",
+      "answer": ["escuches"],
+      "instruction": "Say it is important that she listens to her heart.",
+      "instructionEs": "Dile que escuche a su corazón.",
+      "words": ["z5.es-importante-que", "z5.escuches"],
+      "hint": "escuchar → escuches"
+    },
+    {
+      "kind": "task",
+      "id": "z5.q5.s11.3",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "princesa",
+        "es": "¿Qué me aconsejas?",
+        "en": "What do you advise me?"
+      },
+      "tiles": ["Te", "aconsejo", "que", "salgas", "al", "jardín.", "sales", "hagas"],
+      "answer": ["Te aconsejo que salgas al jardín."],
+      "en": "I advise you to go out to the garden.",
+      "instruction": "Give her advice. Tap the words in order.",
+      "instructionEs": "Dale un consejo. Toca las palabras en orden.",
+      "words": ["z5.te-aconsejo-que", "z5.salgas"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q5.s11.4",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "aurora",
+        "es": "¿Cómo está la princesa?",
+        "en": "How is the princess?"
+      },
+      "tiles": ["La", "princesa", "está", "triste", "y", "aburrida.", "príncipe", "salgas"],
+      "answer": ["La princesa está triste y aburrida."],
+      "en": "The princess is sad and bored.",
+      "instruction": "Say how the princess is. Tap the words in order.",
+      "instructionEs": "Di cómo está la princesa. Toca las palabras en orden.",
+      "words": ["z5.la-princesa", "z5.aburrido"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q5.s11.5",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "aurora",
+        "es": "¿Qué sale de su boca?",
+        "en": "What comes out of her mouth?"
+      },
+      "text": "Salen muchos ___.",
+      "en": "A lot of sighs come out.",
+      "answer": ["suspiros"],
+      "instruction": "Say what comes out of her mouth.",
+      "instructionEs": "Di qué sale de su boca.",
+      "words": ["z5.el-suspiro"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q5.s11.6",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "princesa",
+        "es": "Necesito un buen consejo.",
+        "en": "I need a good piece of advice.",
+        "audioOnly": true
+      },
+      "answer": ["Necesito un buen consejo."],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z5.el-consejo"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q5.s11.7",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "princesa",
+        "es": "Sueño con un príncipe que viene de lejos.",
+        "en": "I dream of a prince who comes from far away.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "She dreams of a prince from far away",
+          "correct": true
+        },
+        {
+          "en": "She is waiting for her father",
+          "correct": false
+        },
+        {
+          "en": "She wants to leave the palace",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z5.sueno", "z5.el-principe"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q5.s11.8",
+      "type": "dialogue_choice",
+      "check": true,
+      "prompt": {
+        "speaker": "princesa",
+        "es": "¿Qué hago?",
+        "en": "What do I do?"
+      },
+      "options": [
+        {
+          "es": "Es mejor que salgas y hables con tus amigos.",
+          "en": "It is better that you go out and talk to your friends.",
+          "correct": true
+        },
+        {
+          "es": "Es mejor que sales y hablas con tus amigos.",
+          "en": "It is better that you go out and talk to your friends. (Wrong verb forms.)",
+          "correct": false
+        },
+        {
+          "es": "Es mejor que duermes siempre.",
+          "en": "It is better that you always sleep. (Wrong verb form.)",
+          "correct": false
+        }
+      ],
+      "instruction": "Choose the best advice.",
+      "instructionEs": "Elige el mejor consejo.",
+      "words": ["z5.es-mejor-que", "z5.salgas", "z4.hables"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q5.s11.9",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "princesa",
+        "es": "No quiero que pienses que estoy loca.",
+        "en": "I do not want you to think I am mad.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "She does not want you to think she is mad",
+          "correct": true
+        },
+        {
+          "en": "She thinks you are mad",
+          "correct": false
+        },
+        {
+          "en": "She wants to think",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z5.pienses"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q5.s11.10",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "princesa",
+        "es": "Gracias.",
+        "en": "Thank you."
+      },
+      "say": {
+        "es": "Es mejor que hagas algo nuevo.",
+        "en": "It is better that you do something new."
+      },
+      "answer": ["Es mejor que hagas algo nuevo."],
+      "instruction": "Say it: it is better that you do something new.",
+      "instructionEs": "Dilo: es mejor que hagas algo nuevo.",
+      "words": ["z5.es-mejor-que", "z5.hagas"]
+    },
+    {
+      "kind": "summary",
+      "id": "z5.q5.s12",
+      "en": "{newWordCount} new words. You gave the princess good advice, and she walks into the garden. But in the library, something is wrong."
+    }
+  ]
+}

@@ -292,6 +292,106 @@
           "en": "I hope it will be a good day."
         }
       ]
+    },
+    {
+      "id": "subjuntivo-duda",
+      "title": {
+        "en": "Doubt",
+        "es": "El subjuntivo de la duda"
+      },
+      "power": "el-deseo",
+      "zone": 5,
+      "status": "ready",
+      "summary": "Creo que + normal verb. No creo que and dudo que + subjunctive. son → sean, es → sea, hay → haya.",
+      "examples": [
+        {
+          "es": "Creo que son molinos.",
+          "en": "I think they are windmills."
+        },
+        {
+          "es": "No creo que sean gigantes.",
+          "en": "I do not think they are giants."
+        },
+        {
+          "es": "Dudo que sea buena idea.",
+          "en": "I doubt it is a good idea."
+        }
+      ]
+    },
+    {
+      "id": "subjuntivo-emociones",
+      "title": {
+        "en": "Feelings",
+        "es": "El subjuntivo de los sentimientos"
+      },
+      "power": "el-deseo",
+      "zone": 5,
+      "status": "ready",
+      "summary": "A feeling about what another person does + que + subjunctive: me alegra que, siento que, me da pena que, me molesta que. tienes → tengas, comes → comas, estás → estés, te vas → te vayas.",
+      "examples": [
+        {
+          "es": "Me alegra que estés aquí.",
+          "en": "I am glad that you are here."
+        },
+        {
+          "es": "Siento que te vayas.",
+          "en": "I am sorry that you are leaving."
+        },
+        {
+          "es": "Me da pena que tengas hambre.",
+          "en": "It makes me sad that you are hungry."
+        }
+      ]
+    },
+    {
+      "id": "subjuntivo-consejos",
+      "title": {
+        "en": "Advice",
+        "es": "El subjuntivo de los consejos"
+      },
+      "power": "el-deseo",
+      "zone": 5,
+      "status": "ready",
+      "summary": "Advice + que + subjunctive: te aconsejo que, es mejor que, es importante que. sales → salgas, haces → hagas, escuchas → escuches, piensas → pienses.",
+      "examples": [
+        {
+          "es": "Te aconsejo que salgas.",
+          "en": "I advise you to go out."
+        },
+        {
+          "es": "Es mejor que hagas algo nuevo.",
+          "en": "It is better that you do something new."
+        },
+        {
+          "es": "Es importante que escuches.",
+          "en": "It is important that you listen."
+        }
+      ]
+    },
+    {
+      "id": "pluscuamperfecto",
+      "title": {
+        "en": "The past before the past",
+        "es": "El pluscuamperfecto"
+      },
+      "power": "el-recuerdo",
+      "zone": 5,
+      "status": "ready",
+      "summary": "había, habías, había, habíamos, habíais, habían + a verb in -ado or -ido. Use it for something that happened before another past event. Irregular: visto, hecho, escrito, dicho.",
+      "examples": [
+        {
+          "es": "Cuando llegué, el capítulo ya había desaparecido.",
+          "en": "When I arrived, the chapter had already disappeared."
+        },
+        {
+          "es": "Había cerrado la puerta.",
+          "en": "I had closed the door."
+        },
+        {
+          "es": "Yo había visto esa sombra antes.",
+          "en": "I had seen that shadow before."
+        }
+      ]
     }
   ]
 }

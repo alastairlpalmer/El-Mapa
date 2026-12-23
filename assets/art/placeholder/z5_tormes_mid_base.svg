@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-320 -180 2560 1440" width="2560" height="1440">
+  <!-- Placeholder. Ink engraving style. The river Tormes and the old stone bridge of Salamanca. -->
+  <rect x="-320" y="-180" width="2560" height="1440" fill="#efe6d2"/>
+  <path d="M-320 -120H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 -30H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 60H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 150H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 240H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 330H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 420H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 510H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 600H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 690H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 780H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 870H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 960H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 1050H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 1140H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 1230H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <rect x="-320" y="720" width="2560" height="540" fill="#cdbf9f"/>
+  <path d="M100 720Q300 560 500 720Q700 560 900 720Q1100 560 1300 720Q1500 560 1700 720" fill="none" stroke="#2a2420" stroke-width="14"/>
+  <path d="M0 560H1800" stroke="#2a2420" stroke-width="14"/>
+  <path d="M1200 560V300L1300 220L1400 300V560" fill="none" stroke="#2a2420" stroke-width="10"/>
+</svg>

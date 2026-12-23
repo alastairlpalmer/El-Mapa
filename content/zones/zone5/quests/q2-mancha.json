@@ -1,0 +1,544 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.q2-mancha",
+  "zone": 5,
+  "title": {
+    "es": "En un lugar de la Mancha",
+    "en": "Somewhere in La Mancha"
+  },
+  "place": "mancha",
+  "minutes": 14,
+  "requires": ["z5.q1-biblioteca"],
+  "newWords": [
+    "z5.el-caballero",
+    "z5.el-escudero",
+    "z5.el-burro",
+    "z5.el-caballo",
+    "z5.la-aventura",
+    "z5.valiente",
+    "z5.el-gigante",
+    "z5.luchar",
+    "z5.el-viento",
+    "z5.no-creo-que",
+    "z5.sean",
+    "z5.dudo-que",
+    "z5.imagino",
+    "z5.la-realidad",
+    "z5.loco"
+  ],
+  "passAccuracy": 0.7,
+  "rewards": [
+    {
+      "kind": "friend",
+      "characterId": "quijote"
+    },
+    {
+      "kind": "friend",
+      "characterId": "sancho"
+    },
+    {
+      "kind": "tool_card",
+      "grammarId": "subjuntivo-duda"
+    }
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z5.q2.s1",
+      "scene": "libro.mancha",
+      "en": "Ink spreads across the page. The lines of text become a dry, flat land with windmills. A tall, thin old man in armour sits on a thin horse. Beside him, a short man rides a donkey."
+    },
+    {
+      "kind": "line",
+      "id": "z5.q2.s2",
+      "speaker": "aurora",
+      "es": "En un lugar de la Mancha, de cuyo nombre no quiero acordarme...",
+      "en": "Somewhere in La Mancha, whose name I do not want to remember...",
+      "words": ["z1.quiero"]
+    },
+    {
+      "kind": "note",
+      "id": "z5.q2.s2.1",
+      "en": "These are the first words of Don Quijote (Miguel de Cervantes, 1605). It is the most famous first line in Spanish."
+    },
+    {
+      "kind": "line",
+      "id": "z5.q2.s3",
+      "speaker": "quijote",
+      "es": "Soy don Quijote de la Mancha, caballero andante.",
+      "en": "I am Don Quijote of La Mancha, knight errant.",
+      "introduces": ["z5.el-caballero"],
+      "words": ["z1.soy"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.q2.s4",
+      "speaker": "sancho",
+      "es": "Y yo soy Sancho Panza, su escudero. Este es mi burro.",
+      "en": "And I am Sancho Panza, his squire. This is my donkey.",
+      "introduces": ["z5.el-escudero", "z5.el-burro"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z5.q2.s4.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "sancho",
+        "es": "Su escudero.",
+        "en": "His squire.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "His squire, his helper",
+          "correct": true
+        },
+        {
+          "en": "His brother",
+          "correct": false
+        },
+        {
+          "en": "His horse",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z5.el-escudero"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.q2.s5",
+      "speaker": "quijote",
+      "es": "Y este es Rocinante, mi caballo.",
+      "en": "And this is Rocinante, my horse.",
+      "introduces": ["z5.el-caballo"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z5.q2.s5.1",
+      "type": "match_pairs",
+      "matchWith": "en",
+      "pairs": ["z5.el-caballero", "z5.el-escudero", "z5.el-burro", "z5.el-caballo"],
+      "instruction": "Match each word to its meaning.",
+      "instructionEs": "Une cada palabra con su significado.",
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z5.q2.s6",
+      "speaker": "quijote",
+      "es": "Busco aventuras. Soy valiente.",
+      "en": "I look for adventures. I am brave.",
+      "introduces": ["z5.la-aventura", "z5.valiente"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z5.q2.s6.1",
+      "type": "fill_gap",
+      "prompt": {
+        "speaker": "sancho",
+        "es": "Señor, ¿qué buscamos?",
+        "en": "Sir, what are we looking for?"
+      },
+      "text": "Buscamos ___.",
+      "en": "We are looking for adventures.",
+      "answer": ["aventuras"],
+      "instruction": "Answer for Don Quijote: adventures.",
+      "instructionEs": "Responde por don Quijote: aventuras.",
+      "words": ["z5.la-aventura"]
+    },
+    {
+      "kind": "narration",
+      "id": "z5.q2.s7",
+      "en": "Don Quijote points at the windmills on the hill."
+    },
+    {
+      "kind": "line",
+      "id": "z5.q2.s8",
+      "speaker": "quijote",
+      "es": "¡Mira, Sancho! Son gigantes enormes. Voy a luchar con ellos.",
+      "en": "Look, Sancho! They are huge giants. I am going to fight them.",
+      "introduces": ["z5.el-gigante", "z5.luchar"],
+      "words": ["z4.enorme", "z2.voy-a"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q2.s8.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "quijote",
+        "es": "Voy a luchar con los gigantes.",
+        "en": "I am going to fight the giants.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "He will fight the giants",
+          "correct": true
+        },
+        {
+          "en": "He will run from the giants",
+          "correct": false
+        },
+        {
+          "en": "He will sleep",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z5.luchar", "z5.el-gigante"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.q2.s9",
+      "speaker": "sancho",
+      "es": "No son gigantes, sino molinos de viento.",
+      "en": "They are not giants, but windmills.",
+      "introduces": ["z5.el-viento"],
+      "words": ["z5.el-gigante", "z3.el-molino"]
+    },
+    {
+      "kind": "note",
+      "id": "z5.q2.s9.1",
+      "en": "Sancho’s words come from Cervantes: «no son gigantes, sino molinos de viento». No es A, sino B = it is not A, but B."
+    },
+    {
+      "kind": "line",
+      "id": "z5.q2.s10",
+      "speaker": "sancho",
+      "es": "Señor, no creo que sean gigantes.",
+      "en": "Sir, I do not think they are giants.",
+      "introduces": ["z5.no-creo-que", "z5.sean"],
+      "words": ["z5.el-gigante"]
+    },
+    {
+      "kind": "note",
+      "id": "z5.q2.s10.1",
+      "en": "El Deseo grows. Creo que + normal verb: creo que son molinos. No creo que + subjunctive: no creo que sean gigantes. The same after dudo que (I doubt that). son → sean, es → sea.",
+      "toolCard": "subjuntivo-duda"
+    },
+    {
+      "kind": "task",
+      "id": "z5.q2.s10.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "sancho",
+        "es": "No creo que sean gigantes.",
+        "en": "I do not think they are giants.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "He does not think they are giants",
+          "correct": true
+        },
+        {
+          "en": "He is sure they are giants",
+          "correct": false
+        },
+        {
+          "en": "He thinks they are horses",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z5.no-creo-que", "z5.sean"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.q2.s11",
+      "speaker": "sancho",
+      "es": "Dudo que sea buena idea.",
+      "en": "I doubt it is a good idea.",
+      "introduces": ["z5.dudo-que"],
+      "words": ["z4.sea"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q2.s11.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "sancho",
+        "es": "Dudo que sea buena idea.",
+        "en": "I doubt it is a good idea.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "He doubts it is a good idea",
+          "correct": true
+        },
+        {
+          "en": "He thinks it is a great idea",
+          "correct": false
+        },
+        {
+          "en": "He wants a new idea",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z5.dudo-que", "z4.sea"]
+    },
+    {
+      "kind": "narration",
+      "id": "z5.q2.s12",
+      "en": "Don Quijote rides at a windmill. The wind turns the sail, and he falls to the ground."
+    },
+    {
+      "kind": "line",
+      "id": "z5.q2.s13",
+      "speaker": "quijote",
+      "es": "Yo imagino gigantes. Tú ves molinos.",
+      "en": "I imagine giants. You see windmills.",
+      "introduces": ["z5.imagino"],
+      "words": ["z5.el-gigante", "z3.el-molino"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.q2.s14",
+      "speaker": "sancho",
+      "es": "Esa es la realidad, señor. ¡Está loco, pero es un buen hombre!",
+      "en": "That is reality, sir. He is mad, but he is a good man!",
+      "introduces": ["z5.la-realidad", "z5.loco"],
+      "words": ["z3.el-hombre"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q2.s14.1",
+      "type": "fill_gap",
+      "prompt": {
+        "speaker": "sancho",
+        "es": "¿Son gigantes?",
+        "en": "Are they giants?"
+      },
+      "text": "No creo que ___ gigantes.",
+      "en": "I do not think they are giants.",
+      "answer": ["sean"],
+      "instruction": "Answer as Sancho. You have doubts.",
+      "instructionEs": "Responde como Sancho. Tienes dudas.",
+      "words": ["z5.no-creo-que", "z5.sean"],
+      "hint": "ser → sean"
+    },
+    {
+      "kind": "task",
+      "id": "z5.q2.s15.1",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "quijote",
+        "es": "Mira: ¡gigantes!",
+        "en": "Look: giants!"
+      },
+      "text": "No ___ que sean gigantes.",
+      "en": "I do not think they are giants.",
+      "answer": ["creo"],
+      "instruction": "Say what you think of these giants.",
+      "instructionEs": "Di lo que piensas de esos gigantes.",
+      "words": ["z5.no-creo-que"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q2.s15.2",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "sancho",
+        "es": "¿Qué son?",
+        "en": "What are they?"
+      },
+      "tiles": ["No", "son", "gigantes,", "sino", "molinos.", "caballos", "sean"],
+      "answer": ["No son gigantes, sino molinos."],
+      "en": "They are not giants, but windmills.",
+      "instruction": "Say what they really are. Tap the words in order.",
+      "instructionEs": "Di qué son de verdad. Toca las palabras en orden.",
+      "words": ["z5.el-gigante", "z3.el-molino"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q2.s15.3",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "quijote",
+        "es": "Voy a luchar.",
+        "en": "I am going to fight."
+      },
+      "text": "Dudo que ___ buena idea.",
+      "en": "I doubt it is a good idea.",
+      "answer": ["sea"],
+      "instruction": "Say you doubt it is a good idea.",
+      "instructionEs": "Di que tienes dudas.",
+      "words": ["z5.dudo-que", "z4.sea"],
+      "hint": "ser → sea"
+    },
+    {
+      "kind": "task",
+      "id": "z5.q2.s15.4",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "sancho",
+        "es": "¿Cómo es mi señor?",
+        "en": "What is my master like?"
+      },
+      "tiles": ["Es", "un", "caballero", "valiente", "y", "loco.", "burro", "sean"],
+      "answer": ["Es un caballero valiente y loco."],
+      "en": "He is a brave and mad knight.",
+      "instruction": "Describe Don Quijote. Tap the words in order.",
+      "instructionEs": "Describe a don Quijote. Toca las palabras en orden.",
+      "words": ["z5.el-caballero", "z5.valiente", "z5.loco"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q2.s15.5",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "quijote",
+        "es": "Busco aventuras con mi escudero.",
+        "en": "I look for adventures with my squire.",
+        "audioOnly": true
+      },
+      "answer": ["Busco aventuras con mi escudero."],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z5.la-aventura", "z5.el-escudero"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q2.s15.6",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "sancho",
+        "es": "Mi burro es más pequeño que Rocinante.",
+        "en": "My donkey is smaller than Rocinante.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "The donkey is smaller",
+          "correct": true
+        },
+        {
+          "en": "The horse is smaller",
+          "correct": false
+        },
+        {
+          "en": "They are the same size",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z5.el-burro", "z5.el-caballo", "z3.mas-que"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q2.s15.7",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "quijote",
+        "es": "Yo imagino otra realidad.",
+        "en": "I imagine another reality.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "He imagines another reality",
+          "correct": true
+        },
+        {
+          "en": "He sees the real windmills",
+          "correct": false
+        },
+        {
+          "en": "He wants to go home",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z5.imagino", "z5.la-realidad"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q2.s15.8",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "quijote",
+        "es": "¿Qué hago con los gigantes?",
+        "en": "What do I do with the giants?"
+      },
+      "text": "Vas a ___ con ellos.",
+      "en": "You are going to fight them.",
+      "answer": ["luchar"],
+      "instruction": "Tell him what he wants to do.",
+      "instructionEs": "Dile qué quiere hacer.",
+      "words": ["z5.luchar"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q2.s15.9",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "sancho",
+        "es": "Son molinos de viento.",
+        "en": "They are windmills.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Windmills",
+          "correct": true
+        },
+        {
+          "en": "Giants",
+          "correct": false
+        },
+        {
+          "en": "Horses",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z5.el-viento"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q2.s15.10",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "sancho",
+        "es": "Ay, señor...",
+        "en": "Oh, sir..."
+      },
+      "say": {
+        "es": "No creo que sean gigantes.",
+        "en": "I do not think they are giants."
+      },
+      "answer": ["No creo que sean gigantes."],
+      "instruction": "Say it: I do not think they are giants.",
+      "instructionEs": "Dilo: no creo que sean gigantes.",
+      "words": ["z5.no-creo-que", "z5.sean"]
+    },
+    {
+      "kind": "summary",
+      "id": "z5.q2.s16",
+      "en": "{newWordCount} new words. You met Don Quijote and Sancho, and you learned to doubt: no creo que sean gigantes. The ink takes you to another old book."
+    }
+  ]
+}

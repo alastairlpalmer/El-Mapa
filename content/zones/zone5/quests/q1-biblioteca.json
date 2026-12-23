@@ -1,0 +1,496 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.q1-biblioteca",
+  "zone": 5,
+  "title": {
+    "es": "La biblioteca",
+    "en": "The library"
+  },
+  "place": "biblioteca",
+  "minutes": 12,
+  "requires": [],
+  "newWords": [
+    "z5.la-estanteria",
+    "z5.la-novela",
+    "z5.el-titulo",
+    "z5.el-autor",
+    "z5.abro",
+    "z5.la-tinta",
+    "z5.se-borra",
+    "z5.desaparece",
+    "z5.la-pagina",
+    "z5.el-personaje",
+    "z5.el-lector",
+    "z5.entrar",
+    "z5.el-poema",
+    "z5.me-encanta",
+    "z5.cierro"
+  ],
+  "passAccuracy": 0.7,
+  "rewards": [
+    {
+      "kind": "friend",
+      "characterId": "aurora"
+    }
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z5.q1.s1",
+      "scene": "libro.biblioteca",
+      "en": "This time, Rosa’s map shows no place. It shows a door inside the house: the old library. A woman with ink on her fingers waits between the shelves."
+    },
+    {
+      "kind": "line",
+      "id": "z5.q1.s2",
+      "speaker": "aurora",
+      "es": "Bienvenido a la biblioteca. Soy Aurora, la bibliotecaria.",
+      "en": "Welcome to the library. I am Aurora, the librarian.",
+      "words": ["z1.bienvenido", "z3.la-biblioteca"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.q1.s3",
+      "speaker": "aurora",
+      "es": "En estas estanterías están los libros favoritos de Rosa.",
+      "en": "On these shelves are Rosa’s favourite books.",
+      "introduces": ["z5.la-estanteria"],
+      "words": ["z1.el-libro"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.q1.s4",
+      "speaker": "aurora",
+      "es": "Mira esta novela. El título es «Don Quijote de la Mancha».",
+      "en": "Look at this novel. The title is “Don Quijote de la Mancha”.",
+      "introduces": ["z5.la-novela", "z5.el-titulo"],
+      "words": ["z1.mira"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q1.s4.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "aurora",
+        "es": "Una novela.",
+        "en": "A novel.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "A novel",
+          "correct": true
+        },
+        {
+          "en": "A poem",
+          "correct": false
+        },
+        {
+          "en": "A letter",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z5.la-novela"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.q1.s5",
+      "speaker": "aurora",
+      "es": "El autor es Miguel de Cervantes. La escribió en 1605.",
+      "en": "The author is Miguel de Cervantes. He wrote it in 1605.",
+      "introduces": ["z5.el-autor"],
+      "words": ["z4.escribio"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q1.s5.1",
+      "type": "fill_gap",
+      "prompt": {
+        "speaker": "aurora",
+        "es": "¿Quién es el autor?",
+        "en": "Who is the author?"
+      },
+      "text": "El ___ es Cervantes.",
+      "en": "The author is Cervantes.",
+      "answer": ["autor"],
+      "instruction": "Say who the author is: Cervantes.",
+      "instructionEs": "Di quién es el autor: Cervantes.",
+      "words": ["z5.el-autor"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.q1.s6",
+      "speaker": "aurora",
+      "es": "Pero hay un problema. Abro el libro... ¡y la tinta se borra!",
+      "en": "But there is a problem. I open the book... and the ink is fading away!",
+      "introduces": ["z5.abro", "z5.la-tinta", "z5.se-borra"],
+      "words": ["z1.hay"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q1.s6.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "aurora",
+        "es": "La tinta se borra.",
+        "en": "The ink is fading away.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "The ink is fading away",
+          "correct": true
+        },
+        {
+          "en": "The book is closed",
+          "correct": false
+        },
+        {
+          "en": "The page is new",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z5.la-tinta", "z5.se-borra"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.q1.s7",
+      "speaker": "aurora",
+      "es": "Cada día desaparece una página.",
+      "en": "Every day a page disappears.",
+      "introduces": ["z5.desaparece", "z5.la-pagina"],
+      "words": ["z3.cada-dia"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q1.s7.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "aurora",
+        "es": "Desaparece una página.",
+        "en": "A page disappears.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "A page disappears",
+          "correct": true
+        },
+        {
+          "en": "A page appears",
+          "correct": false
+        },
+        {
+          "en": "A book falls",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z5.desaparece", "z5.la-pagina"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.q1.s8",
+      "speaker": "aurora",
+      "es": "En cada página hay personajes. Sin ellos, la historia no tiene final.",
+      "en": "On every page there are characters. Without them, the story has no ending.",
+      "introduces": ["z5.el-personaje"],
+      "words": ["z2.la-historia", "z2.el-final"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q1.s8.1",
+      "type": "match_pairs",
+      "matchWith": "en",
+      "pairs": [
+        "z5.la-estanteria",
+        "z5.la-novela",
+        "z5.el-titulo",
+        "z5.el-autor",
+        "z5.la-tinta",
+        "z5.la-pagina"
+      ],
+      "instruction": "Match each word to its meaning.",
+      "instructionEs": "Une cada palabra con su significado.",
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z5.q1.s9",
+      "speaker": "aurora",
+      "es": "Los lectores pueden entrar en los libros. Tú también.",
+      "en": "Readers can go into the books. You too.",
+      "introduces": ["z5.el-lector", "z5.entrar"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z5.q1.s9.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "aurora",
+        "es": "Los lectores pueden entrar en los libros.",
+        "en": "Readers can go into the books.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Readers can go into the books",
+          "correct": true
+        },
+        {
+          "en": "Readers can write the books",
+          "correct": false
+        },
+        {
+          "en": "Readers must close the books",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z5.el-lector", "z5.entrar"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.q1.s10",
+      "speaker": "aurora",
+      "es": "Hay novelas y libros de poemas. A mí me encanta la poesía.",
+      "en": "There are novels and books of poems. I love poetry.",
+      "introduces": ["z5.el-poema", "z5.me-encanta"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z5.q1.s10.1",
+      "type": "fill_gap",
+      "prompt": {
+        "speaker": "aurora",
+        "es": "¿Te gusta leer?",
+        "en": "Do you like reading?"
+      },
+      "text": "Sí, me ___ leer poemas.",
+      "en": "Yes, I love reading poems.",
+      "answer": ["encanta"],
+      "instruction": "Say you love reading.",
+      "instructionEs": "Di cuánto te gusta leer: muchísimo.",
+      "words": ["z5.me-encanta", "z5.el-poema"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.q1.s11",
+      "speaker": "aurora",
+      "es": "Abro el libro y entramos. Al final, cierro el libro.",
+      "en": "I open the book and we go in. At the end, I close the book.",
+      "introduces": ["z5.cierro"],
+      "words": ["z5.abro"]
+    },
+    {
+      "kind": "note",
+      "id": "z5.q1.s11.1",
+      "en": "Zone 5 is the Library. Here you learn to tell stories, and to talk about feelings, doubts and advice. The magic of El Deseo grows: the subjunctive comes after more words."
+    },
+    {
+      "kind": "task",
+      "id": "z5.q1.s11.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "aurora",
+        "es": "Cierro el libro.",
+        "en": "I close the book.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "I close the book",
+          "correct": true
+        },
+        {
+          "en": "I open the book",
+          "correct": false
+        },
+        {
+          "en": "I read the book",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z5.cierro"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q1.s12.1",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "aurora",
+        "es": "Aquí está la novela.",
+        "en": "Here is the novel."
+      },
+      "text": "___ el libro.",
+      "en": "I open the book.",
+      "answer": ["Abro"],
+      "instruction": "Say what you do with the book.",
+      "instructionEs": "Di qué haces con el libro.",
+      "words": ["z5.abro"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q1.s12.2",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "aurora",
+        "es": "¿Qué pasa con la tinta?",
+        "en": "What is happening to the ink?"
+      },
+      "tiles": ["La", "tinta", "se", "borra.", "cierro", "abro"],
+      "answer": ["La tinta se borra."],
+      "en": "The ink is fading away.",
+      "instruction": "Say what is happening. Tap the words in order.",
+      "instructionEs": "Di qué pasa. Toca las palabras en orden.",
+      "words": ["z5.la-tinta", "z5.se-borra"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q1.s12.3",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "aurora",
+        "es": "¿Dónde están los libros?",
+        "en": "Where are the books?"
+      },
+      "tiles": ["Las", "novelas", "están", "en", "las", "estanterías.", "borra", "tinta"],
+      "answer": ["Las novelas están en las estanterías."],
+      "en": "The novels are on the shelves.",
+      "instruction": "Say where the novels are. Tap the words in order.",
+      "instructionEs": "Di dónde están las novelas. Toca las palabras en orden.",
+      "words": ["z5.la-novela", "z5.la-estanteria"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q1.s12.4",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "aurora",
+        "es": "Cada día desaparece una página.",
+        "en": "Every day a page disappears.",
+        "audioOnly": true
+      },
+      "answer": ["Cada día desaparece una página."],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z5.desaparece", "z5.la-pagina"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q1.s12.5",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "aurora",
+        "es": "El título de la novela es Don Quijote.",
+        "en": "The title of the novel is Don Quijote.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "The title of the novel",
+          "correct": true
+        },
+        {
+          "en": "The author of the novel",
+          "correct": false
+        },
+        {
+          "en": "The last page",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z5.el-titulo", "z5.la-novela"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q1.s12.6",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "aurora",
+        "es": "¿Y los personajes?",
+        "en": "And the characters?"
+      },
+      "text": "Los ___ están en las páginas.",
+      "en": "The characters are in the pages.",
+      "answer": ["personajes"],
+      "instruction": "Say where the characters are.",
+      "instructionEs": "Di dónde están los personajes.",
+      "words": ["z5.el-personaje"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q1.s12.7",
+      "type": "dialogue_choice",
+      "check": true,
+      "prompt": {
+        "speaker": "aurora",
+        "es": "¿Vienes conmigo?",
+        "en": "Are you coming with me?"
+      },
+      "options": [
+        {
+          "es": "Sí. Espero que encontremos las páginas.",
+          "en": "Yes. I hope we find the pages.",
+          "correct": true
+        },
+        {
+          "es": "Sí. Espero que encontramos las páginas.",
+          "en": "Yes. I hope we find the pages. (Wrong verb form.)",
+          "correct": false
+        },
+        {
+          "es": "No. Cierro el libro y me voy.",
+          "en": "No. I close the book and go.",
+          "correct": false
+        }
+      ],
+      "instruction": "Answer: yes, and you hope we find the pages.",
+      "instructionEs": "Responde: sí, y esperas encontrar las páginas.",
+      "words": ["z4.espero-que", "z5.la-pagina"],
+      "hint": "After espero que: encontremos."
+    },
+    {
+      "kind": "task",
+      "id": "z5.q1.s12.8",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "aurora",
+        "es": "¿Vamos?",
+        "en": "Shall we go?"
+      },
+      "say": {
+        "es": "Abro el libro.",
+        "en": "I open the book."
+      },
+      "answer": ["Abro el libro."],
+      "instruction": "Say it: I open the book.",
+      "instructionEs": "Dilo: abro el libro.",
+      "words": ["z5.abro"]
+    },
+    {
+      "kind": "summary",
+      "id": "z5.q1.s13",
+      "en": "{newWordCount} new words. The ink is fading from Rosa’s books. Aurora opens Don Quijote, and the letters begin to move."
+    }
+  ]
+}

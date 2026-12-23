@@ -1,0 +1,519 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.q6-tinta",
+  "zone": 5,
+  "title": {
+    "es": "La tinta perdida",
+    "en": "The lost ink"
+  },
+  "place": "biblioteca",
+  "minutes": 14,
+  "requires": ["z5.q5-princesa"],
+  "newWords": [
+    "z5.el-capitulo",
+    "z5.ya",
+    "z5.habia-desaparecido",
+    "z5.habia-cerrado",
+    "z5.nadie",
+    "z5.la-mancha",
+    "z5.la-sombra",
+    "z5.mientras-tanto",
+    "z5.por-eso",
+    "z5.habia-visto",
+    "z5.al-final",
+    "z5.el-borrador",
+    "z5.cuando-escribas",
+    "z5.volvera",
+    "z5.cuando-termines"
+  ],
+  "passAccuracy": 0.7,
+  "rewards": [
+    {
+      "kind": "tool_card",
+      "grammarId": "pluscuamperfecto"
+    }
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z5.q6.s1",
+      "scene": "libro.biblioteca",
+      "en": "The princess smiles, and the gold ink fades. You are back in the library. Aurora stands at the open Quijote. She is pale."
+    },
+    {
+      "kind": "line",
+      "id": "z5.q6.s2",
+      "speaker": "aurora",
+      "es": "¡Falta un capítulo entero!",
+      "en": "A whole chapter is missing!",
+      "introduces": ["z5.el-capitulo"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z5.q6.s2.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "aurora",
+        "es": "Falta un capítulo.",
+        "en": "A chapter is missing.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "A chapter is missing",
+          "correct": true
+        },
+        {
+          "en": "A chapter is new",
+          "correct": false
+        },
+        {
+          "en": "A chapter is long",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z5.el-capitulo"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.q6.s3",
+      "speaker": "aurora",
+      "es": "Esta mañana, cuando llegué, el capítulo ya había desaparecido.",
+      "en": "This morning, when I arrived, the chapter had already disappeared.",
+      "introduces": ["z5.ya", "z5.habia-desaparecido"],
+      "words": ["z5.el-capitulo"]
+    },
+    {
+      "kind": "note",
+      "id": "z5.q6.s3.1",
+      "en": "The pluperfect: había + a verb in -ado or -ido. It is the past before the past: cuando llegué, el capítulo ya había desaparecido (when I arrived, the chapter had already gone). More: había cerrado, había visto.",
+      "toolCard": "pluscuamperfecto"
+    },
+    {
+      "kind": "task",
+      "id": "z5.q6.s3.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "aurora",
+        "es": "El capítulo ya había desaparecido.",
+        "en": "The chapter had already disappeared.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "The chapter was already gone",
+          "correct": true
+        },
+        {
+          "en": "The chapter was still there",
+          "correct": false
+        },
+        {
+          "en": "The chapter came back",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z5.habia-desaparecido", "z5.ya"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.q6.s4",
+      "speaker": "aurora",
+      "es": "Yo había cerrado la puerta por la noche. Nadie podía entrar.",
+      "en": "I had closed the door at night. Nobody could get in.",
+      "introduces": ["z5.habia-cerrado", "z5.nadie"],
+      "words": ["z1.la-puerta", "z2.la-noche", "z5.entrar"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q6.s4.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "aurora",
+        "es": "Nadie podía entrar.",
+        "en": "Nobody could get in.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Nobody could get in",
+          "correct": true
+        },
+        {
+          "en": "Everybody came in",
+          "correct": false
+        },
+        {
+          "en": "The door was open",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z5.nadie"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.q6.s5",
+      "speaker": "aurora",
+      "es": "Pero en la mesa había una mancha de tinta... y una sombra en la ventana.",
+      "en": "But on the table there was an ink stain... and a shadow at the window.",
+      "introduces": ["z5.la-mancha", "z5.la-sombra"],
+      "words": ["z1.la-mesa", "z1.la-ventana", "z5.la-tinta"]
+    },
+    {
+      "kind": "note",
+      "id": "z5.q6.s5.1",
+      "en": "Careful: la Mancha (capital M) is the region of Don Quijote. Una mancha = a stain."
+    },
+    {
+      "kind": "task",
+      "id": "z5.q6.s5.2",
+      "type": "match_pairs",
+      "matchWith": "en",
+      "pairs": ["z5.el-capitulo", "z5.nadie", "z5.la-mancha", "z5.la-sombra", "z5.ya"],
+      "instruction": "Match each word to its meaning.",
+      "instructionEs": "Une cada palabra con su significado.",
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z5.q6.s6",
+      "speaker": "aurora",
+      "es": "Mientras tanto, la tinta se borra en todos los libros. Por eso necesito tu ayuda.",
+      "en": "Meanwhile, the ink is fading in all the books. That is why I need your help.",
+      "introduces": ["z5.mientras-tanto", "z5.por-eso"],
+      "words": ["z5.la-tinta", "z5.se-borra"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q6.s6.1",
+      "type": "fill_gap",
+      "prompt": {
+        "speaker": "aurora",
+        "es": "Necesito tu ayuda.",
+        "en": "I need your help."
+      },
+      "text": "Por ___ necesito tu ayuda.",
+      "en": "That is why I need your help.",
+      "answer": ["eso"],
+      "instruction": "Complete what Aurora says.",
+      "instructionEs": "Completa lo que dice Aurora.",
+      "words": ["z5.por-eso"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.q6.s7",
+      "speaker": "aurora",
+      "es": "Yo había visto esa sombra antes... ¡Era Sancho! Al final, todo tiene una explicación.",
+      "en": "I had seen that shadow before... It was Sancho! In the end, everything has an explanation.",
+      "introduces": ["z5.habia-visto", "z5.al-final"],
+      "words": ["z5.la-sombra", "z3.antes"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.q6.s8",
+      "speaker": "sancho",
+      "es": "Perdón. Me llevé el capítulo. Mi señor estaba triste: en ese capítulo, ya no tenía aventuras.",
+      "en": "Sorry. I took the chapter. My master was sad: in that chapter, he had no more adventures.",
+      "words": ["z3.perdon", "z5.la-aventura"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q6.s8.1",
+      "type": "read_choose",
+      "prompt": {
+        "speaker": "sancho",
+        "es": "Me llevé el capítulo porque mi señor estaba triste. En ese capítulo, ya no tenía aventuras.",
+        "en": "I took the chapter because my master was sad. In that chapter, he had no more adventures."
+      },
+      "question": {
+        "en": "Why did Sancho take the chapter?"
+      },
+      "options": [
+        {
+          "en": "Don Quijote had no more adventures in it",
+          "correct": true
+        },
+        {
+          "en": "He wanted to sell it",
+          "correct": false
+        },
+        {
+          "en": "He could not read it",
+          "correct": false
+        }
+      ],
+      "instruction": "Read. Then choose.",
+      "instructionEs": "Lee. Después, elige.",
+      "words": ["z5.el-capitulo", "z5.ya"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.q6.s9",
+      "speaker": "aurora",
+      "es": "Entonces escribimos un borrador nuevo. Cuando escribas el capítulo, la tinta volverá.",
+      "en": "Then we write a new draft. When you write the chapter, the ink will come back.",
+      "introduces": ["z5.el-borrador", "z5.cuando-escribas", "z5.volvera"],
+      "words": ["z3.entonces"]
+    },
+    {
+      "kind": "note",
+      "id": "z5.q6.s9.1",
+      "en": "Cuando + subjunctive for the future: cuando escribas (when you write), cuando termines (when you finish). For the past and for habits, use the normal verb: cuando llegué, cuando escribo."
+    },
+    {
+      "kind": "task",
+      "id": "z5.q6.s9.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "aurora",
+        "es": "Cuando escribas el capítulo, la tinta volverá.",
+        "en": "When you write the chapter, the ink will come back.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "When you write the chapter, the ink will come back",
+          "correct": true
+        },
+        {
+          "en": "You wrote the chapter yesterday",
+          "correct": false
+        },
+        {
+          "en": "The ink will never come back",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z5.cuando-escribas", "z5.volvera"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.q6.s10",
+      "speaker": "sancho",
+      "es": "Y cuando termines, mi señor tendrá una aventura nueva.",
+      "en": "And when you finish, my master will have a new adventure.",
+      "introduces": ["z5.cuando-termines"],
+      "words": ["z5.la-aventura"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q6.s11.1",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "aurora",
+        "es": "¿Qué pasó esta mañana?",
+        "en": "What happened this morning?"
+      },
+      "text": "El capítulo ya había ___.",
+      "en": "The chapter had already disappeared.",
+      "answer": ["desaparecido"],
+      "instruction": "Say what had happened to the chapter.",
+      "instructionEs": "Di qué había pasado con el capítulo.",
+      "words": ["z5.habia-desaparecido"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q6.s11.2",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "aurora",
+        "es": "¿Estaba abierta la puerta?",
+        "en": "Was the door open?"
+      },
+      "text": "No, Aurora la había ___.",
+      "en": "No, Aurora had closed it.",
+      "answer": ["cerrado"],
+      "instruction": "Say no. Use había.",
+      "instructionEs": "Di que no. Usa había.",
+      "words": ["z5.habia-cerrado"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q6.s11.3",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "aurora",
+        "es": "¿Cuándo vuelve la tinta?",
+        "en": "When does the ink come back?"
+      },
+      "tiles": [
+        "Cuando",
+        "escribas",
+        "el",
+        "capítulo,",
+        "la",
+        "tinta",
+        "volverá.",
+        "escribes",
+        "borra"
+      ],
+      "answer": ["Cuando escribas el capítulo, la tinta volverá."],
+      "en": "When you write the chapter, the ink will come back.",
+      "instruction": "Say when the ink comes back. Tap the words in order.",
+      "instructionEs": "Di cuándo vuelve la tinta. Toca las palabras en orden.",
+      "words": ["z5.cuando-escribas", "z5.volvera"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q6.s11.4",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "sancho",
+        "es": "¿Cuándo tendrá mi señor una aventura?",
+        "en": "When will my master have an adventure?"
+      },
+      "text": "Cuando ___ el capítulo.",
+      "en": "When you finish the chapter.",
+      "answer": ["termines"],
+      "instruction": "Answer Sancho. Use cuando.",
+      "instructionEs": "Responde a Sancho. Usa cuando.",
+      "words": ["z5.cuando-termines"],
+      "hint": "terminar → termines"
+    },
+    {
+      "kind": "task",
+      "id": "z5.q6.s11.5",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "aurora",
+        "es": "¿Qué había en la mesa?",
+        "en": "What was on the table?"
+      },
+      "tiles": ["Había", "una", "mancha", "de", "tinta.", "nadie", "ya"],
+      "answer": ["Había una mancha de tinta."],
+      "en": "There was an ink stain.",
+      "instruction": "Say what was on the table. Tap the words in order.",
+      "instructionEs": "Di qué había en la mesa. Toca las palabras en orden.",
+      "words": ["z5.la-mancha", "z5.la-tinta"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q6.s11.6",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "aurora",
+        "es": "¿Y la sombra?",
+        "en": "And the shadow?"
+      },
+      "text": "Al ___, todo tiene una explicación.",
+      "en": "In the end, everything has an explanation.",
+      "answer": ["final"],
+      "instruction": "Say that in the end everything has an explanation.",
+      "instructionEs": "Di que todo tiene una explicación.",
+      "words": ["z5.al-final"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q6.s11.7",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "aurora",
+        "es": "Escribimos un borrador nuevo.",
+        "en": "We write a new draft.",
+        "audioOnly": true
+      },
+      "answer": ["Escribimos un borrador nuevo."],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z5.el-borrador"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q6.s11.8",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "aurora",
+        "es": "Yo había visto la sombra antes.",
+        "en": "I had seen the shadow before.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "She had seen the shadow before",
+          "correct": true
+        },
+        {
+          "en": "She sees the shadow now",
+          "correct": false
+        },
+        {
+          "en": "She will see the shadow",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z5.habia-visto", "z5.la-sombra"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q6.s11.9",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "aurora",
+        "es": "Mientras tanto, la tinta se borra.",
+        "en": "Meanwhile, the ink is fading.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Meanwhile, the ink is fading",
+          "correct": true
+        },
+        {
+          "en": "After that, the ink comes back",
+          "correct": false
+        },
+        {
+          "en": "Before, the ink was new",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z5.mientras-tanto"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q6.s11.10",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "aurora",
+        "es": "¿Empezamos?",
+        "en": "Shall we start?"
+      },
+      "say": {
+        "es": "Por eso escribimos un capítulo nuevo.",
+        "en": "That is why we write a new chapter."
+      },
+      "answer": ["Por eso escribimos un capítulo nuevo."],
+      "instruction": "Say it: that is why we write a new chapter.",
+      "instructionEs": "Dilo: por eso escribimos un capítulo nuevo.",
+      "words": ["z5.por-eso", "z5.el-capitulo"]
+    },
+    {
+      "kind": "summary",
+      "id": "z5.q6.s12",
+      "en": "{newWordCount} new words. You can tell what had happened before. Sancho took the chapter. Now you must write a new one."
+    }
+  ]
+}

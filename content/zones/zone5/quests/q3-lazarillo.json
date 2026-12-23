@@ -1,0 +1,540 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.q3-lazarillo",
+  "zone": 5,
+  "title": {
+    "es": "El Lazarillo",
+    "en": "Little Lázaro"
+  },
+  "place": "tormes",
+  "minutes": 14,
+  "requires": ["z5.q2-mancha"],
+  "newWords": [
+    "z5.pobre",
+    "z5.el-amo",
+    "z5.el-ciego",
+    "z5.el-hambre",
+    "z5.astuto",
+    "z5.el-racimo",
+    "z5.la-uva",
+    "z5.una-a-una",
+    "z5.enganar",
+    "z5.de-tres-en-tres",
+    "z5.de-dos-en-dos",
+    "z5.el-truco",
+    "z5.me-da-pena-que",
+    "z5.tengas",
+    "z5.me-molesta-que",
+    "z5.comas"
+  ],
+  "passAccuracy": 0.7,
+  "rewards": [
+    {
+      "kind": "friend",
+      "characterId": "lazaro"
+    },
+    {
+      "kind": "tool_card",
+      "grammarId": "subjuntivo-emociones"
+    }
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z5.q3.s1",
+      "scene": "libro.tormes",
+      "en": "The ink spreads again. A river, a stone bridge and the old city of Salamanca. A thin boy holds the hand of an old blind man. Aurora walks beside you through the pages."
+    },
+    {
+      "kind": "line",
+      "id": "z5.q3.s2",
+      "speaker": "lazaro",
+      "es": "A mí me llaman Lázaro de Tormes.",
+      "en": "They call me Lázaro de Tormes.",
+      "words": []
+    },
+    {
+      "kind": "note",
+      "id": "z5.q3.s2.1",
+      "en": "The book “Lazarillo de Tormes” (1554) has no known author. It begins: «Pues sepa Vuestra Merced, ante todas cosas, que a mí llaman Lázaro de Tormes». A poor boy tells his own life. It is one of the first picaresque novels."
+    },
+    {
+      "kind": "line",
+      "id": "z5.q3.s3",
+      "speaker": "lazaro",
+      "es": "Soy pobre. Mi amo es un ciego.",
+      "en": "I am poor. My master is a blind man.",
+      "introduces": ["z5.pobre", "z5.el-amo", "z5.el-ciego"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z5.q3.s3.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "lazaro",
+        "es": "Mi amo es un ciego.",
+        "en": "My master is a blind man.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "His master is a blind man",
+          "correct": true
+        },
+        {
+          "en": "His father is a king",
+          "correct": false
+        },
+        {
+          "en": "His master is a baker",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z5.el-amo", "z5.el-ciego"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.q3.s4",
+      "speaker": "lazaro",
+      "es": "Siempre tengo hambre. El ciego no me da comida.",
+      "en": "I am always hungry. The blind man does not give me food.",
+      "introduces": ["z5.el-hambre"],
+      "words": ["z3.siempre", "z1.tengo"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q3.s4.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "lazaro",
+        "es": "Siempre tengo hambre.",
+        "en": "I am always hungry.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "He is always hungry",
+          "correct": true
+        },
+        {
+          "en": "He is always tired",
+          "correct": false
+        },
+        {
+          "en": "He is never hungry",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z5.el-hambre"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.q3.s5",
+      "speaker": "ciego",
+      "es": "Lázaro, eres astuto. Pero yo soy más astuto que tú.",
+      "en": "Lázaro, you are clever. But I am cleverer than you.",
+      "introduces": ["z5.astuto"],
+      "words": ["z3.mas-que"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q3.s5.1",
+      "type": "fill_gap",
+      "prompt": {
+        "speaker": "ciego",
+        "es": "¿Cómo es Lázaro?",
+        "en": "What is Lázaro like?"
+      },
+      "text": "Lázaro es muy ___.",
+      "en": "Lázaro is very clever.",
+      "answer": ["astuto"],
+      "instruction": "Say what Lázaro is like.",
+      "instructionEs": "Di cómo es Lázaro.",
+      "words": ["z5.astuto"]
+    },
+    {
+      "kind": "narration",
+      "id": "z5.q3.s6",
+      "en": "In a village, someone gives the blind man a bunch of grapes."
+    },
+    {
+      "kind": "line",
+      "id": "z5.q3.s7",
+      "speaker": "ciego",
+      "es": "Tengo un racimo de uvas. Vamos a comerlas juntos, una a una.",
+      "en": "I have a bunch of grapes. Let’s eat them together, one by one.",
+      "introduces": ["z5.el-racimo", "z5.la-uva", "z5.una-a-una"],
+      "words": ["z3.juntos"]
+    },
+    {
+      "kind": "narration",
+      "id": "z5.q3.s8",
+      "en": "Soon the blind man takes two grapes at a time. Lázaro sees it, and takes three."
+    },
+    {
+      "kind": "line",
+      "id": "z5.q3.s9",
+      "speaker": "ciego",
+      "es": "Lázaro, me has engañado. Tú comías de tres en tres.",
+      "en": "Lázaro, you have tricked me. You were eating them three at a time.",
+      "introduces": ["z5.enganar", "z5.de-tres-en-tres"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z5.q3.s9.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "ciego",
+        "es": "Me has engañado.",
+        "en": "You have tricked me.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "You have tricked me",
+          "correct": true
+        },
+        {
+          "en": "You have helped me",
+          "correct": false
+        },
+        {
+          "en": "You have fed me",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z5.enganar"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.q3.s10",
+      "speaker": "ciego",
+      "es": "Porque yo comía de dos en dos y tú no decías nada.",
+      "en": "Because I was eating them two at a time, and you said nothing.",
+      "introduces": ["z5.de-dos-en-dos"],
+      "words": ["z4.porque"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q3.s10.1",
+      "type": "read_choose",
+      "prompt": {
+        "speaker": "ciego",
+        "es": "Yo comía de dos en dos y tú no decías nada.",
+        "en": "I was eating them two at a time, and you said nothing."
+      },
+      "question": {
+        "en": "How did the blind man know the trick?"
+      },
+      "options": [
+        {
+          "en": "Lázaro said nothing when the blind man broke the rule",
+          "correct": true
+        },
+        {
+          "en": "Lázaro laughed",
+          "correct": false
+        },
+        {
+          "en": "Someone told him",
+          "correct": false
+        }
+      ],
+      "instruction": "Read. Then choose.",
+      "instructionEs": "Lee. Después, elige.",
+      "words": ["z5.de-dos-en-dos"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.q3.s11",
+      "speaker": "lazaro",
+      "es": "Ese era mi truco.",
+      "en": "That was my trick.",
+      "introduces": ["z5.el-truco"],
+      "words": ["z3.era"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q3.s11.1",
+      "type": "match_pairs",
+      "matchWith": "en",
+      "pairs": ["z5.pobre", "z5.el-ciego", "z5.el-amo", "z5.astuto", "z5.la-uva", "z5.el-racimo"],
+      "instruction": "Match each word to its meaning.",
+      "instructionEs": "Une cada palabra con su significado.",
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z5.q3.s12",
+      "speaker": "aurora",
+      "es": "Pobre Lázaro. Me da pena que tengas hambre.",
+      "en": "Poor Lázaro. It makes me sad that you are hungry.",
+      "introduces": ["z5.me-da-pena-que", "z5.tengas"],
+      "words": ["z5.pobre", "z5.el-hambre"]
+    },
+    {
+      "kind": "note",
+      "id": "z5.q3.s12.1",
+      "en": "After words of feeling, Spanish uses the subjunctive: me da pena que tengas hambre (it makes me sad that you are hungry), me molesta que comas tanto (it annoys me that you eat so much). tienes → tengas, comes → comas.",
+      "toolCard": "subjuntivo-emociones"
+    },
+    {
+      "kind": "task",
+      "id": "z5.q3.s12.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "aurora",
+        "es": "Me da pena que tengas hambre.",
+        "en": "It makes me sad that you are hungry.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "She is sad that he is hungry",
+          "correct": true
+        },
+        {
+          "en": "She is happy that he eats",
+          "correct": false
+        },
+        {
+          "en": "She is angry with him",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z5.me-da-pena-que", "z5.tengas"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.q3.s13",
+      "speaker": "ciego",
+      "es": "Me molesta que comas tanto, Lázaro.",
+      "en": "It annoys me that you eat so much, Lázaro.",
+      "introduces": ["z5.me-molesta-que", "z5.comas"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z5.q3.s13.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "ciego",
+        "es": "Me molesta que comas tanto.",
+        "en": "It annoys me that you eat so much.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "It annoys him that Lázaro eats so much",
+          "correct": true
+        },
+        {
+          "en": "He wants Lázaro to eat more",
+          "correct": false
+        },
+        {
+          "en": "He is happy that Lázaro eats",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z5.me-molesta-que", "z5.comas"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q3.s14.1",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "lazaro",
+        "es": "Tengo hambre.",
+        "en": "I am hungry."
+      },
+      "text": "Me da pena que ___ hambre.",
+      "en": "It makes me sad that you are hungry.",
+      "answer": ["tengas"],
+      "instruction": "Say it makes you sad.",
+      "instructionEs": "Di cómo te sientes.",
+      "words": ["z5.me-da-pena-que", "z5.tengas"],
+      "hint": "tener → tengas"
+    },
+    {
+      "kind": "task",
+      "id": "z5.q3.s14.2",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "lazaro",
+        "es": "Como muchas uvas.",
+        "en": "I eat a lot of grapes."
+      },
+      "text": "Me molesta que ___ tantas uvas.",
+      "en": "It annoys me that you eat so many grapes.",
+      "answer": ["comas"],
+      "instruction": "Answer as the blind man. You are not happy.",
+      "instructionEs": "Responde como el ciego. No estás contento.",
+      "words": ["z5.me-molesta-que", "z5.comas"],
+      "hint": "comer → comas"
+    },
+    {
+      "kind": "task",
+      "id": "z5.q3.s14.3",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "ciego",
+        "es": "¿Cómo comía las uvas?",
+        "en": "How did he eat the grapes?"
+      },
+      "tiles": ["Lázaro", "comía", "de", "tres", "en", "tres.", "ciego", "pobre"],
+      "answer": ["Lázaro comía de tres en tres."],
+      "en": "Lázaro ate them three at a time.",
+      "instruction": "Say how Lázaro ate the grapes. Tap the words in order.",
+      "instructionEs": "Di cómo comía Lázaro las uvas. Toca las palabras en orden.",
+      "words": ["z5.de-tres-en-tres"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q3.s14.4",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "lazaro",
+        "es": "¿Qué pasó?",
+        "en": "What happened?"
+      },
+      "tiles": ["El", "ciego", "sabe", "mi", "truco.", "uvas", "pobre"],
+      "answer": ["El ciego sabe mi truco."],
+      "en": "The blind man knows my trick.",
+      "instruction": "Say what the blind man knows now. Tap the words in order.",
+      "instructionEs": "Di qué sabe ahora el ciego. Toca las palabras en orden.",
+      "words": ["z5.el-ciego", "z5.el-truco"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q3.s14.5",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "lazaro",
+        "es": "Soy pobre, pero soy astuto.",
+        "en": "I am poor, but I am clever.",
+        "audioOnly": true
+      },
+      "answer": ["Soy pobre, pero soy astuto."],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z5.pobre", "z5.astuto"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q3.s14.6",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "ciego",
+        "es": "Me has engañado, Lázaro.",
+        "en": "You have tricked me, Lázaro.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "The blind man knows he was tricked",
+          "correct": true
+        },
+        {
+          "en": "The blind man thanks Lázaro",
+          "correct": false
+        },
+        {
+          "en": "The blind man is asleep",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z5.enganar"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q3.s14.7",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "aurora",
+        "es": "¿Quién es el ciego?",
+        "en": "Who is the blind man?"
+      },
+      "text": "Es mi ___.",
+      "en": "He is my master.",
+      "answer": ["amo"],
+      "instruction": "Answer as Lázaro.",
+      "instructionEs": "Responde como Lázaro.",
+      "words": ["z5.el-amo"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q3.s14.8",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "ciego",
+        "es": "Comemos las uvas una a una.",
+        "en": "We eat the grapes one by one.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "One by one",
+          "correct": true
+        },
+        {
+          "en": "Two at a time",
+          "correct": false
+        },
+        {
+          "en": "All at once",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z5.una-a-una", "z5.la-uva"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.q3.s14.9",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "aurora",
+        "es": "¿Qué le dices a Lázaro?",
+        "en": "What do you say to Lázaro?"
+      },
+      "say": {
+        "es": "Me da pena que tengas hambre.",
+        "en": "It makes me sad that you are hungry."
+      },
+      "answer": ["Me da pena que tengas hambre."],
+      "instruction": "Say it: it makes me sad that you are hungry.",
+      "instructionEs": "Dilo: me da pena que tengas hambre.",
+      "words": ["z5.me-da-pena-que", "z5.tengas"]
+    },
+    {
+      "kind": "summary",
+      "id": "z5.q3.s15",
+      "en": "{newWordCount} new words. You know Lázaro’s trick with the grapes, and you can say how you feel about what others do. Next: a book of poems."
+    }
+  ]
+}

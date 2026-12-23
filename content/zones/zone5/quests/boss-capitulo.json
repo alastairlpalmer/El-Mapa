@@ -1,0 +1,453 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.boss-capitulo",
+  "zone": 5,
+  "title": {
+    "es": "El capítulo nuevo",
+    "en": "The new chapter"
+  },
+  "place": "biblioteca",
+  "minutes": 15,
+  "requires": [
+    "z5.q1-biblioteca",
+    "z5.q2-mancha",
+    "z5.q3-lazarillo",
+    "z5.q4-golondrinas",
+    "z5.q5-princesa",
+    "z5.q6-tinta"
+  ],
+  "newWords": ["z5.al-principio", "z5.luego", "z5.finalmente", "z5.queria-que", "z5.fuera"],
+  "passAccuracy": 0.7,
+  "rewards": [
+    {
+      "kind": "postcard",
+      "postcardId": "z5.postcard-quijote"
+    }
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z5.boss.s1",
+      "scene": "libro.biblioteca",
+      "en": "The empty pages wait. Don Quijote and Sancho step out of the book and sit by the fire. You will write their new chapter."
+    },
+    {
+      "kind": "line",
+      "id": "z5.boss.s2",
+      "speaker": "aurora",
+      "es": "Un buen capítulo tiene un principio, una aventura y un final.",
+      "en": "A good chapter has a beginning, an adventure and an ending.",
+      "words": ["z5.el-capitulo", "z5.la-aventura", "z2.el-final"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.boss.s3",
+      "speaker": "aurora",
+      "es": "Al principio, presentas a los personajes. Luego, pasa algo. Finalmente, termina la aventura.",
+      "en": "At the start, you introduce the characters. Then something happens. Finally, the adventure ends.",
+      "introduces": ["z5.al-principio", "z5.luego", "z5.finalmente"],
+      "words": ["z5.el-personaje"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.boss.s3.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "aurora",
+        "es": "Al principio, luego, finalmente.",
+        "en": "At the start, then, finally.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "At the start, then, finally",
+          "correct": true
+        },
+        {
+          "en": "Today, tomorrow, never",
+          "correct": false
+        },
+        {
+          "en": "Here, there, everywhere",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z5.al-principio", "z5.luego", "z5.finalmente"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.boss.s3.2",
+      "type": "dialogue_choice",
+      "check": true,
+      "prompt": {
+        "speaker": "aurora",
+        "es": "Empieza el capítulo.",
+        "en": "Start the chapter."
+      },
+      "options": [
+        {
+          "es": "Al principio, don Quijote estaba aburrido en su casa.",
+          "en": "At the start, Don Quijote was bored at home.",
+          "correct": true
+        },
+        {
+          "es": "Finalmente, don Quijote estaba aburrido.",
+          "en": "Finally, Don Quijote was bored.",
+          "correct": false
+        },
+        {
+          "es": "Al principio, don Quijote está aburrido mañana.",
+          "en": "At the start, Don Quijote is bored tomorrow. (Wrong tense.)",
+          "correct": false
+        }
+      ],
+      "instruction": "Choose the first sentence.",
+      "instructionEs": "Elige la primera frase.",
+      "words": ["z5.al-principio", "z5.aburrido"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.boss.s4",
+      "speaker": "quijote",
+      "es": "Yo quería que Sancho fuera conmigo a una nueva aventura.",
+      "en": "I wanted Sancho to go with me on a new adventure.",
+      "introduces": ["z5.queria-que", "z5.fuera"],
+      "words": ["z5.la-aventura"]
+    },
+    {
+      "kind": "note",
+      "id": "z5.boss.s4.1",
+      "en": "In the past, El Deseo uses another form, the imperfect subjunctive: quiero que vengas → quería que vinieras. For ser and ir it is fuera. You will learn more of it in Zone 6."
+    },
+    {
+      "kind": "task",
+      "id": "z5.boss.s4.2",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "quijote",
+        "es": "Quería que Sancho fuera conmigo.",
+        "en": "I wanted Sancho to go with me.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "He wanted Sancho to go with him",
+          "correct": true
+        },
+        {
+          "en": "He wanted to go alone",
+          "correct": false
+        },
+        {
+          "en": "Sancho wanted to stay",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z5.queria-que", "z5.fuera"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.boss.s4.3",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "quijote",
+        "es": "Sancho no quería salir.",
+        "en": "Sancho did not want to go out."
+      },
+      "text": "Don Quijote quería que Sancho ___ con él.",
+      "en": "Don Quijote wanted Sancho to go with him.",
+      "answer": ["fuera"],
+      "instruction": "Write what Don Quijote wanted.",
+      "instructionEs": "Escribe lo que quería don Quijote.",
+      "words": ["z5.queria-que", "z5.fuera"],
+      "hint": "ir → fuera"
+    },
+    {
+      "kind": "task",
+      "id": "z5.boss.s4.4",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "aurora",
+        "es": "¿Qué pasó después?",
+        "en": "What happened next?"
+      },
+      "tiles": ["Luego,", "vieron", "un", "molino", "enorme.", "nadie", "ya"],
+      "answer": ["Luego, vieron un molino enorme."],
+      "en": "Then they saw a huge windmill.",
+      "instruction": "Write what happened next. Tap the words in order.",
+      "instructionEs": "Escribe lo que pasó después. Toca las palabras en orden.",
+      "words": ["z5.luego", "z3.el-molino"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.boss.s5",
+      "speaker": "sancho",
+      "es": "¡De repente, yo también vi un gigante!",
+      "en": "Suddenly, I saw a giant too!",
+      "words": ["z3.de-repente", "z2.vi", "z5.el-gigante"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.boss.s5.1",
+      "type": "dialogue_choice",
+      "check": true,
+      "prompt": {
+        "speaker": "quijote",
+        "es": "¿Qué dice don Quijote ahora?",
+        "en": "What does Don Quijote say now?"
+      },
+      "options": [
+        {
+          "es": "Sancho, no creo que sea un gigante.",
+          "en": "Sancho, I do not think it is a giant.",
+          "correct": true
+        },
+        {
+          "es": "Sancho, no creo que es un gigante.",
+          "en": "Sancho, I do not think it is a giant. (Wrong verb form.)",
+          "correct": false
+        },
+        {
+          "es": "Sancho, me molesta que comes.",
+          "en": "Sancho, it annoys me that you eat. (Wrong verb form.)",
+          "correct": false
+        }
+      ],
+      "instruction": "Choose what Don Quijote says.",
+      "instructionEs": "Elige lo que dice don Quijote.",
+      "words": ["z5.no-creo-que", "z4.sea"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.boss.s5.2",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "aurora",
+        "es": "¿Y luego?",
+        "en": "And then?"
+      },
+      "text": "___, Sancho se rio mucho.",
+      "en": "Then Sancho laughed a lot.",
+      "answer": ["Luego", "Después", "Despues"],
+      "instruction": "Write what happened then.",
+      "instructionEs": "Escribe qué pasó después.",
+      "words": ["z5.luego"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.boss.s5.3",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "sancho",
+        "es": "¿Y al final?",
+        "en": "And at the end?"
+      },
+      "text": "___, los dos volvieron a casa juntos.",
+      "en": "Finally, the two of them went home together.",
+      "answer": ["Finalmente"],
+      "instruction": "Write the ending.",
+      "instructionEs": "Escribe el final.",
+      "words": ["z5.finalmente"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.boss.s5.4",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "quijote",
+        "es": "¿Cómo está mi escudero?",
+        "en": "How is my squire?"
+      },
+      "tiles": ["Me", "alegra", "que", "estés", "contento,", "Sancho.", "estás", "nadie"],
+      "answer": ["Me alegra que estés contento, Sancho."],
+      "en": "I am glad that you are happy, Sancho.",
+      "instruction": "Say you are glad Sancho is happy. Tap the words in order.",
+      "instructionEs": "Di que te alegra ver contento a Sancho. Toca las palabras en orden.",
+      "words": ["z5.me-alegra-que", "z5.estes", "z2.contento"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.boss.s5.5",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "quijote",
+        "es": "Al principio estaba aburrido, pero luego tuve una aventura.",
+        "en": "At the start I was bored, but then I had an adventure.",
+        "audioOnly": true
+      },
+      "answer": ["Al principio estaba aburrido, pero luego tuve una aventura."],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z5.al-principio", "z5.luego"]
+    },
+    {
+      "kind": "narration",
+      "id": "z5.boss.s6",
+      "en": "Listen carefully: no text this time."
+    },
+    {
+      "kind": "task",
+      "id": "z5.boss.s6.1",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "poeta",
+        "es": "Volverán las golondrinas a tu balcón.",
+        "en": "The swallows will come back to your balcony.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "The swallows will come back",
+          "correct": true
+        },
+        {
+          "en": "The swallows are leaving for ever",
+          "correct": false
+        },
+        {
+          "en": "The swallows are on the roof",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. No text. What will happen?",
+      "instructionEs": "Escucha. Sin texto. ¿Qué pasará?",
+      "words": ["z5.volveran", "z5.la-golondrina"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.boss.s6.2",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "lazaro",
+        "es": "El ciego comía las uvas de dos en dos.",
+        "en": "The blind man ate the grapes two at a time.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Two at a time",
+          "correct": true
+        },
+        {
+          "en": "Three at a time",
+          "correct": false
+        },
+        {
+          "en": "One by one",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. No text. How did he eat?",
+      "instructionEs": "Escucha. Sin texto. ¿Cómo comía?",
+      "words": ["z5.de-dos-en-dos", "z5.la-uva"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.boss.s6.3",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "princesa",
+        "es": "Es importante que escuches tu corazón.",
+        "en": "It is important that you listen to your heart.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Listen to your heart",
+          "correct": true
+        },
+        {
+          "en": "Close your heart",
+          "correct": false
+        },
+        {
+          "en": "Open the window",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. No text. What is the advice?",
+      "instructionEs": "Escucha. Sin texto. ¿Cuál es el consejo?",
+      "words": ["z5.es-importante-que", "z5.escuches"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.boss.s6.4",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "sancho",
+        "es": "No creo que sean gigantes, señor.",
+        "en": "I do not think they are giants, sir.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Sancho doubts they are giants",
+          "correct": true
+        },
+        {
+          "en": "Sancho is sure they are giants",
+          "correct": false
+        },
+        {
+          "en": "Sancho is afraid of giants",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. No text. What does Sancho think?",
+      "instructionEs": "Escucha. Sin texto. ¿Qué piensa Sancho?",
+      "words": ["z5.no-creo-que", "z5.sean"]
+    },
+    {
+      "kind": "narration",
+      "id": "z5.boss.s7",
+      "en": "You write the last word. The ink runs back into every book, and the pages are full again."
+    },
+    {
+      "kind": "task",
+      "id": "z5.boss.s7.1",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "aurora",
+        "es": "El capítulo está terminado.",
+        "en": "The chapter is finished."
+      },
+      "say": {
+        "es": "La nueva aventura de don Quijote.",
+        "en": "The new adventure of Don Quijote."
+      },
+      "answer": ["La nueva aventura de don Quijote."],
+      "instruction": "Read the title of your chapter aloud.",
+      "instructionEs": "Lee el título de tu capítulo en voz alta.",
+      "words": ["z5.la-aventura"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.boss.s8",
+      "speaker": "quijote",
+      "es": "Gracias, lector. Ojalá volvamos a vernos.",
+      "en": "Thank you, reader. I hope we meet again.",
+      "words": ["z3.ojala", "z5.el-lector"]
+    },
+    {
+      "kind": "summary",
+      "id": "z5.boss.s9",
+      "en": "{newWordCount} new words. You wrote a new chapter of Don Quijote. The library is full of ink again, and Rosa’s map shows a new piece: the world of today."
+    }
+  ]
+}
