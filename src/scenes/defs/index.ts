@@ -1,0 +1,36 @@
+import { casaHall } from '@/scenes/defs/casaHall';
+import { casaOutside } from '@/scenes/defs/casaOutside';
+import type { SceneDef, SceneId, TextureDef } from '@/scenes/types';
+
+/** All scenes, by the scene id that the content uses. Add a new scene here. */
+export const SCENE_DEFS: Readonly<Record<SceneId, SceneDef>> = {
+  [casaOutside.id]: casaOutside,
+  [casaHall.id]: casaHall,
+};
+
+/** The scene that shows before the app asks for one (the front door). */
+export const DEFAULT_SCENE_ID: SceneId = casaOutside.id;
+
+export function getSceneDef(sceneId: SceneId): SceneDef | undefined {
+  return Object.hasOwn(SCENE_DEFS, sceneId) ? SCENE_DEFS[sceneId] : undefined;
+}
+
+export function listSceneIds(): SceneId[] {
+  return Object.keys(SCENE_DEFS);
+}
+
+/** The texture key of an image at its raster scale. The same file at two scales = two textures. */
+export function textureKey(texture: TextureDef): string {
+  return `${texture.path}@${texture.rasterScale ?? 1}`;
+}
+
+/** Every image a scene needs, one entry per texture key. */
+export function sceneTextures(def: SceneDef): TextureDef[] {
+  const byKey = new Map<string, TextureDef>();
+  for (const sprite of def.scenery) byKey.set(textureKey(sprite.texture), sprite.texture);
+  for (const object of def.objects) byKey.set(textureKey(object.texture), object.texture);
+  for (const ambient of def.ambient ?? []) {
+    if (ambient.texture) byKey.set(textureKey(ambient.texture), ambient.texture);
+  }
+  return [...byKey.values()];
+}

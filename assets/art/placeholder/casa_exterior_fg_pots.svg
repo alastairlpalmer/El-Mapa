@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 420" width="520" height="420">
+  <!-- Placeholder. Foreground wall edge with geranium pots. -->
+  <rect x="60" y="170" width="460" height="250" rx="16" fill="#b9c3d6"/>
+  <rect x="40" y="150" width="480" height="40" rx="14" fill="#a88b5e"/>
+  <g>
+    <circle cx="150" cy="70" r="34" fill="#56613a"/><circle cx="200" cy="52" r="34" fill="#7a8450"/><circle cx="244" cy="80" r="30" fill="#56613a"/>
+    <circle cx="160" cy="44" r="17" fill="#d1343f"/><circle cx="218" cy="30" r="17" fill="#d1343f"/><circle cx="238" cy="66" r="14" fill="#d1343f"/>
+    <path d="M140 92H256L242 152H154Z" fill="#c4623a"/>
+    <circle cx="370" cy="76" r="32" fill="#7a8450"/><circle cx="420" cy="60" r="32" fill="#56613a"/>
+    <circle cx="384" cy="48" r="15" fill="#d1343f"/><circle cx="430" cy="38" r="15" fill="#d1343f"/>
+    <path d="M350 96H452L440 152H362Z" fill="#9a4526"/>
+  </g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 110" width="360" height="110">
+  <!-- Placeholder. One slow cloud. -->
+  <g fill="#ffe9b8" opacity="0.85">
+    <rect x="0" y="56" width="360" height="54" rx="27"/>
+    <circle cx="120" cy="56" r="48"/><circle cx="210" cy="48" r="44"/><circle cx="278" cy="70" r="32"/>
+  </g>
+</svg>

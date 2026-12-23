@@ -1,6 +1,6 @@
 # Screen specifications: vertical slice
 
-**Status: DRAFT v0.1 — waiting for owner approval**
+**Status: APPROVED by the owner on 2026-12-23 (v0.1). See `production/decisions.md` for changes.**
 
 The 9 screens are the plan's list "Screens to design for the vertical slice". The frame, the dock and the key map are in `layout-and-interaction.md`. Tasks are in `task-components.md`.
 

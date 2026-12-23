@@ -1,0 +1,167 @@
+# Scenes
+
+How the painted world is built and how React talks to it.
+Code: `src/scenes/`. Art: `assets/art/`. Rules: `design/art/art-bible.md` (sections 5, 8, 12, 17).
+
+**Status:** the scene system is real. All art is PLACEHOLDER (art bible 17) until the owner approves the art bible.
+
+## Parts
+
+| File                               | Job                                                                |
+| ---------------------------------- | ------------------------------------------------------------------ |
+| `types.ts`                         | Types for scene definitions                                        |
+| `defs/*.ts`, `defs/index.ts`       | Scenes as data, and the registry by scene id                       |
+| `layout.ts`                        | Pure maths: fit the 1920 × 1080 frame to the canvas, object rects  |
+| `colour.ts`                        | Pure maths: mastery state and village colour level → colour matrix |
+| `palette.ts`, `motion.ts`          | Colours and durations for Phaser. They copy `src/ui/tokens.css`.   |
+| `controller.ts`, `sceneStore.ts`   | The typed API for React, with a queue                              |
+| `GameCanvas.tsx`                   | Mounts Phaser (dynamic import)                                     |
+| `SceneHotspots.tsx`, `scenes.css`  | DOM buttons on top of scene objects                                |
+| `phaser/VillageScene.ts`           | The one Phaser scene. It builds any definition.                    |
+| `phaser/ObjectView.ts`             | One object in all its looks, and the restoration effect            |
+| `phaser/textures.ts`               | Small effect textures made in code                                 |
+| `ScenePreview.tsx`, `preview.html` | The preview page (development tool)                                |
+
+Rules that the code keeps:
+
+- No Spanish and no game text in `src/scenes/`. Labels come from the caller.
+- The canvas is `aria-hidden` and takes no input. Every usable object has a DOM hotspot.
+- All text is DOM, so nothing the player must read is sepia.
+
+## Use it from the app
+
+```tsx
+import { GameCanvas } from '@/scenes/GameCanvas';
+import { SceneHotspots } from '@/scenes/SceneHotspots';
+import { sceneController } from '@/scenes/sceneStore';
+
+// In the layout: the two elements share one positioned box (`.app`).
+<GameCanvas />
+<SceneHotspots
+  hotspots={[{ id: 'hall.mesa', label: hotspotName, active: true }]} // names come from content
+  onSelect={(objectId) => openObject(objectId)}
+/>;
+
+// Anywhere, at any time. Commands wait in a queue until the engine is ready.
+await sceneController.setScene('casa.hall');
+sceneController.setObjectStates({ 'hall.mesa': 'new', 'hall.silla': 'known' });
+sceneController.setVillageColour(0.25);
+sceneController.setSafeRect({ x: 0, y: 0, width: 390, height: 420 }); // the part above the dock
+sceneController.setFocusMode(true);
+sceneController.highlightObject('hall.mesa');
+await sceneController.restoreObject('hall.mesa', 'learning');
+```
+
+`GameCanvas` props (all optional): `controller`, `initialScene` (default `casa.outside`; `null` = wait for `setScene`), `onReady`, `renderer`.
+`useSceneStore` gives React state: `status` (`loading`, `ready`, `error`), `renderer`, `sceneId`, `rects`.
+
+## Controller API
+
+| Command                               | What it does                                                                                  |
+| ------------------------------------- | --------------------------------------------------------------------------------------------- |
+| `setScene(sceneId)`                   | Fade out, load art, build, fade in (600 ms; reduced motion: two 150 ms fades). Promise.       |
+| `setObjectState(id, state, { fade })` | Look of one object. States: `unmet`, `new`, `learning`, `known`, `mastered`, `fading`.        |
+| `setObjectStates(map)`                | The same for many objects. States stay when the scene changes.                                |
+| `restoreObject(id, toState)`          | The restoration effect. Default end state: `learning`. Promise.                               |
+| `setVillageColour(level)`             | 0 to 1. Grades scenery, props and unmet objects from sepia to full colour (600 ms).           |
+| `setFocusMode(on)`                    | Scrim at 25%, ambient life at 30% speed, 30% of the dust, no parallax.                        |
+| `setReducedMotion(on)`                | No parallax, no particles, no drift. Every change is a 150 ms fade.                           |
+| `setSafeRect(rect \| null)`           | The free part of the canvas (CSS pixels). The scene keeps its subject area inside it.         |
+| `highlightObject(id \| null)`         | Gold outline. In focus mode: a soft hole in the scrim. A highlighted character = full colour. |
+| `getObjectRects()`                    | `{ [objectId]: { x, y, width, height } }` in CSS pixels of the canvas. 44 × 44 or more.       |
+| `onLayout(listener)`                  | Called after resize, scene change, safe-area change. Returns "unsubscribe".                   |
+| `getSceneId()`, `ready`               | The scene on screen. If the engine is connected.                                              |
+
+The app decides when to call these. The art bible says: change the colour level and the safe area between tasks only.
+
+## How a scene fits the screen
+
+- The frame is 1920 × 1080 logical pixels. Each scene has a **subject area** (default `x 360, y 90, 1200 × 612`: the safe centre without the bottom zone). All usable objects are inside it. A unit test checks this.
+- Rule: "cover" (fill the canvas, cut the sides or the top), but the subject area is always inside the safe rect.
+- Laptop: plain cover. With a dock, the scene moves up and can get a little smaller.
+- Portrait phone: the subject area fills the width. The scene is smaller than the screen. Scenery overscan and the two `bleed` colours of the scene fill the rest.
+- The canvas is drawn at device pixels (2 at most).
+- Hotspot rects have no parallax. Objects move 7 px at most with the pointer, and not at all in focus mode.
+
+## Add an object
+
+1. Put the art in `assets/art/` (SVG with `width`, `height` and `viewBox`; no text inside). Word pictures: `art/objects/<word>.svg` (the path in `words.json`). Other parts: `art/placeholder/` with the names of art bible 14.2.
+2. Add it to `objects` in the scene definition:
+
+```ts
+{
+  id: 'hall.reloj',            // the object id that the content uses
+  kind: 'nameable',            // 'nameable' | 'character' | 'prop'
+  layer: 'mid',                // sky | far | mid | char | fg (not fx)
+  texture: { path: 'art/objects/reloj.svg', rasterScale: 2 },
+  rect: { x: 900, y: 150, width: 120, height: 160 }, // logical pixels, inside the subject area
+}
+```
+
+3. Run `npx vitest run tests/unit/scenes` and look at the preview page.
+
+Only `nameable` objects show mastery states. A `character` follows the village colour level but keeps 35% saturation. A `prop` follows the village colour level. `tappable: false` = no hotspot.
+
+## Add a scene
+
+1. Copy `src/scenes/defs/casaHall.ts`. Set `id` to the scene id in the content (`casa.hall`, `plaza.main`).
+2. Fill `scenery` (sprites with no id), `objects`, `ambient` (optional) and `bleed`.
+3. Full-frame scenery uses `OVERSCAN_RECT` (2560 × 1440, the frame plus 320 / 180 on each side). Paint the SVG with `viewBox="-320 -180 2560 1440"`. The top and bottom edges must be the `bleed` colours.
+4. Add the definition to `SCENE_DEFS` in `src/scenes/defs/index.ts`.
+5. Keep usable objects above `y = 702`. The dock can cover the lower 35%.
+
+Layers and parallax (art bible 8.1): `sky` 0%, `far` 10%, `mid` 40%, `char` 60%, `fg` 120%. A sprite in `fx` uses `parallaxAs` to follow another layer.
+
+## Preview page
+
+Run `npm run dev` and open `http://localhost:5173/src/scenes/preview.html`.
+
+- Buttons: scene, state of all nameable objects, restore one object, colour level, focus mode, reduced motion, dock, show hotspots, highlight.
+- URL values: `scene`, `state`, `level`, `focus=1`, `reduced=1`, `dock=1`, `hotspots=1`, `highlight=<id>`, `panel=0`, `renderer=canvas`.
+- `window.__scene` is the controller, for the console and for screenshot scripts.
+- The page is a development entry. It is not in the production build.
+
+## What is placeholder
+
+| Thing                          | Now                                                                            | Final (after owner approval)                                    |
+| ------------------------------ | ------------------------------------------------------------------------------ | --------------------------------------------------------------- |
+| All images in `assets/art/`    | Flat SVG shapes in the Villaluz palette                                        | Painted WebP at 2×, atlases, normal maps (art bible 14)         |
+| Sky                            | An SVG gradient                                                                | Shader gradient by real time of day                             |
+| Colour spread                  | A soft blob mask with an uneven edge that grows from the centre of the object  | Noise mask from the touch point, with each object's `_m` mask   |
+| Gold letters                   | A soft gold glow on the object (400 ms)                                        | The word as gold letters that fly from the dock (art bible 5.6) |
+| Fading                         | The same blob mask, still: centre keeps colour, edges drain                    | Edge mask from the `_m` texture, dust fall                      |
+| New outline                    | 8 flat copies of the sprite behind it (3 px)                                   | Uneven pencil line                                              |
+| Light                          | None. The window beam is a flat shape.                                         | Phaser lights with normal maps, lamp breathing                  |
+| Focus mode                     | Scrim + spotlight hole + gold outline                                          | Also depth-of-field blur on High quality                        |
+| Javi                           | One still figure                                                               | Rig with idle, talk, mouth shapes                               |
+| Ambient life                   | One slow cloud outside, dust in the hall beam                                  | Art bible 8.5                                                   |
+| The radio outside on the bench | The brief asked for it. The content uses the radio in the hall (`hall.radio`). | Owner decides where the radio is                                |
+
+Not built yet: phone tilt parallax, idle camera drift, effects quality levels (High / Medium / Low), high-contrast outline width, time of day, Rosa's paper tags on objects, the "light strength" row of art bible 5.4.
+
+## Performance notes
+
+- **First load:** Phaser is one lazy chunk (about 1.6 MB before gzip). It is not in the first download.
+- **Textures:** SVG files become textures when a scene loads. Objects use `rasterScale: 2`. Full-frame scenery: mid 2560 × 1440 (about 15 MB of GPU memory), far at 0.5, sky at 0.25. Lower `rasterScale` for soft images.
+- **Filter passes per frame (WebGL):**
+  - One full-screen pass for each scenery group below 100% colour level. Layers with no objects between them share a group: 2 passes in both Prologue scenes. At 100% the passes are off.
+  - One small pass for each object that is not in full colour (New, Learning, Fading, unmet, props and characters below 100%). Known and Mastered objects have no pass.
+  - Restoration: one more sprite with a mask filter for about 1.4 s.
+  - Focus mode with a highlight: one full-screen mask pass for the scrim.
+- **Per frame in `update`:** pointer smoothing; ambient sprites move (2 clouds or 24 dust motes at most). All sprites are placed again only when the layout or the parallax changes.
+- **Software rendering is slow** (headless Chromium in tests: 8–30 fps at 1280 × 800). Real GPUs are not the limit here. If a weak device needs more: bake each state look into a texture one time (no object passes), and lower the canvas pixel ratio.
+- **Canvas fallback:** if WebGL does not start, Phaser uses the Canvas renderer. Filters do not exist there: the scene shows in full colour, with no outlines and no scrim hole. `useSceneStore().renderer` is `canvas`, so the interface can show the state in text.
+
+## Tests
+
+| Test                                       | What it checks                                                                 |
+| ------------------------------------------ | ------------------------------------------------------------------------------ |
+| `tests/unit/scenes/layout.test.ts`         | Fit, safe rect, object rects, hotspots, parallax                               |
+| `tests/unit/scenes/colour.test.ts`         | Mastery state → look, village colour level                                     |
+| `tests/unit/scenes/controller.test.ts`     | The queue before the engine is ready, layout events                            |
+| `tests/unit/scenes/motion.test.ts`         | Durations (nothing under 150 ms), reduced motion                               |
+| `tests/unit/scenes/defs.test.ts`           | Content scene ids and object ids exist, objects are in the subject area, files |
+| `tests/unit/scenes/SceneHotspots.test.tsx` | Buttons, names, positions                                                      |
+| `tests/e2e/scene.spec.ts`                  | In the built app: the engine starts, the scene draws, resize, no focus         |
+
+The colour states and the effects on the canvas are checked by eye on the preview page.

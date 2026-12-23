@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 490" width="230" height="490">
+  <!-- Placeholder. Javi the postman: basic shapes in his colour key (art bible 9.2). No logo, no text. -->
+  <rect x="72" y="464" width="50" height="26" rx="12" fill="#f6efe2"/><rect x="124" y="464" width="50" height="26" rx="12" fill="#f6efe2"/>
+  <rect x="78" y="270" width="36" height="204" rx="14" fill="#27365a"/>
+  <rect x="122" y="270" width="36" height="204" rx="14" fill="#27365a"/>
+  <rect x="68" y="120" width="100" height="176" rx="30" fill="#e3a72f"/>
+  <path d="M100 120L118 146L136 120Z" fill="#f6efe2"/>
+  <rect x="150" y="132" width="28" height="120" rx="14" fill="#e3a72f"/>
+  <circle cx="164" cy="254" r="14" fill="#c98f6b"/>
+  <path d="M76 148Q30 150 26 108L24 78" fill="none" stroke="#e3a72f" stroke-width="28" stroke-linecap="round"/>
+  <circle cx="24" cy="66" r="15" fill="#c98f6b"/>
+  <g transform="rotate(-16 30 40)">
+    <rect x="0" y="16" width="64" height="44" rx="6" fill="#f4e9d0"/>
+    <path d="M4 20L32 42L60 20" fill="none" stroke="#a88b5e" stroke-width="3"/>
+    <circle cx="32" cy="44" r="6" fill="#b32a35"/>
+  </g>
+  <rect x="104" y="92" width="28" height="36" rx="10" fill="#c98f6b"/>
+  <circle cx="118" cy="66" r="38" fill="#c98f6b"/>
+  <g fill="#2b211c">
+    <circle cx="90" cy="40" r="15"/><circle cx="108" cy="28" r="16"/><circle cx="130" cy="28" r="16"/><circle cx="148" cy="42" r="15"/><circle cx="118" cy="36" r="14"/>
+  </g>
+  <circle cx="105" cy="68" r="4" fill="#2b211c"/><circle cx="131" cy="68" r="4" fill="#2b211c"/>
+  <path d="M104 82Q118 94 132 82" fill="none" stroke="#2b211c" stroke-width="4" stroke-linecap="round"/>
+  <path d="M76 128L172 268" stroke="#a8733f" stroke-width="12" stroke-linecap="round"/>
+  <rect x="132" y="234" width="84" height="74" rx="12" fill="#a8733f"/>
+  <rect x="132" y="234" width="84" height="26" rx="12" fill="#7b5234" opacity="0.6"/>
+  <rect x="144" y="216" width="38" height="26" rx="4" fill="#f4e9d0" transform="rotate(-8 163 229)"/>
+  <rect x="172" y="218" width="36" height="26" rx="4" fill="#f6efe2" transform="rotate(8 190 231)"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 1300" width="300" height="1300">
+  <!-- Placeholder. Foreground curtain edge. Dark and simple. -->
+  <path d="M0 0H240Q210 300 250 620T220 1300H0Z" fill="#56613a"/>
+  <path d="M60 0Q40 320 80 640T50 1300M150 0Q130 320 170 640T140 1300" fill="none" stroke="#3a4a78" stroke-width="14" opacity="0.35"/>
+  <rect x="0" y="560" width="262" height="40" rx="16" fill="#e2c36b"/>
+</svg>

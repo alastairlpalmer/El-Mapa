@@ -1,0 +1,55 @@
+/* Hotspots on top of the scene canvas. All values come from src/ui/tokens.css. */
+.scene-hotspots {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.scene-hotspot {
+  position: absolute;
+  min-width: var(--touch-min);
+  min-height: var(--touch-min);
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  pointer-events: auto;
+  transition: box-shadow var(--motion-fast) var(--ease-out);
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* The soft outline of an object that the task is about. */
+.scene-hotspot[data-active='true'] {
+  box-shadow:
+    0 0 0 var(--border-width) var(--color-focus-inner),
+    0 0 0 calc(var(--border-width) * 2) var(--color-border);
+}
+
+.scene-hotspot:hover {
+  box-shadow:
+    0 0 0 var(--border-width) var(--color-focus-inner),
+    0 0 0 calc(var(--border-width) * 2) var(--color-accent);
+}
+
+/* Two rings, so the focus shows on light and dark parts of the scene. */
+.scene-hotspot:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+}
+
+.scene-hotspot:disabled {
+  cursor: default;
+  box-shadow: none;
+}
+
+.scene-hotspot__label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

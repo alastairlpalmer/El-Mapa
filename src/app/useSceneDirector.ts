@@ -1,0 +1,98 @@
+/**
+ * Keeps the painted scene in step with the game: which scene, the look of each
+ * object, the village colour, focus mode, the highlight, and the restoration
+ * effect. It also plays the audio cues of the quest runner.
+ */
+import { useEffect, useRef } from 'react';
+import type { ObjectVisualState } from '@/scenes/types';
+import { sceneController, useSceneStore } from '@/scenes/sceneStore';
+import { useGameStore } from '@/store/gameStore';
+import { playSpanish } from '@/ui/audio';
+import { objectOfWord, wordObjectEntries } from '@/ui/contentLookup';
+
+/** The scene behind the front door and before the first quest step sets one. */
+const DOOR_SCENE = 'casa.outside';
+
+export function useSceneDirector(): void {
+  const phase = useGameStore((s) => s.phase);
+  const view = useGameStore((s) => s.view);
+  const progress = useGameStore((s) => s.progress);
+  const signals = useGameStore((s) => s.signals);
+  const reducedMotion = useGameStore((s) => s.profile?.settings.reducedMotion ?? false);
+  const rects = useSceneStore((s) => s.rects);
+  const restoring = useRef(new Set<string>());
+
+  const sceneId =
+    phase === 'quest' && view && view.kind !== 'finished'
+      ? (view.sceneId ?? DOOR_SCENE)
+      : DOOR_SCENE;
+  const stepKey = view && view.kind !== 'finished' ? `${view.stepId}:${view.pass}` : phase;
+
+  useEffect(() => {
+    void sceneController.setScene(sceneId).catch((error: unknown) => console.error(error));
+  }, [sceneId]);
+
+  useEffect(() => {
+    sceneController.setReducedMotion(reducedMotion);
+  }, [reducedMotion]);
+
+  // Signals first, so a restoration is marked before the states below are set.
+  useEffect(() => {
+    if (signals.length === 0) return;
+    const store = useGameStore.getState();
+    for (const signal of store.takeSignals()) {
+      if (signal.type === 'word_restored') {
+        const objectId = objectOfWord(signal.wordId);
+        if (!objectId) continue;
+        restoring.current.add(objectId);
+        void sceneController
+          .restoreObject(objectId, store.masteryOf(signal.wordId))
+          .finally(() => restoring.current.delete(objectId));
+      } else if (signal.type === 'audio_cue') {
+        const current = useGameStore.getState().view;
+        if (current?.kind !== 'task') continue;
+        const sound =
+          signal.what === 'answer' && current.feedback?.speak
+            ? { speak: current.feedback.speak }
+            : current.prompt;
+        if (sound) void playSpanish(sound, signal.rate);
+      }
+    }
+  }, [signals]);
+
+  useEffect(() => {
+    const store = useGameStore.getState();
+    const states: Record<string, ObjectVisualState> = {};
+    for (const [wordId, objectId] of wordObjectEntries()) {
+      if (restoring.current.has(objectId)) continue;
+      states[objectId] = progress[wordId] ? store.masteryOf(wordId) : 'unmet';
+    }
+    sceneController.setObjectStates(states);
+  }, [progress]);
+
+  // The village colour changes between tasks only (art bible).
+  useEffect(() => {
+    if (phase === 'loading' || phase === 'error') return;
+    sceneController.setVillageColour(useGameStore.getState().villageColour());
+  }, [phase, stepKey]);
+
+  const focus = phase === 'quest' && view?.kind === 'task';
+  useEffect(() => {
+    sceneController.setFocusMode(focus);
+  }, [focus]);
+
+  // Highlight: the object to name, or the speaker if the scene has them.
+  let highlight: string | null = null;
+  if (view?.kind === 'task') {
+    if (view.response.mode === 'text' && view.response.object)
+      highlight = view.response.object.objectId;
+    else if (view.prompt) {
+      const speaker = view.prompt.speaker;
+      highlight =
+        Object.keys(rects).find((id) => id === speaker || id.endsWith(`.${speaker}`)) ?? null;
+    }
+  }
+  useEffect(() => {
+    sceneController.highlightObject(highlight);
+  }, [highlight]);
+}

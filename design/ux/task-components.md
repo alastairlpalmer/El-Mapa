@@ -1,6 +1,6 @@
 # Task components
 
-**Status: DRAFT v0.1 — waiting for owner approval**
+**Status: APPROVED by the owner on 2026-12-23 (v0.1). See `production/decisions.md` for changes.**
 
 This file specifies screen S6: one component for each task type, and the shared pieces.
 Layout, keys and focus rules are in `layout-and-interaction.md`. Spanish examples come from the plan. Components never hold Spanish text or answers: all come from `content/`.

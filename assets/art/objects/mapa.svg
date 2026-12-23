@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 275" width="400" height="275">
+  <!-- Placeholder art. The map on the wall (el mapa). No text inside. -->
+  <rect width="400" height="275" rx="14" fill="#7b5234"/>
+  <rect x="8" y="8" width="384" height="259" rx="9" fill="#3a4a78" opacity="0.25"/>
+  <rect x="18" y="18" width="364" height="239" rx="5" fill="#f4e9d0"/>
+  <path d="M18 60Q70 80 96 130T150 257H18Z" fill="#3f5e9a" opacity="0.55"/>
+  <path d="M150 50Q210 30 268 58T352 120Q360 180 300 214T176 208Q128 170 132 110T150 50Z" fill="#e2c36b"/>
+  <path d="M176 90Q214 66 256 88T290 150Q262 190 214 184T176 90Z" fill="#7a8450"/>
+  <path d="M286 76Q330 84 344 124L308 140Z" fill="#c4623a"/>
+  <path d="M132 110Q170 140 214 128T290 150" fill="none" stroke="#3f5e9a" stroke-width="5" stroke-linecap="round"/>
+  <g stroke="#85766a" stroke-width="2" opacity="0.45">
+    <line x1="140" y1="18" x2="140" y2="257"/>
+    <line x1="262" y1="18" x2="262" y2="257"/>
+    <line x1="18" y1="138" x2="382" y2="138"/>
+  </g>
+  <g transform="translate(340 218)" stroke="#2b2a4a" stroke-width="3" stroke-linecap="round" opacity="0.7">
+    <line x1="0" y1="-22" x2="0" y2="22"/><line x1="-22" y1="0" x2="22" y2="0"/>
+    <circle r="9" fill="none"/>
+  </g>
+  <circle cx="226" cy="132" r="9" fill="#d1343f"/>
+</svg>

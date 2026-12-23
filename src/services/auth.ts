@@ -1,5 +1,7 @@
 /**
- * Login with an email magic link (no password).
+ * Login with email and password (owner decision 2, 2026-12-23).
+ * No emails, no links, no sign-up: the owner makes the one account in the
+ * Supabase dashboard, and new sign-ups are off.
  *
  * Every function is safe to call when Supabase is not configured: the game
  * then behaves as "nobody is logged in".
@@ -24,33 +26,29 @@ function toAuthUser(user: User | null | undefined): AuthUser | null {
 }
 
 function messageFor(error: AuthError): string {
-  if (error.status === 429 || error.code === 'over_email_send_rate_limit') {
-    return 'Too many emails. Wait a minute, then try again.';
+  if (error.code === 'invalid_credentials' || error.status === 400) {
+    return 'The email or the password is not right. Check them and try again.';
   }
-  if (error.code === 'email_address_invalid' || error.code === 'validation_failed') {
-    return 'This email address does not look right.';
+  if (error.status === 429 || error.code === 'over_request_rate_limit') {
+    return 'Too many tries. Wait a minute, then try again.';
   }
-  if (error.code === 'signup_disabled') {
-    return 'New accounts are closed at the moment.';
-  }
+  if (error.code === 'user_banned') return 'This account is blocked.';
   // `status` is missing (or 0) when the request did not reach the server.
   if (error.name === 'AuthRetryableFetchError' || !error.status) return NO_CONNECTION;
   return GENERIC_ERROR;
 }
 
-/** Sends the login email. The link brings the player back to this site. */
-export async function signInWithMagicLink(email: string): Promise<AuthResult> {
+/** Logs in on this device. The device remembers the login until "Log out". */
+export async function signInWithPassword(email: string, password: string): Promise<AuthResult> {
   const address = email.trim();
   if (!/^\S+@\S+\.\S+$/.test(address)) {
     return { ok: false, message: 'Please enter your email address.' };
   }
+  if (password === '') return { ok: false, message: 'Please enter your password.' };
   if (!supabase) return { ok: false, message: NOT_CONFIGURED };
 
   try {
-    const { error } = await supabase.auth.signInWithOtp({
-      email: address,
-      options: { emailRedirectTo: window.location.origin, shouldCreateUser: true },
-    });
+    const { error } = await supabase.auth.signInWithPassword({ email: address, password });
     return error ? { ok: false, message: messageFor(error) } : { ok: true };
   } catch {
     return { ok: false, message: NO_CONNECTION };

@@ -1,36 +1,80 @@
-import { useEffect } from 'react';
-import { SetupCheck } from '@/app/SetupCheck';
+import { useEffect, useState } from 'react';
+import { AccountPanel } from '@/app/AccountPanel';
+import { bootstrap } from '@/app/bootstrap';
+import { useSceneDirector } from '@/app/useSceneDirector';
 import { GameCanvas } from '@/scenes/GameCanvas';
-import { getCurrentUser, onAuthChange } from '@/services/auth';
-import { isSupabaseConfigured } from '@/services/supabase';
-import { useAuthStore } from '@/store/authStore';
+import { useGameStore } from '@/store/gameStore';
+import { COPY } from '@/ui/copy';
+import { DoorScreen } from '@/ui/screens/DoorScreen';
+import { QuestScreen } from '@/ui/screens/QuestScreen';
+import { SettingsPanel, useApplySettings } from '@/ui/screens/SettingsPanel';
+import '@/ui/screens.css';
+
+/**
+ * `?renderer=canvas` forces the simple renderer. End-to-end tests use it:
+ * WebGL with no GPU draws about 7 frames a second and slows every action.
+ */
+const RENDERER =
+  new URLSearchParams(window.location.search).get('renderer') === 'canvas' ? 'canvas' : 'auto';
 
 export function App() {
-  const setUser = useAuthStore((s) => s.setUser);
-  const playLocal = useAuthStore((s) => s.playLocal);
+  const phase = useGameStore((s) => s.phase);
+  const error = useGameStore((s) => s.error);
+  const leaveQuest = useGameStore((s) => s.leaveQuest);
+  const [settingsOpen, setSettingsOpen] = useState(false);
 
   useEffect(() => {
-    if (!isSupabaseConfigured) {
-      playLocal();
-      return;
-    }
-    let active = true;
-    void getCurrentUser().then((user) => {
-      if (active) setUser(user);
-    });
-    const unsubscribe = onAuthChange((user) => setUser(user));
-    return () => {
-      active = false;
-      unsubscribe();
-    };
-  }, [setUser, playLocal]);
+    void bootstrap();
+  }, []);
+  useApplySettings();
+  useSceneDirector();
 
   return (
-    <div className="app">
-      <GameCanvas />
-      <main className="overlay">
-        <SetupCheck />
-      </main>
+    <div className="app" data-phase={phase}>
+      <GameCanvas renderer={RENDERER} />
+      {phase === 'loading' && (
+        <div className="screen screen--centre">
+          <p className="loading" role="status">
+            {COPY.loading}
+          </p>
+        </div>
+      )}
+      {phase === 'error' && (
+        <div className="screen screen--centre">
+          <section className="panel" role="alert">
+            <h1>{COPY.gameTitle}</h1>
+            <p>{COPY.loadError}</p>
+            <p className="muted">{error}</p>
+          </section>
+        </div>
+      )}
+      {phase === 'door' && <DoorScreen />}
+      {phase === 'quest' && <QuestScreen />}
+
+      {phase !== 'loading' && !settingsOpen && (
+        <button
+          type="button"
+          className="gear"
+          aria-label={COPY.settings.open}
+          onClick={() => setSettingsOpen(true)}
+        >
+          <span aria-hidden="true">⚙</span>
+        </button>
+      )}
+      {settingsOpen && (
+        <SettingsPanel
+          onClose={() => setSettingsOpen(false)}
+          onFrontDoor={
+            phase === 'quest'
+              ? () => {
+                  leaveQuest();
+                  setSettingsOpen(false);
+                }
+              : null
+          }
+          account={<AccountPanel />}
+        />
+      )}
     </div>
   );
 }
