@@ -855,7 +855,8 @@
   margin: 0;
 }
 
-.letter__line--now {
+/* Only the Spanish words get the reading mark, not the popover or the English. */
+.letter__line--now .token-text > [lang='es'] {
   text-decoration: underline;
   text-decoration-color: var(--color-gold);
   text-decoration-thickness: var(--border-width-strong);
