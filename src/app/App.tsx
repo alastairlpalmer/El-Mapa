@@ -54,7 +54,7 @@ export function App() {
       )}
       {phase === 'quest' && <QuestScreen />}
 
-      {phase !== 'loading' && (
+      {phase !== 'loading' && !settingsOpen && (
         <button
           type="button"
           className="gear"
