@@ -314,10 +314,8 @@ html:not([data-motion='reduced']) .gear:hover {
   display: grid;
   gap: var(--space-2);
   width: min(100%, 30rem);
-  /* On a small screen the card scrolls: no button goes below the edge. */
+  /* On a small screen the whole page scrolls, not the card. */
   grid-auto-rows: max-content;
-  min-height: 0;
-  overflow-y: auto;
   margin-top: auto;
   padding: var(--space-4) var(--space-5);
   background: var(--color-surface);

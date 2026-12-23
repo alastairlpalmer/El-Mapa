@@ -56,7 +56,7 @@ export default defineConfig(({ mode }) => ({
         // Pictures and voices (more than 60 MB) are saved when the player meets them, or
         // all together with "Download all files" in the settings.
         globPatterns: ['**/*.{js,css,html,woff2,webmanifest}', 'icons/*'],
-        globIgnores: ['**/*{cyrillic,vietnamese}*'],
+        globIgnores: ['**/*{cyrillic,vietnamese}*', 'icons/share.jpg'],
         // The engine chunk is large.
         maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
         navigateFallback: '/index.html',
