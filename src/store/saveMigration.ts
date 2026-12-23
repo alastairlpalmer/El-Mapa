@@ -81,15 +81,11 @@ const SavedFeedbackSchema = z.object({
   result: WritingResultSchema,
 });
 
-const SettingsSchema = z.object({
-  newWordsPerDay: z.number().int().min(5).max(30),
-  englishHints: z.enum(['always', 'onRequest']),
-  audioRate: z.number().positive(),
-  captions: z.enum(['afterAnswer', 'always']),
-  reducedMotion: z.boolean(),
-  highContrast: z.boolean(),
-  textSize: z.enum(['small', 'standard', 'large']),
-  resume: z.object({ questId: z.string(), runState: z.unknown() }).nullable().optional(),
+/**
+ * What the player made or where the player is, inside the settings. All optional.
+ * The save file and the sync (syncMappers.ts) both read it, so a field is never in one only.
+ */
+export const PLAYER_CONTENT_SETTINGS = {
   journal: z
     .record(
       z.string(),
@@ -101,6 +97,7 @@ const SettingsSchema = z.object({
     )
     .optional(),
   zone: z.number().int().min(1).max(6).optional(),
+  lantern: z.object({ lights: count, walks: count, pagesRead: count }).optional(),
   visitedZones: z.array(z.number().int().min(1).max(6)).max(6).optional(),
   letters: z
     .record(
@@ -112,6 +109,18 @@ const SettingsSchema = z.object({
       }),
     )
     .optional(),
+};
+
+const SettingsSchema = z.object({
+  newWordsPerDay: z.number().int().min(5).max(30),
+  englishHints: z.enum(['always', 'onRequest']),
+  audioRate: z.number().positive(),
+  captions: z.enum(['afterAnswer', 'always']),
+  reducedMotion: z.boolean(),
+  highContrast: z.boolean(),
+  textSize: z.enum(['small', 'standard', 'large']),
+  resume: z.object({ questId: z.string(), runState: z.unknown() }).nullable().optional(),
+  ...PLAYER_CONTENT_SETTINGS,
 });
 
 const ProfileSchema = z.object({

@@ -1,3 +1,4 @@
+import { bookArt } from './book.mjs';
 import { casaArt } from './casa.mjs';
 import { characterArt } from './characters.mjs';
 import { portraitArt } from './portraits.mjs';
@@ -23,4 +24,5 @@ export const ART = [
   ...zone3Art,
   ...zone3People,
   ...zone3Words,
+  ...bookArt,
 ];

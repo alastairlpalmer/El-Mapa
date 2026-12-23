@@ -7,6 +7,7 @@
  */
 import type {
   GrammarFile,
+  LanternFile,
   Letter,
   Postcard,
   Quest,
@@ -59,6 +60,7 @@ export interface ZoneBundle {
 export interface ContentBundle {
   zones: ZoneBundle[];
   grammar?: Sourced<GrammarFile>;
+  lantern?: Sourced<LanternFile>;
   /** true = powers.json exists but did not pass its schema. */
   grammarBroken?: boolean;
 }
@@ -153,6 +155,36 @@ function baseName(file: string): string {
   return name.replace(/\.json$/, '');
 }
 
+/** Rosa's lantern: every quest and word exists, and the pages open in order. */
+function lanternIssues(bundle: ContentBundle): ContentIssue[] {
+  const lantern = bundle.lantern;
+  if (!lantern) return [];
+  const issues: ContentIssue[] = [];
+  const error = (path: string, rule: string, message: string) =>
+    issues.push({ severity: 'error', file: lantern.file, path, rule, message });
+  const quests = new Set(bundle.zones.flatMap((z) => z.quests.map((q) => q.data.id)));
+  const words = new Set(bundle.zones.flatMap((z) => z.words?.data.words.map((w) => w.id) ?? []));
+  for (const [i, place] of lantern.data.places.entries()) {
+    if (!quests.has(place.after))
+      error(`places[${i}].after`, 'unknown-quest', `no quest "${place.after}"`);
+    for (const wordId of place.painted ?? []) {
+      if (!words.has(wordId)) error(`places[${i}].painted`, 'unknown-word', `no word "${wordId}"`);
+    }
+  }
+  for (const [i, group] of lantern.data.neverTogether.entries()) {
+    for (const wordId of group) {
+      if (!words.has(wordId)) error(`neverTogether[${i}]`, 'unknown-word', `no word "${wordId}"`);
+    }
+  }
+  let last = 0;
+  for (const [i, secret] of lantern.data.secrets.entries()) {
+    if (secret.lights <= last)
+      error(`secrets[${i}].lights`, 'secret-order', 'must be more than on the page before it');
+    last = secret.lights;
+  }
+  return issues;
+}
+
 // ---------------------------------------------------------------------------
 // Main entry
 // ---------------------------------------------------------------------------
@@ -161,7 +193,7 @@ export function validateContent(
   bundle: ContentBundle,
   options: ValidateOptions = {},
 ): ContentIssue[] {
-  const issues: ContentIssue[] = [];
+  const issues: ContentIssue[] = lanternIssues(bundle);
   const add = (severity: Severity, file: string, path: string, rule: string, message: string) => {
     issues.push({ severity, file, path, rule, message });
   };
@@ -1066,6 +1098,7 @@ export function summarizeContent(bundle: ContentBundle): ContentSummary {
     else summary.filesNotReviewed += 1;
   };
   if (bundle.grammar) countReview(bundle.grammar.data.review);
+  if (bundle.lantern) countReview(bundle.lantern.data.review);
   for (const zone of bundle.zones) {
     if (zone.zone) {
       countReview(zone.zone.data.review);

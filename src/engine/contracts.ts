@@ -90,6 +90,17 @@ export interface PlayerSettings {
   visitedZones?: number[];
   /** Letters the player wrote to characters, by letter prompt id (Phase 4). */
   letters?: Record<string, LetterEntry>;
+  /** Rosa's lantern, the night game. */
+  lantern?: LanternSave;
+}
+
+export interface LanternSave {
+  /** All lights so far. They never go down. */
+  lights: number;
+  /** Walks that the player finished. */
+  walks: number;
+  /** Pages of the night notebook that the player opened. */
+  pagesRead: number;
 }
 
 export interface JournalEntry {

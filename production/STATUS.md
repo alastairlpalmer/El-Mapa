@@ -10,6 +10,7 @@
 | 5. Zone 2 (El Camino)       | Built and playable. Gate check not passed yet: see `gate-checks/phase-5.md`. |
 | Zone 3 (Toledo)             | Built and playable. Gate check not passed yet: see `gate-checks/zone-3.md`.  |
 | Zone 4 (Las Américas)       | Built and playable. Gate check not passed yet: see `gate-checks/zone-4.md`.  |
+| Rosa's lantern (night game) | Built and playable. See `docs/lantern.md`.                                   |
 
 Next action: the owner plays Zone 1 and Zone 2 (`gate-checks/phase-2.md`, `phase-3.md`, `phase-5.md`). Phase 4 needs a Claude API key (`docs/ai-feedback.md`).
 

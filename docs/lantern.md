@@ -1,0 +1,32 @@
+# Rosa's lantern (the night game)
+
+Free play. The owner asked for it on 23 December 2026. Code: `src/lantern/`. Content: `content/lantern/lantern.json`.
+
+## One walk
+
+| Part    | The player                                                       | Lights                                                 |
+| ------- | ---------------------------------------------------------------- | ------------------------------------------------------ |
+| 1. Find | Hears a word, moves the light, touches the thing                 | 2 at the first try, 1 later or with help               |
+| 2. Name | The wind blows the lights out. Says or types each name           | 5 at the first try, 3 at the second, 1 when it is back |
+| 3. End  | The place is bright again. New pages open in the night notebook. |                                                        |
+
+## Rules
+
+- Only words that the player met and that have a picture. Due words first, then weak words. 4 words are enough.
+- Lights never go down. No timer. An error costs nothing.
+- A wrong thing says its own name. After two wrong names the game says the answer, and the word comes back at the end.
+- Each name gives one rating to the word progress. A word that is already strong gets "hard" at most, because the player heard it some minutes before.
+- A place opens with its quest.
+
+## Add content
+
+| Field           | Use                                                                       |
+| --------------- | ------------------------------------------------------------------------- |
+| `places`        | A scene, the quest that opens it, its name                                |
+| `painted`       | Words that the background already shows. They are not hidden there.       |
+| `neverTogether` | Words with pictures that look alike. One walk has only one of each group. |
+| `secrets`       | Pages of the notebook. Each needs a source. Then run `npm run voices`.    |
+
+A thing that is an object of the scene (the map on the wall) stays in its place. Other things lie anywhere.
+
+Saved in the player settings: `lantern: { lights, walks, pagesRead }`.

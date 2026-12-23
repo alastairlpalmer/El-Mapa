@@ -55,6 +55,11 @@
   --color-scrim: rgba(27, 36, 64, 0.25); /* focus mode dim over the scene */
   --color-scrim-strong: rgba(27, 36, 64, 0.6); /* behind modal objects (letter, notebook) */
 
+  /* Rosa's lantern: the night game */
+  --color-lantern-dark: rgba(13, 18, 40, 0.94); /* outside the light */
+  --color-lantern-dusk: rgba(13, 18, 40, 0.45); /* the edge of the light */
+  --color-lantern-warm: rgba(255, 180, 94, 0.16); /* the tint inside the light */
+
   /* Objects in the interface kit (art bible 10) */
   --color-letter: #f4e9d0; /* letter paper */
   --color-ink: #2b2a4a; /* Rosa's blue-black ink */
@@ -203,6 +208,7 @@
   --size-icon: 1.35em; /* interface icons follow the text beside them */
   --size-coin: 48px; /* coin and note pictures in the wallet */
   --size-seal: 28px;
+  --size-lantern-light: clamp(84px, 17vmin, 150px); /* the radius of the light */
   --size-hairline-gap: 2px; /* accent bar key gap */
 
   /* ---- Z layers (art bible 8.1: the interface is the top scene layer) ---- */

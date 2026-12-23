@@ -1,11 +1,22 @@
 import { useEffect, useRef } from 'react';
-import type { QuestAction, SummaryView } from '@/engine/questRunner';
+import type { QuestAction, SummaryView, WordCardView } from '@/engine/questRunner';
+import { assetUrl } from '@/ui/asset';
 import { playSpanish } from '@/ui/audio';
 import { COPY } from '@/ui/copy';
 import { Icon } from '@/ui/icons';
 import { useAuthStore } from '@/store/authStore';
 
 const CHIPS_IN_VIEW = 6;
+
+/** The picture of the word and the word. The picture helps the memory. */
+function ChipBody({ word }: { word: WordCardView }) {
+  return (
+    <>
+      {word.image && <img className="chip__picture" src={assetUrl(word.image)} alt="" />}
+      {word.es}
+    </>
+  );
+}
 
 /** The session summary: kind proof of progress, then a clean stop (screens.md S8). */
 export function SummaryCard({
@@ -34,7 +45,7 @@ export function SummaryCard({
               <span className="summary__chips">
                 {view.newWords.slice(0, CHIPS_IN_VIEW).map((w) => (
                   <span key={w.wordId} className="chip" lang="es">
-                    {w.es}
+                    <ChipBody word={w} />
                   </span>
                 ))}
                 {view.newWords.length > CHIPS_IN_VIEW && (
@@ -51,7 +62,7 @@ export function SummaryCard({
                   lang="es"
                   onClick={() => void playSpanish(w)}
                 >
-                  {w.es}
+                  <ChipBody word={w} />
                 </button>
               ))}
             </span>
