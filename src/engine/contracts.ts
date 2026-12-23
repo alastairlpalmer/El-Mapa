@@ -3,6 +3,7 @@
  * from this file. Change a contract only with the owner of the other side.
  */
 import type { TaskType, WordId } from '@/content/schema';
+import type { WritingResult } from '../../supabase/functions/_shared/writingCore';
 
 // --- Answer checker (src/services/answerChecker.ts) -------------------------
 
@@ -83,11 +84,29 @@ export interface PlayerSettings {
   resume?: { questId: string; runState: unknown } | null;
   /** Journal pages the player wrote, by page id (Phase 3). */
   journal?: Record<string, JournalEntry>;
+  /** Letters the player wrote to characters, by letter prompt id (Phase 4). */
+  letters?: Record<string, LetterEntry>;
 }
 
 export interface JournalEntry {
   text: string;
   updatedAt: string;
+  /** Writing feedback for this text (Phase 4). */
+  feedback?: SavedFeedback;
+}
+
+/** Feedback, and the exact text it is for. A changed text makes it old. */
+export interface SavedFeedback {
+  forText: string;
+  at: string;
+  result: WritingResult;
+}
+
+export interface LetterEntry {
+  text: string;
+  sentAt: string;
+  /** Feedback and the character's reply. */
+  feedback?: SavedFeedback;
 }
 
 export interface PlayerProfile {

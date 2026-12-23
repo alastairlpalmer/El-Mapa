@@ -55,9 +55,9 @@ insert into auth.users (id, email) values
 
 select rls_test.expect((select count(*) = 2 from public.profiles),
   'trigger created a profiles row for each new auth user');
-select rls_test.expect((select bool_and(relrowsecurity) and count(*) = 7 from pg_class
+select rls_test.expect((select bool_and(relrowsecurity) and count(*) = 8 from pg_class
   where relnamespace = 'public'::regnamespace and relkind = 'r'),
-  'RLS is enabled on all 7 tables');
+  'RLS is enabled on all 8 tables');
 
 -- User A writes one row in every table.
 select rls_test.act_as('authenticated', 'aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa');

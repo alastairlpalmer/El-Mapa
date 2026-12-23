@@ -21,6 +21,7 @@
   },
   "include": [
     "src",
+    "supabase/functions/_shared",
     "tests",
     "scripts",
     "vite.config.ts",

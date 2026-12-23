@@ -538,6 +538,33 @@ export function validateContent(
       }
       page.words.forEach((wordId, w) => checkWord(file, `${path}.words[${w}]`, wordId));
     });
+
+    const characterIds = new Set(data.characters.map((c) => c.id));
+    const letterIds = new Set<string>();
+    (data.letterPrompts ?? []).forEach((letter, index) => {
+      const path = `letterPrompts[${index}]`;
+      if (letterIds.has(letter.id) || journalIds.has(letter.id)) {
+        error(file, `${path}.id`, 'duplicate-id', `letter prompt "${letter.id}" is listed twice`);
+      }
+      letterIds.add(letter.id);
+      if (!seenEntries.has(letter.after)) {
+        error(
+          file,
+          `${path}.after`,
+          'unknown-quest',
+          `quest "${letter.after}" is not in this zone`,
+        );
+      }
+      if (!characterIds.has(letter.to)) {
+        error(
+          file,
+          `${path}.to`,
+          'unknown-speaker',
+          `character "${letter.to}" is not in this zone`,
+        );
+      }
+      letter.words.forEach((wordId, w) => checkWord(file, `${path}.words[${w}]`, wordId));
+    });
   }
 
   function checkQuest(

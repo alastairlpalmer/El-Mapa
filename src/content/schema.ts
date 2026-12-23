@@ -561,6 +561,12 @@ export const JournalPromptSchema = z.strictObject({
   words: z.array(WordIdSchema),
 });
 
+/** A letter the player writes to a character, who writes back (Phase 4). */
+export const LetterPromptSchema = JournalPromptSchema.extend({
+  /** Character id from the zone's "characters" list. */
+  to: SlugSchema,
+});
+
 export const ZoneFileSchema = z.strictObject({
   review: ReviewStatusSchema,
   /** `z1` */
@@ -575,6 +581,8 @@ export const ZoneFileSchema = z.strictObject({
   unlock: ZoneUnlockRuleSchema,
   /** Guided journal pages, in order. */
   journal: z.array(JournalPromptSchema).optional(),
+  /** Letters to characters. Shown only when writing feedback is on (Phase 4). */
+  letterPrompts: z.array(LetterPromptSchema).optional(),
 });
 
 // ---------------------------------------------------------------------------
@@ -719,4 +727,5 @@ export type Postcard = z.infer<typeof PostcardSchema>;
 export type GrammarPower = z.infer<typeof GrammarPowerSchema>;
 export type ToolCard = z.infer<typeof ToolCardSchema>;
 export type JournalPrompt = z.infer<typeof JournalPromptSchema>;
+export type LetterPrompt = z.infer<typeof LetterPromptSchema>;
 export type GrammarFile = z.infer<typeof GrammarFileSchema>;

@@ -11,6 +11,7 @@ import type {
   MasteryState,
   PlayerProfile,
   PlayerSettings,
+  SavedFeedback,
   QuestProgress,
   Rating,
   SessionRecord,
@@ -77,6 +78,10 @@ export interface GameState {
   saveSettings(patch: Partial<PlayerSettings>): Promise<void>;
   /** Saves one journal page. An empty text removes the page. */
   saveJournal(pageId: string, text: string): Promise<void>;
+  /** Keeps writing feedback with a journal page (Phase 4). */
+  saveJournalFeedback(pageId: string, feedback: SavedFeedback): Promise<void>;
+  /** Saves a letter to a character, with its feedback and reply when there is one. */
+  saveLetter(letterId: string, text: string, feedback?: SavedFeedback): Promise<void>;
   /** All sessions on this device, oldest first (for the stats screen). */
   loadSessions(): Promise<SessionRecord[]>;
   takeSignals(): GameSignal[];
@@ -449,9 +454,35 @@ export const useGameStore = create<GameState>((set, get) => {
       const r = runtime();
       const journal = { ...(get().profile?.settings.journal ?? {}) };
       const clean = text.trim();
+      const before = journal[pageId];
       if (clean === '') delete journal[pageId];
-      else journal[pageId] = { text: clean, updatedAt: r.deps.now().toISOString() };
+      else {
+        journal[pageId] = { text: clean, updatedAt: r.deps.now().toISOString() };
+        // Feedback stays while it is for the same text.
+        if (before?.feedback?.forText === clean) journal[pageId].feedback = before.feedback;
+      }
       await get().saveSettings({ journal });
+    },
+
+    async saveJournalFeedback(pageId, feedback) {
+      const journal = { ...(get().profile?.settings.journal ?? {}) };
+      const entry = journal[pageId];
+      if (entry === undefined || entry.text !== feedback.forText) return;
+      journal[pageId] = { ...entry, feedback };
+      await get().saveSettings({ journal });
+    },
+
+    async saveLetter(letterId, text, feedback) {
+      const r = runtime();
+      const clean = text.trim();
+      if (clean === '') return;
+      const letters = { ...(get().profile?.settings.letters ?? {}) };
+      letters[letterId] = {
+        text: clean,
+        sentAt: r.deps.now().toISOString(),
+        ...(feedback !== undefined && feedback.forText === clean ? { feedback } : {}),
+      };
+      await get().saveSettings({ letters });
     },
 
     loadSessions() {
