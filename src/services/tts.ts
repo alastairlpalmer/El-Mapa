@@ -81,27 +81,53 @@ export async function getTtsSupport(): Promise<TtsSupport> {
   return pickSpanishVoice(await loadVoices()) ? 'ready' : 'no_spanish_voice';
 }
 
-let currentAudio: HTMLAudioElement | null = null;
+/** Goes up when the sound stops or a new sound starts. An old sound then knows that it is over. */
+let turn = 0;
+/** One player for all files: a phone allows sound for a player that a tap started. */
+let player: HTMLAudioElement | null = null;
+/** Ends the file that plays now. */
+let endFile: ((played: boolean) => void) | null = null;
 
 /** Stops all Spanish audio. */
 export function stopSpeaking(): void {
+  turn += 1;
   synth()?.cancel();
-  if (currentAudio) {
-    currentAudio.pause();
-    currentAudio = null;
-  }
+  player?.pause();
+  endFile?.(false);
 }
 
-function playFile(path: string, rate: number): Promise<boolean> {
-  return new Promise((resolve) => {
-    const audio = new Audio(`${import.meta.env.BASE_URL}${path}`);
+/**
+ * Plays one voice file. The file is read in full first: the offline copy of the
+ * game cannot answer the part requests that some browsers send for audio.
+ */
+async function playFile(path: string, rate: number, mine: number): Promise<boolean> {
+  let url: string;
+  try {
+    const response = await fetch(`${import.meta.env.BASE_URL}${path}`);
+    // A server can answer a missing file with the start page.
+    if (!response.ok || response.headers.get('content-type')?.includes('text/html')) return false;
+    url = URL.createObjectURL(await response.blob());
+  } catch {
+    return false;
+  }
+  if (mine !== turn) {
+    URL.revokeObjectURL(url);
+    return false;
+  }
+  const audio = (player ??= new Audio());
+  const played = await new Promise<boolean>((resolve) => {
+    endFile = resolve;
+    audio.onended = () => resolve(true);
+    audio.onerror = () => resolve(false);
+    audio.src = url;
+    audio.defaultPlaybackRate = rate;
     audio.playbackRate = rate;
     audio.preservesPitch = true;
-    currentAudio = audio;
-    audio.addEventListener('ended', () => resolve(true), { once: true });
-    audio.addEventListener('error', () => resolve(false), { once: true });
     audio.play().catch(() => resolve(false));
   });
+  if (mine === turn) endFile = null;
+  URL.revokeObjectURL(url);
+  return played;
 }
 
 /**
@@ -112,11 +138,14 @@ function playFile(path: string, rate: number): Promise<boolean> {
 export async function speak(text: string, options: SpeakOptions = {}): Promise<boolean> {
   const rate = options.rate ?? 1;
   stopSpeaking();
-  if (options.audio && (await playFile(options.audio, rate))) return true;
+  const mine = turn;
+  if (options.audio && (await playFile(options.audio, rate, mine))) return true;
+  if (mine !== turn) return false;
 
   const engine = synth();
   if (!engine) return false;
   const voices = await loadVoices();
+  if (mine !== turn) return false;
   const voice = pickSpanishVoice(voices);
   // Some phones speak but list no voices: then ask by language only.
   if (!voice && voices.length > 0) return false;

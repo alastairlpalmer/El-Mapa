@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import type { QuestAction, QuestView } from '@/engine/questRunner';
 import { SceneHotspots, type SceneHotspotItem } from '@/scenes/SceneHotspots';
 import { useGameStore } from '@/store/gameStore';
-import { playSpanish, stopSpanish } from '@/ui/audio';
+import { playSpanish, stopSpanish, type SpanishSound } from '@/ui/audio';
 import { Dock } from '@/ui/components/Dock';
 import { LetterPaper } from '@/ui/components/LetterPaper';
 import { COPY } from '@/ui/copy';
@@ -21,13 +21,11 @@ import { TaskPanel } from '@/ui/screens/TaskPanel';
 const AUTO_PLAY_DELAY_MS = 300;
 
 /** The sound that plays by itself when a beat appears. */
-function autoSound(
-  view: QuestView,
-): { speak: string; audio?: string | null; slow: boolean } | null {
+function autoSound(view: QuestView): (SpanishSound & { slow: boolean }) | null {
   if (view.kind === 'line') return { ...view.line, slow: false };
   if (view.kind === 'letter') {
     const line = view.letter.lines[view.lineIndex];
-    return line ? { speak: line.speak, audio: view.letter.audio, slow: false } : null;
+    return line ? { speak: line.speak, speaker: view.letter.from, slow: false } : null;
   }
   if (view.kind === 'task' && view.prompt && view.phase === 'answer') {
     return { ...view.prompt, slow: view.slowFirstPlay };

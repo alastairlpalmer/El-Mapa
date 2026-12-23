@@ -20,6 +20,7 @@
     "db:reset": "supabase db reset",
     "db:types": "supabase gen types typescript --local > src/types/database.ts",
     "test:db": "vitest run -c vitest.db.config.ts",
+    "voices": "python3 scripts/voices/make.py",
     "art": "node scripts/art/bake.mjs",
     "check": "npm run typecheck && npm run lint && npm run content:check && npm run test",
     "functions:check": "cd supabase/functions && npx -y deno@2.9.10 check --config deno.json ai-feedback/index.ts"

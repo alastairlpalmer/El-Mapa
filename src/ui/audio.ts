@@ -4,11 +4,33 @@
  */
 import { speak, stopSpeaking, SLOW_RATE } from '@/services/tts';
 import { create } from 'zustand';
+import voiceFiles from '@/content/voiceFiles.json';
+import { findVoiceFile } from '@/content/voiceKey';
 import { useGameStore } from '@/store/gameStore';
 
 export interface SpanishSound {
   speak: string;
   audio?: string | null;
+  /** Character id. Each character has a voice. None = the narrator. */
+  speaker?: string;
+}
+
+/** The voice file of a sound: from the content, or made by scripts/voices. */
+function fileOf(sound: SpanishSound, text: string): string | null {
+  const name = useGameStore.getState().profile?.playerName ?? '';
+  return sound.audio ?? findVoiceFile(voiceFiles, text, sound.speaker, name);
+}
+
+/** Says the text. A full letter has a file for each line, so it plays line by line. */
+async function say(sound: SpanishSound, rate: number, isCurrent: () => boolean): Promise<boolean> {
+  const texts = sound.audio ? [sound.speak] : sound.speak.split('\n');
+  let played = false;
+  for (const text of texts) {
+    if (!isCurrent()) return false;
+    const audio = fileOf(sound, text);
+    if (await speak(text, { rate, ...(audio ? { audio } : {}) })) played = true;
+  }
+  return played;
 }
 
 /** True while a voice plays. The speaker moves their mouth. */
@@ -28,12 +50,10 @@ export function playSpanish(
   const rate = rates()[speed];
   const id = (voiceId += 1);
   useVoice.setState({ playing: true });
-  return speak(sound.speak, { rate, ...(sound.audio ? { audio: sound.audio } : {}) }).finally(
-    () => {
-      // A newer sound can be on already.
-      if (id === voiceId) useVoice.setState({ playing: false });
-    },
-  );
+  return say(sound, rate, () => id === voiceId).finally(() => {
+    // A newer sound can be on already.
+    if (id === voiceId) useVoice.setState({ playing: false });
+  });
 }
 
 export function stopSpanish(): void {

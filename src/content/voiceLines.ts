@@ -1,0 +1,72 @@
+/**
+ * Every Spanish text that the game can say, with its speaker.
+ * The voice generator makes one file for each. Browser-safe, no node imports.
+ */
+import { glossSources, wordSources } from '@/engine/dialogue';
+import { fillGap } from '@/engine/tasks';
+import type { Line, Quest, Step } from './schema';
+import { renderSpanish, type AddressForm } from './template';
+import type { ContentBundle } from './validate';
+import { voiceKey } from './voiceKey';
+
+export interface VoiceLine {
+  key: string;
+  /** Character id. '' = the narrator. */
+  speaker: string;
+  text: string;
+  /** The player only hears this line, so it must have a voice file. */
+  audioOnly: boolean;
+}
+
+const FORMS: readonly AddressForm[] = ['m', 'f'];
+
+export function collectVoiceLines(bundle: ContentBundle): VoiceLine[] {
+  const lines = new Map<string, VoiceLine>();
+
+  function add(speaker: string, es: string | undefined, audioOnly = false): void {
+    if (es === undefined) return;
+    for (const addressForm of FORMS) {
+      // The player's name is not known here: it is left out of the voice file.
+      const text = renderSpanish(es, { playerName: '', addressForm }).trim();
+      if (!/\p{L}/u.test(text)) continue;
+      const key = voiceKey(speaker, text);
+      const old = lines.get(key);
+      lines.set(key, { key, speaker, text, audioOnly: audioOnly || old?.audioOnly === true });
+    }
+  }
+  const addLine = (line: Line | undefined) =>
+    line && add(line.speaker, line.es, line.audioOnly === true);
+
+  function addStep(step: Step): void {
+    if (step.kind === 'line') addLine(step);
+    else if (step.kind === 'setting') {
+      for (const option of step.options ?? []) add('', option.examples.join(', '));
+    } else if (step.kind === 'task') {
+      addLine(step.prompt);
+      if (step.type === 'say_repeat') add('', step.say.es);
+      if ('options' in step) for (const option of step.options) add('', option.es);
+      if ('answer' in step && Array.isArray(step.answer)) {
+        for (const answer of step.answer) {
+          add('', answer);
+          if (step.type !== 'fill_gap') continue;
+          for (const addressForm of FORMS) {
+            add('', fillGap(step, answer, { playerName: '', addressForm }));
+          }
+        }
+      }
+    }
+  }
+  const addQuest = (quest: Quest) => quest.steps.forEach(addStep);
+
+  for (const zone of bundle.zones) {
+    const words = zone.words?.data.words ?? [];
+    for (const word of words) add('', word.es, true);
+    for (const source of wordSources(words)) add('', source.phrase);
+    for (const quest of zone.quests) addQuest(quest.data);
+    for (const { data: letter } of zone.letters) {
+      for (const line of letter.lines) add(letter.from, line.es);
+      for (const source of glossSources(letter.glosses)) add('', source.phrase);
+    }
+  }
+  return [...lines.values()];
+}

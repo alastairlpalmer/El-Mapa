@@ -112,6 +112,8 @@ async function reviewStep(page: Page, type: string): Promise<Step | undefined> {
  * once and keeps the last text, so that listening tasks work as on a real device.
  */
 export async function installVoice(page: Page): Promise<void> {
+  // No voice files here: the game then uses the silent voice, and the test can read the text.
+  await page.route('**/audio/voice/*.mp3', (route) => route.fulfill({ status: 404 }));
   await page.addInitScript(() => {
     const w = window as unknown as Record<string, unknown>;
     class Utterance extends EventTarget {
