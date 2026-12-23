@@ -201,7 +201,7 @@ export const COPY = {
     voiceSpeed: 'Voice speed',
     voiceNormal: 'Normal',
     voiceSlower: 'Slower',
-    voicesMadeBy: 'A computer made the Spanish voices (Supertonic 3).',
+    voicesMadeBy: 'A computer made the Spanish voices (Chatterbox, by Resemble AI).',
     learning: 'Learning',
     newWordsPerDay: 'New words a day',
     englishHints: 'English hints',

@@ -2,11 +2,12 @@
 
 Run:  npm run voices            only the new and changed lines
       npm run voices -- --all   every line again
+      npm run voices -- --check listen to every file, and list the ones that sound wrong
+      npm run voices -- --again ojo vivo   these lines again, with 25 new tries for each
 
 Guide: docs/voices.md
 """
 import argparse
-import concurrent.futures as cf
 import difflib
 import hashlib
 import json
@@ -28,12 +29,10 @@ OUT = ROOT / "assets/audio/voice"
 INDEX = ROOT / "src/content/voiceFiles.json"
 CACHE = pathlib.Path.home() / ".cache/el-mapa-voices"
 RELEASES = "https://github.com/k2-fsa/sherpa-onnx/releases/download"
-MODELS = {
-    "tts-models/sherpa-onnx-supertonic-3-tts-int8-2026-05-11": "82fa96f91c4ef8abaae3a14a3f4153facf88bed821d1f7331cec2700f432c427",
-    "asr-models/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8": "a2bc508667e1016024d4a335627c1f3d866a0b9e70a2279fed299b18e756e3d1",
-}
-WORKERS = 2
-TAKES = 4
+CHECKER = "asr-models/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8"
+CHECKER_SHA = "a2bc508667e1016024d4a335627c1f3d866a0b9e70a2279fed299b18e756e3d1"
+BATCH = 16
+TAKES = 5
 GOOD = 0.8  # how close the text that the checker hears must be to the line
 
 
@@ -46,7 +45,7 @@ def model(name):
         print("Downloading", folder.name)
         urllib.request.urlretrieve(f"{RELEASES}/{name}.tar.bz2", archive)
         digest = hashlib.sha256(archive.read_bytes()).hexdigest()
-        if digest != MODELS[name]:
+        if digest != CHECKER_SHA:
             raise SystemExit(f"{folder.name}: wrong checksum {digest}")
         with tarfile.open(archive) as tar:
             tar.extractall(CACHE, filter="data")
@@ -54,26 +53,11 @@ def model(name):
     return folder
 
 
-def make_tts():
-    d = model("tts-models/sherpa-onnx-supertonic-3-tts-int8-2026-05-11")
-    parts = sherpa_onnx.OfflineTtsSupertonicModelConfig(
-        duration_predictor=str(d / "duration_predictor.int8.onnx"),
-        text_encoder=str(d / "text_encoder.int8.onnx"),
-        vector_estimator=str(d / "vector_estimator.int8.onnx"),
-        vocoder=str(d / "vocoder.int8.onnx"),
-        tts_json=str(d / "tts.json"),
-        unicode_indexer=str(d / "unicode_indexer.bin"),
-        voice_style=str(d / "voice.bin"),
-    )
-    config = sherpa_onnx.OfflineTtsModelConfig(supertonic=parts, num_threads=2)
-    return sherpa_onnx.OfflineTts(sherpa_onnx.OfflineTtsConfig(model=config))
-
-
 def make_asr():
-    d = model("asr-models/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8")
+    d = model(CHECKER)
     return sherpa_onnx.OfflineRecognizer.from_transducer(
         *(str(d / f"{p}.int8.onnx") for p in ("encoder", "decoder", "joiner")),
-        str(d / "tokens.txt"), num_threads=2, model_type="nemo_transducer")
+        str(d / "tokens.txt"), num_threads=4, model_type="nemo_transducer")
 
 
 def spoken(text):
@@ -100,43 +84,80 @@ def tidy(samples, rate):
     return np.tanh(a / 0.95) * 0.95 if np.abs(a).max() > 0.95 else a
 
 
-def say(tts, asr, line, voice):
-    """Best of a few takes. A second program writes down what it hears."""
-    text = spoken(line["text"])
-    want, best = plain(text), None
-    for take in range(TAKES):
-        config = sherpa_onnx.GenerationConfig()
-        config.sid = voice["voice"]
-        config.speed = voice["speed"] * (1 - 0.05 * take)
-        config.num_steps = 16
-        config.extra = {"lang": "es"}
-        audio = tts.generate(text, config)
-        samples = tidy(audio.samples, audio.sample_rate)
-        stream = asr.create_stream()
-        pad = np.zeros(audio.sample_rate // 2)
-        stream.accept_waveform(audio.sample_rate, np.concatenate([pad, samples, pad]).astype(np.float32))
-        asr.decode_stream(stream)
-        heard = stream.result.text.strip()
-        score = difflib.SequenceMatcher(None, want, plain(heard)).ratio()
-        if best is None or score > best[0]:
-            best = (score, samples, audio.sample_rate, heard)
-        if score >= GOOD:
-            break
-    return best
+def hear(asr, samples, rate):
+    """A second program writes down what it hears."""
+    pad = np.zeros(rate // 2)
+    stream = asr.create_stream()
+    stream.accept_waveform(rate, np.concatenate([pad, samples, pad]).astype(np.float32))
+    asr.decode_stream(stream)
+    return stream.result.text.strip()
 
 
-def write_mp3(path, samples, rate):
+def write_mp3(path, samples, rate, speed):
     pcm = (np.clip(samples, -1, 1) * 32767).astype("<i2").tobytes()
+    part = path.with_suffix(".part")
     subprocess.run(
         ["ffmpeg", "-y", "-loglevel", "error", "-f", "s16le", "-ar", str(rate), "-ac", "1",
-         "-i", "-", "-ar", "32000", "-b:a", "48k", "-map_metadata", "-1", str(path)],
+         "-i", "-", "-af", f"atempo={speed}", "-b:a", "48k", "-map_metadata", "-1",
+         "-f", "mp3", str(part)],
         input=pcm, check=True)
+    part.rename(path)  # a stopped run leaves no half file
+
+
+def score_of(line, heard):
+    return difflib.SequenceMatcher(None, plain(spoken(line["text"])), plain(heard)).ratio()
+
+
+def read_mp3(path, rate=16000):
+    raw = subprocess.run(
+        ["ffmpeg", "-loglevel", "error", "-i", str(path), "-f", "s16le", "-ar", str(rate), "-ac", "1", "-"],
+        check=True, capture_output=True).stdout
+    return np.frombuffer(raw, "<i2") / 32768, rate
+
+
+def check_all(lines, index):
+    asr, bad = make_asr(), 0
+    for line in lines:
+        path = OUT / f"{index[line['key']]}.mp3"
+        heard = hear(asr, *read_mp3(path)) if path.exists() else "no file"
+        score = score_of(line, heard)
+        if score < GOOD:
+            bad += 1
+            print(f"  {score:.2f}  {line['speaker'] or 'narrator'}: {line['text']!r}  heard: {heard!r}  {path.name}")
+    print(f"{bad} of {len(lines)} files to check by ear")
+
+
+def make_group(tts, asr, voice, group, takes=range(TAKES)):
+    """Makes the lines of one voice. A line that sounds wrong gets a new take; the best stays."""
+    best = {}
+    for take in takes:
+        left = [row for row in group if best.get(row[1], (0,))[0] < GOOD]
+        for start in range(0, len(left), BATCH):
+            part = left[start:start + BATCH]
+            sounds = tts.say([spoken(line["text"]) for line, _ in part], voice["voice"], take)
+            for (line, name), sound in zip(part, sounds):
+                if sound is None:
+                    continue
+                file = OUT / f"{name}.mp3"
+                trial = OUT / f"{name}.trial"
+                write_mp3(trial, tidy(sound, tts.rate), tts.rate, voice["speed"])
+                heard = hear(asr, *read_mp3(trial))  # the finished file, as the player hears it
+                score = score_of(line, heard)
+                if name not in best or score > best[name][0]:
+                    best[name] = (score, heard)
+                    trial.replace(file)
+                trial.unlink(missing_ok=True)
+    return [(best.get(name, (0, "no sound")), line) for line, name in group
+            if best.get(name, (0,))[0] < GOOD]
 
 
 def main():
     args = argparse.ArgumentParser()
     args.add_argument("--all", action="store_true", help="make every file again")
+    args.add_argument("--check", action="store_true", help="only listen to the files")
+    args.add_argument("--again", nargs="+", default=[], metavar="TEXT", help="make these lines again")
     args = args.parse_args()
+    takes = range(100, 125) if args.again else range(TAKES)
     voices = json.loads((HERE / "voices.json").read_text())
     lines = json.loads(subprocess.run(
         ["npx", "tsx", "scripts/voices/lines.ts"], cwd=ROOT, check=True, capture_output=True).stdout)
@@ -149,34 +170,40 @@ def main():
         tag = hashlib.sha256(json.dumps([voices["engine"], voice]).encode()).hexdigest()[:4]
         name = f"{line['key']}-{tag}"
         index[line["key"]] = name
-        if args.all or not (OUT / f"{name}.mp3").exists():
+        if args.all or line["text"] in args.again or not (OUT / f"{name}.mp3").exists():
             todo.append((line, voice, name))
+    if args.check:
+        return check_all(lines, index)
     print(f"{len(lines)} lines, {len(todo)} to make")
 
     weak = []
     if todo:
-        for name in MODELS:
-            model(name)
+        from chatterbox_engine import Chatterbox
 
-        def work(part):
-            tts, asr = make_tts(), make_asr()
-            for line, voice, name in part:
-                score, samples, rate, heard = say(tts, asr, line, voice)
-                write_mp3(OUT / f"{name}.mp3", samples, rate)
-                if score < GOOD:
-                    weak.append((score, line["speaker"] or "narrator", line["text"], heard))
+        tts, asr = Chatterbox(), make_asr()
+        groups = {}
+        for line, voice, name in sorted(todo, key=lambda row: len(row[0]["text"])):
+            groups.setdefault(json.dumps(voice), []).append((line, name))
+        # Groups of similar length: one batch is as slow as its longest line.
+        jobs = [(json.loads(key), rows[i:i + 4 * BATCH])
+                for key, rows in groups.items() for i in range(0, len(rows), 4 * BATCH)]
+        done = 0
+        for voice, rows in jobs:
+            for (score, heard), line in make_group(tts, asr, voice, rows, takes):
+                weak.append((score, line["speaker"] or "narrator", line["text"], heard))
+                print(f"  {score:.2f}  {weak[-1][1]}: {line['text']!r}  heard: {heard!r}", flush=True)
+            done += len(rows)
+            print(f"{done} of {len(todo)}", flush=True)
 
-        with cf.ThreadPoolExecutor(WORKERS) as pool:
-            list(pool.map(work, [todo[i::WORKERS] for i in range(WORKERS)]))
-
+    lost = [n for n in index.values() if not (OUT / f"{n}.mp3").exists()]
+    if lost:
+        raise SystemExit(f"{len(lost)} lines have no sound. Run the command again.")
     keep = {f"{name}.mp3" for name in index.values()}
     for old in OUT.glob("*.mp3"):
         if old.name not in keep:
             old.unlink()
     INDEX.write_text(json.dumps(dict(sorted(index.items())), indent=2) + "\n")
-    print(f"Done. {len(weak)} files to check by ear:")
-    for score, who, text, heard in sorted(weak):
-        print(f"  {score:.2f}  {who}: {text!r}  heard: {heard!r}")
+    print(f"Done. {len(weak)} files to check by ear (see the lines above).")
 
 
 if __name__ == "__main__":
