@@ -41,12 +41,17 @@ export function TeachCards({
 
   return (
     <>
-      <div className="task__cards">
+      <div className="task__cards task__cards--teach">
         {words.map((word) => (
           <WordCard key={word.wordId} word={word} compact />
         ))}
       </div>
-      <button ref={doneRef} type="button" className="button dock__primary" onClick={onDone}>
+      <button
+        ref={doneRef}
+        type="button"
+        className="button dock__primary teach__ready"
+        onClick={onDone}
+      >
         {COPY.dock.wordsReady}
       </button>
     </>
