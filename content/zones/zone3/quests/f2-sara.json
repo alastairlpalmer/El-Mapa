@@ -1,0 +1,313 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.f2-sara",
+  "zone": 3,
+  "title": {
+    "es": "Las historias de Sara",
+    "en": "Sara’s stories"
+  },
+  "place": "juderia",
+  "minutes": 10,
+  "requires": ["z3.boss-manuscrito"],
+  "newWords": ["z3.el-patio", "z3.el-pozo", "z3.contaba", "z3.la-vecina", "z3.cantaba"],
+  "passAccuracy": 0.7,
+  "rewards": [],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z3.f2.s1",
+      "en": "The manuscript is safe. In the evening, Sara invites you to her house in the Jewish quarter. She wants to tell you about old Toledo."
+    },
+    {
+      "kind": "line",
+      "id": "z3.f2.s2",
+      "speaker": "sara",
+      "es": "Siéntate, por favor. Mira el patio.",
+      "en": "Sit down, please. Look at the courtyard.",
+      "introduces": ["z3.el-patio"],
+      "words": ["z2.sientate", "z1.mira"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.f2.s3",
+      "speaker": "sara",
+      "es": "De niña, jugaba en este patio. Había un pozo.",
+      "en": "As a child, I used to play in this courtyard. There was a well.",
+      "introduces": ["z3.el-pozo"],
+      "words": ["z3.de-nino", "z3.jugaba", "z3.habia"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.f2.s3.1",
+      "type": "read_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "sara",
+        "es": "De niña, jugaba en este patio. Había un pozo.",
+        "en": "As a child, I used to play in this courtyard. There was a well."
+      },
+      "question": {
+        "en": "What was in the courtyard?"
+      },
+      "options": [
+        {
+          "en": "A well",
+          "correct": true
+        },
+        {
+          "en": "A mill",
+          "correct": false
+        },
+        {
+          "en": "A market stall",
+          "correct": false
+        }
+      ],
+      "instruction": "Read. Then choose.",
+      "instructionEs": "Lee. Después, elige.",
+      "words": ["z3.el-pozo", "z3.el-patio", "z3.habia"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.f2.s4",
+      "speaker": "sara",
+      "es": "Mi abuela me contaba historias cada noche.",
+      "en": "My grandmother used to tell me stories every night.",
+      "introduces": ["z3.contaba"],
+      "words": ["z1.la-abuela"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.f2.s4.1",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "sara",
+        "es": "Me contaba historias.",
+        "en": "She used to tell me stories.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "She used to tell me stories",
+          "correct": true
+        },
+        {
+          "en": "She tells me stories",
+          "correct": false
+        },
+        {
+          "en": "She will tell me stories",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.contaba"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.f2.s5",
+      "speaker": "sara",
+      "es": "Y la vecina cantaba en el patio.",
+      "en": "And the neighbour used to sing in the courtyard.",
+      "introduces": ["z3.la-vecina", "z3.cantaba"],
+      "words": ["z3.el-patio"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.f2.s5.1",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "sara",
+        "es": "¿Qué hacía la vecina?",
+        "en": "What did the neighbour use to do?"
+      },
+      "text": "La vecina ___ en el patio.",
+      "en": "The neighbour used to sing in the courtyard.",
+      "answer": ["cantaba"],
+      "instruction": "Say the neighbour used to sing in the courtyard.",
+      "instructionEs": "Di qué hacía la vecina.",
+      "words": ["z3.la-vecina", "z3.cantaba", "z3.el-patio"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.f2.s5.2",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "sara",
+        "es": "¿Y tu abuela?",
+        "en": "And your grandmother?"
+      },
+      "text": "Mi abuela también ___ historias.",
+      "en": "My grandmother used to tell stories too.",
+      "answer": ["contaba"],
+      "instruction": "Say your grandmother used to tell stories too.",
+      "instructionEs": "Di qué hacía tu abuela.",
+      "words": ["z3.contaba", "z1.la-abuela"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.f2.s5.3",
+      "type": "dialogue_choice",
+      "check": true,
+      "prompt": {
+        "speaker": "sara",
+        "es": "Antes, Toledo era diferente.",
+        "en": "Before, Toledo was different."
+      },
+      "options": [
+        {
+          "es": "¿Cómo era Toledo antes?",
+          "en": "What was Toledo like before?",
+          "correct": true
+        },
+        {
+          "es": "¿Cómo será Toledo mañana?",
+          "en": "What will Toledo be like tomorrow?",
+          "correct": false
+        },
+        {
+          "es": "¿Dónde está el pozo?",
+          "en": "Where is the well?",
+          "correct": false
+        }
+      ],
+      "instruction": "Ask Sara what Toledo used to be like.",
+      "instructionEs": "Pregunta a Sara cómo era Toledo.",
+      "words": ["z3.era", "z3.antes"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.f2.s6",
+      "speaker": "sara",
+      "es": "Era más tranquila. Siempre iba al pozo por agua.",
+      "en": "It was calmer. I always used to go to the well for water.",
+      "words": ["z3.era", "z3.siempre", "z3.iba", "z3.el-pozo"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.f2.s6.1",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "sara",
+        "es": "¿Adónde iba usted?",
+        "en": "Where did you use to go?"
+      },
+      "tiles": ["Sara", "siempre", "iba", "al", "pozo.", "irá", "patio"],
+      "answer": ["Sara siempre iba al pozo."],
+      "en": "Sara always used to go to the well.",
+      "instruction": "Say Sara always used to go to the well. Tap the words in order.",
+      "instructionEs": "Di adónde iba Sara. Toca las palabras en orden.",
+      "words": ["z3.siempre", "z3.iba", "z3.el-pozo"]
+    },
+    {
+      "kind": "narration",
+      "id": "z3.f2.s7",
+      "en": "Now Sara wants to hear about you."
+    },
+    {
+      "kind": "line",
+      "id": "z3.f2.s8",
+      "speaker": "sara",
+      "es": "Y tú, de niño, ¿qué hacías?",
+      "en": "And you, as a child, what did you use to do?",
+      "words": ["z3.de-nino"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.f2.s8.1",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "sara",
+        "es": "¿Cantabas?",
+        "en": "Did you use to sing?"
+      },
+      "text": "Sí, de niño ___ mucho.",
+      "en": "Yes, as a child I used to sing a lot.",
+      "answer": ["cantaba"],
+      "instruction": "Say yes, as a child you used to sing a lot.",
+      "instructionEs": "Di que de niño cantabas mucho.",
+      "words": ["z3.cantaba", "z3.de-nino"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.f2.s8.2",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "sara",
+        "es": "¿Y quién te contaba historias?",
+        "en": "And who used to tell you stories?"
+      },
+      "tiles": ["Mi", "madre", "me", "contaba", "historias.", "cantaba", "patio"],
+      "answer": ["Mi madre me contaba historias."],
+      "en": "My mother used to tell me stories.",
+      "instruction": "Say your mother used to tell you stories. Tap the words in order.",
+      "instructionEs": "Di quién te contaba historias. Toca las palabras en orden.",
+      "words": ["z3.contaba", "z1.la-madre"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.f2.s8.3",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "sara",
+        "es": "Canta conmigo.",
+        "en": "Sing with me."
+      },
+      "say": {
+        "es": "La vecina cantaba cada día.",
+        "en": "The neighbour used to sing every day."
+      },
+      "answer": ["La vecina cantaba cada día."],
+      "instruction": "Say that the neighbour used to sing every day.",
+      "instructionEs": "Di qué hacía la vecina cada día.",
+      "words": ["z3.la-vecina", "z3.cantaba", "z3.cada-dia"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.f2.s8.4",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "sara",
+        "es": "Mi abuela contaba historias.",
+        "en": "My grandmother used to tell stories.",
+        "audioOnly": true
+      },
+      "answer": ["Mi abuela contaba historias."],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z3.contaba"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.f2.s9",
+      "speaker": "sara",
+      "es": "Gracias por escuchar. Vuelve cuando quieras.",
+      "en": "Thank you for listening. Come back when you like.",
+      "words": ["z3.cuando"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.f2.s9.1",
+      "type": "match_pairs",
+      "matchWith": "en",
+      "pairs": ["z3.el-patio", "z3.el-pozo", "z3.la-vecina", "z3.contaba", "z3.cantaba"],
+      "instruction": "Match each word to its meaning.",
+      "instructionEs": "Une cada palabra con su significado.",
+      "words": []
+    },
+    {
+      "kind": "summary",
+      "id": "z3.f2.s10",
+      "en": "Sara’s old Toledo lives on in her stories. {newWordCount} new words."
+    }
+  ]
+}
