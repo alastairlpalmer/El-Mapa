@@ -117,3 +117,32 @@ function buildZoneOne() {
     toolCards: content.bundle.grammar?.data.toolCards ?? [],
   };
 }
+
+let bookCache: ReturnType<typeof buildBook> | null = null;
+
+/**
+ * Content of every zone for the book screens (Phase 5): zone files in order,
+ * all words, all postcards and the tool cards. Read once.
+ */
+export function bookContent() {
+  bookCache ??= buildBook();
+  return bookCache;
+}
+
+function buildBook() {
+  const content = getContent();
+  const bundles = [...content.bundle.zones].sort((a, b) => a.dirZone - b.dirZone);
+  const words = bundles.flatMap((z) => z.words?.data.words ?? []);
+  return {
+    zones: bundles.flatMap((z) => (z.zone ? [z.zone.data] : [])),
+    coreWordIds: new Map(
+      bundles.map((z) => [
+        z.dirZone,
+        (z.words?.data.words ?? []).filter((w) => w.core).map((w) => w.id),
+      ]),
+    ),
+    words: new Map(words.map((w) => [w.id, w])),
+    postcards: bundles.flatMap((z) => z.postcards.map((p) => p.data)),
+    toolCards: content.bundle.grammar?.data.toolCards ?? [],
+  };
+}

@@ -25,15 +25,24 @@ interface Step {
   pairs?: string[];
 }
 
-const root = new URL('../../content/zones/zone1/', import.meta.url);
-const read = <T>(file: string): T => JSON.parse(readFileSync(new URL(file, root), 'utf8')) as T;
+const zonesRoot = new URL('../../content/zones/', import.meta.url);
+const read = <T>(file: string): T =>
+  JSON.parse(readFileSync(new URL(file, zonesRoot), 'utf8')) as T;
 const steps = new Map<string, Step>();
-for (const file of readdirSync(new URL('quests/', root))) {
-  for (const step of read<{ steps: Step[] }>(`quests/${file}`).steps) steps.set(step.id, step);
+const words: { id: string; es: string; en: string; image?: string; core?: boolean }[] = [];
+for (const zone of readdirSync(zonesRoot)) {
+  for (const file of readdirSync(new URL(`${zone}/quests/`, zonesRoot))) {
+    for (const step of read<{ steps: Step[] }>(`${zone}/quests/${file}`).steps) {
+      steps.set(step.id, step);
+    }
+  }
+  words.push(...read<{ words: typeof words }>(`${zone}/words.json`).words);
 }
-const words = read<{ words: { id: string; es: string; en: string; image?: string }[] }>(
-  'words.json',
-).words;
+
+/** Word ids of one zone's core words (for test saves). */
+export function coreWordIds(zone: number): string[] {
+  return words.filter((w) => w.id.startsWith(`z${zone}.`) && w.core !== false).map((w) => w.id);
+}
 
 export const START = '/?renderer=canvas';
 const NAME = 'Alex';

@@ -1,0 +1,13 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.postcard-meseta",
+  "zone": 2,
+  "title": {
+    "es": "La meseta",
+    "en": "The meseta"
+  },
+  "fact": {
+    "en": "The meseta is the high, flat plateau in the middle of Spain. On the Camino, between Burgos and León, pilgrims walk for days through wheat fields, with very few trees and a huge sky."
+  },
+  "sources": ["https://en.wikipedia.org/wiki/Meseta_Central"]
+}

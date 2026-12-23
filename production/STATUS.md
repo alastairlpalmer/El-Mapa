@@ -7,8 +7,8 @@
 | 2. Home base and Quests 1–2 | Built and playable. Gate check not passed yet: see `gate-checks/phase-2.md`. |
 | 3. Full Zone 1              | Built and playable. Gate check not passed yet: see `gate-checks/phase-3.md`. |
 | 4. AI writing feedback      | Built, hidden until a Claude API key exists: see `gate-checks/phase-4.md`.   |
-| 5                           | Not started                                                                  |
+| 5. Zone 2 (El Camino)       | Built and playable. Gate check not passed yet: see `gate-checks/phase-5.md`. |
 
-Next action: the owner plays Zone 1 (`gate-checks/phase-2.md`, `gate-checks/phase-3.md`). Phase 4 needs a Claude API key (`docs/ai-feedback.md`).
+Next action: the owner plays Zone 1 and Zone 2 (`gate-checks/phase-2.md`, `phase-3.md`, `phase-5.md`). Phase 4 needs a Claude API key (`docs/ai-feedback.md`).
 
 Note: the Phase 0 profile form is now in Settings, under "Account".

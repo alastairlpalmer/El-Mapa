@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 170" width="230" height="170">
+  <!-- Placeholder. Txuri, a small white dog. Basic shapes, no text. -->
+  <ellipse cx="110" cy="90" rx="80" ry="40" fill="#f4f1ea"/>
+  <circle cx="190" cy="60" r="32" fill="#f4f1ea"/>
+  <rect x="50" y="110" width="16" height="50" fill="#f4f1ea"/>
+  <rect x="150" y="110" width="16" height="50" fill="#f4f1ea"/>
+  <circle cx="200" cy="55" r="5" fill="#2b1d12"/>
+</svg>

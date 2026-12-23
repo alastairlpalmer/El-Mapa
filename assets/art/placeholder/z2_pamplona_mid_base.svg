@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-320 -180 2560 1440" width="2560" height="1440">
+  <!-- Placeholder. Pamplona: old streets, a stone bridge over a river, yellow arrows on the walls. -->
+  <rect x="-320" y="-180" width="2560" height="1440" fill="#a9cbe0"/>
+  <rect x="-320" y="160" width="900" height="560" fill="#e8dcc8"/>
+  <rect x="1300" y="160" width="940" height="560" fill="#d9c7a8"/>
+  <path d="M360 300l60 40-60 40v-25h-70v-30h70z" fill="#f2c200"/>
+  <path d="M520 700Q960 420 1400 700Z" fill="#a08c70"/>
+  <rect x="-320" y="700" width="2560" height="560" fill="#6a8fb0"/>
+  <rect x="560" y="640" width="800" height="60" fill="#a08c70"/>
+</svg>

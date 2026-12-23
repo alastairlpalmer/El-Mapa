@@ -5,10 +5,11 @@ import { REVIEW_MAX_WORDS } from '@/learner/review';
 import { useAuthStore } from '@/store/authStore';
 import { useGameStore } from '@/store/gameStore';
 import { EmailLogin } from '@/ui/components/EmailLogin';
-import { questTitle } from '@/ui/contentLookup';
+import { bookContent, questTitle } from '@/ui/contentLookup';
 import { COPY } from '@/ui/copy';
 import { Icon } from '@/ui/icons';
 import { BOOK_ICONS, HomeBook, type BookTab } from '@/ui/screens/HomeBook';
+import { ZONE_COPY } from '@/ui/zoneCopy';
 
 /** The scene object of the front door. The door hotspot does the same as the button. */
 const DOOR_OBJECT = 'outside.puerta';
@@ -24,6 +25,8 @@ export function DoorScreen() {
   const startQuest = useGameStore((s) => s.startQuest);
   const startReview = useGameStore((s) => s.startReview);
   const collectibles = useGameStore((s) => s.collectibles);
+  const newZone = useGameStore((s) => s.newZone);
+  const newZoneName = bookContent().zones.find((z) => z.zone === newZone)?.name.es ?? null;
   // Recounted on every store change (a sync or a finished session).
   const due = useGameStore((s) => s.dueCount());
   const canPractise = useGameStore((s) => s.canPractise());
@@ -95,6 +98,11 @@ export function DoorScreen() {
               {!hasVoice && (
                 <p className="home__line" data-testid="no-voice">
                   {COPY.home.noVoice}
+                </p>
+              )}
+              {home && newZoneName && (
+                <p className="home__line" data-testid="new-region">
+                  {ZONE_COPY.newRegion(newZoneName)}
                 </p>
               )}
               {offerReview && (

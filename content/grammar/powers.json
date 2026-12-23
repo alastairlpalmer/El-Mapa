@@ -142,6 +142,81 @@
           "en": "to live → I live"
         }
       ]
+    },
+    {
+      "id": "imperativo",
+      "title": {
+        "en": "Commands (tú)",
+        "es": "El imperativo"
+      },
+      "power": "el-mando",
+      "zone": 2,
+      "status": "ready",
+      "summary": "To tell one friend what to do, use the “he/she” form of the present: él sigue → ¡sigue! Some short commands are irregular: ven (come), pon (put).",
+      "examples": [
+        {
+          "es": "¡Sigue la flecha!",
+          "en": "Follow the arrow!"
+        },
+        {
+          "es": "Gira a la derecha.",
+          "en": "Turn right."
+        },
+        {
+          "es": "¡Ven, Txuri!",
+          "en": "Come, Txuri!"
+        }
+      ]
+    },
+    {
+      "id": "ir-a",
+      "title": {
+        "en": "Plans: ir a + verb",
+        "es": "Ir a + infinitivo"
+      },
+      "power": "el-manana",
+      "zone": 2,
+      "status": "ready",
+      "summary": "To talk about plans, use voy a, vas a, va a, vamos a, vais a, van a + the verb as it is in the dictionary.",
+      "examples": [
+        {
+          "es": "Voy a caminar.",
+          "en": "I am going to walk."
+        },
+        {
+          "es": "¿Vas a comer?",
+          "en": "Are you going to eat?"
+        },
+        {
+          "es": "Mañana vamos a llegar.",
+          "en": "Tomorrow we are going to arrive."
+        }
+      ]
+    },
+    {
+      "id": "preterito",
+      "title": {
+        "en": "The past: what happened",
+        "es": "El pretérito"
+      },
+      "power": "el-ayer",
+      "zone": 2,
+      "status": "ready",
+      "summary": "For finished actions in the past. -ar verbs: -é, -aste, -ó (caminé, caminaste, caminó). -er and -ir verbs: -í, -iste, -ió (comí, comiste, comió). Ser and ir: fui, fuiste, fue.",
+      "examples": [
+        {
+          "es": "Ayer caminé mucho.",
+          "en": "Yesterday I walked a lot."
+        },
+        {
+          "es": "¿Cuándo llegaste?",
+          "en": "When did you arrive?"
+        },
+        {
+          "es": "Fue un viaje bonito.",
+          "en": "It was a beautiful journey."
+        }
+      ]
     }
   ]
 }

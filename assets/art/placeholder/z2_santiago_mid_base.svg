@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-320 -180 2560 1440" width="2560" height="1440">
+  <!-- Placeholder. Santiago: the Plaza del Obradoiro, the cathedral with two tall towers, sun after rain. -->
+  <rect x="-320" y="-180" width="2560" height="1440" fill="#bfe0f5"/>
+  <rect x="300" y="100" width="1300" height="600" fill="#cdb98f"/>
+  <rect x="420" y="-120" width="220" height="820" fill="#bfa97c"/>
+  <rect x="1260" y="-120" width="220" height="820" fill="#bfa97c"/>
+  <path d="M420 -120L530 -260L640 -120ZM1260 -120L1370 -260L1480 -120Z" fill="#8f7a52"/>
+  <rect x="860" y="420" width="180" height="280" rx="90" fill="#5b3a24"/>
+  <rect x="-320" y="700" width="2560" height="560" fill="#b8ad9c"/>
+</svg>
