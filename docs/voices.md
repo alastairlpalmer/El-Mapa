@@ -8,7 +8,8 @@ Every Spanish line has a sound file. The files play in every browser and offline
 2. Install the tools one time (see below).
 3. Run `npm run voices`. It makes only the new and changed lines, and removes old files.
 4. Read the list "files to check by ear". Listen to each one.
-5. Run `npm run check`. Commit `assets/audio/voice/` and `src/content/voiceFiles.json`.
+5. To listen to all files again with the speech-to-text model, run `npm run voices -- --check`.
+6. Run `npm run check`. Commit `assets/audio/voice/` and `src/content/voiceFiles.json`.
 
 One line takes about 2 to 4 seconds on 4 processors. You can stop the command and start it
 again: it keeps the finished files.
@@ -48,13 +49,14 @@ measure the "z": compare `caza` and `casa`. With a bad sample, the model says "z
 
 ## How it works
 
-| Part                          | Job                                                         |
-| ----------------------------- | ----------------------------------------------------------- |
-| `src/content/voiceLines.ts`   | Lists every line and its speaker                            |
-| `scripts/voices/make.py`      | Makes the MP3 files. A speech-to-text model checks each one |
-| `src/content/voiceFiles.json` | The list of files. The tool writes it. Do not edit it       |
-| `src/content/voiceKey.ts`     | Finds the file: voice of the character, then narrator       |
-| `src/services/tts.ts`         | Plays the file. The browser voice is the fallback           |
+| Part                                  | Job                                                         |
+| ------------------------------------- | ----------------------------------------------------------- |
+| `src/content/voiceLines.ts`           | Lists every line and its speaker                            |
+| `scripts/voices/make.py`              | Makes the MP3 files. A speech-to-text model checks each one |
+| `scripts/voices/chatterbox_engine.py` | Runs the voice model for many lines at a time               |
+| `src/content/voiceFiles.json`         | The list of files. The tool writes it. Do not edit it       |
+| `src/content/voiceKey.ts`             | Finds the file: voice of the character, then narrator       |
+| `src/services/tts.ts`                 | Plays the file. The browser voice is the fallback           |
 
 `npm run content:check` tells you how many lines have no file. A test fails if a line that the
 player only hears has no file.

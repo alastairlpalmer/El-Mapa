@@ -3,6 +3,7 @@
 Run:  npm run voices            only the new and changed lines
       npm run voices -- --all   every line again
       npm run voices -- --check listen to every file, and list the ones that sound wrong
+      npm run voices -- --again ojo vivo   these lines again, with 25 new tries for each
 
 Guide: docs/voices.md
 """
@@ -126,10 +127,10 @@ def check_all(lines, index):
     print(f"{bad} of {len(lines)} files to check by ear")
 
 
-def make_group(tts, asr, voice, group):
+def make_group(tts, asr, voice, group, takes=range(TAKES)):
     """Makes the lines of one voice. A line that sounds wrong gets a new take; the best stays."""
     best = {}
-    for take in range(TAKES):
+    for take in takes:
         left = [row for row in group if best.get(row[1], (0,))[0] < GOOD]
         for start in range(0, len(left), BATCH):
             part = left[start:start + BATCH]
@@ -151,7 +152,9 @@ def main():
     args = argparse.ArgumentParser()
     args.add_argument("--all", action="store_true", help="make every file again")
     args.add_argument("--check", action="store_true", help="only listen to the files")
+    args.add_argument("--again", nargs="+", default=[], metavar="TEXT", help="make these lines again")
     args = args.parse_args()
+    takes = range(100, 125) if args.again else range(TAKES)
     voices = json.loads((HERE / "voices.json").read_text())
     lines = json.loads(subprocess.run(
         ["npx", "tsx", "scripts/voices/lines.ts"], cwd=ROOT, check=True, capture_output=True).stdout)
@@ -164,7 +167,7 @@ def main():
         tag = hashlib.sha256(json.dumps([voices["engine"], voice]).encode()).hexdigest()[:4]
         name = f"{line['key']}-{tag}"
         index[line["key"]] = name
-        if args.all or not (OUT / f"{name}.mp3").exists():
+        if args.all or line["text"] in args.again or not (OUT / f"{name}.mp3").exists():
             todo.append((line, voice, name))
     if args.check:
         return check_all(lines, index)
@@ -183,7 +186,7 @@ def main():
                 for key, rows in groups.items() for i in range(0, len(rows), 4 * BATCH)]
         done = 0
         for voice, rows in jobs:
-            for (score, heard), line in make_group(tts, asr, voice, rows):
+            for (score, heard), line in make_group(tts, asr, voice, rows, takes):
                 weak.append((score, line["speaker"] or "narrator", line["text"], heard))
                 print(f"  {score:.2f}  {weak[-1][1]}: {line['text']!r}  heard: {heard!r}", flush=True)
             done += len(rows)
