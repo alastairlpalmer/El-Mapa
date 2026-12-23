@@ -11,13 +11,13 @@ export const COPY = {
   door: {
     start: 'Start',
     continue: 'Continue',
-    keepPlaying: 'Keep playing',
+    keepPlaying: 'Play the last quest again',
     noteContinue: (quest: string, stop: number, stops: number) =>
       [`Continue: ${quest}.`, `Stop ${stop} of ${stops}.`] as const,
     noteNext: (quest: string) => ['Today', `Next: ${quest}.`] as const,
     noteAllDone: [
       'You did all there is for now.',
-      'Come back tomorrow to keep the words bright.',
+      'Come back tomorrow for the daily review.',
     ] as const,
   },
   ticket: {
@@ -46,6 +46,9 @@ export const COPY = {
     answerLabel: 'Your answer',
     stopOf: (stop: number, stops: number) => `Stop ${stop} of ${stops}`,
     meetObjects: 'Touch each object. Listen to its name.',
+    meetObject: 'Touch the object. Listen to its name.',
+    newWords: (n: number) => (n === 1 ? 'A new word. Listen.' : `${n} new words. Listen.`),
+    wordsReady: 'Ready',
     nameObjects: 'Now name them. Touch an object.',
     whatIsIt: 'What is it?',
     copyIt: 'Type it to continue.',
@@ -106,6 +109,13 @@ export const COPY = {
   home: {
     title: 'La Casa',
     review: (n: number) => `Daily review: ${n} ${n === 1 ? 'word' : 'words'}`,
+    reviewRound: (n: number, total: number) => `Daily review: ${n} of ${total} words`,
+    practise: 'Extra practice',
+    startQuest: 'Start the next quest',
+    goalDone: (n: number) =>
+      `${n} new words today: your daily goal is done. You can stop here, or play more.`,
+    noVoice:
+      'This device has no Spanish voice, so the game shows the text. For sound, add a Spanish voice in the device settings, or use Chrome or Edge.',
     reviewHelp: 'Bring the fading words back first.',
     noReview: 'No words to review now.',
     welcome: 'Welcome home.',
@@ -167,9 +177,9 @@ export const COPY = {
   summary: {
     title: 'Today in Villaluz',
     newWords: (n: number) => `${n} new ${n === 1 ? 'word' : 'words'}`,
-    reviewed: (n: number) => `${n} ${n === 1 ? 'word' : 'words'} made bright again`,
+    reviewed: (n: number) => `${n} ${n === 1 ? 'word' : 'words'} practised again`,
     onMap: 'Villaluz is on the map',
-    done: 'Done for today',
+    done: 'Back to La Casa',
     saveLocal: 'Saved on this device only.',
   },
   settings: {

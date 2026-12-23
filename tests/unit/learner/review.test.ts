@@ -1,21 +1,26 @@
 import { describe, expect, it } from 'vitest';
-import type { Word } from '@/content/schema';
-import type { QuestEvent, TaskView } from '@/engine/questRunner';
+import type { Quest, Step, Word } from '@/content/schema';
+import type { Rating, WordProgress } from '@/engine/contracts';
+import type { QuestContext, QuestEvent } from '@/engine/questRunner';
 import { createQuestRun, currentView, questReducer } from '@/engine/questRunner';
-import { createProgress, reviewProgress } from '@/learner/srs';
 import {
   buildReviewQuest,
+  CHOICES,
   isReviewQuest,
+  practiceWordIds,
   REVIEW_MAX_WORDS,
   REVIEW_QUEST_ID,
+  type ReviewInput,
   reviewSize,
+  reviewWordIds,
+  unmetWordIds,
 } from '@/learner/review';
-import type { WordProgress } from '@/engine/contracts';
+import { createProgress, reviewProgress } from '@/learner/srs';
 
 // Test data only.
 const word = (slug: string, image = true): Word => ({
   id: `z1.${slug}`,
-  es: `es-${slug}`,
+  es: `la ${slug}`,
   en: `en-${slug}`,
   partOfSpeech: 'noun',
   zone: 1,
@@ -29,109 +34,261 @@ const WORDS = new Map(
     return [w.id, w] as const;
   }),
 );
+const IDS = [...WORDS.keys()];
 
-const DAY = 86_400_000;
-const T0 = new Date('2026-12-01T10:00:00Z');
-function learned(wordId: string): WordProgress {
-  return reviewProgress(createProgress(wordId, T0), 'good', T0);
+const HOUR = 3_600_000;
+const DAY = 24 * HOUR;
+const T0 = new Date(2026, 11, 1, 20, 0); // 20:00 on the player's clock
+const LATER = new Date(T0.getTime() + 60 * DAY);
+const met = (wordId: string): WordProgress => createProgress(wordId, T0);
+/** Rated one day after the first meeting, then each time 10 days later. */
+function rated(wordId: string, ...ratings: Rating[]): WordProgress {
+  return ratings.reduce(
+    (p, rating, i) => reviewProgress(p, rating, new Date(T0.getTime() + (1 + i * 10) * DAY)),
+    met(wordId),
+  );
 }
+const strong = (wordId: string): WordProgress => rated(wordId, 'good');
 
-describe('daily review', () => {
+function tasks(quest: Quest | null) {
+  return (quest?.steps ?? []).flatMap((s) => (s.kind === 'task' ? [s] : []));
+}
+const typesOf = (quest: Quest | null, wordId: string): string[] =>
+  tasks(quest)
+    .filter((t) => t.words.includes(wordId))
+    .map((t) => t.type);
+const build = (input: Partial<ReviewInput> & Pick<ReviewInput, 'progress'>): Quest | null =>
+  buildReviewQuest({ words: WORDS, now: LATER, ...input });
+
+const finished = (steps: Step[], newWords: string[] = []): Quest => ({
+  review: 'not_reviewed',
+  id: 'z1.q9-test',
+  zone: 1,
+  title: { es: 'Prueba', en: 'Test' },
+  place: 'casa',
+  requires: [],
+  newWords,
+  steps,
+  passAccuracy: 0.7,
+  rewards: [],
+});
+
+describe('which words are due', () => {
   it('is empty when nothing is due', () => {
-    const progress = [...WORDS.keys()].map(learned);
-    expect(buildReviewQuest(progress, WORDS, T0)).toBeNull();
-    expect(reviewSize(progress, WORDS, T0)).toBe(0);
+    const progress = IDS.map(strong);
+    const now = new Date(T0.getTime() + 1.1 * DAY);
+    expect(build({ progress, now })).toBeNull();
+    expect(reviewSize(progress, WORDS, now)).toBe(0);
   });
 
-  it('holds every due word once, with a picture warm-up first', () => {
-    const progress = [...WORDS.keys()].map(learned);
-    const later = new Date(T0.getTime() + 60 * DAY);
-    const quest = buildReviewQuest(progress, WORDS, later, 3);
-    expect(quest?.id).toBe(REVIEW_QUEST_ID);
-    expect(isReviewQuest(quest?.id ?? '')).toBe(true);
-    const steps = quest?.steps ?? [];
-    expect(steps[0]).toMatchObject({ type: 'match_pairs', matchWith: 'image' });
-    const tasks = steps.filter((s) => s.kind === 'task' && s.type !== 'match_pairs');
-    const practised = tasks.flatMap((t) => (t.kind === 'task' ? t.words : []));
-    expect(practised.sort()).toEqual([...WORDS.keys()].sort());
-    expect(new Set(tasks.map((t) => (t.kind === 'task' ? t.type : '')))).toEqual(
-      new Set(['listen_type', 'fill_gap']),
-    );
-    expect(steps.at(-1)?.kind).toBe('summary');
-    expect(quest).toEqual(buildReviewQuest(progress, WORDS, later, 3));
+  it('counts by calendar day: play in the evening, review the next morning', () => {
+    const learned = [reviewProgress(met('z1.a'), 'good', T0)];
+    const sameEvening = new Date(T0.getTime() + HOUR);
+    const nextMorning = new Date(T0.getTime() + 12 * HOUR);
+    expect(reviewWordIds(learned, WORDS, sameEvening)).toEqual([]);
+    expect(reviewWordIds(learned, WORDS, nextMorning)).toEqual(['z1.a']);
   });
 
-  it('skips words that the content does not know, and keeps the limit', () => {
+  it('does not bring a word back just after midnight', () => {
+    const late = new Date(2026, 11, 1, 23, 30);
+    const learned = [reviewProgress(createProgress('z1.a', late), 'good', late)];
+    expect(reviewWordIds(learned, WORDS, new Date(late.getTime() + HOUR))).toEqual([]);
+  });
+
+  it('words that were met but not rated wait some hours', () => {
+    const progress = IDS.map(met);
+    expect(reviewSize(progress, WORDS, new Date(T0.getTime() + 60_000))).toBe(0);
+    expect(reviewSize(progress, WORDS, new Date(T0.getTime() + DAY))).toBe(WORDS.size);
+  });
+
+  it('skips unknown words, limits one round, and says how many wait', () => {
     const many = Array.from({ length: 30 }, (_, i) => word(`w${i}`, false));
     const words = new Map(many.map((w) => [w.id, w]));
-    const progress = [...many.map((w) => learned(w.id)), learned('z1.gone')];
-    const later = new Date(T0.getTime() + 60 * DAY);
-    expect(reviewSize(progress, words, later)).toBe(REVIEW_MAX_WORDS);
-    const quest = buildReviewQuest(progress, words, later);
+    const progress = [...many.map((w) => strong(w.id)), strong('z1.gone')];
+    expect(reviewSize(progress, words, LATER)).toBe(30);
+    const quest = build({ progress, words });
+    expect(tasks(quest)).toHaveLength(REVIEW_MAX_WORDS);
     expect(JSON.stringify(quest)).not.toContain('z1.gone');
-    expect(quest?.steps[0]).toMatchObject({ type: expect.stringMatching(/listen_type|fill_gap/) });
+    const end = quest?.steps.at(-1);
+    expect(end).toMatchObject({ kind: 'summary', en: expect.stringContaining('18 more words') });
+  });
+});
+
+describe('the task for each word', () => {
+  it('a weak word: first its meaning, later in the session its Spanish', () => {
+    const quest = build({ progress: IDS.map(met) });
+    for (const id of IDS) expect(typesOf(quest, id)).toEqual(['listen_choose', 'fill_gap']);
+    const order = tasks(quest).map((t) => t.words[0]);
+    for (const id of IDS) {
+      expect(order.lastIndexOf(id) - order.indexOf(id)).toBeGreaterThanOrEqual(3);
+    }
   });
 
-  it('plays in the quest runner and rates each word', () => {
-    const progress = [...WORDS.keys()].map(learned);
-    const later = new Date(T0.getTime() + 60 * DAY);
-    const quest = buildReviewQuest(progress, WORDS, later, 1);
+  it('a stronger word: one task, and the form changes with each rating', () => {
+    expect(typesOf(build({ progress: [rated('z1.a', 'good', 'good')] }), 'z1.a')).toEqual([
+      'listen_type',
+    ]);
+    const third = rated('z1.a', 'good', 'good', 'good');
+    const far = new Date(T0.getTime() + 400 * DAY);
+    expect(typesOf(build({ progress: [third], now: far }), 'z1.a')).toEqual(['fill_gap']);
+  });
+
+  it('choices: one correct, all different, with pictures only when all have one', () => {
+    for (const id of IDS) {
+      const [task] = tasks(build({ progress: [met(id)] }));
+      if (task?.type !== 'listen_choose') throw new Error('listen_choose expected');
+      expect(task.options).toHaveLength(CHOICES);
+      expect(task.options.filter((o) => o.correct).map((o) => o.en)).toEqual([WORDS.get(id)?.en]);
+      expect(new Set(task.options.map((o) => o.en)).size).toBe(CHOICES);
+      const images = task.options.filter((o) => o.image).length;
+      expect(images).toBe(WORDS.get(id)?.image ? CHOICES : 0);
+    }
+  });
+
+  it('with no Spanish voice, shows the text and never asks for a sound', () => {
+    const quest = build({
+      progress: [met('z1.a'), rated('z1.b', 'good', 'good')],
+      voice: false,
+    });
+    expect(tasks(quest).some((t) => t.type === 'listen_type')).toBe(false);
+    expect(tasks(quest).some((t) => t.prompt?.audioOnly === true)).toBe(false);
+  });
+});
+
+describe('sentences from finished quests', () => {
+  const gap = (id: string, answer: string, extra: object = {}): Step =>
+    ({
+      kind: 'task',
+      id,
+      type: 'fill_gap',
+      instruction: 'Old instruction.',
+      text: 'Hay una ___.',
+      en: 'There is one.',
+      answer: [answer],
+      words: ['z1.a', 'z1.b'],
+      check: true,
+      introduces: ['z1.b'],
+      ...extra,
+    }) as Step;
+
+  it('uses a sentence in which the player writes this word', () => {
+    const quest = build({
+      progress: [strong('z1.a')],
+      finished: [finished([gap('z1.q9.s1', 'b'), gap('z1.q9.s2', 'a')])],
+    });
+    const [task] = tasks(quest);
+    expect(task).toMatchObject({ type: 'fill_gap', answer: ['a'], words: ['z1.a'] });
+    expect(task?.instruction).toContain('There is one.');
+    expect(task?.introduces).toBeUndefined();
+    expect(task?.check).toBeUndefined();
+  });
+
+  it('leaves out a sentence whose question shows the answer', () => {
+    const step = gap('z1.q9.s1', 'a', { prompt: { speaker: 'x', es: '¿Y la a?', en: 'And?' } });
+    const quest = build({ progress: [strong('z1.a')], finished: [finished([step])] });
+    expect(tasks(quest)[0]).toMatchObject({ text: '___' });
+  });
+
+  it('uses each sentence one time in a round', () => {
+    const step = {
+      ...gap('z1.q9.s1', 'a b'),
+      type: 'build_sentence',
+      tiles: ['a', 'b'],
+    } as unknown as Step;
+    const quest = build({
+      progress: [strong('z1.a'), strong('z1.b')],
+      finished: [finished([step])],
+    });
+    expect(
+      tasks(quest)
+        .map((t) => t.type)
+        .sort(),
+    ).toEqual(['build_sentence', 'fill_gap']);
+  });
+
+  it('leaves out sentences with the player name, and quests that are not finished', () => {
+    const named = gap('z1.q9.s1', '{playerName}');
+    const quest = build({ progress: [strong('z1.a')], finished: [finished([named])] });
+    expect(tasks(quest)[0]).toMatchObject({ text: '___' });
+    expect(tasks(build({ progress: [strong('z1.a')] }))[0]).toMatchObject({ text: '___' });
+  });
+});
+
+describe('words that a content update added to a finished quest', () => {
+  const quests = [finished([], ['z1.a', 'z1.b', 'z1.gone'])];
+
+  it('finds them', () => {
+    expect(unmetWordIds(quests, [met('z1.a')], WORDS)).toEqual(['z1.b']);
+  });
+
+  it('shows the card before the first task', () => {
+    const quest = build({ progress: [met('z1.a')], finished: quests, now: T0 });
+    expect(typesOf(quest, 'z1.b')).toEqual(['listen_choose', 'fill_gap']);
+    expect(tasks(quest)[0]).toMatchObject({ introduces: ['z1.b'] });
+  });
+});
+
+describe('extra practice', () => {
+  it('takes the weakest words, also when nothing is due', () => {
+    const progress = [strong('z1.a'), met('z1.b'), rated('z1.c', 'again')];
+    expect(practiceWordIds(progress, WORDS, 2)).toEqual(['z1.b', 'z1.c']);
+    const now = new Date(T0.getTime() + HOUR);
+    expect(build({ progress, now })).toBeNull();
+    expect(tasks(build({ progress, now, mode: 'extra' })).length).toBeGreaterThan(0);
+  });
+});
+
+describe('in the quest runner', () => {
+  it('plays to the end and rates each word', () => {
+    const progress = IDS.slice(1).map((id, i) => (i % 2 ? met(id) : strong(id)));
+    const quest = build({ progress, seed: 1, finished: [finished([], ['z1.a'])] });
     if (!quest) throw new Error('quest expected');
-    const ctx = {
+    expect(quest.id).toBe(REVIEW_QUEST_ID);
+    expect(isReviewQuest(quest.id)).toBe(true);
+    expect(quest).toEqual(build({ progress, seed: 1, finished: [finished([], ['z1.a'])] }));
+
+    const ctx: QuestContext = {
       quest,
       words: WORDS,
       letters: new Map(),
-      checkAnswer: (input: string, accepted: readonly string[]) =>
+      checkAnswer: (input, accepted) =>
         accepted.includes(input)
-          ? { verdict: 'correct' as const, expected: input }
-          : { verdict: 'wrong' as const, expected: accepted[0] ?? '' },
-      knownWordIds: new Set(WORDS.keys()),
+          ? { verdict: 'correct', expected: input }
+          : { verdict: 'wrong', expected: accepted[0] ?? '' },
+      knownWordIds: new Set(IDS.slice(1)),
     };
     let { state } = createQuestRun(ctx, { playerName: 'Ana', addressForm: 'f' });
     const events: QuestEvent[] = [];
-    for (let guard = 0; guard < 50 && !state.finished; guard += 1) {
+    let cards = 0;
+    for (let guard = 0; guard < 80 && !state.finished; guard += 1) {
       const view = currentView(state, ctx);
-      let r;
-      if (view.kind === 'task' && view.phase === 'answer') {
-        const task = view as TaskView;
-        if (task.response.mode === 'pairs') {
-          for (const left of task.response.left) {
-            r = questReducer(
+      const step = view.kind === 'finished' ? undefined : quest.steps[view.stepIndex];
+      if (view.kind === 'task' && view.phase === 'meet') cards += 1;
+      const answering = view.kind === 'task' && view.phase === 'answer';
+      const r =
+        answering && step?.kind === 'task' && 'options' in step
+          ? questReducer(
               state,
-              { type: 'match', wordId: left.wordId, withWordId: left.wordId },
+              {
+                type: 'choose',
+                optionId: `o${step.options.findIndex((o) => o.correct)}`,
+              },
               ctx,
-            );
-            state = r.state;
-            events.push(...r.events);
-          }
-          continue;
-        }
-        if (task.response.mode === 'text' && task.response.gap) {
-          expect(task.response.meaning).toMatch(/^en-/);
-        }
-        const step = quest.steps[view.stepIndex];
-        const answer = step?.kind === 'task' && 'answer' in step ? (step.answer[0] ?? '') : '';
-        r = questReducer(state, { type: 'submit', text: answer }, ctx);
-      } else {
-        r = questReducer(state, { type: 'continue' }, ctx);
-      }
+            )
+          : answering && step?.kind === 'task' && 'answer' in step
+            ? questReducer(state, { type: 'submit', text: step.answer[0] ?? '' }, ctx)
+            : questReducer(state, { type: 'continue' }, ctx);
+      expect(r.ignored).toBeUndefined();
       state = r.state;
       events.push(...r.events);
     }
     expect(state.finished).toBe(true);
-    const rated = events.filter((e) => e.type === 'word_reviewed');
-    expect(new Set(rated.map((e) => (e.type === 'word_reviewed' ? e.wordId : '')))).toEqual(
-      new Set(WORDS.keys()),
-    );
-    const done = events.find((e) => e.type === 'quest_completed');
-    expect(done).toMatchObject({ newWords: [], rewards: [] });
-  });
-});
-
-describe('words met but not rated', () => {
-  it('wait some hours before they join the review', () => {
-    const met = [...WORDS.keys()].map((id) => createProgress(id, T0));
-    expect(reviewSize(met, WORDS, new Date(T0.getTime() + 60_000))).toBe(0);
-    expect(reviewSize(met, WORDS, new Date(T0.getTime() + DAY))).toBe(WORDS.size);
+    expect(cards).toBe(1);
+    const words = events.flatMap((e) => (e.type === 'word_reviewed' ? [e.wordId] : []));
+    expect(new Set(words)).toEqual(new Set(IDS));
+    expect(events.find((e) => e.type === 'quest_completed')).toMatchObject({
+      newWords: ['z1.a'],
+      rewards: [],
+    });
   });
 });

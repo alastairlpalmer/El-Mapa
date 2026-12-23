@@ -31,7 +31,14 @@ import {
 } from '@/engine/questRunner';
 import { nextQuest } from '@/engine/unlocks';
 import { masteryState, villageColourLevel } from '@/learner/mastery';
-import { buildReviewQuest, isReviewQuest, reviewSize } from '@/learner/review';
+import {
+  buildReviewQuest,
+  isReviewQuest,
+  practiceWordIds,
+  reviewSize,
+  unmetWordIds,
+} from '@/learner/review';
+import { newWordsOn } from '@/learner/stats';
 import { createProgress, recordLookup, reviewProgress } from '@/learner/srs';
 import { checkAnswer } from '@/services/answerChecker';
 
@@ -64,15 +71,25 @@ export interface GameState {
   questId: string | null;
   view: QuestView | null;
   signals: GameSignal[];
+  /** false = this device has no Spanish voice: listening tasks then show their text. */
+  hasVoice: boolean;
+  /** Words met today in finished quests (for the daily goal). */
+  newWordsToday: number;
 
+  setVoice(hasVoice: boolean): void;
   init(deps: GameDeps): Promise<void>;
   /** Reads all player data again (after sync changed the local copy). */
   reload(): Promise<void>;
   startQuest(questId?: string): Promise<void>;
-  /** Starts the daily review of the words that are due. Does nothing when none is due. */
-  startReview(): Promise<void>;
-  /** Number of words that the daily review holds now. */
+  /**
+   * Starts one round of the daily review. `extra` = free practice with the weakest words.
+   * Does nothing when there is no word to practise.
+   */
+  startReview(mode?: 'due' | 'extra'): Promise<void>;
+  /** Number of words to review today, in all rounds. */
   dueCount(): number;
+  /** true = the player met enough words for extra practice. */
+  canPractise(): boolean;
   dispatch(action: QuestAction): void;
   leaveQuest(): void;
   saveSettings(patch: Partial<PlayerSettings>): Promise<void>;
@@ -173,6 +190,7 @@ export const useGameStore = create<GameState>((set, get) => {
       accuracy: event.accuracy,
     };
     enqueue(() => r.deps.repo.putSession(session));
+    set((s) => ({ newWordsToday: s.newWordsToday + session.newWords }));
   }
 
   function completeQuest(event: Extract<QuestEvent, { type: 'quest_completed' }>): void {
@@ -275,19 +293,32 @@ export const useGameStore = create<GameState>((set, get) => {
       checkAnswer,
       zone: quest.zone,
       settings: settings
-        ? { englishHints: settings.englishHints, captions: settings.captions }
+        ? {
+            englishHints: settings.englishHints,
+            captions: get().hasVoice ? settings.captions : 'always',
+          }
         : undefined,
       knownWordIds: new Set(Object.keys(get().progress)),
     };
   }
 
+  /** The quests that the player finished. */
+  function finishedQuests(): Quest[] {
+    const r = runtime();
+    return get().questProgress.flatMap((row) => {
+      const quest = row.status === 'completed' ? r.content.quests.get(row.questId) : undefined;
+      return quest ? [quest] : [];
+    });
+  }
+
   async function load(): Promise<void> {
     const r = runtime();
-    const [profile, words, questProgress, collectibles] = await Promise.all([
+    const [profile, words, questProgress, collectibles, sessions] = await Promise.all([
       r.deps.repo.getProfile(),
       r.deps.repo.getAllWordProgress(),
       r.deps.repo.getAllQuestProgress(),
       r.deps.repo.getCollectibles(),
+      r.deps.repo.getSessions(),
     ]);
     const progress: Record<WordId, WordProgress> = {};
     for (const row of words) progress[row.wordId] = row;
@@ -298,6 +329,7 @@ export const useGameStore = create<GameState>((set, get) => {
       collectibles,
       nextQuestId: nextQuest(r.zone, questProgress)?.id ?? null,
       canResume: Boolean(profile.settings.resume),
+      newWordsToday: newWordsOn(sessions, r.deps.now()),
     });
   }
 
@@ -313,6 +345,12 @@ export const useGameStore = create<GameState>((set, get) => {
     questId: null,
     view: null,
     signals: [],
+    hasVoice: true,
+    newWordsToday: 0,
+
+    setVoice(hasVoice) {
+      set({ hasVoice });
+    },
 
     async init(deps) {
       try {
@@ -396,14 +434,17 @@ export const useGameStore = create<GameState>((set, get) => {
       set({ phase: 'quest', questId: quest.id, view: currentView(r.run, ctx) });
     },
 
-    async startReview() {
+    async startReview(mode = 'due') {
       const r = runtime();
-      const quest = buildReviewQuest(
-        Object.values(get().progress),
-        r.content.words,
-        r.deps.now(),
-        Math.floor(r.deps.random() * 2 ** 31),
-      );
+      const quest = buildReviewQuest({
+        progress: Object.values(get().progress),
+        words: r.content.words,
+        now: r.deps.now(),
+        finished: finishedQuests(),
+        voice: get().hasVoice,
+        mode,
+        seed: Math.floor(r.deps.random() * 2 ** 31),
+      });
       if (!quest) return;
       const ctx = buildContext(quest);
       r.ctx = ctx;
@@ -422,7 +463,16 @@ export const useGameStore = create<GameState>((set, get) => {
 
     dueCount() {
       if (!rt) return 0;
-      return reviewSize(Object.values(get().progress), rt.content.words, rt.deps.now());
+      const progress = Object.values(get().progress);
+      return (
+        reviewSize(progress, rt.content.words, rt.deps.now()) +
+        unmetWordIds(finishedQuests(), progress, rt.content.words).length
+      );
+    },
+
+    canPractise() {
+      if (!rt) return false;
+      return practiceWordIds(Object.values(get().progress), rt.content.words, 4).length >= 4;
     },
 
     dispatch(action) {
@@ -533,5 +583,7 @@ export function resetGameStore(): void {
     questId: null,
     view: null,
     signals: [],
+    hasVoice: true,
+    newWordsToday: 0,
   });
 }

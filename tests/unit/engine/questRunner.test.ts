@@ -825,9 +825,18 @@ describe('dialogue_choice', () => {
 });
 
 describe('listen_choose', () => {
-  it('hides the text and the English until the answer, then shows the word card', () => {
+  it('shows the word card first, then hides the text and the English until the answer', () => {
     const game = start(quest([listen({ introduces: [id('uno')] }), summary()]));
     let view = game.task();
+    expect(view.phase).toBe('meet');
+    expect(view.prompt?.es).toBeNull();
+    expect(view.newWords.map((c) => [c.wordId, c.met])).toEqual([[id('uno'), false]]);
+    expect(ofType(game.events, 'word_introduced')).toEqual([]);
+    expect(ofType(game.send({ type: 'continue' }), 'word_introduced')).toEqual([
+      { type: 'word_introduced', wordId: id('uno') },
+    ]);
+    view = game.task();
+    expect(view.phase).toBe('answer');
     expect(view.prompt).toMatchObject({
       es: null,
       en: null,
@@ -836,8 +845,6 @@ describe('listen_choose', () => {
       tokens: [],
     });
     expect(view.english.visible).toBe(false); // the English would give the answer
-    expect(view.newWords).toEqual([]);
-    expect(ofType(game.events, 'word_introduced')).toEqual([]);
     if (view.response.mode !== 'options') throw new Error('options expected');
     expect(
       view.response.options.every((o) => o.text === null && o.image !== null && o.alt !== null),
@@ -850,14 +857,28 @@ describe('listen_choose', () => {
     expect(game.task().prompt?.es).toBeNull();
 
     const events = game.send({ type: 'choose', optionId: correctOption(view, game) });
-    expect(ofType(events, 'word_introduced')).toEqual([
-      { type: 'word_introduced', wordId: id('uno') },
-    ]);
+    expect(ofType(events, 'word_introduced')).toEqual([]);
     expect(ofType(events, 'word_reviewed')).toEqual([]);
     view = game.task();
     expect(view.prompt).toMatchObject({ es: 'Uno.', textHidden: false });
     expect(view.newWords.map((c) => c.wordId)).toEqual([id('uno')]);
     expect(view.english.visible).toBe(true);
+  });
+
+  it('shows the cards after the answer when the options are only sounds (the vowels)', () => {
+    const options = ['a', 'e', 'i'].map((es) => ({ es, correct: es === 'i' }));
+    const game = start(
+      quest([listen({ options, introduces: [id('uno')] } as Partial<Task>), summary()]),
+    );
+    expect(game.task().phase).toBe('answer');
+    expect(game.task().newWords).toEqual([]);
+  });
+
+  it('shows the meaning after the answer, also for a word that is not new', () => {
+    const game = start(quest([listen(), summary()]), { knownWordIds: new Set([id('uno')]) });
+    expect(game.task().prompt?.en).toBeNull();
+    game.send({ type: 'choose', optionId: correctOption(game.task(), game) });
+    expect(game.task().prompt?.en).toBe('One.');
   });
 
   it('shows the text from the start with "always show captions" and records it', () => {

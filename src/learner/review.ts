@@ -1,146 +1,329 @@
 /**
- * The daily review session (Phase 2). It turns the words that are due into a
- * short quest that the normal quest runner plays. Pure functions.
+ * The daily review session. It turns the words that are due into a short quest
+ * that the normal quest runner plays. Pure functions. It works for every zone.
  *
- * All Spanish comes from the word data in content/. This file holds only
- * English instructions and the shape of the session.
+ * All Spanish comes from the word data and the quests in content/. This file
+ * holds only English instructions and the shape of the session.
  *
- * | Part      | Task                                     | Words                       |
- * | --------- | ---------------------------------------- | --------------------------- |
- * | Warm-up   | match_pairs (word to picture)            | up to 4 due words with art  |
- * | Main      | listen_type and fill_gap, one per word,  | every due word, up to the   |
- * |           | in turn                                  | limit                       |
- * | Summary   | "Your words are bright again."           |                             |
+ * Each word gets the task that teaches most at its strength:
  *
- * listen_type = hear the word, type it (listening and spelling).
- * fill_gap with "___" only = see the English, write the Spanish (recall).
+ * | Word            | Task                                                          |
+ * | --------------- | ------------------------------------------------------------- |
+ * | never met       | its card, then the two tasks of a weak word                   |
+ * | weak            | hear it and choose the meaning, later in the session write it |
+ * | stronger        | write it: from English, in a sentence, or from its sound      |
+ *
+ * - "Weak" = no rating yet, or a stability of less than `WEAK_BELOW_DAYS`.
+ * - The form changes with the number of ratings, so a word is not learned in one form only.
+ * - Sentences come from quests that the player finished. They hold no unknown words.
+ * - With no Spanish voice, the text shows and no task asks the player to write a sound.
+ * - A word is due on the calendar day of its date, not at the exact minute. A player who
+ *   plays at 20:00 on Monday can review at 08:00 on Tuesday.
  */
-import type { Quest, Step, Word, WordId } from '@/content/schema';
+import type { ListenChooseTask, Quest, Step, Word, WordId } from '@/content/schema';
 import type { WordProgress } from '@/engine/contracts';
 import { seededShuffle } from '@/engine/tasks';
-import { dueWords, reviewCount } from './srs';
+import { foldAccents, normalizeAnswer, stripArticle } from '@/services/answerChecker';
+import { lastSeen, reviewCount, SAME_SITTING_HOURS } from './srs';
 
 /** The id of the review quest. It is never saved as quest progress. */
 export const REVIEW_QUEST_ID = 'z1.review-daily';
-/** Most words in one review session (about 3 to 5 minutes, PLAN "Daily play"). */
+/** Most words in one round (about 3 to 5 minutes, PLAN "Daily play"). */
 export const REVIEW_MAX_WORDS = 12;
-/** The warm-up needs this many due words with a picture. */
-export const MATCH_MIN_WORDS = 3;
-export const MATCH_MAX_WORDS = 4;
+/** Most words that a review shows for the first time (PLAN: 3 new words on a screen). */
+export const REVIEW_MAX_UNMET = 3;
+/** A word below this stability first gets an easier task. */
+export const WEAK_BELOW_DAYS = 2;
+/** Options in a "choose the meaning" task. */
+export const CHOICES = 4;
 /** The character who speaks the listening tasks: the old radio in the hall. */
 export const REVIEW_SPEAKER = 'radio';
-/**
- * A word that was met but never rated (a first meeting in a quest) waits this
- * long before it joins a review. Without the wait, a quest would end with a
- * review of the words that it just showed.
- */
-export const UNRATED_WAIT_HOURS = 8;
+const REVIEW_SCENE = 'casa.hall';
 
 export const REVIEW_TEXT = {
   title: 'Daily review',
-  match: 'Match each word to its picture.',
+  choose: 'What does it mean?',
   listen: 'Listen, then type what you hear.',
-  recall: 'Write this in Spanish.',
+  recall: 'Say or write this in Spanish.',
+  gap: (en: string) => `Write the missing word: “${en}”`,
+  build: (en: string) => `Build this in Spanish: “${en}”`,
   summary: 'Your words are bright again. Come back tomorrow.',
+  summaryMore: (left: number) =>
+    `Good round. ${left} more ${left === 1 ? 'word waits' : 'words wait'}. Do one more round, or stop here.`,
+  summaryExtra: 'Good practice. The next review comes tomorrow.',
 } as const;
 
 export function isReviewQuest(questId: string): boolean {
   return questId === REVIEW_QUEST_ID;
 }
 
-/** The due words that the content knows, most overdue first. */
+type Words = ReadonlyMap<WordId, Word>;
+
+function endOfDay(now: Date): number {
+  const end = new Date(now);
+  end.setHours(23, 59, 59, 999);
+  return end.getTime();
+}
+
+function restedSince(progress: WordProgress, now: Date): boolean {
+  return now.getTime() - lastSeen(progress).getTime() >= SAME_SITTING_HOURS * 60 * 60 * 1000;
+}
+
+function byDueDate(a: WordProgress, b: WordProgress): number {
+  return (
+    new Date(a.dueAt).getTime() - new Date(b.dueAt).getTime() ||
+    (a.wordId < b.wordId ? -1 : a.wordId > b.wordId ? 1 : 0)
+  );
+}
+
+/** All words to review today that the content knows, most overdue first. */
 export function reviewWordIds(
   progress: readonly WordProgress[],
-  words: ReadonlyMap<WordId, Word>,
+  words: Words,
   now: Date,
+  limit?: number,
+): WordId[] {
+  const end = endOfDay(now);
+  const due = progress
+    .filter((p) => words.has(p.wordId))
+    .filter((p) => new Date(p.dueAt).getTime() <= end && restedSince(p, now))
+    .sort(byDueDate)
+    .map((p) => p.wordId);
+  return limit === undefined ? due : due.slice(0, limit);
+}
+
+/** The number of words to review today (all rounds). */
+export function reviewSize(progress: readonly WordProgress[], words: Words, now: Date): number {
+  return reviewWordIds(progress, words, now).length;
+}
+
+/** Extra practice: the weakest words that the player met, when no word is due. */
+export function practiceWordIds(
+  progress: readonly WordProgress[],
+  words: Words,
   limit = REVIEW_MAX_WORDS,
 ): WordId[] {
-  const waitMs = UNRATED_WAIT_HOURS * 60 * 60 * 1000;
-  return dueWords(progress, now)
+  return progress
     .filter((p) => words.has(p.wordId))
-    .filter((p) => reviewCount(p) > 0 || now.getTime() - new Date(p.updatedAt).getTime() >= waitMs)
+    .sort((a, b) => a.stability - b.stability || byDueDate(a, b))
     .slice(0, limit)
     .map((p) => p.wordId);
 }
 
-/** The number of words that a review would hold now. */
-export function reviewSize(
+/** Words of finished quests that have no progress: a content update added them later. */
+export function unmetWordIds(
+  finished: readonly Quest[],
   progress: readonly WordProgress[],
-  words: ReadonlyMap<WordId, Word>,
-  now: Date,
-): number {
-  return reviewWordIds(progress, words, now).length;
+  words: Words,
+): WordId[] {
+  const met = new Set(progress.map((p) => p.wordId));
+  const ids = finished.flatMap((quest) => quest.newWords);
+  return [...new Set(ids)].filter((id) => words.has(id) && !met.has(id));
 }
 
-/**
- * Builds the review quest, or null when no word is due.
- * `seed` changes the order; the same seed gives the same quest.
- */
-export function buildReviewQuest(
-  progress: readonly WordProgress[],
-  words: ReadonlyMap<WordId, Word>,
-  now: Date,
-  seed = 0,
-  limit = REVIEW_MAX_WORDS,
-): Quest | null {
-  const ids = reviewWordIds(progress, words, now, limit);
-  if (ids.length === 0) return null;
-  const due = seededShuffle(
-    ids.map((id) => words.get(id) as Word),
-    `review:${seed}`,
-  );
+export interface ReviewInput {
+  progress: readonly WordProgress[];
+  words: Words;
+  now: Date;
+  /** Quests that the player finished. Their sentences come back in the review. */
+  finished?: readonly Quest[];
+  /** false = this device has no Spanish voice. */
+  voice?: boolean;
+  /** `extra` = free practice with the weakest words, when nothing is due. */
+  mode?: 'due' | 'extra';
+  /** It changes the order. The same seed gives the same quest. */
+  seed?: number;
+  limit?: number;
+}
 
-  const steps: Step[] = [];
-  let n = 0;
-  const stepId = (): string => `z1.review.s${(n += 1)}`;
+const fold = (text: string): string => foldAccents(normalizeAnswer(text));
 
-  const pictured = due.filter((word) => word.image !== undefined).slice(0, MATCH_MAX_WORDS);
-  if (pictured.length >= MATCH_MIN_WORDS) {
-    steps.push({
-      kind: 'task',
-      id: stepId(),
-      type: 'match_pairs',
-      instruction: REVIEW_TEXT.match,
-      matchWith: 'image',
-      pairs: pictured.map((word) => word.id),
-      words: [],
-      scene: 'casa.hall',
-    });
-  }
+/** `part` is in `text` as whole words. */
+function holds(text: string, part: string): boolean {
+  return part !== '' && ` ${text} `.includes(` ${part} `);
+}
 
-  due.forEach((word, index) => {
-    const answers = [word.es, ...(word.alternatives ?? [])];
-    if (index % 2 === 0) {
-      steps.push({
-        kind: 'task',
-        id: stepId(),
-        type: 'listen_type',
-        instruction: REVIEW_TEXT.listen,
-        prompt: {
-          speaker: REVIEW_SPEAKER,
-          es: word.es,
-          en: word.en,
-          audioOnly: true,
-          ...(word.audio ? { audio: word.audio } : {}),
-        },
-        answer: answers,
-        words: [word.id],
-      });
-    } else {
-      steps.push({
-        kind: 'task',
-        id: stepId(),
-        type: 'fill_gap',
-        instruction: REVIEW_TEXT.recall,
-        text: '___',
-        en: word.en,
-        answer: answers,
+/** Sentence tasks of finished quests in which the player must produce this word. */
+function sentencesFor(word: Word, finished: readonly Quest[]): Step[] {
+  const es = fold(word.es);
+  const bare = stripArticle(es) ?? es;
+  const out: Step[] = [];
+  for (const quest of finished) {
+    for (const step of quest.steps) {
+      if (step.kind !== 'task' || !step.words.includes(word.id)) continue;
+      if (step.type !== 'fill_gap' && step.type !== 'build_sentence') continue;
+      const answer = step.answer[0] ?? '';
+      // A sentence with a placeholder ({playerName}) has no fixed answer.
+      if (/[{}]/.test(`${answer}${step.en}`)) continue;
+      const produced = fold(answer);
+      const target =
+        step.type === 'fill_gap'
+          ? holds(es, produced) || holds(produced, bare)
+          : holds(produced, bare);
+      // The question must not show the answer.
+      const shown = 'prompt' in step && step.prompt ? fold(step.prompt.es) : '';
+      if (!target || holds(shown, produced)) continue;
+      out.push({
+        ...step,
+        introduces: undefined,
+        check: undefined,
+        scene: undefined,
+        instruction:
+          step.type === 'fill_gap' ? REVIEW_TEXT.gap(step.en) : REVIEW_TEXT.build(step.en),
         words: [word.id],
       });
     }
-  });
+  }
+  return out;
+}
 
-  steps.push({ kind: 'summary', id: stepId(), en: REVIEW_TEXT.summary });
+/** Hear the word, choose its meaning. null when there are not enough other words. */
+function chooseMeaning(
+  word: Word,
+  input: ReviewInput,
+  key: string,
+): Omit<ListenChooseTask, 'id'> | null {
+  const met = new Set(input.progress.map((p) => p.wordId));
+  const accepted = new Set([word.es, ...(word.alternatives ?? [])].map(fold));
+  const others = seededShuffle(
+    [...input.words.values()].filter(
+      (w) =>
+        w.id !== word.id && w.en !== word.en && w.zone === word.zone && !accepted.has(fold(w.es)),
+    ),
+    key,
+  );
+  // Near words are better practice: the same kind of word, and words that the player met.
+  const near = (w: Word): number =>
+    (w.partOfSpeech === word.partOfSpeech ? 2 : 0) +
+    (w.tags.some((tag) => word.tags.includes(tag)) ? 1 : 0) +
+    (met.has(w.id) ? 4 : 0);
+  others.sort((a, b) => near(b) - near(a));
+  const pictured = others.filter((w) => w.image !== undefined);
+  const pictures = word.image !== undefined && pictured.length >= CHOICES - 1;
+  const wrong: Word[] = [];
+  for (const other of pictures ? pictured : others) {
+    if (wrong.length === CHOICES - 1) break;
+    if (!wrong.some((w) => w.en === other.en)) wrong.push(other);
+  }
+  if (wrong.length === 0) return null;
+  const option = (w: Word, correct: boolean) => ({
+    en: w.en,
+    correct,
+    ...(pictures && w.image ? { image: w.image } : {}),
+  });
+  return {
+    kind: 'task',
+    type: 'listen_choose',
+    instruction: REVIEW_TEXT.choose,
+    prompt: spoken(word, input.voice !== false),
+    options: [option(word, true), ...wrong.map((w) => option(w, false))],
+    words: [word.id],
+  };
+}
+
+function spoken(word: Word, audioOnly: boolean): ListenChooseTask['prompt'] {
+  return {
+    speaker: REVIEW_SPEAKER,
+    es: word.es,
+    en: word.en,
+    audioOnly,
+    ...(word.audio ? { audio: word.audio } : {}),
+  };
+}
+
+type Draft = Step extends infer S ? (S extends unknown ? Omit<S, 'id'> : never) : never;
+
+/** Write the word: from English, in a sentence, or from its sound, in turn. */
+function produce(
+  word: Word,
+  ratings: number,
+  input: ReviewInput,
+  key: string,
+  used: Set<string>,
+): Draft {
+  const answer = [word.es, ...(word.alternatives ?? [])];
+  const recall: Draft = {
+    kind: 'task',
+    type: 'fill_gap',
+    instruction: REVIEW_TEXT.recall,
+    text: '___',
+    en: word.en,
+    answer,
+    words: [word.id],
+  };
+  const turn = ratings % 3;
+  if (turn === 1) {
+    // One round uses each sentence one time only.
+    const sentence = seededShuffle(sentencesFor(word, input.finished ?? []), key).find(
+      (s) => !used.has(s.id),
+    );
+    if (sentence) {
+      used.add(sentence.id);
+      return sentence;
+    }
+  }
+  if (turn === 2 && input.voice !== false) {
+    return {
+      kind: 'task',
+      type: 'listen_type',
+      instruction: REVIEW_TEXT.listen,
+      prompt: spoken(word, true),
+      answer,
+      words: [word.id],
+    };
+  }
+  return recall;
+}
+
+/** Builds one round of the review, or null when there is nothing to practise. */
+export function buildReviewQuest(input: ReviewInput): Quest | null {
+  const { progress, words, now, finished = [], mode = 'due', seed = 0 } = input;
+  const limit = input.limit ?? REVIEW_MAX_WORDS;
+  const all =
+    mode === 'extra'
+      ? practiceWordIds(progress, words, limit)
+      : reviewWordIds(progress, words, now);
+  const unmet = unmetWordIds(finished, progress, words).slice(0, REVIEW_MAX_UNMET);
+  const old = all.slice(0, limit - unmet.length);
+  if (old.length + unmet.length === 0) return null;
+
+  const byId = new Map(progress.map((p) => [p.wordId, p]));
+  const order = seededShuffle([...unmet, ...old], `review:${seed}`);
+  const easy: Draft[] = [];
+  const hard: Draft[] = [];
+  const used = new Set<string>();
+  for (const id of order) {
+    const word = words.get(id) as Word;
+    const row = byId.get(id);
+    const key = `review:${seed}:${id}`;
+    const ratings = row ? reviewCount(row) : 0;
+    if (row === undefined || ratings === 0 || row.stability < WEAK_BELOW_DAYS) {
+      const choice = chooseMeaning(word, input, key);
+      if (choice) easy.push(row === undefined ? { ...choice, introduces: [id] } : choice);
+      hard.push(produce(word, choice ? 0 : ratings, input, key, used));
+    } else {
+      hard.push(produce(word, ratings, input, key, used));
+    }
+  }
+
+  // The easy tasks come first, in the same order: many tasks are between the two of one word.
+  const drafts = [...easy, ...hard];
+  const steps = drafts.map((draft, i) => ({
+    ...draft,
+    id: `z1.review.s${i + 1}`,
+    ...(i === 0 ? { scene: REVIEW_SCENE } : {}),
+  })) as Step[];
+  const left = all.length - old.length;
+  steps.push({
+    kind: 'summary',
+    id: `z1.review.s${steps.length + 1}`,
+    en:
+      mode === 'extra'
+        ? REVIEW_TEXT.summaryExtra
+        : left > 0
+          ? REVIEW_TEXT.summaryMore(left)
+          : REVIEW_TEXT.summary,
+  });
 
   return {
     review: 'not_reviewed',

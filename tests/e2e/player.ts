@@ -17,6 +17,7 @@ interface Step {
   id: string;
   kind: string;
   type?: string;
+  en?: string;
   options?: Option[];
   answer?: string[];
   tiles?: string[];
@@ -67,6 +68,67 @@ async function payExactly(page: Page, price: number): Promise<void> {
   await page.getByRole('button', { name: 'Pay' }).click();
 }
 
+/**
+ * A daily review builds its tasks in the game, so their ids are not in the content.
+ * This finds the same task by its English sentence, or the word by the text on screen
+ * (the test browser has no Spanish voice, so the game shows the text).
+ */
+async function reviewStep(page: Page, type: string): Promise<Step | undefined> {
+  if (type === 'listen_choose') {
+    const text = page.locator('.prompt__es [lang="es"]').first();
+    if (!(await text.isVisible())) {
+      await page.locator('.dock .prompt [data-audio="normal"]').click();
+      await page.waitForTimeout(50);
+    }
+    const es = (await text.isVisible())
+      ? ((await text.textContent()) ?? '').trim()
+      : await page.evaluate(() =>
+          String((window as unknown as Record<string, unknown>).lastSpoken),
+        );
+    const word = words.find((w) => w.es === es);
+    if (!word) throw new Error(`No word for "${es}"`);
+    const pictures = (await page.locator('.option__button img').count()) > 0;
+    const option = { en: word.en, correct: true, ...(pictures ? { image: word.image ?? '' } : {}) };
+    return { id: '', kind: 'task', type, options: [option] };
+  }
+  const instruction = (await page.locator('.task__instruction').textContent()) ?? '';
+  const en = /“(.*)”/.exec(instruction)?.[1];
+  return en === undefined
+    ? undefined
+    : [...steps.values()].find((s) => s.type === type && s.en === en);
+}
+
+/**
+ * The test browser has no voice. This gives it a silent Spanish voice that "speaks" at
+ * once and keeps the last text, so that listening tasks work as on a real device.
+ */
+export async function installVoice(page: Page): Promise<void> {
+  await page.addInitScript(() => {
+    const w = window as unknown as Record<string, unknown>;
+    class Utterance extends EventTarget {
+      lang = '';
+      rate = 1;
+      voice: unknown = null;
+      constructor(public text: string) {
+        super();
+      }
+    }
+    const engine = Object.assign(new EventTarget(), {
+      getVoices: () => [{ lang: 'es-ES', name: 'Test', localService: true, default: true }],
+      cancel: () => undefined,
+      speak: (u: Utterance) => {
+        w.lastSpoken = u.text;
+        queueMicrotask(() => {
+          u.dispatchEvent(new Event('start'));
+          u.dispatchEvent(new Event('end'));
+        });
+      },
+    });
+    Object.defineProperty(window, 'speechSynthesis', { value: engine });
+    Object.defineProperty(window, 'SpeechSynthesisUtterance', { value: Utterance });
+  });
+}
+
 /** Does one action. Returns false at the front door. */
 export async function beat(page: Page): Promise<boolean> {
   const any = page.locator('.door-note, .ticket, .summary, .task, .dock__primary').first();
@@ -84,7 +146,7 @@ export async function beat(page: Page): Promise<boolean> {
   if (await page.locator('.summary').isVisible()) {
     await screenshot(page, 'summary');
     counters.summaries += 1;
-    await page.getByRole('button', { name: 'Done for today' }).click();
+    await page.getByRole('button', { name: 'Back to La Casa' }).click();
     return true;
   }
   const task = page.locator('.task');
@@ -95,13 +157,19 @@ export async function beat(page: Page): Promise<boolean> {
   const stepId = (await task.getAttribute('data-step')) ?? '';
   const type = (await task.getAttribute('data-task-type')) ?? '';
   const phase = await task.getAttribute('data-phase');
-  const step = steps.get(stepId);
+  const step = steps.get(stepId) ?? (await reviewStep(page, type));
 
   if (phase === 'feedback') {
     await page.locator('.task__continue').click();
     return true;
   }
   if (phase === 'meet') {
+    const ready = page.getByRole('button', { name: 'Ready' });
+    if (await ready.isVisible()) {
+      await screenshot(page, 'new-words');
+      await ready.click();
+      return true;
+    }
     await page.locator('.object-chip:not([data-met])').first().click();
     await page.getByRole('button', { name: 'Got it' }).click();
     return true;

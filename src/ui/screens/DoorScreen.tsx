@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { HOME_AFTER, KITCHEN_ROOM } from '@/app/home';
 import { SceneHotspots } from '@/scenes/SceneHotspots';
+import { REVIEW_MAX_WORDS } from '@/learner/review';
 import { useAuthStore } from '@/store/authStore';
 import { useGameStore } from '@/store/gameStore';
 import { EmailLogin } from '@/ui/components/EmailLogin';
@@ -25,6 +26,10 @@ export function DoorScreen() {
   const collectibles = useGameStore((s) => s.collectibles);
   // Recounted on every store change (a sync or a finished session).
   const due = useGameStore((s) => s.dueCount());
+  const canPractise = useGameStore((s) => s.canPractise());
+  const hasVoice = useGameStore((s) => s.hasVoice);
+  const newWordsToday = useGameStore((s) => s.newWordsToday);
+  const goal = useGameStore((s) => s.profile?.settings.newWordsPerDay ?? Infinity);
   const buttonRef = useRef<HTMLButtonElement>(null);
   const [book, setBook] = useState<BookTab | null>(null);
   useEffect(() => buttonRef.current?.focus(), [authStatus]);
@@ -57,9 +62,12 @@ export function DoorScreen() {
   const offerReview = home && !canResume && due > 0;
   if (offerReview) {
     note = [COPY.home.welcome, COPY.home.reviewHelp];
+    if (nextQuestId) label = COPY.home.startQuest;
   } else if (home && nextQuestId && title && !canResume) {
     note = [COPY.home.nextQuest(title.es)];
   }
+
+  const goalDone = home && !offerReview && nextQuestId !== null && newWordsToday >= goal;
 
   return (
     <>
@@ -79,6 +87,16 @@ export function DoorScreen() {
                 </p>
               ))}
               {kitchenOpen && <p className="home__line">{COPY.home.kitchenOpen}</p>}
+              {goalDone && (
+                <p className="home__line" data-testid="goal-done">
+                  {COPY.home.goalDone(newWordsToday)}
+                </p>
+              )}
+              {!hasVoice && (
+                <p className="home__line" data-testid="no-voice">
+                  {COPY.home.noVoice}
+                </p>
+              )}
               {offerReview && (
                 <button
                   ref={buttonRef}
@@ -87,7 +105,9 @@ export function DoorScreen() {
                   data-testid="start-review"
                   onClick={() => void startReview()}
                 >
-                  {COPY.home.review(due)}
+                  {due > REVIEW_MAX_WORDS
+                    ? COPY.home.reviewRound(REVIEW_MAX_WORDS, due)
+                    : COPY.home.review(due)}
                 </button>
               )}
               <button
@@ -99,6 +119,16 @@ export function DoorScreen() {
               >
                 {label}
               </button>
+              {home && !offerReview && !canResume && canPractise && (
+                <button
+                  type="button"
+                  className="button button--quiet door__go"
+                  data-testid="start-practice"
+                  onClick={() => void startReview('extra')}
+                >
+                  {COPY.home.practise}
+                </button>
+              )}
               {home && (
                 <nav className="home__book" aria-label={COPY.book.open}>
                   {(['map', 'gallery', 'museum', 'journal', 'stats'] as const).map((tab) => (

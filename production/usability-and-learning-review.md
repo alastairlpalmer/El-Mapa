@@ -1,0 +1,57 @@
+# Usability and learning review (Zone 1)
+
+23 December 2026. The whole of Zone 1 was played on 1280 × 720, 412 × 839 and 375 × 667.
+
+## Learning: problems and fixes
+
+| Problem                                                                                | Fix                                                                                                 |
+| -------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| A word that was correct one minute after its card waited 3 days for its first review.  | The first review is the next day.                                                                   |
+| Half of the review was dictation. A player can write a sound and not know its meaning. | Weak word: hear it, choose the meaning, then write it. The meaning shows after each listening task. |
+| The review used single words only.                                                     | Stronger words come back in sentences from finished quests.                                         |
+| Listening tasks tested words that the player had never seen.                           | The word cards and their sound come first.                                                          |
+| No quest taught 10 of the words. They counted in the "words known" share.              | Quests 1, 4 and 5 teach them. A finished quest sends them to the next review.                       |
+| A review was due at the exact minute. Evening play gave no review the next morning.    | A word is due by calendar day, 8 hours or more after the last practice.                             |
+| No practice was possible when no word was due.                                         | "Extra practice" uses the weakest words.                                                            |
+| The review button showed 12 words at most, and then said "come back tomorrow".         | The button and the summary show how many words wait.                                                |
+| The setting "New words a day" did nothing.                                             | The home says when the daily goal is done. It does not block a quest.                               |
+| "Write this in Spanish" had no microphone.                                             | The player can say the answer.                                                                      |
+
+## Usability: problems and fixes
+
+| Problem                                                                             | Fix                                                       |
+| ----------------------------------------------------------------------------------- | --------------------------------------------------------- |
+| With no Spanish voice on the device, listening tasks had no sound, text or message. | The text shows, and the home explains why.                |
+| The first object task said "say or type the name", but the player had to touch it.  | "Touch the object. Listen to its name."                   |
+| "Done for today" was the only button after a quest.                                 | "Back to La Casa", where the next quest and practice are. |
+| Notes on word cards (for example why "el mapa" is masculine) did not show.          | They show.                                                |
+| Small phones: buttons below the edge, the gear over the close button.               | Fixed in the art work (PR 7 and after).                   |
+
+## Evidence
+
+- Spaced practice has a medium-to-large effect on second-language learning. Longer spaces do better on
+  delayed tests: [meta-analysis, Western University thesis](https://ir.lib.uwo.ca/etd/8600/).
+- Five or seven retrievals in a session gave better scores than one or three. With equal time, one
+  retrieval gave the most for each minute: [within-session retrieval study](https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/does-repeated-practice-make-perfect-the-effects-of-withinsession-repeated-retrieval-on-second-language-vocabulary-learning/F14BA8A576CD2563D14CEA46E35D842E).
+  So only weak words get two tasks.
+- Writing tasks taught more than reading tasks when each took its natural time, but less when the time
+  was equal: [Webb 2005](https://www.cambridge.org/core/product/DDF362AE7B13D1949B1CD591DA2F3414).
+- The "weak" limit (2 days) and the order of the tasks are judgement, not results from a study.
+
+## Spanish
+
+| Text                                                       | State                                                                                   |
+| ---------------------------------------------------------- | --------------------------------------------------------------------------------------- |
+| "Mi madre es pequeña" (for a short adult)                  | Changed to "Mi hermana es pequeña". "Pequeña" for an adult sounds wrong or means young. |
+| "Hay un perro debajo de los pies de un niño" (Las Meninas) | Changed to "Delante hay un perro". The person with the foot on the dog is an adult.     |
+| "Hola, querida Ana:" (Rosa's letters)                      | Not sure. "Querida Ana:" alone is more usual.                                           |
+| "La música: a las diez.", "El mercado: el sábado."         | Not sure. Correct as short signs; a native speaker must confirm.                        |
+| "el estudio" for a study at home                           | Not sure. "El despacho" is also common in Spain.                                        |
+
+All content is still `not_reviewed`.
+
+## Not fixed
+
+- Quest 2 teaches 30 words, 20 of them numbers. The plan says 15 new words a day. Move 13–20 to a later quest.
+- Many choice tasks have only 2 options, so a guess is right half of the time.
+- The voices are browser voices. They differ on each device. Recorded or generated voices cost money.

@@ -42,6 +42,7 @@ export function WordCard({ word, showEnglish = true, onDone, autoPlay, compact }
             {word.gender === 'f' ? COPY.dock.feminine : COPY.dock.masculine}
           </p>
         )}
+        {word.note && <p className="word-card__note">{word.note}</p>}
       </div>
       {onDone && (
         <button ref={doneRef} type="button" className="button word-card__done" onClick={onDone}>

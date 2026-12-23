@@ -3,6 +3,7 @@
  * Call `bootstrap()` from the app shell before the first screen.
  */
 import { getCurrentUser, onAuthChange } from '@/services/auth';
+import { getTtsSupport } from '@/services/tts';
 import { supabase } from '@/services/supabase';
 import { createSyncService } from '@/services/sync';
 import { createSupabaseRemote } from '@/services/syncRemote';
@@ -35,6 +36,8 @@ export function bootstrap(): Promise<void> {
     } else {
       auth.playLocal();
     }
+    // With no Spanish voice, the listening tasks show their text (plan: "Speech: important limits").
+    void getTtsSupport().then((support) => useGameStore.getState().setVoice(support === 'ready'));
     await useGameStore.getState().init({ repo });
     sync.start();
   })();

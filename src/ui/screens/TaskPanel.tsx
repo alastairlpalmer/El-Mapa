@@ -7,6 +7,7 @@ import { MicButton } from '@/ui/components/MicButton';
 import { checkAnswer } from '@/services/answerChecker';
 import { matchSpokenOption, matchTranscript } from '@/services/speech';
 import { CoinsAnswer, PairsAnswer, TilesAnswer } from '@/ui/screens/Phase2Answers';
+import { TeachCards } from '@/ui/screens/TeachCards';
 import { PromptRow } from '@/ui/components/PromptRow';
 import { WordCard } from '@/ui/components/WordCard';
 import { assetUrl } from '@/ui/asset';
@@ -72,8 +73,15 @@ export function TaskPanel({ view, dispatch, openCard, setOpenCard }: TaskPanelPr
   const allMet = meetCards.length > 0 && meetCards.every((c) => c.met);
 
   let instruction = view.instruction;
-  if (view.taskType === 'name_object' && view.objects.length > 1) {
-    instruction = view.phase === 'meet' ? COPY.dock.meetObjects : COPY.dock.nameObjects;
+  const teach = view.phase === 'meet' && view.taskType !== 'name_object';
+  if (teach) {
+    instruction = COPY.dock.newWords(meetCards.length);
+  } else if (view.taskType === 'name_object') {
+    if (view.phase === 'meet') {
+      instruction = view.objects.length > 1 ? COPY.dock.meetObjects : COPY.dock.meetObject;
+    } else if (view.objects.length > 1) {
+      instruction = COPY.dock.nameObjects;
+    }
   }
 
   return (
@@ -93,7 +101,8 @@ export function TaskPanel({ view, dispatch, openCard, setOpenCard }: TaskPanelPr
       )}
       {instruction && <p className="task__instruction">{instruction}</p>}
 
-      {view.phase === 'meet' && (
+      {teach && <TeachCards words={meetCards} onDone={() => dispatch({ type: 'continue' })} />}
+      {view.phase === 'meet' && !teach && (
         <MeetPhase
           cards={meetCards}
           card={card}
@@ -122,9 +131,9 @@ export function TaskPanel({ view, dispatch, openCard, setOpenCard }: TaskPanelPr
       {view.phase !== 'meet' && view.response.mode === 'text' && (
         <TextAnswer view={view} dispatch={dispatch} />
       )}
-      {view.response.mode === 'tiles' && <TilesAnswer view={view} dispatch={dispatch} />}
-      {view.response.mode === 'coins' && <CoinsAnswer view={view} dispatch={dispatch} />}
-      {view.response.mode === 'pairs' && <PairsAnswer view={view} dispatch={dispatch} />}
+      {!teach && view.response.mode === 'tiles' && <TilesAnswer view={view} dispatch={dispatch} />}
+      {!teach && view.response.mode === 'coins' && <CoinsAnswer view={view} dispatch={dispatch} />}
+      {!teach && view.response.mode === 'pairs' && <PairsAnswer view={view} dispatch={dispatch} />}
 
       {view.phase !== 'meet' && view.newWords.length > 0 && view.phase === 'feedback' && (
         <div className="task__cards">
@@ -367,6 +376,8 @@ function TextAnswer({
   }
 
   const model = response.model;
+  // The gap is the whole answer: "write this in Spanish". The player can also say it.
+  const recall = response.gap?.before === '' && response.gap.after === '';
   const hideModel = model?.hideOnInput && focused;
   const shown = done && view.feedback?.answer ? view.feedback.answer : text;
 
@@ -438,7 +449,7 @@ function TextAnswer({
       </div>
       {!done &&
         !response.typedInputForced &&
-        (view.taskType === 'say_repeat' || view.taskType === 'name_object') && (
+        (view.taskType === 'say_repeat' || view.taskType === 'name_object' || recall) && (
           <MicButton
             onHeard={(transcripts) => {
               const target = model?.speak;
