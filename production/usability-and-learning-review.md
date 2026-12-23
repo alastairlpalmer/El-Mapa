@@ -55,3 +55,29 @@ All content is still `not_reviewed`.
 - Quest 2 teaches 30 words, 20 of them numbers. The plan says 15 new words a day. Move 13–20 to a later quest.
 - Many choice tasks have only 2 options, so a guess is right half of the time.
 - The voices are browser voices. They differ on each device. Recorded or generated voices cost money.
+
+# Round 2: how the game teaches (Zones 1 to 3)
+
+23 December 2026, evening. All 386 tasks were counted, and the first quests were played on 3 screen sizes.
+
+| What was counted                                    | Zone 1    | Zone 2   | Zone 3    |
+| --------------------------------------------------- | --------- | -------- | --------- |
+| Words that no quest asks the player to write or say | 90 of 163 | 48 of 97 | 56 of 105 |
+| Tasks of the type "hear it, choose the meaning"     | 31%       | 52%      | 57%       |
+
+| Problem                                                                           | Fix                                                                                                        |
+| --------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
+| The player recognises most new words, but never produces them in the quest.       | A round of up to 6 words "from memory" before the summary. It does not change the quest result.            |
+| Verb forms and word order got no more practice after their quest.                 | Each daily review ends with up to 3 whole sentences from finished quests, one of them from the newest two. |
+| After a correct written answer, the player did not hear it.                       | The game says each answer aloud.                                                                           |
+| In "write this in Spanish", the English word was the smallest text on the screen. | It is large.                                                                                               |
+| Some English meanings fitted two words, so a right answer was marked wrong.       | "Nice to meet you" takes both answers. "Happy", "the man" and "used to play" now have different meanings.  |
+| "Load a save file" took more than 60 seconds in a test with 260 words.            | All rows are written at once: 4 seconds in the same test.                                                  |
+
+The Prologue has no round: it is the first ten minutes, and it counts every task.
+
+## For new content
+
+- "Hear it, choose the meaning" at 40% of the tasks or less.
+- Each new verb form in 3 or more sentences that the player writes, builds or says.
+- Use words of earlier quests again in tasks.
