@@ -98,6 +98,14 @@ export const PLAYER_CONTENT_SETTINGS = {
     .optional(),
   zone: z.number().int().min(1).max(6).optional(),
   lantern: z.object({ lights: count, walks: count, pagesRead: count }).optional(),
+  messages: z
+    .object({
+      stamps: count,
+      runs: count,
+      clean: z.array(z.string().max(60)).max(1000),
+      storiesRead: count,
+    })
+    .optional(),
   visitedZones: z.array(z.number().int().min(1).max(6)).max(6).optional(),
   letters: z
     .record(
