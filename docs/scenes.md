@@ -128,6 +128,17 @@ Layers and parallax (art bible 8.1): `sky` 0%, `far` 10%, `mid` 40%, `char` 60%,
 
 Zone 2 is in three files: `zone2.mjs` (places), `zone2-people.mjs` (people and Txuri), `zone2-words.mjs` (word pictures). Zone 3 has the same three files: `zone3.mjs`, `zone3-people.mjs`, `zone3-words.mjs`. `book.mjs` makes the pictures of Rosa's book from the scenes: the map, the regions, the quest places (`STOPS`), the postcards and the title. A new place also needs its id in `src/ui/bookArt.ts`. Zones 5 and 6 also have these three files. A word picture that is not a thing goes in `leaveOut` in `content/lantern/lantern.json`. Pictures that look alike go in `neverTogether`. Zone 4 has only `zone4-words.mjs`: the neutral word pictures (art bible 16.4). Its scenes and people keep the placeholder art until an adviser helps. For a new zone: add `sources/zone4.mjs`, export a list, and add it to `ART` in `sources/index.mjs`. Styles: `scene` (backgrounds), `soft` (sky, far land), `sprite` (objects), `figure` (people), `engraving` and `engraving-…` (Zone 5: ink lines with a light wash), `poster` (Zone 6: flat tones), `clean` (no brush).
 
+### App icon, share picture and first look
+
+| File                            | Use                                                | Made by             |
+| ------------------------------- | -------------------------------------------------- | ------------------- |
+| `assets/icons/icon*`, `favicon` | App icon: Spain, a road and a pin                  | `npm run art:brand` |
+| `assets/icons/share.jpg`        | The picture of a shared link (1200 × 630)          | `npm run art:brand` |
+| `assets/art/book/dusk.webp`     | The blurred street that shows before the game code | `npm run art`       |
+| `assets/art/stamps/*.webp`      | Story stamps, 4:3. No picture for the Inca story   | `npm run art`       |
+
+The share picture is the only image with text. Links show it outside the game.
+
 ## Life in a scene
 
 | Kind in `ambient`         | What it is                                                  |

@@ -11,7 +11,7 @@ test('the app starts at the front door and the engine renders', async ({ page })
   expect(errors).toEqual([]);
 });
 
-test('the settings panel opens, shows the content check, and closes with Escape', async ({
+test('the settings panel opens, shows the size of the game, and closes with Escape', async ({
   page,
 }) => {
   await page.goto('/');
@@ -20,7 +20,7 @@ test('the settings panel opens, shows the content check, and closes with Escape'
   await expect(dialog).toBeVisible();
   await expect(page.getByRole('button', { name: 'Back to the game' })).toBeFocused();
   await expect(page.getByTestId('content-status')).toContainText(
-    /Content check: OK\. \d+ words, \d+ quests?\./,
+    /\d+ words and \d+ quests in the game\./,
   );
   await page.keyboard.press('Escape');
   await expect(dialog).toBeHidden();
