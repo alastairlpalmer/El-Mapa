@@ -5,12 +5,26 @@ Every Spanish line has a sound file. The files play in every browser and offline
 ## Add a voice to new lines
 
 1. Write the Spanish line in `content/`.
-2. Install the tools one time: `pip install -r scripts/voices/requirements.txt`. You also need `ffmpeg`.
+2. Install the tools one time (see below).
 3. Run `npm run voices`. It makes only the new and changed lines, and removes old files.
 4. Read the list "files to check by ear". Listen to each one.
 5. Run `npm run check`. Commit `assets/audio/voice/` and `src/content/voiceFiles.json`.
 
-The first run downloads two free models (about 600 MB) to `~/.cache/el-mapa-voices`.
+One line takes about 2 to 4 seconds on 4 processors. You can stop the command and start it
+again: it keeps the finished files.
+
+## Install the tools
+
+You need Python 3.11, `ffmpeg`, and 8 GB of free memory.
+
+```sh
+python3.11 -m venv ~/.venvs/voices && source ~/.venvs/voices/bin/activate
+pip install -r scripts/voices/requirements.txt
+pip install --no-deps chatterbox-tts==0.1.7
+```
+
+The first run downloads the models (about 3.8 GB) to `~/.cache/el-mapa-voices`. In a cloud
+session, the network must allow `huggingface.co` and `us.aws.cdn.hf.co`.
 
 If two branches change `voiceFiles.json`, merge the content first. Then run `npm run voices` again.
 
@@ -18,14 +32,19 @@ If two branches change `voiceFiles.json`, merge the content first. Then run `npm
 
 Change `scripts/voices/voices.json`. Then run `npm run voices`.
 
-| Voice | Sound (pitch) | Castilian z |
-| ----- | ------------- | ----------- |
-| 0     | Woman, middle | Clear       |
-| 1     | Woman, high   | Clear       |
-| 5     | Man, middle   | Clear       |
-| 6     | Man, low      | Clear       |
+| Voice                           | Sound                      |
+| ------------------------------- | -------------------------- |
+| `woman`                         | Woman. Also the narrator   |
+| `woman_high`                    | Young woman or girl        |
+| `woman_low`                     | Older woman                |
+| `man`, `man_high`, `man_low`    | Man 1: middle, young, old  |
+| `man2`, `man2_high`, `man2_low` | Man 2: middle, young, deep |
 
-Do not use voices 2, 3, 4, 7, 8 and 9. They often say "z" like "s".
+`speed` is 1 for normal speech. Use 0.9 to 1.05.
+
+Each voice is a sample of 5 seconds in `scripts/voices/refs/`. The model copies its sound and
+its accent. To add a voice, use a sample from Spain, with a licence that allows it. Then
+measure the "z": compare `caza` and `casa`. With a bad sample, the model says "z" like "s".
 
 ## How it works
 
@@ -44,11 +63,13 @@ A line with the player's name plays with no name. The name is not known when the
 
 ## Licence
 
-| Item                         | Licence    | Note                                                                      |
-| ---------------------------- | ---------- | ------------------------------------------------------------------------- |
-| Supertonic 3 (voice)         | OpenRAIL-M | Free use. You must say that a computer made the voice. Settings says this |
-| Parakeet TDT 0.6b v3 (check) | CC BY 4.0  | Used only to check the files. It is not in the game                       |
-| sherpa-onnx (tool)           | Apache-2.0 | Not in the game                                                           |
+| Item                                               | Licence    | Note                                                     |
+| -------------------------------------------------- | ---------- | -------------------------------------------------------- |
+| Chatterbox Multilingual es-ES, Resemble AI (voice) | MIT        | Each file has a hidden mark that says a computer made it |
+| Sample `man2`: "dave", Nabu Casa voice datasets    | CC0        | A recording that the speaker gave for computer voices    |
+| Samples `man` and `woman`: Piper voice "sharvard"  | CC BY 3.0  | Made from the Sharvard Corpus, University of Edinburgh   |
+| Parakeet TDT 0.6b v3 (check)                       | CC BY 4.0  | Used only to check the files. It is not in the game      |
+| sherpa-onnx (tool)                                 | Apache-2.0 | Not in the game                                          |
 
 ## Limits
 

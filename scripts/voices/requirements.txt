@@ -1,3 +1,18 @@
+# Python 3.11. chatterbox-tts asks for a web demo tool that we do not need, so
+# install it with no extras: see docs/voices.md.
+torch==2.6.0
+torchaudio==2.6.0
+numpy<2
+librosa==0.11.0
+s3tokenizer
+transformers==5.2.0
+diffusers==0.29.0
+resemble-perth
+conformer==0.3.2
+safetensors==0.5.3
+omegaconf
+pyloudnorm
+einops
+setuptools==75.8.0
 sherpa-onnx==1.13.8
-numpy
 num2words
