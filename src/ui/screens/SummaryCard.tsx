@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react';
 import type { QuestAction, SummaryView, WordCardView } from '@/engine/questRunner';
+import { KeepsakeRow } from '@/player/KeepsakeRow';
 import { assetUrl } from '@/ui/asset';
 import { playSpanish } from '@/ui/audio';
 import { COPY } from '@/ui/copy';
@@ -72,6 +73,7 @@ export function SummaryCard({
           <Icon name="again" />
           {COPY.summary.reviewed(view.reviewedWordIds.length)}
         </li>
+        <KeepsakeRow />
         {onMap && (
           <li className="summary__row" data-row="map">
             <Icon name="map" />

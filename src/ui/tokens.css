@@ -71,6 +71,26 @@
   --color-coin-silver: #c9ccd1; /* centre of 1 euro, ring of 2 euro */
   --color-coin-copper: #b5673c; /* 1, 2, 5 cent coins */
 
+  /* The player's character: the colours to choose from (scripts/art/sources/player.mjs) */
+  --color-player-s1: #ebc4a6;
+  --color-player-s2: #d9a985;
+  --color-player-s3: #c48a66;
+  --color-player-s4: #a66e4c;
+  --color-player-s5: #80533a;
+  --color-player-s6: #5b3a2b;
+  --color-player-black: #241e1e;
+  --color-player-brown: #4a3226;
+  --color-player-chestnut: #7a4a2c;
+  --color-player-blond: #ddb05a;
+  --color-player-red: #a84e2a;
+  --color-player-grey: #b9b4ac;
+  --color-player-terracotta: #c4623a;
+  --color-player-mustard: #d9a03a;
+  --color-player-olive: #7a8450;
+  --color-player-sky: #6f9bc4;
+  --color-player-indigo: #3f5e9a;
+  --color-player-plum: #7d4f78;
+
   /* ---- Sepia "faded" palette (art bible 4.2). Never behind text the player must read. */
   --color-sepia-100: #f1e6d2;
   --color-sepia-200: #dccbad;
@@ -205,6 +225,8 @@
   --size-card-picture-small: 40px;
   --size-chip: 32px;
   --size-portrait: 68px; /* the face of the speaker in the panel */
+  --size-player-face: 44px; /* the player beside their own words */
+  --size-player-figure: clamp(150px, 34vh, 380px); /* the player in the character screen */
   --size-icon: 1.35em; /* interface icons follow the text beside them */
   --size-coin: 48px; /* coin and note pictures in the wallet */
   --size-seal: 28px;

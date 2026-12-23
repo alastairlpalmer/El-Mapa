@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import type { QuestAction, QuestView } from '@/engine/questRunner';
+import { CharacterScreen } from '@/player/CharacterScreen';
 import { SceneHotspots, type SceneHotspotItem } from '@/scenes/SceneHotspots';
 import { useGameStore } from '@/store/gameStore';
 import { playSpanish, stopSpanish, type SpanishSound } from '@/ui/audio';
@@ -106,6 +107,16 @@ export function QuestScreen() {
   const dispatch = useGameStore((s) => s.dispatch);
   const [openCard, setOpenCard] = useState<string | null>(null);
 
+  // A new player makes their character after the questions on the ticket.
+  const hasCharacter = useGameStore((s) => s.profile?.settings.character !== undefined);
+  const [making, setMaking] = useState(false);
+  const kind = view?.kind ?? null;
+  const [lastKind, setLastKind] = useState(kind);
+  if (kind !== lastKind) {
+    setLastKind(kind);
+    if (lastKind === 'setting' && !hasCharacter) setMaking(true);
+  }
+
   const key = view ? beatKey(view) : '';
   const [lastKey, setLastKey] = useState(key);
   if (key !== lastKey) {
@@ -116,7 +127,7 @@ export function QuestScreen() {
   // Each new line plays one time by itself.
   useEffect(() => {
     const current = useGameStore.getState().view;
-    if (!current) return;
+    if (!current || making) return;
     const sound = autoSound(current);
     if (!sound) return;
     const timer = setTimeout(
@@ -127,8 +138,9 @@ export function QuestScreen() {
       clearTimeout(timer);
       stopSpanish();
     };
-  }, [key]);
+  }, [key, making]);
 
+  if (making) return <CharacterScreen first onClose={() => setMaking(false)} />;
   if (!view || view.kind === 'finished') return null;
 
   const { items, select } = hotspotsFor(view, openCard);

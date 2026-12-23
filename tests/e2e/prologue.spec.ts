@@ -41,7 +41,9 @@ function escape(text: string): string {
 
 /** Does one action on the screen. Returns false at the front door. */
 async function playOneBeat(page: Page, name: string): Promise<boolean> {
-  const any = page.locator('.door-note, .ticket, .summary, .task, .dock__primary').first();
+  const any = page
+    .locator('.door-note, .ticket, .character, .summary, .task, .dock__primary')
+    .first();
   await any.waitFor();
   if (await page.locator('.door-note').isVisible()) return false;
 
@@ -52,6 +54,10 @@ async function playOneBeat(page: Page, name: string): Promise<boolean> {
   }
   if (await page.locator('.ticket__choice-button').first().isVisible()) {
     await page.locator('.ticket__choice-button[data-value="f"]').click();
+    return true;
+  }
+  if (await page.locator('.character').isVisible()) {
+    await page.getByRole('button', { name: 'Go to Villaluz' }).click();
     return true;
   }
   if (await page.locator('.summary').isVisible()) {

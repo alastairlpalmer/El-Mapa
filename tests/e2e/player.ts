@@ -142,7 +142,9 @@ export async function installVoice(page: Page): Promise<void> {
 
 /** Does one action. Returns false at the front door. */
 export async function beat(page: Page): Promise<boolean> {
-  const any = page.locator('.door-note, .ticket, .summary, .task, .dock__primary').first();
+  const any = page
+    .locator('.door-note, .ticket, .character, .summary, .task, .dock__primary')
+    .first();
   await any.waitFor();
   if (await page.locator('.door-note').isVisible()) return false;
   if (await page.locator('.ticket__input').isVisible()) {
@@ -152,6 +154,11 @@ export async function beat(page: Page): Promise<boolean> {
   }
   if (await page.locator('.ticket__choice-button').first().isVisible()) {
     await page.locator('.ticket__choice-button[data-value="m"]').click();
+    return true;
+  }
+  if (await page.locator('.character').isVisible()) {
+    await screenshot(page, 'first-character');
+    await page.getByRole('button', { name: 'Go to Villaluz' }).click();
     return true;
   }
   if (await page.locator('.summary').isVisible()) {

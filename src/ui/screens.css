@@ -1762,13 +1762,13 @@ button.chip {
 /* ---- Rosa's book: map, museum, journal, stats (Phase 3) ------------------ */
 .home__book {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: var(--space-1);
   padding-top: var(--space-2);
   border-top: 1px solid var(--color-border-soft);
 }
 
-/* One page of the book: the icon, and its name below. All five are in one row. */
+/* One page of the book: the icon, and its name below. All six are in one row. */
 .home__tab {
   display: grid;
   justify-items: center;

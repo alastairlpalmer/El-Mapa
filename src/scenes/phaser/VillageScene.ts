@@ -29,12 +29,13 @@ import {
 import { PALETTE } from '@/scenes/palette';
 import { ObjectView } from '@/scenes/phaser/ObjectView';
 import { FX_TEXTURE, GOLD_MARK_TEXTURE, ensureFxTextures } from '@/scenes/phaser/textures';
-import { LAYER_ORDER } from '@/scenes/types';
+import { LAYER_ORDER, PLAYER_OBJECT } from '@/scenes/types';
 import type {
   AmbientDef,
   CharacterMood,
   LayerCode,
   ObjectVisualState,
+  PlayerSprite,
   Rect,
   SceneDef,
   SceneId,
@@ -180,6 +181,7 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
   private focusMode = false;
   private reducedMotion = false;
   private safeRect: Rect | null = null;
+  private player: PlayerSprite | null = null;
   private highlightId: SceneObjectId | null = null;
 
   // What is on screen.
@@ -355,6 +357,13 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
     for (const [id, view] of this.views) view.setSpeaking(id === objectId);
   }
 
+  setPlayer(sprite: PlayerSprite | null): void {
+    if (sprite?.key === this.player?.key) return;
+    this.player = sprite;
+    const run = () => this.placePlayer();
+    this.sceneChain = this.sceneChain.then(run, run);
+  }
+
   react(objectId: SceneObjectId, mood: CharacterMood): void {
     this.views.get(objectId)?.react(mood);
   }
@@ -369,6 +378,10 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
         logicalToCanvasRect(object.rect, this.transformTo),
         this.cssSize,
       );
+    }
+    if (this.def.player && this.views.has(PLAYER_OBJECT)) {
+      const rect = logicalToCanvasRect(this.def.player, this.transformTo);
+      rects[PLAYER_OBJECT] = hotspotRect(rect, this.cssSize);
     }
     return rects;
   }
@@ -429,10 +442,66 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
     this.teardown();
     await this.loadTextures([...sceneTextures(def), GOLD_MARK_TEXTURE]);
     this.build(def);
+    await this.placePlayer();
     this.retarget(true);
     this.placeAll();
     this.host.onLayout();
     await this.fadeCover(0, timing.in);
+  }
+
+  /** Puts the player in the scene, or changes the look, or takes the player away. */
+  private async placePlayer(): Promise<void> {
+    const { def, player } = this;
+    if (def?.player && player) {
+      const paths = [...player.behind, ...Object.values(player.faces), ...player.front];
+      await this.loadTextures(paths.map((path) => ({ path })));
+    }
+    this.views.get(PLAYER_OBJECT)?.destroy();
+    this.views.delete(PLAYER_OBJECT);
+    // A newer look or scene can come while the images load: it has its own turn after this one.
+    if (def?.player && player && def === this.def && player === this.player) {
+      const keys = Object.fromEntries(
+        Object.entries(player.faces).map(([id, face]) => [id, this.paintPlayer(player, id, face)]),
+      );
+      const depth = this.objectDepth.get('char') ?? this.objectDepth.get('mid') ?? DEPTH.objects;
+      const rest = keys.rest ?? FX_TEXTURE.missing;
+      const view = new ObjectView(
+        this,
+        {
+          id: PLAYER_OBJECT,
+          kind: 'character',
+          layer: 'char',
+          texture: { path: rest },
+          rect: def.player,
+        },
+        rest,
+        this.keyFor(GOLD_MARK_TEXTURE),
+        // In front of the things of the layer.
+        depth + 0.9,
+        // The player always has full colour: the player brings the colour back.
+        objectLook('unmet', { kind: 'character', level: 1 }),
+        keys,
+      );
+      this.views.set(PLAYER_OBJECT, view);
+    }
+    this.placeAll();
+    this.host.onLayout();
+  }
+
+  /** One texture from the layers of the player, with one face. Returns its key. */
+  private paintPlayer(player: PlayerSprite, id: string, face: string): string {
+    const key = `player:${id}`;
+    if (this.textures.exists(key)) this.textures.remove(key);
+    const images = [...player.behind, face, ...player.front]
+      .map((path) => textureKey({ path }))
+      .filter((layer) => this.textures.exists(layer))
+      .map((layer) => this.textures.get(layer).getSourceImage() as HTMLImageElement);
+    const first = images[0];
+    const canvas = first && this.textures.createCanvas(key, first.width, first.height);
+    if (!canvas) return FX_TEXTURE.missing;
+    for (const image of images) canvas.context.drawImage(image, 0, 0);
+    canvas.refresh();
+    return key;
   }
 
   private fadeCover(alpha: number, duration: number): Promise<void> {
