@@ -469,6 +469,16 @@ const vignette = (a = 0.3) => {
   return d + rect(L, -180, 2560, 1440, f);
 };
 
+/** The near ground goes to one colour. On a tall phone, the game fills the floor below with it. */
+const floorFade = (colour) => {
+  const [d, f] = lin([
+    [0, colour, 0],
+    [0.8, colour, 1],
+    [1, colour, 1],
+  ]);
+  return d + rect(L, 1000, R - L, 270, f);
+};
+
 // ---- The sky of the Camino ------------------------------------------------------------------
 const morningSky = () => {
   const r = rng('camino-sky');
@@ -587,7 +597,7 @@ const albergue = () => {
   out += waymark(r, 1236, 742, 0.86);
   out += mist(r, 640, 16, 0.4, 7);
   for (const x of [430, 700]) out += geranium(r, x, 706, 42);
-  return full(out + vignette(0.3));
+  return full(out + vignette(0.3) + floorFade('#5C7350'));
 };
 
 // ---- Pamplona: the medieval bridge and the old streets ---------------------------------------------
@@ -804,7 +814,7 @@ const pamplona = () => {
   out += ground(704, 70, 0.34);
   // Arrow on the ground.
   out += g(arrow(0, 0, 60), 'transform="translate(960 842) scale(1.25 0.5)"');
-  return full(out + vignette(0.32));
+  return full(out + vignette(0.32) + floorFade('#8E867C'));
 };
 
 // ---- The meseta: wheat, sky and one tree ---------------------------------------------------------
@@ -934,7 +944,7 @@ const meseta = () => {
     contact(1770, 706, 240, 22, 0.5) +
     tree(r, 1770, 710, 420, { base: '#66803E', trunk: '#6B5238' });
   out += waymark(r, 1130, 716, 0.8);
-  return full(out + vignette(0.26));
+  return full(out + vignette(0.26) + floorFade('#B48F52'));
 };
 
 // ---- León: the cathedral, and the pharmacy with the green cross ---------------------------------------
@@ -1133,7 +1143,7 @@ const leon = () => {
         716,
         path('M-26 -48H26L20 0H-20Z', '#A9543A') + rect(-30, -56, 60, 12, '#C4704E', 'rx="3"'),
       );
-  return full(out + vignette(0.3));
+  return full(out + vignette(0.3) + floorFade('#968C80'));
 };
 
 // ---- Astorga: the palace by Gaudí -----------------------------------------------------------------------
@@ -1319,7 +1329,7 @@ const astorga = () => {
     rect(1696, 470, 9, 240, C.iron) +
     path('M1684 710h32l-6 -26h-20Z', C.iron) +
     lantern(1700, 420, 60);
-  return full(out + vignette(0.3));
+  return full(out + vignette(0.3) + floorFade('#968C80'));
 };
 
 // ---- O Cebreiro in the year 1211 --------------------------------------------------------------------------
@@ -1554,7 +1564,7 @@ const cebreiro = () => {
       r.pick(['#8E8A84', '#A6A098', '#76726E']),
     );
   out += mist(r, 610, 26, 0.55, 12) + mist(r, 716, 16, 0.4, 8);
-  return full(out + vignette(0.24));
+  return full(out + vignette(0.24) + floorFade('#6A7A58'));
 };
 
 // ---- Santiago: the Plaza del Obradoiro ----------------------------------------------------------------------
@@ -1808,7 +1818,7 @@ const santiago = () => {
         line('M-14 -46L-19 0', C.wood, 2.6),
       k,
     );
-  return full(out + vignette(0.28));
+  return full(out + vignette(0.28) + floorFade('#8C857A'));
 };
 
 const Z = 'art/zone2/';
