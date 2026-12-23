@@ -3,6 +3,7 @@ import { person } from './characters.mjs';
 import { zone2Person } from './zone2-people.mjs';
 import { zone3Person } from './zone3-people.mjs';
 import { ZONE5_NAMES, zone5Person } from './zone5-people.mjs';
+import { ZONE6_NAMES, zone6Person } from './zone6-people.mjs';
 
 /** Head and shoulders for the dialogue panel. [centre x, centre y, size] in the scene sprite. */
 const HEADS = {
@@ -32,15 +33,27 @@ const HEADS = {
   ciego: [116, 90, 146],
   poeta: [114, 72, 138],
   princesa: [114, 70, 142],
+  marta: [114, 72, 138],
+  leo: [114, 72, 142],
+  sofia: [114, 76, 138],
+  mateo: [114, 78, 138],
+  valentina: [114, 74, 146],
+  yolanda: [114, 72, 150],
 };
 /** The people of the zones have their own drawing functions. */
 const ZONE2 = new Set(['iker', 'txuri', 'maite', 'andres', 'elena', 'martin']);
 const ZONE3 = new Set(['raquel', 'yusuf', 'pedro', 'leonor', 'gonzalo', 'sara']);
 const ZONE5 = new Set(ZONE5_NAMES);
+const ZONE6 = new Set(ZONE6_NAMES);
 const drawing = (name) => {
   if (ZONE2.has(name)) return zone2Person;
   if (ZONE3.has(name)) return zone3Person;
+  if (ZONE6.has(name)) return zone6Person;
   return ZONE5.has(name) ? zone5Person : person;
+};
+const styleOf = (name) => {
+  if (ZONE6.has(name)) return 'poster';
+  return ZONE5.has(name) ? 'engraving-face' : 'figure';
 };
 const FACES = ['rest', 'talk-a', 'talk-o', 'happy', 'puzzled'];
 const S = 88;
@@ -63,7 +76,7 @@ export const portraitArt = Object.keys(HEADS).flatMap((name) =>
     width: S,
     height: S,
     scale: 2,
-    style: ZONE5.has(name) ? 'engraving-face' : 'figure',
+    style: styleOf(name),
     draw: () => frame(name, face),
   })),
 );

@@ -9,9 +9,10 @@ export const MAP_PINS: Readonly<Record<number, { x: number; y: number }>> = {
   2: { x: 29.7, y: 25.1 },
   3: { x: 46, y: 43.4 },
   5: { x: 60, y: 65 },
+  6: { x: 49.5, y: 34 },
 };
 
-const REGIONS = [1, 2, 3, 5];
+const REGIONS = [1, 2, 3, 5, 6];
 
 /** The painting that the map pieces of a zone make. */
 export const regionPicture = (zone: number): string =>
@@ -42,6 +43,9 @@ export const STOP_PLACES: readonly string[] = [
   'tormes',
   'sevilla',
   'palacio',
+  'emisora',
+  'estudio',
+  'archivo',
 ];
 
 export const stopPicture = (place: string): string | null =>

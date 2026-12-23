@@ -188,6 +188,112 @@
   opacity: 0.85;
 }
 
+/* El Mundo Hoy: the needle of a radio moves to the station, and the picture becomes clear. */
+.time-travel[data-style='static'] .time-travel__page {
+  background: var(--color-night);
+  outline-color: var(--color-villaluz-door);
+  animation: time-travel-appear calc(var(--motion-restore) * 0.3) var(--ease-out) both;
+}
+
+.time-travel[data-style='static'] .time-travel__band {
+  --band-top: calc(var(--band) * 100% / 6);
+  clip-path: inset(var(--band-top) 0 calc(100% * 5 / 6 - var(--band-top)) 0);
+  animation: time-travel-band calc(var(--motion-restore) * 1.4) steps(9, end)
+    calc(var(--motion-restore) * 0.2) both;
+}
+
+.time-travel__noise {
+  position: absolute;
+  inset: -20%;
+  inline-size: 140%;
+  block-size: 140%;
+  animation:
+    time-travel-noise calc(var(--motion-restore) * 0.5) steps(6, end) 5,
+    time-travel-tune calc(var(--motion-restore) * 1.7) var(--ease-in-out) both;
+}
+
+.time-travel__dial {
+  position: absolute;
+  inset-block-end: calc(var(--space-6) * 2);
+  inline-size: min(56%, 28rem);
+  block-size: calc(var(--space-6) * 2);
+  border: var(--space-1) solid var(--color-gold);
+  border-radius: var(--radius-md);
+  background:
+    repeating-linear-gradient(90deg, var(--color-ink) 0 2px, transparent 2px calc(100% / 20))
+      center / 92% 40% no-repeat,
+    var(--color-letter);
+  box-shadow: var(--shadow-md);
+}
+
+.time-travel__needle {
+  position: absolute;
+  inset-block: 0;
+  inline-size: var(--space-1);
+  background: var(--color-villaluz-geranium);
+  animation: time-travel-needle calc(var(--motion-restore) * 1.6) var(--ease-in-out) both;
+}
+
+@keyframes time-travel-band {
+  from {
+    transform: translateX(calc(var(--side) * (30% - var(--band) * 3%)));
+    filter: grayscale(1) contrast(0.7);
+  }
+  55% {
+    transform: translateX(calc(var(--side) * -9%));
+    filter: grayscale(0.8);
+  }
+  80% {
+    transform: translateX(calc(var(--side) * 3%));
+  }
+  to {
+    transform: none;
+    filter: none;
+  }
+}
+
+@keyframes time-travel-noise {
+  from {
+    transform: translate(0, 0);
+  }
+  35% {
+    transform: translate(-9%, 7%);
+  }
+  70% {
+    transform: translate(8%, -6%);
+  }
+  to {
+    transform: translate(-4%, -9%);
+  }
+}
+
+@keyframes time-travel-tune {
+  from {
+    opacity: 0.95;
+  }
+  45% {
+    opacity: 0.6;
+  }
+  60% {
+    opacity: 0.75;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes time-travel-needle {
+  from {
+    inset-inline-start: 4%;
+  }
+  45% {
+    inset-inline-start: 84%;
+  }
+  to {
+    inset-inline-start: 62%;
+  }
+}
+
 /* La Biblioteca: ink spreads on the page and becomes a drawing. Then the colour comes. */
 .time-travel[data-style='ink'] .time-travel__page {
   outline-color: var(--color-ink);

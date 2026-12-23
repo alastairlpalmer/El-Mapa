@@ -206,6 +206,30 @@
     return out;
   }
 
+  /**
+   * A flat print, like a modern poster (Zone 6, El Mundo Hoy). Soft shade becomes a few flat tones.
+   * `tones` is the number of steps from black to white.
+   */
+  function print(source, { tones }) {
+    const { width: w, height: h } = source;
+    const [out, ctx] = make(w, h);
+    ctx.drawImage(source, 0, 0);
+    const image = ctx.getImageData(0, 0, w, h);
+    const px = image.data;
+    for (let i = 0; i < px.length; i += 4) {
+      if (px[i + 3] === 0) continue;
+      const l = (px[i] * 0.3 + px[i + 1] * 0.59 + px[i + 2] * 0.11) / 255;
+      const at = l * tones;
+      const low = Math.floor(at);
+      // A narrow soft edge between two tones, so the steps are smooth.
+      const t = Math.min(1, Math.max(0, (at - low - 0.44) / 0.12));
+      const k = ((low + t) / tones + 0.012) / (l + 0.012);
+      for (let c = 0; c < 3; c += 1) px[i + c] = Math.min(255, px[i + c] * k);
+    }
+    ctx.putImageData(image, 0, 0);
+    return out;
+  }
+
   /** Paper grain: small light and dark points, 7% (art bible 7.2). */
   function grain(canvas, amount, seed = 3) {
     const { width: w, height: h } = canvas;
@@ -246,7 +270,7 @@
     URL.revokeObjectURL(url);
     let out = source;
     if (style) {
-      out = style.gap ? engrave(source, style) : paint(source, style);
+      out = (style.gap ? engrave : style.tones ? print : paint)(source, style);
       // Firm edges: cut the painting with the shape of the drawing.
       const octx = out.getContext('2d');
       octx.globalCompositeOperation = 'destination-in';

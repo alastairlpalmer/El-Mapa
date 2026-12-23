@@ -31,6 +31,7 @@ import { zone3Art } from './zone3.mjs';
 import { zone3Words } from './zone3-words.mjs';
 import { zone5Art } from './zone5.mjs';
 import { zone5People } from './zone5-people.mjs';
+import { zone6Art } from './zone6.mjs';
 
 const DRAWINGS = new Map(
   [
@@ -44,6 +45,7 @@ const DRAWINGS = new Map(
     ...zone3Words,
     ...zone5Art,
     ...zone5People,
+    ...zone6Art,
   ].map((item) => [item.file, item.draw]),
 );
 
@@ -121,6 +123,9 @@ const STOPS = {
   tormes: [['zone5/tormes_mid_base'], '560 40 920 690'],
   sevilla: [['zone5/poesia_mid_base'], '560 -60 860 645'],
   palacio: [['zone5/palacio_mid_base'], '520 90 880 660'],
+  emisora: [['zone6/emisora_mid_base'], '620 60 720 660'],
+  estudio: [['zone6/estudio_mid_base'], '580 60 760 570'],
+  archivo: [['zone6/archivo_mid_base'], '600 20 760 640'],
 };
 
 const REGIONS = {
@@ -128,11 +133,16 @@ const REGIONS = {
   2: [camino('albergue'), '80 -60 1760 770'],
   3: [toledo('puerta'), '80 -60 1760 770'],
   5: [['zone5/biblioteca_mid_base'], '80 -60 1760 770'],
+  6: [['zone6/emisora_mid_base'], '80 -60 1760 770'],
 };
 
-/** The books of Zone 5 are engraved. All other places are painted. */
-const engraved = (files) => files.some((file) => String(file).startsWith('zone5/'));
-const BOOK_LINES = { scale: 2, style: 'engraving-book' };
+/** The books of Zone 5 are engraved, and Zone 6 is flat like a poster. The other places are painted. */
+const lookOf = (files, painted, scale = painted.scale) => {
+  const from = (zone) => files.some((file) => String(file).startsWith(`${zone}/`));
+  if (from('zone5')) return { ...painted, scale, style: 'engraving-book' };
+  if (from('zone6')) return { ...painted, scale, style: 'poster' };
+  return painted;
+};
 
 // ---- Postcards ----------------------------------------------------------------------------
 const tortilla = () => {
@@ -318,15 +328,14 @@ export const bookArt = [
     file: `${B}region-${zone}.webp`,
     width: 1200,
     height: 525,
-    ...still,
-    ...(engraved(files) ? { style: 'engraving-book' } : { style: 'scene' }),
+    ...lookOf(files, { scale: 1, style: 'scene' }),
     draw: () => layers(files, view, 1200, 525),
   })),
   ...Object.entries(STOPS).map(([place, [files, view]]) => ({
     file: `${B}stop-${place}.webp`,
     width: 192,
     height: 144,
-    ...(engraved(files) ? BOOK_LINES : still),
+    ...lookOf(files, still, 2),
     draw: () => layers(files, view, 192, 144),
   })),
   ...Object.entries(POSTCARDS).map(([name, draw]) => ({
