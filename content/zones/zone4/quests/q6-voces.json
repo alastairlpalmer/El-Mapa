@@ -1,0 +1,568 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.q6-voces",
+  "zone": 4,
+  "title": {
+    "es": "Dos voces",
+    "en": "Two voices"
+  },
+  "place": "colegio",
+  "minutes": 14,
+  "requires": ["z4.q5-andes"],
+  "newWords": [
+    "z4.el-testigo",
+    "z4.cuento",
+    "z4.escribio",
+    "z4.la-fuente",
+    "z4.segun",
+    "z4.la-version",
+    "z4.diferente",
+    "z4.el-mismo",
+    "z4.el-punto-de-vista",
+    "z4.el-codice",
+    "z4.el-cronista",
+    "z4.dice-que",
+    "z4.la-memoria"
+  ],
+  "passAccuracy": 0.7,
+  "rewards": [
+    {
+      "kind": "friend",
+      "characterId": "diego"
+    }
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z4.q6.s1",
+      "scene": "americas.colegio",
+      "en": "The map ripples. Tlatelolco again, but older: about the year 1565. A college with a library. Citlali is an old woman now. A young friar, fray Diego, writes down her words."
+    },
+    {
+      "kind": "line",
+      "id": "z4.q6.s2",
+      "speaker": "diego",
+      "es": "Soy fray Diego. Escribo la historia. Necesito testigos.",
+      "en": "I am Brother Diego. I write history. I need witnesses.",
+      "introduces": ["z4.el-testigo"],
+      "words": ["z1.soy", "z1.escribo", "z2.la-historia"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q6.s2.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "diego",
+        "es": "Un testigo.",
+        "en": "A witness.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "A person who saw it",
+          "correct": true
+        },
+        {
+          "en": "A person who sells",
+          "correct": false
+        },
+        {
+          "en": "A person who sails",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.el-testigo"]
+    },
+    {
+      "kind": "line",
+      "id": "z4.q6.s3",
+      "speaker": "citlali",
+      "es": "Yo soy testigo. Cuento lo que vi en la calzada.",
+      "en": "I am a witness. I tell what I saw on the causeway.",
+      "introduces": ["z4.cuento"],
+      "words": ["z2.vi", "z4.la-calzada"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q6.s3.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "citlali",
+        "es": "Cuento lo que vi.",
+        "en": "I tell what I saw.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "She tells what she saw",
+          "correct": true
+        },
+        {
+          "en": "She sells what she has",
+          "correct": false
+        },
+        {
+          "en": "She paints what she wants",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.cuento"]
+    },
+    {
+      "kind": "line",
+      "id": "z4.q6.s4",
+      "speaker": "diego",
+      "es": "Cortés escribió una carta al rey. Es una fuente.",
+      "en": "Cortés wrote a letter to the king. It is a source.",
+      "introduces": ["z4.escribio", "z4.la-fuente"],
+      "words": ["z1.la-carta", "z3.el-rey"]
+    },
+    {
+      "kind": "note",
+      "id": "z4.q6.s4.1",
+      "en": "Cortés, the Spanish leader, wrote letters to the king of Spain (1520). Nahua scholars and the friar Bernardino de Sahagún made a book with the Mexica account: the Florentine Codex (about 1577). Both are sources."
+    },
+    {
+      "kind": "task",
+      "id": "z4.q6.s4.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "diego",
+        "es": "Es una fuente.",
+        "en": "It is a source.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "A text that tells history",
+          "correct": true
+        },
+        {
+          "en": "A fountain of water",
+          "correct": false
+        },
+        {
+          "en": "A gift for the king",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.la-fuente"]
+    },
+    {
+      "kind": "line",
+      "id": "z4.q6.s5",
+      "speaker": "diego",
+      "es": "Según Cortés, Moctezuma los recibió con regalos.",
+      "en": "According to Cortés, Moctezuma welcomed them with gifts.",
+      "introduces": ["z4.segun"],
+      "words": ["z4.el-regalo"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q6.s5.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "diego",
+        "es": "Según Cortés...",
+        "en": "According to Cortés...",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "According to Cortés...",
+          "correct": true
+        },
+        {
+          "en": "Against Cortés...",
+          "correct": false
+        },
+        {
+          "en": "Without Cortés...",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.segun"]
+    },
+    {
+      "kind": "line",
+      "id": "z4.q6.s6",
+      "speaker": "citlali",
+      "es": "Mi versión es diferente.",
+      "en": "My version is different.",
+      "introduces": ["z4.la-version", "z4.diferente"],
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z4.q6.s7",
+      "speaker": "citlali",
+      "es": "El mismo día, pero otro punto de vista.",
+      "en": "The same day, but another point of view.",
+      "introduces": ["z4.el-mismo", "z4.el-punto-de-vista"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z4.q6.s7.1",
+      "type": "match_pairs",
+      "matchWith": "en",
+      "pairs": [
+        "z4.el-testigo",
+        "z4.la-fuente",
+        "z4.segun",
+        "z4.la-version",
+        "z4.diferente",
+        "z4.el-mismo"
+      ],
+      "instruction": "Match each word to its meaning.",
+      "instructionEs": "Une cada palabra con su significado.",
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z4.q6.s8",
+      "speaker": "diego",
+      "es": "Los pintores mexicas hicieron un códice.",
+      "en": "The Mexica painters made a codex.",
+      "introduces": ["z4.el-codice"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z4.q6.s8.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "diego",
+        "es": "El códice.",
+        "en": "The codex.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "A painted book",
+          "correct": true
+        },
+        {
+          "en": "A stone",
+          "correct": false
+        },
+        {
+          "en": "A song",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.el-codice"]
+    },
+    {
+      "kind": "line",
+      "id": "z4.q6.s9",
+      "speaker": "diego",
+      "es": "El cronista dice que fue un buen encuentro.",
+      "en": "The chronicler says that it was a good meeting.",
+      "introduces": ["z4.el-cronista", "z4.dice-que"],
+      "words": ["z4.el-encuentro", "z2.fue"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q6.s9.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "diego",
+        "es": "El cronista dice que...",
+        "en": "The chronicler says that...",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "The writer of history says that...",
+          "correct": true
+        },
+        {
+          "en": "The ruler says that...",
+          "correct": false
+        },
+        {
+          "en": "The soldier wants...",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.el-cronista", "z4.dice-que"]
+    },
+    {
+      "kind": "line",
+      "id": "z4.q6.s10",
+      "speaker": "citlali",
+      "es": "Según mi memoria, la gente tenía miedo.",
+      "en": "According to my memory, the people were afraid.",
+      "introduces": ["z4.la-memoria"],
+      "words": ["z4.segun", "z3.tenia-miedo"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q6.s10.1",
+      "type": "read_choose",
+      "prompt": {
+        "speaker": "diego",
+        "es": "Versión 1 (Cortés): «Nos recibieron con regalos y flores.» Versión 2 (Citlali): «Dimos regalos, pero teníamos miedo.»",
+        "en": "Version 1 (Cortés): “They welcomed us with gifts and flowers.” Version 2 (Citlali): “We gave gifts, but we were afraid.”"
+      },
+      "question": {
+        "en": "What is the same in both versions?"
+      },
+      "options": [
+        {
+          "en": "There were gifts",
+          "correct": true
+        },
+        {
+          "en": "Everyone was happy",
+          "correct": false
+        },
+        {
+          "en": "There was a war that day",
+          "correct": false
+        }
+      ],
+      "instruction": "Read both versions. Then choose.",
+      "instructionEs": "Lee las dos versiones. Después, elige.",
+      "words": ["z4.la-version", "z4.el-regalo"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q6.s10.2",
+      "type": "dialogue_choice",
+      "prompt": {
+        "speaker": "diego",
+        "es": "¿Qué versión es la verdad?",
+        "en": "Which version is the truth?"
+      },
+      "options": [
+        {
+          "es": "Creo que las dos son importantes. Son dos puntos de vista.",
+          "en": "I think both are important. They are two points of view.",
+          "correct": true
+        },
+        {
+          "es": "Solo la carta de Cortés es verdad.",
+          "en": "Only Cortés’s letter is true.",
+          "correct": false
+        },
+        {
+          "es": "No hay fuentes.",
+          "en": "There are no sources.",
+          "correct": false
+        }
+      ],
+      "instruction": "Give a good answer: both points of view matter.",
+      "instructionEs": "Da una buena respuesta: los dos puntos de vista importan.",
+      "words": ["z4.el-punto-de-vista", "z4.creo-que", "z4.importante"]
+    },
+    {
+      "kind": "note",
+      "id": "z4.q6.s10.3",
+      "en": "What happened next: in 1520 and 1521 there was war, and a smallpox epidemic killed very many people. In August 1521, Tenochtitlan fell. Mexico City was built on top of it."
+    },
+    {
+      "kind": "task",
+      "id": "z4.q6.s11.1",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "citlali",
+        "es": "Según mi memoria, teníamos miedo.",
+        "en": "According to my memory, we were afraid.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "According to Citlali, people were afraid",
+          "correct": true
+        },
+        {
+          "en": "According to Cortés, people were happy",
+          "correct": false
+        },
+        {
+          "en": "Citlali was not there",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.segun", "z4.la-memoria"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q6.s11.2",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "diego",
+        "es": "¿Y tu versión?",
+        "en": "And your version?"
+      },
+      "text": "Mi versión es ___.",
+      "en": "My version is different.",
+      "answer": ["diferente"],
+      "instruction": "Say your version is different.",
+      "instructionEs": "Di que tu versión es diferente.",
+      "words": ["z4.la-version", "z4.diferente"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q6.s11.3",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "diego",
+        "es": "¿Qué dice el cronista?",
+        "en": "What does the chronicler say?"
+      },
+      "tiles": ["El", "cronista", "dice", "que", "fue", "un", "encuentro.", "dijo", "guerra."],
+      "answer": ["El cronista dice que fue un encuentro."],
+      "en": "The chronicler says that it was a meeting.",
+      "instruction": "Tell him. Tap the words in order.",
+      "instructionEs": "Díselo. Toca las palabras en orden.",
+      "words": ["z4.el-cronista", "z4.dice-que"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q6.s11.4",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "citlali",
+        "es": "Es el mismo día.",
+        "en": "It is the same day.",
+        "audioOnly": true
+      },
+      "answer": ["Es el mismo día."],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z4.el-mismo"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q6.s11.5",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "diego",
+        "es": "Cortés escribió una carta.",
+        "en": "Cortés wrote a letter.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Cortés wrote a letter",
+          "correct": true
+        },
+        {
+          "en": "Cortés painted a codex",
+          "correct": false
+        },
+        {
+          "en": "Cortés read a quipu",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.escribio"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q6.s11.6",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "diego",
+        "es": "Ella es testigo. Cuenta lo que vio.",
+        "en": "She is a witness. She tells what she saw.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "She saw it and tells it",
+          "correct": true
+        },
+        {
+          "en": "She wrote a letter to the king",
+          "correct": false
+        },
+        {
+          "en": "She sold gifts",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.el-testigo", "z4.cuento"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q6.s11.7",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "diego",
+        "es": "Es un códice, no una carta.",
+        "en": "It is a codex, not a letter.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "A codex",
+          "correct": true
+        },
+        {
+          "en": "A letter",
+          "correct": false
+        },
+        {
+          "en": "A quipu",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.el-codice"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q6.s11.8",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "citlali",
+        "es": "¿Qué es mi versión?",
+        "en": "What is my version?"
+      },
+      "say": {
+        "es": "Es otro punto de vista.",
+        "en": "It is another point of view."
+      },
+      "answer": ["Es otro punto de vista."],
+      "instruction": "Say it: it is another point of view.",
+      "instructionEs": "Dilo: es otro punto de vista.",
+      "words": ["z4.el-punto-de-vista"]
+    },
+    {
+      "kind": "summary",
+      "id": "z4.q6.s12",
+      "en": "{newWordCount} new words. Two sources, one day. Now you must present both accounts."
+    }
+  ]
+}

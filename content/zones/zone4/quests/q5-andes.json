@@ -1,0 +1,640 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.q5-andes",
+  "zone": 4,
+  "title": {
+    "es": "Los caminos de los Andes",
+    "en": "The roads of the Andes"
+  },
+  "place": "andes",
+  "minutes": 14,
+  "requires": ["z4.q4-deseo"],
+  "newWords": [
+    "z4.el-mensajero",
+    "z4.corro",
+    "z4.el-valle",
+    "z4.la-terraza",
+    "z4.la-quinoa",
+    "z4.la-llama",
+    "z4.el-condor",
+    "z4.el-puma",
+    "z4.colgante",
+    "z4.la-cuerda",
+    "z4.subir",
+    "z4.bajar",
+    "z4.la-nieve",
+    "z4.el-quipu",
+    "z4.el-nudo"
+  ],
+  "passAccuracy": 0.7,
+  "rewards": [
+    {
+      "kind": "friend",
+      "characterId": "sayri"
+    },
+    {
+      "kind": "friend",
+      "characterId": "kusi"
+    },
+    {
+      "kind": "postcard",
+      "postcardId": "z4.postcard-qhapaq"
+    }
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z4.q5.s1",
+      "scene": "americas.andes",
+      "en": "The map ripples again. Cold air. You stand high in the mountains, above a green valley full of steps. Far away is Cusco, the capital of the Inca. It is about the year 1530."
+    },
+    {
+      "kind": "line",
+      "id": "z4.q5.s2",
+      "speaker": "sayri",
+      "es": "¡Hola! Soy Sayri. Soy mensajero. Corro por los caminos.",
+      "en": "Hello! I am Sayri. I am a messenger. I run along the roads.",
+      "introduces": ["z4.el-mensajero", "z4.corro"],
+      "words": ["z1.hola", "z1.soy", "z2.el-camino"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q5.s2.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "sayri",
+        "es": "Soy mensajero.",
+        "en": "I am a messenger.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "He carries messages",
+          "correct": true
+        },
+        {
+          "en": "He sells maize",
+          "correct": false
+        },
+        {
+          "en": "He builds temples",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.el-mensajero"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q5.s2.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "sayri",
+        "es": "Corro mucho.",
+        "en": "I run a lot.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "He runs a lot",
+          "correct": true
+        },
+        {
+          "en": "He sleeps a lot",
+          "correct": false
+        },
+        {
+          "en": "He eats a lot",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.corro"]
+    },
+    {
+      "kind": "line",
+      "id": "z4.q5.s3",
+      "speaker": "sayri",
+      "es": "Mira el valle. Y las terrazas en la montaña.",
+      "en": "Look at the valley. And the terraces on the mountain.",
+      "introduces": ["z4.el-valle", "z4.la-terraza"],
+      "words": ["z1.mira", "z2.la-montana"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q5.s3.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "sayri",
+        "es": "Las terrazas.",
+        "en": "The terraces.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Steps for farming on a mountain",
+          "correct": true
+        },
+        {
+          "en": "A lake with canoes",
+          "correct": false
+        },
+        {
+          "en": "A big temple",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.la-terraza"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q5.s3.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "sayri",
+        "es": "El valle.",
+        "en": "The valley.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "A valley",
+          "correct": true
+        },
+        {
+          "en": "A volcano",
+          "correct": false
+        },
+        {
+          "en": "An island",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.el-valle"]
+    },
+    {
+      "kind": "note",
+      "id": "z4.q5.s3.3",
+      "en": "The Inca built terraces on the mountains to grow food: maize, potatoes and quinoa. Their roads, the Qhapaq Ñan, crossed the Andes for thousands of kilometres."
+    },
+    {
+      "kind": "line",
+      "id": "z4.q5.s4",
+      "speaker": "sayri",
+      "es": "Aquí cultivamos quinoa.",
+      "en": "Here we grow quinoa.",
+      "introduces": ["z4.la-quinoa"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z4.q5.s4.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "sayri",
+        "es": "La quinoa.",
+        "en": "The quinoa.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Quinoa",
+          "correct": true
+        },
+        {
+          "en": "Rice",
+          "correct": false
+        },
+        {
+          "en": "Cacao",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.la-quinoa"]
+    },
+    {
+      "kind": "narration",
+      "id": "z4.q5.s5",
+      "en": "Animals with long necks walk past. High above, a huge bird flies."
+    },
+    {
+      "kind": "line",
+      "id": "z4.q5.s6",
+      "speaker": "sayri",
+      "es": "Son llamas. Y arriba, un cóndor.",
+      "en": "They are llamas. And up there, a condor.",
+      "introduces": ["z4.la-llama", "z4.el-condor"],
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z4.q5.s7",
+      "speaker": "sayri",
+      "es": "En la montaña también vive el puma.",
+      "en": "The puma also lives on the mountain.",
+      "introduces": ["z4.el-puma"],
+      "words": ["z2.la-montana"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q5.s7.1",
+      "type": "match_pairs",
+      "matchWith": "en",
+      "pairs": [
+        "z4.la-llama",
+        "z4.el-condor",
+        "z4.el-puma",
+        "z4.el-valle",
+        "z4.la-terraza",
+        "z4.la-quinoa"
+      ],
+      "instruction": "Match each word to its meaning.",
+      "instructionEs": "Une cada palabra con su significado.",
+      "words": []
+    },
+    {
+      "kind": "narration",
+      "id": "z4.q5.s8",
+      "en": "A bridge of grass rope hangs over a deep river."
+    },
+    {
+      "kind": "line",
+      "id": "z4.q5.s9",
+      "speaker": "sayri",
+      "es": "Es un puente colgante, de cuerda.",
+      "en": "It is a hanging bridge, made of rope.",
+      "introduces": ["z4.colgante", "z4.la-cuerda"],
+      "words": ["z2.el-puente"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q5.s9.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "sayri",
+        "es": "Un puente colgante.",
+        "en": "A hanging bridge.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "A hanging bridge",
+          "correct": true
+        },
+        {
+          "en": "A stone bridge",
+          "correct": false
+        },
+        {
+          "en": "A road on water",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.colgante", "z4.la-cuerda"]
+    },
+    {
+      "kind": "line",
+      "id": "z4.q5.s10",
+      "speaker": "sayri",
+      "es": "Hay que subir y bajar. Arriba hay nieve.",
+      "en": "You have to go up and go down. Up there is snow.",
+      "introduces": ["z4.subir", "z4.bajar", "z4.la-nieve"],
+      "words": ["z1.hay"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q5.s10.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "sayri",
+        "es": "Subir y bajar.",
+        "en": "To go up and to go down.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Go up and go down",
+          "correct": true
+        },
+        {
+          "en": "Run and walk",
+          "correct": false
+        },
+        {
+          "en": "Come and go",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.subir", "z4.bajar"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q5.s10.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "sayri",
+        "es": "La nieve.",
+        "en": "The snow.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Snow",
+          "correct": true
+        },
+        {
+          "en": "Rain",
+          "correct": false
+        },
+        {
+          "en": "Fog",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.la-nieve"]
+    },
+    {
+      "kind": "narration",
+      "id": "z4.q5.s11",
+      "scene": "americas.andes",
+      "en": "In Cusco, a man sits with strings full of knots. He moves his fingers over them."
+    },
+    {
+      "kind": "line",
+      "id": "z4.q5.s12",
+      "speaker": "kusi",
+      "es": "Soy Kusi. Esto es un quipu. Cada nudo es un número.",
+      "en": "I am Kusi. This is a quipu. Each knot is a number.",
+      "introduces": ["z4.el-quipu", "z4.el-nudo"],
+      "words": ["z1.soy"]
+    },
+    {
+      "kind": "note",
+      "id": "z4.q5.s12.1",
+      "en": "The Inca had no writing like ours. They kept numbers, and maybe stories, with knots on strings: the quipu (khipu)."
+    },
+    {
+      "kind": "task",
+      "id": "z4.q5.s12.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "kusi",
+        "es": "Cada nudo es un número.",
+        "en": "Each knot is a number.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Each knot is a number",
+          "correct": true
+        },
+        {
+          "en": "Each knot is a word",
+          "correct": false
+        },
+        {
+          "en": "Each knot is a llama",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.el-nudo"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q5.s12.3",
+      "type": "read_choose",
+      "prompt": {
+        "speaker": "kusi",
+        "es": "Tres nudos aquí: tres llamas. Cinco nudos allí: cinco terrazas.",
+        "en": "Three knots here: three llamas. Five knots there: five terraces."
+      },
+      "question": {
+        "en": "How many terraces?"
+      },
+      "options": [
+        {
+          "en": "Five",
+          "correct": true
+        },
+        {
+          "en": "Three",
+          "correct": false
+        },
+        {
+          "en": "Eight",
+          "correct": false
+        }
+      ],
+      "instruction": "Read the quipu. Then choose.",
+      "instructionEs": "Lee el quipu. Después, elige.",
+      "words": ["z4.el-nudo", "z4.la-terraza", "z4.el-quipu"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q5.s12.4",
+      "type": "dialogue_choice",
+      "prompt": {
+        "speaker": "kusi",
+        "es": "¿Qué es más alto?",
+        "en": "What is higher?"
+      },
+      "options": [
+        {
+          "es": "Los Andes son más altos que Toledo.",
+          "en": "The Andes are higher than Toledo.",
+          "correct": true
+        },
+        {
+          "es": "Toledo es más alto que los Andes.",
+          "en": "Toledo is higher than the Andes.",
+          "correct": false
+        },
+        {
+          "es": "Los Andes son más bajos que el lago.",
+          "en": "The Andes are lower than the lake.",
+          "correct": false
+        }
+      ],
+      "instruction": "Compare the Andes and Toledo.",
+      "instructionEs": "Compara los Andes y Toledo.",
+      "words": ["z3.mas-que", "z1.alto"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q5.s13.1",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "sayri",
+        "es": "El cóndor vuela sobre el valle.",
+        "en": "The condor flies over the valley.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "A condor over the valley",
+          "correct": true
+        },
+        {
+          "en": "A llama in the valley",
+          "correct": false
+        },
+        {
+          "en": "A puma in the valley",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.el-condor", "z4.el-valle"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q5.s13.2",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "sayri",
+        "es": "¿Qué hay arriba?",
+        "en": "What is up there?"
+      },
+      "text": "Hay ___ en la montaña.",
+      "en": "There is snow on the mountain.",
+      "answer": ["nieve"],
+      "instruction": "Say what is on the mountain top: snow.",
+      "instructionEs": "Di qué hay arriba: nieve.",
+      "words": ["z4.la-nieve"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q5.s13.3",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "kusi",
+        "es": "¿Qué hace Sayri?",
+        "en": "What does Sayri do?"
+      },
+      "tiles": ["El", "mensajero", "corre", "por", "el", "camino.", "lago."],
+      "answer": ["El mensajero corre por el camino."],
+      "en": "The messenger runs along the road.",
+      "instruction": "Tell him. Tap the words in order.",
+      "instructionEs": "Díselo. Toca las palabras en orden.",
+      "words": ["z4.el-mensajero"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q5.s13.4",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "sayri",
+        "es": "Es un puente de cuerda.",
+        "en": "It is a rope bridge.",
+        "audioOnly": true
+      },
+      "answer": ["Es un puente de cuerda."],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z4.la-cuerda"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q5.s13.5",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "sayri",
+        "es": "El puma vive en la montaña.",
+        "en": "The puma lives on the mountain.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "A puma",
+          "correct": true
+        },
+        {
+          "en": "A llama",
+          "correct": false
+        },
+        {
+          "en": "A condor",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.el-puma"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q5.s13.6",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "sayri",
+        "es": "Hay que subir y bajar mucho.",
+        "en": "You have to go up and down a lot.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Up and down a lot",
+          "correct": true
+        },
+        {
+          "en": "Run on flat roads",
+          "correct": false
+        },
+        {
+          "en": "Swim in the lake",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.subir", "z4.bajar"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q5.s13.7",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "kusi",
+        "es": "¿Qué es esto?",
+        "en": "What is this?"
+      },
+      "say": {
+        "es": "Es un quipu.",
+        "en": "It is a quipu."
+      },
+      "answer": ["Es un quipu."],
+      "instruction": "Say it: it is a quipu.",
+      "instructionEs": "Dilo: es un quipu.",
+      "words": ["z4.el-quipu"]
+    },
+    {
+      "kind": "summary",
+      "id": "z4.q5.s14",
+      "en": "{newWordCount} new words. You walked the roads of the Andes and read a quipu. Rosa’s map calls you back to Mexico, years later."
+    }
+  ]
+}

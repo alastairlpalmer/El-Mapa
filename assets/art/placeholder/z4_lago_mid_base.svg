@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-320 -180 2560 1440" width="2560" height="1440">
+  <!-- Placeholder. Tenochtitlan: a city of white temples on an island in a blue lake, volcanoes behind. -->
+  <rect x="-320" y="-180" width="2560" height="1440" fill="#9fd0e0"/>
+  <path d="M-320 520L200 180L620 520ZM1400 520L1820 120L2240 520Z" fill="#8a8f9c"/>
+  <path d="M120 230L200 180L280 230Z M1740 170L1820 120L1900 170Z" fill="#f4f4f4"/>
+  <rect x="-320" y="520" width="2560" height="740" fill="#3e8fa8"/>
+  <path d="M600 600H1320L1240 440H680Z" fill="#efe6d4"/>
+  <rect x="860" y="360" width="200" height="80" fill="#c44b3a"/>
+  <rect x="-320" y="720" width="2560" height="40" fill="#5e9a4a"/>
+</svg>

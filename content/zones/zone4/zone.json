@@ -1,0 +1,210 @@
+{
+  "review": "not_reviewed",
+  "id": "z4",
+  "zone": 4,
+  "name": {
+    "es": "Las Américas",
+    "en": "The Americas"
+  },
+  "cefr": "B2",
+  "description": "Tenochtitlan and Tlatelolco in 1519, the roads of the Andes, and Tlatelolco again in the 1560s.",
+  "characters": [
+    {
+      "id": "citlali",
+      "name": "Citlali",
+      "kind": "person",
+      "role": {
+        "en": "A young Mexica woman from Tlatelolco. She speaks Nahuatl and some Spanish. Your guide.",
+        "es": "la guía"
+      }
+    },
+    {
+      "id": "yaotl",
+      "name": "Yaotl",
+      "kind": "person",
+      "role": {
+        "en": "Citlali’s brother. A trader at the Tlatelolco market.",
+        "es": "el comerciante"
+      }
+    },
+    {
+      "id": "sayri",
+      "name": "Sayri",
+      "kind": "person",
+      "role": {
+        "en": "An Inca chasqui: a messenger who runs the mountain roads.",
+        "es": "el mensajero"
+      }
+    },
+    {
+      "id": "kusi",
+      "name": "Kusi",
+      "kind": "person",
+      "role": {
+        "en": "A quipu keeper in Cusco. He reads knotted strings.",
+        "es": "el guardián del quipu"
+      }
+    },
+    {
+      "id": "diego",
+      "name": "Fray Diego",
+      "kind": "person",
+      "role": {
+        "en": "A young friar at the college of Tlatelolco in the 1560s. He writes down witnesses’ words.",
+        "es": "el cronista"
+      }
+    },
+    {
+      "id": "ines",
+      "name": "Inés",
+      "kind": "person",
+      "role": {
+        "en": "A young museum guide. She leads the culture lessons."
+      }
+    }
+  ],
+  "quests": [
+    {
+      "id": "z4.q1-lago",
+      "kind": "main",
+      "title": {
+        "es": "La ciudad en el lago",
+        "en": "The city on the lake"
+      },
+      "place": "tenochtitlan",
+      "requires": [],
+      "status": "ready"
+    },
+    {
+      "id": "z4.q2-tlatelolco",
+      "kind": "main",
+      "title": {
+        "es": "El mercado de Tlatelolco",
+        "en": "The Tlatelolco market"
+      },
+      "place": "tlatelolco",
+      "requires": ["z4.q1-lago"],
+      "status": "ready"
+    },
+    {
+      "id": "z4.q3-opinion",
+      "kind": "main",
+      "title": {
+        "es": "Lo que pienso",
+        "en": "What I think"
+      },
+      "place": "tenochtitlan",
+      "requires": ["z4.q2-tlatelolco"],
+      "status": "ready"
+    },
+    {
+      "id": "z4.q4-deseo",
+      "kind": "main",
+      "title": {
+        "es": "El Deseo",
+        "en": "The wish"
+      },
+      "place": "calzada",
+      "requires": ["z4.q3-opinion"],
+      "status": "ready"
+    },
+    {
+      "id": "z4.q5-andes",
+      "kind": "main",
+      "title": {
+        "es": "Los caminos de los Andes",
+        "en": "The roads of the Andes"
+      },
+      "place": "andes",
+      "requires": ["z4.q4-deseo"],
+      "status": "ready"
+    },
+    {
+      "id": "z4.q6-voces",
+      "kind": "main",
+      "title": {
+        "es": "Dos voces",
+        "en": "Two voices"
+      },
+      "place": "colegio",
+      "requires": ["z4.q5-andes"],
+      "status": "ready"
+    },
+    {
+      "id": "z4.boss-relatos",
+      "kind": "boss",
+      "title": {
+        "es": "Dos relatos",
+        "en": "Two accounts"
+      },
+      "place": "colegio",
+      "requires": [
+        "z4.q1-lago",
+        "z4.q2-tlatelolco",
+        "z4.q3-opinion",
+        "z4.q4-deseo",
+        "z4.q5-andes",
+        "z4.q6-voces"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "z4.c9-goya",
+      "kind": "culture",
+      "title": {
+        "es": "Las caras de Goya",
+        "en": "The faces of Goya"
+      },
+      "place": "galeria",
+      "requires": ["z4.q3-opinion"],
+      "status": "ready"
+    },
+    {
+      "id": "z4.c11-frida",
+      "kind": "culture",
+      "title": {
+        "es": "Autorretrato",
+        "en": "Self-portrait"
+      },
+      "place": "galeria",
+      "requires": ["z4.q4-deseo"],
+      "status": "ready"
+    }
+  ],
+  "unlock": {
+    "zone": 4,
+    "bossQuest": "z4.boss-relatos",
+    "minKnownShare": 0.8,
+    "listeningCheck": "z4.boss-relatos"
+  },
+  "journal": [
+    {
+      "id": "mi-opinion",
+      "after": "z4.q3-opinion",
+      "en": "Write your opinion about a piece of news. Give one reason.",
+      "starter": "Creo que",
+      "example": "Creo que la noticia es importante, porque los barcos son enormes. Sin embargo, no es peligroso.",
+      "words": ["z4.creo-que", "z4.porque", "z4.sin-embargo"]
+    },
+    {
+      "id": "mis-deseos",
+      "after": "z4.q4-deseo",
+      "en": "Write three wishes for a friend or for the world.",
+      "starter": "Espero que",
+      "example": "Espero que haya paz. Quiero que vengas a mi casa. Ojalá tengamos un buen año.",
+      "words": ["z4.espero-que", "z4.haya", "z4.quiero-que"]
+    }
+  ],
+  "letterPrompts": [
+    {
+      "id": "carta-citlali",
+      "after": "z4.boss-relatos",
+      "to": "citlali",
+      "en": "Write to Citlali. Tell her what the two accounts say, and what you think.",
+      "starter": "Querida Citlali:",
+      "example": "Querida Citlali: Según Cortés, fue un buen encuentro. Sin embargo, tu versión es diferente. Creo que las dos son importantes. Espero que estés bien. Un abrazo.",
+      "words": ["z4.segun", "z4.la-version", "z4.creo-que"]
+    }
+  ],
+  "instructions": "es_on_tap"
+}

@@ -1,0 +1,473 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.boss-relatos",
+  "zone": 4,
+  "title": {
+    "es": "Dos relatos",
+    "en": "Two accounts"
+  },
+  "place": "colegio",
+  "minutes": 15,
+  "requires": [
+    "z4.q1-lago",
+    "z4.q2-tlatelolco",
+    "z4.q3-opinion",
+    "z4.q4-deseo",
+    "z4.q5-andes",
+    "z4.q6-voces"
+  ],
+  "newWords": [
+    "z4.el-relato",
+    "z4.por-un-lado",
+    "z4.por-otro-lado",
+    "z4.la-conclusion",
+    "z4.el-publico"
+  ],
+  "passAccuracy": 0.7,
+  "rewards": [
+    {
+      "kind": "postcard",
+      "postcardId": "z4.postcard-codice"
+    }
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z4.boss.s1",
+      "scene": "americas.colegio",
+      "en": "The college hall. Students and fray Diego wait. Citlali sits in the front row. You will present two accounts of the meeting of 8 November 1519."
+    },
+    {
+      "kind": "line",
+      "id": "z4.boss.s2",
+      "speaker": "diego",
+      "es": "Hoy presentas dos relatos del mismo día.",
+      "en": "Today you present two accounts of the same day.",
+      "introduces": ["z4.el-relato"],
+      "words": ["z4.el-mismo"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.boss.s2.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "diego",
+        "es": "Dos relatos.",
+        "en": "Two accounts.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Two accounts",
+          "correct": true
+        },
+        {
+          "en": "Two ships",
+          "correct": false
+        },
+        {
+          "en": "Two gifts",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.el-relato"]
+    },
+    {
+      "kind": "line",
+      "id": "z4.boss.s3",
+      "speaker": "diego",
+      "es": "Primero, por un lado... Después, por otro lado.",
+      "en": "First, on one hand... Then, on the other hand.",
+      "introduces": ["z4.por-un-lado", "z4.por-otro-lado"],
+      "words": ["z3.despues"]
+    },
+    {
+      "kind": "note",
+      "id": "z4.boss.s3.1",
+      "en": "To present two sides: por un lado... (on one hand), por otro lado... (on the other hand). To end: en conclusión..."
+    },
+    {
+      "kind": "task",
+      "id": "z4.boss.s3.2",
+      "type": "dialogue_choice",
+      "check": true,
+      "prompt": {
+        "speaker": "diego",
+        "es": "Empieza: ¿dónde fue el encuentro?",
+        "en": "Start: where was the meeting?"
+      },
+      "options": [
+        {
+          "es": "El encuentro fue en la calzada, en el lago.",
+          "en": "The meeting was on the causeway, on the lake.",
+          "correct": true
+        },
+        {
+          "es": "El encuentro será en los Andes.",
+          "en": "The meeting will be in the Andes.",
+          "correct": false
+        },
+        {
+          "es": "El encuentro fue en Toledo.",
+          "en": "The meeting was in Toledo.",
+          "correct": false
+        }
+      ],
+      "instruction": "Start your talk: where was the meeting?",
+      "instructionEs": "Empieza tu charla: ¿dónde fue el encuentro?",
+      "words": ["z4.el-encuentro", "z4.la-calzada"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.boss.s3.3",
+      "type": "dialogue_choice",
+      "check": true,
+      "prompt": {
+        "speaker": "diego",
+        "es": "¿Qué dice Cortés?",
+        "en": "What does Cortés say?"
+      },
+      "options": [
+        {
+          "es": "Por un lado, según Cortés, los recibieron con regalos.",
+          "en": "On one hand, according to Cortés, they were welcomed with gifts.",
+          "correct": true
+        },
+        {
+          "es": "Por un lado, Cortés pintó un códice.",
+          "en": "On one hand, Cortés painted a codex.",
+          "correct": false
+        },
+        {
+          "es": "Por otro lado, hay nieve.",
+          "en": "On the other hand, there is snow.",
+          "correct": false
+        }
+      ],
+      "instruction": "Give the first account.",
+      "instructionEs": "Da el primer relato.",
+      "words": ["z4.por-un-lado", "z4.segun", "z4.el-regalo"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.boss.s3.4",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "diego",
+        "es": "¿Y la otra versión?",
+        "en": "And the other version?"
+      },
+      "text": "Por otro ___, según Citlali, la gente tenía miedo.",
+      "en": "On the other hand, according to Citlali, the people were afraid.",
+      "answer": ["lado"],
+      "instruction": "Give the second account.",
+      "instructionEs": "Da el segundo relato.",
+      "words": ["z4.por-otro-lado", "z4.segun"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.boss.s3.5",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "diego",
+        "es": "¿Y tu opinión?",
+        "en": "And your opinion?"
+      },
+      "tiles": [
+        "Creo",
+        "que",
+        "las",
+        "dos",
+        "versiones",
+        "son",
+        "importantes.",
+        "es",
+        "peligroso."
+      ],
+      "answer": ["Creo que las dos versiones son importantes."],
+      "en": "I think both versions are important.",
+      "instruction": "End with your opinion. Tap the words in order.",
+      "instructionEs": "Termina con tu opinión. Toca las palabras en orden.",
+      "words": ["z4.creo-que", "z4.la-version", "z4.importante"]
+    },
+    {
+      "kind": "line",
+      "id": "z4.boss.s4",
+      "speaker": "diego",
+      "es": "Muy bien. ¿Y la conclusión?",
+      "en": "Very good. And the conclusion?",
+      "introduces": ["z4.la-conclusion"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z4.boss.s4.1",
+      "type": "dialogue_choice",
+      "check": true,
+      "prompt": {
+        "speaker": "diego",
+        "es": "¿Y la conclusión?",
+        "en": "And the conclusion?"
+      },
+      "options": [
+        {
+          "es": "En conclusión, un día tiene muchos puntos de vista.",
+          "en": "In conclusion, one day has many points of view.",
+          "correct": true
+        },
+        {
+          "es": "En conclusión, el chocolate es dulce.",
+          "en": "In conclusion, chocolate is sweet.",
+          "correct": false
+        },
+        {
+          "es": "En conclusión, no hay testigos.",
+          "en": "In conclusion, there are no witnesses.",
+          "correct": false
+        }
+      ],
+      "instruction": "Give your conclusion.",
+      "instructionEs": "Da tu conclusión.",
+      "words": ["z4.la-conclusion", "z4.el-punto-de-vista"]
+    },
+    {
+      "kind": "line",
+      "id": "z4.boss.s5",
+      "speaker": "diego",
+      "es": "El público aplaude.",
+      "en": "The audience applauds.",
+      "introduces": ["z4.el-publico"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z4.boss.s5.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "diego",
+        "es": "El público.",
+        "en": "The audience.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "The audience",
+          "correct": true
+        },
+        {
+          "en": "The witness",
+          "correct": false
+        },
+        {
+          "en": "The king",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.el-publico"]
+    },
+    {
+      "kind": "line",
+      "id": "z4.boss.s6",
+      "speaker": "citlali",
+      "es": "Gracias. Ojalá la gente recuerde las dos voces.",
+      "en": "Thank you. I hope people will remember both voices.",
+      "words": ["z1.gracias", "z3.ojala"]
+    },
+    {
+      "kind": "narration",
+      "id": "z4.boss.s7",
+      "en": "Listen carefully: no text this time."
+    },
+    {
+      "kind": "task",
+      "id": "z4.boss.s7.1",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "citlali",
+        "es": "Ojalá haya paz en la ciudad.",
+        "en": "I hope there will be peace in the city.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "A wish for peace",
+          "correct": true
+        },
+        {
+          "en": "A war story",
+          "correct": false
+        },
+        {
+          "en": "A market price",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. No text. What is it?",
+      "instructionEs": "Escucha. Sin texto. ¿Qué es?",
+      "words": ["z4.haya", "z4.la-paz"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.boss.s7.2",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "citlali",
+        "es": "El chile es más picante que el tomate.",
+        "en": "The chilli is spicier than the tomato.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "The chilli is spicier",
+          "correct": true
+        },
+        {
+          "en": "The tomato is spicier",
+          "correct": false
+        },
+        {
+          "en": "They are the same",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. No text. Which is spicier?",
+      "instructionEs": "Escucha. Sin texto. ¿Qué es más picante?",
+      "words": ["z4.el-chile", "z4.picante"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.boss.s7.3",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "yaotl",
+        "es": "No estoy de acuerdo, porque es peligroso.",
+        "en": "I do not agree, because it is dangerous.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "He disagrees: it is dangerous",
+          "correct": true
+        },
+        {
+          "en": "He agrees: it is interesting",
+          "correct": false
+        },
+        {
+          "en": "He does not know",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. No text. What is his opinion?",
+      "instructionEs": "Escucha. Sin texto. ¿Qué opina?",
+      "words": ["z4.no-estoy-de-acuerdo", "z4.peligroso"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.boss.s7.4",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "sayri",
+        "es": "Las llamas suben a la montaña.",
+        "en": "The llamas go up the mountain.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Llamas go up the mountain",
+          "correct": true
+        },
+        {
+          "en": "Condors fly over the lake",
+          "correct": false
+        },
+        {
+          "en": "Pumas go down to the valley",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. No text. What happens?",
+      "instructionEs": "Escucha. Sin texto. ¿Qué pasa?",
+      "words": ["z4.la-llama", "z2.la-montana"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.boss.s7.5",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "yaotl",
+        "es": "Quiero que vengas al mercado.",
+        "en": "I want you to come to the market.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "He wants you to come to the market",
+          "correct": true
+        },
+        {
+          "en": "He wants to go to the market",
+          "correct": false
+        },
+        {
+          "en": "He came to the market",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. No text. What does he want?",
+      "instructionEs": "Escucha. Sin texto. ¿Qué quiere?",
+      "words": ["z4.quiero-que", "z4.vengas"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.boss.s7.6",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "diego",
+        "es": "Son dos puntos de vista.",
+        "en": "They are two points of view.",
+        "audioOnly": true
+      },
+      "answer": ["Son dos puntos de vista."],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z4.el-punto-de-vista"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.boss.s7.7",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "diego",
+        "es": "¿Tu última frase?",
+        "en": "Your last sentence?"
+      },
+      "say": {
+        "es": "En conclusión, las dos voces son importantes.",
+        "en": "In conclusion, both voices are important."
+      },
+      "answer": ["En conclusión, las dos voces son importantes."],
+      "instruction": "Say it: in conclusion, both voices are important.",
+      "instructionEs": "Dilo: en conclusión, las dos voces son importantes.",
+      "words": ["z4.la-conclusion", "z4.importante"]
+    },
+    {
+      "kind": "summary",
+      "id": "z4.boss.s8",
+      "en": "{newWordCount} new words. You presented two accounts of one day. On Rosa’s map, the pages of a great book begin to open."
+    }
+  ]
+}

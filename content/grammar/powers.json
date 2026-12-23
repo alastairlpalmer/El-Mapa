@@ -267,6 +267,31 @@
           "en": "Next year will be different."
         }
       ]
+    },
+    {
+      "id": "subjuntivo-deseo",
+      "title": {
+        "en": "Wishes and hopes",
+        "es": "El subjuntivo del deseo"
+      },
+      "power": "el-deseo",
+      "zone": 4,
+      "status": "ready",
+      "summary": "After ojalá, quiero que and espero que, use the subjunctive. -ar verbs change a to e (hablas → hables). -er and -ir verbs change e to a (vuelves → vuelvas). Irregular: hay → haya, ser → sea, venir → vengas, tener → tengamos. If the same person wants and does, use the infinitive: quiero venir.",
+      "examples": [
+        {
+          "es": "Ojalá haya paz.",
+          "en": "I hope there will be peace."
+        },
+        {
+          "es": "Quiero que vengas conmigo.",
+          "en": "I want you to come with me."
+        },
+        {
+          "es": "Espero que sea un buen día.",
+          "en": "I hope it will be a good day."
+        }
+      ]
     }
   ]
 }

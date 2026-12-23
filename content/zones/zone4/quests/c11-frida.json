@@ -1,0 +1,198 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.c11-frida",
+  "zone": 4,
+  "title": {
+    "es": "Autorretrato",
+    "en": "Self-portrait"
+  },
+  "place": "galeria",
+  "minutes": 8,
+  "requires": ["z4.q4-deseo"],
+  "newWords": ["z4.el-autorretrato", "z4.la-ceja", "z4.la-trenza", "z4.me-miro", "z4.me-pinto"],
+  "passAccuracy": 0.7,
+  "culture": {
+    "person": "Frida Kahlo",
+    "rights": "describe_only",
+    "sources": [
+      "https://www.museofridakahlo.org.mx/en/",
+      "https://en.wikipedia.org/wiki/Frida_Kahlo"
+    ]
+  },
+  "rewards": [],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z4.c11.s1",
+      "scene": "casa.hall",
+      "en": "An empty frame and a mirror. Inés says: “We do not show Frida Kahlo’s paintings here. I describe them, and you paint your own.”"
+    },
+    {
+      "kind": "line",
+      "id": "z4.c11.s2",
+      "speaker": "ines",
+      "es": "Frida Kahlo era mexicana. Pintaba muchos autorretratos.",
+      "en": "Frida Kahlo was Mexican. She painted many self-portraits.",
+      "introduces": ["z4.el-autorretrato"],
+      "words": ["z3.era", "z3.pintaba"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.c11.s2.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "ines",
+        "es": "Un autorretrato.",
+        "en": "A self-portrait.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "A painting of yourself",
+          "correct": true
+        },
+        {
+          "en": "A painting of a city",
+          "correct": false
+        },
+        {
+          "en": "A painting of a king",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.el-autorretrato"]
+    },
+    {
+      "kind": "line",
+      "id": "z4.c11.s3",
+      "speaker": "ines",
+      "es": "En sus cuadros: cejas fuertes y trenzas con flores.",
+      "en": "In her paintings: strong eyebrows and braids with flowers.",
+      "introduces": ["z4.la-ceja", "z4.la-trenza"],
+      "words": ["z4.la-flor"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.c11.s3.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "ines",
+        "es": "Las cejas.",
+        "en": "The eyebrows.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Eyebrows",
+          "correct": true
+        },
+        {
+          "en": "Braids",
+          "correct": false
+        },
+        {
+          "en": "Eyes",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.la-ceja"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.c11.s3.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "ines",
+        "es": "Las trenzas.",
+        "en": "The braids.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Braids",
+          "correct": true
+        },
+        {
+          "en": "Eyebrows",
+          "correct": false
+        },
+        {
+          "en": "Hats",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.la-trenza"]
+    },
+    {
+      "kind": "line",
+      "id": "z4.c11.s4",
+      "speaker": "ines",
+      "es": "Ahora tú: me miro en el espejo y me pinto.",
+      "en": "Now you: I look at myself in the mirror and I paint myself.",
+      "introduces": ["z4.me-miro", "z4.me-pinto"],
+      "words": ["z1.el-espejo"]
+    },
+    {
+      "kind": "note",
+      "id": "z4.c11.s4.1",
+      "en": "Reflexive verbs: the action goes back to you. miro → me miro (I look at myself). pinto → me pinto (I paint myself). me llamo works the same way."
+    },
+    {
+      "kind": "task",
+      "id": "z4.c11.s4.2",
+      "type": "dialogue_choice",
+      "prompt": {
+        "speaker": "ines",
+        "es": "¿Cómo es tu autorretrato?",
+        "en": "What is your self-portrait like?"
+      },
+      "options": [
+        {
+          "es": "Me miro en el espejo. Tengo el pelo moreno.",
+          "en": "I look in the mirror. I have dark hair.",
+          "correct": true
+        },
+        {
+          "es": "Me pinto un volcán en la cara.",
+          "en": "I paint a volcano on my face.",
+          "correct": false
+        },
+        {
+          "es": "El espejo se come el pan.",
+          "en": "The mirror eats the bread.",
+          "correct": false
+        }
+      ],
+      "instruction": "Describe your self-portrait.",
+      "instructionEs": "Describe tu autorretrato.",
+      "words": ["z4.me-miro", "z4.el-autorretrato"]
+    },
+    {
+      "kind": "note",
+      "id": "z4.c11.s4.3",
+      "en": "Frida Kahlo (1907–1954) painted herself, her pain and Mexican culture. Her house in Mexico City, the Casa Azul, is now a museum. Her works are not copied in this game."
+    },
+    {
+      "kind": "task",
+      "id": "z4.c11.s4.4",
+      "type": "match_pairs",
+      "check": true,
+      "matchWith": "en",
+      "pairs": ["z4.el-autorretrato", "z4.me-miro", "z4.me-pinto", "z4.la-ceja", "z4.la-trenza"],
+      "instruction": "Match each word to its meaning.",
+      "instructionEs": "Une cada palabra con su significado.",
+      "words": []
+    },
+    {
+      "kind": "summary",
+      "id": "z4.c11.s5",
+      "en": "{newWordCount} new words. A new card in the gallery: your own self-portrait, inspired by Frida Kahlo."
+    }
+  ]
+}

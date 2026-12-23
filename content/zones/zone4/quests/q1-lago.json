@@ -1,0 +1,534 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.q1-lago",
+  "zone": 4,
+  "title": {
+    "es": "La ciudad en el lago",
+    "en": "The city on the lake"
+  },
+  "place": "tenochtitlan",
+  "minutes": 14,
+  "requires": [],
+  "newWords": [
+    "z4.la-canoa",
+    "z4.el-lago",
+    "z4.el-volcan",
+    "z4.la-isla",
+    "z4.el-canal",
+    "z4.la-calzada",
+    "z4.el-templo",
+    "z4.enorme",
+    "z4.la-mas-grande",
+    "z4.el-mundo",
+    "z4.la-flor",
+    "z4.el-jardin",
+    "z4.flota",
+    "z4.la-chinampa",
+    "z4.hermoso"
+  ],
+  "passAccuracy": 0.7,
+  "rewards": [
+    {
+      "kind": "friend",
+      "characterId": "citlali"
+    },
+    {
+      "kind": "friend",
+      "characterId": "yaotl"
+    }
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z4.q1.s1",
+      "scene": "americas.lago",
+      "en": "Rosa’s map ripples like water. When it is still again, you sit in a canoe on a wide, blue lake. Volcanoes stand on the horizon. In front of you, a white city rises from the water. The year is 1519."
+    },
+    {
+      "kind": "line",
+      "id": "z4.q1.s2",
+      "speaker": "yaotl",
+      "es": "¡Hola! Soy Yaotl. Esta es mi canoa. Y este es el lago.",
+      "en": "Hello! I am Yaotl. This is my canoe. And this is the lake.",
+      "introduces": ["z4.la-canoa", "z4.el-lago"],
+      "words": ["z1.hola", "z1.soy"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q1.s2.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "yaotl",
+        "es": "La canoa.",
+        "en": "The canoe.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "A canoe",
+          "correct": true
+        },
+        {
+          "en": "A bridge",
+          "correct": false
+        },
+        {
+          "en": "A temple",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.la-canoa"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q1.s2.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "yaotl",
+        "es": "El lago.",
+        "en": "The lake.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "A lake",
+          "correct": true
+        },
+        {
+          "en": "A mountain",
+          "correct": false
+        },
+        {
+          "en": "A street",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.el-lago"]
+    },
+    {
+      "kind": "line",
+      "id": "z4.q1.s3",
+      "speaker": "yaotl",
+      "es": "Mira: los volcanes.",
+      "en": "Look: the volcanoes.",
+      "introduces": ["z4.el-volcan"],
+      "words": ["z1.mira"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q1.s3.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "yaotl",
+        "es": "El volcán.",
+        "en": "The volcano.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "A volcano",
+          "correct": true
+        },
+        {
+          "en": "An island",
+          "correct": false
+        },
+        {
+          "en": "A canal",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.el-volcan"]
+    },
+    {
+      "kind": "line",
+      "id": "z4.q1.s4",
+      "speaker": "yaotl",
+      "es": "Y allí, en la isla: Tenochtitlan, mi ciudad.",
+      "en": "And there, on the island: Tenochtitlan, my city.",
+      "introduces": ["z4.la-isla"],
+      "words": ["z3.la-ciudad", "z1.mi"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q1.s4.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "yaotl",
+        "es": "La ciudad está en una isla.",
+        "en": "The city is on an island.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "On an island",
+          "correct": true
+        },
+        {
+          "en": "On a mountain",
+          "correct": false
+        },
+        {
+          "en": "In a valley",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.la-isla", "z3.la-ciudad"]
+    },
+    {
+      "kind": "narration",
+      "id": "z4.q1.s5",
+      "en": "The canoe glides into a canal. People walk on a long road built across the water."
+    },
+    {
+      "kind": "line",
+      "id": "z4.q1.s6",
+      "speaker": "yaotl",
+      "es": "Es un canal. Y eso es la calzada: un camino en el agua.",
+      "en": "It is a canal. And that is the causeway: a road on the water.",
+      "introduces": ["z4.el-canal", "z4.la-calzada"],
+      "words": ["z1.el-agua", "z2.el-camino"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q1.s6.1",
+      "type": "match_pairs",
+      "matchWith": "en",
+      "pairs": [
+        "z4.el-lago",
+        "z4.la-isla",
+        "z4.el-volcan",
+        "z4.la-canoa",
+        "z4.el-canal",
+        "z4.la-calzada"
+      ],
+      "instruction": "Match each word to its meaning.",
+      "instructionEs": "Une cada palabra con su significado.",
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z4.q1.s7",
+      "speaker": "citlali",
+      "es": "¡Hola, Yaotl! ¿Quién es? Soy Citlali, su hermana.",
+      "en": "Hello, Yaotl! Who is this? I am Citlali, his sister.",
+      "words": ["z1.hola", "z1.la-hermana"]
+    },
+    {
+      "kind": "line",
+      "id": "z4.q1.s8",
+      "speaker": "citlali",
+      "es": "Mira el templo. Es enorme.",
+      "en": "Look at the temple. It is huge.",
+      "introduces": ["z4.el-templo", "z4.enorme"],
+      "words": ["z1.mira"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q1.s8.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "citlali",
+        "es": "El templo es enorme.",
+        "en": "The temple is huge.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "The temple is huge",
+          "correct": true
+        },
+        {
+          "en": "The temple is small",
+          "correct": false
+        },
+        {
+          "en": "The temple is old",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.el-templo", "z4.enorme"]
+    },
+    {
+      "kind": "line",
+      "id": "z4.q1.s9",
+      "speaker": "citlali",
+      "es": "Tenochtitlan es la ciudad más grande del mundo.",
+      "en": "Tenochtitlan is the biggest city in the world.",
+      "introduces": ["z4.la-mas-grande", "z4.el-mundo"],
+      "words": ["z3.la-ciudad"]
+    },
+    {
+      "kind": "note",
+      "id": "z4.q1.s9.1",
+      "en": "To say “the biggest”: el / la + más + adjective + de. La ciudad más grande del mundo. El volcán más alto de México."
+    },
+    {
+      "kind": "task",
+      "id": "z4.q1.s9.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "citlali",
+        "es": "La más grande del mundo.",
+        "en": "The biggest in the world.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "The biggest in the world",
+          "correct": true
+        },
+        {
+          "en": "Bigger than Toledo",
+          "correct": false
+        },
+        {
+          "en": "A small city",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.la-mas-grande", "z4.el-mundo"]
+    },
+    {
+      "kind": "line",
+      "id": "z4.q1.s10",
+      "speaker": "citlali",
+      "es": "Y mira las flores. Es un jardín... ¡y flota!",
+      "en": "And look at the flowers. It is a garden... and it floats!",
+      "introduces": ["z4.la-flor", "z4.el-jardin", "z4.flota"],
+      "words": ["z1.mira"]
+    },
+    {
+      "kind": "line",
+      "id": "z4.q1.s11",
+      "speaker": "citlali",
+      "es": "Es una chinampa. Es muy hermosa.",
+      "en": "It is a chinampa. It is very beautiful.",
+      "introduces": ["z4.la-chinampa", "z4.hermoso"],
+      "words": ["z1.es"]
+    },
+    {
+      "kind": "note",
+      "id": "z4.q1.s11.1",
+      "en": "Chinampas are gardens built on the lake, with mud and plants. Farmers grew maize, beans, flowers and vegetables on them. Some still exist today in Xochimilco, in Mexico City."
+    },
+    {
+      "kind": "task",
+      "id": "z4.q1.s11.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "citlali",
+        "es": "La chinampa flota.",
+        "en": "The chinampa floats.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "A garden that floats",
+          "correct": true
+        },
+        {
+          "en": "A canoe that sinks",
+          "correct": false
+        },
+        {
+          "en": "A temple on a hill",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.la-chinampa", "z4.flota"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q1.s11.3",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "citlali",
+        "es": "Es hermosa.",
+        "en": "It is beautiful.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "It is beautiful",
+          "correct": true
+        },
+        {
+          "en": "It is huge",
+          "correct": false
+        },
+        {
+          "en": "It is old",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.hermoso"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q1.s12.1",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "yaotl",
+        "es": "El volcán es enorme.",
+        "en": "The volcano is huge.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "The volcano is huge",
+          "correct": true
+        },
+        {
+          "en": "The lake is huge",
+          "correct": false
+        },
+        {
+          "en": "The volcano is small",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.el-volcan", "z4.enorme"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q1.s12.2",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "citlali",
+        "es": "¿Cómo es Tenochtitlan?",
+        "en": "What is Tenochtitlan like?"
+      },
+      "text": "Es la ciudad más grande del ___.",
+      "en": "It is the biggest city in the world.",
+      "answer": ["mundo"],
+      "instruction": "Say it is the biggest city in the world.",
+      "instructionEs": "Di que es la ciudad más grande del mundo.",
+      "words": ["z4.el-mundo", "z4.la-mas-grande"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q1.s12.3",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "yaotl",
+        "es": "¿Dónde está la ciudad?",
+        "en": "Where is the city?"
+      },
+      "tiles": ["La", "ciudad", "está", "en", "una", "isla.", "montaña."],
+      "answer": ["La ciudad está en una isla."],
+      "en": "The city is on an island.",
+      "instruction": "Tell him. Tap the words in order.",
+      "instructionEs": "Díselo. Toca las palabras en orden.",
+      "words": ["z4.la-isla"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q1.s12.4",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "citlali",
+        "es": "Hay flores en el jardín.",
+        "en": "There are flowers in the garden.",
+        "audioOnly": true
+      },
+      "answer": ["Hay flores en el jardín."],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z4.la-flor", "z4.el-jardin"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q1.s12.5",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "yaotl",
+        "es": "Vamos por el canal, no por la calzada.",
+        "en": "We go by the canal, not by the causeway.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "By canal",
+          "correct": true
+        },
+        {
+          "en": "By the causeway",
+          "correct": false
+        },
+        {
+          "en": "By the mountain",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.el-canal", "z4.la-calzada"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q1.s12.6",
+      "type": "match_pairs",
+      "check": true,
+      "matchWith": "en",
+      "pairs": [
+        "z4.el-templo",
+        "z4.enorme",
+        "z4.hermoso",
+        "z4.la-flor",
+        "z4.el-jardin",
+        "z4.la-chinampa"
+      ],
+      "instruction": "Match each word to its meaning.",
+      "instructionEs": "Une cada palabra con su significado.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z4.q1.s12.7",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "citlali",
+        "es": "¿Te gusta?",
+        "en": "Do you like it?"
+      },
+      "say": {
+        "es": "La ciudad es muy hermosa.",
+        "en": "The city is very beautiful."
+      },
+      "answer": ["La ciudad es muy hermosa."],
+      "instruction": "Say it: the city is very beautiful.",
+      "instructionEs": "Dilo: la ciudad es muy hermosa.",
+      "words": ["z4.hermoso"]
+    },
+    {
+      "kind": "summary",
+      "id": "z4.q1.s13",
+      "en": "{newWordCount} new words. You crossed the lake to Tenochtitlan. Citlali invites you to the great market tomorrow."
+    }
+  ]
+}
