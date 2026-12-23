@@ -360,7 +360,7 @@
       "check": true,
       "prompt": {
         "speaker": "poeta",
-        "es": "Hola, amigo.",
+        "es": "Hola, {g:amigo|amiga}.",
         "en": "Hello, friend."
       },
       "text": "Me alegra que ___ aquí.",

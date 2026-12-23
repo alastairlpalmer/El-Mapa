@@ -179,7 +179,7 @@
           "correct": false
         },
         {
-          "es": "No cabe duda de que estoy aburrido.",
+          "es": "No cabe duda de que estoy {g:aburrido|aburrida}.",
           "en": "There is no doubt that I am bored. (Not polite.)",
           "correct": false
         }

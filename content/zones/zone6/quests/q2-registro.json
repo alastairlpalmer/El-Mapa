@@ -44,7 +44,7 @@
       "kind": "line",
       "id": "z6.q2.s2",
       "speaker": "leo",
-      "es": "¡Hola, tío! Soy Leo, el técnico. ¿Eres el nuevo?",
+      "es": "¡Hola, {g:tío|tía}! Soy Leo, el técnico. ¿Eres {g:el nuevo|la nueva}?",
       "en": "Hi, mate! I am Leo, the technician. Are you the new one?",
       "introduces": ["z6.tio"],
       "words": []
@@ -60,7 +60,7 @@
       "type": "listen_choose",
       "prompt": {
         "speaker": "leo",
-        "es": "¡Hola, tío!",
+        "es": "¡Hola, {g:tío|tía}!",
         "en": "Hi, mate!",
         "audioOnly": true
       },

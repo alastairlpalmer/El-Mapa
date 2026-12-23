@@ -44,7 +44,7 @@
       "kind": "line",
       "id": "z5.q1.s2",
       "speaker": "aurora",
-      "es": "Bienvenido a la biblioteca. Soy Aurora, la bibliotecaria.",
+      "es": "{g:Bienvenido|Bienvenida} a la biblioteca. Soy Aurora, la bibliotecaria.",
       "en": "Welcome to the library. I am Aurora, the librarian.",
       "words": ["z1.bienvenido", "z3.la-biblioteca"]
     },
