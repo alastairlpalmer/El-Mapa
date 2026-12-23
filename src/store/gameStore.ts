@@ -139,6 +139,9 @@ interface Runtime {
   sessionId: string | null;
   sessionStartedAt: string | null;
   queue: Promise<void>;
+  /** A resume write waits in the queue. It saves the newest run, so one is enough. */
+  resumeQueued: boolean;
+  latestRun: NonNullable<PlayerSettings['resume']> | null;
   signalId: number;
 }
 
@@ -312,7 +315,18 @@ export const useGameStore = create<GameState>((set, get) => {
     const profile = get().profile;
     if (profile) set({ profile: { ...profile, settings: { ...profile.settings, resume } } });
     set({ canResume: resume !== null });
-    enqueue(() => r.deps.repo.saveProfile({ settings: { resume } }));
+    if (resume === null) {
+      // After the completion writes: a stop between them must not lose the quest.
+      enqueue(() => r.deps.repo.saveProfile({ settings: { resume: null } }));
+      return;
+    }
+    r.latestRun = resume;
+    if (r.resumeQueued) return;
+    r.resumeQueued = true;
+    enqueue(() => {
+      r.resumeQueued = false;
+      return r.deps.repo.saveProfile({ settings: { resume: r.latestRun } });
+    });
   }
 
   function buildContext(quest: Quest): QuestContext {
@@ -418,6 +432,8 @@ export const useGameStore = create<GameState>((set, get) => {
           sessionId: null,
           sessionStartedAt: null,
           queue: Promise.resolve(),
+          resumeQueued: false,
+          latestRun: null,
           signalId: 0,
         };
         await load();

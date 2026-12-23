@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test';
-import { counters, installVoice, playToDoor, screenshot, START } from './player';
+import { counters, installVoice, playToDoor, screenshot, START, waitForQuestSaved } from './player';
 
 /** Phase 2: the Prologue, Quest 1 and Quest 2, then the daily review on a later day. */
 test('Prologue, Quest 1, Quest 2, then the daily review on a later day', async ({ page }) => {
@@ -31,7 +31,7 @@ test('Prologue, Quest 1, Quest 2, then the daily review on a later day', async (
   await expect(page.getByTestId('start-practice')).toBeVisible();
 
   // Three days later: words are due. The home offers the review first.
-  await page.waitForTimeout(500);
+  await waitForQuestSaved(page);
   await page.clock.fastForward(72 * 60 * 60 * 1000);
   await page.reload();
   await expect(page.locator('.game-canvas[data-engine="ready"]')).toBeVisible();

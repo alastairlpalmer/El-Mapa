@@ -1,6 +1,6 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import { test } from '@playwright/test';
-import type { Page } from '@playwright/test';
+import { expect, type Page } from '@playwright/test';
 
 /**
  * Plays quests like a player, one action at a time. The answers come from the
@@ -274,4 +274,28 @@ export async function playToDoor(page: Page, limit = 200): Promise<void> {
     if (!(await beat(page))) return;
   }
   throw new Error('The quest did not end');
+}
+
+/** Waits until the save queue has written the end of the quest to IndexedDB. */
+export async function waitForQuestSaved(page: Page): Promise<void> {
+  await expect
+    .poll(() =>
+      page.evaluate(
+        () =>
+          new Promise<unknown>((resolve, reject) => {
+            const open = indexedDB.open('el-mapa');
+            open.onerror = () => reject(open.error);
+            open.onsuccess = () => {
+              const db = open.result;
+              const row = db.transaction('profile').objectStore('profile').get('me');
+              row.onerror = () => reject(row.error);
+              row.onsuccess = () => {
+                db.close();
+                resolve((row.result as { settings: { resume?: unknown } }).settings.resume ?? null);
+              };
+            };
+          }),
+      ),
+    )
+    .toBeNull();
 }
