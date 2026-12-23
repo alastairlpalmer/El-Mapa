@@ -43,7 +43,11 @@ async function play(target: LearnerRepo): Promise<void> {
   await target.saveProfile({
     playerName: 'Ana',
     addressForm: 'f',
-    settings: { textSize: 'large', resume: { questId: 'z1.q2', runState: { step: 4 } } },
+    settings: {
+      textSize: 'large',
+      resume: { questId: 'z1.q2', runState: { step: 4 } },
+      journal: { 'mi-familia': { text: 'Tengo una hermana.', updatedAt: t } },
+    },
   });
   await target.putWordProgress(word('z1.la-mesa', t, { lookups: 2 }));
   await target.putWordProgress(word('z1.la-silla', t));
@@ -200,6 +204,7 @@ describe('exportSave and importSave', () => {
     expect(exported.version).toBe(CURRENT_SAVE_VERSION);
     expect(exported.wordProgress).toHaveLength(2);
     expect(exported.profile?.playerName).toBe('Ana');
+    expect(exported.profile?.settings.journal?.['mi-familia']?.text).toBe('Tengo una hermana.');
 
     const text = JSON.stringify(exported);
     const other = freshDb('other');

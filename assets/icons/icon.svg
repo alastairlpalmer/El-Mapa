@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Placeholder app icon: a folded map with a red pin, on warm paper. -->
+  <rect width="512" height="512" fill="#1d5f66"/>
+  <path d="M96 140L196 104L316 140L416 104V372L316 408L196 372L96 408Z" fill="#f4e9d0"/>
+  <path d="M196 104V372M316 140V408" stroke="#c9b48f" stroke-width="8"/>
+  <path d="M140 300C200 240 260 320 360 220" stroke="#2e6fb7" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <circle cx="300" cy="232" r="30" fill="#c0392b"/>
+  <circle cx="300" cy="232" r="11" fill="#f4e9d0"/>
+</svg>

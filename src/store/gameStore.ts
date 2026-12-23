@@ -13,6 +13,7 @@ import type {
   PlayerSettings,
   QuestProgress,
   Rating,
+  SessionRecord,
   WordProgress,
 } from '@/engine/contracts';
 import { RATING_VALUE } from '@/engine/contracts';
@@ -74,6 +75,10 @@ export interface GameState {
   dispatch(action: QuestAction): void;
   leaveQuest(): void;
   saveSettings(patch: Partial<PlayerSettings>): Promise<void>;
+  /** Saves one journal page. An empty text removes the page. */
+  saveJournal(pageId: string, text: string): Promise<void>;
+  /** All sessions on this device, oldest first (for the stats screen). */
+  loadSessions(): Promise<SessionRecord[]>;
   takeSignals(): GameSignal[];
   masteryOf(wordId: WordId): MasteryState;
   villageColour(): number;
@@ -438,6 +443,19 @@ export const useGameStore = create<GameState>((set, get) => {
       r.run = null;
       r.ctx = null;
       set({ phase: 'door', questId: null, view: null });
+    },
+
+    async saveJournal(pageId, text) {
+      const r = runtime();
+      const journal = { ...(get().profile?.settings.journal ?? {}) };
+      const clean = text.trim();
+      if (clean === '') delete journal[pageId];
+      else journal[pageId] = { text: clean, updatedAt: r.deps.now().toISOString() };
+      await get().saveSettings({ journal });
+    },
+
+    loadSessions() {
+      return runtime().deps.repo.getSessions();
     },
 
     async saveSettings(patch) {

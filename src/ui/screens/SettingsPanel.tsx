@@ -46,10 +46,12 @@ export function SettingsPanel({
   onClose,
   onFrontDoor,
   account,
+  saveFile,
 }: {
   onClose: () => void;
   onFrontDoor: (() => void) | null;
   account?: ReactNode;
+  saveFile?: ReactNode;
 }) {
   const settings = useGameStore((s) => s.profile?.settings);
   const saveSettings = useGameStore((s) => s.saveSettings);
@@ -174,6 +176,12 @@ export function SettingsPanel({
           <>
             <h3 className="settings__group">{C.account}</h3>
             {account}
+          </>
+        )}
+        {saveFile && (
+          <>
+            <h3 className="settings__group">{C.saveFile}</h3>
+            {saveFile}
           </>
         )}
       </section>

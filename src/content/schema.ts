@@ -546,6 +546,21 @@ export const ZoneQuestEntrySchema = z.strictObject({
   status: z.enum(['planned', 'ready']),
 });
 
+/** A guided journal page: a task, a Spanish start and an example. Free text, not checked (Phase 4 adds feedback). */
+export const JournalPromptSchema = z.strictObject({
+  id: SlugSchema,
+  /** The page opens when this quest is complete. */
+  after: QuestIdSchema,
+  /** What to write, in English. */
+  en: EnglishTextSchema.max(120),
+  /** The first words of the entry. */
+  starter: SpanishTextSchema,
+  /** A short model entry. */
+  example: SpanishTextSchema,
+  /** Words that help. Shown with their meaning. */
+  words: z.array(WordIdSchema),
+});
+
 export const ZoneFileSchema = z.strictObject({
   review: ReviewStatusSchema,
   /** `z1` */
@@ -558,6 +573,8 @@ export const ZoneFileSchema = z.strictObject({
   /** In play order. */
   quests: z.array(ZoneQuestEntrySchema).min(1),
   unlock: ZoneUnlockRuleSchema,
+  /** Guided journal pages, in order. */
+  journal: z.array(JournalPromptSchema).optional(),
 });
 
 // ---------------------------------------------------------------------------
@@ -701,4 +718,5 @@ export type Letter = z.infer<typeof LetterSchema>;
 export type Postcard = z.infer<typeof PostcardSchema>;
 export type GrammarPower = z.infer<typeof GrammarPowerSchema>;
 export type ToolCard = z.infer<typeof ToolCardSchema>;
+export type JournalPrompt = z.infer<typeof JournalPromptSchema>;
 export type GrammarFile = z.infer<typeof GrammarFileSchema>;

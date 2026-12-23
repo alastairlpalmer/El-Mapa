@@ -307,6 +307,22 @@ describe('quest references', () => {
     expect(rules(check({ zone: open }))).toEqual([]);
     expect(rules(check({ zone: open }), 'warning')).toEqual(['open-decision']);
   });
+
+  it('journal pages need a listed quest, known words and unique ids', () => {
+    const page = {
+      id: 'hola',
+      after: 'z1.q1-test',
+      en: 'Say hello.',
+      starter: 'Hola',
+      example: 'Hola.',
+      words: ['z1.uno'],
+    };
+    expect(rules(check({ zone: zoneFile({ journal: [page] }) }))).toEqual([]);
+    const bad = zoneFile({
+      journal: [page, { ...page, after: 'z1.q9-nada', words: ['z1.nada'] }],
+    });
+    expect(rules(check({ zone: bad }))).toEqual(['duplicate-id', 'unknown-quest', 'unknown-word']);
+  });
 });
 
 describe('duplicate ids', () => {
