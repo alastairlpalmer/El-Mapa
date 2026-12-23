@@ -95,6 +95,7 @@ export function LanternGame() {
         <NightWalk
           key={screen.seed}
           first={screen.round}
+          clues={file.clues}
           seed={screen.seed}
           sceneId={screen.place.scene}
           onEnd={(round) => finish(screen.place, round)}

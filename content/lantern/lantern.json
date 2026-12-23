@@ -419,5 +419,162 @@
       "fact": "Velázquez painted himself in Las Meninas in 1656. On his clothes there is a red cross. It is the sign of the Order of Santiago. But he joined the order in 1659, three years later. Someone added the cross after the painting was finished. One old story says that the king himself painted it.",
       "sources": ["https://en.wikipedia.org/wiki/Las_Meninas"]
     }
+  ],
+  "clues": [
+    {
+      "word": "z1.el-cartero",
+      "es": "Tiene cartas para ti.",
+      "en": "He has letters for you."
+    },
+    {
+      "word": "z1.la-carta",
+      "es": "La escribe Rosa.",
+      "en": "Rosa writes it."
+    },
+    {
+      "word": "z1.la-casa",
+      "es": "Aquí vive una familia.",
+      "en": "A family lives here."
+    },
+    {
+      "word": "z1.el-mapa",
+      "es": "Aquí está España.",
+      "en": "Spain is here."
+    },
+    {
+      "word": "z1.la-puerta",
+      "es": "Se abre con una llave.",
+      "en": "It opens with a key."
+    },
+    {
+      "word": "z1.la-mesa",
+      "es": "Aquí comemos.",
+      "en": "We eat here."
+    },
+    {
+      "word": "z1.la-silla",
+      "es": "Aquí me siento.",
+      "en": "I sit here."
+    },
+    {
+      "word": "z1.la-lampara",
+      "es": "Está en la casa y da luz.",
+      "en": "It is in the house and gives light."
+    },
+    {
+      "word": "z1.la-llave",
+      "es": "Abre la puerta.",
+      "en": "It opens the door."
+    },
+    {
+      "word": "z1.el-pan",
+      "es": "Es de la panadería.",
+      "en": "It is from the bakery."
+    },
+    {
+      "word": "z1.la-leche",
+      "es": "Es blanca y se bebe.",
+      "en": "It is white and you drink it."
+    },
+    {
+      "word": "z1.los-huevos",
+      "es": "Son de la gallina.",
+      "en": "They are from the hen."
+    },
+    {
+      "word": "z1.el-queso",
+      "es": "Es amarillo y es de leche.",
+      "en": "It is yellow and made of milk."
+    },
+    {
+      "word": "z1.el-agua",
+      "es": "Se bebe y no tiene color.",
+      "en": "You drink it and it has no colour."
+    },
+    {
+      "word": "z1.la-manzana",
+      "es": "Es una fruta. Es roja o verde.",
+      "en": "It is a fruit. It is red or green."
+    },
+    {
+      "word": "z1.la-caja",
+      "es": "Hay cosas dentro.",
+      "en": "There are things inside."
+    },
+    {
+      "word": "z1.el-libro",
+      "es": "Se lee.",
+      "en": "You read it."
+    },
+    {
+      "word": "z1.el-armario",
+      "es": "Aquí está la ropa.",
+      "en": "The clothes are here."
+    },
+    {
+      "word": "z1.la-cama",
+      "es": "Aquí duermo.",
+      "en": "I sleep here."
+    },
+    {
+      "word": "z1.la-ventana",
+      "es": "Por aquí entra el sol.",
+      "en": "The sun comes in here."
+    },
+    {
+      "word": "z1.el-perro",
+      "es": "Es un animal. Dice «guau».",
+      "en": "It is an animal. It says “woof”."
+    },
+    {
+      "word": "z1.el-espejo",
+      "es": "Aquí veo mi cara.",
+      "en": "I see my face here."
+    },
+    {
+      "word": "z1.la-naranja",
+      "es": "Es una fruta y es un color.",
+      "en": "It is a fruit and it is a colour."
+    },
+    {
+      "word": "z1.el-platano",
+      "es": "Es una fruta amarilla.",
+      "en": "It is a yellow fruit."
+    },
+    {
+      "word": "z1.el-tomate",
+      "es": "Es rojo y va en la ensalada.",
+      "en": "It is red and goes in the salad."
+    },
+    {
+      "word": "z1.la-patata",
+      "es": "Va en la tortilla, con los huevos.",
+      "en": "It goes in the omelette, with the eggs."
+    },
+    {
+      "word": "z1.la-cebolla",
+      "es": "Cuando la corto, lloro.",
+      "en": "When I cut it, I cry."
+    },
+    {
+      "word": "z1.el-sol",
+      "es": "Está en el cielo de día.",
+      "en": "It is in the sky by day."
+    },
+    {
+      "word": "z1.el-mar",
+      "es": "Es azul y muy grande.",
+      "en": "It is blue and very big."
+    },
+    {
+      "word": "z1.la-guitarra",
+      "es": "Tiene seis cuerdas.",
+      "en": "It has six strings."
+    },
+    {
+      "word": "z1.las-castanuelas",
+      "es": "Suenan en las manos: clac, clac.",
+      "en": "They sound in the hands: clack, clack."
+    }
   ]
 }

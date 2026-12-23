@@ -176,6 +176,15 @@ function lanternIssues(bundle: ContentBundle): ContentIssue[] {
       if (!words.has(wordId)) error(`neverTogether[${i}]`, 'unknown-word', `no word "${wordId}"`);
     }
   }
+  const spanish = new Map(
+    bundle.zones.flatMap((z) => z.words?.data.words.map((w) => [w.id, w.es] as const) ?? []),
+  );
+  for (const [i, clue] of lantern.data.clues.entries()) {
+    const es = spanish.get(clue.word);
+    if (es === undefined) error(`clues[${i}].word`, 'unknown-word', `no word "${clue.word}"`);
+    else if (containsSequence(tokens(clue.es), tokens(es).slice(-1)).length > 0)
+      error(`clues[${i}].es`, 'clue-answer', 'the clue must not say the word');
+  }
   let last = 0;
   for (const [i, secret] of lantern.data.secrets.entries()) {
     if (secret.lights <= last)

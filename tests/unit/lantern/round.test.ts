@@ -138,6 +138,7 @@ describe('name', () => {
 it('a strong word never gets more than "hard" from a walk', () => {
   const p = createProgress('z1.w1', NOW);
   expect(savedRating('good', { ...p, stability: 12 })).toBe('hard');
+  expect(savedRating('good', { ...p, stability: 12 }, false)).toBe('good');
   expect(savedRating('good', { ...p, stability: 0.5 })).toBe('good');
   expect(savedRating('again', { ...p, stability: 12 })).toBe('again');
 });

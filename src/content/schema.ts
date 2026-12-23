@@ -720,6 +720,10 @@ export const LanternFileSchema = z.strictObject({
   places: z.array(LanternPlaceSchema).min(1),
   /** Words with pictures that look alike or mean almost the same. One walk has one of each group. */
   neverTogether: z.array(z.array(WordIdSchema).min(2)),
+  /** For words that the player knows well: a clue replaces the word. The word is not in the clue. */
+  clues: z.array(
+    z.strictObject({ word: WordIdSchema, es: SpanishTextSchema, en: EnglishTextSchema }),
+  ),
   /** In the order of `lights`. */
   secrets: z.array(LanternSecretSchema).min(1),
 });

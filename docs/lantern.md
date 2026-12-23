@@ -15,17 +15,18 @@ Free play. The owner asked for it on 23 December 2026. Code: `src/lantern/`. Con
 - Only words that the player met and that have a picture. Due words first, then weak words. 4 words are enough.
 - Lights never go down. No timer. An error costs nothing.
 - A wrong thing says its own name. After two wrong names the game says the answer, and the word comes back at the end.
-- Each name gives one rating to the word progress. A word that is already strong gets "hard" at most, because the player heard it some minutes before.
+- Each name gives one rating to the word progress. A word that is already strong gets "hard" at most, because the player heard it some minutes before. After a clue it keeps its rating.
 - A place opens with its quest.
 
 ## Add content
 
-| Field           | Use                                                                       |
-| --------------- | ------------------------------------------------------------------------- |
-| `places`        | A scene, the quest that opens it, its name                                |
-| `painted`       | Words that the background already shows. They are not hidden there.       |
-| `neverTogether` | Words with pictures that look alike. One walk has only one of each group. |
-| `secrets`       | Pages of the notebook. Each needs a source. Then run `npm run voices`.    |
+| Field           | Use                                                                                                               |
+| --------------- | ----------------------------------------------------------------------------------------------------------------- |
+| `places`        | A scene, the quest that opens it, its name                                                                        |
+| `painted`       | Words that the background already shows. They are not hidden there.                                               |
+| `neverTogether` | Words with pictures that look alike. One walk has only one of each group.                                         |
+| `clues`         | A sentence that replaces a word that the player knows well (stability 2 days or more). It must not hold the word. |
+| `secrets`       | Pages of the notebook. Each needs a source. Then run `npm run voices`.                                            |
 
 A thing that is an object of the scene (the map on the wall) stays in its place. Other things lie anywhere.
 

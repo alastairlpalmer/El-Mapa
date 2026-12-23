@@ -194,12 +194,22 @@ export function roundReducer(round: Round, action: RoundAction): Round {
   return tries >= NAME_TRIES ? show() : { ...round, tries };
 }
 
+/** A word that is strong enough for a clue in place of its name. */
+export function isStrong(progress: WordProgress | undefined): boolean {
+  return progress !== undefined && progress.stability >= WEAK_BELOW_DAYS;
+}
+
 /**
- * The rating to save. The player heard the word some minutes before, so a correct name is
- * weaker proof than in a review: a word that is already strong gets "hard" at most.
+ * The rating to save. When the player heard the word some minutes before, a correct name is
+ * weaker proof than in a review: a strong word gets "hard" at most. After a clue the name
+ * comes from memory, so it keeps its rating.
  */
-export function savedRating(rating: Rating, before: WordProgress | undefined): Rating {
-  return rating === 'good' && before && before.stability >= WEAK_BELOW_DAYS ? 'hard' : rating;
+export function savedRating(
+  rating: Rating,
+  before: WordProgress | undefined,
+  heard = true,
+): Rating {
+  return heard && rating === 'good' && isStrong(before) ? 'hard' : rating;
 }
 
 export interface Box {

@@ -18,6 +18,8 @@ export const LANTERN_COPY = {
   closePage: 'Close the page',
   // The walk
   task: 'Night walk',
+  clue: 'Listen to the clue. Find the thing and touch it.',
+  clueRead: 'Read the clue. Find the thing and touch it.',
   find: 'Listen. Move the light, find it and touch it.',
   findRead: 'Read. Move the light, find it and touch it.',
   left: (done: number, total: number) => `${done} of ${total}`,
