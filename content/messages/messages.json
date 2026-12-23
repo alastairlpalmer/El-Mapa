@@ -157,8 +157,8 @@
       "after": "z1.q1-plaza",
       "from": "javi",
       "to": "tomas",
-      "es": "Una carta para ti, por favor.",
-      "en": "A letter for you, please."
+      "es": "Una carta para ti, Tomás.",
+      "en": "A letter for you, Tomás."
     },
     {
       "id": "z1-tomas-2",
@@ -763,8 +763,8 @@
       "after": "z4.q1-lago",
       "from": "citlali",
       "to": "yaotl",
-      "es": "Nuestra ciudad es la más hermosa del mundo.",
-      "en": "Our city is the most beautiful in the world."
+      "es": "La ciudad es la más hermosa del mundo.",
+      "en": "The city is the most beautiful in the world."
     },
     {
       "id": "z4-yaotl-4",
@@ -779,8 +779,8 @@
       "after": "z4.q2-tlatelolco",
       "from": "citlali",
       "to": "yaotl",
-      "es": "El chile de hoy es demasiado picante.",
-      "en": "Today’s chilli is too hot."
+      "es": "El chile de hoy es muy picante.",
+      "en": "Today’s chilli is very hot."
     },
     {
       "id": "z4-yaotl-6",
