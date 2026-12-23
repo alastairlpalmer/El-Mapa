@@ -313,3 +313,34 @@ export async function waitForQuestSaved(page: Page): Promise<void> {
     )
     .toBeNull();
 }
+
+/**
+ * Waits until the saved profile on the device has this setting.
+ *
+ * The app saves in a queue. On a slow machine the queue can be some tenths of a second
+ * behind, and a test can reload sooner than any player. Use this before `page.reload()`.
+ */
+export async function waitForSavedSetting(
+  page: Page,
+  key: string,
+  value: Record<string, unknown>,
+): Promise<void> {
+  const read = () =>
+    page.evaluate(async (name) => {
+      const db = await new Promise<IDBDatabase>((resolve, reject) => {
+        const open = indexedDB.open('el-mapa');
+        open.onsuccess = () => resolve(open.result);
+        open.onerror = () => reject(open.error);
+      });
+      try {
+        return await new Promise<unknown>((resolve, reject) => {
+          const get = db.transaction('profile').objectStore('profile').get('me');
+          get.onsuccess = () => resolve(get.result?.settings?.[name] ?? null);
+          get.onerror = () => reject(get.error);
+        });
+      } finally {
+        db.close();
+      }
+    }, key);
+  await expect.poll(read).toMatchObject(value);
+}
