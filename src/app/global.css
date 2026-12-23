@@ -108,6 +108,7 @@ select {
 }
 
 fieldset.field {
+  gap: 0;
   padding: 0;
   border: 0;
   margin-inline: 0;
@@ -224,8 +225,13 @@ fieldset.field {
   align-items: center;
 }
 
-.choice input[type='checkbox'] {
+.choice input {
+  accent-color: var(--color-accent);
+}
+
+.choice input:is([type='checkbox'], [type='radio']) {
   flex: none;
+  margin: 0;
   width: var(--space-5);
   height: var(--space-5);
 }
