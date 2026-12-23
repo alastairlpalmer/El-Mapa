@@ -1,6 +1,6 @@
 # Accessibility checklist
 
-**Status: DRAFT v0.1 — waiting for owner approval**
+**Status: APPROVED by the owner on 2026-12-23 (v0.1). See `production/decisions.md` for changes.**
 
 Target: WCAG 2.2 level AA for the items that apply, plus the plan's own rules.
 Use: QA marks each check as Pass, Fail or N/A for each screen. A screen is ready when it has no Fail.

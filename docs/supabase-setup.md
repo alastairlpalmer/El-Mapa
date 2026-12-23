@@ -26,19 +26,19 @@ The game also runs without it. Then progress stays on one device only.
 
 ## D. Login settings in the dashboard
 
-11. Open **Authentication > URL Configuration**.
-    - **Site URL**: `http://localhost:5173` for now. Change it to the real address when the game is hosted (for example `https://el-mapa.pages.dev`).
-    - **Redirect URLs**: add `http://localhost:5173/**` and `http://localhost:4173/**`. Later, add the hosted address too (for example `https://el-mapa.pages.dev/**`).
-12. Open **Authentication > Sign In / Providers > Email**. Email must be on. The game uses the magic link only (no password).
-13. Open **Authentication > Emails**. The "Magic Link" email must contain the link `{{ .ConfirmationURL }}` (this is the default).
-14. The built-in email service sends only a few emails per hour. This is enough for one player. If login emails stop, wait one hour, or add your own SMTP service under **Authentication > Emails > SMTP Settings**.
+The game logs in with email and password (owner decision 2, changed 2026-12-23). The game calls `signInWithPassword` only. It never signs anyone up and never sends a login email, so no email sender and no email templates are needed.
+
+11. Open **Authentication > Sign In / Providers > Email**. Email must be on. Turn **Confirm email** off.
+12. Open **Authentication > Users**. Click **Add user > Create new user**. Type your email and a password. Tick **Auto Confirm User**.
+13. Open **Authentication > Sign In / Providers**. Turn **Allow new users to sign up** off. Now nobody else can make an account.
+14. Forgot the password? Open **Authentication > Users**, open your user, and set a new password there.
 
 ## E. Local development (optional, needs Docker)
 
 15. Start Docker Desktop. Then run `npm run db:start`. The first start downloads several images and takes some minutes.
 16. The command prints a local URL and a publishable key. To play against the local database, put these two values in `.env.local`.
 17. `npm run db:reset` deletes the local database, runs all migrations, and loads the test data from `supabase/seed.sql`. Test players: `ana@example.test` and `bruno@example.test`.
-18. Local login emails are not really sent. Read them at <http://127.0.0.1:54324> and click the link there.
+18. Local test players log in with the password `test-password`.
 19. `npm run db:types` writes `src/types/database.ts` again from the local database. Run it after every new migration.
 20. `npx supabase stop` stops the local database.
 

@@ -71,7 +71,9 @@ minimum_password_length = 8
 email_sent = 100
 
 [auth.email]
-# Email login. The game uses the magic link only (signInWithOtp); no passwords in the UI.
+# Email and password login (owner decision 2, 2026-12-23). The game calls
+# signInWithPassword only: no sign-up screen, no login emails. On the hosted
+# project, turn "Allow new users to sign up" off after the owner's account exists.
 enabled = true
 double_confirm_changes = true
 # Local only: no "confirm your email" step, so tests can create users directly.

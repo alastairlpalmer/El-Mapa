@@ -1,87 +1,27 @@
 import { useEffect, useId, useState, type FormEvent } from 'react';
-import { signInWithMagicLink, signOut } from '@/services/auth';
+import { signOut } from '@/services/auth';
 import { loadProfile, saveProfile } from '@/services/profile';
 import { isSupabaseConfigured } from '@/services/supabase';
 import { useAuthStore } from '@/store/authStore';
+import { EmailLogin } from '@/ui/components/EmailLogin';
 
 /**
- * Phase 0 screen. It proves the set-up: the app runs, the player can log in,
- * and a profile row saves to Supabase. The real first-run flow
- * (design/ux/flows.md) replaces it in Phase 1.
+ * The account part of the settings panel: log in with email and a code,
+ * or play on this device only. It also shows the content check.
  */
-export function SetupCheck() {
+export function AccountPanel() {
   const status = useAuthStore((s) => s.status);
+  const playLocal = useAuthStore((s) => s.playLocal);
 
   return (
-    <section className="panel" aria-labelledby="game-title">
-      <h1 id="game-title">El Mapa del Tiempo</h1>
+    <div className="account">
       {status === 'loading' && <p role="status">Loading…</p>}
-      {status === 'signedOut' && <SignIn />}
+      {status === 'signedOut' && <EmailLogin onPlayLocal={playLocal} />}
       {status === 'signedIn' && <ProfileForm />}
       {status === 'local' && <LocalPlay />}
+      {status === 'local' && isSupabaseConfigured && <EmailLogin />}
       <ContentStatus />
-    </section>
-  );
-}
-
-function SignIn() {
-  const playLocal = useAuthStore((s) => s.playLocal);
-  const emailId = useId();
-  const [email, setEmail] = useState('');
-  const [state, setState] = useState<'idle' | 'sending' | 'sent'>('idle');
-  const [error, setError] = useState<string | null>(null);
-
-  async function submit(event: FormEvent) {
-    event.preventDefault();
-    setState('sending');
-    setError(null);
-    const result = await signInWithMagicLink(email.trim());
-    if (result.ok) {
-      setState('sent');
-    } else {
-      setState('idle');
-      setError(result.message);
-    }
-  }
-
-  if (state === 'sent') {
-    return (
-      <div className="notice notice--ok" role="status">
-        <span aria-hidden="true">✓</span>
-        <span>Check your email. Open the login link on this device.</span>
-      </div>
-    );
-  }
-
-  return (
-    <form onSubmit={(event) => void submit(event)}>
-      <p>Log in to save your progress on every device.</p>
-      <div className="field">
-        <label htmlFor={emailId}>Email</label>
-        <input
-          id={emailId}
-          type="email"
-          autoComplete="email"
-          required
-          value={email}
-          onChange={(event) => setEmail(event.target.value)}
-        />
-      </div>
-      {error && (
-        <div className="notice notice--warn" role="alert">
-          <span aria-hidden="true">!</span>
-          <span>{error}</span>
-        </div>
-      )}
-      <div className="actions">
-        <button className="button" type="submit" disabled={state === 'sending'}>
-          {state === 'sending' ? 'Sending…' : 'Send me a login link'}
-        </button>
-        <button className="button button--quiet" type="button" onClick={playLocal}>
-          Play on this device only
-        </button>
-      </div>
-    </form>
+    </div>
   );
 }
 
@@ -184,7 +124,6 @@ function LocalPlay() {
         </div>
       )}
       <p>You play on this device only. Progress does not sync.</p>
-      <p className="muted">The Prologue arrives in Phase 1.</p>
     </>
   );
 }

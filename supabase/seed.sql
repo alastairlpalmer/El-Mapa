@@ -29,7 +29,7 @@ begin
   )
   select
     '00000000-0000-0000-0000-000000000000', u.id, 'authenticated', 'authenticated', u.email,
-    '', t0, '{"provider":"email","providers":["email"]}'::jsonb, '{}'::jsonb, t0, t0,
+    extensions.crypt('test-password', extensions.gen_salt('bf')), t0, '{"provider":"email","providers":["email"]}'::jsonb, '{}'::jsonb, t0, t0,
     '', '', '', ''
   from (values (ana, 'ana@example.test'), (bruno, 'bruno@example.test')) as u (id, email);
 
