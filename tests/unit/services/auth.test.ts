@@ -1,4 +1,4 @@
-import { beforeEach, describe, expect, it, vi } from 'vitest';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
 type AuthCallback = (
   event: string,
@@ -8,11 +8,15 @@ type AuthCallback = (
 const mocks = vi.hoisted(() => {
   const auth = {
     signInWithPassword: vi.fn(),
+    signUp: vi.fn(),
+    resetPasswordForEmail: vi.fn(),
+    updateUser: vi.fn(),
     signOut: vi.fn(),
     getSession: vi.fn(),
     onAuthStateChange: vi.fn(),
   };
-  return { auth, holder: { client: null as { auth: typeof auth } | null } };
+  const rpc = vi.fn();
+  return { auth, rpc, holder: { client: null as { auth: typeof auth; rpc: typeof rpc } | null } };
 });
 
 vi.mock('../../../src/services/supabase', () => ({
@@ -25,15 +29,20 @@ vi.mock('../../../src/services/supabase', () => ({
 }));
 
 import {
+  deleteAccount,
   getCurrentUser,
   onAuthChange,
+  sendPasswordReset,
+  setNewPassword,
   signInWithPassword,
   signOut,
+  signUp,
+  signUpOpen,
 } from '../../../src/services/auth';
 
 beforeEach(() => {
   vi.resetAllMocks();
-  mocks.holder.client = { auth: mocks.auth };
+  mocks.holder.client = { auth: mocks.auth, rpc: mocks.rpc };
 });
 
 describe('auth when Supabase is not configured', () => {
@@ -127,10 +136,110 @@ describe('signInWithPassword', () => {
     expect(result.ok).toBe(false);
     if (!result.ok) expect(result.message).not.toContain('pq:');
   });
+});
 
-  it('never calls sign-up or the email login', () => {
-    expect(mocks.auth).not.toHaveProperty('signUp');
-    expect(mocks.auth).not.toHaveProperty('signInWithOtp');
+describe('signUpOpen', () => {
+  const answer = (body: unknown, ok = true) =>
+    vi.stubGlobal('fetch', vi.fn().mockResolvedValue({ ok, json: () => Promise.resolve(body) }));
+  afterEach(() => vi.unstubAllGlobals());
+
+  it('is true only when the server says that sign-ups are open', async () => {
+    answer({ disable_signup: false });
+    await expect(signUpOpen()).resolves.toBe(true);
+    answer({ disable_signup: true });
+    await expect(signUpOpen()).resolves.toBe(false);
+  });
+
+  it('is false when the server does not answer, or answers something else', async () => {
+    answer({});
+    await expect(signUpOpen()).resolves.toBe(false);
+    answer({ disable_signup: false }, false);
+    await expect(signUpOpen()).resolves.toBe(false);
+    vi.stubGlobal('fetch', vi.fn().mockRejectedValue(new TypeError('Failed to fetch')));
+    await expect(signUpOpen()).resolves.toBe(false);
+  });
+});
+
+describe('signUp', () => {
+  it('makes an account and says if an email must be confirmed', async () => {
+    mocks.auth.signUp.mockResolvedValue({ data: { session: {} }, error: null });
+    await expect(signUp(' ana@example.com ', 'long password')).resolves.toEqual({
+      ok: true,
+      confirmEmail: false,
+    });
+    expect(mocks.auth.signUp).toHaveBeenCalledWith(
+      expect.objectContaining({ email: 'ana@example.com', password: 'long password' }),
+    );
+    mocks.auth.signUp.mockResolvedValue({ data: { session: null }, error: null });
+    await expect(signUp('ana@example.com', 'long password')).resolves.toEqual({
+      ok: true,
+      confirmEmail: true,
+    });
+  });
+
+  it('refuses a short password or a broken address without a network call', async () => {
+    expect((await signUp('ana@example.com', '1234567')).ok).toBe(false);
+    expect((await signUp('ana', 'long password')).ok).toBe(false);
+    expect(mocks.auth.signUp).not.toHaveBeenCalled();
+  });
+
+  it.each([
+    ['user_already_exists', 422, /already an account/i],
+    ['signup_disabled', 422, /closed/i],
+    ['weak_password', 422, /easy to guess/i],
+    ['over_email_send_rate_limit', 429, /too many emails/i],
+  ])('explains %s', async (code, status, text) => {
+    mocks.auth.signUp.mockResolvedValue({
+      data: { session: null },
+      error: { name: 'AuthApiError', code, status, message: 'x' },
+    });
+    const result = await signUp('ana@example.com', 'long password');
+    expect(result).toEqual({ ok: false, message: expect.stringMatching(text) });
+  });
+});
+
+describe('a forgotten password', () => {
+  it('sends the email, and the link comes back to the game', async () => {
+    mocks.auth.resetPasswordForEmail.mockResolvedValue({ error: null });
+    await expect(sendPasswordReset(' ana@example.com ')).resolves.toEqual({ ok: true });
+    expect(mocks.auth.resetPasswordForEmail).toHaveBeenCalledWith('ana@example.com', {
+      redirectTo: `${window.location.origin}/`,
+    });
+  });
+
+  it('saves the new password, but not a short one', async () => {
+    mocks.auth.updateUser.mockResolvedValue({ error: null });
+    expect((await setNewPassword('short')).ok).toBe(false);
+    expect(mocks.auth.updateUser).not.toHaveBeenCalled();
+    await expect(setNewPassword('long password')).resolves.toEqual({ ok: true });
+  });
+});
+
+describe('deleteAccount', () => {
+  beforeEach(() => mocks.auth.signOut.mockResolvedValue({ error: null }));
+
+  it('deletes nothing when the password is wrong', async () => {
+    mocks.auth.signInWithPassword.mockResolvedValue({
+      error: { name: 'AuthApiError', status: 400, code: 'invalid_credentials', message: 'x' },
+    });
+    expect((await deleteAccount('ana@example.com', 'wrong')).ok).toBe(false);
+    expect(mocks.rpc).not.toHaveBeenCalled();
+  });
+
+  it('deletes the account, then logs out', async () => {
+    mocks.auth.signInWithPassword.mockResolvedValue({ error: null });
+    mocks.rpc.mockResolvedValue({ error: null });
+    await expect(deleteAccount('ana@example.com', 'right')).resolves.toEqual({ ok: true });
+    expect(mocks.rpc).toHaveBeenCalledWith('delete_my_account');
+    expect(mocks.auth.signOut).toHaveBeenCalled();
+  });
+
+  it('stays logged in and says so when the server refuses', async () => {
+    mocks.auth.signInWithPassword.mockResolvedValue({ error: null });
+    mocks.rpc.mockResolvedValue({ error: { code: 'PGRST202', message: 'x' } });
+    const result = await deleteAccount('ana@example.com', 'right');
+    expect(result).toEqual({ ok: false, message: expect.stringMatching(/not deleted/i) });
+    expect(mocks.auth.signOut).not.toHaveBeenCalled();
   });
 });
 

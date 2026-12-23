@@ -1477,7 +1477,7 @@ Task pictures (always full colour, 5.1):
 - Do not upload a copyright image as a reference. Public-domain paintings (section 2) and the project's own approved art are allowed as references.
 - Do not generate real, living people or real brand logos.
 - Do not generate text in images. Text comes from the game.
-- Do not use AI tools for Zone 4 cultural content without the advisers (16.4).
+- Do not use AI tools for Zone 4 cultural content without the advisers (16.4). Neutral word pictures are allowed (16.4).
 
 **After generation: style-consistency check (every image)**
 
@@ -1513,7 +1513,8 @@ An image that fails the check is fixed by hand or not used.
 
 ### 16.4 Zone 4 (Las Américas)
 
-- [ ] No art for Zone 4 starts before research is complete and cultural advisers are engaged.
+- [ ] No art for Zone 4 starts before research is complete and cultural advisers are engaged. One exception: the neutral word pictures below.
+- [x] Exception (owner decision, 23 December 2026): neutral word pictures can be made now. Neutral = food, plants, animals, nature, a ship, plain things of today, and feelings on people of today. Not neutral, so still plain: the six scenes, the characters, and the words for the peoples, cities, buildings, clothes and objects of the Mexica and the Inca (for example el templo, la chinampa, la canoa, el quipu, el códice, la terraza). The advisers also check the neutral pictures.
 - [ ] Advisers have knowledge of Nahua and Andean cultures. They review the concept art, the final art and the text.
 - [ ] No copied sacred symbols. No sacred or ceremonial objects used as decoration, interface parts, collectibles or rewards.
 - [ ] Patterns and designs are made new, with the advisers. They are not copied from specific museum objects or codices.

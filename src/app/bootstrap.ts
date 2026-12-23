@@ -2,7 +2,7 @@
  * Starts the services one time: local save, sync, login state, game store.
  * Call `bootstrap()` from the app shell before the first screen.
  */
-import { getCurrentUser, onAuthChange } from '@/services/auth';
+import { getCurrentUser, onAuthChange, openedForRecovery } from '@/services/auth';
 import voiceFiles from '@/content/voiceFiles.json';
 import { getTtsSupport } from '@/services/tts';
 import { supabase } from '@/services/supabase';
@@ -30,10 +30,15 @@ export function bootstrap(): Promise<void> {
     const auth = useAuthStore.getState();
     if (supabase) {
       auth.setUser(await getCurrentUser());
-      onAuthChange((user) => {
-        useAuthStore.getState().setUser(user);
-        void sync.syncNow();
-      });
+      // Only with a valid link: an old link gives no login.
+      if (openedForRecovery && useAuthStore.getState().user) auth.setRecovery(true);
+      onAuthChange(
+        (user) => {
+          useAuthStore.getState().setUser(user);
+          void sync.syncNow();
+        },
+        () => useAuthStore.getState().setRecovery(true),
+      );
     } else {
       auth.playLocal();
     }

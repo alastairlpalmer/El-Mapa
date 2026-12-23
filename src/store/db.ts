@@ -257,6 +257,12 @@ export async function clearLocalData(database: MapaDb): Promise<void> {
   });
 }
 
+/** Removes all data of one player from this device, with the backup that sync made of it. */
+export async function eraseDevice(database: MapaDb, userId: string): Promise<void> {
+  await clearLocalData(database);
+  await Dexie.delete(backupDbName(database, userId));
+}
+
 /** Copies every table of `source` into `target`. `target` is emptied first. */
 export async function copyDatabase(source: MapaDb, target: MapaDb): Promise<void> {
   const dump = await source.transaction('r', source.tables, async () => ({

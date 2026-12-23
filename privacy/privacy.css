@@ -1,0 +1,40 @@
+/* The privacy page. Colours and sizes come from the game (src/ui/tokens.css). */
+@import '../src/ui/tokens.css';
+
+body {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: var(--text-base, 1rem);
+  line-height: var(--leading-normal, 1.5);
+  color: var(--color-text);
+  background: var(--color-bg);
+}
+
+main {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: var(--space-5) var(--space-4) var(--space-6);
+}
+
+h1,
+h2 {
+  font-family: var(--font-title, var(--font-ui));
+  line-height: var(--leading-tight, 1.2);
+}
+
+a {
+  color: var(--color-link);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: var(--space-2);
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--color-border-soft);
+}

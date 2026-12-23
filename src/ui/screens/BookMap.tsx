@@ -30,7 +30,7 @@ export function PaintedMap({ pins, current }: { pins: readonly MapPin[]; current
           >
             {pin.zone === current && <PlayerFaceIcon />}
             {pin.open && (
-              <span className="book-map__name" lang="es">
+              <span className="book-map__name" data-side={at.name} lang="es">
                 {pin.name}
               </span>
             )}

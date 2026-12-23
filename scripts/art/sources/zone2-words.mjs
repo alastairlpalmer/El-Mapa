@@ -250,7 +250,7 @@ const bootShape = (x, y, k, c) =>
     k,
   );
 
-const hearts = (x, y, s, c) =>
+export const hearts = (x, y, s, c) =>
   path(
     `M${x} ${y + s}C${x - s * 1.7} ${y - s * 0.2} ${x - s * 0.8} ${y - s * 1.2} ${x} ${y - s * 0.4}C${x + s * 0.8} ${y - s * 1.2} ${x + s * 1.7} ${y - s * 0.2} ${x} ${y + s}Z`,
     c,

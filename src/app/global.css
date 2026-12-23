@@ -36,16 +36,24 @@ select {
 .app {
   position: relative;
   height: 100dvh;
-  overflow: hidden;
+  /* "clip", not "hidden": the browser must not scroll the game when the focus moves. */
+  overflow: clip;
 }
 
+/* Before the first scene: the same street at dusk, out of focus. */
 .game-canvas {
   position: absolute;
   inset: 0;
+  background: var(--color-villaluz-sky-evening-top) url('/art/book/dusk.webp') center / cover;
 }
 
 .game-canvas canvas {
   display: block;
+  transition: opacity var(--motion-slow) var(--ease-out);
+}
+
+.game-canvas:not([data-engine='ready']) canvas {
+  opacity: 0;
 }
 
 .overlay {
@@ -202,4 +210,30 @@ fieldset.field {
 
 .status-list li {
   padding: var(--space-1) 0;
+}
+
+/* ---- Accounts, offline play ------------------------------------------------ */
+.email-login__title {
+  margin: 0;
+  font-family: var(--font-title, var(--font-ui));
+  font-size: var(--text-lg);
+}
+
+.email-login__link {
+  display: inline-flex;
+  align-items: center;
+}
+
+.choice input[type='checkbox'] {
+  flex: none;
+  width: var(--space-5);
+  height: var(--space-5);
+}
+
+.save-file__title {
+  margin: 0;
+}
+
+.save-file progress {
+  width: 100%;
 }
