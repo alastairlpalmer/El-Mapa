@@ -99,6 +99,10 @@ export interface GameState {
   /** true = the player met enough words for extra practice. */
   canPractise(): boolean;
   dispatch(action: QuestAction): void;
+  /** One answer outside a quest (Rosa's lantern). It counts in the word progress like a quest answer. */
+  practiseWord(wordId: WordId, rating: Rating, taskType: TaskType, correct: boolean): void;
+  /** Records a finished game outside a quest, for the days played and the accuracy. */
+  recordPractice(session: { startedAt: string; words: number; accuracy: number }): void;
   leaveQuest(): void;
   saveSettings(patch: Partial<PlayerSettings>): Promise<void>;
   /** Travels to an open zone on El Mapa (Phase 5). */
@@ -562,6 +566,24 @@ export const useGameStore = create<GameState>((set, get) => {
       } else {
         set({ view: currentView(result.state, r.ctx) });
       }
+    },
+
+    practiseWord(wordId, rating, taskType, correct) {
+      if (runtime().content.words.has(wordId)) review(wordId, rating, taskType, correct);
+    },
+
+    recordPractice({ startedAt, words, accuracy }) {
+      const r = runtime();
+      const session: SessionRecord = {
+        id: r.deps.uuid(),
+        startedAt,
+        endedAt: r.deps.now().toISOString(),
+        newWords: 0,
+        reviewedWords: words,
+        accuracy,
+      };
+      enqueue(() => r.deps.repo.putSession(session));
+      set(zoneFields(get().profile, get().questProgress, get().progress));
     },
 
     leaveQuest() {

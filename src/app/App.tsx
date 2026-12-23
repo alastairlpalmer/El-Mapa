@@ -4,6 +4,8 @@ import { bootstrap } from '@/app/bootstrap';
 import { SaveFileSection } from '@/app/SaveFileSection';
 import { useSceneDirector } from '@/app/useSceneDirector';
 import { WordReward } from '@/app/WordReward';
+import { LanternGame } from '@/lantern/LanternGame';
+import { useLanternStore } from '@/lantern/lanternStore';
 import { GameCanvas } from '@/scenes/GameCanvas';
 import { useGameStore } from '@/store/gameStore';
 import { COPY } from '@/ui/copy';
@@ -25,6 +27,7 @@ export function App() {
   const phase = useGameStore((s) => s.phase);
   const error = useGameStore((s) => s.error);
   const leaveQuest = useGameStore((s) => s.leaveQuest);
+  const lantern = useLanternStore((s) => s.open);
   const [settingsOpen, setSettingsOpen] = useState(false);
 
   useEffect(() => {
@@ -53,7 +56,7 @@ export function App() {
           </section>
         </div>
       )}
-      {phase === 'door' && <DoorScreen />}
+      {phase === 'door' && (lantern ? <LanternGame /> : <DoorScreen />)}
       {phase === 'quest' && <QuestScreen />}
       <WordReward />
 

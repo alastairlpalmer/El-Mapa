@@ -13,6 +13,7 @@ import { playSound } from '@/ui/sfx';
 import { feedbackCue } from '@/app/feedbackCue';
 import { HOME_AFTER } from '@/app/home';
 import { useRewardStore } from '@/app/rewardStore';
+import { useLanternStore } from '@/lantern/lanternStore';
 
 /** The scene behind the front door and before the first quest step sets one. */
 const DOOR_SCENE = 'casa.outside';
@@ -33,8 +34,11 @@ export function useSceneDirector(): void {
   );
   // After the Prologue, the screen between sessions is the hall of La Casa.
   const restScene = atHome ? HOME_SCENE : DOOR_SCENE;
-  const sceneId =
+  // Rosa's lantern shows its own place.
+  const night = useLanternStore((s) => s.sceneId);
+  const dayScene =
     phase === 'quest' && view && view.kind !== 'finished' ? (view.sceneId ?? restScene) : restScene;
+  const sceneId = night ?? dayScene;
   const stepKey = view && view.kind !== 'finished' ? `${view.stepId}:${view.pass}` : phase;
 
   useEffect(() => {
@@ -84,7 +88,7 @@ export function useSceneDirector(): void {
     sceneController.setVillageColour(useGameStore.getState().villageColour());
   }, [phase, stepKey]);
 
-  const focus = phase === 'quest' && view?.kind === 'task';
+  const focus = night !== null || (phase === 'quest' && view?.kind === 'task');
   useEffect(() => {
     sceneController.setFocusMode(focus);
   }, [focus]);

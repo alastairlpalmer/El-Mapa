@@ -9,6 +9,8 @@ import type {
   UnsupportedView,
 } from '@/engine/questRunner';
 import { PLAYER_NAME_MAX } from '@/engine/questRunner';
+import { assetUrl } from '@/ui/asset';
+import { regionPicture } from '@/ui/bookArt';
 import { AudioButtons } from '@/ui/components/AudioButtons';
 import { PromptRow } from '@/ui/components/PromptRow';
 import { WordCard } from '@/ui/components/WordCard';
@@ -111,6 +113,14 @@ export function TicketCard({ view, dispatch }: { view: SettingView; dispatch: Di
           <p className="muted">{COPY.ticket.formHelp}</p>
         </>
       )}
+      {/* The place that the player travels to, in its full colours. */}
+      <img
+        className="ticket__picture"
+        src={assetUrl(regionPicture(1))}
+        alt=""
+        width={1200}
+        height={525}
+      />
     </section>
   );
 }

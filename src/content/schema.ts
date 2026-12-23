@@ -689,8 +689,48 @@ export const GrammarFileSchema = z.strictObject({
 });
 
 // ---------------------------------------------------------------------------
+// Rosa's lantern (the night game)
+// ---------------------------------------------------------------------------
+
+/** A place that the player can walk through at night. */
+export const LanternPlaceSchema = z.strictObject({
+  scene: SceneIdSchema,
+  /** The place opens when this quest is complete. */
+  after: QuestIdSchema,
+  name: LocalizedSchema,
+  /** Words that the background already shows. They are not hidden here: there would be two. */
+  painted: z.array(WordIdSchema).optional(),
+});
+
+/** A page of Rosa's night notebook: her note, and a true story. */
+export const LanternSecretSchema = z.strictObject({
+  id: SlugSchema,
+  /** The page opens at this total of lights. */
+  lights: z.number().int().min(1),
+  title: LocalizedSchema,
+  /** Rosa's note, in easy Spanish. */
+  rosa: LocalizedSchema,
+  fact: EnglishTextSchema,
+  sources: z.array(z.url()).min(1, 'a true story needs at least one source'),
+});
+
+export const LanternFileSchema = z.strictObject({
+  review: ReviewStatusSchema,
+  title: LocalizedSchema,
+  places: z.array(LanternPlaceSchema).min(1),
+  /** Words with pictures that look alike or mean almost the same. One walk has one of each group. */
+  neverTogether: z.array(z.array(WordIdSchema).min(2)),
+  /** In the order of `lights`. */
+  secrets: z.array(LanternSecretSchema).min(1),
+});
+
+// ---------------------------------------------------------------------------
 // Types
 // ---------------------------------------------------------------------------
+
+export type LanternPlace = z.infer<typeof LanternPlaceSchema>;
+export type LanternSecret = z.infer<typeof LanternSecretSchema>;
+export type LanternFile = z.infer<typeof LanternFileSchema>;
 
 export type WordId = z.infer<typeof WordIdSchema>;
 export type QuestId = z.infer<typeof QuestIdSchema>;

@@ -1,0 +1,396 @@
+/* Rosa's lantern: the night game. All values come from tokens.css. */
+.button.lantern-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  color: var(--color-on-night);
+  background: var(--color-night);
+  border-color: var(--color-gold);
+}
+
+.button.lantern-button:hover {
+  background: var(--color-villaluz-sky-night-horizon);
+}
+
+.lantern-button > .icon,
+.lantern-lights .icon,
+.night__score .icon {
+  color: var(--color-gold);
+}
+
+.lantern-button__new {
+  padding: 0 var(--space-2);
+  font-size: var(--text-sm);
+  color: var(--color-gold-deep);
+  background: var(--color-gold-bg);
+  border-radius: var(--radius-pill);
+}
+
+/* ---- Choose a place, and the end ---- */
+.lantern-night {
+  background: var(--color-lantern-dark);
+}
+
+.lantern-card {
+  width: min(100%, var(--paper-max-width));
+  max-height: 100%;
+  overflow-y: auto;
+}
+
+.lantern-card h1,
+.lantern-card h2 {
+  margin: 0 0 var(--space-2);
+  font-family: var(--font-title);
+}
+
+.lantern-card h1:focus {
+  outline: none;
+}
+
+.lantern-card h2 {
+  margin-top: var(--space-4);
+  font-size: var(--text-lg);
+}
+
+.lantern-card p {
+  margin: 0 0 var(--space-3);
+}
+
+.lantern-lights {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-1) var(--space-2);
+  padding: var(--space-2) var(--space-3);
+  font-weight: var(--weight-bold);
+  color: var(--color-on-night);
+  background: var(--color-night);
+  border-radius: var(--radius-md);
+}
+
+.lantern-lights span {
+  font-weight: var(--weight-regular);
+}
+
+.lantern-places {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
+  gap: var(--space-2);
+  margin: 0 0 var(--space-3);
+  padding: 0;
+  list-style: none;
+}
+
+.lantern-place {
+  display: grid;
+  width: 100%;
+  min-height: var(--touch-min);
+  padding: var(--space-2) var(--space-3);
+  text-align: left;
+  font: inherit;
+  font-size: var(--text-es);
+  color: var(--color-text);
+  background: var(--color-surface-raised);
+  border: var(--border-width) solid var(--color-border-soft);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-key);
+  cursor: pointer;
+}
+
+.lantern-place:hover {
+  border-color: var(--color-accent);
+  background: var(--color-accent-bg);
+}
+
+.lantern-place small {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.lantern-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.lantern-end {
+  align-items: center;
+  padding: var(--space-4);
+}
+
+.lantern-won {
+  font-family: var(--font-title);
+  font-size: var(--text-2xl);
+  color: var(--color-gold-deep);
+}
+
+.lantern-opened {
+  padding: var(--space-2) var(--space-3);
+  color: var(--color-gold-deep);
+  background: var(--color-gold-bg);
+  border-radius: var(--radius-md);
+}
+
+/* ---- The walk ---- */
+.night {
+  position: absolute;
+  inset: 0;
+  z-index: var(--z-panel);
+  display: flex;
+  flex-direction: column;
+}
+
+.night__area {
+  --light-x: 50%;
+  --light-y: 50%;
+  --light: calc(var(--size-lantern-light) * (1 + var(--streak) * 0.09));
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.night__dark {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    circle at var(--light-x) var(--light-y),
+    var(--color-lantern-warm) 0,
+    var(--color-lantern-warm) calc(var(--light) * 0.55),
+    var(--color-lantern-dusk) calc(var(--light) * 0.95),
+    var(--color-lantern-dark) calc(var(--light) * 1.4)
+  );
+}
+
+.night__thing {
+  position: absolute;
+  padding: 0;
+  background: none;
+  border: 0;
+  border-radius: var(--radius-lg);
+  cursor: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.night__area {
+  cursor: none;
+}
+
+.night__thing img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+/* A found thing burns above the dark. */
+.night__thing[data-lit] {
+  z-index: 1;
+  filter: drop-shadow(0 0 12px var(--color-gold-glow));
+  animation: night-light var(--motion-slow) var(--ease-out) both;
+}
+
+.night__thing[data-now] img {
+  animation: night-light var(--motion-slow) var(--ease-out) both;
+}
+
+.night__thing[data-wrong] {
+  outline: var(--border-width) dashed var(--color-wrong-mark);
+}
+
+.night__thing:focus-visible {
+  z-index: 1;
+  outline: none;
+  box-shadow: var(--focus-ring);
+}
+
+@keyframes night-light {
+  from {
+    opacity: 0.2;
+  }
+}
+
+.night__leave {
+  position: absolute;
+  top: max(var(--space-3), env(safe-area-inset-top));
+  left: max(var(--space-3), env(safe-area-inset-left));
+  z-index: 2;
+}
+
+.night__score {
+  position: absolute;
+  top: max(var(--space-3), env(safe-area-inset-top));
+  left: 50%;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--touch-min);
+  margin: 0;
+  padding: 0 var(--space-4);
+  font-weight: var(--weight-bold);
+  color: var(--color-on-night);
+  background: var(--color-night);
+  border: 1px solid var(--color-gold);
+  border-radius: var(--radius-pill);
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.night__ground {
+  flex: none;
+  background: var(--color-lantern-dark);
+}
+
+.night__task {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.night__line {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-3);
+  font-weight: var(--weight-medium);
+}
+
+.night__line .muted {
+  flex: none;
+}
+
+.night__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+}
+
+.night__row strong,
+.night__message strong,
+.night__answer strong {
+  font-size: var(--text-lg);
+}
+
+.night__help {
+  margin-left: auto;
+}
+
+.night__message {
+  min-height: var(--text-xl);
+  color: var(--color-wrong);
+}
+
+.night__answer small {
+  display: block;
+  color: var(--color-text-muted);
+}
+
+.night__thumb {
+  width: var(--size-key-large);
+  height: var(--size-key-large);
+  object-fit: contain;
+}
+
+.night__fireflies i {
+  position: absolute;
+  left: calc(12% + var(--n) * 18%);
+  top: calc(20% + var(--n) * 13%);
+  width: var(--space-1);
+  height: var(--space-1);
+  background: var(--color-gold-glow);
+  border-radius: var(--radius-pill);
+  box-shadow: var(--shadow-glow-gold);
+  pointer-events: none;
+  opacity: 0;
+  animation: firefly 9s calc(var(--n) * 1.7s) infinite var(--ease-in-out);
+}
+
+@keyframes firefly {
+  20% {
+    opacity: 0.8;
+  }
+  50% {
+    opacity: 0.1;
+    transform: translate(var(--space-8), calc(var(--space-7) * -1));
+  }
+  70% {
+    opacity: 0.7;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--space-5), var(--space-6));
+  }
+}
+
+[data-motion='reduced'] .night__fireflies {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root:not([data-motion='full']) .night__fireflies {
+    display: none;
+  }
+}
+
+/* ---- The night notebook ---- */
+.notebook {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.notebook__page {
+  padding: var(--space-3);
+  background: var(--color-diary);
+  border: 1px solid var(--color-border-soft);
+  border-radius: var(--radius-md);
+}
+
+.notebook__page[data-locked] {
+  color: var(--color-text-muted);
+  background: var(--color-surface-sunken);
+}
+
+.notebook__title {
+  width: 100%;
+  min-height: var(--touch-min);
+  padding: 0;
+  text-align: left;
+  font: inherit;
+  font-family: var(--font-title);
+  font-size: var(--text-lg);
+  color: var(--color-text);
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+.notebook__title small {
+  font-family: var(--font-ui);
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.notebook__rosa {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.notebook__rosa [lang='es'] {
+  font-family: var(--font-hand);
+  font-size: var(--text-hand);
+  color: var(--color-ink);
+}
+
+.notebook__rosa small {
+  display: block;
+  color: var(--color-text-muted);
+}

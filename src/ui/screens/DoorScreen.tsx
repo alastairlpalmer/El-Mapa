@@ -1,9 +1,11 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, type CSSProperties } from 'react';
 import { HOME_AFTER, KITCHEN_ROOM } from '@/app/home';
+import { LanternButton } from '@/lantern/LanternButton';
 import { SceneHotspots } from '@/scenes/SceneHotspots';
 import { REVIEW_MAX_WORDS } from '@/learner/review';
 import { useAuthStore } from '@/store/authStore';
 import { useGameStore } from '@/store/gameStore';
+import { assetUrl } from '@/ui/asset';
 import { EmailLogin } from '@/ui/components/EmailLogin';
 import { bookContent, questTitle } from '@/ui/contentLookup';
 import { COPY } from '@/ui/copy';
@@ -13,6 +15,10 @@ import { ZONE_COPY } from '@/ui/zoneCopy';
 
 /** The scene object of the front door. The door hotspot does the same as the button. */
 const DOOR_OBJECT = 'outside.puerta';
+
+const TITLE_STYLE = {
+  '--title-scroll': `url("${assetUrl('art/book/title.webp')}")`,
+} as CSSProperties;
 
 /** The front door: the start screen (screens.md S2a). */
 export function DoorScreen() {
@@ -78,7 +84,9 @@ export function DoorScreen() {
         <SceneHotspots hotspots={[{ id: DOOR_OBJECT, label: label }]} onSelect={go} />
       )}
       <div className="screen screen--door">
-        <h1 className={firstRun ? 'door__title' : 'visually-hidden'}>{COPY.gameTitle}</h1>
+        <h1 className={firstRun ? 'door__title' : 'visually-hidden'} style={TITLE_STYLE}>
+          {COPY.gameTitle}
+        </h1>
         <section className="door-note" aria-label="Front door">
           {needsLogin ? (
             <EmailLogin onPlayLocal={playLocal} autoFocus />
@@ -137,13 +145,14 @@ export function DoorScreen() {
                   {COPY.home.practise}
                 </button>
               )}
+              {home && <LanternButton />}
               {home && (
                 <nav className="home__book" aria-label={COPY.book.open}>
                   {(['map', 'gallery', 'museum', 'journal', 'stats'] as const).map((tab) => (
                     <button
                       key={tab}
                       type="button"
-                      className="button button--quiet button--small"
+                      className="home__tab"
                       data-testid={`book-${tab}`}
                       onClick={() => setBook(tab)}
                     >

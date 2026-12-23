@@ -68,5 +68,6 @@ export function collectVoiceLines(bundle: ContentBundle): VoiceLine[] {
       for (const source of glossSources(letter.glosses)) add('', source.phrase);
     }
   }
+  for (const secret of bundle.lantern?.data.secrets ?? []) add('rosa', secret.rosa.es);
   return [...lines.values()];
 }
