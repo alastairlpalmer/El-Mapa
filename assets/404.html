@@ -3,27 +3,61 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#6C7FB8" />
     <link rel="icon" href="/icons/icon.svg" type="image/svg+xml" />
     <title>Page not found · El Mapa del Tiempo</title>
+    <!-- This page stands alone. The colours are those of src/ui/tokens.css. -->
     <style>
       body {
         display: grid;
         place-content: center;
+        box-sizing: border-box;
         min-height: 100vh;
         margin: 0;
         padding: 1rem;
-        font-family: system-ui, sans-serif;
+        font:
+          1.125rem/1.5 system-ui,
+          sans-serif;
         text-align: center;
-        color: #2a2420;
-        background: #fbf6ec;
+        color: #2a241f;
+        background: #6c7fb8 url('/art/book/dusk.webp') center / cover;
+      }
+      main {
+        max-width: 24rem;
+        padding: 2rem;
+        background: #f4e9d0;
+        border: 8px solid #6b4226;
+        border-radius: 16px;
+        box-shadow: 0 12px 32px rgb(27 36 64 / 0.35);
+      }
+      h1 {
+        margin: 1rem 0 0.5rem;
+        font:
+          700 1.6rem/1.2 Georgia,
+          serif;
+        text-wrap: balance;
       }
       a {
-        color: #1b5e66;
+        display: block;
+        margin-top: 1.5rem;
+        padding: 0.7rem 1rem;
+        font-weight: 700;
+        color: #fff;
+        text-decoration: none;
+        background: #1b5e66;
+        border-radius: 12px;
+      }
+      a:focus-visible {
+        outline: 3px solid #1d4fd8;
+        outline-offset: 3px;
       }
     </style>
   </head>
   <body>
-    <h1>This page is not on the map</h1>
-    <p><a href="/">Go to the game</a></p>
+    <main>
+      <img src="/icons/icon.svg" alt="" width="96" height="96" />
+      <h1>This page is not on the map</h1>
+      <a href="/">Go to the game</a>
+    </main>
   </body>
 </html>
