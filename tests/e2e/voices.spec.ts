@@ -19,6 +19,7 @@ test('Spanish lines play with no speech engine in the browser', async ({ page })
   await page.locator('.ticket__input').fill('Alex');
   await page.getByRole('button', { name: 'Next' }).click();
   await page.locator('.ticket__choice-button[data-value="m"]').click();
+  await page.getByRole('button', { name: 'Go to Villaluz' }).click();
   await page.locator('.dock__primary').click();
 
   // The first line plays by itself. The button plays it again.
