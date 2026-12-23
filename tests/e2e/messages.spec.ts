@@ -1,6 +1,6 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { expect, test, type Page } from '@playwright/test';
-import { screenshot, START } from './player';
+import { screenshot, START, waitForSavedSetting } from './player';
 
 /**
  * Los recados, the messenger game: hear a message, carry it, give it to the right person
@@ -115,6 +115,7 @@ test('carry messages, open the first story, and say one from memory', async ({
   await page.keyboard.press('Escape');
 
   // The stamps are saved. The wrong person, help, and two wrong sentences still go on.
+  await waitForSavedSetting(page, 'messages', { stamps: 17 });
   await page.reload();
   await page.getByTestId('open-messages').click();
   await expect(page.getByTestId('messages-stamps')).toContainText('17 stamps');
