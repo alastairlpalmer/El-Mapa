@@ -1,0 +1,443 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.q3-tiempo",
+  "zone": 2,
+  "title": {
+    "es": "¿Qué tiempo hace?",
+    "en": "What is the weather like?"
+  },
+  "place": "meseta",
+  "minutes": 12,
+  "requires": ["z2.q2-flechas"],
+  "newWords": [
+    "z2.que-tiempo-hace",
+    "z2.hace-sol",
+    "z2.hace-calor",
+    "z2.mucho",
+    "z2.el-cielo",
+    "z2.el-campo",
+    "z2.el-sombrero",
+    "z2.hace-viento",
+    "z2.esta-nublado",
+    "z2.llueve",
+    "z2.hace-frio",
+    "z2.la-niebla"
+  ],
+  "passAccuracy": 0.7,
+  "rewards": [
+    {
+      "kind": "friend",
+      "characterId": "andres"
+    },
+    {
+      "kind": "postcard",
+      "postcardId": "z2.postcard-meseta"
+    }
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z2.q3.s1",
+      "scene": "camino.meseta",
+      "en": "The meseta: a high, flat land of wheat fields. The sky is huge. A farmer, Andrés, works by the road."
+    },
+    {
+      "kind": "line",
+      "id": "z2.q3.s2",
+      "speaker": "andres",
+      "es": "¡Buenas tardes, peregrinos! ¿Qué tiempo hace hoy?",
+      "en": "Good afternoon, pilgrims! What is the weather like today?",
+      "introduces": ["z2.que-tiempo-hace"],
+      "words": ["z1.buenas-tardes", "z2.el-peregrino", "z1.hoy"]
+    },
+    {
+      "kind": "line",
+      "id": "z2.q3.s3",
+      "speaker": "iker",
+      "es": "Hace sol. Y hace calor.",
+      "en": "It is sunny. And it is hot.",
+      "introduces": ["z2.hace-sol", "z2.hace-calor"],
+      "words": ["z1.y"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q3.s3.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "andres",
+        "es": "Hace sol.",
+        "en": "It is sunny.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "☀ Sunny",
+          "correct": true
+        },
+        {
+          "en": "🌧 Raining",
+          "correct": false
+        },
+        {
+          "en": "💨 Windy",
+          "correct": false
+        }
+      ],
+      "words": ["z2.hace-sol"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q3.s3.2",
+      "type": "listen_choose",
+      "introduces": ["z2.mucho"],
+      "prompt": {
+        "speaker": "andres",
+        "es": "Hace mucho calor.",
+        "en": "It is very hot.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "Very hot",
+          "correct": true
+        },
+        {
+          "en": "Very cold",
+          "correct": false
+        },
+        {
+          "en": "Very windy",
+          "correct": false
+        }
+      ],
+      "words": ["z2.hace-calor", "z2.mucho"]
+    },
+    {
+      "kind": "line",
+      "id": "z2.q3.s4",
+      "speaker": "andres",
+      "es": "Mira el cielo. El campo es bonito, ¿verdad?",
+      "en": "Look at the sky. The countryside is beautiful, right?",
+      "introduces": ["z2.el-cielo", "z2.el-campo"],
+      "words": ["z1.mira", "z1.bonito"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q3.s4.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "andres",
+        "es": "El campo.",
+        "en": "The countryside.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "Fields of wheat",
+          "correct": true
+        },
+        {
+          "en": "A city street",
+          "correct": false
+        },
+        {
+          "en": "A river",
+          "correct": false
+        }
+      ],
+      "words": ["z2.el-campo"]
+    },
+    {
+      "kind": "line",
+      "id": "z2.q3.s5",
+      "speaker": "andres",
+      "es": "Con sol, el sombrero, por favor.",
+      "en": "In the sun, the hat, please.",
+      "introduces": ["z2.el-sombrero"],
+      "words": ["z1.por-favor"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q3.s5.1",
+      "type": "dialogue_choice",
+      "prompt": {
+        "speaker": "andres",
+        "es": "Hace mucho sol. ¿Qué quieres?",
+        "en": "It is very sunny. What do you want?"
+      },
+      "instruction": "Ask for what you need.",
+      "options": [
+        {
+          "es": "Quiero el sombrero, por favor.",
+          "en": "I want the hat, please.",
+          "correct": true
+        },
+        {
+          "es": "Quiero la concha, por favor.",
+          "en": "I want the shell, please.",
+          "correct": false
+        }
+      ],
+      "words": ["z2.el-sombrero", "z1.quiero"]
+    },
+    {
+      "kind": "narration",
+      "id": "z2.q3.s6",
+      "en": "The next day the weather changes. Wind, then grey clouds, then rain."
+    },
+    {
+      "kind": "line",
+      "id": "z2.q3.s7",
+      "speaker": "iker",
+      "es": "Hoy hace viento. Y está nublado.",
+      "en": "Today it is windy. And it is cloudy.",
+      "introduces": ["z2.hace-viento", "z2.esta-nublado"],
+      "words": ["z1.hoy"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q3.s7.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "iker",
+        "es": "Hace viento.",
+        "en": "It is windy.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "💨 Windy",
+          "correct": true
+        },
+        {
+          "en": "☀ Sunny",
+          "correct": false
+        },
+        {
+          "en": "🌫 Foggy",
+          "correct": false
+        }
+      ],
+      "words": ["z2.hace-viento"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q3.s7.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "iker",
+        "es": "Está nublado.",
+        "en": "It is cloudy.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "☁ Cloudy",
+          "correct": true
+        },
+        {
+          "en": "☀ Sunny",
+          "correct": false
+        },
+        {
+          "en": "🌧 Raining",
+          "correct": false
+        }
+      ],
+      "words": ["z2.esta-nublado"]
+    },
+    {
+      "kind": "line",
+      "id": "z2.q3.s8",
+      "speaker": "iker",
+      "es": "¡Llueve! Y hace frío.",
+      "en": "It is raining! And it is cold.",
+      "introduces": ["z2.llueve", "z2.hace-frio"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z2.q3.s8.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "iker",
+        "es": "Llueve.",
+        "en": "It is raining.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "🌧 Raining",
+          "correct": true
+        },
+        {
+          "en": "💨 Windy",
+          "correct": false
+        },
+        {
+          "en": "☀ Sunny",
+          "correct": false
+        }
+      ],
+      "words": ["z2.llueve"]
+    },
+    {
+      "kind": "line",
+      "id": "z2.q3.s9",
+      "speaker": "andres",
+      "es": "Por la mañana, la niebla.",
+      "en": "In the morning, the fog.",
+      "introduces": ["z2.la-niebla"],
+      "words": []
+    },
+    {
+      "kind": "note",
+      "id": "z2.q3.s9.1",
+      "en": "Spanish uses “hace” for most weather: hace sol, hace calor, hace frío, hace viento. But: llueve (it rains), está nublado (it is cloudy)."
+    },
+    {
+      "kind": "narration",
+      "id": "z2.q3.s10",
+      "en": "Andrés asks about the weather every day. Look at the sky and answer."
+    },
+    {
+      "kind": "task",
+      "id": "z2.q3.s10.1",
+      "type": "dialogue_choice",
+      "check": true,
+      "prompt": {
+        "speaker": "andres",
+        "es": "¿Qué tiempo hace?",
+        "en": "What is the weather like?"
+      },
+      "instruction": "The sky is grey and the trees move. Answer.",
+      "options": [
+        {
+          "es": "Hace viento y está nublado.",
+          "en": "It is windy and cloudy.",
+          "correct": true
+        },
+        {
+          "es": "Hace sol y hace calor.",
+          "en": "It is sunny and hot.",
+          "correct": false
+        }
+      ],
+      "words": ["z2.hace-viento", "z2.esta-nublado", "z2.que-tiempo-hace"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q3.s10.2",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "andres",
+        "es": "¿Qué tiempo hace?",
+        "en": "What is the weather like?"
+      },
+      "instruction": "It is cold. Answer.",
+      "text": "Hace ___.",
+      "en": "It is cold.",
+      "answer": ["frío", "frio"],
+      "words": ["z2.hace-frio"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q3.s10.3",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "andres",
+        "es": "¿Y hoy?",
+        "en": "And today?"
+      },
+      "instruction": "Rain on the road. Tell him.",
+      "tiles": ["Hoy", "llueve.", "hace", "sol."],
+      "answer": ["Hoy llueve."],
+      "en": "Today it is raining.",
+      "words": ["z2.llueve", "z1.hoy"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q3.s10.4",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "andres",
+        "es": "La niebla.",
+        "en": "The fog.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "🌫 Fog",
+          "correct": true
+        },
+        {
+          "en": "☁ Cloud",
+          "correct": false
+        },
+        {
+          "en": "💨 Wind",
+          "correct": false
+        }
+      ],
+      "words": ["z2.la-niebla"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q3.s10.5",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "andres",
+        "es": "Hace mucho calor.",
+        "en": "It is very hot.",
+        "audioOnly": true
+      },
+      "instruction": "Listen, then type what you hear.",
+      "answer": ["Hace mucho calor."],
+      "words": ["z2.hace-calor", "z2.mucho"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q3.s10.6",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "andres",
+        "es": "¿Y el cielo?",
+        "en": "And the sky?"
+      },
+      "instruction": "Say it: it is sunny.",
+      "say": {
+        "es": "Hace sol.",
+        "en": "It is sunny."
+      },
+      "answer": ["Hace sol."],
+      "words": ["z2.hace-sol", "z2.el-cielo"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q3.s10.7",
+      "type": "match_pairs",
+      "check": true,
+      "instruction": "Match the weather.",
+      "matchWith": "en",
+      "pairs": ["z2.hace-sol", "z2.hace-frio", "z2.llueve", "z2.la-niebla", "z2.el-cielo"],
+      "words": []
+    },
+    {
+      "kind": "summary",
+      "id": "z2.q3.s11",
+      "en": "{newWordCount} new words. You can talk about the weather. Andrés gives you a postcard of the meseta."
+    }
+  ]
+}

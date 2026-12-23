@@ -1,0 +1,449 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.q4-pie",
+  "zone": 2,
+  "title": {
+    "es": "Me duele el pie",
+    "en": "My foot hurts"
+  },
+  "place": "leon",
+  "minutes": 12,
+  "requires": ["z2.q3-tiempo"],
+  "newWords": [
+    "z2.me-duele",
+    "z2.el-pie",
+    "z2.la-pierna",
+    "z2.estoy-cansado",
+    "z2.la-farmacia",
+    "z2.la-cabeza",
+    "z2.el-brazo",
+    "z2.la-mano",
+    "z2.la-espalda",
+    "z2.el-ojo",
+    "z2.la-nariz",
+    "z2.la-boca",
+    "z2.descansa"
+  ],
+  "passAccuracy": 0.7,
+  "rewards": [
+    {
+      "kind": "friend",
+      "characterId": "elena"
+    }
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z2.q4.s1",
+      "scene": "camino.leon",
+      "en": "León. After many days of walking, Iker sits down on a bench near the cathedral. He takes off his shoe."
+    },
+    {
+      "kind": "line",
+      "id": "z2.q4.s2",
+      "speaker": "iker",
+      "es": "¡Ay! Me duele el pie.",
+      "en": "Ouch! My foot hurts.",
+      "introduces": ["z2.me-duele", "z2.el-pie"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z2.q4.s2.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "iker",
+        "es": "Me duele el pie.",
+        "en": "My foot hurts.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "His foot hurts",
+          "correct": true
+        },
+        {
+          "en": "His head hurts",
+          "correct": false
+        },
+        {
+          "en": "His hand hurts",
+          "correct": false
+        }
+      ],
+      "words": ["z2.me-duele", "z2.el-pie"]
+    },
+    {
+      "kind": "line",
+      "id": "z2.q4.s3",
+      "speaker": "iker",
+      "es": "Y la pierna. Estoy cansado.",
+      "en": "And the leg. I am tired.",
+      "introduces": ["z2.la-pierna", "z2.estoy-cansado"],
+      "words": ["z1.y"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q4.s3.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "iker",
+        "es": "Estoy cansado.",
+        "en": "I am tired.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "He is tired",
+          "correct": true
+        },
+        {
+          "en": "He is cold",
+          "correct": false
+        },
+        {
+          "en": "He is happy",
+          "correct": false
+        }
+      ],
+      "words": ["z2.estoy-cansado"]
+    },
+    {
+      "kind": "note",
+      "id": "z2.q4.s3.2",
+      "en": "“Me duele” = “it hurts me”. Say “me duele” + the body part: me duele el pie, me duele la cabeza. A woman says “estoy cansada”."
+    },
+    {
+      "kind": "line",
+      "id": "z2.q4.s4",
+      "speaker": "iker",
+      "es": "Vamos a la farmacia, por favor.",
+      "en": "Let us go to the pharmacy, please.",
+      "introduces": ["z2.la-farmacia"],
+      "words": ["z1.por-favor"]
+    },
+    {
+      "kind": "narration",
+      "id": "z2.q4.s5",
+      "en": "The pharmacy has a green cross. Elena, the pharmacist, smiles at you."
+    },
+    {
+      "kind": "line",
+      "id": "z2.q4.s6",
+      "speaker": "elena",
+      "es": "¡Hola, peregrinos! ¿Qué os duele?",
+      "en": "Hello, pilgrims! What hurts?",
+      "words": ["z2.me-duele", "z2.el-peregrino", "z1.hola"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q4.s6.1",
+      "type": "dialogue_choice",
+      "prompt": {
+        "speaker": "elena",
+        "es": "¿Qué le duele a Iker?",
+        "en": "What hurts for Iker?"
+      },
+      "instruction": "Tell Elena about Iker’s foot.",
+      "options": [
+        {
+          "es": "Le duele el pie.",
+          "en": "His foot hurts.",
+          "correct": true
+        },
+        {
+          "es": "Le duele la cabeza.",
+          "en": "His head hurts.",
+          "correct": false
+        }
+      ],
+      "words": ["z2.el-pie", "z2.me-duele"],
+      "hint": "Iker’s foot, not his head. “Le duele” = it hurts him."
+    },
+    {
+      "kind": "line",
+      "id": "z2.q4.s7",
+      "speaker": "elena",
+      "es": "Mira: la cabeza, el brazo, la mano.",
+      "en": "Look: the head, the arm, the hand.",
+      "introduces": ["z2.la-cabeza", "z2.el-brazo", "z2.la-mano"],
+      "words": ["z1.mira"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q4.s7.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "elena",
+        "es": "La cabeza.",
+        "en": "The head.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "The head",
+          "correct": true
+        },
+        {
+          "en": "The hand",
+          "correct": false
+        },
+        {
+          "en": "The foot",
+          "correct": false
+        }
+      ],
+      "words": ["z2.la-cabeza"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q4.s7.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "elena",
+        "es": "La mano.",
+        "en": "The hand.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "The hand",
+          "correct": true
+        },
+        {
+          "en": "The arm",
+          "correct": false
+        },
+        {
+          "en": "The leg",
+          "correct": false
+        }
+      ],
+      "words": ["z2.la-mano"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q4.s7.3",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "elena",
+        "es": "El brazo.",
+        "en": "The arm.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "The arm",
+          "correct": true
+        },
+        {
+          "en": "The back",
+          "correct": false
+        },
+        {
+          "en": "The eye",
+          "correct": false
+        }
+      ],
+      "words": ["z2.el-brazo"]
+    },
+    {
+      "kind": "line",
+      "id": "z2.q4.s8",
+      "speaker": "elena",
+      "es": "Y la espalda, con la mochila.",
+      "en": "And the back, with the backpack.",
+      "introduces": ["z2.la-espalda"],
+      "words": ["z2.la-mochila"]
+    },
+    {
+      "kind": "line",
+      "id": "z2.q4.s9",
+      "speaker": "elena",
+      "es": "En la cara: el ojo, la nariz, la boca.",
+      "en": "On the face: the eye, the nose, the mouth.",
+      "introduces": ["z2.el-ojo", "z2.la-nariz", "z2.la-boca"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z2.q4.s9.1",
+      "type": "match_pairs",
+      "instruction": "Point to each part of the body.",
+      "matchWith": "en",
+      "pairs": ["z2.el-ojo", "z2.la-nariz", "z2.la-boca", "z2.la-cabeza", "z2.la-espalda"],
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z2.q4.s10",
+      "speaker": "elena",
+      "es": "Para el pie: agua y descansa. ¡Descansa hoy!",
+      "en": "For the foot: water and rest. Rest today!",
+      "introduces": ["z2.descansa"],
+      "words": ["z1.el-agua", "z1.hoy"]
+    },
+    {
+      "kind": "narration",
+      "id": "z2.q4.s11",
+      "en": "Other pilgrims come in. Help Elena understand them."
+    },
+    {
+      "kind": "task",
+      "id": "z2.q4.s11.1",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "elena",
+        "es": "Me duele la espalda.",
+        "en": "My back hurts.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. What hurts?",
+      "options": [
+        {
+          "en": "The back",
+          "correct": true
+        },
+        {
+          "en": "The leg",
+          "correct": false
+        },
+        {
+          "en": "The head",
+          "correct": false
+        }
+      ],
+      "words": ["z2.me-duele", "z2.la-espalda"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q4.s11.2",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "elena",
+        "es": "Me duele la cabeza.",
+        "en": "My head hurts.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. What hurts?",
+      "options": [
+        {
+          "en": "The head",
+          "correct": true
+        },
+        {
+          "en": "The foot",
+          "correct": false
+        },
+        {
+          "en": "The hand",
+          "correct": false
+        }
+      ],
+      "words": ["z2.me-duele", "z2.la-cabeza"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q4.s11.3",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "elena",
+        "es": "¿Qué te duele?",
+        "en": "What hurts (you)?"
+      },
+      "instruction": "Your leg hurts. Tell her.",
+      "text": "Me duele la ___.",
+      "en": "My leg hurts.",
+      "answer": ["pierna"],
+      "words": ["z2.la-pierna", "z2.me-duele"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q4.s11.4",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "elena",
+        "es": "¿Qué tal?",
+        "en": "How are you?"
+      },
+      "instruction": "You walked 30 kilometres. Tell her.",
+      "tiles": ["Estoy", "cansado.", "Me", "duele"],
+      "answer": ["Estoy cansado."],
+      "en": "I am tired.",
+      "words": ["z2.estoy-cansado"],
+      "hint": "A woman can also say “estoy cansada”."
+    },
+    {
+      "kind": "task",
+      "id": "z2.q4.s11.5",
+      "type": "dialogue_choice",
+      "check": true,
+      "prompt": {
+        "speaker": "elena",
+        "es": "¿Y Txuri?",
+        "en": "And Txuri?"
+      },
+      "instruction": "Txuri walked a lot too. Tell the dog to rest.",
+      "options": [
+        {
+          "es": "¡Descansa, Txuri!",
+          "en": "Rest, Txuri!",
+          "correct": true
+        },
+        {
+          "es": "¡Cruza, Txuri!",
+          "en": "Cross, Txuri!",
+          "correct": false
+        }
+      ],
+      "words": ["z2.descansa"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q4.s11.6",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "elena",
+        "es": "La farmacia.",
+        "en": "The pharmacy.",
+        "audioOnly": true
+      },
+      "instruction": "Listen, then type what you hear.",
+      "answer": ["La farmacia."],
+      "words": ["z2.la-farmacia"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q4.s11.7",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "elena",
+        "es": "¿Qué te duele?",
+        "en": "What hurts (you)?"
+      },
+      "instruction": "Say it: my foot hurts.",
+      "say": {
+        "es": "Me duele el pie.",
+        "en": "My foot hurts."
+      },
+      "answer": ["Me duele el pie."],
+      "words": ["z2.me-duele", "z2.el-pie"]
+    },
+    {
+      "kind": "summary",
+      "id": "z2.q4.s12",
+      "en": "{newWordCount} new words. Iker rests for a day. You know the body, and you can say what hurts."
+    }
+  ]
+}

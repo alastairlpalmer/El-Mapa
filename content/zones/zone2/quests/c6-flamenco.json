@@ -1,0 +1,202 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.c6-flamenco",
+  "zone": 2,
+  "title": {
+    "es": "El compás del flamenco",
+    "en": "The rhythm of flamenco"
+  },
+  "place": "galeria",
+  "minutes": 7,
+  "requires": ["z2.q3-tiempo"],
+  "newWords": ["z2.el-cante", "z2.el-baile", "z2.las-palmas", "z2.triste", "z2.alegre"],
+  "passAccuracy": 0.7,
+  "culture": {
+    "person": "Flamenco tradition",
+    "rights": "new_recordings",
+    "sources": ["https://ich.unesco.org/en/RL/flamenco-00363"]
+  },
+  "rewards": [],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z2.c6.s1",
+      "scene": "casa.hall",
+      "en": "In the third room, a guitar leans on a chair. Inés claps a slow rhythm."
+    },
+    {
+      "kind": "line",
+      "id": "z2.c6.s2",
+      "speaker": "ines",
+      "es": "El flamenco: la guitarra, el cante y el baile.",
+      "en": "Flamenco: the guitar, the singing and the dance.",
+      "introduces": ["z2.el-cante", "z2.el-baile"],
+      "words": ["z1.la-guitarra", "z1.y"]
+    },
+    {
+      "kind": "note",
+      "id": "z2.c6.s2.1",
+      "en": "Flamenco comes from Andalusia, in the south of Spain. It has three parts: el cante (singing), el toque (guitar) and el baile (dance). Since 2010 it is on the UNESCO list of the intangible cultural heritage of humanity."
+    },
+    {
+      "kind": "line",
+      "id": "z2.c6.s3",
+      "speaker": "ines",
+      "es": "Y las palmas: uno, dos, tres.",
+      "en": "And the hand clapping: one, two, three.",
+      "introduces": ["z2.las-palmas"],
+      "words": ["z1.uno", "z1.dos", "z1.tres"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.c6.s3.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "ines",
+        "es": "Las palmas.",
+        "en": "The hand clapping.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "👏 Hand clapping",
+          "correct": true
+        },
+        {
+          "en": "💃 The dance",
+          "correct": false
+        },
+        {
+          "en": "🎤 The singing",
+          "correct": false
+        }
+      ],
+      "words": ["z2.las-palmas"]
+    },
+    {
+      "kind": "line",
+      "id": "z2.c6.s4",
+      "speaker": "ines",
+      "es": "Una canción es triste. Otra es alegre.",
+      "en": "One song is sad. Another is cheerful.",
+      "introduces": ["z2.triste", "z2.alegre"],
+      "words": ["z1.la-cancion"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.c6.s4.1",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "ines",
+        "es": "Es triste.",
+        "en": "It is sad.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. How is the song?",
+      "options": [
+        {
+          "en": "Sad",
+          "correct": true
+        },
+        {
+          "en": "Cheerful",
+          "correct": false
+        },
+        {
+          "en": "Loud",
+          "correct": false
+        }
+      ],
+      "words": ["z2.triste"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.c6.s4.2",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "ines",
+        "es": "Es alegre.",
+        "en": "It is cheerful.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. How is the song?",
+      "options": [
+        {
+          "en": "Cheerful",
+          "correct": true
+        },
+        {
+          "en": "Sad",
+          "correct": false
+        },
+        {
+          "en": "Slow",
+          "correct": false
+        }
+      ],
+      "words": ["z2.alegre"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.c6.s4.3",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "ines",
+        "es": "Palmas: uno, dos, tres.",
+        "en": "Clapping: one, two, three.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. How many claps?",
+      "options": [
+        {
+          "en": "Clap 3 times",
+          "correct": true
+        },
+        {
+          "en": "Clap 2 times",
+          "correct": false
+        },
+        {
+          "en": "Clap 5 times",
+          "correct": false
+        }
+      ],
+      "words": ["z2.las-palmas", "z1.tres"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.c6.s4.4",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "ines",
+        "es": "¿Qué es el flamenco?",
+        "en": "What is flamenco?"
+      },
+      "instruction": "Name the dance.",
+      "text": "El ___.",
+      "en": "The dance.",
+      "answer": ["baile"],
+      "words": ["z2.el-baile"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.c6.s4.5",
+      "type": "match_pairs",
+      "check": true,
+      "instruction": "Match the words.",
+      "matchWith": "en",
+      "pairs": ["z2.el-cante", "z2.el-baile", "z2.las-palmas", "z2.triste", "z2.alegre"],
+      "words": []
+    },
+    {
+      "kind": "summary",
+      "id": "z2.c6.s5",
+      "en": "{newWordCount} new words. The guitar in the frame starts to play. The room is full of colour."
+    }
+  ]
+}

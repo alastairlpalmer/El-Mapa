@@ -1,0 +1,504 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.q2-flechas",
+  "zone": 2,
+  "title": {
+    "es": "Las flechas amarillas",
+    "en": "The yellow arrows"
+  },
+  "place": "pamplona",
+  "minutes": 12,
+  "requires": ["z2.q1-etapa"],
+  "newWords": [
+    "z2.la-flecha",
+    "z2.el-camino",
+    "z2.sigue",
+    "z2.todo-recto",
+    "z2.gira",
+    "z2.a-la-derecha",
+    "z2.a-la-izquierda",
+    "z2.para",
+    "z2.espera",
+    "z2.ven",
+    "z2.cruza",
+    "z2.la-calle",
+    "z2.el-rio",
+    "z2.el-puente"
+  ],
+  "passAccuracy": 0.7,
+  "rewards": [
+    {
+      "kind": "grammar_power",
+      "powerId": "el-mando"
+    },
+    {
+      "kind": "tool_card",
+      "grammarId": "imperativo"
+    }
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z2.q2.s1",
+      "scene": "camino.pamplona",
+      "en": "Pamplona. Old streets, a river and a stone bridge. Yellow arrows on the walls show the Camino. Txuri runs ahead."
+    },
+    {
+      "kind": "line",
+      "id": "z2.q2.s2",
+      "speaker": "iker",
+      "es": "Mira: la flecha amarilla. Es el camino.",
+      "en": "Look: the yellow arrow. It is the Way.",
+      "introduces": ["z2.la-flecha", "z2.el-camino"],
+      "words": ["z1.mira", "z1.amarillo", "z1.es"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q2.s2.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "iker",
+        "es": "La flecha amarilla: el camino.",
+        "en": "The yellow arrow: the Way.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "An arrow that shows the Camino",
+          "correct": true
+        },
+        {
+          "en": "A bridge over the river",
+          "correct": false
+        },
+        {
+          "en": "A street sign for the bakery",
+          "correct": false
+        }
+      ],
+      "words": ["z2.la-flecha", "z2.el-camino"]
+    },
+    {
+      "kind": "line",
+      "id": "z2.q2.s3",
+      "speaker": "iker",
+      "es": "Sigue la flecha. Todo recto.",
+      "en": "Follow the arrow. Straight on.",
+      "introduces": ["z2.sigue", "z2.todo-recto"],
+      "words": ["z2.la-flecha"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q2.s3.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "iker",
+        "es": "Todo recto.",
+        "en": "Straight on.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Which way?",
+      "options": [
+        {
+          "en": "↑ Straight on",
+          "correct": true
+        },
+        {
+          "en": "← Left",
+          "correct": false
+        },
+        {
+          "en": "→ Right",
+          "correct": false
+        }
+      ],
+      "words": ["z2.todo-recto"]
+    },
+    {
+      "kind": "line",
+      "id": "z2.q2.s4",
+      "speaker": "iker",
+      "es": "Ahora, gira a la derecha.",
+      "en": "Now, turn right.",
+      "introduces": ["z2.gira", "z2.a-la-derecha"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z2.q2.s4.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "iker",
+        "es": "Gira a la derecha.",
+        "en": "Turn right.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Which way?",
+      "options": [
+        {
+          "en": "→ Right",
+          "correct": true
+        },
+        {
+          "en": "← Left",
+          "correct": false
+        },
+        {
+          "en": "↑ Straight on",
+          "correct": false
+        }
+      ],
+      "words": ["z2.gira", "z2.a-la-derecha"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q2.s4.2",
+      "type": "listen_choose",
+      "introduces": ["z2.a-la-izquierda"],
+      "prompt": {
+        "speaker": "iker",
+        "es": "Gira a la izquierda.",
+        "en": "Turn left.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Which way?",
+      "options": [
+        {
+          "en": "← Left",
+          "correct": true
+        },
+        {
+          "en": "→ Right",
+          "correct": false
+        },
+        {
+          "en": "↑ Straight on",
+          "correct": false
+        }
+      ],
+      "words": ["z2.gira", "z2.a-la-izquierda"]
+    },
+    {
+      "kind": "note",
+      "id": "z2.q2.s4.3",
+      "en": "Commands for “tú” look like the “he/she” form: él sigue → ¡sigue! (go on), él gira → ¡gira! (turn).",
+      "toolCard": "imperativo"
+    },
+    {
+      "kind": "narration",
+      "id": "z2.q2.s5",
+      "en": "Txuri runs to a busy street. Iker shouts."
+    },
+    {
+      "kind": "line",
+      "id": "z2.q2.s6",
+      "speaker": "iker",
+      "es": "¡Txuri! ¡Para! ¡Espera!",
+      "en": "Txuri! Stop! Wait!",
+      "introduces": ["z2.para", "z2.espera"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z2.q2.s6.1",
+      "type": "dialogue_choice",
+      "prompt": {
+        "speaker": "iker",
+        "es": "¡Txuri no para!",
+        "en": "Txuri does not stop!"
+      },
+      "instruction": "Help Iker. Tell the dog to stop.",
+      "options": [
+        {
+          "es": "¡Para, Txuri!",
+          "en": "Stop, Txuri!",
+          "correct": true
+        },
+        {
+          "es": "¡Sigue, Txuri!",
+          "en": "Go on, Txuri!",
+          "correct": false
+        }
+      ],
+      "words": ["z2.para"]
+    },
+    {
+      "kind": "line",
+      "id": "z2.q2.s7",
+      "speaker": "iker",
+      "es": "Ahora, ¡ven, Txuri! Cruza la calle conmigo.",
+      "en": "Now, come, Txuri! Cross the street with me.",
+      "introduces": ["z2.ven", "z2.cruza", "z2.la-calle"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z2.q2.s7.1",
+      "type": "dialogue_choice",
+      "prompt": {
+        "speaker": "iker",
+        "es": "Txuri está en la calle.",
+        "en": "Txuri is in the street."
+      },
+      "instruction": "Call the dog to you.",
+      "options": [
+        {
+          "es": "¡Ven, Txuri!",
+          "en": "Come, Txuri!",
+          "correct": true
+        },
+        {
+          "es": "¡Gira a la derecha!",
+          "en": "Turn right!",
+          "correct": false
+        }
+      ],
+      "words": ["z2.ven"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q2.s7.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "iker",
+        "es": "La calle.",
+        "en": "The street.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "A street",
+          "correct": true
+        },
+        {
+          "en": "A river",
+          "correct": false
+        },
+        {
+          "en": "A bridge",
+          "correct": false
+        }
+      ],
+      "words": ["z2.la-calle"]
+    },
+    {
+      "kind": "line",
+      "id": "z2.q2.s8",
+      "speaker": "iker",
+      "es": "El río. Y mira: el puente.",
+      "en": "The river. And look: the bridge.",
+      "introduces": ["z2.el-rio", "z2.el-puente"],
+      "words": ["z1.y", "z1.mira"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q2.s8.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "iker",
+        "es": "El puente.",
+        "en": "The bridge.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "A bridge",
+          "correct": true
+        },
+        {
+          "en": "A river",
+          "correct": false
+        },
+        {
+          "en": "An arrow",
+          "correct": false
+        }
+      ],
+      "words": ["z2.el-puente"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q2.s8.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "iker",
+        "es": "El río.",
+        "en": "The river.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "A river",
+          "correct": true
+        },
+        {
+          "en": "A street",
+          "correct": false
+        },
+        {
+          "en": "A mountain",
+          "correct": false
+        }
+      ],
+      "words": ["z2.el-rio"]
+    },
+    {
+      "kind": "narration",
+      "id": "z2.q2.s9",
+      "en": "Now you lead. Iker reads a map and Txuri waits for your commands."
+    },
+    {
+      "kind": "task",
+      "id": "z2.q2.s9.1",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "iker",
+        "es": "¿Por dónde?",
+        "en": "Which way?"
+      },
+      "instruction": "The arrow points over the bridge. Tell Iker.",
+      "tiles": ["Cruza", "el", "puente.", "río", "Gira"],
+      "answer": ["Cruza el puente."],
+      "en": "Cross the bridge.",
+      "words": ["z2.cruza", "z2.el-puente"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q2.s9.2",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "iker",
+        "es": "¿Y ahora?",
+        "en": "And now?"
+      },
+      "instruction": "The arrow points right. Tell Iker.",
+      "text": "Gira a la ___.",
+      "en": "Turn right.",
+      "answer": ["derecha"],
+      "words": ["z2.gira", "z2.a-la-derecha"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q2.s9.3",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "iker",
+        "es": "¿Y ahora?",
+        "en": "And now?"
+      },
+      "instruction": "No turn. Tell Iker to go straight on.",
+      "text": "Sigue todo ___.",
+      "en": "Go straight on.",
+      "answer": ["recto"],
+      "words": ["z2.sigue", "z2.todo-recto"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q2.s9.4",
+      "type": "dialogue_choice",
+      "check": true,
+      "prompt": {
+        "speaker": "iker",
+        "es": "Txuri está lejos.",
+        "en": "Txuri is far away."
+      },
+      "instruction": "Call the dog, then tell it to wait.",
+      "options": [
+        {
+          "es": "¡Ven, Txuri! ¡Espera!",
+          "en": "Come, Txuri! Wait!",
+          "correct": true
+        },
+        {
+          "es": "¡Cruza el río!",
+          "en": "Cross the river!",
+          "correct": false
+        }
+      ],
+      "words": ["z2.ven", "z2.espera"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q2.s9.5",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "iker",
+        "es": "Gira a la izquierda en la calle.",
+        "en": "Turn left at the street.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Which way?",
+      "options": [
+        {
+          "en": "← Left at the street",
+          "correct": true
+        },
+        {
+          "en": "→ Right at the bridge",
+          "correct": false
+        },
+        {
+          "en": "↑ Straight on",
+          "correct": false
+        }
+      ],
+      "words": ["z2.a-la-izquierda", "z2.la-calle"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q2.s9.6",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "iker",
+        "es": "Sigue la flecha.",
+        "en": "Follow the arrow.",
+        "audioOnly": true
+      },
+      "instruction": "Listen, then type what you hear.",
+      "answer": ["Sigue la flecha."],
+      "words": ["z2.sigue", "z2.la-flecha"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q2.s9.7",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "iker",
+        "es": "¿Qué dices a Txuri?",
+        "en": "What do you say to Txuri?"
+      },
+      "instruction": "Say it: stop, Txuri!",
+      "say": {
+        "es": "¡Para, Txuri!",
+        "en": "Stop, Txuri!"
+      },
+      "answer": ["¡Para, Txuri!"],
+      "words": ["z2.para"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q2.s9.8",
+      "type": "match_pairs",
+      "check": true,
+      "instruction": "Match the commands.",
+      "matchWith": "en",
+      "pairs": ["z2.sigue", "z2.gira", "z2.para", "z2.ven", "z2.espera", "z2.cruza"],
+      "words": []
+    },
+    {
+      "kind": "summary",
+      "id": "z2.q2.s10",
+      "en": "{newWordCount} new words. You have El Mando: you can give directions and commands. Txuri listens to you now."
+    }
+  ]
+}

@@ -1,0 +1,847 @@
+{
+  "review": "not_reviewed",
+  "zone": 2,
+  "words": [
+    {
+      "id": "z2.el-camino",
+      "es": "el camino",
+      "en": "the Way (the Camino), the path",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["travel"]
+    },
+    {
+      "id": "z2.el-peregrino",
+      "es": "el peregrino",
+      "en": "the pilgrim (man)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["travel", "people"]
+    },
+    {
+      "id": "z2.la-peregrina",
+      "es": "la peregrina",
+      "en": "the pilgrim (woman)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["travel", "people"]
+    },
+    {
+      "id": "z2.el-albergue",
+      "es": "el albergue",
+      "en": "the pilgrim hostel",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["travel", "places"]
+    },
+    {
+      "id": "z2.la-mochila",
+      "es": "la mochila",
+      "en": "the backpack",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["travel"]
+    },
+    {
+      "id": "z2.la-concha",
+      "es": "la concha",
+      "en": "the shell (the Camino sign)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["travel"]
+    },
+    {
+      "id": "z2.la-etapa",
+      "es": "la etapa",
+      "en": "the stage (one day of walking)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["travel"]
+    },
+    {
+      "id": "z2.la-montana",
+      "es": "la montaña",
+      "en": "the mountain",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["nature"]
+    },
+    {
+      "id": "z2.somos",
+      "es": "somos",
+      "en": "we are",
+      "partOfSpeech": "verb",
+      "zone": 2,
+      "tags": ["ser", "vosotros"]
+    },
+    {
+      "id": "z2.sois",
+      "es": "sois",
+      "en": "you are (to two or more people)",
+      "partOfSpeech": "verb",
+      "zone": 2,
+      "tags": ["ser", "vosotros"]
+    },
+    {
+      "id": "z2.de-donde-sois",
+      "es": "¿de dónde sois?",
+      "en": "where are you from? (to two or more people)",
+      "partOfSpeech": "chunk",
+      "zone": 2,
+      "tags": ["vosotros", "greetings"]
+    },
+    {
+      "id": "z2.nosotros",
+      "es": "nosotros",
+      "en": "we",
+      "partOfSpeech": "other",
+      "zone": 2,
+      "tags": ["pronouns"]
+    },
+    {
+      "id": "z2.vosotros",
+      "es": "vosotros",
+      "en": "you (two or more people, in Spain)",
+      "partOfSpeech": "other",
+      "zone": 2,
+      "tags": ["pronouns", "vosotros"]
+    },
+    {
+      "id": "z2.la-flecha",
+      "es": "la flecha",
+      "en": "the arrow",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["travel", "directions"]
+    },
+    {
+      "id": "z2.sigue",
+      "es": "sigue",
+      "en": "go on, follow (command)",
+      "partOfSpeech": "verb",
+      "zone": 2,
+      "tags": ["commands", "directions"]
+    },
+    {
+      "id": "z2.gira",
+      "es": "gira",
+      "en": "turn (command)",
+      "partOfSpeech": "verb",
+      "zone": 2,
+      "tags": ["commands", "directions"]
+    },
+    {
+      "id": "z2.a-la-derecha",
+      "es": "a la derecha",
+      "en": "to the right",
+      "partOfSpeech": "chunk",
+      "zone": 2,
+      "tags": ["directions"]
+    },
+    {
+      "id": "z2.a-la-izquierda",
+      "es": "a la izquierda",
+      "en": "to the left",
+      "partOfSpeech": "chunk",
+      "zone": 2,
+      "tags": ["directions"]
+    },
+    {
+      "id": "z2.todo-recto",
+      "es": "todo recto",
+      "en": "straight on",
+      "partOfSpeech": "chunk",
+      "zone": 2,
+      "tags": ["directions"]
+    },
+    {
+      "id": "z2.para",
+      "es": "para",
+      "en": "stop (command)",
+      "partOfSpeech": "verb",
+      "zone": 2,
+      "tags": ["commands"]
+    },
+    {
+      "id": "z2.ven",
+      "es": "ven",
+      "en": "come (command)",
+      "partOfSpeech": "verb",
+      "zone": 2,
+      "tags": ["commands"]
+    },
+    {
+      "id": "z2.espera",
+      "es": "espera",
+      "en": "wait (command)",
+      "partOfSpeech": "verb",
+      "zone": 2,
+      "tags": ["commands"]
+    },
+    {
+      "id": "z2.cruza",
+      "es": "cruza",
+      "en": "cross (command)",
+      "partOfSpeech": "verb",
+      "zone": 2,
+      "tags": ["commands", "directions"]
+    },
+    {
+      "id": "z2.el-puente",
+      "es": "el puente",
+      "en": "the bridge",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["places", "directions"]
+    },
+    {
+      "id": "z2.la-calle",
+      "es": "la calle",
+      "en": "the street",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["places", "directions"]
+    },
+    {
+      "id": "z2.el-rio",
+      "es": "el río",
+      "en": "the river",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["nature"]
+    },
+    {
+      "id": "z2.que-tiempo-hace",
+      "es": "¿qué tiempo hace?",
+      "en": "what is the weather like?",
+      "partOfSpeech": "chunk",
+      "zone": 2,
+      "tags": ["weather"]
+    },
+    {
+      "id": "z2.hace-sol",
+      "es": "hace sol",
+      "en": "it is sunny",
+      "partOfSpeech": "chunk",
+      "zone": 2,
+      "tags": ["weather"]
+    },
+    {
+      "id": "z2.hace-calor",
+      "es": "hace calor",
+      "en": "it is hot",
+      "partOfSpeech": "chunk",
+      "zone": 2,
+      "tags": ["weather"]
+    },
+    {
+      "id": "z2.hace-frio",
+      "es": "hace frío",
+      "en": "it is cold",
+      "partOfSpeech": "chunk",
+      "zone": 2,
+      "tags": ["weather"]
+    },
+    {
+      "id": "z2.hace-viento",
+      "es": "hace viento",
+      "en": "it is windy",
+      "partOfSpeech": "chunk",
+      "zone": 2,
+      "tags": ["weather"]
+    },
+    {
+      "id": "z2.llueve",
+      "es": "llueve",
+      "en": "it is raining",
+      "partOfSpeech": "verb",
+      "zone": 2,
+      "tags": ["weather"]
+    },
+    {
+      "id": "z2.esta-nublado",
+      "es": "está nublado",
+      "en": "it is cloudy",
+      "partOfSpeech": "chunk",
+      "zone": 2,
+      "tags": ["weather"]
+    },
+    {
+      "id": "z2.la-niebla",
+      "es": "la niebla",
+      "en": "the fog",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["weather"]
+    },
+    {
+      "id": "z2.el-cielo",
+      "es": "el cielo",
+      "en": "the sky",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["weather", "nature"]
+    },
+    {
+      "id": "z2.el-campo",
+      "es": "el campo",
+      "en": "the countryside, the field",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["nature"]
+    },
+    {
+      "id": "z2.el-sombrero",
+      "es": "el sombrero",
+      "en": "the hat",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["clothes"]
+    },
+    {
+      "id": "z2.mucho",
+      "es": "mucho",
+      "en": "a lot, very (with calor, frío)",
+      "partOfSpeech": "other",
+      "zone": 2,
+      "tags": ["weather"]
+    },
+    {
+      "id": "z2.me-duele",
+      "es": "me duele",
+      "en": "it hurts (me)",
+      "partOfSpeech": "chunk",
+      "zone": 2,
+      "tags": ["body", "health"]
+    },
+    {
+      "id": "z2.el-pie",
+      "es": "el pie",
+      "en": "the foot",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["body"]
+    },
+    {
+      "id": "z2.la-pierna",
+      "es": "la pierna",
+      "en": "the leg",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["body"]
+    },
+    {
+      "id": "z2.la-cabeza",
+      "es": "la cabeza",
+      "en": "the head",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["body"]
+    },
+    {
+      "id": "z2.la-mano",
+      "es": "la mano",
+      "en": "the hand",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["body"]
+    },
+    {
+      "id": "z2.el-brazo",
+      "es": "el brazo",
+      "en": "the arm",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["body"]
+    },
+    {
+      "id": "z2.la-espalda",
+      "es": "la espalda",
+      "en": "the back",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["body"]
+    },
+    {
+      "id": "z2.el-ojo",
+      "es": "el ojo",
+      "en": "the eye",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["body"]
+    },
+    {
+      "id": "z2.la-nariz",
+      "es": "la nariz",
+      "en": "the nose",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["body"]
+    },
+    {
+      "id": "z2.la-boca",
+      "es": "la boca",
+      "en": "the mouth",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["body"]
+    },
+    {
+      "id": "z2.estoy-cansado",
+      "es": "estoy cansado",
+      "en": "I am tired",
+      "partOfSpeech": "chunk",
+      "alternatives": ["estoy cansada"],
+      "zone": 2,
+      "tags": ["health"]
+    },
+    {
+      "id": "z2.la-farmacia",
+      "es": "la farmacia",
+      "en": "the pharmacy",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["places", "health"]
+    },
+    {
+      "id": "z2.descansa",
+      "es": "descansa",
+      "en": "rest (command)",
+      "partOfSpeech": "verb",
+      "zone": 2,
+      "tags": ["commands", "health"]
+    },
+    {
+      "id": "z2.manana",
+      "es": "mañana",
+      "en": "tomorrow",
+      "partOfSpeech": "other",
+      "zone": 2,
+      "tags": ["time"]
+    },
+    {
+      "id": "z2.voy-a",
+      "es": "voy a",
+      "en": "I am going to",
+      "partOfSpeech": "chunk",
+      "zone": 2,
+      "tags": ["ir-a", "future"]
+    },
+    {
+      "id": "z2.vas-a",
+      "es": "vas a",
+      "en": "you are going to",
+      "partOfSpeech": "chunk",
+      "zone": 2,
+      "tags": ["ir-a", "future"]
+    },
+    {
+      "id": "z2.vamos-a",
+      "es": "vamos a",
+      "en": "we are going to; let us",
+      "partOfSpeech": "chunk",
+      "zone": 2,
+      "tags": ["ir-a", "future"]
+    },
+    {
+      "id": "z2.caminar",
+      "es": "caminar",
+      "en": "to walk",
+      "partOfSpeech": "verb",
+      "zone": 2,
+      "tags": ["travel"]
+    },
+    {
+      "id": "z2.dormir",
+      "es": "dormir",
+      "en": "to sleep",
+      "partOfSpeech": "verb",
+      "zone": 2,
+      "tags": ["daily"]
+    },
+    {
+      "id": "z2.llegar",
+      "es": "llegar",
+      "en": "to arrive",
+      "partOfSpeech": "verb",
+      "zone": 2,
+      "tags": ["travel"]
+    },
+    {
+      "id": "z2.comer",
+      "es": "comer",
+      "en": "to eat",
+      "partOfSpeech": "verb",
+      "zone": 2,
+      "tags": ["food", "daily"]
+    },
+    {
+      "id": "z2.ver",
+      "es": "ver",
+      "en": "to see",
+      "partOfSpeech": "verb",
+      "zone": 2,
+      "tags": ["daily"]
+    },
+    {
+      "id": "z2.el-chocolate",
+      "es": "el chocolate",
+      "en": "the chocolate",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["food"]
+    },
+    {
+      "id": "z2.el-palacio",
+      "es": "el palacio",
+      "en": "the palace",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["places"]
+    },
+    {
+      "id": "z2.lejos",
+      "es": "lejos",
+      "en": "far",
+      "partOfSpeech": "other",
+      "zone": 2,
+      "tags": ["directions"]
+    },
+    {
+      "id": "z2.cerca",
+      "es": "cerca",
+      "en": "near, close",
+      "partOfSpeech": "other",
+      "zone": 2,
+      "tags": ["directions"]
+    },
+    {
+      "id": "z2.ayer",
+      "es": "ayer",
+      "en": "yesterday",
+      "partOfSpeech": "other",
+      "zone": 2,
+      "tags": ["time", "past"]
+    },
+    {
+      "id": "z2.camine",
+      "es": "caminé",
+      "en": "I walked",
+      "partOfSpeech": "verb",
+      "zone": 2,
+      "tags": ["past"]
+    },
+    {
+      "id": "z2.llegue",
+      "es": "llegué",
+      "en": "I arrived",
+      "partOfSpeech": "verb",
+      "zone": 2,
+      "tags": ["past"]
+    },
+    {
+      "id": "z2.comi",
+      "es": "comí",
+      "en": "I ate",
+      "partOfSpeech": "verb",
+      "zone": 2,
+      "tags": ["past"]
+    },
+    {
+      "id": "z2.vi",
+      "es": "vi",
+      "en": "I saw",
+      "partOfSpeech": "verb",
+      "zone": 2,
+      "tags": ["past"]
+    },
+    {
+      "id": "z2.fue",
+      "es": "fue",
+      "en": "it was",
+      "partOfSpeech": "verb",
+      "zone": 2,
+      "tags": ["past"]
+    },
+    {
+      "id": "z2.caminaste",
+      "es": "caminaste",
+      "en": "you walked",
+      "partOfSpeech": "verb",
+      "zone": 2,
+      "tags": ["past"]
+    },
+    {
+      "id": "z2.llegaste",
+      "es": "llegaste",
+      "en": "you arrived",
+      "partOfSpeech": "verb",
+      "zone": 2,
+      "tags": ["past"]
+    },
+    {
+      "id": "z2.el-ano",
+      "es": "el año",
+      "en": "the year",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["time"]
+    },
+    {
+      "id": "z2.la-iglesia",
+      "es": "la iglesia",
+      "en": "the church",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["places"]
+    },
+    {
+      "id": "z2.la-noche",
+      "es": "la noche",
+      "en": "the night",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["time"]
+    },
+    {
+      "id": "z2.el-viaje",
+      "es": "el viaje",
+      "en": "the journey",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["travel"]
+    },
+    {
+      "id": "z2.el-pasado",
+      "es": "el pasado",
+      "en": "the past",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["time"]
+    },
+    {
+      "id": "z2.la-catedral",
+      "es": "la catedral",
+      "en": "the cathedral",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["places"]
+    },
+    {
+      "id": "z2.la-historia",
+      "es": "la historia",
+      "en": "the story",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["story"]
+    },
+    {
+      "id": "z2.por-fin",
+      "es": "por fin",
+      "en": "at last",
+      "partOfSpeech": "chunk",
+      "zone": 2,
+      "tags": ["story"]
+    },
+    {
+      "id": "z2.contento",
+      "es": "contento",
+      "en": "happy, glad",
+      "partOfSpeech": "adj",
+      "alternatives": ["contenta"],
+      "zone": 2,
+      "tags": ["feelings"]
+    },
+    {
+      "id": "z2.el-final",
+      "es": "el final",
+      "en": "the end",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["story"]
+    },
+    {
+      "id": "z2.el-retrato",
+      "es": "el retrato",
+      "en": "the portrait",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["culture", "art"],
+      "core": false
+    },
+    {
+      "id": "z2.la-cara",
+      "es": "la cara",
+      "en": "the face",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["body", "art"],
+      "core": false
+    },
+    {
+      "id": "z2.el-cuadrado",
+      "es": "el cuadrado",
+      "en": "the square",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["shapes"],
+      "core": false
+    },
+    {
+      "id": "z2.el-circulo",
+      "es": "el círculo",
+      "en": "the circle",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["shapes"],
+      "core": false
+    },
+    {
+      "id": "z2.el-triangulo",
+      "es": "el triángulo",
+      "en": "the triangle",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["shapes"],
+      "core": false
+    },
+    {
+      "id": "z2.pon",
+      "es": "pon",
+      "en": "put (command)",
+      "partOfSpeech": "verb",
+      "zone": 2,
+      "tags": ["commands"],
+      "core": false
+    },
+    {
+      "id": "z2.el-mosaico",
+      "es": "el mosaico",
+      "en": "the mosaic",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["culture", "art"],
+      "core": false
+    },
+    {
+      "id": "z2.el-azulejo",
+      "es": "el azulejo",
+      "en": "the tile",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["culture", "art"],
+      "core": false
+    },
+    {
+      "id": "z2.roto",
+      "es": "roto",
+      "en": "broken",
+      "partOfSpeech": "adj",
+      "alternatives": ["rota"],
+      "zone": 2,
+      "tags": ["art"],
+      "core": false
+    },
+    {
+      "id": "z2.el-arquitecto",
+      "es": "el arquitecto",
+      "en": "the architect",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["culture", "people"],
+      "core": false
+    },
+    {
+      "id": "z2.las-palmas",
+      "es": "las palmas",
+      "en": "hand clapping (in flamenco)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["culture", "music"],
+      "core": false
+    },
+    {
+      "id": "z2.triste",
+      "es": "triste",
+      "en": "sad",
+      "partOfSpeech": "adj",
+      "zone": 2,
+      "tags": ["feelings"],
+      "core": false
+    },
+    {
+      "id": "z2.alegre",
+      "es": "alegre",
+      "en": "happy, cheerful",
+      "partOfSpeech": "adj",
+      "zone": 2,
+      "tags": ["feelings"],
+      "core": false
+    },
+    {
+      "id": "z2.el-cante",
+      "es": "el cante",
+      "en": "the singing (in flamenco)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["culture", "music"],
+      "core": false
+    },
+    {
+      "id": "z2.el-baile",
+      "es": "el baile",
+      "en": "the dance",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["culture", "music"],
+      "core": false
+    }
+  ]
+}

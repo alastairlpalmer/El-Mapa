@@ -1,0 +1,456 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.boss-santiago",
+  "zone": 2,
+  "title": {
+    "es": "Santiago",
+    "en": "Santiago"
+  },
+  "place": "santiago",
+  "minutes": 14,
+  "requires": [
+    "z2.q1-etapa",
+    "z2.q2-flechas",
+    "z2.q3-tiempo",
+    "z2.q4-pie",
+    "z2.q5-plan",
+    "z2.q6-ayer"
+  ],
+  "newWords": ["z2.por-fin", "z2.la-catedral", "z2.contento", "z2.la-historia", "z2.el-final"],
+  "passAccuracy": 0.7,
+  "rewards": [
+    {
+      "kind": "postcard",
+      "postcardId": "z2.postcard-santiago"
+    }
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z2.boss.s1",
+      "scene": "camino.santiago",
+      "en": "Santiago de Compostela. The Plaza del Obradoiro is full of pilgrims. Bells ring. The cathedral is in front of you, and the sun comes out."
+    },
+    {
+      "kind": "line",
+      "id": "z2.boss.s2",
+      "speaker": "iker",
+      "es": "¡Por fin! La catedral de Santiago.",
+      "en": "At last! The cathedral of Santiago.",
+      "introduces": ["z2.por-fin", "z2.la-catedral"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z2.boss.s2.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "iker",
+        "es": "La catedral.",
+        "en": "The cathedral.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "The cathedral",
+          "correct": true
+        },
+        {
+          "en": "The church in 1211",
+          "correct": false
+        },
+        {
+          "en": "The palace",
+          "correct": false
+        }
+      ],
+      "words": ["z2.la-catedral"]
+    },
+    {
+      "kind": "line",
+      "id": "z2.boss.s3",
+      "speaker": "iker",
+      "es": "Estoy muy contento. ¿Y tú?",
+      "en": "I am very happy. And you?",
+      "introduces": ["z2.contento"],
+      "words": ["z1.y-tu"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.boss.s3.1",
+      "type": "dialogue_choice",
+      "prompt": {
+        "speaker": "iker",
+        "es": "¿Estás {g:contento|contenta}?",
+        "en": "Are you happy?"
+      },
+      "instruction": "Answer Iker.",
+      "options": [
+        {
+          "es": "Sí, estoy muy {g:contento|contenta}.",
+          "en": "Yes, I am very happy.",
+          "correct": true
+        },
+        {
+          "es": "Sí, estoy {g:cansado|cansada}.",
+          "en": "Yes, I am tired.",
+          "correct": false
+        }
+      ],
+      "words": ["z2.contento"],
+      "hint": "He asks if you are happy."
+    },
+    {
+      "kind": "line",
+      "id": "z2.boss.s4",
+      "speaker": "maite",
+      "es": "¡Hola, peregrinos! Contadme la historia del viaje.",
+      "en": "Hello, pilgrims! Tell me the story of the journey.",
+      "introduces": ["z2.la-historia"],
+      "words": ["z2.el-viaje", "z2.el-peregrino"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.boss.s4.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "maite",
+        "es": "La historia del viaje.",
+        "en": "The story of the journey.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "The story of the journey",
+          "correct": true
+        },
+        {
+          "en": "The end of the bridge",
+          "correct": false
+        },
+        {
+          "en": "The year of the church",
+          "correct": false
+        }
+      ],
+      "words": ["z2.la-historia", "z2.el-viaje"]
+    },
+    {
+      "kind": "narration",
+      "id": "z2.boss.s5",
+      "en": "Maite, from the hostel in Roncesvalles, is here too. Tell her the story of your Camino, from the start to the end."
+    },
+    {
+      "kind": "task",
+      "id": "z2.boss.s5.1",
+      "type": "dialogue_choice",
+      "check": true,
+      "prompt": {
+        "speaker": "maite",
+        "es": "¿Dónde fue la primera etapa?",
+        "en": "Where was the first stage?"
+      },
+      "instruction": "Tell the story.",
+      "options": [
+        {
+          "es": "La primera etapa fue en la montaña.",
+          "en": "The first stage was in the mountains.",
+          "correct": true
+        },
+        {
+          "es": "La primera etapa va a ser en Santiago.",
+          "en": "The first stage is going to be in Santiago.",
+          "correct": false
+        }
+      ],
+      "words": ["z2.la-etapa", "z2.fue", "z2.la-montana"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.boss.s5.2",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "maite",
+        "es": "¿Y en Pamplona?",
+        "en": "And in Pamplona?"
+      },
+      "instruction": "You crossed the bridge. Tell her.",
+      "text": "___ el puente.",
+      "en": "I crossed the bridge.",
+      "answer": ["Crucé", "cruce", "crucé"],
+      "words": ["z2.el-puente"],
+      "hint": "cruzar → crucé (like llegar → llegué)."
+    },
+    {
+      "kind": "task",
+      "id": "z2.boss.s5.3",
+      "type": "dialogue_choice",
+      "check": true,
+      "prompt": {
+        "speaker": "maite",
+        "es": "¿Qué tiempo hizo en la meseta?",
+        "en": "What was the weather like on the meseta?"
+      },
+      "instruction": "Remember: sun, then rain.",
+      "options": [
+        {
+          "es": "Hizo sol. Después, llovió.",
+          "en": "It was sunny. Then it rained.",
+          "correct": true
+        },
+        {
+          "es": "Mañana va a hacer frío.",
+          "en": "Tomorrow it is going to be cold.",
+          "correct": false
+        }
+      ],
+      "words": ["z2.hace-sol", "z2.llueve"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.boss.s5.4",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "maite",
+        "es": "¿Y en Astorga?",
+        "en": "And in Astorga?"
+      },
+      "instruction": "Tell her what you ate. Tap the words in order.",
+      "tiles": ["En", "Astorga", "comí", "chocolate.", "voy"],
+      "answer": ["En Astorga comí chocolate."],
+      "en": "In Astorga I ate chocolate.",
+      "words": ["z2.comi", "z2.el-chocolate"]
+    },
+    {
+      "kind": "line",
+      "id": "z2.boss.s6",
+      "speaker": "maite",
+      "es": "¡Qué viaje! Es el final del camino.",
+      "en": "What a journey! It is the end of the Way.",
+      "introduces": ["z2.el-final"],
+      "words": ["z2.el-viaje", "z2.el-camino"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.boss.s6.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "maite",
+        "es": "El final del camino.",
+        "en": "The end of the Way.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "The end of the Way",
+          "correct": true
+        },
+        {
+          "en": "The start of the Way",
+          "correct": false
+        },
+        {
+          "en": "The middle of the river",
+          "correct": false
+        }
+      ],
+      "words": ["z2.el-final", "z2.el-camino"]
+    },
+    {
+      "kind": "narration",
+      "id": "z2.boss.s7",
+      "en": "A street musician plays in the plaza. Listen carefully: no text this time."
+    },
+    {
+      "kind": "task",
+      "id": "z2.boss.s7.1",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "maite",
+        "es": "Ayer llegué a Santiago.",
+        "en": "Yesterday I arrived in Santiago.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. No text. What did she say?",
+      "options": [
+        {
+          "en": "She arrived yesterday",
+          "correct": true
+        },
+        {
+          "en": "She is going to arrive tomorrow",
+          "correct": false
+        },
+        {
+          "en": "She arrives today",
+          "correct": false
+        }
+      ],
+      "words": ["z2.llegue", "z2.ayer"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.boss.s7.2",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "iker",
+        "es": "Mañana vamos a ver la catedral.",
+        "en": "Tomorrow we are going to see the cathedral.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. No text. What is it?",
+      "options": [
+        {
+          "en": "A plan for tomorrow",
+          "correct": true
+        },
+        {
+          "en": "Something from yesterday",
+          "correct": false
+        },
+        {
+          "en": "The weather today",
+          "correct": false
+        }
+      ],
+      "words": ["z2.vamos-a", "z2.la-catedral", "z2.manana"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.boss.s7.3",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "maite",
+        "es": "Gira a la izquierda en la calle.",
+        "en": "Turn left at the street.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. No text. Which way?",
+      "options": [
+        {
+          "en": "← Turn left",
+          "correct": true
+        },
+        {
+          "en": "→ Turn right",
+          "correct": false
+        },
+        {
+          "en": "↑ Go straight on",
+          "correct": false
+        }
+      ],
+      "words": ["z2.gira", "z2.a-la-izquierda"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.boss.s7.4",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "iker",
+        "es": "Me duele la espalda.",
+        "en": "My back hurts.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. No text. What is wrong?",
+      "options": [
+        {
+          "en": "His back hurts",
+          "correct": true
+        },
+        {
+          "en": "He is happy",
+          "correct": false
+        },
+        {
+          "en": "He is hungry",
+          "correct": false
+        }
+      ],
+      "words": ["z2.me-duele", "z2.la-espalda"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.boss.s7.5",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "maite",
+        "es": "Hoy hace viento y llueve.",
+        "en": "Today it is windy and raining.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. No text. What is the weather?",
+      "options": [
+        {
+          "en": "Wind and rain",
+          "correct": true
+        },
+        {
+          "en": "Sun and heat",
+          "correct": false
+        },
+        {
+          "en": "Fog and cold",
+          "correct": false
+        }
+      ],
+      "words": ["z2.hace-viento", "z2.llueve"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.boss.s7.6",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "iker",
+        "es": "Por fin, Santiago.",
+        "en": "At last, Santiago.",
+        "audioOnly": true
+      },
+      "instruction": "Listen, then type what you hear.",
+      "answer": ["Por fin, Santiago."],
+      "words": ["z2.por-fin"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.boss.s7.7",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "iker",
+        "es": "¿Qué fue el Camino?",
+        "en": "What was the Camino?"
+      },
+      "instruction": "Say it: it was a beautiful journey.",
+      "say": {
+        "es": "Fue un viaje bonito.",
+        "en": "It was a beautiful journey."
+      },
+      "answer": ["Fue un viaje bonito."],
+      "words": ["z2.fue", "z2.el-viaje"]
+    },
+    {
+      "kind": "line",
+      "id": "z2.boss.s8",
+      "speaker": "iker",
+      "es": "¡Gracias por el viaje! ¡Un abrazo!",
+      "en": "Thank you for the journey! A hug!",
+      "words": ["z1.gracias", "z2.el-viaje", "z1.un-abrazo"]
+    },
+    {
+      "kind": "summary",
+      "id": "z2.boss.s9",
+      "en": "{newWordCount} new words. You walked the Camino and told its story. Rosa’s map shows a new mark: a road that leads further back in time."
+    }
+  ]
+}

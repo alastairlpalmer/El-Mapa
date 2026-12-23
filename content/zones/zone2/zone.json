@@ -1,0 +1,234 @@
+{
+  "review": "not_reviewed",
+  "id": "z2",
+  "zone": 2,
+  "name": {
+    "es": "El Camino",
+    "en": "The Way"
+  },
+  "cefr": "A2",
+  "description": "The Camino de Santiago, northern Spain. Present day, with one trip to the year 1211.",
+  "characters": [
+    {
+      "id": "iker",
+      "name": "Iker",
+      "kind": "person",
+      "role": {
+        "en": "A young pilgrim from Bilbao. Your travel companion.",
+        "es": "el peregrino"
+      }
+    },
+    {
+      "id": "txuri",
+      "name": "Txuri",
+      "kind": "person",
+      "role": {
+        "en": "Iker’s dog. He follows commands.",
+        "es": "el perro"
+      }
+    },
+    {
+      "id": "maite",
+      "name": "Maite",
+      "kind": "person",
+      "role": {
+        "en": "She runs the pilgrim hostel in Roncesvalles."
+      }
+    },
+    {
+      "id": "andres",
+      "name": "Andrés",
+      "kind": "person",
+      "role": {
+        "en": "A farmer on the meseta."
+      }
+    },
+    {
+      "id": "elena",
+      "name": "Elena",
+      "kind": "person",
+      "role": {
+        "en": "The pharmacist in León.",
+        "es": "la farmacéutica"
+      }
+    },
+    {
+      "id": "martin",
+      "name": "Martín",
+      "kind": "person",
+      "role": {
+        "en": "A pilgrim in the year 1211."
+      }
+    },
+    {
+      "id": "ines",
+      "name": "Inés",
+      "kind": "person",
+      "role": {
+        "en": "A young museum guide. She leads the culture lessons."
+      }
+    }
+  ],
+  "quests": [
+    {
+      "id": "z2.q1-etapa",
+      "kind": "main",
+      "title": {
+        "es": "La primera etapa",
+        "en": "The first stage"
+      },
+      "place": "roncesvalles",
+      "requires": [],
+      "status": "ready"
+    },
+    {
+      "id": "z2.q2-flechas",
+      "kind": "main",
+      "title": {
+        "es": "Las flechas amarillas",
+        "en": "The yellow arrows"
+      },
+      "place": "pamplona",
+      "requires": ["z2.q1-etapa"],
+      "status": "ready"
+    },
+    {
+      "id": "z2.q3-tiempo",
+      "kind": "main",
+      "title": {
+        "es": "¿Qué tiempo hace?",
+        "en": "What is the weather like?"
+      },
+      "place": "meseta",
+      "requires": ["z2.q2-flechas"],
+      "status": "ready"
+    },
+    {
+      "id": "z2.q4-pie",
+      "kind": "main",
+      "title": {
+        "es": "Me duele el pie",
+        "en": "My foot hurts"
+      },
+      "place": "leon",
+      "requires": ["z2.q3-tiempo"],
+      "status": "ready"
+    },
+    {
+      "id": "z2.q5-plan",
+      "kind": "main",
+      "title": {
+        "es": "El plan de mañana",
+        "en": "Tomorrow’s plan"
+      },
+      "place": "astorga",
+      "requires": ["z2.q4-pie"],
+      "status": "ready"
+    },
+    {
+      "id": "z2.q6-ayer",
+      "kind": "main",
+      "title": {
+        "es": "El peregrino de 1211",
+        "en": "The pilgrim of 1211"
+      },
+      "place": "cebreiro",
+      "requires": ["z2.q5-plan"],
+      "status": "ready"
+    },
+    {
+      "id": "z2.boss-santiago",
+      "kind": "boss",
+      "title": {
+        "es": "Santiago",
+        "en": "Santiago"
+      },
+      "place": "santiago",
+      "requires": [
+        "z2.q1-etapa",
+        "z2.q2-flechas",
+        "z2.q3-tiempo",
+        "z2.q4-pie",
+        "z2.q5-plan",
+        "z2.q6-ayer"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "z2.c4-picasso",
+      "kind": "culture",
+      "title": {
+        "es": "El retrato cubista",
+        "en": "The cubist portrait"
+      },
+      "place": "galeria",
+      "requires": ["z2.q4-pie"],
+      "status": "ready"
+    },
+    {
+      "id": "z2.c5-gaudi",
+      "kind": "culture",
+      "title": {
+        "es": "El mosaico de Gaudí",
+        "en": "Gaudí’s mosaic"
+      },
+      "place": "galeria",
+      "requires": ["z2.q5-plan"],
+      "status": "ready"
+    },
+    {
+      "id": "z2.c6-flamenco",
+      "kind": "culture",
+      "title": {
+        "es": "El compás del flamenco",
+        "en": "The rhythm of flamenco"
+      },
+      "place": "galeria",
+      "requires": ["z2.q3-tiempo"],
+      "status": "ready"
+    }
+  ],
+  "unlock": {
+    "zone": 2,
+    "bossQuest": "z2.boss-santiago",
+    "minKnownShare": 0.8,
+    "listeningCheck": "z2.boss-santiago"
+  },
+  "journal": [
+    {
+      "id": "mi-camino",
+      "after": "z2.q3-tiempo",
+      "en": "Write about the weather today, and what you see.",
+      "starter": "Hoy hace",
+      "example": "Hoy hace sol. Hace calor. Veo el campo y el cielo.",
+      "words": ["z2.hace-sol", "z2.hace-calor", "z2.el-campo", "z2.el-cielo"]
+    },
+    {
+      "id": "mi-plan",
+      "after": "z2.q5-plan",
+      "en": "Write your plan for tomorrow.",
+      "starter": "Mañana voy a",
+      "example": "Mañana voy a caminar. Voy a comer chocolate. Voy a dormir en el albergue.",
+      "words": ["z2.manana", "z2.voy-a", "z2.caminar", "z2.dormir"]
+    },
+    {
+      "id": "ayer",
+      "after": "z2.q6-ayer",
+      "en": "Write what you did yesterday.",
+      "starter": "Ayer",
+      "example": "Ayer caminé mucho. Comí pan. Vi la montaña. Fue un día bonito.",
+      "words": ["z2.ayer", "z2.camine", "z2.comi", "z2.vi", "z2.fue"]
+    }
+  ],
+  "letterPrompts": [
+    {
+      "id": "carta-iker",
+      "to": "iker",
+      "after": "z2.boss-santiago",
+      "en": "Write to Iker about the Camino.",
+      "starter": "Querido Iker:",
+      "example": "Querido Iker: Ayer llegué a Villaluz. Fue un viaje bonito. Un abrazo.",
+      "words": ["z2.ayer", "z2.llegue", "z2.fue", "z2.el-viaje", "z1.un-abrazo"]
+    }
+  ]
+}

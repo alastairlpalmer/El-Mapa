@@ -1,0 +1,438 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.q5-plan",
+  "zone": 2,
+  "title": {
+    "es": "El plan de mañana",
+    "en": "Tomorrow’s plan"
+  },
+  "place": "astorga",
+  "minutes": 12,
+  "requires": ["z2.q4-pie"],
+  "newWords": [
+    "z2.el-palacio",
+    "z2.el-chocolate",
+    "z2.voy-a",
+    "z2.comer",
+    "z2.manana",
+    "z2.vamos-a",
+    "z2.caminar",
+    "z2.vas-a",
+    "z2.cerca",
+    "z2.lejos",
+    "z2.llegar",
+    "z2.dormir",
+    "z2.ver"
+  ],
+  "passAccuracy": 0.7,
+  "rewards": [
+    {
+      "kind": "grammar_power",
+      "powerId": "el-manana"
+    },
+    {
+      "kind": "tool_card",
+      "grammarId": "ir-a"
+    }
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z2.q5.s1",
+      "scene": "camino.astorga",
+      "en": "Astorga. A white palace with towers stands next to the cathedral: Gaudí built it. The town smells of chocolate. Iker opens Rosa’s map on a table."
+    },
+    {
+      "kind": "line",
+      "id": "z2.q5.s2",
+      "speaker": "iker",
+      "es": "Mira el palacio. Es de Gaudí.",
+      "en": "Look at the palace. It is by Gaudí.",
+      "introduces": ["z2.el-palacio"],
+      "words": ["z1.mira", "z1.es"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q5.s2.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "iker",
+        "es": "El palacio.",
+        "en": "The palace.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "A palace",
+          "correct": true
+        },
+        {
+          "en": "A pharmacy",
+          "correct": false
+        },
+        {
+          "en": "A bridge",
+          "correct": false
+        }
+      ],
+      "words": ["z2.el-palacio"]
+    },
+    {
+      "kind": "line",
+      "id": "z2.q5.s3",
+      "speaker": "iker",
+      "es": "Y aquí, el chocolate de Astorga. ¡Voy a comer chocolate!",
+      "en": "And here, the chocolate of Astorga. I am going to eat chocolate!",
+      "introduces": ["z2.el-chocolate", "z2.voy-a", "z2.comer"],
+      "words": ["z1.y"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q5.s3.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "iker",
+        "es": "Voy a comer.",
+        "en": "I am going to eat.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "He is going to eat",
+          "correct": true
+        },
+        {
+          "en": "He ate",
+          "correct": false
+        },
+        {
+          "en": "He eats every day",
+          "correct": false
+        }
+      ],
+      "words": ["z2.voy-a", "z2.comer"]
+    },
+    {
+      "kind": "note",
+      "id": "z2.q5.s3.2",
+      "en": "To talk about plans, say: voy a / vas a / vamos a + a verb. Voy a caminar = I am going to walk.",
+      "toolCard": "ir-a"
+    },
+    {
+      "kind": "line",
+      "id": "z2.q5.s4",
+      "speaker": "iker",
+      "es": "Mañana vamos a caminar.",
+      "en": "Tomorrow we are going to walk.",
+      "introduces": ["z2.manana", "z2.vamos-a", "z2.caminar"],
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z2.q5.s5",
+      "speaker": "iker",
+      "es": "¿Y tú? ¿Vas a caminar?",
+      "en": "And you? Are you going to walk?",
+      "introduces": ["z2.vas-a"],
+      "words": ["z2.caminar"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q5.s5.1",
+      "type": "dialogue_choice",
+      "prompt": {
+        "speaker": "iker",
+        "es": "¿Vas a caminar mañana?",
+        "en": "Are you going to walk tomorrow?"
+      },
+      "instruction": "Answer Iker: yes.",
+      "options": [
+        {
+          "es": "Sí, voy a caminar.",
+          "en": "Yes, I am going to walk.",
+          "correct": true
+        },
+        {
+          "es": "Sí, vas a caminar.",
+          "en": "Yes, you are going to walk.",
+          "correct": false
+        }
+      ],
+      "words": ["z2.voy-a", "z2.caminar", "z2.manana", "z2.vas-a"],
+      "hint": "About you: “voy a”."
+    },
+    {
+      "kind": "narration",
+      "id": "z2.q5.s6",
+      "en": "You plan the next stages on Rosa’s map. Iker points to the towns."
+    },
+    {
+      "kind": "line",
+      "id": "z2.q5.s7",
+      "speaker": "iker",
+      "es": "Rabanal está cerca. Santiago está lejos.",
+      "en": "Rabanal is near. Santiago is far.",
+      "introduces": ["z2.cerca", "z2.lejos"],
+      "words": ["z1.esta"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q5.s7.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "iker",
+        "es": "Santiago está lejos.",
+        "en": "Santiago is far.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "Santiago is far",
+          "correct": true
+        },
+        {
+          "en": "Santiago is near",
+          "correct": false
+        },
+        {
+          "en": "Santiago is big",
+          "correct": false
+        }
+      ],
+      "words": ["z2.lejos"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q5.s7.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "iker",
+        "es": "Rabanal está cerca.",
+        "en": "Rabanal is near.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "Rabanal is near",
+          "correct": true
+        },
+        {
+          "en": "Rabanal is far",
+          "correct": false
+        },
+        {
+          "en": "Rabanal is closed",
+          "correct": false
+        }
+      ],
+      "words": ["z2.cerca"]
+    },
+    {
+      "kind": "line",
+      "id": "z2.q5.s8",
+      "speaker": "iker",
+      "es": "Mañana vamos a llegar a Rabanal. Vamos a dormir en el albergue.",
+      "en": "Tomorrow we are going to arrive in Rabanal. We are going to sleep in the hostel.",
+      "introduces": ["z2.llegar", "z2.dormir"],
+      "words": ["z2.vamos-a", "z2.el-albergue"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q5.s8.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "iker",
+        "es": "Vamos a dormir.",
+        "en": "We are going to sleep.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "We are going to sleep",
+          "correct": true
+        },
+        {
+          "en": "We are going to eat",
+          "correct": false
+        },
+        {
+          "en": "We are going to walk",
+          "correct": false
+        }
+      ],
+      "words": ["z2.vamos-a", "z2.dormir"]
+    },
+    {
+      "kind": "line",
+      "id": "z2.q5.s9",
+      "speaker": "iker",
+      "es": "En Rabanal vamos a ver la montaña.",
+      "en": "In Rabanal we are going to see the mountain.",
+      "introduces": ["z2.ver"],
+      "words": ["z2.la-montana"]
+    },
+    {
+      "kind": "narration",
+      "id": "z2.q5.s10",
+      "en": "Now plan the route on the map. Each answer draws a line of ink."
+    },
+    {
+      "kind": "task",
+      "id": "z2.q5.s10.1",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "iker",
+        "es": "¿Qué vamos a hacer mañana?",
+        "en": "What are we going to do tomorrow?"
+      },
+      "instruction": "Plan it. Tap the words in order.",
+      "tiles": ["Mañana", "vamos", "a", "caminar.", "voy"],
+      "answer": ["Mañana vamos a caminar."],
+      "en": "Tomorrow we are going to walk.",
+      "words": ["z2.manana", "z2.vamos-a", "z2.caminar"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q5.s10.2",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "iker",
+        "es": "¿Dónde vamos a dormir?",
+        "en": "Where are we going to sleep?"
+      },
+      "instruction": "Answer: in the hostel.",
+      "text": "Vamos a ___ en el albergue.",
+      "en": "We are going to sleep in the hostel.",
+      "answer": ["dormir"],
+      "words": ["z2.dormir", "z2.vamos-a"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q5.s10.3",
+      "type": "dialogue_choice",
+      "check": true,
+      "prompt": {
+        "speaker": "iker",
+        "es": "¿Qué vas a comer?",
+        "en": "What are you going to eat?"
+      },
+      "instruction": "Tell him your plan.",
+      "options": [
+        {
+          "es": "Voy a comer chocolate.",
+          "en": "I am going to eat chocolate.",
+          "correct": true
+        },
+        {
+          "es": "Vas a comer chocolate.",
+          "en": "You are going to eat chocolate.",
+          "correct": false
+        }
+      ],
+      "words": ["z2.voy-a", "z2.comer", "z2.el-chocolate"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q5.s10.4",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "iker",
+        "es": "Vamos a llegar mañana.",
+        "en": "We are going to arrive tomorrow.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "Arrive tomorrow",
+          "correct": true
+        },
+        {
+          "en": "Arrive today",
+          "correct": false
+        },
+        {
+          "en": "Sleep tomorrow",
+          "correct": false
+        }
+      ],
+      "words": ["z2.llegar", "z2.manana"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q5.s10.5",
+      "type": "read_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "iker",
+        "es": "Mañana: Rabanal (20 km). Pasado mañana: Ponferrada (32 km).",
+        "en": "Tomorrow: Rabanal (20 km). The day after tomorrow: Ponferrada (32 km)."
+      },
+      "instruction": "Read the plan on the map.",
+      "question": {
+        "en": "Where are you going tomorrow?"
+      },
+      "options": [
+        {
+          "en": "To Rabanal",
+          "correct": true
+        },
+        {
+          "en": "To Ponferrada",
+          "correct": false
+        },
+        {
+          "en": "To Santiago",
+          "correct": false
+        }
+      ],
+      "words": ["z2.manana"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q5.s10.6",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "iker",
+        "es": "Voy a ver el palacio.",
+        "en": "I am going to see the palace.",
+        "audioOnly": true
+      },
+      "instruction": "Listen, then type what you hear.",
+      "answer": ["Voy a ver el palacio."],
+      "words": ["z2.voy-a", "z2.ver", "z2.el-palacio"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q5.s10.7",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "iker",
+        "es": "¿Y mañana?",
+        "en": "And tomorrow?"
+      },
+      "instruction": "Say it: tomorrow I am going to walk.",
+      "say": {
+        "es": "Mañana voy a caminar.",
+        "en": "Tomorrow I am going to walk."
+      },
+      "answer": ["Mañana voy a caminar."],
+      "words": ["z2.manana", "z2.voy-a", "z2.caminar"]
+    },
+    {
+      "kind": "summary",
+      "id": "z2.q5.s11",
+      "en": "{newWordCount} new words. You have El Mañana: you can make plans. The route to Santiago is on the map."
+    }
+  ]
+}
