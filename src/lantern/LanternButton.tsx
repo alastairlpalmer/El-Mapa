@@ -13,12 +13,14 @@ export function LanternButton() {
   const save = useGameStore((s) => s.profile?.settings.lantern ?? NO_LIGHTS);
   const enter = useLanternStore((s) => s.enter);
   const file = lanternFile();
+  if (!file) return null;
   const known = lanternWords({
     progress: Object.values(progress),
     words: bookContent().words,
+    leaveOut: file.leaveOut,
     now: new Date(),
   });
-  if (!file || known.length < MIN_WORDS) return null;
+  if (known.length < MIN_WORDS) return null;
   const fresh = openSecrets(file, save.lights).length > save.pagesRead;
   return (
     <button

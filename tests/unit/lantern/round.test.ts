@@ -32,6 +32,7 @@ function input(count: number, extra: Partial<PickInput> = {}): PickInput {
   return {
     words: new Map(words.map((w) => [w.id, w])),
     progress: words.map((w, i) => ({ ...createProgress(w.id, NOW), stability: i })),
+    leaveOut: { tags: [], words: [] },
     neverTogether: [],
     now: NOW,
     seed: 1,
@@ -60,6 +61,18 @@ describe('the words of a walk', () => {
     const round = createRound({ ...base, words })!;
     expect(round.things).not.toContain('z1.w1');
     expect(round.things).not.toContain('z1.w99');
+  });
+
+  it('leaves out words that are not things', () => {
+    const base = input(12);
+    const words = new Map(base.words);
+    words.set('z1.w1', { ...word(1), tags: ['numbers'] });
+    const leaveOut = { tags: ['numbers'], words: ['z1.w2'] };
+    for (let seed = 0; seed < 30; seed += 1) {
+      const round = createRound({ ...base, words, leaveOut, seed })!;
+      expect(round.things).not.toContain('z1.w1');
+      expect(round.things).not.toContain('z1.w2');
+    }
   });
 
   it('takes the words that need practice most', () => {
@@ -138,6 +151,7 @@ describe('name', () => {
 it('a strong word never gets more than "hard" from a walk', () => {
   const p = createProgress('z1.w1', NOW);
   expect(savedRating('good', { ...p, stability: 12 })).toBe('hard');
+  expect(savedRating('good', { ...p, stability: 12 }, false)).toBe('good');
   expect(savedRating('good', { ...p, stability: 0.5 })).toBe('good');
   expect(savedRating('again', { ...p, stability: 12 })).toBe('again');
 });
