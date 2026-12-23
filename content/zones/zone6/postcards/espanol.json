@@ -1,0 +1,17 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.postcard-espanol",
+  "zone": 6,
+  "title": {
+    "es": "El español en el mundo",
+    "en": "Spanish in the world"
+  },
+  "fact": {
+    "en": "Nearly 500 million people speak Spanish as their first language. It is an official language in 21 countries. Mexico has the most speakers. The United States has more than 40 million native speakers (Instituto Cervantes, 2023)."
+  },
+  "sources": [
+    "https://cvc.cervantes.es/lengua/espanol_lengua_viva/",
+    "https://en.wikipedia.org/wiki/Spanish_language"
+  ],
+  "image": "art/placeholder/postcard-espanol.webp"
+}

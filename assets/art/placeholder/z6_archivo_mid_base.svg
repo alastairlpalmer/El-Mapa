@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-320 -180 2560 1440" width="2560" height="1440">
+  <!-- Placeholder. Clean modern style. The radio archive in the basement: shelves of old tapes and boxes, one lamp. -->
+  <rect x="-320" y="-180" width="2560" height="1440" fill="#2a2420"/>
+  <path d="M-200 180H700M-200 380H700M-200 580H700M1220 180H2120M1220 380H2120M1220 580H2120" stroke="#8a6a42" stroke-width="18"/>
+  <rect x="-100" y="100" width="120" height="80" fill="#b89a6a"/><rect x="60" y="300" width="160" height="80" fill="#b89a6a"/><rect x="1400" y="100" width="140" height="80" fill="#b89a6a"/>
+  <circle cx="960" cy="80" r="60" fill="#ffd27a"/>
+  <rect x="-320" y="700" width="2560" height="560" fill="#4a3e34"/>
+</svg>

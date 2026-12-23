@@ -1,0 +1,963 @@
+{
+  "review": "not_reviewed",
+  "zone": 6,
+  "words": [
+    {
+      "id": "z6.la-emisora",
+      "es": "la emisora",
+      "en": "the radio station",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["media"]
+    },
+    {
+      "id": "z6.el-programa",
+      "es": "el programa",
+      "en": "the programme, the show",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["media"]
+    },
+    {
+      "id": "z6.el-oyente",
+      "es": "el oyente",
+      "en": "the listener",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la oyente"],
+      "zone": 6,
+      "tags": ["media", "people"]
+    },
+    {
+      "id": "z6.en-directo",
+      "es": "en directo",
+      "en": "live (on air)",
+      "partOfSpeech": "chunk",
+      "zone": 6,
+      "tags": ["media"]
+    },
+    {
+      "id": "z6.el-locutor",
+      "es": "el locutor",
+      "en": "the radio presenter",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la locutora"],
+      "zone": 6,
+      "tags": ["media", "work"]
+    },
+    {
+      "id": "z6.el-microfono",
+      "es": "el micrófono",
+      "en": "the microphone",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["media"]
+    },
+    {
+      "id": "z6.grabar",
+      "es": "grabar",
+      "en": "to record",
+      "partOfSpeech": "verb",
+      "zone": 6,
+      "tags": ["media"]
+    },
+    {
+      "id": "z6.el-periodista",
+      "es": "el periodista",
+      "en": "the journalist",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la periodista"],
+      "zone": 6,
+      "tags": ["media", "work"]
+    },
+    {
+      "id": "z6.el-guion",
+      "es": "el guion",
+      "en": "the script",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["media"]
+    },
+    {
+      "id": "z6.hoy-en-dia",
+      "es": "hoy en día",
+      "en": "nowadays",
+      "partOfSpeech": "chunk",
+      "zone": 6,
+      "tags": ["time"]
+    },
+    {
+      "id": "z6.el-puesto",
+      "es": "el puesto",
+      "en": "the job, the position",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["work"]
+    },
+    {
+      "id": "z6.la-experiencia",
+      "es": "la experiencia",
+      "en": "experience",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["work"]
+    },
+    {
+      "id": "z6.la-entrevista",
+      "es": "la entrevista",
+      "en": "the interview",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["work", "media"]
+    },
+    {
+      "id": "z6.me-gustaria",
+      "es": "me gustaría",
+      "en": "I would like",
+      "partOfSpeech": "chunk",
+      "zone": 6,
+      "tags": ["conditional", "polite"]
+    },
+    {
+      "id": "z6.podria",
+      "es": "podría",
+      "en": "I could, could you (usted)",
+      "partOfSpeech": "verb",
+      "zone": 6,
+      "tags": ["conditional", "polite"]
+    },
+    {
+      "id": "z6.vale",
+      "es": "vale",
+      "en": "OK, all right (Spain)",
+      "partOfSpeech": "other",
+      "zone": 6,
+      "tags": ["informal"]
+    },
+    {
+      "id": "z6.el-jefe",
+      "es": "el jefe",
+      "en": "the boss",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la jefa"],
+      "zone": 6,
+      "tags": ["work", "people"]
+    },
+    {
+      "id": "z6.tio",
+      "es": "tío",
+      "en": "mate, man (informal, Spain)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["tía"],
+      "zone": 6,
+      "tags": ["informal"]
+    },
+    {
+      "id": "z6.mola",
+      "es": "mola",
+      "en": "it is cool (informal, Spain)",
+      "partOfSpeech": "verb",
+      "zone": 6,
+      "tags": ["informal"]
+    },
+    {
+      "id": "z6.guay",
+      "es": "guay",
+      "en": "cool, great (informal, Spain)",
+      "partOfSpeech": "adj",
+      "zone": 6,
+      "tags": ["informal"]
+    },
+    {
+      "id": "z6.currar",
+      "es": "currar",
+      "en": "to work (informal, Spain)",
+      "partOfSpeech": "verb",
+      "zone": 6,
+      "tags": ["informal", "work"]
+    },
+    {
+      "id": "z6.que-fuerte",
+      "es": "¡qué fuerte!",
+      "en": "wow! no way! (informal)",
+      "partOfSpeech": "chunk",
+      "zone": 6,
+      "tags": ["informal"]
+    },
+    {
+      "id": "z6.el-correo",
+      "es": "el correo",
+      "en": "the email, the post",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["work"]
+    },
+    {
+      "id": "z6.estimado",
+      "es": "estimado",
+      "en": "dear (formal letter)",
+      "partOfSpeech": "adj",
+      "alternatives": ["estimada"],
+      "zone": 6,
+      "tags": ["formal"]
+    },
+    {
+      "id": "z6.le-escribo-para",
+      "es": "le escribo para",
+      "en": "I am writing to you to (formal)",
+      "partOfSpeech": "chunk",
+      "zone": 6,
+      "tags": ["formal"]
+    },
+    {
+      "id": "z6.disculpe",
+      "es": "disculpe",
+      "en": "excuse me (formal)",
+      "partOfSpeech": "chunk",
+      "zone": 6,
+      "tags": ["formal"]
+    },
+    {
+      "id": "z6.quedo-a-la-espera",
+      "es": "quedo a la espera",
+      "en": "I look forward to your answer (formal)",
+      "partOfSpeech": "chunk",
+      "zone": 6,
+      "tags": ["formal"]
+    },
+    {
+      "id": "z6.atentamente",
+      "es": "atentamente",
+      "en": "yours sincerely",
+      "partOfSpeech": "other",
+      "zone": 6,
+      "tags": ["formal"]
+    },
+    {
+      "id": "z6.un-saludo",
+      "es": "un saludo",
+      "en": "best wishes, regards",
+      "partOfSpeech": "chunk",
+      "zone": 6,
+      "tags": ["formal", "informal"]
+    },
+    {
+      "id": "z6.la-reunion",
+      "es": "la reunión",
+      "en": "the meeting (at work)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["work"]
+    },
+    {
+      "id": "z6.el-titular",
+      "es": "el titular",
+      "en": "the headline",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["media"]
+    },
+    {
+      "id": "z6.el-gobierno",
+      "es": "el gobierno",
+      "en": "the government",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["politics"]
+    },
+    {
+      "id": "z6.la-ley",
+      "es": "la ley",
+      "en": "the law",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["politics"]
+    },
+    {
+      "id": "z6.la-sequia",
+      "es": "la sequía",
+      "en": "the drought",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["nature", "news"]
+    },
+    {
+      "id": "z6.el-cambio-climatico",
+      "es": "el cambio climático",
+      "en": "climate change",
+      "gender": "m",
+      "partOfSpeech": "chunk",
+      "zone": 6,
+      "tags": ["nature", "news"]
+    },
+    {
+      "id": "z6.la-temperatura",
+      "es": "la temperatura",
+      "en": "the temperature",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["weather", "news"]
+    },
+    {
+      "id": "z6.ha-subido",
+      "es": "ha subido",
+      "en": "it has gone up",
+      "partOfSpeech": "verb",
+      "zone": 6,
+      "tags": ["news"]
+    },
+    {
+      "id": "z6.el-informe",
+      "es": "el informe",
+      "en": "the report",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["news", "work"]
+    },
+    {
+      "id": "z6.el-dato",
+      "es": "el dato",
+      "en": "the fact, the figure (data)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["news"]
+    },
+    {
+      "id": "z6.por-ciento",
+      "es": "por ciento",
+      "en": "per cent",
+      "partOfSpeech": "chunk",
+      "zone": 6,
+      "tags": ["news", "numbers"]
+    },
+    {
+      "id": "z6.la-mitad",
+      "es": "la mitad",
+      "en": "half",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["numbers"]
+    },
+    {
+      "id": "z6.la-encuesta",
+      "es": "la encuesta",
+      "en": "the survey, the poll",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["news"]
+    },
+    {
+      "id": "z6.afirma-que",
+      "es": "afirma que",
+      "en": "says that, states that",
+      "partOfSpeech": "chunk",
+      "zone": 6,
+      "tags": ["news"]
+    },
+    {
+      "id": "z6.se-espera-que",
+      "es": "se espera que",
+      "en": "it is expected that",
+      "partOfSpeech": "chunk",
+      "zone": 6,
+      "tags": ["news", "subjunctive"]
+    },
+    {
+      "id": "z6.llueva",
+      "es": "llueva",
+      "en": "(that) it rains",
+      "partOfSpeech": "verb",
+      "zone": 6,
+      "tags": ["subjunctive", "weather"]
+    },
+    {
+      "id": "z6.el-archivo",
+      "es": "el archivo",
+      "en": "the archive",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["media"]
+    },
+    {
+      "id": "z6.la-grabacion",
+      "es": "la grabación",
+      "en": "the recording",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["media"]
+    },
+    {
+      "id": "z6.la-cinta",
+      "es": "la cinta",
+      "en": "the tape",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["media"]
+    },
+    {
+      "id": "z6.si-tuviera",
+      "es": "si tuviera",
+      "en": "if I had",
+      "partOfSpeech": "chunk",
+      "zone": 6,
+      "tags": ["si", "subjunctive"]
+    },
+    {
+      "id": "z6.iria",
+      "es": "iría",
+      "en": "I would go",
+      "partOfSpeech": "verb",
+      "zone": 6,
+      "tags": ["conditional"]
+    },
+    {
+      "id": "z6.la-maquina-del-tiempo",
+      "es": "la máquina del tiempo",
+      "en": "the time machine",
+      "gender": "f",
+      "partOfSpeech": "chunk",
+      "zone": 6,
+      "tags": ["story"]
+    },
+    {
+      "id": "z6.si-pudiera",
+      "es": "si pudiera",
+      "en": "if I could",
+      "partOfSpeech": "chunk",
+      "zone": 6,
+      "tags": ["si", "subjunctive"]
+    },
+    {
+      "id": "z6.haria",
+      "es": "haría",
+      "en": "I would do, I would make",
+      "partOfSpeech": "verb",
+      "zone": 6,
+      "tags": ["conditional"]
+    },
+    {
+      "id": "z6.seria",
+      "es": "sería",
+      "en": "it would be",
+      "partOfSpeech": "verb",
+      "zone": 6,
+      "tags": ["conditional"]
+    },
+    {
+      "id": "z6.viajaria",
+      "es": "viajaría",
+      "en": "I would travel",
+      "partOfSpeech": "verb",
+      "zone": 6,
+      "tags": ["conditional"]
+    },
+    {
+      "id": "z6.si-no-hubiera",
+      "es": "si no hubiera",
+      "en": "if I had not",
+      "partOfSpeech": "chunk",
+      "zone": 6,
+      "tags": ["si", "subjunctive"]
+    },
+    {
+      "id": "z6.habria",
+      "es": "habría",
+      "en": "I would have (done)",
+      "partOfSpeech": "verb",
+      "zone": 6,
+      "tags": ["conditional"]
+    },
+    {
+      "id": "z6.no-estarias",
+      "es": "no estarías",
+      "en": "you would not be",
+      "partOfSpeech": "chunk",
+      "zone": 6,
+      "tags": ["conditional"]
+    },
+    {
+      "id": "z6.tendrias",
+      "es": "tendrías",
+      "en": "you would have",
+      "partOfSpeech": "verb",
+      "zone": 6,
+      "tags": ["conditional"]
+    },
+    {
+      "id": "z6.cambiaria",
+      "es": "cambiaría",
+      "en": "I would change",
+      "partOfSpeech": "verb",
+      "zone": 6,
+      "tags": ["conditional"]
+    },
+    {
+      "id": "z6.el-debate",
+      "es": "el debate",
+      "en": "the debate",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["media", "opinions"]
+    },
+    {
+      "id": "z6.el-turismo",
+      "es": "el turismo",
+      "en": "tourism",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["society"]
+    },
+    {
+      "id": "z6.a-favor",
+      "es": "a favor",
+      "en": "for, in favour",
+      "partOfSpeech": "chunk",
+      "zone": 6,
+      "tags": ["opinions"]
+    },
+    {
+      "id": "z6.en-contra",
+      "es": "en contra",
+      "en": "against",
+      "partOfSpeech": "chunk",
+      "zone": 6,
+      "tags": ["opinions"]
+    },
+    {
+      "id": "z6.el-alquiler",
+      "es": "el alquiler",
+      "en": "the rent",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["society", "house"]
+    },
+    {
+      "id": "z6.el-vecino",
+      "es": "el vecino",
+      "en": "the neighbour",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la vecina"],
+      "zone": 6,
+      "tags": ["people"]
+    },
+    {
+      "id": "z6.desde-mi-punto-de-vista",
+      "es": "desde mi punto de vista",
+      "en": "from my point of view",
+      "partOfSpeech": "chunk",
+      "zone": 6,
+      "tags": ["opinions"]
+    },
+    {
+      "id": "z6.el-medio-ambiente",
+      "es": "el medio ambiente",
+      "en": "the environment",
+      "gender": "m",
+      "partOfSpeech": "chunk",
+      "zone": 6,
+      "tags": ["nature", "society"]
+    },
+    {
+      "id": "z6.no-cabe-duda",
+      "es": "no cabe duda de que",
+      "en": "there is no doubt that",
+      "partOfSpeech": "chunk",
+      "zone": 6,
+      "tags": ["opinions"]
+    },
+    {
+      "id": "z6.sostenible",
+      "es": "sostenible",
+      "en": "sustainable",
+      "partOfSpeech": "adj",
+      "zone": 6,
+      "tags": ["nature", "society"]
+    },
+    {
+      "id": "z6.es-verdad-que",
+      "es": "es verdad que",
+      "en": "it is true that",
+      "partOfSpeech": "chunk",
+      "zone": 6,
+      "tags": ["opinions"]
+    },
+    {
+      "id": "z6.la-ventaja",
+      "es": "la ventaja",
+      "en": "the advantage",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["opinions"]
+    },
+    {
+      "id": "z6.la-desventaja",
+      "es": "la desventaja",
+      "en": "the disadvantage",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["opinions"]
+    },
+    {
+      "id": "z6.ademas",
+      "es": "además",
+      "en": "also, what is more",
+      "partOfSpeech": "other",
+      "zone": 6,
+      "tags": ["connectors"]
+    },
+    {
+      "id": "z6.contamina",
+      "es": "contamina",
+      "en": "it pollutes",
+      "partOfSpeech": "verb",
+      "zone": 6,
+      "tags": ["nature"]
+    },
+    {
+      "id": "z6.de-parte-de",
+      "es": "de parte de",
+      "en": "on behalf of, from",
+      "partOfSpeech": "chunk",
+      "zone": 6,
+      "tags": ["phone"]
+    },
+    {
+      "id": "z6.la-llamada",
+      "es": "la llamada",
+      "en": "the phone call",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["phone"]
+    },
+    {
+      "id": "z6.se-corta",
+      "es": "se corta",
+      "en": "it cuts out",
+      "partOfSpeech": "verb",
+      "zone": 6,
+      "tags": ["phone"]
+    },
+    {
+      "id": "z6.la-cobertura",
+      "es": "la cobertura",
+      "en": "phone signal, coverage",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["phone"]
+    },
+    {
+      "id": "z6.el-mensaje",
+      "es": "el mensaje",
+      "en": "the message",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["phone"]
+    },
+    {
+      "id": "z6.dijo-que",
+      "es": "dijo que",
+      "en": "she said that, he said that",
+      "partOfSpeech": "chunk",
+      "zone": 6,
+      "tags": ["reported"]
+    },
+    {
+      "id": "z6.vendria",
+      "es": "vendría",
+      "en": "she would come",
+      "partOfSpeech": "verb",
+      "zone": 6,
+      "tags": ["conditional", "reported"]
+    },
+    {
+      "id": "z6.me-pidio-que",
+      "es": "me pidió que",
+      "en": "she asked me to",
+      "partOfSpeech": "chunk",
+      "zone": 6,
+      "tags": ["reported", "subjunctive"]
+    },
+    {
+      "id": "z6.llamara",
+      "es": "llamara",
+      "en": "(that) I called",
+      "partOfSpeech": "verb",
+      "zone": 6,
+      "tags": ["subjunctive"]
+    },
+    {
+      "id": "z6.me-pregunto-si",
+      "es": "me preguntó si",
+      "en": "she asked me if",
+      "partOfSpeech": "chunk",
+      "zone": 6,
+      "tags": ["reported"]
+    },
+    {
+      "id": "z6.el-reportaje",
+      "es": "el reportaje",
+      "en": "the report, the feature",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["media"]
+    },
+    {
+      "id": "z6.la-salsa",
+      "es": "la salsa",
+      "en": "salsa (music); sauce",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["music"]
+    },
+    {
+      "id": "z6.el-ritmo",
+      "es": "el ritmo",
+      "en": "the rhythm",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["music"]
+    },
+    {
+      "id": "z6.la-cita",
+      "es": "la cita",
+      "en": "the appointment, the date",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["time"]
+    },
+    {
+      "id": "z6.avisar",
+      "es": "avisar",
+      "en": "to let (someone) know, to warn",
+      "partOfSpeech": "verb",
+      "zone": 6,
+      "tags": ["phone"]
+    },
+    {
+      "id": "z6.bienvenidos-a",
+      "es": "bienvenidos a",
+      "en": "welcome to (to many people)",
+      "partOfSpeech": "chunk",
+      "zone": 6,
+      "tags": ["media"]
+    },
+    {
+      "id": "z6.nos-acompana",
+      "es": "nos acompaña",
+      "en": "with us is (a guest)",
+      "partOfSpeech": "chunk",
+      "zone": 6,
+      "tags": ["media"]
+    },
+    {
+      "id": "z6.damos-paso-a",
+      "es": "damos paso a",
+      "en": "now over to, we move on to",
+      "partOfSpeech": "chunk",
+      "zone": 6,
+      "tags": ["media"]
+    },
+    {
+      "id": "z6.la-despedida",
+      "es": "la despedida",
+      "en": "the goodbye, the sign-off",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["media"]
+    },
+    {
+      "id": "z6.hasta-la-proxima",
+      "es": "hasta la próxima",
+      "en": "until next time",
+      "partOfSpeech": "chunk",
+      "zone": 6,
+      "tags": ["media", "greetings"]
+    },
+    {
+      "id": "z6.blando",
+      "es": "blando",
+      "en": "soft",
+      "partOfSpeech": "adj",
+      "alternatives": ["blanda"],
+      "zone": 6,
+      "tags": ["describe", "art"],
+      "core": false
+    },
+    {
+      "id": "z6.se-derrite",
+      "es": "se derrite",
+      "en": "it melts",
+      "partOfSpeech": "verb",
+      "zone": 6,
+      "tags": ["art"],
+      "core": false
+    },
+    {
+      "id": "z6.surrealista",
+      "es": "surrealista",
+      "en": "surrealist, like a dream",
+      "partOfSpeech": "adj",
+      "zone": 6,
+      "tags": ["art", "culture"],
+      "core": false
+    },
+    {
+      "id": "z6.el-elefante",
+      "es": "el elefante",
+      "en": "the elephant",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["animals"],
+      "core": false
+    },
+    {
+      "id": "z6.pintaria",
+      "es": "pintaría",
+      "en": "I would paint",
+      "partOfSpeech": "verb",
+      "zone": 6,
+      "tags": ["conditional", "art"],
+      "core": false
+    },
+    {
+      "id": "z6.el-bombardeo",
+      "es": "el bombardeo",
+      "en": "the bombing",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["history"],
+      "core": false
+    },
+    {
+      "id": "z6.en-blanco-y-negro",
+      "es": "en blanco y negro",
+      "en": "in black and white",
+      "partOfSpeech": "chunk",
+      "zone": 6,
+      "tags": ["art", "colours"],
+      "core": false
+    },
+    {
+      "id": "z6.el-toro",
+      "es": "el toro",
+      "en": "the bull",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["animals", "art"],
+      "core": false
+    },
+    {
+      "id": "z6.el-dolor",
+      "es": "el dolor",
+      "en": "pain",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["feelings", "body"],
+      "core": false
+    },
+    {
+      "id": "z6.la-protesta",
+      "es": "la protesta",
+      "en": "the protest",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["society", "art"],
+      "core": false
+    },
+    {
+      "id": "z6.el-cantante",
+      "es": "el cantante",
+      "en": "the singer",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la cantante"],
+      "zone": 6,
+      "tags": ["music", "people"],
+      "core": false
+    },
+    {
+      "id": "z6.el-disco",
+      "es": "el disco",
+      "en": "the album, the record",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["music"],
+      "core": false
+    },
+    {
+      "id": "z6.la-gira",
+      "es": "la gira",
+      "en": "the tour",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["music"],
+      "core": false
+    },
+    {
+      "id": "z6.la-letra",
+      "es": "la letra",
+      "en": "the lyrics; the letter (a, b, c)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["music"],
+      "core": false
+    },
+    {
+      "id": "z6.el-concierto",
+      "es": "el concierto",
+      "en": "the concert",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["music"],
+      "core": false
+    }
+  ]
+}

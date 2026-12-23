@@ -1,0 +1,484 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.q6-caribe",
+  "zone": 6,
+  "title": {
+    "es": "Un mensaje del Caribe",
+    "en": "A message from the Caribbean"
+  },
+  "place": "estudio",
+  "minutes": 15,
+  "requires": ["z6.q5-debate"],
+  "newWords": [
+    "z6.de-parte-de",
+    "z6.la-llamada",
+    "z6.se-corta",
+    "z6.la-cobertura",
+    "z6.el-mensaje",
+    "z6.dijo-que",
+    "z6.vendria",
+    "z6.me-pidio-que",
+    "z6.llamara",
+    "z6.me-pregunto-si",
+    "z6.el-reportaje",
+    "z6.la-salsa",
+    "z6.el-ritmo",
+    "z6.la-cita",
+    "z6.avisar"
+  ],
+  "passAccuracy": 0.7,
+  "rewards": [
+    {
+      "kind": "friend",
+      "characterId": "yolanda"
+    },
+    {
+      "kind": "tool_card",
+      "grammarId": "estilo-indirecto"
+    }
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z6.q6.s1",
+      "scene": "hoy.estudio",
+      "en": "Friday. The studio phone rings. It is a long-distance call from San Juan, Puerto Rico."
+    },
+    {
+      "kind": "line",
+      "id": "z6.q6.s2",
+      "speaker": "yolanda",
+      "es": "¡Buenas! Soy Yolanda, de Radio Isla. Llamo de parte de una amiga.",
+      "en": "Hello! I am Yolanda, from Radio Isla. I am calling on behalf of a friend.",
+      "introduces": ["z6.de-parte-de"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z6.q6.s2.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "yolanda",
+        "es": "Llamo de parte de una amiga.",
+        "en": "I am calling on behalf of a friend.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "She is calling for a friend",
+          "correct": true
+        },
+        {
+          "en": "She is calling to sell something",
+          "correct": false
+        },
+        {
+          "en": "She is calling a friend",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z6.de-parte-de"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.q6.s3",
+      "speaker": "yolanda",
+      "es": "Perdona, la llamada se corta. Aquí hay poca cobertura.",
+      "en": "Sorry, the call is cutting out. There is little signal here.",
+      "introduces": ["z6.la-llamada", "z6.se-corta", "z6.la-cobertura"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z6.q6.s3.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "yolanda",
+        "es": "La llamada se corta.",
+        "en": "The call is cutting out.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "The call keeps cutting out",
+          "correct": true
+        },
+        {
+          "en": "The call is very clear",
+          "correct": false
+        },
+        {
+          "en": "The call is finished",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z6.la-llamada", "z6.se-corta"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.q6.s4",
+      "speaker": "yolanda",
+      "es": "Tengo un mensaje de Rosa. Estuvo aquí, en San Juan, la semana pasada.",
+      "en": "I have a message from Rosa. She was here, in San Juan, last week.",
+      "introduces": ["z6.el-mensaje"],
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z6.q6.s5",
+      "speaker": "yolanda",
+      "es": "Rosa dijo que vendría a tu programa.",
+      "en": "Rosa said that she would come to your show.",
+      "introduces": ["z6.dijo-que", "z6.vendria"],
+      "words": ["z6.el-programa"]
+    },
+    {
+      "kind": "note",
+      "id": "z6.q6.s5.1",
+      "en": "Reported speech. Rosa said: «Vendré» (I will come). Yolanda reports: dijo que vendría (she said she would come). The future becomes the conditional."
+    },
+    {
+      "kind": "task",
+      "id": "z6.q6.s5.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "yolanda",
+        "es": "Dijo que vendría.",
+        "en": "She said that she would come.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "She said she would come",
+          "correct": true
+        },
+        {
+          "en": "She said she came",
+          "correct": false
+        },
+        {
+          "en": "She will never come",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z6.dijo-que", "z6.vendria"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.q6.s6",
+      "speaker": "yolanda",
+      "es": "Me pidió que te llamara.",
+      "en": "She asked me to call you.",
+      "introduces": ["z6.me-pidio-que", "z6.llamara"],
+      "words": []
+    },
+    {
+      "kind": "note",
+      "id": "z6.q6.s6.1",
+      "en": "After a request in the past, use the imperfect subjunctive: me pide que te llame → me pidió que te llamara. It is like tuviera, fuera and pudiera.",
+      "toolCard": "estilo-indirecto"
+    },
+    {
+      "kind": "task",
+      "id": "z6.q6.s6.2",
+      "type": "fill_gap",
+      "prompt": {
+        "speaker": "yolanda",
+        "es": "¿Por qué me llamas?",
+        "en": "Why are you calling me?"
+      },
+      "text": "Rosa me pidió que te ___.",
+      "en": "Rosa asked me to call you.",
+      "answer": ["llamara"],
+      "instruction": "Finish Yolanda's line: Rosa asked her to call you.",
+      "instructionEs": "Completa lo que dice Yolanda.",
+      "words": ["z6.me-pidio-que", "z6.llamara"],
+      "hint": "llamar → llamara"
+    },
+    {
+      "kind": "line",
+      "id": "z6.q6.s7",
+      "speaker": "yolanda",
+      "es": "Y me preguntó si estabas bien.",
+      "en": "And she asked me if you were well.",
+      "introduces": ["z6.me-pregunto-si"],
+      "words": ["z1.bien"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q6.s7.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "yolanda",
+        "es": "Me preguntó si estabas bien.",
+        "en": "She asked me if you were well.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "She asked if you were well",
+          "correct": true
+        },
+        {
+          "en": "She said you were ill",
+          "correct": false
+        },
+        {
+          "en": "She asked where you were",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z6.me-pregunto-si"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.q6.s8",
+      "speaker": "yolanda",
+      "es": "Hicimos un reportaje sobre la salsa. Rosa bailó toda la noche con ese ritmo.",
+      "en": "We made a feature about salsa. Rosa danced all night to that rhythm.",
+      "introduces": ["z6.el-reportaje", "z6.la-salsa", "z6.el-ritmo"],
+      "words": []
+    },
+    {
+      "kind": "note",
+      "id": "z6.q6.s8.1",
+      "en": "Salsa grew in New York in the 1960s and 1970s, with musicians from Puerto Rico and Cuba. Puerto Rico also has bomba and plena: older music with drums. Careful: la salsa is also a sauce."
+    },
+    {
+      "kind": "line",
+      "id": "z6.q6.s9",
+      "speaker": "yolanda",
+      "es": "Tienes una cita con Rosa: el 31 de diciembre, a medianoche. Avisa a tu jefa.",
+      "en": "You have an appointment with Rosa: on 31 December, at midnight. Let your boss know.",
+      "introduces": ["z6.la-cita", "z6.avisar"],
+      "words": ["z6.el-jefe"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q6.s9.1",
+      "type": "match_pairs",
+      "matchWith": "en",
+      "pairs": [
+        "z6.la-llamada",
+        "z6.la-cobertura",
+        "z6.el-mensaje",
+        "z6.el-reportaje",
+        "z6.la-salsa",
+        "z6.el-ritmo"
+      ],
+      "instruction": "Match each word to its meaning.",
+      "instructionEs": "Une cada palabra con su significado.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z6.q6.s10.1",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "¿Qué dijo Rosa?",
+        "en": "What did Rosa say?"
+      },
+      "text": "Rosa dijo que ___ al programa.",
+      "en": "Rosa said that she would come to the show.",
+      "answer": ["vendría", "vendria"],
+      "instruction": "Report that Rosa said she would come to the show.",
+      "instructionEs": "Cuenta lo que dijo Rosa.",
+      "words": ["z6.dijo-que", "z6.vendria"],
+      "hint": "venir → vendría"
+    },
+    {
+      "kind": "task",
+      "id": "z6.q6.s10.2",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "¿Qué le pidió Rosa a Yolanda?",
+        "en": "What did Rosa ask Yolanda?"
+      },
+      "tiles": ["Rosa", "le", "pidió", "que", "me", "llamara.", "llamó", "vendría"],
+      "answer": ["Rosa le pidió que me llamara."],
+      "en": "Rosa asked her to call me.",
+      "instruction": "Report that Rosa asked Yolanda to call you. Tap the words in order.",
+      "instructionEs": "Cuenta lo que pidió Rosa. Toca las palabras en orden.",
+      "words": ["z6.me-pidio-que", "z6.llamara"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q6.s10.3",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "¿Y qué preguntó?",
+        "en": "And what did she ask?"
+      },
+      "text": "Me preguntó ___ estaba bien.",
+      "en": "She asked me if I was well.",
+      "answer": ["si"],
+      "instruction": "Report that Rosa asked you if you were well.",
+      "instructionEs": "Cuenta la pregunta de Rosa.",
+      "words": ["z6.me-pregunto-si"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q6.s10.4",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "leo",
+        "es": "¿Qué pasa con la llamada?",
+        "en": "What is wrong with the call?"
+      },
+      "tiles": ["La", "llamada", "se", "corta.", "cita", "ritmo"],
+      "answer": ["La llamada se corta."],
+      "en": "The call is cutting out.",
+      "instruction": "Say the call is cutting out. Tap the words in order.",
+      "instructionEs": "Di qué pasa con la llamada. Toca las palabras en orden.",
+      "words": ["z6.la-llamada", "z6.se-corta"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q6.s10.5",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "leo",
+        "es": "¿Cuándo ves a Rosa?",
+        "en": "When are you seeing Rosa?"
+      },
+      "text": "Tengo una ___ con Rosa el 31 de diciembre.",
+      "en": "I have an appointment with Rosa on 31 December.",
+      "answer": ["cita"],
+      "instruction": "Say you have an appointment with Rosa on 31 December.",
+      "instructionEs": "Di cuándo ves a Rosa.",
+      "words": ["z6.la-cita"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q6.s10.6",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "yolanda",
+        "es": "Llamo de parte de Rosa.",
+        "en": "I am calling on behalf of Rosa.",
+        "audioOnly": true
+      },
+      "answer": ["Llamo de parte de Rosa."],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z6.de-parte-de"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q6.s10.7",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "yolanda",
+        "es": "Hicimos un reportaje sobre la salsa.",
+        "en": "We made a feature about salsa.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "A feature about salsa music",
+          "correct": true
+        },
+        {
+          "en": "A report about the weather",
+          "correct": false
+        },
+        {
+          "en": "A recipe for a sauce",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z6.el-reportaje", "z6.la-salsa"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q6.s10.8",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "yolanda",
+        "es": "Aquí hay poca cobertura.",
+        "en": "There is little signal here.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "There is little phone signal",
+          "correct": true
+        },
+        {
+          "en": "There is a strong signal",
+          "correct": false
+        },
+        {
+          "en": "There is no coffee",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z6.la-cobertura"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q6.s10.9",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "¿Me avisas?",
+        "en": "Will you let me know?"
+      },
+      "text": "Sí, te ___ mañana.",
+      "en": "Yes, I will let you know tomorrow.",
+      "answer": ["aviso"],
+      "instruction": "Say yes, you will let her know tomorrow.",
+      "instructionEs": "Di que sí: mañana le avisas.",
+      "words": ["z6.avisar"],
+      "hint": "avisar → aviso"
+    },
+    {
+      "kind": "task",
+      "id": "z6.q6.s10.10",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "leo",
+        "es": "¿Qué le dices a Marta?",
+        "en": "What do you tell Marta?"
+      },
+      "say": {
+        "es": "Rosa dijo que vendría.",
+        "en": "Rosa said she would come."
+      },
+      "answer": ["Rosa dijo que vendría."],
+      "instruction": "Say it: Rosa said she would come.",
+      "instructionEs": "Dilo: Rosa dijo que vendría.",
+      "words": ["z6.dijo-que", "z6.vendria"]
+    },
+    {
+      "kind": "summary",
+      "id": "z6.q6.s11",
+      "en": "{newWordCount} new words. You can report what people said and asked. Rosa has an appointment with you: 31 December, live."
+    }
+  ]
+}

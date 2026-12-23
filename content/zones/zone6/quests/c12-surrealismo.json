@@ -1,0 +1,159 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.c12-surrealismo",
+  "zone": 6,
+  "title": {
+    "es": "El sueño surrealista",
+    "en": "The surrealist dream"
+  },
+  "place": "galeria",
+  "minutes": 8,
+  "requires": ["z6.q4-si"],
+  "newWords": ["z6.blando", "z6.se-derrite", "z6.surrealista", "z6.pintaria", "z6.el-elefante"],
+  "passAccuracy": 0.7,
+  "culture": {
+    "person": "Salvador Dalí, Joan Miró",
+    "rights": "describe_only",
+    "sources": ["https://www.moma.org/collection/works/79018", "https://www.fmirobcn.org/en/"]
+  },
+  "rewards": [],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z6.c12.s1",
+      "scene": "casa.hall",
+      "en": "An empty frame in the Galería del Tiempo. Inés describes, and you imagine."
+    },
+    {
+      "kind": "line",
+      "id": "z6.c12.s2",
+      "speaker": "ines",
+      "es": "Salvador Dalí pintó relojes blandos que se derriten.",
+      "en": "Salvador Dalí painted soft clocks that melt.",
+      "introduces": ["z6.blando", "z6.se-derrite"],
+      "words": ["z1.el-reloj"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.c12.s2.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "ines",
+        "es": "Relojes blandos.",
+        "en": "Soft clocks.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Soft clocks",
+          "correct": true
+        },
+        {
+          "en": "Hard clocks",
+          "correct": false
+        },
+        {
+          "en": "Big clocks",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z6.blando"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.c12.s3",
+      "speaker": "ines",
+      "es": "Es un cuadro surrealista: parece un sueño.",
+      "en": "It is a surrealist painting: it looks like a dream.",
+      "introduces": ["z6.surrealista"],
+      "words": ["z3.parece", "z5.sueno"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.c12.s4",
+      "speaker": "ines",
+      "es": "Joan Miró pintaba estrellas, lunas y colores puros.",
+      "en": "Joan Miró used to paint stars, moons and pure colours.",
+      "words": ["z3.la-estrella", "z3.la-luna", "z3.pintaba"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.c12.s5",
+      "speaker": "ines",
+      "es": "Ahora tú. Yo pintaría un elefante que flota en el cielo.",
+      "en": "Now you. I would paint an elephant that floats in the sky.",
+      "introduces": ["z6.pintaria", "z6.el-elefante"],
+      "words": ["z4.flota", "z2.el-cielo"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.c12.s5.1",
+      "type": "fill_gap",
+      "prompt": {
+        "speaker": "ines",
+        "es": "¿Qué pintarías?",
+        "en": "What would you paint?"
+      },
+      "text": "Si fuera surrealista, ___ un reloj blando.",
+      "en": "If I were a surrealist, I would paint a soft clock.",
+      "answer": ["pintaría", "pintaria"],
+      "instruction": "Say that if you were a surrealist, you would paint a soft clock.",
+      "instructionEs": "Imagina un cuadro surrealista.",
+      "words": ["z6.pintaria", "z6.blando"],
+      "hint": "pintar → pintaría"
+    },
+    {
+      "kind": "task",
+      "id": "z6.c12.s5.2",
+      "type": "dialogue_choice",
+      "prompt": {
+        "speaker": "ines",
+        "es": "Describe tu sueño.",
+        "en": "Describe your dream."
+      },
+      "options": [
+        {
+          "es": "Si los relojes fueran blandos, el tiempo se derretiría.",
+          "en": "If clocks were soft, time would melt.",
+          "correct": true
+        },
+        {
+          "es": "Si los relojes son blandos, el tiempo se derretiría.",
+          "en": "If clocks are soft, time would melt. (Wrong verb form.)",
+          "correct": false
+        },
+        {
+          "es": "Si los relojes fueran blandos, el tiempo se derrite ayer.",
+          "en": "If clocks were soft, time melts yesterday. (Wrong.)",
+          "correct": false
+        }
+      ],
+      "instruction": "Choose a correct “if” sentence.",
+      "instructionEs": "Elige una frase con si correcta.",
+      "words": ["z6.blando", "z6.se-derrite"]
+    },
+    {
+      "kind": "note",
+      "id": "z6.c12.s5.3",
+      "en": "Salvador Dalí (1904–1989) and Joan Miró (1893–1983) were surrealist painters from Catalonia. Their works are still protected by copyright, so the game describes them and does not show them. Dalí’s “The Persistence of Memory” (1931), with the soft clocks, is at MoMA in New York."
+    },
+    {
+      "kind": "task",
+      "id": "z6.c12.s5.4",
+      "type": "match_pairs",
+      "check": true,
+      "matchWith": "en",
+      "pairs": ["z6.blando", "z6.se-derrite", "z6.surrealista", "z6.el-elefante", "z6.pintaria"],
+      "instruction": "Match each word to its meaning.",
+      "instructionEs": "Une cada palabra con su significado.",
+      "words": []
+    },
+    {
+      "kind": "summary",
+      "id": "z6.c12.s6",
+      "en": "{newWordCount} new words. A new card in the gallery: your own surrealist dream."
+    }
+  ]
+}

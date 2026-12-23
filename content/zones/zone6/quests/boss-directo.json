@@ -1,0 +1,431 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.boss-directo",
+  "zone": 6,
+  "title": {
+    "es": "En directo",
+    "en": "Live on air"
+  },
+  "place": "estudio",
+  "minutes": 16,
+  "requires": [
+    "z6.q1-radio",
+    "z6.q2-registro",
+    "z6.q3-noticias",
+    "z6.q4-si",
+    "z6.q5-debate",
+    "z6.q6-caribe"
+  ],
+  "newWords": [
+    "z6.bienvenidos-a",
+    "z6.nos-acompana",
+    "z6.damos-paso-a",
+    "z6.la-despedida",
+    "z6.hasta-la-proxima"
+  ],
+  "passAccuracy": 0.7,
+  "rewards": [
+    {
+      "kind": "postcard",
+      "postcardId": "z6.postcard-uvas"
+    }
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z6.boss.s1",
+      "scene": "hoy.estudio",
+      "en": "31 December, eleven at night. Radio Tiempo is live. Marta gives you the microphone: tonight, you host the show. Leo is at the controls."
+    },
+    {
+      "kind": "line",
+      "id": "z6.boss.s2",
+      "speaker": "marta",
+      "es": "Un buen programa empieza así: «Buenas noches y bienvenidos a...».",
+      "en": "A good show starts like this: “Good evening and welcome to...”.",
+      "introduces": ["z6.bienvenidos-a"],
+      "words": ["z6.el-programa"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.boss.s2.1",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "Empieza el programa.",
+        "en": "Start the show."
+      },
+      "text": "Buenas noches y ___ a Radio Tiempo.",
+      "en": "Good evening and welcome to Radio Tiempo.",
+      "answer": ["bienvenidos"],
+      "instruction": "Open the show: say good evening and welcome to Radio Tiempo.",
+      "instructionEs": "Abre el programa.",
+      "words": ["z6.bienvenidos-a"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.boss.s3",
+      "speaker": "marta",
+      "es": "Luego presentas a los invitados: «Hoy nos acompaña...».",
+      "en": "Then you introduce the guests: “With us today is...”.",
+      "introduces": ["z6.nos-acompana"],
+      "words": ["z5.luego"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.boss.s3.1",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "Presenta a la invitada.",
+        "en": "Introduce the guest."
+      },
+      "tiles": [
+        "Hoy",
+        "nos",
+        "acompaña",
+        "Yolanda,",
+        "de",
+        "Puerto",
+        "Rico.",
+        "acompañan",
+        "vendría"
+      ],
+      "answer": ["Hoy nos acompaña Yolanda, de Puerto Rico."],
+      "en": "With us today is Yolanda, from Puerto Rico.",
+      "instruction": "Introduce your guest: say that with us today is Yolanda, from Puerto Rico. Tap the words in order.",
+      "instructionEs": "Presenta a tu invitada. Toca las palabras en orden.",
+      "words": ["z6.nos-acompana"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.boss.s4",
+      "speaker": "marta",
+      "es": "Para cambiar de tema: «Damos paso a las noticias».",
+      "en": "To change topic: “Now over to the news”.",
+      "introduces": ["z6.damos-paso-a"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z6.boss.s4.1",
+      "type": "dialogue_choice",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "Ahora, las noticias.",
+        "en": "Now, the news."
+      },
+      "options": [
+        {
+          "es": "Y ahora damos paso a las noticias.",
+          "en": "And now, over to the news.",
+          "correct": true
+        },
+        {
+          "es": "Vale, tío, noticias.",
+          "en": "OK, mate, news. (Too informal for the show.)",
+          "correct": false
+        },
+        {
+          "es": "Damos paso a que llueva.",
+          "en": "We move on to that it rains. (Wrong.)",
+          "correct": false
+        }
+      ],
+      "instruction": "Move on to the news.",
+      "instructionEs": "Pasa a las noticias.",
+      "words": ["z6.damos-paso-a"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.boss.s4.2",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "Lee el tiempo.",
+        "en": "Read the weather."
+      },
+      "text": "Se espera que ___ mañana en Madrid.",
+      "en": "It is expected to rain in Madrid tomorrow.",
+      "answer": ["llueva"],
+      "instruction": "Read the weather news: say rain is expected in Madrid tomorrow.",
+      "instructionEs": "Lee el tiempo.",
+      "words": ["z6.se-espera-que", "z6.llueva"],
+      "hint": "llover → llueva"
+    },
+    {
+      "kind": "task",
+      "id": "z6.boss.s4.3",
+      "type": "dialogue_choice",
+      "check": true,
+      "prompt": {
+        "speaker": "mateo",
+        "es": "El turismo es un desastre.",
+        "en": "Tourism is a disaster."
+      },
+      "options": [
+        {
+          "es": "Es verdad que hay problemas, pero Sofía está a favor. ¿Sofía?",
+          "en": "It is true there are problems, but Sofía is for it. Sofía?",
+          "correct": true
+        },
+        {
+          "es": "Tienes razón. Fin del debate.",
+          "en": "You are right. End of the debate. (Not a fair debate.)",
+          "correct": false
+        },
+        {
+          "es": "No cabe duda de que estoy aburrido.",
+          "en": "There is no doubt that I am bored. (Not polite.)",
+          "correct": false
+        }
+      ],
+      "instruction": "Moderate the debate. Give the other side.",
+      "instructionEs": "Modera el debate. Da el otro punto de vista.",
+      "words": ["z6.es-verdad-que", "z6.a-favor"]
+    },
+    {
+      "kind": "narration",
+      "id": "z6.boss.s5",
+      "en": "Midnight. On the radio, the bells of the Puerta del Sol ring twelve times. The studio door opens."
+    },
+    {
+      "kind": "line",
+      "id": "z6.boss.s6",
+      "speaker": "rosa",
+      "es": "Buenas noches. ¿Hay sitio para una oyente?",
+      "en": "Good evening. Is there room for one listener?",
+      "words": ["z6.el-oyente"]
+    },
+    {
+      "kind": "note",
+      "id": "z6.boss.s6.1",
+      "en": "It is Rosa. In Spain, at midnight on 31 December, people eat twelve grapes: one for each bell of the clock in the Puerta del Sol in Madrid."
+    },
+    {
+      "kind": "task",
+      "id": "z6.boss.s6.2",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "Hoy nos acompaña Rosa.",
+        "en": "With us today is Rosa.",
+        "audioOnly": true
+      },
+      "answer": ["Hoy nos acompaña Rosa."],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z6.nos-acompana"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.boss.s6.3",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "rosa",
+        "es": "Pregúntame lo que quieras.",
+        "en": "Ask me anything you like."
+      },
+      "text": "¿Qué ___ si no hubieras encontrado el mapa?",
+      "en": "What would you do if you had not found the map?",
+      "answer": ["harías", "harias"],
+      "instruction": "Ask Rosa what she would do if she had not found the map. Use the conditional.",
+      "instructionEs": "Hazle una pregunta a Rosa. Usa el condicional.",
+      "words": ["z6.haria", "z6.si-no-hubiera"],
+      "hint": "hacer → harías"
+    },
+    {
+      "kind": "line",
+      "id": "z6.boss.s7",
+      "speaker": "rosa",
+      "es": "Si no hubiera encontrado el mapa, no te habría conocido.",
+      "en": "If I had not found the map, I would not have met you.",
+      "words": ["z6.si-no-hubiera", "z6.habria"]
+    },
+    {
+      "kind": "narration",
+      "id": "z6.boss.s8",
+      "en": "Listen carefully: no text this time."
+    },
+    {
+      "kind": "task",
+      "id": "z6.boss.s8.1",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "leo",
+        "es": "Si tuviera tiempo, iría a Bogotá.",
+        "en": "If I had time, I would go to Bogotá.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "He would go to Bogotá if he had time",
+          "correct": true
+        },
+        {
+          "en": "He went to Bogotá",
+          "correct": false
+        },
+        {
+          "en": "He lives in Bogotá",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. No text. What would he do?",
+      "instructionEs": "Escucha. Sin texto. ¿Qué haría?",
+      "words": ["z6.si-tuviera", "z6.iria"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.boss.s8.2",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "yolanda",
+        "es": "Rosa me pidió que te llamara.",
+        "en": "Rosa asked me to call you.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Rosa asked her to call you",
+          "correct": true
+        },
+        {
+          "en": "Rosa called you",
+          "correct": false
+        },
+        {
+          "en": "Rosa asked her to come",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. No text. What did Rosa ask?",
+      "instructionEs": "Escucha. Sin texto. ¿Qué pidió Rosa?",
+      "words": ["z6.me-pidio-que", "z6.llamara"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.boss.s8.3",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "Le escribo para pedirle una entrevista.",
+        "en": "I am writing to you to ask for an interview.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "A formal request for an interview",
+          "correct": true
+        },
+        {
+          "en": "An informal hello",
+          "correct": false
+        },
+        {
+          "en": "A job offer",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. No text. What is it?",
+      "instructionEs": "Escucha. Sin texto. ¿Qué es?",
+      "words": ["z6.le-escribo-para", "z6.la-entrevista"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.boss.s8.4",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "valentina",
+        "es": "No cabe duda de que el medio ambiente es importante.",
+        "en": "There is no doubt that the environment is important.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "She is sure the environment matters",
+          "correct": true
+        },
+        {
+          "en": "She doubts it matters",
+          "correct": false
+        },
+        {
+          "en": "She does not care",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. No text. What does she think?",
+      "instructionEs": "Escucha. Sin texto. ¿Qué piensa?",
+      "words": ["z6.no-cabe-duda", "z6.el-medio-ambiente"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.boss.s9",
+      "speaker": "marta",
+      "es": "Y para la despedida: «¡Hasta la próxima!».",
+      "en": "And for the sign-off: “Until next time!”.",
+      "introduces": ["z6.la-despedida", "z6.hasta-la-proxima"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z6.boss.s9.1",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "Termina el programa.",
+        "en": "End the show."
+      },
+      "text": "Esto ha sido todo. ¡Hasta la ___!",
+      "en": "That is all. Until next time!",
+      "answer": ["próxima", "proxima"],
+      "instruction": "Say goodbye to the listeners: that is all, until next time!",
+      "instructionEs": "Despídete de los oyentes.",
+      "words": ["z6.hasta-la-proxima", "z6.la-despedida"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.boss.s9.2",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "rosa",
+        "es": "Gracias por todo.",
+        "en": "Thank you for everything."
+      },
+      "say": {
+        "es": "Feliz año nuevo, Rosa.",
+        "en": "Happy new year, Rosa."
+      },
+      "answer": ["Feliz año nuevo, Rosa."],
+      "instruction": "Say it: happy new year, Rosa.",
+      "instructionEs": "Dilo: feliz año nuevo, Rosa.",
+      "words": ["z2.el-ano"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.boss.s10",
+      "speaker": "rosa",
+      "es": "El mapa está completo. Pero el viaje sigue: ahora el español es tuyo.",
+      "en": "The map is complete. But the journey goes on: now Spanish is yours.",
+      "words": ["z1.el-mapa"]
+    },
+    {
+      "kind": "summary",
+      "id": "z6.boss.s11",
+      "en": "{newWordCount} new words. You hosted a live radio show in Spanish, and you found Rosa. El Mapa del Tiempo is complete."
+    }
+  ]
+}

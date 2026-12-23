@@ -132,6 +132,30 @@
     "princesa": {
       "voice": 1,
       "speed": 0.95
+    },
+    "marta": {
+      "voice": 0,
+      "speed": 1
+    },
+    "leo": {
+      "voice": 5,
+      "speed": 1.1
+    },
+    "sofia": {
+      "voice": 1,
+      "speed": 1
+    },
+    "mateo": {
+      "voice": 6,
+      "speed": 1
+    },
+    "valentina": {
+      "voice": 0,
+      "speed": 1.05
+    },
+    "yolanda": {
+      "voice": 1,
+      "speed": 1.05
     }
   }
 }
