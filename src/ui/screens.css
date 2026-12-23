@@ -1651,6 +1651,8 @@ button.chip {
 }
 
 .email-login__input {
+  width: 100%;
+  min-width: 0;
   min-height: var(--touch-min);
   padding: var(--space-2) var(--space-3);
   font-size: var(--text-lg);
