@@ -18,7 +18,7 @@
 import type { Quest, Step, Word, WordId } from '@/content/schema';
 import type { WordProgress } from '@/engine/contracts';
 import { seededShuffle } from '@/engine/tasks';
-import { dueWords } from './srs';
+import { dueWords, reviewCount } from './srs';
 
 /** The id of the review quest. It is never saved as quest progress. */
 export const REVIEW_QUEST_ID = 'z1.review-daily';
@@ -29,6 +29,12 @@ export const MATCH_MIN_WORDS = 3;
 export const MATCH_MAX_WORDS = 4;
 /** The character who speaks the listening tasks: the old radio in the hall. */
 export const REVIEW_SPEAKER = 'radio';
+/**
+ * A word that was met but never rated (a first meeting in a quest) waits this
+ * long before it joins a review. Without the wait, a quest would end with a
+ * review of the words that it just showed.
+ */
+export const UNRATED_WAIT_HOURS = 8;
 
 export const REVIEW_TEXT = {
   title: 'Daily review',
@@ -49,8 +55,12 @@ export function reviewWordIds(
   now: Date,
   limit = REVIEW_MAX_WORDS,
 ): WordId[] {
+  const waitMs = UNRATED_WAIT_HOURS * 60 * 60 * 1000;
   return dueWords(progress, now)
     .filter((p) => words.has(p.wordId))
+    .filter(
+      (p) => reviewCount(p) > 0 || now.getTime() - new Date(p.updatedAt).getTime() >= waitMs,
+    )
     .slice(0, limit)
     .map((p) => p.wordId);
 }

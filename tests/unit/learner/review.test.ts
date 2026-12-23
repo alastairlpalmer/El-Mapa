@@ -127,3 +127,11 @@ describe('daily review', () => {
     expect(done).toMatchObject({ newWords: [], rewards: [] });
   });
 });
+
+describe('words met but not rated', () => {
+  it('wait some hours before they join the review', () => {
+    const met = [...WORDS.keys()].map((id) => createProgress(id, T0));
+    expect(reviewSize(met, WORDS, new Date(T0.getTime() + 60_000))).toBe(0);
+    expect(reviewSize(met, WORDS, new Date(T0.getTime() + DAY))).toBe(WORDS.size);
+  });
+});

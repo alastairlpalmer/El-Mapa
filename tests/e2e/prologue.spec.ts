@@ -137,11 +137,11 @@ test('the Prologue plays to the end, and a reload keeps the place', async ({ pag
   await expect(summary).toContainText('Villaluz is on the map');
   await page.getByRole('button', { name: 'Done for today' }).click();
 
-  // Back at the door. The progress stays after a reload.
-  await expect(page.locator('.door-note')).toContainText('You did all there is for now.');
+  // Home: La Casa offers the next quest. The progress stays after a reload.
+  await expect(page.locator('.door-note')).toContainText('En la plaza');
   await page.waitForTimeout(500);
   await page.reload();
-  await expect(page.locator('.door-note')).toContainText('You did all there is for now.');
+  await expect(page.locator('.door-note')).toContainText('En la plaza');
   expect(errors).toEqual([]);
 });
 

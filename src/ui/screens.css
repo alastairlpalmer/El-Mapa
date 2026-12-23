@@ -1223,8 +1223,23 @@ button.chip {
   border-color: var(--color-border);
 }
 
+.coin {
+  position: relative;
+}
+
+.coin__count {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-end: 0;
+  padding-inline: var(--space-1);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-bold);
+  background: var(--color-surface-raised);
+  border-radius: var(--radius-md);
+}
+
 .coin img {
-  width: var(--size-object-chip);
+  width: var(--size-coin);
   height: auto;
 }
 
@@ -1268,8 +1283,8 @@ button.chip {
 }
 
 .pair img {
-  width: var(--size-object-chip);
-  height: var(--size-object-chip);
+  width: var(--size-card-picture-small);
+  height: var(--size-card-picture-small);
   object-fit: contain;
 }
 

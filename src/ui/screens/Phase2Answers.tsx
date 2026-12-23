@@ -168,6 +168,17 @@ export function TilesAnswer({ view, dispatch }: AnswerProps) {
 // pay_coins
 // ---------------------------------------------------------------------------
 
+/** One button per coin value, with the wallet indexes not on the counter yet. */
+function walletGroups(wallet: number[], onCounter: number[]): { cents: number; free: number[] }[] {
+  const groups = new Map<number, number[]>();
+  wallet.forEach((cents, index) => {
+    const free = groups.get(cents) ?? [];
+    if (!onCounter.includes(index)) free.push(index);
+    groups.set(cents, free);
+  });
+  return [...groups].map(([cents, free]) => ({ cents, free }));
+}
+
 export function CoinsAnswer({ view, dispatch }: AnswerProps) {
   const response = view.response.mode === 'coins' ? view.response : null;
   // Indexes into the wallet: the same coin value can be there twice.
@@ -215,22 +226,27 @@ export function CoinsAnswer({ view, dispatch }: AnswerProps) {
         </div>
       </div>
       <div className="coins__wallet" role="group" aria-label={COPY.dock.wallet}>
-        {response.wallet.map((cents, index) => {
-          if (onCounter.includes(index)) return null;
-          return (
-            <button
-              key={index}
-              type="button"
-              className="coin"
-              data-cents={cents}
-              disabled={done}
-              onClick={() => setOnCounter([...onCounter, index])}
-            >
-              <img src={assetUrl(coinImage(cents))} alt="" />
-              <span className="coin__label">{coinLabel(cents)}</span>
-            </button>
-          );
-        })}
+        {walletGroups(response.wallet, onCounter).map(({ cents, free }) => (
+          <button
+            key={cents}
+            type="button"
+            className="coin"
+            data-cents={cents}
+            disabled={done || free.length === 0}
+            onClick={() => {
+              const index = free[0];
+              if (index !== undefined) setOnCounter([...onCounter, index]);
+            }}
+          >
+            <img src={assetUrl(coinImage(cents))} alt="" />
+            <span className="coin__label">{coinLabel(cents)}</span>
+            {free.length > 1 && (
+              <span className="coin__count" aria-label={COPY.dock.coinCount(free.length)}>
+                ×{free.length}
+              </span>
+            )}
+          </button>
+        ))}
       </div>
       {!done && (
         <div className="tiles__actions">

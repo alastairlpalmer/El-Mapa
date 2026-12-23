@@ -192,6 +192,7 @@
   --size-card-picture: 96px;
   --size-card-picture-small: 40px;
   --size-chip: 32px;
+  --size-coin: 40px; /* coin and note pictures in the wallet */
   --size-seal: 28px;
   --size-hairline-gap: 2px; /* accent bar key gap */
 

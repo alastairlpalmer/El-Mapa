@@ -53,7 +53,7 @@ export function DoorScreen() {
   const go = () => void startQuest(questId ?? undefined);
   const offerReview = home && !canResume && due > 0;
   if (offerReview) {
-    note = [COPY.home.review(due), COPY.home.reviewHelp];
+    note = [COPY.home.welcome, COPY.home.reviewHelp];
   } else if (home && nextQuestId && title && !canResume) {
     note = [COPY.home.nextQuest(title.es)];
   }
