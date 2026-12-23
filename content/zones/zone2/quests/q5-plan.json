@@ -90,29 +90,12 @@
     {
       "kind": "task",
       "id": "z2.q5.s3.1",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "iker",
-        "es": "Voy a comer.",
-        "en": "I am going to eat.",
-        "audioOnly": true
-      },
-      "instruction": "Listen. Tap the right answer.",
-      "options": [
-        {
-          "en": "He is going to eat",
-          "correct": true
-        },
-        {
-          "en": "He ate",
-          "correct": false
-        },
-        {
-          "en": "He eats every day",
-          "correct": false
-        }
-      ],
-      "words": ["z2.voy-a", "z2.comer"]
+      "type": "build_sentence",
+      "instruction": "Tell Iker you are going to eat chocolate.",
+      "tiles": ["Voy", "a", "comer", "chocolate.", "Vas"],
+      "answer": ["Voy a comer chocolate."],
+      "en": "I am going to eat chocolate.",
+      "words": ["z2.voy-a", "z2.comer", "z2.el-chocolate"]
     },
     {
       "kind": "note",
@@ -185,28 +168,11 @@
     {
       "kind": "task",
       "id": "z2.q5.s7.1",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "iker",
-        "es": "Santiago está lejos.",
-        "en": "Santiago is far.",
-        "audioOnly": true
-      },
-      "instruction": "Listen. Tap the right answer.",
-      "options": [
-        {
-          "en": "Santiago is far",
-          "correct": true
-        },
-        {
-          "en": "Santiago is near",
-          "correct": false
-        },
-        {
-          "en": "Santiago is big",
-          "correct": false
-        }
-      ],
+      "type": "fill_gap",
+      "instruction": "Look at the map. Say Santiago is far.",
+      "text": "Santiago está ___.",
+      "en": "Santiago is far.",
+      "answer": ["lejos"],
       "words": ["z2.lejos"]
     },
     {
@@ -248,28 +214,11 @@
     {
       "kind": "task",
       "id": "z2.q5.s8.1",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "iker",
-        "es": "Vamos a dormir.",
-        "en": "We are going to sleep.",
-        "audioOnly": true
-      },
-      "instruction": "Listen. Tap the right answer.",
-      "options": [
-        {
-          "en": "We are going to sleep",
-          "correct": true
-        },
-        {
-          "en": "We are going to eat",
-          "correct": false
-        },
-        {
-          "en": "We are going to walk",
-          "correct": false
-        }
-      ],
+      "type": "build_sentence",
+      "instruction": "Tell Iker: we are going to sleep in the hostel.",
+      "tiles": ["Vamos", "a", "dormir", "en", "el", "albergue.", "Voy"],
+      "answer": ["Vamos a dormir en el albergue."],
+      "en": "We are going to sleep in the hostel.",
       "words": ["z2.vamos-a", "z2.dormir"]
     },
     {
@@ -351,29 +300,12 @@
     {
       "kind": "task",
       "id": "z2.q5.s10.4",
-      "type": "listen_choose",
+      "type": "fill_gap",
       "check": true,
-      "prompt": {
-        "speaker": "iker",
-        "es": "Vamos a llegar mañana.",
-        "en": "We are going to arrive tomorrow.",
-        "audioOnly": true
-      },
-      "instruction": "Listen. Tap the right answer.",
-      "options": [
-        {
-          "en": "Arrive tomorrow",
-          "correct": true
-        },
-        {
-          "en": "Arrive today",
-          "correct": false
-        },
-        {
-          "en": "Sleep tomorrow",
-          "correct": false
-        }
-      ],
+      "instruction": "Tell Iker: tomorrow we are going to arrive in Rabanal.",
+      "text": "Mañana vamos a ___ a Rabanal.",
+      "en": "Tomorrow we are going to arrive in Rabanal.",
+      "answer": ["llegar"],
       "words": ["z2.llegar", "z2.manana"]
     },
     {

@@ -51,29 +51,12 @@
     {
       "kind": "task",
       "id": "z3.q6.s2.1",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "raquel",
-        "es": "La vela.",
-        "en": "The candle.",
-        "audioOnly": true
-      },
-      "options": [
-        {
-          "en": "A candle",
-          "correct": true
-        },
-        {
-          "en": "A star",
-          "correct": false
-        },
-        {
-          "en": "A lamp",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "type": "fill_gap",
+      "instruction": "It is dark. Tell Raquel to look: a candle.",
+      "instructionEs": "Está oscuro. Di qué luz hay.",
+      "text": "Está oscuro. Mira: una ___.",
+      "en": "It is dark. Look: a candle.",
+      "answer": ["vela"],
       "words": ["z3.la-vela"]
     },
     {
@@ -206,29 +189,12 @@
     {
       "kind": "task",
       "id": "z3.q6.s7.1",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "gonzalo",
-        "es": "Tenía miedo.",
-        "en": "I was afraid.",
-        "audioOnly": true
-      },
-      "options": [
-        {
-          "en": "He was afraid",
-          "correct": true
-        },
-        {
-          "en": "He was happy",
-          "correct": false
-        },
-        {
-          "en": "He was tired",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "type": "fill_gap",
+      "instruction": "Say for Gonzalo: I was afraid.",
+      "instructionEs": "Habla por Gonzalo: di cómo estaba.",
+      "text": "Tenía ___.",
+      "en": "I was afraid.",
+      "answer": ["miedo"],
       "words": ["z3.tenia-miedo"]
     },
     {
@@ -447,30 +413,13 @@
     {
       "kind": "task",
       "id": "z3.q6.s12.5",
-      "type": "listen_choose",
+      "type": "build_sentence",
       "check": true,
-      "prompt": {
-        "speaker": "gonzalo",
-        "es": "Entonces, cogí la caja.",
-        "en": "So I took the box.",
-        "audioOnly": true
-      },
-      "options": [
-        {
-          "en": "Then he took the box",
-          "correct": true
-        },
-        {
-          "en": "Then he opened the box",
-          "correct": false
-        },
-        {
-          "en": "Then he lost the box",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "instruction": "Say for Gonzalo: so I took the box.",
+      "instructionEs": "Habla por Gonzalo: di qué hizo. Toca las palabras en orden.",
+      "tiles": ["Entonces,", "cogí", "la", "caja.", "el"],
+      "answer": ["Entonces, cogí la caja."],
+      "en": "So I took the box.",
       "words": ["z3.entonces"]
     },
     {

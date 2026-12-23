@@ -91,29 +91,12 @@
     {
       "kind": "task",
       "id": "z2.q2.s3.1",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "iker",
-        "es": "Todo recto.",
-        "en": "Straight on.",
-        "audioOnly": true
-      },
-      "instruction": "Listen. Which way?",
-      "options": [
-        {
-          "en": "↑ Straight on",
-          "correct": true
-        },
-        {
-          "en": "← Left",
-          "correct": false
-        },
-        {
-          "en": "→ Right",
-          "correct": false
-        }
-      ],
-      "words": ["z2.todo-recto"]
+      "type": "build_sentence",
+      "instruction": "Tell Txuri to go straight on.",
+      "tiles": ["Sigue", "todo", "recto.", "flecha"],
+      "answer": ["Sigue todo recto."],
+      "en": "Go straight on.",
+      "words": ["z2.sigue", "z2.todo-recto"]
     },
     {
       "kind": "line",
@@ -127,28 +110,11 @@
     {
       "kind": "task",
       "id": "z2.q2.s4.1",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "iker",
-        "es": "Gira a la derecha.",
-        "en": "Turn right.",
-        "audioOnly": true
-      },
-      "instruction": "Listen. Which way?",
-      "options": [
-        {
-          "en": "→ Right",
-          "correct": true
-        },
-        {
-          "en": "← Left",
-          "correct": false
-        },
-        {
-          "en": "↑ Straight on",
-          "correct": false
-        }
-      ],
+      "type": "build_sentence",
+      "instruction": "The arrow points right. Tell Txuri.",
+      "tiles": ["Gira", "a", "la", "derecha.", "Sigue"],
+      "answer": ["Gira a la derecha."],
+      "en": "Turn right.",
       "words": ["z2.gira", "z2.a-la-derecha"]
     },
     {
@@ -269,29 +235,12 @@
     {
       "kind": "task",
       "id": "z2.q2.s7.2",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "iker",
-        "es": "La calle.",
-        "en": "The street.",
-        "audioOnly": true
-      },
-      "instruction": "Listen. Tap the right answer.",
-      "options": [
-        {
-          "en": "A street",
-          "correct": true
-        },
-        {
-          "en": "A river",
-          "correct": false
-        },
-        {
-          "en": "A bridge",
-          "correct": false
-        }
-      ],
-      "words": ["z2.la-calle"]
+      "type": "fill_gap",
+      "instruction": "Tell Txuri to cross the street with you.",
+      "text": "Cruza la ___ conmigo.",
+      "en": "Cross the street with me.",
+      "answer": ["calle"],
+      "words": ["z2.la-calle", "z2.cruza"]
     },
     {
       "kind": "line",
@@ -332,28 +281,11 @@
     {
       "kind": "task",
       "id": "z2.q2.s8.2",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "iker",
-        "es": "El río.",
-        "en": "The river.",
-        "audioOnly": true
-      },
-      "instruction": "Listen. Tap the right answer.",
-      "options": [
-        {
-          "en": "A river",
-          "correct": true
-        },
-        {
-          "en": "A street",
-          "correct": false
-        },
-        {
-          "en": "A mountain",
-          "correct": false
-        }
-      ],
+      "type": "fill_gap",
+      "instruction": "Name what you see: the river and the bridge.",
+      "text": "El ___ y el puente.",
+      "en": "The river and the bridge.",
+      "answer": ["río"],
       "words": ["z2.el-rio"]
     },
     {

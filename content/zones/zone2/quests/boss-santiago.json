@@ -118,28 +118,11 @@
     {
       "kind": "task",
       "id": "z2.boss.s4.1",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "maite",
-        "es": "La historia del viaje.",
-        "en": "The story of the journey.",
-        "audioOnly": true
-      },
-      "instruction": "Listen. Tap the right answer.",
-      "options": [
-        {
-          "en": "The story of the journey",
-          "correct": true
-        },
-        {
-          "en": "The end of the bridge",
-          "correct": false
-        },
-        {
-          "en": "The year of the church",
-          "correct": false
-        }
-      ],
+      "type": "build_sentence",
+      "instruction": "Say what Maite wants: the story of the journey.",
+      "tiles": ["La", "historia", "del", "viaje.", "puente"],
+      "answer": ["La historia del viaje."],
+      "en": "The story of the journey.",
       "words": ["z2.la-historia", "z2.el-viaje"]
     },
     {
@@ -252,28 +235,11 @@
     {
       "kind": "task",
       "id": "z2.boss.s6.1",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "maite",
-        "es": "El final del camino.",
-        "en": "The end of the Way.",
-        "audioOnly": true
-      },
-      "instruction": "Listen. Tap the right answer.",
-      "options": [
-        {
-          "en": "The end of the Way",
-          "correct": true
-        },
-        {
-          "en": "The start of the Way",
-          "correct": false
-        },
-        {
-          "en": "The middle of the river",
-          "correct": false
-        }
-      ],
+      "type": "fill_gap",
+      "instruction": "Say it is the end of the Way.",
+      "text": "Es el ___ del camino.",
+      "en": "It is the end of the Way.",
+      "answer": ["final"],
       "words": ["z2.el-final", "z2.el-camino"]
     },
     {
