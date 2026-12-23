@@ -1928,6 +1928,126 @@ button.chip {
   cursor: pointer;
 }
 
+/* ---- Phones: everything of a task in view ----------------------------------
+   The help and "Continue" stay at the lower edge of the panel. Above them the content fades,
+   so the player sees that there is more to scroll. */
+.task__support:not(:empty) {
+  position: sticky;
+  bottom: 0;
+  z-index: 1;
+  margin: 0 calc(var(--space-1) * -1) calc(var(--space-3) * -1);
+  padding: var(--space-1) var(--space-1) var(--space-3);
+  background: var(--color-surface);
+}
+
+.task__support:not(:empty)::before {
+  position: absolute;
+  inset: auto 0 100%;
+  height: var(--space-4);
+  content: '';
+  background: linear-gradient(to top, var(--color-surface), transparent);
+  pointer-events: none;
+}
+
+@media (max-width: 30rem) {
+  .dock {
+    max-height: 70dvh;
+  }
+
+  .dock__body {
+    padding: var(--space-2) var(--space-4) var(--space-4);
+  }
+
+  .task,
+  .step,
+  .coins,
+  .tiles {
+    gap: var(--space-2);
+  }
+
+  /* The feedback is directly below the answer. The word cards come after it. */
+  .task > .task__cards {
+    order: 1;
+  }
+
+  .task > .task__support {
+    order: 2;
+  }
+
+  /* After the answer, the spare coins and words make room for the feedback. */
+  .task[data-phase='feedback'] :is(.coins__wallet, .tiles__bank) {
+    display: none;
+  }
+
+  /* Four buttons in one row. */
+  .tiles__actions {
+    gap: var(--space-1);
+  }
+
+  .tiles__actions .button {
+    padding-inline: var(--space-2);
+    font-size: var(--text-sm);
+  }
+
+  .options--pictures {
+    grid-template-columns: repeat(auto-fit, minmax(5.5rem, 1fr));
+  }
+
+  .options--pictures .option__button {
+    padding: var(--space-1);
+  }
+
+  .options--pictures .option__image {
+    width: 100%;
+    max-width: var(--size-card-picture);
+    height: auto;
+    aspect-ratio: 1;
+  }
+
+  .word-card {
+    gap: var(--space-1) var(--space-3);
+    padding: var(--space-2) var(--space-3);
+  }
+}
+
+/* A short phone: the face and the money are a little smaller. */
+@media (max-width: 30rem) and (max-height: 44rem) {
+  .dock {
+    max-height: 74dvh;
+  }
+
+  .portrait {
+    width: var(--size-key-large);
+    height: var(--size-key-large);
+  }
+
+  .prompt__es {
+    font-size: var(--text-lg);
+  }
+
+  .coin {
+    gap: 0;
+  }
+
+  .coin img {
+    width: var(--size-card-picture-small);
+  }
+
+  .coins__counter {
+    min-height: var(--touch-min);
+    padding-block: var(--space-1);
+  }
+
+  .pair img {
+    width: var(--size-card-picture-small);
+    height: var(--size-card-picture-small);
+  }
+
+  .options--pictures .option__image {
+    max-width: var(--size-object-chip);
+  }
+}
+
 /* ---- The language mark on the "English" button ---------------------------- */
 .lang-mark {
   margin-right: var(--space-1);
