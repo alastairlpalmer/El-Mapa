@@ -4,6 +4,8 @@
  */
 import { useState } from 'react';
 import { useGameStore } from '@/store/gameStore';
+import { assetUrl } from '@/ui/asset';
+import { regionPicture } from '@/ui/bookArt';
 import { bookContent } from '@/ui/contentLookup';
 import { TimeTravel, type TravelStyle } from '@/ui/screens/TimeTravel';
 import { ZONE_COPY as Z } from '@/ui/zoneCopy';
@@ -30,7 +32,7 @@ export function ZoneTravel({ onTravelled }: { onTravelled: () => void }) {
 
   return (
     <>
-      <ul className="map-stops" aria-label={Z.regions} data-testid="regions">
+      <ul className="map-stops map-stops--regions" aria-label={Z.regions} data-testid="regions">
         {zones.map((z) => (
           <li
             key={z.zone}
@@ -38,7 +40,10 @@ export function ZoneTravel({ onTravelled }: { onTravelled: () => void }) {
             data-status={z.zone === zone ? 'done' : 'open'}
             data-zone={z.zone}
           >
-            <span className="map-stop__mark" aria-hidden="true" />
+            <span className="map-stop__picture" aria-hidden="true">
+              <img src={assetUrl(regionPicture(z.zone))} alt="" width={96} height={72} />
+              <span className="map-stop__mark" />
+            </span>
             <span className="map-stop__title">
               <span lang="es">{z.name.es}</span>
               <span className="map-stop__en">{z.description}</span>

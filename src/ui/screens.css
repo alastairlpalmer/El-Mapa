@@ -160,30 +160,29 @@ html:not([data-motion='reduced']) .gear:hover {
 }
 
 .door__title {
+  /* The title stands on an old scroll, a piece of El Mapa. */
   position: relative;
+  display: grid;
+  place-items: center;
+  width: min(100%, 40rem);
+  aspect-ratio: 800 / 240;
   margin: 0;
-  padding: var(--space-3) var(--space-6) var(--space-4);
+  padding: 0 12% 1%;
   font-family: var(--font-title);
   font-size: var(--text-title);
   font-weight: var(--weight-bold);
   line-height: var(--leading-tight);
   text-align: center;
   text-wrap: balance;
-  color: var(--color-on-night);
-  background: var(--color-night);
-  border: var(--border-width) solid var(--color-gold);
-  border-radius: var(--radius-lg);
-  outline: 1px solid var(--color-gold);
-  outline-offset: calc(var(--space-2) * -1);
-  box-shadow: var(--shadow-lg);
+  color: var(--color-ink);
+  background: var(--title-scroll) center / 100% 100% no-repeat;
   animation: rise-in var(--motion-slow) var(--ease-out) both;
 }
 
-@media (max-width: 30rem) {
+@media (max-width: 40rem) {
   .door__title {
     margin-top: var(--space-4);
-    padding: var(--space-2) var(--space-5) var(--space-3);
-    font-size: var(--text-2xl);
+    font-size: var(--text-xl);
   }
 }
 
@@ -260,6 +259,25 @@ html:not([data-motion='reduced']) .gear:hover {
   font-family: var(--font-title);
   font-size: var(--text-xl);
   line-height: var(--leading-tight);
+}
+
+.ticket__picture {
+  display: block;
+  width: calc(100% + var(--space-6) * 2);
+  height: auto;
+  margin: var(--space-5) calc(var(--space-6) * -1) calc(var(--space-5) * -1);
+  aspect-ratio: 3;
+  object-fit: cover;
+  object-position: 50% 80%;
+  border-top: var(--border-width) dashed var(--color-border);
+  border-radius: 0 0 var(--radius-md) var(--radius-md);
+}
+
+/* A low window has no space for the picture. */
+@media (max-height: 34rem) {
+  .ticket__picture {
+    display: none;
+  }
 }
 
 .ticket__input {
@@ -1259,6 +1277,13 @@ html:not([data-motion='reduced']) .gear:hover {
   border-radius: var(--radius-pill);
 }
 
+.chip__picture {
+  width: var(--size-seal);
+  height: var(--size-seal);
+  margin-inline: calc(var(--space-2) * -1) var(--space-1);
+  object-fit: contain;
+}
+
 button.chip {
   min-height: var(--touch-min);
   cursor: pointer;
@@ -1692,10 +1717,44 @@ button.chip {
 
 /* ---- Rosa's book: map, museum, journal, stats (Phase 3) ------------------ */
 .home__book {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--touch-gap);
-  justify-content: center;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: var(--space-1);
+  padding-top: var(--space-2);
+  border-top: 1px solid var(--color-border-soft);
+}
+
+/* One page of the book: the icon, and its name below. All five are in one row. */
+.home__tab {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: var(--space-1);
+  min-height: calc(var(--touch-min) + var(--space-3));
+  padding: var(--space-1) 0;
+  font: inherit;
+  font-size: var(--text-sm);
+  line-height: var(--leading-tight);
+  color: var(--color-text);
+  background: transparent;
+  border: 0;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: background-color var(--motion-fast) var(--ease-out);
+}
+
+.home__tab .icon {
+  width: var(--space-5);
+  height: var(--space-5);
+  color: var(--color-accent);
+}
+
+.home__tab:hover {
+  background: var(--color-accent-bg);
+}
+
+.home__tab:active {
+  transform: translateY(var(--motion-press));
 }
 
 .modal-backdrop--centre {
@@ -1763,6 +1822,194 @@ button.chip {
   font-size: var(--text-sm);
 }
 
+/* El Mapa, painted, with a pin for each region. */
+.book-map {
+  position: relative;
+  width: min(100%, 30rem);
+  margin: 0 auto;
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-md);
+}
+
+.book-map > img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: inherit;
+}
+
+.book-map__pin {
+  position: absolute;
+  width: var(--size-ink-stop-now);
+  height: var(--size-ink-stop-now);
+  background: var(--color-gold);
+  border: var(--border-width) solid var(--color-gold-deep);
+  border-radius: 50%;
+  box-shadow: var(--shadow-sm);
+  transform: translate(-50%, -50%);
+}
+
+.book-map__pin[data-state='locked'] {
+  background: var(--color-sepia-grey);
+  border-color: var(--color-sepia-outline);
+}
+
+.book-map__pin[data-state='here'] {
+  z-index: 1;
+  background: var(--color-seal);
+  border-color: var(--color-surface);
+}
+
+.book-map__pin[data-state='here']::before {
+  content: '';
+  position: absolute;
+  inset: calc(var(--space-2) * -1);
+  border: var(--border-width) solid var(--color-seal);
+  border-radius: 50%;
+  animation: map-here var(--motion-reward) var(--ease-out) infinite;
+}
+
+@keyframes map-here {
+  from {
+    opacity: 0.9;
+    transform: scale(0.5);
+  }
+  to {
+    opacity: 0;
+    transform: scale(1.3);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .book-map__pin[data-state='here']::before {
+    animation: none;
+  }
+}
+
+.book-map__name {
+  position: absolute;
+  top: 50%;
+  left: calc(100% + var(--space-1));
+  padding: 0 var(--space-2);
+  font-family: var(--font-title);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-bold);
+  white-space: nowrap;
+  color: var(--color-ink);
+  background: var(--color-letter);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-sm);
+  transform: translateY(-50%);
+}
+
+/* On a wide page the map and the region are side by side: the quests come sooner. */
+.map-top {
+  display: grid;
+  gap: var(--space-4);
+  margin-bottom: var(--space-3);
+}
+
+.map-top__region > * {
+  margin-block: 0 var(--space-2);
+}
+
+@media (min-width: 48rem) {
+  .map-top {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+}
+
+.map-stops.map-stops--regions {
+  margin-top: var(--space-4);
+}
+
+@media (max-width: 40rem) {
+  .map-stops--regions .map-stop {
+    grid-template-columns: auto 1fr;
+  }
+
+  .map-stops--regions .map-stop > :nth-child(3) {
+    grid-column: 1 / -1;
+  }
+
+  .book__tabs {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: var(--space-1);
+  }
+
+  .book__tab {
+    flex-direction: column;
+    justify-content: center;
+    min-height: calc(var(--touch-min) + var(--space-3));
+    padding: var(--space-1) 0;
+    font-size: var(--text-xs);
+    border-radius: var(--radius-md);
+  }
+}
+
+/* All the words in one bar: gold is mastered, teal is known, sand is not met. */
+.stats-bar {
+  display: flex;
+  gap: var(--size-hairline-gap);
+  height: var(--space-4);
+  margin-bottom: var(--space-3);
+  overflow: hidden;
+  background: var(--color-surface-sunken);
+  border-radius: var(--radius-pill);
+}
+
+.stats-bar > span {
+  flex: 0 1 0;
+  background: var(--color-sepia-200);
+}
+
+.stats-bar > [data-state='mastered'] {
+  background: var(--color-gold);
+}
+
+.stats-bar > [data-state='known'] {
+  background: var(--color-accent);
+}
+
+.stats-bar > [data-state='learning'] {
+  background: var(--color-villaluz-shadow);
+}
+
+.stats-bar > [data-state='fading'] {
+  background: var(--color-sepia-400);
+}
+
+.stats-bar > [data-state='new'] {
+  background: var(--color-villaluz-terracotta);
+}
+
+/* The painting of the region, cut in map pieces. */
+.region-pieces {
+  display: grid;
+  grid-template-columns: repeat(var(--pieces), 1fr);
+  gap: var(--size-hairline-gap);
+  aspect-ratio: 1200 / 440;
+  overflow: hidden;
+  background: var(--color-letter);
+  border: var(--border-width-strong) solid var(--color-surface-raised);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-md);
+}
+
+.region-pieces__piece {
+  background-image: var(--picture);
+  background-repeat: no-repeat;
+  background-position: calc(var(--piece) * 100% / max(1, var(--pieces) - 1)) 60%;
+  background-size: calc(var(--pieces) * 100%) auto;
+}
+
+.region-pieces__piece[data-earned='false'] {
+  opacity: 0.4;
+  filter: grayscale(1) sepia(0.6);
+}
+
 .book__strong {
   font-weight: var(--weight-bold);
 }
@@ -1813,7 +2060,33 @@ button.chip {
   font-weight: var(--weight-bold);
 }
 
+.map-stop__picture {
+  position: relative;
+  width: var(--size-object-chip);
+}
+
+.map-stop__picture img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+}
+
+.map-stop[data-status='locked'] .map-stop__picture img {
+  opacity: 0.55;
+  filter: grayscale(1) sepia(0.6);
+}
+
+.map-stop__picture .map-stop__mark {
+  position: absolute;
+  right: calc(var(--space-1) * -1);
+  bottom: calc(var(--space-1) * -1);
+}
+
 .map-stop__mark {
+  background: var(--color-surface);
   width: var(--size-ink-stop-now);
   height: var(--size-ink-stop-now);
   border: var(--border-width-strong) solid var(--color-border);
@@ -1859,6 +2132,36 @@ button.chip {
 .postcard,
 .tool-card {
   box-shadow: var(--shadow-sm);
+}
+
+.book__cards--postcards {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+  gap: var(--space-4);
+}
+
+/* A postcard: the picture with a white edge, then the message. */
+.postcard {
+  padding: var(--space-2);
+  background: var(--color-surface-raised);
+  border-width: 1px;
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-md);
+}
+
+.postcard > p {
+  padding: 0 var(--space-2);
+}
+
+.postcard__picture {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: var(--space-2);
+  border-radius: var(--size-hairline-gap);
+}
+
+.book a {
+  color: var(--color-link);
 }
 
 .postcard p,
