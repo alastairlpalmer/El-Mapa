@@ -7,6 +7,7 @@
 import type { z } from 'zod';
 import {
   GrammarFileSchema,
+  LanternFileSchema,
   LetterSchema,
   PostcardSchema,
   QuestSchema,
@@ -83,6 +84,12 @@ export function parseContentFiles(files: RawContentFiles, rootLabel = 'content')
       const data = parse(file, GrammarFileSchema, raw);
       if (data) bundle.grammar = { file, data };
       else bundle.grammarBroken = true;
+      continue;
+    }
+
+    if (relPath === 'lantern/lantern.json') {
+      const data = parse(file, LanternFileSchema, raw);
+      if (data) bundle.lantern = { file, data };
       continue;
     }
 

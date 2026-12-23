@@ -1,0 +1,372 @@
+{
+  "review": "not_reviewed",
+  "title": {
+    "es": "El farol de Rosa",
+    "en": "Rosa’s lantern"
+  },
+  "places": [
+    {
+      "scene": "casa.hall",
+      "after": "z1.p-llegada",
+      "name": {
+        "es": "La casa",
+        "en": "The house"
+      },
+      "painted": ["z1.la-ventana", "z1.el-cuadro"]
+    },
+    {
+      "scene": "casa.outside",
+      "after": "z1.p-llegada",
+      "name": {
+        "es": "La puerta de la casa",
+        "en": "The front door"
+      },
+      "painted": ["z1.la-casa", "z1.el-cartero", "z1.la-ventana"]
+    },
+    {
+      "scene": "plaza.main",
+      "after": "z1.q1-plaza",
+      "name": {
+        "es": "La plaza",
+        "en": "The square"
+      },
+      "painted": ["z1.la-plaza", "z2.la-iglesia", "z1.la-casa"]
+    },
+    {
+      "scene": "panaderia.main",
+      "after": "z1.q2-panaderia",
+      "name": {
+        "es": "La panadería",
+        "en": "The bakery"
+      },
+      "painted": ["z1.la-panadera", "z1.la-barra", "z1.la-nina", "z1.la-puerta"]
+    },
+    {
+      "scene": "carmen.casa",
+      "after": "z1.q4-familia",
+      "name": {
+        "es": "La casa de Carmen",
+        "en": "Carmen’s house"
+      },
+      "painted": ["z1.la-panadera", "z1.la-nina", "z1.la-ventana", "z1.el-cuadro", "z1.el-libro"]
+    },
+    {
+      "scene": "mercado.main",
+      "after": "z1.q5-mercado",
+      "name": {
+        "es": "El mercado",
+        "en": "The market"
+      },
+      "painted": [
+        "z1.la-nina",
+        "z1.el-tomate",
+        "z1.la-naranja",
+        "z1.la-patata",
+        "z1.el-platano",
+        "z1.la-fruta",
+        "z1.la-manzana",
+        "z1.la-cebolla"
+      ]
+    },
+    {
+      "scene": "reloj.torre",
+      "after": "z1.q6-reloj",
+      "name": {
+        "es": "El reloj de la plaza",
+        "en": "The clock in the square"
+      },
+      "painted": ["z1.la-plaza", "z1.la-puerta"]
+    },
+    {
+      "scene": "fiesta.plaza",
+      "after": "z1.boss-fiesta",
+      "name": {
+        "es": "La fiesta",
+        "en": "The festival"
+      },
+      "painted": [
+        "z1.la-plaza",
+        "z1.la-guitarra",
+        "z1.la-mesa",
+        "z1.la-panadera",
+        "z1.la-nina",
+        "z2.la-noche"
+      ]
+    },
+    {
+      "scene": "camino.albergue",
+      "after": "z2.q1-etapa",
+      "name": {
+        "es": "El albergue",
+        "en": "The pilgrim hostel"
+      },
+      "painted": [
+        "z2.el-albergue",
+        "z2.el-camino",
+        "z2.la-montana",
+        "z2.la-concha",
+        "z1.la-puerta",
+        "z1.la-casa"
+      ]
+    },
+    {
+      "scene": "camino.pamplona",
+      "after": "z2.q2-flechas",
+      "name": {
+        "es": "Pamplona",
+        "en": "Pamplona"
+      },
+      "painted": ["z2.el-puente", "z2.la-flecha", "z2.la-calle"]
+    },
+    {
+      "scene": "camino.meseta",
+      "after": "z2.q3-tiempo",
+      "name": {
+        "es": "La Meseta",
+        "en": "The high plain"
+      },
+      "painted": ["z2.el-camino", "z2.el-campo"]
+    },
+    {
+      "scene": "camino.leon",
+      "after": "z2.q4-pie",
+      "name": {
+        "es": "León",
+        "en": "León"
+      },
+      "painted": ["z2.la-catedral", "z2.la-iglesia", "z2.la-farmacia", "z2.la-calle"]
+    },
+    {
+      "scene": "camino.astorga",
+      "after": "z2.q5-plan",
+      "name": {
+        "es": "Astorga",
+        "en": "Astorga"
+      },
+      "painted": ["z2.el-palacio", "z2.el-chocolate", "z2.la-calle"]
+    },
+    {
+      "scene": "camino.cebreiro",
+      "after": "z2.q6-ayer",
+      "name": {
+        "es": "O Cebreiro",
+        "en": "O Cebreiro"
+      },
+      "painted": ["z2.la-niebla", "z2.el-camino", "z2.la-iglesia", "z2.la-montana"]
+    },
+    {
+      "scene": "camino.santiago",
+      "after": "z2.boss-santiago",
+      "name": {
+        "es": "Santiago",
+        "en": "Santiago"
+      },
+      "painted": ["z2.la-catedral", "z2.la-concha", "z2.el-final"]
+    },
+    {
+      "scene": "toledo.puerta",
+      "after": "z3.q1-ciudad",
+      "name": {
+        "es": "La puerta de Toledo",
+        "en": "The gate of Toledo"
+      }
+    },
+    {
+      "scene": "toledo.molino",
+      "after": "z3.q6-noche",
+      "name": {
+        "es": "El molino",
+        "en": "The mill"
+      }
+    }
+  ],
+  "neverTogether": [
+    ["z1.el-pan", "z1.la-barra"],
+    ["z1.la-fruta", "z1.la-manzana", "z1.la-naranja", "z1.el-platano"],
+    [
+      "z1.la-madre",
+      "z1.la-hermana",
+      "z1.la-abuela",
+      "z1.la-panadera",
+      "z1.la-nina",
+      "z2.la-peregrina"
+    ],
+    [
+      "z1.el-padre",
+      "z1.el-hermano",
+      "z1.el-abuelo",
+      "z1.el-pintor",
+      "z1.el-cartero",
+      "z2.el-peregrino",
+      "z2.el-arquitecto"
+    ],
+    ["z1.el-cuadro", "z2.el-retrato", "z2.la-cara"],
+    ["z1.la-playa", "z1.el-mar"],
+    ["z1.la-cocina", "z1.el-dormitorio", "z1.el-estudio", "z1.la-cama"],
+    ["z1.el-sol", "z2.hace-sol", "z2.hace-calor", "z2.manana"],
+    ["z1.la-cancion", "z2.el-cante", "z2.el-baile"],
+    [
+      "z2.el-camino",
+      "z2.la-etapa",
+      "z2.el-campo",
+      "z2.caminar",
+      "z2.el-viaje",
+      "z2.todo-recto",
+      "z2.la-flecha"
+    ],
+    ["z2.gira", "z2.a-la-derecha", "z2.a-la-izquierda"],
+    ["z2.contento", "z2.alegre", "z2.triste", "z2.la-cabeza", "z2.la-cara"],
+    ["z2.la-iglesia", "z2.la-catedral", "z2.el-palacio"],
+    ["z2.el-ojo", "z2.ver"],
+    ["z2.la-boca", "z2.comer"],
+    ["z2.la-noche", "z2.dormir", "z2.estoy-cansado"],
+    [
+      "z2.el-cielo",
+      "z2.esta-nublado",
+      "z2.la-niebla",
+      "z2.llueve",
+      "z2.hace-viento",
+      "z2.hace-frio"
+    ],
+    ["z2.el-mosaico", "z2.el-azulejo", "z2.el-cuadrado", "z2.roto"],
+    ["z2.la-historia", "z2.el-pasado", "z2.el-final", "z1.el-libro"],
+    ["z2.la-mano", "z2.el-brazo", "z2.las-palmas"],
+    ["z2.el-pie", "z2.la-pierna"]
+  ],
+  "secrets": [
+    {
+      "id": "sereno",
+      "lights": 20,
+      "title": {
+        "es": "El sereno",
+        "en": "The night watchman"
+      },
+      "rosa": {
+        "es": "En la plaza hay un señor. Tiene una lámpara.",
+        "en": "There is a man in the square. He has a lamp."
+      },
+      "fact": "Cities in Spain had night watchmen. The name was “el sereno”. They lit the street lamps and called the hour: “Son las once y sereno” (it is eleven, and all is calm). Later they also kept the keys to the front doors. You clapped your hands, and the sereno came to open the door. The last ones worked until about 1978.",
+      "sources": ["https://themakingofmadrid.com/2023/10/29/serenos-spains-nightwatchmen"]
+    },
+    {
+      "id": "raton",
+      "lights": 60,
+      "title": {
+        "es": "El Ratoncito Pérez",
+        "en": "The tooth mouse"
+      },
+      "rosa": {
+        "es": "En la casa hay un ratón. ¡Hola, ratón!",
+        "en": "There is a mouse in the house. Hello, mouse!"
+      },
+      "fact": "Children in Spain do not wait for a tooth fairy. A mouse takes the tooth. The writer Luis Coloma wrote the story in 1894 for the king, Alfonso XIII. The king was eight years old and had just lost a tooth. In the story, the mouse lives in a box of cookies in a shop in Madrid. A sign at Calle del Arenal 8 marks the place.",
+      "sources": ["https://en.wikipedia.org/wiki/Ratoncito_P%C3%A9rez"]
+    },
+    {
+      "id": "uvas",
+      "lights": 110,
+      "title": {
+        "es": "Las doce uvas",
+        "en": "The twelve grapes"
+      },
+      "rosa": {
+        "es": "Son las doce. Tengo doce uvas.",
+        "en": "It is twelve o’clock. I have twelve grapes."
+      },
+      "fact": "At midnight on 31 December, people in Spain eat twelve grapes. They eat one grape each time the clock strikes. Each grape is for one month of the new year. The custom is from 1895 or before. The most famous place for it is the Puerta del Sol in Madrid.",
+      "sources": ["https://en.wikipedia.org/wiki/Twelve_Grapes"]
+    },
+    {
+      "id": "enye",
+      "lights": 170,
+      "title": {
+        "es": "La letra ñ",
+        "en": "The letter ñ"
+      },
+      "rosa": {
+        "es": "España, mañana, niña. ¡Me gusta la ñ!",
+        "en": "Spain, tomorrow, girl. I like the ñ!"
+      },
+      "fact": "The ñ was once two letters. In the Middle Ages, people wrote books by hand. To save time and paper, they wrote “nn” as one n with a small line above it. The Latin word “annus” became “año” (year). So take care with the line: without it, “ano” is a very different word.",
+      "sources": [
+        "https://theconversation.com/where-does-the-n-come-from-the-history-of-a-very-special-spanish-letter-206628"
+      ]
+    },
+    {
+      "id": "hora",
+      "lights": 240,
+      "title": {
+        "es": "La hora de España",
+        "en": "The time in Spain"
+      },
+      "rosa": {
+        "es": "¿Qué hora es? El reloj va mal.",
+        "en": "What time is it? The clock is wrong."
+      },
+      "fact": "Look at a map: much of Spain is directly south of the United Kingdom. But the clocks in Spain are one hour ahead. General Franco moved them forward in the early 1940s to have the same time as Germany. Spain never moved them back.",
+      "sources": [
+        "https://www.npr.org/sections/parallels/2013/11/30/244995264/spains-been-in-the-wrong-time-zone-for-seven-decades"
+      ]
+    },
+    {
+      "id": "azafran",
+      "lights": 320,
+      "title": {
+        "es": "El azafrán",
+        "en": "Saffron"
+      },
+      "rosa": {
+        "es": "La flor es pequeña y muy bonita.",
+        "en": "The flower is small and very pretty."
+      },
+      "fact": "Saffron is a spice from La Mancha. It comes from the thin red threads in a flower. The harvest is in October and November. People pick each flower with care, before it closes or dries. Then they must take out the threads in less than 12 hours.",
+      "sources": [
+        "https://www.foodswinesfromspain.com/en/food/products/vinegar---spices/azafran-de-la-mancha-pdo"
+      ]
+    },
+    {
+      "id": "molinos",
+      "lights": 410,
+      "title": {
+        "es": "Los gigantes",
+        "en": "The giants"
+      },
+      "rosa": {
+        "es": "¿Es un gigante? No. Es un molino.",
+        "en": "Is it a giant? No. It is a windmill."
+      },
+      "fact": "Don Quijote saw giants on a hill and attacked them. They were windmills. In Consuegra, twelve windmills still stand on a ridge. They have the names of characters from the book. In four of them, the machinery still works.",
+      "sources": ["https://www.spain.info/en/places-of-interest/cerro-calderico-doce-molinos"]
+    },
+    {
+      "id": "viaje-meninas",
+      "lights": 510,
+      "title": {
+        "es": "El viaje de Las Meninas",
+        "en": "The journey of Las Meninas"
+      },
+      "rosa": {
+        "es": "Adiós, niña. ¡Buen viaje!",
+        "en": "Goodbye, girl. Have a good journey!"
+      },
+      "fact": "In the Spanish Civil War, the great paintings of the Prado left Madrid to be safe from the bombs. In February 1939, 71 trucks took 1,842 boxes of art to France. Las Meninas arrived safely in Geneva. The paintings came home in September of the same year.",
+      "sources": [
+        "https://www.theartnewspaper.com/2016/06/01/how-the-spanish-republic-saved-the-prados-masterpieces"
+      ]
+    },
+    {
+      "id": "cruz",
+      "lights": 620,
+      "title": {
+        "es": "La cruz del pintor",
+        "en": "The painter’s cross"
+      },
+      "rosa": {
+        "es": "El pintor tiene un secreto.",
+        "en": "The painter has a secret."
+      },
+      "fact": "Velázquez painted himself in Las Meninas in 1656. On his clothes there is a red cross. It is the sign of the Order of Santiago. But he joined the order in 1659, three years later. Someone added the cross after the painting was finished. One old story says that the king himself painted it.",
+      "sources": ["https://en.wikipedia.org/wiki/Las_Meninas"]
+    }
+  ]
+}
