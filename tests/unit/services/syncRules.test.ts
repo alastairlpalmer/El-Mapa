@@ -354,7 +354,6 @@ describe('mappers', () => {
         textSize: 'huge',
         audioRate: 0.75,
         highContrast: true,
-        extra: 1,
       }),
     ).toEqual({ ...DEFAULT_SETTINGS, audioRate: 0.75, highContrast: true });
     expect(
@@ -365,6 +364,29 @@ describe('mappers', () => {
     });
     expect(settingsFromJson({ resume: null }).resume).toBeNull();
     expect('resume' in settingsFromJson({ resume: 'bad' })).toBe(false);
+  });
+
+  it('the journal, the letters and the zone come back from the server', () => {
+    const settings = {
+      ...DEFAULT_SETTINGS,
+      journal: { 'mi-familia': { text: 'Mi madre es alta.', updatedAt: T1 } },
+      letters: { 'a-javi': { text: 'Hola, Javi.', sentAt: T1 } },
+      zone: 2,
+      visitedZones: [2],
+    };
+    expect(settingsFromJson(JSON.parse(JSON.stringify(settings)))).toEqual(settings);
+    expect(settingsFromJson({ ...settings, journal: 'bad', zone: 99 })).toEqual({
+      ...DEFAULT_SETTINGS,
+      letters: settings.letters,
+      visitedZones: [2],
+    });
+  });
+
+  it('a setting of a newer version of the game is kept', () => {
+    expect(settingsFromJson({ somethingNew: { a: 1 } })).toEqual({
+      ...DEFAULT_SETTINGS,
+      somethingNew: { a: 1 },
+    });
   });
 
   it('rows that this version cannot use are skipped', () => {
