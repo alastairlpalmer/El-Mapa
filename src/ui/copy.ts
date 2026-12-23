@@ -175,10 +175,10 @@ export const COPY = {
     noStreak: 'A missed day changes nothing. Faded words come back with one review.',
   },
   summary: {
-    title: 'Today in Villaluz',
+    title: (place: string) => `Today in ${place}`,
     newWords: (n: number) => `${n} new ${n === 1 ? 'word' : 'words'}`,
     reviewed: (n: number) => `${n} ${n === 1 ? 'word' : 'words'} practised again`,
-    onMap: 'Villaluz is on the map',
+    onMap: (place: string) => `${place} is on the map`,
     done: 'Back to La Casa',
     saveLocal: 'Saved on this device only.',
   },

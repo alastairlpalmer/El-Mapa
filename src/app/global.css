@@ -36,7 +36,8 @@ select {
 .app {
   position: relative;
   height: 100dvh;
-  overflow: hidden;
+  /* "clip", not "hidden": the browser must not scroll the game when the focus moves. */
+  overflow: clip;
 }
 
 .game-canvas {

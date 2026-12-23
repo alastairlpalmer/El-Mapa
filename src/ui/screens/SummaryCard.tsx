@@ -4,6 +4,8 @@ import { assetUrl } from '@/ui/asset';
 import { playSpanish } from '@/ui/audio';
 import { COPY } from '@/ui/copy';
 import { Icon } from '@/ui/icons';
+import { useGameStore } from '@/store/gameStore';
+import { placeOfQuest } from '@/ui/contentLookup';
 import { useAuthStore } from '@/store/authStore';
 
 const CHIPS_IN_VIEW = 6;
@@ -29,12 +31,13 @@ export function SummaryCard({
   const titleRef = useRef<HTMLHeadingElement>(null);
   const local = useAuthStore((s) => s.status !== 'signedIn');
   useEffect(() => titleRef.current?.focus(), []);
+  const place = placeOfQuest(useGameStore((s) => s.questId) ?? '');
   const onMap = view.rewards.some((r) => r.kind === 'map_piece');
 
   return (
     <section className="summary" aria-labelledby="summary-title">
       <h1 id="summary-title" ref={titleRef} tabIndex={-1} className="summary__title">
-        {COPY.summary.title}
+        {COPY.summary.title(place)}
       </h1>
       <ul className="summary__rows">
         <li className="summary__row" data-row="new">
@@ -75,7 +78,7 @@ export function SummaryCard({
         {onMap && (
           <li className="summary__row" data-row="map">
             <Icon name="map" />
-            {COPY.summary.onMap}
+            {COPY.summary.onMap(place)}
           </li>
         )}
       </ul>
