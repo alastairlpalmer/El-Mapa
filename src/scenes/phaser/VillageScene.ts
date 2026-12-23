@@ -6,6 +6,7 @@ import { getSceneDef, sceneTextures, textureKey } from '@/scenes/defs';
 import {
   DEFAULT_SUBJECT,
   FRAME,
+  OVERSCAN,
   computeSceneTransform,
   hotspotRect,
   lerpTransform,
@@ -16,6 +17,7 @@ import {
 } from '@/scenes/layout';
 import type { SceneTransform } from '@/scenes/layout';
 import {
+  CAMERA_DRIFT,
   EASE,
   FOCUS,
   MOTION,
@@ -30,6 +32,7 @@ import { FX_TEXTURE, GOLD_MARK_TEXTURE, ensureFxTextures } from '@/scenes/phaser
 import { LAYER_ORDER } from '@/scenes/types';
 import type {
   AmbientDef,
+  CharacterMood,
   LayerCode,
   ObjectVisualState,
   Rect,
@@ -76,11 +79,90 @@ interface AmbientItem extends Placed {
   /** Dust only: 0 to 1. The mote shows when the dust amount is above this value. */
   rank: number;
   baseAlpha: number;
+  /** Seconds since the start of its loop, and the length of the loop. */
+  age: number;
+  life: number;
 }
 
 interface LayerGroup {
   layer: Phaser.GameObjects.Layer;
   grade: Phaser.Filters.ColorMatrix | null;
+}
+
+interface AmbientShape {
+  key: string | null;
+  width: number;
+  height: number;
+  alpha: number;
+  tint: number | null;
+  /** True = it adds light. */
+  light: boolean;
+  /** Seconds for one loop. */
+  life: number;
+}
+
+/** Size, colour and speed of one ambient thing. */
+function ambientShape(def: AmbientDef, random: Phaser.Math.RandomDataGenerator): AmbientShape {
+  const alpha = def.alpha ?? 1;
+  const colour = def.colours?.length ? random.pick([...def.colours]) : PALETTE.sunPale;
+  const square = (size: number): { width: number; height: number } => ({
+    width: size,
+    height: size,
+  });
+  const base = { tint: colour, light: false, alpha };
+  switch (def.kind) {
+    case 'drift':
+      return {
+        ...base,
+        key: null,
+        tint: null,
+        width: def.size?.width ?? 64,
+        height: def.size?.height ?? 64,
+        life: 1,
+      };
+    case 'dust':
+      return {
+        ...base,
+        ...square(random.realInRange(3, 7)),
+        key: FX_TEXTURE.dust,
+        alpha: alpha * random.realInRange(0.4, 1),
+        life: 1,
+      };
+    case 'glow':
+      return {
+        ...base,
+        key: FX_TEXTURE.glow,
+        width: def.area.width,
+        height: def.area.height,
+        light: true,
+        life: random.realInRange(4, 6),
+      };
+    case 'twinkle':
+      return {
+        ...base,
+        ...square(random.realInRange(10, 24)),
+        key: FX_TEXTURE.star,
+        light: true,
+        life: random.realInRange(4, 9),
+      };
+    case 'petals':
+      return {
+        ...base,
+        ...square(random.realInRange(9, 17)),
+        key: FX_TEXTURE.petal,
+        life: random.realInRange(6, 10),
+      };
+    case 'steam':
+      return { ...base, ...square(random.realInRange(26, 60)), key: FX_TEXTURE.glow, life: 8 };
+    case 'bloom':
+      return {
+        ...base,
+        ...square(random.realInRange(150, 280)),
+        key: FX_TEXTURE.bloom,
+        light: true,
+        life: def.count * 2.4,
+      };
+  }
 }
 
 /**
@@ -113,6 +195,7 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
   private ambient: AmbientItem[] = [];
   private bleedTop: Phaser.GameObjects.Rectangle | null = null;
   private bleedBottom: Phaser.GameObjects.Rectangle | null = null;
+  private floorShade: Phaser.GameObjects.Image | null = null;
   private scrim!: Phaser.GameObjects.Rectangle;
   private scrimHole: Phaser.GameObjects.Image | null = null;
   private scrimMask: Phaser.Filters.Mask | null = null;
@@ -127,6 +210,7 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
   private pointerTarget = { x: 0, y: 0 };
   private pointer = { x: 0, y: 0 };
   private ambientSpeed = 1;
+  private driftClock = 0;
   private layoutDirty = true;
 
   // Scene changes run one after the other. A newer request replaces older ones that wait.
@@ -267,6 +351,14 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
     this.placeScrimHole();
   }
 
+  setSpeaking(objectId: SceneObjectId | null): void {
+    for (const [id, view] of this.views) view.setSpeaking(id === objectId);
+  }
+
+  react(objectId: SceneObjectId, mood: CharacterMood): void {
+    this.views.get(objectId)?.react(mood);
+  }
+
   getObjectRects(): ObjectRects {
     const rects: ObjectRects = {};
     if (!this.def) return rects;
@@ -305,7 +397,10 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
     }
 
     const still = this.reducedMotion || this.focusMode;
-    const targetX = still ? 0 : this.pointerTarget.x;
+    // The camera breathes a little when nobody reads or types (art bible 8.1).
+    if (!still) this.driftClock += delta;
+    const turn = (this.driftClock / CAMERA_DRIFT.period) * Math.PI * 2;
+    const targetX = still ? 0 : this.pointerTarget.x + Math.sin(turn) * CAMERA_DRIFT.share;
     const targetY = still ? 0 : this.pointerTarget.y;
     if (this.pointer.x !== targetX || this.pointer.y !== targetY) {
       const smoothing = this.reducedMotion ? 0 : PARALLAX.smoothing;
@@ -316,11 +411,13 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
       this.layoutDirty = true;
     }
 
+    for (const view of this.views.values()) if (view.alive) view.live(delta);
+    if (this.ambientSpeed > 0 && this.ambient.length > 0) this.moveAmbient(delta);
     if (this.layoutDirty) {
       this.layoutDirty = false;
       this.placeAll();
-    } else if (this.ambientSpeed > 0 && this.ambient.length > 0) {
-      this.moveAmbient(delta);
+    } else {
+      for (const view of this.views.values()) if (view.alive) this.placeView(view);
     }
   }
 
@@ -360,9 +457,13 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
     if (missing.length === 0) return Promise.resolve();
     return new Promise((resolve) => {
       for (const texture of missing) {
-        this.load.svg(textureKey(texture), this.host.assetUrl(texture.path), {
-          scale: texture.rasterScale ?? 1,
-        });
+        const url = this.host.assetUrl(texture.path);
+        // Painted images have their size in the file. Drawings (SVG) get a size here.
+        if (texture.path.endsWith('.svg')) {
+          this.load.svg(textureKey(texture), url, { scale: texture.rasterScale ?? 1 });
+        } else {
+          this.load.image(textureKey(texture), url);
+        }
       }
       // A file that fails is not fatal: the object shows a plain shape and play continues.
       this.load.once(Phaser.Loader.Events.COMPLETE, () => resolve());
@@ -383,13 +484,35 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
     this.ambient = [];
     this.bleedTop?.destroy();
     this.bleedBottom?.destroy();
+    this.floorShade?.destroy();
     this.bleedTop = null;
     this.bleedBottom = null;
+    this.floorShade = null;
     for (const group of this.groups) group.layer.destroy();
     this.groups = [];
     this.groupByLayer.clear();
     this.objectDepth.clear();
     this.def = null;
+  }
+
+  /** The mean colour of the lower edge of the painting, so the floor goes on with no line. */
+  private floorColour(def: SceneDef): number {
+    const ground = def.scenery.find((sprite) => sprite.layer === 'mid');
+    const key = ground ? this.keyFor(ground.texture) : '';
+    const source = ground ? this.textures.get(key).getSourceImage() : null;
+    if (!source || !source.width) return def.bleed.bottom;
+    const sum = [0, 0, 0];
+    const samples = 24;
+    for (let i = 0; i < samples; i += 1) {
+      const x = Math.floor(((i + 0.5) / samples) * source.width);
+      const pixel = this.textures.getPixel(x, source.height - 3, key);
+      if (!pixel || pixel.alpha < 250) return def.bleed.bottom;
+      sum[0] = (sum[0] ?? 0) + pixel.red;
+      sum[1] = (sum[1] ?? 0) + pixel.green;
+      sum[2] = (sum[2] ?? 0) + pixel.blue;
+    }
+    const [r = 0, g = 0, b = 0] = sum.map((value) => Math.round(value / samples));
+    return (r << 16) | (g << 8) | b;
   }
 
   private build(def: SceneDef): void {
@@ -400,14 +523,17 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
     this.buildGroups(def);
     const sky = this.groupOf('sky').layer;
     this.bleedTop = this.add.rectangle(0, 0, 8, 8, def.bleed.top).setOrigin(0, 0);
-    this.bleedBottom = this.add.rectangle(0, 0, 8, 8, def.bleed.bottom).setOrigin(0, 0);
-    sky.add([this.bleedTop, this.bleedBottom]);
+    this.bleedBottom = this.add.rectangle(0, 0, 8, 8, this.floorColour(def)).setOrigin(0, 0);
+    this.floorShade = this.add.image(0, 0, FX_TEXTURE.shade).setOrigin(0, 0);
+    sky.add([this.bleedTop, this.bleedBottom, this.floorShade]);
 
     for (const sprite of def.scenery) {
       const image = this.add
         .image(0, 0, this.keyFor(sprite.texture))
         .setOrigin(0, 0)
         .setAlpha(sprite.alpha ?? 1);
+      // Layers can share a group: the depth keeps their order in it.
+      image.setDepth(LAYER_ORDER.indexOf(sprite.layer) * 2 + 1);
       this.groupOf(sprite.layer).layer.add(image);
       this.scenery.push({ image, rect: sprite.rect, parallax: sprite.parallaxAs ?? sprite.layer });
     }
@@ -424,6 +550,11 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
         markKey,
         depth,
         this.lookFor(object.id, def),
+        object.faces
+          ? Object.fromEntries(
+              Object.entries(object.faces).map(([id, face]) => [id, this.keyFor(face)]),
+            )
+          : null,
       );
       if (object.id === this.highlightId) view.setHighlight(true, 0);
       this.views.set(object.id, view);
@@ -437,26 +568,28 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
     const group = this.groupOf(def.layer).layer;
     const random = new Phaser.Math.RandomDataGenerator([`${def.kind}:${def.area.x}:${def.area.y}`]);
     for (let i = 0; i < def.count; i += 1) {
-      const isDust = def.kind === 'dust';
-      const size = isDust ? random.realInRange(3, 7) : 0;
-      const width = isDust ? size : (def.size?.width ?? 64);
-      const height = isDust ? size : (def.size?.height ?? 64);
-      const baseAlpha = (def.alpha ?? 1) * (isDust ? random.realInRange(0.4, 1) : 1);
-      const image = this.add
-        .image(0, 0, isDust || !def.texture ? FX_TEXTURE.dust : this.keyFor(def.texture))
-        .setOrigin(0, 0)
-        .setAlpha(baseAlpha);
-      if (isDust) image.setTint(PALETTE.sunPale).setTintMode(Phaser.TintModes.FILL);
+      const shape = ambientShape(def, random);
+      const key = shape.key ?? (def.texture ? this.keyFor(def.texture) : FX_TEXTURE.dust);
+      const image = this.add.image(0, 0, key).setOrigin(0, 0).setAlpha(shape.alpha);
+      if (shape.tint !== null) image.setTint(shape.tint).setTintMode(Phaser.TintModes.FILL);
+      if (shape.light) image.setBlendMode(Phaser.BlendModes.ADD);
+      image.setDepth(LAYER_ORDER.indexOf(def.layer) * 2 + 2);
       group.add(image);
+      const { width, height } = shape;
+      const whole = def.kind === 'glow';
       this.ambient.push({
         def,
         image,
-        baseAlpha,
+        baseAlpha: shape.alpha,
+        age: random.frac() * shape.life,
+        life: shape.life,
         rank: def.count > 1 ? i / (def.count - 1) : 0,
         parallax: def.parallaxAs ?? def.layer,
         rect: {
-          x: def.area.x + random.frac() * Math.max(def.area.width - width, 0),
-          y: def.area.y + random.frac() * Math.max(def.area.height - height, 0),
+          x: whole ? def.area.x : def.area.x + random.frac() * Math.max(def.area.width - width, 0),
+          y: whole
+            ? def.area.y
+            : def.area.y + random.frac() * Math.max(def.area.height - height, 0),
           width,
           height,
         },
@@ -550,9 +683,16 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
   private showAmbient(): void {
     const dust = gradeValues(this.shownLevel).dust * (this.focusMode ? FOCUS.particleShare : 1);
     for (const item of this.ambient) {
-      if (item.def.kind !== 'dust') continue;
-      // Reduced motion: no particles.
-      item.image.setVisible(!this.reducedMotion && item.rank <= dust);
+      const { kind } = item.def;
+      if (kind === 'drift') continue;
+      if (kind === 'glow' || kind === 'twinkle') {
+        // Still light in reduced motion. The colour of the light comes back with the village.
+        if (this.reducedMotion) item.image.setAlpha(item.baseAlpha);
+        continue;
+      }
+      // Reduced motion: no particles. Focus mode: fewer.
+      const share = kind === 'dust' ? dust : this.focusMode ? FOCUS.particleShare : 1;
+      item.image.setVisible(!this.reducedMotion && item.rank <= share);
     }
   }
 
@@ -613,13 +753,20 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
       const middle = Phaser.Math.Clamp(centre * ratio, 0, height);
       this.bleedTop.setSize(width, middle);
       this.bleedBottom.setPosition(0, middle).setSize(width, height - middle);
+      // Below the painting, the floor goes into shadow.
+      const edge = this.transform.offsetY + (FRAME.height + OVERSCAN.y) * this.transform.scale;
+      const rest = height - edge * ratio;
+      this.floorShade?.setVisible(rest > 1);
+      if (rest > 1) this.floorShade?.setPosition(0, edge * ratio).setDisplaySize(width, rest);
     }
     for (const sprite of this.scenery) this.placeImage(sprite);
     for (const item of this.ambient) this.placeImage(item);
-    for (const view of this.views.values()) {
-      view.place(this.toCanvas(view.def.rect, view.def.parallaxAs ?? view.def.layer), unit);
-    }
+    for (const view of this.views.values()) this.placeView(view, unit);
     this.placeScrimHole();
+  }
+
+  private placeView(view: ObjectView, unit = this.transform.scale * this.host.pixelRatio()): void {
+    view.place(this.toCanvas(view.def.rect, view.def.parallaxAs ?? view.def.layer), unit);
   }
 
   private placeImage(item: Placed): void {
@@ -630,8 +777,24 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
   private moveAmbient(delta: number): void {
     const seconds = (delta / 1000) * this.ambientSpeed;
     for (const item of this.ambient) {
-      const { area, velocity } = item.def;
-      let x = item.rect.x + velocity.x * seconds;
+      item.age += seconds;
+      const loop = (item.age % item.life) / item.life;
+      const { area, velocity, kind } = item.def;
+      if (kind === 'glow') {
+        // Lamps change slowly and only a little (art bible 6.1, rule 8).
+        item.image.setAlpha(item.baseAlpha * (1 + 0.09 * Math.sin(loop * Math.PI * 2)));
+        continue;
+      }
+      if (kind === 'twinkle') {
+        item.image.setAlpha(item.baseAlpha * (0.55 + 0.45 * Math.sin(loop * Math.PI * 2)));
+        continue;
+      }
+      if (kind === 'bloom') {
+        this.playBloom(item);
+        continue;
+      }
+      const sway = kind === 'petals' ? Math.sin(loop * Math.PI * 4) * 16 : 0;
+      let x = item.rect.x + (velocity.x + sway) * seconds;
       let y = item.rect.y + velocity.y * seconds;
       // Leave on one side, come back on the other side.
       if (x > area.x + area.width) x = area.x - item.rect.width;
@@ -639,8 +802,47 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
       if (y > area.y + area.height) y = area.y - item.rect.height;
       if (y < area.y - item.rect.height) y = area.y + area.height;
       item.rect = { ...item.rect, x, y };
+      if (kind === 'petals' || kind === 'steam') {
+        // Soft at the start and at the end of the way, so nothing pops in or out.
+        const way = Phaser.Math.Clamp((y - area.y) / area.height, 0, 1);
+        item.image.setAlpha(item.baseAlpha * Math.sin(way * Math.PI));
+        if (kind === 'petals') item.image.setRotation(loop * Math.PI * 2);
+      }
       if (item.image.visible) this.placeImage(item);
     }
+  }
+
+  /** A firework: 600 ms to open, 1500 ms to fade, then dark until its next turn (art bible 12.3). */
+  private playBloom(item: AmbientItem): void {
+    const t = item.age % item.life;
+    if (t < 0.05 || t > 2.1) {
+      if (item.image.alpha > 0) {
+        item.image.setAlpha(0);
+        const { area } = item.def;
+        const size = 150 + Math.random() * 130;
+        item.rect = {
+          x: area.x + Math.random() * (area.width - size),
+          y: area.y + Math.random() * (area.height - size),
+          width: size,
+          height: size,
+        };
+      }
+      return;
+    }
+    const open = Phaser.Math.Easing.Cubic.Out(Math.min(t / 0.6, 1));
+    const fade = t < 0.6 ? t / 0.6 : 1 - (t - 0.6) / 1.5;
+    const size = item.rect.width * (0.25 + 0.75 * open);
+    const inset = (item.rect.width - size) / 2;
+    item.image.setAlpha(item.baseAlpha * Math.max(fade, 0.001));
+    this.placeImage({
+      ...item,
+      rect: {
+        x: item.rect.x + inset,
+        y: item.rect.y + inset + t * 6,
+        width: size,
+        height: size,
+      },
+    });
   }
 
   /** The soft hole in the focus scrim, over the highlighted object. */

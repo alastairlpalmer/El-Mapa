@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 140" width="420" height="140">
-  <!-- Placeholder art. The loaf (la barra). -->
-  <rect x="10" y="34" width="400" height="80" rx="40" fill="#b9793e"/>
-  <rect x="18" y="30" width="384" height="68" rx="34" fill="#d99a57"/>
-  <path d="M80 50L110 80M150 50L180 80M220 50L250 80M290 50L320 80" stroke="#f3d29c" stroke-width="10" stroke-linecap="round"/>
-</svg>

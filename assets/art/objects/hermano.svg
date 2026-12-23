@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220">
-  <!-- Placeholder art. Brother (el hermano): a boy. -->
-  <circle cx="160" cy="102" r="22" fill="#c98f6b"/>
-  <path d="M136 102 A24 24 0 0 1 184 102 L184 96 A24 26 0 0 0 136 96Z" fill="#2b1d12"/>
-  <rect x="140" y="124" width="40" height="41" rx="8" fill="#5c8a3a"/>
-  <rect x="142" y="165" width="14" height="40" fill="#3b3b3b"/><rect x="164" y="165" width="14" height="40" fill="#3b3b3b"/>
-
-</svg>

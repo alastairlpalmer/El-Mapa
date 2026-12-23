@@ -54,6 +54,6 @@ The owner answered on the decisions page. Answers:
 | 10. Zone 1 listening check           | OK: about 5 audio-only items in the last Zone 1 quest, written in Phase 3                                                  |
 | 11. Animation tool                   | OK: test Rive first; Spine only if Rive fails                                                                              |
 | Place of the radio                   | OK: in the hall (as built). The UX draft (D13, C5) changes to match.                                                       |
-| Colour of the faded village          | OK: make it warmer, closer to real sepia (art bible values to change)                                                      |
+| Colour of the faded village          | OK: make it warmer, closer to real sepia. Built: art bible 5.4.                                                            |
 
 Decision 2 is built: `src/ui/components/EmailLogin.tsx`. The Supabase login settings (code length 6, email with the code) are set with the Supabase project.

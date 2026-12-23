@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220">
-  <!-- Placeholder art. Blue (azul): a paint pot. -->
-  <path d="M100 80H220L210 200H110Z" fill="#9a9a9a"/>
-  <ellipse cx="160" cy="80" rx="60" ry="16" fill="#2e6fb7" stroke="#555" stroke-width="3"/>
-  <path d="M150 80C150 120 170 120 170 150" stroke="#2e6fb7" stroke-width="12" fill="none"/>
-</svg>

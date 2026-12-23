@@ -1,16 +1,10 @@
+import { glow, object, part } from '@/scenes/defs/art';
 import { OVERSCAN_RECT } from '@/scenes/layout';
 import { PALETTE } from '@/scenes/palette';
-import type { SceneDef, TextureDef } from '@/scenes/types';
-
-/** Word pictures from the content. The same files are the scene objects (placeholder art). */
-const object = (name: string): TextureDef => ({ path: `art/objects/${name}.svg`, rasterScale: 2 });
-const part = (name: string, rasterScale = 1): TextureDef => ({
-  path: `art/placeholder/${name}.svg`,
-  rasterScale,
-});
+import type { SceneDef } from '@/scenes/types';
 
 /**
- * The hall of La Casa (screen S2b). PLACEHOLDER ART.
+ * The hall of La Casa (screen S2b).
  * Object ids are the ids in content/zones/zone1/quests/p-llegada.json.
  * Objects stand above y = 702: the dock can cover the lower 35% of the frame.
  */
@@ -27,13 +21,13 @@ export const casaHall: SceneDef = {
     {
       layer: 'fx',
       parallaxAs: 'mid',
-      texture: part('casa_hall_fx_beam', 0.5),
+      texture: part('casa_hall_fx_beam'),
       rect: { x: 150, y: 170, width: 320, height: 620 },
     },
     {
       layer: 'fg',
-      texture: part('casa_hall_fg_curtain', 0.5),
-      rect: { x: -110, y: -110, width: 300, height: 1300 },
+      texture: part('casa_hall_fg_curtain'),
+      rect: { x: -110, y: -110, width: 300, height: 1400 },
     },
     {
       layer: 'fg',
@@ -67,7 +61,7 @@ export const casaHall: SceneDef = {
       id: 'hall.radio',
       kind: 'prop',
       layer: 'mid',
-      texture: part('casa_hall_obj_radio', 2),
+      texture: part('casa_hall_obj_radio'),
       rect: { x: 800, y: 377, width: 136, height: 102 },
     },
     {
@@ -109,5 +103,7 @@ export const casaHall: SceneDef = {
       velocity: { x: 7, y: 5 },
       alpha: 0.6,
     },
+    glow(1450, 340, 480, 0.16),
+    glow(865, 420, 120, 0.2),
   ],
 };

@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react';
 import type { QuestAction, SummaryView } from '@/engine/questRunner';
 import { playSpanish } from '@/ui/audio';
 import { COPY } from '@/ui/copy';
+import { Icon } from '@/ui/icons';
 import { useAuthStore } from '@/store/authStore';
 
 const CHIPS_IN_VIEW = 6;
@@ -26,7 +27,7 @@ export function SummaryCard({
       </h1>
       <ul className="summary__rows">
         <li className="summary__row" data-row="new">
-          <span aria-hidden="true">✦ </span>
+          <Icon name="star" />
           {COPY.summary.newWords(view.newWords.length)}
           <details className="summary__words">
             <summary>
@@ -57,12 +58,12 @@ export function SummaryCard({
           </details>
         </li>
         <li className="summary__row" data-row="reviewed">
-          <span aria-hidden="true">↻ </span>
+          <Icon name="again" />
           {COPY.summary.reviewed(view.reviewedWordIds.length)}
         </li>
         {onMap && (
           <li className="summary__row" data-row="map">
-            <span aria-hidden="true">▣ </span>
+            <Icon name="map" />
             {COPY.summary.onMap}
           </li>
         )}

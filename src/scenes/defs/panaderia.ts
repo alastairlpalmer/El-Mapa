@@ -1,16 +1,10 @@
+import { glow, object, part, person } from '@/scenes/defs/art';
 import { OVERSCAN_RECT } from '@/scenes/layout';
 import { PALETTE } from '@/scenes/palette';
-import type { SceneDef, TextureDef } from '@/scenes/types';
-
-/** Word pictures from the content. The same files are the scene objects (placeholder art). */
-const object = (name: string): TextureDef => ({ path: `art/objects/${name}.svg`, rasterScale: 2 });
-const part = (name: string, rasterScale = 1): TextureDef => ({
-  path: `art/placeholder/${name}.svg`,
-  rasterScale,
-});
+import type { SceneDef } from '@/scenes/types';
 
 /**
- * Carmen's bakery (Quest 2). PLACEHOLDER ART.
+ * Carmen's bakery (Quest 2).
  * Object ids are "panaderia.<word>". The food on the counter shows the mastery of its word.
  */
 export const panaderia: SceneDef = {
@@ -20,45 +14,75 @@ export const panaderia: SceneDef = {
   objects: [
     {
       id: 'carmen',
-      kind: 'character',
-      layer: 'char',
-      texture: part('ch_carmen_figure', 2),
-      rect: { x: 920, y: 130, width: 230, height: 490 },
+      ...person('carmen'),
+      rect: { x: 940, y: 110, width: 230, height: 490 },
     },
+    // Carmen stands behind the counter. The food is on it.
     {
-      id: 'lucia',
-      kind: 'character',
+      id: 'panaderia.mostrador',
+      kind: 'prop',
       layer: 'char',
-      texture: part('ch_lucia_figure', 2),
-      rect: { x: 380, y: 342, width: 180, height: 360 },
+      tappable: false,
+      texture: part('panaderia_mid_counter'),
+      rect: { x: 540, y: 520, width: 1200, height: 200 },
     },
     {
       id: 'panaderia.pan',
       kind: 'nameable',
-      layer: 'mid',
+      layer: 'char',
       texture: object('pan'),
-      rect: { x: 580, y: 420, width: 180, height: 120 },
+      rect: { x: 610, y: 423, width: 180, height: 120 },
     },
     {
       id: 'panaderia.leche',
       kind: 'nameable',
-      layer: 'mid',
+      layer: 'char',
       texture: object('leche'),
-      rect: { x: 790, y: 360, width: 100, height: 178 },
+      rect: { x: 814, y: 358, width: 104, height: 185 },
     },
     {
       id: 'panaderia.huevos',
       kind: 'nameable',
-      layer: 'mid',
+      layer: 'char',
       texture: object('huevos'),
-      rect: { x: 1180, y: 430, width: 160, height: 100 },
+      rect: { x: 1190, y: 441, width: 164, height: 102 },
     },
     {
       id: 'panaderia.queso',
       kind: 'nameable',
-      layer: 'mid',
+      layer: 'char',
       texture: object('queso'),
-      rect: { x: 1370, y: 420, width: 160, height: 110 },
+      rect: { x: 1384, y: 434, width: 160, height: 110 },
+    },
+    {
+      id: 'lucia',
+      ...person('lucia'),
+      rect: { x: 366, y: 342, width: 180, height: 360 },
+    },
+  ],
+  ambient: [
+    // The oven, the two lamps, and steam from fresh bread.
+    glow(90, 380, 420, 0.42),
+    glow(640, 150, 360, 0.26),
+    glow(1290, 150, 360, 0.26),
+    {
+      kind: 'steam',
+      layer: 'fx',
+      parallaxAs: 'char',
+      area: { x: 640, y: 300, width: 110, height: 150 },
+      count: 5,
+      velocity: { x: 1, y: -12 },
+      colours: [PALETTE.whitewash],
+      alpha: 0.4,
+    },
+    {
+      kind: 'dust',
+      layer: 'fx',
+      parallaxAs: 'mid',
+      area: { x: 1400, y: 160, width: 420, height: 520 },
+      count: 14,
+      velocity: { x: -5, y: 4 },
+      alpha: 0.5,
     },
   ],
 };

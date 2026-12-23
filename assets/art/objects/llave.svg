@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 160" width="96" height="160">
-  <!-- Placeholder art. The key (la llave). -->
-  <circle cx="48" cy="36" r="27" fill="none" stroke="#e2c36b" stroke-width="16"/>
-  <circle cx="48" cy="36" r="27" fill="none" stroke="#a88b5e" stroke-width="4" opacity="0.6"/>
-  <rect x="40" y="62" width="16" height="96" rx="7" fill="#e2c36b"/>
-  <rect x="50" y="62" width="6" height="96" rx="3" fill="#a88b5e" opacity="0.6"/>
-  <rect x="52" y="112" width="34" height="16" rx="5" fill="#e2c36b"/>
-  <rect x="52" y="138" width="26" height="16" rx="5" fill="#e2c36b"/>
-</svg>

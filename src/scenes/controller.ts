@@ -1,5 +1,11 @@
 import type { MasteryState } from '@/engine/contracts';
-import type { ObjectVisualState, Rect, SceneId, SceneObjectId } from '@/scenes/types';
+import type {
+  CharacterMood,
+  ObjectVisualState,
+  Rect,
+  SceneId,
+  SceneObjectId,
+} from '@/scenes/types';
 
 export type ObjectRects = Record<SceneObjectId, Rect>;
 
@@ -44,6 +50,10 @@ export interface SceneCommands {
   setSafeRect(rect: Rect | null): void;
   /** Marks the task object or the speaker. Null = no object. */
   highlightObject(objectId: SceneObjectId | null): void;
+  /** Moves the mouth of a character while a voice plays. Null = nobody speaks. */
+  setSpeaking(objectId: SceneObjectId | null): void;
+  /** A short reaction of a character. */
+  react(objectId: SceneObjectId, mood: CharacterMood): void;
 }
 
 /** What the Phaser side gives to the controller. */
@@ -125,6 +135,9 @@ export function createSceneController(): SceneController & SceneControllerHost {
       send((e) => e.setSafeRect(copy));
     },
     highlightObject: (objectId) => send((e) => e.highlightObject(objectId)),
+    // Only for now: a mouth that moves late is worse than a mouth that does not move.
+    setSpeaking: (objectId) => engine?.setSpeaking(objectId),
+    react: (objectId, mood) => engine?.react(objectId, mood),
     getObjectRects: () => (engine ? engine.getObjectRects() : EMPTY_RECTS),
     getSceneId: () => (engine ? engine.getSceneId() : null),
     onLayout: (listener) => {

@@ -19,7 +19,7 @@ function block(selectorStart) {
   return out;
 }
 const base = block(':root {');
-const high = { ...base, ...block('[data-contrast="high"] {') };
+const high = { ...base, ...block("[data-contrast='high'] {") };
 
 const lum = (h) => {
   const [r, g, b] = [1, 3, 5]

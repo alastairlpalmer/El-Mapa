@@ -1,0 +1,19 @@
+import { existsSync } from 'node:fs';
+import { resolve } from 'node:path';
+import { describe, expect, it } from 'vitest';
+import { portraitFaces } from '@/ui/portraits';
+
+describe('portraits', () => {
+  it('have every face of every speaker as a file', () => {
+    for (const id of ['javi', 'carmen', 'tomas', 'pilar', 'paco', 'ines', 'lucia', 'radio']) {
+      const faces = portraitFaces(id);
+      expect(faces?.rest, id).toBeTruthy();
+      for (const path of Object.values(faces ?? {}))
+        expect(existsSync(resolve(process.cwd(), 'assets', path)), path).toBe(true);
+    }
+  });
+
+  it('are empty for a speaker with no picture', () => {
+    expect(portraitFaces('rosa')).toBeNull();
+  });
+});

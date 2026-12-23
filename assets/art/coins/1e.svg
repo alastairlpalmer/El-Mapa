@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
-  <!-- Placeholder art. A euro coin: 100 cents. The value shows as text in the game, not in the picture. -->
-  <circle cx="50" cy="50" r="42" fill="#c9c4b6" stroke="#2f3338" stroke-opacity="0.35" stroke-width="3"/>
-  <circle cx="50" cy="50" r="33" fill="#d6a83a"/>
-  <circle cx="50" cy="50" r="38" fill="none" stroke="#fff" stroke-opacity="0.35" stroke-width="2"/>
-</svg>

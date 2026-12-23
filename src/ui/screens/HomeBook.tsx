@@ -8,12 +8,21 @@ import { daysPlayed, overallAccuracy, wordsByState, type WordCounts } from '@/le
 import { useGameStore } from '@/store/gameStore';
 import { zoneOneContent } from '@/ui/contentLookup';
 import { COPY } from '@/ui/copy';
+import { Icon, type IconName } from '@/ui/icons';
 import { JournalFeedback, LettersSection } from '@/ui/screens/WritingFeedback';
 
 const C = COPY.book;
 
 export type BookTab = 'map' | 'gallery' | 'museum' | 'journal' | 'stats';
 const TABS: BookTab[] = ['map', 'gallery', 'museum', 'journal', 'stats'];
+
+export const BOOK_ICONS: Record<BookTab, IconName> = {
+  map: 'map',
+  gallery: 'picture',
+  museum: 'museum',
+  journal: 'journal',
+  stats: 'stats',
+};
 
 const percent = (share: number) => Math.round(share * 100);
 
@@ -48,7 +57,7 @@ export function HomeBook({ tab, onClose }: { tab: BookTab; onClose: () => void }
             aria-label={C.close}
             onClick={onClose}
           >
-            <span aria-hidden="true">✕</span>
+            <Icon name="close" />
           </button>
         </header>
         <div className="book__tabs" role="tablist" aria-label={C.tabsLabel}>
@@ -63,6 +72,7 @@ export function HomeBook({ tab, onClose }: { tab: BookTab; onClose: () => void }
               className="book__tab"
               onClick={() => setCurrent(t)}
             >
+              <Icon name={BOOK_ICONS[t]} />
               {C.tabs[t]}
             </button>
           ))}

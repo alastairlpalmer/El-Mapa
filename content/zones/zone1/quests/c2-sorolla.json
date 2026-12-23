@@ -46,17 +46,17 @@
       "options": [
         {
           "en": "A beach",
-          "image": "art/objects/playa.svg",
+          "image": "art/objects/playa.webp",
           "correct": true
         },
         {
           "en": "The sea",
-          "image": "art/objects/mar.svg",
+          "image": "art/objects/mar.webp",
           "correct": false
         },
         {
           "en": "The sun",
-          "image": "art/objects/sol.svg",
+          "image": "art/objects/sol.webp",
           "correct": false
         }
       ],
@@ -78,17 +78,17 @@
       "options": [
         {
           "en": "Blue paint",
-          "image": "art/objects/azul.svg",
+          "image": "art/objects/azul.webp",
           "correct": true
         },
         {
           "en": "Yellow paint",
-          "image": "art/objects/amarillo.svg",
+          "image": "art/objects/amarillo.webp",
           "correct": false
         },
         {
           "en": "Red paint",
-          "image": "art/objects/rojo.svg",
+          "image": "art/objects/rojo.webp",
           "correct": false
         }
       ],

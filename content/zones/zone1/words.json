@@ -56,7 +56,7 @@
       "en": "the postman",
       "gender": "m",
       "partOfSpeech": "noun",
-      "image": "art/objects/cartero.svg",
+      "image": "art/objects/cartero.webp",
       "zone": 1,
       "tags": ["people", "jobs"]
     },
@@ -66,7 +66,7 @@
       "en": "the letter",
       "gender": "f",
       "partOfSpeech": "noun",
-      "image": "art/objects/carta.svg",
+      "image": "art/objects/carta.webp",
       "zone": 1,
       "tags": ["letters"]
     },
@@ -92,7 +92,7 @@
       "en": "the house",
       "gender": "f",
       "partOfSpeech": "noun",
-      "image": "art/objects/casa.svg",
+      "image": "art/objects/casa.webp",
       "zone": 1,
       "tags": ["house"]
     },
@@ -110,7 +110,7 @@
       "en": "the map",
       "gender": "m",
       "partOfSpeech": "noun",
-      "image": "art/objects/mapa.svg",
+      "image": "art/objects/mapa.webp",
       "zone": 1,
       "tags": ["house", "map"],
       "note": "“El mapa” is masculine, but it ends in -a."
@@ -121,7 +121,7 @@
       "en": "the door",
       "gender": "f",
       "partOfSpeech": "noun",
-      "image": "art/objects/puerta.svg",
+      "image": "art/objects/puerta.webp",
       "zone": 1,
       "tags": ["house"]
     },
@@ -131,7 +131,7 @@
       "en": "the table",
       "gender": "f",
       "partOfSpeech": "noun",
-      "image": "art/objects/mesa.svg",
+      "image": "art/objects/mesa.webp",
       "zone": 1,
       "tags": ["house", "furniture"]
     },
@@ -141,7 +141,7 @@
       "en": "the chair",
       "gender": "f",
       "partOfSpeech": "noun",
-      "image": "art/objects/silla.svg",
+      "image": "art/objects/silla.webp",
       "zone": 1,
       "tags": ["house", "furniture"]
     },
@@ -151,7 +151,7 @@
       "en": "the lamp",
       "gender": "f",
       "partOfSpeech": "noun",
-      "image": "art/objects/lampara.svg",
+      "image": "art/objects/lampara.webp",
       "zone": 1,
       "tags": ["house", "furniture"]
     },
@@ -161,7 +161,7 @@
       "en": "the key",
       "gender": "f",
       "partOfSpeech": "noun",
-      "image": "art/objects/llave.svg",
+      "image": "art/objects/llave.webp",
       "zone": 1,
       "tags": ["house"]
     },
@@ -348,7 +348,7 @@
       "zone": 1,
       "tags": ["places"],
       "gender": "f",
-      "image": "art/objects/plaza.svg"
+      "image": "art/objects/plaza.webp"
     },
     {
       "id": "z1.la-panaderia",
@@ -367,7 +367,7 @@
       "zone": 1,
       "tags": ["people"],
       "gender": "f",
-      "image": "art/objects/panadera.svg"
+      "image": "art/objects/panadera.webp"
     },
     {
       "id": "z1.el-pan",
@@ -377,7 +377,7 @@
       "zone": 1,
       "tags": ["food"],
       "gender": "m",
-      "image": "art/objects/pan.svg"
+      "image": "art/objects/pan.webp"
     },
     {
       "id": "z1.la-barra",
@@ -387,7 +387,7 @@
       "zone": 1,
       "tags": ["food"],
       "gender": "f",
-      "image": "art/objects/barra.svg"
+      "image": "art/objects/barra.webp"
     },
     {
       "id": "z1.la-leche",
@@ -397,7 +397,7 @@
       "zone": 1,
       "tags": ["food"],
       "gender": "f",
-      "image": "art/objects/leche.svg"
+      "image": "art/objects/leche.webp"
     },
     {
       "id": "z1.los-huevos",
@@ -407,7 +407,7 @@
       "zone": 1,
       "tags": ["food"],
       "gender": "m",
-      "image": "art/objects/huevos.svg"
+      "image": "art/objects/huevos.webp"
     },
     {
       "id": "z1.el-queso",
@@ -417,7 +417,7 @@
       "zone": 1,
       "tags": ["food"],
       "gender": "m",
-      "image": "art/objects/queso.svg"
+      "image": "art/objects/queso.webp"
     },
     {
       "id": "z1.el-agua",
@@ -427,7 +427,7 @@
       "zone": 1,
       "tags": ["food"],
       "gender": "f",
-      "image": "art/objects/agua.svg",
+      "image": "art/objects/agua.webp",
       "note": "“El agua” is feminine. It uses “el” because it starts with a stressed “a”."
     },
     {
@@ -438,7 +438,7 @@
       "zone": 1,
       "tags": ["food"],
       "gender": "f",
-      "image": "art/objects/manzana.svg"
+      "image": "art/objects/manzana.webp"
     },
     {
       "id": "z1.quiero",
@@ -657,7 +657,7 @@
       "en": "the kitchen",
       "gender": "f",
       "partOfSpeech": "noun",
-      "image": "art/objects/cocina.svg",
+      "image": "art/objects/cocina.webp",
       "zone": 1,
       "tags": ["house", "rooms"]
     },
@@ -667,7 +667,7 @@
       "en": "the bedroom",
       "gender": "m",
       "partOfSpeech": "noun",
-      "image": "art/objects/dormitorio.svg",
+      "image": "art/objects/dormitorio.webp",
       "zone": 1,
       "tags": ["house", "rooms"]
     },
@@ -677,7 +677,7 @@
       "en": "the study",
       "gender": "m",
       "partOfSpeech": "noun",
-      "image": "art/objects/estudio.svg",
+      "image": "art/objects/estudio.webp",
       "zone": 1,
       "tags": ["house", "rooms"]
     },
@@ -713,7 +713,7 @@
       "en": "the box",
       "gender": "f",
       "partOfSpeech": "noun",
-      "image": "art/objects/caja.svg",
+      "image": "art/objects/caja.webp",
       "zone": 1,
       "tags": ["house", "objects"]
     },
@@ -723,7 +723,7 @@
       "en": "the book",
       "gender": "m",
       "partOfSpeech": "noun",
-      "image": "art/objects/libro.svg",
+      "image": "art/objects/libro.webp",
       "zone": 1,
       "tags": ["house", "objects"]
     },
@@ -733,7 +733,7 @@
       "en": "the wardrobe",
       "gender": "m",
       "partOfSpeech": "noun",
-      "image": "art/objects/armario.svg",
+      "image": "art/objects/armario.webp",
       "zone": 1,
       "tags": ["house", "objects"]
     },
@@ -783,7 +783,7 @@
       "en": "the bed",
       "gender": "f",
       "partOfSpeech": "noun",
-      "image": "art/objects/cama.svg",
+      "image": "art/objects/cama.webp",
       "zone": 1,
       "tags": ["house", "objects"]
     },
@@ -793,7 +793,7 @@
       "en": "the window",
       "gender": "f",
       "partOfSpeech": "noun",
-      "image": "art/objects/ventana.svg",
+      "image": "art/objects/ventana.webp",
       "zone": 1,
       "tags": ["house", "objects"]
     },
@@ -820,7 +820,7 @@
       "en": "the mother",
       "gender": "f",
       "partOfSpeech": "noun",
-      "image": "art/objects/madre.svg",
+      "image": "art/objects/madre.webp",
       "zone": 1,
       "tags": ["family"]
     },
@@ -830,7 +830,7 @@
       "en": "the father",
       "gender": "m",
       "partOfSpeech": "noun",
-      "image": "art/objects/padre.svg",
+      "image": "art/objects/padre.webp",
       "zone": 1,
       "tags": ["family"]
     },
@@ -840,7 +840,7 @@
       "en": "the brother",
       "gender": "m",
       "partOfSpeech": "noun",
-      "image": "art/objects/hermano.svg",
+      "image": "art/objects/hermano.webp",
       "zone": 1,
       "tags": ["family"]
     },
@@ -850,7 +850,7 @@
       "en": "the sister",
       "gender": "f",
       "partOfSpeech": "noun",
-      "image": "art/objects/hermana.svg",
+      "image": "art/objects/hermana.webp",
       "zone": 1,
       "tags": ["family"]
     },
@@ -860,7 +860,7 @@
       "en": "the grandfather",
       "gender": "m",
       "partOfSpeech": "noun",
-      "image": "art/objects/abuelo.svg",
+      "image": "art/objects/abuelo.webp",
       "zone": 1,
       "tags": ["family"]
     },
@@ -870,7 +870,7 @@
       "en": "the grandmother",
       "gender": "f",
       "partOfSpeech": "noun",
-      "image": "art/objects/abuela.svg",
+      "image": "art/objects/abuela.webp",
       "zone": 1,
       "tags": ["family"]
     },
@@ -888,7 +888,7 @@
       "es": "rojo",
       "en": "red",
       "partOfSpeech": "adj",
-      "image": "art/objects/rojo.svg",
+      "image": "art/objects/rojo.webp",
       "alternatives": ["roja"],
       "zone": 1,
       "tags": ["colours"],
@@ -899,7 +899,7 @@
       "es": "azul",
       "en": "blue",
       "partOfSpeech": "adj",
-      "image": "art/objects/azul.svg",
+      "image": "art/objects/azul.webp",
       "zone": 1,
       "tags": ["colours"]
     },
@@ -908,7 +908,7 @@
       "es": "verde",
       "en": "green",
       "partOfSpeech": "adj",
-      "image": "art/objects/verde.svg",
+      "image": "art/objects/verde.webp",
       "zone": 1,
       "tags": ["colours"]
     },
@@ -917,7 +917,7 @@
       "es": "amarillo",
       "en": "yellow",
       "partOfSpeech": "adj",
-      "image": "art/objects/amarillo.svg",
+      "image": "art/objects/amarillo.webp",
       "alternatives": ["amarilla"],
       "zone": 1,
       "tags": ["colours"],
@@ -928,7 +928,7 @@
       "es": "blanco",
       "en": "white",
       "partOfSpeech": "adj",
-      "image": "art/objects/blanco.svg",
+      "image": "art/objects/blanco.webp",
       "alternatives": ["blanca"],
       "zone": 1,
       "tags": ["colours"],
@@ -977,7 +977,7 @@
       "en": "the orange",
       "gender": "f",
       "partOfSpeech": "noun",
-      "image": "art/objects/naranja.svg",
+      "image": "art/objects/naranja.webp",
       "zone": 1,
       "tags": ["food", "fruit"]
     },
@@ -987,7 +987,7 @@
       "en": "the banana",
       "gender": "m",
       "partOfSpeech": "noun",
-      "image": "art/objects/platano.svg",
+      "image": "art/objects/platano.webp",
       "zone": 1,
       "tags": ["food", "fruit"]
     },
@@ -997,7 +997,7 @@
       "en": "the tomato",
       "gender": "m",
       "partOfSpeech": "noun",
-      "image": "art/objects/tomate.svg",
+      "image": "art/objects/tomate.webp",
       "zone": 1,
       "tags": ["food", "vegetables"]
     },
@@ -1007,7 +1007,7 @@
       "en": "the potato",
       "gender": "f",
       "partOfSpeech": "noun",
-      "image": "art/objects/patata.svg",
+      "image": "art/objects/patata.webp",
       "zone": 1,
       "tags": ["food", "vegetables"],
       "note": "In Spain: patata. In Latin America: papa."
@@ -1018,7 +1018,7 @@
       "en": "the onion",
       "gender": "f",
       "partOfSpeech": "noun",
-      "image": "art/objects/cebolla.svg",
+      "image": "art/objects/cebolla.webp",
       "zone": 1,
       "tags": ["food", "vegetables"]
     },
@@ -1028,7 +1028,7 @@
       "en": "the fruit",
       "gender": "f",
       "partOfSpeech": "noun",
-      "image": "art/objects/fruta.svg",
+      "image": "art/objects/fruta.webp",
       "zone": 1,
       "tags": ["food", "fruit"]
     },
@@ -1358,7 +1358,7 @@
       "en": "the painting",
       "gender": "m",
       "partOfSpeech": "noun",
-      "image": "art/objects/cuadro.svg",
+      "image": "art/objects/cuadro.webp",
       "zone": 1,
       "tags": ["culture", "art"],
       "core": false
@@ -1369,7 +1369,7 @@
       "en": "the painter",
       "gender": "m",
       "partOfSpeech": "noun",
-      "image": "art/objects/pintor.svg",
+      "image": "art/objects/pintor.webp",
       "zone": 1,
       "tags": ["culture", "art"],
       "core": false
@@ -1380,7 +1380,7 @@
       "en": "the girl",
       "gender": "f",
       "partOfSpeech": "noun",
-      "image": "art/objects/nina.svg",
+      "image": "art/objects/nina.webp",
       "zone": 1,
       "tags": ["people"],
       "core": false
@@ -1391,7 +1391,7 @@
       "en": "the dog",
       "gender": "m",
       "partOfSpeech": "noun",
-      "image": "art/objects/perro.svg",
+      "image": "art/objects/perro.webp",
       "zone": 1,
       "tags": ["animals"],
       "core": false
@@ -1402,7 +1402,7 @@
       "en": "the mirror",
       "gender": "m",
       "partOfSpeech": "noun",
-      "image": "art/objects/espejo.svg",
+      "image": "art/objects/espejo.webp",
       "zone": 1,
       "tags": ["house", "objects"],
       "core": false
@@ -1413,7 +1413,7 @@
       "en": "the beach",
       "gender": "f",
       "partOfSpeech": "noun",
-      "image": "art/objects/playa.svg",
+      "image": "art/objects/playa.webp",
       "zone": 1,
       "tags": ["places", "nature"],
       "core": false
@@ -1424,7 +1424,7 @@
       "en": "the sea",
       "gender": "m",
       "partOfSpeech": "noun",
-      "image": "art/objects/mar.svg",
+      "image": "art/objects/mar.webp",
       "zone": 1,
       "tags": ["nature"],
       "core": false
@@ -1435,7 +1435,7 @@
       "en": "the sun",
       "gender": "m",
       "partOfSpeech": "noun",
-      "image": "art/objects/sol.svg",
+      "image": "art/objects/sol.webp",
       "zone": 1,
       "tags": ["nature"],
       "core": false
@@ -1446,7 +1446,7 @@
       "en": "the guitar",
       "gender": "f",
       "partOfSpeech": "noun",
-      "image": "art/objects/guitarra.svg",
+      "image": "art/objects/guitarra.webp",
       "zone": 1,
       "tags": ["culture", "music"],
       "core": false
@@ -1457,7 +1457,7 @@
       "en": "the castanets",
       "gender": "f",
       "partOfSpeech": "noun",
-      "image": "art/objects/castanuelas.svg",
+      "image": "art/objects/castanuelas.webp",
       "zone": 1,
       "tags": ["culture", "music"],
       "core": false,
@@ -1469,7 +1469,7 @@
       "en": "the song",
       "gender": "f",
       "partOfSpeech": "noun",
-      "image": "art/objects/cancion.svg",
+      "image": "art/objects/cancion.webp",
       "zone": 1,
       "tags": ["culture", "music"],
       "core": false

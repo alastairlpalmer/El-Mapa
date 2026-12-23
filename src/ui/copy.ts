@@ -187,6 +187,7 @@ export const COPY = {
     captionsAfter: 'After the answer',
     captionsAlways: 'Always',
     sound: 'Sound',
+    gameSounds: 'Game sounds',
     voiceSpeed: 'Voice speed',
     voiceNormal: 'Normal',
     voiceSlower: 'Slower',
@@ -254,5 +255,5 @@ export function coinLabel(cents: number): string {
 
 /** The picture file of a coin or note (placeholder art in assets/art/coins). */
 export function coinImage(cents: number): string {
-  return cents < 100 ? `art/coins/${cents}c.svg` : `art/coins/${cents / 100}e.svg`;
+  return cents < 100 ? `art/coins/${cents}c.webp` : `art/coins/${cents / 100}e.webp`;
 }
