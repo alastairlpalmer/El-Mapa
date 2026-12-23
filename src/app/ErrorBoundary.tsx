@@ -1,7 +1,6 @@
 import { Component, type ErrorInfo, type ReactNode } from 'react';
+import { ProblemPanel } from '@/app/ProblemPanel';
 import { COPY } from '@/ui/copy';
-
-const C = COPY.crash;
 
 /** Catches an error in any screen. Without it, the player sees an empty page. */
 export class ErrorBoundary extends Component<{ children: ReactNode }, { broken: boolean }> {
@@ -19,13 +18,7 @@ export class ErrorBoundary extends Component<{ children: ReactNode }, { broken: 
     if (!this.state.broken) return this.props.children;
     return (
       <div className="screen screen--centre">
-        <section className="panel" role="alert">
-          <h1>{C.title}</h1>
-          <p>{C.help}</p>
-          <button type="button" className="button" onClick={() => window.location.reload()}>
-            {C.reload}
-          </button>
-        </section>
+        <ProblemPanel message={COPY.crash} details={null} />
       </div>
     );
   }

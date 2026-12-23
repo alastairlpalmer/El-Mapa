@@ -1,8 +1,9 @@
 import { useEffect, useState } from 'react';
-import { AccountPanel } from '@/app/AccountPanel';
+import { AccountPanel, ContentStatus } from '@/app/AccountPanel';
 import { bootstrap } from '@/app/bootstrap';
 import { NewPassword } from '@/app/NewPassword';
 import { OfflineSection } from '@/app/OfflineSection';
+import { ProblemPanel, StatusChips } from '@/app/ProblemPanel';
 import { SaveFileSection } from '@/app/SaveFileSection';
 import { useSceneDirector } from '@/app/useSceneDirector';
 import { WordReward } from '@/app/WordReward';
@@ -45,22 +46,20 @@ export function App() {
       {phase === 'loading' && (
         <div className="screen screen--centre">
           <p className="loading" role="status">
+            <span className="loading__compass" aria-hidden="true" />
             {COPY.loading}
           </p>
         </div>
       )}
       {phase === 'error' && (
         <div className="screen screen--centre">
-          <section className="panel" role="alert">
-            <h1>{COPY.gameTitle}</h1>
-            <p>{COPY.loadError}</p>
-            <p className="muted">{error}</p>
-          </section>
+          <ProblemPanel message={COPY.loadError} details={error} />
         </div>
       )}
       {phase === 'door' && (lantern ? <LanternGame /> : <DoorScreen />)}
       {phase === 'quest' && <QuestScreen />}
       <WordReward />
+      <StatusChips />
 
       {phase !== 'loading' && !settingsOpen && (
         <button
@@ -90,6 +89,7 @@ export function App() {
               <OfflineSection />
             </>
           }
+          about={<ContentStatus />}
         />
       )}
       <NewPassword />

@@ -71,10 +71,12 @@ export function SummaryCard({
             </span>
           </details>
         </li>
-        <li className="summary__row" data-row="reviewed">
-          <Icon name="again" />
-          {COPY.summary.reviewed(view.reviewedWordIds.length)}
-        </li>
+        {view.reviewedWordIds.length > 0 && (
+          <li className="summary__row" data-row="reviewed">
+            <Icon name="again" />
+            {COPY.summary.reviewed(view.reviewedWordIds.length)}
+          </li>
+        )}
         {onMap && (
           <li className="summary__row" data-row="map">
             <Icon name="map" />

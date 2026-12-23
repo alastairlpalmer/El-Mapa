@@ -7,7 +7,7 @@ import { zoneMapView } from '@/engine/zoneMap';
 import { daysPlayed, overallAccuracy, wordsByState, type WordCounts } from '@/learner/stats';
 import { useGameStore } from '@/store/gameStore';
 import { assetUrl } from '@/ui/asset';
-import { stopPicture } from '@/ui/bookArt';
+import { lessonPicture, stopPicture } from '@/ui/bookArt';
 import { bookContent } from '@/ui/contentLookup';
 import { COPY } from '@/ui/copy';
 import { Icon, type IconName } from '@/ui/icons';
@@ -89,6 +89,7 @@ export function HomeBook({ tab, onClose }: { tab: BookTab; onClose: () => void }
           className="book__page"
           id="book-page"
           role="tabpanel"
+          tabIndex={0}
           aria-labelledby={`book-tab-${current}`}
         >
           {current === 'map' && <MapPage onPlay={onClose} />}
@@ -155,7 +156,7 @@ function MapPage({ onPlay }: { onPlay: () => void }) {
             data-status={stop.status}
             data-quest={stop.questId}
           >
-            <StopPicture place={stop.place} />
+            <StopPicture picture={stopPicture(stop.place)} />
             <span className="map-stop__title">
               <span lang="es">{stop.title.es}</span>
               <span className="map-stop__en">{stop.title.en}</span>
@@ -198,8 +199,7 @@ function MapPage({ onPlay }: { onPlay: () => void }) {
 }
 
 /** The place of a quest, with the mark of its state. */
-function StopPicture({ place }: { place: string }) {
-  const picture = stopPicture(place);
+function StopPicture({ picture }: { picture: string | null }) {
   if (!picture) return <span className="map-stop__mark" aria-hidden="true" />;
   return (
     <span className="map-stop__picture" aria-hidden="true">
@@ -229,10 +229,12 @@ function GalleryPage({ onPlay }: { onPlay: () => void }) {
           const status = done ? 'done' : open ? 'open' : 'locked';
           return (
             <li key={lesson.id} className="map-stop" data-status={status} data-quest={lesson.id}>
-              <span className="map-stop__mark" aria-hidden="true" />
+              <StopPicture picture={lessonPicture(lesson.id)} />
               <span className="map-stop__title">
                 <span lang="es">{lesson.title.es}</span>
-                <span className="map-stop__en">{lesson.title.en}</span>
+                {lesson.title.en !== lesson.title.es && (
+                  <span className="map-stop__en">{lesson.title.en}</span>
+                )}
               </span>
               {open ? (
                 <button

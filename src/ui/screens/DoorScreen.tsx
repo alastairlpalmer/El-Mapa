@@ -54,7 +54,7 @@ export function DoorScreen() {
   const questId = canResume ? resumeId : (nextQuestId ?? lastDone);
   const title = questId ? questTitle(questId) : null;
 
-  let note: readonly string[] = [];
+  let note: readonly string[] = firstRun ? [COPY.door.pitch, COPY.door.pitchMore] : [];
   let label: string = COPY.door.start;
   if (canResume && title) {
     note = [`Continue: ${title.es}.`];
@@ -89,7 +89,10 @@ export function DoorScreen() {
         </h1>
         <section className="door-note" aria-label="Front door">
           {needsLogin ? (
-            <EmailLogin onPlayLocal={playLocal} autoFocus />
+            <>
+              <p className="door-note__head">{COPY.door.welcome}</p>
+              <EmailLogin onPlayLocal={playLocal} autoFocus />
+            </>
           ) : (
             <>
               {note.map((line, i) => (

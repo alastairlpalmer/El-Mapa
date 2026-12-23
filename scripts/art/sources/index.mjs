@@ -3,6 +3,7 @@ import { casaArt } from './casa.mjs';
 import { characterArt } from './characters.mjs';
 import { portraitArt } from './portraits.mjs';
 import { puebloArt } from './pueblo.mjs';
+import { stampArt } from './stamps.mjs';
 import { wordArt } from './words.mjs';
 import { zone1Words } from './zone1-words.mjs';
 import { zone2Art } from './zone2.mjs';
@@ -42,4 +43,5 @@ export const ART = [
   ...zone6Words,
   ...zone6Cards,
   ...bookArt,
+  ...stampArt,
 ];

@@ -3,14 +3,62 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <meta name="theme-color" content="#FBF6EC" />
-    <link rel="icon" href="/icons/icon.svg" type="image/svg+xml" />
+    <title>El Mapa del Tiempo: learn the Spanish of Spain inside a story</title>
+    <meta
+      name="description"
+      content="A story game that teaches Castilian Spanish. Meet the people of Villaluz, travel through Spain and its history, and use Spanish from the first minute."
+    />
+    <meta name="theme-color" content="#6C7FB8" />
+    <meta name="color-scheme" content="light" />
+    <link rel="icon" href="/icons/favicon-48.png" type="image/png" sizes="48x48" />
+    <link rel="icon" href="/icons/icon.svg" type="image/svg+xml" sizes="any" />
     <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
-    <title>El Mapa del Tiempo</title>
+    <meta name="apple-mobile-web-app-title" content="El Mapa" />
+
+    <!-- The card that a shared link shows. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="El Mapa del Tiempo" />
+    <meta property="og:title" content="El Mapa del Tiempo" />
+    <meta property="og:description" content="Learn the Spanish of Spain inside a story." />
+    <meta property="og:image" content="/icons/share.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="A blue door in a white house at sunset, below a scroll with the name of the game."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- The first look, before the game code arrives. The colours are those of tokens.css. -->
+    <style>
+      .splash {
+        position: fixed;
+        inset: 0;
+        display: grid;
+        place-content: center;
+        justify-items: center;
+        gap: 16px;
+        color: #fffdf8;
+        font:
+          700 24px Georgia,
+          serif;
+        text-shadow: 0 2px 8px #1b2440;
+        background: #6c7fb8 url('/art/book/dusk.webp') center / cover;
+      }
+    </style>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <div class="splash">
+        <img src="/icons/icon.svg" alt="" width="112" height="112" />
+        El Mapa del Tiempo
+      </div>
+    </div>
+    <noscript
+      >This game needs JavaScript. Turn it on in your browser, then load the page again.</noscript
+    >
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
