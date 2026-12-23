@@ -7,7 +7,8 @@ Every Spanish line has a sound file. The files play in every browser and offline
 1. Write the Spanish line in `content/`.
 2. Install the tools one time (see below).
 3. Run `npm run voices`. It makes only the new and changed lines, and removes old files.
-4. Read the list "files to check by ear". Listen to each one.
+4. Read the list "files to check by ear". Listen to each one. If a file is bad, make it again
+   with 25 new tries: `npm run voices -- --again ojo "el quipu"`.
 5. To listen to all files again with the speech-to-text model, run `npm run voices -- --check`.
 6. Run `npm run check`. Commit `assets/audio/voice/` and `src/content/voiceFiles.json`.
 
