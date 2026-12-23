@@ -138,12 +138,15 @@ def make_group(tts, asr, voice, group, takes=range(TAKES)):
             for (line, name), sound in zip(part, sounds):
                 if sound is None:
                     continue
-                samples = tidy(sound, tts.rate)
-                heard = hear(asr, samples, tts.rate)
+                file = OUT / f"{name}.mp3"
+                trial = OUT / f"{name}.trial"
+                write_mp3(trial, tidy(sound, tts.rate), tts.rate, voice["speed"])
+                heard = hear(asr, *read_mp3(trial))  # the finished file, as the player hears it
                 score = score_of(line, heard)
                 if name not in best or score > best[name][0]:
                     best[name] = (score, heard)
-                    write_mp3(OUT / f"{name}.mp3", samples, tts.rate, voice["speed"])
+                    trial.replace(file)
+                trial.unlink(missing_ok=True)
     return [(best.get(name, (0, "no sound")), line) for line, name in group
             if best.get(name, (0,))[0] < GOOD]
 
