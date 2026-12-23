@@ -1693,9 +1693,10 @@ button.chip {
 }
 
 .pair img {
-  width: var(--size-key-large);
-  height: var(--size-key-large);
-  margin: calc(var(--space-2) * -1) 0;
+  display: block;
+  width: 100%;
+  height: var(--size-object-chip);
+  margin: calc(var(--space-1) * -1) 0;
   object-fit: contain;
 }
 
@@ -2406,8 +2407,7 @@ button.chip {
   }
 
   .pair img {
-    width: var(--size-card-picture-small);
-    height: var(--size-card-picture-small);
+    height: var(--size-key-large);
   }
 
   .options--pictures .option__image {
