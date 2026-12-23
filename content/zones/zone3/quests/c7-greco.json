@@ -1,0 +1,250 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.c7-greco",
+  "zone": 3,
+  "title": {
+    "es": "Los colores de Toledo",
+    "en": "The colours of Toledo"
+  },
+  "place": "galeria",
+  "minutes": 8,
+  "requires": ["z3.q4-recuerdo"],
+  "newWords": ["z3.pintaba", "z3.el-paisaje", "z3.la-tormenta", "z3.gris", "z3.la-luz"],
+  "passAccuracy": 0.7,
+  "culture": {
+    "person": "El Greco",
+    "rights": "public_domain",
+    "sources": [
+      "https://www.metmuseum.org/art/collection/search/436575",
+      "https://en.wikipedia.org/wiki/View_of_Toledo"
+    ]
+  },
+  "rewards": [],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z3.c7.s1",
+      "scene": "casa.hall",
+      "en": "A new room opens in the Galería del Tiempo. Inés stands in front of a painting: Toledo under a dark, stormy sky. The city is green and grey, and the light is strange."
+    },
+    {
+      "kind": "line",
+      "id": "z3.c7.s2",
+      "speaker": "ines",
+      "es": "El Greco vivía en Toledo. Pintaba la ciudad.",
+      "en": "El Greco used to live in Toledo. He used to paint the city.",
+      "introduces": ["z3.pintaba"],
+      "words": ["z3.vivia", "z3.la-ciudad"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.c7.s2.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "ines",
+        "es": "Pintaba la ciudad.",
+        "en": "He used to paint the city.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "He used to paint the city",
+          "correct": true
+        },
+        {
+          "en": "He paints the city now",
+          "correct": false
+        },
+        {
+          "en": "He will paint the city",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.pintaba"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.c7.s3",
+      "speaker": "ines",
+      "es": "Es un paisaje: el cielo, la muralla, el río.",
+      "en": "It is a landscape: the sky, the wall, the river.",
+      "introduces": ["z3.el-paisaje"],
+      "words": ["z2.el-cielo", "z3.la-muralla", "z2.el-rio"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.c7.s3.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "ines",
+        "es": "Es un paisaje.",
+        "en": "It is a landscape.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "A landscape",
+          "correct": true
+        },
+        {
+          "en": "A portrait",
+          "correct": false
+        },
+        {
+          "en": "A mosaic",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.el-paisaje"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.c7.s4",
+      "speaker": "ines",
+      "es": "Hay una tormenta. El cielo es gris.",
+      "en": "There is a storm. The sky is grey.",
+      "introduces": ["z3.la-tormenta", "z3.gris"],
+      "words": ["z1.hay", "z2.el-cielo"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.c7.s4.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "ines",
+        "es": "La tormenta.",
+        "en": "The storm.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "A storm",
+          "correct": true
+        },
+        {
+          "en": "Sunshine",
+          "correct": false
+        },
+        {
+          "en": "Fog",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.la-tormenta"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.c7.s5",
+      "speaker": "ines",
+      "es": "Pero mira la luz sobre la ciudad.",
+      "en": "But look at the light over the city.",
+      "introduces": ["z3.la-luz"],
+      "words": ["z1.mira"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.c7.s5.1",
+      "type": "read_choose",
+      "prompt": {
+        "speaker": "ines",
+        "es": "El cielo era gris. Había una tormenta. La luz era blanca.",
+        "en": "The sky was grey. There was a storm. The light was white."
+      },
+      "question": {
+        "en": "Which picture fits?"
+      },
+      "options": [
+        {
+          "en": "A grey sky, a storm, white light",
+          "correct": true
+        },
+        {
+          "en": "A blue sky and sun",
+          "correct": false
+        },
+        {
+          "en": "A night with stars",
+          "correct": false
+        }
+      ],
+      "instruction": "Read. Then choose.",
+      "instructionEs": "Lee. Después, elige.",
+      "words": ["z3.gris", "z3.la-tormenta", "z3.la-luz", "z3.habia"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.c7.s5.2",
+      "type": "dialogue_choice",
+      "prompt": {
+        "speaker": "ines",
+        "es": "¿Cómo era el cielo?",
+        "en": "What was the sky like?"
+      },
+      "options": [
+        {
+          "es": "El cielo era gris. Había una tormenta.",
+          "en": "The sky was grey. There was a storm.",
+          "correct": true
+        },
+        {
+          "es": "El cielo será azul.",
+          "en": "The sky will be blue.",
+          "correct": false
+        },
+        {
+          "es": "Hace sol y calor.",
+          "en": "It is sunny and hot.",
+          "correct": false
+        }
+      ],
+      "instruction": "Describe the sky in the painting.",
+      "instructionEs": "Describe el cielo del cuadro.",
+      "words": ["z3.gris", "z3.la-tormenta"]
+    },
+    {
+      "kind": "note",
+      "id": "z3.c7.s5.3",
+      "en": "El Greco (1541–1614) was born in Crete and lived in Toledo for almost 40 years. His “View of Toledo” is in the Metropolitan Museum of Art in New York. It is in the public domain."
+    },
+    {
+      "kind": "task",
+      "id": "z3.c7.s5.4",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "ines",
+        "es": "El Greco pintaba paisajes.",
+        "en": "El Greco used to paint landscapes.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "He used to paint landscapes",
+          "correct": true
+        },
+        {
+          "en": "He used to make swords",
+          "correct": false
+        },
+        {
+          "en": "He will paint portraits",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.pintaba", "z3.el-paisaje"]
+    },
+    {
+      "kind": "summary",
+      "id": "z3.c7.s6",
+      "en": "{newWordCount} new words. A new card in the gallery: El Greco’s Toledo."
+    }
+  ]
+}

@@ -8,4 +8,6 @@ export const ZONE_COPY = {
   here: 'You are here.',
   newRegion: (name: string) => `Rosa’s map shows a new region: ${name}. Open the map to travel.`,
   journalZone: (name: string) => name,
+  showEnglish: 'Show in English',
+  hideEnglish: 'Hide English',
 } as const;

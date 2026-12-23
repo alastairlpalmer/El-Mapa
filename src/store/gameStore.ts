@@ -345,6 +345,7 @@ export const useGameStore = create<GameState>((set, get) => {
           }
         : undefined,
       knownWordIds: new Set(Object.keys(get().progress)),
+      instructionMode: r.zones.find((z) => z.file.zone === quest.zone)?.file.instructions ?? 'en',
     };
   }
 

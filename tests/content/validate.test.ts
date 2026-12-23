@@ -1,7 +1,7 @@
 // @vitest-environment node
 import { describe, expect, it } from 'vitest';
 import { checkContentFiles, formatJsonPath, parseContentFiles } from '../../src/content/parse';
-import type { Quest, Task } from '../../src/content/schema';
+import type { Quest, Step, Task } from '../../src/content/schema';
 import {
   canPay,
   normalizeText,
@@ -736,5 +736,30 @@ describe('parseContentFiles (raw JSON in, bundle and issues out)', () => {
     expect(issues).toEqual([
       expect.objectContaining({ severity: 'warning', rule: 'unknown-file' }),
     ]);
+  });
+});
+
+describe('Spanish instructions', () => {
+  const steps = (es?: string) => [
+    choiceTask('z1.q1.s1', ['z1.uno'], {
+      introduces: ['z1.uno', 'z1.dos'],
+      instruction: 'Answer Ana.',
+      ...(es === undefined ? {} : { instructionEs: es }),
+    } as Partial<Step>),
+    choiceTask('z1.q1.s2', ['z1.dos']),
+  ];
+
+  it('an English-instruction zone needs no Spanish line', () => {
+    expect(rules(check({ quests: [quest({ steps: steps() })] }))).toEqual([]);
+  });
+
+  it('a zone with Spanish instructions needs "instructionEs" on every task with an instruction', () => {
+    const zone = zoneFile({ instructions: 'es_on_tap' });
+    expect(rules(check({ zone, quests: [quest({ steps: steps() })] }))).toEqual([
+      'missing-spanish-instruction',
+    ]);
+    expect(rules(check({ zone, quests: [quest({ steps: steps('Responde a Ana.') })] }))).toEqual(
+      [],
+    );
   });
 });

@@ -648,9 +648,24 @@ export function validateContent(
     const practised = new Set<string>();
     const warnedEarly = new Set<string>();
 
+    const spanishInstructions = (zone.zone?.data.instructions ?? 'en') !== 'en';
+
     quest.steps.forEach((step, index) => {
       const path = `steps[${index}]`;
       claim('step', step.id, file, `${path}.id`);
+      if (
+        spanishInstructions &&
+        step.kind === 'task' &&
+        step.instruction !== undefined &&
+        step.instructionEs === undefined
+      ) {
+        error(
+          file,
+          `${path}.instructionEs`,
+          'missing-spanish-instruction',
+          'this zone shows instructions in Spanish: add "instructionEs"',
+        );
+      }
       if (prefix !== undefined && !step.id.startsWith(prefix)) {
         error(
           file,

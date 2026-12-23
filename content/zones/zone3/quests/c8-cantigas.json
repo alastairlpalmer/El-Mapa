@@ -1,0 +1,219 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.c8-cantigas",
+  "zone": 3,
+  "title": {
+    "es": "Música de tres culturas",
+    "en": "Music of three cultures"
+  },
+  "place": "galeria",
+  "minutes": 8,
+  "requires": ["z3.q2-zocodover"],
+  "newWords": ["z3.el-rey", "z3.el-laud", "z3.la-flauta", "z3.el-tambor", "z3.tocaba"],
+  "passAccuracy": 0.7,
+  "culture": {
+    "person": "Alfonso X (Cantigas de Santa María)",
+    "rights": "new_recordings",
+    "sources": [
+      "https://csm.mml.ox.ac.uk/",
+      "https://en.wikipedia.org/wiki/Cantigas_de_Santa_Maria"
+    ]
+  },
+  "rewards": [],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z3.c8.s1",
+      "scene": "casa.hall",
+      "en": "Inés opens an old book of songs with small pictures of musicians. King Alfonso X collected these songs in the 1200s: the Cantigas de Santa María."
+    },
+    {
+      "kind": "line",
+      "id": "z3.c8.s2",
+      "speaker": "ines",
+      "es": "El rey Alfonso tenía muchos músicos.",
+      "en": "King Alfonso had many musicians.",
+      "introduces": ["z3.el-rey"],
+      "words": ["z3.tenia"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.c8.s2.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "ines",
+        "es": "El rey.",
+        "en": "The king.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "The king",
+          "correct": true
+        },
+        {
+          "en": "The pilgrim",
+          "correct": false
+        },
+        {
+          "en": "The translator",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.el-rey"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.c8.s3",
+      "speaker": "ines",
+      "es": "Mira: el laúd, la flauta y el tambor.",
+      "en": "Look: the lute, the flute and the drum.",
+      "introduces": ["z3.el-laud", "z3.la-flauta", "z3.el-tambor"],
+      "words": ["z1.mira"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.c8.s3.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "ines",
+        "es": "El laúd.",
+        "en": "The lute.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "The lute",
+          "correct": true
+        },
+        {
+          "en": "The flute",
+          "correct": false
+        },
+        {
+          "en": "The drum",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Find the instrument in the picture.",
+      "instructionEs": "Escucha. Busca el instrumento en el dibujo.",
+      "words": ["z3.el-laud"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.c8.s3.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "ines",
+        "es": "La flauta.",
+        "en": "The flute.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "The flute",
+          "correct": true
+        },
+        {
+          "en": "The drum",
+          "correct": false
+        },
+        {
+          "en": "The lute",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Find the instrument in the picture.",
+      "instructionEs": "Escucha. Busca el instrumento en el dibujo.",
+      "words": ["z3.la-flauta"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.c8.s3.3",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "ines",
+        "es": "El tambor.",
+        "en": "The drum.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "The drum",
+          "correct": true
+        },
+        {
+          "en": "The lute",
+          "correct": false
+        },
+        {
+          "en": "The guitar",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Find the instrument in the picture.",
+      "instructionEs": "Escucha. Busca el instrumento en el dibujo.",
+      "words": ["z3.el-tambor"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.c8.s4",
+      "speaker": "ines",
+      "es": "Músicos cristianos, musulmanes y judíos tocaban juntos.",
+      "en": "Christian, Muslim and Jewish musicians used to play together.",
+      "introduces": ["z3.tocaba"],
+      "words": ["z3.juntos"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.c8.s4.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "ines",
+        "es": "Tocaba el laúd.",
+        "en": "He used to play the lute.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "He used to play the lute",
+          "correct": true
+        },
+        {
+          "en": "He plays the drum now",
+          "correct": false
+        },
+        {
+          "en": "He will play the flute",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.tocaba", "z3.el-laud"]
+    },
+    {
+      "kind": "note",
+      "id": "z3.c8.s4.2",
+      "en": "The Cantigas de Santa María (about 1270) are more than 400 songs. Their pictures show musicians of the three cultures of Spain. The melodies are very old; the game uses new recordings."
+    },
+    {
+      "kind": "task",
+      "id": "z3.c8.s4.3",
+      "type": "match_pairs",
+      "check": true,
+      "matchWith": "en",
+      "pairs": ["z3.el-laud", "z3.la-flauta", "z3.el-tambor", "z3.el-rey"],
+      "instruction": "Match each word to its meaning.",
+      "instructionEs": "Une cada palabra con su significado.",
+      "words": []
+    },
+    {
+      "kind": "summary",
+      "id": "z3.c8.s5",
+      "en": "{newWordCount} new words. A new card in the gallery: the music of three cultures."
+    }
+  ]
+}

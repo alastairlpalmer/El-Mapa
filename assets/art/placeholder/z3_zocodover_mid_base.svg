@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-320 -180 2560 1440" width="2560" height="1440">
+  <!-- Placeholder. Toledo: the Zocodover market. Stalls with oil jars, rice sacks and carpets. -->
+  <rect x="-320" y="-180" width="2560" height="1440" fill="#e9c98a"/>
+  <rect x="-320" y="160" width="2560" height="580" fill="#c9a46a"/>
+  <rect x="100" y="440" width="560" height="300" fill="#8b2e2e"/><path d="M80 440L380 340L680 440Z" fill="#d4a017"/>
+  <rect x="1260" y="440" width="560" height="300" fill="#2e5e8b"/><path d="M1240 440L1540 340L1840 440Z" fill="#d4a017"/>
+  <circle cx="240" cy="700" r="40" fill="#6b8e23"/><circle cx="340" cy="700" r="40" fill="#6b8e23"/>
+  <rect x="-320" y="740" width="2560" height="520" fill="#a8875a"/>
+</svg>
