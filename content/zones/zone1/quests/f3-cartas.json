@@ -1,0 +1,287 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.f3-cartas",
+  "zone": 1,
+  "title": {
+    "es": "Las cartas de Javi",
+    "en": "Javi’s letters"
+  },
+  "place": "plaza",
+  "minutes": 10,
+  "requires": ["z1.q7-carta"],
+  "newWords": ["z1.el-sobre", "z1.la-direccion", "z1.el-numero", "z1.el-buzon"],
+  "passAccuracy": 0.7,
+  "rewards": [],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z1.f3.s1",
+      "en": "Javi the postman has a big bag today. The rain made some addresses hard to read. He asks you to help him."
+    },
+    {
+      "kind": "line",
+      "id": "z1.f3.s2",
+      "speaker": "javi",
+      "es": "¡Hola! Tengo muchas cartas hoy.",
+      "en": "Hello! I have a lot of letters today.",
+      "words": ["z1.hola", "z1.tengo", "z1.la-carta", "z1.hoy"]
+    },
+    {
+      "kind": "line",
+      "id": "z1.f3.s3",
+      "speaker": "javi",
+      "es": "Mira este sobre. La dirección no está bien.",
+      "en": "Look at this envelope. The address is not right.",
+      "introduces": ["z1.el-sobre", "z1.la-direccion"],
+      "words": ["z1.mira"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.f3.s3.1",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "javi",
+        "es": "La dirección.",
+        "en": "The address.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "The address",
+          "correct": true
+        },
+        {
+          "en": "The envelope",
+          "correct": false
+        },
+        {
+          "en": "The letter",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "words": ["z1.la-direccion"]
+    },
+    {
+      "kind": "line",
+      "id": "z1.f3.s4",
+      "speaker": "javi",
+      "es": "¿Cuál es el número de la casa de Carmen?",
+      "en": "What is the number of Carmen’s house?",
+      "introduces": ["z1.el-numero"],
+      "words": ["z1.la-casa"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.f3.s4.1",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "javi",
+        "es": "¿Cuál es el número?",
+        "en": "What is the number?"
+      },
+      "text": "El ___ es doce.",
+      "en": "The number is twelve.",
+      "answer": ["número"],
+      "instruction": "Write the number of Carmen’s house: twelve.",
+      "words": ["z1.el-numero", "z1.doce"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.f3.s4.2",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "javi",
+        "es": "¿Y la casa de Tomás?",
+        "en": "And Tomás’s house?"
+      },
+      "text": "La casa de Tomás es el número ___.",
+      "en": "Tomás’s house is number fifteen.",
+      "answer": ["quince"],
+      "instruction": "Write that Tomás’s house is number fifteen.",
+      "words": ["z1.quince", "z1.el-numero"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.f3.s4.3",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "javi",
+        "es": "¿Para quién es este sobre?",
+        "en": "Who is this envelope for?"
+      },
+      "tiles": ["El", "sobre", "es", "para", "Pilar.", "buzón", "carta"],
+      "answer": ["El sobre es para Pilar."],
+      "en": "The envelope is for Pilar.",
+      "instruction": "Say the envelope is for Pilar, the mayor. Tap the words in order.",
+      "words": ["z1.el-sobre"]
+    },
+    {
+      "kind": "line",
+      "id": "z1.f3.s5",
+      "speaker": "javi",
+      "es": "Pon la carta en el buzón, por favor.",
+      "en": "Put the letter in the letterbox, please.",
+      "introduces": ["z1.el-buzon"],
+      "words": ["z1.la-carta", "z1.por-favor"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.f3.s5.1",
+      "type": "dialogue_choice",
+      "check": true,
+      "prompt": {
+        "speaker": "javi",
+        "es": "¿Dónde está la carta ahora?",
+        "en": "Where is the letter now?"
+      },
+      "options": [
+        {
+          "es": "Está en el buzón.",
+          "en": "It is in the letterbox.",
+          "correct": true
+        },
+        {
+          "es": "Está en la cocina.",
+          "en": "It is in the kitchen.",
+          "correct": false
+        },
+        {
+          "es": "Es para ti.",
+          "en": "It is for you.",
+          "correct": false
+        }
+      ],
+      "instruction": "Tell Javi where the letter is now.",
+      "words": ["z1.esta", "z1.en", "z1.el-buzon"]
+    },
+    {
+      "kind": "narration",
+      "id": "z1.f3.s6",
+      "en": "Now Javi has a letter with no address. Only a name: Lucía."
+    },
+    {
+      "kind": "task",
+      "id": "z1.f3.s6.1",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "javi",
+        "es": "¿Dónde vive Lucía?",
+        "en": "Where does Lucía live?"
+      },
+      "text": "Lucía ___ en la plaza.",
+      "en": "Lucía lives in the plaza.",
+      "answer": ["vive"],
+      "instruction": "Write that Lucía lives in the plaza.",
+      "words": ["z1.la-plaza"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.f3.s6.2",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "javi",
+        "es": "Escribe la dirección.",
+        "en": "Write the address."
+      },
+      "tiles": ["Plaza,", "número", "tres.", "trece", "sobre"],
+      "answer": ["Plaza, número tres."],
+      "en": "Plaza, number three.",
+      "instruction": "Write the address: plaza number three. Tap the words in order.",
+      "words": ["z1.el-numero", "z1.tres", "z1.la-plaza"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.f3.s6.3",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "javi",
+        "es": "El número de la casa.",
+        "en": "The number of the house.",
+        "audioOnly": true
+      },
+      "answer": ["El número de la casa."],
+      "instruction": "Listen, then type what you hear.",
+      "words": ["z1.el-numero", "z1.la-casa"]
+    },
+    {
+      "kind": "line",
+      "id": "z1.f3.s7",
+      "speaker": "javi",
+      "es": "¡Y hay una carta para ti! Es de Rosa.",
+      "en": "And there is a letter for you! It is from Rosa.",
+      "words": ["z1.hay", "z1.la-carta", "z1.para-ti"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.f3.s7.1",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "javi",
+        "es": "Una carta de Rosa.",
+        "en": "A letter from Rosa."
+      },
+      "text": "¿Dónde está el ___?",
+      "en": "Where is the envelope?",
+      "answer": ["sobre"],
+      "instruction": "Ask Javi where the envelope is.",
+      "words": ["z1.donde-esta", "z1.el-sobre"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.f3.s7.2",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "javi",
+        "es": "Toma.",
+        "en": "Here you are."
+      },
+      "say": {
+        "es": "Gracias, Javi. Hasta mañana.",
+        "en": "Thank you, Javi. See you tomorrow."
+      },
+      "answer": ["Gracias, Javi. Hasta mañana."],
+      "instruction": "Thank Javi. Say thank you, see you tomorrow.",
+      "words": ["z1.gracias", "z1.hasta-manana"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.f3.s7.3",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "javi",
+        "es": "¿Me escribes una carta?",
+        "en": "Will you write me a letter?"
+      },
+      "text": "Sí, escribo la ___ en el sobre.",
+      "en": "Yes, I write the address on the envelope.",
+      "answer": ["dirección"],
+      "instruction": "Say yes, you will write the address on the envelope.",
+      "words": ["z1.escribo", "z1.la-direccion", "z1.el-sobre"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.f3.s7.4",
+      "type": "match_pairs",
+      "matchWith": "en",
+      "pairs": ["z1.el-sobre", "z1.la-direccion", "z1.el-numero", "z1.el-buzon"],
+      "instruction": "Match each word to its meaning.",
+      "words": []
+    },
+    {
+      "kind": "summary",
+      "id": "z1.f3.s8",
+      "en": "All of Javi’s letters reached their houses. {newWordCount} new words."
+    }
+  ]
+}
