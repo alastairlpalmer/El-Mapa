@@ -251,6 +251,9 @@ function Album({
               <h3>
                 <span lang="es">{current.title.es}</span> <small>{current.title.en}</small>
               </h3>
+              {current.picture && (
+                <img className="album__picture" src={assetUrl(current.picture)} alt="" />
+              )}
               <TrueStory story={current} />
             </article>
           ) : (

@@ -1,15 +1,22 @@
 /**
  * The pictures of Rosa's book (source: scripts/art/sources/book.mjs).
- * Pins are at a share of the painted map, in percent.
+ * Pins are at a share of the painted map, in percent. `name` is the side of the pin where its name
+ * stands, so that the names of all the regions fit.
  */
 export const MAP_PICTURE = 'art/book/mapa.webp';
 
-export const MAP_PINS: Readonly<Record<number, { x: number; y: number }>> = {
-  1: { x: 52.8, y: 55.7 },
-  2: { x: 29.7, y: 25.1 },
-  3: { x: 46, y: 43.4 },
-  5: { x: 60, y: 65 },
-  6: { x: 49.5, y: 34 },
+export interface MapPlace {
+  x: number;
+  y: number;
+  name: 'left' | 'right' | 'top';
+}
+
+export const MAP_PINS: Readonly<Record<number, MapPlace>> = {
+  1: { x: 52.8, y: 55.7, name: 'right' },
+  2: { x: 29.7, y: 25.1, name: 'top' },
+  3: { x: 46, y: 43.4, name: 'left' },
+  5: { x: 60, y: 65, name: 'left' },
+  6: { x: 49.5, y: 34, name: 'right' },
 };
 
 const REGIONS = [1, 2, 3, 5, 6];
@@ -47,6 +54,29 @@ export const STOP_PLACES: readonly string[] = [
   'estudio',
   'archivo',
 ];
+
+/** The picture of each lesson of the gallery: something that the lesson talks about. */
+const LESSON_PICTURES: Readonly<Record<string, string>> = {
+  'z1.c1-meninas': 'pintor',
+  'z1.c2-sorolla': 'playa',
+  'z1.c3-jota': 'castanuelas',
+  'z2.c4-picasso': 'triangulo',
+  'z2.c5-gaudi': 'mosaico',
+  'z2.c6-flamenco': 'guitarra',
+  'z3.c7-greco': 'el-paisaje',
+  'z3.c8-cantigas': 'el-laud',
+  'z4.c9-goya': 'la-alegria',
+  'z4.c11-frida': 'espejo',
+  'z5.c10-musica': 'el-piano',
+  'z6.c12-surrealismo': 'se-derrite',
+  'z6.c13-guernica': 'en-blanco-y-negro',
+  'z6.c14-musica-hoy': 'el-concierto',
+};
+
+export const lessonPicture = (questId: string): string | null => {
+  const name = LESSON_PICTURES[questId];
+  return name ? `art/objects/${name}.webp` : null;
+};
 
 export const stopPicture = (place: string): string | null =>
   STOP_PLACES.includes(place) ? `art/book/stop-${place}.webp` : null;

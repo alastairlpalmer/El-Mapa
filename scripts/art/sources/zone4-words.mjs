@@ -123,7 +123,7 @@ const rope = (d, w = 17) =>
   line(d, '#D8B277', w) +
   line(d, '#8F6A3C', w - 3, 'stroke-dasharray="3 13"');
 const face = (name, extra) => bust(name, extra);
-const ship = (x, y, k) =>
+export const ship = (x, y, k) =>
   at(
     x,
     y,
