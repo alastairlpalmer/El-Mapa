@@ -179,8 +179,12 @@ describe('nextQuest', () => {
 
   it('follows the play order', () => {
     expect(nextQuest(READY, done('z1.p'))?.id).toBe('z1.q1');
-    expect(nextQuest(READY, done('z1.p', 'z1.q1'))?.id).toBe('z1.c1');
-    expect(nextQuest(READY, done('z1.p', 'z1.q1', 'z1.c1'))?.id).toBe('z1.q2');
+    expect(nextQuest(READY, done('z1.p', 'z1.q1'))?.id).toBe('z1.q2');
+  });
+
+  it('never offers a culture lesson (free play in La Galería)', () => {
+    expect(nextQuest(READY, done('z1.p', 'z1.q1'))?.id).not.toBe('z1.c1');
+    expect(isQuestAvailable('z1.c1', READY, done('z1.p', 'z1.q1'))).toBe(true);
   });
 
   it('gives a quest that is in progress', () => {
@@ -188,7 +192,7 @@ describe('nextQuest', () => {
   });
 
   it('gives the boss last, then null', () => {
-    const beforeBoss = done('z1.p', 'z1.q1', 'z1.c1', 'z1.q2', 'z1.listen');
+    const beforeBoss = done('z1.p', 'z1.q1', 'z1.q2', 'z1.listen');
     expect(nextQuest(READY, beforeBoss)?.id).toBe('z1.boss');
     expect(nextQuest(READY, [...beforeBoss, progress('z1.boss')])).toBeNull();
   });
@@ -202,9 +206,9 @@ describe('nextQuest', () => {
     const z = zone([
       entry('z1.p', 'prologue', []),
       entry('z1.q1', 'main', ['z1.p'], 'planned'),
-      entry('z1.c1', 'culture', ['z1.p']),
+      entry('z1.q2', 'main', ['z1.p']),
     ]);
-    expect(nextQuest(z, done('z1.p'))?.id).toBe('z1.c1');
+    expect(nextQuest(z, done('z1.p'))?.id).toBe('z1.q2');
   });
 });
 

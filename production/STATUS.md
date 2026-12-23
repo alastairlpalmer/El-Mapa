@@ -5,8 +5,9 @@
 | 0. Setup                    | Built. Gate check not passed yet: see `gate-checks/phase-0.md`.              |
 | 1. Core engine and Prologue | Built and playable. Gate check not passed yet: see `gate-checks/phase-1.md`. |
 | 2. Home base and Quests 1–2 | Built and playable. Gate check not passed yet: see `gate-checks/phase-2.md`. |
-| 3–5                         | Not started                                                                  |
+| 3. Full Zone 1              | Built and playable. Gate check not passed yet: see `gate-checks/phase-3.md`. |
+| 4–5                         | Not started                                                                  |
 
-Next action: the owner plays Quests 1–2 and does a review the next day (`gate-checks/phase-2.md`).
+Next action: the owner plays Zone 1 (`gate-checks/phase-2.md`, `gate-checks/phase-3.md`). Phase 4 needs a Claude API key decision.
 
 Note: the Phase 0 profile form is now in Settings, under "Account".

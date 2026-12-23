@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { JOURNAL_AFTER } from '@/app/home';
 import type { JournalPrompt } from '@/content/schema';
 import type { SessionRecord } from '@/engine/contracts';
-import { canOpenNextZone } from '@/engine/unlocks';
+import { canOpenNextZone, isQuestAvailable, isQuestComplete } from '@/engine/unlocks';
 import { zoneMapView } from '@/engine/zoneMap';
 import { daysPlayed, overallAccuracy, wordsByState, type WordCounts } from '@/learner/stats';
 import { useGameStore } from '@/store/gameStore';
@@ -11,8 +11,8 @@ import { COPY } from '@/ui/copy';
 
 const C = COPY.book;
 
-export type BookTab = 'map' | 'museum' | 'journal' | 'stats';
-const TABS: BookTab[] = ['map', 'museum', 'journal', 'stats'];
+export type BookTab = 'map' | 'gallery' | 'museum' | 'journal' | 'stats';
+const TABS: BookTab[] = ['map', 'gallery', 'museum', 'journal', 'stats'];
 
 const percent = (share: number) => Math.round(share * 100);
 
@@ -73,6 +73,7 @@ export function HomeBook({ tab, onClose }: { tab: BookTab; onClose: () => void }
           aria-labelledby={`book-tab-${current}`}
         >
           {current === 'map' && <MapPage onPlay={onClose} />}
+          {current === 'gallery' && <GalleryPage onPlay={onClose} />}
           {current === 'museum' && <MuseumPage />}
           {current === 'journal' && <JournalPage />}
           {current === 'stats' && <StatsPage />}
@@ -149,6 +150,50 @@ function MapPage({ onPlay }: { onPlay: () => void }) {
           </ul>
         </>
       )}
+    </>
+  );
+}
+
+/** La Galería del Tiempo: the culture lessons, free play. */
+function GalleryPage({ onPlay }: { onPlay: () => void }) {
+  const questProgress = useGameStore((s) => s.questProgress);
+  const startQuest = useGameStore((s) => s.startQuest);
+  const zone = zoneOneContent().zone;
+  if (!zone) return null;
+  const lessons = zone.quests.filter((q) => q.kind === 'culture');
+  return (
+    <>
+      <p className="book__help">{C.galleryHelp}</p>
+      <ol className="map-stops">
+        {lessons.map((lesson) => {
+          const done = isQuestComplete(lesson.id, questProgress);
+          const open = isQuestAvailable(lesson.id, zone, questProgress);
+          const status = done ? 'done' : open ? 'open' : 'locked';
+          return (
+            <li key={lesson.id} className="map-stop" data-status={status} data-quest={lesson.id}>
+              <span className="map-stop__mark" aria-hidden="true" />
+              <span className="map-stop__title">
+                <span lang="es">{lesson.title.es}</span>
+                <span className="map-stop__en">{lesson.title.en}</span>
+              </span>
+              {open ? (
+                <button
+                  type="button"
+                  className="button button--small"
+                  onClick={() => {
+                    onPlay();
+                    void startQuest(lesson.id);
+                  }}
+                >
+                  {done ? C.again : C.play}
+                </button>
+              ) : (
+                <span className="map-stop__status">{C.stopStatus.locked}</span>
+              )}
+            </li>
+          );
+        })}
+      </ol>
     </>
   );
 }

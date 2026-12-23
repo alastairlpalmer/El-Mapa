@@ -1351,6 +1351,128 @@
       "zone": 1,
       "tags": ["present", "ar-verbs", "fiesta"],
       "note": "From bailar (to dance)."
+    },
+    {
+      "id": "z1.el-cuadro",
+      "es": "el cuadro",
+      "en": "the painting",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "image": "art/objects/cuadro.svg",
+      "zone": 1,
+      "tags": ["culture", "art"],
+      "core": false
+    },
+    {
+      "id": "z1.el-pintor",
+      "es": "el pintor",
+      "en": "the painter",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "image": "art/objects/pintor.svg",
+      "zone": 1,
+      "tags": ["culture", "art"],
+      "core": false
+    },
+    {
+      "id": "z1.la-nina",
+      "es": "la niña",
+      "en": "the girl",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "image": "art/objects/nina.svg",
+      "zone": 1,
+      "tags": ["people"],
+      "core": false
+    },
+    {
+      "id": "z1.el-perro",
+      "es": "el perro",
+      "en": "the dog",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "image": "art/objects/perro.svg",
+      "zone": 1,
+      "tags": ["animals"],
+      "core": false
+    },
+    {
+      "id": "z1.el-espejo",
+      "es": "el espejo",
+      "en": "the mirror",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "image": "art/objects/espejo.svg",
+      "zone": 1,
+      "tags": ["house", "objects"],
+      "core": false
+    },
+    {
+      "id": "z1.la-playa",
+      "es": "la playa",
+      "en": "the beach",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "image": "art/objects/playa.svg",
+      "zone": 1,
+      "tags": ["places", "nature"],
+      "core": false
+    },
+    {
+      "id": "z1.el-mar",
+      "es": "el mar",
+      "en": "the sea",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "image": "art/objects/mar.svg",
+      "zone": 1,
+      "tags": ["nature"],
+      "core": false
+    },
+    {
+      "id": "z1.el-sol",
+      "es": "el sol",
+      "en": "the sun",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "image": "art/objects/sol.svg",
+      "zone": 1,
+      "tags": ["nature"],
+      "core": false
+    },
+    {
+      "id": "z1.la-guitarra",
+      "es": "la guitarra",
+      "en": "the guitar",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "image": "art/objects/guitarra.svg",
+      "zone": 1,
+      "tags": ["culture", "music"],
+      "core": false
+    },
+    {
+      "id": "z1.las-castanuelas",
+      "es": "las castañuelas",
+      "en": "the castanets",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "image": "art/objects/castanuelas.svg",
+      "zone": 1,
+      "tags": ["culture", "music"],
+      "core": false,
+      "note": "Always plural: las castañuelas."
+    },
+    {
+      "id": "z1.la-cancion",
+      "es": "la canción",
+      "en": "the song",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "image": "art/objects/cancion.svg",
+      "zone": 1,
+      "tags": ["culture", "music"],
+      "core": false
     }
   ]
 }

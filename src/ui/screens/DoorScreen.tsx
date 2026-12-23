@@ -100,7 +100,7 @@ export function DoorScreen() {
               </button>
               {home && (
                 <nav className="home__book" aria-label={COPY.book.open}>
-                  {(['map', 'museum', 'journal', 'stats'] as const).map((tab) => (
+                  {(['map', 'gallery', 'museum', 'journal', 'stats'] as const).map((tab) => (
                     <button
                       key={tab}
                       type="button"

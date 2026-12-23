@@ -1,0 +1,159 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.c1-meninas",
+  "zone": 1,
+  "title": {
+    "es": "Las Meninas",
+    "en": "Las Meninas"
+  },
+  "place": "galeria",
+  "minutes": 6,
+  "requires": ["z1.q4-familia"],
+  "newWords": ["z1.el-cuadro", "z1.el-pintor", "z1.la-nina", "z1.el-perro", "z1.el-espejo"],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z1.c1.s0",
+      "scene": "casa.hall",
+      "en": "Behind the map in the hall there is a small door: La Galería del Tiempo. The first room holds a copy of a famous painting from 1656."
+    },
+    {
+      "kind": "line",
+      "id": "z1.c1.s1",
+      "speaker": "radio",
+      "es": "El cuadro: Las Meninas. El pintor: Velázquez.",
+      "en": "The painting: Las Meninas. The painter: Velázquez.",
+      "introduces": ["z1.el-cuadro", "z1.el-pintor"]
+    },
+    {
+      "kind": "note",
+      "id": "z1.c1.s1.1",
+      "en": "Diego Velázquez painted Las Meninas in 1656 for King Philip IV. The original hangs in the Prado Museum in Madrid. Velázquez painted himself in it, at his easel."
+    },
+    {
+      "kind": "task",
+      "id": "z1.c1.s2.1",
+      "type": "listen_choose",
+      "introduces": ["z1.la-nina", "z1.el-perro", "z1.el-espejo"],
+      "prompt": {
+        "speaker": "radio",
+        "es": "En el centro hay una niña.",
+        "en": "In the centre there is a girl.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. What is in the centre of the painting?",
+      "options": [
+        {
+          "en": "A girl in a wide dress",
+          "image": "art/objects/nina.svg",
+          "correct": true
+        },
+        {
+          "en": "A dog",
+          "image": "art/objects/perro.svg",
+          "correct": false
+        },
+        {
+          "en": "A mirror",
+          "image": "art/objects/espejo.svg",
+          "correct": false
+        }
+      ],
+      "words": ["z1.la-nina", "z1.hay"]
+    },
+    {
+      "kind": "note",
+      "id": "z1.c1.s2.2",
+      "en": "The girl is the Infanta Margarita, the king’s daughter. Her maids of honour, the “meninas”, stand next to her."
+    },
+    {
+      "kind": "task",
+      "id": "z1.c1.s2.3",
+      "type": "read_choose",
+      "prompt": {
+        "speaker": "radio",
+        "es": "Hay un perro debajo de los pies de un niño.",
+        "en": "There is a dog under the feet of a boy."
+      },
+      "instruction": "Read the museum label. Tap what is at the front.",
+      "question": {
+        "en": "What is at the front, at the bottom?"
+      },
+      "options": [
+        {
+          "en": "A dog",
+          "image": "art/objects/perro.svg",
+          "correct": true
+        },
+        {
+          "en": "A mirror",
+          "image": "art/objects/espejo.svg",
+          "correct": false
+        },
+        {
+          "en": "A painting",
+          "image": "art/objects/cuadro.svg",
+          "correct": false
+        }
+      ],
+      "words": ["z1.el-perro", "z1.debajo-de"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.c1.s2.4",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "radio",
+        "es": "Al fondo hay un espejo. En el espejo: el rey y la reina.",
+        "en": "At the back there is a mirror. In the mirror: the king and the queen.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. What is at the back of the room?",
+      "options": [
+        {
+          "en": "A mirror",
+          "image": "art/objects/espejo.svg",
+          "correct": true
+        },
+        {
+          "en": "A girl",
+          "image": "art/objects/nina.svg",
+          "correct": false
+        },
+        {
+          "en": "A dog",
+          "image": "art/objects/perro.svg",
+          "correct": false
+        }
+      ],
+      "words": ["z1.el-espejo"],
+      "hint": "“el espejo” = the mirror."
+    },
+    {
+      "kind": "task",
+      "id": "z1.c1.s3",
+      "type": "match_pairs",
+      "check": true,
+      "instruction": "Match each word to its picture.",
+      "matchWith": "image",
+      "pairs": ["z1.el-cuadro", "z1.el-pintor", "z1.la-nina", "z1.el-perro", "z1.el-espejo"],
+      "words": []
+    },
+    {
+      "kind": "summary",
+      "id": "z1.c1.s4",
+      "en": "Las Meninas, Velázquez, 1656. {newWordCount} new words."
+    }
+  ],
+  "passAccuracy": 0.7,
+  "culture": {
+    "person": "Diego Velázquez",
+    "rights": "describe_only",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Las_Meninas",
+      "https://en.wikipedia.org/wiki/Diego_Vel%C3%A1zquez"
+    ]
+  },
+  "rewards": []
+}

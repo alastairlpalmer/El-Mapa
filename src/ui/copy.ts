@@ -115,13 +115,16 @@ export const COPY = {
   book: {
     open: 'Rosa’s book',
     close: 'Close the book',
-    tabs: { map: 'Map', museum: 'Museum', journal: 'Journal', stats: 'Stats' },
+    tabs: { map: 'Map', gallery: 'Gallery', museum: 'Museum', journal: 'Journal', stats: 'Stats' },
     tabsLabel: 'Pages of the book',
     // Map
     mapHelp: 'Each quest gives one map piece. All pieces show the whole region.',
     pieces: (earned: number, total: number) => `Map pieces: ${earned} of ${total}`,
     stopStatus: { done: 'Done', open: 'Open now', locked: 'Locked' },
     play: 'Play',
+    again: 'Play again',
+    galleryHelp:
+      'La Galería del Tiempo: short lessons about Spanish art and music. Play them when you like.',
     nextZone: 'The next region',
     nextZoneOpen: 'The path is open.',
     nextZoneShut: 'Three things open the path:',

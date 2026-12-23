@@ -184,6 +184,39 @@
         "z1.q7-carta"
       ],
       "status": "ready"
+    },
+    {
+      "id": "z1.c1-meninas",
+      "kind": "culture",
+      "title": {
+        "es": "Las Meninas",
+        "en": "Las Meninas"
+      },
+      "place": "galeria",
+      "requires": ["z1.q4-familia"],
+      "status": "ready"
+    },
+    {
+      "id": "z1.c2-sorolla",
+      "kind": "culture",
+      "title": {
+        "es": "El pintor de la luz",
+        "en": "The painter of light"
+      },
+      "place": "galeria",
+      "requires": ["z1.q5-mercado"],
+      "status": "ready"
+    },
+    {
+      "id": "z1.c3-jota",
+      "kind": "culture",
+      "title": {
+        "es": "La jota",
+        "en": "The jota"
+      },
+      "place": "galeria",
+      "requires": ["z1.q6-reloj"],
+      "status": "ready"
     }
   ],
   "unlock": {
