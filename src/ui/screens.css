@@ -2516,3 +2516,8 @@ button.chip {
     opacity: 0;
   }
 }
+
+/* ---- Favours (side quests) on the map page -------------------------------- */
+.map-favours {
+  margin-top: var(--space-5);
+}

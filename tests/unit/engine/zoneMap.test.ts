@@ -45,3 +45,24 @@ describe('zoneMapView (Zone 1)', () => {
     expect(view.stops.at(-1)).toMatchObject({ questId: 'z1.boss-fiesta', status: 'open' });
   });
 });
+
+describe('zoneMapView and favours', () => {
+  it('favours are not stops on the map', () => {
+    const withSide = {
+      ...zone1,
+      quests: [
+        ...zone1.quests,
+        {
+          id: 'z1.f1-recado',
+          kind: 'side' as const,
+          title: { es: 'Un recado', en: 'An errand' },
+          place: 'plaza',
+          requires: ['z1.boss-fiesta'],
+          status: 'ready' as const,
+        },
+      ],
+    };
+    const view = zoneMapView(withSide, []);
+    expect(view.stops.some((s) => s.questId === 'z1.f1-recado')).toBe(false);
+  });
+});

@@ -1,0 +1,324 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.f2-perro",
+  "zone": 1,
+  "title": {
+    "es": "El perro de Lucía",
+    "en": "Lucía’s dog"
+  },
+  "place": "casa-carmen",
+  "minutes": 8,
+  "requires": ["z1.boss-fiesta"],
+  "newWords": ["z1.busco", "z1.negro", "z1.grande", "z1.detras-de", "z1.al-lado-de"],
+  "passAccuracy": 0.7,
+  "rewards": [],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z1.f2.s1",
+      "en": "The day after the fiesta, Lucía runs to you. Her eyes are red. Her dog, Coco, is lost."
+    },
+    {
+      "kind": "line",
+      "id": "z1.f2.s2",
+      "speaker": "lucia",
+      "es": "¡Hola! Busco a mi perro, Coco.",
+      "en": "Hello! I am looking for my dog, Coco.",
+      "introduces": ["z1.busco"],
+      "words": ["z1.hola", "z1.mi", "z1.el-perro"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.f2.s2.1",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "lucia",
+        "es": "Busco a mi perro.",
+        "en": "I am looking for my dog.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "I am looking for my dog",
+          "correct": true
+        },
+        {
+          "en": "I have a dog",
+          "correct": false
+        },
+        {
+          "en": "I like my dog",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "words": ["z1.busco", "z1.el-perro"]
+    },
+    {
+      "kind": "line",
+      "id": "z1.f2.s3",
+      "speaker": "lucia",
+      "es": "Coco es negro y blanco. Es grande.",
+      "en": "Coco is black and white. He is big.",
+      "introduces": ["z1.negro", "z1.grande"],
+      "words": ["z1.es", "z1.blanco"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.f2.s3.1",
+      "type": "read_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "lucia",
+        "es": "Coco es negro y blanco. Es grande.",
+        "en": "Coco is black and white. He is big."
+      },
+      "question": {
+        "en": "What is Coco like?"
+      },
+      "options": [
+        {
+          "en": "Big, black and white",
+          "correct": true
+        },
+        {
+          "en": "Small, black and white",
+          "correct": false
+        },
+        {
+          "en": "Big and red",
+          "correct": false
+        }
+      ],
+      "instruction": "Read. Then choose.",
+      "words": ["z1.negro", "z1.grande", "z1.blanco"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.f2.s3.2",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "lucia",
+        "es": "¿Me ayudas?",
+        "en": "Will you help me?"
+      },
+      "text": "Sí, ___ a Coco.",
+      "en": "Yes, I am looking for Coco.",
+      "answer": ["busco"],
+      "instruction": "Say yes, you are looking for Coco.",
+      "words": ["z1.si", "z1.busco"]
+    },
+    {
+      "kind": "narration",
+      "id": "z1.f2.s4",
+      "en": "You go to the plaza. Tomás is on his bench."
+    },
+    {
+      "kind": "task",
+      "id": "z1.f2.s4.1",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "tomas",
+        "es": "¡Hola! ¿Qué tal?",
+        "en": "Hello! How are you?"
+      },
+      "tiles": ["Busco", "al", "perro", "de", "Lucía.", "mi", "tengo"],
+      "answer": ["Busco al perro de Lucía."],
+      "en": "I am looking for Lucía’s dog.",
+      "instruction": "Tell Tomás you are looking for Lucía’s dog. Tap the words in order.",
+      "words": ["z1.busco", "z1.el-perro"]
+    },
+    {
+      "kind": "line",
+      "id": "z1.f2.s5",
+      "speaker": "tomas",
+      "es": "Hay un perro detrás de la panadería.",
+      "en": "There is a dog behind the bakery.",
+      "introduces": ["z1.detras-de"],
+      "words": ["z1.hay", "z1.el-perro", "z1.la-panaderia"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.f2.s5.1",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "tomas",
+        "es": "Detrás de la panadería.",
+        "en": "Behind the bakery.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Behind the bakery",
+          "correct": true
+        },
+        {
+          "en": "Under the bakery",
+          "correct": false
+        },
+        {
+          "en": "In the bakery",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "words": ["z1.detras-de", "z1.la-panaderia"]
+    },
+    {
+      "kind": "narration",
+      "id": "z1.f2.s6",
+      "en": "Behind the bakery there is a dog. But it is small and yellow. It is not Coco."
+    },
+    {
+      "kind": "task",
+      "id": "z1.f2.s6.1",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "lucia",
+        "es": "¿Es Coco?",
+        "en": "Is it Coco?"
+      },
+      "tiles": ["No,", "el", "perro", "es", "pequeño", "y", "amarillo.", "grande", "negro"],
+      "answer": ["No, el perro es pequeño y amarillo."],
+      "en": "No, the dog is small and yellow.",
+      "instruction": "Say no, the dog is small and yellow. Tap the words in order.",
+      "words": ["z1.pequeno", "z1.amarillo", "z1.el-perro"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.f2.s6.2",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "carmen",
+        "es": "¡Hola! ¿Qué te pongo?",
+        "en": "Hello! What can I get you?"
+      },
+      "say": {
+        "es": "Busco a Coco.",
+        "en": "I am looking for Coco."
+      },
+      "answer": ["Busco a Coco."],
+      "instruction": "Tell Carmen you are looking for Coco.",
+      "words": ["z1.busco"]
+    },
+    {
+      "kind": "line",
+      "id": "z1.f2.s7",
+      "speaker": "carmen",
+      "es": "Hay un perro negro al lado de la casa.",
+      "en": "There is a black dog next to the house.",
+      "introduces": ["z1.al-lado-de"],
+      "words": ["z1.hay", "z1.negro", "z1.la-casa"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.f2.s7.1",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "carmen",
+        "es": "Al lado de la casa.",
+        "en": "Next to the house.",
+        "audioOnly": true
+      },
+      "answer": ["Al lado de la casa."],
+      "instruction": "Listen, then type what you hear.",
+      "words": ["z1.al-lado-de", "z1.la-casa"]
+    },
+    {
+      "kind": "narration",
+      "id": "z1.f2.s8",
+      "en": "Next to the house, a big black and white dog sleeps under a chair."
+    },
+    {
+      "kind": "task",
+      "id": "z1.f2.s8.1",
+      "type": "dialogue_choice",
+      "check": true,
+      "prompt": {
+        "speaker": "lucia",
+        "es": "¿Dónde está Coco?",
+        "en": "Where is Coco?"
+      },
+      "options": [
+        {
+          "es": "Está debajo de la silla.",
+          "en": "He is under the chair.",
+          "correct": true
+        },
+        {
+          "es": "Está encima de la mesa.",
+          "en": "He is on top of the table.",
+          "correct": false
+        },
+        {
+          "es": "Está detrás de la panadería.",
+          "en": "He is behind the bakery.",
+          "correct": false
+        }
+      ],
+      "instruction": "Tell Lucía where Coco is.",
+      "words": ["z1.debajo-de", "z1.la-silla"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.f2.s8.2",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "lucia",
+        "es": "¿Es grande?",
+        "en": "Is he big?"
+      },
+      "text": "Sí, es ___ y negro.",
+      "en": "Yes, he is big and black.",
+      "answer": ["grande"],
+      "instruction": "Say yes, the dog is big and black.",
+      "words": ["z1.grande", "z1.negro"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.f2.s8.3",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "lucia",
+        "es": "¿Y de qué color es?",
+        "en": "And what colour is he?"
+      },
+      "text": "Es ___ y blanco.",
+      "en": "He is black and white.",
+      "answer": ["negro"],
+      "instruction": "Say he is black and white.",
+      "words": ["z1.negro", "z1.blanco"]
+    },
+    {
+      "kind": "line",
+      "id": "z1.f2.s9",
+      "speaker": "lucia",
+      "es": "¡Coco! ¡Muchas gracias! ¡Hasta mañana!",
+      "en": "Coco! Thank you very much! See you tomorrow!",
+      "words": ["z1.gracias", "z1.hasta-manana"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.f2.s9.1",
+      "type": "match_pairs",
+      "matchWith": "en",
+      "pairs": ["z1.busco", "z1.negro", "z1.grande", "z1.detras-de", "z1.al-lado-de"],
+      "instruction": "Match each word to its meaning.",
+      "words": []
+    },
+    {
+      "kind": "summary",
+      "id": "z1.f2.s10",
+      "en": "Coco is home again. {newWordCount} new words."
+    }
+  ]
+}

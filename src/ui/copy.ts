@@ -133,6 +133,10 @@ export const COPY = {
     stopStatus: { done: 'Done', open: 'Open now', locked: 'Locked' },
     play: 'Play',
     again: 'Play again',
+    favours: 'Favours',
+    favoursHelp:
+      'People here ask you for help. Favours practise the words you know. Play them when you like.',
+    favourLocked: 'Opens later',
     galleryHelp:
       'La Galería del Tiempo: short lessons about Spanish art and music. Play them when you like.',
     nextZone: 'The next region',

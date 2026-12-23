@@ -10,6 +10,7 @@ import {
   mapPieces,
   nextQuest,
   questPassed,
+  sideQuests,
 } from '@/engine/unlocks';
 import { createProgress, reviewProgress } from '@/learner/srs';
 import zone1Json from '@content/zones/zone1/zone.json';
@@ -209,6 +210,52 @@ describe('nextQuest', () => {
       entry('z1.q2', 'main', ['z1.p']),
     ]);
     expect(nextQuest(z, done('z1.p'))?.id).toBe('z1.q2');
+  });
+});
+
+describe('side quests (favours)', () => {
+  /** Two favours: one opens after q1, one after the boss. */
+  const WITH_SIDE = zone([
+    entry('z1.p', 'prologue', []),
+    entry('z1.q1', 'main', ['z1.p']),
+    entry('z1.f1', 'side', ['z1.q1']),
+    entry('z1.q2', 'main', ['z1.q1']),
+    entry('z1.boss', 'boss', ['z1.q1', 'z1.q2']),
+    entry('z1.f2', 'side', ['z1.boss']),
+    entry('z1.f3', 'side', ['z1.boss'], 'planned'),
+  ]);
+
+  it('never offers a favour as the next quest', () => {
+    expect(nextQuest(WITH_SIDE, done('z1.p', 'z1.q1'))?.id).toBe('z1.q2');
+    expect(nextQuest(WITH_SIDE, done('z1.p', 'z1.q1', 'z1.q2', 'z1.boss'))).toBeNull();
+  });
+
+  it('the boss does not need the favours', () => {
+    expect(isBossAvailable(WITH_SIDE, done('z1.p', 'z1.q1', 'z1.q2'))).toBe(true);
+  });
+
+  it('favours do not count as map pieces', () => {
+    expect(mapPieces(WITH_SIDE, done('z1.p', 'z1.q1', 'z1.f1'))).toEqual({
+      earned: 1,
+      total: 2,
+      complete: false,
+    });
+  });
+
+  it('lists ready favours in order, each with its state', () => {
+    expect(sideQuests(WITH_SIDE, done('z1.p'))).toEqual([
+      expect.objectContaining({ questId: 'z1.f1', status: 'locked' }),
+      expect.objectContaining({ questId: 'z1.f2', status: 'locked' }),
+    ]);
+    const afterBoss = done('z1.p', 'z1.q1', 'z1.q2', 'z1.boss', 'z1.f1');
+    expect(sideQuests(WITH_SIDE, afterBoss).map((s) => [s.questId, s.status])).toEqual([
+      ['z1.f1', 'done'],
+      ['z1.f2', 'open'],
+    ]);
+  });
+
+  it('a zone with no favours gives an empty list', () => {
+    expect(sideQuests(READY, [])).toEqual([]);
   });
 });
 

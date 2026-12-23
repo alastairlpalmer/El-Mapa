@@ -16,7 +16,7 @@ import type {
   WordsFile,
   ZoneFile,
 } from './schema';
-import { isCultureQuestId, stepPrefixForQuest, zoneOfId } from './schema';
+import { isCultureQuestId, isSideQuestId, stepPrefixForQuest, zoneOfId } from './schema';
 import { renderSpanish } from './template';
 
 // ---------------------------------------------------------------------------
@@ -526,6 +526,14 @@ export function validateContent(
             `"requires" is not the same as in ${file}`,
           );
         }
+      }
+      if ((entry.kind === 'side') !== isSideQuestId(entry.id)) {
+        error(
+          file,
+          `${path}.kind`,
+          'side',
+          'kind "side" and an "f<number>-" quest id must go together',
+        );
       }
       if ((entry.kind === 'culture') !== isCultureQuestId(entry.id)) {
         error(

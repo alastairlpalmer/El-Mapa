@@ -14,8 +14,11 @@ import { templateErrors } from './template';
 
 const SLUG = '[a-z0-9]+(?:-[a-z0-9]+)*';
 const ZONE = 'z[1-9]\\d*';
-/** Quest code: p = prologue, q1..qN = main quest, boss = final event, c1..cN = culture lesson. */
-const QUEST_CODE = '(?:p|q[1-9]\\d*|boss|c[1-9]\\d*)';
+/**
+ * Quest code: p = prologue, q1..qN = main quest, boss = final event, c1..cN = culture lesson,
+ * f1..fN = favour (a side quest).
+ */
+const QUEST_CODE = '(?:p|q[1-9]\\d*|boss|c[1-9]\\d*|f[1-9]\\d*)';
 
 export const ID_PATTERNS = {
   /** `z1` */
@@ -53,6 +56,11 @@ export function stepPrefixForQuest(questId: string): string | undefined {
 /** `z1.c1-meninas` -> true. Culture lessons use the quest code c1, c2, ... */
 export function isCultureQuestId(questId: string): boolean {
   return new RegExp(`^${ZONE}\\.c[1-9]\\d*-`).test(questId);
+}
+
+/** `z1.f1-recado` -> true. Favours (side quests) use the quest code f1, f2, ... */
+export function isSideQuestId(questId: string): boolean {
+  return new RegExp(`^${ZONE}\\.f[1-9]\\d*-`).test(questId);
 }
 
 const id = (pattern: RegExp, example: string) =>
@@ -540,7 +548,8 @@ export const CharacterSchema = z.strictObject({
 
 export const ZoneQuestEntrySchema = z.strictObject({
   id: QuestIdSchema,
-  kind: z.enum(['prologue', 'main', 'boss', 'culture']),
+  /** "side" = a favour: optional, free play, not needed for the boss or the next zone. */
+  kind: z.enum(['prologue', 'main', 'boss', 'culture', 'side']),
   title: LocalizedSchema,
   place: SlugSchema,
   requires: z.array(QuestIdSchema),
