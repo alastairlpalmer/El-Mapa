@@ -26,12 +26,25 @@ The game also runs without it. Then progress stays on one device only.
 
 ## D. Login settings in the dashboard
 
+The game logs in with email and a 6-digit code (owner decision 2, 2026-12-23). The email also holds a link. The game checks the code with `verifyOtp({ type: 'email' })`, which works for a new player and for a known player.
+
 11. Open **Authentication > URL Configuration**.
-    - **Site URL**: `http://localhost:5173` for now. Change it to the real address when the game is hosted (for example `https://el-mapa.pages.dev`).
-    - **Redirect URLs**: add `http://localhost:5173/**` and `http://localhost:4173/**`. Later, add the hosted address too (for example `https://el-mapa.pages.dev/**`).
-12. Open **Authentication > Sign In / Providers > Email**. Email must be on. The game uses the magic link only (no password).
-13. Open **Authentication > Emails**. The "Magic Link" email must contain the link `{{ .ConfirmationURL }}` (this is the default).
-14. The built-in email service sends only a few emails per hour. This is enough for one player. If login emails stop, wait one hour, or add your own SMTP service under **Authentication > Emails > SMTP Settings**.
+    - **Site URL**: `http://localhost:5173` for now. Change it to the real address when the game is hosted.
+    - **Redirect URLs**: add `http://localhost:5173/**` and `http://localhost:4173/**`. Later, add the hosted address too.
+12. Open **Authentication > Sign In / Providers > Email**. Email must be on. Set **Email OTP length** to `6`. No password.
+13. Free projects made after 3 June 2026 cannot change the email text with the built-in sender. Connect your own sender first: **Authentication > Emails > SMTP Settings** (for example Resend, which has a free plan).
+14. Then open **Authentication > Emails** and put the code in two templates:
+    - **Magic Link** (a known player)
+    - **Confirm signup** (the first email to a new player)
+
+    Example body for both:
+
+    ```html
+    <p>Your code for El Mapa del Tiempo: <strong>{{ .Token }}</strong></p>
+    <p>Or open this link on this device: <a href="{{ .ConfirmationURL }}">Log in</a></p>
+    ```
+
+15. Without step 13, the email has only the link. The link works on the device where you open it, but the code box in the game cannot be used.
 
 ## E. Local development (optional, needs Docker)
 
