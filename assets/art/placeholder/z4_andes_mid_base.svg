@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-320 -180 2560 1440" width="2560" height="1440">
+  <!-- Placeholder. The Andes: green terraces on steep mountains, snow on the peaks, a rope bridge over a river. -->
+  <rect x="-320" y="-180" width="2560" height="1440" fill="#8fc3e8"/>
+  <path d="M-320 700L300 60L900 700ZM700 700L1400 0L2240 700Z" fill="#6f7a5a"/>
+  <path d="M220 140L300 60L380 140ZM1320 80L1400 0L1480 80Z" fill="#ffffff"/>
+  <path d="M-320 700H2240V1260H-320Z" fill="#5e8a3a"/>
+  <path d="M-320 760H2240M-320 840H2240M-320 920H2240" stroke="#4a6e2c" stroke-width="18"/>
+  <path d="M700 980Q960 1060 1220 980" fill="none" stroke="#8a6a3a" stroke-width="12"/>
+</svg>

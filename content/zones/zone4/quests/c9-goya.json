@@ -1,0 +1,193 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.c9-goya",
+  "zone": 4,
+  "title": {
+    "es": "Las caras de Goya",
+    "en": "The faces of Goya"
+  },
+  "place": "galeria",
+  "minutes": 8,
+  "requires": ["z4.q3-opinion"],
+  "newWords": [
+    "z4.el-sentimiento",
+    "z4.el-miedo",
+    "z4.la-rabia",
+    "z4.la-alegria",
+    "z4.la-tristeza"
+  ],
+  "passAccuracy": 0.7,
+  "culture": {
+    "person": "Francisco de Goya",
+    "rights": "public_domain",
+    "sources": [
+      "https://www.museodelprado.es/en",
+      "https://en.wikipedia.org/wiki/The_Third_of_May_1808"
+    ]
+  },
+  "rewards": [],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z4.c9.s1",
+      "scene": "casa.hall",
+      "en": "A new room in the Galería del Tiempo. Inés stands in front of paintings by Francisco de Goya: portraits, and a night scene with soldiers and frightened people."
+    },
+    {
+      "kind": "line",
+      "id": "z4.c9.s2",
+      "speaker": "ines",
+      "es": "Goya pintaba caras con sentimientos.",
+      "en": "Goya painted faces with feelings.",
+      "introduces": ["z4.el-sentimiento"],
+      "words": ["z3.pintaba", "z2.la-cara"]
+    },
+    {
+      "kind": "line",
+      "id": "z4.c9.s3",
+      "speaker": "ines",
+      "es": "En esta cara hay miedo. En esta, rabia.",
+      "en": "In this face there is fear. In this one, anger.",
+      "introduces": ["z4.el-miedo", "z4.la-rabia"],
+      "words": ["z1.hay", "z2.la-cara"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.c9.s3.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "ines",
+        "es": "Hay miedo.",
+        "en": "There is fear.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Fear",
+          "correct": true
+        },
+        {
+          "en": "Joy",
+          "correct": false
+        },
+        {
+          "en": "Anger",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.el-miedo"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.c9.s3.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "ines",
+        "es": "Hay rabia.",
+        "en": "There is anger.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Anger",
+          "correct": true
+        },
+        {
+          "en": "Sadness",
+          "correct": false
+        },
+        {
+          "en": "Joy",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.la-rabia"]
+    },
+    {
+      "kind": "line",
+      "id": "z4.c9.s4",
+      "speaker": "ines",
+      "es": "Aquí veo alegría. Y aquí, tristeza.",
+      "en": "Here I see joy. And here, sadness.",
+      "introduces": ["z4.la-alegria", "z4.la-tristeza"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z4.c9.s4.1",
+      "type": "fill_gap",
+      "prompt": {
+        "speaker": "ines",
+        "es": "¿Qué ves en esta cara triste?",
+        "en": "What do you see in this sad face?"
+      },
+      "text": "Veo ___.",
+      "en": "I see sadness.",
+      "answer": ["tristeza"],
+      "instruction": "Name the feeling in this sad face.",
+      "instructionEs": "Nombra el sentimiento de esta cara triste.",
+      "words": ["z4.la-tristeza", "z2.triste"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.c9.s4.2",
+      "type": "dialogue_choice",
+      "prompt": {
+        "speaker": "ines",
+        "es": "¿Qué te parece el cuadro?",
+        "en": "What do you think of the painting?"
+      },
+      "options": [
+        {
+          "es": "Me parece triste. Creo que hay mucho miedo.",
+          "en": "It seems sad to me. I think there is a lot of fear.",
+          "correct": true
+        },
+        {
+          "es": "Me parece un volcán.",
+          "en": "It seems like a volcano to me.",
+          "correct": false
+        },
+        {
+          "es": "Creo que es un mercado.",
+          "en": "I think it is a market.",
+          "correct": false
+        }
+      ],
+      "instruction": "Give your opinion of the night scene.",
+      "instructionEs": "Da tu opinión sobre la escena de noche.",
+      "words": ["z4.me-parece-que", "z4.el-miedo"]
+    },
+    {
+      "kind": "note",
+      "id": "z4.c9.s4.3",
+      "en": "Francisco de Goya (1746–1828) painted kings, ordinary people and the horror of war. “The Third of May 1808” is in the Prado Museum in Madrid. His works are in the public domain."
+    },
+    {
+      "kind": "task",
+      "id": "z4.c9.s4.4",
+      "type": "match_pairs",
+      "check": true,
+      "matchWith": "en",
+      "pairs": [
+        "z4.el-miedo",
+        "z4.la-rabia",
+        "z4.la-alegria",
+        "z4.la-tristeza",
+        "z4.el-sentimiento"
+      ],
+      "instruction": "Match each word to its meaning.",
+      "instructionEs": "Une cada palabra con su significado.",
+      "words": []
+    },
+    {
+      "kind": "summary",
+      "id": "z4.c9.s5",
+      "en": "{newWordCount} new words. A new card in the gallery: the faces of Goya."
+    }
+  ]
+}

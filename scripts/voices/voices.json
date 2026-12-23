@@ -1,26 +1,109 @@
 {
   "engine": "supertonic3",
-  "narrator": { "voice": 0, "speed": 0.95 },
+  "narrator": {
+    "voice": 0,
+    "speed": 0.95
+  },
   "characters": {
-    "javi": { "voice": 5, "speed": 1 },
-    "carmen": { "voice": 0, "speed": 1 },
-    "lucia": { "voice": 1, "speed": 1.05 },
-    "tomas": { "voice": 6, "speed": 0.92 },
-    "pilar": { "voice": 0, "speed": 0.9 },
-    "paco": { "voice": 6, "speed": 1.05 },
-    "rosa": { "voice": 1, "speed": 0.92 },
-    "radio": { "voice": 5, "speed": 0.92 },
-    "iker": { "voice": 5, "speed": 1.05 },
-    "maite": { "voice": 1, "speed": 1 },
-    "andres": { "voice": 6, "speed": 0.95 },
-    "elena": { "voice": 0, "speed": 1 },
-    "martin": { "voice": 6, "speed": 1 },
-    "ines": { "voice": 1, "speed": 1 },
-    "raquel": { "voice": 1, "speed": 1.05 },
-    "yusuf": { "voice": 5, "speed": 0.92 },
-    "pedro": { "voice": 6, "speed": 1.05 },
-    "leonor": { "voice": 0, "speed": 1.05 },
-    "gonzalo": { "voice": 5, "speed": 1.05 },
-    "sara": { "voice": 0, "speed": 0.9 }
+    "javi": {
+      "voice": 5,
+      "speed": 1
+    },
+    "carmen": {
+      "voice": 0,
+      "speed": 1
+    },
+    "lucia": {
+      "voice": 1,
+      "speed": 1.05
+    },
+    "tomas": {
+      "voice": 6,
+      "speed": 0.92
+    },
+    "pilar": {
+      "voice": 0,
+      "speed": 0.9
+    },
+    "paco": {
+      "voice": 6,
+      "speed": 1.05
+    },
+    "rosa": {
+      "voice": 1,
+      "speed": 0.92
+    },
+    "radio": {
+      "voice": 5,
+      "speed": 0.92
+    },
+    "iker": {
+      "voice": 5,
+      "speed": 1.05
+    },
+    "maite": {
+      "voice": 1,
+      "speed": 1
+    },
+    "andres": {
+      "voice": 6,
+      "speed": 0.95
+    },
+    "elena": {
+      "voice": 0,
+      "speed": 1
+    },
+    "martin": {
+      "voice": 6,
+      "speed": 1
+    },
+    "ines": {
+      "voice": 1,
+      "speed": 1
+    },
+    "raquel": {
+      "voice": 1,
+      "speed": 1.05
+    },
+    "yusuf": {
+      "voice": 5,
+      "speed": 0.92
+    },
+    "pedro": {
+      "voice": 6,
+      "speed": 1.05
+    },
+    "leonor": {
+      "voice": 0,
+      "speed": 1.05
+    },
+    "gonzalo": {
+      "voice": 5,
+      "speed": 1.05
+    },
+    "sara": {
+      "voice": 0,
+      "speed": 0.9
+    },
+    "citlali": {
+      "voice": 1,
+      "speed": 1
+    },
+    "yaotl": {
+      "voice": 5,
+      "speed": 1
+    },
+    "sayri": {
+      "voice": 6,
+      "speed": 1.05
+    },
+    "kusi": {
+      "voice": 6,
+      "speed": 0.9
+    },
+    "diego": {
+      "voice": 5,
+      "speed": 0.95
+    }
   }
 }

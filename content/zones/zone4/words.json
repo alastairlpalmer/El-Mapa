@@ -1,0 +1,908 @@
+{
+  "review": "not_reviewed",
+  "zone": 4,
+  "words": [
+    {
+      "id": "z4.el-lago",
+      "es": "el lago",
+      "en": "the lake",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["nature"]
+    },
+    {
+      "id": "z4.la-isla",
+      "es": "la isla",
+      "en": "the island",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["nature", "places"]
+    },
+    {
+      "id": "z4.el-volcan",
+      "es": "el volcán",
+      "en": "the volcano",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["nature"]
+    },
+    {
+      "id": "z4.la-canoa",
+      "es": "la canoa",
+      "en": "the canoe",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["travel"]
+    },
+    {
+      "id": "z4.el-canal",
+      "es": "el canal",
+      "en": "the canal",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["places"]
+    },
+    {
+      "id": "z4.la-calzada",
+      "es": "la calzada",
+      "en": "the causeway (a road over water)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["places"]
+    },
+    {
+      "id": "z4.el-templo",
+      "es": "el templo",
+      "en": "the temple",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["places"]
+    },
+    {
+      "id": "z4.enorme",
+      "es": "enorme",
+      "en": "huge",
+      "partOfSpeech": "adj",
+      "zone": 4,
+      "tags": ["describe", "compare"]
+    },
+    {
+      "id": "z4.el-mundo",
+      "es": "el mundo",
+      "en": "the world",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["places"]
+    },
+    {
+      "id": "z4.la-mas-grande",
+      "es": "la más grande",
+      "en": "the biggest",
+      "partOfSpeech": "chunk",
+      "alternatives": ["el más grande"],
+      "zone": 4,
+      "tags": ["compare"]
+    },
+    {
+      "id": "z4.hermoso",
+      "es": "hermoso",
+      "en": "beautiful",
+      "partOfSpeech": "adj",
+      "alternatives": ["hermosa"],
+      "zone": 4,
+      "tags": ["describe"]
+    },
+    {
+      "id": "z4.la-flor",
+      "es": "la flor",
+      "en": "the flower",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["nature"]
+    },
+    {
+      "id": "z4.el-jardin",
+      "es": "el jardín",
+      "en": "the garden",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["nature", "places"]
+    },
+    {
+      "id": "z4.flota",
+      "es": "flota",
+      "en": "it floats",
+      "partOfSpeech": "verb",
+      "zone": 4,
+      "tags": ["nature"]
+    },
+    {
+      "id": "z4.la-chinampa",
+      "es": "la chinampa",
+      "en": "the floating garden",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["nature", "nahuatl"]
+    },
+    {
+      "id": "z4.el-maiz",
+      "es": "el maíz",
+      "en": "the maize, the corn",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["food"]
+    },
+    {
+      "id": "z4.el-aguacate",
+      "es": "el aguacate",
+      "en": "the avocado",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["food", "nahuatl"]
+    },
+    {
+      "id": "z4.el-cacao",
+      "es": "el cacao",
+      "en": "the cacao",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["food", "nahuatl"]
+    },
+    {
+      "id": "z4.el-chile",
+      "es": "el chile",
+      "en": "the chilli",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["food", "nahuatl"]
+    },
+    {
+      "id": "z4.el-cacahuete",
+      "es": "el cacahuete",
+      "en": "the peanut",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["food", "nahuatl"]
+    },
+    {
+      "id": "z4.la-tortilla",
+      "es": "la tortilla",
+      "en": "the tortilla (flat maize bread)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["food"]
+    },
+    {
+      "id": "z4.el-pavo",
+      "es": "el pavo",
+      "en": "the turkey",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["food", "animals"]
+    },
+    {
+      "id": "z4.la-calabaza",
+      "es": "la calabaza",
+      "en": "the squash, the pumpkin",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["food"]
+    },
+    {
+      "id": "z4.la-semilla",
+      "es": "la semilla",
+      "en": "the seed",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["food", "nature"]
+    },
+    {
+      "id": "z4.el-dinero",
+      "es": "el dinero",
+      "en": "the money",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["shopping"]
+    },
+    {
+      "id": "z4.cambio",
+      "es": "cambio",
+      "en": "I swap, I trade",
+      "partOfSpeech": "verb",
+      "zone": 4,
+      "tags": ["shopping"]
+    },
+    {
+      "id": "z4.picante",
+      "es": "picante",
+      "en": "spicy, hot",
+      "partOfSpeech": "adj",
+      "zone": 4,
+      "tags": ["food", "describe"]
+    },
+    {
+      "id": "z4.dulce",
+      "es": "dulce",
+      "en": "sweet",
+      "partOfSpeech": "adj",
+      "zone": 4,
+      "tags": ["food", "describe"]
+    },
+    {
+      "id": "z4.amargo",
+      "es": "amargo",
+      "en": "bitter",
+      "partOfSpeech": "adj",
+      "alternatives": ["amarga"],
+      "zone": 4,
+      "tags": ["food", "describe"]
+    },
+    {
+      "id": "z4.delicioso",
+      "es": "delicioso",
+      "en": "delicious",
+      "partOfSpeech": "adj",
+      "alternatives": ["deliciosa"],
+      "zone": 4,
+      "tags": ["food", "describe"]
+    },
+    {
+      "id": "z4.la-noticia",
+      "es": "la noticia",
+      "en": "the news (one piece)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["story"]
+    },
+    {
+      "id": "z4.el-barco",
+      "es": "el barco",
+      "en": "the ship, the boat",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["travel"]
+    },
+    {
+      "id": "z4.el-extranjero",
+      "es": "el extranjero",
+      "en": "the foreigner, the stranger",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la extranjera"],
+      "zone": 4,
+      "tags": ["people"]
+    },
+    {
+      "id": "z4.creo-que",
+      "es": "creo que",
+      "en": "I think that, I believe that",
+      "partOfSpeech": "chunk",
+      "zone": 4,
+      "tags": ["opinions"]
+    },
+    {
+      "id": "z4.pienso-que",
+      "es": "pienso que",
+      "en": "I think that",
+      "partOfSpeech": "chunk",
+      "zone": 4,
+      "tags": ["opinions"]
+    },
+    {
+      "id": "z4.me-parece-que",
+      "es": "me parece que",
+      "en": "it seems to me that",
+      "partOfSpeech": "chunk",
+      "zone": 4,
+      "tags": ["opinions"]
+    },
+    {
+      "id": "z4.en-mi-opinion",
+      "es": "en mi opinión",
+      "en": "in my opinion",
+      "partOfSpeech": "chunk",
+      "zone": 4,
+      "tags": ["opinions"]
+    },
+    {
+      "id": "z4.estoy-de-acuerdo",
+      "es": "estoy de acuerdo",
+      "en": "I agree",
+      "partOfSpeech": "chunk",
+      "zone": 4,
+      "tags": ["opinions"]
+    },
+    {
+      "id": "z4.no-estoy-de-acuerdo",
+      "es": "no estoy de acuerdo",
+      "en": "I do not agree",
+      "partOfSpeech": "chunk",
+      "zone": 4,
+      "tags": ["opinions"]
+    },
+    {
+      "id": "z4.tienes-razon",
+      "es": "tienes razón",
+      "en": "you are right",
+      "partOfSpeech": "chunk",
+      "zone": 4,
+      "tags": ["opinions"]
+    },
+    {
+      "id": "z4.porque",
+      "es": "porque",
+      "en": "because",
+      "partOfSpeech": "other",
+      "zone": 4,
+      "tags": ["opinions"]
+    },
+    {
+      "id": "z4.sin-embargo",
+      "es": "sin embargo",
+      "en": "however",
+      "partOfSpeech": "chunk",
+      "zone": 4,
+      "tags": ["opinions"]
+    },
+    {
+      "id": "z4.importante",
+      "es": "importante",
+      "en": "important",
+      "partOfSpeech": "adj",
+      "zone": 4,
+      "tags": ["opinions"]
+    },
+    {
+      "id": "z4.peligroso",
+      "es": "peligroso",
+      "en": "dangerous",
+      "partOfSpeech": "adj",
+      "alternatives": ["peligrosa"],
+      "zone": 4,
+      "tags": ["opinions", "describe"]
+    },
+    {
+      "id": "z4.interesante",
+      "es": "interesante",
+      "en": "interesting",
+      "partOfSpeech": "adj",
+      "zone": 4,
+      "tags": ["opinions"]
+    },
+    {
+      "id": "z4.el-encuentro",
+      "es": "el encuentro",
+      "en": "the meeting",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["story"]
+    },
+    {
+      "id": "z4.el-gobernante",
+      "es": "el gobernante",
+      "en": "the ruler",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["people", "history"]
+    },
+    {
+      "id": "z4.el-regalo",
+      "es": "el regalo",
+      "en": "the gift",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["story"]
+    },
+    {
+      "id": "z4.la-paz",
+      "es": "la paz",
+      "en": "peace",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["history"]
+    },
+    {
+      "id": "z4.la-guerra",
+      "es": "la guerra",
+      "en": "war",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["history"]
+    },
+    {
+      "id": "z4.haya",
+      "es": "haya",
+      "en": "there is, there will be (after ojalá, espero que)",
+      "partOfSpeech": "verb",
+      "zone": 4,
+      "tags": ["subjunctive"]
+    },
+    {
+      "id": "z4.espero-que",
+      "es": "espero que",
+      "en": "I hope that",
+      "partOfSpeech": "chunk",
+      "zone": 4,
+      "tags": ["subjunctive", "wishes"]
+    },
+    {
+      "id": "z4.sea",
+      "es": "sea",
+      "en": "is, will be (ser, after ojalá, espero que)",
+      "partOfSpeech": "verb",
+      "zone": 4,
+      "tags": ["subjunctive"]
+    },
+    {
+      "id": "z4.quiero-que",
+      "es": "quiero que",
+      "en": "I want (someone) to",
+      "partOfSpeech": "chunk",
+      "zone": 4,
+      "tags": ["subjunctive", "wishes"]
+    },
+    {
+      "id": "z4.vengas",
+      "es": "vengas",
+      "en": "(that) you come",
+      "partOfSpeech": "verb",
+      "zone": 4,
+      "tags": ["subjunctive"]
+    },
+    {
+      "id": "z4.hables",
+      "es": "hables",
+      "en": "(that) you speak",
+      "partOfSpeech": "verb",
+      "zone": 4,
+      "tags": ["subjunctive"]
+    },
+    {
+      "id": "z4.tengamos",
+      "es": "tengamos",
+      "en": "(that) we have",
+      "partOfSpeech": "verb",
+      "zone": 4,
+      "tags": ["subjunctive"]
+    },
+    {
+      "id": "z4.el-deseo",
+      "es": "el deseo",
+      "en": "the wish",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["wishes"]
+    },
+    {
+      "id": "z4.vuelvas",
+      "es": "vuelvas",
+      "en": "(that) you come back",
+      "partOfSpeech": "verb",
+      "zone": 4,
+      "tags": ["subjunctive"]
+    },
+    {
+      "id": "z4.la-esperanza",
+      "es": "la esperanza",
+      "en": "hope",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["wishes", "feelings"]
+    },
+    {
+      "id": "z4.el-mensajero",
+      "es": "el mensajero",
+      "en": "the messenger",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["people", "work"]
+    },
+    {
+      "id": "z4.corro",
+      "es": "corro",
+      "en": "I run",
+      "partOfSpeech": "verb",
+      "zone": 4,
+      "tags": ["travel"]
+    },
+    {
+      "id": "z4.el-valle",
+      "es": "el valle",
+      "en": "the valley",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["nature"]
+    },
+    {
+      "id": "z4.la-terraza",
+      "es": "la terraza",
+      "en": "the terrace (steps for farming)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["nature"]
+    },
+    {
+      "id": "z4.la-quinoa",
+      "es": "la quinoa",
+      "en": "the quinoa",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["food", "quechua"]
+    },
+    {
+      "id": "z4.la-llama",
+      "es": "la llama",
+      "en": "the llama",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["animals", "quechua"]
+    },
+    {
+      "id": "z4.el-condor",
+      "es": "el cóndor",
+      "en": "the condor",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["animals", "quechua"]
+    },
+    {
+      "id": "z4.el-puma",
+      "es": "el puma",
+      "en": "the puma",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["animals", "quechua"]
+    },
+    {
+      "id": "z4.colgante",
+      "es": "colgante",
+      "en": "hanging",
+      "partOfSpeech": "adj",
+      "zone": 4,
+      "tags": ["describe"]
+    },
+    {
+      "id": "z4.la-cuerda",
+      "es": "la cuerda",
+      "en": "the rope, the string",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["things"]
+    },
+    {
+      "id": "z4.subir",
+      "es": "subir",
+      "en": "to go up",
+      "partOfSpeech": "verb",
+      "zone": 4,
+      "tags": ["travel"]
+    },
+    {
+      "id": "z4.bajar",
+      "es": "bajar",
+      "en": "to go down",
+      "partOfSpeech": "verb",
+      "zone": 4,
+      "tags": ["travel"]
+    },
+    {
+      "id": "z4.la-nieve",
+      "es": "la nieve",
+      "en": "the snow",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["weather"]
+    },
+    {
+      "id": "z4.el-quipu",
+      "es": "el quipu",
+      "en": "the quipu (knotted strings)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["history", "quechua"]
+    },
+    {
+      "id": "z4.el-nudo",
+      "es": "el nudo",
+      "en": "the knot",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["things"]
+    },
+    {
+      "id": "z4.el-testigo",
+      "es": "el testigo",
+      "en": "the witness",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la testigo"],
+      "zone": 4,
+      "tags": ["history", "people"]
+    },
+    {
+      "id": "z4.cuento",
+      "es": "cuento",
+      "en": "I tell (a story)",
+      "partOfSpeech": "verb",
+      "zone": 4,
+      "tags": ["story"]
+    },
+    {
+      "id": "z4.escribio",
+      "es": "escribió",
+      "en": "he wrote, she wrote",
+      "partOfSpeech": "verb",
+      "zone": 4,
+      "tags": ["preterite", "story"]
+    },
+    {
+      "id": "z4.la-fuente",
+      "es": "la fuente",
+      "en": "the source; the fountain",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["history"]
+    },
+    {
+      "id": "z4.segun",
+      "es": "según",
+      "en": "according to",
+      "partOfSpeech": "other",
+      "zone": 4,
+      "tags": ["history", "opinions"]
+    },
+    {
+      "id": "z4.la-version",
+      "es": "la versión",
+      "en": "the version",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["history"]
+    },
+    {
+      "id": "z4.diferente",
+      "es": "diferente",
+      "en": "different",
+      "partOfSpeech": "adj",
+      "zone": 4,
+      "tags": ["compare"]
+    },
+    {
+      "id": "z4.el-mismo",
+      "es": "el mismo",
+      "en": "the same",
+      "partOfSpeech": "chunk",
+      "alternatives": ["la misma"],
+      "zone": 4,
+      "tags": ["compare"]
+    },
+    {
+      "id": "z4.el-punto-de-vista",
+      "es": "el punto de vista",
+      "en": "the point of view",
+      "gender": "m",
+      "partOfSpeech": "chunk",
+      "zone": 4,
+      "tags": ["opinions"]
+    },
+    {
+      "id": "z4.el-codice",
+      "es": "el códice",
+      "en": "the codex (a painted book)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["history"]
+    },
+    {
+      "id": "z4.el-cronista",
+      "es": "el cronista",
+      "en": "the chronicler (a writer of history)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["history", "people"]
+    },
+    {
+      "id": "z4.dice-que",
+      "es": "dice que",
+      "en": "he says that, she says that",
+      "partOfSpeech": "chunk",
+      "zone": 4,
+      "tags": ["history", "story"]
+    },
+    {
+      "id": "z4.la-memoria",
+      "es": "la memoria",
+      "en": "the memory",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["memory"]
+    },
+    {
+      "id": "z4.el-relato",
+      "es": "el relato",
+      "en": "the account, the story",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["story"]
+    },
+    {
+      "id": "z4.por-un-lado",
+      "es": "por un lado",
+      "en": "on one hand",
+      "partOfSpeech": "chunk",
+      "zone": 4,
+      "tags": ["opinions"]
+    },
+    {
+      "id": "z4.por-otro-lado",
+      "es": "por otro lado",
+      "en": "on the other hand",
+      "partOfSpeech": "chunk",
+      "zone": 4,
+      "tags": ["opinions"]
+    },
+    {
+      "id": "z4.la-conclusion",
+      "es": "la conclusión",
+      "en": "the conclusion",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["opinions"]
+    },
+    {
+      "id": "z4.el-publico",
+      "es": "el público",
+      "en": "the audience",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["people"]
+    },
+    {
+      "id": "z4.el-sentimiento",
+      "es": "el sentimiento",
+      "en": "the feeling",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["feelings", "culture"],
+      "core": false
+    },
+    {
+      "id": "z4.el-miedo",
+      "es": "el miedo",
+      "en": "fear",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["feelings"],
+      "core": false
+    },
+    {
+      "id": "z4.la-rabia",
+      "es": "la rabia",
+      "en": "anger",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["feelings"],
+      "core": false
+    },
+    {
+      "id": "z4.la-alegria",
+      "es": "la alegría",
+      "en": "joy",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["feelings"],
+      "core": false
+    },
+    {
+      "id": "z4.la-tristeza",
+      "es": "la tristeza",
+      "en": "sadness",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["feelings"],
+      "core": false
+    },
+    {
+      "id": "z4.el-autorretrato",
+      "es": "el autorretrato",
+      "en": "the self-portrait",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["culture", "art"],
+      "core": false
+    },
+    {
+      "id": "z4.me-miro",
+      "es": "me miro",
+      "en": "I look at myself",
+      "partOfSpeech": "verb",
+      "zone": 4,
+      "tags": ["reflexive"],
+      "core": false
+    },
+    {
+      "id": "z4.me-pinto",
+      "es": "me pinto",
+      "en": "I paint myself",
+      "partOfSpeech": "verb",
+      "zone": 4,
+      "tags": ["reflexive", "art"],
+      "core": false
+    },
+    {
+      "id": "z4.la-ceja",
+      "es": "la ceja",
+      "en": "the eyebrow",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["body"],
+      "core": false
+    },
+    {
+      "id": "z4.la-trenza",
+      "es": "la trenza",
+      "en": "the braid",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["body", "describe"],
+      "core": false
+    }
+  ]
+}
