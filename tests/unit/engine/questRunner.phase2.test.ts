@@ -113,8 +113,9 @@ const matchPairs: Step = {
 
 function play(steps: Step[]) {
   const ctx = ctxOf(quest(steps));
-  let { state, events } = createQuestRun(ctx, { playerName: 'Ana', addressForm: 'f', seed: 7 });
-  const all: QuestEvent[] = [...events];
+  const started = createQuestRun(ctx, { playerName: 'Ana', addressForm: 'f', seed: 7 });
+  let state = started.state;
+  const all: QuestEvent[] = [...started.events];
   const act = (action: QuestAction): { state: QuestRunState; ignored?: string } => {
     const r = questReducer(state, action, ctx);
     state = r.state;
