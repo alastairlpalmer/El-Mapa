@@ -655,7 +655,21 @@
     ["z6.la-grabacion", "z6.la-cinta", "z6.el-disco"],
     ["z6.la-reunion", "z6.la-entrevista", "z6.el-jefe", "z6.el-vecino"],
     ["z6.la-maquina-del-tiempo", "z1.el-reloj"],
-    ["z6.la-protesta", "z6.el-concierto", "z4.el-publico"]
+    ["z6.la-protesta", "z6.el-concierto", "z4.el-publico"],
+    [
+      "z4.el-lago",
+      "z4.la-isla",
+      "z4.el-valle",
+      "z4.el-volcan",
+      "z4.la-nieve",
+      "z1.el-mar",
+      "z1.la-playa",
+      "z3.el-paisaje",
+      "z2.el-campo"
+    ],
+    ["z4.la-llama", "z4.el-condor", "z4.la-nieve", "z4.el-valle"],
+    ["z4.la-flor", "z4.el-jardin", "z4.la-semilla"],
+    ["z4.el-cacao", "z4.el-cacahuete", "z4.la-semilla"]
   ],
   "secrets": [
     {

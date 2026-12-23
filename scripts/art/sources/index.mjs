@@ -11,6 +11,7 @@ import { zone2Words } from './zone2-words.mjs';
 import { zone3Art } from './zone3.mjs';
 import { zone3People } from './zone3-people.mjs';
 import { zone3Words } from './zone3-words.mjs';
+import { zone4Words } from './zone4-words.mjs';
 import { zone5Art } from './zone5.mjs';
 import { zone5People } from './zone5-people.mjs';
 import { zone5Words } from './zone5-words.mjs';
@@ -32,6 +33,7 @@ export const ART = [
   ...zone3Art,
   ...zone3People,
   ...zone3Words,
+  ...zone4Words,
   ...zone5Art,
   ...zone5People,
   ...zone5Words,
