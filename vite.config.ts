@@ -37,8 +37,8 @@ export default defineConfig(({ mode }) => ({
         ],
       },
       workbox: {
-        // All game files: code, art, fonts. Content is inside the code bundle.
-        globPatterns: ['**/*.{js,css,html,svg,png,webp,woff2,json,webmanifest}'],
+        // All game files: code, art, fonts, voices. Content is inside the code bundle.
+        globPatterns: ['**/*.{js,css,html,svg,png,webp,woff2,json,webmanifest,mp3}'],
         // The engine chunk is large.
         maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
         navigateFallback: '/index.html',
