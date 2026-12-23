@@ -156,6 +156,22 @@ export async function enqueueOutbox<T extends SyncTable>(
   await database.outbox.add(entry as unknown as OutboxEntry);
 }
 
+/**
+ * Fills an EMPTY outbox with many rows in one write (a save file, for example).
+ * It does not look for older entries: call it after `outbox.clear()`. One write
+ * for each row takes more than a minute for a full save on a slow device.
+ */
+export async function fillOutbox(
+  database: MapaDb,
+  entries: readonly Pick<OutboxEntry, 'table' | 'op' | 'key' | 'payload'>[],
+  createdAt: string,
+): Promise<void> {
+  const last = new Map(entries.map((entry) => [`${entry.table}|${entry.key}`, entry]));
+  await database.outbox.bulkAdd(
+    [...last.values()].map((entry) => ({ ...entry, createdAt, attempts: 0 }) as OutboxEntry),
+  );
+}
+
 export function isDeadEntry(entry: Pick<OutboxEntry, 'attempts'>): boolean {
   return entry.attempts >= MAX_OUTBOX_ATTEMPTS;
 }

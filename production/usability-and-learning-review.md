@@ -72,6 +72,7 @@ All content is still `not_reviewed`.
 | After a correct written answer, the player did not hear it.                       | The game says each answer aloud.                                                                           |
 | In "write this in Spanish", the English word was the smallest text on the screen. | It is large.                                                                                               |
 | Some English meanings fitted two words, so a right answer was marked wrong.       | "Nice to meet you" takes both answers. "Happy", "the man" and "used to play" now have different meanings.  |
+| "Load a save file" took more than 60 seconds in a test with 260 words.            | All rows are written at once: 4 seconds in the same test.                                                  |
 
 The Prologue has no round: it is the first ten minutes, and it counts every task.
 
