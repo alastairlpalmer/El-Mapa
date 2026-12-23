@@ -9,5 +9,6 @@
   "fact": {
     "en": "Tortilla de patatas is made with eggs, potatoes and olive oil. Many people in Spain also add onion, and many argue about it."
   },
+  "image": "art/book/postcard-tortilla.webp",
   "sources": ["https://en.wikipedia.org/wiki/Spanish_omelette"]
 }

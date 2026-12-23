@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { Fragment, useEffect, useRef, useState } from 'react';
 import { JOURNAL_AFTER } from '@/app/home';
 import type { JournalPrompt } from '@/content/schema';
 import type { SessionRecord } from '@/engine/contracts';
@@ -6,9 +6,12 @@ import { canOpenNextZone, isQuestAvailable, isQuestComplete } from '@/engine/unl
 import { zoneMapView } from '@/engine/zoneMap';
 import { daysPlayed, overallAccuracy, wordsByState, type WordCounts } from '@/learner/stats';
 import { useGameStore } from '@/store/gameStore';
+import { assetUrl } from '@/ui/asset';
+import { stopPicture } from '@/ui/bookArt';
 import { bookContent } from '@/ui/contentLookup';
 import { COPY } from '@/ui/copy';
 import { Icon, type IconName } from '@/ui/icons';
+import { PaintedMap, RegionPieces } from '@/ui/screens/BookMap';
 import { JournalFeedback, LettersSection } from '@/ui/screens/WritingFeedback';
 import { ZoneTravel } from '@/ui/screens/ZoneTravel';
 
@@ -79,6 +82,7 @@ export function HomeBook({ tab, onClose }: { tab: BookTab; onClose: () => void }
           ))}
         </div>
         <div
+          key={current}
           className="book__page"
           id="book-page"
           role="tabpanel"
@@ -100,6 +104,7 @@ function MapPage({ onPlay }: { onPlay: () => void }) {
   const progress = useGameStore((s) => s.progress);
   const startQuest = useGameStore((s) => s.startQuest);
   const zoneNumber = useGameStore((s) => s.zone);
+  const openZones = useGameStore((s) => s.openZones);
   const book = bookContent();
   const zoneFile = book.zones.find((z) => z.zone === zoneNumber) ?? book.zones[0];
   if (!zoneFile) return null;
@@ -115,10 +120,30 @@ function MapPage({ onPlay }: { onPlay: () => void }) {
 
   return (
     <>
-      <p className="book__help">{C.mapHelp}</p>
-      <p className="book__strong" data-testid="map-pieces">
-        {C.pieces(view.pieces.earned, view.pieces.total)}
-      </p>
+      <div className="map-top">
+        <PaintedMap
+          current={zoneFile.zone}
+          pins={book.zones.map((z) => ({
+            zone: z.zone,
+            name: z.name.es,
+            open: openZones.includes(z.zone),
+          }))}
+        />
+        <div className="map-top__region">
+          <h3 className="book__subhead" lang="es">
+            {zoneFile.name.es}
+          </h3>
+          <RegionPieces
+            zone={zoneFile.zone}
+            earned={view.pieces.earned}
+            total={view.pieces.total}
+          />
+          <p className="book__strong" data-testid="map-pieces">
+            {C.pieces(view.pieces.earned, view.pieces.total)}
+          </p>
+          <p className="book__help">{C.mapHelp}</p>
+        </div>
+      </div>
       <ol className="map-stops">
         {view.stops.map((stop) => (
           <li
@@ -127,7 +152,7 @@ function MapPage({ onPlay }: { onPlay: () => void }) {
             data-status={stop.status}
             data-quest={stop.questId}
           >
-            <span className="map-stop__mark" aria-hidden="true" />
+            <StopPicture place={stop.place} />
             <span className="map-stop__title">
               <span lang="es">{stop.title.es}</span>
               <span className="map-stop__en">{stop.title.en}</span>
@@ -166,6 +191,18 @@ function MapPage({ onPlay }: { onPlay: () => void }) {
       )}
       <ZoneTravel onTravelled={onPlay} />
     </>
+  );
+}
+
+/** The place of a quest, with the mark of its state. */
+function StopPicture({ place }: { place: string }) {
+  const picture = stopPicture(place);
+  if (!picture) return <span className="map-stop__mark" aria-hidden="true" />;
+  return (
+    <span className="map-stop__picture" aria-hidden="true">
+      <img src={assetUrl(picture)} alt="" width={96} height={72} loading="lazy" />
+      <span className="map-stop__mark" />
+    </span>
   );
 }
 
@@ -228,19 +265,33 @@ function MuseumPage() {
     <>
       <h3 className="book__subhead">{C.postcards}</h3>
       {postcards.length === 0 && <p className="book__help">{C.noPostcards}</p>}
-      <ul className="book__cards">
+      <ul className="book__cards book__cards--postcards">
         {postcards.map((p) => (
           <li key={p.id} className="postcard" data-postcard={p.id}>
+            {p.image && (
+              <img
+                className="postcard__picture"
+                src={assetUrl(p.image)}
+                alt=""
+                width={640}
+                height={400}
+                loading="lazy"
+              />
+            )}
             <p className="postcard__title">
-              <span lang="es">{p.title.es}</span> · {p.title.en}
+              <span lang="es">{p.title.es}</span>
+              {p.title.en !== p.title.es && ` · ${p.title.en}`}
             </p>
             <p>{p.fact.en}</p>
             <p className="book__small">
               {C.source}:{' '}
-              {p.sources.map((url) => (
-                <a key={url} href={url} target="_blank" rel="noreferrer">
-                  {new URL(url).hostname}
-                </a>
+              {p.sources.map((url, i) => (
+                <Fragment key={url}>
+                  {i > 0 && ', '}
+                  <a href={url} target="_blank" rel="noreferrer">
+                    {new URL(url).hostname}
+                  </a>
+                </Fragment>
               ))}
             </p>
           </li>
@@ -382,6 +433,11 @@ function StatsPage() {
   return (
     <>
       <h3 className="book__subhead">{C.words}</h3>
+      <div className="stats-bar" aria-hidden="true">
+        {STATE_ORDER.filter((state) => counts[state] > 0).map((state) => (
+          <span key={state} data-state={state} style={{ flexGrow: counts[state] }} />
+        ))}
+      </div>
       <dl className="stats">
         {STATE_ORDER.map((state) => (
           <div key={state} className="stats__row" data-state={state}>

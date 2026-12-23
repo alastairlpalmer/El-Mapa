@@ -126,7 +126,7 @@ Layers and parallax (art bible 8.1): `sky` 0%, `far` 10%, `mid` 40%, `char` 60%,
 | `scripts/art/sources/*.mjs` | One list of drawings per place. Each entry: `file`, `width`, `height`, `scale`, `style`, `draw()` |
 | `scripts/art/painter.js`    | Turns a drawing into brush strokes on paper                                                       |
 
-Zone 2 is in three files: `zone2.mjs` (places), `zone2-people.mjs` (people and Txuri), `zone2-words.mjs` (word pictures). Zone 3 has the same three files: `zone3.mjs`, `zone3-people.mjs`, `zone3-words.mjs`. For a new zone: add `sources/zone4.mjs`, export a list, and add it to `ART` in `sources/index.mjs`. Styles: `scene` (backgrounds), `soft` (sky, far land), `sprite` (objects), `figure` (people), `clean` (no brush).
+Zone 2 is in three files: `zone2.mjs` (places), `zone2-people.mjs` (people and Txuri), `zone2-words.mjs` (word pictures). Zone 3 has the same three files: `zone3.mjs`, `zone3-people.mjs`, `zone3-words.mjs`. `book.mjs` makes the pictures of Rosa's book from the scenes: the map, the regions, the quest places (`STOPS`), the postcards and the title. A new place also needs its id in `src/ui/bookArt.ts`. For a new zone: add `sources/zone4.mjs`, export a list, and add it to `ART` in `sources/index.mjs`. Styles: `scene` (backgrounds), `soft` (sky, far land), `sprite` (objects), `figure` (people), `clean` (no brush).
 
 ## Life in a scene
 
