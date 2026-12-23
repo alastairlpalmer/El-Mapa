@@ -323,7 +323,7 @@ const emisora = () => {
           line(`M${x + q * 70} 716V664H${x + q * 40}V716M${x + q * 70} 664V608`, Z6.orange, 7),
         )
         .join('');
-  return full(out + floorShade('#4A4872'));
+  return full(out + floorShade('#1B2440'));
 };
 
 // ---- The studio -------------------------------------------------------------------------------
@@ -506,7 +506,7 @@ const estudio = () => {
       pool(x, -4, 120, 90, '#FFE3A8', 0.55) +
       path(`M${x - 38} -16Q${x - 34} -54 ${x} -56Q${x + 34} -54 ${x + 38} -16Z`, Z6.yellow) +
       ell(x, -16, 38, 8, '#FFF9E6');
-  return full(out + floorShade('#22384F'));
+  return full(out + floorShade('#1B2440'));
 };
 
 // ---- The archive --------------------------------------------------------------------------------
@@ -681,7 +681,7 @@ const archivo = () => {
         light(c, 0.25),
       ) +
       rect(x + w * 0.44, y + h * 0.36, w * 0.4, h * 0.3, '#FBF0DA');
-  return full(out + floorShade('#34325C'));
+  return full(out + floorShade('#1B2440'));
 };
 
 // ---- Postcards ------------------------------------------------------------------------------------

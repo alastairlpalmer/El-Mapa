@@ -1,0 +1,518 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.q5-debate",
+  "zone": 6,
+  "title": {
+    "es": "El debate",
+    "en": "The debate"
+  },
+  "place": "estudio",
+  "minutes": 15,
+  "requires": ["z6.q4-si"],
+  "newWords": [
+    "z6.el-debate",
+    "z6.el-turismo",
+    "z6.a-favor",
+    "z6.en-contra",
+    "z6.el-alquiler",
+    "z6.el-vecino",
+    "z6.desde-mi-punto-de-vista",
+    "z6.el-medio-ambiente",
+    "z6.no-cabe-duda",
+    "z6.sostenible",
+    "z6.es-verdad-que",
+    "z6.la-ventaja",
+    "z6.la-desventaja",
+    "z6.ademas",
+    "z6.contamina"
+  ],
+  "passAccuracy": 0.7,
+  "rewards": [
+    {
+      "kind": "friend",
+      "characterId": "sofia"
+    },
+    {
+      "kind": "friend",
+      "characterId": "mateo"
+    },
+    {
+      "kind": "friend",
+      "characterId": "valentina"
+    },
+    {
+      "kind": "postcard",
+      "postcardId": "z6.postcard-espanol"
+    }
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z6.q5.s1",
+      "scene": "hoy.estudio",
+      "en": "Wednesday night. Tonight’s show is a debate. Three guests join by video call: Sofía from Mexico City, Mateo from Buenos Aires and Valentina from Bogotá."
+    },
+    {
+      "kind": "line",
+      "id": "z6.q5.s2",
+      "speaker": "marta",
+      "es": "Hoy tenemos un debate: ¿el turismo es bueno o malo para las ciudades?",
+      "en": "Today we have a debate: is tourism good or bad for cities?",
+      "introduces": ["z6.el-debate", "z6.el-turismo"],
+      "words": ["z3.la-ciudad"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q5.s2.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "marta",
+        "es": "Un debate sobre el turismo.",
+        "en": "A debate about tourism.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "A debate about tourism",
+          "correct": true
+        },
+        {
+          "en": "A song about the city",
+          "correct": false
+        },
+        {
+          "en": "A report about trains",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z6.el-debate", "z6.el-turismo"]
+    },
+    {
+      "kind": "note",
+      "id": "z6.q5.s2.2",
+      "en": "Spanish is spoken in more than 20 countries. In this game the guests speak a standard Spanish. In real life you will hear differences: in Mexico, carro (car) and ahorita (right now); in Argentina, vos instead of tú, and che (hey); in Colombia, chévere (great). This game teaches the Spanish of Spain."
+    },
+    {
+      "kind": "line",
+      "id": "z6.q5.s3",
+      "speaker": "sofia",
+      "es": "Estoy a favor. El turismo trae trabajo y dinero.",
+      "en": "I am for it. Tourism brings work and money.",
+      "introduces": ["z6.a-favor"],
+      "words": ["z4.el-dinero"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q5.s3.1",
+      "type": "fill_gap",
+      "prompt": {
+        "speaker": "marta",
+        "es": "¿Qué opina Sofía?",
+        "en": "What does Sofía think?"
+      },
+      "text": "Sofía está a ___.",
+      "en": "Sofía is for it.",
+      "answer": ["favor"],
+      "instruction": "Say Sofía is for it.",
+      "instructionEs": "Di qué opina Sofía.",
+      "words": ["z6.a-favor"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.q5.s4",
+      "speaker": "mateo",
+      "es": "Yo estoy en contra. Los alquileres son carísimos y los vecinos se van.",
+      "en": "I am against it. Rents are very expensive and the neighbours leave.",
+      "introduces": ["z6.en-contra", "z6.el-alquiler", "z6.el-vecino"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z6.q5.s4.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "mateo",
+        "es": "Estoy en contra.",
+        "en": "I am against it.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "He is against it",
+          "correct": true
+        },
+        {
+          "en": "He is for it",
+          "correct": false
+        },
+        {
+          "en": "He does not know",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z6.en-contra"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.q5.s5",
+      "speaker": "valentina",
+      "es": "Desde mi punto de vista, el problema es el medio ambiente.",
+      "en": "From my point of view, the problem is the environment.",
+      "introduces": ["z6.desde-mi-punto-de-vista", "z6.el-medio-ambiente"],
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z6.q5.s6",
+      "speaker": "valentina",
+      "es": "No cabe duda de que necesitamos un turismo sostenible.",
+      "en": "There is no doubt that we need sustainable tourism.",
+      "introduces": ["z6.no-cabe-duda", "z6.sostenible"],
+      "words": ["z6.el-turismo"]
+    },
+    {
+      "kind": "note",
+      "id": "z6.q5.s6.1",
+      "en": "Debate phrases: desde mi punto de vista (from my point of view), no cabe duda de que (there is no doubt that), es verdad que... pero (it is true that... but), además (also, what is more). After no cabe duda de que, use the normal verb: you are sure."
+    },
+    {
+      "kind": "task",
+      "id": "z6.q5.s6.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "valentina",
+        "es": "No cabe duda de que necesitamos un turismo sostenible.",
+        "en": "There is no doubt that we need sustainable tourism.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "She is sure we need sustainable tourism",
+          "correct": true
+        },
+        {
+          "en": "She doubts tourism is a problem",
+          "correct": false
+        },
+        {
+          "en": "She wants more planes",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z6.no-cabe-duda", "z6.sostenible"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.q5.s7",
+      "speaker": "sofia",
+      "es": "Es verdad que hay problemas, pero el turismo tiene muchas ventajas.",
+      "en": "It is true that there are problems, but tourism has many advantages.",
+      "introduces": ["z6.es-verdad-que", "z6.la-ventaja"],
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z6.q5.s8",
+      "speaker": "mateo",
+      "es": "Y también desventajas. Además, el avión contamina mucho.",
+      "en": "And disadvantages too. What is more, flying pollutes a lot.",
+      "introduces": ["z6.la-desventaja", "z6.ademas", "z6.contamina"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z6.q5.s8.1",
+      "type": "match_pairs",
+      "matchWith": "en",
+      "pairs": [
+        "z6.a-favor",
+        "z6.en-contra",
+        "z6.la-ventaja",
+        "z6.la-desventaja",
+        "z6.el-alquiler",
+        "z6.el-vecino"
+      ],
+      "instruction": "Match each word to its meaning.",
+      "instructionEs": "Une cada palabra con su significado.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z6.q5.s8.2",
+      "type": "read_choose",
+      "prompt": {
+        "speaker": "marta",
+        "es": "Sofía: a favor (trabajo, dinero). Mateo: en contra (alquileres, vecinos, contaminación). Valentina: turismo sostenible (medio ambiente).",
+        "en": "Sofía: for (work, money). Mateo: against (rents, neighbours, pollution). Valentina: sustainable tourism (environment)."
+      },
+      "question": {
+        "en": "Who talks most about the environment?"
+      },
+      "options": [
+        {
+          "en": "Valentina",
+          "correct": true
+        },
+        {
+          "en": "Sofía",
+          "correct": false
+        },
+        {
+          "en": "Mateo",
+          "correct": false
+        }
+      ],
+      "instruction": "Read the notes. Then choose.",
+      "instructionEs": "Lee las notas. Después, elige.",
+      "words": ["z6.el-medio-ambiente"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q5.s8.3",
+      "type": "dialogue_choice",
+      "prompt": {
+        "speaker": "marta",
+        "es": "Y usted, ¿qué opina?",
+        "en": "And you, what do you think?"
+      },
+      "options": [
+        {
+          "es": "Es verdad que el turismo trae dinero, pero también tiene desventajas.",
+          "en": "It is true that tourism brings money, but it also has disadvantages.",
+          "correct": true
+        },
+        {
+          "es": "Turismo malo. Fin.",
+          "en": "Tourism bad. The end. (Not a real argument.)",
+          "correct": false
+        },
+        {
+          "es": "No cabe duda de que sean gigantes.",
+          "en": "There is no doubt that they are giants. (Wrong form, wrong topic.)",
+          "correct": false
+        }
+      ],
+      "instruction": "Give a balanced opinion.",
+      "instructionEs": "Da una opinión equilibrada.",
+      "words": ["z6.es-verdad-que", "z6.la-desventaja"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q5.s9.1",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "mateo",
+        "es": "¿Por qué estoy en contra?",
+        "en": "Why am I against it?"
+      },
+      "text": "Porque los ___ son carísimos.",
+      "en": "Because rents are very expensive.",
+      "answer": ["alquileres"],
+      "instruction": "Give Mateo's reason: because rents are very expensive.",
+      "instructionEs": "Da la razón de Mateo.",
+      "words": ["z6.el-alquiler"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q5.s9.2",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "valentina",
+        "es": "Necesitamos otro turismo.",
+        "en": "We need another kind of tourism."
+      },
+      "text": "Necesitamos un turismo ___.",
+      "en": "We need sustainable tourism.",
+      "answer": ["sostenible"],
+      "instruction": "Say we need sustainable tourism.",
+      "instructionEs": "Di qué turismo necesitamos.",
+      "words": ["z6.sostenible"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q5.s9.3",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "Su opinión, por favor.",
+        "en": "Your opinion, please."
+      },
+      "tiles": [
+        "Desde",
+        "mi",
+        "punto",
+        "de",
+        "vista,",
+        "el",
+        "turismo",
+        "es",
+        "necesario.",
+        "cabe",
+        "contra"
+      ],
+      "answer": ["Desde mi punto de vista, el turismo es necesario."],
+      "en": "From my point of view, tourism is necessary.",
+      "instruction": "Say that from your point of view, tourism is necessary. Tap the words in order.",
+      "instructionEs": "Da tu punto de vista. Toca las palabras en orden.",
+      "words": ["z6.desde-mi-punto-de-vista", "z6.el-turismo"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q5.s9.4",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "sofia",
+        "es": "¿Y las ventajas?",
+        "en": "And the advantages?"
+      },
+      "tiles": ["Además,", "el", "turismo", "trae", "trabajo.", "desventaja", "contra"],
+      "answer": ["Además, el turismo trae trabajo."],
+      "en": "What is more, tourism brings work.",
+      "instruction": "Add a point: say that, what is more, tourism brings work. Use además. Tap the words in order.",
+      "instructionEs": "Añade un argumento. Usa además. Toca las palabras en orden.",
+      "words": ["z6.ademas", "z6.el-turismo"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q5.s9.5",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "¿Está seguro?",
+        "en": "Are you sure?"
+      },
+      "text": "No cabe ___ de que es un problema.",
+      "en": "There is no doubt that it is a problem.",
+      "answer": ["duda"],
+      "instruction": "Say there is no doubt that it is a problem.",
+      "instructionEs": "Di que estás seguro.",
+      "words": ["z6.no-cabe-duda"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q5.s9.6",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "valentina",
+        "es": "Hay que proteger el medio ambiente.",
+        "en": "We must protect the environment.",
+        "audioOnly": true
+      },
+      "answer": ["Hay que proteger el medio ambiente."],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z6.el-medio-ambiente"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q5.s9.7",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "mateo",
+        "es": "¿Y el avión?",
+        "en": "And flying?"
+      },
+      "text": "El avión ___ mucho.",
+      "en": "Flying pollutes a lot.",
+      "answer": ["contamina"],
+      "instruction": "Say flying pollutes a lot.",
+      "instructionEs": "Di qué pasa con el avión.",
+      "words": ["z6.contamina"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q5.s9.8",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "mateo",
+        "es": "Los vecinos se van del centro.",
+        "en": "The neighbours are leaving the centre.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Neighbours are leaving the centre",
+          "correct": true
+        },
+        {
+          "en": "Tourists are leaving",
+          "correct": false
+        },
+        {
+          "en": "Neighbours are arriving",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z6.el-vecino"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q5.s9.9",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "El debate ha sido muy interesante.",
+        "en": "The debate has been very interesting.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "The debate was very interesting",
+          "correct": true
+        },
+        {
+          "en": "The debate was boring",
+          "correct": false
+        },
+        {
+          "en": "There was no debate",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z6.el-debate", "z4.interesante"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q5.s9.10",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "Una frase final.",
+        "en": "A final sentence."
+      },
+      "say": {
+        "es": "Es verdad, pero también hay desventajas.",
+        "en": "It is true, but there are also disadvantages."
+      },
+      "answer": ["Es verdad, pero también hay desventajas."],
+      "instruction": "Say it: it is true, but there are also disadvantages.",
+      "instructionEs": "Dilo: es verdad, pero también hay desventajas.",
+      "words": ["z6.la-desventaja"]
+    },
+    {
+      "kind": "summary",
+      "id": "z6.q5.s10",
+      "en": "{newWordCount} new words. You led a debate with guests from three countries. You can argue for and against, and give your point of view."
+    }
+  ]
+}

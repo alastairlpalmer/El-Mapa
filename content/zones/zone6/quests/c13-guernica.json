@@ -1,0 +1,202 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.c13-guernica",
+  "zone": 6,
+  "title": {
+    "es": "Guernica",
+    "en": "Guernica"
+  },
+  "place": "galeria",
+  "minutes": 8,
+  "requires": ["z6.q5-debate"],
+  "newWords": [
+    "z6.el-bombardeo",
+    "z6.en-blanco-y-negro",
+    "z6.el-toro",
+    "z6.el-dolor",
+    "z6.la-protesta"
+  ],
+  "passAccuracy": 0.7,
+  "culture": {
+    "person": "Pablo Picasso",
+    "rights": "describe_only",
+    "sources": [
+      "https://www.museoreinasofia.es/en/collection/artwork/guernica",
+      "https://en.wikipedia.org/wiki/Bombing_of_Guernica"
+    ]
+  },
+  "rewards": [],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z6.c13.s1",
+      "scene": "casa.hall",
+      "en": "A large empty wall in the Galería del Tiempo. Inés speaks quietly."
+    },
+    {
+      "kind": "line",
+      "id": "z6.c13.s2",
+      "speaker": "ines",
+      "es": "En 1937, durante la Guerra Civil, hubo un bombardeo terrible en Guernica.",
+      "en": "In 1937, during the Civil War, there was a terrible bombing in Guernica.",
+      "introduces": ["z6.el-bombardeo"],
+      "words": ["z4.la-guerra"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.c13.s2.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "ines",
+        "es": "Un bombardeo.",
+        "en": "A bombing.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "An attack from the air",
+          "correct": true
+        },
+        {
+          "en": "A party",
+          "correct": false
+        },
+        {
+          "en": "A storm",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z6.el-bombardeo"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.c13.s3",
+      "speaker": "ines",
+      "es": "Picasso pintó Guernica en blanco y negro, ese mismo año.",
+      "en": "Picasso painted Guernica in black and white, that same year.",
+      "introduces": ["z6.en-blanco-y-negro"],
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z6.c13.s4",
+      "speaker": "ines",
+      "es": "Hay un toro, un caballo, una madre con su hijo... y mucho dolor.",
+      "en": "There is a bull, a horse, a mother with her child... and a lot of pain.",
+      "introduces": ["z6.el-toro", "z6.el-dolor"],
+      "words": ["z5.el-caballo", "z1.la-madre"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.c13.s4.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "ines",
+        "es": "Mucho dolor.",
+        "en": "A lot of pain.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "A lot of pain",
+          "correct": true
+        },
+        {
+          "en": "A lot of joy",
+          "correct": false
+        },
+        {
+          "en": "A lot of colour",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z6.el-dolor"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.c13.s5",
+      "speaker": "ines",
+      "es": "Es una protesta contra la guerra.",
+      "en": "It is a protest against war.",
+      "introduces": ["z6.la-protesta"],
+      "words": ["z4.la-guerra"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.c13.s5.1",
+      "type": "fill_gap",
+      "prompt": {
+        "speaker": "ines",
+        "es": "¿De qué colores es?",
+        "en": "What colours is it?"
+      },
+      "text": "Es en blanco y ___.",
+      "en": "It is in black and white.",
+      "answer": ["negro"],
+      "instruction": "Say the painting is in black and white.",
+      "instructionEs": "Di de qué colores es el cuadro.",
+      "words": ["z6.en-blanco-y-negro"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.c13.s5.2",
+      "type": "dialogue_choice",
+      "prompt": {
+        "speaker": "ines",
+        "es": "¿Qué opinas de Guernica?",
+        "en": "What do you think of Guernica?"
+      },
+      "options": [
+        {
+          "es": "Desde mi punto de vista, es una protesta muy fuerte, porque muestra el dolor de la gente.",
+          "en": "From my point of view, it is a very strong protest, because it shows people’s pain.",
+          "correct": true
+        },
+        {
+          "es": "Me parece un cuadro alegre con muchos colores.",
+          "en": "It seems to me a happy painting with many colours. (Not true.)",
+          "correct": false
+        },
+        {
+          "es": "No sé, tío.",
+          "en": "No idea, mate. (No opinion, and too informal.)",
+          "correct": false
+        }
+      ],
+      "instruction": "Give and defend an opinion.",
+      "instructionEs": "Da y defiende una opinión.",
+      "words": ["z6.desde-mi-punto-de-vista", "z6.el-dolor", "z6.la-protesta"]
+    },
+    {
+      "kind": "note",
+      "id": "z6.c13.s5.3",
+      "en": "Guernica, in the Basque Country, was bombed on 26 April 1937 by German and Italian planes that supported Franco. Picasso painted “Guernica” in Paris for the 1937 World’s Fair. Since 1992 it has been in the Museo Reina Sofía in Madrid. The game describes it and does not show it."
+    },
+    {
+      "kind": "task",
+      "id": "z6.c13.s5.4",
+      "type": "match_pairs",
+      "check": true,
+      "matchWith": "en",
+      "pairs": [
+        "z6.el-bombardeo",
+        "z6.en-blanco-y-negro",
+        "z6.el-toro",
+        "z6.el-dolor",
+        "z6.la-protesta"
+      ],
+      "instruction": "Match each word to its meaning.",
+      "instructionEs": "Une cada palabra con su significado.",
+      "words": []
+    },
+    {
+      "kind": "summary",
+      "id": "z6.c13.s6",
+      "en": "{newWordCount} new words. A new card in the gallery: Guernica, and your opinion of it."
+    }
+  ]
+}

@@ -26,6 +26,20 @@ describe('real content in content/', () => {
     expect(other).toEqual([]);
   });
 
+  it('gives every word its own English meaning, so a recall prompt has one answer', () => {
+    const seen = new Map<string, string>();
+    const clashes: string[] = [];
+    for (const zone of content.bundle.zones) {
+      for (const word of zone.words?.data.words ?? []) {
+        const key = word.en.toLowerCase();
+        const other = seen.get(key);
+        if (other !== undefined) clashes.push(`${other} and ${word.id}: "${word.en}"`);
+        else seen.set(key, word.id);
+      }
+    }
+    expect(clashes).toEqual([]);
+  });
+
   it('has the Zone 1 files that Phase 0 needs', () => {
     expect(zone1?.zone).toBeDefined();
     expect(zone1?.words).toBeDefined();

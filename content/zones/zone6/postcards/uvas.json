@@ -1,0 +1,14 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.postcard-uvas",
+  "zone": 6,
+  "title": {
+    "es": "Las doce uvas",
+    "en": "The twelve grapes"
+  },
+  "fact": {
+    "en": "In Spain, at midnight on 31 December, people eat twelve grapes, one for each bell of the clock in the Puerta del Sol in Madrid. The bells are on television and radio across the country. The custom became popular in the early 1900s."
+  },
+  "sources": ["https://en.wikipedia.org/wiki/Twelve_Grapes", "https://www.comunidad.madrid/"],
+  "image": "art/book/postcard-uvas.webp"
+}
