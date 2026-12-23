@@ -92,6 +92,19 @@ export interface PlayerSettings {
   letters?: Record<string, LetterEntry>;
   /** Rosa's lantern, the night game. */
   lantern?: LanternSave;
+  /** Los recados, the messenger game. */
+  messages?: MessagesSave;
+}
+
+export interface MessagesSave {
+  /** All stamps so far. They never go down. */
+  stamps: number;
+  /** Rounds that the player finished. */
+  runs: number;
+  /** Messages that the player said with no help. They can come back "from memory". */
+  clean: string[];
+  /** Stories in the album that the player opened. */
+  storiesRead: number;
 }
 
 export interface LanternSave {

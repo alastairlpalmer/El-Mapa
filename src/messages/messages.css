@@ -1,0 +1,411 @@
+/* Los recados: the messenger game. All values come from tokens.css. */
+.door__modes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  gap: var(--space-2);
+  width: 100%;
+}
+
+.door__modes:empty {
+  display: none;
+}
+
+.button.messages-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  color: var(--color-gold-deep);
+  background: var(--color-gold-bg);
+  border-color: var(--color-gold);
+}
+
+.button.messages-button:hover {
+  background: var(--color-villaluz-sun-pale);
+}
+
+.messages-button .mode-button__new {
+  color: var(--color-gold-bg);
+  background: var(--color-gold-deep);
+}
+
+.messages-purse {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-1) var(--space-2);
+  padding: var(--space-2) var(--space-3);
+  font-weight: var(--weight-bold);
+  color: var(--color-gold-deep);
+  background: var(--color-gold-bg);
+  border-radius: var(--radius-md);
+}
+
+.messages-purse span {
+  font-weight: var(--weight-regular);
+}
+
+.messages-said {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0 0 var(--space-3);
+  padding: 0;
+  list-style: none;
+  font-size: var(--text-es);
+}
+
+.messages-said li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.messages-said .icon {
+  flex: none;
+  color: var(--color-correct-mark);
+}
+
+.messages-said [data-result='shown'] .icon {
+  color: var(--color-text-muted);
+}
+
+/* ---- The round ---- */
+.errand {
+  position: absolute;
+  inset: 0;
+  z-index: var(--z-panel);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  pointer-events: none;
+}
+
+.errand > * {
+  pointer-events: auto;
+}
+
+.errand__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: max(var(--space-3), env(safe-area-inset-top)) var(--space-3) 0;
+  pointer-events: none;
+}
+
+.errand__bar .icon-button {
+  pointer-events: auto;
+}
+
+.errand__bag {
+  display: flex;
+  gap: var(--space-2);
+  margin: 0;
+  padding: var(--space-1) var(--space-2);
+  list-style: none;
+  background: var(--color-leather);
+  border-radius: var(--radius-pill);
+  box-shadow: var(--shadow-md);
+}
+
+.errand__bag li {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: var(--touch-min);
+  height: var(--touch-min);
+  border-radius: var(--radius-pill);
+}
+
+.errand__bag li[data-state='empty'] {
+  border: var(--border-width) dashed var(--color-villaluz-stone);
+}
+
+.errand__bag li[data-state='carried'] {
+  animation: errand-in var(--motion-slow) var(--ease-out) both;
+}
+
+.errand__bag li[data-state='given'] :is(.portrait, .errand__letter) {
+  opacity: 0.35;
+}
+
+.errand__bag li > .icon {
+  position: absolute;
+  color: var(--color-surface-raised);
+  font-size: var(--text-xl);
+}
+
+.errand__bag .portrait,
+.errand__pick .portrait,
+.errand__letter {
+  flex: none;
+  width: var(--touch-min);
+  height: var(--touch-min);
+  box-shadow: none;
+}
+
+.errand__letter {
+  display: grid;
+  place-items: center;
+  font-family: var(--font-title);
+  font-size: var(--text-lg);
+  color: var(--color-gold-deep);
+  background: var(--color-gold-bg);
+  border-radius: var(--radius-pill);
+}
+
+@keyframes errand-in {
+  from {
+    opacity: 0;
+    transform: translateY(var(--space-7));
+  }
+}
+
+.errand__stamps {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--touch-min);
+  margin: 0;
+  padding: 0 var(--space-3);
+  font-weight: var(--weight-bold);
+  color: var(--color-gold-deep);
+  background: var(--color-gold-bg);
+  border-radius: var(--radius-pill);
+  box-shadow: var(--shadow-md);
+}
+
+.errand__who {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+}
+
+.errand__who > .portrait {
+  flex: none;
+}
+
+.errand__body {
+  flex: 1;
+  min-width: 0;
+}
+
+.errand__name {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin: 0;
+  font-size: var(--text-sm);
+  font-weight: var(--weight-bold);
+  letter-spacing: var(--tracking-wide);
+}
+
+.errand__name .muted {
+  font-weight: var(--weight-regular);
+}
+
+.errand__task {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.errand__task p {
+  margin: 0;
+}
+
+.errand__meaning {
+  padding-left: var(--space-3);
+  font-size: var(--text-lg);
+  font-weight: var(--weight-medium);
+  border-left: var(--space-1) solid var(--color-gold);
+}
+
+.errand__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+}
+
+.errand__row--end {
+  justify-content: flex-end;
+}
+
+.errand__input {
+  width: 100%;
+  margin-bottom: var(--space-2);
+}
+
+.errand__sentence [lang='es'] {
+  font-size: var(--text-es);
+  font-weight: var(--weight-bold);
+}
+
+.errand__sentence small {
+  display: block;
+  color: var(--color-text-muted);
+}
+
+.errand__note:not(:empty) {
+  color: var(--color-wrong);
+}
+
+.errand__cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.errand__card {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding-right: var(--space-2);
+  background: var(--color-surface-raised);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-key);
+}
+
+.errand__card:hover:not([data-out]) {
+  background: var(--color-accent-bg);
+  border-color: var(--color-accent);
+}
+
+.errand__card[data-out] .errand__pick {
+  opacity: 0.4;
+}
+
+.errand__pick {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: var(--space-3);
+  min-width: 0;
+  min-height: var(--size-key-large);
+  padding: var(--space-1) var(--space-2);
+  font: inherit;
+  font-weight: var(--weight-medium);
+  text-align: left;
+  color: var(--color-text);
+  background: none;
+  border: 0;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+}
+
+.errand__pick small {
+  display: block;
+  color: var(--color-text-muted);
+}
+
+.errand__result {
+  color: var(--color-correct);
+}
+
+[data-result='shown'] .errand__result {
+  color: var(--color-text);
+}
+
+.errand__plus {
+  display: inline-block;
+  margin-right: var(--space-2);
+  padding: 0 var(--space-3);
+  font-weight: var(--weight-bold);
+  color: var(--color-gold-deep);
+  background: var(--color-gold-bg);
+  border-radius: var(--radius-pill);
+}
+
+.errand__thanks [lang='es'] {
+  font-family: var(--font-hand);
+  font-size: var(--text-hand);
+  color: var(--color-ink);
+}
+
+.errand__thanks small {
+  margin-left: var(--space-2);
+  color: var(--color-text-muted);
+}
+
+/* ---- The album ---- */
+.album {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr));
+  gap: var(--space-3);
+  margin: var(--space-4) 0 0;
+  /* Room for the line around the open stamp. */
+  padding: var(--border-width);
+  list-style: none;
+}
+
+.album li {
+  display: grid;
+}
+
+.album__story h3 {
+  margin: 0 0 var(--space-2);
+  font-family: var(--font-title);
+  font-size: var(--text-xl);
+}
+
+.album__story h3 small {
+  font-family: var(--font-ui);
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+/* The dotted border makes the holes at the edge of a stamp. */
+.stamp {
+  display: grid;
+  gap: var(--space-1);
+  align-content: start;
+  justify-items: center;
+  margin: 0;
+  padding: var(--space-2);
+  font: inherit;
+  font-size: var(--text-sm);
+  text-align: center;
+  color: var(--color-text);
+  background: var(--color-surface-raised);
+  background-clip: padding-box;
+  border: var(--space-1) dotted var(--color-diary);
+  outline: var(--border-width) solid transparent;
+  box-shadow: var(--shadow-md);
+}
+
+button.stamp {
+  cursor: pointer;
+}
+
+.stamp[aria-pressed='true'] {
+  outline-color: var(--color-accent);
+}
+
+.stamp img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background: var(--color-surface-sunken);
+}
+
+.stamp > .icon {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  padding: var(--space-5);
+  color: var(--color-gold-deep);
+  background: var(--color-gold-bg);
+}
+
+.stamp[data-locked] {
+  color: var(--color-text-muted);
+}
+
+.stamp[data-locked] > .icon {
+  color: var(--color-text-muted);
+  background: var(--color-surface-sunken);
+}

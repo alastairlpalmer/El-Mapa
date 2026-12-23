@@ -28,7 +28,12 @@ import {
 } from '@/scenes/motion';
 import { PALETTE } from '@/scenes/palette';
 import { ObjectView } from '@/scenes/phaser/ObjectView';
-import { FX_TEXTURE, GOLD_MARK_TEXTURE, ensureFxTextures } from '@/scenes/phaser/textures';
+import {
+  FX_TEXTURE,
+  GOLD_MARK_TEXTURE,
+  ensureFxTextures,
+  floorTexture,
+} from '@/scenes/phaser/textures';
 import { LAYER_ORDER } from '@/scenes/types';
 import type {
   AmbientDef,
@@ -60,6 +65,10 @@ export interface VillageSceneHost {
 
 export const HOST_REGISTRY_KEY = 'villageHost';
 
+/** The lower share of the painting that goes over into the plain floor. */
+const FLOOR_BLEND = 0.12;
+/** The plain floor covers this many pixels of the edge of the painting. */
+const FLOOR_OVERLAP = 3;
 const DEPTH = { slotStep: 10, objects: 5, scrim: 90, cover: 100 } as const;
 
 interface StoredState {
@@ -196,6 +205,9 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
   private bleedTop: Phaser.GameObjects.Rectangle | null = null;
   private bleedBottom: Phaser.GameObjects.Rectangle | null = null;
   private floorShade: Phaser.GameObjects.Image | null = null;
+  /** The end of the painted floor goes over into its mean colour. */
+  private floorBlend: Phaser.GameObjects.Image | null = null;
+  private floorRest: Phaser.GameObjects.Rectangle | null = null;
   private scrim!: Phaser.GameObjects.Rectangle;
   private scrimHole: Phaser.GameObjects.Image | null = null;
   private scrimMask: Phaser.Filters.Mask | null = null;
@@ -485,9 +497,13 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
     this.bleedTop?.destroy();
     this.bleedBottom?.destroy();
     this.floorShade?.destroy();
+    this.floorBlend?.destroy();
+    this.floorRest?.destroy();
     this.bleedTop = null;
     this.bleedBottom = null;
     this.floorShade = null;
+    this.floorBlend = null;
+    this.floorRest = null;
     for (const group of this.groups) group.layer.destroy();
     this.groups = [];
     this.groupByLayer.clear();
@@ -523,9 +539,16 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
     this.buildGroups(def);
     const sky = this.groupOf('sky').layer;
     this.bleedTop = this.add.rectangle(0, 0, 8, 8, def.bleed.top).setOrigin(0, 0);
-    this.bleedBottom = this.add.rectangle(0, 0, 8, 8, this.floorColour(def)).setOrigin(0, 0);
+    const floor = this.floorColour(def);
+    this.bleedBottom = this.add.rectangle(0, 0, 8, 8, floor).setOrigin(0, 0);
+    sky.add([this.bleedTop, this.bleedBottom]);
+    // On top of the painted floor, so that no row of the sky shows at its edge.
+    this.floorBlend = this.add.image(0, 0, floorTexture(this, floor)).setOrigin(0, 0);
+    this.floorRest = this.add.rectangle(0, 0, 8, 8, floor).setOrigin(0, 0);
     this.floorShade = this.add.image(0, 0, FX_TEXTURE.shade).setOrigin(0, 0);
-    sky.add([this.bleedTop, this.bleedBottom, this.floorShade]);
+    const floorParts = [this.floorBlend, this.floorRest, this.floorShade];
+    for (const part of floorParts) part.setDepth(LAYER_ORDER.indexOf('mid') * 2 + 1.5);
+    this.groupOf('mid').layer.add(floorParts);
 
     for (const sprite of def.scenery) {
       const image = this.add
@@ -755,9 +778,18 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
       this.bleedBottom.setPosition(0, middle).setSize(width, height - middle);
       // Below the painting, the floor goes into shadow.
       const edge = this.transform.offsetY + (FRAME.height + OVERSCAN.y) * this.transform.scale;
-      const rest = height - edge * ratio;
-      this.floorShade?.setVisible(rest > 1);
-      if (rest > 1) this.floorShade?.setPosition(0, edge * ratio).setDisplaySize(width, rest);
+      const start = Math.floor(edge * ratio) - FLOOR_OVERLAP;
+      const rest = height - start;
+      const blend = Math.ceil(FRAME.height * FLOOR_BLEND * unit);
+      const visible = rest > FLOOR_OVERLAP + 1;
+      this.floorBlend?.setVisible(visible);
+      this.floorRest?.setVisible(visible);
+      this.floorShade?.setVisible(visible);
+      if (visible) {
+        this.floorBlend?.setPosition(0, start - blend).setDisplaySize(width, blend);
+        this.floorRest?.setPosition(0, start).setSize(width, rest);
+        this.floorShade?.setPosition(0, start - blend).setDisplaySize(width, rest + blend);
+      }
     }
     for (const sprite of this.scenery) this.placeImage(sprite);
     for (const item of this.ambient) this.placeImage(item);

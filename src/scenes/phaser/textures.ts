@@ -119,3 +119,20 @@ export function ensureFxTextures(scene: Phaser.Scene): void {
     }
   }
 }
+
+/** From clear to one floor colour, from top to bottom. One texture for each colour. */
+export function floorTexture(scene: Phaser.Scene, colour: number): string {
+  const key = `fx-floor-${colour.toString(16)}`;
+  if (scene.textures.exists(key)) return key;
+  const height = 64;
+  const context = scene.textures.createCanvas(key, 4, height)?.context;
+  if (!context) return FX_TEXTURE.shade;
+  const rgb = [16, 8, 0].map((shift) => (colour >> shift) & 0xff).join(', ');
+  const gradient = context.createLinearGradient(0, 0, 0, height);
+  gradient.addColorStop(0, `rgba(${rgb}, 0)`);
+  gradient.addColorStop(1, `rgba(${rgb}, 1)`);
+  context.fillStyle = gradient;
+  context.fillRect(0, 0, 4, height);
+  (scene.textures.get(key) as Phaser.Textures.CanvasTexture).refresh();
+  return key;
+}

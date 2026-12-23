@@ -16,7 +16,8 @@ Free play. The owner asked for it on 23 December 2026. Code: `src/lantern/`. Con
 - Lights never go down. No timer. An error costs nothing.
 - A wrong thing says its own name. After two wrong names the game says the answer, and the word comes back at the end.
 - Each name gives one rating to the word progress. A word that is already strong gets "hard" at most, because the player heard it some minutes before. After a clue it keeps its rating.
-- A place opens with its quest.
+- A place opens with its quest. All zones have places; the lobby shows them by zone, with the picture of the map page.
+- The other things in the dark come from the zone of the place first.
 
 ## Add content
 

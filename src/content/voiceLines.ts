@@ -70,5 +70,12 @@ export function collectVoiceLines(bundle: ContentBundle): VoiceLine[] {
   }
   for (const clue of bundle.lantern?.data.clues ?? []) add('', clue.es, true);
   for (const secret of bundle.lantern?.data.secrets ?? []) add('rosa', secret.rosa.es);
+  const messages = bundle.messages?.data;
+  // The player hears a message first and can read it only as help.
+  for (const message of messages?.messages ?? []) {
+    add(message.from, message.es, true);
+    add(message.to, messages?.thanks.es);
+  }
+  for (const stamp of messages?.stamps ?? []) add('rosa', stamp.rosa.es);
   return [...lines.values()];
 }
