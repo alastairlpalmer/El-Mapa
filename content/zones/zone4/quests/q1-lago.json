@@ -355,58 +355,34 @@
     {
       "kind": "task",
       "id": "z4.q1.s11.3",
-      "type": "listen_choose",
+      "type": "fill_gap",
       "prompt": {
         "speaker": "citlali",
-        "es": "Es hermosa.",
-        "en": "It is beautiful.",
-        "audioOnly": true
+        "es": "¿Te gusta el jardín?",
+        "en": "Do you like the garden?"
       },
-      "options": [
-        {
-          "en": "It is beautiful",
-          "correct": true
-        },
-        {
-          "en": "It is huge",
-          "correct": false
-        },
-        {
-          "en": "It is old",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
-      "words": ["z4.hermoso"]
+      "text": "Sí, el jardín es ___.",
+      "en": "Yes, the garden is beautiful.",
+      "answer": ["hermoso"],
+      "instruction": "Say the garden is beautiful.",
+      "instructionEs": "Di que el jardín es hermoso.",
+      "words": ["z4.hermoso", "z4.el-jardin"]
     },
     {
       "kind": "task",
       "id": "z4.q1.s12.1",
-      "type": "listen_choose",
+      "type": "fill_gap",
       "check": true,
       "prompt": {
         "speaker": "yaotl",
-        "es": "El volcán es enorme.",
-        "en": "The volcano is huge.",
-        "audioOnly": true
+        "es": "¿Cómo es el volcán?",
+        "en": "What is the volcano like?"
       },
-      "options": [
-        {
-          "en": "The volcano is huge",
-          "correct": true
-        },
-        {
-          "en": "The lake is huge",
-          "correct": false
-        },
-        {
-          "en": "The volcano is small",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "text": "El volcán es ___.",
+      "en": "The volcano is huge.",
+      "answer": ["enorme"],
+      "instruction": "Say the volcano is huge.",
+      "instructionEs": "Di que el volcán es enorme.",
       "words": ["z4.el-volcan", "z4.enorme"]
     },
     {
@@ -462,35 +438,56 @@
     {
       "kind": "task",
       "id": "z4.q1.s12.5",
-      "type": "listen_choose",
+      "type": "build_sentence",
       "check": true,
       "prompt": {
         "speaker": "yaotl",
-        "es": "Vamos por el canal, no por la calzada.",
-        "en": "We go by the canal, not by the causeway.",
-        "audioOnly": true
+        "es": "¿Vamos por la calzada?",
+        "en": "Shall we go by the causeway?"
       },
-      "options": [
-        {
-          "en": "By canal",
-          "correct": true
-        },
-        {
-          "en": "By the causeway",
-          "correct": false
-        },
-        {
-          "en": "By the mountain",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
-      "words": ["z4.el-canal", "z4.la-calzada"]
+      "tiles": ["No,", "vamos", "por", "el", "canal.", "la", "montaña."],
+      "answer": ["No, vamos por el canal."],
+      "en": "No, we go by the canal.",
+      "instruction": "Answer: by the canal. Tap the words in order.",
+      "instructionEs": "Responde: por el canal. Toca las palabras en orden.",
+      "words": ["z4.el-canal"]
     },
     {
       "kind": "task",
       "id": "z4.q1.s12.6",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "citlali",
+        "es": "¿Es grande Tenochtitlan?",
+        "en": "Is Tenochtitlan big?"
+      },
+      "text": "Tenochtitlan es más grande ___ Toledo.",
+      "en": "Tenochtitlan is bigger than Toledo.",
+      "answer": ["que"],
+      "instruction": "Compare it with Toledo: it is bigger.",
+      "instructionEs": "Compárala con Toledo: es más grande.",
+      "words": ["z3.mas-que"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q1.s12.7",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "citlali",
+        "es": "La chinampa flota en el agua.",
+        "en": "The chinampa floats on the water.",
+        "audioOnly": true
+      },
+      "answer": ["La chinampa flota en el agua."],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z4.la-chinampa", "z4.flota", "z1.el-agua"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q1.s12.8",
       "type": "match_pairs",
       "check": true,
       "matchWith": "en",
@@ -508,7 +505,7 @@
     },
     {
       "kind": "task",
-      "id": "z4.q1.s12.7",
+      "id": "z4.q1.s12.9",
       "type": "say_repeat",
       "check": true,
       "prompt": {

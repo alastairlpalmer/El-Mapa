@@ -201,30 +201,18 @@
     {
       "kind": "task",
       "id": "z4.q2.s5.1",
-      "type": "listen_choose",
+      "type": "fill_gap",
       "prompt": {
         "speaker": "citlali",
-        "es": "Es muy picante.",
-        "en": "It is very spicy.",
-        "audioOnly": true
+        "es": "¿Cómo es el chile?",
+        "en": "What is the chilli like?"
       },
-      "options": [
-        {
-          "en": "It is very spicy",
-          "correct": true
-        },
-        {
-          "en": "It is very sweet",
-          "correct": false
-        },
-        {
-          "en": "It is very bitter",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
-      "words": ["z4.picante"]
+      "text": "El chile es muy ___.",
+      "en": "The chilli is very spicy.",
+      "answer": ["picante"],
+      "instruction": "Say the chilli is very spicy.",
+      "instructionEs": "Di que el chile es muy picante.",
+      "words": ["z4.picante", "z4.el-chile"]
     },
     {
       "kind": "narration",
@@ -379,30 +367,18 @@
     {
       "kind": "task",
       "id": "z4.q2.s11.1",
-      "type": "listen_choose",
+      "type": "build_sentence",
       "check": true,
       "prompt": {
         "speaker": "citlali",
-        "es": "Tortillas de maíz.",
-        "en": "Maize tortillas.",
-        "audioOnly": true
+        "es": "¿Qué comes?",
+        "en": "What are you eating?"
       },
-      "options": [
-        {
-          "en": "Maize tortillas",
-          "correct": true
-        },
-        {
-          "en": "Wheat bread",
-          "correct": false
-        },
-        {
-          "en": "Rice and beans",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "tiles": ["Como", "tortillas", "de", "maíz.", "cacao.", "con"],
+      "answer": ["Como tortillas de maíz."],
+      "en": "I am eating maize tortillas.",
+      "instruction": "Say what you are eating. Tap the words in order.",
+      "instructionEs": "Di qué comes. Toca las palabras en orden.",
       "words": ["z4.la-tortilla", "z4.el-maiz"]
     },
     {
@@ -458,7 +434,7 @@
     {
       "kind": "task",
       "id": "z4.q2.s11.5",
-      "type": "listen_choose",
+      "type": "listen_type",
       "check": true,
       "prompt": {
         "speaker": "citlali",
@@ -466,56 +442,50 @@
         "en": "A turkey, a squash and peanuts.",
         "audioOnly": true
       },
-      "options": [
-        {
-          "en": "Turkey, squash, peanuts",
-          "correct": true
-        },
-        {
-          "en": "Maize, chilli, cacao",
-          "correct": false
-        },
-        {
-          "en": "Avocado, tomato, seeds",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "answer": ["Un pavo, una calabaza y cacahuetes."],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
       "words": ["z4.el-pavo", "z4.la-calabaza", "z4.el-cacahuete"]
     },
     {
       "kind": "task",
       "id": "z4.q2.s11.6",
-      "type": "listen_choose",
+      "type": "fill_gap",
       "check": true,
       "prompt": {
         "speaker": "citlali",
-        "es": "La fruta es dulce.",
-        "en": "The fruit is sweet.",
-        "audioOnly": true
+        "es": "¿Es amarga la fruta?",
+        "en": "Is the fruit bitter?"
       },
-      "options": [
-        {
-          "en": "Sweet",
-          "correct": true
-        },
-        {
-          "en": "Bitter",
-          "correct": false
-        },
-        {
-          "en": "Spicy",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
-      "words": ["z4.dulce"]
+      "text": "No, la fruta es ___.",
+      "en": "No, the fruit is sweet.",
+      "answer": ["dulce"],
+      "instruction": "Say no: the fruit is sweet.",
+      "instructionEs": "Di que no: la fruta es dulce.",
+      "words": ["z4.dulce", "z1.la-fruta"]
     },
     {
       "kind": "task",
       "id": "z4.q2.s11.7",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "citlali",
+        "es": "¿Te gusta el chocolate?",
+        "en": "Do you like the chocolate?"
+      },
+      "say": {
+        "es": "Es delicioso.",
+        "en": "It is delicious."
+      },
+      "answer": ["Es delicioso."],
+      "instruction": "Say it: it is delicious.",
+      "instructionEs": "Dilo: es delicioso.",
+      "words": ["z4.delicioso"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q2.s11.8",
       "type": "say_repeat",
       "check": true,
       "prompt": {

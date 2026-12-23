@@ -322,30 +322,18 @@
     {
       "kind": "task",
       "id": "z4.q3.s8.1",
-      "type": "listen_choose",
+      "type": "fill_gap",
       "check": true,
       "prompt": {
         "speaker": "citlali",
-        "es": "Me parece que es importante.",
-        "en": "It seems important to me.",
-        "audioOnly": true
+        "es": "¿Qué te parece la noticia?",
+        "en": "What do you think of the news?"
       },
-      "options": [
-        {
-          "en": "It seems important to her",
-          "correct": true
-        },
-        {
-          "en": "It seems dangerous to her",
-          "correct": false
-        },
-        {
-          "en": "It seems sweet to her",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "text": "Me parece que es ___.",
+      "en": "It seems important to me.",
+      "answer": ["importante"],
+      "instruction": "Say it seems important to you.",
+      "instructionEs": "Di que te parece importante.",
       "words": ["z4.me-parece-que", "z4.importante"]
     },
     {
@@ -401,64 +389,56 @@
     {
       "kind": "task",
       "id": "z4.q3.s8.5",
-      "type": "listen_choose",
+      "type": "build_sentence",
       "check": true,
       "prompt": {
-        "speaker": "citlali",
-        "es": "Sin embargo, tienes razón.",
-        "en": "However, you are right.",
-        "audioOnly": true
+        "speaker": "yaotl",
+        "es": "Hay que tener cuidado.",
+        "en": "We have to be careful."
       },
-      "options": [
-        {
-          "en": "However, you are right",
-          "correct": true
-        },
-        {
-          "en": "Because you are tall",
-          "correct": false
-        },
-        {
-          "en": "I do not agree",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "tiles": ["Sin", "embargo,", "tienes", "razón.", "porque", "miedo."],
+      "answer": ["Sin embargo, tienes razón."],
+      "en": "However, you are right.",
+      "instruction": "Say he is right. Tap the words in order.",
+      "instructionEs": "Di que tiene razón. Toca las palabras en orden.",
       "words": ["z4.sin-embargo", "z4.tienes-razon"]
     },
     {
       "kind": "task",
       "id": "z4.q3.s8.6",
-      "type": "listen_choose",
+      "type": "fill_gap",
       "check": true,
       "prompt": {
         "speaker": "yaotl",
-        "es": "Los extranjeros tienen barcos.",
-        "en": "The strangers have ships.",
-        "audioOnly": true
+        "es": "¿Estás de acuerdo?",
+        "en": "Do you agree?"
       },
-      "options": [
-        {
-          "en": "The strangers have ships",
-          "correct": true
-        },
-        {
-          "en": "The strangers have canoes",
-          "correct": false
-        },
-        {
-          "en": "The strangers have cacao",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
-      "words": ["z4.el-extranjero", "z4.el-barco"]
+      "text": "Sí, estoy de ___.",
+      "en": "Yes, I agree.",
+      "answer": ["acuerdo"],
+      "instruction": "Say yes, you agree.",
+      "instructionEs": "Di que sí, que estás de acuerdo.",
+      "words": ["z4.estoy-de-acuerdo"]
     },
     {
       "kind": "task",
       "id": "z4.q3.s8.7",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "yaotl",
+        "es": "Los extranjeros tienen barcos enormes.",
+        "en": "The strangers have huge ships.",
+        "audioOnly": true
+      },
+      "answer": ["Los extranjeros tienen barcos enormes."],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z4.el-extranjero", "z4.el-barco", "z4.enorme"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q3.s8.8",
       "type": "say_repeat",
       "check": true,
       "prompt": {

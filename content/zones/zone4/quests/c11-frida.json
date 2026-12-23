@@ -104,30 +104,18 @@
     {
       "kind": "task",
       "id": "z4.c11.s3.2",
-      "type": "listen_choose",
+      "type": "fill_gap",
       "prompt": {
         "speaker": "ines",
-        "es": "Las trenzas.",
-        "en": "The braids.",
-        "audioOnly": true
+        "es": "¿Qué lleva en el pelo?",
+        "en": "What does she have in her hair?"
       },
-      "options": [
-        {
-          "en": "Braids",
-          "correct": true
-        },
-        {
-          "en": "Eyebrows",
-          "correct": false
-        },
-        {
-          "en": "Hats",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
-      "words": ["z4.la-trenza"]
+      "text": "Lleva ___ con flores.",
+      "en": "She has braids with flowers.",
+      "answer": ["trenzas"],
+      "instruction": "Name what she has in her hair.",
+      "instructionEs": "Nombra lo que lleva en el pelo.",
+      "words": ["z4.la-trenza", "z3.lleva"]
     },
     {
       "kind": "line",

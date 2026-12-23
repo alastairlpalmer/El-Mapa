@@ -43,34 +43,6 @@
       "words": ["z3.pintaba", "z2.la-cara"]
     },
     {
-      "kind": "task",
-      "id": "z4.c9.s2.1",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "ines",
-        "es": "Un sentimiento.",
-        "en": "A feeling.",
-        "audioOnly": true
-      },
-      "options": [
-        {
-          "en": "A feeling",
-          "correct": true
-        },
-        {
-          "en": "A colour",
-          "correct": false
-        },
-        {
-          "en": "A shape",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
-      "words": ["z4.el-sentimiento"]
-    },
-    {
       "kind": "line",
       "id": "z4.c9.s3",
       "speaker": "ines",
@@ -147,30 +119,18 @@
     {
       "kind": "task",
       "id": "z4.c9.s4.1",
-      "type": "listen_choose",
+      "type": "fill_gap",
       "prompt": {
         "speaker": "ines",
-        "es": "Veo tristeza.",
-        "en": "I see sadness.",
-        "audioOnly": true
+        "es": "¿Qué ves en esta cara triste?",
+        "en": "What do you see in this sad face?"
       },
-      "options": [
-        {
-          "en": "Sadness",
-          "correct": true
-        },
-        {
-          "en": "Joy",
-          "correct": false
-        },
-        {
-          "en": "Fear",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
-      "words": ["z4.la-tristeza"]
+      "text": "Veo ___.",
+      "en": "I see sadness.",
+      "answer": ["tristeza"],
+      "instruction": "Name the feeling in this sad face.",
+      "instructionEs": "Nombra el sentimiento de esta cara triste.",
+      "words": ["z4.la-tristeza", "z2.triste"]
     },
     {
       "kind": "task",

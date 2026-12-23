@@ -377,30 +377,18 @@
     {
       "kind": "task",
       "id": "z4.q6.s11.1",
-      "type": "listen_choose",
+      "type": "fill_gap",
       "check": true,
       "prompt": {
-        "speaker": "citlali",
-        "es": "Según mi memoria, teníamos miedo.",
-        "en": "According to my memory, we were afraid.",
-        "audioOnly": true
+        "speaker": "diego",
+        "es": "¿Estaba contenta la gente?",
+        "en": "Were the people happy?"
       },
-      "options": [
-        {
-          "en": "According to Citlali, people were afraid",
-          "correct": true
-        },
-        {
-          "en": "According to Cortés, people were happy",
-          "correct": false
-        },
-        {
-          "en": "Citlali was not there",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "text": "___ mi memoria, teníamos miedo.",
+      "en": "According to my memory, we were afraid.",
+      "answer": ["Según", "Segun"],
+      "instruction": "Answer for Citlali: in her memory, they were afraid.",
+      "instructionEs": "Responde por Citlali: en su memoria, tenían miedo.",
       "words": ["z4.segun", "z4.la-memoria"]
     },
     {
@@ -456,31 +444,19 @@
     {
       "kind": "task",
       "id": "z4.q6.s11.5",
-      "type": "listen_choose",
+      "type": "build_sentence",
       "check": true,
       "prompt": {
         "speaker": "diego",
-        "es": "Cortés escribió una carta.",
-        "en": "Cortés wrote a letter.",
-        "audioOnly": true
+        "es": "¿Qué hizo Cortés?",
+        "en": "What did Cortés do?"
       },
-      "options": [
-        {
-          "en": "Cortés wrote a letter",
-          "correct": true
-        },
-        {
-          "en": "Cortés painted a codex",
-          "correct": false
-        },
-        {
-          "en": "Cortés read a quipu",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
-      "words": ["z4.escribio"]
+      "tiles": ["Cortés", "escribió", "una", "carta", "al", "rey.", "pintó", "códice."],
+      "answer": ["Cortés escribió una carta al rey."],
+      "en": "Cortés wrote a letter to the king.",
+      "instruction": "Say what Cortés did. Tap the words in order.",
+      "instructionEs": "Di qué hizo Cortés. Toca las palabras en orden.",
+      "words": ["z4.escribio", "z1.la-carta", "z3.el-rey"]
     },
     {
       "kind": "task",
@@ -514,35 +490,39 @@
     {
       "kind": "task",
       "id": "z4.q6.s11.7",
-      "type": "listen_choose",
+      "type": "fill_gap",
       "check": true,
       "prompt": {
         "speaker": "diego",
-        "es": "Es un códice, no una carta.",
-        "en": "It is a codex, not a letter.",
-        "audioOnly": true
+        "es": "¿Es una carta?",
+        "en": "Is it a letter?"
       },
-      "options": [
-        {
-          "en": "A codex",
-          "correct": true
-        },
-        {
-          "en": "A letter",
-          "correct": false
-        },
-        {
-          "en": "A quipu",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "text": "No, es un ___.",
+      "en": "No, it is a codex.",
+      "answer": ["códice", "codice"],
+      "instruction": "Say no, and say what it really is.",
+      "instructionEs": "Di que no, y di qué es.",
       "words": ["z4.el-codice"]
     },
     {
       "kind": "task",
       "id": "z4.q6.s11.8",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "diego",
+        "es": "Según el cronista, fue un buen encuentro.",
+        "en": "According to the chronicler, it was a good meeting.",
+        "audioOnly": true
+      },
+      "answer": ["Según el cronista, fue un buen encuentro."],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z4.segun", "z4.el-cronista", "z4.el-encuentro"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q6.s11.9",
       "type": "say_repeat",
       "check": true,
       "prompt": {

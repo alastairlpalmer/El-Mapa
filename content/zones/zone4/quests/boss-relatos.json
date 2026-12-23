@@ -246,30 +246,37 @@
     {
       "kind": "task",
       "id": "z4.boss.s5.1",
-      "type": "listen_choose",
+      "type": "fill_gap",
+      "check": true,
       "prompt": {
         "speaker": "diego",
-        "es": "El público.",
-        "en": "The audience.",
-        "audioOnly": true
+        "es": "Es tu turno.",
+        "en": "It is your turn."
       },
-      "options": [
-        {
-          "en": "The audience",
-          "correct": true
-        },
-        {
-          "en": "The witness",
-          "correct": false
-        },
-        {
-          "en": "The king",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
-      "words": ["z4.el-publico"]
+      "text": "Quiero que ___ con el público.",
+      "en": "I want you to speak to the audience.",
+      "answer": ["hables"],
+      "instruction": "Diego asks you to speak. Complete his sentence.",
+      "instructionEs": "Diego te pide hablar. Completa su frase.",
+      "words": ["z4.hables", "z4.el-publico"],
+      "hint": "hablar → hables"
+    },
+    {
+      "kind": "task",
+      "id": "z4.boss.s5.2",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "diego",
+        "es": "¿Qué dice el códice?",
+        "en": "What does the codex say?"
+      },
+      "tiles": ["Según", "el", "códice,", "la", "gente", "tenía", "miedo.", "carta,"],
+      "answer": ["Según el códice, la gente tenía miedo."],
+      "en": "According to the codex, the people were afraid.",
+      "instruction": "Give the Mexica account. Tap the words in order.",
+      "instructionEs": "Da el relato mexica. Toca las palabras en orden.",
+      "words": ["z4.segun", "z4.el-codice"]
     },
     {
       "kind": "line",

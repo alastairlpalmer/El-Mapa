@@ -151,36 +151,8 @@
       "words": ["z4.la-terraza"]
     },
     {
-      "kind": "task",
-      "id": "z4.q5.s3.2",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "sayri",
-        "es": "El valle.",
-        "en": "The valley.",
-        "audioOnly": true
-      },
-      "options": [
-        {
-          "en": "A valley",
-          "correct": true
-        },
-        {
-          "en": "A volcano",
-          "correct": false
-        },
-        {
-          "en": "An island",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
-      "words": ["z4.el-valle"]
-    },
-    {
       "kind": "note",
-      "id": "z4.q5.s3.3",
+      "id": "z4.q5.s3.2",
       "en": "The Inca built terraces on the mountains to grow food: maize, potatoes and quinoa. Their roads, the Qhapaq Ñan, crossed the Andes for thousands of kilometres."
     },
     {
@@ -317,34 +289,6 @@
       "type": "listen_choose",
       "prompt": {
         "speaker": "sayri",
-        "es": "Subir y bajar.",
-        "en": "To go up and to go down.",
-        "audioOnly": true
-      },
-      "options": [
-        {
-          "en": "Go up and go down",
-          "correct": true
-        },
-        {
-          "en": "Run and walk",
-          "correct": false
-        },
-        {
-          "en": "Come and go",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
-      "words": ["z4.subir", "z4.bajar"]
-    },
-    {
-      "kind": "task",
-      "id": "z4.q5.s10.2",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "sayri",
         "es": "La nieve.",
         "en": "The snow.",
         "audioOnly": true
@@ -478,30 +422,18 @@
     {
       "kind": "task",
       "id": "z4.q5.s13.1",
-      "type": "listen_choose",
+      "type": "build_sentence",
       "check": true,
       "prompt": {
         "speaker": "sayri",
-        "es": "El cóndor vuela sobre el valle.",
-        "en": "The condor flies over the valley.",
-        "audioOnly": true
+        "es": "¿Qué ves?",
+        "en": "What do you see?"
       },
-      "options": [
-        {
-          "en": "A condor over the valley",
-          "correct": true
-        },
-        {
-          "en": "A llama in the valley",
-          "correct": false
-        },
-        {
-          "en": "A puma in the valley",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "tiles": ["El", "cóndor", "vuela", "sobre", "el", "valle.", "lago."],
+      "answer": ["El cóndor vuela sobre el valle."],
+      "en": "The condor flies over the valley.",
+      "instruction": "Say what you see. Tap the words in order.",
+      "instructionEs": "Di qué ves. Toca las palabras en orden.",
       "words": ["z4.el-condor", "z4.el-valle"]
     },
     {
@@ -557,64 +489,74 @@
     {
       "kind": "task",
       "id": "z4.q5.s13.5",
-      "type": "listen_choose",
+      "type": "fill_gap",
       "check": true,
       "prompt": {
         "speaker": "sayri",
-        "es": "El puma vive en la montaña.",
-        "en": "The puma lives on the mountain.",
-        "audioOnly": true
+        "es": "¿Dónde vive el puma?",
+        "en": "Where does the puma live?"
       },
-      "options": [
-        {
-          "en": "A puma",
-          "correct": true
-        },
-        {
-          "en": "A llama",
-          "correct": false
-        },
-        {
-          "en": "A condor",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
-      "words": ["z4.el-puma"]
+      "text": "El puma vive en la ___.",
+      "en": "The puma lives on the mountain.",
+      "answer": ["montaña"],
+      "instruction": "Say the puma lives on the mountain.",
+      "instructionEs": "Di que el puma vive en la montaña.",
+      "words": ["z4.el-puma", "z2.la-montana"]
     },
     {
       "kind": "task",
       "id": "z4.q5.s13.6",
-      "type": "listen_choose",
+      "type": "fill_gap",
       "check": true,
       "prompt": {
         "speaker": "sayri",
-        "es": "Hay que subir y bajar mucho.",
-        "en": "You have to go up and down a lot.",
-        "audioOnly": true
+        "es": "El camino es difícil.",
+        "en": "The road is hard."
       },
-      "options": [
-        {
-          "en": "Up and down a lot",
-          "correct": true
-        },
-        {
-          "en": "Run on flat roads",
-          "correct": false
-        },
-        {
-          "en": "Swim in the lake",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "text": "Hay que subir y ___.",
+      "en": "You have to go up and go down.",
+      "answer": ["bajar"],
+      "instruction": "Say what you must do on the road: go up, then go down.",
+      "instructionEs": "Di qué hay que hacer en el camino.",
       "words": ["z4.subir", "z4.bajar"]
     },
     {
       "kind": "task",
       "id": "z4.q5.s13.7",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "kusi",
+        "es": "El invierno es largo.",
+        "en": "The winter is long."
+      },
+      "text": "Espero que ___ bastante quinoa.",
+      "en": "I hope we will have enough quinoa.",
+      "answer": ["tengamos"],
+      "instruction": "Say you hope we will have enough quinoa.",
+      "instructionEs": "Di que esperas bastante quinoa para todos.",
+      "words": ["z4.tengamos", "z4.la-quinoa"],
+      "hint": "tener → tengamos"
+    },
+    {
+      "kind": "task",
+      "id": "z4.q5.s13.8",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "sayri",
+        "es": "La llama sube por el camino.",
+        "en": "The llama goes up the road.",
+        "audioOnly": true
+      },
+      "answer": ["La llama sube por el camino."],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z4.la-llama", "z2.el-camino"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q5.s13.9",
       "type": "say_repeat",
       "check": true,
       "prompt": {
