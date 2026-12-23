@@ -158,6 +158,11 @@
           "es": "Sí, vas a caminar.",
           "en": "Yes, you are going to walk.",
           "correct": false
+        },
+        {
+          "es": "No, no voy a caminar.",
+          "en": "No, I am not going to walk.",
+          "correct": false
         }
       ],
       "words": ["z2.voy-a", "z2.caminar", "z2.manana", "z2.vas-a"],
@@ -333,6 +338,11 @@
         {
           "es": "Vas a comer chocolate.",
           "en": "You are going to eat chocolate.",
+          "correct": false
+        },
+        {
+          "es": "Voy a caminar.",
+          "en": "I am going to walk.",
           "correct": false
         }
       ],

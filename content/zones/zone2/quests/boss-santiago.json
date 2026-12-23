@@ -96,6 +96,11 @@
           "es": "Sí, estoy {g:cansado|cansada}.",
           "en": "Yes, I am tired.",
           "correct": false
+        },
+        {
+          "es": "No, me duele el pie.",
+          "en": "No, my foot hurts.",
+          "correct": false
         }
       ],
       "words": ["z2.contento"],
@@ -163,6 +168,11 @@
           "es": "La primera etapa va a ser en Santiago.",
           "en": "The first stage is going to be in Santiago.",
           "correct": false
+        },
+        {
+          "es": "La primera etapa fue en León.",
+          "en": "The first stage was in León.",
+          "correct": false
         }
       ],
       "words": ["z2.la-etapa", "z2.fue", "z2.la-montana"]
@@ -204,6 +214,11 @@
         {
           "es": "Mañana va a hacer frío.",
           "en": "Tomorrow it is going to be cold.",
+          "correct": false
+        },
+        {
+          "es": "Hace frío y está nublado.",
+          "en": "It is cold and cloudy.",
           "correct": false
         }
       ],

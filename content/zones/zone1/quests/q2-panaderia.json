@@ -31,14 +31,6 @@
     "z1.diez",
     "z1.once",
     "z1.doce",
-    "z1.trece",
-    "z1.catorce",
-    "z1.quince",
-    "z1.dieciseis",
-    "z1.diecisiete",
-    "z1.dieciocho",
-    "z1.diecinueve",
-    "z1.veinte",
     "z1.hasta-manana"
   ],
   "steps": [
@@ -64,6 +56,10 @@
         },
         {
           "en": "At the post office",
+          "correct": false
+        },
+        {
+          "en": "At the clock tower",
           "correct": false
         }
       ],
@@ -254,112 +250,11 @@
     },
     {
       "kind": "task",
-      "id": "z1.q2.s5.4",
-      "type": "listen_choose",
-      "introduces": ["z1.trece", "z1.catorce", "z1.quince"],
-      "prompt": {
-        "speaker": "lucia",
-        "es": "Quince.",
-        "en": "Fifteen.",
-        "audioOnly": true
-      },
-      "instruction": "Lucía says a number. Tap it.",
-      "options": [
-        {
-          "en": "15",
-          "correct": true
-        },
-        {
-          "en": "5",
-          "correct": false
-        },
-        {
-          "en": "13",
-          "correct": false
-        }
-      ],
-      "words": ["z1.quince"]
-    },
-    {
-      "kind": "task",
-      "id": "z1.q2.s5.5",
-      "type": "listen_choose",
-      "introduces": ["z1.dieciseis", "z1.diecisiete", "z1.dieciocho"],
-      "prompt": {
-        "speaker": "lucia",
-        "es": "Diecisiete.",
-        "en": "Seventeen.",
-        "audioOnly": true
-      },
-      "instruction": "Lucía says a number. Tap it.",
-      "options": [
-        {
-          "en": "17",
-          "correct": true
-        },
-        {
-          "en": "7",
-          "correct": false
-        },
-        {
-          "en": "16",
-          "correct": false
-        }
-      ],
-      "words": ["z1.diecisiete"]
-    },
-    {
-      "kind": "task",
-      "id": "z1.q2.s5.6",
-      "type": "listen_choose",
-      "introduces": ["z1.diecinueve", "z1.veinte"],
-      "prompt": {
-        "speaker": "lucia",
-        "es": "Veinte.",
-        "en": "Twenty.",
-        "audioOnly": true
-      },
-      "instruction": "Lucía says a number. Tap it.",
-      "options": [
-        {
-          "en": "20",
-          "correct": true
-        },
-        {
-          "en": "12",
-          "correct": false
-        },
-        {
-          "en": "19",
-          "correct": false
-        }
-      ],
-      "words": ["z1.veinte"]
-    },
-    {
-      "kind": "task",
       "id": "z1.q2.s5.7",
       "type": "match_pairs",
       "instruction": "Match each number to its meaning.",
       "matchWith": "en",
       "pairs": ["z1.cinco", "z1.seis", "z1.siete", "z1.nueve", "z1.diez", "z1.once"],
-      "words": []
-    },
-    {
-      "kind": "task",
-      "id": "z1.q2.s5.8",
-      "type": "match_pairs",
-      "check": true,
-      "instruction": "Match each number to its meaning.",
-      "matchWith": "en",
-      "pairs": [
-        "z1.trece",
-        "z1.catorce",
-        "z1.quince",
-        "z1.dieciseis",
-        "z1.dieciocho",
-        "z1.diecinueve"
-      ],
       "words": []
     },
     {
@@ -382,6 +277,11 @@
         {
           "es": "¡Buenos días!",
           "en": "Good morning!",
+          "correct": false
+        },
+        {
+          "es": "¡Hola!",
+          "en": "Hello!",
           "correct": false
         }
       ],

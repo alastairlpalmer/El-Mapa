@@ -170,6 +170,11 @@
           "es": "Fue un pintor.",
           "en": "He was a painter.",
           "correct": false
+        },
+        {
+          "es": "Fue un peregrino.",
+          "en": "He was a pilgrim.",
+          "correct": false
         }
       ],
       "words": ["z2.el-arquitecto", "z2.fue"]

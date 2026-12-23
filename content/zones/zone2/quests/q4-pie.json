@@ -157,6 +157,11 @@
           "es": "Le duele la cabeza.",
           "en": "His head hurts.",
           "correct": false
+        },
+        {
+          "es": "Me duele el pie.",
+          "en": "My foot hurts.",
+          "correct": false
         }
       ],
       "words": ["z2.el-pie", "z2.me-duele"],
@@ -402,6 +407,11 @@
         {
           "es": "¡Cruza, Txuri!",
           "en": "Cross, Txuri!",
+          "correct": false
+        },
+        {
+          "es": "¡Sigue, Txuri!",
+          "en": "Go on, Txuri!",
           "correct": false
         }
       ],
