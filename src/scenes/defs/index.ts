@@ -1,11 +1,15 @@
 import { casaHall } from '@/scenes/defs/casaHall';
 import { casaOutside } from '@/scenes/defs/casaOutside';
+import { panaderia } from '@/scenes/defs/panaderia';
+import { plaza } from '@/scenes/defs/plaza';
 import type { SceneDef, SceneId, TextureDef } from '@/scenes/types';
 
 /** All scenes, by the scene id that the content uses. Add a new scene here. */
 export const SCENE_DEFS: Readonly<Record<SceneId, SceneDef>> = {
   [casaOutside.id]: casaOutside,
   [casaHall.id]: casaHall,
+  [plaza.id]: plaza,
+  [panaderia.id]: panaderia,
 };
 
 /** The scene that shows before the app asks for one (the front door). */

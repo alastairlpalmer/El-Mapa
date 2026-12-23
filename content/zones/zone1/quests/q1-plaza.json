@@ -1,0 +1,309 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.q1-plaza",
+  "zone": 1,
+  "title": {
+    "es": "En la plaza",
+    "en": "In the plaza"
+  },
+  "place": "plaza",
+  "minutes": 10,
+  "requires": ["z1.p-llegada"],
+  "newWords": [
+    "z1.buenos-dias",
+    "z1.buenas-noches",
+    "z1.me-llamo",
+    "z1.como-te-llamas",
+    "z1.mucho-gusto",
+    "z1.encantado",
+    "z1.de-donde-eres",
+    "z1.soy-de",
+    "z1.inglaterra",
+    "z1.londres",
+    "z1.espana",
+    "z1.bienvenido",
+    "z1.que-tal",
+    "z1.bien",
+    "z1.y-usted",
+    "z1.muy-bien",
+    "z1.hasta-luego"
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z1.q1.s0",
+      "scene": "plaza.main",
+      "en": "You walk to the plaza. The sun is high. An old man sits on a bench by the fountain."
+    },
+    {
+      "kind": "task",
+      "id": "z1.q1.s1",
+      "type": "dialogue_choice",
+      "introduces": ["z1.buenos-dias", "z1.buenas-noches"],
+      "prompt": {
+        "speaker": "tomas",
+        "es": "Buenos días.",
+        "en": "Good morning."
+      },
+      "instruction": "Answer Don Tomás.",
+      "options": [
+        {
+          "es": "Buenos días.",
+          "en": "Good morning.",
+          "correct": true
+        },
+        {
+          "es": "Buenas noches.",
+          "en": "Good night.",
+          "correct": false
+        }
+      ],
+      "words": ["z1.buenos-dias", "z1.buenas-noches"],
+      "hint": "Look at the sky. The sun is up: it is morning."
+    },
+    {
+      "kind": "task",
+      "id": "z1.q1.s2",
+      "type": "fill_gap",
+      "introduces": ["z1.me-llamo", "z1.como-te-llamas"],
+      "prompt": {
+        "speaker": "tomas",
+        "es": "Me llamo Tomás. ¿Cómo te llamas?",
+        "en": "My name is Tomás. What is your name?"
+      },
+      "instruction": "Tell him your name.",
+      "text": "Me llamo ___.",
+      "en": "My name is ___.",
+      "answer": ["{playerName}"],
+      "words": ["z1.me-llamo", "z1.como-te-llamas"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q1.s3.1",
+      "type": "dialogue_choice",
+      "introduces": ["z1.mucho-gusto", "z1.encantado"],
+      "prompt": {
+        "speaker": "tomas",
+        "es": "Mucho gusto.",
+        "en": "Nice to meet you."
+      },
+      "instruction": "Answer Don Tomás.",
+      "options": [
+        {
+          "es": "{g:Encantado|Encantada}.",
+          "en": "Pleased to meet you.",
+          "correct": true
+        },
+        {
+          "es": "Buenas noches.",
+          "en": "Good night.",
+          "correct": false
+        }
+      ],
+      "words": ["z1.mucho-gusto", "z1.encantado"],
+      "hint": "He is happy to meet you. Say the same."
+    },
+    {
+      "kind": "task",
+      "id": "z1.q1.s3.2",
+      "type": "dialogue_choice",
+      "introduces": ["z1.de-donde-eres", "z1.soy-de", "z1.inglaterra"],
+      "prompt": {
+        "speaker": "tomas",
+        "es": "¿De dónde eres?",
+        "en": "Where are you from?"
+      },
+      "instruction": "Answer Don Tomás.",
+      "options": [
+        {
+          "es": "Soy de Inglaterra.",
+          "en": "I am from England.",
+          "correct": true
+        },
+        {
+          "es": "Soy de Londres, en España.",
+          "en": "I am from London, in Spain.",
+          "correct": false
+        }
+      ],
+      "words": ["z1.de-donde-eres", "z1.soy-de", "z1.inglaterra"],
+      "hint": "London is not in Spain."
+    },
+    {
+      "kind": "task",
+      "id": "z1.q1.s4",
+      "type": "dialogue_choice",
+      "introduces": ["z1.londres"],
+      "prompt": {
+        "speaker": "tomas",
+        "es": "¡Inglaterra! ¿De Londres?",
+        "en": "England! From London?"
+      },
+      "instruction": "Answer Don Tomás.",
+      "options": [
+        {
+          "es": "Sí, de Londres.",
+          "en": "Yes, from London.",
+          "correct": true
+        },
+        {
+          "es": "No, de España.",
+          "en": "No, from Spain.",
+          "correct": false
+        }
+      ],
+      "words": ["z1.si", "z1.no", "z1.londres"],
+      "hint": "You said you are from England. London is in England."
+    },
+    {
+      "kind": "line",
+      "id": "z1.q1.s5.1",
+      "speaker": "tomas",
+      "es": "Yo soy de España. ¡{g:Bienvenido|Bienvenida} a Villaluz!",
+      "en": "I am from Spain. Welcome to Villaluz!",
+      "introduces": ["z1.espana", "z1.bienvenido"],
+      "words": ["z1.soy-de"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q1.s5.2",
+      "type": "build_sentence",
+      "introduces": ["z1.que-tal", "z1.bien", "z1.y-usted"],
+      "prompt": {
+        "speaker": "tomas",
+        "es": "¿Qué tal?",
+        "en": "How are you?"
+      },
+      "instruction": "Answer him. Tap the words in order.",
+      "tiles": ["Bien,", "gracias.", "¿Y", "usted?", "tú?"],
+      "answer": ["Bien, gracias. ¿Y usted?"],
+      "en": "Fine, thanks. And you?",
+      "words": ["z1.bien", "z1.gracias", "z1.y-usted", "z1.que-tal"],
+      "hint": "Don Tomás is older than you. Use the polite “you”."
+    },
+    {
+      "kind": "note",
+      "id": "z1.q1.s6",
+      "en": "“Usted” is the polite “you”. Use it with older people and strangers. Use “tú” with friends and children.",
+      "toolCard": "tu-usted"
+    },
+    {
+      "kind": "line",
+      "id": "z1.q1.s7.1",
+      "speaker": "tomas",
+      "es": "Muy bien. Soy amigo de Rosa.",
+      "en": "Very well. I am Rosa’s friend.",
+      "introduces": ["z1.muy-bien"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q1.s7.2",
+      "type": "say_repeat",
+      "introduces": ["z1.hasta-luego"],
+      "prompt": {
+        "speaker": "tomas",
+        "es": "Hasta luego.",
+        "en": "See you later."
+      },
+      "instruction": "Say goodbye to him. Say it or type it.",
+      "say": {
+        "es": "Hasta luego.",
+        "en": "See you later."
+      },
+      "answer": ["Hasta luego."],
+      "words": ["z1.hasta-luego"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q1.s8.1",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "tomas",
+        "es": "Me llamo Tomás.",
+        "en": "My name is Tomás.",
+        "audioOnly": true
+      },
+      "instruction": "Listen to Don Tomás again. What does he say?",
+      "options": [
+        {
+          "en": "His name is Tomás.",
+          "correct": true
+        },
+        {
+          "en": "He is from London.",
+          "correct": false
+        }
+      ],
+      "words": ["z1.me-llamo"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q1.s8.2",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "tomas",
+        "es": "Soy de España. ¡{g:Bienvenido|Bienvenida}!",
+        "en": "I am from Spain. Welcome!",
+        "audioOnly": true
+      },
+      "instruction": "Where is he from?",
+      "options": [
+        {
+          "en": "He is from Spain.",
+          "correct": true
+        },
+        {
+          "en": "He is from England.",
+          "correct": false
+        }
+      ],
+      "words": ["z1.soy-de", "z1.espana", "z1.bienvenido"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q1.s8.3",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "tomas",
+        "es": "Muy bien, gracias.",
+        "en": "Very well, thank you.",
+        "audioOnly": true
+      },
+      "instruction": "How is he?",
+      "options": [
+        {
+          "en": "He is very well.",
+          "correct": true
+        },
+        {
+          "en": "He is not well.",
+          "correct": false
+        }
+      ],
+      "words": ["z1.muy-bien"]
+    },
+    {
+      "kind": "summary",
+      "id": "z1.q1.s9",
+      "en": "{newWordCount} new words. Don Tomás is your friend now."
+    }
+  ],
+  "passAccuracy": 0.7,
+  "rewards": [
+    {
+      "kind": "friend",
+      "characterId": "tomas"
+    },
+    {
+      "kind": "postcard",
+      "postcardId": "z1.postcard-plaza"
+    },
+    {
+      "kind": "tool_card",
+      "grammarId": "tu-usted"
+    }
+  ]
+}

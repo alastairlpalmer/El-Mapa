@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-320 -180 2560 1440" width="2560" height="1440">
+  <!-- Placeholder. The plaza of Villaluz: whitewashed arcades, the church, the cobbles. -->
+  <rect x="-320" y="120" width="2560" height="580" fill="#f6efe2"/>
+  <path d="M760 120V-60L880 -150L1000 -60V120Z" fill="#e6d3ad"/>
+  <rect x="860" y="-110" width="40" height="60" rx="20" fill="#7b5234"/>
+  <g fill="#e6d3ad">
+    <path d="M-300 700V360Q-210 250 -120 360V700Z"/><path d="M-60 700V360Q30 250 120 360V700Z"/><path d="M180 700V360Q270 250 360 360V700Z"/>
+    <path d="M1420 700V360Q1510 250 1600 360V700Z"/><path d="M1660 700V360Q1750 250 1840 360V700Z"/><path d="M1900 700V360Q1990 250 2080 360V700Z"/>
+  </g>
+  <rect x="-320" y="100" width="2560" height="30" fill="#c4623a"/>
+  <rect x="-320" y="700" width="2560" height="560" fill="#d8bc8a"/>
+  <g stroke="#b98b5a" stroke-width="5" opacity="0.6"><path d="M-320 800H2240M-320 930H2240M-320 1080H2240"/></g>
+  <ellipse cx="960" cy="720" rx="260" ry="52" fill="#a8b4c8"/>
+  <rect x="930" y="520" width="60" height="200" fill="#a88b5e"/>
+  <path d="M960 520Q900 470 850 560M960 520Q1020 470 1070 560" fill="none" stroke="#7aa0c8" stroke-width="14"/>
+  <rect x="1240" y="610" width="360" height="30" rx="10" fill="#7b5234"/>
+  <rect x="1260" y="640" width="24" height="70" fill="#7b5234"/><rect x="1556" y="640" width="24" height="70" fill="#7b5234"/>
+</svg>

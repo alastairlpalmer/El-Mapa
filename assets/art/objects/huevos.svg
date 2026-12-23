@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+  <!-- Placeholder art. Eggs (los huevos): three eggs. -->
+  <ellipse cx="80" cy="120" rx="58" ry="74" fill="#f1dcc0" stroke="#b99a72" stroke-width="5"/>
+  <ellipse cx="240" cy="120" rx="58" ry="74" fill="#f1dcc0" stroke="#b99a72" stroke-width="5"/>
+  <ellipse cx="160" cy="112" rx="60" ry="78" fill="#f6e8d2" stroke="#b99a72" stroke-width="5"/>
+</svg>

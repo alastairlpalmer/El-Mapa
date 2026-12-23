@@ -1159,49 +1159,16 @@ describe('unsupported task types', () => {
   const later: Step[] = [
     {
       kind: 'task',
-      id: sid('1'),
-      type: 'listen_type',
-      prompt: { speaker: 'radio', es: 'Uno.', en: 'One.' },
-      answer: ['Uno.'],
-      words: [id('uno')],
-    },
-    {
-      kind: 'task',
       id: sid('2'),
       type: 'read_find',
       text: { es: 'Uno.', en: 'One.' },
       target: 'hall.mesa',
       words: [],
     },
-    {
-      kind: 'task',
-      id: sid('3'),
-      type: 'build_sentence',
-      tiles: ['Uno', 'dos'],
-      answer: ['Uno dos'],
-      en: 'One two',
-      words: [],
-    },
-    {
-      kind: 'task',
-      id: sid('4'),
-      type: 'match_pairs',
-      matchWith: 'en',
-      pairs: [id('uno'), id('dos')],
-      words: [],
-    },
-    {
-      kind: 'task',
-      id: sid('5'),
-      type: 'pay_coins',
-      prompt: { speaker: 'javi', es: 'Uno.', en: 'One.' },
-      priceCents: 100,
-      words: [],
-    },
     { kind: 'task', id: sid('6'), type: 'free_write', words: [] },
   ];
 
-  it('gives a clear "unsupported" view for the 6 later types, and continue passes them', () => {
+  it('gives a clear "unsupported" view for the 2 later types, and continue passes them', () => {
     const game = start(
       quest([...later, dialogue({ id: sid('7') }), { kind: 'summary', id: sid('8'), en: 'Done.' }]),
       {

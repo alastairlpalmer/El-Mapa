@@ -164,6 +164,492 @@
       "image": "art/objects/llave.svg",
       "zone": 1,
       "tags": ["house"]
+    },
+    {
+      "id": "z1.buenos-dias",
+      "es": "buenos días",
+      "en": "good morning",
+      "partOfSpeech": "chunk",
+      "zone": 1,
+      "tags": ["greetings"]
+    },
+    {
+      "id": "z1.buenas-tardes",
+      "es": "buenas tardes",
+      "en": "good afternoon",
+      "partOfSpeech": "chunk",
+      "zone": 1,
+      "tags": ["greetings"]
+    },
+    {
+      "id": "z1.buenas-noches",
+      "es": "buenas noches",
+      "en": "good night, good evening",
+      "partOfSpeech": "chunk",
+      "zone": 1,
+      "tags": ["greetings"]
+    },
+    {
+      "id": "z1.me-llamo",
+      "es": "me llamo",
+      "en": "my name is",
+      "partOfSpeech": "chunk",
+      "zone": 1,
+      "tags": ["people"]
+    },
+    {
+      "id": "z1.como-te-llamas",
+      "es": "¿cómo te llamas?",
+      "en": "what is your name?",
+      "partOfSpeech": "chunk",
+      "zone": 1,
+      "tags": ["people"],
+      "alternatives": ["¿Cómo te llamas?"]
+    },
+    {
+      "id": "z1.mucho-gusto",
+      "es": "mucho gusto",
+      "en": "nice to meet you",
+      "partOfSpeech": "chunk",
+      "zone": 1,
+      "tags": ["greetings"]
+    },
+    {
+      "id": "z1.encantado",
+      "es": "encantado",
+      "en": "pleased to meet you",
+      "partOfSpeech": "adj",
+      "zone": 1,
+      "tags": ["greetings"],
+      "alternatives": ["encantada"],
+      "note": "A woman says “encantada”."
+    },
+    {
+      "id": "z1.de-donde-eres",
+      "es": "¿de dónde eres?",
+      "en": "where are you from?",
+      "partOfSpeech": "chunk",
+      "zone": 1,
+      "tags": ["people"]
+    },
+    {
+      "id": "z1.soy-de",
+      "es": "soy de",
+      "en": "I am from",
+      "partOfSpeech": "chunk",
+      "zone": 1,
+      "tags": ["people"]
+    },
+    {
+      "id": "z1.inglaterra",
+      "es": "Inglaterra",
+      "en": "England",
+      "partOfSpeech": "other",
+      "zone": 1,
+      "tags": ["places"]
+    },
+    {
+      "id": "z1.londres",
+      "es": "Londres",
+      "en": "London",
+      "partOfSpeech": "other",
+      "zone": 1,
+      "tags": ["places"]
+    },
+    {
+      "id": "z1.espana",
+      "es": "España",
+      "en": "Spain",
+      "partOfSpeech": "other",
+      "zone": 1,
+      "tags": ["places"]
+    },
+    {
+      "id": "z1.bienvenido",
+      "es": "bienvenido",
+      "en": "welcome",
+      "partOfSpeech": "adj",
+      "zone": 1,
+      "tags": ["greetings"],
+      "alternatives": ["bienvenida"],
+      "note": "To a woman: “bienvenida”."
+    },
+    {
+      "id": "z1.que-tal",
+      "es": "¿qué tal?",
+      "en": "how are you?",
+      "partOfSpeech": "chunk",
+      "zone": 1,
+      "tags": ["greetings"]
+    },
+    {
+      "id": "z1.bien",
+      "es": "bien",
+      "en": "well, fine",
+      "partOfSpeech": "other",
+      "zone": 1,
+      "tags": ["greetings"]
+    },
+    {
+      "id": "z1.muy-bien",
+      "es": "muy bien",
+      "en": "very well",
+      "partOfSpeech": "chunk",
+      "zone": 1,
+      "tags": ["greetings"]
+    },
+    {
+      "id": "z1.mal",
+      "es": "mal",
+      "en": "bad, not well",
+      "partOfSpeech": "other",
+      "zone": 1,
+      "tags": ["greetings"]
+    },
+    {
+      "id": "z1.y-tu",
+      "es": "¿y tú?",
+      "en": "and you? (to a friend)",
+      "partOfSpeech": "chunk",
+      "zone": 1,
+      "tags": ["greetings"]
+    },
+    {
+      "id": "z1.y-usted",
+      "es": "¿y usted?",
+      "en": "and you? (polite)",
+      "partOfSpeech": "chunk",
+      "zone": 1,
+      "tags": ["greetings"],
+      "note": "“Usted” is the polite “you”."
+    },
+    {
+      "id": "z1.hasta-luego",
+      "es": "hasta luego",
+      "en": "see you later",
+      "partOfSpeech": "chunk",
+      "zone": 1,
+      "tags": ["greetings"]
+    },
+    {
+      "id": "z1.el-senor",
+      "es": "el señor",
+      "en": "the man, sir",
+      "partOfSpeech": "noun",
+      "zone": 1,
+      "tags": ["people"],
+      "gender": "m"
+    },
+    {
+      "id": "z1.la-plaza",
+      "es": "la plaza",
+      "en": "the town square",
+      "partOfSpeech": "noun",
+      "zone": 1,
+      "tags": ["places"],
+      "gender": "f",
+      "image": "art/objects/plaza.svg"
+    },
+    {
+      "id": "z1.la-panaderia",
+      "es": "la panadería",
+      "en": "the bakery",
+      "partOfSpeech": "noun",
+      "zone": 1,
+      "tags": ["places"],
+      "gender": "f"
+    },
+    {
+      "id": "z1.la-panadera",
+      "es": "la panadera",
+      "en": "the baker (woman)",
+      "partOfSpeech": "noun",
+      "zone": 1,
+      "tags": ["people"],
+      "gender": "f",
+      "image": "art/objects/panadera.svg"
+    },
+    {
+      "id": "z1.el-pan",
+      "es": "el pan",
+      "en": "the bread",
+      "partOfSpeech": "noun",
+      "zone": 1,
+      "tags": ["food"],
+      "gender": "m",
+      "image": "art/objects/pan.svg"
+    },
+    {
+      "id": "z1.la-barra",
+      "es": "la barra",
+      "en": "the baguette, the loaf",
+      "partOfSpeech": "noun",
+      "zone": 1,
+      "tags": ["food"],
+      "gender": "f",
+      "image": "art/objects/barra.svg"
+    },
+    {
+      "id": "z1.la-leche",
+      "es": "la leche",
+      "en": "the milk",
+      "partOfSpeech": "noun",
+      "zone": 1,
+      "tags": ["food"],
+      "gender": "f",
+      "image": "art/objects/leche.svg"
+    },
+    {
+      "id": "z1.los-huevos",
+      "es": "los huevos",
+      "en": "the eggs",
+      "partOfSpeech": "noun",
+      "zone": 1,
+      "tags": ["food"],
+      "gender": "m",
+      "image": "art/objects/huevos.svg"
+    },
+    {
+      "id": "z1.el-queso",
+      "es": "el queso",
+      "en": "the cheese",
+      "partOfSpeech": "noun",
+      "zone": 1,
+      "tags": ["food"],
+      "gender": "m",
+      "image": "art/objects/queso.svg"
+    },
+    {
+      "id": "z1.el-agua",
+      "es": "el agua",
+      "en": "the water",
+      "partOfSpeech": "noun",
+      "zone": 1,
+      "tags": ["food"],
+      "gender": "f",
+      "image": "art/objects/agua.svg",
+      "note": "“El agua” is feminine. It uses “el” because it starts with a stressed “a”."
+    },
+    {
+      "id": "z1.la-manzana",
+      "es": "la manzana",
+      "en": "the apple",
+      "partOfSpeech": "noun",
+      "zone": 1,
+      "tags": ["food"],
+      "gender": "f",
+      "image": "art/objects/manzana.svg"
+    },
+    {
+      "id": "z1.quiero",
+      "es": "quiero",
+      "en": "I want",
+      "partOfSpeech": "verb",
+      "zone": 1,
+      "tags": ["shopping"]
+    },
+    {
+      "id": "z1.por-favor",
+      "es": "por favor",
+      "en": "please",
+      "partOfSpeech": "chunk",
+      "zone": 1,
+      "tags": ["shopping"]
+    },
+    {
+      "id": "z1.que-te-pongo",
+      "es": "¿qué te pongo?",
+      "en": "what can I get you?",
+      "partOfSpeech": "chunk",
+      "zone": 1,
+      "tags": ["shopping"]
+    },
+    {
+      "id": "z1.cuanto-cuesta",
+      "es": "¿cuánto cuesta?",
+      "en": "how much is it?",
+      "partOfSpeech": "chunk",
+      "zone": 1,
+      "tags": ["shopping"]
+    },
+    {
+      "id": "z1.el-euro",
+      "es": "el euro",
+      "en": "the euro",
+      "partOfSpeech": "noun",
+      "zone": 1,
+      "tags": ["shopping"],
+      "gender": "m",
+      "alternatives": ["los euros"]
+    },
+    {
+      "id": "z1.hasta-manana",
+      "es": "hasta mañana",
+      "en": "see you tomorrow",
+      "partOfSpeech": "chunk",
+      "zone": 1,
+      "tags": ["greetings"]
+    },
+    {
+      "id": "z1.uno",
+      "es": "uno",
+      "en": "one",
+      "partOfSpeech": "number",
+      "zone": 1,
+      "tags": ["numbers"],
+      "alternatives": ["un", "una"]
+    },
+    {
+      "id": "z1.dos",
+      "es": "dos",
+      "en": "two",
+      "partOfSpeech": "number",
+      "zone": 1,
+      "tags": ["numbers"]
+    },
+    {
+      "id": "z1.tres",
+      "es": "tres",
+      "en": "three",
+      "partOfSpeech": "number",
+      "zone": 1,
+      "tags": ["numbers"]
+    },
+    {
+      "id": "z1.cuatro",
+      "es": "cuatro",
+      "en": "four",
+      "partOfSpeech": "number",
+      "zone": 1,
+      "tags": ["numbers"]
+    },
+    {
+      "id": "z1.cinco",
+      "es": "cinco",
+      "en": "five",
+      "partOfSpeech": "number",
+      "zone": 1,
+      "tags": ["numbers"]
+    },
+    {
+      "id": "z1.seis",
+      "es": "seis",
+      "en": "six",
+      "partOfSpeech": "number",
+      "zone": 1,
+      "tags": ["numbers"]
+    },
+    {
+      "id": "z1.siete",
+      "es": "siete",
+      "en": "seven",
+      "partOfSpeech": "number",
+      "zone": 1,
+      "tags": ["numbers"]
+    },
+    {
+      "id": "z1.ocho",
+      "es": "ocho",
+      "en": "eight",
+      "partOfSpeech": "number",
+      "zone": 1,
+      "tags": ["numbers"]
+    },
+    {
+      "id": "z1.nueve",
+      "es": "nueve",
+      "en": "nine",
+      "partOfSpeech": "number",
+      "zone": 1,
+      "tags": ["numbers"]
+    },
+    {
+      "id": "z1.diez",
+      "es": "diez",
+      "en": "ten",
+      "partOfSpeech": "number",
+      "zone": 1,
+      "tags": ["numbers"]
+    },
+    {
+      "id": "z1.once",
+      "es": "once",
+      "en": "eleven",
+      "partOfSpeech": "number",
+      "zone": 1,
+      "tags": ["numbers"]
+    },
+    {
+      "id": "z1.doce",
+      "es": "doce",
+      "en": "twelve",
+      "partOfSpeech": "number",
+      "zone": 1,
+      "tags": ["numbers"]
+    },
+    {
+      "id": "z1.trece",
+      "es": "trece",
+      "en": "thirteen",
+      "partOfSpeech": "number",
+      "zone": 1,
+      "tags": ["numbers"]
+    },
+    {
+      "id": "z1.catorce",
+      "es": "catorce",
+      "en": "fourteen",
+      "partOfSpeech": "number",
+      "zone": 1,
+      "tags": ["numbers"]
+    },
+    {
+      "id": "z1.quince",
+      "es": "quince",
+      "en": "fifteen",
+      "partOfSpeech": "number",
+      "zone": 1,
+      "tags": ["numbers"]
+    },
+    {
+      "id": "z1.dieciseis",
+      "es": "dieciséis",
+      "en": "sixteen",
+      "partOfSpeech": "number",
+      "zone": 1,
+      "tags": ["numbers"]
+    },
+    {
+      "id": "z1.diecisiete",
+      "es": "diecisiete",
+      "en": "seventeen",
+      "partOfSpeech": "number",
+      "zone": 1,
+      "tags": ["numbers"]
+    },
+    {
+      "id": "z1.dieciocho",
+      "es": "dieciocho",
+      "en": "eighteen",
+      "partOfSpeech": "number",
+      "zone": 1,
+      "tags": ["numbers"]
+    },
+    {
+      "id": "z1.diecinueve",
+      "es": "diecinueve",
+      "en": "nineteen",
+      "partOfSpeech": "number",
+      "zone": 1,
+      "tags": ["numbers"]
+    },
+    {
+      "id": "z1.veinte",
+      "es": "veinte",
+      "en": "twenty",
+      "partOfSpeech": "number",
+      "zone": 1,
+      "tags": ["numbers"]
     }
   ]
 }

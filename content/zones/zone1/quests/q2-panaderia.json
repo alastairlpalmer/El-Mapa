@@ -1,0 +1,412 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.q2-panaderia",
+  "zone": 1,
+  "title": {
+    "es": "La panadería",
+    "en": "The bakery"
+  },
+  "place": "panaderia",
+  "minutes": 12,
+  "requires": ["z1.q1-plaza"],
+  "newWords": [
+    "z1.el-pan",
+    "z1.la-leche",
+    "z1.los-huevos",
+    "z1.el-queso",
+    "z1.que-te-pongo",
+    "z1.quiero",
+    "z1.por-favor",
+    "z1.el-euro",
+    "z1.uno",
+    "z1.dos",
+    "z1.cuanto-cuesta",
+    "z1.tres",
+    "z1.cuatro",
+    "z1.cinco",
+    "z1.seis",
+    "z1.siete",
+    "z1.ocho",
+    "z1.nueve",
+    "z1.diez",
+    "z1.once",
+    "z1.doce",
+    "z1.trece",
+    "z1.catorce",
+    "z1.quince",
+    "z1.dieciseis",
+    "z1.diecisiete",
+    "z1.dieciocho",
+    "z1.diecinueve",
+    "z1.veinte",
+    "z1.hasta-manana"
+  ],
+  "steps": [
+    {
+      "kind": "task",
+      "id": "z1.q2.s1.1",
+      "type": "read_choose",
+      "scene": "casa.hall",
+      "introduces": ["z1.el-pan", "z1.la-leche", "z1.los-huevos"],
+      "prompt": {
+        "speaker": "rosa",
+        "es": "Pan, leche, huevos, queso.",
+        "en": "Bread, milk, eggs, cheese."
+      },
+      "instruction": "Rosa’s old shopping list is on the kitchen door. Read it.",
+      "question": {
+        "en": "Where can you buy these things?"
+      },
+      "options": [
+        {
+          "en": "At the bakery",
+          "correct": true
+        },
+        {
+          "en": "At the post office",
+          "correct": false
+        }
+      ],
+      "words": ["z1.el-pan"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q2.s1.2",
+      "type": "match_pairs",
+      "introduces": ["z1.el-queso"],
+      "instruction": "Match each word to its picture.",
+      "matchWith": "image",
+      "pairs": ["z1.el-pan", "z1.la-leche", "z1.los-huevos", "z1.el-queso"],
+      "words": []
+    },
+    {
+      "kind": "narration",
+      "id": "z1.q2.s2.1",
+      "scene": "panaderia.main",
+      "en": "You walk to the bakery. It smells of warm bread. Carmen, the baker, smiles at you."
+    },
+    {
+      "kind": "task",
+      "id": "z1.q2.s2.2",
+      "type": "build_sentence",
+      "introduces": ["z1.que-te-pongo", "z1.quiero", "z1.por-favor"],
+      "prompt": {
+        "speaker": "carmen",
+        "es": "¡Buenos días! ¿Qué te pongo?",
+        "en": "Good morning! What can I get you?"
+      },
+      "instruction": "Ask for bread. Tap the words in order.",
+      "tiles": ["Quiero", "pan,", "por", "favor.", "leche"],
+      "answer": ["Quiero pan, por favor."],
+      "en": "I want bread, please.",
+      "words": ["z1.quiero", "z1.el-pan", "z1.por-favor", "z1.que-te-pongo"],
+      "hint": "Start with “Quiero” (I want)."
+    },
+    {
+      "kind": "task",
+      "id": "z1.q2.s3.1",
+      "type": "pay_coins",
+      "introduces": ["z1.el-euro", "z1.uno"],
+      "prompt": {
+        "speaker": "carmen",
+        "es": "Un euro.",
+        "en": "One euro.",
+        "audioOnly": true
+      },
+      "instruction": "Listen to the price. Tap the coins, then pay.",
+      "priceCents": 100,
+      "words": ["z1.uno"],
+      "hint": "“Un euro” = 1 €."
+    },
+    {
+      "kind": "task",
+      "id": "z1.q2.s3.2",
+      "type": "pay_coins",
+      "introduces": ["z1.dos"],
+      "prompt": {
+        "speaker": "carmen",
+        "es": "Y la leche, dos euros.",
+        "en": "And the milk, two euros.",
+        "audioOnly": true
+      },
+      "instruction": "Listen to the price. Tap the coins, then pay.",
+      "priceCents": 200,
+      "words": ["z1.dos", "z1.el-euro"],
+      "hint": "“Dos euros” = 2 €."
+    },
+    {
+      "kind": "task",
+      "id": "z1.q2.s4.1",
+      "type": "fill_gap",
+      "introduces": ["z1.cuanto-cuesta"],
+      "prompt": {
+        "speaker": "carmen",
+        "es": "¿Algo más?",
+        "en": "Anything else?"
+      },
+      "instruction": "Ask the price of the cheese.",
+      "text": "¿Cuánto ___ el queso?",
+      "en": "How much is the cheese?",
+      "answer": ["cuesta"],
+      "words": ["z1.cuanto-cuesta"],
+      "hint": "“¿Cuánto cuesta?” = How much is it?"
+    },
+    {
+      "kind": "task",
+      "id": "z1.q2.s4.2",
+      "type": "pay_coins",
+      "introduces": ["z1.tres"],
+      "check": true,
+      "prompt": {
+        "speaker": "carmen",
+        "es": "Tres euros.",
+        "en": "Three euros.",
+        "audioOnly": true
+      },
+      "instruction": "Listen to the price. Tap the coins, then pay.",
+      "priceCents": 300,
+      "words": ["z1.tres", "z1.el-euro"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q2.s5.1",
+      "type": "listen_choose",
+      "introduces": ["z1.cuatro", "z1.cinco", "z1.seis"],
+      "prompt": {
+        "speaker": "lucia",
+        "es": "Cuatro.",
+        "en": "Four.",
+        "audioOnly": true
+      },
+      "instruction": "Lucía says a number. Tap it.",
+      "options": [
+        {
+          "en": "4",
+          "correct": true
+        },
+        {
+          "en": "5",
+          "correct": false
+        },
+        {
+          "en": "14",
+          "correct": false
+        }
+      ],
+      "words": ["z1.cuatro"],
+      "scene": "panaderia.main"
+    },
+    {
+      "kind": "task",
+      "id": "z1.q2.s5.2",
+      "type": "listen_choose",
+      "introduces": ["z1.siete", "z1.ocho", "z1.nueve"],
+      "prompt": {
+        "speaker": "lucia",
+        "es": "Ocho.",
+        "en": "Eight.",
+        "audioOnly": true
+      },
+      "instruction": "Lucía says a number. Tap it.",
+      "options": [
+        {
+          "en": "8",
+          "correct": true
+        },
+        {
+          "en": "18",
+          "correct": false
+        },
+        {
+          "en": "6",
+          "correct": false
+        }
+      ],
+      "words": ["z1.ocho"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q2.s5.3",
+      "type": "listen_choose",
+      "introduces": ["z1.diez", "z1.once", "z1.doce"],
+      "prompt": {
+        "speaker": "lucia",
+        "es": "Doce.",
+        "en": "Twelve.",
+        "audioOnly": true
+      },
+      "instruction": "Lucía says a number. Tap it.",
+      "options": [
+        {
+          "en": "12",
+          "correct": true
+        },
+        {
+          "en": "2",
+          "correct": false
+        },
+        {
+          "en": "10",
+          "correct": false
+        }
+      ],
+      "words": ["z1.doce"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q2.s5.4",
+      "type": "listen_choose",
+      "introduces": ["z1.trece", "z1.catorce", "z1.quince"],
+      "prompt": {
+        "speaker": "lucia",
+        "es": "Quince.",
+        "en": "Fifteen.",
+        "audioOnly": true
+      },
+      "instruction": "Lucía says a number. Tap it.",
+      "options": [
+        {
+          "en": "15",
+          "correct": true
+        },
+        {
+          "en": "5",
+          "correct": false
+        },
+        {
+          "en": "13",
+          "correct": false
+        }
+      ],
+      "words": ["z1.quince"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q2.s5.5",
+      "type": "listen_choose",
+      "introduces": ["z1.dieciseis", "z1.diecisiete", "z1.dieciocho"],
+      "prompt": {
+        "speaker": "lucia",
+        "es": "Diecisiete.",
+        "en": "Seventeen.",
+        "audioOnly": true
+      },
+      "instruction": "Lucía says a number. Tap it.",
+      "options": [
+        {
+          "en": "17",
+          "correct": true
+        },
+        {
+          "en": "7",
+          "correct": false
+        },
+        {
+          "en": "16",
+          "correct": false
+        }
+      ],
+      "words": ["z1.diecisiete"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q2.s5.6",
+      "type": "listen_choose",
+      "introduces": ["z1.diecinueve", "z1.veinte"],
+      "prompt": {
+        "speaker": "lucia",
+        "es": "Veinte.",
+        "en": "Twenty.",
+        "audioOnly": true
+      },
+      "instruction": "Lucía says a number. Tap it.",
+      "options": [
+        {
+          "en": "20",
+          "correct": true
+        },
+        {
+          "en": "12",
+          "correct": false
+        },
+        {
+          "en": "19",
+          "correct": false
+        }
+      ],
+      "words": ["z1.veinte"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q2.s5.7",
+      "type": "match_pairs",
+      "instruction": "Match each number to its meaning.",
+      "matchWith": "en",
+      "pairs": ["z1.cinco", "z1.seis", "z1.siete", "z1.nueve", "z1.diez", "z1.once"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z1.q2.s5.8",
+      "type": "match_pairs",
+      "check": true,
+      "instruction": "Match each number to its meaning.",
+      "matchWith": "en",
+      "pairs": [
+        "z1.trece",
+        "z1.catorce",
+        "z1.quince",
+        "z1.dieciseis",
+        "z1.dieciocho",
+        "z1.diecinueve"
+      ],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z1.q2.s6",
+      "type": "dialogue_choice",
+      "introduces": ["z1.hasta-manana"],
+      "prompt": {
+        "speaker": "carmen",
+        "es": "Gracias. ¡Hasta mañana!",
+        "en": "Thank you. See you tomorrow!"
+      },
+      "instruction": "Say goodbye to Carmen.",
+      "options": [
+        {
+          "es": "¡Hasta mañana!",
+          "en": "See you tomorrow!",
+          "correct": true
+        },
+        {
+          "es": "¡Buenos días!",
+          "en": "Good morning!",
+          "correct": false
+        }
+      ],
+      "words": ["z1.hasta-manana"],
+      "hint": "Say the same goodbye."
+    },
+    {
+      "kind": "summary",
+      "id": "z1.q2.s7",
+      "en": "{newWordCount} new words. The bakery is bright again, and Rosa’s kitchen is open."
+    }
+  ],
+  "passAccuracy": 0.7,
+  "rewards": [
+    {
+      "kind": "restore_place",
+      "placeId": "panaderia.main"
+    },
+    {
+      "kind": "open_room",
+      "roomId": "casa.kitchen"
+    },
+    {
+      "kind": "postcard",
+      "postcardId": "z1.postcard-pan"
+    }
+  ]
+}

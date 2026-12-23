@@ -1,4 +1,5 @@
 import { useEffect, useRef } from 'react';
+import { HOME_AFTER, KITCHEN_ROOM } from '@/app/home';
 import { SceneHotspots } from '@/scenes/SceneHotspots';
 import { useAuthStore } from '@/store/authStore';
 import { useGameStore } from '@/store/gameStore';
@@ -18,12 +19,19 @@ export function DoorScreen() {
   const questProgress = useGameStore((s) => s.questProgress);
   const resumeId = useGameStore((s) => s.profile?.settings.resume?.questId ?? null);
   const startQuest = useGameStore((s) => s.startQuest);
+  const startReview = useGameStore((s) => s.startReview);
+  const collectibles = useGameStore((s) => s.collectibles);
+  // Recounted on every store change (a sync or a finished session).
+  const due = useGameStore((s) => s.dueCount());
   const buttonRef = useRef<HTMLButtonElement>(null);
   useEffect(() => buttonRef.current?.focus(), [authStatus]);
   // Email first, then a code (decision 2). Without Supabase the game is local only.
   const needsLogin = authStatus === 'signedOut';
 
   const firstRun = !canResume && questProgress.length === 0;
+  // After the Prologue the front door becomes the home: La Casa (Phase 2).
+  const home = questProgress.some((q) => q.questId === HOME_AFTER && q.status === 'completed');
+  const kitchenOpen = collectibles.some((c) => c.kind === 'room' && c.itemId === KITCHEN_ROOM);
   const lastDone =
     [...questProgress].reverse().find((q) => q.status === 'completed')?.questId ?? null;
   const questId = canResume ? resumeId : (nextQuestId ?? lastDone);
@@ -43,10 +51,16 @@ export function DoorScreen() {
   }
 
   const go = () => void startQuest(questId ?? undefined);
+  const offerReview = home && !canResume && due > 0;
+  if (offerReview) {
+    note = [COPY.home.welcome, COPY.home.reviewHelp];
+  } else if (home && nextQuestId && title && !canResume) {
+    note = [COPY.home.nextQuest(title.es)];
+  }
 
   return (
     <>
-      {!needsLogin && (
+      {!needsLogin && !home && (
         <SceneHotspots hotspots={[{ id: DOOR_OBJECT, label: label }]} onSelect={go} />
       )}
       <div className="screen screen--door">
@@ -61,10 +75,22 @@ export function DoorScreen() {
                   {line}
                 </p>
               ))}
+              {kitchenOpen && <p className="home__line">{COPY.home.kitchenOpen}</p>}
+              {offerReview && (
+                <button
+                  ref={buttonRef}
+                  type="button"
+                  className="button door__go"
+                  data-testid="start-review"
+                  onClick={() => void startReview()}
+                >
+                  {COPY.home.review(due)}
+                </button>
+              )}
               <button
-                ref={buttonRef}
+                ref={offerReview ? undefined : buttonRef}
                 type="button"
-                className="button door__go"
+                className={offerReview ? 'button button--quiet door__go' : 'button door__go'}
                 onClick={go}
                 disabled={!questId || authStatus === 'loading'}
               >

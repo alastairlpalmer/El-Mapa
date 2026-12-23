@@ -3,6 +3,10 @@ import type { OptionView, QuestAction, TaskView } from '@/engine/questRunner';
 import { AccentBar, composeAccent } from '@/ui/components/AccentBar';
 import { AudioButtons } from '@/ui/components/AudioButtons';
 import { FeedbackBanner } from '@/ui/components/FeedbackBanner';
+import { MicButton } from '@/ui/components/MicButton';
+import { checkAnswer } from '@/services/answerChecker';
+import { matchSpokenOption, matchTranscript } from '@/services/speech';
+import { CoinsAnswer, PairsAnswer, TilesAnswer } from '@/ui/screens/Phase2Answers';
 import { PromptRow } from '@/ui/components/PromptRow';
 import { WordCard } from '@/ui/components/WordCard';
 import { assetUrl } from '@/ui/asset';
@@ -115,6 +119,9 @@ export function TaskPanel({ view, dispatch, openCard, setOpenCard }: TaskPanelPr
       {view.phase !== 'meet' && view.response.mode === 'text' && (
         <TextAnswer view={view} dispatch={dispatch} />
       )}
+      {view.response.mode === 'tiles' && <TilesAnswer view={view} dispatch={dispatch} />}
+      {view.response.mode === 'coins' && <CoinsAnswer view={view} dispatch={dispatch} />}
+      {view.response.mode === 'pairs' && <PairsAnswer view={view} dispatch={dispatch} />}
 
       {view.phase !== 'meet' && view.newWords.length > 0 && view.phase === 'feedback' && (
         <div className="task__cards">
@@ -301,6 +308,17 @@ function OptionList({
           );
         })}
       </div>
+      {view.taskType === 'dialogue_choice' && view.phase === 'answer' && (
+        <MicButton
+          onHeard={(transcripts) => {
+            const active = options.filter((o) => o.state === 'active');
+            const id = matchSpokenOption(transcripts, active, checkAnswer);
+            if (id) dispatch({ type: 'choose', optionId: id, mode: 'spoken' });
+            else dispatch({ type: 'speech_not_caught' });
+          }}
+          onNotCaught={() => dispatch({ type: 'speech_not_caught' })}
+        />
+      )}
     </>
   );
 }
@@ -368,6 +386,11 @@ function TextAnswer({
           {model.en && !hideModel && <span className="bubble__en">{model.en}</span>}
         </div>
       )}
+      {response.meaning && (
+        <p className="text-answer__meaning">
+          {COPY.dock.meaning} {response.meaning}
+        </p>
+      )}
       {view.phase === 'copy' && view.hint.answer && (
         <p className="text-answer__copy">
           {COPY.dock.copyIt} <strong lang="es">{view.hint.answer}</strong>
@@ -407,6 +430,21 @@ function TextAnswer({
           {COPY.dock.check}
         </button>
       </div>
+      {!done &&
+        !response.typedInputForced &&
+        (view.taskType === 'say_repeat' || view.taskType === 'name_object') && (
+          <MicButton
+            onHeard={(transcripts) => {
+              const target = model?.speak;
+              const best =
+                (target ? matchTranscript(transcripts, [target], checkAnswer) : null) ??
+                transcripts[0] ??
+                '';
+              dispatch({ type: 'submit', text: best, mode: 'speech' });
+            }}
+            onNotCaught={() => dispatch({ type: 'speech_not_caught' })}
+          />
+        )}
       {response.accentBar && !done && <AccentBar inputRef={inputRef} onInsert={setText} />}
     </form>
   );

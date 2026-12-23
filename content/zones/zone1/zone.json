@@ -90,7 +90,7 @@
       },
       "place": "plaza",
       "requires": ["z1.p-llegada"],
-      "status": "planned"
+      "status": "ready"
     },
     {
       "id": "z1.q2-panaderia",
@@ -101,7 +101,7 @@
       },
       "place": "panaderia",
       "requires": ["z1.q1-plaza"],
-      "status": "planned"
+      "status": "ready"
     },
     {
       "id": "z1.q3-llave",

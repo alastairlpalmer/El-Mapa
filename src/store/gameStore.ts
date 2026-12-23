@@ -29,6 +29,7 @@ import {
 } from '@/engine/questRunner';
 import { nextQuest } from '@/engine/unlocks';
 import { masteryState, villageColourLevel } from '@/learner/mastery';
+import { buildReviewQuest, isReviewQuest, reviewSize } from '@/learner/review';
 import { createProgress, recordLookup, reviewProgress } from '@/learner/srs';
 import { checkAnswer } from '@/services/answerChecker';
 
@@ -66,6 +67,10 @@ export interface GameState {
   /** Reads all player data again (after sync changed the local copy). */
   reload(): Promise<void>;
   startQuest(questId?: string): Promise<void>;
+  /** Starts the daily review of the words that are due. Does nothing when none is due. */
+  startReview(): Promise<void>;
+  /** Number of words that the daily review holds now. */
+  dueCount(): number;
   dispatch(action: QuestAction): void;
   leaveQuest(): void;
   saveSettings(patch: Partial<PlayerSettings>): Promise<void>;
@@ -146,9 +151,29 @@ export const useGameStore = create<GameState>((set, get) => {
     if (correct && !wasColoured) signal((id) => ({ id, type: 'word_restored', wordId }));
   }
 
+  function recordSession(event: Extract<QuestEvent, { type: 'quest_completed' }>): void {
+    const r = runtime();
+    if (!r.sessionId || !r.sessionStartedAt) return;
+    const session = {
+      id: r.sessionId,
+      startedAt: r.sessionStartedAt,
+      endedAt: r.deps.now().toISOString(),
+      newWords: event.newWords.length,
+      reviewedWords: event.reviewedWords.length,
+      accuracy: event.accuracy,
+    };
+    enqueue(() => r.deps.repo.putSession(session));
+  }
+
   function completeQuest(event: Extract<QuestEvent, { type: 'quest_completed' }>): void {
     const r = runtime();
     const nowIso = r.deps.now().toISOString();
+    if (isReviewQuest(event.questId)) {
+      // A review is not a quest: no quest row, no rewards.
+      recordSession(event);
+      signal((id) => ({ id, type: 'quest_completed', questId: event.questId }));
+      return;
+    }
     const old = get().questProgress.find((q) => q.questId === event.questId);
     const row: QuestProgress = {
       questId: event.questId,
@@ -173,17 +198,7 @@ export const useGameStore = create<GameState>((set, get) => {
     });
     enqueue(() => r.deps.repo.putQuestProgress(row));
     for (const item of earned) enqueue(() => r.deps.repo.addCollectible(item));
-    if (r.sessionId && r.sessionStartedAt) {
-      const session = {
-        id: r.sessionId,
-        startedAt: r.sessionStartedAt,
-        endedAt: nowIso,
-        newWords: event.newWords.length,
-        reviewedWords: event.reviewedWords.length,
-        accuracy: event.accuracy,
-      };
-      enqueue(() => r.deps.repo.putSession(session));
-    }
+    recordSession(event);
     signal((id) => ({ id, type: 'quest_completed', questId: event.questId }));
   }
 
@@ -231,6 +246,8 @@ export const useGameStore = create<GameState>((set, get) => {
   function saveResume(): void {
     const r = runtime();
     const run = r.run;
+    // A review is built from the due words of today: it is not resumed.
+    if (run && isReviewQuest(run.questId)) return;
     const resume = run && !run.finished ? { questId: run.questId, runState: run } : null;
     const profile = get().profile;
     if (profile) set({ profile: { ...profile, settings: { ...profile.settings, resume } } });
@@ -367,6 +384,35 @@ export const useGameStore = create<GameState>((set, get) => {
       }
       saveResume();
       set({ phase: 'quest', questId: quest.id, view: currentView(r.run, ctx) });
+    },
+
+    async startReview() {
+      const r = runtime();
+      const quest = buildReviewQuest(
+        Object.values(get().progress),
+        r.content.words,
+        r.deps.now(),
+        Math.floor(r.deps.random() * 2 ** 31),
+      );
+      if (!quest) return;
+      const ctx = buildContext(quest);
+      r.ctx = ctx;
+      r.sessionId = r.deps.uuid();
+      r.sessionStartedAt = r.deps.now().toISOString();
+      const profile = get().profile;
+      const started = createQuestRun(ctx, {
+        playerName: profile?.playerName ?? null,
+        addressForm: profile?.addressForm ?? null,
+        seed: Math.floor(r.deps.random() * 2 ** 31),
+      });
+      r.run = started.state;
+      apply(started.events);
+      set({ phase: 'quest', questId: quest.id, view: currentView(r.run, ctx) });
+    },
+
+    dueCount() {
+      if (!rt) return 0;
+      return reviewSize(Object.values(get().progress), rt.content.words, rt.deps.now());
     },
 
     dispatch(action) {

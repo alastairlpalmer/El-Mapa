@@ -140,7 +140,7 @@ function ContentStatus() {
       const index = indexContent(content);
       setText(
         content.ok
-          ? `Content check: OK. ${index.words.size} words, ${index.quests.size} quest.`
+          ? `Content check: OK. ${index.words.size} words, ${index.quests.size} ${index.quests.size === 1 ? 'quest' : 'quests'}.`
           : 'Content check: errors. Run "npm run content:check".',
       );
     });
