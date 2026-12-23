@@ -251,7 +251,24 @@
       "z6.blando",
       "z6.se-derrite",
       "z6.en-blanco-y-negro",
-      "z6.la-gira"
+      "z6.la-gira",
+      "z4.enorme",
+      "z4.flota",
+      "z4.picante",
+      "z4.dulce",
+      "z4.amargo",
+      "z4.delicioso",
+      "z4.colgante",
+      "z4.subir",
+      "z4.bajar",
+      "z4.la-paz",
+      "z4.peligroso",
+      "z4.el-miedo",
+      "z4.la-rabia",
+      "z4.la-alegria",
+      "z4.la-tristeza",
+      "z4.diferente",
+      "z4.el-mismo"
     ]
   },
   "neverTogether": [
@@ -409,7 +426,23 @@
     ["z6.la-llamada", "z6.el-mensaje"],
     ["z6.el-correo", "z1.la-carta"],
     ["z6.la-maquina-del-tiempo", "z1.el-reloj"],
-    ["z6.la-protesta", "z6.el-concierto"]
+    ["z6.la-protesta", "z6.el-concierto"],
+    [
+      "z4.el-lago",
+      "z4.la-isla",
+      "z4.el-valle",
+      "z4.el-volcan",
+      "z4.la-nieve",
+      "z1.el-mar",
+      "z1.la-playa",
+      "z3.el-paisaje",
+      "z2.el-campo"
+    ],
+    ["z4.la-llama", "z4.el-condor", "z4.la-nieve", "z4.el-valle"],
+    ["z4.la-flor", "z4.el-jardin", "z4.la-semilla"],
+    ["z4.la-cuerda", "z4.el-nudo"],
+    ["z4.el-publico", "z6.el-concierto", "z6.la-protesta"],
+    ["z4.el-cacao", "z4.el-cacahuete", "z4.la-semilla"]
   ],
   "secrets": [
     {

@@ -9,7 +9,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 4,
-      "tags": ["nature"]
+      "tags": ["nature"],
+      "image": "art/objects/el-lago.webp"
     },
     {
       "id": "z4.la-isla",
@@ -18,7 +19,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 4,
-      "tags": ["nature", "places"]
+      "tags": ["nature", "places"],
+      "image": "art/objects/la-isla.webp"
     },
     {
       "id": "z4.el-volcan",
@@ -27,7 +29,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 4,
-      "tags": ["nature"]
+      "tags": ["nature"],
+      "image": "art/objects/el-volcan.webp"
     },
     {
       "id": "z4.la-canoa",
@@ -71,7 +74,8 @@
       "en": "huge",
       "partOfSpeech": "adj",
       "zone": 4,
-      "tags": ["describe", "compare"]
+      "tags": ["describe", "compare"],
+      "image": "art/objects/enorme.webp"
     },
     {
       "id": "z4.el-mundo",
@@ -80,7 +84,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 4,
-      "tags": ["places"]
+      "tags": ["places"],
+      "image": "art/objects/el-mundo.webp"
     },
     {
       "id": "z4.la-mas-grande",
@@ -107,7 +112,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 4,
-      "tags": ["nature"]
+      "tags": ["nature"],
+      "image": "art/objects/la-flor.webp"
     },
     {
       "id": "z4.el-jardin",
@@ -116,7 +122,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 4,
-      "tags": ["nature", "places"]
+      "tags": ["nature", "places"],
+      "image": "art/objects/el-jardin.webp"
     },
     {
       "id": "z4.flota",
@@ -124,7 +131,8 @@
       "en": "it floats",
       "partOfSpeech": "verb",
       "zone": 4,
-      "tags": ["nature"]
+      "tags": ["nature"],
+      "image": "art/objects/flota.webp"
     },
     {
       "id": "z4.la-chinampa",
@@ -142,7 +150,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 4,
-      "tags": ["food"]
+      "tags": ["food"],
+      "image": "art/objects/el-maiz.webp"
     },
     {
       "id": "z4.el-aguacate",
@@ -151,7 +160,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 4,
-      "tags": ["food", "nahuatl"]
+      "tags": ["food", "nahuatl"],
+      "image": "art/objects/el-aguacate.webp"
     },
     {
       "id": "z4.el-cacao",
@@ -160,7 +170,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 4,
-      "tags": ["food", "nahuatl"]
+      "tags": ["food", "nahuatl"],
+      "image": "art/objects/el-cacao.webp"
     },
     {
       "id": "z4.el-chile",
@@ -169,7 +180,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 4,
-      "tags": ["food", "nahuatl"]
+      "tags": ["food", "nahuatl"],
+      "image": "art/objects/el-chile.webp"
     },
     {
       "id": "z4.el-cacahuete",
@@ -178,7 +190,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 4,
-      "tags": ["food", "nahuatl"]
+      "tags": ["food", "nahuatl"],
+      "image": "art/objects/el-cacahuete.webp"
     },
     {
       "id": "z4.la-tortilla",
@@ -187,7 +200,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 4,
-      "tags": ["food"]
+      "tags": ["food"],
+      "image": "art/objects/la-tortilla.webp"
     },
     {
       "id": "z4.el-pavo",
@@ -196,7 +210,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 4,
-      "tags": ["food", "animals"]
+      "tags": ["food", "animals"],
+      "image": "art/objects/el-pavo.webp"
     },
     {
       "id": "z4.la-calabaza",
@@ -205,7 +220,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 4,
-      "tags": ["food"]
+      "tags": ["food"],
+      "image": "art/objects/la-calabaza.webp"
     },
     {
       "id": "z4.la-semilla",
@@ -214,7 +230,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 4,
-      "tags": ["food", "nature"]
+      "tags": ["food", "nature"],
+      "image": "art/objects/la-semilla.webp"
     },
     {
       "id": "z4.el-dinero",
@@ -239,7 +256,8 @@
       "en": "spicy, hot",
       "partOfSpeech": "adj",
       "zone": 4,
-      "tags": ["food", "describe"]
+      "tags": ["food", "describe"],
+      "image": "art/objects/picante.webp"
     },
     {
       "id": "z4.dulce",
@@ -247,7 +265,8 @@
       "en": "sweet",
       "partOfSpeech": "adj",
       "zone": 4,
-      "tags": ["food", "describe"]
+      "tags": ["food", "describe"],
+      "image": "art/objects/dulce.webp"
     },
     {
       "id": "z4.amargo",
@@ -256,7 +275,8 @@
       "partOfSpeech": "adj",
       "alternatives": ["amarga"],
       "zone": 4,
-      "tags": ["food", "describe"]
+      "tags": ["food", "describe"],
+      "image": "art/objects/amargo.webp"
     },
     {
       "id": "z4.delicioso",
@@ -265,7 +285,8 @@
       "partOfSpeech": "adj",
       "alternatives": ["deliciosa"],
       "zone": 4,
-      "tags": ["food", "describe"]
+      "tags": ["food", "describe"],
+      "image": "art/objects/delicioso.webp"
     },
     {
       "id": "z4.la-noticia",
@@ -283,7 +304,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 4,
-      "tags": ["travel"]
+      "tags": ["travel"],
+      "image": "art/objects/el-barco.webp"
     },
     {
       "id": "z4.el-extranjero",
@@ -382,7 +404,8 @@
       "partOfSpeech": "adj",
       "alternatives": ["peligrosa"],
       "zone": 4,
-      "tags": ["opinions", "describe"]
+      "tags": ["opinions", "describe"],
+      "image": "art/objects/peligroso.webp"
     },
     {
       "id": "z4.interesante",
@@ -417,7 +440,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 4,
-      "tags": ["story"]
+      "tags": ["story"],
+      "image": "art/objects/el-regalo.webp"
     },
     {
       "id": "z4.la-paz",
@@ -426,7 +450,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 4,
-      "tags": ["history"]
+      "tags": ["history"],
+      "image": "art/objects/la-paz.webp"
     },
     {
       "id": "z4.la-guerra",
@@ -543,7 +568,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 4,
-      "tags": ["nature"]
+      "tags": ["nature"],
+      "image": "art/objects/el-valle.webp"
     },
     {
       "id": "z4.la-terraza",
@@ -561,7 +587,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 4,
-      "tags": ["food", "quechua"]
+      "tags": ["food", "quechua"],
+      "image": "art/objects/la-quinoa.webp"
     },
     {
       "id": "z4.la-llama",
@@ -570,7 +597,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 4,
-      "tags": ["animals", "quechua"]
+      "tags": ["animals", "quechua"],
+      "image": "art/objects/la-llama.webp"
     },
     {
       "id": "z4.el-condor",
@@ -579,7 +607,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 4,
-      "tags": ["animals", "quechua"]
+      "tags": ["animals", "quechua"],
+      "image": "art/objects/el-condor.webp"
     },
     {
       "id": "z4.el-puma",
@@ -588,7 +617,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 4,
-      "tags": ["animals", "quechua"]
+      "tags": ["animals", "quechua"],
+      "image": "art/objects/el-puma.webp"
     },
     {
       "id": "z4.colgante",
@@ -596,7 +626,8 @@
       "en": "hanging",
       "partOfSpeech": "adj",
       "zone": 4,
-      "tags": ["describe"]
+      "tags": ["describe"],
+      "image": "art/objects/colgante.webp"
     },
     {
       "id": "z4.la-cuerda",
@@ -605,7 +636,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 4,
-      "tags": ["things"]
+      "tags": ["things"],
+      "image": "art/objects/la-cuerda.webp"
     },
     {
       "id": "z4.subir",
@@ -613,7 +645,8 @@
       "en": "to go up",
       "partOfSpeech": "verb",
       "zone": 4,
-      "tags": ["travel"]
+      "tags": ["travel"],
+      "image": "art/objects/subir.webp"
     },
     {
       "id": "z4.bajar",
@@ -621,7 +654,8 @@
       "en": "to go down",
       "partOfSpeech": "verb",
       "zone": 4,
-      "tags": ["travel"]
+      "tags": ["travel"],
+      "image": "art/objects/bajar.webp"
     },
     {
       "id": "z4.la-nieve",
@@ -630,7 +664,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 4,
-      "tags": ["weather"]
+      "tags": ["weather"],
+      "image": "art/objects/la-nieve.webp"
     },
     {
       "id": "z4.el-quipu",
@@ -648,7 +683,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 4,
-      "tags": ["things"]
+      "tags": ["things"],
+      "image": "art/objects/el-nudo.webp"
     },
     {
       "id": "z4.el-testigo",
@@ -708,7 +744,8 @@
       "en": "different",
       "partOfSpeech": "adj",
       "zone": 4,
-      "tags": ["compare"]
+      "tags": ["compare"],
+      "image": "art/objects/diferente.webp"
     },
     {
       "id": "z4.el-mismo",
@@ -717,7 +754,8 @@
       "partOfSpeech": "chunk",
       "alternatives": ["la misma"],
       "zone": 4,
-      "tags": ["compare"]
+      "tags": ["compare"],
+      "image": "art/objects/el-mismo.webp"
     },
     {
       "id": "z4.el-punto-de-vista",
@@ -804,7 +842,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 4,
-      "tags": ["people"]
+      "tags": ["people"],
+      "image": "art/objects/el-publico.webp"
     },
     {
       "id": "z4.el-sentimiento",
@@ -824,7 +863,8 @@
       "partOfSpeech": "noun",
       "zone": 4,
       "tags": ["feelings"],
-      "core": false
+      "core": false,
+      "image": "art/objects/el-miedo.webp"
     },
     {
       "id": "z4.la-rabia",
@@ -834,7 +874,8 @@
       "partOfSpeech": "noun",
       "zone": 4,
       "tags": ["feelings"],
-      "core": false
+      "core": false,
+      "image": "art/objects/la-rabia.webp"
     },
     {
       "id": "z4.la-alegria",
@@ -844,7 +885,8 @@
       "partOfSpeech": "noun",
       "zone": 4,
       "tags": ["feelings"],
-      "core": false
+      "core": false,
+      "image": "art/objects/la-alegria.webp"
     },
     {
       "id": "z4.la-tristeza",
@@ -854,7 +896,8 @@
       "partOfSpeech": "noun",
       "zone": 4,
       "tags": ["feelings"],
-      "core": false
+      "core": false,
+      "image": "art/objects/la-tristeza.webp"
     },
     {
       "id": "z4.el-autorretrato",
@@ -892,7 +935,8 @@
       "partOfSpeech": "noun",
       "zone": 4,
       "tags": ["body"],
-      "core": false
+      "core": false,
+      "image": "art/objects/la-ceja.webp"
     },
     {
       "id": "z4.la-trenza",
@@ -902,7 +946,8 @@
       "partOfSpeech": "noun",
       "zone": 4,
       "tags": ["body", "describe"],
-      "core": false
+      "core": false,
+      "image": "art/objects/la-trenza.webp"
     }
   ]
 }
