@@ -650,6 +650,707 @@
       "partOfSpeech": "number",
       "zone": 1,
       "tags": ["numbers"]
+    },
+    {
+      "id": "z1.la-cocina",
+      "es": "la cocina",
+      "en": "the kitchen",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "image": "art/objects/cocina.svg",
+      "zone": 1,
+      "tags": ["house", "rooms"]
+    },
+    {
+      "id": "z1.el-dormitorio",
+      "es": "el dormitorio",
+      "en": "the bedroom",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "image": "art/objects/dormitorio.svg",
+      "zone": 1,
+      "tags": ["house", "rooms"]
+    },
+    {
+      "id": "z1.el-estudio",
+      "es": "el estudio",
+      "en": "the study",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "image": "art/objects/estudio.svg",
+      "zone": 1,
+      "tags": ["house", "rooms"]
+    },
+    {
+      "id": "z1.esta",
+      "es": "está",
+      "en": "is (place)",
+      "partOfSpeech": "verb",
+      "zone": 1,
+      "tags": ["estar", "place"],
+      "note": "“Está” tells where something is."
+    },
+    {
+      "id": "z1.en",
+      "es": "en",
+      "en": "in, on, at",
+      "partOfSpeech": "other",
+      "zone": 1,
+      "tags": ["place"]
+    },
+    {
+      "id": "z1.donde-esta",
+      "es": "¿dónde está?",
+      "en": "where is?",
+      "partOfSpeech": "chunk",
+      "alternatives": ["dónde está"],
+      "zone": 1,
+      "tags": ["questions", "place"]
+    },
+    {
+      "id": "z1.la-caja",
+      "es": "la caja",
+      "en": "the box",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "image": "art/objects/caja.svg",
+      "zone": 1,
+      "tags": ["house", "objects"]
+    },
+    {
+      "id": "z1.el-libro",
+      "es": "el libro",
+      "en": "the book",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "image": "art/objects/libro.svg",
+      "zone": 1,
+      "tags": ["house", "objects"]
+    },
+    {
+      "id": "z1.el-armario",
+      "es": "el armario",
+      "en": "the wardrobe",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "image": "art/objects/armario.svg",
+      "zone": 1,
+      "tags": ["house", "objects"]
+    },
+    {
+      "id": "z1.hay",
+      "es": "hay",
+      "en": "there is, there are",
+      "partOfSpeech": "verb",
+      "zone": 1,
+      "tags": ["hay"]
+    },
+    {
+      "id": "z1.un",
+      "es": "un",
+      "en": "a (masculine)",
+      "partOfSpeech": "other",
+      "zone": 1,
+      "tags": ["articles"]
+    },
+    {
+      "id": "z1.una",
+      "es": "una",
+      "en": "a (feminine)",
+      "partOfSpeech": "other",
+      "zone": 1,
+      "tags": ["articles"]
+    },
+    {
+      "id": "z1.encima-de",
+      "es": "encima de",
+      "en": "on top of",
+      "partOfSpeech": "other",
+      "zone": 1,
+      "tags": ["place"]
+    },
+    {
+      "id": "z1.debajo-de",
+      "es": "debajo de",
+      "en": "under",
+      "partOfSpeech": "other",
+      "zone": 1,
+      "tags": ["place"]
+    },
+    {
+      "id": "z1.la-cama",
+      "es": "la cama",
+      "en": "the bed",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "image": "art/objects/cama.svg",
+      "zone": 1,
+      "tags": ["house", "objects"]
+    },
+    {
+      "id": "z1.la-ventana",
+      "es": "la ventana",
+      "en": "the window",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "image": "art/objects/ventana.svg",
+      "zone": 1,
+      "tags": ["house", "objects"]
+    },
+    {
+      "id": "z1.la-familia",
+      "es": "la familia",
+      "en": "the family",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 1,
+      "tags": ["family"]
+    },
+    {
+      "id": "z1.mi",
+      "es": "mi",
+      "en": "my",
+      "partOfSpeech": "other",
+      "zone": 1,
+      "tags": ["family", "possessives"]
+    },
+    {
+      "id": "z1.la-madre",
+      "es": "la madre",
+      "en": "the mother",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "image": "art/objects/madre.svg",
+      "zone": 1,
+      "tags": ["family"]
+    },
+    {
+      "id": "z1.el-padre",
+      "es": "el padre",
+      "en": "the father",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "image": "art/objects/padre.svg",
+      "zone": 1,
+      "tags": ["family"]
+    },
+    {
+      "id": "z1.el-hermano",
+      "es": "el hermano",
+      "en": "the brother",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "image": "art/objects/hermano.svg",
+      "zone": 1,
+      "tags": ["family"]
+    },
+    {
+      "id": "z1.la-hermana",
+      "es": "la hermana",
+      "en": "the sister",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "image": "art/objects/hermana.svg",
+      "zone": 1,
+      "tags": ["family"]
+    },
+    {
+      "id": "z1.el-abuelo",
+      "es": "el abuelo",
+      "en": "the grandfather",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "image": "art/objects/abuelo.svg",
+      "zone": 1,
+      "tags": ["family"]
+    },
+    {
+      "id": "z1.la-abuela",
+      "es": "la abuela",
+      "en": "the grandmother",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "image": "art/objects/abuela.svg",
+      "zone": 1,
+      "tags": ["family"]
+    },
+    {
+      "id": "z1.es",
+      "es": "es",
+      "en": "is (what something is like)",
+      "partOfSpeech": "verb",
+      "zone": 1,
+      "tags": ["ser"],
+      "note": "“Es” tells what a person or thing is like."
+    },
+    {
+      "id": "z1.rojo",
+      "es": "rojo",
+      "en": "red",
+      "partOfSpeech": "adj",
+      "image": "art/objects/rojo.svg",
+      "alternatives": ["roja"],
+      "zone": 1,
+      "tags": ["colours"],
+      "note": "With a feminine noun: roja."
+    },
+    {
+      "id": "z1.azul",
+      "es": "azul",
+      "en": "blue",
+      "partOfSpeech": "adj",
+      "image": "art/objects/azul.svg",
+      "zone": 1,
+      "tags": ["colours"]
+    },
+    {
+      "id": "z1.verde",
+      "es": "verde",
+      "en": "green",
+      "partOfSpeech": "adj",
+      "image": "art/objects/verde.svg",
+      "zone": 1,
+      "tags": ["colours"]
+    },
+    {
+      "id": "z1.amarillo",
+      "es": "amarillo",
+      "en": "yellow",
+      "partOfSpeech": "adj",
+      "image": "art/objects/amarillo.svg",
+      "alternatives": ["amarilla"],
+      "zone": 1,
+      "tags": ["colours"],
+      "note": "With a feminine noun: amarilla."
+    },
+    {
+      "id": "z1.blanco",
+      "es": "blanco",
+      "en": "white",
+      "partOfSpeech": "adj",
+      "image": "art/objects/blanco.svg",
+      "alternatives": ["blanca"],
+      "zone": 1,
+      "tags": ["colours"],
+      "note": "With a feminine noun: blanca."
+    },
+    {
+      "id": "z1.tengo",
+      "es": "tengo",
+      "en": "I have",
+      "partOfSpeech": "verb",
+      "zone": 1,
+      "tags": ["tener"]
+    },
+    {
+      "id": "z1.alto",
+      "es": "alto",
+      "en": "tall",
+      "partOfSpeech": "adj",
+      "alternatives": ["alta"],
+      "zone": 1,
+      "tags": ["describing"],
+      "note": "With a feminine noun: alta."
+    },
+    {
+      "id": "z1.pequeno",
+      "es": "pequeño",
+      "en": "small",
+      "partOfSpeech": "adj",
+      "alternatives": ["pequeña"],
+      "zone": 1,
+      "tags": ["describing"],
+      "note": "With a feminine noun: pequeña."
+    },
+    {
+      "id": "z1.el-mercado",
+      "es": "el mercado",
+      "en": "the market",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 1,
+      "tags": ["places", "shopping"]
+    },
+    {
+      "id": "z1.la-naranja",
+      "es": "la naranja",
+      "en": "the orange",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "image": "art/objects/naranja.svg",
+      "zone": 1,
+      "tags": ["food", "fruit"]
+    },
+    {
+      "id": "z1.el-platano",
+      "es": "el plátano",
+      "en": "the banana",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "image": "art/objects/platano.svg",
+      "zone": 1,
+      "tags": ["food", "fruit"]
+    },
+    {
+      "id": "z1.el-tomate",
+      "es": "el tomate",
+      "en": "the tomato",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "image": "art/objects/tomate.svg",
+      "zone": 1,
+      "tags": ["food", "vegetables"]
+    },
+    {
+      "id": "z1.la-patata",
+      "es": "la patata",
+      "en": "the potato",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "image": "art/objects/patata.svg",
+      "zone": 1,
+      "tags": ["food", "vegetables"],
+      "note": "In Spain: patata. In Latin America: papa."
+    },
+    {
+      "id": "z1.la-cebolla",
+      "es": "la cebolla",
+      "en": "the onion",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "image": "art/objects/cebolla.svg",
+      "zone": 1,
+      "tags": ["food", "vegetables"]
+    },
+    {
+      "id": "z1.la-fruta",
+      "es": "la fruta",
+      "en": "the fruit",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "image": "art/objects/fruta.svg",
+      "zone": 1,
+      "tags": ["food", "fruit"]
+    },
+    {
+      "id": "z1.la-lista",
+      "es": "la lista",
+      "en": "the list",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 1,
+      "tags": ["shopping"]
+    },
+    {
+      "id": "z1.un-kilo-de",
+      "es": "un kilo de",
+      "en": "a kilo of",
+      "partOfSpeech": "chunk",
+      "zone": 1,
+      "tags": ["shopping", "quantities"]
+    },
+    {
+      "id": "z1.y",
+      "es": "y",
+      "en": "and",
+      "partOfSpeech": "other",
+      "zone": 1,
+      "tags": ["basics", "numbers"]
+    },
+    {
+      "id": "z1.treinta",
+      "es": "treinta",
+      "en": "thirty",
+      "partOfSpeech": "number",
+      "zone": 1,
+      "tags": ["numbers"]
+    },
+    {
+      "id": "z1.cuarenta",
+      "es": "cuarenta",
+      "en": "forty",
+      "partOfSpeech": "number",
+      "zone": 1,
+      "tags": ["numbers"]
+    },
+    {
+      "id": "z1.cincuenta",
+      "es": "cincuenta",
+      "en": "fifty",
+      "partOfSpeech": "number",
+      "zone": 1,
+      "tags": ["numbers"]
+    },
+    {
+      "id": "z1.sesenta",
+      "es": "sesenta",
+      "en": "sixty",
+      "partOfSpeech": "number",
+      "zone": 1,
+      "tags": ["numbers"]
+    },
+    {
+      "id": "z1.setenta",
+      "es": "setenta",
+      "en": "seventy",
+      "partOfSpeech": "number",
+      "zone": 1,
+      "tags": ["numbers"]
+    },
+    {
+      "id": "z1.ochenta",
+      "es": "ochenta",
+      "en": "eighty",
+      "partOfSpeech": "number",
+      "zone": 1,
+      "tags": ["numbers"]
+    },
+    {
+      "id": "z1.noventa",
+      "es": "noventa",
+      "en": "ninety",
+      "partOfSpeech": "number",
+      "zone": 1,
+      "tags": ["numbers"]
+    },
+    {
+      "id": "z1.cien",
+      "es": "cien",
+      "en": "a hundred",
+      "partOfSpeech": "number",
+      "zone": 1,
+      "tags": ["numbers"]
+    },
+    {
+      "id": "z1.el-reloj",
+      "es": "el reloj",
+      "en": "the clock",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 1,
+      "tags": ["time"]
+    },
+    {
+      "id": "z1.que-hora-es",
+      "es": "¿qué hora es?",
+      "en": "what time is it?",
+      "partOfSpeech": "chunk",
+      "alternatives": ["qué hora es"],
+      "zone": 1,
+      "tags": ["time", "questions"]
+    },
+    {
+      "id": "z1.es-la-una",
+      "es": "es la una",
+      "en": "it is one o’clock",
+      "partOfSpeech": "chunk",
+      "zone": 1,
+      "tags": ["time"],
+      "note": "Only one o’clock uses “es la”. The other hours use “son las”."
+    },
+    {
+      "id": "z1.son-las",
+      "es": "son las",
+      "en": "it is (hours 2–12)",
+      "partOfSpeech": "chunk",
+      "zone": 1,
+      "tags": ["time"]
+    },
+    {
+      "id": "z1.y-media",
+      "es": "y media",
+      "en": "half past",
+      "partOfSpeech": "chunk",
+      "zone": 1,
+      "tags": ["time"]
+    },
+    {
+      "id": "z1.hoy",
+      "es": "hoy",
+      "en": "today",
+      "partOfSpeech": "other",
+      "zone": 1,
+      "tags": ["time", "days"]
+    },
+    {
+      "id": "z1.lunes",
+      "es": "lunes",
+      "en": "Monday",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 1,
+      "tags": ["days"],
+      "note": "Days have no capital letter in Spanish."
+    },
+    {
+      "id": "z1.martes",
+      "es": "martes",
+      "en": "Tuesday",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 1,
+      "tags": ["days"]
+    },
+    {
+      "id": "z1.miercoles",
+      "es": "miércoles",
+      "en": "Wednesday",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 1,
+      "tags": ["days"]
+    },
+    {
+      "id": "z1.jueves",
+      "es": "jueves",
+      "en": "Thursday",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 1,
+      "tags": ["days"]
+    },
+    {
+      "id": "z1.viernes",
+      "es": "viernes",
+      "en": "Friday",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 1,
+      "tags": ["days"]
+    },
+    {
+      "id": "z1.sabado",
+      "es": "sábado",
+      "en": "Saturday",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 1,
+      "tags": ["days"]
+    },
+    {
+      "id": "z1.domingo",
+      "es": "domingo",
+      "en": "Sunday",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 1,
+      "tags": ["days"]
+    },
+    {
+      "id": "z1.hablo",
+      "es": "hablo",
+      "en": "I speak",
+      "partOfSpeech": "verb",
+      "zone": 1,
+      "tags": ["present", "ar-verbs"],
+      "note": "From hablar (to speak)."
+    },
+    {
+      "id": "z1.como",
+      "es": "como",
+      "en": "I eat",
+      "partOfSpeech": "verb",
+      "zone": 1,
+      "tags": ["present", "er-verbs"],
+      "note": "From comer (to eat)."
+    },
+    {
+      "id": "z1.vivo",
+      "es": "vivo",
+      "en": "I live",
+      "partOfSpeech": "verb",
+      "zone": 1,
+      "tags": ["present", "ir-verbs"],
+      "note": "From vivir (to live)."
+    },
+    {
+      "id": "z1.querida",
+      "es": "querida",
+      "en": "dear (to a woman)",
+      "partOfSpeech": "adj",
+      "alternatives": ["querido"],
+      "zone": 1,
+      "tags": ["letters"],
+      "note": "To a man: querido."
+    },
+    {
+      "id": "z1.me-gusta",
+      "es": "me gusta",
+      "en": "I like",
+      "partOfSpeech": "chunk",
+      "zone": 1,
+      "tags": ["likes"]
+    },
+    {
+      "id": "z1.no-me-gusta",
+      "es": "no me gusta",
+      "en": "I do not like",
+      "partOfSpeech": "chunk",
+      "zone": 1,
+      "tags": ["likes"]
+    },
+    {
+      "id": "z1.el-pueblo",
+      "es": "el pueblo",
+      "en": "the village",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 1,
+      "tags": ["places"]
+    },
+    {
+      "id": "z1.bonito",
+      "es": "bonito",
+      "en": "pretty, nice",
+      "partOfSpeech": "adj",
+      "alternatives": ["bonita"],
+      "zone": 1,
+      "tags": ["describing"],
+      "note": "With a feminine noun: bonita."
+    },
+    {
+      "id": "z1.escribo",
+      "es": "escribo",
+      "en": "I write",
+      "partOfSpeech": "verb",
+      "zone": 1,
+      "tags": ["present", "ir-verbs", "letters"],
+      "note": "From escribir (to write)."
+    },
+    {
+      "id": "z1.un-abrazo",
+      "es": "un abrazo",
+      "en": "a hug (to end a letter)",
+      "partOfSpeech": "chunk",
+      "zone": 1,
+      "tags": ["letters"]
+    },
+    {
+      "id": "z1.la-fiesta",
+      "es": "la fiesta",
+      "en": "the festival, the party",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 1,
+      "tags": ["fiesta"]
+    },
+    {
+      "id": "z1.la-musica",
+      "es": "la música",
+      "en": "the music",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 1,
+      "tags": ["fiesta"]
+    },
+    {
+      "id": "z1.bailo",
+      "es": "bailo",
+      "en": "I dance",
+      "partOfSpeech": "verb",
+      "zone": 1,
+      "tags": ["present", "ar-verbs", "fiesta"],
+      "note": "From bailar (to dance)."
     }
   ]
 }

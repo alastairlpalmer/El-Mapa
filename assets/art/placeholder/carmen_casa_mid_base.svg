@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-320 -180 2560 1440" width="2560" height="1440">
+  <!-- Placeholder. Carmen's living room: a wall of family photos, a sofa and a rug. -->
+  <rect x="-320" y="-180" width="2560" height="1440" fill="#efe3cf"/>
+  <rect x="-320" y="700" width="2560" height="560" fill="#b06a45"/>
+  <rect x="-320" y="640" width="2560" height="60" fill="#5d7fa3"/>
+  <g><rect x="300" y="180" width="150" height="120" fill="#e9dcc3" stroke="#7a4f2e" stroke-width="12"/><rect x="520" y="140" width="150" height="120" fill="#e9dcc3" stroke="#7a4f2e" stroke-width="12"/><rect x="740" y="200" width="150" height="120" fill="#e9dcc3" stroke="#7a4f2e" stroke-width="12"/><rect x="1100" y="160" width="150" height="120" fill="#e9dcc3" stroke="#7a4f2e" stroke-width="12"/><rect x="1320" y="200" width="150" height="120" fill="#e9dcc3" stroke="#7a4f2e" stroke-width="12"/></g>
+  <rect x="560" y="520" width="700" height="180" rx="40" fill="#5c8a3a"/>
+  <ellipse cx="910" cy="820" rx="520" ry="70" fill="#d9b56b"/>
+</svg>

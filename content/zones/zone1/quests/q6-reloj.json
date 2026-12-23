@@ -1,0 +1,449 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.q6-reloj",
+  "zone": 1,
+  "title": {
+    "es": "El reloj de la plaza",
+    "en": "The plaza clock"
+  },
+  "place": "torre-reloj",
+  "minutes": 12,
+  "requires": ["z1.q5-mercado"],
+  "newWords": [
+    "z1.el-reloj",
+    "z1.que-hora-es",
+    "z1.es-la-una",
+    "z1.son-las",
+    "z1.y-media",
+    "z1.hoy",
+    "z1.lunes",
+    "z1.martes",
+    "z1.miercoles",
+    "z1.jueves",
+    "z1.viernes",
+    "z1.sabado",
+    "z1.domingo",
+    "z1.vivo",
+    "z1.como",
+    "z1.hablo"
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z1.q6.s0",
+      "scene": "reloj.torre",
+      "en": "The plaza clock stopped on the day Rosa left. Doña Pilar, the mayor, waits at the tower door with Don Tomás."
+    },
+    {
+      "kind": "line",
+      "id": "z1.q6.s1",
+      "speaker": "pilar",
+      "es": "¡Hola! Soy Pilar. Mira: el reloj.",
+      "en": "Hello! I am Pilar. Look: the clock.",
+      "introduces": ["z1.el-reloj"],
+      "words": ["z1.hola", "z1.soy", "z1.mira"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q6.s1.1",
+      "type": "listen_choose",
+      "introduces": ["z1.que-hora-es", "z1.es-la-una"],
+      "prompt": {
+        "speaker": "pilar",
+        "es": "Es la una.",
+        "en": "It is one o’clock.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Set the clock hands to that time.",
+      "options": [
+        {
+          "en": "1:00",
+          "correct": true
+        },
+        {
+          "en": "12:00",
+          "correct": false
+        },
+        {
+          "en": "3:00",
+          "correct": false
+        }
+      ],
+      "words": ["z1.es-la-una", "z1.el-reloj"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q6.s1.2",
+      "type": "listen_choose",
+      "introduces": ["z1.son-las"],
+      "prompt": {
+        "speaker": "tomas",
+        "es": "Son las tres.",
+        "en": "It is three o’clock.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Set the clock hands to that time.",
+      "options": [
+        {
+          "en": "3:00",
+          "correct": true
+        },
+        {
+          "en": "2:00",
+          "correct": false
+        },
+        {
+          "en": "4:00",
+          "correct": false
+        }
+      ],
+      "words": ["z1.son-las", "z1.tres"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q6.s1.3",
+      "type": "listen_choose",
+      "introduces": ["z1.y-media"],
+      "prompt": {
+        "speaker": "pilar",
+        "es": "Son las cinco y media.",
+        "en": "It is half past five.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Set the clock hands to that time.",
+      "options": [
+        {
+          "en": "5:30",
+          "correct": true
+        },
+        {
+          "en": "5:00",
+          "correct": false
+        },
+        {
+          "en": "6:30",
+          "correct": false
+        }
+      ],
+      "words": ["z1.y-media", "z1.cinco"],
+      "hint": "“y media” = and a half."
+    },
+    {
+      "kind": "task",
+      "id": "z1.q6.s1.4",
+      "type": "build_sentence",
+      "prompt": {
+        "speaker": "pilar",
+        "es": "¿Qué hora es?",
+        "en": "What time is it?"
+      },
+      "instruction": "The clock shows 4:00. Tell her. Tap the words in order.",
+      "tiles": ["Son", "las", "cuatro.", "Es", "la"],
+      "answer": ["Son las cuatro."],
+      "en": "It is four o’clock.",
+      "words": ["z1.son-las", "z1.cuatro", "z1.que-hora-es"],
+      "hint": "For 2 to 12 o’clock: “Son las...”"
+    },
+    {
+      "kind": "task",
+      "id": "z1.q6.s1.5",
+      "type": "fill_gap",
+      "prompt": {
+        "speaker": "tomas",
+        "es": "¿Qué hora es?",
+        "en": "What time is it?"
+      },
+      "instruction": "The clock shows 1:00. Tell him.",
+      "text": "Es la ___.",
+      "en": "It is one o’clock.",
+      "answer": ["una"],
+      "words": ["z1.es-la-una"]
+    },
+    {
+      "kind": "line",
+      "id": "z1.q6.s2",
+      "speaker": "tomas",
+      "es": "Hoy es lunes.",
+      "en": "Today is Monday.",
+      "introduces": ["z1.hoy", "z1.lunes"],
+      "words": ["z1.es"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q6.s2.1",
+      "type": "listen_choose",
+      "introduces": ["z1.martes", "z1.miercoles", "z1.jueves"],
+      "prompt": {
+        "speaker": "tomas",
+        "es": "Miércoles.",
+        "en": "Wednesday.",
+        "audioOnly": true
+      },
+      "instruction": "The clock also shows the day. Listen and set it.",
+      "options": [
+        {
+          "en": "Wednesday",
+          "correct": true
+        },
+        {
+          "en": "Monday",
+          "correct": false
+        },
+        {
+          "en": "Thursday",
+          "correct": false
+        }
+      ],
+      "words": ["z1.miercoles"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q6.s2.2",
+      "type": "listen_choose",
+      "introduces": ["z1.viernes", "z1.sabado", "z1.domingo"],
+      "prompt": {
+        "speaker": "tomas",
+        "es": "Sábado.",
+        "en": "Saturday.",
+        "audioOnly": true
+      },
+      "instruction": "The clock also shows the day. Listen and set it.",
+      "options": [
+        {
+          "en": "Saturday",
+          "correct": true
+        },
+        {
+          "en": "Sunday",
+          "correct": false
+        },
+        {
+          "en": "Friday",
+          "correct": false
+        }
+      ],
+      "words": ["z1.sabado"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q6.s2.3",
+      "type": "match_pairs",
+      "instruction": "Put the days back on the clock.",
+      "matchWith": "en",
+      "pairs": ["z1.lunes", "z1.martes", "z1.jueves", "z1.viernes", "z1.domingo"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z1.q6.s2.4",
+      "type": "read_choose",
+      "prompt": {
+        "speaker": "pilar",
+        "es": "El mercado: el sábado.",
+        "en": "The market: on Saturday."
+      },
+      "instruction": "Read the sign on the tower door.",
+      "question": {
+        "en": "When is the market?"
+      },
+      "options": [
+        {
+          "en": "On Saturday",
+          "correct": true
+        },
+        {
+          "en": "On Sunday",
+          "correct": false
+        },
+        {
+          "en": "On Monday",
+          "correct": false
+        }
+      ],
+      "words": ["z1.sabado", "z1.el-mercado"]
+    },
+    {
+      "kind": "line",
+      "id": "z1.q6.s3",
+      "speaker": "tomas",
+      "es": "Vivo en Villaluz. Como pan. Hablo con Pilar.",
+      "en": "I live in Villaluz. I eat bread. I talk with Pilar.",
+      "introduces": ["z1.vivo", "z1.como", "z1.hablo"],
+      "words": ["z1.en", "z1.el-pan"]
+    },
+    {
+      "kind": "note",
+      "id": "z1.q6.s3.1",
+      "en": "To say what you do, change the end of the verb to -o: hablar → hablo, comer → como, vivir → vivo.",
+      "toolCard": "presente"
+    },
+    {
+      "kind": "task",
+      "id": "z1.q6.s3.2",
+      "type": "fill_gap",
+      "prompt": {
+        "speaker": "pilar",
+        "es": "¿Dónde vives?",
+        "en": "Where do you live?"
+      },
+      "instruction": "Tell her: I live in London.",
+      "text": "___ en Londres.",
+      "en": "I live in London.",
+      "answer": ["Vivo"],
+      "words": ["z1.vivo", "z1.londres"],
+      "hint": "vivir → vivo."
+    },
+    {
+      "kind": "task",
+      "id": "z1.q6.s3.3",
+      "type": "build_sentence",
+      "prompt": {
+        "speaker": "pilar",
+        "es": "¿Qué comes?",
+        "en": "What do you eat?"
+      },
+      "instruction": "Tell her: I eat bread. Tap the words in order.",
+      "tiles": ["Como", "pan.", "Vivo", "Hablo"],
+      "answer": ["Como pan."],
+      "en": "I eat bread.",
+      "words": ["z1.como", "z1.el-pan"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q6.s4.1",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "pilar",
+        "es": "Son las doce.",
+        "en": "It is twelve o’clock.",
+        "audioOnly": true
+      },
+      "instruction": "Last setting. Listen and set the hands.",
+      "options": [
+        {
+          "en": "12:00",
+          "correct": true
+        },
+        {
+          "en": "2:00",
+          "correct": false
+        },
+        {
+          "en": "10:00",
+          "correct": false
+        }
+      ],
+      "words": ["z1.son-las", "z1.doce"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q6.s4.2",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "tomas",
+        "es": "Hoy es domingo.",
+        "en": "Today is Sunday.",
+        "audioOnly": true
+      },
+      "instruction": "Listen, then type what you hear.",
+      "answer": ["Hoy es domingo."],
+      "words": ["z1.hoy", "z1.domingo"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q6.s4.3",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "pilar",
+        "es": "¿Qué hora es?",
+        "en": "What time is it?"
+      },
+      "instruction": "The clock shows 2:30. Tell her.",
+      "text": "Son las dos y ___.",
+      "en": "It is half past two.",
+      "answer": ["media"],
+      "words": ["z1.y-media", "z1.dos"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q6.s4.4",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "tomas",
+        "es": "Viernes.",
+        "en": "Friday.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Set the day.",
+      "options": [
+        {
+          "en": "Friday",
+          "correct": true
+        },
+        {
+          "en": "Thursday",
+          "correct": false
+        },
+        {
+          "en": "Tuesday",
+          "correct": false
+        }
+      ],
+      "words": ["z1.viernes"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q6.s4.5",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "pilar",
+        "es": "¿Hablas con el reloj?",
+        "en": "Do you talk to the clock?"
+      },
+      "instruction": "Say it: I speak with Pilar.",
+      "say": {
+        "es": "Hablo con Pilar.",
+        "en": "I speak with Pilar."
+      },
+      "answer": ["Hablo con Pilar."],
+      "words": ["z1.hablo"]
+    },
+    {
+      "kind": "line",
+      "id": "z1.q6.s5",
+      "speaker": "pilar",
+      "es": "¡El reloj! ¡Gracias!",
+      "en": "The clock! Thank you!",
+      "words": ["z1.el-reloj", "z1.gracias"]
+    },
+    {
+      "kind": "summary",
+      "id": "z1.q6.s6",
+      "en": "{newWordCount} new words. The bell rings over Villaluz again. You have La Voz: you can talk about now."
+    }
+  ],
+  "passAccuracy": 0.7,
+  "rewards": [
+    {
+      "kind": "restore_place",
+      "placeId": "reloj.torre"
+    },
+    {
+      "kind": "grammar_power",
+      "powerId": "la-voz"
+    },
+    {
+      "kind": "tool_card",
+      "grammarId": "presente"
+    },
+    {
+      "kind": "friend",
+      "characterId": "pilar"
+    }
+  ]
+}

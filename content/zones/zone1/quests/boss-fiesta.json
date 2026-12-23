@@ -1,0 +1,305 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.boss-fiesta",
+  "zone": 1,
+  "title": {
+    "es": "La Fiesta del Pueblo",
+    "en": "The village festival"
+  },
+  "place": "plaza",
+  "minutes": 12,
+  "requires": [
+    "z1.q1-plaza",
+    "z1.q2-panaderia",
+    "z1.q3-llave",
+    "z1.q4-familia",
+    "z1.q5-mercado",
+    "z1.q6-reloj",
+    "z1.q7-carta"
+  ],
+  "newWords": ["z1.la-fiesta", "z1.la-musica", "z1.bailo"],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z1.boss.s0",
+      "scene": "fiesta.plaza",
+      "en": "Night. Paper lanterns hang over the plaza. The whole village is here, and the colour comes back with every voice."
+    },
+    {
+      "kind": "line",
+      "id": "z1.boss.s1",
+      "speaker": "pilar",
+      "es": "¡Bienvenidos a la fiesta!",
+      "en": "Welcome to the festival!",
+      "introduces": ["z1.la-fiesta"],
+      "words": ["z1.bienvenido"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.boss.s1.1",
+      "type": "dialogue_choice",
+      "prompt": {
+        "speaker": "tomas",
+        "es": "¡Buenas noches! ¿Qué tal?",
+        "en": "Good evening! How are you?"
+      },
+      "instruction": "Answer Don Tomás.",
+      "options": [
+        {
+          "es": "Muy bien, gracias. ¿Y usted?",
+          "en": "Very well, thanks. And you?",
+          "correct": true
+        },
+        {
+          "es": "Buenos días. Soy de España.",
+          "en": "Good morning. I am from Spain.",
+          "correct": false
+        }
+      ],
+      "words": ["z1.buenas-noches", "z1.muy-bien", "z1.y-usted"],
+      "hint": "It is night, and he asked how you are."
+    },
+    {
+      "kind": "task",
+      "id": "z1.boss.s1.2",
+      "type": "pay_coins",
+      "prompt": {
+        "speaker": "carmen",
+        "es": "Dos euros cincuenta.",
+        "en": "Two euros fifty.",
+        "audioOnly": true
+      },
+      "instruction": "Carmen sells churros. Listen to the price and pay.",
+      "priceCents": 250,
+      "words": ["z1.dos", "z1.cincuenta", "z1.el-euro"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.boss.s1.3",
+      "type": "read_choose",
+      "prompt": {
+        "speaker": "pilar",
+        "es": "La música: a las diez.",
+        "en": "The music: at ten o’clock."
+      },
+      "instruction": "Read the poster on the stage.",
+      "question": {
+        "en": "When does the music start?"
+      },
+      "options": [
+        {
+          "en": "At 10:00",
+          "correct": true
+        },
+        {
+          "en": "At 2:00",
+          "correct": false
+        },
+        {
+          "en": "At 12:00",
+          "correct": false
+        }
+      ],
+      "words": ["z1.diez"],
+      "introduces": ["z1.la-musica"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.boss.s1.4",
+      "type": "build_sentence",
+      "prompt": {
+        "speaker": "lucia",
+        "es": "¿Te gusta la fiesta?",
+        "en": "Do you like the festival?"
+      },
+      "instruction": "Tell Lucía you like the festival.",
+      "tiles": ["Me", "gusta", "la", "fiesta.", "el"],
+      "answer": ["Me gusta la fiesta."],
+      "en": "I like the festival.",
+      "words": ["z1.me-gusta", "z1.la-fiesta"]
+    },
+    {
+      "kind": "line",
+      "id": "z1.boss.s2",
+      "speaker": "lucia",
+      "es": "¡Bailo con mi abuelo!",
+      "en": "I dance with my grandfather!",
+      "introduces": ["z1.bailo"],
+      "words": ["z1.mi", "z1.el-abuelo"]
+    },
+    {
+      "kind": "narration",
+      "id": "z1.boss.s3",
+      "en": "The music starts. The radio from La Casa plays from the stage. Listen well: the village speaks all at once."
+    },
+    {
+      "kind": "task",
+      "id": "z1.boss.s3.1",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "radio",
+        "es": "Son las diez y media.",
+        "en": "It is half past ten.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the time.",
+      "options": [
+        {
+          "en": "10:30",
+          "correct": true
+        },
+        {
+          "en": "10:00",
+          "correct": false
+        },
+        {
+          "en": "2:30",
+          "correct": false
+        }
+      ],
+      "words": ["z1.y-media", "z1.diez"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.boss.s3.2",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "carmen",
+        "es": "Un kilo de naranjas.",
+        "en": "A kilo of oranges.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap what Carmen asks for.",
+      "options": [
+        {
+          "en": "Oranges",
+          "image": "art/objects/naranjas.svg",
+          "correct": true
+        },
+        {
+          "en": "Tomatoes",
+          "image": "art/objects/tomates.svg",
+          "correct": false
+        },
+        {
+          "en": "Potatoes",
+          "image": "art/objects/patatas.svg",
+          "correct": false
+        }
+      ],
+      "words": ["z1.un-kilo-de", "z1.la-naranja"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.boss.s3.3",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "lucia",
+        "es": "Mi hermano es pequeño.",
+        "en": "My brother is small.",
+        "audioOnly": true
+      },
+      "instruction": "Listen, then type what you hear.",
+      "answer": ["Mi hermano es pequeño."],
+      "words": ["z1.el-hermano", "z1.pequeno"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.boss.s3.4",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "pilar",
+        "es": "La llave está debajo de la mesa.",
+        "en": "The key is under the table.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Where is the key to the stage?",
+      "options": [
+        {
+          "en": "Under the table",
+          "correct": true
+        },
+        {
+          "en": "On the table",
+          "correct": false
+        },
+        {
+          "en": "In the box",
+          "correct": false
+        }
+      ],
+      "words": ["z1.debajo-de", "z1.la-mesa", "z1.esta"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.boss.s3.5",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "tomas",
+        "es": "Hoy es sábado.",
+        "en": "Today is Saturday.",
+        "audioOnly": true
+      },
+      "instruction": "Listen, then type what you hear.",
+      "answer": ["Hoy es sábado."],
+      "words": ["z1.hoy", "z1.sabado"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.boss.s4.1",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "pilar",
+        "es": "¿Bailas?",
+        "en": "Do you dance?"
+      },
+      "instruction": "Say it: Yes, I dance.",
+      "say": {
+        "es": "Sí, bailo.",
+        "en": "Yes, I dance."
+      },
+      "answer": ["Sí, bailo."],
+      "words": ["z1.bailo", "z1.si"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.boss.s4.2",
+      "type": "match_pairs",
+      "check": true,
+      "instruction": "Hang a lantern on each word you know.",
+      "matchWith": "en",
+      "pairs": ["z1.la-musica", "z1.la-familia", "z1.el-mercado", "z1.el-reloj", "z1.la-fiesta"],
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z1.boss.s5",
+      "speaker": "pilar",
+      "es": "¡Gracias! ¡Villaluz tiene color!",
+      "en": "Thank you! Villaluz has colour!",
+      "words": ["z1.gracias"]
+    },
+    {
+      "kind": "summary",
+      "id": "z1.boss.s6",
+      "en": "Villaluz is in full colour. On El Mapa, a new path appears: El Camino."
+    }
+  ],
+  "passAccuracy": 0.7,
+  "rewards": [
+    {
+      "kind": "map_piece",
+      "regionId": "el-camino"
+    },
+    {
+      "kind": "postcard",
+      "postcardId": "z1.postcard-fiesta"
+    }
+  ]
+}

@@ -101,7 +101,47 @@
       },
       "power": "la-voz",
       "zone": 1,
-      "status": "planned"
+      "status": "ready",
+      "summary": "Every Spanish noun is masculine or feminine. Use “el” and “un” with masculine nouns, “la” and “una” with feminine nouns. Learn each noun with its article.",
+      "examples": [
+        {
+          "es": "el libro, un libro",
+          "en": "the book, a book"
+        },
+        {
+          "es": "la caja, una caja",
+          "en": "the box, a box"
+        },
+        {
+          "es": "la llave, una llave",
+          "en": "the key, a key"
+        }
+      ]
+    },
+    {
+      "id": "presente",
+      "title": {
+        "en": "Saying what you do",
+        "es": "El presente"
+      },
+      "power": "la-voz",
+      "zone": 1,
+      "status": "ready",
+      "summary": "To say what you do now, take the verb, drop -ar, -er or -ir, and add -o.",
+      "examples": [
+        {
+          "es": "hablar → hablo",
+          "en": "to speak → I speak"
+        },
+        {
+          "es": "comer → como",
+          "en": "to eat → I eat"
+        },
+        {
+          "es": "vivir → vivo",
+          "en": "to live → I live"
+        }
+      ]
     }
   ]
 }

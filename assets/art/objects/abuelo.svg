@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220">
+  <!-- Placeholder art. Grandfather (el abuelo). -->
+  <circle cx="160" cy="52" r="22" fill="#c98f6b"/>
+  <path d="M136 52 A24 24 0 0 1 184 52 L184 46 A24 26 0 0 0 136 46Z" fill="#b9b9b9"/>
+  <rect x="140" y="74" width="40" height="91" rx="8" fill="#6e6e6e"/>
+  <rect x="142" y="165" width="14" height="40" fill="#3b3b3b"/><rect x="164" y="165" width="14" height="40" fill="#3b3b3b"/>
+  <path d="M200 92V205" stroke="#7a4f2e" stroke-width="6"/>
+
+</svg>
