@@ -1,0 +1,13 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.postcard-plaza",
+  "zone": 1,
+  "title": {
+    "es": "La plaza",
+    "en": "The plaza"
+  },
+  "fact": {
+    "en": "Almost every Spanish town has a main square, often called the Plaza Mayor. People meet there in the evening for a walk and a talk."
+  },
+  "sources": ["https://en.wikipedia.org/wiki/Plaza_Mayor"]
+}

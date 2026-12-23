@@ -1,0 +1,13 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.postcard-pan",
+  "zone": 1,
+  "title": {
+    "es": "El pan",
+    "en": "Bread"
+  },
+  "fact": {
+    "en": "Many people in Spain buy fresh bread every day. The long loaf, “la barra de pan”, is the most common."
+  },
+  "sources": ["https://en.wikipedia.org/wiki/Spanish_cuisine"]
+}

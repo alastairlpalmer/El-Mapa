@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220">
+  <!-- Placeholder art. Cheese (el queso): a wedge. -->
+  <path d="M20 190L300 190L300 80L20 150Z" fill="#e3b33a"/>
+  <path d="M20 150L300 80L230 30Z" fill="#f2cd5c"/>
+  <circle cx="100" cy="168" r="14" fill="#c9952a"/><circle cx="200" cy="150" r="18" fill="#c9952a"/><circle cx="262" cy="120" r="10" fill="#c9952a"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300" height="200">
+  <!-- Placeholder art. Bread (el pan): a round loaf. -->
+  <ellipse cx="150" cy="120" rx="140" ry="76" fill="#b9793e"/>
+  <ellipse cx="150" cy="108" rx="128" ry="62" fill="#d99a57"/>
+  <path d="M80 92Q110 70 130 96M140 84Q170 62 190 90M200 92Q226 74 240 100" fill="none" stroke="#f3d29c" stroke-width="10" stroke-linecap="round"/>
+</svg>

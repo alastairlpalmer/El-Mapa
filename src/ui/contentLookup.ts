@@ -3,25 +3,40 @@
  * character names, quest titles, and the scene object of each word.
  */
 import { getContent, type Quest } from '@/content';
+import { SCENE_DEFS } from '@/scenes/defs';
 
 interface Lookup {
   characters: Map<string, { name: string; kind: string; roleEs: string | null }>;
   questTitles: Map<string, { es: string; en: string }>;
   /** Word id → scene object id, from the `name_object` steps of all quests. */
   wordObjects: Map<string, string>;
+  /**
+   * Every (word, object) pair: the name_object pairs, and the nameable scene
+   * objects that use the word's picture (the food on the bakery counter).
+   */
+  pairs: [string, string][];
 }
 
 let cached: Lookup | null = null;
 
 function build(): Lookup {
   const content = getContent();
-  const lookup: Lookup = { characters: new Map(), questTitles: new Map(), wordObjects: new Map() };
+  const lookup: Lookup = {
+    characters: new Map(),
+    questTitles: new Map(),
+    wordObjects: new Map(),
+    pairs: [],
+  };
+  const wordsByImage = new Map<string, string>();
   for (const zone of content.bundle.zones) {
     const zoneData = zone.zone?.data;
     for (const c of zoneData?.characters ?? []) {
       lookup.characters.set(c.id, { name: c.name, kind: c.kind, roleEs: c.role.es ?? null });
     }
     for (const q of zoneData?.quests ?? []) lookup.questTitles.set(q.id, q.title);
+    for (const word of zone.words?.data.words ?? []) {
+      if (word.image) wordsByImage.set(word.image, word.id);
+    }
     for (const file of zone.quests) {
       const quest: Quest = file.data;
       lookup.questTitles.set(quest.id, quest.title);
@@ -30,6 +45,22 @@ function build(): Lookup {
           lookup.wordObjects.set(step.word, step.objectId);
         }
       }
+    }
+  }
+  const paired = new Set<string>();
+  for (const [wordId, objectId] of lookup.wordObjects) {
+    lookup.pairs.push([wordId, objectId]);
+    paired.add(objectId);
+  }
+  for (const def of Object.values(SCENE_DEFS)) {
+    // La Casa keeps the pairs of its quests only (the Prologue look is approved).
+    if (def.id.startsWith('casa.')) continue;
+    for (const object of def.objects) {
+      if (object.kind !== 'nameable' || paired.has(object.id)) continue;
+      const wordId = wordsByImage.get(object.texture.path);
+      if (!wordId) continue;
+      lookup.pairs.push([wordId, object.id]);
+      if (!lookup.wordObjects.has(wordId)) lookup.wordObjects.set(wordId, object.id);
     }
   }
   return lookup;
@@ -50,7 +81,7 @@ export function questTitle(id: string): { es: string; en: string } | null {
 
 /** All words that have an object in a scene, with the object id. */
 export function wordObjectEntries(): [wordId: string, objectId: string][] {
-  return [...lookup().wordObjects.entries()];
+  return [...lookup().pairs];
 }
 
 export function objectOfWord(wordId: string): string | null {
