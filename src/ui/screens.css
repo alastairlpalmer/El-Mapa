@@ -42,11 +42,129 @@
 }
 
 .loading {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin: 0;
   font-family: var(--font-title);
   font-size: var(--text-xl);
   padding: var(--space-4) var(--space-5);
   background: var(--color-surface);
   border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+}
+
+/* A compass needle that looks for the north. */
+.loading__compass,
+.problem__compass {
+  position: relative;
+  flex: none;
+  width: var(--size-key-large);
+  height: var(--size-key-large);
+  background: var(--color-diary);
+  border: var(--border-width-strong) solid var(--color-gold-deep);
+  border-radius: var(--radius-pill);
+}
+
+.loading__compass::before,
+.problem__compass::before {
+  position: absolute;
+  inset: 12% 40%;
+  content: '';
+  background: linear-gradient(var(--color-villaluz-geranium) 50%, var(--color-night) 50%);
+  clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+  transform: rotate(24deg);
+}
+
+html:not([data-motion='reduced']) .loading__compass::before {
+  animation: compass-seek 2.4s ease-in-out infinite alternate;
+}
+
+@keyframes compass-seek {
+  from {
+    transform: rotate(-40deg);
+  }
+
+  60% {
+    transform: rotate(52deg);
+  }
+
+  to {
+    transform: rotate(8deg);
+  }
+}
+
+/* ---- A problem, and small notes ------------------------------------------- */
+.problem {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-3);
+  width: min(100%, 26rem);
+  padding: var(--space-6);
+  text-align: center;
+  background: var(--color-diary);
+  border: var(--space-2) solid var(--color-leather);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-page), var(--shadow-lg);
+}
+
+.problem h1,
+.problem p {
+  margin: 0;
+}
+
+.problem h1 {
+  font-family: var(--font-title);
+  font-size: var(--text-xl);
+  line-height: var(--leading-tight);
+}
+
+.problem .button {
+  width: 100%;
+}
+
+.problem__details {
+  max-width: 100%;
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  overflow-wrap: anywhere;
+}
+
+.problem__details summary {
+  min-height: var(--touch-min);
+  align-content: center;
+  cursor: pointer;
+}
+
+.status-chips {
+  position: absolute;
+  top: max(var(--space-3), env(safe-area-inset-top));
+  left: max(var(--space-3), env(safe-area-inset-left));
+  z-index: var(--z-toast);
+  display: grid;
+  justify-items: start;
+  gap: var(--space-2);
+  max-width: calc(100% - var(--touch-min) - var(--space-3) * 3);
+  pointer-events: none;
+}
+
+.status-chip {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin: 0;
+  padding: var(--space-2) var(--space-3);
+  font-size: var(--text-sm);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-soft);
+  border-radius: var(--radius-pill);
+  box-shadow: var(--shadow-md);
+  animation: rise-in var(--motion-base) var(--ease-out) both;
+}
+
+.status-chip .link-button {
+  min-height: 0;
+  pointer-events: auto;
 }
 
 /* ---- Gear ----------------------------------------------------------------- */
@@ -190,6 +308,10 @@ html:not([data-motion='reduced']) .gear:hover {
   display: grid;
   gap: var(--space-2);
   width: min(100%, 30rem);
+  /* On a small screen the card scrolls: no button goes below the edge. */
+  grid-auto-rows: max-content;
+  min-height: 0;
+  overflow-y: auto;
   margin-top: auto;
   padding: var(--space-4) var(--space-5);
   background: var(--color-surface);
@@ -771,6 +893,7 @@ html:not([data-motion='reduced']) .gear:hover {
 }
 
 .option__key {
+  flex: none;
   display: inline-grid;
   place-items: center;
   width: 1.5rem;
@@ -1217,9 +1340,10 @@ html:not([data-motion='reduced']) .gear:hover {
   color: var(--color-text-muted);
 }
 
+/* At the top right: on a small screen the task panel covers the end of a long letter. */
 .letter__controls {
-  display: flex;
-  justify-content: flex-end;
+  float: right;
+  margin: 0 0 var(--space-2) var(--space-3);
   font-family: var(--font-ui);
   font-size: var(--text-md);
 }
@@ -1356,12 +1480,20 @@ button.chip {
   display: grid;
   align-content: start;
   gap: var(--space-3);
-  width: min(100%, 26rem);
+  width: min(100%, 28rem);
   height: 100%;
-  padding: var(--space-4) var(--space-5);
+  padding: 0 var(--space-4) max(var(--space-5), env(safe-area-inset-bottom));
   overflow-y: auto;
-  background: var(--color-surface);
+  overscroll-behavior: contain;
+  background: var(--color-diary);
+  border-left: var(--space-2) solid var(--color-leather);
   box-shadow: var(--shadow-lg);
+}
+
+@media (max-width: 30rem) {
+  .settings {
+    border-left: 0;
+  }
 }
 
 .settings__head {
@@ -1370,18 +1502,58 @@ button.chip {
   justify-content: space-between;
 }
 
+/* The title and the way out stay in view. */
+.settings > .settings__head {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  margin: 0 calc(var(--space-4) * -1);
+  padding: max(var(--space-3), env(safe-area-inset-top)) var(--space-4) var(--space-2);
+  background: var(--color-diary);
+  border-bottom: 1px solid var(--color-border-soft);
+}
+
 .settings__head h2 {
   margin: 0;
   font-family: var(--font-title);
   font-size: var(--text-xl);
 }
 
+.settings__actions {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.settings__card {
+  display: grid;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4) var(--space-4);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-soft);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.settings__card p {
+  margin: 0;
+}
+
 .settings__group {
-  margin: var(--space-3) 0 0;
-  font-size: var(--text-sm);
-  letter-spacing: var(--tracking-wide);
-  text-transform: uppercase;
-  color: var(--color-text-muted);
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin: 0;
+  font-family: var(--font-title);
+  font-size: var(--text-lg);
+}
+
+.settings__group .icon {
+  color: var(--color-accent);
+}
+
+.settings__about {
+  margin: 0;
+  text-align: center;
 }
 
 .setting {
@@ -1389,32 +1561,38 @@ button.chip {
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: var(--space-2);
+  gap: var(--space-1) var(--space-2);
 }
 
 .segmented {
   display: inline-flex;
-  border: var(--border-width) solid var(--color-border);
+  gap: var(--size-hairline-gap);
+  padding: var(--size-hairline-gap);
+  background: var(--color-surface-sunken);
+  border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
-  overflow: hidden;
 }
 
 .segmented__item {
+  min-width: var(--touch-min);
   min-height: var(--touch-min);
   padding: 0 var(--space-3);
-  background: var(--color-surface-raised);
+  background: transparent;
   border: 0;
+  border-radius: calc(var(--radius-md) - var(--size-hairline-gap));
   cursor: pointer;
+  transition: background-color var(--motion-fast) var(--ease-out);
 }
 
-.segmented__item + .segmented__item {
-  border-left: 1px solid var(--color-border);
+.segmented__item:hover {
+  background: var(--color-accent-bg);
 }
 
 .segmented__item[aria-pressed='true'] {
   font-weight: var(--weight-bold);
   color: var(--color-on-accent);
   background: var(--color-accent);
+  box-shadow: var(--shadow-sm);
 }
 
 .stepper {
@@ -1426,7 +1604,15 @@ button.chip {
 .stepper output {
   min-width: 2ch;
   text-align: center;
+  font-family: var(--font-title);
+  font-size: var(--text-lg);
   font-weight: var(--weight-bold);
+}
+
+.icon-button:disabled {
+  opacity: 0.45;
+  box-shadow: none;
+  cursor: default;
 }
 
 .account .muted {
@@ -1476,6 +1662,27 @@ button.chip {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
+  margin: 0 calc(var(--space-2) * -1);
+}
+
+.email-login__links .link-button {
+  min-height: 0;
+  font-size: var(--text-sm);
+}
+
+/* The way to play with no account is a real button. */
+.email-login > .link-button {
+  font-weight: var(--weight-bold);
+  text-decoration: none;
+  background: var(--color-surface-raised);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-key);
+}
+
+.email-login > .link-button:hover {
+  background: var(--color-accent-bg);
+  border-color: var(--color-accent);
 }
 
 /* ---------------------------------------------------------------------------
@@ -1661,8 +1868,8 @@ button.chip {
 }
 
 .pairs__column {
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-auto-rows: 1fr;
   gap: var(--touch-gap);
 }
 
@@ -1812,8 +2019,9 @@ button.chip {
   grid-template-rows: auto auto 1fr;
   gap: var(--space-3);
   width: min(100%, 44rem);
-  max-height: 100%;
-  padding: var(--space-4) var(--space-5);
+  /* One size for all pages, so the tabs do not move. */
+  height: min(100%, 52rem);
+  padding: var(--space-4) var(--space-5) 0;
   background: var(--color-diary);
   /* The leather cover of the notebook, around the pages. */
   border: var(--space-2) solid var(--color-leather);
@@ -1857,7 +2065,12 @@ button.chip {
 
 .book__page {
   min-height: 0;
+  margin: 0 calc(var(--space-2) * -1);
+  padding: var(--space-1) var(--space-2) var(--space-6);
   overflow-y: auto;
+  overscroll-behavior: contain;
+  /* The page fades at the lower edge: there is more to read. */
+  mask-image: linear-gradient(to top, transparent, var(--color-night) var(--space-6));
 }
 
 .book__help,
@@ -1944,6 +2157,18 @@ button.chip {
   border-radius: var(--radius-sm);
   box-shadow: var(--shadow-sm);
   transform: translateY(-50%);
+}
+
+.book-map__name[data-side='left'] {
+  right: calc(100% + var(--space-1));
+  left: auto;
+}
+
+.book-map__name[data-side='top'] {
+  top: auto;
+  bottom: calc(100% + var(--space-1));
+  left: 50%;
+  transform: translateX(-50%);
 }
 
 /* On a wide page the map and the region are side by side: the quests come sooner. */
@@ -2150,6 +2375,64 @@ button.chip {
   display: grid;
 }
 
+/* A very narrow phone: three buttons in a row. */
+@media (max-width: 23rem) {
+  .book__tabs,
+  .home__book {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* A phone: the action stands below the title, so that the title keeps its width. */
+@media (max-width: 26rem) {
+  .map-stop:has(> .button) {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+
+  .map-stop > .button {
+    grid-column: 2;
+    justify-self: start;
+  }
+}
+
+@media (max-width: 40rem) {
+  .book-map__name {
+    padding: 0 var(--space-1);
+    font-size: var(--text-xs);
+  }
+}
+
+@media (max-width: 23rem) {
+  .book-map__pin {
+    width: var(--space-3);
+    height: var(--space-3);
+  }
+
+  .book-map__name {
+    line-height: var(--leading-tight);
+  }
+}
+
+/* Large text on a phone: three buttons in a row, and the action below the title. */
+@media (max-width: 40rem) {
+  :root[data-text-size='large'] :is(.book__tabs, .home__book) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  :root[data-text-size='large'] .map-stop {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+
+  :root[data-text-size='large'] .map-stop > :nth-child(3) {
+    grid-column: 2;
+    justify-self: start;
+  }
+
+  :root[data-text-size='large'] .stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 .map-stop__en,
 .map-stop__status {
   color: var(--color-text-muted);
@@ -2245,6 +2528,14 @@ button.chip {
   border: var(--border-width) solid var(--color-border);
   border-radius: var(--radius-sm);
   resize: vertical;
+  /* The lines of a notebook. */
+  line-height: var(--space-6);
+  background: var(--color-surface-raised)
+    repeating-linear-gradient(
+      transparent 0 calc(var(--space-6) - 1px),
+      var(--color-border-soft) calc(var(--space-6) - 1px) var(--space-6)
+    )
+    0 var(--space-2) / 100% 100% local;
 }
 
 .journal-page__actions {
@@ -2255,12 +2546,14 @@ button.chip {
 
 .stats {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: var(--space-2);
   margin: 0;
 }
 
 .stats__row {
+  display: grid;
+  align-content: space-between;
   padding: var(--space-2) var(--space-3);
   background: var(--color-surface);
   border-radius: var(--radius-md);

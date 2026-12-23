@@ -324,6 +324,25 @@ export const bookArt = [
       ),
   },
   { file: `${B}title.webp`, width: 800, height: 240, scale: 1.4, style: 'figure', draw: scroll },
+  // The first look of the game while the engine loads. Very small on purpose.
+  {
+    file: `${B}dusk.webp`,
+    width: 320,
+    height: 180,
+    scale: 1,
+    style: 'clean',
+    quality: 0.6,
+    draw: () => {
+      const view = '0 -40 1920 1080';
+      const inner = layers(HOUSE, view, 320, 180);
+      return inner
+        .replace(
+          /^(<svg [^>]*>)/,
+          '$1<filter id="far"><feGaussianBlur stdDeviation="5"/></filter><g filter="url(#far)">',
+        )
+        .replace(/<\/svg>$/, '</g></svg>');
+    },
+  },
   ...Object.entries(REGIONS).map(([zone, [files, view]]) => ({
     file: `${B}region-${zone}.webp`,
     width: 1200,
@@ -347,3 +366,7 @@ export const bookArt = [
     draw,
   })),
 ];
+
+/** The street of La Casa at dusk, for the share picture (brand.mjs). */
+export const street = (view, w, h) => layers(HOUSE, view, w, h);
+export { scroll as titleScroll };

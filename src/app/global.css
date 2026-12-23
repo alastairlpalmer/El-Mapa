@@ -39,13 +39,20 @@ select {
   overflow: hidden;
 }
 
+/* Before the first scene: the same street at dusk, out of focus. */
 .game-canvas {
   position: absolute;
   inset: 0;
+  background: var(--color-villaluz-sky-evening-top) url('/art/book/dusk.webp') center / cover;
 }
 
 .game-canvas canvas {
   display: block;
+  transition: opacity var(--motion-slow) var(--ease-out);
+}
+
+.game-canvas:not([data-engine='ready']) canvas {
+  opacity: 0;
 }
 
 .overlay {

@@ -19,6 +19,9 @@ export function LetterPaper({ letter, currentLine, showEnglish, onLookup }: Lett
   return (
     <article className="letter" aria-label={COPY.dock.letterName}>
       <span className="letter__seal" aria-hidden="true" />
+      <div className="letter__controls">
+        <AudioButtons sound={sound} />
+      </div>
       <div className="letter__lines">
         {letter.lines.map((line, i) => (
           <p
@@ -36,9 +39,6 @@ export function LetterPaper({ letter, currentLine, showEnglish, onLookup }: Lett
         {Array.from({ length: hidden }, (_, i) => (
           <p key={`hidden-${i}`} className="letter__line letter__line--hidden" aria-hidden="true" />
         ))}
-      </div>
-      <div className="letter__controls">
-        <AudioButtons sound={sound} />
       </div>
     </article>
   );
