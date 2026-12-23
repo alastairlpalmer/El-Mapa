@@ -358,6 +358,17 @@
   color: var(--color-text-muted);
 }
 
+.album__picture {
+  display: block;
+  width: min(100%, 18rem);
+  aspect-ratio: 4 / 3;
+  margin: 0 auto var(--space-3);
+  background: var(--color-surface-raised);
+  background-clip: padding-box;
+  border: var(--space-2) solid var(--color-surface-raised);
+  box-shadow: var(--shadow-md);
+}
+
 /* The dotted border makes the holes at the edge of a stamp. */
 .stamp {
   display: grid;
@@ -388,7 +399,7 @@ button.stamp {
 .stamp img {
   width: 100%;
   aspect-ratio: 4 / 3;
-  object-fit: contain;
+  object-fit: cover;
   background: var(--color-surface-sunken);
 }
 

@@ -1224,7 +1224,7 @@
       },
       "fact": "The first stamps of Spain came out on 1 January 1850. There were five, in different colours. All of them showed Queen Isabel II. Spain had studied the British system before it printed its own.",
       "sources": ["https://en.wikipedia.org/wiki/Postage_stamps_and_postal_history_of_Spain"],
-      "picture": "art/objects/carta.webp"
+      "picture": "art/stamps/sello.webp"
     },
     {
       "id": "reyes",
@@ -1239,7 +1239,7 @@
       },
       "fact": "Children in Spain write a letter to the Three Kings: Melchor, Gaspar and Baltasar. On the night of 5 January they clean their shoes and put them where the kings can see them. Families leave water, milk and turrón (a Christmas sweet) for the kings and their camels. A child who was bad can get a piece of coal.",
       "sources": ["https://www.donquijote.org/spanish-culture/holidays/the-three-kings/"],
-      "picture": "art/objects/carta.webp"
+      "picture": "art/stamps/reyes.webp"
     },
     {
       "id": "credencial",
@@ -1254,7 +1254,7 @@
       },
       "fact": "A pilgrim on the Camino de Santiago carries a “credencial”: a card that folds out into 14 pages. Hostels and churches put a stamp in it. At the end it shows the way that the pilgrim took. To get the certificate in Santiago, you must walk the last 100 kilometres or more.",
       "sources": ["https://caminodesantiago.consumer.es/en/history/credential"],
-      "picture": "art/book/stop-roncesvalles.webp"
+      "picture": "art/stamps/credencial.webp"
     },
     {
       "id": "silbo",
@@ -1271,7 +1271,7 @@
       "sources": [
         "https://ich.unesco.org/en/RL/whistled-language-of-the-island-of-la-gomera-canary-islands-the-silbo-gomero-00172"
       ],
-      "picture": "art/objects/montana.webp"
+      "picture": "art/stamps/silbo.webp"
     },
     {
       "id": "kesos",
@@ -1286,7 +1286,7 @@
       },
       "fact": "In the tenth century, a monk near León wrote a list on the back of an old document. He wrote which cheeses the monastery used, and why: some for work in the vineyard, some for a visit of the king. The spelling is not good Latin. It shows how people really spoke, on the way from Latin to the languages of Spain.",
       "sources": ["https://en.wikipedia.org/wiki/Nodicia_de_kesos"],
-      "picture": "art/objects/queso.webp"
+      "picture": "art/stamps/kesos.webp"
     },
     {
       "id": "chasqui",
@@ -1315,7 +1315,7 @@
       },
       "fact": "On the way home from his first voyage, Columbus wrote a letter about the islands that he had seen. A printer in Barcelona made copies in the spring of 1493. A Latin version came out in Rome, and then in Basel, Paris and Antwerp. The letter tells only his side. The people of the islands have no voice in it. One copy of the Barcelona edition is left. It is in New York.",
       "sources": ["https://en.wikipedia.org/wiki/Columbus%27s_letter_on_the_first_voyage"],
-      "picture": "art/objects/mapa.webp"
+      "picture": "art/stamps/colon.webp"
     },
     {
       "id": "cibeles",
@@ -1330,7 +1330,7 @@
       },
       "fact": "One of the most famous buildings in Madrid looks like a white palace. It opened on 14 March 1919 as the main office for post, telegraph and telephone. Today it is the city hall. The city council had its first meeting there in 2011.",
       "sources": ["https://en.wikipedia.org/wiki/Palacio_de_Cibeles"],
-      "picture": "art/objects/palacio.webp"
+      "picture": "art/stamps/cibeles.webp"
     },
     {
       "id": "radio",
@@ -1345,7 +1345,7 @@
       },
       "fact": "On 14 November 1924, at half past six in the evening, Radio Barcelona began its regular programmes. It was the first radio station in Spain with a licence. Its code name was EAJ-1. From then on, one voice could reach thousands of homes at the same time.",
       "sources": ["https://en.wikipedia.org/wiki/Cadena_SER"],
-      "picture": "art/zone1/casa_hall_obj_radio.webp"
+      "picture": "art/stamps/radio.webp"
     }
   ]
 }
