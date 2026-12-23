@@ -1,0 +1,496 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.q3-noticias",
+  "zone": 6,
+  "title": {
+    "es": "Las noticias del día",
+    "en": "Today’s news"
+  },
+  "place": "emisora",
+  "minutes": 14,
+  "requires": ["z6.q2-registro"],
+  "newWords": [
+    "z6.el-titular",
+    "z6.el-gobierno",
+    "z6.la-ley",
+    "z6.la-sequia",
+    "z6.el-informe",
+    "z6.la-temperatura",
+    "z6.ha-subido",
+    "z6.el-cambio-climatico",
+    "z6.el-dato",
+    "z6.por-ciento",
+    "z6.la-encuesta",
+    "z6.la-mitad",
+    "z6.afirma-que",
+    "z6.se-espera-que",
+    "z6.llueva"
+  ],
+  "passAccuracy": 0.7,
+  "rewards": [
+    {
+      "kind": "restore_place",
+      "placeId": "hoy.estudio"
+    }
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z6.q3.s1",
+      "scene": "hoy.estudio",
+      "en": "Ten o’clock. The red light is on: you are live. Marta gives you the news script."
+    },
+    {
+      "kind": "line",
+      "id": "z6.q3.s2",
+      "speaker": "marta",
+      "es": "Primero, el titular del día.",
+      "en": "First, the headline of the day.",
+      "introduces": ["z6.el-titular"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z6.q3.s2.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "marta",
+        "es": "El titular.",
+        "en": "The headline.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "The headline",
+          "correct": true
+        },
+        {
+          "en": "The weather",
+          "correct": false
+        },
+        {
+          "en": "The music",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z6.el-titular"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.q3.s3",
+      "speaker": "marta",
+      "es": "«El Gobierno aprueba una nueva ley contra la sequía».",
+      "en": "“The Government approves a new law against the drought”.",
+      "introduces": ["z6.el-gobierno", "z6.la-ley", "z6.la-sequia"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z6.q3.s3.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "marta",
+        "es": "Una nueva ley contra la sequía.",
+        "en": "A new law against the drought.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "A law about the drought",
+          "correct": true
+        },
+        {
+          "en": "A law about schools",
+          "correct": false
+        },
+        {
+          "en": "A law about trains",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z6.la-ley", "z6.la-sequia"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.q3.s4",
+      "speaker": "marta",
+      "es": "Según un informe, la temperatura media ha subido un grado.",
+      "en": "According to a report, the average temperature has gone up one degree.",
+      "introduces": ["z6.el-informe", "z6.la-temperatura", "z6.ha-subido"],
+      "words": ["z4.segun"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q3.s4.1",
+      "type": "fill_gap",
+      "prompt": {
+        "speaker": "marta",
+        "es": "¿Qué ha pasado con la temperatura?",
+        "en": "What has happened to the temperature?"
+      },
+      "text": "La temperatura ha ___.",
+      "en": "The temperature has gone up.",
+      "answer": ["subido"],
+      "instruction": "Say the temperature has gone up.",
+      "instructionEs": "Di qué ha pasado con la temperatura.",
+      "words": ["z6.la-temperatura", "z6.ha-subido"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.q3.s5",
+      "speaker": "marta",
+      "es": "Es un efecto del cambio climático.",
+      "en": "It is an effect of climate change.",
+      "introduces": ["z6.el-cambio-climatico"],
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z6.q3.s6",
+      "speaker": "marta",
+      "es": "Un dato: el cuarenta por ciento del país está en sequía.",
+      "en": "A figure: forty per cent of the country is in drought.",
+      "introduces": ["z6.el-dato", "z6.por-ciento"],
+      "words": ["z1.cuarenta", "z6.la-sequia"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q3.s6.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "marta",
+        "es": "El cuarenta por ciento.",
+        "en": "Forty per cent.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "40%",
+          "correct": true
+        },
+        {
+          "en": "14%",
+          "correct": false
+        },
+        {
+          "en": "4%",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z6.por-ciento"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.q3.s7",
+      "speaker": "marta",
+      "es": "Y según una encuesta, la mitad de los españoles ahorra agua en casa.",
+      "en": "And according to a survey, half of Spaniards save water at home.",
+      "introduces": ["z6.la-encuesta", "z6.la-mitad"],
+      "words": ["z1.el-agua"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q3.s7.1",
+      "type": "read_choose",
+      "prompt": {
+        "speaker": "marta",
+        "es": "Encuesta: el 50 % de los españoles ahorra agua en casa. El 30 % no hace nada. El 20 % no sabe.",
+        "en": "Survey: 50% of Spaniards save water at home. 30% do nothing. 20% do not know."
+      },
+      "question": {
+        "en": "What does half of the people do?"
+      },
+      "options": [
+        {
+          "en": "They save water at home",
+          "correct": true
+        },
+        {
+          "en": "They do nothing",
+          "correct": false
+        },
+        {
+          "en": "They do not know",
+          "correct": false
+        }
+      ],
+      "instruction": "Read the survey. Then choose.",
+      "instructionEs": "Lee la encuesta. Después, elige.",
+      "words": ["z6.la-encuesta", "z6.la-mitad"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.q3.s8",
+      "speaker": "marta",
+      "es": "La ministra afirma que la situación es grave.",
+      "en": "The minister states that the situation is serious.",
+      "introduces": ["z6.afirma-que"],
+      "words": []
+    },
+    {
+      "kind": "note",
+      "id": "z6.q3.s8.1",
+      "en": "In the news, speakers are reported with afirma que, dice que, según. The news uses many numbers: por ciento, la mitad, un tercio (a third)."
+    },
+    {
+      "kind": "task",
+      "id": "z6.q3.s8.2",
+      "type": "match_pairs",
+      "matchWith": "en",
+      "pairs": [
+        "z6.el-titular",
+        "z6.el-gobierno",
+        "z6.la-ley",
+        "z6.la-sequia",
+        "z6.el-informe",
+        "z6.la-encuesta"
+      ],
+      "instruction": "Match each word to its meaning.",
+      "instructionEs": "Une cada palabra con su significado.",
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z6.q3.s9",
+      "speaker": "marta",
+      "es": "Y el tiempo: se espera que llueva el fin de semana.",
+      "en": "And the weather: it is expected to rain at the weekend.",
+      "introduces": ["z6.se-espera-que", "z6.llueva"],
+      "words": []
+    },
+    {
+      "kind": "note",
+      "id": "z6.q3.s9.1",
+      "en": "Se espera que (it is expected that) is like espero que: it needs the subjunctive. llueve → llueva."
+    },
+    {
+      "kind": "task",
+      "id": "z6.q3.s9.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "marta",
+        "es": "Se espera que llueva.",
+        "en": "It is expected to rain.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Rain is expected",
+          "correct": true
+        },
+        {
+          "en": "It is raining now",
+          "correct": false
+        },
+        {
+          "en": "It will be sunny",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z6.se-espera-que", "z6.llueva"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q3.s10.1",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "Lee el tiempo.",
+        "en": "Read the weather."
+      },
+      "text": "Se espera que ___ el fin de semana.",
+      "en": "It is expected to rain at the weekend.",
+      "answer": ["llueva"],
+      "instruction": "Say rain is expected at the weekend.",
+      "instructionEs": "Di que se espera lluvia el fin de semana.",
+      "words": ["z6.se-espera-que", "z6.llueva"],
+      "hint": "llover → llueva"
+    },
+    {
+      "kind": "task",
+      "id": "z6.q3.s10.2",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "¿Cuál es el titular?",
+        "en": "What is the headline?"
+      },
+      "tiles": [
+        "El",
+        "Gobierno",
+        "aprueba",
+        "una",
+        "ley",
+        "contra",
+        "la",
+        "sequía.",
+        "encuesta",
+        "subido"
+      ],
+      "answer": ["El Gobierno aprueba una ley contra la sequía."],
+      "en": "The Government approves a law against the drought.",
+      "instruction": "Read the headline: the Government approves a law against the drought. Tap the words in order.",
+      "instructionEs": "Lee el titular. Toca las palabras en orden.",
+      "words": ["z6.el-gobierno", "z6.la-ley", "z6.la-sequia"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q3.s10.3",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "¿Qué dice la ministra?",
+        "en": "What does the minister say?"
+      },
+      "text": "La ministra ___ que la situación es grave.",
+      "en": "The minister states that the situation is serious.",
+      "answer": ["afirma", "dice"],
+      "instruction": "Report that the minister states the situation is serious.",
+      "instructionEs": "Cuenta lo que dice la ministra.",
+      "words": ["z6.afirma-que"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q3.s10.4",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "¿Cuántos ahorran agua?",
+        "en": "How many save water?"
+      },
+      "text": "La ___ de los españoles ahorra agua.",
+      "en": "Half of Spaniards save water.",
+      "answer": ["mitad"],
+      "instruction": "Say half of Spaniards save water.",
+      "instructionEs": "Di cuántos españoles ahorran agua.",
+      "words": ["z6.la-mitad"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q3.s10.5",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "¿Por qué sube la temperatura?",
+        "en": "Why is the temperature going up?"
+      },
+      "tiles": ["Es", "un", "efecto", "del", "cambio", "climático.", "titular", "llueva"],
+      "answer": ["Es un efecto del cambio climático."],
+      "en": "It is an effect of climate change.",
+      "instruction": "Give the reason: say it is an effect of climate change. Tap the words in order.",
+      "instructionEs": "Da la razón. Toca las palabras en orden.",
+      "words": ["z6.el-cambio-climatico"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q3.s10.6",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "Según el informe, la temperatura ha subido.",
+        "en": "According to the report, the temperature has gone up.",
+        "audioOnly": true
+      },
+      "answer": ["Según el informe, la temperatura ha subido."],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z6.el-informe", "z6.ha-subido"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q3.s10.7",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "El dato es muy importante.",
+        "en": "The figure is very important.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "The figure is important",
+          "correct": true
+        },
+        {
+          "en": "The law is new",
+          "correct": false
+        },
+        {
+          "en": "The headline is short",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z6.el-dato"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q3.s10.8",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "El sesenta por ciento de los oyentes escucha en el móvil.",
+        "en": "Sixty per cent of listeners listen on their phone.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "60% listen on their phone",
+          "correct": true
+        },
+        {
+          "en": "16% listen on their phone",
+          "correct": false
+        },
+        {
+          "en": "Nobody listens on the phone",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z6.por-ciento", "z6.el-oyente"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q3.s10.9",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "Termina las noticias.",
+        "en": "End the news."
+      },
+      "say": {
+        "es": "Y esto es todo. Buenas noches.",
+        "en": "And that is all. Good night."
+      },
+      "answer": ["Y esto es todo. Buenas noches."],
+      "instruction": "Say it: and that is the news. Good night.",
+      "instructionEs": "Dilo: y esto es todo. Buenas noches.",
+      "words": ["z1.buenas-noches"]
+    },
+    {
+      "kind": "summary",
+      "id": "z6.q3.s11",
+      "en": "{newWordCount} new words. You read the news live: a headline, figures, a survey and the weather. After the show, Leo finds something strange in the archive."
+    }
+  ]
+}

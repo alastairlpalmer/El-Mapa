@@ -1,0 +1,169 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.c14-musica-hoy",
+  "zone": 6,
+  "title": {
+    "es": "Música de hoy",
+    "en": "Music today"
+  },
+  "place": "galeria",
+  "minutes": 8,
+  "requires": ["z6.q6-caribe"],
+  "newWords": ["z6.el-cantante", "z6.el-disco", "z6.la-gira", "z6.la-letra", "z6.el-concierto"],
+  "passAccuracy": 0.7,
+  "culture": {
+    "person": "Modern Spanish musicians",
+    "rights": "describe_only",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rosal%C3%ADa",
+      "https://en.wikipedia.org/wiki/Music_of_Spain"
+    ]
+  },
+  "rewards": [],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z6.c14.s1",
+      "scene": "casa.hall",
+      "en": "The last room in the Galería del Tiempo. Inés has a list of questions for the radio show."
+    },
+    {
+      "kind": "line",
+      "id": "z6.c14.s2",
+      "speaker": "ines",
+      "es": "Hoy en día, muchos cantantes españoles mezclan estilos.",
+      "en": "Nowadays, many Spanish singers mix styles.",
+      "introduces": ["z6.el-cantante"],
+      "words": ["z6.hoy-en-dia"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.c14.s3",
+      "speaker": "ines",
+      "es": "Por ejemplo, Rosalía mezcla el flamenco con el pop. Su disco «El mal querer» salió en 2018.",
+      "en": "For example, Rosalía mixes flamenco with pop. Her album “El mal querer” came out in 2018.",
+      "introduces": ["z6.el-disco"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z6.c14.s3.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "ines",
+        "es": "Su disco salió en 2018.",
+        "en": "Her album came out in 2018.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Her album came out in 2018",
+          "correct": true
+        },
+        {
+          "en": "Her concert was in 2008",
+          "correct": false
+        },
+        {
+          "en": "Her book came out in 2018",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z6.el-disco"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.c14.s4",
+      "speaker": "ines",
+      "es": "Para el programa, prepara preguntas sobre la gira, la letra y los conciertos.",
+      "en": "For the show, prepare questions about the tour, the lyrics and the concerts.",
+      "introduces": ["z6.la-gira", "z6.la-letra", "z6.el-concierto"],
+      "words": ["z6.el-programa"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.c14.s4.1",
+      "type": "build_sentence",
+      "prompt": {
+        "speaker": "ines",
+        "es": "Una pregunta sobre la letra.",
+        "en": "A question about the lyrics."
+      },
+      "tiles": ["¿Quién", "escribe", "la", "letra", "de", "tus", "canciones?", "gira", "disco"],
+      "answer": ["¿Quién escribe la letra de tus canciones?"],
+      "en": "Who writes the lyrics of your songs?",
+      "instruction": "Ask who writes the lyrics of her songs. Tap the words in order.",
+      "instructionEs": "Prepara una pregunta sobre la letra. Toca las palabras en orden.",
+      "words": ["z6.la-letra", "z1.la-cancion"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.c14.s4.2",
+      "type": "fill_gap",
+      "prompt": {
+        "speaker": "ines",
+        "es": "Ahora, de usted.",
+        "en": "Now, with usted."
+      },
+      "text": "¿Cuándo empieza su ___?",
+      "en": "When does your tour start?",
+      "answer": ["gira"],
+      "instruction": "Ask when her tour starts. Use usted.",
+      "instructionEs": "Pregunta por la gira, de usted.",
+      "words": ["z6.la-gira"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.c14.s4.3",
+      "type": "dialogue_choice",
+      "prompt": {
+        "speaker": "ines",
+        "es": "¿Qué pregunta es mejor?",
+        "en": "Which question is better?"
+      },
+      "options": [
+        {
+          "es": "¿Qué le gustaría decir a los oyentes de Radio Tiempo?",
+          "en": "What would you like to say to Radio Tiempo’s listeners?",
+          "correct": true
+        },
+        {
+          "es": "¿Por qué?",
+          "en": "Why? (Too short: it gives nothing to answer.)",
+          "correct": false
+        },
+        {
+          "es": "¿Mola o no mola, tío?",
+          "en": "Is it cool or not, mate? (Too informal for a guest.)",
+          "correct": false
+        }
+      ],
+      "instruction": "Choose a good interview question.",
+      "instructionEs": "Elige una buena pregunta para la entrevista.",
+      "words": ["z6.me-gustaria", "z6.el-oyente"]
+    },
+    {
+      "kind": "note",
+      "id": "z6.c14.s4.4",
+      "en": "The game describes modern artists and does not play their music. You can find official videos outside the game."
+    },
+    {
+      "kind": "task",
+      "id": "z6.c14.s4.5",
+      "type": "match_pairs",
+      "check": true,
+      "matchWith": "en",
+      "pairs": ["z6.el-cantante", "z6.el-disco", "z6.la-gira", "z6.la-letra", "z6.el-concierto"],
+      "instruction": "Match each word to its meaning.",
+      "instructionEs": "Une cada palabra con su significado.",
+      "words": []
+    },
+    {
+      "kind": "summary",
+      "id": "z6.c14.s5",
+      "en": "{newWordCount} new words. A new card in the gallery: your questions for a modern singer."
+    }
+  ]
+}

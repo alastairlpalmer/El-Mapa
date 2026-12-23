@@ -1,0 +1,489 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.q1-radio",
+  "zone": 6,
+  "title": {
+    "es": "Radio Tiempo",
+    "en": "Radio Tiempo"
+  },
+  "place": "emisora",
+  "minutes": 14,
+  "requires": [],
+  "newWords": [
+    "z6.la-emisora",
+    "z6.el-puesto",
+    "z6.el-periodista",
+    "z6.el-programa",
+    "z6.la-entrevista",
+    "z6.la-experiencia",
+    "z6.me-gustaria",
+    "z6.podria",
+    "z6.el-guion",
+    "z6.el-microfono",
+    "z6.grabar",
+    "z6.en-directo",
+    "z6.hoy-en-dia",
+    "z6.el-oyente",
+    "z6.el-locutor"
+  ],
+  "passAccuracy": 0.7,
+  "rewards": [
+    {
+      "kind": "friend",
+      "characterId": "marta"
+    }
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z6.q1.s1",
+      "scene": "hoy.emisora",
+      "en": "The last piece of Rosa’s map shows the present day. You step out of a metro station in Madrid. Above a café, a sign says “Radio Tiempo”. Rosa’s address book has this address in it."
+    },
+    {
+      "kind": "line",
+      "id": "z6.q1.s2",
+      "speaker": "marta",
+      "es": "Buenos días. Soy Marta Ruiz, la directora de la emisora. ¿En qué puedo ayudarle?",
+      "en": "Good morning. I am Marta Ruiz, the director of the radio station. How can I help you?",
+      "introduces": ["z6.la-emisora"],
+      "words": []
+    },
+    {
+      "kind": "note",
+      "id": "z6.q1.s2.1",
+      "en": "Marta uses usted: ayudarle (help you, formal). At work in Spain, people often start with usted and change to tú very soon."
+    },
+    {
+      "kind": "task",
+      "id": "z6.q1.s2.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "marta",
+        "es": "Es una emisora de radio.",
+        "en": "It is a radio station.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "A radio station",
+          "correct": true
+        },
+        {
+          "en": "A train station",
+          "correct": false
+        },
+        {
+          "en": "A bookshop",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z6.la-emisora"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.q1.s3",
+      "speaker": "marta",
+      "es": "Ah, ¿viene usted por el puesto? Necesitamos un periodista para el programa de la noche.",
+      "en": "Ah, are you here for the job? We need a journalist for the night programme.",
+      "introduces": ["z6.el-puesto", "z6.el-periodista", "z6.el-programa"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z6.q1.s3.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "marta",
+        "es": "Necesitamos un periodista.",
+        "en": "We need a journalist.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "They need a journalist",
+          "correct": true
+        },
+        {
+          "en": "They need a driver",
+          "correct": false
+        },
+        {
+          "en": "They need a cook",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z6.el-periodista"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.q1.s4",
+      "speaker": "marta",
+      "es": "Primero, una pequeña entrevista. ¿Tiene usted experiencia?",
+      "en": "First, a short interview. Do you have experience?",
+      "introduces": ["z6.la-entrevista", "z6.la-experiencia"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z6.q1.s4.1",
+      "type": "dialogue_choice",
+      "introduces": ["z6.me-gustaria"],
+      "prompt": {
+        "speaker": "marta",
+        "es": "¿Tiene usted experiencia?",
+        "en": "Do you have experience?"
+      },
+      "options": [
+        {
+          "es": "Tengo poca experiencia, pero me gustaría aprender.",
+          "en": "I have a little experience, but I would like to learn.",
+          "correct": true
+        },
+        {
+          "es": "¿Qué pasa, tía? Ni idea.",
+          "en": "What’s up, mate? No idea. (Too informal for an interview.)",
+          "correct": false
+        },
+        {
+          "es": "Tengo una experiencia de lago.",
+          "en": "I have a lake experience.",
+          "correct": false
+        }
+      ],
+      "instruction": "Answer politely, with usted words.",
+      "instructionEs": "Responde con educación, de usted.",
+      "words": ["z6.la-experiencia"]
+    },
+    {
+      "kind": "note",
+      "id": "z6.q1.s4.2",
+      "en": "Me gustaría (I would like) is the conditional of gustar. It is the polite way to ask for things: me gustaría un café, me gustaría trabajar aquí. El Si, the last power, begins with it."
+    },
+    {
+      "kind": "line",
+      "id": "z6.q1.s5",
+      "speaker": "marta",
+      "es": "Muy bien. ¿Podría leer este guion en el micrófono?",
+      "en": "Very good. Could you read this script into the microphone?",
+      "introduces": ["z6.podria", "z6.el-guion", "z6.el-microfono"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z6.q1.s5.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "marta",
+        "es": "¿Podría leer este guion?",
+        "en": "Could you read this script?",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Could you read this script?",
+          "correct": true
+        },
+        {
+          "en": "Can you write a song?",
+          "correct": false
+        },
+        {
+          "en": "Do you want a coffee?",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z6.podria", "z6.el-guion"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q1.s5.2",
+      "type": "fill_gap",
+      "prompt": {
+        "speaker": "marta",
+        "es": "Lea el guion, por favor.",
+        "en": "Read the script, please."
+      },
+      "text": "¿___ esperar un momento, por favor?",
+      "en": "Could I wait a moment, please?",
+      "answer": ["Podría", "Podria"],
+      "instruction": "Ask politely if you could wait a moment, please.",
+      "instructionEs": "Pide un momento con educación.",
+      "words": ["z6.podria"],
+      "hint": "poder → podría"
+    },
+    {
+      "kind": "line",
+      "id": "z6.q1.s6",
+      "speaker": "marta",
+      "es": "Aquí grabamos el programa. Pero a las diez estamos en directo.",
+      "en": "Here we record the programme. But at ten we are live.",
+      "introduces": ["z6.grabar", "z6.en-directo"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z6.q1.s6.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "marta",
+        "es": "A las diez estamos en directo.",
+        "en": "At ten we are live.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "At ten they are on air, live",
+          "correct": true
+        },
+        {
+          "en": "At ten they go home",
+          "correct": false
+        },
+        {
+          "en": "At ten they record a song",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z6.en-directo"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.q1.s7",
+      "speaker": "marta",
+      "es": "Hoy en día, los oyentes nos escuchan en la radio y en el móvil.",
+      "en": "Nowadays, listeners hear us on the radio and on their phones.",
+      "introduces": ["z6.hoy-en-dia", "z6.el-oyente"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z6.q1.s7.1",
+      "type": "match_pairs",
+      "matchWith": "en",
+      "pairs": [
+        "z6.la-emisora",
+        "z6.el-programa",
+        "z6.el-oyente",
+        "z6.el-microfono",
+        "z6.el-guion",
+        "z6.el-puesto"
+      ],
+      "instruction": "Match each word to its meaning.",
+      "instructionEs": "Une cada palabra con su significado.",
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z6.q1.s8",
+      "speaker": "marta",
+      "es": "Usted sería el locutor del programa de la noche. ¿Le interesa?",
+      "en": "You would be the presenter of the night show. Are you interested?",
+      "introduces": ["z6.el-locutor"],
+      "words": ["z6.el-programa"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q1.s9.1",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "¿Por qué quiere este puesto?",
+        "en": "Why do you want this job?"
+      },
+      "text": "Me ___ trabajar en la radio.",
+      "en": "I would like to work in radio.",
+      "answer": ["gustaría", "gustaria"],
+      "instruction": "Say you would like to work in radio.",
+      "instructionEs": "Responde: te gustaría trabajar en la radio.",
+      "words": ["z6.me-gustaria"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q1.s9.2",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "¿Qué hace un locutor?",
+        "en": "What does a presenter do?"
+      },
+      "tiles": ["El", "locutor", "habla", "en", "el", "micrófono.", "guion", "emisora"],
+      "answer": ["El locutor habla en el micrófono."],
+      "en": "The presenter speaks into the microphone.",
+      "instruction": "Say the presenter speaks into the microphone. Tap the words in order.",
+      "instructionEs": "Di qué hace un locutor. Toca las palabras en orden.",
+      "words": ["z6.el-locutor", "z6.el-microfono"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q1.s9.3",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "¿Grabamos o estamos en directo?",
+        "en": "Do we record, or are we live?"
+      },
+      "text": "A las diez estamos en ___.",
+      "en": "At ten we are live.",
+      "answer": ["directo"],
+      "instruction": "Say that at ten you are live.",
+      "instructionEs": "Di que a las diez estáis en directo.",
+      "words": ["z6.en-directo"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q1.s9.4",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "¿Cómo escucha la gente la radio?",
+        "en": "How do people listen to the radio?"
+      },
+      "tiles": [
+        "Hoy",
+        "en",
+        "día,",
+        "los",
+        "oyentes",
+        "escuchan",
+        "en",
+        "el",
+        "móvil.",
+        "guion",
+        "grabar"
+      ],
+      "answer": ["Hoy en día, los oyentes escuchan en el móvil."],
+      "en": "Nowadays, listeners listen on their phones.",
+      "instruction": "Say that nowadays listeners listen on their phones. Tap the words in order.",
+      "instructionEs": "Di cómo escucha la gente hoy en día. Toca las palabras en orden.",
+      "words": ["z6.hoy-en-dia", "z6.el-oyente"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q1.s9.5",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "Primero vamos a grabar una entrevista.",
+        "en": "First we are going to record an interview.",
+        "audioOnly": true
+      },
+      "answer": ["Primero vamos a grabar una entrevista."],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z6.grabar", "z6.la-entrevista"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q1.s9.6",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "¿Tiene experiencia?",
+        "en": "Do you have experience?"
+      },
+      "text": "Tengo un poco de ___ como periodista.",
+      "en": "I have a little experience as a journalist.",
+      "answer": ["experiencia"],
+      "instruction": "Say you have a little experience as a journalist.",
+      "instructionEs": "Di que tienes algo de experiencia como periodista.",
+      "words": ["z6.la-experiencia", "z6.el-periodista"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q1.s9.7",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "Usted sería el locutor.",
+        "en": "You would be the presenter.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "You would present the show",
+          "correct": true
+        },
+        {
+          "en": "You would clean the studio",
+          "correct": false
+        },
+        {
+          "en": "You would sell tickets",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z6.el-locutor"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q1.s9.8",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "Necesitamos a alguien para el puesto de la noche.",
+        "en": "We need someone for the night job.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Someone for the night job",
+          "correct": true
+        },
+        {
+          "en": "Someone for the morning job",
+          "correct": false
+        },
+        {
+          "en": "Nobody",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z6.el-puesto"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.q1.s9.9",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "Bienvenido al equipo.",
+        "en": "Welcome to the team."
+      },
+      "say": {
+        "es": "Me gustaría empezar hoy.",
+        "en": "I would like to start today."
+      },
+      "answer": ["Me gustaría empezar hoy."],
+      "instruction": "Say it: I would like to start today.",
+      "instructionEs": "Dilo: me gustaría empezar hoy.",
+      "words": ["z6.me-gustaria"]
+    },
+    {
+      "kind": "summary",
+      "id": "z6.q1.s10",
+      "en": "{newWordCount} new words. You have a job at Radio Tiempo. Marta’s team works on a live night show. And somewhere in this building is Rosa’s name."
+    }
+  ]
+}

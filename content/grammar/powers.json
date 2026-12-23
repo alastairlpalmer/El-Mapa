@@ -392,6 +392,81 @@
           "en": "I had seen that shadow before."
         }
       ]
+    },
+    {
+      "id": "condicional",
+      "title": {
+        "en": "Would: the conditional",
+        "es": "El condicional"
+      },
+      "power": "el-si",
+      "zone": 6,
+      "status": "ready",
+      "summary": "Add -ía, -ías, -ía, -íamos, -íais, -ían to the whole verb: viajaría, sería. The irregular stems are the same as in the future: haría, tendría, podría. Use it to be polite (me gustaría) and to imagine.",
+      "examples": [
+        {
+          "es": "Me gustaría trabajar aquí.",
+          "en": "I would like to work here."
+        },
+        {
+          "es": "Sería genial.",
+          "en": "It would be great."
+        },
+        {
+          "es": "¿Podría leer el guion?",
+          "en": "Could you read the script?"
+        }
+      ]
+    },
+    {
+      "id": "si-clausulas",
+      "title": {
+        "en": "If sentences",
+        "es": "Las frases con si"
+      },
+      "power": "el-si",
+      "zone": 6,
+      "status": "ready",
+      "summary": "Real: si + present, then present or future (si llueve, me quedo). Imagined: si + imperfect subjunctive, then conditional (si tuviera tiempo, iría). Past that did not happen: si + hubiera + -ado, then habría + -ado.",
+      "examples": [
+        {
+          "es": "Si estás oyendo esto, has encontrado el mapa.",
+          "en": "If you are hearing this, you have found the map."
+        },
+        {
+          "es": "Si tuviera una máquina del tiempo, iría a 1975.",
+          "en": "If I had a time machine, I would go to 1975."
+        },
+        {
+          "es": "Si no hubiera encontrado el mapa, no habría viajado.",
+          "en": "If I had not found the map, I would not have travelled."
+        }
+      ]
+    },
+    {
+      "id": "estilo-indirecto",
+      "title": {
+        "en": "Reporting what people said",
+        "es": "El estilo indirecto"
+      },
+      "power": "el-si",
+      "zone": 6,
+      "status": "ready",
+      "summary": "Dijo que + the tense moves back: vendré → dijo que vendría. Preguntó si + verb for yes/no questions. Pidió que + imperfect subjunctive: llámala → me pidió que la llamara.",
+      "examples": [
+        {
+          "es": "Rosa dijo que vendría.",
+          "en": "Rosa said she would come."
+        },
+        {
+          "es": "Me preguntó si estabas bien.",
+          "en": "She asked me if you were well."
+        },
+        {
+          "es": "Me pidió que te llamara.",
+          "en": "She asked me to call you."
+        }
+      ]
     }
   ]
 }

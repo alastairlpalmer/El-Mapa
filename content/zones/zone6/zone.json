@@ -1,0 +1,238 @@
+{
+  "review": "not_reviewed",
+  "id": "z6",
+  "zone": 6,
+  "name": {
+    "es": "El Mundo Hoy",
+    "en": "The World Today"
+  },
+  "cefr": "C1",
+  "description": "Present-day Madrid: a night radio show, with guests from Mexico, Argentina, Colombia and Puerto Rico.",
+  "characters": [
+    {
+      "id": "marta",
+      "name": "Marta Ruiz",
+      "kind": "person",
+      "role": {
+        "en": "Director of Radio Tiempo in Madrid. Formal at first, then warm. Your guide.",
+        "es": "la directora"
+      }
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "kind": "person",
+      "role": {
+        "en": "The young sound technician. Very informal.",
+        "es": "el técnico"
+      }
+    },
+    {
+      "id": "sofia",
+      "name": "Sofía",
+      "kind": "person",
+      "role": {
+        "en": "A journalist in Mexico City. Debate guest.",
+        "es": "la periodista"
+      }
+    },
+    {
+      "id": "mateo",
+      "name": "Mateo",
+      "kind": "person",
+      "role": {
+        "en": "An economist in Buenos Aires. Debate guest.",
+        "es": "el economista"
+      }
+    },
+    {
+      "id": "valentina",
+      "name": "Valentina",
+      "kind": "person",
+      "role": {
+        "en": "An environmental scientist in Bogotá. Debate guest.",
+        "es": "la científica"
+      }
+    },
+    {
+      "id": "yolanda",
+      "name": "Yolanda",
+      "kind": "person",
+      "role": {
+        "en": "A radio presenter in San Juan, Puerto Rico.",
+        "es": "la locutora"
+      }
+    },
+    {
+      "id": "rosa",
+      "name": "Rosa",
+      "kind": "person",
+      "role": {
+        "en": "Tía Rosa. She left the map. She is in the present now."
+      }
+    },
+    {
+      "id": "ines",
+      "name": "Inés",
+      "kind": "person",
+      "role": {
+        "en": "A young museum guide. She leads the culture lessons."
+      }
+    }
+  ],
+  "quests": [
+    {
+      "id": "z6.q1-radio",
+      "kind": "main",
+      "title": {
+        "es": "Radio Tiempo",
+        "en": "Radio Tiempo"
+      },
+      "place": "emisora",
+      "requires": [],
+      "status": "ready"
+    },
+    {
+      "id": "z6.q2-registro",
+      "kind": "main",
+      "title": {
+        "es": "¿Tú o usted?",
+        "en": "Tú or usted?"
+      },
+      "place": "emisora",
+      "requires": ["z6.q1-radio"],
+      "status": "ready"
+    },
+    {
+      "id": "z6.q3-noticias",
+      "kind": "main",
+      "title": {
+        "es": "Las noticias del día",
+        "en": "Today’s news"
+      },
+      "place": "emisora",
+      "requires": ["z6.q2-registro"],
+      "status": "ready"
+    },
+    {
+      "id": "z6.q4-si",
+      "kind": "main",
+      "title": {
+        "es": "El Si",
+        "en": "The If"
+      },
+      "place": "archivo",
+      "requires": ["z6.q3-noticias"],
+      "status": "ready"
+    },
+    {
+      "id": "z6.q5-debate",
+      "kind": "main",
+      "title": {
+        "es": "El debate",
+        "en": "The debate"
+      },
+      "place": "estudio",
+      "requires": ["z6.q4-si"],
+      "status": "ready"
+    },
+    {
+      "id": "z6.q6-caribe",
+      "kind": "main",
+      "title": {
+        "es": "Un mensaje del Caribe",
+        "en": "A message from the Caribbean"
+      },
+      "place": "estudio",
+      "requires": ["z6.q5-debate"],
+      "status": "ready"
+    },
+    {
+      "id": "z6.boss-directo",
+      "kind": "boss",
+      "title": {
+        "es": "En directo",
+        "en": "Live on air"
+      },
+      "place": "estudio",
+      "requires": [
+        "z6.q1-radio",
+        "z6.q2-registro",
+        "z6.q3-noticias",
+        "z6.q4-si",
+        "z6.q5-debate",
+        "z6.q6-caribe"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "z6.c12-surrealismo",
+      "kind": "culture",
+      "title": {
+        "es": "El sueño surrealista",
+        "en": "The surrealist dream"
+      },
+      "place": "galeria",
+      "requires": ["z6.q4-si"],
+      "status": "ready"
+    },
+    {
+      "id": "z6.c13-guernica",
+      "kind": "culture",
+      "title": {
+        "es": "Guernica",
+        "en": "Guernica"
+      },
+      "place": "galeria",
+      "requires": ["z6.q5-debate"],
+      "status": "ready"
+    },
+    {
+      "id": "z6.c14-musica-hoy",
+      "kind": "culture",
+      "title": {
+        "es": "Música de hoy",
+        "en": "Music today"
+      },
+      "place": "galeria",
+      "requires": ["z6.q6-caribe"],
+      "status": "ready"
+    }
+  ],
+  "unlock": {
+    "zone": 6,
+    "bossQuest": "z6.boss-directo",
+    "minKnownShare": 0.8,
+    "listeningCheck": "z6.boss-directo"
+  },
+  "journal": [
+    {
+      "id": "si-pudiera",
+      "after": "z6.q4-si",
+      "en": "Write three things you would do if you could travel in time.",
+      "starter": "Si pudiera viajar en el tiempo,",
+      "example": "Si pudiera viajar en el tiempo, iría a Toledo en 1200. Hablaría con Yusuf. Sería genial.",
+      "words": ["z6.si-pudiera", "z6.iria", "z6.seria"]
+    },
+    {
+      "id": "mi-argumento",
+      "after": "z6.q5-debate",
+      "en": "Write your opinion on tourism, with one argument for and one against.",
+      "starter": "Desde mi punto de vista,",
+      "example": "Desde mi punto de vista, el turismo es necesario. Es verdad que trae dinero. Sin embargo, los alquileres suben. Además, el avión contamina.",
+      "words": ["z6.desde-mi-punto-de-vista", "z6.es-verdad-que", "z6.ademas"]
+    }
+  ],
+  "letterPrompts": [
+    {
+      "id": "carta-final-rosa",
+      "after": "z6.boss-directo",
+      "to": "rosa",
+      "en": "Write to Rosa. Tell her what you would have missed if you had not found the map.",
+      "starter": "Querida Rosa:",
+      "example": "Querida Rosa: Si no hubiera encontrado el mapa, no habría conocido a Javi, ni a Raquel, ni a Citlali. Me alegra que estés aquí. Un abrazo.",
+      "words": ["z6.si-no-hubiera", "z6.habria", "z5.me-alegra-que"]
+    }
+  ],
+  "instructions": "es_on_tap"
+}
