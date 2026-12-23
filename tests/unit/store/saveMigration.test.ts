@@ -46,7 +46,39 @@ async function play(target: LearnerRepo): Promise<void> {
     settings: {
       textSize: 'large',
       resume: { questId: 'z1.q2', runState: { step: 4 } },
-      journal: { 'mi-familia': { text: 'Tengo una hermana.', updatedAt: t } },
+      journal: {
+        'mi-familia': {
+          text: 'Tengo una hermana.',
+          updatedAt: t,
+          feedback: {
+            forText: 'Tengo una hermana.',
+            at: t,
+            result: {
+              corrected: 'Tengo una hermana.',
+              corrections: [],
+              tip: 'Tip.',
+              praise: 'Good.',
+            },
+          },
+        },
+      },
+      letters: {
+        'carta-rosa-pueblo': {
+          text: 'Querida Rosa: Estoy bien.',
+          sentAt: t,
+          feedback: {
+            forText: 'Querida Rosa: Estoy bien.',
+            at: t,
+            result: {
+              corrected: 'Querida Rosa: Estoy bien.',
+              corrections: [],
+              tip: 'Tip.',
+              praise: 'Good.',
+              reply: { lines: ['Hola.'], newWords: [{ es: 'el mar', en: 'the sea' }] },
+            },
+          },
+        },
+      },
     },
   });
   await target.putWordProgress(word('z1.la-mesa', t, { lookups: 2 }));
@@ -205,6 +237,10 @@ describe('exportSave and importSave', () => {
     expect(exported.wordProgress).toHaveLength(2);
     expect(exported.profile?.playerName).toBe('Ana');
     expect(exported.profile?.settings.journal?.['mi-familia']?.text).toBe('Tengo una hermana.');
+    expect(exported.profile?.settings.journal?.['mi-familia']?.feedback?.result.tip).toBe('Tip.');
+    expect(
+      exported.profile?.settings.letters?.['carta-rosa-pueblo']?.feedback?.result.reply?.lines,
+    ).toEqual(['Hola.']);
 
     const text = JSON.stringify(exported);
     const other = freshDb('other');

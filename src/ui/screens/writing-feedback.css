@@ -1,0 +1,72 @@
+/* Writing feedback and letters (Phase 4). Values come from tokens.css only. */
+
+.writing-feedback {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-3);
+  background: var(--color-surface-sunken);
+  border-inline-start: var(--border-width-strong) solid var(--color-accent);
+  border-radius: var(--radius-sm);
+}
+
+.writing-feedback--old {
+  border-inline-start-color: var(--color-border);
+}
+
+.writing-feedback__title {
+  margin: 0;
+  font-size: var(--text-md);
+  font-weight: var(--weight-bold);
+}
+
+.writing-feedback__corrected {
+  margin: 0;
+  font-size: var(--text-es);
+}
+
+.writing-feedback__list {
+  display: grid;
+  gap: var(--space-1);
+  margin: 0;
+  padding-inline-start: var(--space-4);
+}
+
+.writing-feedback__from {
+  color: var(--color-wrong);
+  text-decoration: line-through;
+}
+
+.writing-feedback__to {
+  color: var(--color-correct);
+  font-weight: var(--weight-bold);
+}
+
+.writing-feedback__tip {
+  margin: 0;
+  padding: var(--space-2);
+  background: var(--color-gold-bg);
+  border-radius: var(--radius-sm);
+}
+
+.letter-reply {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-3);
+  color: var(--color-ink);
+  background: var(--color-letter);
+  border-radius: var(--radius-md);
+}
+
+.letter-reply__from {
+  margin: 0;
+  font-weight: var(--weight-bold);
+}
+
+.letter-reply__line {
+  margin: 0;
+  font-size: var(--text-es);
+}
+
+.letters__title {
+  margin-block: var(--space-4) var(--space-2);
+}

@@ -61,6 +61,26 @@ const share = z.number().min(0).max(1);
 const count = z.number().int().min(0);
 const contentId = z.string().min(1).max(120);
 
+/** Writing feedback (Phase 4). Loose on purpose: the result was checked when it arrived. */
+const WritingResultSchema = z.object({
+  corrected: z.string().max(5000),
+  corrections: z.array(z.object({ from: z.string(), to: z.string(), why: z.string() })).max(10),
+  tip: z.string(),
+  praise: z.string(),
+  reply: z
+    .object({
+      lines: z.array(z.string()).max(10),
+      newWords: z.array(z.object({ es: z.string(), en: z.string() })).max(5),
+    })
+    .optional(),
+});
+
+const SavedFeedbackSchema = z.object({
+  forText: z.string().max(5000),
+  at: isoDate,
+  result: WritingResultSchema,
+});
+
 const SettingsSchema = z.object({
   newWordsPerDay: z.number().int().min(5).max(30),
   englishHints: z.enum(['always', 'onRequest']),
@@ -71,7 +91,24 @@ const SettingsSchema = z.object({
   textSize: z.enum(['small', 'standard', 'large']),
   resume: z.object({ questId: z.string(), runState: z.unknown() }).nullable().optional(),
   journal: z
-    .record(z.string(), z.object({ text: z.string().max(5000), updatedAt: isoDate }))
+    .record(
+      z.string(),
+      z.object({
+        text: z.string().max(5000),
+        updatedAt: isoDate,
+        feedback: SavedFeedbackSchema.optional(),
+      }),
+    )
+    .optional(),
+  letters: z
+    .record(
+      z.string(),
+      z.object({
+        text: z.string().max(5000),
+        sentAt: isoDate,
+        feedback: SavedFeedbackSchema.optional(),
+      }),
+    )
     .optional(),
 });
 

@@ -266,5 +266,34 @@
       "example": "Me gusta la plaza. Me gusta el pan de Carmen. No me gusta el queso.",
       "words": ["z1.me-gusta", "z1.no-me-gusta", "z1.la-plaza"]
     }
+  ],
+  "letterPrompts": [
+    {
+      "id": "carta-lucia",
+      "to": "lucia",
+      "after": "z1.q4-familia",
+      "en": "Write a short letter to Lucía about your family.",
+      "starter": "Hola, Lucía:",
+      "example": "Hola, Lucía: Tengo un hermano. Mi hermano es alto. Hasta luego.",
+      "words": ["z1.hola", "z1.tengo", "z1.mi", "z1.el-hermano", "z1.alto", "z1.hasta-luego"]
+    },
+    {
+      "id": "carta-rosa-pueblo",
+      "to": "rosa",
+      "after": "z1.q7-carta",
+      "en": "Answer Rosa’s letter. Tell her what you like in Villaluz.",
+      "starter": "Querida Rosa:",
+      "example": "Querida Rosa: Estoy bien. Me gusta el pueblo. Es bonito. Un abrazo.",
+      "words": ["z1.querida", "z1.me-gusta", "z1.el-pueblo", "z1.bonito", "z1.un-abrazo"]
+    },
+    {
+      "id": "carta-rosa-fiesta",
+      "to": "rosa",
+      "after": "z1.boss-fiesta",
+      "en": "Write to Rosa about the fiesta.",
+      "starter": "Querida Rosa:",
+      "example": "Querida Rosa: Hoy es la fiesta. Hay música. Bailo en la plaza. Un abrazo.",
+      "words": ["z1.hoy", "z1.la-fiesta", "z1.la-musica", "z1.bailo", "z1.un-abrazo"]
+    }
   ]
 }
