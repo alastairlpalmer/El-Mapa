@@ -1,0 +1,17 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.postcard-codice",
+  "zone": 4,
+  "title": {
+    "es": "El Códice Florentino",
+    "en": "The Florentine Codex"
+  },
+  "fact": {
+    "en": "A 12-book encyclopedia of Mexica life, made in Tlatelolco by Nahua scholars with the friar Bernardino de Sahagún, finished about 1577. It is in Nahuatl and Spanish, with more than 2,000 pictures. Book 12 tells the conquest from the Mexica point of view."
+  },
+  "sources": [
+    "https://www.wdl.org/en/item/10096/",
+    "https://en.wikipedia.org/wiki/Florentine_Codex"
+  ],
+  "image": "art/placeholder/postcard-codice.webp"
+}

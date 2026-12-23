@@ -637,6 +637,38 @@ html:not([data-motion='reduced']) .gear:hover {
   gap: var(--space-2);
 }
 
+/* The first look at a word: a large picture, then the word below it. */
+.task > .task__cards.task__cards--teach {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(9rem, 46%), 1fr));
+  order: 0;
+}
+
+.task > .task__cards--teach .word-card {
+  grid-template-columns: 1fr;
+  align-content: start;
+  gap: var(--space-2);
+  padding: var(--space-2);
+  text-align: center;
+}
+
+.task > .task__cards--teach .word-card__image {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 320 / 220;
+}
+
+.task > .task__cards--teach .word-card__es {
+  justify-content: center;
+}
+
+/* The button stays in view when many cards scroll. */
+.teach__ready {
+  position: sticky;
+  bottom: var(--space-3);
+  z-index: 1;
+}
+
 /* Options */
 .options {
   display: grid;
@@ -1498,6 +1530,11 @@ button.chip {
   display: flex;
   flex-wrap: wrap;
   gap: var(--touch-gap);
+}
+
+/* All ten coins and notes are in one row on a wide panel. */
+.coins__wallet {
+  gap: var(--space-1);
 }
 
 .tile {

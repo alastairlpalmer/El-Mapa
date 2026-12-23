@@ -1,0 +1,756 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.q4-deseo",
+  "zone": 4,
+  "title": {
+    "es": "El Deseo",
+    "en": "The wish"
+  },
+  "place": "calzada",
+  "minutes": 14,
+  "requires": ["z4.q3-opinion"],
+  "newWords": [
+    "z4.el-encuentro",
+    "z4.el-gobernante",
+    "z4.el-regalo",
+    "z4.la-paz",
+    "z4.la-guerra",
+    "z4.haya",
+    "z4.espero-que",
+    "z4.sea",
+    "z4.quiero-que",
+    "z4.vengas",
+    "z4.hables",
+    "z4.tengamos",
+    "z4.el-deseo",
+    "z4.vuelvas",
+    "z4.la-esperanza"
+  ],
+  "passAccuracy": 0.7,
+  "rewards": [
+    {
+      "kind": "grammar_power",
+      "powerId": "el-deseo"
+    },
+    {
+      "kind": "tool_card",
+      "grammarId": "subjuntivo-deseo"
+    }
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z4.q4.s1",
+      "scene": "americas.calzada",
+      "en": "8 November 1519. Today the ruler of Tenochtitlan, Moctezuma, will meet the strangers and their leader, Cortés, on the great causeway. The whole city waits."
+    },
+    {
+      "kind": "line",
+      "id": "z4.q4.s2",
+      "speaker": "citlali",
+      "es": "Hoy es el encuentro. El gobernante va a hablar con los extranjeros.",
+      "en": "Today is the meeting. The ruler is going to talk with the strangers.",
+      "introduces": ["z4.el-encuentro", "z4.el-gobernante"],
+      "words": ["z1.hoy", "z4.el-extranjero"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q4.s2.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "citlali",
+        "es": "El encuentro.",
+        "en": "The meeting.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "The meeting",
+          "correct": true
+        },
+        {
+          "en": "The market",
+          "correct": false
+        },
+        {
+          "en": "The war",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.el-encuentro"]
+    },
+    {
+      "kind": "line",
+      "id": "z4.q4.s3",
+      "speaker": "citlali",
+      "es": "Llevan regalos: flores, oro y plumas.",
+      "en": "They bring gifts: flowers, gold and feathers.",
+      "introduces": ["z4.el-regalo"],
+      "words": ["z4.la-flor"]
+    },
+    {
+      "kind": "line",
+      "id": "z4.q4.s4",
+      "speaker": "citlali",
+      "es": "Quiero la paz. No quiero la guerra.",
+      "en": "I want peace. I do not want war.",
+      "introduces": ["z4.la-paz", "z4.la-guerra"],
+      "words": ["z1.quiero"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q4.s4.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "citlali",
+        "es": "La paz.",
+        "en": "Peace.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Peace",
+          "correct": true
+        },
+        {
+          "en": "War",
+          "correct": false
+        },
+        {
+          "en": "A garden",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.la-paz"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q4.s4.2",
+      "type": "fill_gap",
+      "prompt": {
+        "speaker": "citlali",
+        "es": "¿Quieres la guerra?",
+        "en": "Do you want war?"
+      },
+      "text": "No. Quiero la ___.",
+      "en": "No. I want peace.",
+      "answer": ["paz"],
+      "instruction": "Say no: you want peace.",
+      "instructionEs": "Di que no: quieres la paz.",
+      "words": ["z4.la-paz", "z4.la-guerra"]
+    },
+    {
+      "kind": "line",
+      "id": "z4.q4.s5",
+      "speaker": "citlali",
+      "es": "Ojalá haya paz.",
+      "en": "I hope there will be peace.",
+      "introduces": ["z4.haya"],
+      "words": ["z3.ojala", "z4.la-paz"]
+    },
+    {
+      "kind": "note",
+      "id": "z4.q4.s5.1",
+      "en": "El Deseo: after ojalá, quiero que and espero que, Spanish uses the subjunctive. hay → haya, es → sea, vienes → vengas, hablas → hables, tenemos → tengamos, vuelves → vuelvas.",
+      "toolCard": "subjuntivo-deseo"
+    },
+    {
+      "kind": "task",
+      "id": "z4.q4.s5.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "citlali",
+        "es": "Ojalá haya paz.",
+        "en": "I hope there will be peace.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "She hopes there will be peace",
+          "correct": true
+        },
+        {
+          "en": "She knows there is peace",
+          "correct": false
+        },
+        {
+          "en": "She wants war",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.haya", "z4.la-paz"]
+    },
+    {
+      "kind": "line",
+      "id": "z4.q4.s6",
+      "speaker": "citlali",
+      "es": "Espero que sea un buen día.",
+      "en": "I hope it will be a good day.",
+      "introduces": ["z4.espero-que", "z4.sea"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z4.q4.s6.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "citlali",
+        "es": "Espero que sea un buen día.",
+        "en": "I hope it will be a good day.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "She hopes it will be a good day",
+          "correct": true
+        },
+        {
+          "en": "She says it was a good day",
+          "correct": false
+        },
+        {
+          "en": "She thinks it is night",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.espero-que", "z4.sea"]
+    },
+    {
+      "kind": "line",
+      "id": "z4.q4.s7",
+      "speaker": "yaotl",
+      "es": "Citlali, quiero que vengas conmigo a la calzada.",
+      "en": "Citlali, I want you to come with me to the causeway.",
+      "introduces": ["z4.quiero-que", "z4.vengas"],
+      "words": ["z4.la-calzada"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q4.s7.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "yaotl",
+        "es": "Quiero que vengas.",
+        "en": "I want you to come.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "He wants her to come",
+          "correct": true
+        },
+        {
+          "en": "He wants to come",
+          "correct": false
+        },
+        {
+          "en": "He is coming",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.quiero-que", "z4.vengas"]
+    },
+    {
+      "kind": "line",
+      "id": "z4.q4.s8",
+      "speaker": "yaotl",
+      "es": "Y quiero que hables con ellos. Tú hablas su lengua.",
+      "en": "And I want you to talk with them. You speak their language.",
+      "introduces": ["z4.hables"],
+      "words": ["z3.la-lengua"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q4.s8.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "yaotl",
+        "es": "Quiero que hables con ellos.",
+        "en": "I want you to talk with them.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "He wants her to talk to them",
+          "correct": true
+        },
+        {
+          "en": "He wants to talk to them",
+          "correct": false
+        },
+        {
+          "en": "He talks to them",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.hables"]
+    },
+    {
+      "kind": "line",
+      "id": "z4.q4.s9",
+      "speaker": "citlali",
+      "es": "Espero que tengamos suerte.",
+      "en": "I hope we will be lucky.",
+      "introduces": ["z4.tengamos"],
+      "words": ["z4.espero-que"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q4.s9.1",
+      "type": "match_pairs",
+      "matchWith": "en",
+      "pairs": ["z4.haya", "z4.sea", "z4.vengas", "z4.hables", "z4.tengamos", "z4.la-paz"],
+      "instruction": "Match each word to its meaning.",
+      "instructionEs": "Une cada palabra con su significado.",
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z4.q4.s10",
+      "speaker": "citlali",
+      "es": "Mi deseo: que vuelvas a casa, Yaotl.",
+      "en": "My wish: that you come back home, Yaotl.",
+      "introduces": ["z4.el-deseo", "z4.vuelvas"],
+      "words": ["z1.la-casa"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q4.s10.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "citlali",
+        "es": "Mi deseo es la paz.",
+        "en": "My wish is peace.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Her wish is peace",
+          "correct": true
+        },
+        {
+          "en": "Her wish is a gift",
+          "correct": false
+        },
+        {
+          "en": "Her wish is war",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.el-deseo"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q4.s10.2",
+      "type": "fill_gap",
+      "prompt": {
+        "speaker": "yaotl",
+        "es": "¿Qué deseas, Citlali?",
+        "en": "What do you wish, Citlali?"
+      },
+      "text": "Ojalá ___ a casa.",
+      "en": "I hope you come back home.",
+      "answer": ["vuelvas"],
+      "instruction": "Wish that Yaotl comes back home.",
+      "instructionEs": "Desea que Yaotl vuelva a casa.",
+      "words": ["z4.vuelvas", "z3.ojala"],
+      "hint": "volver → vuelvas"
+    },
+    {
+      "kind": "line",
+      "id": "z4.q4.s11",
+      "speaker": "citlali",
+      "es": "Tengo esperanza.",
+      "en": "I have hope.",
+      "introduces": ["z4.la-esperanza"],
+      "words": ["z1.tengo"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q4.s11.1",
+      "type": "dialogue_choice",
+      "prompt": {
+        "speaker": "citlali",
+        "es": "¿Qué deseas tú?",
+        "en": "What do you wish?"
+      },
+      "options": [
+        {
+          "es": "Espero que haya paz.",
+          "en": "I hope there will be peace.",
+          "correct": true
+        },
+        {
+          "es": "Espero que hay paz.",
+          "en": "I hope there is peace. (Wrong verb form.)",
+          "correct": false
+        },
+        {
+          "es": "Hay guerra hoy.",
+          "en": "There is war today.",
+          "correct": false
+        }
+      ],
+      "instruction": "Make a wish: you hope there will be peace.",
+      "instructionEs": "Pide un deseo: esperas que haya paz.",
+      "words": ["z4.espero-que", "z4.haya", "z4.la-paz"],
+      "hint": "After espero que: haya, not hay."
+    },
+    {
+      "kind": "task",
+      "id": "z4.q4.s12.1",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "yaotl",
+        "es": "Me voy a la calzada.",
+        "en": "I am going to the causeway."
+      },
+      "text": "Ojalá ___ pronto.",
+      "en": "I hope you come back soon.",
+      "answer": ["vuelvas"],
+      "instruction": "Wish that he comes back soon.",
+      "instructionEs": "Desea que vuelva pronto.",
+      "words": ["z4.vuelvas", "z3.pronto"],
+      "hint": "volver → vuelvas"
+    },
+    {
+      "kind": "task",
+      "id": "z4.q4.s12.2",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "citlali",
+        "es": "¿Vienes?",
+        "en": "Are you coming?"
+      },
+      "text": "Quiero que ___ conmigo.",
+      "en": "I want you to come with me.",
+      "answer": ["vengas"],
+      "instruction": "Ask Citlali to come with you.",
+      "instructionEs": "Pide a Citlali que venga contigo.",
+      "words": ["z4.quiero-que", "z4.vengas"],
+      "hint": "venir → vengas"
+    },
+    {
+      "kind": "task",
+      "id": "z4.q4.s12.3",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "yaotl",
+        "es": "¿Qué deseas?",
+        "en": "What do you wish?"
+      },
+      "tiles": ["Ojalá", "haya", "paz.", "hay", "guerra."],
+      "answer": ["Ojalá haya paz."],
+      "en": "I hope there will be peace.",
+      "instruction": "Make a wish. Tap the words in order.",
+      "instructionEs": "Pide un deseo. Toca las palabras en orden.",
+      "words": ["z4.haya", "z4.la-paz"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q4.s12.4",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "citlali",
+        "es": "Espero que sea un buen encuentro.",
+        "en": "I hope it will be a good meeting.",
+        "audioOnly": true
+      },
+      "answer": ["Espero que sea un buen encuentro."],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z4.espero-que", "z4.sea", "z4.el-encuentro"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q4.s12.5",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "yaotl",
+        "es": "El gobernante lleva regalos.",
+        "en": "The ruler brings gifts.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "The ruler brings gifts",
+          "correct": true
+        },
+        {
+          "en": "The ruler wants war",
+          "correct": false
+        },
+        {
+          "en": "The ruler sells cacao",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.el-gobernante", "z4.el-regalo"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q4.s12.6",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "yaotl",
+        "es": "¿Tienes miedo?",
+        "en": "Are you afraid?"
+      },
+      "text": "No, tengo ___.",
+      "en": "No, I have hope.",
+      "answer": ["esperanza"],
+      "instruction": "Say no: you have hope.",
+      "instructionEs": "Di que no: tienes esperanza.",
+      "words": ["z4.la-esperanza", "z1.tengo"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q4.s12.7",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "citlali",
+        "es": "¿Qué esperas?",
+        "en": "What do you hope?"
+      },
+      "tiles": ["Espero", "que", "tengamos", "paz.", "tenemos", "guerra."],
+      "answer": ["Espero que tengamos paz."],
+      "en": "I hope we will have peace.",
+      "instruction": "Say what you hope. Tap the words in order.",
+      "instructionEs": "Di qué esperas. Toca las palabras en orden.",
+      "words": ["z4.espero-que", "z4.tengamos", "z4.la-paz"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q4.s12.8",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "yaotl",
+        "es": "Los extranjeros no hablan náhuatl.",
+        "en": "The strangers do not speak Nahuatl."
+      },
+      "text": "Quiero que ___ con ellos.",
+      "en": "I want you to talk with them.",
+      "answer": ["hables"],
+      "instruction": "Ask Citlali to talk with them.",
+      "instructionEs": "Pide a Citlali que hable con ellos.",
+      "words": ["z4.quiero-que", "z4.hables"],
+      "hint": "hablar → hables"
+    },
+    {
+      "kind": "task",
+      "id": "z4.q4.s12.9",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "citlali",
+        "es": "Hoy es el encuentro.",
+        "en": "Today is the meeting."
+      },
+      "text": "Espero que ___ un buen día.",
+      "en": "I hope it will be a good day.",
+      "answer": ["sea"],
+      "instruction": "Say you hope today will be a good day.",
+      "instructionEs": "Di que esperas un buen día hoy.",
+      "words": ["z4.espero-que", "z4.sea"],
+      "hint": "ser → sea"
+    },
+    {
+      "kind": "task",
+      "id": "z4.q4.s12.10",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "citlali",
+        "es": "¿Hay guerra?",
+        "en": "Is there war?"
+      },
+      "text": "Ojalá ___ paz.",
+      "en": "I hope there will be peace.",
+      "answer": ["haya"],
+      "instruction": "Wish for peace.",
+      "instructionEs": "Desea la paz.",
+      "words": ["z4.haya", "z3.ojala"],
+      "hint": "hay → haya"
+    },
+    {
+      "kind": "task",
+      "id": "z4.q4.s12.11",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "yaotl",
+        "es": "Mañana vamos al mercado.",
+        "en": "Tomorrow we go to the market."
+      },
+      "text": "Espero que ___ suerte.",
+      "en": "I hope we will be lucky.",
+      "answer": ["tengamos"],
+      "instruction": "Say you hope we will be lucky.",
+      "instructionEs": "Di que esperas buena suerte para los dos.",
+      "words": ["z4.espero-que", "z4.tengamos"],
+      "hint": "tener → tengamos"
+    },
+    {
+      "kind": "task",
+      "id": "z4.q4.s12.12",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "yaotl",
+        "es": "¿Vienes al mercado?",
+        "en": "Are you coming to the market?"
+      },
+      "tiles": ["Quiero", "que", "vengas", "conmigo.", "vienes", "hables"],
+      "answer": ["Quiero que vengas conmigo."],
+      "en": "I want you to come with me.",
+      "instruction": "Say you want him to come with you. Tap the words in order.",
+      "instructionEs": "Di que quieres que venga contigo. Toca las palabras en orden.",
+      "words": ["z4.quiero-que", "z4.vengas"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q4.s12.13",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "citlali",
+        "es": "¿Cómo será el día?",
+        "en": "What will the day be like?"
+      },
+      "tiles": ["Ojalá", "sea", "un", "buen", "día.", "es", "noche."],
+      "answer": ["Ojalá sea un buen día."],
+      "en": "I hope it will be a good day.",
+      "instruction": "Make a wish for the day. Tap the words in order.",
+      "instructionEs": "Pide un deseo para el día. Toca las palabras en orden.",
+      "words": ["z4.sea", "z3.ojala"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q4.s12.14",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "yaotl",
+        "es": "Quiero que hables con el gobernante.",
+        "en": "I want you to talk with the ruler.",
+        "audioOnly": true
+      },
+      "answer": ["Quiero que hables con el gobernante."],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z4.quiero-que", "z4.hables", "z4.el-gobernante"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q4.s12.15",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "citlali",
+        "es": "Quiero que vengas a casa.",
+        "en": "I want you to come home.",
+        "audioOnly": true
+      },
+      "answer": ["Quiero que vengas a casa."],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z4.quiero-que", "z4.vengas", "z1.la-casa"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q4.s12.16",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "citlali",
+        "es": "Adiós, Yaotl.",
+        "en": "Goodbye, Yaotl."
+      },
+      "say": {
+        "es": "Ojalá vuelvas pronto.",
+        "en": "I hope you come back soon."
+      },
+      "answer": ["Ojalá vuelvas pronto."],
+      "instruction": "Say it: I hope you come back soon.",
+      "instructionEs": "Dilo: ojalá vuelvas pronto.",
+      "words": ["z4.vuelvas"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q4.s12.17",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "yaotl",
+        "es": "No quiero la guerra.",
+        "en": "I do not want war.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "He does not want war",
+          "correct": true
+        },
+        {
+          "en": "He wants war",
+          "correct": false
+        },
+        {
+          "en": "He wants a gift",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.la-guerra"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q4.s12.18",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "citlali",
+        "es": "¿Y tú?",
+        "en": "And you?"
+      },
+      "say": {
+        "es": "Espero que haya paz.",
+        "en": "I hope there will be peace."
+      },
+      "answer": ["Espero que haya paz."],
+      "instruction": "Say it: I hope there will be peace.",
+      "instructionEs": "Dilo: espero que haya paz.",
+      "words": ["z4.espero-que", "z4.haya"]
+    },
+    {
+      "kind": "summary",
+      "id": "z4.q4.s13",
+      "en": "{newWordCount} new words. You have El Deseo: you can say what you wish and hope. On the causeway, two worlds meet."
+    }
+  ]
+}

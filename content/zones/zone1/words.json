@@ -8,7 +8,8 @@
       "en": "hello",
       "partOfSpeech": "other",
       "zone": 1,
-      "tags": ["greetings"]
+      "tags": ["greetings"],
+      "image": "art/objects/hola.webp"
     },
     {
       "id": "z1.adios",
@@ -16,7 +17,8 @@
       "en": "goodbye",
       "partOfSpeech": "other",
       "zone": 1,
-      "tags": ["greetings"]
+      "tags": ["greetings"],
+      "image": "art/objects/adios.webp"
     },
     {
       "id": "z1.si",
@@ -24,7 +26,8 @@
       "en": "yes",
       "partOfSpeech": "other",
       "zone": 1,
-      "tags": ["basics"]
+      "tags": ["basics"],
+      "image": "art/objects/si.webp"
     },
     {
       "id": "z1.no",
@@ -32,7 +35,8 @@
       "en": "no",
       "partOfSpeech": "other",
       "zone": 1,
-      "tags": ["basics"]
+      "tags": ["basics"],
+      "image": "art/objects/no-palabra.webp"
     },
     {
       "id": "z1.gracias",
@@ -171,7 +175,8 @@
       "en": "good morning",
       "partOfSpeech": "chunk",
       "zone": 1,
-      "tags": ["greetings"]
+      "tags": ["greetings"],
+      "image": "art/objects/buenos-dias.webp"
     },
     {
       "id": "z1.buenas-tardes",
@@ -179,7 +184,8 @@
       "en": "good afternoon",
       "partOfSpeech": "chunk",
       "zone": 1,
-      "tags": ["greetings"]
+      "tags": ["greetings"],
+      "image": "art/objects/buenas-tardes.webp"
     },
     {
       "id": "z1.buenas-noches",
@@ -187,7 +193,8 @@
       "en": "good night, good evening",
       "partOfSpeech": "chunk",
       "zone": 1,
-      "tags": ["greetings"]
+      "tags": ["greetings"],
+      "image": "art/objects/buenas-noches.webp"
     },
     {
       "id": "z1.me-llamo",
@@ -247,7 +254,8 @@
       "en": "England",
       "partOfSpeech": "other",
       "zone": 1,
-      "tags": ["places"]
+      "tags": ["places"],
+      "image": "art/objects/inglaterra.webp"
     },
     {
       "id": "z1.londres",
@@ -255,7 +263,8 @@
       "en": "London",
       "partOfSpeech": "other",
       "zone": 1,
-      "tags": ["places"]
+      "tags": ["places"],
+      "image": "art/objects/londres.webp"
     },
     {
       "id": "z1.espana",
@@ -263,7 +272,8 @@
       "en": "Spain",
       "partOfSpeech": "other",
       "zone": 1,
-      "tags": ["places"]
+      "tags": ["places"],
+      "image": "art/objects/espana.webp"
     },
     {
       "id": "z1.bienvenido",
@@ -289,7 +299,8 @@
       "en": "well, fine",
       "partOfSpeech": "other",
       "zone": 1,
-      "tags": ["greetings"]
+      "tags": ["greetings"],
+      "image": "art/objects/bien.webp"
     },
     {
       "id": "z1.muy-bien",
@@ -297,7 +308,8 @@
       "en": "very well",
       "partOfSpeech": "chunk",
       "zone": 1,
-      "tags": ["greetings"]
+      "tags": ["greetings"],
+      "image": "art/objects/muy-bien.webp"
     },
     {
       "id": "z1.mal",
@@ -305,7 +317,8 @@
       "en": "bad, not well",
       "partOfSpeech": "other",
       "zone": 1,
-      "tags": ["greetings"]
+      "tags": ["greetings"],
+      "image": "art/objects/mal.webp"
     },
     {
       "id": "z1.y-tu",
@@ -339,7 +352,8 @@
       "partOfSpeech": "noun",
       "zone": 1,
       "tags": ["people"],
-      "gender": "m"
+      "gender": "m",
+      "image": "art/objects/el-senor.webp"
     },
     {
       "id": "z1.la-plaza",
@@ -358,7 +372,8 @@
       "partOfSpeech": "noun",
       "zone": 1,
       "tags": ["places"],
-      "gender": "f"
+      "gender": "f",
+      "image": "art/objects/la-panaderia.webp"
     },
     {
       "id": "z1.la-panadera",
@@ -481,7 +496,8 @@
       "zone": 1,
       "tags": ["shopping"],
       "gender": "m",
-      "alternatives": ["los euros"]
+      "alternatives": ["los euros"],
+      "image": "art/objects/el-euro.webp"
     },
     {
       "id": "z1.hasta-manana",
@@ -498,7 +514,8 @@
       "partOfSpeech": "number",
       "zone": 1,
       "tags": ["numbers"],
-      "alternatives": ["un", "una"]
+      "alternatives": ["un", "una"],
+      "image": "art/objects/num-uno.webp"
     },
     {
       "id": "z1.dos",
@@ -506,7 +523,8 @@
       "en": "two",
       "partOfSpeech": "number",
       "zone": 1,
-      "tags": ["numbers"]
+      "tags": ["numbers"],
+      "image": "art/objects/num-dos.webp"
     },
     {
       "id": "z1.tres",
@@ -514,7 +532,8 @@
       "en": "three",
       "partOfSpeech": "number",
       "zone": 1,
-      "tags": ["numbers"]
+      "tags": ["numbers"],
+      "image": "art/objects/num-tres.webp"
     },
     {
       "id": "z1.cuatro",
@@ -522,7 +541,8 @@
       "en": "four",
       "partOfSpeech": "number",
       "zone": 1,
-      "tags": ["numbers"]
+      "tags": ["numbers"],
+      "image": "art/objects/num-cuatro.webp"
     },
     {
       "id": "z1.cinco",
@@ -530,7 +550,8 @@
       "en": "five",
       "partOfSpeech": "number",
       "zone": 1,
-      "tags": ["numbers"]
+      "tags": ["numbers"],
+      "image": "art/objects/num-cinco.webp"
     },
     {
       "id": "z1.seis",
@@ -538,7 +559,8 @@
       "en": "six",
       "partOfSpeech": "number",
       "zone": 1,
-      "tags": ["numbers"]
+      "tags": ["numbers"],
+      "image": "art/objects/num-seis.webp"
     },
     {
       "id": "z1.siete",
@@ -546,7 +568,8 @@
       "en": "seven",
       "partOfSpeech": "number",
       "zone": 1,
-      "tags": ["numbers"]
+      "tags": ["numbers"],
+      "image": "art/objects/num-siete.webp"
     },
     {
       "id": "z1.ocho",
@@ -554,7 +577,8 @@
       "en": "eight",
       "partOfSpeech": "number",
       "zone": 1,
-      "tags": ["numbers"]
+      "tags": ["numbers"],
+      "image": "art/objects/num-ocho.webp"
     },
     {
       "id": "z1.nueve",
@@ -562,7 +586,8 @@
       "en": "nine",
       "partOfSpeech": "number",
       "zone": 1,
-      "tags": ["numbers"]
+      "tags": ["numbers"],
+      "image": "art/objects/num-nueve.webp"
     },
     {
       "id": "z1.diez",
@@ -570,7 +595,8 @@
       "en": "ten",
       "partOfSpeech": "number",
       "zone": 1,
-      "tags": ["numbers"]
+      "tags": ["numbers"],
+      "image": "art/objects/num-diez.webp"
     },
     {
       "id": "z1.once",
@@ -578,7 +604,8 @@
       "en": "eleven",
       "partOfSpeech": "number",
       "zone": 1,
-      "tags": ["numbers"]
+      "tags": ["numbers"],
+      "image": "art/objects/num-once.webp"
     },
     {
       "id": "z1.doce",
@@ -586,7 +613,8 @@
       "en": "twelve",
       "partOfSpeech": "number",
       "zone": 1,
-      "tags": ["numbers"]
+      "tags": ["numbers"],
+      "image": "art/objects/num-doce.webp"
     },
     {
       "id": "z1.trece",
@@ -594,7 +622,8 @@
       "en": "thirteen",
       "partOfSpeech": "number",
       "zone": 1,
-      "tags": ["numbers"]
+      "tags": ["numbers"],
+      "image": "art/objects/num-trece.webp"
     },
     {
       "id": "z1.catorce",
@@ -602,7 +631,8 @@
       "en": "fourteen",
       "partOfSpeech": "number",
       "zone": 1,
-      "tags": ["numbers"]
+      "tags": ["numbers"],
+      "image": "art/objects/num-catorce.webp"
     },
     {
       "id": "z1.quince",
@@ -610,7 +640,8 @@
       "en": "fifteen",
       "partOfSpeech": "number",
       "zone": 1,
-      "tags": ["numbers"]
+      "tags": ["numbers"],
+      "image": "art/objects/num-quince.webp"
     },
     {
       "id": "z1.dieciseis",
@@ -618,7 +649,8 @@
       "en": "sixteen",
       "partOfSpeech": "number",
       "zone": 1,
-      "tags": ["numbers"]
+      "tags": ["numbers"],
+      "image": "art/objects/num-dieciseis.webp"
     },
     {
       "id": "z1.diecisiete",
@@ -626,7 +658,8 @@
       "en": "seventeen",
       "partOfSpeech": "number",
       "zone": 1,
-      "tags": ["numbers"]
+      "tags": ["numbers"],
+      "image": "art/objects/num-diecisiete.webp"
     },
     {
       "id": "z1.dieciocho",
@@ -634,7 +667,8 @@
       "en": "eighteen",
       "partOfSpeech": "number",
       "zone": 1,
-      "tags": ["numbers"]
+      "tags": ["numbers"],
+      "image": "art/objects/num-dieciocho.webp"
     },
     {
       "id": "z1.diecinueve",
@@ -642,7 +676,8 @@
       "en": "nineteen",
       "partOfSpeech": "number",
       "zone": 1,
-      "tags": ["numbers"]
+      "tags": ["numbers"],
+      "image": "art/objects/num-diecinueve.webp"
     },
     {
       "id": "z1.veinte",
@@ -650,7 +685,8 @@
       "en": "twenty",
       "partOfSpeech": "number",
       "zone": 1,
-      "tags": ["numbers"]
+      "tags": ["numbers"],
+      "image": "art/objects/num-veinte.webp"
     },
     {
       "id": "z1.la-cocina",
@@ -768,7 +804,8 @@
       "en": "on top of",
       "partOfSpeech": "other",
       "zone": 1,
-      "tags": ["place"]
+      "tags": ["place"],
+      "image": "art/objects/encima-de.webp"
     },
     {
       "id": "z1.debajo-de",
@@ -776,7 +813,8 @@
       "en": "under",
       "partOfSpeech": "other",
       "zone": 1,
-      "tags": ["place"]
+      "tags": ["place"],
+      "image": "art/objects/debajo-de.webp"
     },
     {
       "id": "z1.la-cama",
@@ -805,7 +843,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 1,
-      "tags": ["family"]
+      "tags": ["family"],
+      "image": "art/objects/la-familia.webp"
     },
     {
       "id": "z1.mi",
@@ -951,7 +990,8 @@
       "alternatives": ["alta"],
       "zone": 1,
       "tags": ["describing"],
-      "note": "With a feminine noun: alta."
+      "note": "With a feminine noun: alta.",
+      "image": "art/objects/alto.webp"
     },
     {
       "id": "z1.pequeno",
@@ -961,7 +1001,8 @@
       "alternatives": ["pequeña"],
       "zone": 1,
       "tags": ["describing"],
-      "note": "With a feminine noun: pequeña."
+      "note": "With a feminine noun: pequeña.",
+      "image": "art/objects/pequeno.webp"
     },
     {
       "id": "z1.el-mercado",
@@ -970,7 +1011,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 1,
-      "tags": ["places", "shopping"]
+      "tags": ["places", "shopping"],
+      "image": "art/objects/el-mercado.webp"
     },
     {
       "id": "z1.la-naranja",
@@ -1040,7 +1082,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 1,
-      "tags": ["shopping"]
+      "tags": ["shopping"],
+      "image": "art/objects/la-lista.webp"
     },
     {
       "id": "z1.un-kilo-de",
@@ -1048,7 +1091,8 @@
       "en": "a kilo of",
       "partOfSpeech": "chunk",
       "zone": 1,
-      "tags": ["shopping", "quantities"]
+      "tags": ["shopping", "quantities"],
+      "image": "art/objects/un-kilo-de.webp"
     },
     {
       "id": "z1.y",
@@ -1064,7 +1108,8 @@
       "en": "thirty",
       "partOfSpeech": "number",
       "zone": 1,
-      "tags": ["numbers"]
+      "tags": ["numbers"],
+      "image": "art/objects/num-treinta.webp"
     },
     {
       "id": "z1.cuarenta",
@@ -1072,7 +1117,8 @@
       "en": "forty",
       "partOfSpeech": "number",
       "zone": 1,
-      "tags": ["numbers"]
+      "tags": ["numbers"],
+      "image": "art/objects/num-cuarenta.webp"
     },
     {
       "id": "z1.cincuenta",
@@ -1080,7 +1126,8 @@
       "en": "fifty",
       "partOfSpeech": "number",
       "zone": 1,
-      "tags": ["numbers"]
+      "tags": ["numbers"],
+      "image": "art/objects/num-cincuenta.webp"
     },
     {
       "id": "z1.sesenta",
@@ -1088,7 +1135,8 @@
       "en": "sixty",
       "partOfSpeech": "number",
       "zone": 1,
-      "tags": ["numbers"]
+      "tags": ["numbers"],
+      "image": "art/objects/num-sesenta.webp"
     },
     {
       "id": "z1.setenta",
@@ -1096,7 +1144,8 @@
       "en": "seventy",
       "partOfSpeech": "number",
       "zone": 1,
-      "tags": ["numbers"]
+      "tags": ["numbers"],
+      "image": "art/objects/num-setenta.webp"
     },
     {
       "id": "z1.ochenta",
@@ -1104,7 +1153,8 @@
       "en": "eighty",
       "partOfSpeech": "number",
       "zone": 1,
-      "tags": ["numbers"]
+      "tags": ["numbers"],
+      "image": "art/objects/num-ochenta.webp"
     },
     {
       "id": "z1.noventa",
@@ -1112,7 +1162,8 @@
       "en": "ninety",
       "partOfSpeech": "number",
       "zone": 1,
-      "tags": ["numbers"]
+      "tags": ["numbers"],
+      "image": "art/objects/num-noventa.webp"
     },
     {
       "id": "z1.cien",
@@ -1120,7 +1171,8 @@
       "en": "a hundred",
       "partOfSpeech": "number",
       "zone": 1,
-      "tags": ["numbers"]
+      "tags": ["numbers"],
+      "image": "art/objects/num-cien.webp"
     },
     {
       "id": "z1.el-reloj",
@@ -1129,7 +1181,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 1,
-      "tags": ["time"]
+      "tags": ["time"],
+      "image": "art/objects/el-reloj.webp"
     },
     {
       "id": "z1.que-hora-es",
@@ -1147,7 +1200,8 @@
       "partOfSpeech": "chunk",
       "zone": 1,
       "tags": ["time"],
-      "note": "Only one o’clock uses “es la”. The other hours use “son las”."
+      "note": "Only one o’clock uses “es la”. The other hours use “son las”.",
+      "image": "art/objects/es-la-una.webp"
     },
     {
       "id": "z1.son-las",
@@ -1163,7 +1217,8 @@
       "en": "half past",
       "partOfSpeech": "chunk",
       "zone": 1,
-      "tags": ["time"]
+      "tags": ["time"],
+      "image": "art/objects/y-media.webp"
     },
     {
       "id": "z1.hoy",
@@ -1181,7 +1236,8 @@
       "partOfSpeech": "noun",
       "zone": 1,
       "tags": ["days"],
-      "note": "Days have no capital letter in Spanish."
+      "note": "Days have no capital letter in Spanish.",
+      "image": "art/objects/dia-lunes.webp"
     },
     {
       "id": "z1.martes",
@@ -1190,7 +1246,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 1,
-      "tags": ["days"]
+      "tags": ["days"],
+      "image": "art/objects/dia-martes.webp"
     },
     {
       "id": "z1.miercoles",
@@ -1199,7 +1256,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 1,
-      "tags": ["days"]
+      "tags": ["days"],
+      "image": "art/objects/dia-miercoles.webp"
     },
     {
       "id": "z1.jueves",
@@ -1208,7 +1266,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 1,
-      "tags": ["days"]
+      "tags": ["days"],
+      "image": "art/objects/dia-jueves.webp"
     },
     {
       "id": "z1.viernes",
@@ -1217,7 +1276,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 1,
-      "tags": ["days"]
+      "tags": ["days"],
+      "image": "art/objects/dia-viernes.webp"
     },
     {
       "id": "z1.sabado",
@@ -1226,7 +1286,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 1,
-      "tags": ["days"]
+      "tags": ["days"],
+      "image": "art/objects/dia-sabado.webp"
     },
     {
       "id": "z1.domingo",
@@ -1235,7 +1296,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 1,
-      "tags": ["days"]
+      "tags": ["days"],
+      "image": "art/objects/dia-domingo.webp"
     },
     {
       "id": "z1.hablo",
@@ -1244,7 +1306,8 @@
       "partOfSpeech": "verb",
       "zone": 1,
       "tags": ["present", "ar-verbs"],
-      "note": "From hablar (to speak)."
+      "note": "From hablar (to speak).",
+      "image": "art/objects/hablo.webp"
     },
     {
       "id": "z1.como",
@@ -1253,7 +1316,8 @@
       "partOfSpeech": "verb",
       "zone": 1,
       "tags": ["present", "er-verbs"],
-      "note": "From comer (to eat)."
+      "note": "From comer (to eat).",
+      "image": "art/objects/como.webp"
     },
     {
       "id": "z1.vivo",
@@ -1262,7 +1326,8 @@
       "partOfSpeech": "verb",
       "zone": 1,
       "tags": ["present", "ir-verbs"],
-      "note": "From vivir (to live)."
+      "note": "From vivir (to live).",
+      "image": "art/objects/vivo.webp"
     },
     {
       "id": "z1.querida",
@@ -1280,7 +1345,8 @@
       "en": "I like",
       "partOfSpeech": "chunk",
       "zone": 1,
-      "tags": ["likes"]
+      "tags": ["likes"],
+      "image": "art/objects/me-gusta.webp"
     },
     {
       "id": "z1.no-me-gusta",
@@ -1288,7 +1354,8 @@
       "en": "I do not like",
       "partOfSpeech": "chunk",
       "zone": 1,
-      "tags": ["likes"]
+      "tags": ["likes"],
+      "image": "art/objects/no-me-gusta.webp"
     },
     {
       "id": "z1.el-pueblo",
@@ -1297,7 +1364,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 1,
-      "tags": ["places"]
+      "tags": ["places"],
+      "image": "art/objects/el-pueblo.webp"
     },
     {
       "id": "z1.bonito",
@@ -1316,7 +1384,8 @@
       "partOfSpeech": "verb",
       "zone": 1,
       "tags": ["present", "ir-verbs", "letters"],
-      "note": "From escribir (to write)."
+      "note": "From escribir (to write).",
+      "image": "art/objects/escribo.webp"
     },
     {
       "id": "z1.un-abrazo",
@@ -1324,7 +1393,8 @@
       "en": "a hug (to end a letter)",
       "partOfSpeech": "chunk",
       "zone": 1,
-      "tags": ["letters"]
+      "tags": ["letters"],
+      "image": "art/objects/un-abrazo.webp"
     },
     {
       "id": "z1.la-fiesta",
@@ -1333,7 +1403,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 1,
-      "tags": ["fiesta"]
+      "tags": ["fiesta"],
+      "image": "art/objects/la-fiesta.webp"
     },
     {
       "id": "z1.la-musica",
@@ -1342,7 +1413,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 1,
-      "tags": ["fiesta"]
+      "tags": ["fiesta"],
+      "image": "art/objects/la-musica.webp"
     },
     {
       "id": "z1.bailo",
@@ -1351,7 +1423,8 @@
       "partOfSpeech": "verb",
       "zone": 1,
       "tags": ["present", "ar-verbs", "fiesta"],
-      "note": "From bailar (to dance)."
+      "note": "From bailar (to dance).",
+      "image": "art/objects/bailo.webp"
     },
     {
       "id": "z1.el-cuadro",

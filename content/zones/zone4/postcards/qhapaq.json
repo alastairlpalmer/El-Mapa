@@ -1,0 +1,17 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.postcard-qhapaq",
+  "zone": 4,
+  "title": {
+    "es": "El Qhapaq Ñan",
+    "en": "The Qhapaq Ñan"
+  },
+  "fact": {
+    "en": "The Inca road system crossed the Andes for about 30,000 km, through six modern countries. Chasquis ran messages from post to post. Spanish words from Quechua include llama, cóndor, puma, cancha (a field for games) and papa (potato). It is a UNESCO World Heritage Site."
+  },
+  "sources": [
+    "https://whc.unesco.org/en/list/1459/",
+    "https://en.wikipedia.org/wiki/Inca_road_system"
+  ],
+  "image": "art/placeholder/postcard-qhapaq.webp"
+}
