@@ -203,3 +203,29 @@ fieldset.field {
 .status-list li {
   padding: var(--space-1) 0;
 }
+
+/* ---- Accounts, offline play ------------------------------------------------ */
+.email-login__title {
+  margin: 0;
+  font-family: var(--font-title, var(--font-ui));
+  font-size: var(--text-lg);
+}
+
+.email-login__link {
+  display: inline-flex;
+  align-items: center;
+}
+
+.choice input[type='checkbox'] {
+  flex: none;
+  width: var(--space-5);
+  height: var(--space-5);
+}
+
+.save-file__title {
+  margin: 0;
+}
+
+.save-file progress {
+  width: 100%;
+}

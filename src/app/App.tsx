@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react';
 import { AccountPanel } from '@/app/AccountPanel';
 import { bootstrap } from '@/app/bootstrap';
+import { NewPassword } from '@/app/NewPassword';
+import { OfflineSection } from '@/app/OfflineSection';
 import { SaveFileSection } from '@/app/SaveFileSection';
 import { useSceneDirector } from '@/app/useSceneDirector';
 import { WordReward } from '@/app/WordReward';
@@ -82,9 +84,15 @@ export function App() {
               : null
           }
           account={<AccountPanel />}
-          saveFile={<SaveFileSection />}
+          saveFile={
+            <>
+              <SaveFileSection />
+              <OfflineSection />
+            </>
+          }
         />
       )}
+      <NewPassword />
     </div>
   );
 }
