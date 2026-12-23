@@ -1,0 +1,544 @@
+{
+  "review": "not_reviewed",
+  "address": [
+    {
+      "id": "m",
+      "es": "bienvenido",
+      "en": "for a man",
+      "line": {
+        "es": "Estoy contento.",
+        "en": "I am happy."
+      }
+    },
+    {
+      "id": "f",
+      "es": "bienvenida",
+      "en": "for a woman",
+      "line": {
+        "es": "Estoy contenta.",
+        "en": "I am happy."
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "skin",
+      "title": {
+        "es": "La piel",
+        "en": "Skin"
+      },
+      "options": [
+        {
+          "id": "s1",
+          "es": "muy clara",
+          "en": "very fair",
+          "line": {
+            "es": "Tengo la piel muy clara.",
+            "en": "I have very fair skin."
+          }
+        },
+        {
+          "id": "s2",
+          "es": "clara",
+          "en": "fair",
+          "line": {
+            "es": "Tengo la piel clara.",
+            "en": "I have fair skin."
+          }
+        },
+        {
+          "id": "s3",
+          "es": "dorada",
+          "en": "golden",
+          "line": {
+            "es": "Tengo la piel dorada.",
+            "en": "I have golden skin."
+          }
+        },
+        {
+          "id": "s4",
+          "es": "morena",
+          "en": "brown",
+          "line": {
+            "es": "Tengo la piel morena.",
+            "en": "I have brown skin."
+          }
+        },
+        {
+          "id": "s5",
+          "es": "oscura",
+          "en": "dark",
+          "line": {
+            "es": "Tengo la piel oscura.",
+            "en": "I have dark skin."
+          }
+        },
+        {
+          "id": "s6",
+          "es": "muy oscura",
+          "en": "very dark",
+          "line": {
+            "es": "Tengo la piel muy oscura.",
+            "en": "I have very dark skin."
+          }
+        }
+      ]
+    },
+    {
+      "id": "hair",
+      "title": {
+        "es": "El pelo",
+        "en": "Hair"
+      },
+      "options": [
+        {
+          "id": "short",
+          "es": "corto",
+          "en": "short",
+          "line": {
+            "es": "Tengo el pelo corto.",
+            "en": "I have short hair."
+          }
+        },
+        {
+          "id": "buzz",
+          "es": "muy corto",
+          "en": "very short",
+          "line": {
+            "es": "Tengo el pelo muy corto.",
+            "en": "I have very short hair."
+          }
+        },
+        {
+          "id": "curly",
+          "es": "rizado",
+          "en": "curly",
+          "line": {
+            "es": "Tengo el pelo rizado.",
+            "en": "I have curly hair."
+          }
+        },
+        {
+          "id": "afro",
+          "es": "afro",
+          "en": "afro",
+          "line": {
+            "es": "Llevo el pelo afro.",
+            "en": "I have an afro."
+          }
+        },
+        {
+          "id": "bob",
+          "es": "media melena",
+          "en": "a bob",
+          "line": {
+            "es": "Llevo media melena.",
+            "en": "I have a bob."
+          }
+        },
+        {
+          "id": "long",
+          "es": "largo",
+          "en": "long",
+          "line": {
+            "es": "Tengo el pelo largo.",
+            "en": "I have long hair."
+          }
+        },
+        {
+          "id": "ponytail",
+          "es": "una coleta",
+          "en": "a ponytail",
+          "line": {
+            "es": "Llevo una coleta.",
+            "en": "I have a ponytail."
+          }
+        },
+        {
+          "id": "bun",
+          "es": "un moño",
+          "en": "a bun",
+          "line": {
+            "es": "Llevo un moño.",
+            "en": "I have a bun."
+          }
+        },
+        {
+          "id": "braids",
+          "es": "trenzas",
+          "en": "braids",
+          "line": {
+            "es": "Llevo trenzas.",
+            "en": "I have braids."
+          }
+        },
+        {
+          "id": "scarf",
+          "es": "un pañuelo",
+          "en": "a headscarf",
+          "line": {
+            "es": "Llevo un pañuelo en la cabeza.",
+            "en": "I wear a headscarf."
+          }
+        },
+        {
+          "id": "none",
+          "es": "sin pelo",
+          "en": "no hair",
+          "line": {
+            "es": "No tengo pelo.",
+            "en": "I have no hair."
+          }
+        }
+      ]
+    },
+    {
+      "id": "hairColour",
+      "title": {
+        "es": "El color del pelo",
+        "en": "Hair colour"
+      },
+      "options": [
+        {
+          "id": "black",
+          "es": "negro",
+          "en": "black",
+          "line": {
+            "es": "Tengo el pelo negro.",
+            "en": "I have black hair."
+          }
+        },
+        {
+          "id": "brown",
+          "es": "castaño oscuro",
+          "en": "dark brown",
+          "line": {
+            "es": "Tengo el pelo castaño oscuro.",
+            "en": "I have dark brown hair."
+          }
+        },
+        {
+          "id": "chestnut",
+          "es": "castaño",
+          "en": "brown",
+          "line": {
+            "es": "Tengo el pelo castaño.",
+            "en": "I have brown hair."
+          }
+        },
+        {
+          "id": "blond",
+          "es": "rubio",
+          "en": "blond",
+          "line": {
+            "es": "Tengo el pelo rubio.",
+            "en": "I have blond hair."
+          }
+        },
+        {
+          "id": "red",
+          "es": "pelirrojo",
+          "en": "red",
+          "line": {
+            "es": "Soy {g:pelirrojo|pelirroja}.",
+            "en": "I have red hair."
+          }
+        },
+        {
+          "id": "grey",
+          "es": "con canas",
+          "en": "grey",
+          "line": {
+            "es": "Tengo canas.",
+            "en": "I have grey hair."
+          }
+        }
+      ]
+    },
+    {
+      "id": "beard",
+      "title": {
+        "es": "La barba",
+        "en": "Beard"
+      },
+      "options": [
+        {
+          "id": "none",
+          "es": "sin barba",
+          "en": "no beard",
+          "line": {
+            "es": "No llevo barba.",
+            "en": "I do not have a beard."
+          }
+        },
+        {
+          "id": "short",
+          "es": "una barba corta",
+          "en": "a short beard",
+          "line": {
+            "es": "Llevo la barba corta.",
+            "en": "I have a short beard."
+          }
+        },
+        {
+          "id": "full",
+          "es": "una barba larga",
+          "en": "a long beard",
+          "line": {
+            "es": "Llevo la barba larga.",
+            "en": "I have a long beard."
+          }
+        },
+        {
+          "id": "moustache",
+          "es": "un bigote",
+          "en": "a moustache",
+          "line": {
+            "es": "Llevo bigote.",
+            "en": "I have a moustache."
+          }
+        }
+      ]
+    },
+    {
+      "id": "glasses",
+      "title": {
+        "es": "Las gafas",
+        "en": "Glasses"
+      },
+      "options": [
+        {
+          "id": "none",
+          "es": "sin gafas",
+          "en": "no glasses",
+          "line": {
+            "es": "No llevo gafas.",
+            "en": "I do not wear glasses."
+          }
+        },
+        {
+          "id": "round",
+          "es": "redondas",
+          "en": "round",
+          "line": {
+            "es": "Llevo gafas redondas.",
+            "en": "I wear round glasses."
+          }
+        },
+        {
+          "id": "square",
+          "es": "cuadradas",
+          "en": "square",
+          "line": {
+            "es": "Llevo gafas cuadradas.",
+            "en": "I wear square glasses."
+          }
+        },
+        {
+          "id": "sun",
+          "es": "de sol",
+          "en": "sunglasses",
+          "line": {
+            "es": "Llevo gafas de sol.",
+            "en": "I wear sunglasses."
+          }
+        }
+      ]
+    },
+    {
+      "id": "outfit",
+      "title": {
+        "es": "La ropa",
+        "en": "Clothes"
+      },
+      "options": [
+        {
+          "id": "tshirt",
+          "es": "una camiseta",
+          "en": "a T-shirt",
+          "line": {
+            "es": "Llevo una camiseta.",
+            "en": "I am wearing a T-shirt."
+          }
+        },
+        {
+          "id": "hoodie",
+          "es": "una sudadera",
+          "en": "a hoodie",
+          "line": {
+            "es": "Llevo una sudadera.",
+            "en": "I am wearing a hoodie."
+          }
+        },
+        {
+          "id": "shirt",
+          "es": "una camisa",
+          "en": "a shirt",
+          "line": {
+            "es": "Llevo una camisa.",
+            "en": "I am wearing a shirt."
+          }
+        },
+        {
+          "id": "dress",
+          "es": "un vestido",
+          "en": "a dress",
+          "line": {
+            "es": "Llevo un vestido.",
+            "en": "I am wearing a dress."
+          }
+        },
+        {
+          "id": "jacket",
+          "es": "una chaqueta",
+          "en": "a jacket",
+          "line": {
+            "es": "Llevo una chaqueta.",
+            "en": "I am wearing a jacket."
+          }
+        }
+      ]
+    },
+    {
+      "id": "outfitColour",
+      "title": {
+        "es": "El color de la ropa",
+        "en": "Clothes colour"
+      },
+      "options": [
+        {
+          "id": "terracotta",
+          "es": "naranja",
+          "en": "orange",
+          "line": {
+            "es": "Llevo ropa naranja.",
+            "en": "I am wearing orange."
+          }
+        },
+        {
+          "id": "mustard",
+          "es": "amarillo",
+          "en": "yellow",
+          "line": {
+            "es": "Llevo ropa amarilla.",
+            "en": "I am wearing yellow."
+          }
+        },
+        {
+          "id": "olive",
+          "es": "verde",
+          "en": "green",
+          "line": {
+            "es": "Llevo ropa verde.",
+            "en": "I am wearing green."
+          }
+        },
+        {
+          "id": "sky",
+          "es": "azul claro",
+          "en": "light blue",
+          "line": {
+            "es": "Llevo ropa azul claro.",
+            "en": "I am wearing light blue."
+          }
+        },
+        {
+          "id": "indigo",
+          "es": "azul oscuro",
+          "en": "dark blue",
+          "line": {
+            "es": "Llevo ropa azul oscuro.",
+            "en": "I am wearing dark blue."
+          }
+        },
+        {
+          "id": "plum",
+          "es": "morado",
+          "en": "purple",
+          "line": {
+            "es": "Llevo ropa morada.",
+            "en": "I am wearing purple."
+          }
+        }
+      ]
+    },
+    {
+      "id": "keepsake",
+      "title": {
+        "es": "Un recuerdo",
+        "en": "Keepsake"
+      },
+      "options": [
+        {
+          "id": "none",
+          "es": "nada",
+          "en": "nothing",
+          "line": {
+            "es": "No llevo ningún recuerdo.",
+            "en": "I am not wearing a keepsake."
+          }
+        },
+        {
+          "id": "geranium",
+          "es": "un geranio",
+          "en": "a geranium",
+          "line": {
+            "es": "Llevo un geranio de Villaluz.",
+            "en": "I am wearing a geranium from Villaluz."
+          },
+          "zone": 1
+        },
+        {
+          "id": "shell",
+          "es": "una concha",
+          "en": "a shell",
+          "line": {
+            "es": "Llevo una concha del Camino.",
+            "en": "I am wearing a shell from the Camino."
+          },
+          "zone": 2
+        },
+        {
+          "id": "star",
+          "es": "una estrella",
+          "en": "a star",
+          "line": {
+            "es": "Llevo una estrella de Toledo.",
+            "en": "I am wearing a star from Toledo."
+          },
+          "zone": 3
+        },
+        {
+          "id": "scarf",
+          "es": "una bufanda",
+          "en": "a scarf",
+          "line": {
+            "es": "Llevo una bufanda de los Andes.",
+            "en": "I am wearing a scarf from the Andes."
+          },
+          "zone": 4
+        },
+        {
+          "id": "quill",
+          "es": "una pluma",
+          "en": "a quill",
+          "line": {
+            "es": "Llevo una pluma de la biblioteca.",
+            "en": "I am wearing a quill from the library."
+          },
+          "zone": 5
+        },
+        {
+          "id": "headphones",
+          "es": "unos auriculares",
+          "en": "headphones",
+          "line": {
+            "es": "Llevo los auriculares de la radio.",
+            "en": "I am wearing the headphones from the radio."
+          },
+          "zone": 6
+        }
+      ]
+    }
+  ]
+}

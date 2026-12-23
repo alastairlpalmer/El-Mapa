@@ -465,6 +465,17 @@ describe('task rules', () => {
     expect(rules(issues, 'warning')).toEqual(['options-correct']);
   });
 
+  it('build_sentence tiles must be able to form the answer for both forms of address', () => {
+    const task = (tiles: string[]) =>
+      questWithTask({ type: 'build_sentence', tiles, answer: ['Estoy {g:solo|sola}.'], en: 'x' });
+    expect(rules(check({ quests: [task(['Estoy', 'solo.', 'sola.'])] }))).not.toContain(
+      'tiles-form-answer',
+    );
+    expect(rules(check({ quests: [task(['Estoy', 'solo.', 'casa'])] }))).toContain(
+      'tiles-form-answer',
+    );
+  });
+
   it('build_sentence tiles must be able to form every answer', () => {
     const task = (tiles: string[], answer: string[]) =>
       questWithTask({ type: 'build_sentence', tiles, answer, en: 'x' });

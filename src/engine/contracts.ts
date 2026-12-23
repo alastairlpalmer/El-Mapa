@@ -92,6 +92,20 @@ export interface PlayerSettings {
   letters?: Record<string, LetterEntry>;
   /** Rosa's lantern, the night game. */
   lantern?: LanternSave;
+  /** The look of the player's character. Missing = the player did not make one yet. */
+  character?: CharacterLook;
+}
+
+/** One choice id for each part. The choices are in src/player/look.ts. */
+export interface CharacterLook {
+  skin: string;
+  hair: string;
+  hairColour: string;
+  beard: string;
+  glasses: string;
+  outfit: string;
+  outfitColour: string;
+  keepsake: string;
 }
 
 export interface LanternSave {

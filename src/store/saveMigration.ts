@@ -60,6 +60,7 @@ const isoDate = z.string().refine((value) => !Number.isNaN(Date.parse(value)), {
 const share = z.number().min(0).max(1);
 const count = z.number().int().min(0);
 const contentId = z.string().min(1).max(120);
+const lookId = z.string().min(1).max(40);
 
 /** Writing feedback (Phase 4). Loose on purpose: the result was checked when it arrived. */
 const WritingResultSchema = z.object({
@@ -98,6 +99,19 @@ export const PLAYER_CONTENT_SETTINGS = {
     .optional(),
   zone: z.number().int().min(1).max(6).optional(),
   lantern: z.object({ lights: count, walks: count, pagesRead: count }).optional(),
+  // The ids are not checked: another version of the game can have more choices (src/player/look.ts).
+  character: z
+    .object({
+      skin: lookId,
+      hair: lookId,
+      hairColour: lookId,
+      beard: lookId,
+      glasses: lookId,
+      outfit: lookId,
+      outfitColour: lookId,
+      keepsake: lookId,
+    })
+    .optional(),
   visitedZones: z.array(z.number().int().min(1).max(6)).max(6).optional(),
   letters: z
     .record(
