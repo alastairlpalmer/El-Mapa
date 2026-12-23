@@ -88,7 +88,7 @@
       "id": "z2.c6.s4.1",
       "type": "fill_gap",
       "check": true,
-      "instruction": "The guitar plays a slow, sad song. Tell Inés.",
+      "instruction": "Tell Inés that one song is sad.",
       "text": "Una canción es ___.",
       "en": "One song is sad.",
       "answer": ["triste"],

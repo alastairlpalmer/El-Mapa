@@ -56,6 +56,8 @@ export interface Round {
 export interface PickInput {
   progress: readonly WordProgress[];
   words: ReadonlyMap<WordId, Word>;
+  /** Words whose picture is not a thing: by tag, or one by one. */
+  leaveOut: { tags: readonly string[]; words: readonly WordId[] };
   neverTogether: readonly (readonly WordId[])[];
   /** Words that the background of this place already shows. */
   painted?: readonly WordId[];
@@ -63,14 +65,22 @@ export interface PickInput {
   seed: number;
 }
 
-/** Words with a picture that the player met. Due words first, then the weakest. */
+/** Things with a picture that the player met. Due words first, then the weakest. */
 export function lanternWords(
   input: Omit<PickInput, 'seed' | 'neverTogether' | 'painted'>,
 ): WordProgress[] {
   const now = input.now.getTime();
   const due = (p: WordProgress) => (new Date(p.dueAt).getTime() <= now ? 0 : 1);
+  const isThing = (id: WordId) => {
+    const word = input.words.get(id);
+    return (
+      word?.image !== undefined &&
+      !input.leaveOut.words.includes(id) &&
+      !word.tags.some((tag) => input.leaveOut.tags.includes(tag))
+    );
+  };
   return input.progress
-    .filter((p) => input.words.get(p.wordId)?.image !== undefined)
+    .filter((p) => isThing(p.wordId))
     .sort((a, b) => due(a) - due(b) || a.stability - b.stability || (a.wordId < b.wordId ? -1 : 1));
 }
 
@@ -194,12 +204,22 @@ export function roundReducer(round: Round, action: RoundAction): Round {
   return tries >= NAME_TRIES ? show() : { ...round, tries };
 }
 
+/** A word that is strong enough for a clue in place of its name. */
+export function isStrong(progress: WordProgress | undefined): boolean {
+  return progress !== undefined && progress.stability >= WEAK_BELOW_DAYS;
+}
+
 /**
- * The rating to save. The player heard the word some minutes before, so a correct name is
- * weaker proof than in a review: a word that is already strong gets "hard" at most.
+ * The rating to save. When the player heard the word some minutes before, a correct name is
+ * weaker proof than in a review: a strong word gets "hard" at most. After a clue the name
+ * comes from memory, so it keeps its rating.
  */
-export function savedRating(rating: Rating, before: WordProgress | undefined): Rating {
-  return rating === 'good' && before && before.stability >= WEAK_BELOW_DAYS ? 'hard' : rating;
+export function savedRating(
+  rating: Rating,
+  before: WordProgress | undefined,
+  heard = true,
+): Rating {
+  return heard && rating === 'good' && isStrong(before) ? 'hard' : rating;
 }
 
 export interface Box {

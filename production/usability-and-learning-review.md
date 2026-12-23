@@ -81,6 +81,7 @@ The Prologue has no round: it is the first ten minutes, and it counts every task
 - "Hear it, choose the meaning" at 40% of the tasks or less.
 - Each new verb form in 3 or more sentences that the player writes, builds or says.
 - Use words of earlier quests again in tasks.
+- In a writing task, the instruction gives the full meaning. The game hides the English of the sentence.
 
 # Round 3: more writing in Zones 2 and 3
 
@@ -93,4 +94,6 @@ or "put the words in order". Most use a sentence that a character already says i
 | Words that no quest asks the player to write or say | 45 of 97      | 29 of 97   | 54 of 105     | 26 of 105  |
 
 The quests have the same number of tasks. The listening part of each final quest did not change.
+The English is hidden in these tasks. So each instruction gives the full meaning.
+
 A native speaker has not checked the new sentences.
