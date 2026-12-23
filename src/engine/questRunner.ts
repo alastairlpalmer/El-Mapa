@@ -22,26 +22,44 @@ import type {
 } from './contracts';
 import type { RenderedLetter, WordToken } from './dialogue';
 import { renderLetter, renderLine, SPANISH_LANG, wordsById } from './dialogue';
-import type { ChoiceTask, Phase1Task, RenderValues, TypedTask } from './tasks';
+import type {
+  ChoiceTask,
+  CoinTask,
+  MatchTask,
+  PlayableTask,
+  RenderValues,
+  TileView,
+  TypedTask,
+} from './tasks';
 import {
   acceptedAnswers,
   acceptsAnyText,
   answerShape,
+  coinsFor,
   correctOptionIds,
   countedStepIds,
   fillGap,
   firstLetters,
+  fromWallet,
   gapParts,
   gapWidth,
   hashString,
   isChoiceTask,
+  isCoinTask,
   isCorrectOption,
-  isPhase1Task,
+  isMatchTask,
+  isPlayableTask,
   isTypedTask,
+  matchRating,
+  modelTileIds,
   optionIndex,
   optionOrder,
   ratingFor,
   ratingForWord,
+  seededShuffle,
+  sumCents,
+  tileOrder,
+  walletOf,
 } from './tasks';
 
 // ---------------------------------------------------------------------------
@@ -151,6 +169,12 @@ export interface TaskBeat extends BeatBase {
   inputMode: InputMode | null;
   feedback: FeedbackState | null;
   result: { firstTryCorrect: boolean; rating: Rating; tries: number } | null;
+  /** match_pairs: words that are matched. */
+  matched?: string[];
+  /** match_pairs: wrong matches per word (both words of a wrong pair count). */
+  wrongMatches?: Record<string, number>;
+  /** pay_coins: the coins of the last wrong payment, in cents. */
+  lastPaid?: number[];
 }
 
 export type Beat = SimpleBeat | LetterBeat | TaskBeat;
@@ -221,7 +245,11 @@ export type QuestAction =
   /** The player tapped a word to see its meaning. */
   | { type: 'lookup'; wordId: string }
   /** The microphone heard nothing. */
-  | { type: 'speech_not_caught' };
+  | { type: 'speech_not_caught' }
+  /** pay_coins: the coins that the player puts on the counter, in cents. */
+  | { type: 'pay'; coins: number[] }
+  /** match_pairs: the player joins a Spanish word to a picture, sound or meaning. */
+  | { type: 'match'; wordId: string; withWordId: string };
 
 export type QuestEvent =
   | { type: 'step_changed'; stepId: string; stepIndex: number; kind: Step['kind']; pass: Pass }
@@ -333,9 +361,15 @@ function currentStep(state: QuestRunState, ctx: QuestContext): Step | undefined 
   return item === undefined ? undefined : ctx.quest.steps[item.step];
 }
 
-function playableTask(step: Step | undefined, ctx: QuestContext): Phase1Task | undefined {
-  if (step === undefined || step.kind !== 'task' || !isPhase1Task(step)) return undefined;
+function playableTask(step: Step | undefined, ctx: QuestContext): PlayableTask | undefined {
+  if (step === undefined || step.kind !== 'task' || !isPlayableTask(step)) return undefined;
   if (step.type === 'name_object' && !ctx.words.has(step.word)) return undefined;
+  if (step.type === 'match_pairs' && !step.pairs.every((wordId) => ctx.words.has(wordId))) {
+    return undefined;
+  }
+  if (step.type === 'pay_coins' && coinsFor(step.priceCents, walletOf(step)) === null) {
+    return undefined;
+  }
   return step;
 }
 
@@ -692,7 +726,7 @@ function raiseHint(beat: TaskBeat, level: HintLevel): void {
 function completeTask(
   state: QuestRunState,
   ctx: QuestContext,
-  task: Phase1Task,
+  task: PlayableTask,
   beat: TaskBeat,
   feedback: FeedbackState,
   events: QuestEvent[],
@@ -723,12 +757,16 @@ function completeTask(
     const firstMeeting =
       item.pass === 'first' && beat.newHere.includes(wordId) && task.type !== 'name_object';
     if (firstMeeting) continue;
+    const wrong = beat.wrongMatches?.[wordId] ?? 0;
+    const wordRating = isMatchTask(task)
+      ? matchRating(wrong, false, supported)
+      : rating;
     events.push({
       type: 'word_reviewed',
       wordId,
       taskType: task.type,
-      rating: ratingForWord(rating, beat.lookups.includes(wordId)),
-      correct: firstTryCorrect,
+      rating: ratingForWord(wordRating, beat.lookups.includes(wordId)),
+      correct: isMatchTask(task) ? wrong === 0 && !answerShown : firstTryCorrect,
       stepId: task.id,
     });
     if (!state.ratedWords.includes(wordId)) state.ratedWords.push(wordId);
@@ -909,15 +947,127 @@ function reduceChoose(
   return undefined;
 }
 
+function reducePay(
+  state: QuestRunState,
+  ctx: QuestContext,
+  task: CoinTask,
+  beat: TaskBeat,
+  coins: readonly number[],
+  events: QuestEvent[],
+): string | undefined {
+  if (beat.phase !== 'answer' && beat.phase !== 'copy') return 'not_waiting_for_an_answer';
+  if (coins.length === 0) return 'empty_answer';
+  if (!fromWallet(coins, walletOf(task))) return 'coins_not_in_wallet';
+  beat.inputMode = 'tap';
+  const paid = sumCents(coins);
+  if (paid === task.priceCents) {
+    completeTask(
+      state,
+      ctx,
+      task,
+      beat,
+      { kind: 'correct', note: null, expected: String(paid), optionId: null },
+      events,
+    );
+    return undefined;
+  }
+  beat.lastPaid = [...coins];
+  if (beat.phase === 'copy') {
+    beat.feedback = { kind: 'answer_shown', note: null, expected: null, optionId: null };
+    return undefined;
+  }
+  beat.wrongTries += 1;
+  const before = beat.hintLevel;
+  raiseHint(beat, Math.min(3, beat.wrongTries) as HintLevel);
+  if (beat.hintLevel >= 3) {
+    beat.phase = 'copy';
+    beat.feedback = { kind: 'answer_shown', note: null, expected: null, optionId: null };
+  } else {
+    beat.feedback = { kind: 'not_yet', note: null, expected: String(paid), optionId: null };
+  }
+  if (before < 2 && beat.hintLevel >= 2) {
+    events.push({ type: 'audio_cue', what: 'prompt', rate: 'slow' });
+  } else {
+    events.push({ type: 'audio_cue', what: 'prompt', rate: 'normal' });
+  }
+  return undefined;
+}
+
+function reduceMatch(
+  state: QuestRunState,
+  ctx: QuestContext,
+  task: MatchTask,
+  beat: TaskBeat,
+  wordId: string,
+  withWordId: string,
+  events: QuestEvent[],
+): string | undefined {
+  if (beat.phase !== 'answer') return 'not_waiting_for_an_answer';
+  if (!task.pairs.includes(wordId) || !task.pairs.includes(withWordId)) return 'unknown_pair';
+  const matched = beat.matched ?? [];
+  if (matched.includes(wordId) || matched.includes(withWordId)) return 'already_matched';
+  beat.inputMode = 'tap';
+  if (wordId === withWordId) {
+    beat.matched = [...matched, wordId];
+    if (beat.matched.length === task.pairs.length) {
+      const wrong = Object.values(beat.wrongMatches ?? {}).reduce((a, b) => a + b, 0);
+      beat.wrongTries = Math.min(wrong, 3);
+      completeTask(
+        state,
+        ctx,
+        task,
+        beat,
+        { kind: 'correct', note: null, expected: null, optionId: null },
+        events,
+      );
+    } else {
+      beat.feedback = null;
+    }
+    return undefined;
+  }
+  const counts = { ...(beat.wrongMatches ?? {}) };
+  counts[wordId] = (counts[wordId] ?? 0) + 1;
+  counts[withWordId] = (counts[withWordId] ?? 0) + 1;
+  beat.wrongMatches = counts;
+  beat.feedback = { kind: 'not_yet', note: null, expected: null, optionId: `${wordId}|${withWordId}` };
+  return undefined;
+}
+
 function reduceShowAnswer(
   state: QuestRunState,
-  task: Phase1Task,
+  ctx: QuestContext,
+  task: PlayableTask,
   beat: TaskBeat,
   events: QuestEvent[],
 ): string | undefined {
   if (beat.phase !== 'answer') return 'not_waiting_for_an_answer';
   if (isTypedTask(task) && acceptsAnyText(task)) return 'no_answer_to_show';
   raiseHint(beat, 3);
+  if (isMatchTask(task)) {
+    // The game joins the pairs that are left. Those words count as "again".
+    const counts = { ...(beat.wrongMatches ?? {}) };
+    for (const wordId of task.pairs) {
+      if (!(beat.matched ?? []).includes(wordId)) counts[wordId] = Math.max(2, counts[wordId] ?? 0);
+    }
+    beat.wrongMatches = counts;
+    beat.matched = [...task.pairs];
+    beat.wrongTries = 3;
+    completeTask(
+      state,
+      ctx,
+      task,
+      beat,
+      { kind: 'answer_shown', note: null, expected: null, optionId: null },
+      events,
+    );
+    return undefined;
+  }
+  if (isCoinTask(task)) {
+    beat.phase = 'copy';
+    beat.feedback = { kind: 'answer_shown', note: null, expected: null, optionId: null };
+    events.push({ type: 'audio_cue', what: 'prompt', rate: 'slow' });
+    return undefined;
+  }
   if (isChoiceTask(task)) {
     for (const id of activeOptionIds(state, task, beat)) {
       if (!isCorrectOption(task, id)) beat.eliminated.push(id);
@@ -1108,7 +1258,23 @@ export function questReducer(
 
     case 'show_answer':
       if (task === undefined || beat.kind !== 'task') reason = 'not_a_task';
-      else reason = reduceShowAnswer(next, task, beat, events);
+      else reason = reduceShowAnswer(next, ctx, task, beat, events);
+      break;
+
+    case 'pay':
+      if (task === undefined || beat.kind !== 'task' || !isCoinTask(task)) {
+        reason = 'not_a_coin_task';
+      } else {
+        reason = reducePay(next, ctx, task, beat, action.coins, events);
+      }
+      break;
+
+    case 'match':
+      if (task === undefined || beat.kind !== 'task' || !isMatchTask(task)) {
+        reason = 'not_a_match_task';
+      } else {
+        reason = reduceMatch(next, ctx, task, beat, action.wordId, action.withWordId, events);
+      }
       break;
 
     case 'toggle_english': {
@@ -1287,6 +1453,46 @@ export type ResponseView =
       object: (ObjectView & { audioAllowed: boolean }) | null;
       /** true after two speech tries that were not caught: open the typed input. */
       typedInputForced: boolean;
+    }
+  | {
+      /** build_sentence: tap the tiles in order. Typing the sentence also works. */
+      mode: 'tiles';
+      tiles: TileView[];
+      /** English meaning of the sentence. null while the English is hidden. */
+      en: string | null;
+      /** Support level 3: the tile ids of the model answer, in order. */
+      modelTileIds: string[] | null;
+    }
+  | {
+      /** pay_coins: tap coins, then pay. */
+      mode: 'coins';
+      /** The coins in the wallet, in cents, largest first. */
+      wallet: number[];
+      /** The price in cents. Shown as text only when `priceVisible`. */
+      priceCents: number;
+      /** true when the price shows as text: a written price, a hint, or the feedback. */
+      priceVisible: boolean;
+      /** Support level 3: the coins that pay the price. */
+      suggested: number[] | null;
+      /** The last wrong payment, in cents. */
+      lastPaid: number | null;
+    }
+  | {
+      /** match_pairs: join each Spanish word to its partner. */
+      mode: 'pairs';
+      matchWith: 'image' | 'audio' | 'en';
+      /** The Spanish side, in a shuffled order. */
+      left: { wordId: string; es: string; speak: string; matched: boolean }[];
+      /** The partner side, in another shuffled order. */
+      right: {
+        wordId: string;
+        image: string | null;
+        en: string;
+        speak: string;
+        matched: boolean;
+      }[];
+      /** The last wrong pair, for a short shake. */
+      lastWrong: { wordId: string; withWordId: string } | null;
     };
 
 interface ViewBase {
@@ -1344,7 +1550,7 @@ export interface LetterStepView extends ViewBase {
 
 export interface TaskView extends ViewBase {
   kind: 'task';
-  taskType: Phase1Task['type'];
+  taskType: PlayableTask['type'];
   phase: TaskBeat['phase'];
   /** One English line. null if the content has none. */
   instruction: string | null;
@@ -1594,12 +1800,23 @@ function optionViews(
 }
 
 function hintView(
-  task: Phase1Task,
+  task: PlayableTask,
   beat: TaskBeat,
   model: string | undefined,
   anyText: boolean,
 ): HintView {
   const shown = isTypedTask(task) && !anyText ? (model ?? null) : null;
+  if (isCoinTask(task) || isMatchTask(task)) {
+    const level = beat.hintLevel;
+    return {
+      level,
+      text: level >= 1 ? (task.hint ?? null) : null,
+      firstLetters: null,
+      shape: null,
+      answer: null,
+      next: beat.phase !== 'answer' ? null : level < 1 ? 'hint' : 'show_answer',
+    };
+  }
   const level = beat.hintLevel;
   let next: HintView['next'] = null;
   if (beat.phase === 'answer') {
@@ -1618,7 +1835,7 @@ function hintView(
 }
 
 function feedbackView(
-  task: Phase1Task,
+  task: PlayableTask,
   beat: TaskBeat,
   values: RenderValues,
   model: string | undefined,
@@ -1640,6 +1857,10 @@ function feedbackView(
     answer = option?.es === undefined ? null : renderSpanish(option.es, values);
     speak = answer;
   }
+  if (isCoinTask(task) || isMatchTask(task)) {
+    answer = null;
+    speak = null;
+  }
   const differs = done && isTypedTask(task) && answer !== null && model !== undefined;
   return {
     kind: feedback.kind,
@@ -1657,7 +1878,7 @@ function taskView(
   ctx: QuestContext,
   base: ViewBase,
   item: PlanItem,
-  task: Phase1Task,
+  task: PlayableTask,
   beat: TaskBeat,
 ): TaskView {
   const values = valuesOf(state);
@@ -1668,7 +1889,62 @@ function taskView(
   let response: ResponseView;
   let model: string | undefined;
   let anyText = false;
-  if (isChoiceTask(task)) {
+  const pass = item.pass;
+  if (isCoinTask(task)) {
+    const wallet = walletOf(task);
+    response = {
+      mode: 'coins',
+      wallet,
+      priceCents: task.priceCents,
+      priceVisible: done || beat.hintLevel >= 2 || !promptHidden(task, ctx),
+      suggested: beat.phase === 'copy' || done ? coinsFor(task.priceCents, wallet) : null,
+      lastPaid: beat.lastPaid === undefined ? null : sumCents(beat.lastPaid),
+    };
+  } else if (isMatchTask(task)) {
+    const matched = beat.matched ?? [];
+    const seed = `${state.seed}:${task.id}:${pass}`;
+    const words = task.pairs.flatMap((wordId) => {
+      const word = ctx.words.get(wordId);
+      return word === undefined ? [] : [word];
+    });
+    const lastWrong =
+      beat.feedback?.kind === 'not_yet' && beat.feedback.optionId !== null
+        ? (() => {
+            const [wordId = '', withWordId = ''] = (beat.feedback.optionId ?? '').split('|');
+            return { wordId, withWordId };
+          })()
+        : null;
+    response = {
+      mode: 'pairs',
+      matchWith: task.matchWith,
+      left: seededShuffle(words, `${seed}:l`).map((word) => ({
+        wordId: word.id,
+        es: word.es,
+        speak: word.es,
+        matched: matched.includes(word.id),
+      })),
+      right: seededShuffle(words, `${seed}:r`).map((word) => ({
+        wordId: word.id,
+        image: word.image ?? null,
+        en: word.en,
+        speak: word.es,
+        matched: matched.includes(word.id),
+      })),
+      lastWrong,
+    };
+  } else if (task.type === 'build_sentence') {
+    const answers = acceptedAnswers(task, ctx.words, values);
+    model = answers[0];
+    response = {
+      mode: 'tiles',
+      tiles: tileOrder(task, `${state.seed}:${task.id}:${pass}`),
+      en: english ? task.en : null,
+      modelTileIds:
+        (beat.phase === 'copy' || beat.hintLevel >= 3) && model !== undefined
+          ? modelTileIds(task, model)
+          : null,
+    };
+  } else if (isChoiceTask(task)) {
     const active = activeOptionIds(state, task, beat);
     response = {
       mode: 'options',
@@ -1874,7 +2150,7 @@ export function currentView(state: QuestRunState, ctx: QuestContext): QuestView 
           ...base,
           kind: 'unsupported',
           taskType: step.type,
-          reason: isPhase1Task(step) ? 'missing_content' : 'unsupported_task_type',
+          reason: isPlayableTask(step) ? 'missing_content' : 'unsupported_task_type',
         };
       }
       return taskView(state, ctx, base, item, task, beat);
