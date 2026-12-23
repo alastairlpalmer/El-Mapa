@@ -17,6 +17,7 @@ import type {
 import type { TaskType } from '@/content/schema';
 import type { OutboxPayloadMap, SyncTable } from '@/store/db';
 import { DEFAULT_SETTINGS, EPOCH_ISO } from '@/store/learnerRepo';
+import { PLAYER_CONTENT_SETTINGS } from '@/store/saveMigration';
 import type { Database, Json } from '@/types/database';
 
 type PublicTables = Database['public']['Tables'];
@@ -79,19 +80,28 @@ const SettingsSchema = z.object({
     .catch(undefined),
 });
 
+const PlayerContentSchema = z.object(PLAYER_CONTENT_SETTINGS);
+type PlayerContentKey = keyof typeof PLAYER_CONTENT_SETTINGS;
+const CONTENT_KEYS = Object.keys(PLAYER_CONTENT_SETTINGS) as PlayerContentKey[];
+
 /**
  * Settings from the server are JSON that any version of the game may have
- * written. A missing or wrong value becomes the default.
+ * written. A missing or wrong value becomes the default. A field that this version
+ * does not know stays: a device with an old version must not delete new data.
  */
 export function settingsFromJson(json: unknown): PlayerSettings {
   const source = typeof json === 'object' && json !== null && !Array.isArray(json) ? json : {};
-  const parsed = SettingsSchema.parse(source);
-  const { resume, ...rest } = parsed;
-  if (resume === undefined) return rest;
-  return {
-    ...rest,
-    resume: resume === null ? null : { questId: resume.questId, runState: resume.runState },
-  };
+  const { resume, ...known } = SettingsSchema.parse(source);
+  const settings: Record<string, unknown> = { ...source, ...known };
+  if (resume === undefined) delete settings.resume;
+  else settings.resume = resume;
+  for (const key of CONTENT_KEYS) {
+    if (!(key in settings)) continue;
+    const value = PlayerContentSchema.shape[key].safeParse(settings[key]);
+    if (value.success && value.data !== undefined) settings[key] = value.data;
+    else delete settings[key];
+  }
+  return settings as unknown as PlayerSettings;
 }
 
 const QUEST_STATUSES: readonly QuestStatus[] = ['available', 'in_progress', 'completed'];

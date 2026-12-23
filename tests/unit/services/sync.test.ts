@@ -582,6 +582,20 @@ describe('pull', () => {
       });
     });
 
+    it('profile: the journal and the zone are still there after the next app start', async () => {
+      const d = device();
+      const mine = {
+        zone: 2,
+        visitedZones: [2],
+        journal: { familia: { text: 'Mi madre es alta.', updatedAt: clock.iso() } },
+      };
+      await d.repo.saveProfile({ settings: mine });
+      await d.sync.syncNow();
+      await d.sync.syncNow();
+      expect((await d.repo.getProfile()).settings).toMatchObject(mine);
+      expect(server.rows('profiles', USER_A)[0]?.settings).toMatchObject(mine);
+    });
+
     it('profile: the local row is newer', async () => {
       const d = device();
       await serverHas(d, async (o) => {
