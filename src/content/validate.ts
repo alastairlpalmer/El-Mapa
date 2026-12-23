@@ -7,6 +7,7 @@
  */
 import type {
   GrammarFile,
+  EchoFile,
   LanternFile,
   Letter,
   Postcard,
@@ -61,6 +62,7 @@ export interface ContentBundle {
   zones: ZoneBundle[];
   grammar?: Sourced<GrammarFile>;
   lantern?: Sourced<LanternFile>;
+  echo?: Sourced<EchoFile>;
   /** true = powers.json exists but did not pass its schema. */
   grammarBroken?: boolean;
 }
@@ -1125,6 +1127,7 @@ export function summarizeContent(bundle: ContentBundle): ContentSummary {
   };
   if (bundle.grammar) countReview(bundle.grammar.data.review);
   if (bundle.lantern) countReview(bundle.lantern.data.review);
+  if (bundle.echo) countReview(bundle.echo.data.review);
   for (const zone of bundle.zones) {
     if (zone.zone) {
       countReview(zone.zone.data.review);

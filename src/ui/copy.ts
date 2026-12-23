@@ -121,6 +121,7 @@ export const COPY = {
     welcome: 'Welcome home.',
     nextQuest: (quest: string) => `Next quest: ${quest}`,
     kitchenOpen: 'The kitchen is open.',
+    echo: (title: string) => `${title}: a listening game`,
   },
   book: {
     open: 'Rosa’s book',

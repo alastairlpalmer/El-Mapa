@@ -13,6 +13,7 @@
 | Zone 5 (La Biblioteca)      | Built and playable. Gate check not passed yet: see `gate-checks/zone-5.md`.                  |
 | Zone 6 (El Mundo Hoy)       | Built and playable. Gate check not passed yet: see `gate-checks/zone-6.md`.                  |
 | Favours (side quests)       | Two in each zone (12). Built and tested. Spanish not checked: see `native-check/favours.md`. |
+| El Pozo de los Ecos         | Dictation game from the plan: words and short lines from finished quests. Built and tested.  |
 | Rosa's lantern (night game) | Built and playable. See `docs/lantern.md`.                                                   |
 
 Next action: the owner plays Zone 1 and Zone 2 (`gate-checks/phase-2.md`, `phase-3.md`, `phase-5.md`). Phase 4 needs a Claude API key (`docs/ai-feedback.md`).

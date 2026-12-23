@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState, type CSSProperties } from 'react';
 import { HOME_AFTER, KITCHEN_ROOM } from '@/app/home';
+import { EchoButton } from '@/ui/components/EchoButton';
 import { LanternButton } from '@/lantern/LanternButton';
 import { SceneHotspots } from '@/scenes/SceneHotspots';
 import { REVIEW_MAX_WORDS } from '@/learner/review';
@@ -146,6 +147,7 @@ export function DoorScreen() {
                 </button>
               )}
               {home && <LanternButton />}
+              {home && !canResume && <EchoButton />}
               {home && (
                 <nav className="home__book" aria-label={COPY.book.open}>
                   {(['map', 'gallery', 'museum', 'journal', 'stats'] as const).map((tab) => (

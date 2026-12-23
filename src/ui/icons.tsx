@@ -23,6 +23,8 @@ const PATHS = {
   lantern:
     'M8.2 9.4h7.6l1.4 9H6.8ZM9.4 9.4L12 6l2.6 3.4M12 6V4.6M9.6 4.6a2.4 2.4 0 0 1 4.8 0M6 21h12M12 12.2c1.6 1.8 1.2 3.6 0 3.6s-1.6-1.8 0-3.6Z',
   lock: 'M6.4 11h11.2v8.6H6.4ZM8.6 11V8.2a3.4 3.4 0 0 1 6.8 0V11',
+  /** A well with sound rings: El Pozo de los Ecos. */
+  well: 'M5 12.6h14v7.2H5ZM5 15.8h14M8.4 12.6V8.8M15.6 12.6V8.8M6.8 8.8h10.4M9.6 5.6a3.4 3.4 0 0 1 4.8 0M8 4a5.6 5.6 0 0 1 8 0',
 } as const;
 
 export type IconName = keyof typeof PATHS;

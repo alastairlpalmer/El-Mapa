@@ -4,7 +4,9 @@
  */
 import { create } from 'zustand';
 import { indexContent, requireContent, type ContentIndex } from '@/content';
-import type { Quest, Reward, TaskType, WordId } from '@/content/schema';
+import type { EchoFile, Quest, Reward, TaskType, WordId } from '@/content/schema';
+import voiceFiles from '@/content/voiceFiles.json';
+import { findVoiceFile } from '@/content/voiceKey';
 import type {
   Collectible,
   LearnerRepo,
@@ -31,6 +33,7 @@ import {
 } from '@/engine/questRunner';
 import { nextQuest } from '@/engine/unlocks';
 import { activeZone, newZone, openZones, type ZoneEntry } from '@/engine/zones';
+import { buildEchoQuest, type EchoInput } from '@/learner/echo';
 import { masteryState, villageColourLevel } from '@/learner/mastery';
 import {
   buildReviewQuest,
@@ -98,6 +101,10 @@ export interface GameState {
   dueCount(): number;
   /** true = the player met enough words for extra practice. */
   canPractise(): boolean;
+  /** Starts one round of El Pozo de los Ecos (dictation). Does nothing with too little to hear. */
+  startEcho(): Promise<void>;
+  /** true = a round of El Pozo de los Ecos can start. */
+  canEcho(): boolean;
   dispatch(action: QuestAction): void;
   /** One answer outside a quest (Rosa's lantern). It counts in the word progress like a quest answer. */
   practiseWord(wordId: WordId, rating: Rating, taskType: TaskType, correct: boolean): void;
@@ -139,6 +146,8 @@ interface Runtime {
   zones: ZoneEntry[];
   /** Core words of Zone 1: the village colour. */
   coreWordIds: WordId[];
+  /** El Pozo de los Ecos (content/echo/echo.json). null = the game is not in the content. */
+  echo: EchoFile | null;
   run: QuestRunState | null;
   ctx: QuestContext | null;
   sessionId: string | null;
@@ -354,6 +363,38 @@ export const useGameStore = create<GameState>((set, get) => {
     };
   }
 
+  /** Starts a practice round (the review or the well of echoes). It is never saved. */
+  function startPractice(quest: Quest): void {
+    const r = runtime();
+    const ctx = buildContext(quest);
+    r.ctx = ctx;
+    r.sessionId = r.deps.uuid();
+    r.sessionStartedAt = r.deps.now().toISOString();
+    const profile = get().profile;
+    const started = createQuestRun(ctx, {
+      playerName: profile?.playerName ?? null,
+      addressForm: profile?.addressForm ?? null,
+      seed: Math.floor(r.deps.random() * 2 ** 31),
+    });
+    r.run = started.state;
+    apply(started.events);
+    set({ phase: 'quest', questId: quest.id, view: currentView(r.run, ctx) });
+  }
+
+  /** The input of a round of El Pozo de los Ecos, or null when the game is not in the content. */
+  function echoInput(): EchoInput | null {
+    const r = runtime();
+    if (!r.echo) return null;
+    return {
+      progress: Object.values(get().progress),
+      words: r.content.words,
+      finished: finishedQuests(),
+      hasAudio: (speaker, text) => findVoiceFile(voiceFiles, text, speaker) !== null,
+      title: r.echo.title,
+      seed: Math.floor(r.deps.random() * 2 ** 31),
+    };
+  }
+
   /** The quests that the player finished, oldest first. */
   function finishedQuests(): Quest[] {
     const r = runtime();
@@ -433,6 +474,7 @@ export const useGameStore = create<GameState>((set, get) => {
           },
           content: indexContent(checked),
           zones,
+          echo: checked.bundle.echo?.data ?? null,
           coreWordIds: (zoneBundle.words?.data.words ?? [])
             .filter((w) => w.core !== false)
             .map((w) => w.id),
@@ -510,6 +552,18 @@ export const useGameStore = create<GameState>((set, get) => {
       set({ phase: 'quest', questId: quest.id, view: currentView(r.run, ctx) });
     },
 
+    async startEcho() {
+      const input = echoInput();
+      const quest = input && buildEchoQuest(input);
+      if (quest) startPractice(quest);
+    },
+
+    canEcho() {
+      if (!rt) return false;
+      const input = echoInput();
+      return input !== null && buildEchoQuest(input) !== null;
+    },
+
     async startReview(mode = 'due') {
       const r = runtime();
       const quest = buildReviewQuest({
@@ -522,19 +576,7 @@ export const useGameStore = create<GameState>((set, get) => {
         seed: Math.floor(r.deps.random() * 2 ** 31),
       });
       if (!quest) return;
-      const ctx = buildContext(quest);
-      r.ctx = ctx;
-      r.sessionId = r.deps.uuid();
-      r.sessionStartedAt = r.deps.now().toISOString();
-      const profile = get().profile;
-      const started = createQuestRun(ctx, {
-        playerName: profile?.playerName ?? null,
-        addressForm: profile?.addressForm ?? null,
-        seed: Math.floor(r.deps.random() * 2 ** 31),
-      });
-      r.run = started.state;
-      apply(started.events);
-      set({ phase: 'quest', questId: quest.id, view: currentView(r.run, ctx) });
+      startPractice(quest);
     },
 
     dueCount() {

@@ -698,6 +698,18 @@ export const GrammarFileSchema = z.strictObject({
 });
 
 // ---------------------------------------------------------------------------
+// El Pozo de los Ecos (the dictation game)
+// ---------------------------------------------------------------------------
+
+/** The well of echoes: its name and one line of help. The rounds are built from the quests. */
+export const EchoFileSchema = z.strictObject({
+  review: ReviewStatusSchema,
+  title: LocalizedSchema,
+  /** What the game is, in one short English sentence. */
+  help: EnglishTextSchema.max(140),
+});
+
+// ---------------------------------------------------------------------------
 // Rosa's lantern (the night game)
 // ---------------------------------------------------------------------------
 
@@ -746,6 +758,7 @@ export const LanternFileSchema = z.strictObject({
 export type LanternPlace = z.infer<typeof LanternPlaceSchema>;
 export type LanternSecret = z.infer<typeof LanternSecretSchema>;
 export type LanternFile = z.infer<typeof LanternFileSchema>;
+export type EchoFile = z.infer<typeof EchoFileSchema>;
 
 export type WordId = z.infer<typeof WordIdSchema>;
 export type QuestId = z.infer<typeof QuestIdSchema>;
