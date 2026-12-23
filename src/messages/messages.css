@@ -233,6 +233,7 @@
 
 .errand__input {
   width: 100%;
+  margin-bottom: var(--space-2);
 }
 
 .errand__sentence [lang='es'] {
@@ -336,7 +337,8 @@
   grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr));
   gap: var(--space-3);
   margin: var(--space-4) 0 0;
-  padding: 0;
+  /* Room for the line around the open stamp. */
+  padding: var(--border-width);
   list-style: none;
 }
 
