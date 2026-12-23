@@ -22,7 +22,7 @@ import {
   META,
   PROFILE_KEY,
   collectibleKey,
-  enqueueOutbox,
+  fillOutbox,
   notifyOutboxChanged,
   playerTables,
   profileFromRow,
@@ -292,31 +292,54 @@ export async function importSave(
     await Promise.all(playerTables(db).map((table) => table.clear()));
     await db.outbox.clear();
 
-    if (save.profile) {
-      await db.profile.put({ ...save.profile, id: PROFILE_KEY });
-      await enqueueOutbox(db, 'profiles', 'upsert', PROFILE_KEY, save.profile, stamp);
-    }
+    if (save.profile) await db.profile.put({ ...save.profile, id: PROFILE_KEY });
     await db.wordProgress.bulkPut(save.wordProgress);
     await db.reviewLog.bulkPut(save.reviewLog);
     await db.questProgress.bulkPut(save.questProgress);
     await db.collectibles.bulkPut(save.collectibles);
     await db.sessions.bulkPut(save.sessions);
 
-    for (const row of save.wordProgress) {
-      await enqueueOutbox(db, 'word_progress', 'upsert', row.wordId, row, stamp);
-    }
-    for (const row of save.reviewLog) {
-      await enqueueOutbox(db, 'review_log', 'insert', row.id, row, stamp);
-    }
-    for (const row of save.questProgress) {
-      await enqueueOutbox(db, 'quest_progress', 'upsert', row.questId, row, stamp);
-    }
-    for (const row of save.collectibles) {
-      await enqueueOutbox(db, 'collectibles', 'insert', collectibleKey(row), row, stamp);
-    }
-    for (const row of save.sessions) {
-      await enqueueOutbox(db, 'sessions', 'upsert', row.id, row, stamp);
-    }
+    const upsert = 'upsert' as const;
+    const insert = 'insert' as const;
+    await fillOutbox(
+      db,
+      [
+        ...(save.profile
+          ? [{ table: 'profiles' as const, op: upsert, key: PROFILE_KEY, payload: save.profile }]
+          : []),
+        ...save.wordProgress.map((row) => ({
+          table: 'word_progress' as const,
+          op: upsert,
+          key: row.wordId,
+          payload: row,
+        })),
+        ...save.reviewLog.map((row) => ({
+          table: 'review_log' as const,
+          op: insert,
+          key: row.id,
+          payload: row,
+        })),
+        ...save.questProgress.map((row) => ({
+          table: 'quest_progress' as const,
+          op: upsert,
+          key: row.questId,
+          payload: row,
+        })),
+        ...save.collectibles.map((row) => ({
+          table: 'collectibles' as const,
+          op: insert,
+          key: collectibleKey(row),
+          payload: row,
+        })),
+        ...save.sessions.map((row) => ({
+          table: 'sessions' as const,
+          op: upsert,
+          key: row.id,
+          payload: row,
+        })),
+      ],
+      stamp,
+    );
     await setMeta(db, META.saveVersion, save.version);
   });
   notifyOutboxChanged(db);

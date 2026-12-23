@@ -411,8 +411,12 @@ function TextAnswer({
         </div>
       )}
       {response.meaning && (
-        <p className="text-answer__meaning">
-          {COPY.dock.meaning} {response.meaning}
+        <p className="text-answer__meaning" data-main={recall || undefined}>
+          {recall ? (
+            <strong>{response.meaning}</strong>
+          ) : (
+            `${COPY.dock.meaning} ${response.meaning}`
+          )}
         </p>
       )}
       {view.phase === 'copy' && view.hint.answer && (
