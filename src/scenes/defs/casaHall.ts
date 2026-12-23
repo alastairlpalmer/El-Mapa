@@ -27,7 +27,7 @@ export const casaHall: SceneDef = {
     {
       layer: 'fg',
       texture: part('casa_hall_fg_curtain'),
-      rect: { x: -110, y: -110, width: 300, height: 1300 },
+      rect: { x: -110, y: -110, width: 300, height: 1400 },
     },
     {
       layer: 'fg',

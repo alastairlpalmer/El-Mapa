@@ -495,6 +495,26 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
     this.def = null;
   }
 
+  /** The mean colour of the lower edge of the painting, so the floor goes on with no line. */
+  private floorColour(def: SceneDef): number {
+    const ground = def.scenery.find((sprite) => sprite.layer === 'mid');
+    const key = ground ? this.keyFor(ground.texture) : '';
+    const source = ground ? this.textures.get(key).getSourceImage() : null;
+    if (!source || !source.width) return def.bleed.bottom;
+    const sum = [0, 0, 0];
+    const samples = 24;
+    for (let i = 0; i < samples; i += 1) {
+      const x = Math.floor(((i + 0.5) / samples) * source.width);
+      const pixel = this.textures.getPixel(x, source.height - 3, key);
+      if (!pixel || pixel.alpha < 250) return def.bleed.bottom;
+      sum[0] = (sum[0] ?? 0) + pixel.red;
+      sum[1] = (sum[1] ?? 0) + pixel.green;
+      sum[2] = (sum[2] ?? 0) + pixel.blue;
+    }
+    const [r = 0, g = 0, b = 0] = sum.map((value) => Math.round(value / samples));
+    return (r << 16) | (g << 8) | b;
+  }
+
   private build(def: SceneDef): void {
     this.def = def;
     this.levelTween?.stop();
@@ -503,7 +523,7 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
     this.buildGroups(def);
     const sky = this.groupOf('sky').layer;
     this.bleedTop = this.add.rectangle(0, 0, 8, 8, def.bleed.top).setOrigin(0, 0);
-    this.bleedBottom = this.add.rectangle(0, 0, 8, 8, def.bleed.bottom).setOrigin(0, 0);
+    this.bleedBottom = this.add.rectangle(0, 0, 8, 8, this.floorColour(def)).setOrigin(0, 0);
     this.floorShade = this.add.image(0, 0, FX_TEXTURE.shade).setOrigin(0, 0);
     sky.add([this.bleedTop, this.bleedBottom, this.floorShade]);
 
