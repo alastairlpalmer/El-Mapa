@@ -13,6 +13,9 @@
  * | weak            | hear it and choose the meaning, later in the session write it |
  * | stronger        | write it: from English, in a sentence, or from its sound      |
  *
+ * After the words come up to `REVIEW_SENTENCES` sentences from finished quests. Words
+ * have their own dates, but verb forms do not: without this they get no more practice.
+ *
  * - "Weak" = no rating yet, or a stability of less than `WEAK_BELOW_DAYS`.
  * - The form changes with the number of ratings, so a word is not learned in one form only.
  * - Sentences come from quests that the player finished. They hold no unknown words.
@@ -24,6 +27,7 @@ import type { ListenChooseTask, Quest, Step, Word, WordId } from '@/content/sche
 import type { WordProgress } from '@/engine/contracts';
 import { seededShuffle } from '@/engine/tasks';
 import { foldAccents, normalizeAnswer, stripArticle } from '@/services/answerChecker';
+import { holds } from './recall';
 import { lastSeen, reviewCount, SAME_SITTING_HOURS } from './srs';
 
 /** The id of the review quest. It is never saved as quest progress. */
@@ -34,6 +38,8 @@ export const REVIEW_MAX_WORDS = 12;
 export const REVIEW_MAX_UNMET = 3;
 /** A word below this stability first gets an easier task. */
 export const WEAK_BELOW_DAYS = 2;
+/** Whole sentences in one round, for the verb forms and the word order. */
+export const REVIEW_SENTENCES = 3;
 /** Options in a "choose the meaning" task. */
 export const CHOICES = 4;
 /** The character who speaks the listening tasks: the old radio in the hall. */
@@ -138,9 +144,11 @@ export interface ReviewInput {
 
 const fold = (text: string): string => foldAccents(normalizeAnswer(text));
 
-/** `part` is in `text` as whole words. */
-function holds(text: string, part: string): boolean {
-  return part !== '' && ` ${text} `.includes(` ${part} `);
+type SentenceTask = Extract<Step, { type: 'fill_gap' | 'build_sentence' }>;
+
+/** The question of the task has the answer in it. It is then no practice. */
+function showsAnswer(step: SentenceTask): boolean {
+  return step.prompt !== undefined && holds(fold(step.prompt.es), fold(step.answer[0] ?? ''));
 }
 
 /** Sentence tasks of finished quests in which the player must produce this word. */
@@ -160,21 +168,54 @@ function sentencesFor(word: Word, finished: readonly Quest[]): Step[] {
         step.type === 'fill_gap'
           ? holds(es, produced) || holds(produced, bare)
           : holds(produced, bare);
-      // The question must not show the answer.
-      const shown = 'prompt' in step && step.prompt ? fold(step.prompt.es) : '';
-      if (!target || holds(shown, produced)) continue;
-      out.push({
-        ...step,
-        introduces: undefined,
-        check: undefined,
-        scene: undefined,
-        instruction:
-          step.type === 'fill_gap' ? REVIEW_TEXT.gap(step.en) : REVIEW_TEXT.build(step.en),
-        words: [word.id],
-      });
+      if (!target || showsAnswer(step)) continue;
+      out.push(asReviewTask(step, [word.id]));
     }
   }
   return out;
+}
+
+function asReviewTask(step: SentenceTask, words: WordId[]): SentenceTask {
+  return {
+    ...step,
+    introduces: undefined,
+    check: undefined,
+    scene: undefined,
+    instruction: step.type === 'fill_gap' ? REVIEW_TEXT.gap(step.en) : REVIEW_TEXT.build(step.en),
+    words,
+  };
+}
+
+/**
+ * Sentences for grammar practice, from different quests when that is possible. The
+ * first one is from one of the newest quests. They change no word dates (`words` is
+ * empty): a wrong verb form does not mean that the player forgot the word.
+ */
+function grammarSentences(finished: readonly Quest[], used: ReadonlySet<string>, key: string) {
+  const pools = finished
+    .map((quest) =>
+      quest.steps.filter(
+        (step): step is SentenceTask =>
+          step.kind === 'task' &&
+          (step.type === 'fill_gap' || step.type === 'build_sentence') &&
+          !used.has(step.id) &&
+          !showsAnswer(step) &&
+          !/[{}]/.test(`${step.answer[0] ?? ''}${step.en}`) &&
+          // One word is vocabulary. The words have their own tasks.
+          fold(step.type === 'fill_gap' ? step.text : (step.answer[0] ?? '')).includes(' '),
+      ),
+    )
+    .filter((pool) => pool.length > 0);
+  const newest = pools.slice(-2);
+  const first = seededShuffle(newest, `${key}:new`).slice(0, 1);
+  const rest = seededShuffle(
+    pools.filter((pool) => !first.includes(pool)),
+    `${key}:old`,
+  );
+  return [...first, ...rest]
+    .slice(0, REVIEW_SENTENCES)
+    .flatMap((pool) => seededShuffle(pool, key).slice(0, 1))
+    .map((step) => asReviewTask(step, []));
 }
 
 /** Hear the word, choose its meaning. null when there are not enough other words. */
@@ -307,7 +348,11 @@ export function buildReviewQuest(input: ReviewInput): Quest | null {
   }
 
   // The easy tasks come first, in the same order: many tasks are between the two of one word.
-  const drafts = [...easy, ...hard];
+  const drafts: Draft[] = [
+    ...easy,
+    ...hard,
+    ...grammarSentences(finished, used, `review:${seed}:sentences`),
+  ];
   const steps = drafts.map((draft, i) => ({
     ...draft,
     id: `z1.review.s${i + 1}`,

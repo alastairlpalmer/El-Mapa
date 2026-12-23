@@ -6,4 +6,4 @@ Ideas that are not in the current phase go here. Do not build them before their 
 | ---- | ---- | -------------- |
 
 - A village in El Camino that the player can walk through (optional item from Phase 5).
-- Rosa's lantern: spoken clues ("It opens the door") for stronger words, and walks that practise verb forms.
+- Rosa's lantern: walks that practise verb forms, and clues for the words of Zones 2 and 3.

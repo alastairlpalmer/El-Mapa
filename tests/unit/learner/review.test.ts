@@ -10,6 +10,7 @@ import {
   practiceWordIds,
   REVIEW_MAX_WORDS,
   REVIEW_QUEST_ID,
+  REVIEW_SENTENCES,
   type ReviewInput,
   reviewSize,
   reviewWordIds,
@@ -211,6 +212,44 @@ describe('sentences from finished quests', () => {
     const quest = build({ progress: [strong('z1.a')], finished: [finished([named])] });
     expect(tasks(quest)[0]).toMatchObject({ text: '___' });
     expect(tasks(build({ progress: [strong('z1.a')] }))[0]).toMatchObject({ text: '___' });
+  });
+});
+
+describe('whole sentences at the end of a round', () => {
+  const build4 = (id: string): Step =>
+    ({
+      kind: 'task',
+      id,
+      type: 'build_sentence',
+      en: `sentence ${id}`,
+      tiles: ['x', 'y', 'z'],
+      answer: [`x y z ${id}`],
+      words: ['z1.f'],
+    }) as unknown as Step;
+  const many = ['1', '2', '3', '4', '5'].map((n) => finished([build4(`z1.q${n}.s1`)]));
+  const sentences = (quest: Quest | null) => tasks(quest).filter((t) => t.words.length === 0);
+
+  it('adds a few, from different quests, and one is from the newest two', () => {
+    for (let seed = 0; seed < 10; seed += 1) {
+      const found = sentences(build({ progress: [strong('z1.a')], finished: many, seed }));
+      expect(found).toHaveLength(REVIEW_SENTENCES);
+      expect(new Set(found.map((t) => ('en' in t ? t.en : ''))).size).toBe(REVIEW_SENTENCES);
+      expect(found[0]).toMatchObject({ en: expect.stringMatching(/q[45]\.s1/) as string });
+    }
+  });
+
+  it('leaves out single words and questions that show the answer', () => {
+    const single = { ...build4('z1.q9.s1'), answer: ['solo'] } as Step;
+    const shown = {
+      ...build4('z1.q9.s2'),
+      prompt: { speaker: 'x', es: 'x y z z1.q9.s2', en: 'x' },
+    } as Step;
+    const quest = build({ progress: [strong('z1.a')], finished: [finished([single, shown])] });
+    expect(sentences(quest)).toEqual([]);
+  });
+
+  it('sentences alone make no review', () => {
+    expect(build({ progress: [], finished: many })).toBeNull();
   });
 });
 
