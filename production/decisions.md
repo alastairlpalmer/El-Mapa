@@ -34,26 +34,26 @@ Examples: `build_sentence` is a Phase 2 task type, but Quest 1 needs it. `fill_g
 
 The owner answered on the decisions page. Answers:
 
-| Point                                | Answer                                                                                |
-| ------------------------------------ | ------------------------------------------------------------------------------------- |
-| Art bible (D1)                       | **Approved**                                                                          |
-| Palette, fonts, Rosa's face          | OK as drafted                                                                         |
-| Budget for the 4 signature moments   | OK: decide after the animatics                                                        |
-| UX design, with D1–D26 as drafted    | **Approved** (D1 changes: see decision 2)                                             |
-| Keyboard shortcuts setting (D10)     | OK: add it, default on                                                                |
-| Size of Spanish lines (D26)          | OK: 18 px now, test 20 px in the first playtest                                       |
-| 1. Studio template                   | OK: continue without it                                                               |
-| 2. Login before play, or guest first | **Change:** "Can it just have a simple memory based on email entry?" Open, see below. |
-| 3. Login method                      | OK: one email with a code and a link                                                  |
-| 4. Look of Villaluz                  | OK: a white village of La Mancha                                                      |
-| 5. Art source and budget             | OK: illustrator for characters, key scenes, map; AI + hand repair for the rest        |
-| 6. Fonts                             | OK                                                                                    |
-| 7. Vowel task                        | OK (built)                                                                            |
-| 8. "mesa" without "la"               | OK (built)                                                                            |
-| 9. Limit of 3 new words              | OK (built)                                                                            |
-| 10. Zone 1 listening check           | OK: about 5 audio-only items in the last Zone 1 quest, written in Phase 3             |
-| 11. Animation tool                   | OK: test Rive first; Spine only if Rive fails                                         |
-| Place of the radio                   | OK: in the hall (as built). The UX draft (D13, C5) changes to match.                  |
-| Colour of the faded village          | OK: make it warmer, closer to real sepia (art bible values to change)                 |
+| Point                                | Answer                                                                                                                                         |
+| ------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
+| Art bible (D1)                       | **Approved**                                                                                                                                   |
+| Palette, fonts, Rosa's face          | OK as drafted                                                                                                                                  |
+| Budget for the 4 signature moments   | OK: decide after the animatics                                                                                                                 |
+| UX design, with D1–D26 as drafted    | **Approved** (D1 changes: see decision 2)                                                                                                      |
+| Keyboard shortcuts setting (D10)     | OK: add it, default on                                                                                                                         |
+| Size of Spanish lines (D26)          | OK: 18 px now, test 20 px in the first playtest                                                                                                |
+| 1. Studio template                   | OK: continue without it                                                                                                                        |
+| 2. Login before play, or guest first | **Change, then chosen:** email first at the front door, then a 6-digit code once per device. "Play on this device only" stays as a small link. |
+| 3. Login method                      | OK: one email with a code and a link                                                                                                           |
+| 4. Look of Villaluz                  | OK: a white village of La Mancha                                                                                                               |
+| 5. Art source and budget             | OK: illustrator for characters, key scenes, map; AI + hand repair for the rest                                                                 |
+| 6. Fonts                             | OK                                                                                                                                             |
+| 7. Vowel task                        | OK (built)                                                                                                                                     |
+| 8. "mesa" without "la"               | OK (built)                                                                                                                                     |
+| 9. Limit of 3 new words              | OK (built)                                                                                                                                     |
+| 10. Zone 1 listening check           | OK: about 5 audio-only items in the last Zone 1 quest, written in Phase 3                                                                      |
+| 11. Animation tool                   | OK: test Rive first; Spine only if Rive fails                                                                                                  |
+| Place of the radio                   | OK: in the hall (as built). The UX draft (D13, C5) changes to match.                                                                           |
+| Colour of the faded village          | OK: make it warmer, closer to real sepia (art bible values to change)                                                                          |
 
-Still open: decision 2 (how the email login works).
+Decision 2 is built: `src/ui/components/EmailLogin.tsx`. The Supabase login settings (code length 6, email with the code) are set with the Supabase project.

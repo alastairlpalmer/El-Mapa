@@ -1058,3 +1058,54 @@ button.chip {
 .account .muted {
   margin: var(--space-2) 0 0;
 }
+
+/* ---- Email login --------------------------------------------------------- */
+.email-login {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.email-login__form {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.email-login__label {
+  font-weight: var(--weight-bold);
+}
+
+.email-login__input {
+  min-height: var(--touch-min);
+  padding: var(--space-2) var(--space-3);
+  font-size: var(--text-lg);
+  background: var(--color-surface-raised);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.email-login__input--code {
+  font-size: var(--text-xl);
+  letter-spacing: var(--space-2);
+  text-align: center;
+}
+
+.email-login__help {
+  margin: 0;
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.email-login__error {
+  margin: 0;
+  padding: var(--space-2) var(--space-3);
+  color: var(--color-wrong);
+  background: var(--color-wrong-bg);
+  border-left: var(--border-width-strong) solid var(--color-wrong-mark);
+  border-radius: var(--radius-sm);
+}
+
+.email-login__links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}

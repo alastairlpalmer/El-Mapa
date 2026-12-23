@@ -8,6 +8,7 @@ type AuthCallback = (
 const mocks = vi.hoisted(() => {
   const auth = {
     signInWithOtp: vi.fn(),
+    verifyOtp: vi.fn(),
     signOut: vi.fn(),
     getSession: vi.fn(),
     onAuthStateChange: vi.fn(),
@@ -29,6 +30,7 @@ import {
   onAuthChange,
   signInWithMagicLink,
   signOut,
+  verifyLoginCode,
 } from '../../../src/services/auth';
 
 beforeEach(() => {
@@ -210,5 +212,54 @@ describe('onAuthChange', () => {
     const { unsubscribe, unsubscribeSpy } = subscribe();
     unsubscribe();
     expect(unsubscribeSpy).toHaveBeenCalledOnce();
+  });
+});
+
+describe('verifyLoginCode', () => {
+  it('checks a 6-digit code with Supabase as an email code', async () => {
+    mocks.auth.verifyOtp.mockResolvedValue({ data: {}, error: null });
+    await expect(verifyLoginCode(' ana@example.com ', '123 456')).resolves.toEqual({ ok: true });
+    expect(mocks.auth.verifyOtp).toHaveBeenCalledWith({
+      email: 'ana@example.com',
+      token: '123456',
+      type: 'email',
+    });
+  });
+
+  it('refuses a code that is not 6 numbers, without a request', async () => {
+    for (const code of ['12345', '1234567', 'abcdef', '']) {
+      const result = await verifyLoginCode('ana@example.com', code);
+      expect(result.ok).toBe(false);
+    }
+    expect(mocks.auth.verifyOtp).not.toHaveBeenCalled();
+  });
+
+  it('gives a calm message for a wrong or old code', async () => {
+    mocks.auth.verifyOtp.mockResolvedValue({
+      data: {},
+      error: {
+        name: 'AuthApiError',
+        status: 403,
+        code: 'otp_expired',
+        message: 'Token has expired or is invalid',
+      },
+    });
+    const result = await verifyLoginCode('ana@example.com', '123456');
+    expect(result.ok).toBe(false);
+    if (!result.ok) expect(result.message).toMatch(/not right or is too old/);
+  });
+
+  it('says "no connection" when the request fails', async () => {
+    mocks.auth.verifyOtp.mockRejectedValue(new TypeError('Failed to fetch'));
+    const result = await verifyLoginCode('ana@example.com', '123456');
+    if (!result.ok) expect(result.message).toMatch(/No connection/);
+    expect(result.ok).toBe(false);
+  });
+
+  it('works when Supabase is not configured', async () => {
+    mocks.holder.client = null;
+    const result = await verifyLoginCode('ana@example.com', '123456');
+    if (!result.ok) expect(result.message).toMatch(/not set up/i);
+    expect(result.ok).toBe(false);
   });
 });

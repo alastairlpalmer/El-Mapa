@@ -3,7 +3,6 @@ import { AccountPanel } from '@/app/AccountPanel';
 import { bootstrap } from '@/app/bootstrap';
 import { useSceneDirector } from '@/app/useSceneDirector';
 import { GameCanvas } from '@/scenes/GameCanvas';
-import { isSupabaseConfigured } from '@/services/supabase';
 import { useGameStore } from '@/store/gameStore';
 import { COPY } from '@/ui/copy';
 import { DoorScreen } from '@/ui/screens/DoorScreen';
@@ -49,9 +48,7 @@ export function App() {
           </section>
         </div>
       )}
-      {phase === 'door' && (
-        <DoorScreen onPlayedBefore={isSupabaseConfigured ? () => setSettingsOpen(true) : null} />
-      )}
+      {phase === 'door' && <DoorScreen />}
       {phase === 'quest' && <QuestScreen />}
 
       {phase !== 'loading' && !settingsOpen && (

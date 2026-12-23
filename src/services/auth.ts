@@ -1,5 +1,6 @@
 /**
- * Login with an email magic link (no password).
+ * Login with email (no password): the email holds a 6-digit code and a link.
+ * The code works on any device (owner decision 2026-12-23).
  *
  * Every function is safe to call when Supabase is not configured: the game
  * then behaves as "nobody is logged in".
@@ -52,6 +53,35 @@ export async function signInWithMagicLink(email: string): Promise<AuthResult> {
       options: { emailRedirectTo: window.location.origin, shouldCreateUser: true },
     });
     return error ? { ok: false, message: messageFor(error) } : { ok: true };
+  } catch {
+    return { ok: false, message: NO_CONNECTION };
+  }
+}
+
+/** Sends the login email with the code. Same call as the magic link. */
+export const sendLoginCode = signInWithMagicLink;
+
+/** The length of the code in the login email (Supabase setting "Email OTP length"). */
+export const LOGIN_CODE_LENGTH = 6;
+
+/** Checks the code from the email. On success the player is logged in on this device. */
+export async function verifyLoginCode(email: string, code: string): Promise<AuthResult> {
+  const address = email.trim();
+  const token = code.replace(/\s+/g, '');
+  if (!/^\d+$/.test(token) || token.length !== LOGIN_CODE_LENGTH) {
+    return { ok: false, message: `Type the ${LOGIN_CODE_LENGTH} numbers from the email.` };
+  }
+  if (!supabase) return { ok: false, message: NOT_CONFIGURED };
+  try {
+    const { error } = await supabase.auth.verifyOtp({ email: address, token, type: 'email' });
+    if (!error) return { ok: true };
+    if (error.code === 'otp_expired' || error.status === 403) {
+      return {
+        ok: false,
+        message: 'This code is not right or is too old. Check it, or send a new one.',
+      };
+    }
+    return { ok: false, message: messageFor(error) };
   } catch {
     return { ok: false, message: NO_CONNECTION };
   }

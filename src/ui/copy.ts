@@ -12,7 +12,6 @@ export const COPY = {
     start: 'Start',
     continue: 'Continue',
     keepPlaying: 'Keep playing',
-    playedBefore: 'I have played before',
     noteContinue: (quest: string, stop: number, stops: number) =>
       [`Continue: ${quest}.`, `Stop ${stop} of ${stops}.`] as const,
     noteNext: (quest: string) => ['Today', `Next: ${quest}.`] as const,
@@ -112,6 +111,20 @@ export const COPY = {
     englishAsk: 'Ask',
     englishAlways: 'Always',
     account: 'Account',
+  },
+  login: {
+    emailLabel: 'Your email',
+    emailHelp: 'We send you a code. Your progress then follows you to any device.',
+    sendCode: 'Send me a code',
+    sending: 'Sending…',
+    codeLabel: (n: number) => `The ${n}-digit code`,
+    codeSent: (email: string) => `We sent it to ${email}. You need it only once on this device.`,
+    check: 'Log in',
+    checking: 'Checking…',
+    sendAgain: 'Send a new code',
+    otherEmail: 'Use another email',
+    playLocal: 'Play on this device only',
+    loggedIn: (email: string) => `Logged in as ${email}.`,
   },
   accent: {
     bar: 'Spanish letters',
