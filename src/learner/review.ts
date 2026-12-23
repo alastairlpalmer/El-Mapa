@@ -58,9 +58,7 @@ export function reviewWordIds(
   const waitMs = UNRATED_WAIT_HOURS * 60 * 60 * 1000;
   return dueWords(progress, now)
     .filter((p) => words.has(p.wordId))
-    .filter(
-      (p) => reviewCount(p) > 0 || now.getTime() - new Date(p.updatedAt).getTime() >= waitMs,
-    )
+    .filter((p) => reviewCount(p) > 0 || now.getTime() - new Date(p.updatedAt).getTime() >= waitMs)
     .slice(0, limit)
     .map((p) => p.wordId);
 }

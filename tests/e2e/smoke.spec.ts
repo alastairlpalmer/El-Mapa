@@ -19,7 +19,9 @@ test('the settings panel opens, shows the content check, and closes with Escape'
   const dialog = page.getByRole('dialog', { name: 'Settings' });
   await expect(dialog).toBeVisible();
   await expect(page.getByRole('button', { name: 'Back to the game' })).toBeFocused();
-  await expect(page.getByTestId('content-status')).toContainText(/Content check: OK\. \d+ words, \d+ quests?\./);
+  await expect(page.getByTestId('content-status')).toContainText(
+    /Content check: OK\. \d+ words, \d+ quests?\./,
+  );
   await page.keyboard.press('Escape');
   await expect(dialog).toBeHidden();
 });
