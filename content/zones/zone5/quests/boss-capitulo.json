@@ -163,7 +163,7 @@
       "text": "Don Quijote quería que Sancho ___ con él.",
       "en": "Don Quijote wanted Sancho to go with him.",
       "answer": ["fuera"],
-      "instruction": "Write what Don Quijote wanted.",
+      "instruction": "Write that Don Quijote wanted Sancho to go with him.",
       "instructionEs": "Escribe lo que quería don Quijote.",
       "words": ["z5.queria-que", "z5.fuera"],
       "hint": "ir → fuera"
@@ -181,7 +181,7 @@
       "tiles": ["Luego,", "vieron", "un", "molino", "enorme.", "nadie", "ya"],
       "answer": ["Luego, vieron un molino enorme."],
       "en": "Then they saw a huge windmill.",
-      "instruction": "Write what happened next. Tap the words in order.",
+      "instruction": "Write that then they saw a huge windmill. Tap the words in order.",
       "instructionEs": "Escribe lo que pasó después. Toca las palabras en orden.",
       "words": ["z5.luego", "z3.el-molino"]
     },
@@ -237,7 +237,7 @@
       "text": "___, Sancho se rio mucho.",
       "en": "Then Sancho laughed a lot.",
       "answer": ["Luego", "Después", "Despues"],
-      "instruction": "Write what happened then.",
+      "instruction": "Write that then Sancho laughed a lot.",
       "instructionEs": "Escribe qué pasó después.",
       "words": ["z5.luego"]
     },
@@ -254,7 +254,7 @@
       "text": "___, los dos volvieron a casa juntos.",
       "en": "Finally, the two of them went home together.",
       "answer": ["Finalmente"],
-      "instruction": "Write the ending.",
+      "instruction": "Write that, finally, the two of them went home together.",
       "instructionEs": "Escribe el final.",
       "words": ["z5.finalmente"]
     },
@@ -271,7 +271,7 @@
       "tiles": ["Me", "alegra", "que", "estés", "contento,", "Sancho.", "estás", "nadie"],
       "answer": ["Me alegra que estés contento, Sancho."],
       "en": "I am glad that you are happy, Sancho.",
-      "instruction": "Say you are glad Sancho is happy. Tap the words in order.",
+      "instruction": "Tell Sancho you are glad that he is happy. Tap the words in order.",
       "instructionEs": "Di que te alegra ver contento a Sancho. Toca las palabras en orden.",
       "words": ["z5.me-alegra-que", "z5.estes", "z2.contento"]
     },

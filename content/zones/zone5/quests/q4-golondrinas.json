@@ -201,7 +201,7 @@
       "text": "Es un poema de ___.",
       "en": "It is a love poem.",
       "answer": ["amor"],
-      "instruction": "Say what the poem is about.",
+      "instruction": "Say it is a love poem.",
       "instructionEs": "Di de qué es el poema.",
       "words": ["z5.el-amor"]
     },
@@ -366,7 +366,7 @@
       "text": "Me alegra que ___ aquí.",
       "en": "I am glad that you are here.",
       "answer": ["estés", "estes"],
-      "instruction": "Say you are glad he is here.",
+      "instruction": "Tell Bécquer you are glad that he is here.",
       "instructionEs": "Di que te alegras de verle.",
       "words": ["z5.me-alegra-que", "z5.estes"],
       "hint": "estar → estés"
@@ -384,7 +384,7 @@
       "text": "Siento que te ___.",
       "en": "I am sorry that you are leaving.",
       "answer": ["vayas"],
-      "instruction": "Say you are sorry he is leaving.",
+      "instruction": "Tell Bécquer you are sorry that he is leaving.",
       "instructionEs": "Di que lo sientes.",
       "words": ["z5.siento-que", "z5.te-vayas"],
       "hint": "irse → te vayas"
@@ -402,7 +402,7 @@
       "tiles": ["Las", "golondrinas", "volverán", "al", "balcón.", "nido", "vayas"],
       "answer": ["Las golondrinas volverán al balcón."],
       "en": "The swallows will come back to the balcony.",
-      "instruction": "Say what the swallows will do. Tap the words in order.",
+      "instruction": "Say the swallows will come back to the balcony. Tap the words in order.",
       "instructionEs": "Di qué harán las golondrinas. Toca las palabras en orden.",
       "words": ["z5.la-golondrina", "z5.volveran", "z5.el-balcon"]
     },
@@ -481,7 +481,7 @@
       "text": "Poesía... eres ___.",
       "en": "Poetry... is you.",
       "answer": ["tú", "tu"],
-      "instruction": "Answer like Bécquer.",
+      "instruction": "Answer like Bécquer: say poetry is you.",
       "instructionEs": "Responde como Bécquer.",
       "words": ["z5.la-poesia"]
     },

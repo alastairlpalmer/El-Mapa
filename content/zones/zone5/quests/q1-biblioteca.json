@@ -115,7 +115,7 @@
       "text": "El ___ es Cervantes.",
       "en": "The author is Cervantes.",
       "answer": ["autor"],
-      "instruction": "Say who the author is: Cervantes.",
+      "instruction": "Say the author is Cervantes.",
       "instructionEs": "Di quién es el autor: Cervantes.",
       "words": ["z5.el-autor"]
     },
@@ -277,7 +277,7 @@
       "text": "Sí, me ___ leer poemas.",
       "en": "Yes, I love reading poems.",
       "answer": ["encanta"],
-      "instruction": "Say you love reading.",
+      "instruction": "Say yes, you love reading poems.",
       "instructionEs": "Di cuánto te gusta leer: muchísimo.",
       "words": ["z5.me-encanta", "z5.el-poema"]
     },
@@ -336,7 +336,7 @@
       "text": "___ el libro.",
       "en": "I open the book.",
       "answer": ["Abro"],
-      "instruction": "Say what you do with the book.",
+      "instruction": "Say you open the book.",
       "instructionEs": "Di qué haces con el libro.",
       "words": ["z5.abro"]
     },
@@ -353,7 +353,7 @@
       "tiles": ["La", "tinta", "se", "borra.", "cierro", "abro"],
       "answer": ["La tinta se borra."],
       "en": "The ink is fading away.",
-      "instruction": "Say what is happening. Tap the words in order.",
+      "instruction": "Say the ink is fading away. Tap the words in order.",
       "instructionEs": "Di qué pasa. Toca las palabras en orden.",
       "words": ["z5.la-tinta", "z5.se-borra"]
     },
@@ -370,7 +370,7 @@
       "tiles": ["Las", "novelas", "están", "en", "las", "estanterías.", "borra", "tinta"],
       "answer": ["Las novelas están en las estanterías."],
       "en": "The novels are on the shelves.",
-      "instruction": "Say where the novels are. Tap the words in order.",
+      "instruction": "Say the novels are on the shelves. Tap the words in order.",
       "instructionEs": "Di dónde están las novelas. Toca las palabras en orden.",
       "words": ["z5.la-novela", "z5.la-estanteria"]
     },
@@ -432,7 +432,7 @@
       "text": "Los ___ están en las páginas.",
       "en": "The characters are in the pages.",
       "answer": ["personajes"],
-      "instruction": "Say where the characters are.",
+      "instruction": "Say the characters are in the pages.",
       "instructionEs": "Di dónde están los personajes.",
       "words": ["z5.el-personaje"]
     },

@@ -20,7 +20,7 @@ const PICTURES: Record<number, string> = {
 };
 
 /** How the new place arrives. The other zones use the page. */
-const STYLES: Record<number, TravelStyle> = { 3: 'tiles' };
+const STYLES: Record<number, TravelStyle> = { 3: 'tiles', 4: 'water' };
 
 export function ZoneTravel({ onTravelled }: { onTravelled: () => void }) {
   const zone = useGameStore((s) => s.zone);

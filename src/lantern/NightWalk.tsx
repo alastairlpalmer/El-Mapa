@@ -9,7 +9,7 @@ import {
   type CSSProperties,
   type PointerEvent,
 } from 'react';
-import type { Word } from '@/content/schema';
+import type { LanternFile, Word } from '@/content/schema';
 import { getSceneDef } from '@/scenes/defs';
 import { useSceneStore } from '@/scenes/sceneStore';
 import { checkAnswer } from '@/services/answerChecker';
@@ -26,6 +26,7 @@ import { playSound } from '@/ui/sfx';
 import { LANTERN_COPY as C } from '@/lantern/lanternCopy';
 import {
   currentWord,
+  isStrong,
   roundReducer,
   savedRating,
   scatter,
@@ -35,6 +36,7 @@ import {
 
 interface Props {
   first: Round;
+  clues: LanternFile['clues'];
   seed: number;
   sceneId: string;
   onEnd: (round: Round) => void;
@@ -42,7 +44,7 @@ interface Props {
 }
 
 /** One walk: the dark, the light that follows the finger, the lost things, and the panel. */
-export function NightWalk({ first, seed, sceneId, onEnd, onLeave }: Props) {
+export function NightWalk({ first, clues, seed, sceneId, onEnd, onLeave }: Props) {
   const [round, dispatch] = useReducer(roundReducer, first);
   const [startedAt] = useState(() => new Date().toISOString());
   const words = bookContent().words;
@@ -56,6 +58,12 @@ export function NightWalk({ first, seed, sceneId, onEnd, onLeave }: Props) {
 
   const id = currentWord(round);
   const word = id ? words.get(id) : undefined;
+  // Fixed at the start: a rating in this walk does not change a clue to a word.
+  const [clueOf] = useState(() => {
+    const progress = useGameStore.getState().progress;
+    return new Map(clues.filter((c) => isStrong(progress[c.word])).map((c) => [c.word, c]));
+  });
+  const clue = id ? clueOf.get(id) : undefined;
 
   // The play area is the part of the screen above the panel.
   useLayoutEffect(() => {
@@ -97,7 +105,7 @@ export function NightWalk({ first, seed, sceneId, onEnd, onLeave }: Props) {
   }, [nameX, nameY, moveLight]);
 
   // Say the word to find.
-  const say = round.phase === 'find' ? word?.es : undefined;
+  const say = round.phase === 'find' ? (clue?.es ?? word?.es) : undefined;
   useEffect(() => {
     if (!say) return;
     // After the sound of the last find.
@@ -111,10 +119,15 @@ export function NightWalk({ first, seed, sceneId, onEnd, onLeave }: Props) {
   useEffect(() => {
     for (const { wordId, rating } of round.results.slice(savedCount.current)) {
       const before = useGameStore.getState().progress[wordId];
-      practiseWord(wordId, savedRating(rating, before), 'name_object', rating !== 'again');
+      practiseWord(
+        wordId,
+        savedRating(rating, before, !clueOf.has(wordId)),
+        'name_object',
+        rating !== 'again',
+      );
     }
     savedCount.current = round.results.length;
-  }, [round.results, practiseWord]);
+  }, [round.results, practiseWord, clueOf]);
 
   const ended = useRef(false);
   useEffect(() => {
@@ -219,15 +232,15 @@ export function NightWalk({ first, seed, sceneId, onEnd, onLeave }: Props) {
           {round.phase === 'find' && word && (
             <div className="night__task" data-word={word.id}>
               <p className="night__line">
-                {hasVoice ? C.find : C.findRead}
+                {clue ? (hasVoice ? C.clue : C.clueRead) : hasVoice ? C.find : C.findRead}
                 <span className="muted">{C.left(done, total)}</span>
               </p>
               <div className="night__row">
-                <AudioButtons sound={{ speak: word.es }} />
+                <AudioButtons sound={{ speak: clue?.es ?? word.es }} />
                 {round.helped || !hasVoice ? (
                   <p>
-                    {C.lookFor} <strong lang="es">{word.es}</strong>
-                    {round.helped && ` (${word.en})`}
+                    {!clue && C.lookFor} <strong lang="es">{clue?.es ?? word.es}</strong>
+                    {round.helped && ` (${clue?.en ?? word.en})`}
                   </p>
                 ) : null}
                 {!round.helped && (

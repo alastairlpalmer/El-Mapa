@@ -147,7 +147,7 @@
       "text": "Buscamos ___.",
       "en": "We are looking for adventures.",
       "answer": ["aventuras"],
-      "instruction": "Answer for Don Quijote: adventures.",
+      "instruction": "Answer for Don Quijote: say you are looking for adventures.",
       "instructionEs": "Responde por don Quijote: aventuras.",
       "words": ["z5.la-aventura"]
     },
@@ -322,7 +322,7 @@
       "text": "No creo que ___ gigantes.",
       "en": "I do not think they are giants.",
       "answer": ["sean"],
-      "instruction": "Answer as Sancho. You have doubts.",
+      "instruction": "Say you do not think they are giants.",
       "instructionEs": "Responde como Sancho. Tienes dudas.",
       "words": ["z5.no-creo-que", "z5.sean"],
       "hint": "ser → sean"
@@ -340,7 +340,7 @@
       "text": "No ___ que sean gigantes.",
       "en": "I do not think they are giants.",
       "answer": ["creo"],
-      "instruction": "Say what you think of these giants.",
+      "instruction": "Say you do not think they are giants.",
       "instructionEs": "Di lo que piensas de esos gigantes.",
       "words": ["z5.no-creo-que"]
     },
@@ -357,7 +357,7 @@
       "tiles": ["No", "son", "gigantes,", "sino", "molinos.", "caballos", "sean"],
       "answer": ["No son gigantes, sino molinos."],
       "en": "They are not giants, but windmills.",
-      "instruction": "Say what they really are. Tap the words in order.",
+      "instruction": "Say they are not giants, but windmills. Tap the words in order.",
       "instructionEs": "Di qué son de verdad. Toca las palabras en orden.",
       "words": ["z5.el-gigante", "z3.el-molino"]
     },
@@ -392,7 +392,7 @@
       "tiles": ["Es", "un", "caballero", "valiente", "y", "loco.", "burro", "sean"],
       "answer": ["Es un caballero valiente y loco."],
       "en": "He is a brave and mad knight.",
-      "instruction": "Describe Don Quijote. Tap the words in order.",
+      "instruction": "Say he is a brave and mad knight. Tap the words in order.",
       "instructionEs": "Describe a don Quijote. Toca las palabras en orden.",
       "words": ["z5.el-caballero", "z5.valiente", "z5.loco"]
     },
@@ -483,7 +483,7 @@
       "text": "Vas a ___ con ellos.",
       "en": "You are going to fight them.",
       "answer": ["luchar"],
-      "instruction": "Tell him what he wants to do.",
+      "instruction": "Tell Don Quijote he is going to fight them.",
       "instructionEs": "Dile qué quiere hacer.",
       "words": ["z5.luchar"]
     },

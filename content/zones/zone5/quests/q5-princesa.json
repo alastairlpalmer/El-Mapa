@@ -214,7 +214,7 @@
       "text": "Te aconsejo que ___ al jardín.",
       "en": "I advise you to go out to the garden.",
       "answer": ["salgas"],
-      "instruction": "Advise her to go out.",
+      "instruction": "Advise the princess to go out to the garden.",
       "instructionEs": "Aconséjale salir.",
       "words": ["z5.te-aconsejo-que", "z5.salgas"],
       "hint": "salir → salgas"
@@ -295,7 +295,7 @@
       "text": "Es mejor que ___ algo.",
       "en": "It is better that you do something.",
       "answer": ["hagas"],
-      "instruction": "Say it is better that she does something.",
+      "instruction": "Tell the princess it is better that she does something.",
       "instructionEs": "Dile que es mejor hacer algo.",
       "words": ["z5.es-mejor-que", "z5.hagas"],
       "hint": "hacer → hagas"
@@ -313,7 +313,7 @@
       "text": "Es importante que ___ tu corazón.",
       "en": "It is important that you listen to your heart.",
       "answer": ["escuches"],
-      "instruction": "Say it is important that she listens to her heart.",
+      "instruction": "Tell the princess it is important that she listens to her heart.",
       "instructionEs": "Dile que escuche a su corazón.",
       "words": ["z5.es-importante-que", "z5.escuches"],
       "hint": "escuchar → escuches"
@@ -331,7 +331,7 @@
       "tiles": ["Te", "aconsejo", "que", "salgas", "al", "jardín.", "sales", "hagas"],
       "answer": ["Te aconsejo que salgas al jardín."],
       "en": "I advise you to go out to the garden.",
-      "instruction": "Give her advice. Tap the words in order.",
+      "instruction": "Advise the princess to go out to the garden. Tap the words in order.",
       "instructionEs": "Dale un consejo. Toca las palabras en orden.",
       "words": ["z5.te-aconsejo-que", "z5.salgas"]
     },
@@ -348,7 +348,7 @@
       "tiles": ["La", "princesa", "está", "triste", "y", "aburrida.", "príncipe", "salgas"],
       "answer": ["La princesa está triste y aburrida."],
       "en": "The princess is sad and bored.",
-      "instruction": "Say how the princess is. Tap the words in order.",
+      "instruction": "Say the princess is sad and bored. Tap the words in order.",
       "instructionEs": "Di cómo está la princesa. Toca las palabras en orden.",
       "words": ["z5.la-princesa", "z5.aburrido"]
     },
@@ -365,7 +365,7 @@
       "text": "Salen muchos ___.",
       "en": "A lot of sighs come out.",
       "answer": ["suspiros"],
-      "instruction": "Say what comes out of her mouth.",
+      "instruction": "Say a lot of sighs come out of her mouth.",
       "instructionEs": "Di qué sale de su boca.",
       "words": ["z5.el-suspiro"]
     },

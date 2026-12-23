@@ -153,7 +153,7 @@
       "text": "Quiero que la música ___ rápida.",
       "en": "I want the music to be fast.",
       "answer": ["sea"],
-      "instruction": "Ask for fast music.",
+      "instruction": "Say you want the music to be fast.",
       "instructionEs": "Pide música rápida.",
       "words": ["z4.quiero-que", "z4.sea"],
       "hint": "ser → sea"

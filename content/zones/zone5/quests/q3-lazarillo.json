@@ -153,7 +153,7 @@
       "text": "Lázaro es muy ___.",
       "en": "Lázaro is very clever.",
       "answer": ["astuto"],
-      "instruction": "Say what Lázaro is like.",
+      "instruction": "Say Lázaro is very clever.",
       "instructionEs": "Di cómo es Lázaro.",
       "words": ["z5.astuto"]
     },
@@ -364,7 +364,7 @@
       "text": "Me da pena que ___ hambre.",
       "en": "It makes me sad that you are hungry.",
       "answer": ["tengas"],
-      "instruction": "Say it makes you sad.",
+      "instruction": "Tell Lázaro it makes you sad that he is hungry.",
       "instructionEs": "Di cómo te sientes.",
       "words": ["z5.me-da-pena-que", "z5.tengas"],
       "hint": "tener → tengas"
@@ -382,7 +382,7 @@
       "text": "Me molesta que ___ tantas uvas.",
       "en": "It annoys me that you eat so many grapes.",
       "answer": ["comas"],
-      "instruction": "Answer as the blind man. You are not happy.",
+      "instruction": "Answer as the blind man: it annoys you that Lázaro eats so many grapes.",
       "instructionEs": "Responde como el ciego. No estás contento.",
       "words": ["z5.me-molesta-que", "z5.comas"],
       "hint": "comer → comas"
@@ -400,7 +400,7 @@
       "tiles": ["Lázaro", "comía", "de", "tres", "en", "tres.", "ciego", "pobre"],
       "answer": ["Lázaro comía de tres en tres."],
       "en": "Lázaro ate them three at a time.",
-      "instruction": "Say how Lázaro ate the grapes. Tap the words in order.",
+      "instruction": "Say Lázaro ate the grapes three at a time. Tap the words in order.",
       "instructionEs": "Di cómo comía Lázaro las uvas. Toca las palabras en orden.",
       "words": ["z5.de-tres-en-tres"]
     },
@@ -417,7 +417,7 @@
       "tiles": ["El", "ciego", "sabe", "mi", "truco.", "uvas", "pobre"],
       "answer": ["El ciego sabe mi truco."],
       "en": "The blind man knows my trick.",
-      "instruction": "Say what the blind man knows now. Tap the words in order.",
+      "instruction": "Answer as Lázaro: the blind man knows your trick. Tap the words in order.",
       "instructionEs": "Di qué sabe ahora el ciego. Toca las palabras en orden.",
       "words": ["z5.el-ciego", "z5.el-truco"]
     },
@@ -479,7 +479,7 @@
       "text": "Es mi ___.",
       "en": "He is my master.",
       "answer": ["amo"],
-      "instruction": "Answer as Lázaro.",
+      "instruction": "Answer as Lázaro: say the blind man is your master.",
       "instructionEs": "Responde como Lázaro.",
       "words": ["z5.el-amo"]
     },

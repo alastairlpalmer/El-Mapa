@@ -202,7 +202,7 @@
       "text": "Por ___ necesito tu ayuda.",
       "en": "That is why I need your help.",
       "answer": ["eso"],
-      "instruction": "Complete what Aurora says.",
+      "instruction": "Finish Aurora's line: that is why she needs your help.",
       "instructionEs": "Completa lo que dice Aurora.",
       "words": ["z5.por-eso"]
     },
@@ -317,7 +317,7 @@
       "text": "El capítulo ya había ___.",
       "en": "The chapter had already disappeared.",
       "answer": ["desaparecido"],
-      "instruction": "Say what had happened to the chapter.",
+      "instruction": "Say the chapter had already disappeared.",
       "instructionEs": "Di qué había pasado con el capítulo.",
       "words": ["z5.habia-desaparecido"]
     },
@@ -334,7 +334,7 @@
       "text": "No, Aurora la había ___.",
       "en": "No, Aurora had closed it.",
       "answer": ["cerrado"],
-      "instruction": "Say no. Use había.",
+      "instruction": "Say no, Aurora had closed it. Use había.",
       "instructionEs": "Di que no. Usa había.",
       "words": ["z5.habia-cerrado"]
     },
@@ -361,7 +361,7 @@
       ],
       "answer": ["Cuando escribas el capítulo, la tinta volverá."],
       "en": "When you write the chapter, the ink will come back.",
-      "instruction": "Say when the ink comes back. Tap the words in order.",
+      "instruction": "Say that when you write the chapter, the ink will come back. Tap the words in order.",
       "instructionEs": "Di cuándo vuelve la tinta. Toca las palabras en orden.",
       "words": ["z5.cuando-escribas", "z5.volvera"]
     },
@@ -378,7 +378,7 @@
       "text": "Cuando ___ el capítulo.",
       "en": "When you finish the chapter.",
       "answer": ["termines"],
-      "instruction": "Answer Sancho. Use cuando.",
+      "instruction": "Answer Sancho: say when you finish the chapter.",
       "instructionEs": "Responde a Sancho. Usa cuando.",
       "words": ["z5.cuando-termines"],
       "hint": "terminar → termines"
@@ -396,7 +396,7 @@
       "tiles": ["Había", "una", "mancha", "de", "tinta.", "nadie", "ya"],
       "answer": ["Había una mancha de tinta."],
       "en": "There was an ink stain.",
-      "instruction": "Say what was on the table. Tap the words in order.",
+      "instruction": "Say there was an ink stain. Tap the words in order.",
       "instructionEs": "Di qué había en la mesa. Toca las palabras en orden.",
       "words": ["z5.la-mancha", "z5.la-tinta"]
     },

@@ -39,29 +39,12 @@
     {
       "kind": "task",
       "id": "z3.c8.s2.1",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "ines",
-        "es": "El rey.",
-        "en": "The king.",
-        "audioOnly": true
-      },
-      "options": [
-        {
-          "en": "The king",
-          "correct": true
-        },
-        {
-          "en": "The pilgrim",
-          "correct": false
-        },
-        {
-          "en": "The translator",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "type": "fill_gap",
+      "instruction": "Say King Alfonso had many musicians.",
+      "instructionEs": "Di quién era Alfonso.",
+      "text": "El ___ Alfonso tenía muchos músicos.",
+      "en": "King Alfonso had many musicians.",
+      "answer": ["rey"],
       "words": ["z3.el-rey"]
     },
     {

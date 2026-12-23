@@ -60,29 +60,12 @@
     {
       "kind": "task",
       "id": "z3.q4.s2.1",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "sara",
-        "es": "El barrio.",
-        "en": "The neighbourhood.",
-        "audioOnly": true
-      },
-      "options": [
-        {
-          "en": "The neighbourhood",
-          "correct": true
-        },
-        {
-          "en": "The market",
-          "correct": false
-        },
-        {
-          "en": "The river",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "type": "fill_gap",
+      "instruction": "Say for Sara: welcome to my neighbourhood.",
+      "instructionEs": "Repite las palabras de Sara.",
+      "text": "Bienvenidos a mi ___.",
+      "en": "Welcome to my neighbourhood.",
+      "answer": ["barrio"],
       "words": ["z3.el-barrio"]
     },
     {
@@ -140,29 +123,12 @@
     {
       "kind": "task",
       "id": "z3.q4.s4.1",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "sara",
-        "es": "Había un molino.",
-        "en": "There used to be a mill.",
-        "audioOnly": true
-      },
-      "options": [
-        {
-          "en": "There used to be a mill",
-          "correct": true
-        },
-        {
-          "en": "There is a mill now",
-          "correct": false
-        },
-        {
-          "en": "There will be a mill",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "type": "build_sentence",
+      "instruction": "Say there used to be a mill on the river.",
+      "instructionEs": "Habla del río en el pasado. Toca las palabras en orden.",
+      "tiles": ["Había", "un", "molino", "en", "el", "río.", "Hay"],
+      "answer": ["Había un molino en el río."],
+      "en": "There used to be a mill on the river.",
       "words": ["z3.habia", "z3.el-molino"]
     },
     {
@@ -177,29 +143,12 @@
     {
       "kind": "task",
       "id": "z3.q4.s5.1",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "sara",
-        "es": "Ahora hay muchos.",
-        "en": "Now there are many.",
-        "audioOnly": true
-      },
-      "options": [
-        {
-          "en": "Now there are many",
-          "correct": true
-        },
-        {
-          "en": "There used to be many",
-          "correct": false
-        },
-        {
-          "en": "There will be many",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "type": "fill_gap",
+      "instruction": "Say that now there are many mills.",
+      "instructionEs": "Habla de hoy, no del pasado.",
+      "text": "___ hay muchos molinos.",
+      "en": "Now there are many mills.",
+      "answer": ["Ahora"],
       "words": ["z3.ahora"]
     },
     {
@@ -214,29 +163,12 @@
     {
       "kind": "task",
       "id": "z3.q4.s6.1",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "sara",
-        "es": "Vivía en esta calle.",
-        "en": "He used to live in this street.",
-        "audioOnly": true
-      },
-      "options": [
-        {
-          "en": "He used to live in this street",
-          "correct": true
-        },
-        {
-          "en": "He lives in this street now",
-          "correct": false
-        },
-        {
-          "en": "He is going to live here",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "type": "fill_gap",
+      "instruction": "Say Gonzalo used to live in this street.",
+      "instructionEs": "Habla de la casa de Gonzalo de niño.",
+      "text": "Gonzalo ___ en esta calle.",
+      "en": "Gonzalo used to live in this street.",
+      "answer": ["vivía"],
       "words": ["z3.vivia"]
     },
     {
@@ -279,30 +211,13 @@
     {
       "kind": "task",
       "id": "z3.q4.s9.1",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "sara",
-        "es": "Tenía un perro.",
-        "en": "He used to have a dog.",
-        "audioOnly": true
-      },
-      "options": [
-        {
-          "en": "He used to have a dog",
-          "correct": true
-        },
-        {
-          "en": "He has a dog",
-          "correct": false
-        },
-        {
-          "en": "He wants a dog",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
-      "words": ["z3.tenia", "z1.el-perro"]
+      "type": "fill_gap",
+      "instruction": "Say his father had the mill.",
+      "instructionEs": "¿De quién era el molino? Díselo a Sara.",
+      "text": "Su padre ___ el molino.",
+      "en": "His father had the mill.",
+      "answer": ["tenía"],
+      "words": ["z3.tenia", "z3.el-molino"]
     },
     {
       "kind": "task",
@@ -461,30 +376,13 @@
     {
       "kind": "task",
       "id": "z3.q4.s10.5",
-      "type": "listen_choose",
+      "type": "fill_gap",
       "check": true,
-      "prompt": {
-        "speaker": "sara",
-        "es": "Cada día iba al mercado.",
-        "en": "Every day she used to go to the market.",
-        "audioOnly": true
-      },
-      "options": [
-        {
-          "en": "She used to go to the market every day",
-          "correct": true
-        },
-        {
-          "en": "She goes to the market today",
-          "correct": false
-        },
-        {
-          "en": "She is going to the market tomorrow",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "instruction": "Say he used to go to the mill every day.",
+      "instructionEs": "Di qué hacía Gonzalo cada día.",
+      "text": "Cada día ___ al molino.",
+      "en": "He used to go to the mill every day.",
+      "answer": ["iba"],
       "words": ["z3.cada-dia", "z3.iba"]
     },
     {
