@@ -86,29 +86,12 @@
     {
       "kind": "task",
       "id": "z2.c6.s4.1",
-      "type": "listen_choose",
+      "type": "fill_gap",
       "check": true,
-      "prompt": {
-        "speaker": "ines",
-        "es": "Es triste.",
-        "en": "It is sad.",
-        "audioOnly": true
-      },
-      "instruction": "Listen. How is the song?",
-      "options": [
-        {
-          "en": "Sad",
-          "correct": true
-        },
-        {
-          "en": "Cheerful",
-          "correct": false
-        },
-        {
-          "en": "Loud",
-          "correct": false
-        }
-      ],
+      "instruction": "The guitar plays a slow, sad song. Tell Inés.",
+      "text": "Una canción es ___.",
+      "en": "One song is sad.",
+      "answer": ["triste"],
       "words": ["z2.triste"]
     },
     {

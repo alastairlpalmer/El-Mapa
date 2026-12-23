@@ -81,3 +81,16 @@ The Prologue has no round: it is the first ten minutes, and it counts every task
 - "Hear it, choose the meaning" at 40% of the tasks or less.
 - Each new verb form in 3 or more sentences that the player writes, builds or says.
 - Use words of earlier quests again in tasks.
+
+# Round 3: more writing in Zones 2 and 3
+
+23 December 2026, night. 59 tasks changed from "hear it, choose the meaning" to "write the missing word"
+or "put the words in order". Most use a sentence that a character already says in the same quest.
+
+| What was counted                                    | Zone 2 before | Zone 2 now | Zone 3 before | Zone 3 now |
+| --------------------------------------------------- | ------------- | ---------- | ------------- | ---------- |
+| Tasks of the type "hear it, choose the meaning"     | 52%           | 32%        | 57%           | 29%        |
+| Words that no quest asks the player to write or say | 45 of 97      | 29 of 97   | 54 of 105     | 26 of 105  |
+
+The quests have the same number of tasks. The listening part of each final quest did not change.
+A native speaker has not checked the new sentences.

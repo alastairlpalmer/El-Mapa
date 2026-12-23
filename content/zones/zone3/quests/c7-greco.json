@@ -39,29 +39,12 @@
     {
       "kind": "task",
       "id": "z3.c7.s2.1",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "ines",
-        "es": "Pintaba la ciudad.",
-        "en": "He used to paint the city.",
-        "audioOnly": true
-      },
-      "options": [
-        {
-          "en": "He used to paint the city",
-          "correct": true
-        },
-        {
-          "en": "He paints the city now",
-          "correct": false
-        },
-        {
-          "en": "He will paint the city",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "type": "fill_gap",
+      "instruction": "Say what El Greco used to do.",
+      "instructionEs": "¿Qué hacía El Greco? Escribe la palabra que falta.",
+      "text": "El Greco ___ la ciudad.",
+      "en": "El Greco used to paint the city.",
+      "answer": ["pintaba"],
       "words": ["z3.pintaba"]
     },
     {
@@ -113,29 +96,12 @@
     {
       "kind": "task",
       "id": "z3.c7.s4.1",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "ines",
-        "es": "La tormenta.",
-        "en": "The storm.",
-        "audioOnly": true
-      },
-      "options": [
-        {
-          "en": "A storm",
-          "correct": true
-        },
-        {
-          "en": "Sunshine",
-          "correct": false
-        },
-        {
-          "en": "Fog",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "type": "fill_gap",
+      "instruction": "Look at the sky in the painting. Tell Inés.",
+      "instructionEs": "Mira el cielo del cuadro. Escribe la palabra que falta.",
+      "text": "Hay una ___. El cielo es gris.",
+      "en": "There is a storm. The sky is grey.",
+      "answer": ["tormenta"],
       "words": ["z3.la-tormenta"]
     },
     {

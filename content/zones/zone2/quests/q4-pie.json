@@ -206,56 +206,32 @@
     {
       "kind": "task",
       "id": "z2.q4.s7.2",
-      "type": "listen_choose",
+      "type": "fill_gap",
       "prompt": {
         "speaker": "elena",
-        "es": "La mano.",
-        "en": "The hand.",
-        "audioOnly": true
+        "es": "¿Qué te duele?",
+        "en": "What hurts?"
       },
-      "instruction": "Listen. Tap the right answer.",
-      "options": [
-        {
-          "en": "The hand",
-          "correct": true
-        },
-        {
-          "en": "The arm",
-          "correct": false
-        },
-        {
-          "en": "The leg",
-          "correct": false
-        }
-      ],
-      "words": ["z2.la-mano"]
+      "instruction": "Your hand hurts. Tell Elena.",
+      "text": "Me duele la ___.",
+      "en": "My hand hurts.",
+      "answer": ["mano"],
+      "words": ["z2.la-mano", "z2.me-duele"]
     },
     {
       "kind": "task",
       "id": "z2.q4.s7.3",
-      "type": "listen_choose",
+      "type": "build_sentence",
       "prompt": {
         "speaker": "elena",
-        "es": "El brazo.",
-        "en": "The arm.",
-        "audioOnly": true
+        "es": "¿Qué te duele?",
+        "en": "What hurts?"
       },
-      "instruction": "Listen. Tap the right answer.",
-      "options": [
-        {
-          "en": "The arm",
-          "correct": true
-        },
-        {
-          "en": "The back",
-          "correct": false
-        },
-        {
-          "en": "The eye",
-          "correct": false
-        }
-      ],
-      "words": ["z2.el-brazo"]
+      "instruction": "Now your arm hurts. Tell Elena.",
+      "tiles": ["Me", "duele", "el", "brazo.", "la"],
+      "answer": ["Me duele el brazo."],
+      "en": "My arm hurts.",
+      "words": ["z2.el-brazo", "z2.me-duele"]
     },
     {
       "kind": "line",

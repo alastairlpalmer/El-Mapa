@@ -233,28 +233,11 @@
     {
       "kind": "task",
       "id": "z2.q1.s8.1",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "maite",
-        "es": "La mochila.",
-        "en": "The backpack.",
-        "audioOnly": true
-      },
-      "instruction": "Listen. Tap the right answer.",
-      "options": [
-        {
-          "en": "A backpack",
-          "correct": true
-        },
-        {
-          "en": "A shell",
-          "correct": false
-        },
-        {
-          "en": "A bed",
-          "correct": false
-        }
-      ],
+      "type": "fill_gap",
+      "instruction": "Maite gives you a shell. Where does it go?",
+      "text": "La concha, para la ___.",
+      "en": "The shell, for the backpack.",
+      "answer": ["mochila"],
       "words": ["z2.la-mochila"]
     },
     {
@@ -418,30 +401,13 @@
     {
       "kind": "task",
       "id": "z2.q1.s10.6",
-      "type": "listen_choose",
+      "type": "fill_gap",
       "check": true,
-      "prompt": {
-        "speaker": "maite",
-        "es": "La montaña.",
-        "en": "The mountain.",
-        "audioOnly": true
-      },
-      "instruction": "Listen. Tap the right answer.",
-      "options": [
-        {
-          "en": "A mountain",
-          "correct": true
-        },
-        {
-          "en": "A river",
-          "correct": false
-        },
-        {
-          "en": "A street",
-          "correct": false
-        }
-      ],
-      "words": ["z2.la-montana"]
+      "instruction": "Tell Maite where you walk today.",
+      "text": "La primera etapa es la ___.",
+      "en": "The first stage is the mountain.",
+      "answer": ["montaña"],
+      "words": ["z2.la-montana", "z2.la-etapa"]
     },
     {
       "kind": "summary",

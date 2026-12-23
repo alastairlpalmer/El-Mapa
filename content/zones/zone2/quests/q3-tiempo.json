@@ -126,28 +126,11 @@
     {
       "kind": "task",
       "id": "z2.q3.s4.1",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "andres",
-        "es": "El campo.",
-        "en": "The countryside.",
-        "audioOnly": true
-      },
-      "instruction": "Listen. Tap the right answer.",
-      "options": [
-        {
-          "en": "Fields of wheat",
-          "correct": true
-        },
-        {
-          "en": "A city street",
-          "correct": false
-        },
-        {
-          "en": "A river",
-          "correct": false
-        }
-      ],
+      "type": "build_sentence",
+      "instruction": "Tell Andrés that you like his fields.",
+      "tiles": ["El", "campo", "es", "bonito.", "río"],
+      "answer": ["El campo es bonito."],
+      "en": "The countryside is beautiful.",
       "words": ["z2.el-campo"]
     },
     {
@@ -232,28 +215,11 @@
     {
       "kind": "task",
       "id": "z2.q3.s7.2",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "iker",
-        "es": "Está nublado.",
-        "en": "It is cloudy.",
-        "audioOnly": true
-      },
-      "instruction": "Listen. Tap the right answer.",
-      "options": [
-        {
-          "en": "☁ Cloudy",
-          "correct": true
-        },
-        {
-          "en": "☀ Sunny",
-          "correct": false
-        },
-        {
-          "en": "🌧 Raining",
-          "correct": false
-        }
-      ],
+      "type": "fill_gap",
+      "instruction": "Grey clouds cover the sky. Tell Iker.",
+      "text": "Está ___.",
+      "en": "It is cloudy.",
+      "answer": ["nublado"],
       "words": ["z2.esta-nublado"]
     },
     {
@@ -268,29 +234,12 @@
     {
       "kind": "task",
       "id": "z2.q3.s8.1",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "iker",
-        "es": "Llueve.",
-        "en": "It is raining.",
-        "audioOnly": true
-      },
-      "instruction": "Listen. Tap the right answer.",
-      "options": [
-        {
-          "en": "🌧 Raining",
-          "correct": true
-        },
-        {
-          "en": "💨 Windy",
-          "correct": false
-        },
-        {
-          "en": "☀ Sunny",
-          "correct": false
-        }
-      ],
-      "words": ["z2.llueve"]
+      "type": "build_sentence",
+      "instruction": "You are wet and cold. Tell Iker.",
+      "tiles": ["Llueve", "y", "hace", "frío.", "sol"],
+      "answer": ["Llueve y hace frío."],
+      "en": "It is raining and it is cold.",
+      "words": ["z2.llueve", "z2.hace-frio"]
     },
     {
       "kind": "line",
@@ -376,29 +325,12 @@
     {
       "kind": "task",
       "id": "z2.q3.s10.4",
-      "type": "listen_choose",
+      "type": "fill_gap",
       "check": true,
-      "prompt": {
-        "speaker": "andres",
-        "es": "La niebla.",
-        "en": "The fog.",
-        "audioOnly": true
-      },
-      "instruction": "Listen. Tap the right answer.",
-      "options": [
-        {
-          "en": "🌫 Fog",
-          "correct": true
-        },
-        {
-          "en": "☁ Cloud",
-          "correct": false
-        },
-        {
-          "en": "💨 Wind",
-          "correct": false
-        }
-      ],
+      "instruction": "You cannot see the road in the morning. Tell Andrés why.",
+      "text": "Por la mañana, la ___.",
+      "en": "In the morning, the fog.",
+      "answer": ["niebla"],
       "words": ["z2.la-niebla"]
     },
     {

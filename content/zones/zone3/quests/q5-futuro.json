@@ -56,29 +56,12 @@
     {
       "kind": "task",
       "id": "z3.q5.s2.1",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "raquel",
-        "es": "La nota.",
-        "en": "The note.",
-        "audioOnly": true
-      },
-      "options": [
-        {
-          "en": "A note",
-          "correct": true
-        },
-        {
-          "en": "A star",
-          "correct": false
-        },
-        {
-          "en": "A door",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "type": "fill_gap",
+      "instruction": "Tell Yusuf what you found.",
+      "instructionEs": "Dile a Yusuf qué hay aquí.",
+      "text": "Una ___ de Gonzalo.",
+      "en": "A note from Gonzalo.",
+      "answer": ["nota"],
       "words": ["z3.la-nota"]
     },
     {
@@ -155,30 +138,13 @@
     {
       "kind": "task",
       "id": "z3.q5.s3.2",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "yusuf",
-        "es": "La estrella.",
-        "en": "The star.",
-        "audioOnly": true
-      },
-      "options": [
-        {
-          "en": "The star",
-          "correct": true
-        },
-        {
-          "en": "The moon",
-          "correct": false
-        },
-        {
-          "en": "The sun",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
-      "words": ["z3.la-estrella"]
+      "type": "fill_gap",
+      "instruction": "Say what Yusuf will do tonight.",
+      "instructionEs": "¿Qué hará Yusuf esta noche? Escribe la palabra que falta.",
+      "text": "Esta noche, miraré las ___.",
+      "en": "Tonight, I will look at the stars.",
+      "answer": ["estrellas"],
+      "words": ["z3.la-estrella", "z3.esta-noche"]
     },
     {
       "kind": "line",
@@ -192,29 +158,12 @@
     {
       "kind": "task",
       "id": "z3.q5.s4.1",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "yusuf",
-        "es": "Mañana lloverá.",
-        "en": "Tomorrow it will rain.",
-        "audioOnly": true
-      },
-      "options": [
-        {
-          "en": "Tomorrow it will rain",
-          "correct": true
-        },
-        {
-          "en": "Yesterday it rained",
-          "correct": false
-        },
-        {
-          "en": "Today it is raining",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "type": "fill_gap",
+      "instruction": "Dark clouds are coming. Say what tomorrow brings.",
+      "instructionEs": "Di qué tiempo hará mañana.",
+      "text": "Mañana ___.",
+      "en": "Tomorrow it will rain.",
+      "answer": ["lloverá"],
       "words": ["z3.llovera", "z2.manana"]
     },
     {
@@ -229,29 +178,12 @@
     {
       "kind": "task",
       "id": "z3.q5.s5.1",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "yusuf",
-        "es": "Llegará con la luna.",
-        "en": "He will arrive with the moon.",
-        "audioOnly": true
-      },
-      "options": [
-        {
-          "en": "He will arrive at night",
-          "correct": true
-        },
-        {
-          "en": "He arrived at night",
-          "correct": false
-        },
-        {
-          "en": "He is arriving now",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "type": "build_sentence",
+      "instruction": "Tell Raquel when Gonzalo will come.",
+      "instructionEs": "Dile a Raquel cuándo llegará. Toca las palabras en orden.",
+      "tiles": ["Gonzalo", "llegará", "con", "la", "luna.", "llegó"],
+      "answer": ["Gonzalo llegará con la luna."],
+      "en": "Gonzalo will arrive with the moon.",
       "words": ["z3.llegara", "z3.la-luna"]
     },
     {
@@ -425,31 +357,14 @@
     {
       "kind": "task",
       "id": "z3.q5.s8.5",
-      "type": "listen_choose",
+      "type": "build_sentence",
       "check": true,
-      "prompt": {
-        "speaker": "yusuf",
-        "es": "El año que viene será diferente.",
-        "en": "Next year will be different.",
-        "audioOnly": true
-      },
-      "options": [
-        {
-          "en": "Next year it will be different",
-          "correct": true
-        },
-        {
-          "en": "Last year it was different",
-          "correct": false
-        },
-        {
-          "en": "This year it is different",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
-      "words": ["z3.el-ano-que-viene", "z3.sera"]
+      "instruction": "Tell Yusuf about the future of the school.",
+      "instructionEs": "Habla del futuro de la escuela. Toca las palabras en orden.",
+      "tiles": ["El", "año", "que", "viene,", "la", "escuela", "será", "famosa.", "era"],
+      "answer": ["El año que viene, la escuela será famosa."],
+      "en": "Next year, the school will be famous.",
+      "words": ["z3.el-ano-que-viene", "z3.sera", "z3.la-escuela"]
     },
     {
       "kind": "task",

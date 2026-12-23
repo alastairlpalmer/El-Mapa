@@ -52,29 +52,12 @@
     {
       "kind": "task",
       "id": "z3.q3.s2.1",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "yusuf",
-        "es": "Un hombre joven.",
-        "en": "A young man.",
-        "audioOnly": true
-      },
-      "options": [
-        {
-          "en": "A young man",
-          "correct": true
-        },
-        {
-          "en": "An older woman",
-          "correct": false
-        },
-        {
-          "en": "A tall girl",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "type": "build_sentence",
+      "instruction": "Describe the man with the box.",
+      "instructionEs": "Describe al hombre de la caja. Toca las palabras en orden.",
+      "tiles": ["Es", "un", "hombre", "joven.", "una"],
+      "answer": ["Es un hombre joven."],
+      "en": "He is a young man.",
       "words": ["z3.el-hombre", "z3.joven"]
     },
     {
@@ -89,29 +72,12 @@
     {
       "kind": "task",
       "id": "z3.q3.s3.1",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "raquel",
-        "es": "Una mujer mayor.",
-        "en": "An older woman.",
-        "audioOnly": true
-      },
-      "options": [
-        {
-          "en": "An older woman",
-          "correct": true
-        },
-        {
-          "en": "A young man",
-          "correct": false
-        },
-        {
-          "en": "A small girl",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "type": "build_sentence",
+      "instruction": "Describe the woman who saw him.",
+      "instructionEs": "Describe a la mujer. Toca las palabras en orden.",
+      "tiles": ["Es", "una", "mujer", "mayor.", "un"],
+      "answer": ["Es una mujer mayor."],
+      "en": "She is an older woman.",
       "words": ["z3.la-mujer", "z3.mayor"]
     },
     {
@@ -198,29 +164,12 @@
     {
       "kind": "task",
       "id": "z3.q3.s7.1",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "raquel",
-        "es": "Es rubio.",
-        "en": "He is blond.",
-        "audioOnly": true
-      },
-      "options": [
-        {
-          "en": "He has blond hair",
-          "correct": true
-        },
-        {
-          "en": "He has dark hair",
-          "correct": false
-        },
-        {
-          "en": "He has a beard",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "type": "fill_gap",
+      "instruction": "Say what colour his hair is.",
+      "instructionEs": "¿Cómo es su pelo? Escribe la palabra que falta.",
+      "text": "Ese hombre es ___.",
+      "en": "That man is blond.",
+      "answer": ["rubio"],
       "words": ["z3.rubio"]
     },
     {
@@ -263,29 +212,12 @@
     {
       "kind": "task",
       "id": "z3.q3.s8.1",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "raquel",
-        "es": "Es serio.",
-        "en": "He is serious.",
-        "audioOnly": true
-      },
-      "options": [
-        {
-          "en": "He is serious",
-          "correct": true
-        },
-        {
-          "en": "He is friendly",
-          "correct": false
-        },
-        {
-          "en": "He is happy",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "type": "fill_gap",
+      "instruction": "Describe the man who does not talk.",
+      "instructionEs": "Describe al hombre. Escribe la palabra que falta.",
+      "text": "Ese hombre es ___. No habla.",
+      "en": "That man is serious. He does not talk.",
+      "answer": ["serio"],
       "words": ["z3.serio"]
     },
     {
@@ -309,30 +241,13 @@
     {
       "kind": "task",
       "id": "z3.q3.s10.1",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "yusuf",
-        "es": "Parece serio.",
-        "en": "He seems serious.",
-        "audioOnly": true
-      },
-      "options": [
-        {
-          "en": "He seems serious",
-          "correct": true
-        },
-        {
-          "en": "He is tall",
-          "correct": false
-        },
-        {
-          "en": "He seems tired",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
-      "words": ["z3.parece", "z3.serio"]
+      "type": "fill_gap",
+      "instruction": "Say how Gonzalo seems.",
+      "instructionEs": "Habla de Gonzalo. Escribe la palabra que falta.",
+      "text": "___ simpático, pero no habla mucho.",
+      "en": "He seems friendly, but he does not talk much.",
+      "answer": ["Parece"],
+      "words": ["z3.parece", "z3.simpatico"]
     },
     {
       "kind": "task",

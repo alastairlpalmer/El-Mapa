@@ -84,29 +84,12 @@
     {
       "kind": "task",
       "id": "z3.q2.s2.2",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "leonor",
-        "es": "Las aceitunas.",
-        "en": "The olives.",
-        "audioOnly": true
-      },
-      "options": [
-        {
-          "en": "Olives",
-          "correct": true
-        },
-        {
-          "en": "Oranges",
-          "correct": false
-        },
-        {
-          "en": "Eggs",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "type": "fill_gap",
+      "instruction": "Say what Leonor sells.",
+      "instructionEs": "¿Qué tiene Leonor? Escribe la palabra que falta.",
+      "text": "Tengo aceite y ___.",
+      "en": "I have olive oil and olives.",
+      "answer": ["aceitunas"],
       "words": ["z3.la-aceituna"]
     },
     {
@@ -154,29 +137,12 @@
     {
       "kind": "task",
       "id": "z3.q2.s3.2",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "leonor",
-        "es": "El arroz.",
-        "en": "The rice.",
-        "audioOnly": true
-      },
-      "options": [
-        {
-          "en": "Rice",
-          "correct": true
-        },
-        {
-          "en": "Bread",
-          "correct": false
-        },
-        {
-          "en": "Cheese",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "type": "fill_gap",
+      "instruction": "Say what else Leonor sells.",
+      "instructionEs": "¿Qué más tiene Leonor? Escribe la palabra que falta.",
+      "text": "También tengo azúcar y ___.",
+      "en": "I also have sugar and rice.",
+      "answer": ["arroz"],
       "words": ["z3.el-arroz"]
     },
     {
@@ -222,29 +188,12 @@
     {
       "kind": "task",
       "id": "z3.q2.s6.1",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "leonor",
-        "es": "La almohada es barata.",
-        "en": "The pillow is cheap.",
-        "audioOnly": true
-      },
-      "options": [
-        {
-          "en": "It is cheap",
-          "correct": true
-        },
-        {
-          "en": "It is expensive",
-          "correct": false
-        },
-        {
-          "en": "It is big",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "type": "fill_gap",
+      "instruction": "The pillow costs little. Tell Leonor.",
+      "instructionEs": "La almohada cuesta poco. Díselo a Leonor.",
+      "text": "La almohada es ___.",
+      "en": "The pillow is cheap.",
+      "answer": ["barata"],
       "words": ["z3.barato"]
     },
     {
@@ -354,29 +303,12 @@
     {
       "kind": "task",
       "id": "z3.q2.s10.1",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "leonor",
-        "es": "La mejor almohada.",
-        "en": "The best pillow.",
-        "audioOnly": true
-      },
-      "options": [
-        {
-          "en": "The best pillow",
-          "correct": true
-        },
-        {
-          "en": "The cheapest pillow",
-          "correct": false
-        },
-        {
-          "en": "A new pillow",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "type": "build_sentence",
+      "instruction": "Tell Raquel about your new pillow.",
+      "instructionEs": "Habla de la almohada. Toca las palabras en orden.",
+      "tiles": ["Es", "la", "mejor", "almohada", "de", "Toledo.", "más"],
+      "answer": ["Es la mejor almohada de Toledo."],
+      "en": "It is the best pillow in Toledo.",
       "words": ["z3.mejor"]
     },
     {
@@ -504,59 +436,25 @@
     {
       "kind": "task",
       "id": "z3.q2.s12.5",
-      "type": "listen_choose",
+      "type": "fill_gap",
       "check": true,
-      "prompt": {
-        "speaker": "raquel",
-        "es": "Leonor es la vendedora.",
-        "en": "Leonor is the seller.",
-        "audioOnly": true
-      },
-      "options": [
-        {
-          "en": "She sells at the market",
-          "correct": true
-        },
-        {
-          "en": "She translates books",
-          "correct": false
-        },
-        {
-          "en": "She is a doctor",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "instruction": "Tell Raquel who Leonor is.",
+      "instructionEs": "¿Quién es Leonor? Díselo a Raquel.",
+      "text": "Leonor es la ___.",
+      "en": "Leonor is the seller.",
+      "answer": ["vendedora"],
       "words": ["z3.la-vendedora"]
     },
     {
       "kind": "task",
       "id": "z3.q2.s12.6",
-      "type": "listen_choose",
+      "type": "build_sentence",
       "check": true,
-      "prompt": {
-        "speaker": "leonor",
-        "es": "Compro aceitunas y una alfombra.",
-        "en": "I buy olives and a carpet.",
-        "audioOnly": true
-      },
-      "options": [
-        {
-          "en": "Olives and a carpet",
-          "correct": true
-        },
-        {
-          "en": "Oil and a pillow",
-          "correct": false
-        },
-        {
-          "en": "Rice and sugar",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "instruction": "Tell Leonor what you buy.",
+      "instructionEs": "Dile a Leonor qué compras. Toca las palabras en orden.",
+      "tiles": ["Compro", "aceitunas", "y", "una", "alfombra.", "un"],
+      "answer": ["Compro aceitunas y una alfombra.", "Compro una alfombra y aceitunas."],
+      "en": "I buy olives and a carpet.",
       "words": ["z3.compro", "z3.la-aceituna", "z3.la-alfombra"]
     },
     {
