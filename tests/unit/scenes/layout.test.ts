@@ -3,6 +3,7 @@ import {
   DEFAULT_SUBJECT,
   FRAME,
   MIN_HOTSPOT,
+  OVERSCAN,
   computeSceneTransform,
   hotspotRect,
   lerpTransform,
@@ -60,23 +61,33 @@ describe('computeSceneTransform', () => {
     expect(inside(subjectOnCanvas(canvas, null), { x: 0, y: 0, ...canvas })).toBe(true);
   });
 
-  it('keeps the whole subject in view on a portrait phone', () => {
-    const t = computeSceneTransform(PHONE, null);
+  it('keeps the whole subject in view on a portrait phone when the dock is open', () => {
+    const safe: Rect = { x: 0, y: 0, width: 390, height: 500 };
+    const t = computeSceneTransform(PHONE, safe);
     // Cover would cut the subject, so the scene is smaller: the subject fills the width.
     expect(t.scale).toBeCloseTo(390 / DEFAULT_SUBJECT.width);
-    expect(t.scale).toBeLessThan(844 / 1080);
-    const subject = subjectOnCanvas(PHONE, null);
+    const subject = subjectOnCanvas(PHONE, safe);
     expect(subject.x).toBeCloseTo(0);
     expect(subject.width).toBeCloseTo(390);
-    expect(inside(subject, { x: 0, y: 0, ...PHONE })).toBe(true);
+    expect(inside(subject, safe)).toBe(true);
+  });
+
+  it('shows the middle of the scene larger on a portrait phone with no dock', () => {
+    const t = computeSceneTransform(PHONE, null);
+    expect(t.scale).toBeGreaterThan(390 / DEFAULT_SUBJECT.width);
+    const subject = subjectOnCanvas(PHONE, null);
+    // The same amount is cut on the left and on the right.
+    expect(subject.x + subject.width / 2).toBeCloseTo(195);
   });
 
   it('keeps the subject above the dock on a phone', () => {
     const safe: Rect = { x: 0, y: 0, width: 390, height: 420 };
     const subject = subjectOnCanvas(PHONE, safe);
     expect(inside(subject, safe)).toBe(true);
-    // The subject is centred in the free part of the screen.
-    expect(subject.y + subject.height / 2).toBeCloseTo(210);
+    // It is as low as the centre of the free part, but the painting always reaches the top edge.
+    const t = computeSceneTransform(PHONE, safe);
+    expect(subject.y + subject.height / 2).toBeLessThanOrEqual(210);
+    expect(t.offsetY - OVERSCAN.y * t.scale).toBeCloseTo(0);
   });
 
   it('moves the scene up when a dock covers the lower part of a laptop screen', () => {
@@ -86,6 +97,15 @@ describe('computeSceneTransform', () => {
     expect(withDock.scale).toBeLessThanOrEqual(noDock.scale);
     expect(withDock.offsetY).toBeLessThan(noDock.offsetY);
     expect(inside(subjectOnCanvas(DESKTOP, safe), safe)).toBe(true);
+  });
+
+  it('paints to both sides of a laptop screen when a tall dock is open', () => {
+    const safe: Rect = { x: 0, y: 0, width: 1280, height: 280 };
+    const t = computeSceneTransform({ width: 1280, height: 720 }, safe);
+    expect(t.offsetX - OVERSCAN.x * t.scale).toBeLessThanOrEqual(0.01);
+    expect(t.offsetX + (FRAME.width + OVERSCAN.x) * t.scale).toBeGreaterThanOrEqual(1279.99);
+    // The top of the subject (the faces) is in view.
+    expect(DEFAULT_SUBJECT.y * t.scale + t.offsetY).toBeGreaterThanOrEqual(-0.01);
   });
 
   it('keeps the subject inside the safe rect for many screen shapes', () => {
@@ -111,16 +131,23 @@ describe('computeSceneTransform', () => {
         expect(t.scale).toBeGreaterThan(0);
         const cover = Math.max(canvas.width / FRAME.width, canvas.height / FRAME.height);
         expect(t.scale).toBeLessThanOrEqual(cover + 1e-9);
-        expect(inside(subjectOnCanvas(canvas, safe), safe)).toBe(true);
+        const subject = subjectOnCanvas(canvas, safe);
+        if (subject.height <= safe.height + 0.01) expect(inside(subject, safe)).toBe(true);
+        else {
+          // Only the lower edge can go behind a tall dock, and only a small part of it.
+          expect(subject.y).toBeCloseTo(0);
+          expect(safe.height / subject.height).toBeGreaterThan(0.75);
+        }
       }
     }
   });
 
   it('uses the subject rect of the scene', () => {
     const narrow: Rect = { x: 660, y: 200, width: 600, height: 500 };
-    const t = computeSceneTransform(PHONE, null, narrow);
+    const safe: Rect = { x: 0, y: 0, ...PHONE };
+    const t = computeSceneTransform(PHONE, safe, narrow);
     expect(t.scale).toBeCloseTo(390 / 600);
-    expect(inside(subjectOnCanvas(PHONE, null, narrow), { x: 0, y: 0, ...PHONE })).toBe(true);
+    expect(inside(subjectOnCanvas(PHONE, safe, narrow), safe)).toBe(true);
   });
 
   it('does not fail on an empty canvas', () => {

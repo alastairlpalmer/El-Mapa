@@ -6,6 +6,7 @@ import { getSceneDef, sceneTextures, textureKey } from '@/scenes/defs';
 import {
   DEFAULT_SUBJECT,
   FRAME,
+  OVERSCAN,
   computeSceneTransform,
   hotspotRect,
   lerpTransform,
@@ -194,6 +195,7 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
   private ambient: AmbientItem[] = [];
   private bleedTop: Phaser.GameObjects.Rectangle | null = null;
   private bleedBottom: Phaser.GameObjects.Rectangle | null = null;
+  private floorShade: Phaser.GameObjects.Image | null = null;
   private scrim!: Phaser.GameObjects.Rectangle;
   private scrimHole: Phaser.GameObjects.Image | null = null;
   private scrimMask: Phaser.Filters.Mask | null = null;
@@ -482,8 +484,10 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
     this.ambient = [];
     this.bleedTop?.destroy();
     this.bleedBottom?.destroy();
+    this.floorShade?.destroy();
     this.bleedTop = null;
     this.bleedBottom = null;
+    this.floorShade = null;
     for (const group of this.groups) group.layer.destroy();
     this.groups = [];
     this.groupByLayer.clear();
@@ -500,7 +504,8 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
     const sky = this.groupOf('sky').layer;
     this.bleedTop = this.add.rectangle(0, 0, 8, 8, def.bleed.top).setOrigin(0, 0);
     this.bleedBottom = this.add.rectangle(0, 0, 8, 8, def.bleed.bottom).setOrigin(0, 0);
-    sky.add([this.bleedTop, this.bleedBottom]);
+    this.floorShade = this.add.image(0, 0, FX_TEXTURE.shade).setOrigin(0, 0);
+    sky.add([this.bleedTop, this.bleedBottom, this.floorShade]);
 
     for (const sprite of def.scenery) {
       const image = this.add
@@ -728,6 +733,11 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
       const middle = Phaser.Math.Clamp(centre * ratio, 0, height);
       this.bleedTop.setSize(width, middle);
       this.bleedBottom.setPosition(0, middle).setSize(width, height - middle);
+      // Below the painting, the floor goes into shadow.
+      const edge = this.transform.offsetY + (FRAME.height + OVERSCAN.y) * this.transform.scale;
+      const rest = height - edge * ratio;
+      this.floorShade?.setVisible(rest > 1);
+      if (rest > 1) this.floorShade?.setPosition(0, edge * ratio).setDisplaySize(width, rest);
     }
     for (const sprite of this.scenery) this.placeImage(sprite);
     for (const item of this.ambient) this.placeImage(item);

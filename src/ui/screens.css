@@ -70,6 +70,11 @@
   transition: transform var(--motion-base) var(--ease-out);
 }
 
+/* A book or a dialog has its own close button in this corner. */
+.app:has(.modal-backdrop) .gear {
+  visibility: hidden;
+}
+
 html:not([data-motion='reduced']) .gear:hover {
   transform: rotate(30deg);
 }
@@ -174,6 +179,14 @@ html:not([data-motion='reduced']) .gear:hover {
   animation: rise-in var(--motion-slow) var(--ease-out) both;
 }
 
+@media (max-width: 30rem) {
+  .door__title {
+    margin-top: var(--space-4);
+    padding: var(--space-2) var(--space-5) var(--space-3);
+    font-size: var(--text-2xl);
+  }
+}
+
 .door-note {
   display: grid;
   gap: var(--space-2);
@@ -214,13 +227,13 @@ html:not([data-motion='reduced']) .gear:hover {
   /* Two round bites in the sides, like a train ticket. */
   -webkit-mask:
     radial-gradient(
-        circle at 0 5.4rem,
+        circle at 0 3.65rem,
         transparent var(--space-3),
         var(--color-night) calc(var(--space-3) + 1px)
       )
       left / 51% 100% no-repeat,
     radial-gradient(
-        circle at 100% 5.4rem,
+        circle at 100% 3.65rem,
         transparent var(--space-3),
         var(--color-night) calc(var(--space-3) + 1px)
       )
@@ -310,7 +323,7 @@ html:not([data-motion='reduced']) .gear:hover {
 .dock {
   position: relative;
   width: min(100%, var(--panel-max-width));
-  max-height: 62dvh;
+  max-height: 66dvh;
   margin: 0 auto;
   overflow-y: auto;
   background: var(--color-surface);
@@ -496,6 +509,10 @@ html:not([data-motion='reduced']) .gear:hover {
 .prompt__es {
   font-size: var(--text-xl);
   line-height: var(--leading-snug);
+}
+
+.prompt__listen .icon {
+  margin-right: var(--space-2);
 }
 
 .prompt__listen {
@@ -712,9 +729,27 @@ html:not([data-motion='reduced']) .gear:hover {
 
 .option__mark {
   position: absolute;
-  top: var(--space-1);
-  right: var(--space-2);
-  font-weight: var(--weight-bold);
+  top: calc(var(--space-2) * -1);
+  right: calc(var(--space-2) * -1);
+  display: grid;
+  place-items: center;
+  width: var(--space-5);
+  height: var(--space-5);
+  color: var(--color-text-muted);
+  background: var(--color-surface);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-pill);
+}
+
+.option[data-state='correct'] .option__mark {
+  color: var(--color-on-accent);
+  background: var(--color-correct);
+  border-color: var(--color-surface);
+}
+
+.option__mark .icon {
+  width: var(--space-4);
+  height: var(--space-4);
 }
 
 /* Text answer */
@@ -1038,16 +1073,13 @@ html:not([data-motion='reduced']) .gear:hover {
   font-size: var(--text-hand);
   line-height: var(--leading-loose);
   color: var(--color-ink);
-  /* Two soft folds, where the letter was in its envelope. */
+  /* The middle third is a little darker: the paper was folded in its envelope. */
   background:
     linear-gradient(
         to bottom,
-        transparent 32.8%,
-        var(--color-sepia-200) 33.3%,
-        transparent 34.4%,
-        transparent 66.1%,
-        var(--color-sepia-200) 66.6%,
-        transparent 67.7%
+        transparent 33%,
+        color-mix(in srgb, var(--color-sepia-200) 45%, transparent) 33.2%,
+        transparent 62%
       )
       no-repeat,
     var(--color-letter);
@@ -1074,7 +1106,7 @@ html:not([data-motion='reduced']) .gear:hover {
 .letter__seal {
   position: absolute;
   top: calc(var(--size-seal) / -2);
-  right: var(--space-5);
+  left: calc(50% - var(--size-seal) * 0.8);
   width: calc(var(--size-seal) * 1.6);
   height: calc(var(--size-seal) * 1.6);
   background:
@@ -1512,7 +1544,9 @@ button.chip {
   font-size: var(--text-sm);
   font-weight: var(--weight-bold);
   background: var(--color-surface-raised);
-  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border-soft);
+  border-radius: var(--radius-pill);
+  z-index: 1;
 }
 
 .coin img {
@@ -1570,8 +1604,9 @@ button.chip {
 }
 
 .pair img {
-  width: var(--size-card-picture-small);
-  height: var(--size-card-picture-small);
+  width: var(--size-key-large);
+  height: var(--size-key-large);
+  margin: calc(var(--space-2) * -1) 0;
   object-fit: contain;
 }
 

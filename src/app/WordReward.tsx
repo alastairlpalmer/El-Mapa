@@ -1,6 +1,7 @@
 import { useEffect, useRef, type CSSProperties } from 'react';
 import { useRewardStore, type Reward } from '@/app/rewardStore';
 import { useSceneStore } from '@/scenes/sceneStore';
+import { useGameStore } from '@/store/gameStore';
 import { wordText } from '@/ui/contentLookup';
 import { playSound } from '@/ui/sfx';
 
@@ -12,7 +13,8 @@ import { playSound } from '@/ui/sfx';
 export function WordReward() {
   const reward = useRewardStore((s) => s.reward);
   const rects = useSceneStore((s) => s.rects);
-  if (!reward) return null;
+  const inTask = useGameStore((s) => s.phase === 'quest' && s.view?.kind === 'task');
+  if (!reward || !inTask) return null;
   const rect = rects[reward.objectId];
   const word = wordText(reward.wordId);
   if (!rect || !word) return null;

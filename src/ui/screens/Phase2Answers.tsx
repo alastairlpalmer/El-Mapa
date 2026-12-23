@@ -39,7 +39,7 @@ export function TilesAnswer({ view, dispatch }: AnswerProps) {
     if (!done && !typing) firstTileRef.current?.focus({ preventScroll: true });
   }, [resetKey, done, typing]);
   useEffect(() => {
-    if (typing) inputRef.current?.focus();
+    if (typing) inputRef.current?.focus({ preventScroll: true });
   }, [typing]);
 
   if (!response) return null;

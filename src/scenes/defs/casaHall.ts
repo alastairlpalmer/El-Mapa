@@ -103,7 +103,7 @@ export const casaHall: SceneDef = {
       velocity: { x: 7, y: 5 },
       alpha: 0.6,
     },
-    glow(1450, 340, 520, 0.32),
+    glow(1450, 340, 480, 0.16),
     glow(865, 420, 120, 0.2),
   ],
 };

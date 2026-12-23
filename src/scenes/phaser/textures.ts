@@ -8,6 +8,8 @@ export const FX_TEXTURE = {
   blob: 'fx-blob',
   /** A smooth round glow: the gold glow and the focus spotlight. */
   glow: 'fx-glow',
+  /** From clear to dark blue, from top to bottom: the floor below the painting. */
+  shade: 'fx-shade',
   /** One falling petal or leaf. */
   petal: 'fx-petal',
   /** One small star with four soft points. */
@@ -76,6 +78,19 @@ export function ensureFxTextures(scene: Phaser.Scene): void {
   paint(scene, FX_TEXTURE.glow, 128, (distance) => 1 - smoothstep(0.15, 1, distance));
   paint(scene, FX_TEXTURE.dust, 16, (distance) => 1 - smoothstep(0.3, 1, distance));
 
+  if (!scene.textures.exists(FX_TEXTURE.shade)) {
+    const height = 128;
+    const texture = scene.textures.createCanvas(FX_TEXTURE.shade, 4, height);
+    const gradient = texture?.context.createLinearGradient(0, 0, 0, height);
+    if (texture && gradient) {
+      const [r, g, b] = [16, 8, 0].map((shift) => (PALETTE.night >> shift) & 0xff);
+      gradient.addColorStop(0, `rgba(${r}, ${g}, ${b}, 0)`);
+      gradient.addColorStop(1, `rgba(${r}, ${g}, ${b}, 0.55)`);
+      texture.context.fillStyle = gradient;
+      texture.context.fillRect(0, 0, 4, height);
+      texture.refresh();
+    }
+  }
   paint(scene, FX_TEXTURE.petal, 32, (distance, angle) => {
     const width = 0.35 + 0.6 * Math.abs(Math.cos(angle));
     return 1 - smoothstep(0.8, 1, distance / width);

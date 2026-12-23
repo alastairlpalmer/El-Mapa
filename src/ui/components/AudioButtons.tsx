@@ -45,7 +45,7 @@ export function AudioButtons({ sound, size = 'normal', labelSuffix }: AudioButto
           data-audio="slow"
           onClick={() => play('slow')}
         >
-          <Icon name={playing === 'slow' ? 'stop' : 'snail'} />
+          <Icon name={playing === 'slow' ? 'stop' : 'turtle'} />
           <span className="icon-button__text" aria-hidden="true">
             {COPY.dock.slow}
           </span>
