@@ -217,6 +217,56 @@
           "en": "It was a beautiful journey."
         }
       ]
+    },
+    {
+      "id": "imperfecto",
+      "title": {
+        "en": "The past: how things used to be",
+        "es": "El imperfecto"
+      },
+      "power": "el-recuerdo",
+      "zone": 3,
+      "status": "ready",
+      "summary": "For habits and descriptions in the past. -ar verbs: -aba (trabajaba, jugaba). -er and -ir verbs: -ía (tenía, vivía). Irregular: ser → era, ir → iba, ver → veía. Use the preterite for one finished event: copiaba cuando Yusuf entró.",
+      "examples": [
+        {
+          "es": "Antes, Toledo era pequeña.",
+          "en": "In the past, Toledo was small."
+        },
+        {
+          "es": "De niño, jugaba en el río.",
+          "en": "As a child, I used to play in the river."
+        },
+        {
+          "es": "Copiaba cuando Yusuf entró.",
+          "en": "I was copying when Yusuf came in."
+        }
+      ]
+    },
+    {
+      "id": "futuro",
+      "title": {
+        "en": "The future: what will happen",
+        "es": "El futuro"
+      },
+      "power": "el-futuro",
+      "zone": 3,
+      "status": "ready",
+      "summary": "Add the ending to the whole verb: -é, -ás, -á, -emos, -éis, -án (volveré, volverá, encontraremos). Irregular stems: hacer → haré, tener → tendré, salir → saldré. ir a + verb is also correct for plans.",
+      "examples": [
+        {
+          "es": "Mañana lloverá.",
+          "en": "Tomorrow it will rain."
+        },
+        {
+          "es": "Volveré pronto.",
+          "en": "I will come back soon."
+        },
+        {
+          "es": "El año que viene será diferente.",
+          "en": "Next year will be different."
+        }
+      ]
     }
   ]
 }

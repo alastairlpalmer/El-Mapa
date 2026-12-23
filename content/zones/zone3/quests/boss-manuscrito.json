@@ -1,0 +1,450 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.boss-manuscrito",
+  "zone": 3,
+  "title": {
+    "es": "El manuscrito perdido",
+    "en": "The lost manuscript"
+  },
+  "place": "escuela",
+  "minutes": 15,
+  "requires": [
+    "z3.q1-ciudad",
+    "z3.q2-zocodover",
+    "z3.q3-gente",
+    "z3.q4-recuerdo",
+    "z3.q5-futuro",
+    "z3.q6-noche"
+  ],
+  "newWords": [
+    "z3.el-misterio",
+    "z3.resuelto",
+    "z3.la-biblioteca",
+    "z3.guardaremos",
+    "z3.para-siempre"
+  ],
+  "passAccuracy": 0.7,
+  "rewards": [
+    {
+      "kind": "postcard",
+      "postcardId": "z3.postcard-toledo"
+    }
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z3.boss.s1",
+      "scene": "toledo.escuela",
+      "en": "Morning at the school of translators. Yusuf, Pedro, Leonor and Sara are here. Gonzalo holds the box. Everyone looks at you."
+    },
+    {
+      "kind": "line",
+      "id": "z3.boss.s2",
+      "speaker": "yusuf",
+      "es": "¡El manuscrito! El misterio está resuelto.",
+      "en": "The manuscript! The mystery is solved.",
+      "introduces": ["z3.el-misterio", "z3.resuelto"],
+      "words": ["z3.el-manuscrito"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.boss.s2.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "yusuf",
+        "es": "El misterio está resuelto.",
+        "en": "The mystery is solved.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "The mystery is solved",
+          "correct": true
+        },
+        {
+          "en": "The mystery is new",
+          "correct": false
+        },
+        {
+          "en": "The mystery is lost",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.el-misterio", "z3.resuelto"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.boss.s3",
+      "speaker": "yusuf",
+      "es": "Contadme la historia, desde el principio.",
+      "en": "Tell me the story, from the start.",
+      "words": ["z2.la-historia"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.boss.s3.1",
+      "type": "dialogue_choice",
+      "check": true,
+      "prompt": {
+        "speaker": "yusuf",
+        "es": "¿Qué pasó primero?",
+        "en": "What happened first?"
+      },
+      "options": [
+        {
+          "es": "El manuscrito no estaba en la caja.",
+          "en": "The manuscript was not in the box.",
+          "correct": true
+        },
+        {
+          "es": "Gonzalo volverá pronto.",
+          "en": "Gonzalo will come back soon.",
+          "correct": false
+        },
+        {
+          "es": "El manuscrito estará en la caja.",
+          "en": "The manuscript will be in the box.",
+          "correct": false
+        }
+      ],
+      "instruction": "Tell the story from the start.",
+      "instructionEs": "Cuenta la historia desde el principio.",
+      "words": ["z3.estaba", "z3.el-manuscrito", "z1.la-caja"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.boss.s3.2",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "leonor",
+        "es": "¿Y en el mercado?",
+        "en": "And at the market?"
+      },
+      "text": "El hombre compró una ___.",
+      "en": "The man bought a pillow.",
+      "answer": ["almohada"],
+      "instruction": "Say what the young man bought.",
+      "instructionEs": "Di qué compró el hombre joven.",
+      "words": ["z3.la-almohada"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.boss.s3.3",
+      "type": "dialogue_choice",
+      "check": true,
+      "prompt": {
+        "speaker": "pedro",
+        "es": "¿Cómo era el hombre?",
+        "en": "What was the man like?"
+      },
+      "options": [
+        {
+          "es": "Era joven y delgado. Llevaba una capa azul.",
+          "en": "He was young and thin. He wore a blue cape.",
+          "correct": true
+        },
+        {
+          "es": "Era mayor y rubio.",
+          "en": "He was older and blond.",
+          "correct": false
+        },
+        {
+          "es": "Será alto y serio.",
+          "en": "He will be tall and serious.",
+          "correct": false
+        }
+      ],
+      "instruction": "Describe the man.",
+      "instructionEs": "Describe al hombre.",
+      "words": ["z3.joven", "z3.delgado", "z3.la-capa"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.boss.s3.4",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "sara",
+        "es": "¿Dónde jugaba Gonzalo de niño?",
+        "en": "Where did Gonzalo play as a child?"
+      },
+      "tiles": ["De", "niño,", "jugaba", "en", "el", "río.", "juega", "mercado."],
+      "answer": ["De niño, jugaba en el río."],
+      "en": "As a child, he used to play in the river.",
+      "instruction": "Tell her. Tap the words in order.",
+      "instructionEs": "Díselo. Toca las palabras en orden.",
+      "words": ["z3.de-nino", "z3.jugaba"]
+    },
+    {
+      "kind": "narration",
+      "id": "z3.boss.s4",
+      "en": "Yusuf puts the old manuscript and the new copy side by side. Gonzalo’s copy is very good."
+    },
+    {
+      "kind": "line",
+      "id": "z3.boss.s5",
+      "speaker": "yusuf",
+      "es": "El manuscrito irá a la biblioteca. Lo guardaremos para siempre.",
+      "en": "The manuscript will go to the library. We will keep it forever.",
+      "introduces": ["z3.la-biblioteca", "z3.guardaremos", "z3.para-siempre"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z3.boss.s5.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "yusuf",
+        "es": "La biblioteca.",
+        "en": "The library.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "The library",
+          "correct": true
+        },
+        {
+          "en": "The market",
+          "correct": false
+        },
+        {
+          "en": "The mill",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.la-biblioteca"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.boss.s5.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "yusuf",
+        "es": "Para siempre.",
+        "en": "Forever.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Forever",
+          "correct": true
+        },
+        {
+          "en": "Never",
+          "correct": false
+        },
+        {
+          "en": "Tomorrow",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.para-siempre"]
+    },
+    {
+      "kind": "narration",
+      "id": "z3.boss.s6",
+      "en": "Listen carefully: no text this time."
+    },
+    {
+      "kind": "task",
+      "id": "z3.boss.s6.1",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "sara",
+        "es": "Antes, Toledo era pequeña.",
+        "en": "In the past, Toledo was small.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "How Toledo used to be",
+          "correct": true
+        },
+        {
+          "en": "What will happen",
+          "correct": false
+        },
+        {
+          "en": "What happened yesterday",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. No text. What is it about?",
+      "instructionEs": "Escucha. Sin texto. ¿De qué habla?",
+      "words": ["z3.antes", "z3.era"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.boss.s6.2",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "yusuf",
+        "es": "Mañana lloverá en la ciudad.",
+        "en": "Tomorrow it will rain in the city.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Rain tomorrow",
+          "correct": true
+        },
+        {
+          "en": "Sun today",
+          "correct": false
+        },
+        {
+          "en": "Rain yesterday",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. No text. What will the weather be?",
+      "instructionEs": "Escucha. Sin texto. ¿Qué tiempo hará?",
+      "words": ["z3.llovera", "z3.la-ciudad"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.boss.s6.3",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "leonor",
+        "es": "La alfombra es más cara que la almohada.",
+        "en": "The carpet is more expensive than the pillow.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "The carpet costs more",
+          "correct": true
+        },
+        {
+          "en": "The pillow costs more",
+          "correct": false
+        },
+        {
+          "en": "They cost the same",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. No text. Which costs more?",
+      "instructionEs": "Escucha. Sin texto. ¿Qué es más caro?",
+      "words": ["z3.mas-que", "z3.la-alfombra"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.boss.s6.4",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "gonzalo",
+        "es": "Copiaba cuando Yusuf entró.",
+        "en": "I was copying when Yusuf came in.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "He was copying when Yusuf came in",
+          "correct": true
+        },
+        {
+          "en": "He copied it after Yusuf left",
+          "correct": false
+        },
+        {
+          "en": "He will copy it tomorrow",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. No text. What happened?",
+      "instructionEs": "Escucha. Sin texto. ¿Qué pasó?",
+      "words": ["z3.copiaba", "z3.cuando"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.boss.s6.5",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "raquel",
+        "es": "Pedro es herrero y trabaja cada día.",
+        "en": "Pedro is a blacksmith and works every day.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "A blacksmith who works every day",
+          "correct": true
+        },
+        {
+          "en": "A translator who used to work here",
+          "correct": false
+        },
+        {
+          "en": "A doctor who will work tomorrow",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. No text. Who is Pedro?",
+      "instructionEs": "Escucha. Sin texto. ¿Quién es Pedro?",
+      "words": ["z3.el-herrero", "z3.trabaja", "z3.cada-dia"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.boss.s6.6",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "yusuf",
+        "es": "El misterio está resuelto.",
+        "en": "The mystery is solved.",
+        "audioOnly": true
+      },
+      "answer": ["El misterio está resuelto."],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z3.el-misterio", "z3.resuelto"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.boss.s6.7",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "yusuf",
+        "es": "¿Qué haremos con el manuscrito?",
+        "en": "What will we do with the manuscript?"
+      },
+      "say": {
+        "es": "Lo guardaremos para siempre.",
+        "en": "We will keep it forever."
+      },
+      "answer": ["Lo guardaremos para siempre."],
+      "instruction": "Say it: we will keep it forever.",
+      "instructionEs": "Dilo: lo guardaremos para siempre.",
+      "words": ["z3.guardaremos", "z3.para-siempre"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.boss.s7",
+      "speaker": "yusuf",
+      "es": "¡Gracias, amigos! Toledo no os olvidará.",
+      "en": "Thank you, friends! Toledo will not forget you.",
+      "words": ["z1.gracias"]
+    },
+    {
+      "kind": "summary",
+      "id": "z3.boss.s8",
+      "en": "{newWordCount} new words. You solved the mystery of the lost manuscript. On Rosa’s map, a new road appears across the sea."
+    }
+  ]
+}

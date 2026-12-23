@@ -1,0 +1,917 @@
+{
+  "review": "not_reviewed",
+  "zone": 3,
+  "words": [
+    {
+      "id": "z3.la-ciudad",
+      "es": "la ciudad",
+      "en": "the city",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["places"]
+    },
+    {
+      "id": "z3.la-muralla",
+      "es": "la muralla",
+      "en": "the city wall",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["places"]
+    },
+    {
+      "id": "z3.el-oficio",
+      "es": "el oficio",
+      "en": "the trade, the job",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["work"]
+    },
+    {
+      "id": "z3.trabajo",
+      "es": "trabajo",
+      "en": "I work",
+      "partOfSpeech": "verb",
+      "zone": 3,
+      "tags": ["work"]
+    },
+    {
+      "id": "z3.el-herrero",
+      "es": "el herrero",
+      "en": "the blacksmith",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["work", "people"]
+    },
+    {
+      "id": "z3.la-medica",
+      "es": "la médica",
+      "en": "the doctor (woman)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "alternatives": ["el médico"],
+      "zone": 3,
+      "tags": ["work", "people"]
+    },
+    {
+      "id": "z3.trabaja",
+      "es": "trabaja",
+      "en": "he works, she works",
+      "partOfSpeech": "verb",
+      "zone": 3,
+      "tags": ["work"]
+    },
+    {
+      "id": "z3.la-escuela",
+      "es": "la escuela",
+      "en": "the school",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["places"]
+    },
+    {
+      "id": "z3.el-traductor",
+      "es": "el traductor",
+      "en": "the translator",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la traductora"],
+      "zone": 3,
+      "tags": ["work", "people"]
+    },
+    {
+      "id": "z3.traduce",
+      "es": "traduce",
+      "en": "he translates, she translates",
+      "partOfSpeech": "verb",
+      "zone": 3,
+      "tags": ["work"]
+    },
+    {
+      "id": "z3.el-arabe",
+      "es": "el árabe",
+      "en": "Arabic (the language)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["languages"]
+    },
+    {
+      "id": "z3.el-latin",
+      "es": "el latín",
+      "en": "Latin",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["languages"]
+    },
+    {
+      "id": "z3.el-hebreo",
+      "es": "el hebreo",
+      "en": "Hebrew",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["languages"]
+    },
+    {
+      "id": "z3.la-lengua",
+      "es": "la lengua",
+      "en": "the language",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["languages"]
+    },
+    {
+      "id": "z3.juntos",
+      "es": "juntos",
+      "en": "together",
+      "partOfSpeech": "adj",
+      "alternatives": ["juntas"],
+      "zone": 3,
+      "tags": ["people"]
+    },
+    {
+      "id": "z3.el-manuscrito",
+      "es": "el manuscrito",
+      "en": "the manuscript",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["story"]
+    },
+    {
+      "id": "z3.la-vendedora",
+      "es": "la vendedora",
+      "en": "the seller (woman)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "alternatives": ["el vendedor"],
+      "zone": 3,
+      "tags": ["work", "people"]
+    },
+    {
+      "id": "z3.el-aceite",
+      "es": "el aceite",
+      "en": "the olive oil",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["food", "arabic"]
+    },
+    {
+      "id": "z3.la-aceituna",
+      "es": "la aceituna",
+      "en": "the olive",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["food", "arabic"]
+    },
+    {
+      "id": "z3.el-azucar",
+      "es": "el azúcar",
+      "en": "the sugar",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["food", "arabic"]
+    },
+    {
+      "id": "z3.el-arroz",
+      "es": "el arroz",
+      "en": "the rice",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["food", "arabic"]
+    },
+    {
+      "id": "z3.la-alfombra",
+      "es": "la alfombra",
+      "en": "the carpet",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["home", "arabic"]
+    },
+    {
+      "id": "z3.la-almohada",
+      "es": "la almohada",
+      "en": "the pillow",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["home", "arabic"]
+    },
+    {
+      "id": "z3.el-algodon",
+      "es": "el algodón",
+      "en": "the cotton",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["home", "arabic"]
+    },
+    {
+      "id": "z3.caro",
+      "es": "caro",
+      "en": "expensive",
+      "partOfSpeech": "adj",
+      "alternatives": ["cara", "caros", "caras"],
+      "zone": 3,
+      "tags": ["shopping"]
+    },
+    {
+      "id": "z3.barato",
+      "es": "barato",
+      "en": "cheap",
+      "partOfSpeech": "adj",
+      "alternatives": ["barata", "baratos", "baratas"],
+      "zone": 3,
+      "tags": ["shopping"]
+    },
+    {
+      "id": "z3.mas-que",
+      "es": "más... que",
+      "en": "more... than",
+      "partOfSpeech": "chunk",
+      "zone": 3,
+      "tags": ["compare"]
+    },
+    {
+      "id": "z3.menos-que",
+      "es": "menos... que",
+      "en": "less... than",
+      "partOfSpeech": "chunk",
+      "zone": 3,
+      "tags": ["compare"]
+    },
+    {
+      "id": "z3.mejor",
+      "es": "mejor",
+      "en": "better, the best",
+      "partOfSpeech": "adj",
+      "zone": 3,
+      "tags": ["compare"]
+    },
+    {
+      "id": "z3.compro",
+      "es": "compro",
+      "en": "I buy",
+      "partOfSpeech": "verb",
+      "zone": 3,
+      "tags": ["shopping"]
+    },
+    {
+      "id": "z3.ojala",
+      "es": "ojalá",
+      "en": "I hope (so)",
+      "partOfSpeech": "other",
+      "zone": 3,
+      "tags": ["arabic"]
+    },
+    {
+      "id": "z3.el-hombre",
+      "es": "el hombre",
+      "en": "the man",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["people"]
+    },
+    {
+      "id": "z3.la-mujer",
+      "es": "la mujer",
+      "en": "the woman",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["people"]
+    },
+    {
+      "id": "z3.joven",
+      "es": "joven",
+      "en": "young",
+      "partOfSpeech": "adj",
+      "zone": 3,
+      "tags": ["people", "describe"]
+    },
+    {
+      "id": "z3.mayor",
+      "es": "mayor",
+      "en": "older, old (polite)",
+      "partOfSpeech": "adj",
+      "zone": 3,
+      "tags": ["people", "describe"]
+    },
+    {
+      "id": "z3.delgado",
+      "es": "delgado",
+      "en": "thin",
+      "partOfSpeech": "adj",
+      "alternatives": ["delgada"],
+      "zone": 3,
+      "tags": ["people", "describe"]
+    },
+    {
+      "id": "z3.el-pelo",
+      "es": "el pelo",
+      "en": "the hair",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["body", "describe"]
+    },
+    {
+      "id": "z3.moreno",
+      "es": "moreno",
+      "en": "dark-haired",
+      "partOfSpeech": "adj",
+      "alternatives": ["morena"],
+      "zone": 3,
+      "tags": ["describe"]
+    },
+    {
+      "id": "z3.rubio",
+      "es": "rubio",
+      "en": "blond",
+      "partOfSpeech": "adj",
+      "alternatives": ["rubia"],
+      "zone": 3,
+      "tags": ["describe"]
+    },
+    {
+      "id": "z3.la-barba",
+      "es": "la barba",
+      "en": "the beard",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["body", "describe"]
+    },
+    {
+      "id": "z3.lleva",
+      "es": "lleva",
+      "en": "he wears, she wears",
+      "partOfSpeech": "verb",
+      "zone": 3,
+      "tags": ["clothes", "describe"]
+    },
+    {
+      "id": "z3.la-capa",
+      "es": "la capa",
+      "en": "the cape, the cloak",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["clothes"]
+    },
+    {
+      "id": "z3.simpatico",
+      "es": "simpático",
+      "en": "friendly, nice",
+      "partOfSpeech": "adj",
+      "alternatives": ["simpática"],
+      "zone": 3,
+      "tags": ["describe"]
+    },
+    {
+      "id": "z3.serio",
+      "es": "serio",
+      "en": "serious",
+      "partOfSpeech": "adj",
+      "alternatives": ["seria"],
+      "zone": 3,
+      "tags": ["describe"]
+    },
+    {
+      "id": "z3.parece",
+      "es": "parece",
+      "en": "he seems, she seems",
+      "partOfSpeech": "verb",
+      "zone": 3,
+      "tags": ["describe"]
+    },
+    {
+      "id": "z3.el-aprendiz",
+      "es": "el aprendiz",
+      "en": "the apprentice",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la aprendiza"],
+      "zone": 3,
+      "tags": ["work", "people"]
+    },
+    {
+      "id": "z3.el-barrio",
+      "es": "el barrio",
+      "en": "the neighbourhood, the quarter",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["places"]
+    },
+    {
+      "id": "z3.antes",
+      "es": "antes",
+      "en": "before, in the past",
+      "partOfSpeech": "other",
+      "zone": 3,
+      "tags": ["time"]
+    },
+    {
+      "id": "z3.era",
+      "es": "era",
+      "en": "was, used to be (ser)",
+      "partOfSpeech": "verb",
+      "zone": 3,
+      "tags": ["imperfect"]
+    },
+    {
+      "id": "z3.habia",
+      "es": "había",
+      "en": "there was, there used to be",
+      "partOfSpeech": "verb",
+      "zone": 3,
+      "tags": ["imperfect"]
+    },
+    {
+      "id": "z3.el-molino",
+      "es": "el molino",
+      "en": "the mill",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["places"]
+    },
+    {
+      "id": "z3.ahora",
+      "es": "ahora",
+      "en": "now",
+      "partOfSpeech": "other",
+      "zone": 3,
+      "tags": ["time"]
+    },
+    {
+      "id": "z3.recuerdo",
+      "es": "recuerdo",
+      "en": "I remember",
+      "partOfSpeech": "verb",
+      "zone": 3,
+      "tags": ["memory"]
+    },
+    {
+      "id": "z3.de-nino",
+      "es": "de niño",
+      "en": "as a child",
+      "partOfSpeech": "chunk",
+      "alternatives": ["de niña"],
+      "zone": 3,
+      "tags": ["time", "imperfect"]
+    },
+    {
+      "id": "z3.vivia",
+      "es": "vivía",
+      "en": "used to live",
+      "partOfSpeech": "verb",
+      "zone": 3,
+      "tags": ["imperfect"]
+    },
+    {
+      "id": "z3.siempre",
+      "es": "siempre",
+      "en": "always",
+      "partOfSpeech": "other",
+      "zone": 3,
+      "tags": ["time"]
+    },
+    {
+      "id": "z3.jugaba",
+      "es": "jugaba",
+      "en": "used to play",
+      "partOfSpeech": "verb",
+      "zone": 3,
+      "tags": ["imperfect"]
+    },
+    {
+      "id": "z3.iba",
+      "es": "iba",
+      "en": "used to go",
+      "partOfSpeech": "verb",
+      "zone": 3,
+      "tags": ["imperfect"]
+    },
+    {
+      "id": "z3.cada-dia",
+      "es": "cada día",
+      "en": "every day",
+      "partOfSpeech": "chunk",
+      "zone": 3,
+      "tags": ["time"]
+    },
+    {
+      "id": "z3.tenia",
+      "es": "tenía",
+      "en": "used to have",
+      "partOfSpeech": "verb",
+      "zone": 3,
+      "tags": ["imperfect"]
+    },
+    {
+      "id": "z3.trabajaba",
+      "es": "trabajaba",
+      "en": "used to work",
+      "partOfSpeech": "verb",
+      "zone": 3,
+      "tags": ["imperfect", "work"]
+    },
+    {
+      "id": "z3.la-nota",
+      "es": "la nota",
+      "en": "the note",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["story"]
+    },
+    {
+      "id": "z3.volvere",
+      "es": "volveré",
+      "en": "I will come back",
+      "partOfSpeech": "verb",
+      "zone": 3,
+      "tags": ["future"]
+    },
+    {
+      "id": "z3.pronto",
+      "es": "pronto",
+      "en": "soon",
+      "partOfSpeech": "other",
+      "zone": 3,
+      "tags": ["time"]
+    },
+    {
+      "id": "z3.el-astronomo",
+      "es": "el astrónomo",
+      "en": "the astronomer",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la astrónoma"],
+      "zone": 3,
+      "tags": ["work", "people"]
+    },
+    {
+      "id": "z3.esta-noche",
+      "es": "esta noche",
+      "en": "tonight",
+      "partOfSpeech": "chunk",
+      "zone": 3,
+      "tags": ["time"]
+    },
+    {
+      "id": "z3.la-estrella",
+      "es": "la estrella",
+      "en": "the star",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["nature"]
+    },
+    {
+      "id": "z3.llovera",
+      "es": "lloverá",
+      "en": "it will rain",
+      "partOfSpeech": "verb",
+      "zone": 3,
+      "tags": ["future", "weather"]
+    },
+    {
+      "id": "z3.hara-sol",
+      "es": "hará sol",
+      "en": "it will be sunny",
+      "partOfSpeech": "chunk",
+      "zone": 3,
+      "tags": ["future", "weather"]
+    },
+    {
+      "id": "z3.despues",
+      "es": "después",
+      "en": "after, then",
+      "partOfSpeech": "other",
+      "zone": 3,
+      "tags": ["time", "story"]
+    },
+    {
+      "id": "z3.llegara",
+      "es": "llegará",
+      "en": "he will arrive, she will arrive",
+      "partOfSpeech": "verb",
+      "zone": 3,
+      "tags": ["future"]
+    },
+    {
+      "id": "z3.la-luna",
+      "es": "la luna",
+      "en": "the moon",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["nature"]
+    },
+    {
+      "id": "z3.el-ano-que-viene",
+      "es": "el año que viene",
+      "en": "next year",
+      "partOfSpeech": "chunk",
+      "zone": 3,
+      "tags": ["time", "future"]
+    },
+    {
+      "id": "z3.sera",
+      "es": "será",
+      "en": "will be (ser)",
+      "partOfSpeech": "verb",
+      "zone": 3,
+      "tags": ["future"]
+    },
+    {
+      "id": "z3.ire",
+      "es": "iré",
+      "en": "I will go",
+      "partOfSpeech": "verb",
+      "zone": 3,
+      "tags": ["future"]
+    },
+    {
+      "id": "z3.encontraremos",
+      "es": "encontraremos",
+      "en": "we will find",
+      "partOfSpeech": "verb",
+      "zone": 3,
+      "tags": ["future"]
+    },
+    {
+      "id": "z3.oscuro",
+      "es": "oscuro",
+      "en": "dark",
+      "partOfSpeech": "adj",
+      "alternatives": ["oscura"],
+      "zone": 3,
+      "tags": ["describe"]
+    },
+    {
+      "id": "z3.la-vela",
+      "es": "la vela",
+      "en": "the candle",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["home"]
+    },
+    {
+      "id": "z3.perdon",
+      "es": "perdón",
+      "en": "sorry",
+      "partOfSpeech": "other",
+      "zone": 3,
+      "tags": ["feelings"]
+    },
+    {
+      "id": "z3.queria",
+      "es": "quería",
+      "en": "I wanted, he wanted",
+      "partOfSpeech": "verb",
+      "zone": 3,
+      "tags": ["imperfect"]
+    },
+    {
+      "id": "z3.la-copia",
+      "es": "la copia",
+      "en": "the copy",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["story"]
+    },
+    {
+      "id": "z3.copiaba",
+      "es": "copiaba",
+      "en": "I was copying, he was copying",
+      "partOfSpeech": "verb",
+      "zone": 3,
+      "tags": ["imperfect"]
+    },
+    {
+      "id": "z3.tenia-miedo",
+      "es": "tenía miedo",
+      "en": "I was afraid, he was afraid",
+      "partOfSpeech": "chunk",
+      "zone": 3,
+      "tags": ["feelings", "imperfect"]
+    },
+    {
+      "id": "z3.el-secreto",
+      "es": "el secreto",
+      "en": "the secret",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["story"]
+    },
+    {
+      "id": "z3.estaba",
+      "es": "estaba",
+      "en": "was (estar: where, how)",
+      "partOfSpeech": "verb",
+      "zone": 3,
+      "tags": ["imperfect"]
+    },
+    {
+      "id": "z3.mientras",
+      "es": "mientras",
+      "en": "while",
+      "partOfSpeech": "other",
+      "zone": 3,
+      "tags": ["story"]
+    },
+    {
+      "id": "z3.de-repente",
+      "es": "de repente",
+      "en": "suddenly",
+      "partOfSpeech": "chunk",
+      "zone": 3,
+      "tags": ["story"]
+    },
+    {
+      "id": "z3.entonces",
+      "es": "entonces",
+      "en": "then, so",
+      "partOfSpeech": "other",
+      "zone": 3,
+      "tags": ["story"]
+    },
+    {
+      "id": "z3.la-verdad",
+      "es": "la verdad",
+      "en": "the truth",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["story"]
+    },
+    {
+      "id": "z3.cuando",
+      "es": "cuando",
+      "en": "when",
+      "partOfSpeech": "other",
+      "zone": 3,
+      "tags": ["story"]
+    },
+    {
+      "id": "z3.el-misterio",
+      "es": "el misterio",
+      "en": "the mystery",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["story"]
+    },
+    {
+      "id": "z3.resuelto",
+      "es": "resuelto",
+      "en": "solved",
+      "partOfSpeech": "adj",
+      "alternatives": ["resuelta"],
+      "zone": 3,
+      "tags": ["story"]
+    },
+    {
+      "id": "z3.la-biblioteca",
+      "es": "la biblioteca",
+      "en": "the library",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["places"]
+    },
+    {
+      "id": "z3.guardaremos",
+      "es": "guardaremos",
+      "en": "we will keep",
+      "partOfSpeech": "verb",
+      "zone": 3,
+      "tags": ["future"]
+    },
+    {
+      "id": "z3.para-siempre",
+      "es": "para siempre",
+      "en": "forever",
+      "partOfSpeech": "chunk",
+      "zone": 3,
+      "tags": ["time"]
+    },
+    {
+      "id": "z3.pintaba",
+      "es": "pintaba",
+      "en": "used to paint",
+      "partOfSpeech": "verb",
+      "zone": 3,
+      "tags": ["culture", "art", "imperfect"],
+      "core": false
+    },
+    {
+      "id": "z3.el-paisaje",
+      "es": "el paisaje",
+      "en": "the landscape",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["culture", "art"],
+      "core": false
+    },
+    {
+      "id": "z3.la-tormenta",
+      "es": "la tormenta",
+      "en": "the storm",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["weather"],
+      "core": false
+    },
+    {
+      "id": "z3.gris",
+      "es": "gris",
+      "en": "grey",
+      "partOfSpeech": "adj",
+      "zone": 3,
+      "tags": ["colours"],
+      "core": false
+    },
+    {
+      "id": "z3.la-luz",
+      "es": "la luz",
+      "en": "the light",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["culture", "art"],
+      "core": false
+    },
+    {
+      "id": "z3.el-rey",
+      "es": "el rey",
+      "en": "the king",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["culture", "people"],
+      "core": false
+    },
+    {
+      "id": "z3.el-laud",
+      "es": "el laúd",
+      "en": "the lute",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["culture", "music"],
+      "core": false
+    },
+    {
+      "id": "z3.la-flauta",
+      "es": "la flauta",
+      "en": "the flute",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["culture", "music"],
+      "core": false
+    },
+    {
+      "id": "z3.el-tambor",
+      "es": "el tambor",
+      "en": "the drum",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["culture", "music"],
+      "core": false
+    },
+    {
+      "id": "z3.tocaba",
+      "es": "tocaba",
+      "en": "used to play (music)",
+      "partOfSpeech": "verb",
+      "zone": 3,
+      "tags": ["culture", "music", "imperfect"],
+      "core": false
+    }
+  ]
+}

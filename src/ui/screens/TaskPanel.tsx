@@ -12,6 +12,7 @@ import { PromptRow } from '@/ui/components/PromptRow';
 import { WordCard } from '@/ui/components/WordCard';
 import { assetUrl } from '@/ui/asset';
 import { COPY } from '@/ui/copy';
+import { ZONE_COPY } from '@/ui/zoneCopy';
 import { feedbackCue } from '@/app/feedbackCue';
 import { Icon } from '@/ui/icons';
 
@@ -99,7 +100,13 @@ export function TaskPanel({ view, dispatch, openCard, setOpenCard }: TaskPanelPr
           mood={feedbackCue(view)?.mood}
         />
       )}
-      {instruction && <p className="task__instruction">{instruction}</p>}
+      {instruction && (
+        <InstructionLine
+          key={view.stepId}
+          text={instruction}
+          english={instruction === view.instruction ? view.instructionEn : null}
+        />
+      )}
 
       {teach && <TeachCards words={meetCards} onDone={() => dispatch({ type: 'continue' })} />}
       {view.phase === 'meet' && !teach && (
@@ -464,5 +471,27 @@ function TextAnswer({
         )}
       {response.accentBar && !done && <AccentBar inputRef={inputRef} onInsert={setText} />}
     </form>
+  );
+}
+
+/** The task instruction. In a zone with Spanish instructions, a tap shows the English. */
+function InstructionLine({ text, english }: { text: string; english: string | null }) {
+  const [open, setOpen] = useState(false);
+  if (english === null) return <p className="task__instruction">{text}</p>;
+  return (
+    <div className="task__instruction-row">
+      <p className="task__instruction" lang="es">
+        {text}
+      </p>
+      <button
+        type="button"
+        className="button button--quiet button--small"
+        aria-expanded={open}
+        onClick={() => setOpen((v) => !v)}
+      >
+        {open ? ZONE_COPY.hideEnglish : ZONE_COPY.showEnglish}
+      </button>
+      {open && <p className="task__instruction task__instruction--en">{english}</p>}
+    </div>
   );
 }

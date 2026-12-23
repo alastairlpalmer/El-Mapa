@@ -1,0 +1,587 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.q2-zocodover",
+  "zone": 3,
+  "title": {
+    "es": "El mercado de Zocodover",
+    "en": "The Zocodover market"
+  },
+  "place": "zocodover",
+  "minutes": 13,
+  "requires": ["z3.q1-ciudad"],
+  "newWords": [
+    "z3.la-vendedora",
+    "z3.el-aceite",
+    "z3.la-aceituna",
+    "z3.el-azucar",
+    "z3.el-arroz",
+    "z3.la-alfombra",
+    "z3.la-almohada",
+    "z3.el-algodon",
+    "z3.caro",
+    "z3.barato",
+    "z3.mas-que",
+    "z3.menos-que",
+    "z3.compro",
+    "z3.mejor",
+    "z3.ojala"
+  ],
+  "passAccuracy": 0.7,
+  "rewards": [
+    {
+      "kind": "friend",
+      "characterId": "leonor"
+    },
+    {
+      "kind": "postcard",
+      "postcardId": "z3.postcard-zocodover"
+    }
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z3.q2.s1",
+      "scene": "toledo.zocodover",
+      "en": "The Plaza de Zocodover: the market of Toledo. Spices, cloth, jars of oil. A hundred voices. Raquel heard that a man with a box ran through here."
+    },
+    {
+      "kind": "line",
+      "id": "z3.q2.s2",
+      "speaker": "leonor",
+      "es": "¡Hola! Soy Leonor, la vendedora. Tengo aceite y aceitunas.",
+      "en": "Hello! I am Leonor, the seller. I have olive oil and olives.",
+      "introduces": ["z3.la-vendedora", "z3.el-aceite", "z3.la-aceituna"],
+      "words": ["z1.hola", "z1.soy", "z1.tengo"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q2.s2.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "leonor",
+        "es": "El aceite.",
+        "en": "The olive oil.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Olive oil",
+          "correct": true
+        },
+        {
+          "en": "Rice",
+          "correct": false
+        },
+        {
+          "en": "Sugar",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.el-aceite"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q2.s2.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "leonor",
+        "es": "Las aceitunas.",
+        "en": "The olives.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Olives",
+          "correct": true
+        },
+        {
+          "en": "Oranges",
+          "correct": false
+        },
+        {
+          "en": "Eggs",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.la-aceituna"]
+    },
+    {
+      "kind": "note",
+      "id": "z3.q2.s2.3",
+      "en": "Many Spanish words come from Arabic. Many start with “a” or “al”: el aceite (from az-zayt), la aceituna, el azúcar, el arroz, la almohada, la alfombra, el algodón."
+    },
+    {
+      "kind": "line",
+      "id": "z3.q2.s3",
+      "speaker": "leonor",
+      "es": "También tengo azúcar y arroz.",
+      "en": "I also have sugar and rice.",
+      "introduces": ["z3.el-azucar", "z3.el-arroz"],
+      "words": ["z1.tengo", "z1.y"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q2.s3.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "leonor",
+        "es": "El azúcar.",
+        "en": "The sugar.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Sugar",
+          "correct": true
+        },
+        {
+          "en": "Salt",
+          "correct": false
+        },
+        {
+          "en": "Rice",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.el-azucar"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q2.s3.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "leonor",
+        "es": "El arroz.",
+        "en": "The rice.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Rice",
+          "correct": true
+        },
+        {
+          "en": "Bread",
+          "correct": false
+        },
+        {
+          "en": "Cheese",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.el-arroz"]
+    },
+    {
+      "kind": "narration",
+      "id": "z3.q2.s4",
+      "en": "At the next stall: soft cloth, carpets and pillows in red and gold."
+    },
+    {
+      "kind": "line",
+      "id": "z3.q2.s5",
+      "speaker": "leonor",
+      "es": "La alfombra, la almohada... todo de algodón.",
+      "en": "The carpet, the pillow... all of cotton.",
+      "introduces": ["z3.la-alfombra", "z3.la-almohada", "z3.el-algodon"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z3.q2.s5.1",
+      "type": "match_pairs",
+      "matchWith": "en",
+      "pairs": [
+        "z3.la-alfombra",
+        "z3.la-almohada",
+        "z3.el-algodon",
+        "z3.el-aceite",
+        "z3.el-azucar",
+        "z3.el-arroz"
+      ],
+      "instruction": "Match each word to its meaning.",
+      "instructionEs": "Une cada palabra con su significado.",
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z3.q2.s6",
+      "speaker": "leonor",
+      "es": "La alfombra es cara. La almohada es barata.",
+      "en": "The carpet is expensive. The pillow is cheap.",
+      "introduces": ["z3.caro", "z3.barato"],
+      "words": ["z1.es"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q2.s6.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "leonor",
+        "es": "La almohada es barata.",
+        "en": "The pillow is cheap.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "It is cheap",
+          "correct": true
+        },
+        {
+          "en": "It is expensive",
+          "correct": false
+        },
+        {
+          "en": "It is big",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.barato"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.q2.s7",
+      "speaker": "leonor",
+      "es": "La alfombra es más cara que la almohada.",
+      "en": "The carpet is more expensive than the pillow.",
+      "introduces": ["z3.mas-que"],
+      "words": ["z3.caro"]
+    },
+    {
+      "kind": "note",
+      "id": "z3.q2.s7.1",
+      "en": "To compare: más ... que (more ... than), menos ... que (less ... than). La alfombra es más cara que la almohada."
+    },
+    {
+      "kind": "task",
+      "id": "z3.q2.s7.2",
+      "type": "listen_choose",
+      "introduces": ["z3.menos-que"],
+      "prompt": {
+        "speaker": "leonor",
+        "es": "El aceite es menos caro que el azúcar.",
+        "en": "Olive oil is less expensive than sugar.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Oil costs less than sugar",
+          "correct": true
+        },
+        {
+          "en": "Oil costs more than sugar",
+          "correct": false
+        },
+        {
+          "en": "Oil and sugar cost the same",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.menos-que", "z3.el-aceite", "z3.el-azucar"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.q2.s8",
+      "speaker": "raquel",
+      "es": "Leonor, ¿un hombre con una caja pasó por aquí?",
+      "en": "Leonor, did a man with a box come past here?",
+      "words": ["z1.la-caja"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.q2.s9",
+      "speaker": "leonor",
+      "es": "Sí, un hombre joven. Compró una almohada. Después, fue a la escuela.",
+      "en": "Yes, a young man. He bought a pillow. Then he went to the school.",
+      "introduces": ["z3.compro"],
+      "words": ["z3.la-almohada", "z2.fue", "z3.la-escuela"]
+    },
+    {
+      "kind": "note",
+      "id": "z3.q2.s9.1",
+      "en": "compro = I buy. compró = he bought, she bought (the past, like llegó)."
+    },
+    {
+      "kind": "task",
+      "id": "z3.q2.s9.2",
+      "type": "dialogue_choice",
+      "prompt": {
+        "speaker": "leonor",
+        "es": "¿Qué quieres?",
+        "en": "What do you want?"
+      },
+      "options": [
+        {
+          "es": "Compro la almohada barata.",
+          "en": "I buy the cheap pillow.",
+          "correct": true
+        },
+        {
+          "es": "Compro la alfombra cara.",
+          "en": "I buy the expensive carpet.",
+          "correct": false
+        },
+        {
+          "es": "La almohada es más cara.",
+          "en": "The pillow is more expensive.",
+          "correct": false
+        }
+      ],
+      "instruction": "Buy something: the cheap pillow.",
+      "instructionEs": "Compra algo: la almohada barata.",
+      "words": ["z3.compro", "z3.la-almohada", "z3.barato"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.q2.s10",
+      "speaker": "leonor",
+      "es": "¡Gracias! Es la mejor almohada de Toledo.",
+      "en": "Thank you! It is the best pillow in Toledo.",
+      "introduces": ["z3.mejor"],
+      "words": ["z1.gracias"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q2.s10.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "leonor",
+        "es": "La mejor almohada.",
+        "en": "The best pillow.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "The best pillow",
+          "correct": true
+        },
+        {
+          "en": "The cheapest pillow",
+          "correct": false
+        },
+        {
+          "en": "A new pillow",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.mejor"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.q2.s11",
+      "speaker": "leonor",
+      "es": "¡Ojalá encontréis el manuscrito!",
+      "en": "I hope you find the manuscript!",
+      "introduces": ["z3.ojala"],
+      "words": ["z3.el-manuscrito"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q2.s11.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "leonor",
+        "es": "¡Ojalá!",
+        "en": "I hope so!",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "I hope so",
+          "correct": true
+        },
+        {
+          "en": "Never",
+          "correct": false
+        },
+        {
+          "en": "Of course not",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.ojala"]
+    },
+    {
+      "kind": "note",
+      "id": "z3.q2.s11.2",
+      "en": "Ojalá comes from Arabic: “if God wills”. Today it means “I hope”."
+    },
+    {
+      "kind": "task",
+      "id": "z3.q2.s12.1",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "leonor",
+        "es": "Tengo aceite y arroz.",
+        "en": "I have olive oil and rice.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Oil and rice",
+          "correct": true
+        },
+        {
+          "en": "Sugar and olives",
+          "correct": false
+        },
+        {
+          "en": "Cotton and carpets",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.el-aceite", "z3.el-arroz"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q2.s12.2",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "leonor",
+        "es": "La alfombra: cincuenta. La almohada: diez.",
+        "en": "The carpet: fifty. The pillow: ten."
+      },
+      "text": "La alfombra es ___ cara que la almohada.",
+      "en": "The carpet is more expensive than the pillow.",
+      "answer": ["más"],
+      "instruction": "Compare the prices.",
+      "instructionEs": "Compara los precios.",
+      "words": ["z3.mas-que", "z3.caro"],
+      "hint": "más = more"
+    },
+    {
+      "kind": "task",
+      "id": "z3.q2.s12.3",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "leonor",
+        "es": "¿Qué es barato?",
+        "en": "What is cheap?"
+      },
+      "tiles": ["El", "azúcar", "es", "más", "barato", "que", "el", "aceite.", "caro"],
+      "answer": ["El azúcar es más barato que el aceite."],
+      "en": "Sugar is cheaper than oil.",
+      "instruction": "Say: sugar is cheaper than oil. Tap the words in order.",
+      "instructionEs": "Di: el azúcar es más barato que el aceite. Toca las palabras en orden.",
+      "words": ["z3.el-azucar", "z3.barato", "z3.mas-que"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q2.s12.4",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "leonor",
+        "es": "Quiero una almohada de algodón.",
+        "en": "I want a cotton pillow.",
+        "audioOnly": true
+      },
+      "answer": ["Quiero una almohada de algodón."],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z3.la-almohada", "z3.el-algodon"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q2.s12.5",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "raquel",
+        "es": "Leonor es la vendedora.",
+        "en": "Leonor is the seller.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "She sells at the market",
+          "correct": true
+        },
+        {
+          "en": "She translates books",
+          "correct": false
+        },
+        {
+          "en": "She is a doctor",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.la-vendedora"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q2.s12.6",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "leonor",
+        "es": "Compro aceitunas y una alfombra.",
+        "en": "I buy olives and a carpet.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Olives and a carpet",
+          "correct": true
+        },
+        {
+          "en": "Oil and a pillow",
+          "correct": false
+        },
+        {
+          "en": "Rice and sugar",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.compro", "z3.la-aceituna", "z3.la-alfombra"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q2.s12.7",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "leonor",
+        "es": "¿Qué vendo?",
+        "en": "What do I sell?"
+      },
+      "say": {
+        "es": "El mejor aceite de Toledo.",
+        "en": "The best olive oil in Toledo."
+      },
+      "answer": ["El mejor aceite de Toledo."],
+      "instruction": "Say it: the best olive oil in Toledo.",
+      "instructionEs": "Dilo: el mejor aceite de Toledo.",
+      "words": ["z3.mejor", "z3.el-aceite"]
+    },
+    {
+      "kind": "summary",
+      "id": "z3.q2.s13",
+      "en": "{newWordCount} new words. The young man went to the school of translators. And you know eight Spanish words that came from Arabic."
+    }
+  ]
+}

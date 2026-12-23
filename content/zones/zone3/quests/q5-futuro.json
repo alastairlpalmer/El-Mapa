@@ -1,0 +1,508 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.q5-futuro",
+  "zone": 3,
+  "title": {
+    "es": "Lo que vendrá",
+    "en": "What will come"
+  },
+  "place": "molino",
+  "minutes": 14,
+  "requires": ["z3.q4-recuerdo"],
+  "newWords": [
+    "z3.la-nota",
+    "z3.volvere",
+    "z3.pronto",
+    "z3.el-astronomo",
+    "z3.esta-noche",
+    "z3.la-estrella",
+    "z3.llovera",
+    "z3.hara-sol",
+    "z3.despues",
+    "z3.llegara",
+    "z3.la-luna",
+    "z3.el-ano-que-viene",
+    "z3.sera",
+    "z3.ire",
+    "z3.encontraremos"
+  ],
+  "passAccuracy": 0.7,
+  "rewards": [
+    {
+      "kind": "grammar_power",
+      "powerId": "el-futuro"
+    },
+    {
+      "kind": "tool_card",
+      "grammarId": "futuro"
+    }
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z3.q5.s1",
+      "scene": "toledo.molino",
+      "en": "The old mill on the river. Wheels turn in the water. Nobody is here, but a note is on the door."
+    },
+    {
+      "kind": "line",
+      "id": "z3.q5.s2",
+      "speaker": "raquel",
+      "es": "Una nota de Gonzalo: «Volveré pronto».",
+      "en": "A note from Gonzalo: “I will come back soon.”",
+      "introduces": ["z3.la-nota", "z3.volvere", "z3.pronto"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z3.q5.s2.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "raquel",
+        "es": "La nota.",
+        "en": "The note.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "A note",
+          "correct": true
+        },
+        {
+          "en": "A star",
+          "correct": false
+        },
+        {
+          "en": "A door",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.la-nota"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q5.s2.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "raquel",
+        "es": "Volveré pronto.",
+        "en": "I will come back soon.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "I will come back soon",
+          "correct": true
+        },
+        {
+          "en": "I came back yesterday",
+          "correct": false
+        },
+        {
+          "en": "I am coming back now",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.volvere", "z3.pronto"]
+    },
+    {
+      "kind": "note",
+      "id": "z3.q5.s2.3",
+      "en": "El Futuro: the simple future. Add the ending to the whole verb: volver → volveré (I), volverá (he, she). Irregular: ser → seré, será. hacer → haré, hará. ir → iré, irá.",
+      "toolCard": "futuro"
+    },
+    {
+      "kind": "line",
+      "id": "z3.q5.s3",
+      "speaker": "yusuf",
+      "es": "También soy astrónomo. Esta noche, miraré las estrellas.",
+      "en": "I am also an astronomer. Tonight, I will look at the stars.",
+      "introduces": ["z3.el-astronomo", "z3.esta-noche", "z3.la-estrella"],
+      "words": ["z1.soy"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q5.s3.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "yusuf",
+        "es": "Yusuf es astrónomo.",
+        "en": "Yusuf is an astronomer.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "He studies the stars",
+          "correct": true
+        },
+        {
+          "en": "He sells oil",
+          "correct": false
+        },
+        {
+          "en": "He makes things from iron",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.el-astronomo"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q5.s3.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "yusuf",
+        "es": "La estrella.",
+        "en": "The star.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "The star",
+          "correct": true
+        },
+        {
+          "en": "The moon",
+          "correct": false
+        },
+        {
+          "en": "The sun",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.la-estrella"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.q5.s4",
+      "speaker": "yusuf",
+      "es": "Mañana lloverá. Después, hará sol.",
+      "en": "Tomorrow it will rain. Then it will be sunny.",
+      "introduces": ["z3.llovera", "z3.hara-sol", "z3.despues"],
+      "words": ["z2.manana"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q5.s4.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "yusuf",
+        "es": "Mañana lloverá.",
+        "en": "Tomorrow it will rain.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Tomorrow it will rain",
+          "correct": true
+        },
+        {
+          "en": "Yesterday it rained",
+          "correct": false
+        },
+        {
+          "en": "Today it is raining",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.llovera", "z2.manana"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.q5.s5",
+      "speaker": "yusuf",
+      "es": "Gonzalo llegará con la luna.",
+      "en": "Gonzalo will arrive with the moon.",
+      "introduces": ["z3.llegara", "z3.la-luna"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z3.q5.s5.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "yusuf",
+        "es": "Llegará con la luna.",
+        "en": "He will arrive with the moon.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "He will arrive at night",
+          "correct": true
+        },
+        {
+          "en": "He arrived at night",
+          "correct": false
+        },
+        {
+          "en": "He is arriving now",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.llegara", "z3.la-luna"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.q5.s6",
+      "speaker": "yusuf",
+      "es": "El año que viene, la escuela será famosa.",
+      "en": "Next year, the school will be famous.",
+      "introduces": ["z3.el-ano-que-viene", "z3.sera"],
+      "words": ["z3.la-escuela"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.q5.s7",
+      "speaker": "raquel",
+      "es": "¡Iré con vosotros! Encontraremos el manuscrito.",
+      "en": "I will go with you! We will find the manuscript.",
+      "introduces": ["z3.ire", "z3.encontraremos"],
+      "words": ["z2.vosotros", "z3.el-manuscrito"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q5.s7.1",
+      "type": "match_pairs",
+      "matchWith": "en",
+      "pairs": ["z3.volvere", "z3.llovera", "z3.llegara", "z3.ire", "z3.encontraremos", "z3.sera"],
+      "instruction": "Match each word to its meaning.",
+      "instructionEs": "Une cada palabra con su significado.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z3.q5.s7.2",
+      "type": "dialogue_choice",
+      "prompt": {
+        "speaker": "raquel",
+        "es": "¿Qué haremos esta noche?",
+        "en": "What will we do tonight?"
+      },
+      "options": [
+        {
+          "es": "Esta noche encontraremos el manuscrito.",
+          "en": "Tonight we will find the manuscript.",
+          "correct": true
+        },
+        {
+          "es": "Ayer encontramos el manuscrito.",
+          "en": "Yesterday we found the manuscript.",
+          "correct": false
+        },
+        {
+          "es": "Esta noche encontré el manuscrito.",
+          "en": "Tonight I found the manuscript.",
+          "correct": false
+        }
+      ],
+      "instruction": "Make a plan: tonight we will find the manuscript.",
+      "instructionEs": "Haz un plan: esta noche encontraremos el manuscrito.",
+      "words": ["z3.encontraremos", "z3.esta-noche"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q5.s7.3",
+      "type": "read_choose",
+      "prompt": {
+        "speaker": "yusuf",
+        "es": "Mañana lloverá en el camino del río. El camino de la muralla será bueno.",
+        "en": "Tomorrow it will rain on the river path. The wall path will be good."
+      },
+      "question": {
+        "en": "Which path is good tomorrow?"
+      },
+      "options": [
+        {
+          "en": "The path by the wall",
+          "correct": true
+        },
+        {
+          "en": "The path by the river",
+          "correct": false
+        },
+        {
+          "en": "Both paths",
+          "correct": false
+        }
+      ],
+      "instruction": "Read Yusuf’s prediction. Choose the path.",
+      "instructionEs": "Lee la predicción de Yusuf. Elige el camino.",
+      "words": ["z3.llovera", "z3.sera", "z2.el-camino", "z3.la-muralla"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q5.s8.1",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "raquel",
+        "es": "Volverá pronto.",
+        "en": "He will come back soon.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "He will be back soon",
+          "correct": true
+        },
+        {
+          "en": "He was back soon",
+          "correct": false
+        },
+        {
+          "en": "He is back now",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.pronto"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q5.s8.2",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "yusuf",
+        "es": "¿Qué tiempo hará mañana?",
+        "en": "What will the weather be like tomorrow?"
+      },
+      "text": "Mañana ___ sol.",
+      "en": "Tomorrow it will be sunny.",
+      "answer": ["hará"],
+      "instruction": "Say the weather tomorrow: sunny.",
+      "instructionEs": "Di el tiempo de mañana: sol.",
+      "words": ["z3.hara-sol"],
+      "hint": "hacer → hará"
+    },
+    {
+      "kind": "task",
+      "id": "z3.q5.s8.3",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "raquel",
+        "es": "¿Adónde irás mañana?",
+        "en": "Where will you go tomorrow?"
+      },
+      "tiles": ["Iré", "a", "la", "escuela", "mañana.", "Fui"],
+      "answer": ["Iré a la escuela mañana."],
+      "en": "I will go to the school tomorrow.",
+      "instruction": "Tell Raquel your plan. Tap the words in order.",
+      "instructionEs": "Dile tu plan a Raquel. Toca las palabras en orden.",
+      "words": ["z3.ire", "z3.la-escuela"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q5.s8.4",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "yusuf",
+        "es": "Esta noche hay luna.",
+        "en": "Tonight there is a moon.",
+        "audioOnly": true
+      },
+      "answer": ["Esta noche hay luna."],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z3.esta-noche", "z3.la-luna"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q5.s8.5",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "yusuf",
+        "es": "El año que viene será diferente.",
+        "en": "Next year will be different.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Next year it will be different",
+          "correct": true
+        },
+        {
+          "en": "Last year it was different",
+          "correct": false
+        },
+        {
+          "en": "This year it is different",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.el-ano-que-viene", "z3.sera"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q5.s8.6",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "yusuf",
+        "es": "Después, hará sol.",
+        "en": "Then it will be sunny.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Then it will be sunny",
+          "correct": true
+        },
+        {
+          "en": "Then it rained",
+          "correct": false
+        },
+        {
+          "en": "Now it is sunny",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.despues", "z3.hara-sol"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q5.s8.7",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "yusuf",
+        "es": "¿Qué dice la nota?",
+        "en": "What does the note say?"
+      },
+      "say": {
+        "es": "Volveré pronto.",
+        "en": "I will come back soon."
+      },
+      "answer": ["Volveré pronto."],
+      "instruction": "Say it: I will come back soon.",
+      "instructionEs": "Dilo: volveré pronto.",
+      "words": ["z3.volvere", "z3.pronto"]
+    },
+    {
+      "kind": "summary",
+      "id": "z3.q5.s9",
+      "en": "{newWordCount} new words. You have El Futuro: you can say what will happen. Tonight, with the moon, Gonzalo will come back."
+    }
+  ]
+}

@@ -1574,3 +1574,34 @@ describe('resume', () => {
     });
   });
 });
+
+describe('instruction language (zone "instructions")', () => {
+  const step = () =>
+    listen({ instruction: 'Listen. Tap it.', instructionEs: 'Escucha. Tócalo.' } as Partial<Task>);
+
+  it('shows English by default, and the Spanish line is not used', () => {
+    const view = start(quest([step(), summary()])).task();
+    expect(view.instruction).toBe('Listen. Tap it.');
+    expect(view.instructionEn).toBeNull();
+  });
+
+  it('"es_on_tap" shows Spanish, with the English for a tap', () => {
+    const view = start(quest([step(), summary()]), { instructionMode: 'es_on_tap' }).task();
+    expect(view.instruction).toBe('Escucha. Tócalo.');
+    expect(view.instructionEn).toBe('Listen. Tap it.');
+  });
+
+  it('"es" shows Spanish only', () => {
+    const view = start(quest([step(), summary()]), { instructionMode: 'es' }).task();
+    expect(view.instruction).toBe('Escucha. Tócalo.');
+    expect(view.instructionEn).toBeNull();
+  });
+
+  it('falls back to English when a task has no Spanish line', () => {
+    const view = start(quest([listen({ instruction: 'Listen.' } as Partial<Task>), summary()]), {
+      instructionMode: 'es',
+    }).task();
+    expect(view.instruction).toBe('Listen.');
+    expect(view.instructionEn).toBeNull();
+  });
+});

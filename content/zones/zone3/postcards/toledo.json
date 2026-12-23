@@ -1,0 +1,16 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.postcard-toledo",
+  "zone": 3,
+  "title": {
+    "es": "Toledo",
+    "en": "Toledo"
+  },
+  "fact": {
+    "en": "Toledo was a capital of Spain in the Middle Ages. In the 1100s and 1200s, its School of Translators turned Arabic and Hebrew books of science and philosophy into Latin and Castilian. The old city is a UNESCO World Heritage Site."
+  },
+  "sources": [
+    "https://whc.unesco.org/en/list/379/",
+    "https://en.wikipedia.org/wiki/Toledo_School_of_Translators"
+  ]
+}
