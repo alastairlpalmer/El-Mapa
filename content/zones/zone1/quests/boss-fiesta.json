@@ -175,17 +175,17 @@
       "options": [
         {
           "en": "Oranges",
-          "image": "art/objects/naranjas.svg",
+          "image": "art/objects/naranjas.webp",
           "correct": true
         },
         {
           "en": "Tomatoes",
-          "image": "art/objects/tomates.svg",
+          "image": "art/objects/tomates.webp",
           "correct": false
         },
         {
           "en": "Potatoes",
-          "image": "art/objects/patatas.svg",
+          "image": "art/objects/patatas.webp",
           "correct": false
         }
       ],

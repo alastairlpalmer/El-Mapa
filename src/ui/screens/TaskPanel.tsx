@@ -11,6 +11,8 @@ import { PromptRow } from '@/ui/components/PromptRow';
 import { WordCard } from '@/ui/components/WordCard';
 import { assetUrl } from '@/ui/asset';
 import { COPY } from '@/ui/copy';
+import { feedbackCue } from '@/app/feedbackCue';
+import { Icon } from '@/ui/icons';
 
 export interface TaskPanelProps {
   view: TaskView;
@@ -86,6 +88,7 @@ export function TaskPanel({ view, dispatch, openCard, setOpenCard }: TaskPanelPr
           prompt={view.prompt}
           boldWordIds={view.newWords.map((w) => w.wordId)}
           onLookup={(wordId) => dispatch({ type: 'lookup', wordId })}
+          mood={feedbackCue(view)?.mood}
         />
       )}
       {instruction && <p className="task__instruction">{instruction}</p>}
@@ -138,11 +141,12 @@ export function TaskPanel({ view, dispatch, openCard, setOpenCard }: TaskPanelPr
           <button
             type="button"
             className="button button--quiet button--small"
+            data-hint=""
             onClick={() =>
               dispatch({ type: view.hint.next === 'hint' ? 'request_hint' : 'show_answer' })
             }
           >
-            <span aria-hidden="true">(?) </span>
+            <Icon name="hint" />
             {view.hint.next === 'hint' ? COPY.dock.hint : COPY.dock.showAnswer}
           </button>
         )}
@@ -153,7 +157,9 @@ export function TaskPanel({ view, dispatch, openCard, setOpenCard }: TaskPanelPr
             aria-pressed={view.english.visible}
             onClick={() => dispatch({ type: 'toggle_english' })}
           >
-            <span aria-hidden="true">(EN) </span>
+            <span className="lang-mark" aria-hidden="true">
+              EN
+            </span>
             {view.english.visible ? COPY.dock.hideEnglish : COPY.dock.english}
           </button>
         )}
@@ -288,12 +294,12 @@ function OptionList({
                 {option.gloss && <span className="option__gloss">{option.gloss}</span>}
                 {option.state === 'tried' && (
                   <span className="option__mark" aria-label="tried">
-                    ↺
+                    <Icon name="again" />
                   </span>
                 )}
                 {option.state === 'correct' && (
                   <span className="option__mark" aria-hidden="true">
-                    ✓
+                    <Icon name="check" />
                   </span>
                 )}
               </button>

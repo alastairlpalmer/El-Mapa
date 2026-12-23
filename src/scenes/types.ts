@@ -65,11 +65,31 @@ export interface SceneObjectDef extends PlacedDef {
   kind: 'nameable' | 'character' | 'prop';
   /** False = no hotspot rect is reported. Default true. */
   tappable?: boolean;
+  /** `character` only: the same figure with other faces. All images have the size of `texture`. */
+  faces?: CharacterFaces;
 }
+
+/** The faces of a character. `texture` is the face at rest. */
+export interface CharacterFaces {
+  blink: TextureDef;
+  talkA: TextureDef;
+  talkO: TextureDef;
+  happy: TextureDef;
+  puzzled: TextureDef;
+}
+
+/** A short reaction of a character (art bible 9.5). */
+export type CharacterMood = 'happy' | 'puzzled';
 
 /** Cheap ambient life. It slows in focus mode and stops in reduced motion. */
 export interface AmbientDef {
-  kind: 'drift' | 'dust';
+  /**
+   * `drift`: images that cross the area (clouds, birds). `dust`: motes in light.
+   * `glow`: a light that breathes slowly. `area` is the pool of light.
+   * `twinkle`: small stars. `petals`: leaves that fall. `steam`: soft puffs that rise.
+   * `bloom`: slow fireworks (art bible 12.3).
+   */
+  kind: 'drift' | 'dust' | 'glow' | 'twinkle' | 'petals' | 'steam' | 'bloom';
   layer: LayerCode;
   parallaxAs?: LayerCode;
   /** The area the things move in (logical pixels). */
@@ -78,6 +98,8 @@ export interface AmbientDef {
   count: number;
   /** Logical pixels per second. */
   velocity: { x: number; y: number };
+  /** `glow`, `petals`, `bloom`: colours from the palette. */
+  colours?: readonly number[];
   /** For `drift`: the image and its logical size. `dust` uses a small soft dot made in code. */
   texture?: TextureDef;
   size?: Size;

@@ -1,34 +1,35 @@
 import type { FeedbackView, HintView, TaskView } from '@/engine/questRunner';
 import { AudioButtons } from '@/ui/components/AudioButtons';
 import { COPY, correctText } from '@/ui/copy';
+import { Icon, type IconName } from '@/ui/icons';
 
 type Tone = 'correct' | 'wrong' | 'shown';
 
 function bannerText(
   view: TaskView,
   feedback: FeedbackView,
-): { tone: Tone; icon: string; text: string } {
+): { tone: Tone; icon: IconName; text: string } {
   const choice = view.response.mode === 'options';
   const listening = view.taskType === 'listen_choose';
   switch (feedback.kind) {
     case 'correct':
       return {
         tone: 'correct',
-        icon: '✓',
+        icon: 'check',
         text: feedback.afterAnswerShown ? COPY.feedback.afterCopy : correctText(view.stepId),
       };
     case 'correct_with_note':
       return {
         tone: 'correct',
-        icon: '✓',
+        icon: 'check',
         text: feedback.note ? COPY.feedback.note[feedback.note] : correctText(view.stepId),
       };
     case 'almost':
-      return { tone: 'wrong', icon: '≈', text: COPY.feedback.almost };
+      return { tone: 'wrong', icon: 'almost', text: COPY.feedback.almost };
     case 'not_yet':
       return {
         tone: 'wrong',
-        icon: '↻',
+        icon: 'again',
         text: listening
           ? COPY.feedback.notYetListen
           : choice
@@ -36,11 +37,11 @@ function bannerText(
             : COPY.feedback.notYet,
       };
     case 'only_one_left':
-      return { tone: 'wrong', icon: '↻', text: COPY.feedback.onlyOne };
+      return { tone: 'wrong', icon: 'again', text: COPY.feedback.onlyOne };
     case 'answer_shown':
-      return { tone: 'shown', icon: '➜', text: COPY.feedback.answerShown };
+      return { tone: 'shown', icon: 'arrow', text: COPY.feedback.answerShown };
     case 'not_caught':
-      return { tone: 'wrong', icon: '↻', text: COPY.feedback.notCaught };
+      return { tone: 'wrong', icon: 'again', text: COPY.feedback.notCaught };
   }
 }
 
@@ -73,8 +74,8 @@ export function FeedbackBanner({ view }: { view: TaskView }) {
     return (
       <div className="banner-slot" role="status">
         <div className="banner banner--hint">
-          <span className="banner__icon" aria-hidden="true">
-            ?
+          <span className="banner__icon">
+            <Icon name="hint" />
           </span>
           <div className="banner__body">
             <HintLines hint={hint} />
@@ -89,8 +90,8 @@ export function FeedbackBanner({ view }: { view: TaskView }) {
   return (
     <div className="banner-slot" role="status">
       <div className={`banner banner--${tone}`} data-feedback={feedback.kind}>
-        <span className="banner__icon" aria-hidden="true">
-          {icon}
+        <span className="banner__icon">
+          <Icon name={icon} />
         </span>
         <div className="banner__body">
           <p className="banner__text">

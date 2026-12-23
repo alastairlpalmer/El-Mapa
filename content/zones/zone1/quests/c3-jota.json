@@ -46,17 +46,17 @@
       "options": [
         {
           "en": "A guitar",
-          "image": "art/objects/guitarra.svg",
+          "image": "art/objects/guitarra.webp",
           "correct": true
         },
         {
           "en": "Castanets",
-          "image": "art/objects/castanuelas.svg",
+          "image": "art/objects/castanuelas.webp",
           "correct": false
         },
         {
           "en": "Music notes",
-          "image": "art/objects/cancion.svg",
+          "image": "art/objects/cancion.webp",
           "correct": false
         }
       ],
@@ -77,17 +77,17 @@
       "options": [
         {
           "en": "Castanets",
-          "image": "art/objects/castanuelas.svg",
+          "image": "art/objects/castanuelas.webp",
           "correct": true
         },
         {
           "en": "A guitar",
-          "image": "art/objects/guitarra.svg",
+          "image": "art/objects/guitarra.webp",
           "correct": false
         },
         {
           "en": "A palette",
-          "image": "art/objects/pintor.svg",
+          "image": "art/objects/pintor.webp",
           "correct": false
         }
       ],

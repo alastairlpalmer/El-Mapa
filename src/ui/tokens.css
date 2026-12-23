@@ -162,6 +162,10 @@
   --shadow-sm: 0 1px 2px rgba(58, 74, 120, 0.18);
   --shadow-md: 0 4px 12px rgba(58, 74, 120, 0.2);
   --shadow-lg: 0 12px 32px rgba(58, 74, 120, 0.28);
+  --shadow-key: 0 3px 0 rgba(58, 74, 120, 0.22); /* the lower edge of a card or tile you can press */
+  --shadow-key-accent: 0 3px 0 var(--color-accent-hover); /* the same for the main button */
+  --shadow-dock: 0 -10px 32px rgba(58, 74, 120, 0.26); /* the panel on the ground of the scene */
+  --shadow-page: inset 0 0 40px rgba(185, 139, 90, 0.2); /* the aged edge of paper */
   --shadow-glow-gold: 0 0 16px rgba(255, 224, 138, 0.8);
 
   /* ---- Motion (art bible 12). Nothing is faster than 150 ms. ------------ */
@@ -171,6 +175,9 @@
   --motion-scene: 600ms; /* scene change */
   --motion-restore: 1000ms; /* colour restoration spread */
   --motion-fade: 150ms; /* the simple fade used by reduced motion */
+  --motion-stagger: 45ms; /* time between two cards that appear in a row */
+  --motion-reward: 2000ms; /* the restored word: show, fly, spread (5.6) */
+  --motion-press: 3px; /* a pressed button goes down by this */
   --motion-distance: 12px; /* maximum travel of an interface element */
   --ease-out: cubic-bezier(0.22, 0.8, 0.36, 1);
   --ease-in-out: cubic-bezier(0.45, 0, 0.25, 1);
@@ -192,6 +199,8 @@
   --size-card-picture: 96px;
   --size-card-picture-small: 40px;
   --size-chip: 32px;
+  --size-portrait: 68px; /* the face of the speaker in the panel */
+  --size-icon: 1.35em; /* interface icons follow the text beside them */
   --size-coin: 40px; /* coin and note pictures in the wallet */
   --size-seal: 28px;
   --size-hairline-gap: 2px; /* accent bar key gap */
@@ -252,6 +261,10 @@
   --shadow-sm: 0 0 0 1px #000000;
   --shadow-md: 0 0 0 2px #000000;
   --shadow-lg: 0 0 0 3px #000000;
+  --shadow-key: none;
+  --shadow-key-accent: none;
+  --shadow-dock: 0 0 0 3px #000000;
+  --shadow-page: none;
 }
 
 /* ==========================================================================
@@ -280,6 +293,9 @@
     --motion-slow: 150ms;
     --motion-scene: 150ms;
     --motion-restore: 150ms;
+    --motion-stagger: 0ms;
+    --motion-reward: 1200ms;
+    --motion-press: 0px;
     --motion-distance: 0px;
     --ease-out: linear;
     --ease-in-out: linear;
@@ -292,6 +308,9 @@
   --motion-slow: 150ms;
   --motion-scene: 150ms;
   --motion-restore: 150ms;
+  --motion-stagger: 0ms;
+  --motion-reward: 1200ms;
+  --motion-press: 0px;
   --motion-distance: 0px;
   --ease-out: linear;
   --ease-in-out: linear;

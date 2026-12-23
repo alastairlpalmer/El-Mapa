@@ -61,6 +61,24 @@ export const FOCUS = {
   outlineWidth: 2,
 } as const;
 
+/** Art bible 12.2: the small life of a character. */
+export const CHARACTER = {
+  /** One breath, in ms. */
+  breath: 4000,
+  /** Extra height at the top of a breath. */
+  breathScale: 0.008,
+  blink: 150,
+  blinkGapMin: 3000,
+  blinkGapMax: 6000,
+  /** One mouth shape while the voice plays. */
+  mouth: 130,
+  /** A reaction (art bible 9.5: under 1 s, then back to rest). */
+  mood: 950,
+} as const;
+
+/** Art bible 8.1: idle camera drift, 8 px in 20 s, then back. As a share of the pointer range. */
+export const CAMERA_DRIFT = { period: 40000, share: 0.3 } as const;
+
 /** Art bible 5.2: outline of a New object, in logical pixels. */
 export const NEW_OUTLINE_WIDTH = 3;
 /** Art bible 5.3: size of the gold mark, in logical pixels. */

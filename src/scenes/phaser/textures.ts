@@ -2,12 +2,18 @@ import type * as Phaser from 'phaser';
 import { PALETTE, toRgb } from '@/scenes/palette';
 import type { TextureDef } from '@/scenes/types';
 
-/** Textures that are made in code. PLACEHOLDER for the effect textures of art bible 15.5. */
+/** Textures that are made in code (art bible 15.5). */
 export const FX_TEXTURE = {
   /** A soft blob with an uneven edge: the mask of the colour spread and of a fading object. */
   blob: 'fx-blob',
   /** A smooth round glow: the gold glow and the focus spotlight. */
   glow: 'fx-glow',
+  /** One falling petal or leaf. */
+  petal: 'fx-petal',
+  /** One small star with four soft points. */
+  star: 'fx-star',
+  /** A slow firework: a ring of soft sparks. */
+  bloom: 'fx-bloom',
   /** One dust mote. */
   dust: 'fx-dust',
   /** Shown when an image did not load. Play continues. */
@@ -19,7 +25,7 @@ export const BLOB_SOLID_SHARE = 0.55;
 
 /** The gold mark of a Mastered object. Loaded with every scene. */
 export const GOLD_MARK_TEXTURE: TextureDef = {
-  path: 'art/placeholder/fx_gold-mark.svg',
+  path: 'art/fx/gold-mark.svg',
   rasterScale: 1.5,
 };
 
@@ -69,6 +75,23 @@ export function ensureFxTextures(scene: Phaser.Scene): void {
   });
   paint(scene, FX_TEXTURE.glow, 128, (distance) => 1 - smoothstep(0.15, 1, distance));
   paint(scene, FX_TEXTURE.dust, 16, (distance) => 1 - smoothstep(0.3, 1, distance));
+
+  paint(scene, FX_TEXTURE.petal, 32, (distance, angle) => {
+    const width = 0.35 + 0.6 * Math.abs(Math.cos(angle));
+    return 1 - smoothstep(0.8, 1, distance / width);
+  });
+  paint(scene, FX_TEXTURE.star, 32, (distance, angle) => {
+    const point = Math.abs(Math.cos(2 * angle)) ** 6;
+    return (
+      (1 - smoothstep(0.05, 0.28, distance)) * 0.9 + point * (1 - smoothstep(0, 1, distance)) * 0.6
+    );
+  });
+  paint(scene, FX_TEXTURE.bloom, 256, (distance, angle) => {
+    const rays = 0.5 + 0.5 * Math.cos(20 * angle);
+    const beads = 0.5 + 0.5 * Math.cos(distance * 34);
+    const edge = smoothstep(0.12, 0.7, distance) * (1 - smoothstep(0.84, 1, distance));
+    return rays ** 5 * edge * (0.45 + 0.55 * beads) + 0.25 * (1 - smoothstep(0, 0.35, distance));
+  });
 
   if (!scene.textures.exists(FX_TEXTURE.missing)) {
     const texture = scene.textures.createCanvas(FX_TEXTURE.missing, 32, 32);

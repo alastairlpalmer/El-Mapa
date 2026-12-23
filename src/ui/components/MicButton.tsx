@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { isSpeechSupported, listenOnce, stopListening, type SpeechResult } from '@/services/speech';
 import { COPY } from '@/ui/copy';
+import { Icon } from '@/ui/icons';
 
 export interface MicButtonProps {
   /** Called with the guesses of the browser. */
@@ -48,7 +49,7 @@ export function MicButton({ onHeard, onNotCaught, disabled }: MicButtonProps) {
         disabled={disabled}
         onClick={() => void listen()}
       >
-        <span aria-hidden="true">🎙 </span>
+        <Icon name="mic" />
         {listening ? COPY.dock.listening : COPY.dock.speak}
       </button>
       {problem && (

@@ -98,12 +98,12 @@
       "instruction": "Who is Javi? Choose the picture.",
       "options": [
         {
-          "image": "art/objects/cartero.svg",
+          "image": "art/objects/cartero.webp",
           "en": "a postman",
           "correct": true
         },
         {
-          "image": "art/objects/panadera.svg",
+          "image": "art/objects/panadera.webp",
           "en": "a baker",
           "correct": false
         }

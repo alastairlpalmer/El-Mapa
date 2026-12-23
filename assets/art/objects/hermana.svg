@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220">
-  <!-- Placeholder art. Sister (la hermana): a girl. -->
-  <circle cx="160" cy="112" r="22" fill="#c98f6b"/>
-  <path d="M136 112 A24 24 0 0 1 184 112 L184 106 A24 26 0 0 0 136 106Z" fill="#6b3a1a"/>
-  <path d="M140 134H180L196 205H124Z" fill="#e0a03a"/>
-
-</svg>

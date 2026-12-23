@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220">
-  <!-- Placeholder art. Mother (la madre). -->
-  <circle cx="160" cy="42" r="22" fill="#c98f6b"/>
-  <path d="M136 42 A24 24 0 0 1 184 42 L184 36 A24 26 0 0 0 136 36Z" fill="#4a2c1a"/>
-  <path d="M140 64H180L196 205H124Z" fill="#a8323a"/>
-
-</svg>

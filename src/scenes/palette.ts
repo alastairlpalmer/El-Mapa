@@ -6,6 +6,10 @@
 export const PALETTE = {
   /** --color-sepia-200 */
   sepia200: 0xdccbad,
+  /** --color-sepia-100: the light end of the faded village */
+  sepia100: 0xf1e6d2,
+  /** --color-sepia-600: the dark end of the faded village */
+  sepia600: 0x4e4233,
   /** --color-sepia-300: the tint colour of the village colour filter */
   sepia300: 0xbfa884,
   /** --color-sepia-500 */
@@ -24,6 +28,20 @@ export const PALETTE = {
   night: 0x1b2440,
   /** --color-villaluz-sun-pale: dust in light */
   sunPale: 0xffe9b8,
+  /** --color-villaluz-lamp: lamps and windows at night */
+  lamp: 0xffb45e,
+  /** --color-villaluz-geranium: petals */
+  geranium: 0xd1343f,
+  /** --color-villaluz-olive: leaves */
+  olive: 0x7a8450,
+  /** --color-villaluz-wheat */
+  wheat: 0xe2c36b,
+  /** --color-villaluz-whitewash-shade: steam */
+  whitewashShade: 0xb9c3d6,
+  /** --color-villaluz-sky-afternoon-top */
+  skyAfternoonTop: 0x4f9bd9,
+  /** --color-villaluz-sky-night-top */
+  skyNightTop: 0x101b3a,
   /** --color-villaluz-sky-evening-top */
   skyEveningTop: 0x6c7fb8,
   /** --color-villaluz-earth */

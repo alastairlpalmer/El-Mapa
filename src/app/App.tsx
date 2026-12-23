@@ -3,12 +3,15 @@ import { AccountPanel } from '@/app/AccountPanel';
 import { bootstrap } from '@/app/bootstrap';
 import { SaveFileSection } from '@/app/SaveFileSection';
 import { useSceneDirector } from '@/app/useSceneDirector';
+import { WordReward } from '@/app/WordReward';
 import { GameCanvas } from '@/scenes/GameCanvas';
 import { useGameStore } from '@/store/gameStore';
 import { COPY } from '@/ui/copy';
 import { DoorScreen } from '@/ui/screens/DoorScreen';
 import { QuestScreen } from '@/ui/screens/QuestScreen';
 import { SettingsPanel, useApplySettings } from '@/ui/screens/SettingsPanel';
+import { useTapSound } from '@/ui/useTapSound';
+import { Icon } from '@/ui/icons';
 import '@/ui/screens.css';
 
 /**
@@ -29,6 +32,7 @@ export function App() {
   }, []);
   useApplySettings();
   useSceneDirector();
+  useTapSound();
 
   return (
     <div className="app" data-phase={phase}>
@@ -51,6 +55,7 @@ export function App() {
       )}
       {phase === 'door' && <DoorScreen />}
       {phase === 'quest' && <QuestScreen />}
+      <WordReward />
 
       {phase !== 'loading' && !settingsOpen && (
         <button
@@ -59,7 +64,7 @@ export function App() {
           aria-label={COPY.settings.open}
           onClick={() => setSettingsOpen(true)}
         >
-          <span aria-hidden="true">⚙</span>
+          <Icon name="gear" />
         </button>
       )}
       {settingsOpen && (

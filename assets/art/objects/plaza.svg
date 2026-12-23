@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260">
-  <!-- Placeholder art. The town square (la plaza): a fountain and arches. -->
-  <rect x="0" y="0" width="400" height="190" fill="#f6efe2"/>
-  <g fill="#e6d3ad"><path d="M20 190V80Q60 40 100 80V190Z"/><path d="M150 190V80Q190 40 230 80V190Z"/><path d="M280 190V80Q320 40 360 80V190Z"/></g>
-  <rect x="0" y="190" width="400" height="70" fill="#d8bc8a"/>
-  <ellipse cx="200" cy="222" rx="110" ry="26" fill="#a8b4c8"/>
-  <rect x="186" y="150" width="28" height="70" fill="#a88b5e"/>
-  <path d="M200 150Q170 120 150 160M200 150Q230 120 250 160" fill="none" stroke="#7aa0c8" stroke-width="8"/>
-</svg>

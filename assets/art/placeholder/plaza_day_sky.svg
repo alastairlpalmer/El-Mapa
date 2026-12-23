@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-320 -180 2560 1440" width="2560" height="1440">
-  <!-- Placeholder. Day sky over the plaza. -->
-  <rect x="-320" y="-180" width="2560" height="1440" fill="#8fb4dc"/>
-  <rect x="-320" y="300" width="2560" height="500" fill="#c9dcec" opacity="0.6"/>
-  <circle cx="1650" cy="40" r="90" fill="#ffe08a"/>
-</svg>

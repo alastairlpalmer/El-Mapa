@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 320" width="160" height="320">
-  <!-- Placeholder art. Water (el agua): a glass bottle. -->
-  <rect x="56" y="8" width="48" height="34" rx="8" fill="#3f5e9a"/>
-  <path d="M52 42H108L136 104V300Q136 316 120 316H40Q24 316 24 300V104Z" fill="#cfe3f2" stroke="#7aa0c8" stroke-width="6"/>
-  <path d="M30 170H130V300Q130 310 120 310H40Q30 310 30 300Z" fill="#7aa0c8" opacity="0.6"/>
-</svg>

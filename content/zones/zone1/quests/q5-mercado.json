@@ -60,17 +60,17 @@
       "options": [
         {
           "en": "An orange",
-          "image": "art/objects/naranja.svg",
+          "image": "art/objects/naranja.webp",
           "correct": true
         },
         {
           "en": "A tomato",
-          "image": "art/objects/tomate.svg",
+          "image": "art/objects/tomate.webp",
           "correct": false
         },
         {
           "en": "A banana",
-          "image": "art/objects/platano.svg",
+          "image": "art/objects/platano.webp",
           "correct": false
         }
       ],
@@ -91,17 +91,17 @@
       "options": [
         {
           "en": "An onion",
-          "image": "art/objects/cebolla.svg",
+          "image": "art/objects/cebolla.webp",
           "correct": true
         },
         {
           "en": "A potato",
-          "image": "art/objects/patata.svg",
+          "image": "art/objects/patata.webp",
           "correct": false
         },
         {
           "en": "A tomato",
-          "image": "art/objects/tomate.svg",
+          "image": "art/objects/tomate.webp",
           "correct": false
         }
       ],
@@ -138,17 +138,17 @@
       "options": [
         {
           "en": "Tomatoes",
-          "image": "art/objects/tomates.svg",
+          "image": "art/objects/tomates.webp",
           "correct": true
         },
         {
           "en": "Oranges",
-          "image": "art/objects/naranjas.svg",
+          "image": "art/objects/naranjas.webp",
           "correct": false
         },
         {
           "en": "Potatoes",
-          "image": "art/objects/patatas.svg",
+          "image": "art/objects/patatas.webp",
           "correct": false
         }
       ],
@@ -343,17 +343,17 @@
       "options": [
         {
           "en": "Onions",
-          "image": "art/objects/cebollas.svg",
+          "image": "art/objects/cebollas.webp",
           "correct": true
         },
         {
           "en": "Potatoes",
-          "image": "art/objects/patatas.svg",
+          "image": "art/objects/patatas.webp",
           "correct": false
         },
         {
           "en": "Oranges",
-          "image": "art/objects/naranjas.svg",
+          "image": "art/objects/naranjas.webp",
           "correct": false
         }
       ],
