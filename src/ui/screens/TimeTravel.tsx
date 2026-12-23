@@ -1,7 +1,8 @@
 /**
- * The time-travel effect (Phase 5, PLAN "The time-travel effect"). Two styles:
+ * The time-travel effect (Phase 5, PLAN "The time-travel effect"). Three styles:
  * - page: a page of an old book turns, ink draws the new place, colour washes in.
  * - tiles: star tiles unfold from the middle, then they open on the new place (Toledo).
+ * - water: rings of water go out from the middle, and the new place appears in them.
  * About 2.5 s, shorter with reduced motion. The player can skip it.
  */
 import { useEffect, useRef, type CSSProperties } from 'react';
@@ -9,7 +10,7 @@ import { assetUrl } from '@/ui/asset';
 import { ZONE_COPY as Z } from '@/ui/zoneCopy';
 import './time-travel.css';
 
-export type TravelStyle = 'page' | 'tiles';
+export type TravelStyle = 'page' | 'tiles' | 'water';
 
 export function TimeTravel({
   name,
@@ -48,8 +49,18 @@ export function TimeTravel({
       data-style={style}
     >
       <div className="time-travel__page" aria-hidden="true">
+        {/* A larger copy goes in front of the picture: the place seen through water. */}
+        {style === 'water' && (
+          <img
+            className="time-travel__picture time-travel__picture--bent"
+            src={assetUrl(picture)}
+            alt=""
+          />
+        )}
         <img className="time-travel__picture" src={assetUrl(picture)} alt="" />
-        {style === 'tiles' ? <StarTiles /> : <InkLines />}
+        {style === 'tiles' && <StarTiles />}
+        {style === 'water' && <Ripples />}
+        {style === 'page' && <InkLines />}
       </div>
       <div className="time-travel__wash" aria-hidden="true" onAnimationEnd={finish} />
       <p className="time-travel__title">
@@ -75,6 +86,26 @@ function InkLines() {
       <path d="M10 200 Q 80 120 140 170 T 260 140 T 390 180" />
       <path d="M40 210 L 120 90 L 170 160 L 230 60 L 300 150 L 360 100" />
       <path d="M60 225 Q 200 190 340 225" />
+    </svg>
+  );
+}
+
+const RIPPLES = [0, 1, 2, 3, 4];
+
+/** Rings on the water. Each ring has a light edge and a dark edge. */
+function Ripples() {
+  return (
+    <svg
+      className="time-travel__ripples"
+      viewBox="-600 -400 1200 800"
+      preserveAspectRatio="xMidYMid slice"
+    >
+      {RIPPLES.map((i) => (
+        <g key={i} className="time-travel__ripple" style={{ '--ripple': i } as CSSProperties}>
+          <ellipse className="time-travel__ripple-low" rx={700} ry={500} cy={9} />
+          <ellipse className="time-travel__ripple-top" rx={700} ry={500} />
+        </g>
+      ))}
     </svg>
   );
 }
