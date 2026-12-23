@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-320 -180 2560 1440" width="2560" height="1440">
+  <!-- Placeholder. The college of Santa Cruz de Tlatelolco, 1560s: a stone hall with arches, books and painted codices on a table. -->
+  <rect x="-320" y="-180" width="2560" height="1440" fill="#e6dcc8"/>
+  <path d="M300 640V300Q300 180 460 180Q620 180 620 300V640ZM1300 640V300Q1300 180 1460 180Q1620 180 1620 300V640Z" fill="#b9a888"/>
+  <rect x="-320" y="640" width="2560" height="620" fill="#9a7a52"/>
+  <rect x="760" y="560" width="400" height="80" fill="#6b4a2e"/>
+  <rect x="800" y="520" width="140" height="40" fill="#d24b3a"/>
+  <rect x="980" y="520" width="140" height="40" fill="#2f7f6f"/>
+</svg>

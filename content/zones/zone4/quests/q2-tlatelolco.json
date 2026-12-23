@@ -1,0 +1,511 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.q2-tlatelolco",
+  "zone": 4,
+  "title": {
+    "es": "El mercado de Tlatelolco",
+    "en": "The Tlatelolco market"
+  },
+  "place": "tlatelolco",
+  "minutes": 14,
+  "requires": ["z4.q1-lago"],
+  "newWords": [
+    "z4.el-maiz",
+    "z4.la-tortilla",
+    "z4.el-aguacate",
+    "z4.el-chile",
+    "z4.el-cacahuete",
+    "z4.picante",
+    "z4.la-semilla",
+    "z4.el-cacao",
+    "z4.el-dinero",
+    "z4.amargo",
+    "z4.dulce",
+    "z4.el-pavo",
+    "z4.la-calabaza",
+    "z4.cambio",
+    "z4.delicioso"
+  ],
+  "passAccuracy": 0.7,
+  "rewards": [
+    {
+      "kind": "postcard",
+      "postcardId": "z4.postcard-palabras"
+    }
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z4.q2.s1",
+      "scene": "americas.mercado",
+      "en": "The market of Tlatelolco. Thousands of people. Long rows of stalls: food, cloth, feathers, pots, gold. Citlali walks fast; you follow her."
+    },
+    {
+      "kind": "line",
+      "id": "z4.q2.s2",
+      "speaker": "citlali",
+      "es": "Aquí hay de todo. Mira: maíz y tortillas.",
+      "en": "Here there is everything. Look: maize and tortillas.",
+      "introduces": ["z4.el-maiz", "z4.la-tortilla"],
+      "words": ["z1.hay", "z1.mira"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q2.s2.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "citlali",
+        "es": "El maíz.",
+        "en": "The maize.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Maize",
+          "correct": true
+        },
+        {
+          "en": "Rice",
+          "correct": false
+        },
+        {
+          "en": "Bread",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.el-maiz"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q2.s2.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "citlali",
+        "es": "La tortilla.",
+        "en": "The tortilla.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Flat maize bread",
+          "correct": true
+        },
+        {
+          "en": "A potato omelette",
+          "correct": false
+        },
+        {
+          "en": "A cake",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.la-tortilla"]
+    },
+    {
+      "kind": "note",
+      "id": "z4.q2.s2.3",
+      "en": "In Spain, “una tortilla” is an omelette with potatoes. In Mexico, it is a flat bread of maize. The same word, two foods."
+    },
+    {
+      "kind": "line",
+      "id": "z4.q2.s3",
+      "speaker": "citlali",
+      "es": "¿Y esto? Es un aguacate.",
+      "en": "And this? It is an avocado.",
+      "introduces": ["z4.el-aguacate"],
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z4.q2.s4",
+      "speaker": "citlali",
+      "es": "Y aquí: tomates, chiles y cacahuetes.",
+      "en": "And here: tomatoes, chillies and peanuts.",
+      "introduces": ["z4.el-chile", "z4.el-cacahuete"],
+      "words": ["z1.el-tomate"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q2.s4.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "citlali",
+        "es": "El aguacate.",
+        "en": "The avocado.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "An avocado",
+          "correct": true
+        },
+        {
+          "en": "A tomato",
+          "correct": false
+        },
+        {
+          "en": "A squash",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.el-aguacate"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q2.s4.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "citlali",
+        "es": "El chile.",
+        "en": "The chilli.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "A chilli",
+          "correct": true
+        },
+        {
+          "en": "A peanut",
+          "correct": false
+        },
+        {
+          "en": "A seed",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.el-chile"]
+    },
+    {
+      "kind": "note",
+      "id": "z4.q2.s4.3",
+      "en": "Many Spanish words come from Nahuatl, the language of the Mexica: chocolate, tomate, aguacate, chile, cacahuete. And from Spanish, they went to English: chocolate, tomato, avocado, chilli."
+    },
+    {
+      "kind": "line",
+      "id": "z4.q2.s5",
+      "speaker": "citlali",
+      "es": "Uf, el chile es muy picante.",
+      "en": "Phew, the chilli is very hot.",
+      "introduces": ["z4.picante"],
+      "words": ["z4.el-chile"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q2.s5.1",
+      "type": "fill_gap",
+      "prompt": {
+        "speaker": "citlali",
+        "es": "¿Cómo es el chile?",
+        "en": "What is the chilli like?"
+      },
+      "text": "El chile es muy ___.",
+      "en": "The chilli is very spicy.",
+      "answer": ["picante"],
+      "instruction": "Say the chilli is very spicy.",
+      "instructionEs": "Di que el chile es muy picante.",
+      "words": ["z4.picante", "z4.el-chile"]
+    },
+    {
+      "kind": "narration",
+      "id": "z4.q2.s6",
+      "en": "A stall with brown seeds in baskets. People pay with them."
+    },
+    {
+      "kind": "line",
+      "id": "z4.q2.s7",
+      "speaker": "citlali",
+      "es": "Son semillas de cacao. Aquí, el cacao es dinero.",
+      "en": "They are cacao seeds. Here, cacao is money.",
+      "introduces": ["z4.la-semilla", "z4.el-cacao", "z4.el-dinero"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z4.q2.s7.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "citlali",
+        "es": "El cacao es dinero.",
+        "en": "Cacao is money.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "People pay with cacao seeds",
+          "correct": true
+        },
+        {
+          "en": "People eat cacao with rice",
+          "correct": false
+        },
+        {
+          "en": "Cacao is a flower",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.el-cacao", "z4.el-dinero", "z4.la-semilla"]
+    },
+    {
+      "kind": "line",
+      "id": "z4.q2.s8",
+      "speaker": "citlali",
+      "es": "Con el cacao hacemos chocolate. Es amargo, no es dulce.",
+      "en": "With cacao we make chocolate. It is bitter, not sweet.",
+      "introduces": ["z4.amargo", "z4.dulce"],
+      "words": ["z2.el-chocolate"]
+    },
+    {
+      "kind": "note",
+      "id": "z4.q2.s8.1",
+      "en": "The Mexica drank chocolate cold and bitter, with chilli or flowers. Sugar came later, from Europe."
+    },
+    {
+      "kind": "task",
+      "id": "z4.q2.s8.2",
+      "type": "match_pairs",
+      "matchWith": "en",
+      "pairs": [
+        "z4.picante",
+        "z4.dulce",
+        "z4.amargo",
+        "z4.el-cacao",
+        "z4.la-semilla",
+        "z4.el-dinero"
+      ],
+      "instruction": "Match each word to its meaning.",
+      "instructionEs": "Une cada palabra con su significado.",
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z4.q2.s9",
+      "speaker": "citlali",
+      "es": "Mira: un pavo y una calabaza. ¿Cambiamos?",
+      "en": "Look: a turkey and a squash. Shall we trade?",
+      "introduces": ["z4.el-pavo", "z4.la-calabaza"],
+      "words": ["z1.mira"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q2.s9.1",
+      "type": "dialogue_choice",
+      "introduces": ["z4.cambio"],
+      "prompt": {
+        "speaker": "citlali",
+        "es": "¿Qué cambias?",
+        "en": "What do you trade?"
+      },
+      "options": [
+        {
+          "es": "Cambio cacao por una calabaza.",
+          "en": "I trade cacao for a squash.",
+          "correct": true
+        },
+        {
+          "es": "Cambio una calabaza por un volcán.",
+          "en": "I trade a squash for a volcano.",
+          "correct": false
+        },
+        {
+          "es": "Compro un pavo picante.",
+          "en": "I buy a spicy turkey.",
+          "correct": false
+        }
+      ],
+      "instruction": "Trade: give cacao for a squash.",
+      "instructionEs": "Cambia: da cacao por una calabaza.",
+      "words": ["z4.cambio", "z4.el-cacao", "z4.la-calabaza"]
+    },
+    {
+      "kind": "line",
+      "id": "z4.q2.s10",
+      "speaker": "citlali",
+      "es": "¡Mmm! El chocolate es delicioso.",
+      "en": "Mmm! The chocolate is delicious.",
+      "introduces": ["z4.delicioso"],
+      "words": ["z2.el-chocolate"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q2.s10.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "citlali",
+        "es": "Es delicioso.",
+        "en": "It is delicious.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "It is delicious",
+          "correct": true
+        },
+        {
+          "en": "It is horrible",
+          "correct": false
+        },
+        {
+          "en": "It is cheap",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.delicioso"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q2.s11.1",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "citlali",
+        "es": "¿Qué comes?",
+        "en": "What are you eating?"
+      },
+      "tiles": ["Como", "tortillas", "de", "maíz.", "cacao.", "con"],
+      "answer": ["Como tortillas de maíz."],
+      "en": "I am eating maize tortillas.",
+      "instruction": "Say what you are eating. Tap the words in order.",
+      "instructionEs": "Di qué comes. Toca las palabras en orden.",
+      "words": ["z4.la-tortilla", "z4.el-maiz"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q2.s11.2",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "citlali",
+        "es": "¿Cómo es el chocolate aquí?",
+        "en": "What is the chocolate like here?"
+      },
+      "text": "El chocolate es ___.",
+      "en": "The chocolate is bitter.",
+      "answer": ["amargo"],
+      "instruction": "Say it is bitter.",
+      "instructionEs": "Di que es amargo.",
+      "words": ["z4.amargo"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q2.s11.3",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "citlali",
+        "es": "¿Qué es más picante?",
+        "en": "What is spicier?"
+      },
+      "tiles": ["El", "chile", "es", "más", "picante", "que", "el", "tomate.", "dulce"],
+      "answer": ["El chile es más picante que el tomate."],
+      "en": "The chilli is spicier than the tomato.",
+      "instruction": "Compare. Tap the words in order.",
+      "instructionEs": "Compara. Toca las palabras en orden.",
+      "words": ["z4.el-chile", "z4.picante", "z3.mas-que"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q2.s11.4",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "citlali",
+        "es": "El aguacate es delicioso.",
+        "en": "The avocado is delicious.",
+        "audioOnly": true
+      },
+      "answer": ["El aguacate es delicioso."],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z4.el-aguacate", "z4.delicioso"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q2.s11.5",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "citlali",
+        "es": "Un pavo, una calabaza y cacahuetes.",
+        "en": "A turkey, a squash and peanuts.",
+        "audioOnly": true
+      },
+      "answer": ["Un pavo, una calabaza y cacahuetes."],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z4.el-pavo", "z4.la-calabaza", "z4.el-cacahuete"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q2.s11.6",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "citlali",
+        "es": "¿Es amarga la fruta?",
+        "en": "Is the fruit bitter?"
+      },
+      "text": "No, la fruta es ___.",
+      "en": "No, the fruit is sweet.",
+      "answer": ["dulce"],
+      "instruction": "Say no: the fruit is sweet.",
+      "instructionEs": "Di que no: la fruta es dulce.",
+      "words": ["z4.dulce", "z1.la-fruta"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q2.s11.7",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "citlali",
+        "es": "¿Te gusta el chocolate?",
+        "en": "Do you like the chocolate?"
+      },
+      "say": {
+        "es": "Es delicioso.",
+        "en": "It is delicious."
+      },
+      "answer": ["Es delicioso."],
+      "instruction": "Say it: it is delicious.",
+      "instructionEs": "Dilo: es delicioso.",
+      "words": ["z4.delicioso"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q2.s11.8",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "citlali",
+        "es": "¿Cómo pagamos?",
+        "en": "How do we pay?"
+      },
+      "say": {
+        "es": "El cacao es dinero.",
+        "en": "Cacao is money."
+      },
+      "answer": ["El cacao es dinero."],
+      "instruction": "Say it: cacao is money.",
+      "instructionEs": "Dilo: el cacao es dinero.",
+      "words": ["z4.el-cacao", "z4.el-dinero"]
+    },
+    {
+      "kind": "summary",
+      "id": "z4.q2.s12",
+      "en": "{newWordCount} new words. You paid with cacao and drank bitter chocolate. At the market, people talk about strangers on the coast."
+    }
+  ]
+}

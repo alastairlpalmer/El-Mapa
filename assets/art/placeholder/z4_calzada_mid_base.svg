@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-320 -180 2560 1440" width="2560" height="1440">
+  <!-- Placeholder. The great causeway across the lake: a wide stone road over the water, with the city behind. -->
+  <rect x="-320" y="-180" width="2560" height="1440" fill="#a9d3e4"/>
+  <rect x="-320" y="420" width="2560" height="840" fill="#3e8fa8"/>
+  <path d="M760 420H1160L1700 1260H220Z" fill="#cbbfa8"/>
+  <path d="M800 420H1120L1000 240H920Z" fill="#efe6d4"/>
+</svg>

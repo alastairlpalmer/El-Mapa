@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-320 -180 2560 1440" width="2560" height="1440">
+  <!-- Placeholder. A Mexica house: adobe walls, a reed mat floor, a clay pot and a small garden. -->
+  <rect x="-320" y="-180" width="2560" height="1440" fill="#d9a66b"/>
+  <rect x="-320" y="600" width="2560" height="660" fill="#b88a4e"/>
+  <rect x="300" y="300" width="320" height="300" fill="#8a5a32"/>
+  <ellipse cx="1500" cy="640" rx="120" ry="90" fill="#9b4a2c"/>
+  <rect x="1700" y="420" width="400" height="180" fill="#5e9a4a"/>
+</svg>

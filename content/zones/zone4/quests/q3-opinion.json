@@ -1,0 +1,464 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.q3-opinion",
+  "zone": 4,
+  "title": {
+    "es": "Lo que pienso",
+    "en": "What I think"
+  },
+  "place": "tenochtitlan",
+  "minutes": 14,
+  "requires": ["z4.q2-tlatelolco"],
+  "newWords": [
+    "z4.la-noticia",
+    "z4.el-barco",
+    "z4.importante",
+    "z4.el-extranjero",
+    "z4.creo-que",
+    "z4.peligroso",
+    "z4.no-estoy-de-acuerdo",
+    "z4.pienso-que",
+    "z4.interesante",
+    "z4.porque",
+    "z4.sin-embargo",
+    "z4.tienes-razon",
+    "z4.en-mi-opinion",
+    "z4.me-parece-que",
+    "z4.estoy-de-acuerdo"
+  ],
+  "passAccuracy": 0.7,
+  "rewards": [
+    {
+      "kind": "restore_place",
+      "placeId": "americas.casa"
+    }
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z4.q3.s1",
+      "scene": "americas.casa",
+      "en": "Evening at Citlali’s house. A messenger brought news from the coast: big ships with strangers."
+    },
+    {
+      "kind": "line",
+      "id": "z4.q3.s2",
+      "speaker": "yaotl",
+      "es": "Hay una noticia: barcos enormes en el mar.",
+      "en": "There is news: huge ships on the sea.",
+      "introduces": ["z4.la-noticia", "z4.el-barco"],
+      "words": ["z1.hay", "z4.enorme", "z1.el-mar"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q3.s2.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "yaotl",
+        "es": "Hay barcos en el mar.",
+        "en": "There are ships on the sea.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Ships on the sea",
+          "correct": true
+        },
+        {
+          "en": "Canoes on the lake",
+          "correct": false
+        },
+        {
+          "en": "Birds in the sky",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.el-barco"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q3.s2.2",
+      "type": "listen_choose",
+      "introduces": ["z4.importante"],
+      "prompt": {
+        "speaker": "yaotl",
+        "es": "Una noticia importante.",
+        "en": "An important piece of news.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Important news",
+          "correct": true
+        },
+        {
+          "en": "A long story",
+          "correct": false
+        },
+        {
+          "en": "A small letter",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.la-noticia", "z4.importante"]
+    },
+    {
+      "kind": "line",
+      "id": "z4.q3.s3",
+      "speaker": "yaotl",
+      "es": "Son extranjeros. Creo que son peligrosos.",
+      "en": "They are strangers. I think they are dangerous.",
+      "introduces": ["z4.el-extranjero", "z4.creo-que", "z4.peligroso"],
+      "words": []
+    },
+    {
+      "kind": "note",
+      "id": "z4.q3.s3.1",
+      "en": "To give your opinion: creo que..., pienso que..., me parece que..., en mi opinión... All mean “I think...”."
+    },
+    {
+      "kind": "task",
+      "id": "z4.q3.s3.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "yaotl",
+        "es": "Creo que son peligrosos.",
+        "en": "I think they are dangerous.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "He thinks they are dangerous",
+          "correct": true
+        },
+        {
+          "en": "He knows they are friends",
+          "correct": false
+        },
+        {
+          "en": "He thinks they are funny",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.creo-que", "z4.peligroso"]
+    },
+    {
+      "kind": "line",
+      "id": "z4.q3.s4",
+      "speaker": "citlali",
+      "es": "No estoy de acuerdo. Pienso que son interesantes.",
+      "en": "I do not agree. I think they are interesting.",
+      "introduces": ["z4.no-estoy-de-acuerdo", "z4.pienso-que", "z4.interesante"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z4.q3.s4.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "citlali",
+        "es": "Pienso que son interesantes.",
+        "en": "I think they are interesting.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "She thinks they are interesting",
+          "correct": true
+        },
+        {
+          "en": "She thinks they are dangerous",
+          "correct": false
+        },
+        {
+          "en": "She does not know",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.pienso-que", "z4.interesante"]
+    },
+    {
+      "kind": "line",
+      "id": "z4.q3.s5",
+      "speaker": "yaotl",
+      "es": "¿Por qué?",
+      "en": "Why?",
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z4.q3.s6",
+      "speaker": "citlali",
+      "es": "Porque traen cosas nuevas. Sin embargo, tienes razón: hay que tener cuidado.",
+      "en": "Because they bring new things. However, you are right: we must be careful.",
+      "introduces": ["z4.porque", "z4.sin-embargo", "z4.tienes-razon"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z4.q3.s6.1",
+      "type": "match_pairs",
+      "matchWith": "en",
+      "pairs": [
+        "z4.creo-que",
+        "z4.pienso-que",
+        "z4.no-estoy-de-acuerdo",
+        "z4.tienes-razon",
+        "z4.porque",
+        "z4.sin-embargo"
+      ],
+      "instruction": "Match each word to its meaning.",
+      "instructionEs": "Une cada palabra con su significado.",
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z4.q3.s7",
+      "speaker": "yaotl",
+      "es": "¿Y tú? En mi opinión, es peligroso.",
+      "en": "And you? In my opinion, it is dangerous.",
+      "introduces": ["z4.en-mi-opinion"],
+      "words": ["z4.peligroso"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q3.s7.1",
+      "type": "dialogue_choice",
+      "introduces": ["z4.me-parece-que", "z4.estoy-de-acuerdo"],
+      "prompt": {
+        "speaker": "yaotl",
+        "es": "¿Qué piensas tú?",
+        "en": "What do you think?"
+      },
+      "options": [
+        {
+          "es": "Estoy de acuerdo. Me parece peligroso.",
+          "en": "I agree. It seems dangerous to me.",
+          "correct": true
+        },
+        {
+          "es": "No estoy de acuerdo. Es interesante.",
+          "en": "I do not agree. It is interesting.",
+          "correct": false
+        },
+        {
+          "es": "Tienes miedo porque eres alto.",
+          "en": "You are afraid because you are tall.",
+          "correct": false
+        }
+      ],
+      "instruction": "Give your opinion: you agree with Yaotl.",
+      "instructionEs": "Da tu opinión: estás de acuerdo con Yaotl.",
+      "words": ["z4.estoy-de-acuerdo", "z4.me-parece-que"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q3.s7.2",
+      "type": "dialogue_choice",
+      "prompt": {
+        "speaker": "citlali",
+        "es": "¿Y conmigo?",
+        "en": "And with me?"
+      },
+      "options": [
+        {
+          "es": "Tienes razón. Es interesante.",
+          "en": "You are right. It is interesting.",
+          "correct": true
+        },
+        {
+          "es": "Tienes un barco.",
+          "en": "You have a ship.",
+          "correct": false
+        },
+        {
+          "es": "No, es un volcán.",
+          "en": "No, it is a volcano.",
+          "correct": false
+        }
+      ],
+      "instruction": "Now answer Citlali: she is right too.",
+      "instructionEs": "Ahora responde a Citlali: ella también tiene razón.",
+      "words": ["z4.tienes-razon", "z4.interesante"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q3.s7.3",
+      "type": "read_choose",
+      "prompt": {
+        "speaker": "citlali",
+        "es": "Yaotl cree que los extranjeros son peligrosos. Citlali piensa que son interesantes.",
+        "en": "Yaotl believes the strangers are dangerous. Citlali thinks they are interesting."
+      },
+      "question": {
+        "en": "Do they agree?"
+      },
+      "options": [
+        {
+          "en": "No: they have different opinions",
+          "correct": true
+        },
+        {
+          "en": "Yes: both think they are dangerous",
+          "correct": false
+        },
+        {
+          "en": "Yes: both think they are interesting",
+          "correct": false
+        }
+      ],
+      "instruction": "Read. Then choose.",
+      "instructionEs": "Lee. Después, elige.",
+      "words": ["z4.creo-que", "z4.pienso-que", "z4.el-extranjero"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q3.s8.1",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "citlali",
+        "es": "¿Qué te parece la noticia?",
+        "en": "What do you think of the news?"
+      },
+      "text": "Me parece que es ___.",
+      "en": "It seems important to me.",
+      "answer": ["importante"],
+      "instruction": "Say it seems important to you.",
+      "instructionEs": "Di que te parece importante.",
+      "words": ["z4.me-parece-que", "z4.importante"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q3.s8.2",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "yaotl",
+        "es": "Creo que son peligrosos.",
+        "en": "I think they are dangerous."
+      },
+      "text": "No estoy de ___.",
+      "en": "I do not agree.",
+      "answer": ["acuerdo"],
+      "instruction": "Say you do not agree with Yaotl.",
+      "instructionEs": "Di que no estás de acuerdo con Yaotl.",
+      "words": ["z4.no-estoy-de-acuerdo"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q3.s8.3",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "citlali",
+        "es": "¿Por qué te gusta el mercado?",
+        "en": "Why do you like the market?"
+      },
+      "tiles": ["Me", "gusta", "porque", "es", "interesante.", "peligroso", "sin"],
+      "answer": ["Me gusta porque es interesante."],
+      "en": "I like it because it is interesting.",
+      "instruction": "Give a reason. Tap the words in order.",
+      "instructionEs": "Da una razón. Toca las palabras en orden.",
+      "words": ["z4.porque", "z4.interesante"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q3.s8.4",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "yaotl",
+        "es": "En mi opinión, es una noticia importante.",
+        "en": "In my opinion, it is important news.",
+        "audioOnly": true
+      },
+      "answer": ["En mi opinión, es una noticia importante."],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z4.en-mi-opinion", "z4.la-noticia", "z4.importante"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q3.s8.5",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "yaotl",
+        "es": "Hay que tener cuidado.",
+        "en": "We have to be careful."
+      },
+      "tiles": ["Sin", "embargo,", "tienes", "razón.", "porque", "miedo."],
+      "answer": ["Sin embargo, tienes razón."],
+      "en": "However, you are right.",
+      "instruction": "Say he is right. Tap the words in order.",
+      "instructionEs": "Di que tiene razón. Toca las palabras en orden.",
+      "words": ["z4.sin-embargo", "z4.tienes-razon"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q3.s8.6",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "yaotl",
+        "es": "¿Estás de acuerdo?",
+        "en": "Do you agree?"
+      },
+      "text": "Sí, estoy de ___.",
+      "en": "Yes, I agree.",
+      "answer": ["acuerdo"],
+      "instruction": "Say yes, you agree.",
+      "instructionEs": "Di que sí, que estás de acuerdo.",
+      "words": ["z4.estoy-de-acuerdo"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q3.s8.7",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "yaotl",
+        "es": "Los extranjeros tienen barcos enormes.",
+        "en": "The strangers have huge ships.",
+        "audioOnly": true
+      },
+      "answer": ["Los extranjeros tienen barcos enormes."],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z4.el-extranjero", "z4.el-barco", "z4.enorme"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.q3.s8.8",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "yaotl",
+        "es": "¿Qué piensas?",
+        "en": "What do you think?"
+      },
+      "say": {
+        "es": "Creo que es interesante.",
+        "en": "I think that it is interesting."
+      },
+      "answer": ["Creo que es interesante."],
+      "instruction": "Say it: I think that it is interesting.",
+      "instructionEs": "Dilo: creo que es interesante.",
+      "words": ["z4.creo-que", "z4.interesante"]
+    },
+    {
+      "kind": "summary",
+      "id": "z4.q3.s9",
+      "en": "{newWordCount} new words. You can give opinions and agree or disagree. The strangers are coming closer to the city."
+    }
+  ]
+}
