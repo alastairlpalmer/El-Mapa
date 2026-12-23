@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-320 -180 2560 1440" width="2560" height="1440">
-  <!-- Placeholder. Toledo: a quiet street in the Jewish quarter near the synagogue. White walls, a well. -->
-  <rect x="-320" y="-180" width="2560" height="1440" fill="#e9c98a"/>
-  <rect x="-320" y="120" width="2560" height="620" fill="#f3ead6"/>
-  <path d="M760 740V380Q760 260 960 260Q1160 260 1160 380V740Z" fill="#d9c7a8"/>
-  <circle cx="1500" cy="660" r="70" fill="#8a8a8a"/>
-  <rect x="-320" y="740" width="2560" height="520" fill="#b39b74"/>
-</svg>
