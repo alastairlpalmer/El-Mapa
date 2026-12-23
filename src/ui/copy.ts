@@ -59,6 +59,29 @@ export const COPY = {
     wordCard: 'Word card',
     feminine: 'feminine: la',
     masculine: 'masculine: el',
+    speak: 'Say it',
+    listening: 'Listening…',
+    micDenied: 'The microphone is blocked. Type your answer instead.',
+    micError: 'The microphone did not work. Type your answer instead.',
+    meaning: 'In English:',
+    tiles: 'Word tiles',
+    yourSentence: 'Your sentence',
+    emptySentence: 'Tap the words in order.',
+    undo: 'Undo',
+    clear: 'Clear',
+    typeInstead: 'Type it instead',
+    copyTiles: 'Tap the words in this order:',
+    wallet: 'Your money',
+    counter: 'On the counter',
+    pay: 'Pay',
+    takeBack: 'Take it back',
+    paid: (amount: string) => `You paid ${amount}.`,
+    price: (amount: string) => `The price: ${amount}`,
+    coinsShown: 'Pay with these:',
+    pairsSpanish: 'Spanish',
+    pairsPartner: 'Match',
+    pairsMatched: 'matched',
+    pairsChoose: (es: string) => `${es}: now choose its match.`,
   },
   feedback: {
     correct: ["That's it.", 'Yes.', 'Correct.'] as const,
@@ -78,6 +101,14 @@ export const COPY = {
     notCaught: 'I did not catch that. Try again, or type it.',
     hintStarts: (start: string) => `It starts with ${start}`,
     hintShape: 'Shape:',
+  },
+  home: {
+    title: 'La Casa',
+    review: (n: number) => `Daily review: ${n} ${n === 1 ? 'word' : 'words'}`,
+    reviewHelp: 'Bring the fading words back first.',
+    noReview: 'No words to review now.',
+    nextQuest: (quest: string) => `Next quest: ${quest}`,
+    kitchenOpen: 'The kitchen is open.',
   },
   summary: {
     title: 'Today in Villaluz',
@@ -146,4 +177,21 @@ export function correctText(stepId: string): string {
   for (const char of stepId) sum = (sum + char.charCodeAt(0)) % 997;
   const all = COPY.feedback.correct;
   return all[sum % all.length] ?? all[0];
+}
+
+/** Euro amount for the screen: 150 → "1,50 €", 200 → "2 €". Spain writes a comma and the sign after. */
+export function formatEuro(cents: number): string {
+  const euros = Math.floor(cents / 100);
+  const rest = cents % 100;
+  return rest === 0 ? `${euros} €` : `${euros},${String(rest).padStart(2, '0')} €`;
+}
+
+/** The label of one coin or note: 50 → "50 c", 200 → "2 €". */
+export function coinLabel(cents: number): string {
+  return cents < 100 ? `${cents} c` : `${cents / 100} €`;
+}
+
+/** The picture file of a coin or note (placeholder art in assets/art/coins). */
+export function coinImage(cents: number): string {
+  return cents < 100 ? `art/coins/${cents}c.svg` : `art/coins/${cents / 100}e.svg`;
 }

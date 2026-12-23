@@ -54,11 +54,7 @@ export type ChoiceTask = DialogueChoiceTask | ListenChooseTask | ReadChooseTask;
  * build_sentence: the tiles in order make the text; typing also works.
  */
 export type TypedTask =
-  | SayRepeatTask
-  | NameObjectTask
-  | FillGapTask
-  | ListenTypeTask
-  | BuildSentenceTask;
+  SayRepeatTask | NameObjectTask | FillGapTask | ListenTypeTask | BuildSentenceTask;
 /** The player pays with coins (support ladder 2.1: wrong tries count). */
 export type CoinTask = PayCoinsTask;
 /** The player matches pairs. Each word gets its own rating. */
@@ -455,7 +451,11 @@ export function fromWallet(paid: readonly number[], wallet: readonly number[]): 
  * Rating of one word in match_pairs: no wrong match = good (hard with
  * support), one wrong match = hard, two or more or answer shown = again.
  */
-export function matchRating(wrongMatches: number, answerShown: boolean, supported: boolean): Rating {
+export function matchRating(
+  wrongMatches: number,
+  answerShown: boolean,
+  supported: boolean,
+): Rating {
   if (answerShown || wrongMatches >= 2) return 'again';
   if (wrongMatches === 1 || supported) return 'hard';
   return 'good';

@@ -139,20 +139,21 @@
         "es": "¡Inglaterra! ¿De Londres?",
         "en": "England! From London?"
       },
-      "instruction": "Answer yes or no.",
+      "instruction": "Answer Don Tomás.",
       "options": [
         {
-          "es": "Sí.",
-          "en": "Yes.",
+          "es": "Sí, de Londres.",
+          "en": "Yes, from London.",
           "correct": true
         },
         {
-          "es": "No.",
-          "en": "No.",
-          "correct": true
+          "es": "No, de España.",
+          "en": "No, from Spain.",
+          "correct": false
         }
       ],
-      "words": ["z1.si", "z1.no", "z1.londres"]
+      "words": ["z1.si", "z1.no", "z1.londres"],
+      "hint": "You said you are from England. London is in England."
     },
     {
       "kind": "line",

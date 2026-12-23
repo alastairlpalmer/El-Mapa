@@ -9,9 +9,12 @@ import { sceneController, useSceneStore } from '@/scenes/sceneStore';
 import { useGameStore } from '@/store/gameStore';
 import { playSpanish } from '@/ui/audio';
 import { objectOfWord, wordObjectEntries } from '@/ui/contentLookup';
+import { HOME_AFTER } from '@/app/home';
 
 /** The scene behind the front door and before the first quest step sets one. */
 const DOOR_SCENE = 'casa.outside';
+/** The home after the Prologue: the hall, where unreviewed words fade. */
+const HOME_SCENE = 'casa.hall';
 
 export function useSceneDirector(): void {
   const phase = useGameStore((s) => s.phase);
@@ -22,10 +25,13 @@ export function useSceneDirector(): void {
   const rects = useSceneStore((s) => s.rects);
   const restoring = useRef(new Set<string>());
 
+  const atHome = useGameStore((s) =>
+    s.questProgress.some((q) => q.questId === HOME_AFTER && q.status === 'completed'),
+  );
+  // After the Prologue, the screen between sessions is the hall of La Casa.
+  const restScene = atHome ? HOME_SCENE : DOOR_SCENE;
   const sceneId =
-    phase === 'quest' && view && view.kind !== 'finished'
-      ? (view.sceneId ?? DOOR_SCENE)
-      : DOOR_SCENE;
+    phase === 'quest' && view && view.kind !== 'finished' ? (view.sceneId ?? restScene) : restScene;
   const stepKey = view && view.kind !== 'finished' ? `${view.stepId}:${view.pass}` : phase;
 
   useEffect(() => {

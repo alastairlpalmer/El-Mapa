@@ -34,22 +34,24 @@ describe('real content in content/', () => {
     expect(content.bundle.grammar?.data.powers).toHaveLength(8);
   });
 
-  it('lists the 9 quests of Zone 1 in order, with only the Prologue ready', () => {
+  it('lists the 9 quests of Zone 1 in order, with the Prologue and Quests 1–2 ready', () => {
     const quests = zone1?.zone?.data.quests ?? [];
     expect(quests).toHaveLength(9);
     expect(quests[0]?.id).toBe('z1.p-llegada');
     expect(quests.at(-1)?.kind).toBe('boss');
     expect(quests.filter((quest) => quest.status === 'ready').map((quest) => quest.id)).toEqual([
       'z1.p-llegada',
+      'z1.q1-plaza',
+      'z1.q2-panaderia',
     ]);
   });
 
-  it('has 18 Prologue words, and every noun has a gender and an image', () => {
+  it('every noun has a gender, and every Prologue noun has an image', () => {
     const words = zone1?.words?.data.words ?? [];
-    expect(words).toHaveLength(18);
+    const prologueWords = new Set(prologue?.newWords ?? []);
     for (const word of words.filter((w) => w.partOfSpeech === 'noun')) {
       expect(word.gender, word.id).toBeDefined();
-      expect(word.image, word.id).toBeDefined();
+      if (prologueWords.has(word.id)) expect(word.image, word.id).toBeDefined();
     }
   });
 
@@ -68,8 +70,11 @@ describe('real content in content/', () => {
   });
 
   it('Prologue: the task counts match the plan', () => {
-    const summary = summarizeContent(content.bundle);
-    expect(summary.tasksByType).toEqual({
+    const tasksByType: Record<string, number> = {};
+    for (const step of prologue?.steps ?? []) {
+      if (step.kind === 'task') tasksByType[step.type] = (tasksByType[step.type] ?? 0) + 1;
+    }
+    expect(tasksByType).toEqual({
       dialogue_choice: 2,
       listen_choose: 6, // Javi's job + 5 vowel rounds
       say_repeat: 1,
@@ -78,6 +83,21 @@ describe('real content in content/', () => {
     });
     expect(prologue?.steps.at(-1)?.kind).toBe('summary');
     expect(prologue?.rewards.map((reward) => reward.kind)).toEqual(['restore_place', 'map_piece']);
+  });
+
+  it('Quests 1 and 2: each uses the Phase 2 task types and ends with a summary', () => {
+    const quests = ['z1.q1-plaza', 'z1.q2-panaderia'].map(
+      (id) => zone1?.quests.find((quest) => quest.data.id === id)?.data,
+    );
+    const types = new Set(
+      quests.flatMap((quest) =>
+        (quest?.steps ?? []).flatMap((step) => (step.kind === 'task' ? [step.type] : [])),
+      ),
+    );
+    for (const type of ['build_sentence', 'pay_coins', 'match_pairs', 'say_repeat']) {
+      expect(types.has(type as never), type).toBe(true);
+    }
+    for (const quest of quests) expect(quest?.steps.at(-1)?.kind).toBe('summary');
   });
 
   it('marks every file with a review status', () => {

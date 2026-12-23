@@ -758,9 +758,7 @@ function completeTask(
       item.pass === 'first' && beat.newHere.includes(wordId) && task.type !== 'name_object';
     if (firstMeeting) continue;
     const wrong = beat.wrongMatches?.[wordId] ?? 0;
-    const wordRating = isMatchTask(task)
-      ? matchRating(wrong, false, supported)
-      : rating;
+    const wordRating = isMatchTask(task) ? matchRating(wrong, false, supported) : rating;
     events.push({
       type: 'word_reviewed',
       wordId,
@@ -1029,7 +1027,12 @@ function reduceMatch(
   counts[wordId] = (counts[wordId] ?? 0) + 1;
   counts[withWordId] = (counts[withWordId] ?? 0) + 1;
   beat.wrongMatches = counts;
-  beat.feedback = { kind: 'not_yet', note: null, expected: null, optionId: `${wordId}|${withWordId}` };
+  beat.feedback = {
+    kind: 'not_yet',
+    note: null,
+    expected: null,
+    optionId: `${wordId}|${withWordId}`,
+  };
   return undefined;
 }
 
