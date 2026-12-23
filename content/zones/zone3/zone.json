@@ -1,0 +1,218 @@
+{
+  "review": "not_reviewed",
+  "id": "z3",
+  "zone": 3,
+  "name": {
+    "es": "Toledo",
+    "en": "Toledo"
+  },
+  "cefr": "B1",
+  "description": "Toledo, the city of three cultures, about the year 1200.",
+  "characters": [
+    {
+      "id": "raquel",
+      "name": "Raquel",
+      "kind": "person",
+      "role": {
+        "en": "A bookbinder’s daughter. She knows every street. Your guide.",
+        "es": "la guía"
+      }
+    },
+    {
+      "id": "yusuf",
+      "name": "Yusuf",
+      "kind": "person",
+      "role": {
+        "en": "A translator and astronomer at the school of translators.",
+        "es": "el traductor"
+      }
+    },
+    {
+      "id": "pedro",
+      "name": "Pedro",
+      "kind": "person",
+      "role": {
+        "en": "A blacksmith.",
+        "es": "el herrero"
+      }
+    },
+    {
+      "id": "leonor",
+      "name": "Leonor",
+      "kind": "person",
+      "role": {
+        "en": "She sells oil, rice and cloth at the Zocodover market.",
+        "es": "la vendedora"
+      }
+    },
+    {
+      "id": "gonzalo",
+      "name": "Gonzalo",
+      "kind": "person",
+      "role": {
+        "en": "Yusuf’s young apprentice.",
+        "es": "el aprendiz"
+      }
+    },
+    {
+      "id": "sara",
+      "name": "Sara",
+      "kind": "person",
+      "role": {
+        "en": "Raquel’s grandmother. She remembers old Toledo."
+      }
+    },
+    {
+      "id": "ines",
+      "name": "Inés",
+      "kind": "person",
+      "role": {
+        "en": "A young museum guide. She leads the culture lessons."
+      }
+    }
+  ],
+  "quests": [
+    {
+      "id": "z3.q1-ciudad",
+      "kind": "main",
+      "title": {
+        "es": "La ciudad de las tres culturas",
+        "en": "The city of three cultures"
+      },
+      "place": "toledo",
+      "requires": [],
+      "status": "ready"
+    },
+    {
+      "id": "z3.q2-zocodover",
+      "kind": "main",
+      "title": {
+        "es": "El mercado de Zocodover",
+        "en": "The Zocodover market"
+      },
+      "place": "zocodover",
+      "requires": ["z3.q1-ciudad"],
+      "status": "ready"
+    },
+    {
+      "id": "z3.q3-gente",
+      "kind": "main",
+      "title": {
+        "es": "Gente de Toledo",
+        "en": "People of Toledo"
+      },
+      "place": "escuela",
+      "requires": ["z3.q2-zocodover"],
+      "status": "ready"
+    },
+    {
+      "id": "z3.q4-recuerdo",
+      "kind": "main",
+      "title": {
+        "es": "Así era Toledo",
+        "en": "This is how Toledo used to be"
+      },
+      "place": "juderia",
+      "requires": ["z3.q3-gente"],
+      "status": "ready"
+    },
+    {
+      "id": "z3.q5-futuro",
+      "kind": "main",
+      "title": {
+        "es": "Lo que vendrá",
+        "en": "What will come"
+      },
+      "place": "molino",
+      "requires": ["z3.q4-recuerdo"],
+      "status": "ready"
+    },
+    {
+      "id": "z3.q6-noche",
+      "kind": "main",
+      "title": {
+        "es": "La noche del molino",
+        "en": "The night at the mill"
+      },
+      "place": "molino",
+      "requires": ["z3.q5-futuro"],
+      "status": "ready"
+    },
+    {
+      "id": "z3.boss-manuscrito",
+      "kind": "boss",
+      "title": {
+        "es": "El manuscrito perdido",
+        "en": "The lost manuscript"
+      },
+      "place": "escuela",
+      "requires": [
+        "z3.q1-ciudad",
+        "z3.q2-zocodover",
+        "z3.q3-gente",
+        "z3.q4-recuerdo",
+        "z3.q5-futuro",
+        "z3.q6-noche"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "z3.c7-greco",
+      "kind": "culture",
+      "title": {
+        "es": "Los colores de Toledo",
+        "en": "The colours of Toledo"
+      },
+      "place": "galeria",
+      "requires": ["z3.q4-recuerdo"],
+      "status": "ready"
+    },
+    {
+      "id": "z3.c8-cantigas",
+      "kind": "culture",
+      "title": {
+        "es": "Música de tres culturas",
+        "en": "Music of three cultures"
+      },
+      "place": "galeria",
+      "requires": ["z3.q2-zocodover"],
+      "status": "ready"
+    }
+  ],
+  "unlock": {
+    "zone": 3,
+    "bossQuest": "z3.boss-manuscrito",
+    "minKnownShare": 0.8,
+    "listeningCheck": "z3.boss-manuscrito"
+  },
+  "journal": [
+    {
+      "id": "antes-y-ahora",
+      "after": "z3.q4-recuerdo",
+      "en": "Write how a place you know used to be, and how it is now.",
+      "starter": "Antes, mi ciudad era",
+      "example": "Antes, mi ciudad era pequeña. Había un molino. Ahora hay muchas calles.",
+      "words": ["z3.antes", "z3.era", "z3.habia", "z3.ahora"]
+    },
+    {
+      "id": "mi-futuro",
+      "after": "z3.q5-futuro",
+      "en": "Write three things you will do next year.",
+      "starter": "El año que viene,",
+      "example": "El año que viene, iré a Toledo. Será un viaje bonito. Encontraremos un mercado.",
+      "words": ["z3.el-ano-que-viene", "z3.ire", "z3.sera"]
+    }
+  ],
+  "letterPrompts": [
+    {
+      "id": "carta-raquel",
+      "after": "z3.boss-manuscrito",
+      "to": "raquel",
+      "en": "Write to Raquel. Tell her how the mystery started, and what you will do next.",
+      "starter": "Querida Raquel:",
+      "words": ["z3.el-manuscrito", "z3.estaba", "z3.encontraremos"],
+      "example": "Querida Raquel: Antes, el manuscrito estaba en la caja. Ahora está en la biblioteca. Mañana iré al mercado. Un abrazo."
+    }
+  ],
+  "instructions": "es_on_tap"
+}

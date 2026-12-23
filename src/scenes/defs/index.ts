@@ -4,6 +4,7 @@ import { panaderia } from '@/scenes/defs/panaderia';
 import { plaza } from '@/scenes/defs/plaza';
 import { carmenCasa, fiesta, mercado, reloj } from '@/scenes/defs/zone1More';
 import { ZONE2_SCENES } from '@/scenes/defs/zone2';
+import { ZONE3_SCENES } from '@/scenes/defs/zone3';
 import type { SceneDef, SceneId, TextureDef } from '@/scenes/types';
 
 /** All scenes, by the scene id that the content uses. Add a new scene here. */
@@ -17,6 +18,7 @@ export const SCENE_DEFS: Readonly<Record<SceneId, SceneDef>> = {
   [reloj.id]: reloj,
   [fiesta.id]: fiesta,
   ...Object.fromEntries(ZONE2_SCENES.map((def) => [def.id, def])),
+  ...Object.fromEntries(ZONE3_SCENES.map((def) => [def.id, def])),
 };
 
 /** The scene that shows before the app asks for one (the front door). */

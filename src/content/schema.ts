@@ -281,6 +281,8 @@ const taskFields = {
   words: z.array(WordIdSchema),
   /** One short English instruction. The plan allows 3 short lines per screen. */
   instruction: EnglishTextSchema.max(120).optional(),
+  /** The same instruction in Spanish. Required in zones whose `instructions` is not "en". */
+  instructionEs: SpanishTextSchema.max(120).optional(),
   /** English hint shown after a mistake. */
   hint: EnglishTextSchema.optional(),
   /**
@@ -567,6 +569,9 @@ export const LetterPromptSchema = JournalPromptSchema.extend({
   to: SlugSchema,
 });
 
+export const InstructionModeSchema = z.enum(['en', 'es_on_tap', 'es']);
+export type InstructionMode = z.infer<typeof InstructionModeSchema>;
+
 export const ZoneFileSchema = z.strictObject({
   review: ReviewStatusSchema,
   /** `z1` */
@@ -583,6 +588,11 @@ export const ZoneFileSchema = z.strictObject({
   journal: z.array(JournalPromptSchema).optional(),
   /** Letters to characters. Shown only when writing feedback is on (Phase 4). */
   letterPrompts: z.array(LetterPromptSchema).optional(),
+  /**
+   * Language of task instructions. "en" (default): English. "es_on_tap": Spanish,
+   * and a tap shows the English. "es": Spanish only.
+   */
+  instructions: InstructionModeSchema.optional(),
 });
 
 // ---------------------------------------------------------------------------

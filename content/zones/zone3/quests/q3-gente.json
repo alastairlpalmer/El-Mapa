@@ -1,0 +1,529 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.q3-gente",
+  "zone": 3,
+  "title": {
+    "es": "Gente de Toledo",
+    "en": "People of Toledo"
+  },
+  "place": "escuela",
+  "minutes": 13,
+  "requires": ["z3.q2-zocodover"],
+  "newWords": [
+    "z3.el-hombre",
+    "z3.joven",
+    "z3.la-mujer",
+    "z3.mayor",
+    "z3.delgado",
+    "z3.el-pelo",
+    "z3.moreno",
+    "z3.la-barba",
+    "z3.lleva",
+    "z3.la-capa",
+    "z3.rubio",
+    "z3.simpatico",
+    "z3.serio",
+    "z3.el-aprendiz",
+    "z3.parece"
+  ],
+  "passAccuracy": 0.7,
+  "rewards": [
+    {
+      "kind": "restore_place",
+      "placeId": "toledo.escuela"
+    }
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z3.q3.s1",
+      "scene": "toledo.escuela",
+      "en": "Back at the school of translators. Yusuf asks everyone: who saw the man with the box?"
+    },
+    {
+      "kind": "line",
+      "id": "z3.q3.s2",
+      "speaker": "yusuf",
+      "es": "Un hombre joven entró aquí con una caja.",
+      "en": "A young man came in here with a box.",
+      "introduces": ["z3.el-hombre", "z3.joven"],
+      "words": ["z1.la-caja"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q3.s2.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "yusuf",
+        "es": "Un hombre joven.",
+        "en": "A young man.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "A young man",
+          "correct": true
+        },
+        {
+          "en": "An older woman",
+          "correct": false
+        },
+        {
+          "en": "A tall girl",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.el-hombre", "z3.joven"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.q3.s3",
+      "speaker": "raquel",
+      "es": "Y una mujer mayor lo vio.",
+      "en": "And an older woman saw him.",
+      "introduces": ["z3.la-mujer", "z3.mayor"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z3.q3.s3.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "raquel",
+        "es": "Una mujer mayor.",
+        "en": "An older woman.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "An older woman",
+          "correct": true
+        },
+        {
+          "en": "A young man",
+          "correct": false
+        },
+        {
+          "en": "A small girl",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.la-mujer", "z3.mayor"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.q3.s4",
+      "speaker": "pedro",
+      "es": "Yo lo vi también. Es alto y delgado.",
+      "en": "I saw him too. He is tall and thin.",
+      "introduces": ["z3.delgado"],
+      "words": ["z1.alto", "z2.vi"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.q3.s5",
+      "speaker": "pedro",
+      "es": "Tiene el pelo moreno y barba.",
+      "en": "He has dark hair and a beard.",
+      "introduces": ["z3.el-pelo", "z3.moreno", "z3.la-barba"],
+      "words": ["z1.tengo"]
+    },
+    {
+      "kind": "note",
+      "id": "z3.q3.s5.1",
+      "en": "To describe people: es + adjective (es alto, es joven). tiene + a thing (tiene barba, tiene el pelo moreno). lleva + clothes (lleva una capa)."
+    },
+    {
+      "kind": "line",
+      "id": "z3.q3.s6",
+      "speaker": "pedro",
+      "es": "Lleva una capa azul.",
+      "en": "He wears a blue cape.",
+      "introduces": ["z3.lleva", "z3.la-capa"],
+      "words": ["z1.azul"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q3.s6.1",
+      "type": "match_pairs",
+      "matchWith": "en",
+      "pairs": ["z3.el-hombre", "z3.la-mujer", "z3.joven", "z3.mayor", "z3.delgado", "z3.la-barba"],
+      "instruction": "Match each word to its meaning.",
+      "instructionEs": "Une cada palabra con su significado.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z3.q3.s6.2",
+      "type": "read_choose",
+      "prompt": {
+        "speaker": "yusuf",
+        "es": "Es joven y delgado. Tiene el pelo moreno. Lleva una capa azul.",
+        "en": "He is young and thin. He has dark hair. He wears a blue cape."
+      },
+      "question": {
+        "en": "Who is it?"
+      },
+      "options": [
+        {
+          "en": "A thin young man in a blue cape",
+          "correct": true
+        },
+        {
+          "en": "A tall old man in a red cape",
+          "correct": false
+        },
+        {
+          "en": "A young woman with blond hair",
+          "correct": false
+        }
+      ],
+      "instruction": "Read the description. Then choose.",
+      "instructionEs": "Lee la descripción. Después, elige.",
+      "words": ["z3.joven", "z3.delgado", "z3.el-pelo", "z3.moreno", "z3.lleva", "z3.la-capa"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.q3.s7",
+      "speaker": "raquel",
+      "es": "Mira: ese hombre es rubio. Es simpático.",
+      "en": "Look: that man is blond. He is friendly.",
+      "introduces": ["z3.rubio", "z3.simpatico"],
+      "words": ["z1.mira"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q3.s7.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "raquel",
+        "es": "Es rubio.",
+        "en": "He is blond.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "He has blond hair",
+          "correct": true
+        },
+        {
+          "en": "He has dark hair",
+          "correct": false
+        },
+        {
+          "en": "He has a beard",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.rubio"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q3.s7.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "raquel",
+        "es": "Es simpático.",
+        "en": "He is friendly.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "He is friendly",
+          "correct": true
+        },
+        {
+          "en": "He is serious",
+          "correct": false
+        },
+        {
+          "en": "He is tired",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.simpatico"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.q3.s8",
+      "speaker": "raquel",
+      "es": "Y ese hombre es serio. No habla.",
+      "en": "And that man is serious. He does not talk.",
+      "introduces": ["z3.serio"],
+      "words": ["z1.no"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q3.s8.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "raquel",
+        "es": "Es serio.",
+        "en": "He is serious.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "He is serious",
+          "correct": true
+        },
+        {
+          "en": "He is friendly",
+          "correct": false
+        },
+        {
+          "en": "He is happy",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.serio"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.q3.s9",
+      "speaker": "yusuf",
+      "es": "El hombre de la capa azul... es Gonzalo, mi aprendiz.",
+      "en": "The man in the blue cape... is Gonzalo, my apprentice.",
+      "introduces": ["z3.el-aprendiz"],
+      "words": ["z3.la-capa", "z1.mi"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.q3.s10",
+      "speaker": "yusuf",
+      "es": "Parece simpático, pero no habla mucho.",
+      "en": "He seems friendly, but he does not talk much.",
+      "introduces": ["z3.parece"],
+      "words": ["z3.simpatico", "z2.mucho"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q3.s10.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "yusuf",
+        "es": "Parece serio.",
+        "en": "He seems serious.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "He seems serious",
+          "correct": true
+        },
+        {
+          "en": "He is tall",
+          "correct": false
+        },
+        {
+          "en": "He seems tired",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.parece", "z3.serio"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q3.s10.2",
+      "type": "dialogue_choice",
+      "prompt": {
+        "speaker": "yusuf",
+        "es": "¿Cómo es Gonzalo?",
+        "en": "What is Gonzalo like?"
+      },
+      "options": [
+        {
+          "es": "Es joven y delgado. Lleva una capa azul.",
+          "en": "He is young and thin. He wears a blue cape.",
+          "correct": true
+        },
+        {
+          "es": "Es mayor y rubio. Tiene barba.",
+          "en": "He is older and blond. He has a beard.",
+          "correct": false
+        },
+        {
+          "es": "Es una mujer joven.",
+          "en": "She is a young woman.",
+          "correct": false
+        }
+      ],
+      "instruction": "Describe Gonzalo.",
+      "instructionEs": "Describe a Gonzalo.",
+      "words": ["z3.joven", "z3.delgado", "z3.lleva", "z3.la-capa"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q3.s11.1",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "pedro",
+        "es": "Tiene barba y el pelo moreno.",
+        "en": "He has a beard and dark hair.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Beard and dark hair",
+          "correct": true
+        },
+        {
+          "en": "Blond hair, no beard",
+          "correct": false
+        },
+        {
+          "en": "A blue cape",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.la-barba", "z3.moreno"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q3.s11.2",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "raquel",
+        "es": "¿Qué lleva Gonzalo?",
+        "en": "What does Gonzalo wear?"
+      },
+      "text": "Gonzalo ___ una capa azul.",
+      "en": "Gonzalo wears a blue cape.",
+      "answer": ["lleva"],
+      "instruction": "Say what he wears.",
+      "instructionEs": "Di qué lleva.",
+      "words": ["z3.lleva", "z3.la-capa"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q3.s11.3",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "raquel",
+        "es": "¿Cómo es Leonor?",
+        "en": "What is Leonor like?"
+      },
+      "tiles": ["Leonor", "es", "mayor", "y", "simpática.", "joven"],
+      "answer": ["Leonor es mayor y simpática."],
+      "en": "Leonor is older and friendly.",
+      "instruction": "Describe Leonor: older and friendly. Tap the words in order.",
+      "instructionEs": "Describe a Leonor: mayor y simpática. Toca las palabras en orden.",
+      "words": ["z3.mayor", "z3.simpatico"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q3.s11.4",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "yusuf",
+        "es": "Es un hombre joven y serio.",
+        "en": "He is a young, serious man.",
+        "audioOnly": true
+      },
+      "answer": ["Es un hombre joven y serio."],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z3.el-hombre", "z3.joven", "z3.serio"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q3.s11.5",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "raquel",
+        "es": "La mujer es mayor.",
+        "en": "The woman is older.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "The woman is older",
+          "correct": true
+        },
+        {
+          "en": "The man is young",
+          "correct": false
+        },
+        {
+          "en": "The woman is tall",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.la-mujer", "z3.mayor"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q3.s11.6",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "pedro",
+        "es": "Es rubio y parece simpático.",
+        "en": "He is blond and seems friendly.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Blond and friendly",
+          "correct": true
+        },
+        {
+          "en": "Dark-haired and serious",
+          "correct": false
+        },
+        {
+          "en": "Thin and tired",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.rubio", "z3.parece"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q3.s11.7",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "yusuf",
+        "es": "¿Quién es?",
+        "en": "Who is he?"
+      },
+      "say": {
+        "es": "Es el aprendiz de Yusuf.",
+        "en": "He is Yusuf’s apprentice."
+      },
+      "answer": ["Es el aprendiz de Yusuf."],
+      "instruction": "Say it: he is Yusuf’s apprentice.",
+      "instructionEs": "Dilo: es el aprendiz de Yusuf.",
+      "words": ["z3.el-aprendiz"]
+    },
+    {
+      "kind": "summary",
+      "id": "z3.q3.s12",
+      "en": "{newWordCount} new words. The man in the blue cape is Gonzalo, Yusuf’s apprentice. But where is he?"
+    }
+  ]
+}

@@ -1,0 +1,544 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.q4-recuerdo",
+  "zone": 3,
+  "title": {
+    "es": "Así era Toledo",
+    "en": "This is how Toledo used to be"
+  },
+  "place": "juderia",
+  "minutes": 14,
+  "requires": ["z3.q3-gente"],
+  "newWords": [
+    "z3.el-barrio",
+    "z3.antes",
+    "z3.era",
+    "z3.habia",
+    "z3.el-molino",
+    "z3.ahora",
+    "z3.recuerdo",
+    "z3.de-nino",
+    "z3.vivia",
+    "z3.siempre",
+    "z3.jugaba",
+    "z3.iba",
+    "z3.cada-dia",
+    "z3.tenia",
+    "z3.trabajaba"
+  ],
+  "passAccuracy": 0.7,
+  "rewards": [
+    {
+      "kind": "grammar_power",
+      "powerId": "el-recuerdo"
+    },
+    {
+      "kind": "tool_card",
+      "grammarId": "imperfecto"
+    },
+    {
+      "kind": "friend",
+      "characterId": "sara"
+    }
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z3.q4.s1",
+      "scene": "toledo.juderia",
+      "en": "Raquel takes you to her grandmother, Sara. She knows everyone in Toledo, and she remembers everything."
+    },
+    {
+      "kind": "line",
+      "id": "z3.q4.s2",
+      "speaker": "sara",
+      "es": "Bienvenidos a mi barrio.",
+      "en": "Welcome to my neighbourhood.",
+      "introduces": ["z3.el-barrio"],
+      "words": ["z1.bienvenido", "z1.mi"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q4.s2.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "sara",
+        "es": "El barrio.",
+        "en": "The neighbourhood.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "The neighbourhood",
+          "correct": true
+        },
+        {
+          "en": "The market",
+          "correct": false
+        },
+        {
+          "en": "The river",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.el-barrio"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.q4.s3",
+      "speaker": "sara",
+      "es": "Antes, Toledo era pequeña.",
+      "en": "In the past, Toledo was small.",
+      "introduces": ["z3.antes", "z3.era"],
+      "words": ["z1.pequeno"]
+    },
+    {
+      "kind": "note",
+      "id": "z3.q4.s3.1",
+      "en": "El Recuerdo: the imperfect tense, for how things used to be. ser → era. -ar verbs: -aba (trabajaba, jugaba). -er and -ir verbs: -ía (tenía, vivía). ir → iba.",
+      "toolCard": "imperfecto"
+    },
+    {
+      "kind": "task",
+      "id": "z3.q4.s3.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "sara",
+        "es": "Toledo era pequeña.",
+        "en": "Toledo used to be small.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Toledo used to be small",
+          "correct": true
+        },
+        {
+          "en": "Toledo is small now",
+          "correct": false
+        },
+        {
+          "en": "Toledo is going to be small",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.era"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.q4.s4",
+      "speaker": "sara",
+      "es": "Había un molino en el río.",
+      "en": "There used to be a mill on the river.",
+      "introduces": ["z3.habia", "z3.el-molino"],
+      "words": ["z2.el-rio"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q4.s4.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "sara",
+        "es": "Había un molino.",
+        "en": "There used to be a mill.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "There used to be a mill",
+          "correct": true
+        },
+        {
+          "en": "There is a mill now",
+          "correct": false
+        },
+        {
+          "en": "There will be a mill",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.habia", "z3.el-molino"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.q4.s5",
+      "speaker": "sara",
+      "es": "Ahora hay muchos molinos.",
+      "en": "Now there are many mills.",
+      "introduces": ["z3.ahora"],
+      "words": ["z1.hay", "z2.mucho"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q4.s5.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "sara",
+        "es": "Ahora hay muchos.",
+        "en": "Now there are many.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Now there are many",
+          "correct": true
+        },
+        {
+          "en": "There used to be many",
+          "correct": false
+        },
+        {
+          "en": "There will be many",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.ahora"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.q4.s6",
+      "speaker": "sara",
+      "es": "Recuerdo a Gonzalo de niño. Vivía en esta calle.",
+      "en": "I remember Gonzalo as a child. He used to live in this street.",
+      "introduces": ["z3.recuerdo", "z3.de-nino", "z3.vivia"],
+      "words": ["z2.la-calle"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q4.s6.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "sara",
+        "es": "Vivía en esta calle.",
+        "en": "He used to live in this street.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "He used to live in this street",
+          "correct": true
+        },
+        {
+          "en": "He lives in this street now",
+          "correct": false
+        },
+        {
+          "en": "He is going to live here",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.vivia"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.q4.s7",
+      "speaker": "sara",
+      "es": "Siempre jugaba en el río.",
+      "en": "He always used to play in the river.",
+      "introduces": ["z3.siempre", "z3.jugaba"],
+      "words": ["z2.el-rio"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.q4.s8",
+      "speaker": "sara",
+      "es": "Iba cada día al molino.",
+      "en": "He used to go to the mill every day.",
+      "introduces": ["z3.iba", "z3.cada-dia"],
+      "words": ["z3.el-molino"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q4.s8.1",
+      "type": "match_pairs",
+      "matchWith": "en",
+      "pairs": ["z3.era", "z3.habia", "z3.vivia", "z3.jugaba", "z3.iba", "z3.antes"],
+      "instruction": "Match each word to its meaning.",
+      "instructionEs": "Une cada palabra con su significado.",
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z3.q4.s9",
+      "speaker": "sara",
+      "es": "Su padre tenía el molino. Trabajaba allí.",
+      "en": "His father had the mill. He used to work there.",
+      "introduces": ["z3.tenia", "z3.trabajaba"],
+      "words": ["z1.el-padre"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q4.s9.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "sara",
+        "es": "Tenía un perro.",
+        "en": "He used to have a dog.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "He used to have a dog",
+          "correct": true
+        },
+        {
+          "en": "He has a dog",
+          "correct": false
+        },
+        {
+          "en": "He wants a dog",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.tenia", "z1.el-perro"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q4.s9.2",
+      "type": "fill_gap",
+      "prompt": {
+        "speaker": "sara",
+        "es": "¿Dónde trabajaba su padre?",
+        "en": "Where did his father use to work?"
+      },
+      "text": "Su padre ___ en el molino.",
+      "en": "His father used to work at the mill.",
+      "answer": ["trabajaba"],
+      "instruction": "Answer: his father used to work at the mill.",
+      "instructionEs": "Responde: su padre trabajaba en el molino.",
+      "words": ["z3.trabajaba", "z3.el-molino"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q4.s9.3",
+      "type": "read_choose",
+      "prompt": {
+        "speaker": "raquel",
+        "es": "De niño, Gonzalo siempre iba al molino.",
+        "en": "As a child, Gonzalo always used to go to the mill."
+      },
+      "question": {
+        "en": "Where can Gonzalo be now?"
+      },
+      "options": [
+        {
+          "en": "At the old mill on the river",
+          "correct": true
+        },
+        {
+          "en": "At the market",
+          "correct": false
+        },
+        {
+          "en": "At the city gate",
+          "correct": false
+        }
+      ],
+      "instruction": "Read. Think like a detective.",
+      "instructionEs": "Lee. Piensa como un detective.",
+      "words": ["z3.de-nino", "z3.siempre", "z3.iba", "z3.el-molino"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q4.s9.4",
+      "type": "build_sentence",
+      "prompt": {
+        "speaker": "sara",
+        "es": "¿Cómo era Toledo antes?",
+        "en": "What was Toledo like before?"
+      },
+      "tiles": ["Antes,", "Toledo", "era", "pequeña.", "es", "grande."],
+      "answer": ["Antes, Toledo era pequeña."],
+      "en": "In the past, Toledo was small.",
+      "instruction": "Tell her. Tap the words in order.",
+      "instructionEs": "Díselo. Toca las palabras en orden.",
+      "words": ["z3.antes", "z3.era"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q4.s10.1",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "sara",
+        "es": "Antes había un molino.",
+        "en": "In the past there was a mill.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "There used to be a mill",
+          "correct": true
+        },
+        {
+          "en": "There is a mill now",
+          "correct": false
+        },
+        {
+          "en": "There will be a mill",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.antes", "z3.habia"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q4.s10.2",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "raquel",
+        "es": "Ahora vivo en Toledo.",
+        "en": "Now I live in Toledo.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Now I live in Toledo",
+          "correct": true
+        },
+        {
+          "en": "I used to live in Toledo",
+          "correct": false
+        },
+        {
+          "en": "I am going to live in Toledo",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.ahora"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q4.s10.3",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "sara",
+        "es": "¿Dónde vivía Raquel de niña?",
+        "en": "Where did Raquel live as a girl?"
+      },
+      "text": "De niña, Raquel ___ en el barrio.",
+      "en": "As a girl, Raquel used to live in the neighbourhood.",
+      "answer": ["vivía"],
+      "instruction": "Say where Raquel used to live as a girl: in the neighbourhood.",
+      "instructionEs": "Di dónde vivía Raquel de niña: en el barrio.",
+      "words": ["z3.vivia", "z3.el-barrio", "z3.de-nino"],
+      "hint": "vivir → vivía"
+    },
+    {
+      "kind": "task",
+      "id": "z3.q4.s10.4",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "sara",
+        "es": "Siempre jugaba en el río.",
+        "en": "He always used to play in the river.",
+        "audioOnly": true
+      },
+      "answer": ["Siempre jugaba en el río."],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z3.siempre", "z3.jugaba"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q4.s10.5",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "sara",
+        "es": "Cada día iba al mercado.",
+        "en": "Every day she used to go to the market.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "She used to go to the market every day",
+          "correct": true
+        },
+        {
+          "en": "She goes to the market today",
+          "correct": false
+        },
+        {
+          "en": "She is going to the market tomorrow",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.cada-dia", "z3.iba"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q4.s10.6",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "sara",
+        "es": "Mi padre trabajaba en el río.",
+        "en": "My father used to work on the river.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Her father used to work on the river",
+          "correct": true
+        },
+        {
+          "en": "Her father works on the river now",
+          "correct": false
+        },
+        {
+          "en": "Her father will work on the river",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.trabajaba"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q4.s10.7",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "sara",
+        "es": "¿Te acuerdas?",
+        "en": "Do you remember?"
+      },
+      "say": {
+        "es": "Recuerdo el molino.",
+        "en": "I remember the mill."
+      },
+      "answer": ["Recuerdo el molino."],
+      "instruction": "Say it: I remember the mill.",
+      "instructionEs": "Dilo: recuerdo el molino.",
+      "words": ["z3.recuerdo", "z3.el-molino"]
+    },
+    {
+      "kind": "summary",
+      "id": "z3.q4.s11",
+      "en": "{newWordCount} new words. You have El Recuerdo: you can say how things used to be. Gonzalo may be at the old mill."
+    }
+  ]
+}

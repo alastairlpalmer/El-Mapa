@@ -9,7 +9,16 @@
  * holds no Spanish text and no answers: all come from `ctx.quest`, `ctx.words`
  * and `ctx.letters`. Guide: `docs/quest-runner.md`.
  */
-import type { Letter, Quest, Reward, Step, Task, TaskType, Word } from '@/content/schema';
+import type {
+  InstructionMode,
+  Letter,
+  Quest,
+  Reward,
+  Step,
+  Task,
+  TaskType,
+  Word,
+} from '@/content/schema';
 import { renderEnglish, renderSpanish } from '@/content/template';
 import { practisedWords } from '@/content/validate';
 import type {
@@ -82,6 +91,8 @@ export interface QuestContext {
    * does not introduce them again. The set may grow during the run.
    */
   knownWordIds?: ReadonlySet<string>;
+  /** Language of task instructions (the zone's `instructions`). Default: "en". */
+  instructionMode?: InstructionMode;
 }
 
 export interface QuestRunOptions {
@@ -1579,8 +1590,10 @@ export interface TaskView extends ViewBase {
   kind: 'task';
   taskType: PlayableTask['type'];
   phase: TaskBeat['phase'];
-  /** One English line. null if the content has none. */
+  /** One line: English, or Spanish in a zone with Spanish instructions. null if the content has none. */
   instruction: string | null;
+  /** The English line to show on a tap, when `instruction` is Spanish ("es_on_tap"). */
+  instructionEn: string | null;
   prompt: PromptView | null;
   /** read_choose with a letter: the full letter. */
   letter: LetterView | null;
@@ -2058,7 +2071,7 @@ function taskView(
     kind: 'task',
     taskType: task.type,
     phase: beat.phase,
-    instruction: task.instruction ?? null,
+    ...instructionLines(task, ctx.instructionMode ?? 'en'),
     prompt: promptView(task, values, ctx, hidden, english),
     letter,
     english: { visible: english },
@@ -2198,4 +2211,15 @@ export function currentView(state: QuestRunState, ctx: QuestContext): QuestView 
       return taskView(state, ctx, base, item, task, beat);
     }
   }
+}
+
+/** The instruction lines of a task for the zone's instruction mode. */
+function instructionLines(
+  task: { instruction?: string; instructionEs?: string },
+  mode: InstructionMode,
+): { instruction: string | null; instructionEn: string | null } {
+  const en = task.instruction ?? null;
+  const es = task.instructionEs ?? null;
+  if (mode === 'en' || es === null) return { instruction: en, instructionEn: null };
+  return { instruction: es, instructionEn: mode === 'es_on_tap' ? en : null };
 }

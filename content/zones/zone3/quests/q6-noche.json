@@ -1,0 +1,530 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.q6-noche",
+  "zone": 3,
+  "title": {
+    "es": "La noche del molino",
+    "en": "The night at the mill"
+  },
+  "place": "molino",
+  "minutes": 14,
+  "requires": ["z3.q5-futuro"],
+  "newWords": [
+    "z3.oscuro",
+    "z3.la-vela",
+    "z3.perdon",
+    "z3.queria",
+    "z3.la-copia",
+    "z3.copiaba",
+    "z3.tenia-miedo",
+    "z3.el-secreto",
+    "z3.estaba",
+    "z3.mientras",
+    "z3.de-repente",
+    "z3.entonces",
+    "z3.la-verdad",
+    "z3.cuando"
+  ],
+  "passAccuracy": 0.7,
+  "rewards": [
+    {
+      "kind": "friend",
+      "characterId": "gonzalo"
+    }
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z3.q6.s1",
+      "scene": "toledo.molino",
+      "en": "Night at the mill. The moon is up. The river is loud in the dark."
+    },
+    {
+      "kind": "line",
+      "id": "z3.q6.s2",
+      "speaker": "raquel",
+      "es": "Está oscuro. Mira: una vela.",
+      "en": "It is dark. Look: a candle.",
+      "introduces": ["z3.oscuro", "z3.la-vela"],
+      "words": ["z1.mira"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q6.s2.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "raquel",
+        "es": "La vela.",
+        "en": "The candle.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "A candle",
+          "correct": true
+        },
+        {
+          "en": "A star",
+          "correct": false
+        },
+        {
+          "en": "A lamp",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.la-vela"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q6.s2.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "raquel",
+        "es": "Está oscuro.",
+        "en": "It is dark.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "It is dark",
+          "correct": true
+        },
+        {
+          "en": "It is cold",
+          "correct": false
+        },
+        {
+          "en": "It is late",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.oscuro"]
+    },
+    {
+      "kind": "narration",
+      "id": "z3.q6.s3",
+      "en": "A shadow in a blue cape comes in with a box. It is Gonzalo."
+    },
+    {
+      "kind": "line",
+      "id": "z3.q6.s4",
+      "speaker": "gonzalo",
+      "es": "¡Perdón! ¡Perdón, Yusuf!",
+      "en": "Sorry! Sorry, Yusuf!",
+      "introduces": ["z3.perdon"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z3.q6.s4.1",
+      "type": "dialogue_choice",
+      "prompt": {
+        "speaker": "gonzalo",
+        "es": "¡Perdón!",
+        "en": "Sorry!"
+      },
+      "options": [
+        {
+          "es": "¿Dónde está el manuscrito?",
+          "en": "Where is the manuscript?",
+          "correct": true
+        },
+        {
+          "es": "¿Qué tiempo hace?",
+          "en": "What is the weather like?",
+          "correct": false
+        },
+        {
+          "es": "¿Dónde está la vela?",
+          "en": "Where is the candle?",
+          "correct": false
+        }
+      ],
+      "instruction": "Ask Gonzalo about the manuscript.",
+      "instructionEs": "Pregunta a Gonzalo por el manuscrito.",
+      "words": ["z3.el-manuscrito", "z1.donde-esta"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.q6.s5",
+      "speaker": "gonzalo",
+      "es": "Aquí está. Quería hacer una copia.",
+      "en": "Here it is. I wanted to make a copy.",
+      "introduces": ["z3.queria", "z3.la-copia"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z3.q6.s5.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "gonzalo",
+        "es": "Quería hacer una copia.",
+        "en": "I wanted to make a copy.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "He wanted to make a copy",
+          "correct": true
+        },
+        {
+          "en": "He wanted to sell it",
+          "correct": false
+        },
+        {
+          "en": "He made a copy yesterday",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.queria", "z3.la-copia"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.q6.s6",
+      "speaker": "gonzalo",
+      "es": "El manuscrito era muy viejo. Cada noche, copiaba una página.",
+      "en": "The manuscript was very old. Every night, I copied a page.",
+      "introduces": ["z3.copiaba"],
+      "words": ["z3.era"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.q6.s7",
+      "speaker": "gonzalo",
+      "es": "Tenía miedo. Era un secreto.",
+      "en": "I was afraid. It was a secret.",
+      "introduces": ["z3.tenia-miedo", "z3.el-secreto"],
+      "words": ["z3.era"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q6.s7.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "gonzalo",
+        "es": "Tenía miedo.",
+        "en": "I was afraid.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "He was afraid",
+          "correct": true
+        },
+        {
+          "en": "He was happy",
+          "correct": false
+        },
+        {
+          "en": "He was tired",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.tenia-miedo"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.q6.s8",
+      "speaker": "gonzalo",
+      "es": "Ayer estaba en la escuela. Copiaba mientras Yusuf dormía.",
+      "en": "Yesterday I was at the school. I was copying while Yusuf was sleeping.",
+      "introduces": ["z3.estaba", "z3.mientras"],
+      "words": ["z3.copiaba", "z3.la-escuela"]
+    },
+    {
+      "kind": "note",
+      "id": "z3.q6.s8.1",
+      "en": "Two pasts together. The imperfect sets the scene: what was going on (estaba, copiaba). The preterite tells what happened once (entró, cogí). Copiaba cuando Yusuf entró."
+    },
+    {
+      "kind": "line",
+      "id": "z3.q6.s9",
+      "speaker": "gonzalo",
+      "es": "De repente, Yusuf entró. Entonces, cogí la caja y corrí.",
+      "en": "Suddenly, Yusuf came in. So I took the box and ran.",
+      "introduces": ["z3.de-repente", "z3.entonces"],
+      "words": ["z1.la-caja"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.q6.s10",
+      "speaker": "raquel",
+      "es": "Dinos la verdad, Gonzalo.",
+      "en": "Tell us the truth, Gonzalo.",
+      "introduces": ["z3.la-verdad"],
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z3.q6.s11",
+      "speaker": "gonzalo",
+      "es": "Es la verdad. Copiaba cuando Yusuf entró.",
+      "en": "It is the truth. I was copying when Yusuf came in.",
+      "introduces": ["z3.cuando"],
+      "words": ["z3.copiaba", "z3.la-verdad"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q6.s11.1",
+      "type": "match_pairs",
+      "matchWith": "en",
+      "pairs": [
+        "z3.estaba",
+        "z3.mientras",
+        "z3.de-repente",
+        "z3.entonces",
+        "z3.cuando",
+        "z3.la-verdad"
+      ],
+      "instruction": "Match each word to its meaning.",
+      "instructionEs": "Une cada palabra con su significado.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z3.q6.s11.2",
+      "type": "read_choose",
+      "prompt": {
+        "speaker": "gonzalo",
+        "es": "Copiaba mientras Yusuf dormía. De repente, Yusuf entró.",
+        "en": "I was copying while Yusuf was sleeping. Suddenly, Yusuf came in."
+      },
+      "question": {
+        "en": "What was going on when Yusuf came in?"
+      },
+      "options": [
+        {
+          "en": "Gonzalo was copying",
+          "correct": true
+        },
+        {
+          "en": "Gonzalo was sleeping",
+          "correct": false
+        },
+        {
+          "en": "Gonzalo was at the market",
+          "correct": false
+        }
+      ],
+      "instruction": "Read. Then choose.",
+      "instructionEs": "Lee. Después, elige.",
+      "words": ["z3.copiaba", "z3.mientras", "z3.de-repente"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q6.s11.3",
+      "type": "fill_gap",
+      "prompt": {
+        "speaker": "raquel",
+        "es": "¿Qué hacía Gonzalo?",
+        "en": "What was Gonzalo doing?"
+      },
+      "text": "Gonzalo ___ el manuscrito.",
+      "en": "Gonzalo was copying the manuscript.",
+      "answer": ["copiaba"],
+      "instruction": "Answer: he was copying the manuscript.",
+      "instructionEs": "Responde: copiaba el manuscrito.",
+      "words": ["z3.copiaba"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q6.s11.4",
+      "type": "dialogue_choice",
+      "prompt": {
+        "speaker": "raquel",
+        "es": "¿Por qué no habló?",
+        "en": "Why did he not speak?"
+      },
+      "options": [
+        {
+          "es": "Tenía miedo. Era un secreto.",
+          "en": "He was afraid. It was a secret.",
+          "correct": true
+        },
+        {
+          "es": "Mañana tendrá miedo.",
+          "en": "Tomorrow he will be afraid.",
+          "correct": false
+        },
+        {
+          "es": "Es simpático y rubio.",
+          "en": "He is friendly and blond.",
+          "correct": false
+        }
+      ],
+      "instruction": "Explain why Gonzalo was silent.",
+      "instructionEs": "Explica por qué Gonzalo no habló.",
+      "words": ["z3.tenia-miedo", "z3.el-secreto"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q6.s12.1",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "gonzalo",
+        "es": "Estaba en el molino cuando llegaste.",
+        "en": "I was at the mill when you arrived.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "He was at the mill when you arrived",
+          "correct": true
+        },
+        {
+          "en": "He arrived at the mill after you",
+          "correct": false
+        },
+        {
+          "en": "He will be at the mill",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.estaba", "z3.cuando"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q6.s12.2",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "raquel",
+        "es": "¿Y entonces?",
+        "en": "And then?"
+      },
+      "text": "De ___, entró Yusuf.",
+      "en": "Suddenly, Yusuf came in.",
+      "answer": ["repente"],
+      "instruction": "Tell the surprise: suddenly, Yusuf came in.",
+      "instructionEs": "Cuenta la sorpresa: de repente, entró Yusuf.",
+      "words": ["z3.de-repente"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q6.s12.3",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "raquel",
+        "es": "¿Qué quería Gonzalo?",
+        "en": "What did Gonzalo want?"
+      },
+      "tiles": ["Gonzalo", "quería", "hacer", "una", "copia.", "quiere", "vela."],
+      "answer": ["Gonzalo quería hacer una copia."],
+      "en": "Gonzalo wanted to make a copy.",
+      "instruction": "Tell Raquel. Tap the words in order.",
+      "instructionEs": "Cuéntaselo a Raquel. Toca las palabras en orden.",
+      "words": ["z3.queria", "z3.la-copia"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q6.s12.4",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "raquel",
+        "es": "Es la verdad.",
+        "en": "It is the truth.",
+        "audioOnly": true
+      },
+      "answer": ["Es la verdad."],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z3.la-verdad"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q6.s12.5",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "gonzalo",
+        "es": "Entonces, cogí la caja.",
+        "en": "So I took the box.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Then he took the box",
+          "correct": true
+        },
+        {
+          "en": "Then he opened the box",
+          "correct": false
+        },
+        {
+          "en": "Then he lost the box",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.entonces"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q6.s12.6",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "raquel",
+        "es": "La vela está aquí. Está oscuro.",
+        "en": "The candle is here. It is dark.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "A candle in the dark",
+          "correct": true
+        },
+        {
+          "en": "A star in the sky",
+          "correct": false
+        },
+        {
+          "en": "A lamp in the sun",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.la-vela", "z3.oscuro"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q6.s12.7",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "gonzalo",
+        "es": "¿Me perdonas?",
+        "en": "Do you forgive me?"
+      },
+      "say": {
+        "es": "Perdón, era un secreto.",
+        "en": "Sorry, it was a secret."
+      },
+      "answer": ["Perdón, era un secreto."],
+      "instruction": "Say it: sorry, it was a secret.",
+      "instructionEs": "Dilo: perdón, era un secreto.",
+      "words": ["z3.perdon", "z3.el-secreto"]
+    },
+    {
+      "kind": "summary",
+      "id": "z3.q6.s13",
+      "en": "{newWordCount} new words. Gonzalo has the manuscript, and a new copy. Tomorrow, at the school, everyone must hear the true story."
+    }
+  ]
+}

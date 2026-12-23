@@ -1,0 +1,502 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.q1-ciudad",
+  "zone": 3,
+  "title": {
+    "es": "La ciudad de las tres culturas",
+    "en": "The city of three cultures"
+  },
+  "place": "toledo",
+  "minutes": 13,
+  "requires": [],
+  "newWords": [
+    "z3.la-ciudad",
+    "z3.la-muralla",
+    "z3.el-oficio",
+    "z3.trabajo",
+    "z3.el-herrero",
+    "z3.la-medica",
+    "z3.trabaja",
+    "z3.la-escuela",
+    "z3.el-traductor",
+    "z3.traduce",
+    "z3.el-arabe",
+    "z3.el-latin",
+    "z3.juntos",
+    "z3.el-hebreo",
+    "z3.la-lengua",
+    "z3.el-manuscrito"
+  ],
+  "passAccuracy": 0.7,
+  "rewards": [
+    {
+      "kind": "friend",
+      "characterId": "raquel"
+    },
+    {
+      "kind": "friend",
+      "characterId": "yusuf"
+    }
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z3.q1.s1",
+      "scene": "toledo.puerta",
+      "en": "Rosa’s map shines. A pattern of gold stars and tiles unfolds across the page. You stand at a great gate in a stone wall, high above a river. The year is about 1200. A girl with ink on her fingers waves at you."
+    },
+    {
+      "kind": "line",
+      "id": "z3.q1.s2",
+      "speaker": "raquel",
+      "es": "¡Hola! Soy Raquel. ¡{g:Bienvenido|Bienvenida} a Toledo, la ciudad de las tres culturas!",
+      "en": "Hello! I am Raquel. Welcome to Toledo, the city of three cultures!",
+      "introduces": ["z3.la-ciudad"],
+      "words": ["z1.hola", "z1.soy", "z1.bienvenido"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q1.s2.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "raquel",
+        "es": "La ciudad.",
+        "en": "The city.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "A city",
+          "correct": true
+        },
+        {
+          "en": "A village",
+          "correct": false
+        },
+        {
+          "en": "A river",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.la-ciudad"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.q1.s3",
+      "speaker": "raquel",
+      "es": "Mira: la muralla y la puerta de la ciudad.",
+      "en": "Look: the wall and the gate of the city.",
+      "introduces": ["z3.la-muralla"],
+      "words": ["z1.mira", "z1.la-puerta", "z3.la-ciudad"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q1.s3.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "raquel",
+        "es": "La muralla.",
+        "en": "The city wall.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "A city wall",
+          "correct": true
+        },
+        {
+          "en": "A bridge",
+          "correct": false
+        },
+        {
+          "en": "A mountain",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.la-muralla"]
+    },
+    {
+      "kind": "narration",
+      "id": "z3.q1.s4",
+      "scene": "toledo.calle",
+      "en": "Raquel walks with you through narrow streets. Every door is a workshop. You hear hammers, voices and water."
+    },
+    {
+      "kind": "line",
+      "id": "z3.q1.s5",
+      "speaker": "raquel",
+      "es": "En Toledo, cada persona tiene un oficio.",
+      "en": "In Toledo, every person has a trade.",
+      "introduces": ["z3.el-oficio"],
+      "words": ["z1.en"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.q1.s6",
+      "speaker": "pedro",
+      "es": "¡Buenos días! Soy Pedro. Trabajo aquí: soy herrero.",
+      "en": "Good morning! I am Pedro. I work here: I am a blacksmith.",
+      "introduces": ["z3.trabajo", "z3.el-herrero"],
+      "words": ["z1.buenos-dias", "z1.soy"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q1.s6.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "pedro",
+        "es": "Soy herrero.",
+        "en": "I am a blacksmith.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "He makes things from iron",
+          "correct": true
+        },
+        {
+          "en": "He bakes bread",
+          "correct": false
+        },
+        {
+          "en": "He sells oil",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.el-herrero"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q1.s6.2",
+      "type": "fill_gap",
+      "prompt": {
+        "speaker": "raquel",
+        "es": "¿Qué haces, Pedro?",
+        "en": "What do you do, Pedro?"
+      },
+      "text": "___ aquí.",
+      "en": "I work here.",
+      "answer": ["Trabajo"],
+      "instruction": "Answer for Pedro: I work here.",
+      "instructionEs": "Responde por Pedro: trabajo aquí.",
+      "words": ["z3.trabajo"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.q1.s7",
+      "speaker": "raquel",
+      "es": "Mi madre es médica. Trabaja en casa.",
+      "en": "My mother is a doctor. She works at home.",
+      "introduces": ["z3.la-medica", "z3.trabaja"],
+      "words": ["z1.mi", "z1.la-madre", "z1.es"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q1.s7.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "raquel",
+        "es": "Mi madre es médica.",
+        "en": "My mother is a doctor.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Her mother is a doctor",
+          "correct": true
+        },
+        {
+          "en": "Her mother is a baker",
+          "correct": false
+        },
+        {
+          "en": "Her mother is a pilgrim",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.la-medica"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q1.s7.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "raquel",
+        "es": "Trabaja en casa.",
+        "en": "She works at home.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "She works at home",
+          "correct": true
+        },
+        {
+          "en": "She sleeps at home",
+          "correct": false
+        },
+        {
+          "en": "She walks home",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.trabaja"]
+    },
+    {
+      "kind": "narration",
+      "id": "z3.q1.s8",
+      "scene": "toledo.escuela",
+      "en": "A tall building with many windows. Inside, people read and write at long tables. Books are everywhere."
+    },
+    {
+      "kind": "line",
+      "id": "z3.q1.s9",
+      "speaker": "raquel",
+      "es": "Es la escuela de traductores.",
+      "en": "It is the school of translators.",
+      "introduces": ["z3.la-escuela", "z3.el-traductor"],
+      "words": ["z1.es"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.q1.s10",
+      "speaker": "raquel",
+      "es": "Yusuf traduce libros del árabe al latín.",
+      "en": "Yusuf translates books from Arabic into Latin.",
+      "introduces": ["z3.traduce", "z3.el-arabe", "z3.el-latin"],
+      "words": ["z1.el-libro"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.q1.s11",
+      "speaker": "yusuf",
+      "es": "Aquí trabajamos juntos. Árabe, hebreo, latín: cada lengua es una puerta.",
+      "en": "Here we work together. Arabic, Hebrew, Latin: every language is a door.",
+      "introduces": ["z3.juntos", "z3.el-hebreo", "z3.la-lengua"],
+      "words": ["z1.la-puerta"]
+    },
+    {
+      "kind": "note",
+      "id": "z3.q1.s11.1",
+      "en": "In Toledo around 1200, Christian, Muslim and Jewish scholars worked together. They translated books of science and philosophy from Arabic and Hebrew into Latin. Thousands of Spanish words come from Arabic."
+    },
+    {
+      "kind": "task",
+      "id": "z3.q1.s11.2",
+      "type": "match_pairs",
+      "matchWith": "en",
+      "pairs": [
+        "z3.el-arabe",
+        "z3.el-hebreo",
+        "z3.el-latin",
+        "z3.la-lengua",
+        "z3.el-traductor",
+        "z3.el-oficio"
+      ],
+      "instruction": "Match each word to its meaning.",
+      "instructionEs": "Une cada palabra con su significado.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z3.q1.s11.3",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "yusuf",
+        "es": "Trabajamos juntos.",
+        "en": "We work together.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Together",
+          "correct": true
+        },
+        {
+          "en": "Alone",
+          "correct": false
+        },
+        {
+          "en": "Tomorrow",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.juntos"]
+    },
+    {
+      "kind": "narration",
+      "id": "z3.q1.s12",
+      "en": "Yusuf opens a wooden box on his table. It is empty. His face goes pale."
+    },
+    {
+      "kind": "line",
+      "id": "z3.q1.s13",
+      "speaker": "yusuf",
+      "es": "¡El manuscrito! ¡No está!",
+      "en": "The manuscript! It is not here!",
+      "introduces": ["z3.el-manuscrito"],
+      "words": ["z1.no", "z1.esta"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q1.s13.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "yusuf",
+        "es": "El manuscrito no está.",
+        "en": "The manuscript is not here.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "The manuscript is gone",
+          "correct": true
+        },
+        {
+          "en": "The manuscript is on the table",
+          "correct": false
+        },
+        {
+          "en": "The manuscript is new",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.el-manuscrito"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q1.s14.1",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "raquel",
+        "es": "Pedro es herrero.",
+        "en": "Pedro is a blacksmith.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Pedro is a blacksmith",
+          "correct": true
+        },
+        {
+          "en": "Pedro is a translator",
+          "correct": false
+        },
+        {
+          "en": "Pedro is a doctor",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.el-herrero"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q1.s14.2",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "raquel",
+        "es": "¿Qué hace Yusuf?",
+        "en": "What does Yusuf do?"
+      },
+      "text": "Yusuf ___ libros.",
+      "en": "Yusuf translates books.",
+      "answer": ["traduce"],
+      "instruction": "Say what Yusuf does.",
+      "instructionEs": "Di qué hace Yusuf.",
+      "words": ["z3.traduce"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q1.s14.3",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "raquel",
+        "es": "¿Dónde trabaja Yusuf?",
+        "en": "Where does Yusuf work?"
+      },
+      "tiles": ["Yusuf", "trabaja", "en", "la", "escuela.", "muralla."],
+      "answer": ["Yusuf trabaja en la escuela."],
+      "en": "Yusuf works at the school.",
+      "instruction": "Tell her. Tap the words in order.",
+      "instructionEs": "Díselo. Toca las palabras en orden.",
+      "words": ["z3.trabaja", "z3.la-escuela"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q1.s14.4",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "raquel",
+        "es": "Toledo es una ciudad bonita.",
+        "en": "Toledo is a beautiful city.",
+        "audioOnly": true
+      },
+      "answer": ["Toledo es una ciudad bonita."],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z3.la-ciudad", "z1.bonito"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.q1.s14.5",
+      "type": "match_pairs",
+      "check": true,
+      "matchWith": "en",
+      "pairs": [
+        "z3.la-ciudad",
+        "z3.la-muralla",
+        "z3.la-escuela",
+        "z3.la-medica",
+        "z3.el-herrero",
+        "z3.juntos"
+      ],
+      "instruction": "Match each word to its meaning.",
+      "instructionEs": "Une cada palabra con su significado.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z3.q1.s14.6",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "raquel",
+        "es": "¿Qué buscamos?",
+        "en": "What are we looking for?"
+      },
+      "say": {
+        "es": "El manuscrito de Yusuf.",
+        "en": "Yusuf’s manuscript."
+      },
+      "answer": ["El manuscrito de Yusuf."],
+      "instruction": "Say it: Yusuf’s manuscript.",
+      "instructionEs": "Dilo: el manuscrito de Yusuf.",
+      "words": ["z3.el-manuscrito"]
+    },
+    {
+      "kind": "summary",
+      "id": "z3.q1.s15",
+      "en": "{newWordCount} new words. Yusuf’s manuscript is lost. Raquel promises to help you find it."
+    }
+  ]
+}

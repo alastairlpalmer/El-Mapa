@@ -12,6 +12,7 @@ import { ZONE_COPY as Z } from '@/ui/zoneCopy';
 const PICTURES: Record<number, string> = {
   1: 'art/zone1/plaza_mid_base.webp',
   2: 'art/zone2/albergue_mid_base.webp',
+  3: 'art/placeholder/z3_puerta_mid_base.svg',
 };
 
 export function ZoneTravel({ onTravelled }: { onTravelled: () => void }) {
