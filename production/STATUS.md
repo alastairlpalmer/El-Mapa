@@ -6,8 +6,9 @@
 | 1. Core engine and Prologue | Built and playable. Gate check not passed yet: see `gate-checks/phase-1.md`. |
 | 2. Home base and Quests 1–2 | Built and playable. Gate check not passed yet: see `gate-checks/phase-2.md`. |
 | 3. Full Zone 1              | Built and playable. Gate check not passed yet: see `gate-checks/phase-3.md`. |
-| 4–5                         | Not started                                                                  |
+| 4. AI writing feedback      | Built, hidden until a Claude API key exists: see `gate-checks/phase-4.md`.   |
+| 5                           | Not started                                                                  |
 
-Next action: the owner plays Zone 1 (`gate-checks/phase-2.md`, `gate-checks/phase-3.md`). Phase 4 needs a Claude API key decision.
+Next action: the owner plays Zone 1 (`gate-checks/phase-2.md`, `gate-checks/phase-3.md`). Phase 4 needs a Claude API key (`docs/ai-feedback.md`).
 
 Note: the Phase 0 profile form is now in Settings, under "Account".

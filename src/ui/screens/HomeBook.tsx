@@ -8,6 +8,7 @@ import { daysPlayed, overallAccuracy, wordsByState, type WordCounts } from '@/le
 import { useGameStore } from '@/store/gameStore';
 import { zoneOneContent } from '@/ui/contentLookup';
 import { COPY } from '@/ui/copy';
+import { JournalFeedback, LettersSection } from '@/ui/screens/WritingFeedback';
 
 const C = COPY.book;
 
@@ -262,6 +263,7 @@ function JournalPage() {
       {pages.map((page) => (
         <JournalEntryForm key={page.id} page={page} words={content.words} />
       ))}
+      <LettersSection done={done} />
     </>
   );
 }
@@ -332,6 +334,7 @@ function JournalEntryForm({
           {status === 'saved' ? C.saved : ''}
         </span>
       </div>
+      <JournalFeedback pageId={page.id} task={page.en} text={text} />
     </form>
   );
 }

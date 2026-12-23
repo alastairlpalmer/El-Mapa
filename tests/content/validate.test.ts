@@ -323,6 +323,28 @@ describe('quest references', () => {
     });
     expect(rules(check({ zone: bad }))).toEqual(['duplicate-id', 'unknown-quest', 'unknown-word']);
   });
+
+  it('letter prompts need a listed quest, a character, known words and unique ids', () => {
+    const letter = {
+      id: 'carta-ana',
+      to: 'ana',
+      after: 'z1.q1-test',
+      en: 'Write to Ana.',
+      starter: 'Hola, Ana:',
+      example: 'Hola, Ana.',
+      words: ['z1.uno'],
+    };
+    expect(rules(check({ zone: zoneFile({ letterPrompts: [letter] }) }))).toEqual([]);
+    const bad = zoneFile({
+      letterPrompts: [letter, { ...letter, to: 'nadie', after: 'z1.q9-nada', words: ['z1.nada'] }],
+    });
+    expect(rules(check({ zone: bad }))).toEqual([
+      'duplicate-id',
+      'unknown-quest',
+      'unknown-speaker',
+      'unknown-word',
+    ]);
+  });
 });
 
 describe('duplicate ids', () => {

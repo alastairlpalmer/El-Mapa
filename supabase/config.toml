@@ -95,6 +95,12 @@ enabled = false
 [analytics]
 enabled = false
 
-# Edge Functions arrive in Phase 4 (ai-feedback). Turn this on then.
+# Edge Functions (Phase 4): ai-feedback.
 [edge_runtime]
-enabled = false
+enabled = true
+
+[functions.ai-feedback]
+# Only a logged-in player can call it.
+verify_jwt = true
+import_map = "./functions/deno.json"
+entrypoint = "./functions/ai-feedback/index.ts"
