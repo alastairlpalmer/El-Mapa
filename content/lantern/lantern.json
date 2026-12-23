@@ -169,7 +169,8 @@
       "name": {
         "es": "La puerta de Toledo",
         "en": "The gate of Toledo"
-      }
+      },
+      "painted": ["z3.la-ciudad", "z3.la-muralla", "z1.la-puerta", "z2.el-puente"]
     },
     {
       "scene": "toledo.molino",
@@ -177,7 +178,18 @@
       "name": {
         "es": "El molino",
         "en": "The mill"
-      }
+      },
+      "painted": [
+        "z3.el-molino",
+        "z3.la-luna",
+        "z3.la-estrella",
+        "z3.esta-noche",
+        "z3.la-vela",
+        "z3.la-luz",
+        "z3.oscuro",
+        "z2.la-noche",
+        "z2.el-rio"
+      ]
     }
   ],
   "neverTogether": [
@@ -231,7 +243,46 @@
     ["z2.el-mosaico", "z2.el-azulejo", "z2.el-cuadrado", "z2.roto"],
     ["z2.la-historia", "z2.el-pasado", "z2.el-final", "z1.el-libro"],
     ["z2.la-mano", "z2.el-brazo", "z2.las-palmas"],
-    ["z2.el-pie", "z2.la-pierna"]
+    ["z2.el-pie", "z2.la-pierna"],
+    [
+      "z3.el-oficio",
+      "z3.el-herrero",
+      "z3.la-medica",
+      "z3.el-traductor",
+      "z3.la-vendedora",
+      "z3.el-hombre",
+      "z3.la-mujer",
+      "z3.joven",
+      "z3.mayor",
+      "z3.delgado",
+      "z3.el-pelo",
+      "z3.moreno",
+      "z3.rubio",
+      "z3.la-barba",
+      "z3.simpatico",
+      "z3.serio",
+      "z3.el-aprendiz",
+      "z3.el-astronomo",
+      "z3.tenia-miedo",
+      "z3.el-rey",
+      "z3.juntos",
+      "z3.compro"
+    ],
+    ["z3.la-ciudad", "z3.la-muralla", "z3.el-barrio", "z3.el-paisaje", "z3.la-tormenta"],
+    ["z3.caro", "z3.barato", "z3.mas-que", "z3.menos-que", "z3.mejor"],
+    [
+      "z3.el-manuscrito",
+      "z3.la-nota",
+      "z3.la-copia",
+      "z3.el-secreto",
+      "z3.el-misterio",
+      "z3.resuelto",
+      "z3.la-lengua"
+    ],
+    ["z3.la-escuela", "z3.la-biblioteca"],
+    ["z3.esta-noche", "z3.la-estrella", "z3.la-luna", "z3.oscuro", "z2.la-noche"],
+    ["z3.la-vela", "z3.la-luz"],
+    ["z3.el-aceite", "z3.la-aceituna"]
   ],
   "secrets": [
     {
