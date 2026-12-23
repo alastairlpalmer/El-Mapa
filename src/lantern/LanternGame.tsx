@@ -29,6 +29,7 @@ function newRound(file: LanternFile, place: LanternPlace): { seed: number; round
   const round = createRound({
     progress: Object.values(useGameStore.getState().progress),
     words: bookContent().words,
+    leaveOut: file.leaveOut,
     neverTogether: file.neverTogether,
     painted: place.painted ?? [],
     now: new Date(),
@@ -95,6 +96,7 @@ export function LanternGame() {
         <NightWalk
           key={screen.seed}
           first={screen.round}
+          clues={file.clues}
           seed={screen.seed}
           sceneId={screen.place.scene}
           onEnd={(round) => finish(screen.place, round)}

@@ -94,28 +94,11 @@
     {
       "kind": "task",
       "id": "z2.q6.s3.1",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "martin",
-        "es": "El pasado.",
-        "en": "The past.",
-        "audioOnly": true
-      },
-      "instruction": "Listen. Tap the right answer.",
-      "options": [
-        {
-          "en": "The past",
-          "correct": true
-        },
-        {
-          "en": "Tomorrow",
-          "correct": false
-        },
-        {
-          "en": "The future",
-          "correct": false
-        }
-      ],
+      "type": "fill_gap",
+      "instruction": "Say where you are now: in the past.",
+      "text": "Estás en el ___.",
+      "en": "You are in the past.",
+      "answer": ["pasado"],
       "words": ["z2.el-pasado"]
     },
     {
@@ -130,28 +113,11 @@
     {
       "kind": "task",
       "id": "z2.q6.s4.1",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "martin",
-        "es": "Ayer caminé mucho.",
-        "en": "Yesterday I walked a lot.",
-        "audioOnly": true
-      },
-      "instruction": "Listen. Tap the right answer.",
-      "options": [
-        {
-          "en": "He walked a lot yesterday",
-          "correct": true
-        },
-        {
-          "en": "He is going to walk tomorrow",
-          "correct": false
-        },
-        {
-          "en": "He walks every day",
-          "correct": false
-        }
-      ],
+      "type": "fill_gap",
+      "instruction": "Tell Martín you walked a lot yesterday.",
+      "text": "Ayer ___ mucho.",
+      "en": "Yesterday I walked a lot.",
+      "answer": ["caminé"],
       "words": ["z2.ayer", "z2.camine"]
     },
     {
@@ -228,55 +194,21 @@
     {
       "kind": "task",
       "id": "z2.q6.s5.1",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "martin",
-        "es": "Comí pan.",
-        "en": "I ate bread.",
-        "audioOnly": true
-      },
-      "instruction": "Listen. Tap the right answer.",
-      "options": [
-        {
-          "en": "He ate bread",
-          "correct": true
-        },
-        {
-          "en": "He is going to eat bread",
-          "correct": false
-        },
-        {
-          "en": "He sells bread",
-          "correct": false
-        }
-      ],
-      "words": ["z2.comi", "z1.el-pan"]
+      "type": "build_sentence",
+      "instruction": "Tell Martín you ate bread and saw the mountain.",
+      "tiles": ["Comí", "pan", "y", "vi", "la", "montaña.", "Voy"],
+      "answer": ["Comí pan y vi la montaña."],
+      "en": "I ate bread and I saw the mountain.",
+      "words": ["z2.comi", "z1.el-pan", "z2.vi", "z2.la-montana"]
     },
     {
       "kind": "task",
       "id": "z2.q6.s5.2",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "martin",
-        "es": "Fue bonito.",
-        "en": "It was beautiful.",
-        "audioOnly": true
-      },
-      "instruction": "Listen. Tap the right answer.",
-      "options": [
-        {
-          "en": "It was beautiful",
-          "correct": true
-        },
-        {
-          "en": "It is going to be beautiful",
-          "correct": false
-        },
-        {
-          "en": "It is ugly",
-          "correct": false
-        }
-      ],
+      "type": "fill_gap",
+      "instruction": "Say it was a beautiful journey.",
+      "text": "___ un viaje bonito.",
+      "en": "It was a beautiful journey.",
+      "answer": ["Fue"],
       "words": ["z2.fue", "z1.bonito"]
     },
     {
@@ -321,29 +253,12 @@
     {
       "kind": "task",
       "id": "z2.q6.s6.2",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "martin",
-        "es": "¿Llegaste ayer?",
-        "en": "Did you arrive yesterday?",
-        "audioOnly": true
-      },
-      "instruction": "Listen. Tap the right answer.",
-      "options": [
-        {
-          "en": "Did you arrive yesterday?",
-          "correct": true
-        },
-        {
-          "en": "Are you going to arrive tomorrow?",
-          "correct": false
-        },
-        {
-          "en": "Do you arrive today?",
-          "correct": false
-        }
-      ],
-      "words": ["z2.llegaste", "z2.ayer"]
+      "type": "fill_gap",
+      "instruction": "Ask Martín when he arrived.",
+      "text": "¿Cuándo ___?",
+      "en": "When did you arrive?",
+      "answer": ["llegaste"],
+      "words": ["z2.llegaste"]
     },
     {
       "kind": "line",

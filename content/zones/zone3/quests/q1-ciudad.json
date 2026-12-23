@@ -94,29 +94,12 @@
     {
       "kind": "task",
       "id": "z3.q1.s3.1",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "raquel",
-        "es": "La muralla.",
-        "en": "The city wall.",
-        "audioOnly": true
-      },
-      "options": [
-        {
-          "en": "A city wall",
-          "correct": true
-        },
-        {
-          "en": "A bridge",
-          "correct": false
-        },
-        {
-          "en": "A mountain",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "type": "fill_gap",
+      "instruction": "Name what you see: the city wall and the gate.",
+      "instructionEs": "Di qué ves en la ciudad.",
+      "text": "La ___ y la puerta de la ciudad.",
+      "en": "The wall and the gate of the city.",
+      "answer": ["muralla"],
       "words": ["z3.la-muralla"]
     },
     {
@@ -227,29 +210,12 @@
     {
       "kind": "task",
       "id": "z3.q1.s7.2",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "raquel",
-        "es": "Trabaja en casa.",
-        "en": "She works at home.",
-        "audioOnly": true
-      },
-      "options": [
-        {
-          "en": "She works at home",
-          "correct": true
-        },
-        {
-          "en": "She sleeps at home",
-          "correct": false
-        },
-        {
-          "en": "She walks home",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "type": "build_sentence",
+      "instruction": "Say for Raquel: my mother works at home.",
+      "instructionEs": "Habla por Raquel: di dónde trabaja su madre. Toca las palabras en orden.",
+      "tiles": ["Mi", "madre", "trabaja", "en", "casa.", "trabajo"],
+      "answer": ["Mi madre trabaja en casa."],
+      "en": "My mother works at home.",
       "words": ["z3.trabaja"]
     },
     {
@@ -310,29 +276,12 @@
     {
       "kind": "task",
       "id": "z3.q1.s11.3",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "yusuf",
-        "es": "Trabajamos juntos.",
-        "en": "We work together.",
-        "audioOnly": true
-      },
-      "options": [
-        {
-          "en": "Together",
-          "correct": true
-        },
-        {
-          "en": "Alone",
-          "correct": false
-        },
-        {
-          "en": "Tomorrow",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "type": "fill_gap",
+      "instruction": "Say how the translators work: together.",
+      "instructionEs": "No trabajan solos. Di cómo trabajan.",
+      "text": "Aquí trabajamos ___.",
+      "en": "Here we work together.",
+      "answer": ["juntos"],
       "words": ["z3.juntos"]
     },
     {
@@ -352,58 +301,24 @@
     {
       "kind": "task",
       "id": "z3.q1.s13.1",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "yusuf",
-        "es": "El manuscrito no está.",
-        "en": "The manuscript is not here.",
-        "audioOnly": true
-      },
-      "options": [
-        {
-          "en": "The manuscript is gone",
-          "correct": true
-        },
-        {
-          "en": "The manuscript is on the table",
-          "correct": false
-        },
-        {
-          "en": "The manuscript is new",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "type": "fill_gap",
+      "instruction": "The box is empty. Say the manuscript is not here.",
+      "instructionEs": "La caja no tiene nada. Di qué no está.",
+      "text": "¡El ___ no está!",
+      "en": "The manuscript is not here!",
+      "answer": ["manuscrito"],
       "words": ["z3.el-manuscrito"]
     },
     {
       "kind": "task",
       "id": "z3.q1.s14.1",
-      "type": "listen_choose",
+      "type": "fill_gap",
       "check": true,
-      "prompt": {
-        "speaker": "raquel",
-        "es": "Pedro es herrero.",
-        "en": "Pedro is a blacksmith.",
-        "audioOnly": true
-      },
-      "options": [
-        {
-          "en": "Pedro is a blacksmith",
-          "correct": true
-        },
-        {
-          "en": "Pedro is a translator",
-          "correct": false
-        },
-        {
-          "en": "Pedro is a doctor",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "instruction": "Say Pedro is a blacksmith.",
+      "instructionEs": "Di el oficio de Pedro.",
+      "text": "Pedro es ___.",
+      "en": "Pedro is a blacksmith.",
+      "answer": ["herrero"],
       "words": ["z3.el-herrero"]
     },
     {

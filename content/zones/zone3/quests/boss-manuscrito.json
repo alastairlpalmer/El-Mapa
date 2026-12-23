@@ -195,58 +195,24 @@
     {
       "kind": "task",
       "id": "z3.boss.s5.1",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "yusuf",
-        "es": "La biblioteca.",
-        "en": "The library.",
-        "audioOnly": true
-      },
-      "options": [
-        {
-          "en": "The library",
-          "correct": true
-        },
-        {
-          "en": "The market",
-          "correct": false
-        },
-        {
-          "en": "The mill",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "type": "fill_gap",
+      "instruction": "Say the manuscript will go to the library.",
+      "instructionEs": "Di adónde irá el manuscrito.",
+      "text": "El manuscrito irá a la ___.",
+      "en": "The manuscript will go to the library.",
+      "answer": ["biblioteca"],
       "words": ["z3.la-biblioteca"]
     },
     {
       "kind": "task",
       "id": "z3.boss.s5.2",
-      "type": "listen_choose",
-      "prompt": {
-        "speaker": "yusuf",
-        "es": "Para siempre.",
-        "en": "Forever.",
-        "audioOnly": true
-      },
-      "options": [
-        {
-          "en": "Forever",
-          "correct": true
-        },
-        {
-          "en": "Never",
-          "correct": false
-        },
-        {
-          "en": "Tomorrow",
-          "correct": false
-        }
-      ],
-      "instruction": "Listen. Tap the right answer.",
-      "instructionEs": "Escucha. Toca la respuesta correcta.",
-      "words": ["z3.para-siempre"]
+      "type": "build_sentence",
+      "instruction": "Promise Yusuf: we will keep it forever.",
+      "instructionEs": "Haz una promesa a Yusuf. Toca las palabras en orden.",
+      "tiles": ["Lo", "guardaremos", "para", "siempre.", "guardamos"],
+      "answer": ["Lo guardaremos para siempre."],
+      "en": "We will keep it forever.",
+      "words": ["z3.guardaremos", "z3.para-siempre"]
     },
     {
       "kind": "narration",

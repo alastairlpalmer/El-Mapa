@@ -733,7 +733,7 @@
     {
       "id": "z2.contento",
       "es": "contento",
-      "en": "happy, glad",
+      "en": "happy, glad (how you feel now)",
       "partOfSpeech": "adj",
       "alternatives": ["contenta"],
       "zone": 2,
@@ -882,7 +882,7 @@
     {
       "id": "z2.alegre",
       "es": "alegre",
-      "en": "happy, cheerful",
+      "en": "cheerful",
       "partOfSpeech": "adj",
       "zone": 2,
       "tags": ["feelings"],

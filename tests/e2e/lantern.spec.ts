@@ -23,9 +23,12 @@ function prologueSave(now: string) {
     profile: null,
     wordProgress: [...FIRST, ...LATER].map((slug) => ({
       wordId: `z1.${slug}`,
-      fsrsState: { due: now, reps: 0, state: 0 },
+      fsrsState:
+        slug === 'la-llave'
+          ? { due: now, reps: 2, state: 2, stability: 5, difficulty: 5, last_review: now }
+          : { due: now, reps: 0, state: 0 },
       dueAt: now,
-      stability: 0,
+      stability: slug === 'la-llave' ? 5 : 0,
       lookups: 0,
       updatedAt: now,
     })),
@@ -55,6 +58,10 @@ async function walk(page: Page): Promise<void> {
   for (let i = 0; i < WALK; i += 1) {
     const id = await task(page);
     const thing = page.locator(`[data-thing="${id}"]`);
+    // The key is a strong word in this save, so a clue replaces its name.
+    await expect(page.locator('.night__line')).toContainText(
+      id === 'z1.la-llave' ? 'clue' : 'Move the light',
+    );
     // The first touch only moves the light, the second one takes the thing.
     await expect(async () => {
       if ((await night.getAttribute('data-phase')) === 'find' && (await task(page)) === id)
@@ -120,7 +127,7 @@ test('walk with the lantern, twice, and read the first page', async ({ page }, t
   if ((await other.getAttribute('data-wrong')) === null) await other.click();
   await expect(page.locator('.night__message')).toContainText('This is');
   await page.getByRole('button', { name: 'Help' }).click();
-  await expect(page.locator('.night__row')).toContainText('Look for');
+  await expect(page.locator('.night__row strong')).toBeVisible();
   await page.getByRole('button', { name: 'Leave the walk' }).click();
   await page.getByRole('button', { name: 'Back to La Casa' }).click();
   await expect(page.locator('.door-note')).toBeVisible();

@@ -65,10 +65,8 @@ export function useSceneDirector(): void {
       } else if (signal.type === 'audio_cue') {
         const current = useGameStore.getState().view;
         if (current?.kind !== 'task') continue;
-        const sound =
-          signal.what === 'answer' && current.feedback?.speak
-            ? { speak: current.feedback.speak }
-            : current.prompt;
+        const answer = current.feedback?.speak;
+        const sound = signal.what === 'prompt' ? current.prompt : answer ? { speak: answer } : null;
         if (sound) void playSpanish(sound, signal.rate);
       }
     }
