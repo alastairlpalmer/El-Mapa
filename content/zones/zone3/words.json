@@ -9,7 +9,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 3,
-      "tags": ["places"]
+      "tags": ["places"],
+      "image": "art/objects/la-ciudad.webp"
     },
     {
       "id": "z3.la-muralla",
@@ -18,7 +19,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 3,
-      "tags": ["places"]
+      "tags": ["places"],
+      "image": "art/objects/la-muralla.webp"
     },
     {
       "id": "z3.el-oficio",
@@ -27,7 +29,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 3,
-      "tags": ["work"]
+      "tags": ["work"],
+      "image": "art/objects/el-oficio.webp"
     },
     {
       "id": "z3.trabajo",
@@ -44,7 +47,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 3,
-      "tags": ["work", "people"]
+      "tags": ["work", "people"],
+      "image": "art/objects/el-herrero.webp"
     },
     {
       "id": "z3.la-medica",
@@ -54,7 +58,8 @@
       "partOfSpeech": "noun",
       "alternatives": ["el médico"],
       "zone": 3,
-      "tags": ["work", "people"]
+      "tags": ["work", "people"],
+      "image": "art/objects/la-medica.webp"
     },
     {
       "id": "z3.trabaja",
@@ -71,7 +76,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 3,
-      "tags": ["places"]
+      "tags": ["places"],
+      "image": "art/objects/la-escuela.webp"
     },
     {
       "id": "z3.el-traductor",
@@ -81,7 +87,8 @@
       "partOfSpeech": "noun",
       "alternatives": ["la traductora"],
       "zone": 3,
-      "tags": ["work", "people"]
+      "tags": ["work", "people"],
+      "image": "art/objects/el-traductor.webp"
     },
     {
       "id": "z3.traduce",
@@ -125,7 +132,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 3,
-      "tags": ["languages"]
+      "tags": ["languages"],
+      "image": "art/objects/la-lengua.webp"
     },
     {
       "id": "z3.juntos",
@@ -134,7 +142,8 @@
       "partOfSpeech": "adj",
       "alternatives": ["juntas"],
       "zone": 3,
-      "tags": ["people"]
+      "tags": ["people"],
+      "image": "art/objects/juntos.webp"
     },
     {
       "id": "z3.el-manuscrito",
@@ -143,7 +152,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 3,
-      "tags": ["story"]
+      "tags": ["story"],
+      "image": "art/objects/el-manuscrito.webp"
     },
     {
       "id": "z3.la-vendedora",
@@ -153,7 +163,8 @@
       "partOfSpeech": "noun",
       "alternatives": ["el vendedor"],
       "zone": 3,
-      "tags": ["work", "people"]
+      "tags": ["work", "people"],
+      "image": "art/objects/la-vendedora.webp"
     },
     {
       "id": "z3.el-aceite",
@@ -162,7 +173,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 3,
-      "tags": ["food", "arabic"]
+      "tags": ["food", "arabic"],
+      "image": "art/objects/el-aceite.webp"
     },
     {
       "id": "z3.la-aceituna",
@@ -171,7 +183,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 3,
-      "tags": ["food", "arabic"]
+      "tags": ["food", "arabic"],
+      "image": "art/objects/la-aceituna.webp"
     },
     {
       "id": "z3.el-azucar",
@@ -180,7 +193,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 3,
-      "tags": ["food", "arabic"]
+      "tags": ["food", "arabic"],
+      "image": "art/objects/el-azucar.webp"
     },
     {
       "id": "z3.el-arroz",
@@ -189,7 +203,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 3,
-      "tags": ["food", "arabic"]
+      "tags": ["food", "arabic"],
+      "image": "art/objects/el-arroz.webp"
     },
     {
       "id": "z3.la-alfombra",
@@ -198,7 +213,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 3,
-      "tags": ["home", "arabic"]
+      "tags": ["home", "arabic"],
+      "image": "art/objects/la-alfombra.webp"
     },
     {
       "id": "z3.la-almohada",
@@ -207,7 +223,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 3,
-      "tags": ["home", "arabic"]
+      "tags": ["home", "arabic"],
+      "image": "art/objects/la-almohada.webp"
     },
     {
       "id": "z3.el-algodon",
@@ -216,7 +233,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 3,
-      "tags": ["home", "arabic"]
+      "tags": ["home", "arabic"],
+      "image": "art/objects/el-algodon.webp"
     },
     {
       "id": "z3.caro",
@@ -225,7 +243,8 @@
       "partOfSpeech": "adj",
       "alternatives": ["cara", "caros", "caras"],
       "zone": 3,
-      "tags": ["shopping"]
+      "tags": ["shopping"],
+      "image": "art/objects/caro.webp"
     },
     {
       "id": "z3.barato",
@@ -234,7 +253,8 @@
       "partOfSpeech": "adj",
       "alternatives": ["barata", "baratos", "baratas"],
       "zone": 3,
-      "tags": ["shopping"]
+      "tags": ["shopping"],
+      "image": "art/objects/barato.webp"
     },
     {
       "id": "z3.mas-que",
@@ -242,7 +262,8 @@
       "en": "more... than",
       "partOfSpeech": "chunk",
       "zone": 3,
-      "tags": ["compare"]
+      "tags": ["compare"],
+      "image": "art/objects/mas-que.webp"
     },
     {
       "id": "z3.menos-que",
@@ -250,7 +271,8 @@
       "en": "less... than",
       "partOfSpeech": "chunk",
       "zone": 3,
-      "tags": ["compare"]
+      "tags": ["compare"],
+      "image": "art/objects/menos-que.webp"
     },
     {
       "id": "z3.mejor",
@@ -258,7 +280,8 @@
       "en": "better, the best",
       "partOfSpeech": "adj",
       "zone": 3,
-      "tags": ["compare"]
+      "tags": ["compare"],
+      "image": "art/objects/mejor.webp"
     },
     {
       "id": "z3.compro",
@@ -266,7 +289,8 @@
       "en": "I buy",
       "partOfSpeech": "verb",
       "zone": 3,
-      "tags": ["shopping"]
+      "tags": ["shopping"],
+      "image": "art/objects/compro.webp"
     },
     {
       "id": "z3.ojala",
@@ -283,7 +307,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 3,
-      "tags": ["people"]
+      "tags": ["people"],
+      "image": "art/objects/el-hombre.webp"
     },
     {
       "id": "z3.la-mujer",
@@ -292,7 +317,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 3,
-      "tags": ["people"]
+      "tags": ["people"],
+      "image": "art/objects/la-mujer.webp"
     },
     {
       "id": "z3.joven",
@@ -300,7 +326,8 @@
       "en": "young",
       "partOfSpeech": "adj",
       "zone": 3,
-      "tags": ["people", "describe"]
+      "tags": ["people", "describe"],
+      "image": "art/objects/joven.webp"
     },
     {
       "id": "z3.mayor",
@@ -308,7 +335,8 @@
       "en": "older, old (polite)",
       "partOfSpeech": "adj",
       "zone": 3,
-      "tags": ["people", "describe"]
+      "tags": ["people", "describe"],
+      "image": "art/objects/mayor.webp"
     },
     {
       "id": "z3.delgado",
@@ -317,7 +345,8 @@
       "partOfSpeech": "adj",
       "alternatives": ["delgada"],
       "zone": 3,
-      "tags": ["people", "describe"]
+      "tags": ["people", "describe"],
+      "image": "art/objects/delgado.webp"
     },
     {
       "id": "z3.el-pelo",
@@ -326,7 +355,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 3,
-      "tags": ["body", "describe"]
+      "tags": ["body", "describe"],
+      "image": "art/objects/el-pelo.webp"
     },
     {
       "id": "z3.moreno",
@@ -335,7 +365,8 @@
       "partOfSpeech": "adj",
       "alternatives": ["morena"],
       "zone": 3,
-      "tags": ["describe"]
+      "tags": ["describe"],
+      "image": "art/objects/moreno.webp"
     },
     {
       "id": "z3.rubio",
@@ -344,7 +375,8 @@
       "partOfSpeech": "adj",
       "alternatives": ["rubia"],
       "zone": 3,
-      "tags": ["describe"]
+      "tags": ["describe"],
+      "image": "art/objects/rubio.webp"
     },
     {
       "id": "z3.la-barba",
@@ -353,7 +385,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 3,
-      "tags": ["body", "describe"]
+      "tags": ["body", "describe"],
+      "image": "art/objects/la-barba.webp"
     },
     {
       "id": "z3.lleva",
@@ -370,7 +403,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 3,
-      "tags": ["clothes"]
+      "tags": ["clothes"],
+      "image": "art/objects/la-capa.webp"
     },
     {
       "id": "z3.simpatico",
@@ -379,7 +413,8 @@
       "partOfSpeech": "adj",
       "alternatives": ["simpática"],
       "zone": 3,
-      "tags": ["describe"]
+      "tags": ["describe"],
+      "image": "art/objects/simpatico.webp"
     },
     {
       "id": "z3.serio",
@@ -388,7 +423,8 @@
       "partOfSpeech": "adj",
       "alternatives": ["seria"],
       "zone": 3,
-      "tags": ["describe"]
+      "tags": ["describe"],
+      "image": "art/objects/serio.webp"
     },
     {
       "id": "z3.parece",
@@ -406,7 +442,8 @@
       "partOfSpeech": "noun",
       "alternatives": ["la aprendiza"],
       "zone": 3,
-      "tags": ["work", "people"]
+      "tags": ["work", "people"],
+      "image": "art/objects/el-aprendiz.webp"
     },
     {
       "id": "z3.el-barrio",
@@ -415,7 +452,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 3,
-      "tags": ["places"]
+      "tags": ["places"],
+      "image": "art/objects/el-barrio.webp"
     },
     {
       "id": "z3.antes",
@@ -448,7 +486,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 3,
-      "tags": ["places"]
+      "tags": ["places"],
+      "image": "art/objects/el-molino.webp"
     },
     {
       "id": "z3.ahora",
@@ -538,7 +577,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 3,
-      "tags": ["story"]
+      "tags": ["story"],
+      "image": "art/objects/la-nota.webp"
     },
     {
       "id": "z3.volvere",
@@ -564,7 +604,8 @@
       "partOfSpeech": "noun",
       "alternatives": ["la astrónoma"],
       "zone": 3,
-      "tags": ["work", "people"]
+      "tags": ["work", "people"],
+      "image": "art/objects/el-astronomo.webp"
     },
     {
       "id": "z3.esta-noche",
@@ -572,7 +613,8 @@
       "en": "tonight",
       "partOfSpeech": "chunk",
       "zone": 3,
-      "tags": ["time"]
+      "tags": ["time"],
+      "image": "art/objects/esta-noche.webp"
     },
     {
       "id": "z3.la-estrella",
@@ -581,7 +623,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 3,
-      "tags": ["nature"]
+      "tags": ["nature"],
+      "image": "art/objects/la-estrella.webp"
     },
     {
       "id": "z3.llovera",
@@ -622,7 +665,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 3,
-      "tags": ["nature"]
+      "tags": ["nature"],
+      "image": "art/objects/la-luna.webp"
     },
     {
       "id": "z3.el-ano-que-viene",
@@ -663,7 +707,8 @@
       "partOfSpeech": "adj",
       "alternatives": ["oscura"],
       "zone": 3,
-      "tags": ["describe"]
+      "tags": ["describe"],
+      "image": "art/objects/oscuro.webp"
     },
     {
       "id": "z3.la-vela",
@@ -672,7 +717,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 3,
-      "tags": ["home"]
+      "tags": ["home"],
+      "image": "art/objects/la-vela.webp"
     },
     {
       "id": "z3.perdon",
@@ -697,7 +743,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 3,
-      "tags": ["story"]
+      "tags": ["story"],
+      "image": "art/objects/la-copia.webp"
     },
     {
       "id": "z3.copiaba",
@@ -713,7 +760,8 @@
       "en": "I was afraid, he was afraid",
       "partOfSpeech": "chunk",
       "zone": 3,
-      "tags": ["feelings", "imperfect"]
+      "tags": ["feelings", "imperfect"],
+      "image": "art/objects/tenia-miedo.webp"
     },
     {
       "id": "z3.el-secreto",
@@ -722,7 +770,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 3,
-      "tags": ["story"]
+      "tags": ["story"],
+      "image": "art/objects/el-secreto.webp"
     },
     {
       "id": "z3.estaba",
@@ -780,7 +829,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 3,
-      "tags": ["story"]
+      "tags": ["story"],
+      "image": "art/objects/el-misterio.webp"
     },
     {
       "id": "z3.resuelto",
@@ -789,7 +839,8 @@
       "partOfSpeech": "adj",
       "alternatives": ["resuelta"],
       "zone": 3,
-      "tags": ["story"]
+      "tags": ["story"],
+      "image": "art/objects/resuelto.webp"
     },
     {
       "id": "z3.la-biblioteca",
@@ -798,7 +849,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 3,
-      "tags": ["places"]
+      "tags": ["places"],
+      "image": "art/objects/la-biblioteca.webp"
     },
     {
       "id": "z3.guardaremos",
@@ -833,7 +885,8 @@
       "partOfSpeech": "noun",
       "zone": 3,
       "tags": ["culture", "art"],
-      "core": false
+      "core": false,
+      "image": "art/objects/el-paisaje.webp"
     },
     {
       "id": "z3.la-tormenta",
@@ -843,7 +896,8 @@
       "partOfSpeech": "noun",
       "zone": 3,
       "tags": ["weather"],
-      "core": false
+      "core": false,
+      "image": "art/objects/la-tormenta.webp"
     },
     {
       "id": "z3.gris",
@@ -852,7 +906,8 @@
       "partOfSpeech": "adj",
       "zone": 3,
       "tags": ["colours"],
-      "core": false
+      "core": false,
+      "image": "art/objects/gris.webp"
     },
     {
       "id": "z3.la-luz",
@@ -862,7 +917,8 @@
       "partOfSpeech": "noun",
       "zone": 3,
       "tags": ["culture", "art"],
-      "core": false
+      "core": false,
+      "image": "art/objects/la-luz.webp"
     },
     {
       "id": "z3.el-rey",
@@ -872,7 +928,8 @@
       "partOfSpeech": "noun",
       "zone": 3,
       "tags": ["culture", "people"],
-      "core": false
+      "core": false,
+      "image": "art/objects/el-rey.webp"
     },
     {
       "id": "z3.el-laud",
@@ -882,7 +939,8 @@
       "partOfSpeech": "noun",
       "zone": 3,
       "tags": ["culture", "music"],
-      "core": false
+      "core": false,
+      "image": "art/objects/el-laud.webp"
     },
     {
       "id": "z3.la-flauta",
@@ -892,7 +950,8 @@
       "partOfSpeech": "noun",
       "zone": 3,
       "tags": ["culture", "music"],
-      "core": false
+      "core": false,
+      "image": "art/objects/la-flauta.webp"
     },
     {
       "id": "z3.el-tambor",
@@ -902,7 +961,8 @@
       "partOfSpeech": "noun",
       "zone": 3,
       "tags": ["culture", "music"],
-      "core": false
+      "core": false,
+      "image": "art/objects/el-tambor.webp"
     },
     {
       "id": "z3.tocaba",

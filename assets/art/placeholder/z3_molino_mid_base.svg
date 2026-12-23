@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-320 -180 2560 1440" width="2560" height="1440">
-  <!-- Placeholder. Toledo: an old water mill on the river Tajo, at night. A moon. -->
-  <rect x="-320" y="-180" width="2560" height="1440" fill="#e9c98a"/>
-  <rect x="-320" y="-180" width="2560" height="920" fill="#3b3a52"/>
-  <circle cx="1600" cy="120" r="80" fill="#f3ead6"/>
-  <rect x="400" y="320" width="560" height="420" fill="#7a6248"/>
-  <circle cx="1080" cy="660" r="160" fill="none" stroke="#5a3e24" stroke-width="30"/>
-  <rect x="-320" y="740" width="2560" height="520" fill="#2e4f5f"/>
-</svg>

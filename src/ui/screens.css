@@ -580,6 +580,27 @@ html:not([data-motion='reduced']) .gear:hover {
   font-weight: var(--weight-medium);
 }
 
+/* A Spanish instruction with its English on a tap. */
+.task__instruction-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-1) var(--space-3);
+}
+
+.task__instruction-row .task__instruction {
+  flex: 1 1 16ch;
+}
+
+.task__instruction-row .task__instruction--en {
+  flex-basis: 100%;
+  padding-inline-start: var(--space-3);
+  border-inline-start: var(--space-1) solid var(--color-gold);
+  color: var(--color-text-muted);
+  font-weight: var(--weight-regular);
+  animation: rise-in var(--motion-base) var(--ease-out) both;
+}
+
 .task__support {
   display: flex;
   flex-wrap: wrap;

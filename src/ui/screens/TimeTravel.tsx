@@ -1,17 +1,21 @@
 /**
- * The time-travel effect (Phase 5, PLAN "The time-travel effect").
- * A page of an old book turns, ink draws the new place, colour washes in. About 2.5 s,
- * shorter with reduced motion. The player can skip it.
+ * The time-travel effect (Phase 5, PLAN "The time-travel effect"). Two styles:
+ * - page: a page of an old book turns, ink draws the new place, colour washes in.
+ * - tiles: star tiles unfold from the middle, then they open on the new place (Toledo).
+ * About 2.5 s, shorter with reduced motion. The player can skip it.
  */
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, type CSSProperties } from 'react';
 import { assetUrl } from '@/ui/asset';
 import { ZONE_COPY as Z } from '@/ui/zoneCopy';
 import './time-travel.css';
+
+export type TravelStyle = 'page' | 'tiles';
 
 export function TimeTravel({
   name,
   era,
   picture,
+  style = 'page',
   onDone,
 }: {
   /** The zone name in Spanish, from content. */
@@ -20,6 +24,7 @@ export function TimeTravel({
   era: string;
   /** The painting of the place, under `assets/`. */
   picture: string;
+  style?: TravelStyle;
   onDone: () => void;
 }) {
   const skipRef = useRef<HTMLButtonElement>(null);
@@ -40,14 +45,11 @@ export function TimeTravel({
       aria-modal="true"
       aria-label={Z.travelling(name)}
       data-testid="time-travel"
+      data-style={style}
     >
       <div className="time-travel__page" aria-hidden="true">
         <img className="time-travel__picture" src={assetUrl(picture)} alt="" />
-        <svg className="time-travel__ink" viewBox="0 0 400 240" preserveAspectRatio="xMidYMid meet">
-          <path d="M10 200 Q 80 120 140 170 T 260 140 T 390 180" />
-          <path d="M40 210 L 120 90 L 170 160 L 230 60 L 300 150 L 360 100" />
-          <path d="M60 225 Q 200 190 340 225" />
-        </svg>
+        {style === 'tiles' ? <StarTiles /> : <InkLines />}
       </div>
       <div className="time-travel__wash" aria-hidden="true" onAnimationEnd={finish} />
       <p className="time-travel__title">
@@ -63,5 +65,73 @@ export function TimeTravel({
         {Z.skip}
       </button>
     </div>
+  );
+}
+
+/** The first ink lines of the new place. */
+function InkLines() {
+  return (
+    <svg className="time-travel__ink" viewBox="0 0 400 240" preserveAspectRatio="xMidYMid meet">
+      <path d="M10 200 Q 80 120 140 170 T 260 140 T 390 180" />
+      <path d="M40 210 L 120 90 L 170 160 L 230 60 L 300 150 L 360 100" />
+      <path d="M60 225 Q 200 190 340 225" />
+    </svg>
+  );
+}
+
+const COLUMNS = 12;
+const ROWS = 8;
+/** The size of one tile in the drawing. */
+const TILE = 100;
+
+/** A star with eight points around the middle of its tile. */
+function star(size: number): string {
+  const points = Array.from({ length: 16 }, (_, i) => {
+    const angle = (i * Math.PI) / 8;
+    const reach = i % 2 ? size * 0.765 : size;
+    return `${(Math.sin(angle) * reach).toFixed(1)} ${(-Math.cos(angle) * reach).toFixed(1)}`;
+  });
+  return `M${points.join('L')}Z`;
+}
+const STAR = star(48);
+const RING = star(30);
+const HEART = star(17);
+
+const TILES = Array.from({ length: COLUMNS * ROWS }, (_, i) => {
+  const column = i % COLUMNS;
+  const row = Math.floor(i / COLUMNS);
+  const reach = Math.hypot(column + 0.5 - COLUMNS / 2, row + 0.5 - ROWS / 2);
+  return {
+    x: (column + 0.5) * TILE,
+    y: (row + 0.5) * TILE,
+    /** 0 for the tiles in the middle, 1 for the corners. */
+    far: reach / Math.hypot(COLUMNS / 2, ROWS / 2),
+    tone: (column + row) % 2 ? 'a' : 'b',
+  };
+});
+
+/** The tiles of Toledo. Each tile turns in, waits, then turns away. */
+function StarTiles() {
+  return (
+    <svg
+      className="time-travel__tiles"
+      viewBox={`0 0 ${COLUMNS * TILE} ${ROWS * TILE}`}
+      preserveAspectRatio="xMidYMid slice"
+    >
+      {TILES.map((tile) => (
+        <g key={`${tile.x}-${tile.y}`} transform={`translate(${tile.x} ${tile.y})`}>
+          <g
+            className="time-travel__tile"
+            data-tone={tile.tone}
+            style={{ '--tile-far': tile.far.toFixed(2) } as CSSProperties}
+          >
+            <rect x={-TILE / 2 - 1} y={-TILE / 2 - 1} width={TILE + 2} height={TILE + 2} />
+            <path className="time-travel__star" d={STAR} />
+            <path className="time-travel__ring" d={RING} />
+            <path className="time-travel__heart" d={HEART} />
+          </g>
+        </g>
+      ))}
+    </svg>
   );
 }
