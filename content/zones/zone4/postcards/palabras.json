@@ -9,5 +9,6 @@
   "fact": {
     "en": "Many Spanish words come from Nahuatl, the language of the Mexica: chocolate, tomate, aguacate, cacahuete, chile. In Mexico today, about 1.6 million people speak Nahuatl."
   },
-  "sources": ["https://en.wikipedia.org/wiki/Nahuatl", "https://www.rae.es/"]
+  "sources": ["https://en.wikipedia.org/wiki/Nahuatl", "https://www.rae.es/"],
+  "image": "art/placeholder/postcard-palabras.webp"
 }
