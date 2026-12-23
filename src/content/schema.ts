@@ -718,6 +718,8 @@ export const LanternFileSchema = z.strictObject({
   review: ReviewStatusSchema,
   title: LocalizedSchema,
   places: z.array(LanternPlaceSchema).min(1),
+  /** Words with a picture that is not a thing to find in the dark (a number, a greeting). */
+  leaveOut: z.strictObject({ tags: z.array(z.string().min(1)), words: z.array(WordIdSchema) }),
   /** Words with pictures that look alike or mean almost the same. One walk has one of each group. */
   neverTogether: z.array(z.array(WordIdSchema).min(2)),
   /** For words that the player knows well: a clue replaces the word. The word is not in the clue. */

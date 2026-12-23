@@ -24,6 +24,7 @@ Free play. The owner asked for it on 23 December 2026. Code: `src/lantern/`. Con
 | --------------- | ----------------------------------------------------------------------------------------------------------------- |
 | `places`        | A scene, the quest that opens it, its name                                                                        |
 | `painted`       | Words that the background already shows. They are not hidden there.                                               |
+| `leaveOut`      | Words whose picture is not a thing to find: by tag (numbers, days) or one by one                                  |
 | `neverTogether` | Words with pictures that look alike. One walk has only one of each group.                                         |
 | `clues`         | A sentence that replaces a word that the player knows well (stability 2 days or more). It must not hold the word. |
 | `secrets`       | Pages of the notebook. Each needs a source. Then run `npm run voices`.                                            |

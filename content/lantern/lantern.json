@@ -30,7 +30,7 @@
         "es": "La plaza",
         "en": "The square"
       },
-      "painted": ["z1.la-plaza", "z2.la-iglesia", "z1.la-casa"]
+      "painted": ["z1.la-plaza", "z2.la-iglesia", "z1.la-casa", "z1.el-pueblo"]
     },
     {
       "scene": "panaderia.main",
@@ -39,7 +39,7 @@
         "es": "La panadería",
         "en": "The bakery"
       },
-      "painted": ["z1.la-panadera", "z1.la-barra", "z1.la-nina", "z1.la-puerta"]
+      "painted": ["z1.la-panadera", "z1.la-barra", "z1.la-nina", "z1.la-puerta", "z1.la-panaderia"]
     },
     {
       "scene": "carmen.casa",
@@ -65,7 +65,8 @@
         "z1.el-platano",
         "z1.la-fruta",
         "z1.la-manzana",
-        "z1.la-cebolla"
+        "z1.la-cebolla",
+        "z1.el-mercado"
       ]
     },
     {
@@ -192,6 +193,28 @@
       ]
     }
   ],
+  "leaveOut": {
+    "tags": [
+      "numbers",
+      "days",
+      "greetings",
+      "basics",
+      "place",
+      "describing",
+      "likes",
+      "quantities",
+      "present"
+    ],
+    "words": [
+      "z1.inglaterra",
+      "z1.londres",
+      "z1.espana",
+      "z1.es-la-una",
+      "z1.y-media",
+      "z1.la-familia",
+      "z1.un-abrazo"
+    ]
+  },
   "neverTogether": [
     ["z1.el-pan", "z1.la-barra"],
     ["z1.la-fruta", "z1.la-manzana", "z1.la-naranja", "z1.el-platano"],
@@ -210,7 +233,8 @@
       "z1.el-pintor",
       "z1.el-cartero",
       "z2.el-peregrino",
-      "z2.el-arquitecto"
+      "z2.el-arquitecto",
+      "z1.el-senor"
     ],
     ["z1.el-cuadro", "z2.el-retrato", "z2.la-cara"],
     ["z1.la-playa", "z1.el-mar"],
@@ -282,7 +306,12 @@
     ["z3.la-escuela", "z3.la-biblioteca"],
     ["z3.esta-noche", "z3.la-estrella", "z3.la-luna", "z3.oscuro", "z2.la-noche"],
     ["z3.la-vela", "z3.la-luz"],
-    ["z3.el-aceite", "z3.la-aceituna"]
+    ["z3.el-aceite", "z3.la-aceituna"],
+    ["z1.la-plaza", "z1.el-pueblo"],
+    ["z1.la-panaderia", "z1.la-panadera", "z1.el-pan", "z1.la-barra"],
+    ["z1.el-mercado", "z1.la-fruta", "z1.la-naranja", "z1.el-tomate", "z1.la-patata"],
+    ["z1.la-musica", "z1.la-cancion", "z2.el-cante"],
+    ["z1.la-lista", "z3.la-nota"]
   ],
   "secrets": [
     {

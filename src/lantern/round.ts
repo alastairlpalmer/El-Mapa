@@ -56,6 +56,8 @@ export interface Round {
 export interface PickInput {
   progress: readonly WordProgress[];
   words: ReadonlyMap<WordId, Word>;
+  /** Words whose picture is not a thing: by tag, or one by one. */
+  leaveOut: { tags: readonly string[]; words: readonly WordId[] };
   neverTogether: readonly (readonly WordId[])[];
   /** Words that the background of this place already shows. */
   painted?: readonly WordId[];
@@ -63,14 +65,22 @@ export interface PickInput {
   seed: number;
 }
 
-/** Words with a picture that the player met. Due words first, then the weakest. */
+/** Things with a picture that the player met. Due words first, then the weakest. */
 export function lanternWords(
   input: Omit<PickInput, 'seed' | 'neverTogether' | 'painted'>,
 ): WordProgress[] {
   const now = input.now.getTime();
   const due = (p: WordProgress) => (new Date(p.dueAt).getTime() <= now ? 0 : 1);
+  const isThing = (id: WordId) => {
+    const word = input.words.get(id);
+    return (
+      word?.image !== undefined &&
+      !input.leaveOut.words.includes(id) &&
+      !word.tags.some((tag) => input.leaveOut.tags.includes(tag))
+    );
+  };
   return input.progress
-    .filter((p) => input.words.get(p.wordId)?.image !== undefined)
+    .filter((p) => isThing(p.wordId))
     .sort((a, b) => due(a) - due(b) || a.stability - b.stability || (a.wordId < b.wordId ? -1 : 1));
 }
 

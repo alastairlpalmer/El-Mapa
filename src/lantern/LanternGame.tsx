@@ -29,6 +29,7 @@ function newRound(file: LanternFile, place: LanternPlace): { seed: number; round
   const round = createRound({
     progress: Object.values(useGameStore.getState().progress),
     words: bookContent().words,
+    leaveOut: file.leaveOut,
     neverTogether: file.neverTogether,
     painted: place.painted ?? [],
     now: new Date(),

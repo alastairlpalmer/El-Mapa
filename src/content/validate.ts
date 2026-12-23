@@ -176,6 +176,15 @@ function lanternIssues(bundle: ContentBundle): ContentIssue[] {
       if (!words.has(wordId)) error(`neverTogether[${i}]`, 'unknown-word', `no word "${wordId}"`);
     }
   }
+  for (const wordId of lantern.data.leaveOut.words) {
+    if (!words.has(wordId)) error('leaveOut.words', 'unknown-word', `no word "${wordId}"`);
+  }
+  const tags = new Set(
+    bundle.zones.flatMap((z) => z.words?.data.words.flatMap((w) => w.tags) ?? []),
+  );
+  for (const tag of lantern.data.leaveOut.tags) {
+    if (!tags.has(tag)) error('leaveOut.tags', 'unknown-tag', `no word has the tag "${tag}"`);
+  }
   const spanish = new Map(
     bundle.zones.flatMap((z) => z.words?.data.words.map((w) => [w.id, w.es] as const) ?? []),
   );
