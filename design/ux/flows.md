@@ -190,6 +190,8 @@ Sign-in is never offered in the middle of a quest.
 
 ### 5.2 Flow (decision D2: one email with a 6-digit code and a link)
 
+> **Changed 2026-12-23 (owner):** the game now uses email and password, with no login emails and no sign-up. The flow below is replaced by: email field, password field, "Log in". A wrong login shows "The email or the password is not right." The sync steps (upload, download, merge) stay the same.
+
 ```mermaid
 flowchart TD
   A[Sign-in panel: email field] -- Send --> B[Panel: Check your email. Code field.]

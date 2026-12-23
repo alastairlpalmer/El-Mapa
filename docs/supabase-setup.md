@@ -26,32 +26,19 @@ The game also runs without it. Then progress stays on one device only.
 
 ## D. Login settings in the dashboard
 
-The game logs in with email and a 6-digit code (owner decision 2, 2026-12-23). The email also holds a link. The game checks the code with `verifyOtp({ type: 'email' })`, which works for a new player and for a known player.
+The game logs in with email and password (owner decision 2, changed 2026-12-23). The game calls `signInWithPassword` only. It never signs anyone up and never sends a login email, so no email sender and no email templates are needed.
 
-11. Open **Authentication > URL Configuration**.
-    - **Site URL**: `http://localhost:5173` for now. Change it to the real address when the game is hosted.
-    - **Redirect URLs**: add `http://localhost:5173/**` and `http://localhost:4173/**`. Later, add the hosted address too.
-12. Open **Authentication > Sign In / Providers > Email**. Email must be on. Set **Email OTP length** to `6`. No password.
-13. Free projects made after 3 June 2026 cannot change the email text with the built-in sender. Connect your own sender first: **Authentication > Emails > SMTP Settings** (for example Resend, which has a free plan).
-14. Then open **Authentication > Emails** and put the code in two templates:
-    - **Magic Link** (a known player)
-    - **Confirm signup** (the first email to a new player)
-
-    Example body for both:
-
-    ```html
-    <p>Your code for El Mapa del Tiempo: <strong>{{ .Token }}</strong></p>
-    <p>Or open this link on this device: <a href="{{ .ConfirmationURL }}">Log in</a></p>
-    ```
-
-15. Without step 13, the email has only the link. The link works on the device where you open it, but the code box in the game cannot be used.
+11. Open **Authentication > Sign In / Providers > Email**. Email must be on. Turn **Confirm email** off.
+12. Open **Authentication > Users**. Click **Add user > Create new user**. Type your email and a password. Tick **Auto Confirm User**.
+13. Open **Authentication > Sign In / Providers**. Turn **Allow new users to sign up** off. Now nobody else can make an account.
+14. Forgot the password? Open **Authentication > Users**, open your user, and set a new password there.
 
 ## E. Local development (optional, needs Docker)
 
 15. Start Docker Desktop. Then run `npm run db:start`. The first start downloads several images and takes some minutes.
 16. The command prints a local URL and a publishable key. To play against the local database, put these two values in `.env.local`.
 17. `npm run db:reset` deletes the local database, runs all migrations, and loads the test data from `supabase/seed.sql`. Test players: `ana@example.test` and `bruno@example.test`.
-18. Local login emails are not really sent. Read them at <http://127.0.0.1:54324> and click the link there.
+18. Local test players log in with the password `test-password`.
 19. `npm run db:types` writes `src/types/database.ts` again from the local database. Run it after every new migration.
 20. `npx supabase stop` stops the local database.
 

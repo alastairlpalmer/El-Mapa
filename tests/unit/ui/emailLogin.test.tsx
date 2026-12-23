@@ -2,10 +2,9 @@ import { cleanup, fireEvent, render, screen, waitFor } from '@testing-library/re
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
 const auth = vi.hoisted(() => ({
-  sendLoginCode: vi.fn(),
-  verifyLoginCode: vi.fn(),
+  signInWithPassword: vi.fn(),
 }));
-vi.mock('@/services/auth', () => ({ ...auth, LOGIN_CODE_LENGTH: 6 }));
+vi.mock('@/services/auth', () => auth);
 
 import { EmailLogin } from '@/ui/components/EmailLogin';
 import { useAuthStore } from '@/store/authStore';
@@ -18,41 +17,57 @@ beforeEach(() => {
   useAuthStore.setState({ status: 'loading', user: null });
 });
 
+function fillIn(email: string, password: string) {
+  fireEvent.change(screen.getByLabelText('Your email'), { target: { value: email } });
+  fireEvent.change(screen.getByLabelText('Your password'), { target: { value: password } });
+}
+
 describe('EmailLogin', () => {
-  it('asks for the email, then for the code', async () => {
-    auth.sendLoginCode.mockResolvedValue({ ok: true });
-    auth.verifyLoginCode.mockResolvedValue({ ok: true });
+  it('logs in with the email and the password', async () => {
+    auth.signInWithPassword.mockResolvedValue({ ok: true });
     render(<EmailLogin />);
-
-    fireEvent.change(screen.getByLabelText('Your email'), { target: { value: 'ana@example.com' } });
-    fireEvent.click(screen.getByRole('button', { name: 'Send me a code' }));
-    const code = await screen.findByLabelText('The 6-digit code');
-    expect(auth.sendLoginCode).toHaveBeenCalledWith('ana@example.com');
-    expect(screen.getByRole('status')).toHaveTextContent('ana@example.com');
-
-    fireEvent.change(code, { target: { value: '123456' } });
+    fillIn('ana@example.com', 'secret');
     fireEvent.click(screen.getByRole('button', { name: 'Log in' }));
     await waitFor(() =>
-      expect(auth.verifyLoginCode).toHaveBeenCalledWith('ana@example.com', '123456'),
+      expect(auth.signInWithPassword).toHaveBeenCalledWith('ana@example.com', 'secret'),
     );
   });
 
-  it('shows the message of a failed step and stays on it', async () => {
-    auth.sendLoginCode.mockResolvedValue({ ok: false, message: 'Too many emails.' });
+  it('cannot log in until both fields have text', () => {
     render(<EmailLogin />);
+    const button = screen.getByRole('button', { name: 'Log in' });
+    expect(button).toBeDisabled();
     fireEvent.change(screen.getByLabelText('Your email'), { target: { value: 'ana@example.com' } });
-    fireEvent.click(screen.getByRole('button', { name: 'Send me a code' }));
-    expect(await screen.findByRole('alert')).toHaveTextContent('Too many emails.');
-    expect(screen.getByLabelText('Your email')).toBeInTheDocument();
+    expect(button).toBeDisabled();
+    fireEvent.change(screen.getByLabelText('Your password'), { target: { value: 'secret' } });
+    expect(button).toBeEnabled();
   });
 
-  it('can go back to change the email', async () => {
-    auth.sendLoginCode.mockResolvedValue({ ok: true });
+  it('shows a clear message when the login fails, and keeps the email', async () => {
+    auth.signInWithPassword.mockResolvedValue({
+      ok: false,
+      message: 'The email or the password is not right.',
+    });
     render(<EmailLogin />);
-    fireEvent.change(screen.getByLabelText('Your email'), { target: { value: 'ana@example.com' } });
-    fireEvent.click(screen.getByRole('button', { name: 'Send me a code' }));
-    fireEvent.click(await screen.findByRole('button', { name: 'Use another email' }));
+    fillIn('ana@example.com', 'wrong');
+    fireEvent.click(screen.getByRole('button', { name: 'Log in' }));
+    expect(await screen.findByRole('alert')).toHaveTextContent('not right');
     expect(screen.getByLabelText('Your email')).toHaveValue('ana@example.com');
+  });
+
+  it('can show and hide the password', () => {
+    render(<EmailLogin />);
+    const field = screen.getByLabelText('Your password');
+    expect(field).toHaveAttribute('type', 'password');
+    fireEvent.click(screen.getByRole('button', { name: 'Show password' }));
+    expect(field).toHaveAttribute('type', 'text');
+    fireEvent.click(screen.getByRole('button', { name: 'Hide password' }));
+    expect(field).toHaveAttribute('type', 'password');
+  });
+
+  it('has no sign-up and no "send code" step', () => {
+    render(<EmailLogin />);
+    expect(screen.queryByText(/sign up|send me a code|code/i)).toBeNull();
   });
 });
 

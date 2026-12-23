@@ -54,7 +54,7 @@ Each principle comes from the plan. Each one has a test that a reviewer can appl
 ## 4. The most important design decisions
 
 1. **Guest first, sign in later.** The player can start with no account. The game asks for an email after the first session summary. See `flows.md` section 1.
-2. **Sign-in with a 6-digit code and a link in one email.** The code works on any device. This removes the "link opened on another device" problem.
+2. **Sign-in with a 6-digit code and a link in one email.** _(Changed 2026-12-23 by the owner: email and password, no login emails.)_ The code works on any device. This removes the "link opened on another device" problem.
 3. **One dock for dialogue and tasks.** Same place on every screen. The scene keeps its subject in the free area. See `layout-and-interaction.md` section 2.
 4. **Each scene object that the player can use has a DOM hotspot.** Keyboard and screen-reader play need this.
 5. **The on-screen keyboard never hides the input.** The dock rides on top of the keyboard (visualViewport). The canvas does not resize.

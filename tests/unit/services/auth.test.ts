@@ -7,8 +7,7 @@ type AuthCallback = (
 
 const mocks = vi.hoisted(() => {
   const auth = {
-    signInWithOtp: vi.fn(),
-    verifyOtp: vi.fn(),
+    signInWithPassword: vi.fn(),
     signOut: vi.fn(),
     getSession: vi.fn(),
     onAuthStateChange: vi.fn(),
@@ -28,9 +27,8 @@ vi.mock('../../../src/services/supabase', () => ({
 import {
   getCurrentUser,
   onAuthChange,
-  signInWithMagicLink,
+  signInWithPassword,
   signOut,
-  verifyLoginCode,
 } from '../../../src/services/auth';
 
 beforeEach(() => {
@@ -43,8 +41,8 @@ describe('auth when Supabase is not configured', () => {
     mocks.holder.client = null;
   });
 
-  it('signInWithMagicLink returns a clear message and does not throw', async () => {
-    const result = await signInWithMagicLink('ana@example.com');
+  it('signInWithPassword returns a clear message and does not throw', async () => {
+    const result = await signInWithPassword('ana@example.com', 'secret');
     expect(result.ok).toBe(false);
     if (!result.ok) expect(result.message).toMatch(/not set up/i);
   });
@@ -65,54 +63,58 @@ describe('auth when Supabase is not configured', () => {
   });
 });
 
-describe('signInWithMagicLink', () => {
-  it('asks Supabase for a magic link that returns to this site', async () => {
-    mocks.auth.signInWithOtp.mockResolvedValue({ data: {}, error: null });
-    const result = await signInWithMagicLink('  ana@example.com ');
+describe('signInWithPassword', () => {
+  it('logs in with the email and password', async () => {
+    mocks.auth.signInWithPassword.mockResolvedValue({ data: {}, error: null });
+    const result = await signInWithPassword('  ana@example.com ', 'secret pass');
     expect(result).toEqual({ ok: true });
-    expect(mocks.auth.signInWithOtp).toHaveBeenCalledWith({
+    expect(mocks.auth.signInWithPassword).toHaveBeenCalledWith({
       email: 'ana@example.com',
-      options: { emailRedirectTo: window.location.origin, shouldCreateUser: true },
+      password: 'secret pass',
     });
   });
 
-  it('rejects an empty or broken address without a network call', async () => {
+  it('rejects a broken address or an empty password without a network call', async () => {
     for (const bad of ['', '   ', 'ana', 'ana@', 'ana@example']) {
-      const result = await signInWithMagicLink(bad);
-      expect(result.ok).toBe(false);
+      expect((await signInWithPassword(bad, 'secret')).ok).toBe(false);
     }
-    expect(mocks.auth.signInWithOtp).not.toHaveBeenCalled();
+    expect((await signInWithPassword('ana@example.com', '')).ok).toBe(false);
+    expect(mocks.auth.signInWithPassword).not.toHaveBeenCalled();
   });
 
-  it('explains the email rate limit', async () => {
-    mocks.auth.signInWithOtp.mockResolvedValue({
+  it('says calmly that the email or password is not right', async () => {
+    mocks.auth.signInWithPassword.mockResolvedValue({
       data: {},
-      error: {
-        name: 'AuthApiError',
-        status: 429,
-        code: 'over_email_send_rate_limit',
-        message: 'x',
-      },
+      error: { name: 'AuthApiError', status: 400, code: 'invalid_credentials', message: 'x' },
     });
-    const result = await signInWithMagicLink('ana@example.com');
-    expect(result).toEqual({ ok: false, message: expect.stringMatching(/too many emails/i) });
+    const result = await signInWithPassword('ana@example.com', 'wrong');
+    expect(result).toEqual({ ok: false, message: expect.stringMatching(/not right/i) });
+  });
+
+  it('explains the rate limit', async () => {
+    mocks.auth.signInWithPassword.mockResolvedValue({
+      data: {},
+      error: { name: 'AuthApiError', status: 429, code: 'over_request_rate_limit', message: 'x' },
+    });
+    const result = await signInWithPassword('ana@example.com', 'secret');
+    expect(result).toEqual({ ok: false, message: expect.stringMatching(/too many tries/i) });
   });
 
   it('reports "no connection" when the request does not reach the server', async () => {
-    mocks.auth.signInWithOtp.mockResolvedValue({
+    mocks.auth.signInWithPassword.mockResolvedValue({
       data: {},
       error: { name: 'AuthRetryableFetchError', status: 0, message: 'Failed to fetch' },
     });
-    const first = await signInWithMagicLink('ana@example.com');
+    const first = await signInWithPassword('ana@example.com', 'secret');
     expect(first).toEqual({ ok: false, message: expect.stringMatching(/no connection/i) });
 
-    mocks.auth.signInWithOtp.mockRejectedValue(new TypeError('Failed to fetch'));
-    const second = await signInWithMagicLink('ana@example.com');
+    mocks.auth.signInWithPassword.mockRejectedValue(new TypeError('Failed to fetch'));
+    const second = await signInWithPassword('ana@example.com', 'secret');
     expect(second).toEqual({ ok: false, message: expect.stringMatching(/no connection/i) });
   });
 
   it('never shows the raw server error to the player', async () => {
-    mocks.auth.signInWithOtp.mockResolvedValue({
+    mocks.auth.signInWithPassword.mockResolvedValue({
       data: {},
       error: {
         name: 'AuthApiError',
@@ -121,9 +123,14 @@ describe('signInWithMagicLink', () => {
         message: 'pq: internal detail',
       },
     });
-    const result = await signInWithMagicLink('ana@example.com');
+    const result = await signInWithPassword('ana@example.com', 'secret');
     expect(result.ok).toBe(false);
     if (!result.ok) expect(result.message).not.toContain('pq:');
+  });
+
+  it('never calls sign-up or the email login', () => {
+    expect(mocks.auth).not.toHaveProperty('signUp');
+    expect(mocks.auth).not.toHaveProperty('signInWithOtp');
   });
 });
 
@@ -212,54 +219,5 @@ describe('onAuthChange', () => {
     const { unsubscribe, unsubscribeSpy } = subscribe();
     unsubscribe();
     expect(unsubscribeSpy).toHaveBeenCalledOnce();
-  });
-});
-
-describe('verifyLoginCode', () => {
-  it('checks a 6-digit code with Supabase as an email code', async () => {
-    mocks.auth.verifyOtp.mockResolvedValue({ data: {}, error: null });
-    await expect(verifyLoginCode(' ana@example.com ', '123 456')).resolves.toEqual({ ok: true });
-    expect(mocks.auth.verifyOtp).toHaveBeenCalledWith({
-      email: 'ana@example.com',
-      token: '123456',
-      type: 'email',
-    });
-  });
-
-  it('refuses a code that is not 6 numbers, without a request', async () => {
-    for (const code of ['12345', '1234567', 'abcdef', '']) {
-      const result = await verifyLoginCode('ana@example.com', code);
-      expect(result.ok).toBe(false);
-    }
-    expect(mocks.auth.verifyOtp).not.toHaveBeenCalled();
-  });
-
-  it('gives a calm message for a wrong or old code', async () => {
-    mocks.auth.verifyOtp.mockResolvedValue({
-      data: {},
-      error: {
-        name: 'AuthApiError',
-        status: 403,
-        code: 'otp_expired',
-        message: 'Token has expired or is invalid',
-      },
-    });
-    const result = await verifyLoginCode('ana@example.com', '123456');
-    expect(result.ok).toBe(false);
-    if (!result.ok) expect(result.message).toMatch(/not right or is too old/);
-  });
-
-  it('says "no connection" when the request fails', async () => {
-    mocks.auth.verifyOtp.mockRejectedValue(new TypeError('Failed to fetch'));
-    const result = await verifyLoginCode('ana@example.com', '123456');
-    if (!result.ok) expect(result.message).toMatch(/No connection/);
-    expect(result.ok).toBe(false);
-  });
-
-  it('works when Supabase is not configured', async () => {
-    mocks.holder.client = null;
-    const result = await verifyLoginCode('ana@example.com', '123456');
-    if (!result.ok) expect(result.message).toMatch(/not set up/i);
-    expect(result.ok).toBe(false);
   });
 });

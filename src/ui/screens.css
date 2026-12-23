@@ -1083,12 +1083,6 @@ button.chip {
   border-radius: var(--radius-md);
 }
 
-.email-login__input--code {
-  font-size: var(--text-xl);
-  letter-spacing: var(--space-2);
-  text-align: center;
-}
-
 .email-login__help {
   margin: 0;
   font-size: var(--text-sm);
