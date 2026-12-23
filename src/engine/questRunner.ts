@@ -819,6 +819,14 @@ function completeTask(
   beat.phase = 'feedback';
   beat.feedback = feedback;
   beat.result = { firstTryCorrect, rating, tries };
+  // The player's own Spanish is said aloud: each answer ends with its right sound.
+  if (saysAnswer(task)) events.push({ type: 'audio_cue', what: 'answer', rate: 'normal' });
+}
+
+/** Tasks that end with a Spanish answer from the player. The player's own name has no voice. */
+function saysAnswer(task: PlayableTask): boolean {
+  if (task.type === 'dialogue_choice') return true;
+  return isTypedTask(task) && !acceptsAnyText(task);
 }
 
 function isAccepted(result: CheckResult): boolean {

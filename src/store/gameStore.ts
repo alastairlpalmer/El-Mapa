@@ -39,6 +39,7 @@ import {
   reviewSize,
   unmetWordIds,
 } from '@/learner/review';
+import { withRecall } from '@/learner/recall';
 import { newWordsOn } from '@/learner/stats';
 import { createProgress, recordLookup, reviewProgress } from '@/learner/srs';
 import { checkAnswer } from '@/services/answerChecker';
@@ -349,10 +350,13 @@ export const useGameStore = create<GameState>((set, get) => {
     };
   }
 
-  /** The quests that the player finished. */
+  /** The quests that the player finished, oldest first. */
   function finishedQuests(): Quest[] {
     const r = runtime();
-    return get().questProgress.flatMap((row) => {
+    const rows = [...get().questProgress].sort((a, b) =>
+      (a.completedAt ?? '').localeCompare(b.completedAt ?? ''),
+    );
+    return rows.flatMap((row) => {
       const quest = row.status === 'completed' ? r.content.quests.get(row.questId) : undefined;
       return quest ? [quest] : [];
     });
@@ -454,11 +458,18 @@ export const useGameStore = create<GameState>((set, get) => {
       const r = runtime();
       const saved = get().profile?.settings.resume ?? null;
       const id = questId ?? saved?.questId ?? get().nextQuestId;
-      const quest = id ? r.content.quests.get(id) : undefined;
-      if (!quest) return;
+      const written = id ? r.content.quests.get(id) : undefined;
+      if (!written) return;
 
-      const ctx = buildContext(quest);
-      const resumed = saved?.questId === quest.id ? resumeQuestRun(saved.runState, ctx) : null;
+      const quest = withRecall(written, r.content.words);
+      let ctx = buildContext(quest);
+      let resumed = saved?.questId === quest.id ? resumeQuestRun(saved.runState, ctx) : null;
+      if (saved && resumed?.ok === false && resumed.reason === 'content_changed') {
+        // A run that started before the recall round existed: finish it as it was.
+        const plain = buildContext(written);
+        const again = resumeQuestRun(saved.runState, plain);
+        if (again.ok) [ctx, resumed] = [plain, again];
+      }
       r.ctx = ctx;
       r.sessionId = r.deps.uuid();
       r.sessionStartedAt = r.deps.now().toISOString();

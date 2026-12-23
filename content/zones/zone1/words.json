@@ -210,6 +210,7 @@
       "id": "z1.mucho-gusto",
       "es": "mucho gusto",
       "en": "nice to meet you",
+      "alternatives": ["encantado", "encantada"],
       "partOfSpeech": "chunk",
       "zone": 1,
       "tags": ["greetings"]
@@ -221,7 +222,7 @@
       "partOfSpeech": "adj",
       "zone": 1,
       "tags": ["greetings"],
-      "alternatives": ["encantada"],
+      "alternatives": ["encantada", "mucho gusto"],
       "note": "A woman says “encantada”."
     },
     {
@@ -334,7 +335,7 @@
     {
       "id": "z1.el-senor",
       "es": "el señor",
-      "en": "the man, sir",
+      "en": "the gentleman, sir",
       "partOfSpeech": "noun",
       "zone": 1,
       "tags": ["people"],

@@ -1411,6 +1411,12 @@ button.chip {
   font-size: var(--text-sm);
 }
 
+/* The meaning is the whole question: no sentence and no picture stand next to it. */
+.text-answer__meaning[data-main] {
+  color: var(--color-text);
+  font-size: var(--text-lg);
+}
+
 .tiles {
   display: flex;
   flex-direction: column;
