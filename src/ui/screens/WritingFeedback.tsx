@@ -16,7 +16,7 @@ import {
   type WritingRequest,
 } from '@/services/writingFeedback';
 import { useGameStore } from '@/store/gameStore';
-import { zoneOneContent } from '@/ui/contentLookup';
+import { bookContent } from '@/ui/contentLookup';
 import { WRITING_COPY as W } from '@/ui/writingCopy';
 import './writing-feedback.css';
 
@@ -30,7 +30,7 @@ function useWritingContext() {
   const profile = useGameStore((s) => s.profile);
   return (base: Pick<WritingRequest, 'kind' | 'text' | 'task' | 'replyFrom'>): WritingRequest => ({
     ...base,
-    knownWords: knownSpanishForms(progress, zoneOneContent().words),
+    knownWords: knownSpanishForms(progress, bookContent().words),
     ...(profile?.playerName ? { playerName: profile.playerName } : {}),
     ...(profile?.addressForm ? { playerGender: profile.addressForm } : {}),
   });
@@ -149,8 +149,9 @@ export function JournalFeedback({
 /** Letters to characters, under the journal pages. */
 export function LettersSection({ done }: { done: (questId: string) => boolean }) {
   if (!writingFeedbackOn) return null;
-  const content = zoneOneContent();
-  const prompts = (content.zone?.letterPrompts ?? []).filter((p) => done(p.after));
+  const prompts = bookContent()
+    .zones.flatMap((z) => z.letterPrompts ?? [])
+    .filter((p) => done(p.after));
   if (prompts.length === 0) return null;
   return (
     <section aria-labelledby="letters-title">
@@ -166,8 +167,9 @@ export function LettersSection({ done }: { done: (questId: string) => boolean })
 }
 
 function LetterForm({ prompt }: { prompt: LetterPrompt }) {
-  const content = zoneOneContent();
-  const name = content.zone?.characters.find((c) => c.id === prompt.to)?.name ?? prompt.to;
+  const content = bookContent();
+  const name =
+    content.zones.flatMap((z) => z.characters).find((c) => c.id === prompt.to)?.name ?? prompt.to;
   const entry = useGameStore((s) => s.profile?.settings.letters?.[prompt.id]);
   const saveLetter = useGameStore((s) => s.saveLetter);
   const build = useWritingContext();

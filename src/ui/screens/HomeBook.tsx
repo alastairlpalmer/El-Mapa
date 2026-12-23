@@ -6,9 +6,10 @@ import { canOpenNextZone, isQuestAvailable, isQuestComplete } from '@/engine/unl
 import { zoneMapView } from '@/engine/zoneMap';
 import { daysPlayed, overallAccuracy, wordsByState, type WordCounts } from '@/learner/stats';
 import { useGameStore } from '@/store/gameStore';
-import { zoneOneContent } from '@/ui/contentLookup';
+import { bookContent } from '@/ui/contentLookup';
 import { COPY } from '@/ui/copy';
 import { JournalFeedback, LettersSection } from '@/ui/screens/WritingFeedback';
+import { ZoneTravel } from '@/ui/screens/ZoneTravel';
 
 const C = COPY.book;
 
@@ -88,14 +89,16 @@ function MapPage({ onPlay }: { onPlay: () => void }) {
   const questProgress = useGameStore((s) => s.questProgress);
   const progress = useGameStore((s) => s.progress);
   const startQuest = useGameStore((s) => s.startQuest);
-  const content = zoneOneContent();
-  if (!content.zone) return null;
-  const view = zoneMapView(content.zone, questProgress);
+  const zoneNumber = useGameStore((s) => s.zone);
+  const book = bookContent();
+  const zoneFile = book.zones.find((z) => z.zone === zoneNumber) ?? book.zones[0];
+  if (!zoneFile) return null;
+  const view = zoneMapView(zoneFile, questProgress);
   const next = canOpenNextZone(
-    content.zone,
+    zoneFile,
     questProgress,
     Object.values(progress),
-    content.coreWordIds,
+    book.coreWordIds.get(zoneFile.zone) ?? [],
     new Date(),
   );
   const cond = next.conditions;
@@ -151,6 +154,7 @@ function MapPage({ onPlay }: { onPlay: () => void }) {
           </ul>
         </>
       )}
+      <ZoneTravel onTravelled={onPlay} />
     </>
   );
 }
@@ -159,16 +163,19 @@ function MapPage({ onPlay }: { onPlay: () => void }) {
 function GalleryPage({ onPlay }: { onPlay: () => void }) {
   const questProgress = useGameStore((s) => s.questProgress);
   const startQuest = useGameStore((s) => s.startQuest);
-  const zone = zoneOneContent().zone;
-  if (!zone) return null;
-  const lessons = zone.quests.filter((q) => q.kind === 'culture');
+  const openZones = useGameStore((s) => s.openZones);
+  const lessons = bookContent()
+    .zones.filter((z) => openZones.includes(z.zone))
+    .flatMap((zone) =>
+      zone.quests.filter((q) => q.kind === 'culture').map((q) => ({ ...q, zone })),
+    );
   return (
     <>
       <p className="book__help">{C.galleryHelp}</p>
       <ol className="map-stops">
         {lessons.map((lesson) => {
           const done = isQuestComplete(lesson.id, questProgress);
-          const open = isQuestAvailable(lesson.id, zone, questProgress);
+          const open = isQuestAvailable(lesson.id, lesson.zone, questProgress);
           const status = done ? 'done' : open ? 'open' : 'locked';
           return (
             <li key={lesson.id} className="map-stop" data-status={status} data-quest={lesson.id}>
@@ -201,7 +208,7 @@ function GalleryPage({ onPlay }: { onPlay: () => void }) {
 
 function MuseumPage() {
   const collectibles = useGameStore((s) => s.collectibles);
-  const content = zoneOneContent();
+  const content = bookContent();
   const has = (kind: string, id: string) =>
     collectibles.some((c) => c.kind === kind && c.itemId === id);
   const postcards = content.postcards.filter((p) => has('postcard', p.id));
@@ -252,11 +259,11 @@ function MuseumPage() {
 
 function JournalPage() {
   const questProgress = useGameStore((s) => s.questProgress);
-  const content = zoneOneContent();
+  const content = bookContent();
   const done = (id: string) =>
     questProgress.some((q) => q.questId === id && q.status === 'completed');
   if (!done(JOURNAL_AFTER)) return <p className="book__help">{C.journalLocked}</p>;
-  const pages = (content.zone?.journal ?? []).filter((page) => done(page.after));
+  const pages = content.zones.flatMap((z) => z.journal ?? []).filter((page) => done(page.after));
   return (
     <>
       <p className="book__help">{C.journalHelp}</p>
@@ -273,7 +280,7 @@ function JournalEntryForm({
   words,
 }: {
   page: JournalPrompt;
-  words: ReturnType<typeof zoneOneContent>['words'];
+  words: ReturnType<typeof bookContent>['words'];
 }) {
   const saved = useGameStore((s) => s.profile?.settings.journal?.[page.id]?.text ?? '');
   const saveJournal = useGameStore((s) => s.saveJournal);
@@ -351,12 +358,15 @@ const STATE_ORDER: (keyof WordCounts)[] = [
 function StatsPage() {
   const progress = useGameStore((s) => s.progress);
   const loadSessions = useGameStore((s) => s.loadSessions);
-  const content = zoneOneContent();
+  const openZones = useGameStore((s) => s.openZones);
+  const wordIds = [...bookContent().words.values()]
+    .filter((w) => openZones.includes(w.zone))
+    .map((w) => w.id);
   const [sessions, setSessions] = useState<SessionRecord[] | null>(null);
   useEffect(() => {
     void loadSessions().then(setSessions);
   }, [loadSessions]);
-  const counts = wordsByState(content.wordIds, progress, new Date());
+  const counts = wordsByState(wordIds, progress, new Date());
   const accuracy = sessions ? overallAccuracy(sessions) : null;
 
   return (

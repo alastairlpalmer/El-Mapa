@@ -1,0 +1,95 @@
+/* The time-travel effect (Phase 5). Values come from tokens.css only.
+   Total length: --motion-restore × 2.5 (2.5 s; shorter with reduced motion). */
+
+.time-travel {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: var(--color-scrim-strong);
+}
+
+.time-travel__page {
+  position: absolute;
+  inset: var(--space-6);
+  display: grid;
+  place-items: center;
+  background: var(--color-letter);
+  border-radius: var(--radius-md);
+  transform-origin: left center;
+  animation: time-travel-curl calc(var(--motion-restore) * 0.8) var(--ease-in-out) both;
+}
+
+.time-travel__ink {
+  width: min(80%, 40rem);
+  fill: none;
+  stroke: var(--color-ink);
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-dasharray: 600;
+  stroke-dashoffset: 600;
+  animation: time-travel-ink var(--motion-restore) var(--ease-out) calc(var(--motion-restore) * 0.6)
+    forwards;
+}
+
+.time-travel__ink path:nth-child(2) {
+  animation-delay: calc(var(--motion-restore) * 0.2);
+}
+
+.time-travel__wash {
+  position: absolute;
+  inset: 0;
+  background: var(--color-accent-bg);
+  opacity: 0;
+  animation: time-travel-wash calc(var(--motion-restore) * 0.9) var(--ease-in-out)
+    calc(var(--motion-restore) * 1.6) forwards;
+}
+
+.time-travel__title {
+  position: relative;
+  align-self: start;
+  margin-block-start: calc(var(--space-6) * 2);
+  display: grid;
+  gap: var(--space-1);
+  margin: 0;
+  text-align: center;
+  color: var(--color-ink);
+  font-size: var(--text-2xl);
+  font-weight: var(--weight-bold);
+}
+
+.time-travel__era {
+  font-size: var(--text-md);
+  font-weight: var(--weight-regular);
+}
+
+.time-travel__skip {
+  position: absolute;
+  inset-block-end: var(--space-6);
+  inset-inline-end: var(--space-6);
+}
+
+@keyframes time-travel-curl {
+  from {
+    transform: perspective(1200px) rotateY(-80deg);
+    opacity: 0;
+  }
+  to {
+    transform: perspective(1200px) rotateY(0deg);
+    opacity: 1;
+  }
+}
+
+@keyframes time-travel-ink {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes time-travel-wash {
+  to {
+    opacity: 0.85;
+  }
+}

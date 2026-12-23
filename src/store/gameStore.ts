@@ -358,7 +358,9 @@ export const useGameStore = create<GameState>((set, get) => {
           .filter((z) => z.zone !== undefined)
           .map((z) => ({
             file: z.zone!.data,
-            coreWordIds: (z.words?.data.words ?? []).filter((w) => w.core !== false).map((w) => w.id),
+            coreWordIds: (z.words?.data.words ?? [])
+              .filter((w) => w.core !== false)
+              .map((w) => w.id),
           }))
           .sort((a, b) => a.file.zone - b.file.zone);
         rt = {

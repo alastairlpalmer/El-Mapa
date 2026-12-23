@@ -1,0 +1,64 @@
+/**
+ * Regions on El Mapa, and travel between them (Phase 5).
+ * Shown at the end of the map page in Rosa's book.
+ */
+import { useState } from 'react';
+import { useGameStore } from '@/store/gameStore';
+import { bookContent } from '@/ui/contentLookup';
+import { TimeTravel } from '@/ui/screens/TimeTravel';
+import { ZONE_COPY as Z } from '@/ui/zoneCopy';
+
+export function ZoneTravel({ onTravelled }: { onTravelled: () => void }) {
+  const zone = useGameStore((s) => s.zone);
+  const open = useGameStore((s) => s.openZones);
+  const fresh = useGameStore((s) => s.newZone);
+  const travelTo = useGameStore((s) => s.travelTo);
+  const [target, setTarget] = useState<number | null>(null);
+  const zones = bookContent().zones.filter((z) => open.includes(z.zone));
+  if (zones.length < 2) return null;
+  const targetFile = zones.find((z) => z.zone === target);
+
+  return (
+    <>
+      <ul className="map-stops" aria-label={Z.regions} data-testid="regions">
+        {zones.map((z) => (
+          <li
+            key={z.zone}
+            className="map-stop"
+            data-status={z.zone === zone ? 'done' : 'open'}
+            data-zone={z.zone}
+          >
+            <span className="map-stop__mark" aria-hidden="true" />
+            <span className="map-stop__title">
+              <span lang="es">{z.name.es}</span>
+              <span className="map-stop__en">{z.description}</span>
+            </span>
+            {z.zone === zone ? (
+              <span className="map-stop__status">{Z.here}</span>
+            ) : (
+              <button
+                type="button"
+                className={`button button--small${z.zone === fresh ? '' : ' button--quiet'}`}
+                onClick={() => setTarget(z.zone)}
+              >
+                {z.zone === fresh ? Z.travel(z.name.es) : Z.goTo(z.name.es)}
+              </button>
+            )}
+          </li>
+        ))}
+      </ul>
+      {targetFile && (
+        <TimeTravel
+          name={targetFile.name.es}
+          era={targetFile.description}
+          onDone={() => {
+            void travelTo(targetFile.zone).then(() => {
+              setTarget(null);
+              onTravelled();
+            });
+          }}
+        />
+      )}
+    </>
+  );
+}
