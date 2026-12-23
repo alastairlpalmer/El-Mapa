@@ -5,16 +5,19 @@
 import { useState } from 'react';
 import { useGameStore } from '@/store/gameStore';
 import { bookContent } from '@/ui/contentLookup';
-import { TimeTravel } from '@/ui/screens/TimeTravel';
+import { TimeTravel, type TravelStyle } from '@/ui/screens/TimeTravel';
 import { ZONE_COPY as Z } from '@/ui/zoneCopy';
 
 /** The painting on the page that turns. */
 const PICTURES: Record<number, string> = {
   1: 'art/zone1/plaza_mid_base.webp',
   2: 'art/zone2/albergue_mid_base.webp',
-  3: 'art/placeholder/z3_puerta_mid_base.svg',
+  3: 'art/zone3/puerta_mid_base.webp',
   4: 'art/placeholder/z4_lago_mid_base.svg',
 };
+
+/** How the new place arrives. The other zones use the page. */
+const STYLES: Record<number, TravelStyle> = { 3: 'tiles' };
 
 export function ZoneTravel({ onTravelled }: { onTravelled: () => void }) {
   const zone = useGameStore((s) => s.zone);
@@ -60,6 +63,7 @@ export function ZoneTravel({ onTravelled }: { onTravelled: () => void }) {
           name={targetFile.name.es}
           era={targetFile.description}
           picture={PICTURES[targetFile.zone] ?? PICTURES[1]!}
+          style={STYLES[targetFile.zone] ?? 'page'}
           onDone={() => {
             void travelTo(targetFile.zone).then(() => {
               setTarget(null);

@@ -450,14 +450,14 @@ export function waymark(r, x, y, s = 1) {
   );
 }
 
-const ground = (y, h = 80, a = 0.4) => {
+export const ground = (y, h = 80, a = 0.4) => {
   const [d, f] = lin([
     [0, C.shadowDeep, a],
     [1, C.shadowDeep, 0],
   ]);
   return d + rect(L, y, R - L, h, f);
 };
-const vignette = (a = 0.3) => {
+export const vignette = (a = 0.3) => {
   const [d, f] = rad(
     [
       [0, C.shadowDeep, 0],
@@ -470,7 +470,7 @@ const vignette = (a = 0.3) => {
 };
 
 /** The near ground goes to one colour. On a tall phone, the game fills the floor below with it. */
-const floorFade = (colour) => {
+export const floorFade = (colour) => {
   const [d, f] = lin([
     [0, colour, 0],
     [0.8, colour, 1],

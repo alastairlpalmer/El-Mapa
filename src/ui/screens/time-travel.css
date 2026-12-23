@@ -97,6 +97,77 @@
   inset-inline-end: calc(var(--space-6) * 2);
 }
 
+/* Toledo: star tiles unfold from the middle and cover the frame, then they turn away. */
+.time-travel[data-style='tiles'] .time-travel__page {
+  outline-color: var(--color-villaluz-door);
+  animation: time-travel-appear calc(var(--motion-restore) * 0.3) var(--ease-out) both;
+}
+
+.time-travel[data-style='tiles'] .time-travel__picture {
+  animation: time-travel-appear calc(var(--motion-restore) * 0.1) linear
+    calc(var(--motion-restore) * 0.95) both;
+}
+
+.time-travel__tiles {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+}
+
+.time-travel__tile {
+  transform-origin: 0 0;
+  animation:
+    time-travel-tile-in calc(var(--motion-restore) * 0.45) var(--ease-out)
+      calc(var(--motion-restore) * 0.45 * var(--tile-far)) both,
+    time-travel-tile-out calc(var(--motion-restore) * 0.5) var(--ease-in-out)
+      calc(var(--motion-restore) * (1.1 + 0.45 * var(--tile-far))) forwards;
+}
+
+.time-travel__tile rect,
+.time-travel__ring {
+  fill: var(--color-letter);
+}
+
+.time-travel__heart {
+  fill: var(--color-gold);
+}
+
+.time-travel__tile[data-tone='a'] .time-travel__star {
+  fill: var(--color-villaluz-door);
+}
+
+.time-travel__tile[data-tone='b'] .time-travel__star {
+  fill: var(--color-villaluz-terracotta);
+}
+
+@keyframes time-travel-appear {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes time-travel-tile-in {
+  from {
+    transform: scale(0) rotate(-90deg);
+  }
+  to {
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+@keyframes time-travel-tile-out {
+  from {
+    transform: scale(1) rotate(0deg);
+  }
+  to {
+    transform: scale(0) rotate(90deg);
+  }
+}
+
 @keyframes time-travel-curl {
   from {
     transform: perspective(1200px) rotateY(-80deg);

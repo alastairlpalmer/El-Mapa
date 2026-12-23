@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-320 -180 2560 1440" width="2560" height="1440">
-  <!-- Placeholder. Toledo: a narrow street of workshops with tiled doorways. -->
-  <rect x="-320" y="-180" width="2560" height="1440" fill="#e9c98a"/>
-  <rect x="-320" y="100" width="900" height="640" fill="#c9a46a"/>
-  <rect x="1340" y="100" width="900" height="640" fill="#b8925a"/>
-  <path d="M120 740V520Q120 440 200 440Q280 440 280 520V740Z" fill="#5a3e24"/>
-  <path d="M1580 740V520Q1580 440 1660 440Q1740 440 1740 520V740Z" fill="#5a3e24"/>
-  <rect x="-320" y="740" width="2560" height="520" fill="#a8875a"/>
-</svg>
