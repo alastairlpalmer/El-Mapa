@@ -100,6 +100,8 @@ const SettingsSchema = z.object({
       }),
     )
     .optional(),
+  zone: z.number().int().min(1).max(6).optional(),
+  visitedZones: z.array(z.number().int().min(1).max(6)).max(6).optional(),
   letters: z
     .record(
       z.string(),
