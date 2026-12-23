@@ -1,6 +1,6 @@
 # El Mapa del Tiempo: art bible
 
-**Status: DRAFT v0.1 — waiting for owner approval**
+**Status: APPROVED by the owner on 2026-12-23 (v0.1). Open: the warmer sepia, see `production/decisions.md`.**
 
 | Item                   | Value                                                                             |
 | ---------------------- | --------------------------------------------------------------------------------- |

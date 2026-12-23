@@ -1,6 +1,6 @@
 # Layout and interaction
 
-**Status: DRAFT v0.1 — waiting for owner approval**
+**Status: APPROVED by the owner on 2026-12-23 (v0.1). See `production/decisions.md` for changes.**
 
 Tokens are named by role. `src/ui/tokens.css` (art director) gives the values. Pixel numbers in this file are CSS pixels and are proposals.
 

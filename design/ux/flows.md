@@ -1,6 +1,6 @@
 # User flows
 
-**Status: DRAFT v0.1 — waiting for owner approval**
+**Status: APPROVED by the owner on 2026-12-23 (v0.1). See `production/decisions.md` for changes.**
 
 Screen names (S1 to S9) refer to `screens.md`. Task names refer to `task-components.md`.
 

@@ -1,6 +1,6 @@
 # UX design: El Mapa del Tiempo, vertical slice
 
-**Status: DRAFT v0.1 — waiting for owner approval**
+**Status: APPROVED by the owner on 2026-12-23 (v0.1). Changes: the radio is in the hall (D13); the login (D1) is still open. See `production/decisions.md`.**
 
 Scope: the Prologue (vertical slice) and Quest 1. Later phases get short notes only.
 Source: `design/PLAN.md`. If this folder and the plan disagree, the plan wins until the owner decides.
