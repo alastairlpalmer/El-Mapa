@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-320 -180 2560 1440" width="2560" height="1440">
+  <!-- Placeholder. Ink engraving style. La Mancha: a flat dry plain, three windmills on a hill, lines of text become the roads. -->
+  <rect x="-320" y="-180" width="2560" height="1440" fill="#efe6d2"/>
+  <path d="M-320 -120H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 -30H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 60H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 150H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 240H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 330H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 420H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 510H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 600H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 690H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 780H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 870H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 960H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 1050H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 1140H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 1230H2240" stroke="#cdbf9f" stroke-width="6"/>
+  <path d="M-320 700Q960 560 2240 700V1260H-320Z" fill="#cdbf9f"/>
+  <rect x="300" y="420" width="90" height="220" fill="none" stroke="#2a2420" stroke-width="12"/>
+  <path d="M345 430L200 300M345 430L490 300M345 430L200 560M345 430L490 560" stroke="#2a2420" stroke-width="10"/>
+  <rect x="1400" y="440" width="80" height="200" fill="none" stroke="#2a2420" stroke-width="12"/>
+  <path d="M1440 450L1310 330M1440 450L1570 330M1440 450L1310 570M1440 450L1570 570" stroke="#2a2420" stroke-width="10"/>
+</svg>

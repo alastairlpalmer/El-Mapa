@@ -1,0 +1,216 @@
+{
+  "review": "not_reviewed",
+  "id": "z5",
+  "zone": 5,
+  "name": {
+    "es": "La Biblioteca",
+    "en": "The Library"
+  },
+  "cefr": "B2",
+  "description": "The library in Rosa’s house, and the old books inside it: Don Quijote, Lazarillo de Tormes, Bécquer and Rubén Darío.",
+  "characters": [
+    {
+      "id": "aurora",
+      "name": "Aurora",
+      "kind": "person",
+      "role": {
+        "en": "The old librarian of Rosa’s house. Ink on her fingers. Your guide.",
+        "es": "la bibliotecaria"
+      }
+    },
+    {
+      "id": "quijote",
+      "name": "Don Quijote",
+      "kind": "person",
+      "role": {
+        "en": "The knight from Cervantes’s novel (1605). Old, thin, brave and a little mad.",
+        "es": "el caballero"
+      }
+    },
+    {
+      "id": "sancho",
+      "name": "Sancho Panza",
+      "kind": "person",
+      "role": {
+        "en": "Don Quijote’s squire. Short, practical and kind.",
+        "es": "el escudero"
+      }
+    },
+    {
+      "id": "lazaro",
+      "name": "Lázaro",
+      "kind": "person",
+      "role": {
+        "en": "The poor, clever boy of “Lazarillo de Tormes” (1554).",
+        "es": "el lazarillo"
+      }
+    },
+    {
+      "id": "ciego",
+      "name": "El ciego",
+      "kind": "person",
+      "role": {
+        "en": "Lázaro’s first master, an old blind man.",
+        "es": "el amo"
+      }
+    },
+    {
+      "id": "poeta",
+      "name": "Gustavo Adolfo Bécquer",
+      "kind": "person",
+      "role": {
+        "en": "The poet of the “Rimas”, from Seville (1836–1870).",
+        "es": "el poeta"
+      }
+    },
+    {
+      "id": "princesa",
+      "name": "La princesa",
+      "kind": "person",
+      "role": {
+        "en": "The sad princess of Rubén Darío’s poem “Sonatina” (1896)."
+      }
+    },
+    {
+      "id": "ines",
+      "name": "Inés",
+      "kind": "person",
+      "role": {
+        "en": "A young museum guide. She leads the culture lessons."
+      }
+    }
+  ],
+  "quests": [
+    {
+      "id": "z5.q1-biblioteca",
+      "kind": "main",
+      "title": {
+        "es": "La biblioteca",
+        "en": "The library"
+      },
+      "place": "biblioteca",
+      "requires": [],
+      "status": "ready"
+    },
+    {
+      "id": "z5.q2-mancha",
+      "kind": "main",
+      "title": {
+        "es": "En un lugar de la Mancha",
+        "en": "Somewhere in La Mancha"
+      },
+      "place": "mancha",
+      "requires": ["z5.q1-biblioteca"],
+      "status": "ready"
+    },
+    {
+      "id": "z5.q3-lazarillo",
+      "kind": "main",
+      "title": {
+        "es": "El Lazarillo",
+        "en": "Little Lázaro"
+      },
+      "place": "tormes",
+      "requires": ["z5.q2-mancha"],
+      "status": "ready"
+    },
+    {
+      "id": "z5.q4-golondrinas",
+      "kind": "main",
+      "title": {
+        "es": "Volverán las golondrinas",
+        "en": "The swallows will return"
+      },
+      "place": "sevilla",
+      "requires": ["z5.q3-lazarillo"],
+      "status": "ready"
+    },
+    {
+      "id": "z5.q5-princesa",
+      "kind": "main",
+      "title": {
+        "es": "La princesa está triste",
+        "en": "The princess is sad"
+      },
+      "place": "palacio",
+      "requires": ["z5.q4-golondrinas"],
+      "status": "ready"
+    },
+    {
+      "id": "z5.q6-tinta",
+      "kind": "main",
+      "title": {
+        "es": "La tinta perdida",
+        "en": "The lost ink"
+      },
+      "place": "biblioteca",
+      "requires": ["z5.q5-princesa"],
+      "status": "ready"
+    },
+    {
+      "id": "z5.boss-capitulo",
+      "kind": "boss",
+      "title": {
+        "es": "El capítulo nuevo",
+        "en": "The new chapter"
+      },
+      "place": "biblioteca",
+      "requires": [
+        "z5.q1-biblioteca",
+        "z5.q2-mancha",
+        "z5.q3-lazarillo",
+        "z5.q4-golondrinas",
+        "z5.q5-princesa",
+        "z5.q6-tinta"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "z5.c10-musica",
+      "kind": "culture",
+      "title": {
+        "es": "Música de España",
+        "en": "Music of Spain"
+      },
+      "place": "galeria",
+      "requires": ["z5.q5-princesa"],
+      "status": "ready"
+    }
+  ],
+  "unlock": {
+    "zone": 5,
+    "bossQuest": "z5.boss-capitulo",
+    "minKnownShare": 0.8,
+    "listeningCheck": "z5.boss-capitulo"
+  },
+  "journal": [
+    {
+      "id": "mis-sentimientos",
+      "after": "z5.q4-golondrinas",
+      "en": "Write about a person you miss. Say how you feel, and one thing you are glad about.",
+      "starter": "Echo de menos a",
+      "example": "Echo de menos a mi hermana. Vive lejos. Me alegra que me escriba cada semana.",
+      "words": ["z5.echo-de-menos", "z5.me-alegra-que"]
+    },
+    {
+      "id": "mis-consejos",
+      "after": "z5.q5-princesa",
+      "en": "Give three pieces of advice to a friend who is bored.",
+      "starter": "Te aconsejo que",
+      "example": "Te aconsejo que salgas más. Es mejor que hagas deporte. Es importante que hables con tus amigos.",
+      "words": ["z5.te-aconsejo-que", "z5.es-mejor-que", "z5.es-importante-que"]
+    }
+  ],
+  "letterPrompts": [
+    {
+      "id": "capitulo-propio",
+      "after": "z5.boss-capitulo",
+      "to": "aurora",
+      "en": "Write your own short chapter for Don Quijote and Sancho. Use al principio, luego and finalmente.",
+      "starter": "Querida Aurora:",
+      "example": "Querida Aurora: Al principio, don Quijote estaba en casa. Luego, vio un barco enorme y quería que Sancho fuera con él. Finalmente, los dos volvieron a la Mancha. Un abrazo.",
+      "words": ["z5.al-principio", "z5.luego", "z5.finalmente"]
+    }
+  ],
+  "instructions": "es_on_tap"
+}

@@ -1,0 +1,183 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.c10-musica",
+  "zone": 5,
+  "title": {
+    "es": "Música de España",
+    "en": "Music of Spain"
+  },
+  "place": "galeria",
+  "minutes": 8,
+  "requires": ["z5.q5-princesa"],
+  "newWords": ["z5.el-compositor", "z5.la-melodia", "z5.lento", "z5.suave", "z5.el-piano"],
+  "passAccuracy": 0.7,
+  "culture": {
+    "person": "Isaac Albéniz, Enrique Granados, Manuel de Falla",
+    "rights": "new_recordings",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Isaac_Alb%C3%A9niz",
+      "https://en.wikipedia.org/wiki/Enrique_Granados",
+      "https://en.wikipedia.org/wiki/Manuel_de_Falla"
+    ]
+  },
+  "rewards": [],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z5.c10.s1",
+      "scene": "casa.hall",
+      "en": "A new room in the Galería del Tiempo. A piano. Inés plays three short pieces."
+    },
+    {
+      "kind": "line",
+      "id": "z5.c10.s2",
+      "speaker": "ines",
+      "es": "Albéniz, Granados y Falla eran compositores españoles.",
+      "en": "Albéniz, Granados and Falla were Spanish composers.",
+      "introduces": ["z5.el-compositor"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z5.c10.s2.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "ines",
+        "es": "Un compositor.",
+        "en": "A composer.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "A person who writes music",
+          "correct": true
+        },
+        {
+          "en": "A person who paints",
+          "correct": false
+        },
+        {
+          "en": "A person who sells books",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z5.el-compositor"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.c10.s3",
+      "speaker": "ines",
+      "es": "Esta melodía es lenta y suave.",
+      "en": "This melody is slow and soft.",
+      "introduces": ["z5.la-melodia", "z5.lento", "z5.suave"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z5.c10.s3.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "ines",
+        "es": "Es lenta y suave.",
+        "en": "It is slow and soft.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Slow and soft",
+          "correct": true
+        },
+        {
+          "en": "Fast and loud",
+          "correct": false
+        },
+        {
+          "en": "Happy and loud",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z5.lento", "z5.suave"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.c10.s4",
+      "speaker": "ines",
+      "es": "Granados escribió mucha música para piano.",
+      "en": "Granados wrote a lot of music for the piano.",
+      "introduces": ["z5.el-piano"],
+      "words": ["z4.escribio"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.c10.s4.1",
+      "type": "dialogue_choice",
+      "prompt": {
+        "speaker": "ines",
+        "es": "Es una escena triste. ¿Qué música quieres?",
+        "en": "It is a sad scene. What music do you want?"
+      },
+      "options": [
+        {
+          "es": "Quiero que la música sea lenta y suave, porque la escena es triste.",
+          "en": "I want the music to be slow and soft, because the scene is sad.",
+          "correct": true
+        },
+        {
+          "es": "Quiero que la música es rápida.",
+          "en": "I want the music to be fast. (Wrong verb form.)",
+          "correct": false
+        },
+        {
+          "es": "La música come uvas.",
+          "en": "The music eats grapes.",
+          "correct": false
+        }
+      ],
+      "instruction": "Choose music for a sad scene. Say why.",
+      "instructionEs": "Elige música para una escena triste. Di por qué.",
+      "words": ["z4.quiero-que", "z4.sea", "z5.lento"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.c10.s4.2",
+      "type": "fill_gap",
+      "prompt": {
+        "speaker": "ines",
+        "es": "Ahora es una escena alegre.",
+        "en": "Now it is a happy scene."
+      },
+      "text": "Quiero que la música ___ rápida.",
+      "en": "I want the music to be fast.",
+      "answer": ["sea"],
+      "instruction": "Say you want the music to be fast.",
+      "instructionEs": "Pide música rápida.",
+      "words": ["z4.quiero-que", "z4.sea"],
+      "hint": "ser → sea"
+    },
+    {
+      "kind": "note",
+      "id": "z5.c10.s4.3",
+      "en": "Albéniz (1860–1909), Granados (1867–1916) and Falla (1876–1946) put Spanish folk music into classical music. The game plays new recordings of Albéniz and Granados. Falla’s music is protected in Spain until 1 January 2027, so for now the game only describes it."
+    },
+    {
+      "kind": "task",
+      "id": "z5.c10.s4.4",
+      "type": "match_pairs",
+      "check": true,
+      "matchWith": "en",
+      "pairs": ["z5.el-compositor", "z5.la-melodia", "z5.lento", "z5.suave", "z5.el-piano"],
+      "instruction": "Match each word to its meaning.",
+      "instructionEs": "Une cada palabra con su significado.",
+      "words": []
+    },
+    {
+      "kind": "summary",
+      "id": "z5.c10.s5",
+      "en": "{newWordCount} new words. A new card in the gallery: the music of Spain."
+    }
+  ]
+}

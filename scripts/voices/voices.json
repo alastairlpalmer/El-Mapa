@@ -1,31 +1,161 @@
 {
   "engine": "chatterbox-es-es",
-  "narrator": { "voice": "woman", "speed": 1 },
+  "narrator": {
+    "voice": "woman",
+    "speed": 1
+  },
   "characters": {
-    "javi": { "voice": "man2", "speed": 1 },
-    "carmen": { "voice": "woman", "speed": 1 },
-    "lucia": { "voice": "woman_high", "speed": 1 },
-    "tomas": { "voice": "man", "speed": 1 },
-    "pilar": { "voice": "woman_low", "speed": 1 },
-    "paco": { "voice": "man2_low", "speed": 1.05 },
-    "rosa": { "voice": "woman_low", "speed": 0.95 },
-    "radio": { "voice": "man2", "speed": 0.95 },
-    "iker": { "voice": "man_high", "speed": 1 },
-    "maite": { "voice": "woman", "speed": 1 },
-    "andres": { "voice": "man_low", "speed": 1 },
-    "elena": { "voice": "woman_low", "speed": 1.05 },
-    "martin": { "voice": "man", "speed": 1 },
-    "ines": { "voice": "woman_high", "speed": 1 },
-    "raquel": { "voice": "woman_high", "speed": 1 },
-    "yusuf": { "voice": "man2_low", "speed": 0.95 },
-    "pedro": { "voice": "man_low", "speed": 1.05 },
-    "leonor": { "voice": "woman", "speed": 1.05 },
-    "gonzalo": { "voice": "man2_high", "speed": 1 },
-    "sara": { "voice": "woman_low", "speed": 0.9 },
-    "citlali": { "voice": "woman_high", "speed": 0.95 },
-    "yaotl": { "voice": "man2_high", "speed": 1 },
-    "sayri": { "voice": "man_high", "speed": 1.05 },
-    "kusi": { "voice": "man_low", "speed": 0.92 },
-    "diego": { "voice": "man_high", "speed": 0.95 }
+    "javi": {
+      "voice": "man2",
+      "speed": 1
+    },
+    "carmen": {
+      "voice": "woman",
+      "speed": 1
+    },
+    "lucia": {
+      "voice": "woman_high",
+      "speed": 1
+    },
+    "tomas": {
+      "voice": "man",
+      "speed": 1
+    },
+    "pilar": {
+      "voice": "woman_low",
+      "speed": 1
+    },
+    "paco": {
+      "voice": "man2_low",
+      "speed": 1.05
+    },
+    "rosa": {
+      "voice": "woman_low",
+      "speed": 0.95
+    },
+    "radio": {
+      "voice": "man2",
+      "speed": 0.95
+    },
+    "iker": {
+      "voice": "man_high",
+      "speed": 1
+    },
+    "maite": {
+      "voice": "woman",
+      "speed": 1
+    },
+    "andres": {
+      "voice": "man_low",
+      "speed": 1
+    },
+    "elena": {
+      "voice": "woman_low",
+      "speed": 1.05
+    },
+    "martin": {
+      "voice": "man",
+      "speed": 1
+    },
+    "ines": {
+      "voice": "woman_high",
+      "speed": 1
+    },
+    "raquel": {
+      "voice": "woman_high",
+      "speed": 1
+    },
+    "yusuf": {
+      "voice": "man2_low",
+      "speed": 0.95
+    },
+    "pedro": {
+      "voice": "man_low",
+      "speed": 1.05
+    },
+    "leonor": {
+      "voice": "woman",
+      "speed": 1.05
+    },
+    "gonzalo": {
+      "voice": "man2_high",
+      "speed": 1
+    },
+    "sara": {
+      "voice": "woman_low",
+      "speed": 0.9
+    },
+    "citlali": {
+      "voice": "woman_high",
+      "speed": 0.95
+    },
+    "yaotl": {
+      "voice": "man2_high",
+      "speed": 1
+    },
+    "sayri": {
+      "voice": "man_high",
+      "speed": 1.05
+    },
+    "kusi": {
+      "voice": "man_low",
+      "speed": 0.92
+    },
+    "diego": {
+      "voice": "man_high",
+      "speed": 0.95
+    },
+    "aurora": {
+      "voice": "woman_low",
+      "speed": 0.92
+    },
+    "quijote": {
+      "voice": "man2_low",
+      "speed": 0.9
+    },
+    "sancho": {
+      "voice": "man",
+      "speed": 1
+    },
+    "lazaro": {
+      "voice": "man_high",
+      "speed": 1.05
+    },
+    "ciego": {
+      "voice": "man_low",
+      "speed": 0.92
+    },
+    "poeta": {
+      "voice": "man2_high",
+      "speed": 0.95
+    },
+    "princesa": {
+      "voice": "woman_high",
+      "speed": 0.92
+    },
+    "marta": {
+      "voice": "woman_low",
+      "speed": 1
+    },
+    "leo": {
+      "voice": "man2_high",
+      "speed": 1.05
+    },
+    "sofia": {
+      "voice": "woman_high",
+      "speed": 1
+    },
+    "mateo": {
+      "voice": "man2",
+      "speed": 1
+    },
+    "valentina": {
+      "voice": "woman",
+      "speed": 1
+    },
+    "yolanda": {
+      "voice": "woman",
+      "speed": 1.05
+    }
   }
 }
