@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220">
-  <!-- Placeholder art. A key at a window. -->
-  <rect x="100" y="30" width="120" height="150" fill="#9cc3d9" stroke="#7a4f2e" stroke-width="10"/><path d="M160 30V180M100 105H220" stroke="#7a4f2e" stroke-width="8"/>
-  <g transform="translate(130 190)"><circle cx="0" cy="0" r="12" fill="none" stroke="#d4a72c" stroke-width="7"/><rect x="10" y="-4" width="40" height="8" fill="#d4a72c"/><rect x="38" y="4" width="6" height="10" fill="#d4a72c"/></g>
-</svg>

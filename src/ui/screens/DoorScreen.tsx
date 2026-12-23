@@ -6,7 +6,8 @@ import { useGameStore } from '@/store/gameStore';
 import { EmailLogin } from '@/ui/components/EmailLogin';
 import { bookContent, questTitle } from '@/ui/contentLookup';
 import { COPY } from '@/ui/copy';
-import { HomeBook, type BookTab } from '@/ui/screens/HomeBook';
+import { Icon } from '@/ui/icons';
+import { BOOK_ICONS, HomeBook, type BookTab } from '@/ui/screens/HomeBook';
 import { ZONE_COPY } from '@/ui/zoneCopy';
 
 /** The scene object of the front door. The door hotspot does the same as the button. */
@@ -116,6 +117,7 @@ export function DoorScreen() {
                       data-testid={`book-${tab}`}
                       onClick={() => setBook(tab)}
                     >
+                      <Icon name={BOOK_ICONS[tab]} />
                       {COPY.book.tabs[tab]}
                     </button>
                   ))}

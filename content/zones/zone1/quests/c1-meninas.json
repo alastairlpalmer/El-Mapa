@@ -45,17 +45,17 @@
       "options": [
         {
           "en": "A girl in a wide dress",
-          "image": "art/objects/nina.svg",
+          "image": "art/objects/nina.webp",
           "correct": true
         },
         {
           "en": "A dog",
-          "image": "art/objects/perro.svg",
+          "image": "art/objects/perro.webp",
           "correct": false
         },
         {
           "en": "A mirror",
-          "image": "art/objects/espejo.svg",
+          "image": "art/objects/espejo.webp",
           "correct": false
         }
       ],
@@ -82,17 +82,17 @@
       "options": [
         {
           "en": "A dog",
-          "image": "art/objects/perro.svg",
+          "image": "art/objects/perro.webp",
           "correct": true
         },
         {
           "en": "A mirror",
-          "image": "art/objects/espejo.svg",
+          "image": "art/objects/espejo.webp",
           "correct": false
         },
         {
           "en": "A painting",
-          "image": "art/objects/cuadro.svg",
+          "image": "art/objects/cuadro.webp",
           "correct": false
         }
       ],
@@ -113,17 +113,17 @@
       "options": [
         {
           "en": "A mirror",
-          "image": "art/objects/espejo.svg",
+          "image": "art/objects/espejo.webp",
           "correct": true
         },
         {
           "en": "A girl",
-          "image": "art/objects/nina.svg",
+          "image": "art/objects/nina.webp",
           "correct": false
         },
         {
           "en": "A dog",
-          "image": "art/objects/perro.svg",
+          "image": "art/objects/perro.webp",
           "correct": false
         }
       ],

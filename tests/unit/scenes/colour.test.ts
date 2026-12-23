@@ -67,15 +67,14 @@ describe('colour matrices', () => {
 
 describe('village colour level (art bible 5.4)', () => {
   it('has the values of the table', () => {
-    expect(gradeValues(0)).toEqual({ saturation: 0.12, sepiaTint: 0.55, contrast: 0.85, dust: 1 });
+    expect(gradeValues(0)).toEqual({ saturation: 0.12, sepia: 0.88, dust: 1 });
     const half = gradeValues(0.5);
     expect(half.saturation).toBeCloseTo(0.56);
-    expect(half.sepiaTint).toBeCloseTo(0.275);
-    expect(half.contrast).toBeCloseTo(0.925);
+    expect(half.sepia).toBeCloseTo(0.44);
     expect(half.dust).toBeCloseTo(0.6);
     const full = gradeValues(1);
     expect(full.saturation).toBeCloseTo(1);
-    expect(full.sepiaTint).toBeCloseTo(0);
+    expect(full.sepia).toBeCloseTo(0);
     expect(full.dust).toBeCloseTo(0.2);
   });
 

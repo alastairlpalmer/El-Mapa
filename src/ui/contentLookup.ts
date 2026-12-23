@@ -8,6 +8,7 @@ import { SCENE_DEFS } from '@/scenes/defs';
 interface Lookup {
   characters: Map<string, { name: string; kind: string; roleEs: string | null }>;
   questTitles: Map<string, { es: string; en: string }>;
+  wordTexts: Map<string, string>;
   /** Word id → scene object id, from the `name_object` steps of all quests. */
   wordObjects: Map<string, string>;
   /**
@@ -24,6 +25,7 @@ function build(): Lookup {
   const lookup: Lookup = {
     characters: new Map(),
     questTitles: new Map(),
+    wordTexts: new Map(),
     wordObjects: new Map(),
     pairs: [],
   };
@@ -35,6 +37,7 @@ function build(): Lookup {
     }
     for (const q of zoneData?.quests ?? []) lookup.questTitles.set(q.id, q.title);
     for (const word of zone.words?.data.words ?? []) {
+      lookup.wordTexts.set(word.id, word.es);
       if (word.image) wordsByImage.set(word.image, word.id);
     }
     for (const file of zone.quests) {
@@ -77,6 +80,11 @@ export function characterName(id: string): string {
 
 export function questTitle(id: string): { es: string; en: string } | null {
   return lookup().questTitles.get(id) ?? null;
+}
+
+/** The Spanish text of a word, from the content. */
+export function wordText(id: string): string | null {
+  return lookup().wordTexts.get(id) ?? null;
 }
 
 /** All words that have an object in a scene, with the object id. */

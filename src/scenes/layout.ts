@@ -24,6 +24,9 @@ export const OVERSCAN_RECT: Rect = {
 /** Project rule: touch targets are 44 × 44 CSS pixels or more. */
 export const MIN_HOTSPOT = 44;
 
+/** The share of the subject width that a portrait phone shows when no dock is open. */
+const PORTRAIT_SHARE = 0.66;
+
 /** Safe rects smaller than this are ignored (a dock that covers almost all of the screen). */
 const MIN_SAFE = 64;
 
@@ -58,9 +61,12 @@ function axisOffset(
   safeSize: number,
   subjectStart: number,
   subjectSize: number,
+  keepStart: boolean,
 ): number {
   // 1. Put the centre of the subject on the centre of the safe area.
   let offset = safeStart + safeSize / 2 - (subjectStart + subjectSize / 2) * scale;
+  // Too tall for the safe area: its start (the faces) is more important than its end.
+  if (keepStart && subjectSize * scale > safeSize) return safeStart - subjectStart * scale;
   const scaledFrame = frameSize * scale;
   if (scaledFrame >= canvasSize) {
     // 2. The frame can cover this axis: keep it covered.
@@ -68,6 +74,7 @@ function axisOffset(
     // 3. The subject is more important than the cover: move the least that shows all of it.
     const start = offset + subjectStart * scale;
     const end = start + subjectSize * scale;
+    if (subjectSize * scale > safeSize) return offset;
     if (start < safeStart) offset += safeStart - start;
     else if (end > safeStart + safeSize) offset -= end - (safeStart + safeSize);
   }
@@ -78,7 +85,7 @@ function axisOffset(
  * Fits the logical frame to the canvas.
  * Rule: "cover" (the frame fills the canvas and the sides or the top are cut),
  * but the subject area is always in view inside the safe rect.
- * On a portrait phone the scene becomes smaller than the canvas; the bleed colours fill the rest.
+ * On a portrait phone the scene becomes smaller than the canvas; the floor colour fills the rest.
  */
 export function computeSceneTransform(
   canvas: Size,
@@ -90,7 +97,18 @@ export function computeSceneTransform(
   const safe = normaliseSafeRect(canvas, safeRect);
   const cover = Math.max(canvas.width / frame.width, canvas.height / frame.height);
   const fit = Math.min(safe.width / subject.width, safe.height / subject.height);
-  const scale = Math.min(cover, fit);
+  // The painted sides always reach the edges of a landscape screen. With a very tall dock,
+  // the subject then loses a little at its lower edge (feet, table legs), never at its top.
+  const reach = canvas.width >= canvas.height ? canvas.width / (frame.width + 2 * OVERSCAN.x) : 0;
+  // A portrait phone with no dock has much height: show the middle of the scene, but larger.
+  const portrait = canvas.height > canvas.width && !safeRect;
+  const closer = portrait
+    ? Math.min(
+        canvas.width / (subject.width * PORTRAIT_SHARE),
+        canvas.height / (frame.height + 2 * OVERSCAN.y),
+      )
+    : 0;
+  const scale = Math.min(cover, Math.max(fit, reach, closer));
   return {
     scale,
     offsetX: axisOffset(
@@ -101,15 +119,21 @@ export function computeSceneTransform(
       safe.width,
       subject.x,
       subject.width,
+      false,
     ),
-    offsetY: axisOffset(
-      canvas.height,
-      frame.height,
-      scale,
-      safe.y,
-      safe.height,
-      subject.y,
-      subject.height,
+    // The painting starts at the top of the screen. Spare room is at the bottom, below the floor.
+    offsetY: Math.min(
+      axisOffset(
+        canvas.height,
+        frame.height,
+        scale,
+        safe.y,
+        safe.height,
+        subject.y,
+        subject.height,
+        true,
+      ),
+      OVERSCAN.y * scale,
     ),
   };
 }

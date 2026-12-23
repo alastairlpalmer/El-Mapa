@@ -126,15 +126,14 @@ export function clampLevel(level: number): number {
 /** Art bible 5.4: the values of the village colour grade at level L. */
 export function gradeValues(level: number): {
   saturation: number;
-  sepiaTint: number;
-  contrast: number;
+  /** Share of the picture that is a warm sepia print. */
+  sepia: number;
   dust: number;
 } {
   const l = clampLevel(level);
   return {
     saturation: 0.12 + 0.88 * l,
-    sepiaTint: 0.55 * (1 - l),
-    contrast: 0.85 + 0.15 * l,
+    sepia: 0.88 * (1 - l),
     dust: 1 - 0.8 * l,
   };
 }
@@ -142,17 +141,19 @@ export function gradeValues(level: number): {
 /** Characters never go below this saturation (art bible 5.4, limits). */
 export const CHARACTER_MIN_SATURATION = 0.35;
 
+/**
+ * A warm sepia print: black becomes sepia 600 and white becomes sepia 100, with a small lift of
+ * warm light. The owner asked for a warmer faded village (production/decisions.md).
+ */
+export const SEPIA_PRINT: Matrix = compose(
+  toneRangeMatrix(PALETTE.sepia600, PALETTE.sepia100),
+  multiplyTintMatrix(PALETTE.sunPale, 0.45),
+);
+
 /** The village colour grade for scenery, props and objects that the player has not met. */
 export function gradeMatrix(level: number, minSaturation = 0): Matrix {
-  const v = gradeValues(level);
-  if (v.sepiaTint === 0 && v.saturation === 1) return IDENTITY;
-  return compose(
-    compose(
-      saturationMatrix(Math.max(v.saturation, minSaturation)),
-      multiplyTintMatrix(PALETTE.sepia300, v.sepiaTint),
-    ),
-    contrastMatrix(v.contrast),
-  );
+  const colour = Math.max(gradeValues(level).saturation, minSaturation);
+  return colour >= 1 ? IDENTITY : lerpMatrix(SEPIA_PRINT, IDENTITY, colour);
 }
 
 /** New: no saturation, values in the sepia range, mixed 60% with grey (art bible 5.2). */

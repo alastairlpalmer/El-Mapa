@@ -39,7 +39,10 @@ export function textureKey(texture: TextureDef): string {
 export function sceneTextures(def: SceneDef): TextureDef[] {
   const byKey = new Map<string, TextureDef>();
   for (const sprite of def.scenery) byKey.set(textureKey(sprite.texture), sprite.texture);
-  for (const object of def.objects) byKey.set(textureKey(object.texture), object.texture);
+  for (const object of def.objects) {
+    byKey.set(textureKey(object.texture), object.texture);
+    for (const face of Object.values(object.faces ?? {})) byKey.set(textureKey(face), face);
+  }
   for (const ambient of def.ambient ?? []) {
     if (ambient.texture) byKey.set(textureKey(ambient.texture), ambient.texture);
   }

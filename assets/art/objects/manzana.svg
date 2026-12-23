@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
-  <!-- Placeholder art. An apple (la manzana). -->
-  <path d="M120 60Q170 30 206 80Q236 140 200 196Q170 236 120 214Q70 236 40 196Q4 140 34 80Q70 30 120 60Z" fill="#b32a35"/>
-  <path d="M120 60Q124 30 140 14" fill="none" stroke="#5a3a22" stroke-width="10" stroke-linecap="round"/>
-  <path d="M132 40Q170 10 196 34Q166 60 132 40Z" fill="#6f8f3a"/>
-  <ellipse cx="80" cy="110" rx="16" ry="28" fill="#f6efe2" opacity="0.35"/>
-</svg>

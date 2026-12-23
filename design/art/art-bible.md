@@ -1,6 +1,6 @@
 # El Mapa del Tiempo: art bible
 
-**Status: APPROVED by the owner on 2026-12-23 (v0.1). Open: the warmer sepia, see `production/decisions.md`.**
+**Status: APPROVED by the owner on 2026-12-23 (v0.1). The warmer sepia that the owner asked for is in 5.4.**
 
 | Item                   | Value                                                                             |
 | ---------------------- | --------------------------------------------------------------------------------- |
@@ -450,14 +450,15 @@ Outline widths are in logical pixels (see 14.1). In high contrast, the New outli
 Level `L` = share of Zone 1 core words that are Known or Mastered (0.0 to 1.0).
 The grade applies to the scene layers Sky, Far background, Middle, Characters, Foreground. It never applies to the Interface layer.
 
-| Property                         | L = 0%                        | L = 50%                 | L = 100%  | Formula                |
-| -------------------------------- | ----------------------------- | ----------------------- | --------- | ---------------------- |
-| Scene saturation                 | 12%                           | 56%                     | 100%      | `12% + 88% × L`        |
-| Sepia tint (`#BFA884`, multiply) | 55%                           | 27%                     | 0%        | `55% × (1 − L)`        |
-| Contrast                         | 85%                           | 92%                     | 100%      | `85% + 15% × L`        |
-| Dust in the air                  | 100%                          | 60%                     | 20%       | `100% − 80% × L`       |
-| Ambient life                     | Few villagers, the cat sleeps | More villagers, pigeons | Full life | Steps at 25%, 50%, 75% |
-| Light strength                   | 80%                           | 90%                     | 100%      | `80% + 20% × L`        |
+| Property         | L = 0%                        | L = 50%                 | L = 100%  | Formula                |
+| ---------------- | ----------------------------- | ----------------------- | --------- | ---------------------- |
+| Full colour      | 12%                           | 56%                     | 100%      | `12% + 88% × L`        |
+| Warm sepia print | 88%                           | 44%                     | 0%        | `88% × (1 − L)`        |
+| Dust in the air  | 100%                          | 60%                     | 20%       | `100% − 80% × L`       |
+| Ambient life     | Few villagers, the cat sleeps | More villagers, pigeons | Full life | Steps at 25%, 50%, 75% |
+| Light strength   | 80%                           | 90%                     | 100%      | `80% + 20% × L`        |
+
+The warm sepia print maps black to sepia 600 and white to sepia 100, with a 45% wash of pale sunlight (`#FFE9B8`). Code: `SEPIA_PRINT` in `src/scenes/colour.ts`.
 
 **Limits**
 
@@ -1095,6 +1096,9 @@ Switch: `data-text-size` on `<html>`.
 | `--motion-scene`    | 600 ms                             | Scene change, colour-level change, state change Learning → Known  |
 | `--motion-restore`  | 1000 ms                            | Colour spread of a restored word                                  |
 | `--motion-fade`     | 150 ms                             | The fade that replaces everything in reduced motion               |
+| `--motion-stagger`  | 45 ms                              | Time between two cards that appear in a row                       |
+| `--motion-reward`   | 2000 ms                            | The restored word: show, fly, spread (5.6)                        |
+| `--motion-press`    | 3 px                               | A pressed button goes down by this                                |
 | `--motion-distance` | 12 px                              | Maximum travel of an interface element                            |
 | `--ease-out`        | `cubic-bezier(0.22, 0.8, 0.36, 1)` | Default for everything that appears or moves                      |
 | `--ease-in-out`     | `cubic-bezier(0.45, 0, 0.25, 1)`   | Things that travel across the screen (gold letters, camera moves) |
@@ -1521,6 +1525,8 @@ An image that fails the check is fixed by hand or not used.
 ---
 
 ## 17. Placeholder policy
+
+**Now:** the game uses interim art. Code paints it (`npm run art`, sources in `scripts/art/sources/`), so it costs nothing and has no outside rights. It follows sections 4 to 9. The final art source is still decision 5 in `production/decisions.md`. Final files can replace the interim files one by one.
 
 Until the owner approves this document and the style frames, the game uses placeholders only.
 

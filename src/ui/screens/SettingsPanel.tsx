@@ -2,6 +2,8 @@ import { useEffect, useRef, type ReactNode } from 'react';
 import type { PlayerSettings } from '@/engine/contracts';
 import { useGameStore } from '@/store/gameStore';
 import { COPY } from '@/ui/copy';
+import { Icon } from '@/ui/icons';
+import { playSound, useSoundStore } from '@/ui/sfx';
 
 const C = COPY.settings;
 
@@ -55,6 +57,8 @@ export function SettingsPanel({
 }) {
   const settings = useGameStore((s) => s.profile?.settings);
   const saveSettings = useGameStore((s) => s.saveSettings);
+  const soundsOn = useSoundStore((s) => s.on);
+  const setSoundsOn = useSoundStore((s) => s.setOn);
   const backRef = useRef<HTMLButtonElement>(null);
   useEffect(() => {
     backRef.current?.focus();
@@ -80,7 +84,7 @@ export function SettingsPanel({
         <header className="settings__head">
           <h2 id="settings-title">{C.title}</h2>
           <button type="button" className="icon-button" aria-label={C.close} onClick={onClose}>
-            <span aria-hidden="true">✕</span>
+            <Icon name="close" />
           </button>
         </header>
         <button ref={backRef} type="button" className="button settings__back" onClick={onClose}>
@@ -125,6 +129,15 @@ export function SettingsPanel({
         />
 
         <h3 className="settings__group">{C.sound}</h3>
+        <Segmented
+          label={C.gameSounds}
+          value={soundsOn}
+          options={ON_OFF}
+          onChange={(v) => {
+            setSoundsOn(v);
+            if (v) playSound('correct');
+          }}
+        />
         <Segmented
           label={C.voiceSpeed}
           value={settings.audioRate}

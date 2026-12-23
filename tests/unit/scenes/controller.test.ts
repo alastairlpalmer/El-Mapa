@@ -44,6 +44,12 @@ function fakeEngine(): FakeEngine {
     highlightObject: (id) => {
       engine.calls.push(`highlight:${id}`);
     },
+    setSpeaking: (id) => {
+      engine.calls.push(`speaking:${id}`);
+    },
+    react: (id, mood) => {
+      engine.calls.push(`react:${id}:${mood}`);
+    },
     getObjectRects: () => engine.rects,
     getSceneId: () => engine.sceneId,
   };
@@ -51,6 +57,18 @@ function fakeEngine(): FakeEngine {
 }
 
 describe('scene controller', () => {
+  it('drops a mouth or a reaction that comes before the engine, and sends it after', () => {
+    const controller = createSceneController();
+    controller.setSpeaking('javi');
+    controller.react('javi', 'happy');
+    const engine = fakeEngine();
+    controller.attach(engine);
+    expect(engine.calls).toEqual([]);
+    controller.setSpeaking('javi');
+    controller.react('javi', 'happy');
+    expect(engine.calls).toEqual(['speaking:javi', 'react:javi:happy']);
+  });
+
   it('keeps commands that come before the engine is ready, and sends them in order', () => {
     const controller = createSceneController();
     expect(controller.ready).toBe(false);

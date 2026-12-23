@@ -108,12 +108,17 @@ describe('scene definitions', () => {
         for (const object of def.objects) expect(object.layer).not.toBe('fx');
       });
 
-      it('has every image file, as SVG with no text inside', () => {
+      it('has every image file, as WebP or as SVG with no text inside', () => {
         const textures = [...sceneTextures(def), GOLD_MARK_TEXTURE];
         expect(new Set(textures.map(textureKey)).size).toBe(textures.length);
         for (const texture of textures) {
           const file = resolve(ASSETS, texture.path);
           expect(existsSync(file), texture.path).toBe(true);
+          if (texture.path.endsWith('.webp')) {
+            const head = readFileSync(file).subarray(0, 12).toString('latin1');
+            expect(head.startsWith('RIFF') && head.endsWith('WEBP'), texture.path).toBe(true);
+            continue;
+          }
           const svg = readFileSync(file, 'utf8');
           expect(svg).toContain('<svg');
           expect(svg).not.toMatch(/<text[\s>]/);

@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { COPY } from '@/ui/copy';
+import { Icon } from '@/ui/icons';
 import { playSpanish, type SpanishSound } from '@/ui/audio';
 
 export interface AudioButtonsProps {
@@ -33,7 +34,7 @@ export function AudioButtons({ sound, size = 'normal', labelSuffix }: AudioButto
           play('normal');
         }}
       >
-        <span aria-hidden="true">{playing === 'normal' ? '■' : '▶'}</span>
+        <Icon name={playing === 'normal' ? 'stop' : 'play'} />
       </button>
       {size === 'normal' && (
         <button
@@ -44,7 +45,7 @@ export function AudioButtons({ sound, size = 'normal', labelSuffix }: AudioButto
           data-audio="slow"
           onClick={() => play('slow')}
         >
-          <span aria-hidden="true">{playing === 'slow' ? '■' : '🐢'}</span>
+          <Icon name={playing === 'slow' ? 'stop' : 'turtle'} />
           <span className="icon-button__text" aria-hidden="true">
             {COPY.dock.slow}
           </span>

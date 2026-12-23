@@ -2,6 +2,7 @@ import * as Phaser from 'phaser';
 import { isIdentity, lerpMatrix } from '@/scenes/colour';
 import type { Matrix, ObjectLook } from '@/scenes/colour';
 import {
+  CHARACTER,
   EASE,
   FOCUS,
   GOLD_MARK_SIZE,
@@ -11,7 +12,7 @@ import {
 } from '@/scenes/motion';
 import { PALETTE } from '@/scenes/palette';
 import { BLOB_SOLID_SHARE, FX_TEXTURE } from '@/scenes/phaser/textures';
-import type { Rect, SceneObjectDef } from '@/scenes/types';
+import type { CharacterMood, Rect, SceneObjectDef } from '@/scenes/types';
 
 /** Eight directions: copies of the sprite in one flat colour, moved a little, make an outline. */
 const OUTLINE_DIRECTIONS: readonly (readonly [number, number])[] = [
@@ -24,6 +25,9 @@ const OUTLINE_DIRECTIONS: readonly (readonly [number, number])[] = [
   [0.7071, -0.7071],
   [-0.7071, -0.7071],
 ];
+
+/** The order of the mouth shapes while a voice plays. '' = the mouth at rest. */
+const MOUTHS = ['talkA', '', 'talkO', 'talkA', 'talkO', ''] as const;
 
 /** The smallest gold mark in canvas pixels, so it can be seen on a phone. */
 const MIN_MARK_PIXELS = 12;
@@ -55,6 +59,16 @@ export class ObjectView {
   private mark: Phaser.GameObjects.Image | null = null;
   private glow: Phaser.GameObjects.Image | null = null;
 
+  /** Characters only: the texture keys of the faces, and what the face does now. */
+  private readonly faces: Readonly<Record<string, string>> | null;
+  private shownFace: string;
+  private speaking = false;
+  private mood: { face: string; left: number } | null = null;
+  private clock = Math.random() * CHARACTER.breath;
+  private nextBlink: number = CHARACTER.blinkGapMin;
+  private blinkLeft = 0;
+  private breath = 0;
+
   private look: ObjectLook;
   private shownBase: Matrix;
   private highlighted = false;
@@ -75,7 +89,10 @@ export class ObjectView {
     markTextureKey: string,
     depth: number,
     look: ObjectLook,
+    faces: Readonly<Record<string, string>> | null = null,
   ) {
+    this.faces = faces;
+    this.shownFace = textureKey;
     this.markTextureKey = markTextureKey;
     this.scene = scene;
     this.def = def;
@@ -91,13 +108,66 @@ export class ObjectView {
 
   /** Moves the object. All values are canvas pixels. */
   place(rect: Rect, unit: number): void {
-    this.placed = rect;
+    // A breath makes the figure a little taller. The feet stay on the ground.
+    const extra = rect.height * this.breath;
+    this.placed = { ...rect, y: rect.y - extra, height: rect.height + extra };
+    rect = this.placed;
     this.unit = unit;
     this.base.image.setPosition(rect.x, rect.y).setDisplaySize(rect.width, rect.height);
     this.over?.image.setPosition(rect.x, rect.y).setDisplaySize(rect.width, rect.height);
     this.placeOutline();
     this.placeMark();
     this.glow?.setPosition(rect.x + rect.width / 2, rect.y + rect.height / 2);
+  }
+
+  get alive(): boolean {
+    return this.faces !== null;
+  }
+
+  setSpeaking(on: boolean): void {
+    this.speaking = on;
+  }
+
+  react(mood: CharacterMood): void {
+    this.mood = { face: mood, left: CHARACTER.mood };
+  }
+
+  /** One frame of a character: breath, blink, mouth, reaction. */
+  live(delta: number): void {
+    if (!this.faces) return;
+    this.clock += delta;
+    this.breath =
+      ((1 - Math.cos((this.clock / CHARACTER.breath) * Math.PI * 2)) / 2) * CHARACTER.breathScale;
+    this.nextBlink -= delta;
+    if (this.nextBlink <= 0) {
+      this.blinkLeft = CHARACTER.blink;
+      this.nextBlink =
+        CHARACTER.blinkGapMin + Math.random() * (CHARACTER.blinkGapMax - CHARACTER.blinkGapMin);
+    }
+    this.blinkLeft = Math.max(this.blinkLeft - delta, 0);
+    if (this.mood) {
+      this.mood.left -= delta;
+      if (this.mood.left <= 0) this.mood = null;
+    }
+
+    let face: string | undefined;
+    if (this.speaking) {
+      const shape = Math.floor(this.clock / CHARACTER.mouth) % MOUTHS.length;
+      face = MOUTHS[shape];
+    } else if (this.mood) {
+      face = this.mood.face;
+    } else if (this.blinkLeft > 0) {
+      face = 'blink';
+    }
+    this.showFace((face && this.faces[face]) || this.textureKey);
+  }
+
+  private showFace(key: string): void {
+    if (key === this.shownFace) return;
+    this.shownFace = key;
+    this.base.image.setTexture(key);
+    this.over?.image.setTexture(key);
+    // The outline copies are flat: all faces have the same outline, so they keep one texture.
   }
 
   /** Changes the look with a fade of the colour matrix. duration 0 = at once. */
@@ -185,7 +255,7 @@ export class ObjectView {
   // ---- parts ---------------------------------------------------------------
 
   private makeFiltered(depth: number): Filtered {
-    const image = this.scene.add.image(0, 0, this.textureKey).setOrigin(0, 0).setDepth(depth);
+    const image = this.scene.add.image(0, 0, this.shownFace).setOrigin(0, 0).setDepth(depth);
     let matrix: Phaser.Filters.ColorMatrix | null = null;
     if (this.useFilters) {
       image.enableFilters();

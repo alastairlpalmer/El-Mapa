@@ -7,9 +7,12 @@ import { useEffect, useRef } from 'react';
 import type { ObjectVisualState } from '@/scenes/types';
 import { sceneController, useSceneStore } from '@/scenes/sceneStore';
 import { useGameStore } from '@/store/gameStore';
-import { playSpanish } from '@/ui/audio';
+import { playSpanish, useVoice } from '@/ui/audio';
 import { objectOfWord, wordObjectEntries } from '@/ui/contentLookup';
+import { playSound } from '@/ui/sfx';
+import { feedbackCue } from '@/app/feedbackCue';
 import { HOME_AFTER } from '@/app/home';
+import { useRewardStore } from '@/app/rewardStore';
 
 /** The scene behind the front door and before the first quest step sets one. */
 const DOOR_SCENE = 'casa.outside';
@@ -51,6 +54,7 @@ export function useSceneDirector(): void {
         const objectId = objectOfWord(signal.wordId);
         if (!objectId) continue;
         restoring.current.add(objectId);
+        useRewardStore.getState().show(signal.wordId, objectId);
         void sceneController
           .restoreObject(objectId, store.masteryOf(signal.wordId))
           .finally(() => restoring.current.delete(objectId));
@@ -88,17 +92,45 @@ export function useSceneDirector(): void {
   }, [focus]);
 
   // Highlight: the object to name, or the speaker if the scene has them.
+  const said = view?.kind === 'line' ? view.line : view?.kind === 'task' ? view.prompt : null;
+  const speakerId = said
+    ? (Object.keys(rects).find((id) => id === said.speaker || id.endsWith(`.${said.speaker}`)) ??
+      null)
+    : null;
   let highlight: string | null = null;
   if (view?.kind === 'task') {
     if (view.response.mode === 'text' && view.response.object)
       highlight = view.response.object.objectId;
-    else if (view.prompt) {
-      const speaker = view.prompt.speaker;
-      highlight =
-        Object.keys(rects).find((id) => id === speaker || id.endsWith(`.${speaker}`)) ?? null;
-    }
+    else highlight = speakerId;
   }
   useEffect(() => {
     sceneController.highlightObject(highlight);
   }, [highlight]);
+
+  // The speaker moves their mouth while the voice plays.
+  const voice = useVoice((s) => s.playing);
+  const speaking = voice ? speakerId : null;
+  useEffect(() => {
+    sceneController.setSpeaking(speaking);
+  }, [speaking]);
+
+  // An answer: one soft sound, and the face of the speaker.
+  const cue = feedbackCue(view);
+  const cueKey = cue?.key ?? null;
+  useEffect(() => {
+    const now = feedbackCue(useGameStore.getState().view);
+    // A tap on the hint button raises the hint level. It is not a new answer.
+    if (!now || document.activeElement?.matches('[data-hint]')) return;
+    if (now.sound) playSound(now.sound);
+    if (now.mood && speakerId) sceneController.react(speakerId, now.mood);
+    // The speaker does not change inside one feedback.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [cueKey]);
+
+  // The end of a quest, and paper that opens.
+  const page = phase === 'quest' ? (view?.kind ?? null) : null;
+  useEffect(() => {
+    if (page === 'summary') playSound('complete');
+    if (page === 'letter') playSound('paper');
+  }, [page]);
 }

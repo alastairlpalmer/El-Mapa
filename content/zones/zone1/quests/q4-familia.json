@@ -58,17 +58,17 @@
       "options": [
         {
           "en": "A woman",
-          "image": "art/objects/madre.svg",
+          "image": "art/objects/madre.webp",
           "correct": true
         },
         {
           "en": "A man",
-          "image": "art/objects/padre.svg",
+          "image": "art/objects/padre.webp",
           "correct": false
         },
         {
           "en": "An old man",
-          "image": "art/objects/abuelo.svg",
+          "image": "art/objects/abuelo.webp",
           "correct": false
         }
       ],
@@ -89,17 +89,17 @@
       "options": [
         {
           "en": "A boy",
-          "image": "art/objects/hermano.svg",
+          "image": "art/objects/hermano.webp",
           "correct": true
         },
         {
           "en": "A girl",
-          "image": "art/objects/hermana.svg",
+          "image": "art/objects/hermana.webp",
           "correct": false
         },
         {
           "en": "A man",
-          "image": "art/objects/padre.svg",
+          "image": "art/objects/padre.webp",
           "correct": false
         }
       ],
@@ -122,17 +122,17 @@
       "options": [
         {
           "en": "An old woman",
-          "image": "art/objects/abuela.svg",
+          "image": "art/objects/abuela.webp",
           "correct": true
         },
         {
           "en": "An old man",
-          "image": "art/objects/abuelo.svg",
+          "image": "art/objects/abuelo.webp",
           "correct": false
         },
         {
           "en": "A woman",
-          "image": "art/objects/madre.svg",
+          "image": "art/objects/madre.webp",
           "correct": false
         }
       ],
@@ -168,17 +168,17 @@
       "options": [
         {
           "en": "Red paint",
-          "image": "art/objects/rojo.svg",
+          "image": "art/objects/rojo.webp",
           "correct": true
         },
         {
           "en": "Blue paint",
-          "image": "art/objects/azul.svg",
+          "image": "art/objects/azul.webp",
           "correct": false
         },
         {
           "en": "Green paint",
-          "image": "art/objects/verde.svg",
+          "image": "art/objects/verde.webp",
           "correct": false
         }
       ],
@@ -199,17 +199,17 @@
       "options": [
         {
           "en": "Yellow paint",
-          "image": "art/objects/amarillo.svg",
+          "image": "art/objects/amarillo.webp",
           "correct": true
         },
         {
           "en": "White paint",
-          "image": "art/objects/blanco.svg",
+          "image": "art/objects/blanco.webp",
           "correct": false
         },
         {
           "en": "Red paint",
-          "image": "art/objects/rojo.svg",
+          "image": "art/objects/rojo.webp",
           "correct": false
         }
       ],
@@ -241,17 +241,17 @@
       "options": [
         {
           "en": "A blue door",
-          "image": "art/objects/puerta-azul.svg",
+          "image": "art/objects/puerta-azul.webp",
           "correct": true
         },
         {
           "en": "A red door",
-          "image": "art/objects/puerta-roja.svg",
+          "image": "art/objects/puerta-roja.webp",
           "correct": false
         },
         {
           "en": "A green door",
-          "image": "art/objects/puerta-verde.svg",
+          "image": "art/objects/puerta-verde.webp",
           "correct": false
         }
       ],
@@ -352,17 +352,17 @@
       "options": [
         {
           "en": "Green paint",
-          "image": "art/objects/verde.svg",
+          "image": "art/objects/verde.webp",
           "correct": true
         },
         {
           "en": "Blue paint",
-          "image": "art/objects/azul.svg",
+          "image": "art/objects/azul.webp",
           "correct": false
         },
         {
           "en": "Yellow paint",
-          "image": "art/objects/amarillo.svg",
+          "image": "art/objects/amarillo.webp",
           "correct": false
         }
       ],

@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 320" width="180" height="320">
-  <!-- Placeholder art. Milk (la leche): a bottle. -->
-  <rect x="62" y="10" width="56" height="40" rx="8" fill="#3f5e9a"/>
-  <path d="M60 50H120L150 110V300Q150 316 134 316H46Q30 316 30 300V110Z" fill="#f6efe2" stroke="#a8b4c8" stroke-width="6"/>
-  <rect x="34" y="170" width="112" height="70" fill="#3f5e9a" opacity="0.8"/>
-</svg>

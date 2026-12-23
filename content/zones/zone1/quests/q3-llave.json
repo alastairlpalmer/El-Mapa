@@ -51,17 +51,17 @@
       "options": [
         {
           "en": "The kitchen",
-          "image": "art/objects/cocina.svg",
+          "image": "art/objects/cocina.webp",
           "correct": true
         },
         {
           "en": "The bedroom",
-          "image": "art/objects/dormitorio.svg",
+          "image": "art/objects/dormitorio.webp",
           "correct": false
         },
         {
           "en": "The study",
-          "image": "art/objects/estudio.svg",
+          "image": "art/objects/estudio.webp",
           "correct": false
         }
       ],
@@ -93,17 +93,17 @@
       "options": [
         {
           "en": "The study",
-          "image": "art/objects/estudio.svg",
+          "image": "art/objects/estudio.webp",
           "correct": true
         },
         {
           "en": "The kitchen",
-          "image": "art/objects/cocina.svg",
+          "image": "art/objects/cocina.webp",
           "correct": false
         },
         {
           "en": "The bedroom",
-          "image": "art/objects/dormitorio.svg",
+          "image": "art/objects/dormitorio.webp",
           "correct": false
         }
       ],
@@ -139,17 +139,17 @@
       "options": [
         {
           "en": "A box",
-          "image": "art/objects/caja.svg",
+          "image": "art/objects/caja.webp",
           "correct": true
         },
         {
           "en": "A book",
-          "image": "art/objects/libro.svg",
+          "image": "art/objects/libro.webp",
           "correct": false
         },
         {
           "en": "A wardrobe",
-          "image": "art/objects/armario.svg",
+          "image": "art/objects/armario.webp",
           "correct": false
         }
       ],
@@ -169,17 +169,17 @@
       "options": [
         {
           "en": "A wardrobe",
-          "image": "art/objects/armario.svg",
+          "image": "art/objects/armario.webp",
           "correct": true
         },
         {
           "en": "A box",
-          "image": "art/objects/caja.svg",
+          "image": "art/objects/caja.webp",
           "correct": false
         },
         {
           "en": "A book",
-          "image": "art/objects/libro.svg",
+          "image": "art/objects/libro.webp",
           "correct": false
         }
       ],
@@ -210,17 +210,17 @@
       "options": [
         {
           "en": "A box on a table",
-          "image": "art/objects/mesa-caja.svg",
+          "image": "art/objects/mesa-caja.webp",
           "correct": true
         },
         {
           "en": "A book on a table",
-          "image": "art/objects/mesa-libro.svg",
+          "image": "art/objects/mesa-libro.webp",
           "correct": false
         },
         {
           "en": "An empty table",
-          "image": "art/objects/mesa-vacia.svg",
+          "image": "art/objects/mesa-vacia.webp",
           "correct": false
         }
       ],
@@ -260,17 +260,17 @@
       "options": [
         {
           "en": "A key under a box",
-          "image": "art/objects/llave-debajo-caja.svg",
+          "image": "art/objects/llave-debajo-caja.webp",
           "correct": true
         },
         {
           "en": "A key on top of a box",
-          "image": "art/objects/llave-encima-caja.svg",
+          "image": "art/objects/llave-encima-caja.webp",
           "correct": false
         },
         {
           "en": "A key in a box",
-          "image": "art/objects/llave-en-caja.svg",
+          "image": "art/objects/llave-en-caja.webp",
           "correct": false
         }
       ],
@@ -300,17 +300,17 @@
       "options": [
         {
           "en": "A key on a bed",
-          "image": "art/objects/llave-encima-cama.svg",
+          "image": "art/objects/llave-encima-cama.webp",
           "correct": true
         },
         {
           "en": "A key under a bed",
-          "image": "art/objects/llave-debajo-cama.svg",
+          "image": "art/objects/llave-debajo-cama.webp",
           "correct": false
         },
         {
           "en": "A key at a window",
-          "image": "art/objects/llave-ventana.svg",
+          "image": "art/objects/llave-ventana.webp",
           "correct": false
         }
       ],
@@ -398,17 +398,17 @@
       "options": [
         {
           "en": "The bedroom",
-          "image": "art/objects/dormitorio.svg",
+          "image": "art/objects/dormitorio.webp",
           "correct": true
         },
         {
           "en": "The kitchen",
-          "image": "art/objects/cocina.svg",
+          "image": "art/objects/cocina.webp",
           "correct": false
         },
         {
           "en": "The study",
-          "image": "art/objects/estudio.svg",
+          "image": "art/objects/estudio.webp",
           "correct": false
         }
       ],
