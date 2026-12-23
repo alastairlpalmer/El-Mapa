@@ -180,6 +180,20 @@
   --touch-min: 44px;
   --touch-gap: 8px;
   --panel-max-width: 720px;
+  --paper-max-width: 560px; /* letter and summary card */
+
+  /* ---- Interface piece sizes (design/ux/task-components.md) ------------- */
+  --size-ink-strip: 24px; /* ink path strip height */
+  --size-ink-stop: 12px;
+  --size-ink-stop-now: 16px;
+  --size-key-large: 56px; /* vowel buttons, object picture in the prompt row */
+  --size-picture-option: 120px; /* picture cards: short side */
+  --size-object-chip: 72px;
+  --size-card-picture: 96px;
+  --size-card-picture-small: 40px;
+  --size-chip: 32px;
+  --size-seal: 28px;
+  --size-hairline-gap: 2px; /* accent bar key gap */
 
   /* ---- Z layers (art bible 8.1: the interface is the top scene layer) ---- */
   --z-scene: 0; /* Phaser canvas: sky to effects */

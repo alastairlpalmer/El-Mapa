@@ -1,0 +1,196 @@
+import { useEffect, useRef, type ReactNode } from 'react';
+import type { PlayerSettings } from '@/engine/contracts';
+import { useGameStore } from '@/store/gameStore';
+import { COPY } from '@/ui/copy';
+
+const C = COPY.settings;
+
+function Segmented<T extends string | number | boolean>({
+  label,
+  value,
+  options,
+  onChange,
+}: {
+  label: string;
+  value: T;
+  options: { value: T; label: string }[];
+  onChange: (value: T) => void;
+}) {
+  return (
+    <div className="setting" role="group" aria-label={label}>
+      <span className="setting__label">{label}</span>
+      <span className="segmented">
+        {options.map((o) => (
+          <button
+            key={String(o.value)}
+            type="button"
+            className="segmented__item"
+            aria-pressed={o.value === value}
+            onClick={() => onChange(o.value)}
+          >
+            {o.label}
+          </button>
+        ))}
+      </span>
+    </div>
+  );
+}
+
+const ON_OFF = [
+  { value: true, label: 'On' },
+  { value: false, label: 'Off' },
+];
+
+/** The gear panel: also the pause screen (screens.md S9, simple form for Phase 1). */
+export function SettingsPanel({
+  onClose,
+  onFrontDoor,
+  account,
+}: {
+  onClose: () => void;
+  onFrontDoor: (() => void) | null;
+  account?: ReactNode;
+}) {
+  const settings = useGameStore((s) => s.profile?.settings);
+  const saveSettings = useGameStore((s) => s.saveSettings);
+  const backRef = useRef<HTMLButtonElement>(null);
+  useEffect(() => {
+    backRef.current?.focus();
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [onClose]);
+
+  if (!settings) return null;
+  const save = (patch: Partial<PlayerSettings>) => void saveSettings(patch);
+
+  return (
+    <div className="modal-backdrop" onClick={onClose}>
+      <section
+        className="settings"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="settings-title"
+        onClick={(event) => event.stopPropagation()}
+      >
+        <header className="settings__head">
+          <h2 id="settings-title">{C.title}</h2>
+          <button type="button" className="icon-button" aria-label={C.close} onClick={onClose}>
+            <span aria-hidden="true">✕</span>
+          </button>
+        </header>
+        <button ref={backRef} type="button" className="button settings__back" onClick={onClose}>
+          {C.back}
+        </button>
+        {onFrontDoor && (
+          <button type="button" className="button button--quiet" onClick={onFrontDoor}>
+            {C.frontDoor}
+          </button>
+        )}
+
+        <h3 className="settings__group">{C.comfort}</h3>
+        <Segmented
+          label={C.reducedMotion}
+          value={settings.reducedMotion}
+          options={ON_OFF}
+          onChange={(v) => save({ reducedMotion: v })}
+        />
+        <Segmented
+          label={C.highContrast}
+          value={settings.highContrast}
+          options={ON_OFF}
+          onChange={(v) => save({ highContrast: v })}
+        />
+        <Segmented
+          label={C.textSize}
+          value={settings.textSize}
+          options={(['small', 'standard', 'large'] as const).map((v) => ({
+            value: v,
+            label: C.textSizes[v],
+          }))}
+          onChange={(v) => save({ textSize: v })}
+        />
+        <Segmented
+          label={C.captions}
+          value={settings.captions}
+          options={[
+            { value: 'afterAnswer' as const, label: C.captionsAfter },
+            { value: 'always' as const, label: C.captionsAlways },
+          ]}
+          onChange={(v) => save({ captions: v })}
+        />
+
+        <h3 className="settings__group">{C.sound}</h3>
+        <Segmented
+          label={C.voiceSpeed}
+          value={settings.audioRate}
+          options={[
+            { value: 1, label: C.voiceNormal },
+            { value: 0.75, label: C.voiceSlower },
+          ]}
+          onChange={(v) => save({ audioRate: v })}
+        />
+
+        <h3 className="settings__group">{C.learning}</h3>
+        <div className="setting">
+          <span className="setting__label" id="new-words-label">
+            {C.newWordsPerDay}
+          </span>
+          <span className="stepper" role="group" aria-labelledby="new-words-label">
+            <button
+              type="button"
+              className="icon-button"
+              aria-label="Fewer"
+              disabled={settings.newWordsPerDay <= 5}
+              onClick={() => save({ newWordsPerDay: settings.newWordsPerDay - 5 })}
+            >
+              ‹
+            </button>
+            <output aria-live="polite">{settings.newWordsPerDay}</output>
+            <button
+              type="button"
+              className="icon-button"
+              aria-label="More"
+              disabled={settings.newWordsPerDay >= 30}
+              onClick={() => save({ newWordsPerDay: settings.newWordsPerDay + 5 })}
+            >
+              ›
+            </button>
+          </span>
+        </div>
+        <Segmented
+          label={C.englishHints}
+          value={settings.englishHints}
+          options={[
+            { value: 'onRequest' as const, label: C.englishAsk },
+            { value: 'always' as const, label: C.englishAlways },
+          ]}
+          onChange={(v) => save({ englishHints: v })}
+        />
+
+        {account && (
+          <>
+            <h3 className="settings__group">{C.account}</h3>
+            {account}
+          </>
+        )}
+      </section>
+    </div>
+  );
+}
+
+/** Puts the comfort settings on <html>, where tokens.css reads them. */
+export function useApplySettings(): void {
+  const settings = useGameStore((s) => s.profile?.settings);
+  useEffect(() => {
+    if (!settings) return;
+    const root = document.documentElement;
+    root.dataset.textSize = settings.textSize;
+    if (settings.highContrast) root.dataset.contrast = 'high';
+    else delete root.dataset.contrast;
+    if (settings.reducedMotion) root.dataset.motion = 'reduced';
+    else delete root.dataset.motion;
+  }, [settings]);
+}

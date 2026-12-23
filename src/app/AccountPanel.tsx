@@ -5,22 +5,20 @@ import { isSupabaseConfigured } from '@/services/supabase';
 import { useAuthStore } from '@/store/authStore';
 
 /**
- * Phase 0 screen. It proves the set-up: the app runs, the player can log in,
- * and a profile row saves to Supabase. The real first-run flow
- * (design/ux/flows.md) replaces it in Phase 1.
+ * The account part of the settings panel: log in with a magic link,
+ * or play on this device only. It also shows the content check.
  */
-export function SetupCheck() {
+export function AccountPanel() {
   const status = useAuthStore((s) => s.status);
 
   return (
-    <section className="panel" aria-labelledby="game-title">
-      <h1 id="game-title">El Mapa del Tiempo</h1>
+    <div className="account">
       {status === 'loading' && <p role="status">Loading…</p>}
       {status === 'signedOut' && <SignIn />}
       {status === 'signedIn' && <ProfileForm />}
       {status === 'local' && <LocalPlay />}
       <ContentStatus />
-    </section>
+    </div>
   );
 }
 
@@ -184,7 +182,6 @@ function LocalPlay() {
         </div>
       )}
       <p>You play on this device only. Progress does not sync.</p>
-      <p className="muted">The Prologue arrives in Phase 1.</p>
     </>
   );
 }
