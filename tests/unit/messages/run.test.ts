@@ -61,6 +61,8 @@ describe('createRun', () => {
     for (let seed = 0; seed < 20; seed += 1) {
       const run = start(1, ['z1-paz-5'], seed);
       expect(run.known).toEqual(['z1-paz-5']);
+      // Also when the same person has new messages.
+      expect(start(1, ['z1-ana-1'], seed).known).toEqual(['z1-ana-1']);
     }
   });
 

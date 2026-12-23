@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import type { LanternFile, LanternPlace, LanternSecret } from '@/content';
 import { useGameStore } from '@/store/gameStore';
 import { assetUrl } from '@/ui/asset';
-import { playSpanish, stopSpanish } from '@/ui/audio';
+import { stopSpanish } from '@/ui/audio';
 import { bookContent } from '@/ui/contentLookup';
 import { Icon } from '@/ui/icons';
 import { playSound } from '@/ui/sfx';
@@ -18,11 +18,13 @@ import {
   zoneName,
   zoneOf,
 } from '@/lantern/lanternData';
-import { useLanternStore } from '@/lantern/lanternStore';
+import { TrueStory } from '@/modes/TrueStory';
+import { useModeStore } from '@/modes/modeStore';
 import { startNight } from '@/lantern/nightSound';
 import { NightWalk } from '@/lantern/NightWalk';
 import { createRound, type Round } from '@/lantern/round';
 import '@/lantern/lantern.css';
+import '@/modes/modes.css';
 
 type Screen =
   | { kind: 'lobby' }
@@ -49,8 +51,8 @@ export function LanternGame() {
   const save = useGameStore((s) => s.profile?.settings.lantern ?? NO_LIGHTS);
   const questProgress = useGameStore((s) => s.questProgress);
   const saveSettings = useGameStore((s) => s.saveSettings);
-  const goTo = useLanternStore((s) => s.goTo);
-  const leave = useLanternStore((s) => s.leave);
+  const goTo = useModeStore((s) => s.goTo);
+  const leave = useModeStore((s) => s.leave);
   const [screen, setScreen] = useState<Screen>({ kind: 'lobby' });
   const [notebook, setNotebook] = useState(false);
   const titleRef = useRef<HTMLHeadingElement>(null);
@@ -114,7 +116,7 @@ export function LanternGame() {
       )}
       {screen.kind === 'lobby' && (
         <div className="screen screen--centre lantern-night">
-          <section className="panel lantern-card" aria-labelledby="lantern-title">
+          <section className="panel mode-card" aria-labelledby="lantern-title">
             <h1 id="lantern-title" ref={titleRef} tabIndex={-1} lang="es">
               {file.title.es}
             </h1>
@@ -123,10 +125,10 @@ export function LanternGame() {
             <h2>{C.choose}</h2>
             {placesByZone(places).map((group) => (
               <section key={group.zone} aria-labelledby={`lantern-zone-${group.zone}`}>
-                <h3 id={`lantern-zone-${group.zone}`} className="lantern-zone" lang="es">
+                <h3 id={`lantern-zone-${group.zone}`} className="mode-zone" lang="es">
                   {zoneName(group.zone)}
                 </h3>
-                <ul className="lantern-places">
+                <ul className="mode-places">
                   {group.places.map((place) => (
                     <PlaceButton key={place.scene} place={place} onStart={() => start(place)} />
                   ))}
@@ -136,7 +138,7 @@ export function LanternGame() {
             {places.length < file.places.length && (
               <p className="muted">{C.more(file.places.length - places.length)}</p>
             )}
-            <div className="lantern-actions">
+            <div className="mode-actions">
               <button
                 type="button"
                 className="button button--quiet"
@@ -145,7 +147,7 @@ export function LanternGame() {
               >
                 <Icon name="journal" /> {C.notebook}
                 {pages.length > save.pagesRead && (
-                  <span className="lantern-button__new">{C.newPage}</span>
+                  <span className="mode-button__new">{C.newPage}</span>
                 )}
               </button>
               <button type="button" className="button button--quiet" onClick={leave}>
@@ -156,16 +158,16 @@ export function LanternGame() {
         </div>
       )}
       {screen.kind === 'end' && (
-        <div className="screen lantern-end">
+        <div className="screen mode-end">
           <section
-            className="panel lantern-card"
+            className="panel mode-card"
             aria-labelledby="lantern-end"
             data-testid="lantern-end"
           >
             <h1 id="lantern-end" ref={titleRef} tabIndex={-1}>
               {C.done}
             </h1>
-            <p className="lantern-won">{C.won(screen.round.lights)}</p>
+            <p className="mode-won">{C.won(screen.round.lights)}</p>
             {purse}
             {screen.round.again.length > 0 && (
               <p>
@@ -178,8 +180,8 @@ export function LanternGame() {
                 ))}
               </p>
             )}
-            {screen.opened && <p className="lantern-opened">{C.opened}</p>}
-            <div className="lantern-actions">
+            {screen.opened && <p className="mode-opened">{C.opened}</p>}
+            <div className="mode-actions">
               {screen.opened && (
                 <button type="button" className="button" onClick={openNotebook}>
                   {C.read}
@@ -213,9 +215,9 @@ function PlaceButton({ place, onStart }: { place: LanternPlace; onStart: () => v
   const picture = placePicture(place);
   return (
     <li>
-      <button type="button" className="lantern-place" data-place={place.scene} onClick={onStart}>
+      <button type="button" className="mode-place" data-place={place.scene} onClick={onStart}>
         {picture && <img src={assetUrl(picture)} alt="" loading="lazy" />}
-        <span className="lantern-place__name">
+        <span className="mode-place__name">
           <span lang="es">{place.name.es}</span>
           {place.name.en !== place.name.es && <small>{place.name.en}</small>}
         </span>
@@ -286,35 +288,7 @@ function Notebook({
                   >
                     <span lang="es">{secret.title.es}</span> <small>{secret.title.en}</small>
                   </button>
-                  {current === secret.id && (
-                    <div className="notebook__text">
-                      <p className="notebook__rosa">
-                        <button
-                          type="button"
-                          className="icon-button"
-                          aria-label={secret.rosa.es}
-                          onClick={() =>
-                            void playSpanish({ speak: secret.rosa.es, speaker: 'rosa' })
-                          }
-                        >
-                          <Icon name="play" />
-                        </button>
-                        <span>
-                          <span lang="es">{secret.rosa.es}</span>
-                          <small>{secret.rosa.en}</small>
-                        </span>
-                      </p>
-                      <p>{secret.fact}</p>
-                      <p className="book__small">
-                        {C.source}:{' '}
-                        {secret.sources.map((url) => (
-                          <a key={url} href={url} target="_blank" rel="noreferrer">
-                            {new URL(url).hostname}
-                          </a>
-                        ))}
-                      </p>
-                    </div>
-                  )}
+                  {current === secret.id && <TrueStory story={secret} />}
                 </li>
               ),
             )}

@@ -73,8 +73,8 @@ export interface CreateInput {
 }
 
 /**
- * Starts a round, or null when there are too few messages. New messages go first. The last
- * place is for one that the player knows. Each person gives one message, so a face is enough
+ * Starts a round, or null when there are too few messages. One place is for a message that
+ * the player knows. The others are for new messages. Each person gives one message, so a face is enough
  * to remember it.
  */
 export function createRun({ messages, save, seed }: CreateInput): Run | null {
@@ -83,16 +83,18 @@ export function createRun({ messages, save, seed }: CreateInput): Run | null {
   const fresh = messages.filter((m) => !isKnown(m));
   const known = seededShuffle(messages.filter(isKnown), `known:${seed}`);
   const next = seededShuffle(fresh.slice(0, POOL), `new:${seed}`);
-  const bag: Message[] = [];
+  const picked: Message[] = [];
   const add = (from: readonly Message[], max: number) => {
     for (const message of from) {
-      if (bag.length >= max) return;
-      if (!bag.some((m) => m.from === message.from)) bag.push(message);
+      if (picked.length >= max) return;
+      if (!picked.some((m) => m.from === message.from)) picked.push(message);
     }
   };
-  add(next, known.length > 0 ? size - 1 : size);
-  add(known, size);
+  add(known, 1);
+  add(next, size);
   add(fresh, size);
+  add(known, size);
+  const bag = seededShuffle(picked, `bag:${seed}`);
   if (bag.length < MIN_MESSAGES) return null;
   const route = seededShuffle(bag, `route:${seed}`);
   // The message that the player heard last is not the first to say.

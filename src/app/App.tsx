@@ -5,7 +5,8 @@ import { SaveFileSection } from '@/app/SaveFileSection';
 import { useSceneDirector } from '@/app/useSceneDirector';
 import { WordReward } from '@/app/WordReward';
 import { LanternGame } from '@/lantern/LanternGame';
-import { useLanternStore } from '@/lantern/lanternStore';
+import { MessagesGame } from '@/messages/MessagesGame';
+import { useModeStore } from '@/modes/modeStore';
 import { GameCanvas } from '@/scenes/GameCanvas';
 import { useGameStore } from '@/store/gameStore';
 import { COPY } from '@/ui/copy';
@@ -27,7 +28,7 @@ export function App() {
   const phase = useGameStore((s) => s.phase);
   const error = useGameStore((s) => s.error);
   const leaveQuest = useGameStore((s) => s.leaveQuest);
-  const lantern = useLanternStore((s) => s.open);
+  const mode = useModeStore((s) => s.mode);
   const [settingsOpen, setSettingsOpen] = useState(false);
 
   useEffect(() => {
@@ -56,11 +57,13 @@ export function App() {
           </section>
         </div>
       )}
-      {phase === 'door' && (lantern ? <LanternGame /> : <DoorScreen />)}
+      {phase === 'door' && mode === null && <DoorScreen />}
+      {phase === 'door' && mode === 'lantern' && <LanternGame />}
+      {phase === 'door' && mode === 'messages' && <MessagesGame />}
       {phase === 'quest' && <QuestScreen />}
       <WordReward />
 
-      {phase !== 'loading' && !settingsOpen && !lantern && (
+      {phase !== 'loading' && !settingsOpen && mode === null && (
         <button
           type="button"
           className="gear"

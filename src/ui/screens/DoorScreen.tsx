@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, type CSSProperties } from 'react';
 import { HOME_AFTER, KITCHEN_ROOM } from '@/app/home';
 import { LanternButton } from '@/lantern/LanternButton';
+import { MessagesButton } from '@/messages/MessagesButton';
 import { SceneHotspots } from '@/scenes/SceneHotspots';
 import { REVIEW_MAX_WORDS } from '@/learner/review';
 import { useAuthStore } from '@/store/authStore';
@@ -145,7 +146,12 @@ export function DoorScreen() {
                   {COPY.home.practise}
                 </button>
               )}
-              {home && <LanternButton />}
+              {home && (
+                <div className="door__modes">
+                  <MessagesButton />
+                  <LanternButton />
+                </div>
+              )}
               {home && (
                 <nav className="home__book" aria-label={COPY.book.open}>
                   {(['map', 'gallery', 'museum', 'journal', 'stats'] as const).map((tab) => (

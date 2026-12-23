@@ -13,7 +13,6 @@ export const LANTERN_COPY = {
   allPages: 'You opened every page.',
   lockedPage: (n: number) => `Opens at ${n} lights`,
   noPages: 'The pages are still dark. Find lost words to open them.',
-  source: 'Source',
   close: 'Close the notebook',
   closePage: 'Close the page',
   // The walk
