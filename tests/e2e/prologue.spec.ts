@@ -157,6 +157,7 @@ test('a wrong choice gives a hint and a tried mark, with kind words', async ({ p
   await page.locator('.ticket__input').fill('Alex');
   await page.getByRole('button', { name: 'Next' }).click();
   await page.locator('.ticket__choice-button[data-value="m"]').click();
+  await page.getByRole('button', { name: 'Go to Villaluz' }).click();
   await page.locator('.dock__primary').click(); // narration
 
   // Step 1: choose the wrong bubble.
