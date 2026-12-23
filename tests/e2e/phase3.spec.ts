@@ -16,8 +16,8 @@ test('all of Zone 1, then the book and the save file', async ({ page }) => {
   await page.getByRole('button', { name: 'Start' }).first().click();
   await playToDoor(page);
 
-  // This browser has no Spanish voice: the home says so, and every task still works.
-  await expect(page.getByTestId('no-voice')).toBeVisible();
+  // This browser has no Spanish voice, but the game has voice files: the home shows no warning.
+  await expect(page.getByTestId('no-voice')).toHaveCount(0);
 
   const quests = [
     'En la plaza',
