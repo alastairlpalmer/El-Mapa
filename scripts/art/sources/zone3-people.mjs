@@ -27,7 +27,7 @@ export const star8 = (x, y, s, fill, extra = '') => {
   return path(`M${p.join('L')}Z`, fill, extra);
 };
 
-const side = (c, l = 0.25, d = 0.36) =>
+export const side = (c, l = 0.25, d = 0.36) =>
   lin(
     [
       [0, dark(c, d)],
@@ -38,7 +38,13 @@ const side = (c, l = 0.25, d = 0.36) =>
   );
 
 /** A long medieval dress or robe, from the shoulders to near the floor. */
-function robe(cx, top, bottom, colour, { shoulder = 48, waist = 42, hem = 74, folds = 5 } = {}) {
+export function robe(
+  cx,
+  top,
+  bottom,
+  colour,
+  { shoulder = 48, waist = 42, hem = 74, folds = 5 } = {},
+) {
   const [d, f] = side(colour);
   const mid = top + 132;
   const shape = `M${cx - 16} ${top}Q${cx - shoulder * 0.8} ${top + 4} ${cx - shoulder} ${top + 26}Q${cx - shoulder} ${top + 80} ${cx - waist} ${mid}Q${cx - waist - 10} ${mid + 90} ${cx - hem} ${bottom - 6}Q${cx} ${bottom + 10} ${cx + hem} ${bottom - 6}Q${cx + waist + 10} ${mid + 90} ${cx + waist} ${mid}Q${cx + shoulder} ${top + 80} ${cx + shoulder} ${top + 26}Q${cx + shoulder * 0.8} ${top + 4} ${cx + 16} ${top}Z`;
@@ -65,7 +71,7 @@ function robe(cx, top, bottom, colour, { shoulder = 48, waist = 42, hem = 74, fo
 }
 
 /** A trim with small stars or diamonds along a hem. */
-const trim = (d, colour, w = 9) =>
+export const trim = (d, colour, w = 9) =>
   line(d, dark(colour, 0.4), w + 3) +
   line(d, colour, w) +
   line(d, light(colour, 0.6), w * 0.34, 'stroke-dasharray="1 9"');

@@ -1,16 +1,18 @@
 /**
- * The time-travel effect (Phase 5, PLAN "The time-travel effect"). Three styles:
+ * The time-travel effect (Phase 5, PLAN "The time-travel effect"). Five styles:
  * - page: a page of an old book turns, ink draws the new place, colour washes in.
  * - tiles: star tiles unfold from the middle, then they open on the new place (Toledo).
  * - water: rings of water go out from the middle, and the new place appears in them.
+ * - ink: drops of ink spread on the paper and draw the new place, then colour comes (La Biblioteca).
+ * - static: a radio looks for its station. The picture is noise, then it is clear (El Mundo Hoy).
  * About 2.5 s, shorter with reduced motion. The player can skip it.
  */
-import { useEffect, useRef, type CSSProperties } from 'react';
+import { useEffect, useId, useRef, type CSSProperties } from 'react';
 import { assetUrl } from '@/ui/asset';
 import { ZONE_COPY as Z } from '@/ui/zoneCopy';
 import './time-travel.css';
 
-export type TravelStyle = 'page' | 'tiles' | 'water';
+export type TravelStyle = 'page' | 'tiles' | 'water' | 'ink' | 'static';
 
 export function TimeTravel({
   name,
@@ -57,7 +59,11 @@ export function TimeTravel({
             alt=""
           />
         )}
-        <img className="time-travel__picture" src={assetUrl(picture)} alt="" />
+        {style === 'ink' && <InkSpread picture={assetUrl(picture)} />}
+        {style === 'static' && <RadioStatic picture={assetUrl(picture)} />}
+        {style !== 'ink' && style !== 'static' && (
+          <img className="time-travel__picture" src={assetUrl(picture)} alt="" />
+        )}
         {style === 'tiles' && <StarTiles />}
         {style === 'water' && <Ripples />}
         {style === 'page' && <InkLines />}
@@ -87,6 +93,91 @@ function InkLines() {
       <path d="M40 210 L 120 90 L 170 160 L 230 60 L 300 150 L 360 100" />
       <path d="M60 225 Q 200 190 340 225" />
     </svg>
+  );
+}
+
+/** Drops of ink: place, size and order. Together they cover the page. */
+const DROPS = [
+  { x: 800, y: 560, size: 620, order: 0 },
+  { x: 360, y: 300, size: 520, order: 1 },
+  { x: 1260, y: 330, size: 540, order: 2 },
+  { x: 300, y: 800, size: 520, order: 3 },
+  { x: 1300, y: 820, size: 540, order: 2.5 },
+  { x: 820, y: 90, size: 500, order: 3.5 },
+  { x: 40, y: 540, size: 420, order: 4 },
+  { x: 1580, y: 560, size: 420, order: 4 },
+];
+
+/** The uneven edge of a drop of ink, around (0, 0), with size 1. */
+function blot(turn: number): string {
+  const points = Array.from({ length: 72 }, (_, i) => {
+    const angle = (i / 72) * Math.PI * 2;
+    const reach =
+      0.86 +
+      0.07 * Math.sin(angle * 5 + turn) +
+      0.05 * Math.sin(angle * 11 + turn * 2) +
+      0.03 * Math.sin(angle * 23 + turn * 3);
+    return `${(Math.cos(angle) * reach).toFixed(3)} ${(Math.sin(angle) * reach).toFixed(3)}`;
+  });
+  return `M${points.join('L')}Z`;
+}
+const BLOTS = DROPS.map((_, i) => blot(i * 1.7));
+
+function InkSpread({ picture }: { picture: string }) {
+  const mask = useId();
+  const drops = (part: string) =>
+    DROPS.map((drop, i) => (
+      <g key={i} transform={`translate(${drop.x} ${drop.y}) scale(${drop.size})`}>
+        <path className={part} d={BLOTS[i]} style={{ '--drop': drop.order } as CSSProperties} />
+      </g>
+    ));
+  const image = { href: picture, width: 1600, height: 1000, preserveAspectRatio: 'xMidYMid slice' };
+  return (
+    <svg
+      className="time-travel__spread"
+      viewBox="0 0 1600 1000"
+      preserveAspectRatio="xMidYMid slice"
+    >
+      <mask id={mask}>{drops('time-travel__drop time-travel__drop--clear')}</mask>
+      {drops('time-travel__drop')}
+      <g mask={`url(#${mask})`}>
+        <image className="time-travel__lines" {...image} />
+        <image className="time-travel__colour" {...image} />
+      </g>
+    </svg>
+  );
+}
+
+/** The bands of the picture that slide before the station is clear. */
+const BANDS = [0, 1, 2, 3, 4, 5];
+
+function RadioStatic({ picture }: { picture: string }) {
+  const noise = useId();
+  return (
+    <>
+      {BANDS.map((i) => (
+        <img
+          key={i}
+          className="time-travel__picture time-travel__band"
+          style={{ '--band': i, '--side': i % 2 ? 1 : -1 } as CSSProperties}
+          src={picture}
+          alt=""
+        />
+      ))}
+      <svg className="time-travel__noise">
+        <filter id={noise}>
+          <feTurbulence type="fractalNoise" baseFrequency="0.7 0.35" numOctaves={2} seed={4} />
+          <feColorMatrix type="saturate" values="0" />
+          <feComponentTransfer>
+            <feFuncA type="linear" slope={0} intercept={1} />
+          </feComponentTransfer>
+        </filter>
+        <rect width="100%" height="100%" filter={`url(#${noise})`} />
+      </svg>
+      <div className="time-travel__dial">
+        <span className="time-travel__needle" />
+      </div>
+    </>
   );
 }
 
