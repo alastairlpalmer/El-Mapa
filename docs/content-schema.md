@@ -26,6 +26,7 @@ An **error** gives exit code 1 and stops `npm run build`. A **warning** is only 
 ```
 content/
   grammar/powers.json              grammar powers and tool cards
+  player/player.json               names and lines for the player's character
   zones/zone1/
     zone.json                      zone data, characters, quest order, unlock rule
     words.json                     all words of the zone
@@ -441,6 +442,20 @@ Each task type has its own fields. A field from another type is an error.
 ```
 
 At least one source URL is needed for every postcard.
+
+## player/player.json
+
+The Spanish of the character screen. See `docs/character.md`.
+
+| Field             | Meaning                                                                   |
+| ----------------- | ------------------------------------------------------------------------- |
+| `address`         | The two forms: `m` and `f`                                                |
+| `parts[].id`      | The part of the character, such as `hair`. The code has the same ids      |
+| `parts[].title`   | The name of the part, in Spanish and English                              |
+| `options[].id`    | The choice. The image files use the same id                               |
+| `options[].es/en` | The label                                                                 |
+| `options[].line`  | The sentence that the character says. It has a voice file. `{g:}` is used |
+| `options[].zone`  | Only for keepsakes: the zone that gives it                                |
 
 ## grammar/powers.json
 

@@ -4,6 +4,7 @@ export const PLAYER_COPY = {
   title: 'Your character',
   firstTitle: 'Who is on this journey?',
   firstHelp: 'Make your character. You can change it at any time.',
+  help: 'Choose something. Your character says it in Spanish.',
   open: 'Change your character',
   tapFigure: 'You. Change your character',
   settingsHelp: 'Your name, your look, and how people talk to you.',

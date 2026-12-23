@@ -288,6 +288,11 @@
     justify-items: center;
   }
 
+  .character__side {
+    justify-items: center;
+    width: 100%;
+  }
+
   .character__stage > .avatar {
     order: 1;
     height: min(23rem, 52vh);

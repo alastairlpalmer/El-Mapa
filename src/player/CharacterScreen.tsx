@@ -152,7 +152,7 @@ export function CharacterScreen({
                   <span className="character__en">{said.en}</span>
                 </>
               ) : (
-                <span className="character__en">{first ? C.firstHelp : name}</span>
+                <span className="character__en">{first ? C.firstHelp : C.help}</span>
               )}
             </div>
             {spoken && <AudioButtons sound={{ speak: spoken }} size="small" />}

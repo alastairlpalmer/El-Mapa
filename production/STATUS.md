@@ -13,7 +13,8 @@
 | Zone 5 (La Biblioteca)      | Built and playable. Gate check not passed yet: see `gate-checks/zone-5.md`.  |
 | Zone 6 (El Mundo Hoy)       | Built and playable. Gate check not passed yet: see `gate-checks/zone-6.md`.  |
 | Rosa's lantern (night game) | Built and playable. See `docs/lantern.md`.                                   |
+| The player's character      | Built and playable. See `docs/character.md`.                                 |
 
 Next action: the owner plays Zone 1 and Zone 2 (`gate-checks/phase-2.md`, `phase-3.md`, `phase-5.md`). Phase 4 needs a Claude API key (`docs/ai-feedback.md`).
 
-Note: the Phase 0 profile form is now in Settings, under "Account".
+Note: the name and the form of address are on the "Your character" screen (home, "You").

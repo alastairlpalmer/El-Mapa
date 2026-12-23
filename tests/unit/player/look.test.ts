@@ -1,4 +1,4 @@
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { getContent } from '@/content';
@@ -23,6 +23,17 @@ describe('the look of the player', () => {
       expect(part.options.map((o) => o.id)).toEqual(LOOK_OPTIONS[part.id as 'skin']);
     }
     expect(file?.address.map((o) => o.id)).toEqual(['m', 'f']);
+  });
+
+  it('shows the colours of the drawings on the buttons', async () => {
+    const path = '../../../scripts/art/sources/player.mjs';
+    const art = (await import(/* @vite-ignore */ path)) as Record<string, Record<string, string>>;
+    const css = readFileSync(resolve(process.cwd(), 'src/ui/tokens.css'), 'utf8');
+    const colours = { ...art.SKINS, ...art.HAIR_COLOURS, ...art.CLOTH_COLOURS };
+    expect(Object.keys(colours)).toHaveLength(18);
+    for (const [id, hex] of Object.entries(colours)) {
+      expect(css).toContain(`--color-player-${id}: ${hex.toLowerCase()};`);
+    }
   });
 
   it('has a keepsake for each zone', () => {
