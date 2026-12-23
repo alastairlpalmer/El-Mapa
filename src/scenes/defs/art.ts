@@ -8,9 +8,15 @@ export const object = (name: string): TextureDef => ({ path: `art/objects/${name
 /** A painted part of a Zone 1 scene. Source: scripts/art/sources. */
 export const part = (name: string): TextureDef => ({ path: `art/zone1/${name}.webp` });
 
+/** A painted part of a Zone 2 scene. Source: scripts/art/sources/zone2.mjs. */
+export const zone2Part = (name: string): TextureDef => ({ path: `art/zone2/${name}.webp` });
+
 /** A person with a face that blinks, talks and reacts (art bible 9.3 and 12.2). */
-export function person(name: string): Pick<SceneObjectDef, 'kind' | 'layer' | 'texture' | 'faces'> {
-  const face = (id: string): TextureDef => part(`ch_${name}_${id}`);
+export function person(
+  name: string,
+  from: (name: string) => TextureDef = part,
+): Pick<SceneObjectDef, 'kind' | 'layer' | 'texture' | 'faces'> {
+  const face = (id: string): TextureDef => from(`ch_${name}_${id}`);
   return {
     kind: 'character',
     layer: 'char',

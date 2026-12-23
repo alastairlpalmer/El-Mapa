@@ -7,7 +7,7 @@ import { C, blur, circle, clip, dark, ell, g, light, lin, line, path, rect, svg 
 /** The faces. `rest` is the default. */
 export const FACES = ['rest', 'blink', 'talk-a', 'talk-o', 'happy', 'puzzled'];
 
-const limb = (d, colour, w) =>
+export const limb = (d, colour, w) =>
   line(d, dark(colour, 0.34), w) +
   g(line(d, colour, w * 0.84), `transform="translate(${w * 0.06} ${-w * 0.03})"`) +
   g(
@@ -15,10 +15,10 @@ const limb = (d, colour, w) =>
     `transform="translate(${w * 0.2} ${-w * 0.05})"`,
   );
 
-const hand = (x, y, skin, s = 1) =>
+export const hand = (x, y, skin, s = 1) =>
   ell(x, y, 11 * s, 12.5 * s, dark(skin, 0.18)) + ell(x + 1.4, y - 1, 9.6 * s, 11 * s, skin);
 
-const shoe = (x, y, colour, w = 44, sole = '#EDE6DA') =>
+export const shoe = (x, y, colour, w = 44, sole = '#EDE6DA') =>
   path(
     `M${x - w * 0.36} ${y - 3}Q${x - w * 0.42} ${y - 21} ${x - w * 0.12} ${y - 22}Q${x + w * 0.1} ${y - 20} ${x + w * 0.34} ${y - 12}Q${x + w * 0.56} ${y - 8} ${x + w * 0.52} ${y - 3}Z`,
     colour,
@@ -32,7 +32,7 @@ const shoe = (x, y, colour, w = 44, sole = '#EDE6DA') =>
   rect(x - w * 0.4, y - 5, w * 0.94, 5, sole, 'rx="2.5"');
 
 /** Legs as two shaded trouser shapes. */
-function trousers(cx, top, bottom, colour, { hip = 40, foot = 17, gap = 4 } = {}) {
+export function trousers(cx, top, bottom, colour, { hip = 40, foot = 17, gap = 4 } = {}) {
   let out = '';
   for (const s of [-1, 1]) {
     const x0 = cx + s * gap * 0.4;
@@ -69,7 +69,7 @@ function trousers(cx, top, bottom, colour, { hip = 40, foot = 17, gap = 4 } = {}
   return out;
 }
 
-const torsoShape = (cx, top, bottom, { shoulder = 50, waist = 42, chest = shoulder } = {}) =>
+export const torsoShape = (cx, top, bottom, { shoulder = 50, waist = 42, chest = shoulder } = {}) =>
   `M${cx - 16} ${top}Q${cx - shoulder * 0.8} ${top + 4} ${cx - shoulder} ${top + 24}Q${cx - chest - 1} ${(top + bottom) / 2} ${cx - waist} ${bottom}Q${cx} ${bottom + 9} ${cx + waist} ${bottom}Q${cx + chest + 1} ${(top + bottom) / 2} ${cx + shoulder} ${top + 24}Q${cx + shoulder * 0.8} ${top + 4} ${cx + 16} ${top}Z`;
 
 /** A torso with a soft shaded side. */
@@ -87,7 +87,7 @@ export function torso(cx, top, bottom, colour, size) {
   return d + path(torsoShape(cx, top, bottom, size), f);
 }
 
-function eyes(
+export function eyes(
   cx,
   y,
   { gap, face, iris = '#3B2A20', brow, lash = false, glasses = null, look = 1.2, old = false },
@@ -126,7 +126,7 @@ function eyes(
   return out;
 }
 
-function mouth(cx, y, face, w = 10, lips = '#8E3B34') {
+export function mouth(cx, y, face, w = 10, lips = '#8E3B34') {
   if (face === 'talk-a') {
     return (
       path(

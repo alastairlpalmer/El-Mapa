@@ -9,7 +9,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 2,
-      "tags": ["travel"]
+      "tags": ["travel"],
+      "image": "art/objects/camino.webp"
     },
     {
       "id": "z2.el-peregrino",
@@ -18,7 +19,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 2,
-      "tags": ["travel", "people"]
+      "tags": ["travel", "people"],
+      "image": "art/objects/peregrino.webp"
     },
     {
       "id": "z2.la-peregrina",
@@ -27,7 +29,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 2,
-      "tags": ["travel", "people"]
+      "tags": ["travel", "people"],
+      "image": "art/objects/peregrina.webp"
     },
     {
       "id": "z2.el-albergue",
@@ -36,7 +39,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 2,
-      "tags": ["travel", "places"]
+      "tags": ["travel", "places"],
+      "image": "art/objects/albergue.webp"
     },
     {
       "id": "z2.la-mochila",
@@ -45,7 +49,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 2,
-      "tags": ["travel"]
+      "tags": ["travel"],
+      "image": "art/objects/mochila.webp"
     },
     {
       "id": "z2.la-concha",
@@ -54,7 +59,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 2,
-      "tags": ["travel"]
+      "tags": ["travel"],
+      "image": "art/objects/concha.webp"
     },
     {
       "id": "z2.la-etapa",
@@ -63,7 +69,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 2,
-      "tags": ["travel"]
+      "tags": ["travel"],
+      "image": "art/objects/etapa.webp"
     },
     {
       "id": "z2.la-montana",
@@ -72,7 +79,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 2,
-      "tags": ["nature"]
+      "tags": ["nature"],
+      "image": "art/objects/montana.webp"
     },
     {
       "id": "z2.somos",
@@ -121,7 +129,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 2,
-      "tags": ["travel", "directions"]
+      "tags": ["travel", "directions"],
+      "image": "art/objects/flecha.webp"
     },
     {
       "id": "z2.sigue",
@@ -137,7 +146,8 @@
       "en": "turn (command)",
       "partOfSpeech": "verb",
       "zone": 2,
-      "tags": ["commands", "directions"]
+      "tags": ["commands", "directions"],
+      "image": "art/objects/gira.webp"
     },
     {
       "id": "z2.a-la-derecha",
@@ -145,7 +155,8 @@
       "en": "to the right",
       "partOfSpeech": "chunk",
       "zone": 2,
-      "tags": ["directions"]
+      "tags": ["directions"],
+      "image": "art/objects/derecha.webp"
     },
     {
       "id": "z2.a-la-izquierda",
@@ -153,7 +164,8 @@
       "en": "to the left",
       "partOfSpeech": "chunk",
       "zone": 2,
-      "tags": ["directions"]
+      "tags": ["directions"],
+      "image": "art/objects/izquierda.webp"
     },
     {
       "id": "z2.todo-recto",
@@ -161,7 +173,8 @@
       "en": "straight on",
       "partOfSpeech": "chunk",
       "zone": 2,
-      "tags": ["directions"]
+      "tags": ["directions"],
+      "image": "art/objects/recto.webp"
     },
     {
       "id": "z2.para",
@@ -169,7 +182,8 @@
       "en": "stop (command)",
       "partOfSpeech": "verb",
       "zone": 2,
-      "tags": ["commands"]
+      "tags": ["commands"],
+      "image": "art/objects/para.webp"
     },
     {
       "id": "z2.ven",
@@ -202,7 +216,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 2,
-      "tags": ["places", "directions"]
+      "tags": ["places", "directions"],
+      "image": "art/objects/puente.webp"
     },
     {
       "id": "z2.la-calle",
@@ -211,7 +226,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 2,
-      "tags": ["places", "directions"]
+      "tags": ["places", "directions"],
+      "image": "art/objects/calle.webp"
     },
     {
       "id": "z2.el-rio",
@@ -220,7 +236,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 2,
-      "tags": ["nature"]
+      "tags": ["nature"],
+      "image": "art/objects/rio.webp"
     },
     {
       "id": "z2.que-tiempo-hace",
@@ -236,7 +253,8 @@
       "en": "it is sunny",
       "partOfSpeech": "chunk",
       "zone": 2,
-      "tags": ["weather"]
+      "tags": ["weather"],
+      "image": "art/objects/hace-sol.webp"
     },
     {
       "id": "z2.hace-calor",
@@ -244,7 +262,8 @@
       "en": "it is hot",
       "partOfSpeech": "chunk",
       "zone": 2,
-      "tags": ["weather"]
+      "tags": ["weather"],
+      "image": "art/objects/hace-calor.webp"
     },
     {
       "id": "z2.hace-frio",
@@ -252,7 +271,8 @@
       "en": "it is cold",
       "partOfSpeech": "chunk",
       "zone": 2,
-      "tags": ["weather"]
+      "tags": ["weather"],
+      "image": "art/objects/hace-frio.webp"
     },
     {
       "id": "z2.hace-viento",
@@ -260,7 +280,8 @@
       "en": "it is windy",
       "partOfSpeech": "chunk",
       "zone": 2,
-      "tags": ["weather"]
+      "tags": ["weather"],
+      "image": "art/objects/hace-viento.webp"
     },
     {
       "id": "z2.llueve",
@@ -268,7 +289,8 @@
       "en": "it is raining",
       "partOfSpeech": "verb",
       "zone": 2,
-      "tags": ["weather"]
+      "tags": ["weather"],
+      "image": "art/objects/llueve.webp"
     },
     {
       "id": "z2.esta-nublado",
@@ -276,7 +298,8 @@
       "en": "it is cloudy",
       "partOfSpeech": "chunk",
       "zone": 2,
-      "tags": ["weather"]
+      "tags": ["weather"],
+      "image": "art/objects/nublado.webp"
     },
     {
       "id": "z2.la-niebla",
@@ -285,7 +308,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 2,
-      "tags": ["weather"]
+      "tags": ["weather"],
+      "image": "art/objects/niebla.webp"
     },
     {
       "id": "z2.el-cielo",
@@ -294,7 +318,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 2,
-      "tags": ["weather", "nature"]
+      "tags": ["weather", "nature"],
+      "image": "art/objects/cielo.webp"
     },
     {
       "id": "z2.el-campo",
@@ -303,7 +328,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 2,
-      "tags": ["nature"]
+      "tags": ["nature"],
+      "image": "art/objects/campo.webp"
     },
     {
       "id": "z2.el-sombrero",
@@ -312,7 +338,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 2,
-      "tags": ["clothes"]
+      "tags": ["clothes"],
+      "image": "art/objects/sombrero.webp"
     },
     {
       "id": "z2.mucho",
@@ -337,7 +364,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 2,
-      "tags": ["body"]
+      "tags": ["body"],
+      "image": "art/objects/pie.webp"
     },
     {
       "id": "z2.la-pierna",
@@ -346,7 +374,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 2,
-      "tags": ["body"]
+      "tags": ["body"],
+      "image": "art/objects/pierna.webp"
     },
     {
       "id": "z2.la-cabeza",
@@ -355,7 +384,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 2,
-      "tags": ["body"]
+      "tags": ["body"],
+      "image": "art/objects/cabeza.webp"
     },
     {
       "id": "z2.la-mano",
@@ -364,7 +394,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 2,
-      "tags": ["body"]
+      "tags": ["body"],
+      "image": "art/objects/mano.webp"
     },
     {
       "id": "z2.el-brazo",
@@ -373,7 +404,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 2,
-      "tags": ["body"]
+      "tags": ["body"],
+      "image": "art/objects/brazo.webp"
     },
     {
       "id": "z2.la-espalda",
@@ -382,7 +414,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 2,
-      "tags": ["body"]
+      "tags": ["body"],
+      "image": "art/objects/espalda.webp"
     },
     {
       "id": "z2.el-ojo",
@@ -391,7 +424,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 2,
-      "tags": ["body"]
+      "tags": ["body"],
+      "image": "art/objects/ojo.webp"
     },
     {
       "id": "z2.la-nariz",
@@ -400,7 +434,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 2,
-      "tags": ["body"]
+      "tags": ["body"],
+      "image": "art/objects/nariz.webp"
     },
     {
       "id": "z2.la-boca",
@@ -409,7 +444,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 2,
-      "tags": ["body"]
+      "tags": ["body"],
+      "image": "art/objects/boca.webp"
     },
     {
       "id": "z2.estoy-cansado",
@@ -418,7 +454,8 @@
       "partOfSpeech": "chunk",
       "alternatives": ["estoy cansada"],
       "zone": 2,
-      "tags": ["health"]
+      "tags": ["health"],
+      "image": "art/objects/cansado.webp"
     },
     {
       "id": "z2.la-farmacia",
@@ -427,7 +464,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 2,
-      "tags": ["places", "health"]
+      "tags": ["places", "health"],
+      "image": "art/objects/farmacia.webp"
     },
     {
       "id": "z2.descansa",
@@ -443,7 +481,8 @@
       "en": "tomorrow",
       "partOfSpeech": "other",
       "zone": 2,
-      "tags": ["time"]
+      "tags": ["time"],
+      "image": "art/objects/manana.webp"
     },
     {
       "id": "z2.voy-a",
@@ -475,7 +514,8 @@
       "en": "to walk",
       "partOfSpeech": "verb",
       "zone": 2,
-      "tags": ["travel"]
+      "tags": ["travel"],
+      "image": "art/objects/caminar.webp"
     },
     {
       "id": "z2.dormir",
@@ -483,7 +523,8 @@
       "en": "to sleep",
       "partOfSpeech": "verb",
       "zone": 2,
-      "tags": ["daily"]
+      "tags": ["daily"],
+      "image": "art/objects/dormir.webp"
     },
     {
       "id": "z2.llegar",
@@ -491,7 +532,8 @@
       "en": "to arrive",
       "partOfSpeech": "verb",
       "zone": 2,
-      "tags": ["travel"]
+      "tags": ["travel"],
+      "image": "art/objects/llegar.webp"
     },
     {
       "id": "z2.comer",
@@ -499,7 +541,8 @@
       "en": "to eat",
       "partOfSpeech": "verb",
       "zone": 2,
-      "tags": ["food", "daily"]
+      "tags": ["food", "daily"],
+      "image": "art/objects/comer.webp"
     },
     {
       "id": "z2.ver",
@@ -507,7 +550,8 @@
       "en": "to see",
       "partOfSpeech": "verb",
       "zone": 2,
-      "tags": ["daily"]
+      "tags": ["daily"],
+      "image": "art/objects/ver.webp"
     },
     {
       "id": "z2.el-chocolate",
@@ -516,7 +560,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 2,
-      "tags": ["food"]
+      "tags": ["food"],
+      "image": "art/objects/chocolate.webp"
     },
     {
       "id": "z2.el-palacio",
@@ -525,7 +570,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 2,
-      "tags": ["places"]
+      "tags": ["places"],
+      "image": "art/objects/palacio.webp"
     },
     {
       "id": "z2.lejos",
@@ -623,7 +669,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 2,
-      "tags": ["places"]
+      "tags": ["places"],
+      "image": "art/objects/iglesia.webp"
     },
     {
       "id": "z2.la-noche",
@@ -632,7 +679,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 2,
-      "tags": ["time"]
+      "tags": ["time"],
+      "image": "art/objects/noche.webp"
     },
     {
       "id": "z2.el-viaje",
@@ -641,7 +689,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 2,
-      "tags": ["travel"]
+      "tags": ["travel"],
+      "image": "art/objects/viaje.webp"
     },
     {
       "id": "z2.el-pasado",
@@ -650,7 +699,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 2,
-      "tags": ["time"]
+      "tags": ["time"],
+      "image": "art/objects/pasado.webp"
     },
     {
       "id": "z2.la-catedral",
@@ -659,7 +709,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 2,
-      "tags": ["places"]
+      "tags": ["places"],
+      "image": "art/objects/catedral.webp"
     },
     {
       "id": "z2.la-historia",
@@ -668,7 +719,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 2,
-      "tags": ["story"]
+      "tags": ["story"],
+      "image": "art/objects/historia.webp"
     },
     {
       "id": "z2.por-fin",
@@ -685,7 +737,8 @@
       "partOfSpeech": "adj",
       "alternatives": ["contenta"],
       "zone": 2,
-      "tags": ["feelings"]
+      "tags": ["feelings"],
+      "image": "art/objects/contento.webp"
     },
     {
       "id": "z2.el-final",
@@ -694,7 +747,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 2,
-      "tags": ["story"]
+      "tags": ["story"],
+      "image": "art/objects/final.webp"
     },
     {
       "id": "z2.el-retrato",
@@ -704,7 +758,8 @@
       "partOfSpeech": "noun",
       "zone": 2,
       "tags": ["culture", "art"],
-      "core": false
+      "core": false,
+      "image": "art/objects/retrato.webp"
     },
     {
       "id": "z2.la-cara",
@@ -714,7 +769,8 @@
       "partOfSpeech": "noun",
       "zone": 2,
       "tags": ["body", "art"],
-      "core": false
+      "core": false,
+      "image": "art/objects/cara.webp"
     },
     {
       "id": "z2.el-cuadrado",
@@ -724,7 +780,8 @@
       "partOfSpeech": "noun",
       "zone": 2,
       "tags": ["shapes"],
-      "core": false
+      "core": false,
+      "image": "art/objects/cuadrado.webp"
     },
     {
       "id": "z2.el-circulo",
@@ -734,7 +791,8 @@
       "partOfSpeech": "noun",
       "zone": 2,
       "tags": ["shapes"],
-      "core": false
+      "core": false,
+      "image": "art/objects/circulo.webp"
     },
     {
       "id": "z2.el-triangulo",
@@ -744,7 +802,8 @@
       "partOfSpeech": "noun",
       "zone": 2,
       "tags": ["shapes"],
-      "core": false
+      "core": false,
+      "image": "art/objects/triangulo.webp"
     },
     {
       "id": "z2.pon",
@@ -763,7 +822,8 @@
       "partOfSpeech": "noun",
       "zone": 2,
       "tags": ["culture", "art"],
-      "core": false
+      "core": false,
+      "image": "art/objects/mosaico.webp"
     },
     {
       "id": "z2.el-azulejo",
@@ -773,7 +833,8 @@
       "partOfSpeech": "noun",
       "zone": 2,
       "tags": ["culture", "art"],
-      "core": false
+      "core": false,
+      "image": "art/objects/azulejo.webp"
     },
     {
       "id": "z2.roto",
@@ -783,7 +844,8 @@
       "alternatives": ["rota"],
       "zone": 2,
       "tags": ["art"],
-      "core": false
+      "core": false,
+      "image": "art/objects/roto.webp"
     },
     {
       "id": "z2.el-arquitecto",
@@ -793,7 +855,8 @@
       "partOfSpeech": "noun",
       "zone": 2,
       "tags": ["culture", "people"],
-      "core": false
+      "core": false,
+      "image": "art/objects/arquitecto.webp"
     },
     {
       "id": "z2.las-palmas",
@@ -803,7 +866,8 @@
       "partOfSpeech": "noun",
       "zone": 2,
       "tags": ["culture", "music"],
-      "core": false
+      "core": false,
+      "image": "art/objects/palmas.webp"
     },
     {
       "id": "z2.triste",
@@ -812,7 +876,8 @@
       "partOfSpeech": "adj",
       "zone": 2,
       "tags": ["feelings"],
-      "core": false
+      "core": false,
+      "image": "art/objects/triste.webp"
     },
     {
       "id": "z2.alegre",
@@ -821,7 +886,8 @@
       "partOfSpeech": "adj",
       "zone": 2,
       "tags": ["feelings"],
-      "core": false
+      "core": false,
+      "image": "art/objects/alegre.webp"
     },
     {
       "id": "z2.el-cante",
@@ -831,7 +897,8 @@
       "partOfSpeech": "noun",
       "zone": 2,
       "tags": ["culture", "music"],
-      "core": false
+      "core": false,
+      "image": "art/objects/cante.webp"
     },
     {
       "id": "z2.el-baile",
@@ -841,7 +908,8 @@
       "partOfSpeech": "noun",
       "zone": 2,
       "tags": ["culture", "music"],
-      "core": false
+      "core": false,
+      "image": "art/objects/baile.webp"
     }
   ]
 }
