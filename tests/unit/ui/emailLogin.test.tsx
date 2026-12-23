@@ -3,6 +3,11 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
 const auth = vi.hoisted(() => ({
   signInWithPassword: vi.fn(),
+  signUp: vi.fn(),
+  signUpOpen: vi.fn(),
+  sendPasswordReset: vi.fn(),
+  PASSWORD_MIN_LENGTH: 8,
+  openedWithOldLink: false,
 }));
 vi.mock('@/services/auth', () => auth);
 
@@ -13,6 +18,7 @@ afterEach(cleanup);
 
 beforeEach(() => {
   vi.resetAllMocks();
+  auth.signUpOpen.mockResolvedValue(false);
   localStorage.clear();
   useAuthStore.setState({ status: 'loading', user: null });
 });
@@ -65,9 +71,42 @@ describe('EmailLogin', () => {
     expect(field).toHaveAttribute('type', 'password');
   });
 
-  it('has no sign-up and no "send code" step', () => {
+  it('has no "Create an account" while new accounts are closed', async () => {
     render(<EmailLogin />);
-    expect(screen.queryByText(/sign up|send me a code|code/i)).toBeNull();
+    await waitFor(() => expect(auth.signUpOpen).toHaveBeenCalled());
+    await Promise.resolve();
+    expect(screen.queryByRole('button', { name: 'Create an account' })).toBeNull();
+  });
+
+  it('creates an account after the player agrees, and asks to check the email', async () => {
+    auth.signUpOpen.mockResolvedValue(true);
+    auth.signUp.mockResolvedValue({ ok: true, confirmEmail: true });
+    render(<EmailLogin />);
+    fireEvent.click(await screen.findByRole('button', { name: 'Create an account' }));
+    fireEvent.change(screen.getByLabelText('Your email'), { target: { value: 'ana@example.com' } });
+    fireEvent.change(screen.getByLabelText('Choose a password'), {
+      target: { value: 'long password' },
+    });
+    const create = screen.getByRole('button', { name: 'Create an account' });
+    expect(create).toBeDisabled();
+    fireEvent.click(screen.getByRole('checkbox'));
+    fireEvent.click(create);
+    expect(await screen.findByText(/We sent a link to ana@example.com/)).toBeVisible();
+    expect(auth.signUp).toHaveBeenCalledWith('ana@example.com', 'long password');
+  });
+
+  it('sends a link for a forgotten password', async () => {
+    auth.sendPasswordReset.mockResolvedValue({ ok: true });
+    render(<EmailLogin />);
+    fireEvent.click(screen.getByRole('button', { name: 'Forgot your password?' }));
+    fireEvent.change(screen.getByLabelText('Your email'), { target: { value: 'ana@example.com' } });
+    fireEvent.click(screen.getByRole('button', { name: 'Send the link' }));
+    expect(await screen.findByText(/a link is on its way/)).toBeVisible();
+  });
+
+  it('links to the privacy page', () => {
+    render(<EmailLogin />);
+    expect(screen.getByRole('link', { name: 'Privacy' })).toHaveAttribute('href', '/privacy/');
   });
 });
 

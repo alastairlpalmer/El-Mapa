@@ -1,4 +1,5 @@
 import { useEffect, useId, useState, type FormEvent } from 'react';
+import { DeleteAccount } from '@/app/DeleteAccount';
 import { signOut } from '@/services/auth';
 import { loadProfile, saveProfile } from '@/services/profile';
 import { isSupabaseConfigured } from '@/services/supabase';
@@ -21,6 +22,7 @@ export function AccountPanel() {
       {status === 'loading' && <p role="status">Loading…</p>}
       {status === 'signedOut' && <EmailLogin onPlayLocal={playLocal} />}
       {status === 'signedIn' && <ProfileForm />}
+      {status === 'signedIn' && <DeleteAccount />}
       {status === 'local' && <LocalPlay />}
       {status === 'local' && isSupabaseConfigured && <EmailLogin />}
     </div>

@@ -8,6 +8,9 @@ import { SCENE_DEFS } from '@/scenes/defs';
 interface Lookup {
   characters: Map<string, { name: string; kind: string; roleEs: string | null }>;
   questTitles: Map<string, { es: string; en: string }>;
+  /** Quest id → name of its zone. */
+  questPlaces: Map<string, string>;
+  home: string;
   wordTexts: Map<string, string>;
   /** Word id → scene object id, from the `name_object` steps of all quests. */
   wordObjects: Map<string, string>;
@@ -25,6 +28,8 @@ function build(): Lookup {
   const lookup: Lookup = {
     characters: new Map(),
     questTitles: new Map(),
+    questPlaces: new Map(),
+    home: content.bundle.zones.find((z) => z.dirZone === 1)?.zone?.data.name.es ?? '',
     wordTexts: new Map(),
     wordObjects: new Map(),
     pairs: [],
@@ -43,6 +48,7 @@ function build(): Lookup {
     for (const file of zone.quests) {
       const quest: Quest = file.data;
       lookup.questTitles.set(quest.id, quest.title);
+      if (zoneData) lookup.questPlaces.set(quest.id, zoneData.name.es);
       for (const step of quest.steps) {
         if (step.kind === 'task' && step.type === 'name_object') {
           lookup.wordObjects.set(step.word, step.objectId);
@@ -72,6 +78,11 @@ function build(): Lookup {
 function lookup(): Lookup {
   cached ??= build();
   return cached;
+}
+
+/** The place of a quest, for its summary. A daily review is at home. */
+export function placeOfQuest(questId: string): string {
+  return lookup().questPlaces.get(questId) ?? lookup().home;
 }
 
 export function characterName(id: string): string {

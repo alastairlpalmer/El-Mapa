@@ -18,6 +18,7 @@ import { startNight } from '@/lantern/nightSound';
 import { NightWalk } from '@/lantern/NightWalk';
 import { createRound, type Round } from '@/lantern/round';
 import '@/lantern/lantern.css';
+import { useModal } from '@/ui/useModal';
 
 type Screen =
   | { kind: 'lobby' }
@@ -219,6 +220,8 @@ function Notebook({
   // The newest page is open first.
   const [current, setCurrent] = useState<string | null>(open.at(-1)?.id ?? null);
   const closeRef = useRef<HTMLButtonElement>(null);
+  const modalRef = useRef<HTMLDivElement>(null);
+  useModal(modalRef);
   useEffect(() => {
     closeRef.current?.focus();
     const onKey = (event: KeyboardEvent) => event.key === 'Escape' && onClose();
@@ -230,7 +233,7 @@ function Notebook({
   }, [onClose]);
 
   return (
-    <div className="modal-backdrop modal-backdrop--centre" onClick={onClose}>
+    <div ref={modalRef} className="modal-backdrop modal-backdrop--centre" onClick={onClose}>
       <section
         className="book"
         role="dialog"

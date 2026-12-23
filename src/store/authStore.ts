@@ -11,6 +11,9 @@ export type AuthStatus = 'loading' | 'signedOut' | 'signedIn' | 'local';
 interface AuthState {
   status: AuthStatus;
   user: AuthUser | null;
+  /** The player came back from the "new password" email and must choose one now. */
+  recovery: boolean;
+  setRecovery: (recovery: boolean) => void;
   setUser: (user: AuthUser | null) => void;
   /** The player chose to play without an account, or Supabase is not set up. */
   playLocal: () => void;
@@ -39,6 +42,8 @@ function remember(on: boolean): void {
 export const useAuthStore = create<AuthState>((set) => ({
   status: 'loading',
   user: null,
+  recovery: false,
+  setRecovery: (recovery) => set({ recovery }),
   setUser: (user) => {
     if (user) remember(false);
     set((state) => ({

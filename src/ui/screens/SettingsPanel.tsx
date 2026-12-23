@@ -4,6 +4,7 @@ import { useGameStore } from '@/store/gameStore';
 import { COPY } from '@/ui/copy';
 import { Icon, type IconName } from '@/ui/icons';
 import { playSound, useSoundStore } from '@/ui/sfx';
+import { useModal } from '@/ui/useModal';
 
 const C = COPY.settings;
 
@@ -83,6 +84,8 @@ export function SettingsPanel({
   const soundsOn = useSoundStore((s) => s.on);
   const setSoundsOn = useSoundStore((s) => s.setOn);
   const backRef = useRef<HTMLButtonElement>(null);
+  const modalRef = useRef<HTMLDivElement>(null);
+  useModal(modalRef);
   useEffect(() => {
     backRef.current?.focus();
     const onKey = (event: KeyboardEvent) => {
@@ -96,7 +99,7 @@ export function SettingsPanel({
   const save = (patch: Partial<PlayerSettings>) => void saveSettings(patch);
 
   return (
-    <div className="modal-backdrop" onClick={onClose}>
+    <div ref={modalRef} className="modal-backdrop" onClick={onClose}>
       <section
         className="settings"
         role="dialog"

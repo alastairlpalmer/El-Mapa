@@ -27,7 +27,8 @@
 }
 
 .screen--centre {
-  justify-content: center;
+  /* "safe": a card that is higher than the screen starts at the top, so nothing is cut off. */
+  justify-content: safe center;
   align-items: center;
   padding: var(--space-4);
   overflow-y: auto;
@@ -273,6 +274,7 @@ html:not([data-motion='reduced']) .gear:hover {
 /* ---- Front door ------------------------------------------------------------ */
 .screen--door {
   justify-content: space-between;
+  overflow-y: auto;
   align-items: center;
   padding: var(--space-7) var(--space-4) var(--space-5);
 }
@@ -304,14 +306,16 @@ html:not([data-motion='reduced']) .gear:hover {
   }
 }
 
+.screen--door > * {
+  flex: none;
+}
+
 .door-note {
   display: grid;
   gap: var(--space-2);
   width: min(100%, 30rem);
-  /* On a small screen the card scrolls: no button goes below the edge. */
+  /* On a small screen the whole page scrolls, not the card. */
   grid-auto-rows: max-content;
-  min-height: 0;
-  overflow-y: auto;
   margin-top: auto;
   padding: var(--space-4) var(--space-5);
   background: var(--color-surface);
@@ -706,6 +710,11 @@ html:not([data-motion='reduced']) .gear:hover {
 .token-popover__en {
   flex-basis: 100%;
   color: var(--color-text-muted);
+}
+
+/* "¿" and "?" stay on the line of their word. */
+.token-text__word {
+  white-space: nowrap;
 }
 
 /* ---- Task ------------------------------------------------------------------------ */
@@ -1401,6 +1410,13 @@ html:not([data-motion='reduced']) .gear:hover {
   line-height: var(--leading-tight);
 }
 
+/* The gear is over the corner of the card on a small screen. */
+@media (max-width: 40rem) {
+  .summary__title {
+    padding-right: var(--touch-min);
+  }
+}
+
 .summary__rows {
   display: grid;
   gap: var(--space-3);
@@ -1635,6 +1651,8 @@ button.chip {
 }
 
 .email-login__input {
+  width: 100%;
+  min-width: 0;
   min-height: var(--touch-min);
   padding: var(--space-2) var(--space-3);
   font-size: var(--text-lg);

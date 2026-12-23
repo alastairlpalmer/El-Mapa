@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react';
 import { AccountPanel, ContentStatus } from '@/app/AccountPanel';
 import { bootstrap } from '@/app/bootstrap';
+import { NewPassword } from '@/app/NewPassword';
+import { OfflineSection } from '@/app/OfflineSection';
 import { ProblemPanel, StatusChips } from '@/app/ProblemPanel';
 import { SaveFileSection } from '@/app/SaveFileSection';
 import { useSceneDirector } from '@/app/useSceneDirector';
@@ -81,10 +83,16 @@ export function App() {
               : null
           }
           account={<AccountPanel />}
-          saveFile={<SaveFileSection />}
+          saveFile={
+            <>
+              <SaveFileSection />
+              <OfflineSection />
+            </>
+          }
           about={<ContentStatus />}
         />
       )}
+      <NewPassword />
     </div>
   );
 }

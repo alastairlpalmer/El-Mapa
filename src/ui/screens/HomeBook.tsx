@@ -14,6 +14,7 @@ import { Icon, type IconName } from '@/ui/icons';
 import { PaintedMap, RegionPieces } from '@/ui/screens/BookMap';
 import { JournalFeedback, LettersSection } from '@/ui/screens/WritingFeedback';
 import { ZoneTravel } from '@/ui/screens/ZoneTravel';
+import { useModal } from '@/ui/useModal';
 
 const C = COPY.book;
 
@@ -34,6 +35,8 @@ const percent = (share: number) => Math.round(share * 100);
 export function HomeBook({ tab, onClose }: { tab: BookTab; onClose: () => void }) {
   const [current, setCurrent] = useState<BookTab>(tab);
   const closeRef = useRef<HTMLButtonElement>(null);
+  const modalRef = useRef<HTMLDivElement>(null);
+  useModal(modalRef);
   useEffect(() => {
     closeRef.current?.focus();
     const onKey = (event: KeyboardEvent) => {
@@ -44,7 +47,7 @@ export function HomeBook({ tab, onClose }: { tab: BookTab; onClose: () => void }
   }, [onClose]);
 
   return (
-    <div className="modal-backdrop modal-backdrop--centre" onClick={onClose}>
+    <div ref={modalRef} className="modal-backdrop modal-backdrop--centre" onClick={onClose}>
       <section
         className="book"
         role="dialog"
