@@ -1,0 +1,541 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.q6-ayer",
+  "zone": 2,
+  "title": {
+    "es": "El peregrino de 1211",
+    "en": "The pilgrim of 1211"
+  },
+  "place": "cebreiro",
+  "minutes": 14,
+  "requires": ["z2.q5-plan"],
+  "newWords": [
+    "z2.el-ano",
+    "z2.el-pasado",
+    "z2.ayer",
+    "z2.camine",
+    "z2.llegue",
+    "z2.la-iglesia",
+    "z2.la-noche",
+    "z2.comi",
+    "z2.vi",
+    "z2.fue",
+    "z2.caminaste",
+    "z2.llegaste",
+    "z2.el-viaje"
+  ],
+  "passAccuracy": 0.7,
+  "rewards": [
+    {
+      "kind": "grammar_power",
+      "powerId": "el-ayer"
+    },
+    {
+      "kind": "tool_card",
+      "grammarId": "preterito"
+    },
+    {
+      "kind": "friend",
+      "characterId": "martin"
+    }
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z2.q6.s1",
+      "scene": "camino.cebreiro",
+      "en": "O Cebreiro, in the mountains of Galicia. Fog everywhere. Rosa’s map shines in your hands. The page turns, and the colours change: stone houses with straw roofs, a small church, and a man with a staff. The year is 1211."
+    },
+    {
+      "kind": "line",
+      "id": "z2.q6.s2",
+      "speaker": "martin",
+      "es": "¿Quién eres? ¿De qué año eres?",
+      "en": "Who are you? What year are you from?",
+      "introduces": ["z2.el-ano"],
+      "words": ["z1.soy"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q6.s2.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "martin",
+        "es": "El año.",
+        "en": "The year.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "The year",
+          "correct": true
+        },
+        {
+          "en": "The night",
+          "correct": false
+        },
+        {
+          "en": "The journey",
+          "correct": false
+        }
+      ],
+      "words": ["z2.el-ano"]
+    },
+    {
+      "kind": "line",
+      "id": "z2.q6.s3",
+      "speaker": "martin",
+      "es": "Estás en el pasado. Soy Martín, peregrino.",
+      "en": "You are in the past. I am Martín, a pilgrim.",
+      "introduces": ["z2.el-pasado"],
+      "words": ["z2.el-peregrino"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q6.s3.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "martin",
+        "es": "El pasado.",
+        "en": "The past.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "The past",
+          "correct": true
+        },
+        {
+          "en": "Tomorrow",
+          "correct": false
+        },
+        {
+          "en": "The future",
+          "correct": false
+        }
+      ],
+      "words": ["z2.el-pasado"]
+    },
+    {
+      "kind": "line",
+      "id": "z2.q6.s4",
+      "speaker": "martin",
+      "es": "Ayer caminé mucho. Llegué de noche a la iglesia.",
+      "en": "Yesterday I walked a lot. I arrived at the church at night.",
+      "introduces": ["z2.ayer", "z2.camine", "z2.llegue"],
+      "words": ["z2.mucho"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q6.s4.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "martin",
+        "es": "Ayer caminé mucho.",
+        "en": "Yesterday I walked a lot.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "He walked a lot yesterday",
+          "correct": true
+        },
+        {
+          "en": "He is going to walk tomorrow",
+          "correct": false
+        },
+        {
+          "en": "He walks every day",
+          "correct": false
+        }
+      ],
+      "words": ["z2.ayer", "z2.camine"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q6.s4.2",
+      "type": "listen_choose",
+      "introduces": ["z2.la-iglesia"],
+      "prompt": {
+        "speaker": "martin",
+        "es": "La iglesia.",
+        "en": "The church.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "The church",
+          "correct": true
+        },
+        {
+          "en": "The palace",
+          "correct": false
+        },
+        {
+          "en": "The hostel",
+          "correct": false
+        }
+      ],
+      "words": ["z2.la-iglesia"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q6.s4.3",
+      "type": "listen_choose",
+      "introduces": ["z2.la-noche"],
+      "prompt": {
+        "speaker": "martin",
+        "es": "La noche.",
+        "en": "The night.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "The night",
+          "correct": true
+        },
+        {
+          "en": "The day",
+          "correct": false
+        },
+        {
+          "en": "The year",
+          "correct": false
+        }
+      ],
+      "words": ["z2.la-noche"]
+    },
+    {
+      "kind": "note",
+      "id": "z2.q6.s4.4",
+      "en": "The past (“El Ayer”): -ar verbs end in -é for “I”: caminar → caminé, llegar → llegué. -er and -ir verbs end in -í: comer → comí, ver → vi.",
+      "toolCard": "preterito"
+    },
+    {
+      "kind": "line",
+      "id": "z2.q6.s5",
+      "speaker": "martin",
+      "es": "Comí pan y vi la montaña. Fue un viaje bonito.",
+      "en": "I ate bread and I saw the mountain. It was a beautiful journey.",
+      "introduces": ["z2.comi", "z2.vi", "z2.fue"],
+      "words": ["z1.el-pan", "z2.la-montana", "z1.bonito"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q6.s5.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "martin",
+        "es": "Comí pan.",
+        "en": "I ate bread.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "He ate bread",
+          "correct": true
+        },
+        {
+          "en": "He is going to eat bread",
+          "correct": false
+        },
+        {
+          "en": "He sells bread",
+          "correct": false
+        }
+      ],
+      "words": ["z2.comi", "z1.el-pan"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q6.s5.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "martin",
+        "es": "Fue bonito.",
+        "en": "It was beautiful.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "It was beautiful",
+          "correct": true
+        },
+        {
+          "en": "It is going to be beautiful",
+          "correct": false
+        },
+        {
+          "en": "It is ugly",
+          "correct": false
+        }
+      ],
+      "words": ["z2.fue", "z1.bonito"]
+    },
+    {
+      "kind": "line",
+      "id": "z2.q6.s6",
+      "speaker": "martin",
+      "es": "¿Y tú? ¿Caminaste ayer? ¿Cuándo llegaste?",
+      "en": "And you? Did you walk yesterday? When did you arrive?",
+      "introduces": ["z2.caminaste", "z2.llegaste"],
+      "words": ["z2.ayer"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q6.s6.1",
+      "type": "dialogue_choice",
+      "prompt": {
+        "speaker": "martin",
+        "es": "¿Caminaste ayer?",
+        "en": "Did you walk yesterday?"
+      },
+      "instruction": "Answer Martín: yes.",
+      "options": [
+        {
+          "es": "Sí, ayer caminé mucho.",
+          "en": "Yes, yesterday I walked a lot.",
+          "correct": true
+        },
+        {
+          "es": "Sí, mañana voy a caminar.",
+          "en": "Yes, tomorrow I am going to walk.",
+          "correct": false
+        }
+      ],
+      "words": ["z2.camine", "z2.ayer", "z2.caminaste"],
+      "hint": "He asks about yesterday."
+    },
+    {
+      "kind": "task",
+      "id": "z2.q6.s6.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "martin",
+        "es": "¿Llegaste ayer?",
+        "en": "Did you arrive yesterday?",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "Did you arrive yesterday?",
+          "correct": true
+        },
+        {
+          "en": "Are you going to arrive tomorrow?",
+          "correct": false
+        },
+        {
+          "en": "Do you arrive today?",
+          "correct": false
+        }
+      ],
+      "words": ["z2.llegaste", "z2.ayer"]
+    },
+    {
+      "kind": "line",
+      "id": "z2.q6.s7",
+      "speaker": "martin",
+      "es": "Cuéntame tu viaje, peregrino.",
+      "en": "Tell me about your journey, pilgrim.",
+      "introduces": ["z2.el-viaje"],
+      "words": ["z2.el-peregrino"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q6.s7.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "martin",
+        "es": "El viaje.",
+        "en": "The journey.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "The journey",
+          "correct": true
+        },
+        {
+          "en": "The past",
+          "correct": false
+        },
+        {
+          "en": "The church",
+          "correct": false
+        }
+      ],
+      "words": ["z2.el-viaje"]
+    },
+    {
+      "kind": "narration",
+      "id": "z2.q6.s8",
+      "en": "Tell Martín about your Camino. Each answer writes a line in his book."
+    },
+    {
+      "kind": "task",
+      "id": "z2.q6.s8.1",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "martin",
+        "es": "¿Cuándo llegaste?",
+        "en": "When did you arrive?"
+      },
+      "instruction": "You arrived yesterday. Tell him.",
+      "text": "___ ayer.",
+      "en": "I arrived yesterday.",
+      "answer": ["Llegué", "llegue", "llegué"],
+      "words": ["z2.llegue", "z2.ayer"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q6.s8.2",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "martin",
+        "es": "¿Qué comiste en Astorga?",
+        "en": "What did you eat in Astorga?"
+      },
+      "instruction": "Tell him. Tap the words in order.",
+      "tiles": ["Comí", "chocolate.", "Voy", "a"],
+      "answer": ["Comí chocolate."],
+      "en": "I ate chocolate.",
+      "words": ["z2.comi", "z2.el-chocolate"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q6.s8.3",
+      "type": "dialogue_choice",
+      "check": true,
+      "prompt": {
+        "speaker": "martin",
+        "es": "¿Qué viste en León?",
+        "en": "What did you see in León?"
+      },
+      "instruction": "Tell him: you saw the cathedral... and the pharmacy!",
+      "options": [
+        {
+          "es": "Vi la farmacia.",
+          "en": "I saw the pharmacy.",
+          "correct": true
+        },
+        {
+          "es": "Voy a ver la farmacia.",
+          "en": "I am going to see the pharmacy.",
+          "correct": false
+        }
+      ],
+      "words": ["z2.vi", "z2.la-farmacia"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q6.s8.4",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "martin",
+        "es": "Ayer fue un día bonito.",
+        "en": "Yesterday was a beautiful day.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "Yesterday was beautiful",
+          "correct": true
+        },
+        {
+          "en": "Tomorrow will be beautiful",
+          "correct": false
+        },
+        {
+          "en": "Today is cold",
+          "correct": false
+        }
+      ],
+      "words": ["z2.ayer", "z2.fue"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q6.s8.5",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "martin",
+        "es": "¿Caminaste de noche?",
+        "en": "Did you walk at night?",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "Did you walk at night?",
+          "correct": true
+        },
+        {
+          "en": "Are you going to walk tomorrow?",
+          "correct": false
+        },
+        {
+          "en": "Did you eat at night?",
+          "correct": false
+        }
+      ],
+      "words": ["z2.caminaste", "z2.la-noche"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q6.s8.6",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "martin",
+        "es": "Fue un viaje bonito.",
+        "en": "It was a beautiful journey.",
+        "audioOnly": true
+      },
+      "instruction": "Listen, then type what you hear.",
+      "answer": ["Fue un viaje bonito."],
+      "words": ["z2.fue", "z2.el-viaje"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q6.s8.7",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "martin",
+        "es": "¿Y ayer?",
+        "en": "And yesterday?"
+      },
+      "instruction": "Say it: yesterday I walked a lot.",
+      "say": {
+        "es": "Ayer caminé mucho.",
+        "en": "Yesterday I walked a lot."
+      },
+      "answer": ["Ayer caminé mucho."],
+      "words": ["z2.ayer", "z2.camine", "z2.mucho"]
+    },
+    {
+      "kind": "narration",
+      "id": "z2.q6.s9",
+      "en": "The fog comes back. Martín waves. The page turns, and you are in the present again, next to Iker and Txuri."
+    },
+    {
+      "kind": "summary",
+      "id": "z2.q6.s10",
+      "en": "{newWordCount} new words. You have El Ayer: you can tell what happened. You travelled into the past for the first time."
+    }
+  ]
+}

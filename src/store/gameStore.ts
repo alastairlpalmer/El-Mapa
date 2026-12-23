@@ -4,7 +4,7 @@
  */
 import { create } from 'zustand';
 import { indexContent, requireContent, type ContentIndex } from '@/content';
-import type { Quest, Reward, TaskType, WordId, ZoneFile } from '@/content/schema';
+import type { Quest, Reward, TaskType, WordId } from '@/content/schema';
 import type {
   Collectible,
   LearnerRepo,
@@ -30,6 +30,7 @@ import {
   type QuestView,
 } from '@/engine/questRunner';
 import { nextQuest } from '@/engine/unlocks';
+import { activeZone, newZone, openZones, type ZoneEntry } from '@/engine/zones';
 import { masteryState, villageColourLevel } from '@/learner/mastery';
 import { buildReviewQuest, isReviewQuest, reviewSize } from '@/learner/review';
 import { createProgress, recordLookup, reviewProgress } from '@/learner/srs';
@@ -59,6 +60,12 @@ export interface GameState {
   collectibles: Collectible[];
   /** The quest to offer at the door. null = all ready quests are complete. */
   nextQuestId: string | null;
+  /** The zone the player is in (Phase 5). */
+  zone: number;
+  /** Zones that are open, in order. */
+  openZones: number[];
+  /** An open zone that the player has not travelled to yet. */
+  newZone: number | null;
   /** true = a saved quest run exists and can continue. */
   canResume: boolean;
   questId: string | null;
@@ -76,6 +83,8 @@ export interface GameState {
   dispatch(action: QuestAction): void;
   leaveQuest(): void;
   saveSettings(patch: Partial<PlayerSettings>): Promise<void>;
+  /** Travels to an open zone on El Mapa (Phase 5). */
+  travelTo(zone: number): Promise<void>;
   /** Saves one journal page. An empty text removes the page. */
   saveJournal(pageId: string, text: string): Promise<void>;
   /** Keeps writing feedback with a journal page (Phase 4). */
@@ -104,7 +113,9 @@ const REWARD_TO_COLLECTIBLE: Partial<
 interface Runtime {
   deps: Required<GameDeps>;
   content: ContentIndex;
-  zone: ZoneFile;
+  /** Every zone with a zone.json, in order (Phase 5). */
+  zones: ZoneEntry[];
+  /** Core words of Zone 1: the village colour. */
   coreWordIds: WordId[];
   run: QuestRunState | null;
   ctx: QuestContext | null;
@@ -181,6 +192,8 @@ export const useGameStore = create<GameState>((set, get) => {
     if (isReviewQuest(event.questId)) {
       // A review is not a quest: no quest row, no rewards.
       recordSession(event);
+      // Reviews make words Known, so the next zone can open.
+      set(zoneFields(get().profile, get().questProgress, get().progress));
       signal((id) => ({ id, type: 'quest_completed', questId: event.questId }));
       return;
     }
@@ -204,12 +217,31 @@ export const useGameStore = create<GameState>((set, get) => {
     set({
       questProgress,
       collectibles: [...get().collectibles, ...earned],
-      nextQuestId: nextQuest(r.zone, questProgress)?.id ?? null,
+      ...zoneFields(get().profile, questProgress, get().progress),
     });
     enqueue(() => r.deps.repo.putQuestProgress(row));
     for (const item of earned) enqueue(() => r.deps.repo.addCollectible(item));
     recordSession(event);
     signal((id) => ({ id, type: 'quest_completed', questId: event.questId }));
+  }
+
+  /** Zone, open zones and the next quest, from the player data. */
+  function zoneFields(
+    profile: PlayerProfile | null,
+    questProgress: QuestProgress[],
+    progress: Record<WordId, WordProgress>,
+  ): Pick<GameState, 'zone' | 'openZones' | 'newZone' | 'nextQuestId'> {
+    const r = runtime();
+    const visited = profile?.settings.visitedZones ?? [];
+    const open = openZones(r.zones, questProgress, Object.values(progress), r.deps.now(), visited);
+    const zone = activeZone(profile?.settings.zone, open);
+    const file = r.zones.find((z) => z.file.zone === zone)?.file ?? r.zones[0]?.file;
+    return {
+      zone,
+      openZones: open,
+      newZone: newZone(open, [1, ...visited]),
+      nextQuestId: file ? (nextQuest(file, questProgress)?.id ?? null) : null,
+    };
   }
 
   function apply(events: QuestEvent[]): void {
@@ -296,7 +328,7 @@ export const useGameStore = create<GameState>((set, get) => {
       progress,
       questProgress,
       collectibles,
-      nextQuestId: nextQuest(r.zone, questProgress)?.id ?? null,
+      ...zoneFields(profile, questProgress, progress),
       canResume: Boolean(profile.settings.resume),
     });
   }
@@ -309,6 +341,9 @@ export const useGameStore = create<GameState>((set, get) => {
     questProgress: [],
     collectibles: [],
     nextQuestId: null,
+    zone: 1,
+    openZones: [1],
+    newZone: null,
     canResume: false,
     questId: null,
     view: null,
@@ -319,6 +354,15 @@ export const useGameStore = create<GameState>((set, get) => {
         const checked = requireContent();
         const zoneBundle = checked.bundle.zones.find((z) => z.dirZone === 1);
         if (!zoneBundle?.zone) throw new Error('Zone 1 content is missing.');
+        const zones: ZoneEntry[] = checked.bundle.zones
+          .filter((z) => z.zone !== undefined)
+          .map((z) => ({
+            file: z.zone!.data,
+            coreWordIds: (z.words?.data.words ?? [])
+              .filter((w) => w.core !== false)
+              .map((w) => w.id),
+          }))
+          .sort((a, b) => a.file.zone - b.file.zone);
         rt = {
           deps: {
             repo: deps.repo,
@@ -327,7 +371,7 @@ export const useGameStore = create<GameState>((set, get) => {
             random: deps.random ?? Math.random,
           },
           content: indexContent(checked),
-          zone: zoneBundle.zone.data,
+          zones,
           coreWordIds: (zoneBundle.words?.data.words ?? [])
             .filter((w) => w.core !== false)
             .map((w) => w.id),
@@ -485,6 +529,17 @@ export const useGameStore = create<GameState>((set, get) => {
       await get().saveSettings({ letters });
     },
 
+    async travelTo(zone) {
+      const { openZones: open, profile } = get();
+      if (!open.includes(zone)) return;
+      const visited = profile?.settings.visitedZones ?? [];
+      await get().saveSettings({
+        zone,
+        visitedZones: visited.includes(zone) ? visited : [...visited, zone],
+      });
+      set(zoneFields(get().profile, get().questProgress, get().progress));
+    },
+
     loadSessions() {
       return runtime().deps.repo.getSessions();
     },
@@ -529,6 +584,9 @@ export function resetGameStore(): void {
     questProgress: [],
     collectibles: [],
     nextQuestId: null,
+    zone: 1,
+    openZones: [1],
+    newZone: null,
     canResume: false,
     questId: null,
     view: null,

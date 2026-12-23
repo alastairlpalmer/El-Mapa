@@ -1,0 +1,193 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.c5-gaudi",
+  "zone": 2,
+  "title": {
+    "es": "El mosaico de Gaudí",
+    "en": "Gaudí’s mosaic"
+  },
+  "place": "galeria",
+  "minutes": 7,
+  "requires": ["z2.q5-plan"],
+  "newWords": ["z2.el-arquitecto", "z2.el-azulejo", "z2.roto", "z2.el-mosaico"],
+  "passAccuracy": 0.7,
+  "culture": {
+    "person": "Antoni Gaudí",
+    "rights": "public_domain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Antoni_Gaud%C3%AD",
+      "https://en.wikipedia.org/wiki/Episcopal_Palace_of_Astorga"
+    ]
+  },
+  "rewards": [],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z2.c5.s1",
+      "scene": "casa.hall",
+      "en": "The next room of the Galería is bright with broken tiles in every colour. Inés holds a bowl of pieces."
+    },
+    {
+      "kind": "line",
+      "id": "z2.c5.s2",
+      "speaker": "ines",
+      "es": "Gaudí fue un arquitecto. Hizo el palacio de Astorga.",
+      "en": "Gaudí was an architect. He made the palace in Astorga.",
+      "introduces": ["z2.el-arquitecto"],
+      "words": ["z2.fue", "z2.el-palacio"]
+    },
+    {
+      "kind": "note",
+      "id": "z2.c5.s2.1",
+      "en": "Antoni Gaudí (1852–1926) was an architect from Catalonia. He built the Sagrada Família and Park Güell in Barcelona, and the Bishop’s Palace in Astorga, on the Camino. He covered walls and benches with “trencadís”: a mosaic of broken tiles."
+    },
+    {
+      "kind": "line",
+      "id": "z2.c5.s3",
+      "speaker": "ines",
+      "es": "Mira: el azulejo roto. Es un mosaico.",
+      "en": "Look: the broken tile. It is a mosaic.",
+      "introduces": ["z2.el-azulejo", "z2.roto", "z2.el-mosaico"],
+      "words": ["z1.mira", "z1.es"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.c5.s3.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "ines",
+        "es": "El azulejo.",
+        "en": "The tile.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "A tile",
+          "correct": true
+        },
+        {
+          "en": "A mosaic",
+          "correct": false
+        },
+        {
+          "en": "A palace",
+          "correct": false
+        }
+      ],
+      "words": ["z2.el-azulejo"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.c5.s3.2",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "ines",
+        "es": "Pon el azulejo azul encima del verde.",
+        "en": "Put the blue tile above the green one.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Place the tile.",
+      "options": [
+        {
+          "en": "Blue above green",
+          "correct": true
+        },
+        {
+          "en": "Green above blue",
+          "correct": false
+        },
+        {
+          "en": "Red under blue",
+          "correct": false
+        }
+      ],
+      "words": ["z2.pon", "z2.el-azulejo", "z1.azul", "z1.verde", "z1.encima-de"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.c5.s3.3",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "ines",
+        "es": "Pon tres azulejos rojos en un círculo.",
+        "en": "Put three red tiles in a circle.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Place the tiles.",
+      "options": [
+        {
+          "en": "3 red tiles, circle",
+          "correct": true
+        },
+        {
+          "en": "3 blue tiles, square",
+          "correct": false
+        },
+        {
+          "en": "2 red tiles, triangle",
+          "correct": false
+        }
+      ],
+      "words": ["z1.tres", "z1.rojo", "z2.el-circulo"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.c5.s3.4",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "ines",
+        "es": "¿Cómo es el azulejo?",
+        "en": "What is the tile like?"
+      },
+      "instruction": "The tile is in pieces. Answer.",
+      "text": "El azulejo está ___.",
+      "en": "The tile is broken.",
+      "answer": ["roto"],
+      "words": ["z2.roto", "z2.el-azulejo"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.c5.s3.5",
+      "type": "dialogue_choice",
+      "check": true,
+      "prompt": {
+        "speaker": "ines",
+        "es": "¿Quién fue Gaudí?",
+        "en": "Who was Gaudí?"
+      },
+      "instruction": "Answer Inés.",
+      "options": [
+        {
+          "es": "Fue un arquitecto.",
+          "en": "He was an architect.",
+          "correct": true
+        },
+        {
+          "es": "Fue un pintor.",
+          "en": "He was a painter.",
+          "correct": false
+        }
+      ],
+      "words": ["z2.el-arquitecto", "z2.fue"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.c5.s3.6",
+      "type": "match_pairs",
+      "check": true,
+      "instruction": "Match the words.",
+      "matchWith": "en",
+      "pairs": ["z2.el-mosaico", "z2.el-azulejo", "z2.roto", "z2.el-arquitecto"],
+      "words": []
+    },
+    {
+      "kind": "summary",
+      "id": "z2.c5.s4",
+      "en": "{newWordCount} new words. Your mosaic shines in the frame, in every colour."
+    }
+  ]
+}

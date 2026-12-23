@@ -1,0 +1,16 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.postcard-santiago",
+  "zone": 2,
+  "title": {
+    "es": "Santiago de Compostela",
+    "en": "Santiago de Compostela"
+  },
+  "fact": {
+    "en": "Pilgrims have walked to Santiago de Compostela since the 9th century. The routes to Santiago are a UNESCO World Heritage Site. Pilgrims who walk the last 100 km get a certificate, the Compostela."
+  },
+  "sources": [
+    "https://whc.unesco.org/en/list/669/",
+    "https://en.wikipedia.org/wiki/Camino_de_Santiago"
+  ]
+}

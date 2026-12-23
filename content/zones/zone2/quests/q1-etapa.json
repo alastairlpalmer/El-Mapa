@@ -1,0 +1,442 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.q1-etapa",
+  "zone": 2,
+  "title": {
+    "es": "La primera etapa",
+    "en": "The first stage"
+  },
+  "place": "roncesvalles",
+  "minutes": 12,
+  "requires": [],
+  "newWords": [
+    "z2.el-albergue",
+    "z2.el-peregrino",
+    "z2.la-peregrina",
+    "z2.de-donde-sois",
+    "z2.sois",
+    "z2.somos",
+    "z2.nosotros",
+    "z2.vosotros",
+    "z2.la-concha",
+    "z2.la-mochila",
+    "z2.la-etapa",
+    "z2.la-montana"
+  ],
+  "passAccuracy": 0.7,
+  "rewards": [
+    {
+      "kind": "friend",
+      "characterId": "iker"
+    },
+    {
+      "kind": "friend",
+      "characterId": "maite"
+    }
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z2.q1.s1",
+      "scene": "camino.albergue",
+      "en": "Rosa’s map glows. Ink draws mountains, green hills and a long road of shells: the Camino de Santiago. The page turns, and you stand at a stone hostel in Roncesvalles, in the Pyrenees. It is early morning."
+    },
+    {
+      "kind": "line",
+      "id": "z2.q1.s2",
+      "speaker": "maite",
+      "es": "¡Buenos días! ¡{g:Bienvenido|Bienvenida} al albergue!",
+      "en": "Good morning! Welcome to the hostel.",
+      "introduces": ["z2.el-albergue"],
+      "words": ["z1.buenos-dias", "z1.bienvenido"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q1.s2.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "maite",
+        "es": "El albergue.",
+        "en": "The hostel.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "A pilgrim hostel",
+          "correct": true
+        },
+        {
+          "en": "A bakery",
+          "correct": false
+        },
+        {
+          "en": "A market",
+          "correct": false
+        }
+      ],
+      "words": ["z2.el-albergue"]
+    },
+    {
+      "kind": "line",
+      "id": "z2.q1.s3",
+      "speaker": "iker",
+      "es": "¡Hola! Me llamo Iker. Soy peregrino. Y este es Txuri, mi perro.",
+      "en": "Hi! My name is Iker. I am a pilgrim. And this is Txuri, my dog.",
+      "introduces": ["z2.el-peregrino"],
+      "words": ["z1.hola", "z1.me-llamo", "z1.soy", "z1.mi", "z1.el-perro"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q1.s3.1",
+      "type": "dialogue_choice",
+      "prompt": {
+        "speaker": "iker",
+        "es": "¿Y tú? ¿Eres {g:peregrino|peregrina}?",
+        "en": "And you? Are you a pilgrim?"
+      },
+      "instruction": "Answer Iker.",
+      "options": [
+        {
+          "es": "Sí, soy {g:peregrino|peregrina}.",
+          "en": "Yes, I am a pilgrim.",
+          "correct": true
+        },
+        {
+          "es": "No, soy de Villaluz.",
+          "en": "No, I am from Villaluz.",
+          "correct": false
+        }
+      ],
+      "words": ["z2.el-peregrino", "z1.si", "z1.soy"],
+      "hint": "You are here to walk the Camino."
+    },
+    {
+      "kind": "task",
+      "id": "z2.q1.s3.2",
+      "type": "listen_choose",
+      "introduces": ["z2.la-peregrina"],
+      "prompt": {
+        "speaker": "maite",
+        "es": "Ella es peregrina.",
+        "en": "She is a pilgrim.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "A woman who walks the Camino",
+          "correct": true
+        },
+        {
+          "en": "A man who sells bread",
+          "correct": false
+        },
+        {
+          "en": "A dog",
+          "correct": false
+        }
+      ],
+      "words": ["z2.la-peregrina"],
+      "hint": "peregrino (man), peregrina (woman)."
+    },
+    {
+      "kind": "line",
+      "id": "z2.q1.s4",
+      "speaker": "maite",
+      "es": "Tú y Iker: ¿de dónde sois?",
+      "en": "You and Iker: where are you from?",
+      "introduces": ["z2.de-donde-sois", "z2.sois"],
+      "words": ["z1.y"]
+    },
+    {
+      "kind": "note",
+      "id": "z2.q1.s4.1",
+      "en": "In Spain, “vosotros” is “you” for two or more people. “¿De dónde eres?” asks one person. “¿De dónde sois?” asks two or more."
+    },
+    {
+      "kind": "line",
+      "id": "z2.q1.s5",
+      "speaker": "iker",
+      "es": "Somos de lejos. Yo soy de Bilbao.",
+      "en": "We are from far away. I am from Bilbao.",
+      "introduces": ["z2.somos"],
+      "words": ["z1.soy-de"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q1.s5.1",
+      "type": "dialogue_choice",
+      "prompt": {
+        "speaker": "maite",
+        "es": "¿De dónde sois?",
+        "en": "Where are you from?"
+      },
+      "instruction": "Answer for you and Iker: you are pilgrims.",
+      "options": [
+        {
+          "es": "Somos peregrinos.",
+          "en": "We are pilgrims.",
+          "correct": true
+        },
+        {
+          "es": "Soy de Bilbao.",
+          "en": "I am from Bilbao.",
+          "correct": false
+        }
+      ],
+      "words": ["z2.somos", "z2.el-peregrino", "z2.de-donde-sois"],
+      "hint": "Two people: “somos”."
+    },
+    {
+      "kind": "line",
+      "id": "z2.q1.s6",
+      "speaker": "maite",
+      "es": "Nosotros somos de aquí. ¿Y vosotros?",
+      "en": "We are from here. And you (all)?",
+      "introduces": ["z2.nosotros", "z2.vosotros"],
+      "words": ["z2.somos"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q1.s6.1",
+      "type": "match_pairs",
+      "instruction": "Match the words.",
+      "matchWith": "en",
+      "pairs": ["z2.nosotros", "z2.vosotros", "z2.somos", "z2.sois"],
+      "words": []
+    },
+    {
+      "kind": "narration",
+      "id": "z2.q1.s7",
+      "en": "Maite gives you each a shell for your backpack. Iker points at the mountains."
+    },
+    {
+      "kind": "line",
+      "id": "z2.q1.s8",
+      "speaker": "maite",
+      "es": "La concha, para la mochila.",
+      "en": "The shell, for the backpack.",
+      "introduces": ["z2.la-concha", "z2.la-mochila"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z2.q1.s8.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "maite",
+        "es": "La mochila.",
+        "en": "The backpack.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "A backpack",
+          "correct": true
+        },
+        {
+          "en": "A shell",
+          "correct": false
+        },
+        {
+          "en": "A bed",
+          "correct": false
+        }
+      ],
+      "words": ["z2.la-mochila"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q1.s8.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "maite",
+        "es": "La concha.",
+        "en": "The shell.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "A shell",
+          "correct": true
+        },
+        {
+          "en": "A mountain",
+          "correct": false
+        },
+        {
+          "en": "A hostel",
+          "correct": false
+        }
+      ],
+      "words": ["z2.la-concha"]
+    },
+    {
+      "kind": "line",
+      "id": "z2.q1.s9",
+      "speaker": "iker",
+      "es": "Hoy, la primera etapa: la montaña.",
+      "en": "Today, the first stage: the mountain.",
+      "introduces": ["z2.la-etapa", "z2.la-montana"],
+      "words": ["z1.hoy"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q1.s9.1",
+      "type": "read_choose",
+      "prompt": {
+        "speaker": "maite",
+        "es": "Etapa 1: Roncesvalles. Etapa 2: Pamplona.",
+        "en": "Stage 1: Roncesvalles. Stage 2: Pamplona."
+      },
+      "instruction": "Read the board in the hostel.",
+      "question": {
+        "en": "Where does stage 2 end?"
+      },
+      "options": [
+        {
+          "en": "In Pamplona",
+          "correct": true
+        },
+        {
+          "en": "In Roncesvalles",
+          "correct": false
+        },
+        {
+          "en": "In Bilbao",
+          "correct": false
+        }
+      ],
+      "words": ["z2.la-etapa", "z1.dos"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q1.s10.1",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "iker",
+        "es": "Somos peregrinos.",
+        "en": "We are pilgrims.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "We are pilgrims.",
+          "correct": true
+        },
+        {
+          "en": "You are pilgrims.",
+          "correct": false
+        },
+        {
+          "en": "I am a pilgrim.",
+          "correct": false
+        }
+      ],
+      "words": ["z2.somos", "z2.el-peregrino"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q1.s10.2",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "maite",
+        "es": "¿De dónde sois?",
+        "en": "Where are you from?"
+      },
+      "instruction": "Ask Iker and Txuri the same question.",
+      "text": "¿De dónde ___?",
+      "en": "Where are you (two) from?",
+      "answer": ["sois"],
+      "words": ["z2.sois", "z2.de-donde-sois"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q1.s10.3",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "iker",
+        "es": "¿Qué hay en la mochila?",
+        "en": "What is in the backpack?"
+      },
+      "instruction": "Tell him. Tap the words in order.",
+      "tiles": ["Hay", "una", "concha", "en", "la", "mochila.", "montaña"],
+      "answer": ["Hay una concha en la mochila."],
+      "en": "There is a shell in the backpack.",
+      "words": ["z2.la-concha", "z2.la-mochila", "z1.hay", "z1.una"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q1.s10.4",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "maite",
+        "es": "Bienvenidos al albergue.",
+        "en": "Welcome to the hostel.",
+        "audioOnly": true
+      },
+      "instruction": "Listen, then type what you hear.",
+      "answer": ["Bienvenidos al albergue."],
+      "words": ["z2.el-albergue"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q1.s10.5",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "iker",
+        "es": "¿Vamos?",
+        "en": "Shall we go?"
+      },
+      "instruction": "Say it: we are pilgrims.",
+      "say": {
+        "es": "Somos peregrinos.",
+        "en": "We are pilgrims."
+      },
+      "answer": ["Somos peregrinos."],
+      "words": ["z2.somos", "z2.el-peregrino"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.q1.s10.6",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "maite",
+        "es": "La montaña.",
+        "en": "The mountain.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "A mountain",
+          "correct": true
+        },
+        {
+          "en": "A river",
+          "correct": false
+        },
+        {
+          "en": "A street",
+          "correct": false
+        }
+      ],
+      "words": ["z2.la-montana"]
+    },
+    {
+      "kind": "summary",
+      "id": "z2.q1.s11",
+      "en": "{newWordCount} new words. You put the shell on your backpack. The Camino starts here."
+    }
+  ]
+}

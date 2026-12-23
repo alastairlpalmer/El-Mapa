@@ -1,0 +1,230 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.c4-picasso",
+  "zone": 2,
+  "title": {
+    "es": "El retrato cubista",
+    "en": "The cubist portrait"
+  },
+  "place": "galeria",
+  "minutes": 7,
+  "requires": ["z2.q4-pie"],
+  "newWords": [
+    "z2.el-retrato",
+    "z2.el-cuadrado",
+    "z2.el-circulo",
+    "z2.el-triangulo",
+    "z2.la-cara",
+    "z2.pon"
+  ],
+  "passAccuracy": 0.7,
+  "culture": {
+    "person": "Pablo Picasso",
+    "rights": "describe_only",
+    "sources": ["https://museopicassomalaga.org/en", "https://www.museoreinasofia.es/en"]
+  },
+  "rewards": [],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z2.c4.s1",
+      "scene": "casa.hall",
+      "en": "A new room opens in the Galería del Tiempo. Inés, a young museum guide, waits next to an empty frame and a box of paper shapes."
+    },
+    {
+      "kind": "line",
+      "id": "z2.c4.s2",
+      "speaker": "ines",
+      "es": "Hola, soy Inés. Hoy: un retrato como Picasso.",
+      "en": "Hello, I am Inés. Today: a portrait like Picasso.",
+      "introduces": ["z2.el-retrato"],
+      "words": ["z1.hola", "z1.soy", "z1.hoy"]
+    },
+    {
+      "kind": "note",
+      "id": "z2.c4.s2.1",
+      "en": "Pablo Picasso (1881–1973) was born in Málaga. With Georges Braque he started cubism: a face or an object seen from several sides at once, built from flat shapes. His works are still protected by copyright, so the game describes them and you make your own portrait."
+    },
+    {
+      "kind": "line",
+      "id": "z2.c4.s3",
+      "speaker": "ines",
+      "es": "Mira las formas: el cuadrado, el círculo, el triángulo.",
+      "en": "Look at the shapes: the square, the circle, the triangle.",
+      "introduces": ["z2.el-cuadrado", "z2.el-circulo", "z2.el-triangulo"],
+      "words": ["z1.mira"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.c4.s3.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "ines",
+        "es": "El círculo.",
+        "en": "The circle.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "● A circle",
+          "correct": true
+        },
+        {
+          "en": "■ A square",
+          "correct": false
+        },
+        {
+          "en": "▲ A triangle",
+          "correct": false
+        }
+      ],
+      "words": ["z2.el-circulo"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.c4.s3.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "ines",
+        "es": "El triángulo.",
+        "en": "The triangle.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the right answer.",
+      "options": [
+        {
+          "en": "▲ A triangle",
+          "correct": true
+        },
+        {
+          "en": "● A circle",
+          "correct": false
+        },
+        {
+          "en": "■ A square",
+          "correct": false
+        }
+      ],
+      "words": ["z2.el-triangulo"]
+    },
+    {
+      "kind": "line",
+      "id": "z2.c4.s4",
+      "speaker": "ines",
+      "es": "La cara es un cuadrado. Pon el ojo encima de la nariz.",
+      "en": "The face is a square. Put the eye above the nose.",
+      "introduces": ["z2.la-cara", "z2.pon"],
+      "words": ["z2.el-ojo", "z2.la-nariz", "z1.encima-de"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.c4.s4.1",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "ines",
+        "es": "Pon la boca debajo de la nariz.",
+        "en": "Put the mouth under the nose.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Build the face.",
+      "options": [
+        {
+          "en": "Mouth under the nose",
+          "correct": true
+        },
+        {
+          "en": "Eye above the nose",
+          "correct": false
+        },
+        {
+          "en": "Nose under the mouth",
+          "correct": false
+        }
+      ],
+      "words": ["z2.pon", "z2.la-boca", "z1.debajo-de"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.c4.s4.2",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "ines",
+        "es": "Pon un ojo en un triángulo.",
+        "en": "Put an eye in a triangle.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Build the face.",
+      "options": [
+        {
+          "en": "An eye in a ▲",
+          "correct": true
+        },
+        {
+          "en": "An eye in a ●",
+          "correct": false
+        },
+        {
+          "en": "A nose in a ■",
+          "correct": false
+        }
+      ],
+      "words": ["z2.el-ojo", "z2.el-triangulo", "z2.pon"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.c4.s4.3",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "ines",
+        "es": "¿Qué forma es la cara?",
+        "en": "What shape is the face?"
+      },
+      "instruction": "The face is a square. Answer.",
+      "text": "Es un ___.",
+      "en": "It is a square.",
+      "answer": ["cuadrado"],
+      "words": ["z2.el-cuadrado", "z2.la-cara"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.c4.s4.4",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "ines",
+        "es": "¿Y la nariz?",
+        "en": "And the nose?"
+      },
+      "instruction": "Tell Inés where to put the nose.",
+      "tiles": ["Pon", "la", "nariz", "en", "el", "círculo.", "boca"],
+      "answer": ["Pon la nariz en el círculo."],
+      "en": "Put the nose in the circle.",
+      "words": ["z2.pon", "z2.la-nariz", "z2.el-circulo"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.c4.s4.5",
+      "type": "match_pairs",
+      "check": true,
+      "instruction": "Match the shapes and the face.",
+      "matchWith": "en",
+      "pairs": [
+        "z2.el-cuadrado",
+        "z2.el-circulo",
+        "z2.el-triangulo",
+        "z2.la-cara",
+        "z2.el-retrato"
+      ],
+      "words": []
+    },
+    {
+      "kind": "summary",
+      "id": "z2.c4.s5",
+      "en": "{newWordCount} new words. Your cubist portrait hangs in the frame. The room fills with colour."
+    }
+  ]
+}

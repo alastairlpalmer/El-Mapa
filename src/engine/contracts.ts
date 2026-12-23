@@ -84,6 +84,10 @@ export interface PlayerSettings {
   resume?: { questId: string; runState: unknown } | null;
   /** Journal pages the player wrote, by page id (Phase 3). */
   journal?: Record<string, JournalEntry>;
+  /** The zone the player is in (Phase 5). Default: 1. */
+  zone?: number;
+  /** Zones the player has travelled to (Phase 5). */
+  visitedZones?: number[];
   /** Letters the player wrote to characters, by letter prompt id (Phase 4). */
   letters?: Record<string, LetterEntry>;
 }
