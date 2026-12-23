@@ -27,14 +27,18 @@
     "z1.ochenta",
     "z1.noventa",
     "z1.cien",
-    "z1.y"
+    "z1.y",
+    "z1.la-manzana",
+    "z1.el-agua",
+    "z1.la-barra"
   ],
   "steps": [
     {
       "kind": "narration",
       "id": "z1.q5.s0",
       "scene": "mercado.main",
-      "en": "Saturday. The market fills the plaza, but the stalls are grey. Lucía has Carmen’s shopping list. Paco sells fruit and vegetables."
+      "en": "Saturday. The market fills the plaza, but the stalls are grey. Lucía has Carmen’s shopping list and a loaf of bread. Paco sells apples, other fruit, vegetables and cold water.",
+      "introduces": ["z1.la-manzana", "z1.el-agua", "z1.la-barra"]
     },
     {
       "kind": "line",
@@ -114,6 +118,15 @@
       "instruction": "Put each label on its crate.",
       "matchWith": "image",
       "pairs": ["z1.el-platano", "z1.el-tomate", "z1.la-patata", "z1.la-fruta"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z1.q5.s1.4",
+      "type": "match_pairs",
+      "instruction": "Paco has more things. Match each word to its meaning.",
+      "matchWith": "en",
+      "pairs": ["z1.la-manzana", "z1.el-agua", "z1.la-barra", "z1.la-fruta"],
       "words": []
     },
     {

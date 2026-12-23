@@ -38,6 +38,15 @@ export function daysPlayed(sessions: readonly SessionRecord[], offsetMinutes = 0
   return new Set(sessions.map((s) => localDate(s.startedAt, offsetMinutes))).size;
 }
 
+/** New words of all sessions that started on the calendar day of `now`. */
+export function newWordsOn(sessions: readonly SessionRecord[], now: Date): number {
+  const offset = now.getTimezoneOffset();
+  const today = localDate(now.toISOString(), offset);
+  return sessions
+    .filter((s) => localDate(s.startedAt, offset) === today)
+    .reduce((sum, s) => sum + s.newWords, 0);
+}
+
 /**
  * Accuracy over all sessions with a result: each session counts by the number
  * of words in it (a session with no words counts as 1). null = no result yet.

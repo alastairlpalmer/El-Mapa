@@ -26,14 +26,20 @@
     "z1.blanco",
     "z1.tengo",
     "z1.alto",
-    "z1.pequeno"
+    "z1.pequeno",
+    "z1.la-panaderia",
+    "z1.la-panadera",
+    "z1.buenas-tardes",
+    "z1.y-tu"
   ],
   "steps": [
     {
       "kind": "narration",
       "id": "z1.q4.s0",
       "scene": "carmen.casa",
-      "en": "Lucía takes you to her house above the bakery. On the wall there are family photos, some grey with dust."
+      "en": "In the afternoon, Lucía takes you to her house above the bakery. Her mother is Carmen, the baker. On the wall there are family photos, some grey with dust.",
+      "introduces": ["z1.la-panaderia", "z1.la-panadera", "z1.buenas-tardes"],
+      "es": "¡Buenas tardes!"
     },
     {
       "kind": "line",
@@ -281,7 +287,8 @@
       "en": "I have a sister.",
       "answer": ["Tengo"],
       "words": ["z1.tengo", "z1.la-hermana", "z1.una"],
-      "hint": "“Tengo” = I have."
+      "hint": "“Tengo” = I have.",
+      "introduces": ["z1.y-tu"]
     },
     {
       "kind": "task",
@@ -301,6 +308,15 @@
       "hint": "“padre” is masculine: alto."
     },
     {
+      "kind": "task",
+      "id": "z1.q4.s3.4",
+      "type": "match_pairs",
+      "instruction": "Match each word to its meaning.",
+      "matchWith": "en",
+      "pairs": ["z1.la-panaderia", "z1.la-panadera", "z1.buenas-tardes", "z1.y-tu"],
+      "words": []
+    },
+    {
       "kind": "note",
       "id": "z1.q4.s4",
       "en": "Describing words change with the noun: el padre es alto, la madre es alta. Words that end in -e, like verde, stay the same."
@@ -312,15 +328,15 @@
       "check": true,
       "prompt": {
         "speaker": "lucia",
-        "es": "¿Cómo es tu madre?",
-        "en": "What is your mother like?"
+        "es": "¿Cómo es tu hermana?",
+        "en": "What is your sister like?"
       },
-      "instruction": "Answer: My mother is small. Tap the words in order.",
-      "tiles": ["Mi", "madre", "es", "pequeña.", "pequeño."],
-      "answer": ["Mi madre es pequeña."],
-      "en": "My mother is small.",
-      "words": ["z1.la-madre", "z1.pequeno", "z1.es"],
-      "hint": "“madre” is feminine: the word ends in -a."
+      "instruction": "Answer: My sister is small. Tap the words in order.",
+      "tiles": ["Mi", "hermana", "es", "pequeña.", "pequeño."],
+      "answer": ["Mi hermana es pequeña."],
+      "en": "My sister is small.",
+      "words": ["z1.la-hermana", "z1.pequeno", "z1.es"],
+      "hint": "“hermana” is feminine: the word ends in -a."
     },
     {
       "kind": "task",
@@ -378,7 +394,7 @@
         "es": "Es tu familia, ¿no?",
         "en": "It is your family, isn’t it?"
       },
-      "instruction": "Write in your journal: I have a family.",
+      "instruction": "Answer Carmen: I have a family.",
       "text": "Tengo una ___.",
       "en": "I have a family.",
       "answer": ["familia"],
