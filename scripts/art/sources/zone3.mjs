@@ -1353,7 +1353,7 @@ const juderia = () => {
         '#8A4A1E',
         2.4,
       ),
-    'transform="translate(-790 4)"',
+    'transform="translate(-1238 6)"',
   );
   return full(out + vignette(0.28) + floorFade('#93805F'));
 };
