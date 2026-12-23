@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-320 -180 2560 1440" width="2560" height="1440">
+  <!-- Placeholder. The Saturday market in the plaza: three stalls with striped awnings, crates of fruit. -->
+  <rect x="-320" y="-180" width="2560" height="1440" fill="#a9cbe0"/>
+  <rect x="-320" y="160" width="2560" height="560" fill="#f2ebe0"/>
+  <rect x="-320" y="700" width="2560" height="560" fill="#d8c3a0"/>
+  <g><rect x="0" y="380" width="540" height="300" fill="#8a5a33"/><path d="M-20 380H560L520 260H20Z" fill="#c0392b"/><rect x="20" y="320" width="500" height="20" fill="#fbfaf5" opacity="0.6"/><rect x="620" y="380" width="540" height="300" fill="#8a5a33"/><path d="M600 380H1180L1140 260H640Z" fill="#3f8f3f"/><rect x="640" y="320" width="500" height="20" fill="#fbfaf5" opacity="0.6"/><rect x="1240" y="380" width="540" height="300" fill="#8a5a33"/><path d="M1220 380H1800L1760 260H1260Z" fill="#e0a03a"/><rect x="1260" y="320" width="500" height="20" fill="#fbfaf5" opacity="0.6"/></g>
+</svg>

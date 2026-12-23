@@ -1,0 +1,141 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.c2-sorolla",
+  "zone": 1,
+  "title": {
+    "es": "El pintor de la luz",
+    "en": "The painter of light"
+  },
+  "place": "galeria",
+  "minutes": 6,
+  "requires": ["z1.q5-mercado"],
+  "newWords": ["z1.el-sol", "z1.la-playa", "z1.el-mar"],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z1.c2.s0",
+      "scene": "casa.hall",
+      "en": "The second room of the Galería is full of light. The paintings show children and families on a beach in Valencia, around the year 1900."
+    },
+    {
+      "kind": "line",
+      "id": "z1.c2.s1",
+      "speaker": "radio",
+      "es": "El pintor de la luz: Sorolla.",
+      "en": "The painter of light: Sorolla.",
+      "introduces": ["z1.el-sol"],
+      "words": ["z1.el-pintor"]
+    },
+    {
+      "kind": "note",
+      "id": "z1.c2.s1.1",
+      "en": "Joaquín Sorolla (1863–1923) was born in Valencia. He painted outside, in the strong Mediterranean sun. People call him “the painter of light”."
+    },
+    {
+      "kind": "task",
+      "id": "z1.c2.s2.1",
+      "type": "listen_choose",
+      "introduces": ["z1.la-playa", "z1.el-mar"],
+      "prompt": {
+        "speaker": "radio",
+        "es": "La playa.",
+        "en": "The beach.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the picture.",
+      "options": [
+        {
+          "en": "A beach",
+          "image": "art/objects/playa.svg",
+          "correct": true
+        },
+        {
+          "en": "The sea",
+          "image": "art/objects/mar.svg",
+          "correct": false
+        },
+        {
+          "en": "The sun",
+          "image": "art/objects/sol.svg",
+          "correct": false
+        }
+      ],
+      "words": ["z1.la-playa"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.c2.s2.2",
+      "type": "read_choose",
+      "prompt": {
+        "speaker": "radio",
+        "es": "El mar es azul. El sol es amarillo.",
+        "en": "The sea is blue. The sun is yellow."
+      },
+      "instruction": "Read the label. Tap the colour of the sea.",
+      "question": {
+        "en": "What colour is the sea?"
+      },
+      "options": [
+        {
+          "en": "Blue paint",
+          "image": "art/objects/azul.svg",
+          "correct": true
+        },
+        {
+          "en": "Yellow paint",
+          "image": "art/objects/amarillo.svg",
+          "correct": false
+        },
+        {
+          "en": "Red paint",
+          "image": "art/objects/rojo.svg",
+          "correct": false
+        }
+      ],
+      "words": ["z1.el-mar", "z1.azul", "z1.el-sol"]
+    },
+    {
+      "kind": "note",
+      "id": "z1.c2.s2.3",
+      "en": "One famous Sorolla painting, “Paseo a orillas del mar” (1909), shows his wife and daughter in white dresses, walking by the sea."
+    },
+    {
+      "kind": "task",
+      "id": "z1.c2.s3.1",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "radio",
+        "es": "¿De qué color es el vestido?",
+        "en": "What colour is the dress?"
+      },
+      "instruction": "The dresses in the painting are white. Answer.",
+      "text": "Es ___.",
+      "en": "It is white.",
+      "answer": ["blanco"],
+      "words": ["z1.blanco", "z1.es"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.c2.s3.2",
+      "type": "match_pairs",
+      "check": true,
+      "instruction": "Match each word to its picture.",
+      "matchWith": "image",
+      "pairs": ["z1.la-playa", "z1.el-mar", "z1.el-sol", "z1.el-cuadro"],
+      "words": []
+    },
+    {
+      "kind": "summary",
+      "id": "z1.c2.s4",
+      "en": "Sorolla, the painter of light. {newWordCount} new words."
+    }
+  ],
+  "passAccuracy": 0.7,
+  "culture": {
+    "person": "Joaquín Sorolla",
+    "rights": "describe_only",
+    "sources": ["https://en.wikipedia.org/wiki/Joaqu%C3%ADn_Sorolla"]
+  },
+  "rewards": []
+}

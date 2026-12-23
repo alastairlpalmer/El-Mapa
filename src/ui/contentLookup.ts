@@ -87,3 +87,25 @@ export function wordObjectEntries(): [wordId: string, objectId: string][] {
 export function objectOfWord(wordId: string): string | null {
   return lookup().wordObjects.get(wordId) ?? null;
 }
+
+let zoneOneCache: ReturnType<typeof buildZoneOne> | null = null;
+
+/** Zone 1 content for the book screens (map, museum, journal, stats). Read once. */
+export function zoneOneContent() {
+  zoneOneCache ??= buildZoneOne();
+  return zoneOneCache;
+}
+
+function buildZoneOne() {
+  const content = getContent();
+  const zone = content.bundle.zones.find((z) => z.dirZone === 1);
+  const words = zone?.words?.data.words ?? [];
+  return {
+    zone: zone?.zone?.data ?? null,
+    words: new Map(words.map((w) => [w.id, w])),
+    wordIds: words.map((w) => w.id),
+    coreWordIds: words.filter((w) => w.core).map((w) => w.id),
+    postcards: (zone?.postcards ?? []).map((p) => p.data),
+    toolCards: content.bundle.grammar?.data.toolCards ?? [],
+  };
+}

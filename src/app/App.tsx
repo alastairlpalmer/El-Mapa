@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { AccountPanel } from '@/app/AccountPanel';
 import { bootstrap } from '@/app/bootstrap';
+import { SaveFileSection } from '@/app/SaveFileSection';
 import { useSceneDirector } from '@/app/useSceneDirector';
 import { GameCanvas } from '@/scenes/GameCanvas';
 import { useGameStore } from '@/store/gameStore';
@@ -73,6 +74,7 @@ export function App() {
               : null
           }
           account={<AccountPanel />}
+          saveFile={<SaveFileSection />}
         />
       )}
     </div>

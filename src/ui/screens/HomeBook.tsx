@@ -1,0 +1,381 @@
+import { useEffect, useRef, useState } from 'react';
+import { JOURNAL_AFTER } from '@/app/home';
+import type { JournalPrompt } from '@/content/schema';
+import type { SessionRecord } from '@/engine/contracts';
+import { canOpenNextZone, isQuestAvailable, isQuestComplete } from '@/engine/unlocks';
+import { zoneMapView } from '@/engine/zoneMap';
+import { daysPlayed, overallAccuracy, wordsByState, type WordCounts } from '@/learner/stats';
+import { useGameStore } from '@/store/gameStore';
+import { zoneOneContent } from '@/ui/contentLookup';
+import { COPY } from '@/ui/copy';
+
+const C = COPY.book;
+
+export type BookTab = 'map' | 'gallery' | 'museum' | 'journal' | 'stats';
+const TABS: BookTab[] = ['map', 'gallery', 'museum', 'journal', 'stats'];
+
+const percent = (share: number) => Math.round(share * 100);
+
+/** Rosa's book: El Mapa, El Museo, the journal and the stats (Phase 3). */
+export function HomeBook({ tab, onClose }: { tab: BookTab; onClose: () => void }) {
+  const [current, setCurrent] = useState<BookTab>(tab);
+  const closeRef = useRef<HTMLButtonElement>(null);
+  useEffect(() => {
+    closeRef.current?.focus();
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [onClose]);
+
+  return (
+    <div className="modal-backdrop modal-backdrop--centre" onClick={onClose}>
+      <section
+        className="book"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="book-title"
+        onClick={(event) => event.stopPropagation()}
+      >
+        <header className="settings__head">
+          <h2 id="book-title">{C.tabs[current]}</h2>
+          <button
+            ref={closeRef}
+            type="button"
+            className="icon-button"
+            aria-label={C.close}
+            onClick={onClose}
+          >
+            <span aria-hidden="true">✕</span>
+          </button>
+        </header>
+        <div className="book__tabs" role="tablist" aria-label={C.tabsLabel}>
+          {TABS.map((t) => (
+            <button
+              key={t}
+              type="button"
+              role="tab"
+              id={`book-tab-${t}`}
+              aria-selected={t === current}
+              aria-controls="book-page"
+              className="book__tab"
+              onClick={() => setCurrent(t)}
+            >
+              {C.tabs[t]}
+            </button>
+          ))}
+        </div>
+        <div
+          className="book__page"
+          id="book-page"
+          role="tabpanel"
+          aria-labelledby={`book-tab-${current}`}
+        >
+          {current === 'map' && <MapPage onPlay={onClose} />}
+          {current === 'gallery' && <GalleryPage onPlay={onClose} />}
+          {current === 'museum' && <MuseumPage />}
+          {current === 'journal' && <JournalPage />}
+          {current === 'stats' && <StatsPage />}
+        </div>
+      </section>
+    </div>
+  );
+}
+
+function MapPage({ onPlay }: { onPlay: () => void }) {
+  const questProgress = useGameStore((s) => s.questProgress);
+  const progress = useGameStore((s) => s.progress);
+  const startQuest = useGameStore((s) => s.startQuest);
+  const content = zoneOneContent();
+  if (!content.zone) return null;
+  const view = zoneMapView(content.zone, questProgress);
+  const next = canOpenNextZone(
+    content.zone,
+    questProgress,
+    Object.values(progress),
+    content.coreWordIds,
+    new Date(),
+  );
+  const cond = next.conditions;
+
+  return (
+    <>
+      <p className="book__help">{C.mapHelp}</p>
+      <p className="book__strong" data-testid="map-pieces">
+        {C.pieces(view.pieces.earned, view.pieces.total)}
+      </p>
+      <ol className="map-stops">
+        {view.stops.map((stop) => (
+          <li
+            key={stop.questId}
+            className="map-stop"
+            data-status={stop.status}
+            data-quest={stop.questId}
+          >
+            <span className="map-stop__mark" aria-hidden="true" />
+            <span className="map-stop__title">
+              <span lang="es">{stop.title.es}</span>
+              <span className="map-stop__en">{stop.title.en}</span>
+            </span>
+            {stop.status === 'open' ? (
+              <button
+                type="button"
+                className="button button--small"
+                onClick={() => {
+                  onPlay();
+                  void startQuest(stop.questId);
+                }}
+              >
+                {C.play}
+              </button>
+            ) : (
+              <span className="map-stop__status">{C.stopStatus[stop.status]}</span>
+            )}
+          </li>
+        ))}
+      </ol>
+      <h3 className="book__subhead">{C.nextZone}</h3>
+      {next.open ? (
+        <p>{C.nextZoneOpen}</p>
+      ) : (
+        <>
+          <p>{C.nextZoneShut}</p>
+          <ul className="book__checks">
+            <li data-ok={cond.boss}>{C.condBoss}</li>
+            <li data-ok={cond.knownShare.ok}>
+              {C.condWords(percent(cond.knownShare.value), percent(cond.knownShare.needed))}
+            </li>
+            <li data-ok={cond.listeningCheck === true}>{C.condListening}</li>
+          </ul>
+        </>
+      )}
+    </>
+  );
+}
+
+/** La Galería del Tiempo: the culture lessons, free play. */
+function GalleryPage({ onPlay }: { onPlay: () => void }) {
+  const questProgress = useGameStore((s) => s.questProgress);
+  const startQuest = useGameStore((s) => s.startQuest);
+  const zone = zoneOneContent().zone;
+  if (!zone) return null;
+  const lessons = zone.quests.filter((q) => q.kind === 'culture');
+  return (
+    <>
+      <p className="book__help">{C.galleryHelp}</p>
+      <ol className="map-stops">
+        {lessons.map((lesson) => {
+          const done = isQuestComplete(lesson.id, questProgress);
+          const open = isQuestAvailable(lesson.id, zone, questProgress);
+          const status = done ? 'done' : open ? 'open' : 'locked';
+          return (
+            <li key={lesson.id} className="map-stop" data-status={status} data-quest={lesson.id}>
+              <span className="map-stop__mark" aria-hidden="true" />
+              <span className="map-stop__title">
+                <span lang="es">{lesson.title.es}</span>
+                <span className="map-stop__en">{lesson.title.en}</span>
+              </span>
+              {open ? (
+                <button
+                  type="button"
+                  className="button button--small"
+                  onClick={() => {
+                    onPlay();
+                    void startQuest(lesson.id);
+                  }}
+                >
+                  {done ? C.again : C.play}
+                </button>
+              ) : (
+                <span className="map-stop__status">{C.stopStatus.locked}</span>
+              )}
+            </li>
+          );
+        })}
+      </ol>
+    </>
+  );
+}
+
+function MuseumPage() {
+  const collectibles = useGameStore((s) => s.collectibles);
+  const content = zoneOneContent();
+  const has = (kind: string, id: string) =>
+    collectibles.some((c) => c.kind === kind && c.itemId === id);
+  const postcards = content.postcards.filter((p) => has('postcard', p.id));
+  const cards = content.toolCards.filter((t) => t.status === 'ready' && has('tool_card', t.id));
+
+  return (
+    <>
+      <h3 className="book__subhead">{C.postcards}</h3>
+      {postcards.length === 0 && <p className="book__help">{C.noPostcards}</p>}
+      <ul className="book__cards">
+        {postcards.map((p) => (
+          <li key={p.id} className="postcard" data-postcard={p.id}>
+            <p className="postcard__title">
+              <span lang="es">{p.title.es}</span> · {p.title.en}
+            </p>
+            <p>{p.fact.en}</p>
+            <p className="book__small">
+              {C.source}:{' '}
+              {p.sources.map((url) => (
+                <a key={url} href={url} target="_blank" rel="noreferrer">
+                  {new URL(url).hostname}
+                </a>
+              ))}
+            </p>
+          </li>
+        ))}
+      </ul>
+      <h3 className="book__subhead">{C.toolCards}</h3>
+      {cards.length === 0 && <p className="book__help">{C.noToolCards}</p>}
+      <ul className="book__cards">
+        {cards.map((card) => (
+          <li key={card.id} className="tool-card" data-tool-card={card.id}>
+            <p className="postcard__title">{card.title.en}</p>
+            <p>{card.summary}</p>
+            <ul className="tool-card__examples">
+              {(card.examples ?? []).map((ex) => (
+                <li key={ex.es}>
+                  <span lang="es">{ex.es}</span> · {ex.en}
+                </li>
+              ))}
+            </ul>
+          </li>
+        ))}
+      </ul>
+    </>
+  );
+}
+
+function JournalPage() {
+  const questProgress = useGameStore((s) => s.questProgress);
+  const content = zoneOneContent();
+  const done = (id: string) =>
+    questProgress.some((q) => q.questId === id && q.status === 'completed');
+  if (!done(JOURNAL_AFTER)) return <p className="book__help">{C.journalLocked}</p>;
+  const pages = (content.zone?.journal ?? []).filter((page) => done(page.after));
+  return (
+    <>
+      <p className="book__help">{C.journalHelp}</p>
+      {pages.map((page) => (
+        <JournalEntryForm key={page.id} page={page} words={content.words} />
+      ))}
+    </>
+  );
+}
+
+function JournalEntryForm({
+  page,
+  words,
+}: {
+  page: JournalPrompt;
+  words: ReturnType<typeof zoneOneContent>['words'];
+}) {
+  const saved = useGameStore((s) => s.profile?.settings.journal?.[page.id]?.text ?? '');
+  const saveJournal = useGameStore((s) => s.saveJournal);
+  const [text, setText] = useState(saved || `${page.starter} `);
+  const [showExample, setShowExample] = useState(false);
+  const [status, setStatus] = useState<'idle' | 'saved'>('idle');
+  const id = `journal-${page.id}`;
+
+  return (
+    <form
+      className="journal-page"
+      data-page={page.id}
+      onSubmit={(event) => {
+        event.preventDefault();
+        void saveJournal(page.id, text).then(() => setStatus('saved'));
+      }}
+    >
+      <label htmlFor={id} className="journal-page__task">
+        {page.en}
+      </label>
+      <textarea
+        id={id}
+        className="journal-page__text"
+        lang="es"
+        rows={4}
+        value={text}
+        onChange={(event) => {
+          setText(event.target.value);
+          setStatus('idle');
+        }}
+      />
+      <p className="book__small">
+        {C.helpWords}:{' '}
+        {page.words
+          .map((wordId) => words.get(wordId))
+          .filter((w) => w !== undefined)
+          .map((w, i) => (
+            <span key={w.id}>
+              {i > 0 && ', '}
+              <span lang="es">{w.es}</span> ({w.en})
+            </span>
+          ))}
+      </p>
+      {showExample ? (
+        <p className="book__small">
+          {C.example} <span lang="es">{page.example}</span>
+        </p>
+      ) : (
+        <button type="button" className="link-button" onClick={() => setShowExample(true)}>
+          {C.showExample}
+        </button>
+      )}
+      <div className="journal-page__actions">
+        <button type="submit" className="button button--small">
+          {C.save}
+        </button>
+        <span role="status" className="book__small">
+          {status === 'saved' ? C.saved : ''}
+        </span>
+      </div>
+    </form>
+  );
+}
+
+const STATE_ORDER: (keyof WordCounts)[] = [
+  'mastered',
+  'known',
+  'learning',
+  'fading',
+  'new',
+  'unseen',
+];
+
+function StatsPage() {
+  const progress = useGameStore((s) => s.progress);
+  const loadSessions = useGameStore((s) => s.loadSessions);
+  const content = zoneOneContent();
+  const [sessions, setSessions] = useState<SessionRecord[] | null>(null);
+  useEffect(() => {
+    void loadSessions().then(setSessions);
+  }, [loadSessions]);
+  const counts = wordsByState(content.wordIds, progress, new Date());
+  const accuracy = sessions ? overallAccuracy(sessions) : null;
+
+  return (
+    <>
+      <h3 className="book__subhead">{C.words}</h3>
+      <dl className="stats">
+        {STATE_ORDER.map((state) => (
+          <div key={state} className="stats__row" data-state={state}>
+            <dt>{C.states[state]}</dt>
+            <dd>{counts[state]}</dd>
+          </div>
+        ))}
+      </dl>
+      {sessions && (
+        <>
+          <p className="book__strong" data-testid="days-played">
+            {C.days(daysPlayed(sessions, new Date().getTimezoneOffset()))}
+          </p>
+          <p>{C.accuracy(accuracy === null ? null : percent(accuracy))}</p>
+        </>
+      )}
+      <p className="book__help">{C.noStreak}</p>
+    </>
+  );
+}

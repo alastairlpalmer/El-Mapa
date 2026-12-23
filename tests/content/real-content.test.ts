@@ -34,16 +34,37 @@ describe('real content in content/', () => {
     expect(content.bundle.grammar?.data.powers).toHaveLength(8);
   });
 
-  it('lists the 9 quests of Zone 1 in order, with the Prologue and Quests 1–2 ready', () => {
-    const quests = zone1?.zone?.data.quests ?? [];
+  it('lists the 9 quests and 3 culture lessons of Zone 1, all ready, Fiesta as listening check', () => {
+    const all = zone1?.zone?.data.quests ?? [];
+    const quests = all.filter((quest) => quest.kind !== 'culture');
     expect(quests).toHaveLength(9);
+    expect(all.filter((quest) => quest.kind === 'culture')).toHaveLength(3);
     expect(quests[0]?.id).toBe('z1.p-llegada');
     expect(quests.at(-1)?.kind).toBe('boss');
-    expect(quests.filter((quest) => quest.status === 'ready').map((quest) => quest.id)).toEqual([
-      'z1.p-llegada',
-      'z1.q1-plaza',
-      'z1.q2-panaderia',
-    ]);
+    expect(quests.every((quest) => quest.status === 'ready')).toBe(true);
+    expect(zone1?.zone?.data.unlock.listeningCheck).toBe('z1.boss-fiesta');
+  });
+
+  it('every Zone 1 quest: new words introduced once, max 3 per step', () => {
+    const files = (zone1?.quests ?? []).map((file) => file.data);
+    const seen = new Set<string>();
+    for (const quest of files) {
+      const introduced = quest.steps.flatMap((step) => step.introduces ?? []);
+      expect([...introduced].sort(), quest.id).toEqual([...quest.newWords].sort());
+      for (const step of quest.steps) expect((step.introduces ?? []).length).toBeLessThanOrEqual(3);
+      for (const id of quest.newWords) {
+        expect(seen.has(id), `${id} is new in two quests`).toBe(false);
+        seen.add(id);
+      }
+    }
+  });
+
+  it('the Fiesta has 5 audio-only items in its final check (the listening check)', () => {
+    const boss = (zone1?.quests ?? []).find((file) => file.data.id === 'z1.boss-fiesta')?.data;
+    const audio = (boss?.steps ?? []).filter(
+      (step) => step.kind === 'task' && step.check === true && step.prompt?.audioOnly === true,
+    );
+    expect(audio).toHaveLength(5);
   });
 
   it('every noun has a gender, and every Prologue noun has an image', () => {

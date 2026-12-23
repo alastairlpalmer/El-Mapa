@@ -1,0 +1,138 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.c3-jota",
+  "zone": 1,
+  "title": {
+    "es": "La jota",
+    "en": "The jota"
+  },
+  "place": "galeria",
+  "minutes": 6,
+  "requires": ["z1.q6-reloj"],
+  "newWords": ["z1.la-cancion", "z1.la-guitarra", "z1.las-castanuelas"],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z1.c3.s0",
+      "scene": "casa.hall",
+      "en": "The third room of the Galería is quiet. Then the radio plays an old song, and the room fills with guitars and the click of castanets."
+    },
+    {
+      "kind": "line",
+      "id": "z1.c3.s1",
+      "speaker": "radio",
+      "es": "La música de los pueblos: la jota.",
+      "en": "The music of the villages: the jota.",
+      "introduces": ["z1.la-cancion"],
+      "words": ["z1.la-musica", "z1.el-pueblo"]
+    },
+    {
+      "kind": "note",
+      "id": "z1.c3.s1.1",
+      "en": "The jota is a traditional song and dance from many regions of Spain, such as Aragón, Navarra and Castilla. Dancers jump and turn in pairs, often with castanets."
+    },
+    {
+      "kind": "task",
+      "id": "z1.c3.s2.1",
+      "type": "listen_choose",
+      "introduces": ["z1.la-guitarra", "z1.las-castanuelas"],
+      "prompt": {
+        "speaker": "radio",
+        "es": "La guitarra.",
+        "en": "The guitar.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the instrument.",
+      "options": [
+        {
+          "en": "A guitar",
+          "image": "art/objects/guitarra.svg",
+          "correct": true
+        },
+        {
+          "en": "Castanets",
+          "image": "art/objects/castanuelas.svg",
+          "correct": false
+        },
+        {
+          "en": "Music notes",
+          "image": "art/objects/cancion.svg",
+          "correct": false
+        }
+      ],
+      "words": ["z1.la-guitarra"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.c3.s2.2",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "radio",
+        "es": "Las castañuelas.",
+        "en": "The castanets.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the instrument.",
+      "options": [
+        {
+          "en": "Castanets",
+          "image": "art/objects/castanuelas.svg",
+          "correct": true
+        },
+        {
+          "en": "A guitar",
+          "image": "art/objects/guitarra.svg",
+          "correct": false
+        },
+        {
+          "en": "A palette",
+          "image": "art/objects/pintor.svg",
+          "correct": false
+        }
+      ],
+      "words": ["z1.las-castanuelas"]
+    },
+    {
+      "kind": "note",
+      "id": "z1.c3.s2.3",
+      "en": "Castanets are two small shells of wood, tied with a cord. The player holds a pair in each hand and clicks them to the beat."
+    },
+    {
+      "kind": "task",
+      "id": "z1.c3.s3.1",
+      "type": "build_sentence",
+      "check": true,
+      "instruction": "Tell the radio you like the song.",
+      "tiles": ["Me", "gusta", "la", "canción.", "el"],
+      "answer": ["Me gusta la canción."],
+      "en": "I like the song.",
+      "words": ["z1.me-gusta", "z1.la-cancion"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.c3.s3.2",
+      "type": "match_pairs",
+      "check": true,
+      "instruction": "Match each word to its picture.",
+      "matchWith": "image",
+      "pairs": ["z1.la-guitarra", "z1.las-castanuelas", "z1.la-cancion", "z1.el-sol"],
+      "words": []
+    },
+    {
+      "kind": "summary",
+      "id": "z1.c3.s4",
+      "en": "The jota, the guitar and the castanets. {newWordCount} new words."
+    }
+  ],
+  "passAccuracy": 0.7,
+  "culture": {
+    "person": "Traditional music",
+    "rights": "new_recordings",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jota_(music)",
+      "https://en.wikipedia.org/wiki/Castanets"
+    ]
+  },
+  "rewards": []
+}

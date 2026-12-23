@@ -525,6 +525,19 @@ export function validateContent(
         `listening check quest "${unlock.listeningCheck}" does not exist`,
       );
     }
+
+    const journalIds = new Set<string>();
+    (data.journal ?? []).forEach((page, index) => {
+      const path = `journal[${index}]`;
+      if (journalIds.has(page.id)) {
+        error(file, `${path}.id`, 'duplicate-id', `journal page "${page.id}" is listed twice`);
+      }
+      journalIds.add(page.id);
+      if (!seenEntries.has(page.after)) {
+        error(file, `${path}.after`, 'unknown-quest', `quest "${page.after}" is not in this zone`);
+      }
+      page.words.forEach((wordId, w) => checkWord(file, `${path}.words[${w}]`, wordId));
+    });
   }
 
   function checkQuest(

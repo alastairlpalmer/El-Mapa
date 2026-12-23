@@ -112,6 +112,58 @@ export const COPY = {
     nextQuest: (quest: string) => `Next quest: ${quest}`,
     kitchenOpen: 'The kitchen is open.',
   },
+  book: {
+    open: 'Rosa’s book',
+    close: 'Close the book',
+    tabs: { map: 'Map', gallery: 'Gallery', museum: 'Museum', journal: 'Journal', stats: 'Stats' },
+    tabsLabel: 'Pages of the book',
+    // Map
+    mapHelp: 'Each quest gives one map piece. All pieces show the whole region.',
+    pieces: (earned: number, total: number) => `Map pieces: ${earned} of ${total}`,
+    stopStatus: { done: 'Done', open: 'Open now', locked: 'Locked' },
+    play: 'Play',
+    again: 'Play again',
+    galleryHelp:
+      'La Galería del Tiempo: short lessons about Spanish art and music. Play them when you like.',
+    nextZone: 'The next region',
+    nextZoneOpen: 'The path is open.',
+    nextZoneShut: 'Three things open the path:',
+    condBoss: 'Finish La Fiesta del Pueblo',
+    condWords: (now: number, need: number) =>
+      `Know ${need}% of the words of this region (now ${now}%)`,
+    condListening: 'Pass the listening check at the Fiesta',
+    // Museum
+    postcards: 'Postcards',
+    noPostcards: 'No postcards yet. Quests send them.',
+    toolCards: 'Tool cards',
+    noToolCards: 'No tool cards yet.',
+    source: 'Source',
+    // Journal
+    journalLocked: 'The journal opens after Lucía’s family (Quest 4).',
+    journalHelp: 'Write a few lines for each page. Nobody marks it. Use the words below for help.',
+    write: 'Your page',
+    showExample: 'Show an example',
+    example: 'Example:',
+    helpWords: 'Words that help',
+    save: 'Save the page',
+    saved: 'Saved.',
+    // Stats
+    words: 'Words',
+    states: {
+      unseen: 'Not met yet',
+      new: 'New',
+      learning: 'Learning',
+      known: 'Known',
+      mastered: 'Mastered',
+      fading: 'Fading',
+    },
+    days: (n: number) => `Days in Villaluz: ${n}`,
+    accuracy: (pct: number | null) =>
+      pct === null
+        ? 'Correct on the first try: no answers yet'
+        : `Correct on the first try: ${pct}%`,
+    noStreak: 'A missed day changes nothing. Faded words come back with one review.',
+  },
   summary: {
     title: 'Today in Villaluz',
     newWords: (n: number) => `${n} new ${n === 1 ? 'word' : 'words'}`,
@@ -144,6 +196,13 @@ export const COPY = {
     englishAsk: 'Ask',
     englishAlways: 'Always',
     account: 'Account',
+    saveFile: 'Save file',
+    saveFileHelp: 'Keep a copy of your progress, or move it to a new device.',
+    exportSave: 'Download a save file',
+    importSave: 'Load a save file',
+    importWarn: 'Loading a file replaces the progress on this device. Continue?',
+    imported: 'The save file is loaded.',
+    importFailed: 'This file is not a save of this game.',
   },
   login: {
     emailLabel: 'Your email',

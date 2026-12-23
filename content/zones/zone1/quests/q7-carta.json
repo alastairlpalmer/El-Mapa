@@ -1,0 +1,229 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.q7-carta",
+  "zone": 1,
+  "title": {
+    "es": "Una carta para Rosa",
+    "en": "A letter for Rosa"
+  },
+  "place": "casa",
+  "minutes": 10,
+  "requires": ["z1.q6-reloj"],
+  "newWords": [
+    "z1.querida",
+    "z1.me-gusta",
+    "z1.no-me-gusta",
+    "z1.el-pueblo",
+    "z1.bonito",
+    "z1.escribo",
+    "z1.un-abrazo"
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z1.q7.s0",
+      "scene": "casa.hall",
+      "en": "Javi knocks. There is a second letter from Rosa. This time she wants an answer."
+    },
+    {
+      "kind": "letter",
+      "id": "z1.q7.s1",
+      "letter": "z1.letter-rosa-02",
+      "introduces": ["z1.me-gusta"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q7.s1.1",
+      "type": "read_choose",
+      "letter": "z1.letter-rosa-02",
+      "instruction": "Read the letter. Tap a word to see its meaning.",
+      "question": {
+        "en": "What does Rosa want?"
+      },
+      "options": [
+        {
+          "en": "A letter from you",
+          "correct": true
+        },
+        {
+          "en": "Bread from Carmen",
+          "correct": false
+        },
+        {
+          "en": "The key",
+          "correct": false
+        }
+      ],
+      "words": ["z1.me-gusta", "z1.la-carta"]
+    },
+    {
+      "kind": "narration",
+      "id": "z1.q7.s2",
+      "en": "You sit at Rosa’s desk in the study. Your journal is open next to the paper."
+    },
+    {
+      "kind": "task",
+      "id": "z1.q7.s2.1",
+      "type": "fill_gap",
+      "introduces": ["z1.querida"],
+      "instruction": "Start the letter: Dear Rosa.",
+      "text": "___ Rosa:",
+      "en": "Dear Rosa:",
+      "answer": ["Querida"],
+      "words": ["z1.querida"],
+      "hint": "Rosa is a woman: querida."
+    },
+    {
+      "kind": "task",
+      "id": "z1.q7.s2.2",
+      "type": "build_sentence",
+      "instruction": "Tell her you are well. Tap the words in order.",
+      "tiles": ["Estoy", "bien.", "Soy"],
+      "answer": ["Estoy bien."],
+      "en": "I am well.",
+      "words": ["z1.estoy-bien"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q7.s2.3",
+      "type": "build_sentence",
+      "introduces": ["z1.el-pueblo"],
+      "instruction": "Answer her question: you like the village.",
+      "tiles": ["Me", "gusta", "el", "pueblo.", "la"],
+      "answer": ["Me gusta el pueblo."],
+      "en": "I like the village.",
+      "words": ["z1.me-gusta", "z1.el-pueblo"],
+      "hint": "Start with “Me gusta”."
+    },
+    {
+      "kind": "task",
+      "id": "z1.q7.s2.4",
+      "type": "fill_gap",
+      "introduces": ["z1.bonito"],
+      "instruction": "Say the village is pretty.",
+      "text": "El pueblo es ___.",
+      "en": "The village is pretty.",
+      "answer": ["bonito"],
+      "words": ["z1.bonito", "z1.es"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q7.s2.5",
+      "type": "build_sentence",
+      "introduces": ["z1.no-me-gusta"],
+      "instruction": "Be honest: you do not like cheese.",
+      "tiles": ["No", "me", "gusta", "el", "queso.", "pan."],
+      "answer": ["No me gusta el queso."],
+      "en": "I do not like cheese.",
+      "words": ["z1.no-me-gusta", "z1.el-queso"],
+      "hint": "Put “No” before “me gusta”."
+    },
+    {
+      "kind": "task",
+      "id": "z1.q7.s2.6",
+      "type": "fill_gap",
+      "introduces": ["z1.escribo"],
+      "instruction": "Tell her where you write from: from the study.",
+      "text": "___ en el estudio.",
+      "en": "I write in the study.",
+      "answer": ["Escribo"],
+      "words": ["z1.escribo", "z1.el-estudio"],
+      "hint": "escribir → escribo."
+    },
+    {
+      "kind": "task",
+      "id": "z1.q7.s2.7",
+      "type": "fill_gap",
+      "introduces": ["z1.un-abrazo"],
+      "instruction": "End the letter: A hug.",
+      "text": "Un ___,",
+      "en": "A hug,",
+      "answer": ["abrazo"],
+      "words": ["z1.un-abrazo"]
+    },
+    {
+      "kind": "note",
+      "id": "z1.q7.s3",
+      "en": "“Me gusta” means “it pleases me”. Use it with one thing: me gusta el pan. Put “no” first to say you do not like it."
+    },
+    {
+      "kind": "task",
+      "id": "z1.q7.s4.1",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "javi",
+        "es": "¿Te gusta Villaluz?",
+        "en": "Do you like Villaluz?"
+      },
+      "instruction": "Javi asks. Say yes, you like the plaza.",
+      "text": "Me ___ la plaza.",
+      "en": "I like the plaza.",
+      "answer": ["gusta"],
+      "words": ["z1.me-gusta"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q7.s4.2",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "radio",
+        "es": "Me gusta la fruta.",
+        "en": "I like fruit.",
+        "audioOnly": true
+      },
+      "instruction": "Listen, then type what you hear.",
+      "answer": ["Me gusta la fruta."],
+      "words": ["z1.me-gusta", "z1.la-fruta"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q7.s4.3",
+      "type": "build_sentence",
+      "check": true,
+      "instruction": "Add one more line: I live in Villaluz.",
+      "tiles": ["Vivo", "en", "Villaluz.", "Como"],
+      "answer": ["Vivo en Villaluz."],
+      "en": "I live in Villaluz.",
+      "words": ["z1.vivo", "z1.en"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q7.s4.4",
+      "type": "dialogue_choice",
+      "check": true,
+      "prompt": {
+        "speaker": "javi",
+        "es": "¿La carta es para Rosa?",
+        "en": "Is the letter for Rosa?"
+      },
+      "instruction": "Give Javi the letter.",
+      "options": [
+        {
+          "es": "Sí, para Rosa. Gracias.",
+          "en": "Yes, for Rosa. Thank you.",
+          "correct": true
+        },
+        {
+          "es": "No me gusta Rosa.",
+          "en": "I do not like Rosa.",
+          "correct": false
+        }
+      ],
+      "words": ["z1.si", "z1.gracias"]
+    },
+    {
+      "kind": "summary",
+      "id": "z1.q7.s5",
+      "en": "{newWordCount} new words. Javi takes your letter. On the map, all of Villaluz has its colour. Tonight is La Fiesta."
+    }
+  ],
+  "passAccuracy": 0.7,
+  "rewards": [
+    {
+      "kind": "map_piece",
+      "regionId": "villaluz"
+    }
+  ]
+}

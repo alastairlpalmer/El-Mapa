@@ -1,0 +1,200 @@
+import { readdirSync, readFileSync } from 'node:fs';
+import { test } from '@playwright/test';
+import type { Page } from '@playwright/test';
+
+/**
+ * Plays quests like a player, one action at a time. The answers come from the
+ * content files, never from the screen. Used by the Phase 2 and Phase 3 tests.
+ */
+
+interface Option {
+  es?: string;
+  en?: string;
+  image?: string;
+  correct: boolean;
+}
+interface Step {
+  id: string;
+  kind: string;
+  type?: string;
+  options?: Option[];
+  answer?: string[];
+  tiles?: string[];
+  priceCents?: number;
+  pairs?: string[];
+}
+
+const root = new URL('../../content/zones/zone1/', import.meta.url);
+const read = <T>(file: string): T => JSON.parse(readFileSync(new URL(file, root), 'utf8')) as T;
+const steps = new Map<string, Step>();
+for (const file of readdirSync(new URL('quests/', root))) {
+  for (const step of read<{ steps: Step[] }>(`quests/${file}`).steps) steps.set(step.id, step);
+}
+const words = read<{ words: { id: string; es: string; en: string; image?: string }[] }>(
+  'words.json',
+).words;
+
+export const START = '/?renderer=canvas';
+const NAME = 'Alex';
+const SHOTS = process.env.E2E_SHOTS;
+
+function escape(text: string): string {
+  return text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+/** Summaries seen since the last reset. */
+export const counters = { summaries: 0 };
+const shot = new Set<string>();
+export async function screenshot(page: Page, type: string): Promise<void> {
+  if (!SHOTS || shot.has(type)) return;
+  shot.add(type);
+  await page.waitForTimeout(1200); // the scene change and the panel slide end
+  await page.screenshot({ path: `${SHOTS}/${test.info().project.name}-${type}.png` });
+}
+
+/** Pays the price: each time the biggest coin that still fits. */
+async function payExactly(page: Page, price: number): Promise<void> {
+  let rest = price;
+  while (rest > 0) {
+    const values = await page
+      .locator('.coins__wallet .coin:not([disabled])')
+      .evaluateAll((nodes) => nodes.map((n) => Number(n.getAttribute('data-cents'))));
+    const value = values.filter((v) => v <= rest).sort((a, b) => b - a)[0];
+    if (value === undefined) throw new Error(`Cannot pay ${rest}`);
+    await page.locator(`.coins__wallet .coin[data-cents="${value}"]`).click();
+    rest -= value;
+  }
+  await page.getByRole('button', { name: 'Pay' }).click();
+}
+
+/** Does one action. Returns false at the front door. */
+export async function beat(page: Page): Promise<boolean> {
+  const any = page.locator('.door-note, .ticket, .summary, .task, .dock__primary').first();
+  await any.waitFor();
+  if (await page.locator('.door-note').isVisible()) return false;
+  if (await page.locator('.ticket__input').isVisible()) {
+    await page.locator('.ticket__input').fill(NAME);
+    await page.getByRole('button', { name: 'Next' }).click();
+    return true;
+  }
+  if (await page.locator('.ticket__choice-button').first().isVisible()) {
+    await page.locator('.ticket__choice-button[data-value="m"]').click();
+    return true;
+  }
+  if (await page.locator('.summary').isVisible()) {
+    await screenshot(page, 'summary');
+    counters.summaries += 1;
+    await page.getByRole('button', { name: 'Done for today' }).click();
+    return true;
+  }
+  const task = page.locator('.task');
+  if (!(await task.isVisible())) {
+    await page.locator('.dock__primary').click();
+    return true;
+  }
+  const stepId = (await task.getAttribute('data-step')) ?? '';
+  const type = (await task.getAttribute('data-task-type')) ?? '';
+  const phase = await task.getAttribute('data-phase');
+  const step = steps.get(stepId);
+
+  if (phase === 'feedback') {
+    await page.locator('.task__continue').click();
+    return true;
+  }
+  if (phase === 'meet') {
+    await page.locator('.object-chip:not([data-met])').first().click();
+    await page.getByRole('button', { name: 'Got it' }).click();
+    return true;
+  }
+  await screenshot(page, type);
+
+  const answerBox = page.getByLabel('Your answer');
+  switch (type) {
+    case 'name_object': {
+      const src = (await page.locator('.text-answer__object img').getAttribute('src')) ?? '';
+      const word = words.find((w) => w.image && src.endsWith(w.image));
+      await answerBox.fill(word?.es ?? '');
+      await answerBox.press('Enter');
+      return true;
+    }
+    case 'build_sentence': {
+      const answer = step?.answer?.[0] ?? '';
+      let rest = answer;
+      while (rest.length > 0) {
+        const tiles = page.locator('.tile:not([data-used])');
+        const texts = await tiles.allTextContents();
+        const next = texts.find((t) => rest === t || rest.startsWith(`${t} `));
+        if (!next) throw new Error(`No tile for "${rest}"`);
+        await tiles
+          .filter({ hasText: new RegExp(`^${escape(next)}$`) })
+          .first()
+          .click();
+        rest = rest.slice(next.length).trimStart();
+      }
+      await page.getByRole('button', { name: 'Check' }).click();
+      return true;
+    }
+    case 'pay_coins':
+      await payExactly(page, step?.priceCents ?? 0);
+      return true;
+    case 'match_pairs': {
+      const left = page.locator('.pair[data-side="es"]:not([data-matched])');
+      const wordId = await left.first().getAttribute('data-word-id');
+      await left.first().click();
+      await page.locator(`.pair[data-side="partner"][data-word-id="${wordId}"]`).click();
+      return true;
+    }
+    case 'say_repeat':
+    case 'fill_gap':
+    case 'listen_type': {
+      let answer = step?.answer?.[0] ?? '';
+      if (answer === '{playerName}') answer = NAME;
+      if (!step) {
+        // Daily review: the word comes from the English meaning or the hidden prompt.
+        const meaningLine = page.locator('.text-answer__meaning');
+        const meaning =
+          (await meaningLine.count()) > 0 ? ((await meaningLine.textContent()) ?? '') : '';
+        const en = meaning.replace(/^In English:\s*/, '').trim();
+        const byMeaning = words.find((w) => w.en === en);
+        if (byMeaning) {
+          answer = byMeaning.es;
+        } else {
+          // A listening task: ask for the answer (hint, hint, show), then copy it.
+          const copyLine = page.locator('.text-answer__copy strong');
+          for (let i = 0; i < 4 && (await copyLine.count()) === 0; i += 1) {
+            const show = page.getByRole('button', { name: 'Show the answer' });
+            if (await show.isVisible()) await show.click();
+            else await page.getByRole('button', { name: 'Hint' }).click();
+          }
+          answer = (await page.locator('.text-answer__copy strong').textContent()) ?? '';
+        }
+      }
+      await answerBox.fill(answer);
+      await answerBox.press('Enter');
+      return true;
+    }
+    default: {
+      const option = step?.options?.find((o) => o.correct);
+      if (!option) throw new Error(`No correct option in ${stepId}`);
+      if (option.image) {
+        await page.locator(`.option__button:has(img[alt="${option.en ?? ''}"])`).click();
+      } else {
+        const label = (option.es ?? option.en ?? '').replace(/\{g:([^|]*)\|[^}]*\}/g, '$1');
+        await page
+          .locator('.option__button')
+          .filter({
+            has: page.locator('.option__text', { hasText: new RegExp(`^${escape(label)}$`) }),
+          })
+          .click();
+      }
+      return true;
+    }
+  }
+}
+
+export async function playToDoor(page: Page, limit = 200): Promise<void> {
+  for (let i = 0; i < limit; i += 1) {
+    if (!(await beat(page))) return;
+  }
+  throw new Error('The quest did not end');
+}

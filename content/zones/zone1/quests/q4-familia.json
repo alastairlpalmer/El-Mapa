@@ -1,0 +1,404 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.q4-familia",
+  "zone": 1,
+  "title": {
+    "es": "La familia de Lucía",
+    "en": "Lucía’s family"
+  },
+  "place": "casa-carmen",
+  "minutes": 12,
+  "requires": ["z1.q3-llave"],
+  "newWords": [
+    "z1.la-familia",
+    "z1.mi",
+    "z1.la-madre",
+    "z1.el-padre",
+    "z1.el-hermano",
+    "z1.la-hermana",
+    "z1.el-abuelo",
+    "z1.la-abuela",
+    "z1.es",
+    "z1.rojo",
+    "z1.azul",
+    "z1.verde",
+    "z1.amarillo",
+    "z1.blanco",
+    "z1.tengo",
+    "z1.alto",
+    "z1.pequeno"
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z1.q4.s0",
+      "scene": "carmen.casa",
+      "en": "Lucía takes you to her house above the bakery. On the wall there are family photos, some grey with dust."
+    },
+    {
+      "kind": "line",
+      "id": "z1.q4.s1.1",
+      "speaker": "lucia",
+      "es": "¡Mi familia!",
+      "en": "My family!",
+      "introduces": ["z1.la-familia", "z1.mi"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q4.s1.2",
+      "type": "listen_choose",
+      "introduces": ["z1.la-madre", "z1.el-padre"],
+      "prompt": {
+        "speaker": "lucia",
+        "es": "Mi madre.",
+        "en": "My mother.",
+        "audioOnly": true
+      },
+      "instruction": "Lucía points at a photo. Tap the person she names.",
+      "options": [
+        {
+          "en": "A woman",
+          "image": "art/objects/madre.svg",
+          "correct": true
+        },
+        {
+          "en": "A man",
+          "image": "art/objects/padre.svg",
+          "correct": false
+        },
+        {
+          "en": "An old man",
+          "image": "art/objects/abuelo.svg",
+          "correct": false
+        }
+      ],
+      "words": ["z1.la-madre", "z1.mi"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q4.s1.3",
+      "type": "listen_choose",
+      "introduces": ["z1.el-hermano", "z1.la-hermana"],
+      "prompt": {
+        "speaker": "lucia",
+        "es": "Mi hermano.",
+        "en": "My brother.",
+        "audioOnly": true
+      },
+      "instruction": "Lucía points at a photo. Tap the person she names.",
+      "options": [
+        {
+          "en": "A boy",
+          "image": "art/objects/hermano.svg",
+          "correct": true
+        },
+        {
+          "en": "A girl",
+          "image": "art/objects/hermana.svg",
+          "correct": false
+        },
+        {
+          "en": "A man",
+          "image": "art/objects/padre.svg",
+          "correct": false
+        }
+      ],
+      "words": ["z1.el-hermano"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q4.s1.4",
+      "type": "read_choose",
+      "introduces": ["z1.el-abuelo", "z1.la-abuela"],
+      "prompt": {
+        "speaker": "lucia",
+        "es": "Mi abuela.",
+        "en": "My grandmother."
+      },
+      "instruction": "Read the name on the photo. Tap the person.",
+      "question": {
+        "en": "Who is it?"
+      },
+      "options": [
+        {
+          "en": "An old woman",
+          "image": "art/objects/abuela.svg",
+          "correct": true
+        },
+        {
+          "en": "An old man",
+          "image": "art/objects/abuelo.svg",
+          "correct": false
+        },
+        {
+          "en": "A woman",
+          "image": "art/objects/madre.svg",
+          "correct": false
+        }
+      ],
+      "words": ["z1.la-abuela"],
+      "hint": "“abuela” ends in -a: a woman."
+    },
+    {
+      "kind": "task",
+      "id": "z1.q4.s1.5",
+      "type": "match_pairs",
+      "instruction": "Put each name under its photo.",
+      "matchWith": "image",
+      "pairs": ["z1.el-padre", "z1.la-hermana", "z1.el-abuelo", "z1.la-madre"],
+      "words": []
+    },
+    {
+      "kind": "narration",
+      "id": "z1.q4.s2",
+      "en": "Lucía gives you a brush. The photos need their colours back."
+    },
+    {
+      "kind": "task",
+      "id": "z1.q4.s2.1",
+      "type": "listen_choose",
+      "introduces": ["z1.rojo", "z1.azul", "z1.verde"],
+      "prompt": {
+        "speaker": "lucia",
+        "es": "Rojo.",
+        "en": "Red.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Dip the brush in that colour.",
+      "options": [
+        {
+          "en": "Red paint",
+          "image": "art/objects/rojo.svg",
+          "correct": true
+        },
+        {
+          "en": "Blue paint",
+          "image": "art/objects/azul.svg",
+          "correct": false
+        },
+        {
+          "en": "Green paint",
+          "image": "art/objects/verde.svg",
+          "correct": false
+        }
+      ],
+      "words": ["z1.rojo"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q4.s2.2",
+      "type": "listen_choose",
+      "introduces": ["z1.amarillo", "z1.blanco"],
+      "prompt": {
+        "speaker": "lucia",
+        "es": "Amarillo.",
+        "en": "Yellow.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Dip the brush in that colour.",
+      "options": [
+        {
+          "en": "Yellow paint",
+          "image": "art/objects/amarillo.svg",
+          "correct": true
+        },
+        {
+          "en": "White paint",
+          "image": "art/objects/blanco.svg",
+          "correct": false
+        },
+        {
+          "en": "Red paint",
+          "image": "art/objects/rojo.svg",
+          "correct": false
+        }
+      ],
+      "words": ["z1.amarillo"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q4.s2.3",
+      "type": "match_pairs",
+      "instruction": "Match each colour to its paint.",
+      "matchWith": "image",
+      "pairs": ["z1.azul", "z1.verde", "z1.blanco", "z1.amarillo"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z1.q4.s2.4",
+      "type": "read_choose",
+      "introduces": ["z1.es"],
+      "prompt": {
+        "speaker": "carmen",
+        "es": "La puerta es azul.",
+        "en": "The door is blue."
+      },
+      "instruction": "Carmen tells you the colour of the door. Paint it.",
+      "question": {
+        "en": "Which door?"
+      },
+      "options": [
+        {
+          "en": "A blue door",
+          "image": "art/objects/puerta-azul.svg",
+          "correct": true
+        },
+        {
+          "en": "A red door",
+          "image": "art/objects/puerta-roja.svg",
+          "correct": false
+        },
+        {
+          "en": "A green door",
+          "image": "art/objects/puerta-verde.svg",
+          "correct": false
+        }
+      ],
+      "words": ["z1.es", "z1.azul", "z1.la-puerta"],
+      "hint": "“azul” = blue."
+    },
+    {
+      "kind": "line",
+      "id": "z1.q4.s3.1",
+      "speaker": "lucia",
+      "es": "Tengo un hermano. Es pequeño.",
+      "en": "I have a brother. He is small.",
+      "introduces": ["z1.tengo", "z1.pequeno"],
+      "words": ["z1.el-hermano", "z1.es"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q4.s3.2",
+      "type": "fill_gap",
+      "prompt": {
+        "speaker": "lucia",
+        "es": "¿Y tú? ¿Tienes hermanos?",
+        "en": "And you? Do you have brothers or sisters?"
+      },
+      "instruction": "Tell her: I have a sister.",
+      "text": "___ una hermana.",
+      "en": "I have a sister.",
+      "answer": ["Tengo"],
+      "words": ["z1.tengo", "z1.la-hermana", "z1.una"],
+      "hint": "“Tengo” = I have."
+    },
+    {
+      "kind": "task",
+      "id": "z1.q4.s3.3",
+      "type": "build_sentence",
+      "introduces": ["z1.alto"],
+      "prompt": {
+        "speaker": "lucia",
+        "es": "¿Cómo es tu padre?",
+        "en": "What is your father like?"
+      },
+      "instruction": "Answer: My father is tall. Tap the words in order.",
+      "tiles": ["Mi", "padre", "es", "alto.", "alta."],
+      "answer": ["Mi padre es alto."],
+      "en": "My father is tall.",
+      "words": ["z1.mi", "z1.el-padre", "z1.es", "z1.alto"],
+      "hint": "“padre” is masculine: alto."
+    },
+    {
+      "kind": "note",
+      "id": "z1.q4.s4",
+      "en": "Describing words change with the noun: el padre es alto, la madre es alta. Words that end in -e, like verde, stay the same."
+    },
+    {
+      "kind": "task",
+      "id": "z1.q4.s5.1",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "lucia",
+        "es": "¿Cómo es tu madre?",
+        "en": "What is your mother like?"
+      },
+      "instruction": "Answer: My mother is small. Tap the words in order.",
+      "tiles": ["Mi", "madre", "es", "pequeña.", "pequeño."],
+      "answer": ["Mi madre es pequeña."],
+      "en": "My mother is small.",
+      "words": ["z1.la-madre", "z1.pequeno", "z1.es"],
+      "hint": "“madre” is feminine: the word ends in -a."
+    },
+    {
+      "kind": "task",
+      "id": "z1.q4.s5.2",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "lucia",
+        "es": "Mi abuelo.",
+        "en": "My grandfather.",
+        "audioOnly": true
+      },
+      "instruction": "Listen, then type what you hear.",
+      "answer": ["Mi abuelo."],
+      "words": ["z1.el-abuelo", "z1.mi"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q4.s5.3",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "lucia",
+        "es": "Verde.",
+        "en": "Green.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Dip the brush in that colour.",
+      "options": [
+        {
+          "en": "Green paint",
+          "image": "art/objects/verde.svg",
+          "correct": true
+        },
+        {
+          "en": "Blue paint",
+          "image": "art/objects/azul.svg",
+          "correct": false
+        },
+        {
+          "en": "Yellow paint",
+          "image": "art/objects/amarillo.svg",
+          "correct": false
+        }
+      ],
+      "words": ["z1.verde"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q4.s5.4",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "carmen",
+        "es": "Es tu familia, ¿no?",
+        "en": "It is your family, isn’t it?"
+      },
+      "instruction": "Write in your journal: I have a family.",
+      "text": "Tengo una ___.",
+      "en": "I have a family.",
+      "answer": ["familia"],
+      "words": ["z1.la-familia", "z1.tengo"]
+    },
+    {
+      "kind": "summary",
+      "id": "z1.q4.s6",
+      "en": "{newWordCount} new words. The photos have colour again. Lucía gives you a notebook: your journal."
+    }
+  ],
+  "passAccuracy": 0.7,
+  "rewards": [
+    {
+      "kind": "friend",
+      "characterId": "lucia"
+    },
+    {
+      "kind": "open_room",
+      "roomId": "casa.photo-wall"
+    }
+  ]
+}

@@ -81,6 +81,13 @@ export interface PlayerSettings {
   textSize: 'small' | 'standard' | 'large';
   /** Where the player stopped in a quest, so that a reload or a second device can resume. */
   resume?: { questId: string; runState: unknown } | null;
+  /** Journal pages the player wrote, by page id (Phase 3). */
+  journal?: Record<string, JournalEntry>;
+}
+
+export interface JournalEntry {
+  text: string;
+  updatedAt: string;
 }
 
 export interface PlayerProfile {

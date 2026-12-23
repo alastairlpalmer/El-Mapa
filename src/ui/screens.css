@@ -1346,3 +1346,228 @@ button.chip {
   color: var(--color-text-muted);
   font-size: var(--text-sm);
 }
+
+/* ---- Rosa's book: map, museum, journal, stats (Phase 3) ------------------ */
+.home__book {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--touch-gap);
+  justify-content: center;
+}
+
+.modal-backdrop--centre {
+  justify-content: center;
+  align-items: center;
+  padding: var(--space-3);
+}
+
+.book {
+  display: grid;
+  grid-template-rows: auto auto 1fr;
+  gap: var(--space-3);
+  width: min(100%, 40rem);
+  max-height: 100%;
+  padding: var(--space-4) var(--space-5);
+  background: var(--color-letter);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+}
+
+.book__tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--touch-gap);
+}
+
+.book__tab {
+  min-height: var(--touch-min);
+  padding: 0 var(--space-3);
+  font: inherit;
+  color: var(--color-text);
+  background: transparent;
+  border: var(--border-width) solid var(--color-border-soft);
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+}
+
+.book__tab[aria-selected='true'] {
+  background: var(--color-accent-bg);
+  border-color: var(--color-accent);
+  font-weight: var(--weight-bold);
+}
+
+.book__page {
+  min-height: 0;
+  overflow-y: auto;
+}
+
+.book__help,
+.book__small {
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+}
+
+.book__strong {
+  font-weight: var(--weight-bold);
+}
+
+.book__subhead {
+  margin: var(--space-4) 0 var(--space-2);
+  font-family: var(--font-title);
+  font-size: var(--text-lg);
+}
+
+.map-stops,
+.book__cards,
+.book__checks {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.map-stop {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: var(--touch-min);
+  padding: var(--space-2) var(--space-3);
+  background: var(--color-surface);
+  border: var(--border-width) solid var(--color-border-soft);
+  border-radius: var(--radius-md);
+}
+
+.map-stop[data-status='locked'] {
+  color: var(--color-text-muted);
+  border-style: dashed;
+}
+
+.map-stop__mark {
+  width: var(--size-ink-stop-now);
+  height: var(--size-ink-stop-now);
+  border: var(--border-width-strong) solid var(--color-border);
+  border-radius: 50%;
+}
+
+.map-stop[data-status='done'] .map-stop__mark {
+  background: var(--color-gold);
+  border-color: var(--color-gold-deep);
+}
+
+.map-stop[data-status='open'] .map-stop__mark {
+  border-color: var(--color-accent);
+}
+
+.map-stop__title {
+  display: grid;
+}
+
+.map-stop__en,
+.map-stop__status {
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+}
+
+.book__checks li::before {
+  content: '○ ';
+}
+
+.book__checks li[data-ok='true']::before {
+  content: '✓ ';
+  color: var(--color-correct-mark);
+}
+
+.postcard,
+.tool-card {
+  padding: var(--space-3);
+  background: var(--color-surface);
+  border: var(--border-width) solid var(--color-border-soft);
+  border-radius: var(--radius-md);
+}
+
+.postcard p,
+.tool-card p {
+  margin: 0 0 var(--space-2);
+}
+
+.postcard__title {
+  font-weight: var(--weight-bold);
+}
+
+.tool-card__examples {
+  margin: 0;
+  padding-inline-start: var(--space-4);
+}
+
+.journal-page {
+  display: grid;
+  gap: var(--space-2);
+  margin-block-end: var(--space-4);
+  padding: var(--space-3);
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+}
+
+.journal-page__task {
+  font-weight: var(--weight-bold);
+}
+
+.journal-page__text {
+  width: 100%;
+  padding: var(--space-2);
+  font: inherit;
+  font-size: var(--text-es);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-sm);
+  resize: vertical;
+}
+
+.journal-page__actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr));
+  gap: var(--space-2);
+  margin: 0;
+}
+
+.stats__row {
+  padding: var(--space-2) var(--space-3);
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+}
+
+.stats__row dt {
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+}
+
+.stats__row dd {
+  margin: 0;
+  font-size: var(--text-xl);
+  font-weight: var(--weight-bold);
+}
+
+.save-file {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--touch-gap);
+}
+
+.save-file p {
+  flex-basis: 100%;
+  margin: 0;
+}
+
+.save-file label.button {
+  display: inline-grid;
+  place-items: center;
+  cursor: pointer;
+}

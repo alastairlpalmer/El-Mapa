@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220">
+  <!-- Placeholder art. Grandmother (la abuela). -->
+  <circle cx="160" cy="62" r="22" fill="#c98f6b"/>
+  <path d="M136 62 A24 24 0 0 1 184 62 L184 56 A24 26 0 0 0 136 56Z" fill="#b9b9b9"/>
+  <path d="M140 84H180L196 205H124Z" fill="#7a4f8a"/>
+  <path d="M200 102V205" stroke="#7a4f2e" stroke-width="6"/>
+
+</svg>

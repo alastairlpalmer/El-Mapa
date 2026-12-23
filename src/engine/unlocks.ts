@@ -9,6 +9,7 @@
  * - Next zone: `listeningCheck: null` in zone.json means "not decided yet". The condition
  *   is then not passed, and it is reported as 'not_defined'.
  * - The known share for the next zone counts fading words (see src/learner/mastery.ts).
+ * - Culture lessons are free play. `nextQuest` skips them; La Galería in Rosa's book offers them.
  */
 import type { Quest, WordId, ZoneFile, ZoneQuestEntry } from '@/content/schema';
 import type { QuestProgress, WordProgress } from '@/engine/contracts';
@@ -45,7 +46,10 @@ export function questPassed(accuracy: number, quest: Pick<Quest, 'passAccuracy'>
   return Number.isFinite(accuracy) && atLeast(accuracy, quest.passAccuracy);
 }
 
-/** The first quest, in play order, that is available and not complete. */
+/**
+ * The first quest, in play order, that is available and not complete.
+ * Culture lessons are free play: the door does not offer them (La Galería does).
+ */
 export function nextQuest(
   zoneFile: ZoneFile,
   questProgress: readonly QuestProgress[],
@@ -53,7 +57,9 @@ export function nextQuest(
   return (
     zoneFile.quests.find(
       (q) =>
-        !isQuestComplete(q.id, questProgress) && isQuestAvailable(q.id, zoneFile, questProgress),
+        q.kind !== 'culture' &&
+        !isQuestComplete(q.id, questProgress) &&
+        isQuestAvailable(q.id, zoneFile, questProgress),
     ) ?? null
   );
 }

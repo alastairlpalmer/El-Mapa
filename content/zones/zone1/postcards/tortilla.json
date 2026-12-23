@@ -1,0 +1,13 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.postcard-tortilla",
+  "zone": 1,
+  "title": {
+    "es": "La tortilla de patatas",
+    "en": "The Spanish omelette"
+  },
+  "fact": {
+    "en": "Tortilla de patatas is made with eggs, potatoes and olive oil. Many people in Spain also add onion, and many argue about it."
+  },
+  "sources": ["https://en.wikipedia.org/wiki/Spanish_omelette"]
+}

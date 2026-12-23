@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { HOME_AFTER, KITCHEN_ROOM } from '@/app/home';
 import { SceneHotspots } from '@/scenes/SceneHotspots';
 import { useAuthStore } from '@/store/authStore';
@@ -6,6 +6,7 @@ import { useGameStore } from '@/store/gameStore';
 import { EmailLogin } from '@/ui/components/EmailLogin';
 import { questTitle } from '@/ui/contentLookup';
 import { COPY } from '@/ui/copy';
+import { HomeBook, type BookTab } from '@/ui/screens/HomeBook';
 
 /** The scene object of the front door. The door hotspot does the same as the button. */
 const DOOR_OBJECT = 'outside.puerta';
@@ -24,6 +25,7 @@ export function DoorScreen() {
   // Recounted on every store change (a sync or a finished session).
   const due = useGameStore((s) => s.dueCount());
   const buttonRef = useRef<HTMLButtonElement>(null);
+  const [book, setBook] = useState<BookTab | null>(null);
   useEffect(() => buttonRef.current?.focus(), [authStatus]);
   // Email first, then a code (decision 2). Without Supabase the game is local only.
   const needsLogin = authStatus === 'signedOut';
@@ -96,10 +98,26 @@ export function DoorScreen() {
               >
                 {label}
               </button>
+              {home && (
+                <nav className="home__book" aria-label={COPY.book.open}>
+                  {(['map', 'gallery', 'museum', 'journal', 'stats'] as const).map((tab) => (
+                    <button
+                      key={tab}
+                      type="button"
+                      className="button button--quiet button--small"
+                      data-testid={`book-${tab}`}
+                      onClick={() => setBook(tab)}
+                    >
+                      {COPY.book.tabs[tab]}
+                    </button>
+                  ))}
+                </nav>
+              )}
             </>
           )}
         </section>
       </div>
+      {book && <HomeBook tab={book} onClose={() => setBook(null)} />}
     </>
   );
 }

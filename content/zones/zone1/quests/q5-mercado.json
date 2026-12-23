@@ -1,0 +1,443 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.q5-mercado",
+  "zone": 1,
+  "title": {
+    "es": "El mercado",
+    "en": "The market"
+  },
+  "place": "mercado",
+  "minutes": 12,
+  "requires": ["z1.q4-familia"],
+  "newWords": [
+    "z1.el-mercado",
+    "z1.la-fruta",
+    "z1.la-naranja",
+    "z1.el-platano",
+    "z1.el-tomate",
+    "z1.la-patata",
+    "z1.la-cebolla",
+    "z1.la-lista",
+    "z1.un-kilo-de",
+    "z1.treinta",
+    "z1.cuarenta",
+    "z1.cincuenta",
+    "z1.sesenta",
+    "z1.setenta",
+    "z1.ochenta",
+    "z1.noventa",
+    "z1.cien",
+    "z1.y"
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z1.q5.s0",
+      "scene": "mercado.main",
+      "en": "Saturday. The market fills the plaza, but the stalls are grey. Lucía has Carmen’s shopping list. Paco sells fruit and vegetables."
+    },
+    {
+      "kind": "line",
+      "id": "z1.q5.s1",
+      "speaker": "paco",
+      "es": "¡Buenos días! ¡Fruta, fruta!",
+      "en": "Good morning! Fruit, fruit!",
+      "introduces": ["z1.el-mercado", "z1.la-fruta"],
+      "words": ["z1.buenos-dias"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q5.s1.1",
+      "type": "listen_choose",
+      "introduces": ["z1.la-naranja", "z1.el-platano", "z1.el-tomate"],
+      "prompt": {
+        "speaker": "paco",
+        "es": "La naranja.",
+        "en": "The orange.",
+        "audioOnly": true
+      },
+      "instruction": "Paco holds something up. Tap what he names.",
+      "options": [
+        {
+          "en": "An orange",
+          "image": "art/objects/naranja.svg",
+          "correct": true
+        },
+        {
+          "en": "A tomato",
+          "image": "art/objects/tomate.svg",
+          "correct": false
+        },
+        {
+          "en": "A banana",
+          "image": "art/objects/platano.svg",
+          "correct": false
+        }
+      ],
+      "words": ["z1.la-naranja"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q5.s1.2",
+      "type": "listen_choose",
+      "introduces": ["z1.la-patata", "z1.la-cebolla"],
+      "prompt": {
+        "speaker": "paco",
+        "es": "La cebolla.",
+        "en": "The onion.",
+        "audioOnly": true
+      },
+      "instruction": "Paco holds something up. Tap what he names.",
+      "options": [
+        {
+          "en": "An onion",
+          "image": "art/objects/cebolla.svg",
+          "correct": true
+        },
+        {
+          "en": "A potato",
+          "image": "art/objects/patata.svg",
+          "correct": false
+        },
+        {
+          "en": "A tomato",
+          "image": "art/objects/tomate.svg",
+          "correct": false
+        }
+      ],
+      "words": ["z1.la-cebolla"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q5.s1.3",
+      "type": "match_pairs",
+      "instruction": "Put each label on its crate.",
+      "matchWith": "image",
+      "pairs": ["z1.el-platano", "z1.el-tomate", "z1.la-patata", "z1.la-fruta"],
+      "words": []
+    },
+    {
+      "kind": "note",
+      "id": "z1.q5.s2",
+      "en": "For more than one, add -s: la naranja → las naranjas, el tomate → los tomates. “El” becomes “los”, and “la” becomes “las”."
+    },
+    {
+      "kind": "task",
+      "id": "z1.q5.s2.1",
+      "type": "read_choose",
+      "introduces": ["z1.la-lista", "z1.un-kilo-de"],
+      "prompt": {
+        "speaker": "carmen",
+        "es": "Un kilo de tomates.",
+        "en": "A kilo of tomatoes."
+      },
+      "instruction": "Read Carmen’s list. Tap what you buy first.",
+      "question": {
+        "en": "What does the list say?"
+      },
+      "options": [
+        {
+          "en": "Tomatoes",
+          "image": "art/objects/tomates.svg",
+          "correct": true
+        },
+        {
+          "en": "Oranges",
+          "image": "art/objects/naranjas.svg",
+          "correct": false
+        },
+        {
+          "en": "Potatoes",
+          "image": "art/objects/patatas.svg",
+          "correct": false
+        }
+      ],
+      "words": ["z1.un-kilo-de", "z1.el-tomate", "z1.la-lista"],
+      "hint": "“tomates” = tomatoes."
+    },
+    {
+      "kind": "task",
+      "id": "z1.q5.s2.2",
+      "type": "build_sentence",
+      "prompt": {
+        "speaker": "paco",
+        "es": "¿Qué quieres?",
+        "en": "What do you want?"
+      },
+      "instruction": "Ask for a kilo of oranges. Tap the words in order.",
+      "tiles": ["Un", "kilo", "de", "naranjas,", "por", "favor.", "naranja,"],
+      "answer": ["Un kilo de naranjas, por favor."],
+      "en": "A kilo of oranges, please.",
+      "words": ["z1.un-kilo-de", "z1.la-naranja", "z1.por-favor", "z1.el-mercado"],
+      "hint": "More than one orange: naranjas."
+    },
+    {
+      "kind": "task",
+      "id": "z1.q5.s3.1",
+      "type": "listen_choose",
+      "introduces": ["z1.treinta", "z1.cuarenta", "z1.cincuenta"],
+      "prompt": {
+        "speaker": "paco",
+        "es": "Cincuenta.",
+        "en": "Fifty.",
+        "audioOnly": true
+      },
+      "instruction": "Paco counts the oranges. Tap the number.",
+      "options": [
+        {
+          "en": "50",
+          "correct": true
+        },
+        {
+          "en": "15",
+          "correct": false
+        },
+        {
+          "en": "40",
+          "correct": false
+        }
+      ],
+      "words": ["z1.cincuenta"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q5.s3.2",
+      "type": "listen_choose",
+      "introduces": ["z1.sesenta", "z1.setenta", "z1.ochenta"],
+      "prompt": {
+        "speaker": "paco",
+        "es": "Setenta.",
+        "en": "Seventy.",
+        "audioOnly": true
+      },
+      "instruction": "Paco counts the oranges. Tap the number.",
+      "options": [
+        {
+          "en": "70",
+          "correct": true
+        },
+        {
+          "en": "60",
+          "correct": false
+        },
+        {
+          "en": "17",
+          "correct": false
+        }
+      ],
+      "words": ["z1.setenta"],
+      "hint": "Setenta: 70. Sesenta: 60."
+    },
+    {
+      "kind": "task",
+      "id": "z1.q5.s3.3",
+      "type": "listen_choose",
+      "introduces": ["z1.noventa", "z1.cien", "z1.y"],
+      "prompt": {
+        "speaker": "paco",
+        "es": "Noventa y cinco.",
+        "en": "Ninety-five.",
+        "audioOnly": true
+      },
+      "instruction": "Paco counts the oranges. Tap the number.",
+      "options": [
+        {
+          "en": "95",
+          "correct": true
+        },
+        {
+          "en": "59",
+          "correct": false
+        },
+        {
+          "en": "85",
+          "correct": false
+        }
+      ],
+      "words": ["z1.noventa", "z1.y", "z1.cinco"],
+      "hint": "“noventa y cinco” = 90 and 5."
+    },
+    {
+      "kind": "task",
+      "id": "z1.q5.s3.4",
+      "type": "match_pairs",
+      "instruction": "Match each number to its meaning.",
+      "matchWith": "en",
+      "pairs": ["z1.treinta", "z1.cuarenta", "z1.sesenta", "z1.ochenta", "z1.cien"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z1.q5.s4.1",
+      "type": "pay_coins",
+      "prompt": {
+        "speaker": "paco",
+        "es": "Un euro cincuenta.",
+        "en": "One euro fifty.",
+        "audioOnly": true
+      },
+      "instruction": "Listen to the price. Tap the coins, then pay.",
+      "priceCents": 150,
+      "words": ["z1.cincuenta", "z1.el-euro"],
+      "hint": "1 € and 50 c."
+    },
+    {
+      "kind": "task",
+      "id": "z1.q5.s4.2",
+      "type": "pay_coins",
+      "prompt": {
+        "speaker": "paco",
+        "es": "Dos euros treinta.",
+        "en": "Two euros thirty.",
+        "audioOnly": true
+      },
+      "instruction": "Listen to the price. Tap the coins, then pay.",
+      "priceCents": 230,
+      "words": ["z1.treinta", "z1.dos"],
+      "hint": "2 € and 30 c."
+    },
+    {
+      "kind": "task",
+      "id": "z1.q5.s5.1",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "paco",
+        "es": "Un kilo de patatas.",
+        "en": "A kilo of potatoes.",
+        "audioOnly": true
+      },
+      "instruction": "Listen, then write it on the list.",
+      "answer": ["Un kilo de patatas."],
+      "words": ["z1.un-kilo-de", "z1.la-patata"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q5.s5.2",
+      "type": "pay_coins",
+      "check": true,
+      "prompt": {
+        "speaker": "paco",
+        "es": "Tres euros ochenta.",
+        "en": "Three euros eighty.",
+        "audioOnly": true
+      },
+      "instruction": "Listen to the price. Tap the coins, then pay.",
+      "priceCents": 380,
+      "words": ["z1.ochenta", "z1.tres"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q5.s5.3",
+      "type": "read_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "carmen",
+        "es": "Dos kilos de cebollas.",
+        "en": "Two kilos of onions."
+      },
+      "instruction": "Read the last line of the list. Tap what you buy.",
+      "question": {
+        "en": "What does the list say?"
+      },
+      "options": [
+        {
+          "en": "Onions",
+          "image": "art/objects/cebollas.svg",
+          "correct": true
+        },
+        {
+          "en": "Potatoes",
+          "image": "art/objects/patatas.svg",
+          "correct": false
+        },
+        {
+          "en": "Oranges",
+          "image": "art/objects/naranjas.svg",
+          "correct": false
+        }
+      ],
+      "words": ["z1.la-cebolla", "z1.la-lista"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q5.s5.4",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "paco",
+        "es": "Sesenta.",
+        "en": "Sixty.",
+        "audioOnly": true
+      },
+      "instruction": "Paco counts your change. Tap the number.",
+      "options": [
+        {
+          "en": "60",
+          "correct": true
+        },
+        {
+          "en": "70",
+          "correct": false
+        },
+        {
+          "en": "16",
+          "correct": false
+        }
+      ],
+      "words": ["z1.sesenta"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q5.s5.5",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "paco",
+        "es": "Cuarenta.",
+        "en": "Forty.",
+        "audioOnly": true
+      },
+      "instruction": "Paco counts your change. Tap the number.",
+      "options": [
+        {
+          "en": "40",
+          "correct": true
+        },
+        {
+          "en": "14",
+          "correct": false
+        },
+        {
+          "en": "4",
+          "correct": false
+        }
+      ],
+      "words": ["z1.cuarenta"]
+    },
+    {
+      "kind": "line",
+      "id": "z1.q5.s6",
+      "speaker": "paco",
+      "es": "¡Gracias! ¡Hasta el sábado!",
+      "en": "Thank you! See you on Saturday!",
+      "words": ["z1.gracias"]
+    },
+    {
+      "kind": "summary",
+      "id": "z1.q5.s7",
+      "en": "{newWordCount} new words. The market has its colours back. Carmen can make a tortilla tonight."
+    }
+  ],
+  "passAccuracy": 0.7,
+  "rewards": [
+    {
+      "kind": "restore_place",
+      "placeId": "mercado.main"
+    },
+    {
+      "kind": "postcard",
+      "postcardId": "z1.postcard-tortilla"
+    }
+  ]
+}

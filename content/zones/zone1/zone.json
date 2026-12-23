@@ -53,6 +53,14 @@
       }
     },
     {
+      "id": "paco",
+      "name": "Paco",
+      "kind": "person",
+      "role": {
+        "en": "The fruit and vegetable seller at the Saturday market."
+      }
+    },
+    {
       "id": "rosa",
       "name": "Tía Rosa",
       "kind": "person",
@@ -112,7 +120,7 @@
       },
       "place": "casa",
       "requires": ["z1.q2-panaderia"],
-      "status": "planned"
+      "status": "ready"
     },
     {
       "id": "z1.q4-familia",
@@ -123,7 +131,7 @@
       },
       "place": "casa-carmen",
       "requires": ["z1.q3-llave"],
-      "status": "planned"
+      "status": "ready"
     },
     {
       "id": "z1.q5-mercado",
@@ -134,7 +142,7 @@
       },
       "place": "mercado",
       "requires": ["z1.q4-familia"],
-      "status": "planned"
+      "status": "ready"
     },
     {
       "id": "z1.q6-reloj",
@@ -145,7 +153,7 @@
       },
       "place": "torre-reloj",
       "requires": ["z1.q5-mercado"],
-      "status": "planned"
+      "status": "ready"
     },
     {
       "id": "z1.q7-carta",
@@ -156,7 +164,7 @@
       },
       "place": "casa",
       "requires": ["z1.q6-reloj"],
-      "status": "planned"
+      "status": "ready"
     },
     {
       "id": "z1.boss-fiesta",
@@ -175,13 +183,88 @@
         "z1.q6-reloj",
         "z1.q7-carta"
       ],
-      "status": "planned"
+      "status": "ready"
+    },
+    {
+      "id": "z1.c1-meninas",
+      "kind": "culture",
+      "title": {
+        "es": "Las Meninas",
+        "en": "Las Meninas"
+      },
+      "place": "galeria",
+      "requires": ["z1.q4-familia"],
+      "status": "ready"
+    },
+    {
+      "id": "z1.c2-sorolla",
+      "kind": "culture",
+      "title": {
+        "es": "El pintor de la luz",
+        "en": "The painter of light"
+      },
+      "place": "galeria",
+      "requires": ["z1.q5-mercado"],
+      "status": "ready"
+    },
+    {
+      "id": "z1.c3-jota",
+      "kind": "culture",
+      "title": {
+        "es": "La jota",
+        "en": "The jota"
+      },
+      "place": "galeria",
+      "requires": ["z1.q6-reloj"],
+      "status": "ready"
     }
   ],
   "unlock": {
     "zone": 1,
     "bossQuest": "z1.boss-fiesta",
     "minKnownShare": 0.8,
-    "listeningCheck": null
-  }
+    "listeningCheck": "z1.boss-fiesta"
+  },
+  "journal": [
+    {
+      "id": "me-llamo",
+      "after": "z1.q4-familia",
+      "en": "Say who you are and where you are from.",
+      "starter": "Me llamo",
+      "example": "Me llamo Alex. Soy de Inglaterra. Vivo en Londres.",
+      "words": ["z1.me-llamo", "z1.soy-de", "z1.vivo"]
+    },
+    {
+      "id": "mi-familia",
+      "after": "z1.q4-familia",
+      "en": "Write about your family.",
+      "starter": "Tengo",
+      "example": "Tengo una hermana. Mi madre es alta. Mi padre es pequeño.",
+      "words": ["z1.tengo", "z1.la-hermana", "z1.mi", "z1.es", "z1.alto"]
+    },
+    {
+      "id": "la-lista",
+      "after": "z1.q5-mercado",
+      "en": "Write your shopping list for the market.",
+      "starter": "Un kilo de",
+      "example": "Un kilo de tomates. Dos kilos de naranjas. Pan y leche.",
+      "words": ["z1.un-kilo-de", "z1.el-tomate", "z1.la-naranja", "z1.y"]
+    },
+    {
+      "id": "hoy",
+      "after": "z1.q6-reloj",
+      "en": "Write about today: the day, the time, what you eat.",
+      "starter": "Hoy es",
+      "example": "Hoy es sábado. Son las once. Como pan con queso.",
+      "words": ["z1.hoy", "z1.sabado", "z1.son-las", "z1.como"]
+    },
+    {
+      "id": "me-gusta",
+      "after": "z1.q7-carta",
+      "en": "Write what you like in Villaluz, and one thing you do not like.",
+      "starter": "Me gusta",
+      "example": "Me gusta la plaza. Me gusta el pan de Carmen. No me gusta el queso.",
+      "words": ["z1.me-gusta", "z1.no-me-gusta", "z1.la-plaza"]
+    }
+  ]
 }

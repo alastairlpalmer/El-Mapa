@@ -2,3 +2,5 @@
 export const HOME_AFTER = 'z1.p-llegada';
 /** The room that Quest 2 opens. */
 export const KITCHEN_ROOM = 'casa.kitchen';
+/** The journal opens when this quest is complete (plan: Quest 4 reward). */
+export const JOURNAL_AFTER = 'z1.q4-familia';

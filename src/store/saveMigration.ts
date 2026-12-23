@@ -70,6 +70,9 @@ const SettingsSchema = z.object({
   highContrast: z.boolean(),
   textSize: z.enum(['small', 'standard', 'large']),
   resume: z.object({ questId: z.string(), runState: z.unknown() }).nullable().optional(),
+  journal: z
+    .record(z.string(), z.object({ text: z.string().max(5000), updatedAt: isoDate }))
+    .optional(),
 });
 
 const ProfileSchema = z.object({

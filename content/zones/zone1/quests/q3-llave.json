@@ -1,0 +1,438 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.q3-llave",
+  "zone": 1,
+  "title": {
+    "es": "La llave de Rosa",
+    "en": "Rosa’s key"
+  },
+  "place": "casa",
+  "minutes": 12,
+  "requires": ["z1.q2-panaderia"],
+  "newWords": [
+    "z1.la-cocina",
+    "z1.el-dormitorio",
+    "z1.el-estudio",
+    "z1.esta",
+    "z1.en",
+    "z1.donde-esta",
+    "z1.la-caja",
+    "z1.el-libro",
+    "z1.el-armario",
+    "z1.hay",
+    "z1.un",
+    "z1.una",
+    "z1.encima-de",
+    "z1.debajo-de",
+    "z1.la-cama",
+    "z1.la-ventana"
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z1.q3.s0",
+      "scene": "casa.hall",
+      "en": "Back at La Casa, the old key on the hook moves. Under it is a note in Rosa’s hand."
+    },
+    {
+      "kind": "task",
+      "id": "z1.q3.s1.1",
+      "type": "read_choose",
+      "introduces": ["z1.la-cocina", "z1.el-dormitorio", "z1.el-estudio"],
+      "prompt": {
+        "speaker": "rosa",
+        "es": "La cocina.",
+        "en": "The kitchen."
+      },
+      "instruction": "Rosa’s note names a room. Go there.",
+      "question": {
+        "en": "Which room?"
+      },
+      "options": [
+        {
+          "en": "The kitchen",
+          "image": "art/objects/cocina.svg",
+          "correct": true
+        },
+        {
+          "en": "The bedroom",
+          "image": "art/objects/dormitorio.svg",
+          "correct": false
+        },
+        {
+          "en": "The study",
+          "image": "art/objects/estudio.svg",
+          "correct": false
+        }
+      ],
+      "words": ["z1.la-cocina"],
+      "hint": "Look for the stove."
+    },
+    {
+      "kind": "line",
+      "id": "z1.q3.s1.2",
+      "speaker": "radio",
+      "es": "¿Dónde está la llave?",
+      "en": "Where is the key?",
+      "introduces": ["z1.donde-esta", "z1.esta", "z1.en"],
+      "words": ["z1.la-llave"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q3.s1.3",
+      "type": "read_choose",
+      "prompt": {
+        "speaker": "rosa",
+        "es": "La llave está en el estudio.",
+        "en": "The key is in the study."
+      },
+      "instruction": "Read the note. Go to the room.",
+      "question": {
+        "en": "Where is the key?"
+      },
+      "options": [
+        {
+          "en": "The study",
+          "image": "art/objects/estudio.svg",
+          "correct": true
+        },
+        {
+          "en": "The kitchen",
+          "image": "art/objects/cocina.svg",
+          "correct": false
+        },
+        {
+          "en": "The bedroom",
+          "image": "art/objects/dormitorio.svg",
+          "correct": false
+        }
+      ],
+      "words": ["z1.esta", "z1.en", "z1.el-estudio"],
+      "hint": "“el estudio” is the room with the desk and the books."
+    },
+    {
+      "kind": "task",
+      "id": "z1.q3.s1.4",
+      "type": "match_pairs",
+      "instruction": "Match each word to its picture.",
+      "matchWith": "image",
+      "pairs": ["z1.la-cocina", "z1.el-dormitorio", "z1.el-estudio", "z1.la-puerta"],
+      "words": []
+    },
+    {
+      "kind": "narration",
+      "id": "z1.q3.s2",
+      "en": "In the study: a desk, a big wardrobe and an old box. The radio crackles."
+    },
+    {
+      "kind": "task",
+      "id": "z1.q3.s2.1",
+      "type": "listen_choose",
+      "introduces": ["z1.la-caja", "z1.el-libro", "z1.el-armario"],
+      "prompt": {
+        "speaker": "radio",
+        "es": "La caja.",
+        "en": "The box.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the thing the radio names.",
+      "options": [
+        {
+          "en": "A box",
+          "image": "art/objects/caja.svg",
+          "correct": true
+        },
+        {
+          "en": "A book",
+          "image": "art/objects/libro.svg",
+          "correct": false
+        },
+        {
+          "en": "A wardrobe",
+          "image": "art/objects/armario.svg",
+          "correct": false
+        }
+      ],
+      "words": ["z1.la-caja"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q3.s2.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "radio",
+        "es": "El armario.",
+        "en": "The wardrobe.",
+        "audioOnly": true
+      },
+      "instruction": "Listen. Tap the thing the radio names.",
+      "options": [
+        {
+          "en": "A wardrobe",
+          "image": "art/objects/armario.svg",
+          "correct": true
+        },
+        {
+          "en": "A box",
+          "image": "art/objects/caja.svg",
+          "correct": false
+        },
+        {
+          "en": "A book",
+          "image": "art/objects/libro.svg",
+          "correct": false
+        }
+      ],
+      "words": ["z1.el-armario"]
+    },
+    {
+      "kind": "line",
+      "id": "z1.q3.s3",
+      "speaker": "radio",
+      "es": "Hay un libro en la mesa.",
+      "en": "There is a book on the table.",
+      "introduces": ["z1.hay", "z1.un", "z1.una"],
+      "words": ["z1.el-libro", "z1.la-mesa", "z1.en"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q3.s3.1",
+      "type": "read_choose",
+      "prompt": {
+        "speaker": "rosa",
+        "es": "Hay una caja en la mesa.",
+        "en": "There is a box on the table."
+      },
+      "instruction": "Read the note. Tap the table it describes.",
+      "question": {
+        "en": "Which table?"
+      },
+      "options": [
+        {
+          "en": "A box on a table",
+          "image": "art/objects/mesa-caja.svg",
+          "correct": true
+        },
+        {
+          "en": "A book on a table",
+          "image": "art/objects/mesa-libro.svg",
+          "correct": false
+        },
+        {
+          "en": "An empty table",
+          "image": "art/objects/mesa-vacia.svg",
+          "correct": false
+        }
+      ],
+      "words": ["z1.hay", "z1.una", "z1.la-caja"],
+      "hint": "“una caja” = a box."
+    },
+    {
+      "kind": "task",
+      "id": "z1.q3.s3.2",
+      "type": "fill_gap",
+      "prompt": {
+        "speaker": "radio",
+        "es": "¿Qué hay en la mesa?",
+        "en": "What is on the table?"
+      },
+      "instruction": "Answer. There is a book on the table.",
+      "text": "___ un libro en la mesa.",
+      "en": "There is a book on the table.",
+      "answer": ["Hay"],
+      "words": ["z1.hay", "z1.un", "z1.el-libro"],
+      "hint": "“Hay” = there is."
+    },
+    {
+      "kind": "task",
+      "id": "z1.q3.s4.1",
+      "type": "read_choose",
+      "introduces": ["z1.encima-de", "z1.debajo-de"],
+      "prompt": {
+        "speaker": "rosa",
+        "es": "La llave está debajo de la caja.",
+        "en": "The key is under the box."
+      },
+      "instruction": "Read the note. Find the key.",
+      "question": {
+        "en": "Where is the key?"
+      },
+      "options": [
+        {
+          "en": "A key under a box",
+          "image": "art/objects/llave-debajo-caja.svg",
+          "correct": true
+        },
+        {
+          "en": "A key on top of a box",
+          "image": "art/objects/llave-encima-caja.svg",
+          "correct": false
+        },
+        {
+          "en": "A key in a box",
+          "image": "art/objects/llave-en-caja.svg",
+          "correct": false
+        }
+      ],
+      "words": ["z1.debajo-de", "z1.la-caja", "z1.esta"],
+      "hint": "“debajo de” = under."
+    },
+    {
+      "kind": "narration",
+      "id": "z1.q3.s4.2",
+      "en": "Under the box there is only a small drawing of a bed. Another note: the key moved."
+    },
+    {
+      "kind": "task",
+      "id": "z1.q3.s5.1",
+      "type": "read_choose",
+      "introduces": ["z1.la-cama", "z1.la-ventana"],
+      "scene": "casa.hall",
+      "prompt": {
+        "speaker": "rosa",
+        "es": "La llave está encima de la cama.",
+        "en": "The key is on the bed."
+      },
+      "instruction": "Go to the bedroom. Read the note. Find the key.",
+      "question": {
+        "en": "Where is the key?"
+      },
+      "options": [
+        {
+          "en": "A key on a bed",
+          "image": "art/objects/llave-encima-cama.svg",
+          "correct": true
+        },
+        {
+          "en": "A key under a bed",
+          "image": "art/objects/llave-debajo-cama.svg",
+          "correct": false
+        },
+        {
+          "en": "A key at a window",
+          "image": "art/objects/llave-ventana.svg",
+          "correct": false
+        }
+      ],
+      "words": ["z1.encima-de", "z1.la-cama"],
+      "hint": "“encima de” = on top of."
+    },
+    {
+      "kind": "task",
+      "id": "z1.q3.s5.2",
+      "type": "match_pairs",
+      "instruction": "Match each word to its picture.",
+      "matchWith": "image",
+      "pairs": ["z1.la-cama", "z1.la-ventana", "z1.el-libro", "z1.la-caja"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z1.q3.s6.1",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "radio",
+        "es": "¿Dónde está el libro?",
+        "en": "Where is the book?"
+      },
+      "instruction": "Answer. The book is on the table.",
+      "text": "El libro ___ en la mesa.",
+      "en": "The book is on the table.",
+      "answer": ["está"],
+      "words": ["z1.esta", "z1.donde-esta"],
+      "hint": "“está” tells where a thing is."
+    },
+    {
+      "kind": "task",
+      "id": "z1.q3.s6.2",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "radio",
+        "es": "¿Dónde está la llave?",
+        "en": "Where is the key?"
+      },
+      "instruction": "Answer. Tap the words in order.",
+      "tiles": ["La", "llave", "está", "debajo", "de", "la", "cama.", "encima"],
+      "answer": ["La llave está debajo de la cama."],
+      "en": "The key is under the bed.",
+      "words": ["z1.debajo-de", "z1.la-cama", "z1.esta"],
+      "hint": "Start with “La llave”."
+    },
+    {
+      "kind": "note",
+      "id": "z1.q3.s7",
+      "en": "Every Spanish noun is masculine or feminine: el libro, la caja. Learn each word with its “el” or “la”. “Un” and “una” work the same way.",
+      "toolCard": "gender"
+    },
+    {
+      "kind": "task",
+      "id": "z1.q3.s8.1",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "radio",
+        "es": "El armario.",
+        "en": "The wardrobe.",
+        "audioOnly": true
+      },
+      "instruction": "Listen, then type what you hear.",
+      "answer": ["El armario."],
+      "words": ["z1.el-armario"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q3.s8.2",
+      "type": "read_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "rosa",
+        "es": "Hay una ventana en el dormitorio.",
+        "en": "There is a window in the bedroom."
+      },
+      "instruction": "Read the note. Tap the room.",
+      "question": {
+        "en": "Which room?"
+      },
+      "options": [
+        {
+          "en": "The bedroom",
+          "image": "art/objects/dormitorio.svg",
+          "correct": true
+        },
+        {
+          "en": "The kitchen",
+          "image": "art/objects/cocina.svg",
+          "correct": false
+        },
+        {
+          "en": "The study",
+          "image": "art/objects/estudio.svg",
+          "correct": false
+        }
+      ],
+      "words": ["z1.la-ventana", "z1.el-dormitorio", "z1.hay"]
+    },
+    {
+      "kind": "summary",
+      "id": "z1.q3.s9",
+      "en": "{newWordCount} new words. You found Rosa’s small key. The bedroom and the study are open."
+    }
+  ],
+  "passAccuracy": 0.7,
+  "rewards": [
+    {
+      "kind": "open_room",
+      "roomId": "casa.bedroom"
+    },
+    {
+      "kind": "open_room",
+      "roomId": "casa.study"
+    },
+    {
+      "kind": "tool_card",
+      "grammarId": "gender"
+    }
+  ]
+}

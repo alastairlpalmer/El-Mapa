@@ -1,0 +1,116 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.letter-rosa-02",
+  "zone": 1,
+  "from": "rosa",
+  "title": {
+    "en": "Rosa’s second letter"
+  },
+  "lines": [
+    {
+      "es": "Hola, {g:querido|querida} {playerName}:",
+      "en": "Hello, dear {playerName}:"
+    },
+    {
+      "es": "Estoy bien. Vivo lejos.",
+      "en": "I am well. I live far away."
+    },
+    {
+      "es": "¿Te gusta Villaluz?",
+      "en": "Do you like Villaluz?"
+    },
+    {
+      "es": "Me gusta el pan de Carmen.",
+      "en": "I like Carmen’s bread."
+    },
+    {
+      "es": "Escribe una carta, por favor.",
+      "en": "Write a letter, please."
+    },
+    {
+      "es": "Un beso,",
+      "en": "A kiss,"
+    },
+    {
+      "es": "Rosa",
+      "en": "Rosa"
+    }
+  ],
+  "glosses": [
+    {
+      "text": "Hola",
+      "en": "hello",
+      "word": "z1.hola"
+    },
+    {
+      "text": "querido",
+      "en": "dear (to a man)"
+    },
+    {
+      "text": "querida",
+      "en": "dear (to a woman)",
+      "word": "z1.querida"
+    },
+    {
+      "text": "Estoy bien",
+      "en": "I am well",
+      "word": "z1.estoy-bien"
+    },
+    {
+      "text": "Vivo",
+      "en": "I live",
+      "word": "z1.vivo"
+    },
+    {
+      "text": "lejos",
+      "en": "far away"
+    },
+    {
+      "text": "Te gusta",
+      "en": "do you like"
+    },
+    {
+      "text": "Me gusta",
+      "en": "I like",
+      "word": "z1.me-gusta"
+    },
+    {
+      "text": "el pan",
+      "en": "the bread",
+      "word": "z1.el-pan"
+    },
+    {
+      "text": "Escribe",
+      "en": "write"
+    },
+    {
+      "text": "una carta",
+      "en": "a letter"
+    },
+    {
+      "text": "por favor",
+      "en": "please",
+      "word": "z1.por-favor"
+    },
+    {
+      "text": "Un beso",
+      "en": "a kiss"
+    },
+    {
+      "text": "Villaluz",
+      "en": "Villaluz (the village)"
+    },
+    {
+      "text": "de",
+      "en": "of"
+    },
+    {
+      "text": "Carmen",
+      "en": "Carmen (the baker)"
+    },
+    {
+      "text": "Rosa",
+      "en": "Rosa"
+    }
+  ]
+}
