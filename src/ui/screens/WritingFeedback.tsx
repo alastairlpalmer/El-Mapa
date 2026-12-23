@@ -130,7 +130,8 @@ export function JournalFeedback({
         >
           {W.getFeedback}
         </button>
-        <span role="status" className="book__small">
+        {/* aria-live, not role="status": the page form has its own status. */}
+        <span aria-live="polite" className="book__small" data-testid="feedback-status">
           {state.kind === 'asking'
             ? W.asking
             : state.kind === 'failed'
