@@ -60,6 +60,11 @@
           "es": "Buenas noches.",
           "en": "Good night.",
           "correct": false
+        },
+        {
+          "es": "¡Adiós!",
+          "en": "Goodbye!",
+          "correct": false
         }
       ],
       "words": ["z1.buenos-dias", "z1.buenas-noches"],
@@ -102,6 +107,11 @@
           "es": "Buenas noches.",
           "en": "Good night.",
           "correct": false
+        },
+        {
+          "es": "Soy de Inglaterra.",
+          "en": "I am from England.",
+          "correct": false
         }
       ],
       "words": ["z1.mucho-gusto", "z1.encantado"],
@@ -128,6 +138,11 @@
           "es": "Soy de Londres, en España.",
           "en": "I am from London, in Spain.",
           "correct": false
+        },
+        {
+          "es": "Muy bien, gracias.",
+          "en": "Very well, thank you.",
+          "correct": false
         }
       ],
       "words": ["z1.de-donde-eres", "z1.soy-de", "z1.inglaterra"],
@@ -153,6 +168,11 @@
         {
           "es": "No, de España.",
           "en": "No, from Spain.",
+          "correct": false
+        },
+        {
+          "es": "Buenas noches.",
+          "en": "Good night.",
           "correct": false
         }
       ],
@@ -247,6 +267,10 @@
         {
           "en": "He is from London.",
           "correct": false
+        },
+        {
+          "en": "He is very well.",
+          "correct": false
         }
       ],
       "words": ["z1.me-llamo"]
@@ -271,6 +295,10 @@
         {
           "en": "He is from England.",
           "correct": false
+        },
+        {
+          "en": "He is from London.",
+          "correct": false
         }
       ],
       "words": ["z1.soy-de", "z1.espana", "z1.bienvenido"]
@@ -294,6 +322,10 @@
         },
         {
           "en": "He is not well.",
+          "correct": false
+        },
+        {
+          "en": "He is tired.",
           "correct": false
         }
       ],

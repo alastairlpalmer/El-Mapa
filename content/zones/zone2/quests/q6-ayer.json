@@ -308,6 +308,11 @@
           "es": "Sí, mañana voy a caminar.",
           "en": "Yes, tomorrow I am going to walk.",
           "correct": false
+        },
+        {
+          "es": "Sí, ayer caminaste mucho.",
+          "en": "Yes, yesterday you walked a lot.",
+          "correct": false
         }
       ],
       "words": ["z2.camine", "z2.ayer", "z2.caminaste"],
@@ -433,6 +438,11 @@
         {
           "es": "Voy a ver la farmacia.",
           "en": "I am going to see the pharmacy.",
+          "correct": false
+        },
+        {
+          "es": "Viste la farmacia.",
+          "en": "You saw the pharmacy.",
           "correct": false
         }
       ],

@@ -54,6 +54,11 @@
           "es": "Buenos días. Soy de España.",
           "en": "Good morning. I am from Spain.",
           "correct": false
+        },
+        {
+          "es": "¡Adiós! Hasta mañana.",
+          "en": "Goodbye! See you tomorrow.",
+          "correct": false
         }
       ],
       "words": ["z1.buenas-noches", "z1.muy-bien", "z1.y-usted"],
