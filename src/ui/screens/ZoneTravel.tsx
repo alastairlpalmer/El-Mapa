@@ -16,12 +16,12 @@ const PICTURES: Record<number, string> = {
   2: 'art/zone2/albergue_mid_base.webp',
   3: 'art/zone3/puerta_mid_base.webp',
   4: 'art/placeholder/z4_lago_mid_base.svg',
-  5: 'art/placeholder/z5_biblioteca_mid_base.svg',
-  6: 'art/placeholder/z6_emisora_mid_base.svg',
+  5: 'art/zone5/biblioteca_mid_base.webp',
+  6: 'art/zone6/emisora_mid_base.webp',
 };
 
 /** How the new place arrives. The other zones use the page. */
-const STYLES: Record<number, TravelStyle> = { 3: 'tiles', 4: 'water' };
+const STYLES: Record<number, TravelStyle> = { 3: 'tiles', 4: 'water', 5: 'ink', 6: 'static' };
 
 export function ZoneTravel({ onTravelled }: { onTravelled: () => void }) {
   const zone = useGameStore((s) => s.zone);

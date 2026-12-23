@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-320 -180 2560 1440" width="2560" height="1440">
-  <!-- Placeholder. Clean modern style. A Madrid street at dusk: a café, and above it a sign for Radio Tiempo with an on-air light. -->
-  <rect x="-320" y="-180" width="2560" height="1440" fill="#2c3550"/>
-  <rect x="200" y="120" width="1520" height="620" fill="#d9d4cc"/>
-  <rect x="560" y="160" width="800" height="120" rx="20" fill="#e2403a"/>
-  <rect x="300" y="360" width="300" height="240" fill="#ffd27a"/>
-  <rect x="1320" y="360" width="300" height="240" fill="#ffd27a"/>
-  <rect x="-320" y="740" width="2560" height="520" fill="#5a5f6e"/>
-</svg>

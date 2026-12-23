@@ -25,6 +25,11 @@ const STYLES = {
   soft: { brushes: [30, 14], threshold: 30, keep: 0.2, jitter: 7, grain: 0.03 },
   sprite: { brushes: [14, 7, 3.5], threshold: 30, keep: 0.5, jitter: 7, grain: 0.045 },
   figure: { brushes: [12, 6, 3], threshold: 28, keep: 0.62, jitter: 5, grain: 0.035 },
+  engraving: { gap: 7, wash: 0.7, grain: 0.03 },
+  'engraving-figure': { gap: 5.6, wash: 0.8, edge: 0.9, from: 0.25, grain: 0.02, paper: false },
+  'engraving-book': { gap: 4.6, wash: 0.75, grain: 0.02 },
+  'engraving-face': { gap: 3.6, wash: 0.8, edge: 0.8, from: 0.3, grain: 0.02 },
+  poster: { tones: 11, grain: 0.028 },
   clean: null,
 };
 

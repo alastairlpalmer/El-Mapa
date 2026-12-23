@@ -89,7 +89,7 @@ The app decides when to call these. The art bible says: change the colour level 
 
 ## Add an object
 
-1. Put the art in `assets/art/` (WebP at 2×, or SVG with `width`, `height` and `viewBox`; no text inside). Word pictures: `art/objects/<word>.webp` (the path in `words.json`). Other parts: `art/zone1/`, `art/zone2/` or `art/zone3/` with the names of art bible 14.2.
+1. Put the art in `assets/art/` (WebP at 2×, or SVG with `width`, `height` and `viewBox`; no text inside). Word pictures: `art/objects/<word>.webp` (the path in `words.json`). Other parts: `art/zone1/`, `art/zone2/`, `art/zone3/`, `art/zone5/` or `art/zone6/` with the names of art bible 14.2.
 2. Add it to `objects` in the scene definition:
 
 ```ts
@@ -126,7 +126,7 @@ Layers and parallax (art bible 8.1): `sky` 0%, `far` 10%, `mid` 40%, `char` 60%,
 | `scripts/art/sources/*.mjs` | One list of drawings per place. Each entry: `file`, `width`, `height`, `scale`, `style`, `draw()` |
 | `scripts/art/painter.js`    | Turns a drawing into brush strokes on paper                                                       |
 
-Zone 2 is in three files: `zone2.mjs` (places), `zone2-people.mjs` (people and Txuri), `zone2-words.mjs` (word pictures). Zone 3 has the same three files: `zone3.mjs`, `zone3-people.mjs`, `zone3-words.mjs`. `book.mjs` makes the pictures of Rosa's book from the scenes: the map, the regions, the quest places (`STOPS`), the postcards and the title. A new place also needs its id in `src/ui/bookArt.ts`. For a new zone: add `sources/zone4.mjs`, export a list, and add it to `ART` in `sources/index.mjs`. Styles: `scene` (backgrounds), `soft` (sky, far land), `sprite` (objects), `figure` (people), `clean` (no brush).
+Zone 2 is in three files: `zone2.mjs` (places), `zone2-people.mjs` (people and Txuri), `zone2-words.mjs` (word pictures). Zone 3 has the same three files: `zone3.mjs`, `zone3-people.mjs`, `zone3-words.mjs`. `book.mjs` makes the pictures of Rosa's book from the scenes: the map, the regions, the quest places (`STOPS`), the postcards and the title. A new place also needs its id in `src/ui/bookArt.ts`. Zones 5 and 6 have a file for the places and a file for the people. For a new zone: add `sources/zone4.mjs`, export a list, and add it to `ART` in `sources/index.mjs`. Styles: `scene` (backgrounds), `soft` (sky, far land), `sprite` (objects), `figure` (people), `engraving` and `engraving-…` (Zone 5: ink lines with a light wash), `poster` (Zone 6: flat tones), `clean` (no brush).
 
 ## Life in a scene
 

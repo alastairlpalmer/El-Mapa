@@ -29,6 +29,9 @@ import { zone2Art } from './zone2.mjs';
 import { zone2Words } from './zone2-words.mjs';
 import { zone3Art } from './zone3.mjs';
 import { zone3Words } from './zone3-words.mjs';
+import { zone5Art } from './zone5.mjs';
+import { zone5People } from './zone5-people.mjs';
+import { zone6Art } from './zone6.mjs';
 
 const DRAWINGS = new Map(
   [
@@ -40,6 +43,9 @@ const DRAWINGS = new Map(
     ...zone2Words,
     ...zone3Art,
     ...zone3Words,
+    ...zone5Art,
+    ...zone5People,
+    ...zone6Art,
   ].map((item) => [item.file, item.draw]),
 );
 
@@ -112,12 +118,30 @@ const STOPS = {
   escuela: [toledo('escuela'), '580 90 760 570'],
   juderia: [toledo('juderia'), '580 130 760 570'],
   molino: [toledo('molino', 'night'), '640 -20 1000 750'],
+  biblioteca: [['zone5/biblioteca_mid_base'], '520 30 880 660'],
+  mancha: [['zone5/mancha_mid_base'], '560 80 860 645'],
+  tormes: [['zone5/tormes_mid_base'], '560 40 920 690'],
+  sevilla: [['zone5/poesia_mid_base'], '560 -60 860 645'],
+  palacio: [['zone5/palacio_mid_base'], '520 90 880 660'],
+  emisora: [['zone6/emisora_mid_base'], '620 60 720 660'],
+  estudio: [['zone6/estudio_mid_base'], '580 60 760 570'],
+  archivo: [['zone6/archivo_mid_base'], '600 20 760 640'],
 };
 
 const REGIONS = {
   1: [PLAZA, '80 -60 1760 770'],
   2: [camino('albergue'), '80 -60 1760 770'],
   3: [toledo('puerta'), '80 -60 1760 770'],
+  5: [['zone5/biblioteca_mid_base'], '80 -60 1760 770'],
+  6: [['zone6/emisora_mid_base'], '80 -60 1760 770'],
+};
+
+/** The books of Zone 5 are engraved, and Zone 6 is flat like a poster. The other places are painted. */
+const lookOf = (files, painted, scale = painted.scale) => {
+  const from = (zone) => files.some((file) => String(file).startsWith(`${zone}/`));
+  if (from('zone5')) return { ...painted, scale, style: 'engraving-book' };
+  if (from('zone6')) return { ...painted, scale, style: 'poster' };
+  return painted;
 };
 
 // ---- Postcards ----------------------------------------------------------------------------
@@ -187,6 +211,24 @@ const POSTCARDS = {
   santiago: () => layers(camino('santiago'), '420 10 1080 675', 640, 400),
   toledo: () => layers(toledo('puerta'), '340 -40 1240 775', 640, 400),
   zocodover: () => layers(toledo('zocodover'), '500 180 960 600', 640, 400),
+  becquer: () =>
+    layers(
+      ['zone5/poesia_mid_base', ['zone5/ch_poeta_happy', 1290, 228, 230, 490]],
+      '380 -40 1180 738',
+      640,
+      400,
+    ),
+  quijote: () =>
+    layers(
+      [
+        'zone5/mancha_mid_base',
+        ['zone5/ch_quijote_happy', 460, 230, 230, 490],
+        ['zone5/ch_sancho_happy', 1250, 230, 230, 490],
+      ],
+      '350 0 1210 756',
+      640,
+      400,
+    ),
 };
 
 // ---- The title ------------------------------------------------------------------------------
@@ -286,15 +328,14 @@ export const bookArt = [
     file: `${B}region-${zone}.webp`,
     width: 1200,
     height: 525,
-    ...still,
-    style: 'scene',
+    ...lookOf(files, { scale: 1, style: 'scene' }),
     draw: () => layers(files, view, 1200, 525),
   })),
   ...Object.entries(STOPS).map(([place, [files, view]]) => ({
     file: `${B}stop-${place}.webp`,
     width: 192,
     height: 144,
-    ...still,
+    ...lookOf(files, still, 2),
     draw: () => layers(files, view, 192, 144),
   })),
   ...Object.entries(POSTCARDS).map(([name, draw]) => ({
@@ -302,7 +343,7 @@ export const bookArt = [
     width: 640,
     height: 400,
     scale: 1.25,
-    style: 'scene',
+    style: ['becquer', 'quijote'].includes(name) ? 'engraving-book' : 'scene',
     draw,
   })),
 ];
