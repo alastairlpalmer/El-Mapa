@@ -239,7 +239,7 @@
       "after": "z1.q4-familia",
       "en": "Write about your family.",
       "starter": "Tengo",
-      "example": "Tengo una hermana. Mi madre es alta. Mi padre es pequeño.",
+      "example": "Tengo una hermana. Mi madre es alta. Mi hermana es pequeña.",
       "words": ["z1.tengo", "z1.la-hermana", "z1.mi", "z1.es", "z1.alto"]
     },
     {

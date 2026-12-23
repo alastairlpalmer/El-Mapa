@@ -4,6 +4,8 @@
  */
 
 export const SLOW_RATE = 0.75;
+/** No sound after this time = the browser cannot speak. */
+const START_TIMEOUT_MS = 4000;
 
 export interface VoiceLike {
   lang: string;
@@ -114,14 +116,19 @@ export async function speak(text: string, options: SpeakOptions = {}): Promise<b
 
   const engine = synth();
   if (!engine) return false;
-  const voice = pickSpanishVoice(await loadVoices());
-  if (!voice) return false;
+  const voices = await loadVoices();
+  const voice = pickSpanishVoice(voices);
+  // Some phones speak but list no voices: then ask by language only.
+  if (!voice && voices.length > 0) return false;
 
   return new Promise((resolve) => {
     const utterance = new SpeechSynthesisUtterance(text);
-    utterance.voice = voice;
-    utterance.lang = voice.lang;
+    if (voice) utterance.voice = voice;
+    utterance.lang = voice?.lang ?? 'es-ES';
     utterance.rate = rate;
+    // A browser with no speech engine sends no event at all. Do not wait for ever.
+    const noStart = setTimeout(() => resolve(false), START_TIMEOUT_MS);
+    utterance.addEventListener('start', () => clearTimeout(noStart), { once: true });
     utterance.addEventListener('end', () => resolve(true), { once: true });
     utterance.addEventListener('error', () => resolve(false), { once: true });
     engine.speak(utterance);

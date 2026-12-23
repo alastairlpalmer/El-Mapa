@@ -377,6 +377,14 @@ function promptHidden(task: Task, ctx: QuestContext): boolean {
   return task.prompt?.audioOnly === true && ctx.settings?.captions !== 'always';
 }
 
+/** The options are the sounds themselves (Spanish text only): no meaning is needed to answer. */
+function choosesBySound(task: Task): boolean {
+  return (
+    task.type === 'listen_choose' &&
+    task.options.every((option) => option.en === undefined && option.image === undefined)
+  );
+}
+
 function settingValue(state: QuestRunState, setting: 'playerName' | 'addressForm'): string | null {
   return setting === 'playerName' ? state.playerName : state.addressForm;
 }
@@ -526,7 +534,11 @@ function buildBeat(
     // "Present, then name": the cards come first. Each card is a first meeting.
     return taskBeat(newHere, 'meet', more);
   }
-  // A listening task shows its word cards after the answer.
+  if (newHere.length > 0 && promptHidden(task, ctx) && !choosesBySound(task)) {
+    // Teach, then test: the cards come before the sound, so the player never guesses.
+    return taskBeat(newHere, 'meet', more);
+  }
+  // A task that asks only for the sound (the vowels) shows its word cards after the answer.
   if (!promptHidden(task, ctx)) introduce(state, ctx, newHere, events);
   return taskBeat(newHere, 'answer', more);
 }
@@ -1156,6 +1168,13 @@ function reduceContinue(
 
   if (beat.kind === 'task') {
     if (beat.phase === 'meet') {
+      if (step.kind === 'task' && step.type !== 'name_object') {
+        // A listening task shows all its cards at one time: "Continue" meets them all.
+        for (const wordId of beat.newHere) {
+          if (!beat.met.includes(wordId)) beat.met.push(wordId);
+        }
+        introduce(state, ctx, beat.newHere, events);
+      }
       if (beat.newHere.some((wordId) => !beat.met.includes(wordId))) return 'cards_not_all_met';
       beat.phase = 'answer';
       return undefined;
@@ -1691,8 +1710,17 @@ function englishVisible(state: QuestRunState, ctx: QuestContext, step: Step): bo
         (beat.phase === 'feedback' || !state.ratedWords.includes(step.word));
     }
   }
+  // After a listening task the meaning always shows: a player can write a sound and not know it.
+  const heard =
+    beat.kind === 'task' &&
+    step.kind === 'task' &&
+    beat.phase === 'feedback' &&
+    step.prompt?.audioOnly === true;
   const automatic =
-    ctx.settings?.englishHints === 'always' || firstMeeting || supportMode(state) === 'more';
+    heard ||
+    ctx.settings?.englishHints === 'always' ||
+    firstMeeting ||
+    supportMode(state) === 'more';
   return automatic && !hidden;
 }
 
@@ -2004,7 +2032,9 @@ function taskView(
   // Listening task: the cards show after the answer. name_object: the labels
   // close while the player names the object (they hold the answer).
   const cardsHidden =
-    (hidden && !beat.newHere.every((wordId) => state.introduced.includes(wordId))) ||
+    (hidden &&
+      beat.phase !== 'meet' &&
+      !beat.newHere.every((wordId) => state.introduced.includes(wordId))) ||
     (task.type === 'name_object' && (beat.phase === 'answer' || beat.phase === 'copy'));
   const objectOfWord = (wordId: string): string | null => {
     if (item.pass !== 'first') return null;

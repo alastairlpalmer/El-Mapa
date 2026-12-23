@@ -72,12 +72,12 @@
       "type": "read_choose",
       "prompt": {
         "speaker": "radio",
-        "es": "Hay un perro debajo de los pies de un niño.",
-        "en": "There is a dog under the feet of a boy."
+        "es": "Delante hay un perro.",
+        "en": "At the front there is a dog."
       },
       "instruction": "Read the museum label. Tap what is at the front.",
       "question": {
-        "en": "What is at the front, at the bottom?"
+        "en": "What is at the front?"
       },
       "options": [
         {
@@ -96,7 +96,7 @@
           "correct": false
         }
       ],
-      "words": ["z1.el-perro", "z1.debajo-de"]
+      "words": ["z1.el-perro", "z1.hay"]
     },
     {
       "kind": "task",

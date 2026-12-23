@@ -55,7 +55,7 @@ async function playOneBeat(page: Page, name: string): Promise<boolean> {
     return true;
   }
   if (await page.locator('.summary').isVisible()) {
-    await page.getByRole('button', { name: 'Done for today' }).click();
+    await page.getByRole('button', { name: 'Back to La Casa' }).click();
     return true;
   }
 
@@ -135,7 +135,7 @@ test('the Prologue plays to the end, and a reload keeps the place', async ({ pag
   const summary = page.locator('.summary');
   await expect(summary).toContainText('18 new words');
   await expect(summary).toContainText('Villaluz is on the map');
-  await page.getByRole('button', { name: 'Done for today' }).click();
+  await page.getByRole('button', { name: 'Back to La Casa' }).click();
 
   // Home: La Casa offers the next quest. The progress stays after a reload.
   await expect(page.locator('.door-note')).toContainText('En la plaza');

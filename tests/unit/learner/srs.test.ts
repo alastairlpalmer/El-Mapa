@@ -65,8 +65,8 @@ describe('createProgress', () => {
 });
 
 describe('reviewProgress', () => {
-  it('gives the first due dates of the fixed parameters', () => {
-    const fresh = createProgress(WORD, T0);
+  it('gives the first due dates of the fixed parameters (first rating on a later day)', () => {
+    const fresh = createProgress(WORD, days(T0, -1));
     const again = reviewProgress(fresh, 'again', T0);
     const hard = reviewProgress(fresh, 'hard', T0);
     const good = reviewProgress(fresh, 'good', T0);
@@ -79,7 +79,7 @@ describe('reviewProgress', () => {
   });
 
   it('first Good is due later than first Hard, and Hard later than Again', () => {
-    const fresh = createProgress(WORD, T0);
+    const fresh = createProgress(WORD, days(T0, -1));
     const due = (rating: Rating) => new Date(reviewProgress(fresh, rating, T0).dueAt).getTime();
     expect(due('good')).toBeGreaterThan(due('hard'));
     expect(due('hard')).toBeGreaterThan(due('again'));
@@ -105,7 +105,7 @@ describe('reviewProgress', () => {
       expect(after.stability).toBeGreaterThan(before.stability);
       expect(new Date(after.dueAt).getTime()).toBeGreaterThan(new Date(before.dueAt).getTime());
     }
-    expect(steps.map((s) => Math.round(s.stability))).toEqual([2, 14, 57, 196, 586, 1559]);
+    expect(steps.map((s) => Math.round(s.stability))).toEqual([2, 7, 32, 118, 373, 1041]);
   });
 
   it('is deterministic (no fuzz)', () => {
@@ -153,6 +153,30 @@ describe('reviewProgress', () => {
     expect(second.stability).toBeCloseTo(first.stability, 6);
   });
 
+  it('a correct answer soon after the word card is reviewed the next day', () => {
+    const soon = new Date(T0.getTime() + 5 * 60 * 1000);
+    const good = reviewProgress(createProgress(WORD, T0), 'good', soon);
+    expect(dueInDays(good, soon)).toBe(1);
+    expect(good.fsrsState.scheduled_days).toBe(1);
+  });
+
+  it('more correct answers in one sitting never move the review to a later day', () => {
+    const minutes = (n: number) => new Date(T0.getTime() + n * 60 * 1000);
+    let progress = reviewProgress(createProgress(WORD, T0), 'good', minutes(1));
+    const due = progress.dueAt;
+    for (const n of [2, 10, 60]) progress = reviewProgress(progress, 'good', minutes(n));
+    expect(progress.dueAt).toBe(due);
+  });
+
+  it('a mistake in the same sitting still brings the word back the next day', () => {
+    const known = reviewOnDueDate(['good', 'good', 'good'])[2]!;
+    const now = new Date(known.dueAt);
+    const good = reviewProgress(known, 'good', now);
+    const soon = new Date(now.getTime() + 60_000);
+    const again = reviewProgress(good, 'again', soon);
+    expect(new Date(again.dueAt).getTime()).toBeLessThan(new Date(good.dueAt).getTime());
+  });
+
   it('a late review still works', () => {
     const first = reviewProgress(createProgress(WORD, T0), 'good', T0);
     const late = reviewProgress(first, 'good', days(T0, 40));
@@ -162,8 +186,8 @@ describe('reviewProgress', () => {
 
   it('reads a state with missing fields as a new card', () => {
     const broken: WordProgress = { ...createProgress(WORD, T0), fsrsState: {} };
-    const next = reviewProgress(broken, 'good', T0);
-    expect(dueInDays(next, T0)).toBe(3);
+    const next = reviewProgress(broken, 'good', days(T0, 1));
+    expect(dueInDays(next, days(T0, 1))).toBe(3);
   });
 });
 

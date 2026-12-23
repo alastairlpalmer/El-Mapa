@@ -26,14 +26,18 @@
     "z1.bien",
     "z1.y-usted",
     "z1.muy-bien",
-    "z1.hasta-luego"
+    "z1.hasta-luego",
+    "z1.la-plaza",
+    "z1.el-senor",
+    "z1.mal"
   ],
   "steps": [
     {
       "kind": "narration",
       "id": "z1.q1.s0",
       "scene": "plaza.main",
-      "en": "You walk to the plaza. The sun is high. An old man sits on a bench by the fountain."
+      "en": "You walk to the plaza. The sun is high. An old man sits on a bench by the fountain.",
+      "introduces": ["z1.la-plaza", "z1.el-senor"]
     },
     {
       "kind": "task",
@@ -186,6 +190,16 @@
       "id": "z1.q1.s6",
       "en": "“Usted” is the polite “you”. Use it with older people and strangers. Use “tú” with friends and children.",
       "toolCard": "tu-usted"
+    },
+    {
+      "kind": "task",
+      "id": "z1.q1.s6.1",
+      "type": "match_pairs",
+      "instruction": "Match each word to its meaning.",
+      "matchWith": "en",
+      "pairs": ["z1.la-plaza", "z1.el-senor", "z1.bien", "z1.mal"],
+      "words": [],
+      "introduces": ["z1.mal"]
     },
     {
       "kind": "line",

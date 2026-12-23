@@ -12,6 +12,9 @@
  *   the lookup count at the last rating. Each lookup after that rating lowers
  *   `effectiveStability` by 10% (maximum 5 lookups, so never less than 59%).
  *   The next rating clears the effect. Mastery reads `effectiveStability`.
+ * - One sitting proves little. A correct answer some minutes after the word card is not
+ *   proof of memory, so the first review is always the next day (`SAME_SITTING_HOURS`).
+ *   More correct answers in the same sitting never move the review to a later day.
  */
 import { createEmptyCard, fsrs, generatorParameters, Rating as FsrsRating, State } from 'ts-fsrs';
 import type { Card, Grade } from 'ts-fsrs';
@@ -20,6 +23,10 @@ import { RATING_VALUE } from '@/engine/contracts';
 import type { WordId } from '@/content/schema';
 
 export const REQUEST_RETENTION = 0.9;
+/** Ratings closer together than this are one sitting. */
+export const SAME_SITTING_HOURS = 8;
+const HOUR_MS = 60 * 60 * 1000;
+const DAY_MS = 24 * HOUR_MS;
 /** One lookup lowers the effective stability by this factor. */
 export const LOOKUP_STABILITY_FACTOR = 0.9;
 /** More lookups than this have no more effect. */
@@ -110,9 +117,31 @@ export function createProgress(wordId: WordId, now: Date): WordProgress {
   };
 }
 
+/**
+ * The latest time for the next review after a rating in the same sitting, or null.
+ * - First rating soon after the word card: one day from now.
+ * - A second rating in one sitting: the review that is already planned.
+ */
+function latestDue(before: Card, now: Date): number | null {
+  const sitting = SAME_SITTING_HOURS * HOUR_MS;
+  if (before.reps === 0) {
+    // The due date of a card with no rating is the time of the first meeting.
+    const sinceMeeting = now.getTime() - before.due.getTime();
+    return sinceMeeting < sitting ? now.getTime() + DAY_MS : null;
+  }
+  if (!before.last_review || now.getTime() - before.last_review.getTime() >= sitting) return null;
+  return before.due.getTime() > now.getTime() ? before.due.getTime() : null;
+}
+
 /** Applies one rating. Returns a new object. Works on data that came back from JSON. */
 export function reviewProgress(progress: WordProgress, rating: Rating, now: Date): WordProgress {
-  const { card } = scheduler.next(toCard(progress), now, GRADE[rating]);
+  const before = toCard(progress);
+  const { card } = scheduler.next(before, now, GRADE[rating]);
+  const latest = latestDue(before, now);
+  if (latest !== null && card.due.getTime() > latest) {
+    card.due = new Date(latest);
+    card.scheduled_days = Math.max(1, Math.round((latest - now.getTime()) / DAY_MS));
+  }
   return {
     wordId: progress.wordId,
     fsrsState: toState(card, progress.lookups),
@@ -131,6 +160,12 @@ export function recordLookup(progress: WordProgress, now: Date): WordProgress {
 /** Number of ratings so far. 0 = met, but no retrieval yet. */
 export function reviewCount(progress: WordProgress): number {
   return num(progress.fsrsState.reps);
+}
+
+/** The time of the last rating, or of the first meeting when there is no rating yet. */
+export function lastSeen(progress: WordProgress): Date {
+  const card = toCard(progress);
+  return card.last_review ?? card.due;
 }
 
 /** Lookups after the last rating. Data with no `lookups_at_review` counts as 0. */
