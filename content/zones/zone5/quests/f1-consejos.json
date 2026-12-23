@@ -1,0 +1,300 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.f1-consejos",
+  "zone": 5,
+  "title": {
+    "es": "Los consejos para Sancho",
+    "en": "Advice for Sancho"
+  },
+  "place": "mancha",
+  "minutes": 10,
+  "requires": ["z5.q5-princesa"],
+  "newWords": ["z5.el-gobernador", "z5.seas", "z5.honrado", "z5.humilde", "z5.la-justicia"],
+  "passAccuracy": 0.7,
+  "rewards": [],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z5.f1.s1",
+      "en": "A page of the second book of Don Quijote opens. A duke makes Sancho the governor of an “island”. Sancho is nervous. Don Quijote wants to give him advice, and he asks for your help."
+    },
+    {
+      "kind": "line",
+      "id": "z5.f1.s2",
+      "speaker": "sancho",
+      "es": "¡Voy a ser gobernador! Pero no sé nada de gobernar.",
+      "en": "I am going to be a governor! But I know nothing about governing.",
+      "introduces": ["z5.el-gobernador"],
+      "words": ["z2.voy-a"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.f1.s2.1",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "sancho",
+        "es": "Voy a ser gobernador.",
+        "en": "I am going to be a governor.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "I am going to be a governor",
+          "correct": true
+        },
+        {
+          "en": "I am going to be a knight",
+          "correct": false
+        },
+        {
+          "en": "I was a governor",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z5.el-gobernador"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.f1.s3",
+      "speaker": "quijote",
+      "es": "Amigo Sancho, te aconsejo que seas honrado.",
+      "en": "Sancho, my friend, I advise you to be honest.",
+      "introduces": ["z5.seas", "z5.honrado"],
+      "words": ["z5.te-aconsejo-que"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.f1.s3.1",
+      "type": "read_choose",
+      "check": true,
+      "introduces": ["z5.humilde"],
+      "prompt": {
+        "speaker": "quijote",
+        "es": "Te aconsejo que seas honrado y humilde.",
+        "en": "I advise you to be honest and humble."
+      },
+      "question": {
+        "en": "What does Don Quijote advise?"
+      },
+      "options": [
+        {
+          "en": "To be honest and humble",
+          "correct": true
+        },
+        {
+          "en": "To be rich and brave",
+          "correct": false
+        },
+        {
+          "en": "To be quick and clever",
+          "correct": false
+        }
+      ],
+      "instruction": "Read. Then choose.",
+      "instructionEs": "Lee. Después, elige.",
+      "words": ["z5.seas", "z5.honrado"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.f1.s4",
+      "speaker": "quijote",
+      "es": "Y es importante que ames la justicia.",
+      "en": "And it is important that you love justice.",
+      "introduces": ["z5.la-justicia"],
+      "words": ["z5.es-importante-que"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.f1.s4.1",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "quijote",
+        "es": "¿Qué más le aconsejo?",
+        "en": "What else shall I advise him?"
+      },
+      "text": "Te aconsejo que seas ___.",
+      "en": "I advise you to be humble.",
+      "answer": ["humilde"],
+      "instruction": "Advise Sancho to be humble.",
+      "instructionEs": "Aconseja a Sancho que sea humilde.",
+      "words": ["z5.te-aconsejo-que", "z5.seas", "z5.humilde"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.f1.s4.2",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "quijote",
+        "es": "Un buen gobernador...",
+        "en": "A good governor..."
+      },
+      "text": "Es mejor que ___ honrado.",
+      "en": "It is better that you are honest.",
+      "answer": ["seas"],
+      "instruction": "Tell Sancho it is better that he is honest.",
+      "instructionEs": "Dile a Sancho que es mejor que sea honrado.",
+      "words": ["z5.es-mejor-que", "z5.seas", "z5.honrado"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.f1.s5",
+      "speaker": "sancho",
+      "es": "¿Y si alguien me ofrece dinero?",
+      "en": "And if somebody offers me money?",
+      "words": ["z4.el-dinero"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.f1.s5.1",
+      "type": "dialogue_choice",
+      "check": true,
+      "prompt": {
+        "speaker": "sancho",
+        "es": "¿Y si alguien me ofrece dinero?",
+        "en": "And if somebody offers me money?"
+      },
+      "options": [
+        {
+          "es": "Es importante que digas que no.",
+          "en": "It is important that you say no.",
+          "correct": true
+        },
+        {
+          "es": "Es mejor que compres un burro.",
+          "en": "It is better that you buy a donkey.",
+          "correct": false
+        },
+        {
+          "es": "Me alegra que tengas dinero.",
+          "en": "I am glad that you have money.",
+          "correct": false
+        }
+      ],
+      "instruction": "Give Sancho the best advice about money.",
+      "instructionEs": "Da a Sancho el mejor consejo.",
+      "words": ["z5.es-importante-que"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.f1.s5.2",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "quijote",
+        "es": "La justicia es lo primero.",
+        "en": "Justice comes first."
+      },
+      "tiles": ["Es", "importante", "que", "ames", "la", "justicia.", "seas", "gobernador"],
+      "answer": ["Es importante que ames la justicia."],
+      "en": "It is important that you love justice.",
+      "instruction": "Tell Sancho it is important that he loves justice. Tap the words in order.",
+      "instructionEs": "Dile a Sancho que es importante que ame la justicia. Toca las palabras en orden.",
+      "words": ["z5.es-importante-que", "z5.la-justicia"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.f1.s6",
+      "speaker": "sancho",
+      "es": "Tengo miedo. ¿Y si soy un mal gobernador?",
+      "en": "I am afraid. What if I am a bad governor?",
+      "words": ["z5.el-gobernador"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.f1.s6.1",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "sancho",
+        "es": "Tengo miedo.",
+        "en": "I am afraid."
+      },
+      "tiles": ["No", "creo", "que", "seas", "un", "mal", "gobernador.", "eres", "humilde"],
+      "answer": ["No creo que seas un mal gobernador."],
+      "en": "I do not think you will be a bad governor.",
+      "instruction": "Tell Sancho you do not think he will be a bad governor. Tap the words in order.",
+      "instructionEs": "Dile a Sancho que no crees que sea un mal gobernador. Toca las palabras en orden.",
+      "words": ["z5.no-creo-que", "z5.seas", "z5.el-gobernador"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.f1.s6.2",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "quijote",
+        "es": "Repite mi consejo, Sancho.",
+        "en": "Repeat my advice, Sancho."
+      },
+      "say": {
+        "es": "Seré honrado y humilde.",
+        "en": "I will be honest and humble."
+      },
+      "answer": ["Seré honrado y humilde."],
+      "instruction": "Say, for Sancho: I will be honest and humble.",
+      "instructionEs": "Repite el consejo como Sancho.",
+      "words": ["z5.honrado", "z5.humilde"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.f1.s6.3",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "sancho",
+        "es": "Gracias, señor.",
+        "en": "Thank you, sir."
+      },
+      "text": "Me alegra que ___ gobernador.",
+      "en": "I am glad that you are governor.",
+      "answer": ["seas"],
+      "instruction": "Tell Sancho you are glad that he is the governor.",
+      "instructionEs": "Dile a Sancho que te alegra que sea gobernador.",
+      "words": ["z5.me-alegra-que", "z5.seas", "z5.el-gobernador"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.f1.s6.4",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "quijote",
+        "es": "Te aconsejo que seas honrado.",
+        "en": "I advise you to be honest.",
+        "audioOnly": true
+      },
+      "answer": ["Te aconsejo que seas honrado."],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z5.seas", "z5.honrado"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.f1.s7",
+      "speaker": "sancho",
+      "es": "Gracias. Ahora sí. ¡A mi isla!",
+      "en": "Thank you. Now I am ready. To my island!",
+      "words": ["z4.la-isla"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.f1.s7.1",
+      "type": "match_pairs",
+      "matchWith": "en",
+      "pairs": ["z5.el-gobernador", "z5.honrado", "z5.humilde", "z5.la-justicia", "z5.seas"],
+      "instruction": "Match each word to its meaning.",
+      "instructionEs": "Une cada palabra con su significado.",
+      "words": []
+    },
+    {
+      "kind": "summary",
+      "id": "z5.f1.s8",
+      "en": "Sancho goes to his island with good advice. {newWordCount} new words."
+    }
+  ]
+}

@@ -1,0 +1,320 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.f2-programa",
+  "zone": 6,
+  "title": {
+    "es": "Tu propio programa",
+    "en": "Your own programme"
+  },
+  "place": "estudio",
+  "minutes": 10,
+  "requires": ["z6.boss-directo"],
+  "newWords": ["z6.el-tema", "z6.hablaria", "z6.invitaria", "z6.el-invitado", "z6.la-seccion"],
+  "passAccuracy": 0.7,
+  "rewards": [],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z6.f2.s1",
+      "en": "After the New Year, Marta calls you to her office. “The listeners loved you. Would you like your own programme on Radio Tiempo? Tell me your plan.”"
+    },
+    {
+      "kind": "line",
+      "id": "z6.f2.s2",
+      "speaker": "marta",
+      "es": "Si tuvieras un programa, ¿de qué tema hablarías?",
+      "en": "If you had a programme, what topic would you talk about?",
+      "introduces": ["z6.el-tema", "z6.hablaria"],
+      "words": ["z6.si-tuviera"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.f2.s2.1",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "¿De qué tema hablarías?",
+        "en": "What topic would you talk about?",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "What topic would you talk about?",
+          "correct": true
+        },
+        {
+          "en": "What topic did you talk about?",
+          "correct": false
+        },
+        {
+          "en": "What topic do you like?",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z6.el-tema", "z6.hablaria"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.f2.s2.2",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "¿De qué hablarías?",
+        "en": "What would you talk about?"
+      },
+      "text": "___ de la historia de España.",
+      "en": "I would talk about the history of Spain.",
+      "answer": ["Hablaría"],
+      "instruction": "Say that you would talk about the history of Spain.",
+      "instructionEs": "Di de qué tema hablarías.",
+      "words": ["z6.hablaria", "z2.la-historia"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.f2.s3",
+      "speaker": "marta",
+      "es": "¿Y a quién invitarías? Un buen invitado es muy importante.",
+      "en": "And who would you invite? A good guest is very important.",
+      "introduces": ["z6.invitaria", "z6.el-invitado"],
+      "words": ["z4.importante"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.f2.s3.1",
+      "type": "read_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "Si pudiera, invitaría a Yolanda como primera invitada.",
+        "en": "If I could, I would invite Yolanda as the first guest."
+      },
+      "question": {
+        "en": "Who would be the first guest?"
+      },
+      "options": [
+        {
+          "en": "Yolanda",
+          "correct": true
+        },
+        {
+          "en": "Marta",
+          "correct": false
+        },
+        {
+          "en": "Leo",
+          "correct": false
+        }
+      ],
+      "instruction": "Read. Then choose.",
+      "instructionEs": "Lee. Después, elige.",
+      "words": ["z6.invitaria", "z6.el-invitado", "z6.si-pudiera"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.f2.s3.2",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "¿Y a quién más?",
+        "en": "And who else?"
+      },
+      "text": "También ___ a Sofía y a Mateo.",
+      "en": "I would also invite Sofía and Mateo.",
+      "answer": ["invitaría"],
+      "instruction": "Say that you would invite Sofía and Mateo.",
+      "instructionEs": "Di a quién más invitarías.",
+      "words": ["z6.invitaria"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.f2.s4",
+      "speaker": "marta",
+      "es": "Cada programa tiene secciones: noticias, música, entrevista...",
+      "en": "Each programme has segments: news, music, interview...",
+      "introduces": ["z6.la-seccion"],
+      "words": ["z6.la-entrevista"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.f2.s4.1",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "¿Qué secciones tendría?",
+        "en": "What segments would it have?"
+      },
+      "tiles": [
+        "Tendría",
+        "una",
+        "sección",
+        "de",
+        "música",
+        "y",
+        "una",
+        "entrevista.",
+        "invitado",
+        "tema"
+      ],
+      "answer": ["Tendría una sección de música y una entrevista."],
+      "en": "It would have a music segment and an interview.",
+      "instruction": "Say it would have a music segment and an interview. Tap the words in order.",
+      "instructionEs": "Di qué secciones tendría. Toca las palabras en orden.",
+      "words": ["z6.la-seccion", "z6.la-entrevista"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.f2.s4.2",
+      "type": "dialogue_choice",
+      "check": true,
+      "prompt": {
+        "speaker": "leo",
+        "es": "¿Y yo qué hago?",
+        "en": "And what do I do?"
+      },
+      "options": [
+        {
+          "es": "Tú serías el técnico, tío.",
+          "en": "You would be the technician, mate.",
+          "correct": true
+        },
+        {
+          "es": "Usted sería el jefe, señor.",
+          "en": "You would be the boss, sir.",
+          "correct": false
+        },
+        {
+          "es": "Tú eras el oyente.",
+          "en": "You were the listener.",
+          "correct": false
+        }
+      ],
+      "instruction": "Tell Leo, informally, that he would be the technician.",
+      "instructionEs": "Dile a Leo, de tú, qué haría.",
+      "words": ["z6.tio", "z6.seria"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.f2.s4.3",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "¿Por qué ese tema?",
+        "en": "Why that topic?"
+      },
+      "tiles": [
+        "Hablaría",
+        "del",
+        "pasado",
+        "porque",
+        "es",
+        "interesante.",
+        "invitaría",
+        "sección"
+      ],
+      "answer": ["Hablaría del pasado porque es interesante."],
+      "en": "I would talk about the past because it is interesting.",
+      "instruction": "Say that you would talk about the past because it is interesting. Tap the words in order.",
+      "instructionEs": "Explica por qué hablarías del pasado. Toca las palabras en orden.",
+      "words": ["z6.hablaria", "z2.el-pasado", "z4.porque", "z4.interesante"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.f2.s4.4",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "¿Y si Rosa quisiera venir?",
+        "en": "And if Rosa wanted to come?"
+      },
+      "text": "Si pudiera, ___ a Rosa a cada programa.",
+      "en": "If I could, I would invite Rosa to every programme.",
+      "answer": ["invitaría"],
+      "instruction": "Say that if you could, you would invite Rosa to every programme.",
+      "instructionEs": "Di que invitarías a Rosa a cada programa.",
+      "words": ["z6.si-pudiera", "z6.invitaria", "z6.el-programa"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.f2.s4.5",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "Presenta tu programa.",
+        "en": "Present your programme."
+      },
+      "say": {
+        "es": "En mi programa hablaría de historia y de música.",
+        "en": "In my programme, I would talk about history and music."
+      },
+      "answer": ["En mi programa hablaría de historia y de música."],
+      "instruction": "Say: in my programme, I would talk about history and music.",
+      "instructionEs": "Presenta tu programa con el condicional.",
+      "words": ["z6.hablaria", "z6.el-programa"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.f2.s4.6",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "Invitaría a un invitado diferente cada semana.",
+        "en": "I would invite a different guest every week.",
+        "audioOnly": true
+      },
+      "answer": ["Invitaría a un invitado diferente cada semana."],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z6.invitaria", "z6.el-invitado"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.f2.s4.7",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "¿Cómo se llamaría?",
+        "en": "What would it be called?"
+      },
+      "text": "La ___ se llamaría «El Mapa del Tiempo».",
+      "en": "The segment would be called “El Mapa del Tiempo”.",
+      "answer": ["sección"],
+      "instruction": "Say the name of the segment would be “El Mapa del Tiempo”.",
+      "instructionEs": "Di cómo se llamaría la sección.",
+      "words": ["z6.la-seccion"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.f2.s5",
+      "speaker": "marta",
+      "es": "Me encanta. Empiezas el lunes. ¡Bienvenido al equipo!",
+      "en": "I love it. You start on Monday. Welcome to the team!",
+      "words": ["z5.me-encanta", "z1.lunes"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.f2.s5.1",
+      "type": "match_pairs",
+      "matchWith": "en",
+      "pairs": ["z6.el-tema", "z6.el-invitado", "z6.la-seccion", "z6.hablaria", "z6.invitaria"],
+      "instruction": "Match each word to its meaning.",
+      "instructionEs": "Une cada palabra con su significado.",
+      "words": []
+    },
+    {
+      "kind": "summary",
+      "id": "z6.f2.s6",
+      "en": "You have your own programme on Radio Tiempo. {newWordCount} new words."
+    }
+  ]
+}

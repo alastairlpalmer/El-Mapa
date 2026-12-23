@@ -42,16 +42,16 @@ content/
 
 Ids use lower-case letters a–z, digits and hyphens. No accents, no ñ, no spaces (`z1.la-lampara`, not `z1.la-lámpara`).
 
-| Thing                                              | Pattern                                                                                                             | Example                                         |
-| -------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------- |
-| Word                                               | `z<zone>.<slug>`                                                                                                    | `z1.la-mesa`                                    |
-| Quest                                              | `z<zone>.<code>-<slug>`. Code: `p` (prologue), `q1`…`q9` (main quest), `boss` (final event), `c1`… (culture lesson) | `z1.p-llegada`, `z1.q1-plaza`, `z1.boss-fiesta` |
-| Step or task                                       | `z<zone>.<code>.s<number>`, with an optional `.<number>` for several steps inside one step of the plan              | `z1.p.s1`, `z1.p.s6.3`                          |
-| Letter                                             | `z<zone>.letter-<slug>`                                                                                             | `z1.letter-rosa-01`                             |
-| Postcard                                           | `z<zone>.postcard-<slug>`                                                                                           | `z1.postcard-plaza`                             |
-| Character, place, region, grammar power, tool card | `<slug>`                                                                                                            | `javi`, `la-voz`, `tu-usted`                    |
-| Scene, scene object                                | slugs joined by dots                                                                                                | `casa.hall`, `hall.mesa`                        |
-| Image, audio                                       | path inside `assets/`                                                                                               | `art/objects/mesa.svg`, `audio/z1/la-mesa.mp3`  |
+| Thing                                              | Pattern                                                                                                                                           | Example                                         |
+| -------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------- |
+| Word                                               | `z<zone>.<slug>`                                                                                                                                  | `z1.la-mesa`                                    |
+| Quest                                              | `z<zone>.<code>-<slug>`. Code: `p` (prologue), `q1`…`q9` (main quest), `boss` (final event), `c1`… (culture lesson), `f1`… (favour: a side quest) | `z1.p-llegada`, `z1.q1-plaza`, `z1.boss-fiesta` |
+| Step or task                                       | `z<zone>.<code>.s<number>`, with an optional `.<number>` for several steps inside one step of the plan                                            | `z1.p.s1`, `z1.p.s6.3`                          |
+| Letter                                             | `z<zone>.letter-<slug>`                                                                                                                           | `z1.letter-rosa-01`                             |
+| Postcard                                           | `z<zone>.postcard-<slug>`                                                                                                                         | `z1.postcard-plaza`                             |
+| Character, place, region, grammar power, tool card | `<slug>`                                                                                                                                          | `javi`, `la-voz`, `tu-usted`                    |
+| Scene, scene object                                | slugs joined by dots                                                                                                                              | `casa.hall`, `hall.mesa`                        |
+| Image, audio                                       | path inside `assets/`                                                                                                                             | `art/objects/mesa.svg`, `audio/z1/la-mesa.mp3`  |
 
 A step id must start with the code of its quest: steps of `z1.q1-plaza` start with `z1.q1.`. Player data in Supabase refers to these ids, so do not change an id after release.
 
@@ -105,7 +105,7 @@ A step id must start with the code of its quest: steps of `z1.q1-plaza` start wi
 }
 ```
 
-- `kind`: `prologue`, `main`, `boss` or `culture`.
+- `kind`: `prologue`, `main`, `boss`, `culture` or `side`. A `side` quest (a favour) has the quest code `f1`, `f2`… It is free play: the next quest, the boss and the map pieces do not count it. The map page lists it under the stops.
 - `characters`: every `speaker` in a quest must be in this list. `"kind": "object"` is for things with a voice, such as the old radio.
 - `unlock`: when the next zone opens. `{ "zone": 1, "bossQuest": "z1.boss-fiesta", "minKnownShare": 0.8, "listeningCheck": null }`. `null` means "not decided yet" and gives a warning.
 

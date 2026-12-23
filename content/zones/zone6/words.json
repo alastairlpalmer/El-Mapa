@@ -1011,6 +1011,92 @@
       "tags": ["music"],
       "core": false,
       "image": "art/objects/el-concierto.webp"
+    },
+    {
+      "id": "z6.la-queja",
+      "es": "la queja",
+      "en": "the complaint",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["work", "writing"]
+    },
+    {
+      "id": "z6.lamentamos",
+      "es": "lamentamos",
+      "en": "we are sorry, we regret (formal)",
+      "partOfSpeech": "verb",
+      "zone": 6,
+      "tags": ["work", "formal"]
+    },
+    {
+      "id": "z6.el-volumen",
+      "es": "el volumen",
+      "en": "the volume (sound)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["radio"]
+    },
+    {
+      "id": "z6.solucionar",
+      "es": "solucionar",
+      "en": "to solve, to fix",
+      "partOfSpeech": "verb",
+      "zone": 6,
+      "tags": ["work"]
+    },
+    {
+      "id": "z6.le-agradezco",
+      "es": "le agradezco",
+      "en": "thank you for (formal)",
+      "partOfSpeech": "chunk",
+      "zone": 6,
+      "tags": ["formal", "writing"]
+    },
+    {
+      "id": "z6.el-tema",
+      "es": "el tema",
+      "en": "the topic, the subject",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["radio"]
+    },
+    {
+      "id": "z6.el-invitado",
+      "es": "el invitado",
+      "en": "the guest",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la invitada"],
+      "zone": 6,
+      "tags": ["radio", "people"]
+    },
+    {
+      "id": "z6.la-seccion",
+      "es": "la sección",
+      "en": "the section, the segment (of a show)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 6,
+      "tags": ["radio"]
+    },
+    {
+      "id": "z6.hablaria",
+      "es": "hablaría",
+      "en": "I would talk",
+      "partOfSpeech": "verb",
+      "zone": 6,
+      "tags": ["conditional"]
+    },
+    {
+      "id": "z6.invitaria",
+      "es": "invitaría",
+      "en": "I would invite",
+      "partOfSpeech": "verb",
+      "zone": 6,
+      "tags": ["conditional"]
     }
   ]
 }

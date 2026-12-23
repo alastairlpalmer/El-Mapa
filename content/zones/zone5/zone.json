@@ -175,6 +175,28 @@
       "place": "galeria",
       "requires": ["z5.q5-princesa"],
       "status": "ready"
+    },
+    {
+      "id": "z5.f1-consejos",
+      "kind": "side",
+      "title": {
+        "es": "Los consejos para Sancho",
+        "en": "Advice for Sancho"
+      },
+      "place": "mancha",
+      "requires": ["z5.q5-princesa"],
+      "status": "ready"
+    },
+    {
+      "id": "z5.f2-libro",
+      "kind": "side",
+      "title": {
+        "es": "El libro perdido",
+        "en": "The lost book"
+      },
+      "place": "biblioteca",
+      "requires": ["z5.boss-capitulo"],
+      "status": "ready"
     }
   ],
   "unlock": {
