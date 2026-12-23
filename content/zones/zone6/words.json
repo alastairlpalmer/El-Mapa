@@ -9,7 +9,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 6,
-      "tags": ["media"]
+      "tags": ["media"],
+      "image": "art/objects/la-emisora.webp"
     },
     {
       "id": "z6.el-programa",
@@ -18,7 +19,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 6,
-      "tags": ["media"]
+      "tags": ["media"],
+      "image": "art/objects/el-programa.webp"
     },
     {
       "id": "z6.el-oyente",
@@ -28,7 +30,8 @@
       "partOfSpeech": "noun",
       "alternatives": ["la oyente"],
       "zone": 6,
-      "tags": ["media", "people"]
+      "tags": ["media", "people"],
+      "image": "art/objects/el-oyente.webp"
     },
     {
       "id": "z6.en-directo",
@@ -36,7 +39,8 @@
       "en": "live (on air)",
       "partOfSpeech": "chunk",
       "zone": 6,
-      "tags": ["media"]
+      "tags": ["media"],
+      "image": "art/objects/en-directo.webp"
     },
     {
       "id": "z6.el-locutor",
@@ -46,7 +50,8 @@
       "partOfSpeech": "noun",
       "alternatives": ["la locutora"],
       "zone": 6,
-      "tags": ["media", "work"]
+      "tags": ["media", "work"],
+      "image": "art/objects/el-locutor.webp"
     },
     {
       "id": "z6.el-microfono",
@@ -55,7 +60,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 6,
-      "tags": ["media"]
+      "tags": ["media"],
+      "image": "art/objects/el-microfono.webp"
     },
     {
       "id": "z6.grabar",
@@ -63,7 +69,8 @@
       "en": "to record",
       "partOfSpeech": "verb",
       "zone": 6,
-      "tags": ["media"]
+      "tags": ["media"],
+      "image": "art/objects/grabar.webp"
     },
     {
       "id": "z6.el-periodista",
@@ -73,7 +80,8 @@
       "partOfSpeech": "noun",
       "alternatives": ["la periodista"],
       "zone": 6,
-      "tags": ["media", "work"]
+      "tags": ["media", "work"],
+      "image": "art/objects/el-periodista.webp"
     },
     {
       "id": "z6.el-guion",
@@ -82,7 +90,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 6,
-      "tags": ["media"]
+      "tags": ["media"],
+      "image": "art/objects/el-guion.webp"
     },
     {
       "id": "z6.hoy-en-dia",
@@ -117,7 +126,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 6,
-      "tags": ["work", "media"]
+      "tags": ["work", "media"],
+      "image": "art/objects/la-entrevista.webp"
     },
     {
       "id": "z6.me-gustaria",
@@ -151,7 +161,8 @@
       "partOfSpeech": "noun",
       "alternatives": ["la jefa"],
       "zone": 6,
-      "tags": ["work", "people"]
+      "tags": ["work", "people"],
+      "image": "art/objects/el-jefe.webp"
     },
     {
       "id": "z6.tio",
@@ -202,7 +213,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 6,
-      "tags": ["work"]
+      "tags": ["work"],
+      "image": "art/objects/el-correo.webp"
     },
     {
       "id": "z6.estimado",
@@ -260,7 +272,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 6,
-      "tags": ["work"]
+      "tags": ["work"],
+      "image": "art/objects/la-reunion.webp"
     },
     {
       "id": "z6.el-titular",
@@ -269,7 +282,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 6,
-      "tags": ["media"]
+      "tags": ["media"],
+      "image": "art/objects/el-titular.webp"
     },
     {
       "id": "z6.el-gobierno",
@@ -278,7 +292,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 6,
-      "tags": ["politics"]
+      "tags": ["politics"],
+      "image": "art/objects/el-gobierno.webp"
     },
     {
       "id": "z6.la-ley",
@@ -287,7 +302,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 6,
-      "tags": ["politics"]
+      "tags": ["politics"],
+      "image": "art/objects/la-ley.webp"
     },
     {
       "id": "z6.la-sequia",
@@ -296,7 +312,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 6,
-      "tags": ["nature", "news"]
+      "tags": ["nature", "news"],
+      "image": "art/objects/la-sequia.webp"
     },
     {
       "id": "z6.el-cambio-climatico",
@@ -305,7 +322,8 @@
       "gender": "m",
       "partOfSpeech": "chunk",
       "zone": 6,
-      "tags": ["nature", "news"]
+      "tags": ["nature", "news"],
+      "image": "art/objects/el-cambio-climatico.webp"
     },
     {
       "id": "z6.la-temperatura",
@@ -314,7 +332,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 6,
-      "tags": ["weather", "news"]
+      "tags": ["weather", "news"],
+      "image": "art/objects/la-temperatura.webp"
     },
     {
       "id": "z6.ha-subido",
@@ -322,7 +341,8 @@
       "en": "it has gone up",
       "partOfSpeech": "verb",
       "zone": 6,
-      "tags": ["news"]
+      "tags": ["news"],
+      "image": "art/objects/ha-subido.webp"
     },
     {
       "id": "z6.el-informe",
@@ -331,7 +351,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 6,
-      "tags": ["news", "work"]
+      "tags": ["news", "work"],
+      "image": "art/objects/el-informe.webp"
     },
     {
       "id": "z6.el-dato",
@@ -357,7 +378,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 6,
-      "tags": ["numbers"]
+      "tags": ["numbers"],
+      "image": "art/objects/la-mitad.webp"
     },
     {
       "id": "z6.la-encuesta",
@@ -366,7 +388,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 6,
-      "tags": ["news"]
+      "tags": ["news"],
+      "image": "art/objects/la-encuesta.webp"
     },
     {
       "id": "z6.afirma-que",
@@ -399,7 +422,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 6,
-      "tags": ["media"]
+      "tags": ["media"],
+      "image": "art/objects/el-archivo.webp"
     },
     {
       "id": "z6.la-grabacion",
@@ -408,7 +432,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 6,
-      "tags": ["media"]
+      "tags": ["media"],
+      "image": "art/objects/la-grabacion.webp"
     },
     {
       "id": "z6.la-cinta",
@@ -417,7 +442,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 6,
-      "tags": ["media"]
+      "tags": ["media"],
+      "image": "art/objects/la-cinta.webp"
     },
     {
       "id": "z6.si-tuviera",
@@ -442,7 +468,8 @@
       "gender": "f",
       "partOfSpeech": "chunk",
       "zone": 6,
-      "tags": ["story"]
+      "tags": ["story"],
+      "image": "art/objects/la-maquina-del-tiempo.webp"
     },
     {
       "id": "z6.si-pudiera",
@@ -523,7 +550,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 6,
-      "tags": ["media", "opinions"]
+      "tags": ["media", "opinions"],
+      "image": "art/objects/el-debate.webp"
     },
     {
       "id": "z6.el-turismo",
@@ -532,7 +560,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 6,
-      "tags": ["society"]
+      "tags": ["society"],
+      "image": "art/objects/el-turismo.webp"
     },
     {
       "id": "z6.a-favor",
@@ -540,7 +569,8 @@
       "en": "for, in favour",
       "partOfSpeech": "chunk",
       "zone": 6,
-      "tags": ["opinions"]
+      "tags": ["opinions"],
+      "image": "art/objects/a-favor.webp"
     },
     {
       "id": "z6.en-contra",
@@ -548,7 +578,8 @@
       "en": "against",
       "partOfSpeech": "chunk",
       "zone": 6,
-      "tags": ["opinions"]
+      "tags": ["opinions"],
+      "image": "art/objects/en-contra.webp"
     },
     {
       "id": "z6.el-alquiler",
@@ -557,7 +588,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 6,
-      "tags": ["society", "house"]
+      "tags": ["society", "house"],
+      "image": "art/objects/el-alquiler.webp"
     },
     {
       "id": "z6.el-vecino",
@@ -567,7 +599,8 @@
       "partOfSpeech": "noun",
       "alternatives": ["la vecina"],
       "zone": 6,
-      "tags": ["people"]
+      "tags": ["people"],
+      "image": "art/objects/el-vecino.webp"
     },
     {
       "id": "z6.desde-mi-punto-de-vista",
@@ -584,7 +617,8 @@
       "gender": "m",
       "partOfSpeech": "chunk",
       "zone": 6,
-      "tags": ["nature", "society"]
+      "tags": ["nature", "society"],
+      "image": "art/objects/el-medio-ambiente.webp"
     },
     {
       "id": "z6.no-cabe-duda",
@@ -600,7 +634,8 @@
       "en": "sustainable",
       "partOfSpeech": "adj",
       "zone": 6,
-      "tags": ["nature", "society"]
+      "tags": ["nature", "society"],
+      "image": "art/objects/sostenible.webp"
     },
     {
       "id": "z6.es-verdad-que",
@@ -642,7 +677,8 @@
       "en": "it pollutes",
       "partOfSpeech": "verb",
       "zone": 6,
-      "tags": ["nature"]
+      "tags": ["nature"],
+      "image": "art/objects/contamina.webp"
     },
     {
       "id": "z6.de-parte-de",
@@ -659,7 +695,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 6,
-      "tags": ["phone"]
+      "tags": ["phone"],
+      "image": "art/objects/la-llamada.webp"
     },
     {
       "id": "z6.se-corta",
@@ -667,7 +704,8 @@
       "en": "it cuts out",
       "partOfSpeech": "verb",
       "zone": 6,
-      "tags": ["phone"]
+      "tags": ["phone"],
+      "image": "art/objects/se-corta.webp"
     },
     {
       "id": "z6.la-cobertura",
@@ -676,7 +714,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 6,
-      "tags": ["phone"]
+      "tags": ["phone"],
+      "image": "art/objects/la-cobertura.webp"
     },
     {
       "id": "z6.el-mensaje",
@@ -685,7 +724,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 6,
-      "tags": ["phone"]
+      "tags": ["phone"],
+      "image": "art/objects/el-mensaje.webp"
     },
     {
       "id": "z6.dijo-que",
@@ -752,7 +792,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 6,
-      "tags": ["music"]
+      "tags": ["music"],
+      "image": "art/objects/el-ritmo.webp"
     },
     {
       "id": "z6.la-cita",
@@ -761,7 +802,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 6,
-      "tags": ["time"]
+      "tags": ["time"],
+      "image": "art/objects/la-cita.webp"
     },
     {
       "id": "z6.avisar",
@@ -802,7 +844,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 6,
-      "tags": ["media"]
+      "tags": ["media"],
+      "image": "art/objects/la-despedida.webp"
     },
     {
       "id": "z6.hasta-la-proxima",
@@ -820,7 +863,8 @@
       "alternatives": ["blanda"],
       "zone": 6,
       "tags": ["describe", "art"],
-      "core": false
+      "core": false,
+      "image": "art/objects/blando.webp"
     },
     {
       "id": "z6.se-derrite",
@@ -829,7 +873,8 @@
       "partOfSpeech": "verb",
       "zone": 6,
       "tags": ["art"],
-      "core": false
+      "core": false,
+      "image": "art/objects/se-derrite.webp"
     },
     {
       "id": "z6.surrealista",
@@ -848,7 +893,8 @@
       "partOfSpeech": "noun",
       "zone": 6,
       "tags": ["animals"],
-      "core": false
+      "core": false,
+      "image": "art/objects/el-elefante.webp"
     },
     {
       "id": "z6.pintaria",
@@ -876,7 +922,8 @@
       "partOfSpeech": "chunk",
       "zone": 6,
       "tags": ["art", "colours"],
-      "core": false
+      "core": false,
+      "image": "art/objects/en-blanco-y-negro.webp"
     },
     {
       "id": "z6.el-toro",
@@ -886,7 +933,8 @@
       "partOfSpeech": "noun",
       "zone": 6,
       "tags": ["animals", "art"],
-      "core": false
+      "core": false,
+      "image": "art/objects/el-toro.webp"
     },
     {
       "id": "z6.el-dolor",
@@ -906,7 +954,8 @@
       "partOfSpeech": "noun",
       "zone": 6,
       "tags": ["society", "art"],
-      "core": false
+      "core": false,
+      "image": "art/objects/la-protesta.webp"
     },
     {
       "id": "z6.el-cantante",
@@ -917,7 +966,8 @@
       "alternatives": ["la cantante"],
       "zone": 6,
       "tags": ["music", "people"],
-      "core": false
+      "core": false,
+      "image": "art/objects/el-cantante.webp"
     },
     {
       "id": "z6.el-disco",
@@ -927,7 +977,8 @@
       "partOfSpeech": "noun",
       "zone": 6,
       "tags": ["music"],
-      "core": false
+      "core": false,
+      "image": "art/objects/el-disco.webp"
     },
     {
       "id": "z6.la-gira",
@@ -937,7 +988,8 @@
       "partOfSpeech": "noun",
       "zone": 6,
       "tags": ["music"],
-      "core": false
+      "core": false,
+      "image": "art/objects/la-gira.webp"
     },
     {
       "id": "z6.la-letra",
@@ -957,7 +1009,8 @@
       "partOfSpeech": "noun",
       "zone": 6,
       "tags": ["music"],
-      "core": false
+      "core": false,
+      "image": "art/objects/el-concierto.webp"
     }
   ]
 }

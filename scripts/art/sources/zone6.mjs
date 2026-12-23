@@ -49,7 +49,7 @@ const stars = (r, count, top = -170, base = 260) =>
   ).join('');
 
 /** Far buildings with some windows on. */
-function skyline(r, x0, x1, base, low, high, colour, lit) {
+export function skyline(r, x0, x1, base, low, high, colour, lit) {
   let out = '';
   for (let x = x0; x < x1;) {
     const w = r.range(70, 170);
@@ -511,7 +511,7 @@ const estudio = () => {
 
 // ---- The archive --------------------------------------------------------------------------------
 
-const reel = (x, y, s, c = '#C8CCD0') =>
+export const reel = (x, y, s, c = '#C8CCD0') =>
   circle(x, y, s, '#3A2A26') +
   circle(x, y, s * 0.94, c) +
   circle(x, y, s * 0.7, '#5A3A2E') +

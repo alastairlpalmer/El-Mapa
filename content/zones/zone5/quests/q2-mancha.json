@@ -120,10 +120,10 @@
       "kind": "task",
       "id": "z5.q2.s5.1",
       "type": "match_pairs",
-      "matchWith": "en",
+      "matchWith": "image",
       "pairs": ["z5.el-caballero", "z5.el-escudero", "z5.el-burro", "z5.el-caballo"],
-      "instruction": "Match each word to its meaning.",
-      "instructionEs": "Une cada palabra con su significado.",
+      "instruction": "Match each word to its picture.",
+      "instructionEs": "Une cada palabra con su dibujo.",
       "words": []
     },
     {

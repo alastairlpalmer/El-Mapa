@@ -9,7 +9,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 5,
-      "tags": ["library"]
+      "tags": ["library"],
+      "image": "art/objects/la-estanteria.webp"
     },
     {
       "id": "z5.la-novela",
@@ -18,7 +19,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 5,
-      "tags": ["library", "books"]
+      "tags": ["library", "books"],
+      "image": "art/objects/la-novela.webp"
     },
     {
       "id": "z5.el-titulo",
@@ -37,7 +39,8 @@
       "partOfSpeech": "noun",
       "alternatives": ["la autora"],
       "zone": 5,
-      "tags": ["books", "people"]
+      "tags": ["books", "people"],
+      "image": "art/objects/el-autor.webp"
     },
     {
       "id": "z5.abro",
@@ -54,7 +57,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 5,
-      "tags": ["books"]
+      "tags": ["books"],
+      "image": "art/objects/la-tinta.webp"
     },
     {
       "id": "z5.se-borra",
@@ -79,7 +83,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 5,
-      "tags": ["books"]
+      "tags": ["books"],
+      "image": "art/objects/la-pagina.webp"
     },
     {
       "id": "z5.el-personaje",
@@ -88,7 +93,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 5,
-      "tags": ["books", "story"]
+      "tags": ["books", "story"],
+      "image": "art/objects/el-personaje.webp"
     },
     {
       "id": "z5.el-lector",
@@ -98,7 +104,8 @@
       "partOfSpeech": "noun",
       "alternatives": ["la lectora"],
       "zone": 5,
-      "tags": ["books", "people"]
+      "tags": ["books", "people"],
+      "image": "art/objects/el-lector.webp"
     },
     {
       "id": "z5.el-poema",
@@ -107,7 +114,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 5,
-      "tags": ["books"]
+      "tags": ["books"],
+      "image": "art/objects/el-poema.webp"
     },
     {
       "id": "z5.me-encanta",
@@ -140,7 +148,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 5,
-      "tags": ["books", "people"]
+      "tags": ["books", "people"],
+      "image": "art/objects/el-caballero.webp"
     },
     {
       "id": "z5.el-escudero",
@@ -149,7 +158,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 5,
-      "tags": ["books", "people"]
+      "tags": ["books", "people"],
+      "image": "art/objects/el-escudero.webp"
     },
     {
       "id": "z5.el-burro",
@@ -158,7 +168,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 5,
-      "tags": ["animals"]
+      "tags": ["animals"],
+      "image": "art/objects/el-burro.webp"
     },
     {
       "id": "z5.el-caballo",
@@ -167,7 +178,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 5,
-      "tags": ["animals"]
+      "tags": ["animals"],
+      "image": "art/objects/el-caballo.webp"
     },
     {
       "id": "z5.la-aventura",
@@ -176,7 +188,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 5,
-      "tags": ["story"]
+      "tags": ["story"],
+      "image": "art/objects/la-aventura.webp"
     },
     {
       "id": "z5.valiente",
@@ -193,7 +206,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 5,
-      "tags": ["story"]
+      "tags": ["story"],
+      "image": "art/objects/el-gigante.webp"
     },
     {
       "id": "z5.luchar",
@@ -201,7 +215,8 @@
       "en": "to fight",
       "partOfSpeech": "verb",
       "zone": 5,
-      "tags": ["story"]
+      "tags": ["story"],
+      "image": "art/objects/luchar.webp"
     },
     {
       "id": "z5.no-creo-que",
@@ -260,7 +275,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 5,
-      "tags": ["weather"]
+      "tags": ["weather"],
+      "image": "art/objects/el-viento.webp"
     },
     {
       "id": "z5.pobre",
@@ -287,7 +303,8 @@
       "partOfSpeech": "noun",
       "alternatives": ["la ciega"],
       "zone": 5,
-      "tags": ["people"]
+      "tags": ["people"],
+      "image": "art/objects/el-ciego.webp"
     },
     {
       "id": "z5.el-hambre",
@@ -296,7 +313,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 5,
-      "tags": ["body", "feelings"]
+      "tags": ["body", "feelings"],
+      "image": "art/objects/el-hambre.webp"
     },
     {
       "id": "z5.astuto",
@@ -314,7 +332,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 5,
-      "tags": ["food"]
+      "tags": ["food"],
+      "image": "art/objects/el-racimo.webp"
     },
     {
       "id": "z5.la-uva",
@@ -323,7 +342,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 5,
-      "tags": ["food"]
+      "tags": ["food"],
+      "image": "art/objects/la-uva.webp"
     },
     {
       "id": "z5.una-a-una",
@@ -331,7 +351,8 @@
       "en": "one by one",
       "partOfSpeech": "chunk",
       "zone": 5,
-      "tags": ["story"]
+      "tags": ["story"],
+      "image": "art/objects/una-a-una.webp"
     },
     {
       "id": "z5.de-dos-en-dos",
@@ -339,7 +360,8 @@
       "en": "two at a time",
       "partOfSpeech": "chunk",
       "zone": 5,
-      "tags": ["story"]
+      "tags": ["story"],
+      "image": "art/objects/de-dos-en-dos.webp"
     },
     {
       "id": "z5.de-tres-en-tres",
@@ -347,7 +369,8 @@
       "en": "three at a time",
       "partOfSpeech": "chunk",
       "zone": 5,
-      "tags": ["story"]
+      "tags": ["story"],
+      "image": "art/objects/de-tres-en-tres.webp"
     },
     {
       "id": "z5.enganar",
@@ -424,7 +447,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 5,
-      "tags": ["animals", "poetry"]
+      "tags": ["animals", "poetry"],
+      "image": "art/objects/la-golondrina.webp"
     },
     {
       "id": "z5.el-balcon",
@@ -433,7 +457,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 5,
-      "tags": ["house"]
+      "tags": ["house"],
+      "image": "art/objects/el-balcon.webp"
     },
     {
       "id": "z5.volveran",
@@ -450,7 +475,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 5,
-      "tags": ["animals"]
+      "tags": ["animals"],
+      "image": "art/objects/el-nido.webp"
     },
     {
       "id": "z5.el-amor",
@@ -459,7 +485,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 5,
-      "tags": ["feelings"]
+      "tags": ["feelings"],
+      "image": "art/objects/el-amor.webp"
     },
     {
       "id": "z5.el-corazon",
@@ -468,7 +495,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 5,
-      "tags": ["body", "feelings"]
+      "tags": ["body", "feelings"],
+      "image": "art/objects/el-corazon.webp"
     },
     {
       "id": "z5.enamorado",
@@ -477,7 +505,8 @@
       "partOfSpeech": "adj",
       "alternatives": ["enamorada"],
       "zone": 5,
-      "tags": ["feelings"]
+      "tags": ["feelings"],
+      "image": "art/objects/enamorado.webp"
     },
     {
       "id": "z5.echo-de-menos",
@@ -535,7 +564,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 5,
-      "tags": ["books", "people"]
+      "tags": ["books", "people"],
+      "image": "art/objects/la-princesa.webp"
     },
     {
       "id": "z5.el-suspiro",
@@ -553,7 +583,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 5,
-      "tags": ["food"]
+      "tags": ["food"],
+      "image": "art/objects/la-fresa.webp"
     },
     {
       "id": "z5.palido",
@@ -571,7 +602,8 @@
       "partOfSpeech": "adj",
       "alternatives": ["aburrida"],
       "zone": 5,
-      "tags": ["feelings"]
+      "tags": ["feelings"],
+      "image": "art/objects/aburrido.webp"
     },
     {
       "id": "z5.sueno",
@@ -579,7 +611,8 @@
       "en": "I dream; the dream",
       "partOfSpeech": "verb",
       "zone": 5,
-      "tags": ["story"]
+      "tags": ["story"],
+      "image": "art/objects/sueno.webp"
     },
     {
       "id": "z5.el-principe",
@@ -588,7 +621,8 @@
       "gender": "m",
       "partOfSpeech": "noun",
       "zone": 5,
-      "tags": ["books", "people"]
+      "tags": ["books", "people"],
+      "image": "art/objects/el-principe.webp"
     },
     {
       "id": "z5.el-consejo",
@@ -694,7 +728,8 @@
       "en": "nobody",
       "partOfSpeech": "other",
       "zone": 5,
-      "tags": ["people"]
+      "tags": ["people"],
+      "image": "art/objects/nadie.webp"
     },
     {
       "id": "z5.la-mancha",
@@ -703,7 +738,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 5,
-      "tags": ["things"]
+      "tags": ["things"],
+      "image": "art/objects/la-mancha.webp"
     },
     {
       "id": "z5.la-sombra",
@@ -712,7 +748,8 @@
       "gender": "f",
       "partOfSpeech": "noun",
       "zone": 5,
-      "tags": ["things"]
+      "tags": ["things"],
+      "image": "art/objects/la-sombra.webp"
     },
     {
       "id": "z5.mientras-tanto",
@@ -828,7 +865,8 @@
       "alternatives": ["la compositora"],
       "zone": 5,
       "tags": ["culture", "music"],
-      "core": false
+      "core": false,
+      "image": "art/objects/el-compositor.webp"
     },
     {
       "id": "z5.la-melodia",
@@ -838,7 +876,8 @@
       "partOfSpeech": "noun",
       "zone": 5,
       "tags": ["music"],
-      "core": false
+      "core": false,
+      "image": "art/objects/la-melodia.webp"
     },
     {
       "id": "z5.lento",
@@ -867,7 +906,8 @@
       "partOfSpeech": "noun",
       "zone": 5,
       "tags": ["music"],
-      "core": false
+      "core": false,
+      "image": "art/objects/el-piano.webp"
     }
   ]
 }

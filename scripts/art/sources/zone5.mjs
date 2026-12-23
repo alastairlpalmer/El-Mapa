@@ -139,7 +139,7 @@ function rays(cx, cy, from, to, count, colour, a) {
   return out;
 }
 
-const swallow = (x, y, s, turn = 0) =>
+export const swallow = (x, y, s, turn = 0) =>
   g(
     path(
       'M0 0Q-18 -26 -52 -30Q-30 -12 -14 6L-34 34L-6 16L-2 40L6 14Q28 4 60 14Q36 -10 14 -8Q12 -20 4 -20Q-2 -16 0 0Z',
@@ -164,7 +164,7 @@ const BOOKS = [
 ];
 
 /** One shelf of books. Some have lost their ink: they are empty paper. */
-function shelfRow(r, x, y, w, h, lost) {
+export function shelfRow(r, x, y, w, h, lost) {
   let out = '';
   for (let bx = x + 4; bx < x + w - 12;) {
     const bw = Math.min(r.range(16, 40), x + w - 4 - bx);
@@ -199,7 +199,7 @@ function shelfRow(r, x, y, w, h, lost) {
   return out;
 }
 
-function bookcase(r, x, w, top, base, rows, lost = 0.14) {
+export function bookcase(r, x, w, top, base, rows, lost = 0.14) {
   const c = '#8A5F3C';
   let out = rect(x, top, w, base - top, dark(c, 0.62));
   const h = (base - top - 46) / rows;
@@ -655,7 +655,7 @@ const tormes = () => {
 // ---- Bécquer: a street in Seville ----------------------------------------------------------------
 
 /** An iron balcony. (x, y) = the left end of the floor. */
-function balcony(r, x, y, w, h) {
+export function balcony(r, x, y, w, h) {
   let out = rect(x - 14, y, w + 28, 16, '#E9DCC0') + rect(x - 6, y + 16, w + 12, 10, '#A8977A');
   for (const k of [0.1, 0.9]) out += path(`M${x + w * k - 8} ${y + 24}h16q0 30 -16 44Z`, '#C9B48C');
   const bars = Math.round(w / 19);
@@ -679,7 +679,7 @@ function balcony(r, x, y, w, h) {
 }
 
 /** A glass door with shutters. (x, y) = the left foot. */
-const glassDoor = (x, y, w, h, shutter, glow) =>
+export const glassDoor = (x, y, w, h, shutter, glow) =>
   rect(x - 14, y - h - 14, w + 28, h + 14, '#D9B56C') +
   rect(x, y - h, w, h, glow) +
   pool(x + w / 2, y - h * 0.4, w * 0.5, h * 0.4, '#FFF6D2', 0.9) +
@@ -699,7 +699,7 @@ const glassDoor = (x, y, w, h, shutter, glow) =>
     .join('');
 
 /** The mud nests of the swallows under the roof. */
-const nest = (r, x, y, s) =>
+export const nest = (r, x, y, s) =>
   path(
     `M${x - s} ${y}Q${x - s} ${y + s * 1.1} ${x} ${y + s * 1.2}Q${x + s} ${y + s * 1.1} ${x + s} ${y}Z`,
     '#9C7A56',

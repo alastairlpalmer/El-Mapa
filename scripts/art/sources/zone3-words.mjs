@@ -83,7 +83,7 @@ const portrait = (name, bg, face = 'rest', extra = '', x = 160, k = 0.92) =>
   extra;
 
 /** Head and shoulders of a person of any age. */
-const bust = (
+export const bust = (
   face,
   {
     hair = '#3A261B',
@@ -271,7 +271,7 @@ const sheet = (x, y, k, turn, { pic = true, tone = '#F4E6C2' } = {}) =>
     `transform="translate(${x} ${y}) rotate(${turn}) scale(${k})"`,
   );
 
-const quill = (x, y, k, turn) =>
+export const quill = (x, y, k, turn) =>
   g(
     path('M0 0Q-26 -50 -8 -118Q16 -100 14 -56Q12 -26 0 0Z', '#FFFDF4') +
       path('M0 0Q14 -30 14 -56Q16 -100 -8 -118Q6 -60 0 0Z', '#C9D4E4') +
@@ -298,7 +298,7 @@ const candle = (x, y, k) =>
     k,
   );
 
-const crown = (x, y, k) =>
+export const crown = (x, y, k) =>
   at(
     x,
     y,
@@ -318,7 +318,7 @@ const crown = (x, y, k) =>
     k,
   );
 
-const tick = (x, y, s, c) =>
+export const tick = (x, y, s, c) =>
   line(`M${x - s} ${y}l${s * 0.7} ${s * 0.8}L${x + s} ${y - s * 0.9}`, c, s * 0.4);
 
 const things = {
