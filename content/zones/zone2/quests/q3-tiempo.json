@@ -179,6 +179,11 @@
           "es": "Quiero la concha, por favor.",
           "en": "I want the shell, please.",
           "correct": false
+        },
+        {
+          "es": "Quiero la mochila, por favor.",
+          "en": "I want the backpack, please.",
+          "correct": false
         }
       ],
       "words": ["z2.el-sombrero", "z1.quiero"]
@@ -326,6 +331,11 @@
         {
           "es": "Hace sol y hace calor.",
           "en": "It is sunny and hot.",
+          "correct": false
+        },
+        {
+          "es": "Llueve y hace frío.",
+          "en": "It is raining and cold.",
           "correct": false
         }
       ],

@@ -10,6 +10,14 @@
   "minutes": 10,
   "requires": ["z1.q6-reloj"],
   "newWords": [
+    "z1.trece",
+    "z1.catorce",
+    "z1.quince",
+    "z1.dieciseis",
+    "z1.diecisiete",
+    "z1.dieciocho",
+    "z1.diecinueve",
+    "z1.veinte",
     "z1.querida",
     "z1.me-gusta",
     "z1.no-me-gusta",
@@ -24,6 +32,119 @@
       "id": "z1.q7.s0",
       "scene": "casa.hall",
       "en": "Javi knocks. There is a second letter from Rosa. This time she wants an answer."
+    },
+    {
+      "kind": "narration",
+      "id": "z1.q7.s0.1",
+      "scene": "plaza.main",
+      "en": "Before the letter, Javi needs help. The house numbers on his letters are faded. He reads each number aloud. You find the door."
+    },
+    {
+      "kind": "task",
+      "id": "z1.q7.s0.2",
+      "type": "listen_choose",
+      "introduces": ["z1.trece", "z1.catorce", "z1.quince"],
+      "prompt": {
+        "speaker": "javi",
+        "es": "Quince.",
+        "en": "Fifteen.",
+        "audioOnly": true
+      },
+      "instruction": "Javi reads a house number. Tap it.",
+      "options": [
+        {
+          "en": "15",
+          "correct": true
+        },
+        {
+          "en": "5",
+          "correct": false
+        },
+        {
+          "en": "13",
+          "correct": false
+        }
+      ],
+      "words": ["z1.quince"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q7.s0.3",
+      "type": "listen_choose",
+      "introduces": ["z1.dieciseis", "z1.diecisiete", "z1.dieciocho"],
+      "prompt": {
+        "speaker": "javi",
+        "es": "Diecisiete.",
+        "en": "Seventeen.",
+        "audioOnly": true
+      },
+      "instruction": "Javi reads a house number. Tap it.",
+      "options": [
+        {
+          "en": "17",
+          "correct": true
+        },
+        {
+          "en": "7",
+          "correct": false
+        },
+        {
+          "en": "16",
+          "correct": false
+        }
+      ],
+      "words": ["z1.diecisiete"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q7.s0.4",
+      "type": "listen_choose",
+      "introduces": ["z1.diecinueve", "z1.veinte"],
+      "prompt": {
+        "speaker": "javi",
+        "es": "Veinte.",
+        "en": "Twenty.",
+        "audioOnly": true
+      },
+      "instruction": "Javi reads a house number. Tap it.",
+      "options": [
+        {
+          "en": "20",
+          "correct": true
+        },
+        {
+          "en": "12",
+          "correct": false
+        },
+        {
+          "en": "19",
+          "correct": false
+        }
+      ],
+      "words": ["z1.veinte"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.q7.s0.5",
+      "type": "match_pairs",
+      "check": true,
+      "instruction": "Match each number to its meaning.",
+      "matchWith": "en",
+      "pairs": [
+        "z1.trece",
+        "z1.catorce",
+        "z1.quince",
+        "z1.dieciseis",
+        "z1.dieciocho",
+        "z1.diecinueve"
+      ],
+      "words": []
+    },
+    {
+      "kind": "narration",
+      "id": "z1.q7.s0.6",
+      "scene": "casa.hall",
+      "en": "Every letter is at its door. Javi gives you the last one: it is from Rosa."
     },
     {
       "kind": "letter",
@@ -208,6 +329,11 @@
         {
           "es": "No me gusta Rosa.",
           "en": "I do not like Rosa.",
+          "correct": false
+        },
+        {
+          "es": "No, para Javi.",
+          "en": "No, for Javi.",
           "correct": false
         }
       ],

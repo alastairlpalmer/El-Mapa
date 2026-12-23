@@ -506,7 +506,7 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
     for (let i = 0; i < samples; i += 1) {
       const x = Math.floor(((i + 0.5) / samples) * source.width);
       const pixel = this.textures.getPixel(x, source.height - 3, key);
-      if (!pixel || pixel.alpha < 250) return def.bleed.bottom;
+      if (!pixel || pixel.alpha < 200) return def.bleed.bottom;
       sum[0] = (sum[0] ?? 0) + pixel.red;
       sum[1] = (sum[1] ?? 0) + pixel.green;
       sum[2] = (sum[2] ?? 0) + pixel.blue;

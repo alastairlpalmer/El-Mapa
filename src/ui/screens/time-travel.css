@@ -16,13 +16,36 @@
   inset: var(--space-6);
   display: grid;
   place-items: center;
+  overflow: hidden;
   background: var(--color-letter);
+  /* The border of an old book: gold, then red (art bible 4.7). */
+  border: var(--space-2) solid var(--color-gold);
+  outline: var(--space-1) solid var(--color-villaluz-geranium);
   border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
   transform-origin: left center;
   animation: time-travel-curl calc(var(--motion-restore) * 0.8) var(--ease-in-out) both;
 }
 
+.time-travel__page::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  box-shadow: var(--shadow-page);
+}
+
+.time-travel__picture {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+  animation: time-travel-paint calc(var(--motion-restore) * 1.3) var(--ease-out)
+    calc(var(--motion-restore) * 0.7) both;
+}
+
 .time-travel__ink {
+  position: relative;
   width: min(80%, 40rem);
   fill: none;
   stroke: var(--color-ink);
@@ -30,30 +53,33 @@
   stroke-linecap: round;
   stroke-dasharray: 600;
   stroke-dashoffset: 600;
-  animation: time-travel-ink var(--motion-restore) var(--ease-out) calc(var(--motion-restore) * 0.6)
-    forwards;
-}
-
-.time-travel__ink path:nth-child(2) {
-  animation-delay: calc(var(--motion-restore) * 0.2);
+  animation:
+    time-travel-ink var(--motion-restore) var(--ease-out) calc(var(--motion-restore) * 0.3) forwards,
+    time-travel-ink-out calc(var(--motion-restore) * 0.5) var(--ease-out)
+      calc(var(--motion-restore) * 0.9) forwards;
 }
 
 .time-travel__wash {
   position: absolute;
   inset: 0;
-  background: var(--color-accent-bg);
+  background: var(--color-letter);
   opacity: 0;
-  animation: time-travel-wash calc(var(--motion-restore) * 0.9) var(--ease-in-out)
-    calc(var(--motion-restore) * 1.6) forwards;
+  animation: time-travel-wash calc(var(--motion-restore) * 0.4) var(--ease-in-out)
+    calc(var(--motion-restore) * 2.2) forwards;
 }
 
 .time-travel__title {
   position: relative;
   align-self: start;
-  margin-block-start: calc(var(--space-6) * 2);
   display: grid;
   gap: var(--space-1);
+  max-inline-size: 80%;
   margin: 0;
+  margin-block-start: calc(var(--space-6) * 2);
+  padding: var(--space-3) var(--space-6);
+  background: var(--color-letter);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
   text-align: center;
   color: var(--color-ink);
   font-size: var(--text-2xl);
@@ -67,8 +93,8 @@
 
 .time-travel__skip {
   position: absolute;
-  inset-block-end: var(--space-6);
-  inset-inline-end: var(--space-6);
+  inset-block-end: calc(var(--space-6) * 2);
+  inset-inline-end: calc(var(--space-6) * 2);
 }
 
 @keyframes time-travel-curl {
@@ -88,8 +114,28 @@
   }
 }
 
+/* The colour comes up like paint on wet paper: from the middle, first pale, then full. */
+@keyframes time-travel-paint {
+  from {
+    opacity: 0;
+    filter: sepia(1) contrast(0.7) brightness(1.25);
+    clip-path: circle(0% at 50% 60%);
+  }
+  to {
+    opacity: 1;
+    filter: none;
+    clip-path: circle(120% at 50% 60%);
+  }
+}
+
+@keyframes time-travel-ink-out {
+  to {
+    opacity: 0;
+  }
+}
+
 @keyframes time-travel-wash {
   to {
-    opacity: 0.85;
+    opacity: 1;
   }
 }

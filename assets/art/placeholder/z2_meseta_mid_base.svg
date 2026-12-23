@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-320 -180 2560 1440" width="2560" height="1440">
-  <!-- Placeholder. The meseta: flat wheat fields to the horizon, a huge sky, one tree. -->
-  <rect x="-320" y="-180" width="2560" height="1440" fill="#9cc3e6"/>
-  <rect x="-320" y="520" width="2560" height="740" fill="#e2c36b"/>
-  <path d="M-320 520H2240V560H-320Z" fill="#c9a94f"/>
-  <rect x="1500" y="380" width="30" height="150" fill="#5b3a24"/>
-  <circle cx="1515" cy="360" r="80" fill="#56613a"/>
-  <path d="M600 1260L900 520H960L1260 1260Z" fill="#b98b5a"/>
-</svg>

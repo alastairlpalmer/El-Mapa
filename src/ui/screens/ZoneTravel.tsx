@@ -8,6 +8,12 @@ import { bookContent } from '@/ui/contentLookup';
 import { TimeTravel } from '@/ui/screens/TimeTravel';
 import { ZONE_COPY as Z } from '@/ui/zoneCopy';
 
+/** The painting on the page that turns. */
+const PICTURES: Record<number, string> = {
+  1: 'art/zone1/plaza_mid_base.webp',
+  2: 'art/zone2/albergue_mid_base.webp',
+};
+
 export function ZoneTravel({ onTravelled }: { onTravelled: () => void }) {
   const zone = useGameStore((s) => s.zone);
   const open = useGameStore((s) => s.openZones);
@@ -51,6 +57,7 @@ export function ZoneTravel({ onTravelled }: { onTravelled: () => void }) {
         <TimeTravel
           name={targetFile.name.es}
           era={targetFile.description}
+          picture={PICTURES[targetFile.zone] ?? PICTURES[1]!}
           onDone={() => {
             void travelTo(targetFile.zone).then(() => {
               setTarget(null);

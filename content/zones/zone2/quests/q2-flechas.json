@@ -219,6 +219,11 @@
           "es": "¡Sigue, Txuri!",
           "en": "Go on, Txuri!",
           "correct": false
+        },
+        {
+          "es": "¡Ven, Txuri!",
+          "en": "Come, Txuri!",
+          "correct": false
         }
       ],
       "words": ["z2.para"]
@@ -251,6 +256,11 @@
         {
           "es": "¡Gira a la derecha!",
           "en": "Turn right!",
+          "correct": false
+        },
+        {
+          "es": "¡Para, Txuri!",
+          "en": "Stop, Txuri!",
           "correct": false
         }
       ],
@@ -419,6 +429,11 @@
         {
           "es": "¡Cruza el río!",
           "en": "Cross the river!",
+          "correct": false
+        },
+        {
+          "es": "¡Para, Txuri! ¡Sigue!",
+          "en": "Stop, Txuri! Go on!",
           "correct": false
         }
       ],

@@ -80,6 +80,11 @@
           "es": "¡Adiós!",
           "en": "Goodbye!",
           "correct": false
+        },
+        {
+          "es": "Gracias.",
+          "en": "Thank you.",
+          "correct": false
         }
       ],
       "words": ["z1.hola"],
@@ -105,6 +110,11 @@
         {
           "image": "art/objects/panadera.webp",
           "en": "a baker",
+          "correct": false
+        },
+        {
+          "image": "art/objects/abuela.webp",
+          "en": "a grandmother",
           "correct": false
         }
       ],
@@ -149,6 +159,11 @@
           "es": "¡Hola!",
           "en": "Hello!",
           "correct": false
+        },
+        {
+          "es": "Gracias.",
+          "en": "Thank you.",
+          "correct": false
         }
       ],
       "words": ["z1.adios"],
@@ -176,6 +191,10 @@
         },
         {
           "en": "Sell the house",
+          "correct": false
+        },
+        {
+          "en": "Write to Javi",
           "correct": false
         }
       ],
