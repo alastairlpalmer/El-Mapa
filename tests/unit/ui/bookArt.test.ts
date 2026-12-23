@@ -8,7 +8,7 @@ const inAssets = (path: string) => existsSync(join(process.cwd(), 'assets', path
 
 describe('the pictures of the book', () => {
   it('has a file for the map, each region and each place', () => {
-    const files = [MAP_PICTURE, 'art/book/title.webp'];
+    const files = [MAP_PICTURE, 'art/book/title.webp', regionPicture(5)];
     for (const zone of Object.keys(MAP_PINS)) files.push(regionPicture(Number(zone)));
     for (const place of STOP_PLACES) files.push(stopPicture(place)!);
     expect(files.filter((file) => !inAssets(file))).toEqual([]);

@@ -125,6 +125,87 @@
     return out;
   }
 
+  /**
+   * A wood engraving with a watercolour wash (art bible 2.2: Zone 5, La Biblioteca).
+   * Dark areas get lines, then crossed lines. The lines bend with the light, so forms look round.
+   * `gap` is the space between lines, in pixels of the output image.
+   */
+  function engrave(source, { gap, wash = 0.7, edge = 1, tone = 1, from = 0.16, paper = true }) {
+    const { width: w, height: h } = source;
+    const read = (radius) => {
+      const [, ctx] = make(w, h);
+      if (paper) {
+        ctx.fillStyle = '#F3ECDC';
+        ctx.fillRect(0, 0, w, h);
+      }
+      ctx.filter = radius ? `blur(${radius}px)` : 'none';
+      ctx.drawImage(source, 0, 0);
+      return ctx.getImageData(0, 0, w, h).data;
+    };
+    const near = read(gap * 0.12);
+    const round = read(gap * 1.1);
+    const colour = read(gap * 0.3);
+    const light = (data, i) => (data[i] * 0.3 + data[i + 1] * 0.59 + data[i + 2] * 0.11) / 255;
+    const ramp = (v, a, b) => Math.min(1, Math.max(0, (v - a) / (b - a)));
+    const [out, octx] = make(w, h);
+    const image = octx.createImageData(w, h);
+    const px = image.data;
+    // One set of lines: 1 inside a line, 0 between lines. `width` is the share of the gap.
+    const lines = (phase, width) => {
+      if (width <= 0) return 0;
+      const away = Math.abs(phase - Math.floor(phase) - 0.5) * 2;
+      return ramp(width - away, -0.7 / gap, 1.6 / gap);
+    };
+    const step = Math.max(1, Math.round(gap * 0.2));
+    const INK = [27, 27, 31];
+    const PAPER = [243, 236, 220];
+    for (let y = 0; y < h; y += 1) {
+      for (let x = 0; x < w; x += 1) {
+        const i = (y * w + x) * 4;
+        const alpha = near[i + 3];
+        if (alpha === 0) continue;
+        const l = light(near, i);
+        const soft = light(round, i);
+        const dark = Math.min(1, (1 - l) * tone);
+        const wave =
+          Math.sin(x / (gap * 31)) * 0.9 + Math.sin(y / (gap * 23) + x / (gap * 57)) * 0.8;
+        const bend = soft * 7;
+        const hand = 0.05 * Math.sin(x * 0.11 + y * 0.07);
+        const a = lines(
+          y / gap + bend + wave,
+          ramp(dark, from, 0.95) * 0.74 + hand * (dark > from + 0.04),
+        );
+        const b = lines((x * 0.64 + y * 0.77) / gap - bend + wave, ramp(dark, 0.46, 1.05) * 0.72);
+        const c = lines((x * 0.8 - y * 0.6) / gap + bend, ramp(dark, 0.7, 1.05) * 0.8);
+        let ink = Math.max(a, b, c);
+        // The outline: a line where the colour changes fast.
+        const xa = Math.max(0, x - step);
+        const xb = Math.min(w - 1, x + step);
+        const ya = Math.max(0, y - step);
+        const yb = Math.min(h - 1, y + step);
+        let slope = 0;
+        for (let k = 0; k < 3; k += 1)
+          slope +=
+            Math.abs(near[(y * w + xa) * 4 + k] - near[(y * w + xb) * 4 + k]) +
+            Math.abs(near[(ya * w + x) * 4 + k] - near[(yb * w + x) * 4 + k]);
+        for (const j of [y * w + xa, y * w + xb, ya * w + x, yb * w + x])
+          if (near[j * 4 + 3] < 128) slope = 255;
+        ink = Math.max(ink, ramp(slope * edge, 60, 170) * 0.95);
+        // The wash: the colour of the drawing, but light, because the lines give the shade.
+        const top = Math.max(colour[i], colour[i + 1], colour[i + 2], 1);
+        const lift = (0.74 + 0.26 * (top / 255)) * (255 / top);
+        for (let k = 0; k < 3; k += 1) {
+          const tint = Math.min(255, colour[i + k] * lift);
+          const base = PAPER[k] * (1 - wash + (wash * tint) / 245);
+          px[i + k] = base + (INK[k] - base) * ink;
+        }
+        px[i + 3] = alpha;
+      }
+    }
+    octx.putImageData(image, 0, 0);
+    return out;
+  }
+
   /** Paper grain: small light and dark points, 7% (art bible 7.2). */
   function grain(canvas, amount, seed = 3) {
     const { width: w, height: h } = canvas;
@@ -165,7 +246,7 @@
     URL.revokeObjectURL(url);
     let out = source;
     if (style) {
-      out = paint(source, style);
+      out = style.gap ? engrave(source, style) : paint(source, style);
       // Firm edges: cut the painting with the shape of the drawing.
       const octx = out.getContext('2d');
       octx.globalCompositeOperation = 'destination-in';

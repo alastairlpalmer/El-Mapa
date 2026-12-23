@@ -188,6 +188,51 @@
   opacity: 0.85;
 }
 
+/* La Biblioteca: ink spreads on the page and becomes a drawing. Then the colour comes. */
+.time-travel[data-style='ink'] .time-travel__page {
+  outline-color: var(--color-ink);
+  animation: time-travel-appear calc(var(--motion-restore) * 0.3) var(--ease-out) both;
+}
+
+.time-travel__spread {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+}
+
+.time-travel__drop {
+  fill: var(--color-ink);
+  transform-origin: 0 0;
+  animation: time-travel-drop calc(var(--motion-restore) * 0.9) var(--ease-out)
+    calc(var(--motion-restore) * (0.15 + 0.09 * var(--drop))) both;
+}
+
+/* The drawing follows the ink, so a dark edge goes in front of it. White shows the drawing. */
+.time-travel__drop--clear {
+  fill: white;
+  animation-duration: var(--motion-restore);
+  animation-delay: calc(var(--motion-restore) * (0.35 + 0.09 * var(--drop)));
+}
+
+.time-travel__lines {
+  filter: grayscale(1) contrast(1.4);
+}
+
+.time-travel__colour {
+  animation: time-travel-appear calc(var(--motion-restore) * 0.7) var(--ease-in-out)
+    calc(var(--motion-restore) * 1.4) both;
+}
+
+@keyframes time-travel-drop {
+  from {
+    transform: scale(0);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
 @keyframes time-travel-ripple {
   from {
     opacity: 1;

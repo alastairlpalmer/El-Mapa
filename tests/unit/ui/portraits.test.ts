@@ -8,7 +8,8 @@ describe('portraits', () => {
     const zone1 = ['javi', 'carmen', 'tomas', 'pilar', 'paco', 'ines', 'lucia', 'radio'];
     const zone2 = ['iker', 'txuri', 'maite', 'andres', 'elena', 'martin'];
     const zone3 = ['raquel', 'yusuf', 'pedro', 'leonor', 'gonzalo', 'sara'];
-    for (const id of [...zone1, ...zone2, ...zone3]) {
+    const zone5 = ['aurora', 'quijote', 'sancho', 'lazaro', 'ciego', 'poeta', 'princesa'];
+    for (const id of [...zone1, ...zone2, ...zone3, ...zone5]) {
       const faces = portraitFaces(id);
       expect(faces?.rest, id).toBeTruthy();
       for (const path of Object.values(faces ?? {}))

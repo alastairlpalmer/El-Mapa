@@ -1,53 +1,67 @@
+import { person as figure, zone5Part as part } from '@/scenes/defs/art';
 import { OVERSCAN_RECT } from '@/scenes/layout';
 import { PALETTE } from '@/scenes/palette';
-import type { SceneDef, SceneObjectDef, TextureDef } from '@/scenes/types';
+import type { AmbientDef, SceneDef, SceneObjectDef } from '@/scenes/types';
 
 /**
- * Zone 5 scenes: the library and the books inside it. PLACEHOLDER ART.
- * Final art comes later (plan: black ink and engraving style, like 19th-century book illustration; text lines become hills and roads). Characters stand above y = 702.
+ * Zone 5 scenes: the library and the books inside it. Ink lines with a light wash, like the
+ * book engravings of the 1800s. Source of the art: scripts/art/sources/zone5.mjs.
+ * Characters stand above y = 702 (the dock can cover the rest).
  */
-const part = (name: string, rasterScale = 1): TextureDef => ({
-  path: `art/placeholder/${name}.svg`,
-  rasterScale,
-});
-
 type Spot = 'left' | 'right';
 const X: Record<Spot, number> = { left: 400, right: 1300 };
 
 function person(id: string, spot: Spot): SceneObjectDef {
   return {
     id,
-    kind: 'character',
-    layer: 'char',
-    texture: part(`ch_${id}_figure`, 2),
+    ...figure(id, part),
     rect: { x: X[spot], y: 212, width: 230, height: 490 },
   };
 }
+
+/** Colours above and below the picture, and what moves in it. */
+interface Look {
+  top?: number;
+  bottom?: number;
+  ambient?: readonly AmbientDef[];
+}
+
+/** Dust in the light. */
+const dust = (x: number, y: number, width: number, height: number, count: number): AmbientDef => ({
+  kind: 'dust',
+  layer: 'fx',
+  parallaxAs: 'mid',
+  area: { x, y, width, height },
+  count,
+  velocity: { x: 5, y: -3 },
+  alpha: 0.5,
+});
 
 function scene(
   id: string,
   art: string,
   objects: SceneObjectDef[],
-  top: number = PALETTE.skyEveningTop,
+  { top = PALETTE.whitewashShade, bottom = PALETTE.sepia200, ambient }: Look = {},
 ): SceneDef {
   return {
     id,
-    bleed: { top, bottom: PALETTE.earth },
-    scenery: [{ layer: 'mid', texture: part(`z5_${art}_mid_base`), rect: OVERSCAN_RECT }],
+    bleed: { top, bottom },
+    scenery: [{ layer: 'mid', texture: part(`${art}_mid_base`), rect: OVERSCAN_RECT }],
     objects,
+    ...(ambient ? { ambient } : {}),
   };
 }
 
-export const biblioteca = scene('libro.biblioteca', 'biblioteca', [
-  person('aurora', 'left'),
+export const biblioteca = scene(
+  'libro.biblioteca',
+  'biblioteca',
+  [person('aurora', 'left'), person('sancho', 'right')],
+  { top: PALETTE.wood, bottom: PALETTE.earth, ambient: [dust(500, 120, 920, 520, 26)] },
+);
+export const mancha = scene('libro.mancha', 'mancha', [
+  person('quijote', 'left'),
   person('sancho', 'right'),
 ]);
-export const mancha = scene(
-  'libro.mancha',
-  'mancha',
-  [person('quijote', 'left'), person('sancho', 'right')],
-  PALETTE.skyAfternoonTop,
-);
 export const tormes = scene('libro.tormes', 'tormes', [
   person('lazaro', 'left'),
   person('ciego', 'right'),
@@ -56,9 +70,11 @@ export const poesia = scene('libro.poesia', 'poesia', [
   person('aurora', 'left'),
   person('poeta', 'right'),
 ]);
-export const palacio = scene('libro.palacio', 'palacio', [
-  person('aurora', 'left'),
-  person('princesa', 'right'),
-]);
+export const palacio = scene(
+  'libro.palacio',
+  'palacio',
+  [person('aurora', 'left'), person('princesa', 'right')],
+  { ambient: [dust(640, 160, 640, 460, 18)] },
+);
 
 export const ZONE5_SCENES: readonly SceneDef[] = [biblioteca, mancha, tormes, poesia, palacio];
