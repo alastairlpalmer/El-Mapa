@@ -107,7 +107,9 @@ export function Errand({ first, file, onEnd, onLeave }: Props) {
           })}
         </ul>
         <p className="errand__stamps" data-testid="errand-stamps">
-          <Icon name="message" /> {C.stamps(stampsOf(run))}
+          <Icon name="message" />
+          <span aria-hidden="true">{stampsOf(run)}</span>
+          <span className="visually-hidden">{C.stamps(stampsOf(run))}</span>
         </p>
       </header>
       <Dock label={C.task} className="errand__dock">
