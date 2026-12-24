@@ -8,6 +8,8 @@ import type {
   SceneObjectId,
 } from '@/scenes/types';
 
+export type WorldMode = 'clock' | 'story' | 'painted';
+
 export type ObjectRects = Record<SceneObjectId, Rect>;
 
 export interface LayoutInfo {
@@ -49,6 +51,16 @@ export interface SceneCommands {
   setReducedMotion(on: boolean): void;
   /** The part of the canvas that the dock does not cover, in CSS pixels. Null = all of it. */
   setSafeRect(rect: Rect | null): void;
+  /**
+   * Portrait screens: shows the scene tall, and lets the player look from side to side.
+   * 0 = the left end, 1 = the right end. Null = the usual fit.
+   */
+  setPan(position: number | null): void;
+  /**
+   * What changes the scene: the player's clock and calendar (`clock`), the calendar only
+   * (`story`), or nothing (`painted`). The next `setScene` uses it.
+   */
+  setWorldMode(mode: WorldMode): void;
   /** Marks the task object or the speaker. Null = no object. */
   highlightObject(objectId: SceneObjectId | null): void;
   /** Moves the mouth of a character while a voice plays. Null = nobody speaks. */
@@ -139,6 +151,8 @@ export function createSceneController(): SceneController & SceneControllerHost {
       const copy = rect ? { ...rect } : null;
       send((e) => e.setSafeRect(copy));
     },
+    setPan: (position) => send((e) => e.setPan(position)),
+    setWorldMode: (mode) => send((e) => e.setWorldMode(mode)),
     highlightObject: (objectId) => send((e) => e.highlightObject(objectId)),
     setPlayer: (sprite) => send((e) => e.setPlayer(sprite)),
     setExtras: (ids) => {

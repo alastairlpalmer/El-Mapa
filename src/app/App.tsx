@@ -10,6 +10,7 @@ import { WordReward } from '@/app/WordReward';
 import { LanternGame } from '@/lantern/LanternGame';
 import { MessagesGame } from '@/messages/MessagesGame';
 import { useModeStore } from '@/modes/modeStore';
+import { VisitScreen } from '@/visit/VisitScreen';
 import { GameCanvas } from '@/scenes/GameCanvas';
 import { useSoundWorld } from '@/sound/useSoundWorld';
 import { useGameStore } from '@/store/gameStore';
@@ -65,6 +66,7 @@ export function App() {
       {phase === 'door' && mode === null && <DoorScreen />}
       {phase === 'door' && mode === 'lantern' && <LanternGame />}
       {phase === 'door' && mode === 'messages' && <MessagesGame />}
+      {phase === 'door' && mode === 'visit' && <VisitScreen />}
       {phase === 'quest' && (arriving ? <Arrival /> : <QuestScreen />)}
       <WordReward />
       <StatusChips />

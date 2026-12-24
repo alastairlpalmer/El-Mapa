@@ -1,6 +1,7 @@
 import type * as Phaser from 'phaser';
 import { PALETTE, toRgb } from '@/scenes/palette';
-import type { TextureDef } from '@/scenes/types';
+import { OVERSCAN_RECT } from '@/scenes/layout';
+import type { Rect, SceneLight, TextureDef } from '@/scenes/types';
 
 /** Textures that are made in code (art bible 15.5). */
 export const FX_TEXTURE = {
@@ -16,6 +17,8 @@ export const FX_TEXTURE = {
   star: 'fx-star',
   /** A slow firework: a ring of soft sparks. */
   bloom: 'fx-bloom',
+  /** One bulb of the December lights, with its soft light. */
+  bulb: 'fx-bulb',
   /** One dust mote. */
   dust: 'fx-dust',
   /** Shown when an image did not load. Play continues. */
@@ -67,6 +70,11 @@ function paint(
   texture.refresh();
 }
 
+function rgba(colour: number, alpha: number): string {
+  const [r, g, b] = [16, 8, 0].map((shift) => (colour >> shift) & 0xff);
+  return `rgba(${r}, ${g}, ${b}, ${alpha})`;
+}
+
 /** Makes the code textures one time per game. */
 export function ensureFxTextures(scene: Phaser.Scene): void {
   // The edge moves in and out with the angle, like watercolour on wet paper.
@@ -81,6 +89,27 @@ export function ensureFxTextures(scene: Phaser.Scene): void {
   paint(scene, FX_TEXTURE.glow, 128, (distance) => 1 - smoothstep(0.15, 1, distance));
   paint(scene, FX_TEXTURE.dust, 16, (distance) => 1 - smoothstep(0.3, 1, distance));
 
+  if (!scene.textures.exists(FX_TEXTURE.bulb)) {
+    const texture = scene.textures.createCanvas(FX_TEXTURE.bulb, 64, 64);
+    if (texture) {
+      const { context } = texture;
+      const halo = context.createRadialGradient(32, 32, 4, 32, 32, 32);
+      halo.addColorStop(0, rgba(PALETTE.lamp, 0.6));
+      halo.addColorStop(0.45, rgba(PALETTE.lamp, 0.2));
+      halo.addColorStop(1, rgba(PALETTE.lamp, 0));
+      context.fillStyle = halo;
+      context.fillRect(0, 0, 64, 64);
+      const core = context.createRadialGradient(31, 31, 1, 32, 32, 9);
+      core.addColorStop(0, rgba(PALETTE.whitewash, 1));
+      core.addColorStop(0.55, rgba(PALETTE.goldGlow, 1));
+      core.addColorStop(1, rgba(PALETTE.lamp, 1));
+      context.fillStyle = core;
+      context.beginPath();
+      context.ellipse(32, 32, 7, 9, 0, 0, Math.PI * 2);
+      context.fill();
+      texture.refresh();
+    }
+  }
   if (!scene.textures.exists(FX_TEXTURE.shade)) {
     const height = GRADIENT_HEIGHT;
     const texture = scene.textures.createCanvas(FX_TEXTURE.shade, 4, height);
@@ -138,4 +167,59 @@ export function floorTexture(scene: Phaser.Scene, colour: number): string {
   context.fillRect(0, 0, 4, height);
   (scene.textures.get(key) as Phaser.Textures.CanvasTexture).refresh();
   return key;
+}
+
+/** The light picture covers the painting and the plain floor below it. */
+export const LIGHT_RECT: Rect = { x: -400, y: -260, width: 2720, height: 3400 };
+const LIGHT_TEXTURE = 'fx-light';
+/** It is very soft, so one texture pixel for 8 logical pixels is enough. */
+const LIGHT_SCALE = 1 / 8;
+
+/** Paints the light of the hour of one scene. There is one light texture: the newest. */
+export function lightTexture(scene: Phaser.Scene, light: SceneLight): string {
+  if (scene.textures.exists(LIGHT_TEXTURE)) scene.textures.remove(LIGHT_TEXTURE);
+  const width = LIGHT_RECT.width * LIGHT_SCALE;
+  const height = LIGHT_RECT.height * LIGHT_SCALE;
+  const texture = scene.textures.createCanvas(LIGHT_TEXTURE, width, height);
+  if (!texture) return FX_TEXTURE.missing;
+  const { context } = texture;
+  const toY = (y: number): number => (y - LIGHT_RECT.y) * LIGHT_SCALE;
+  const sky = context.createLinearGradient(
+    0,
+    toY(OVERSCAN_RECT.y),
+    0,
+    toY(OVERSCAN_RECT.y + OVERSCAN_RECT.height),
+  );
+  for (const { at, colour } of light.stops) sky.addColorStop(at, rgba(colour, 1));
+  context.fillStyle = sky;
+  context.fillRect(0, 0, width, height);
+  for (const pool of light.pools) {
+    const x = (pool.x + pool.width / 2 - LIGHT_RECT.x) * LIGHT_SCALE;
+    const y = toY(pool.y + pool.height / 2);
+    const radius = (pool.width / 2) * LIGHT_SCALE;
+    const warm = context.createRadialGradient(x, y, radius * 0.15, x, y, radius);
+    warm.addColorStop(0, rgba(PALETTE.sunPale, pool.alpha));
+    warm.addColorStop(0.5, rgba(PALETTE.sunPale, pool.alpha * 0.45));
+    warm.addColorStop(1, rgba(PALETTE.sunPale, 0));
+    context.fillStyle = warm;
+    context.fillRect(x - radius, y - radius, radius * 2, radius * 2);
+  }
+  texture.refresh();
+  return LIGHT_TEXTURE;
+}
+
+/** A copy of a white code texture in one colour, for the canvas renderer. */
+export function tintedTexture(scene: Phaser.Scene, key: string, colour: number): string {
+  const copy = `${key}-${colour.toString(16)}`;
+  if (scene.textures.exists(copy)) return copy;
+  const source = scene.textures.get(key).getSourceImage() as HTMLCanvasElement;
+  const texture = scene.textures.createCanvas(copy, source.width, source.height);
+  if (!texture) return key;
+  const { context } = texture;
+  context.drawImage(source, 0, 0);
+  context.globalCompositeOperation = 'source-in';
+  context.fillStyle = rgba(colour, 1);
+  context.fillRect(0, 0, source.width, source.height);
+  texture.refresh();
+  return copy;
 }

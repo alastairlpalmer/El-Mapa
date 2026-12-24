@@ -24,10 +24,10 @@ Screens: 1280 × 720 and a Pixel 7. The first question for each issue: does the 
 
 | #   | Issue                                                                | Improvement                                                            | State |
 | --- | -------------------------------------------------------------------- | ---------------------------------------------------------------------- | ----- |
-| 5   | The world is only a picture behind the panel. A touch does nothing.  | Touch a thing at home: see and hear its name                           | Open  |
-| 6   | The player cannot go back to a place that they brought back to life. | "Visit": walk into a finished place, touch things, and hear the people | Open  |
-| 7   | The light is always the same.                                        | Morning, afternoon, evening and night follow the player's clock        | Open  |
-| 8   | It is Christmas, but not in Villaluz. The plan has a real calendar.  | December lights and light snow in Villaluz                             | Open  |
+| 5   | The world is only a picture behind the panel. A touch does nothing.  | Touch a thing at home: see and hear its name                           | Done  |
+| 6   | The player cannot go back to a place that they brought back to life. | "Visit": walk into a finished place, touch things, and hear the people | Done  |
+| 7   | The light is always the same.                                        | Morning, afternoon, evening and night follow the player's clock        | Done  |
+| 8   | It is Christmas, but not in Villaluz. The plan has a real calendar.  | December lights and light snow in Villaluz                             | Done  |
 
 ## C. Pace and feel of a task
 

@@ -18,6 +18,7 @@ import { PaintedMap, RegionPieces } from '@/ui/screens/BookMap';
 import { JournalFeedback, LettersSection } from '@/ui/screens/WritingFeedback';
 import { ZoneTravel } from '@/ui/screens/ZoneTravel';
 import { useModal } from '@/ui/useModal';
+import { VisitButton } from '@/visit/VisitButton';
 
 const C = COPY.book;
 
@@ -182,20 +183,23 @@ function MapPage({ onPlay }: { onPlay: () => void }) {
             {stop.status === 'locked' ? (
               <span className="map-stop__status">{C.stopStatus.locked}</span>
             ) : (
-              <button
-                type="button"
-                className={
-                  stop.status === 'done'
-                    ? 'button button--small button--quiet'
-                    : 'button button--small'
-                }
-                onClick={() => {
-                  onPlay();
-                  void startQuest(stop.questId);
-                }}
-              >
-                {stop.status === 'done' ? C.again : C.play}
-              </button>
+              <span className="map-stop__actions">
+                {stop.status === 'done' && <VisitButton questId={stop.questId} onVisit={onPlay} />}
+                <button
+                  type="button"
+                  className={
+                    stop.status === 'done'
+                      ? 'button button--small button--quiet'
+                      : 'button button--small'
+                  }
+                  onClick={() => {
+                    onPlay();
+                    void startQuest(stop.questId);
+                  }}
+                >
+                  {stop.status === 'done' ? C.again : C.play}
+                </button>
+              </span>
             )}
           </li>
         ))}

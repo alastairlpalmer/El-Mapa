@@ -50,6 +50,14 @@ export const PALETTE = {
   terracotta: 0xc4623a,
   /** --color-villaluz-wood */
   wood: 0x7b5234,
+  /** --color-villaluz-sun: a window with a light inside */
+  sun: 0xffd27a,
+  /** --color-villaluz-shadow: moonlight on the ground */
+  shadow: 0x5b6fa3,
+  /** --color-villaluz-sky-morning-horizon: low sun on walls */
+  skyMorningHorizon: 0xfce6c8,
+  /** --color-villaluz-iron: the wire of the December lights */
+  iron: 0x2f3338,
 } as const;
 
 /** --color-sepia-200 as a CSS string: the page colour under the canvas while the engine loads. */

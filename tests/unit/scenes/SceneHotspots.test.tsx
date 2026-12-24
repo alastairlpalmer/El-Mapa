@@ -14,6 +14,8 @@ function engineWith(rects: { current: ObjectRects }): SceneEngine {
     setFocusMode: () => undefined,
     setReducedMotion: () => undefined,
     setSafeRect: () => undefined,
+    setPan: () => undefined,
+    setWorldMode: () => undefined,
     highlightObject: () => undefined,
     setSpeaking: () => undefined,
     setPlayer: () => undefined,
