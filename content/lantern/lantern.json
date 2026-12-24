@@ -365,6 +365,54 @@
         "en": "The archive"
       },
       "painted": ["z6.el-archivo", "z6.la-grabacion", "z1.la-mesa", "z1.la-caja"]
+    },
+    {
+      "scene": "cadiz.muelle",
+      "after": "z7.q1-reverso",
+      "name": {
+        "es": "El muelle",
+        "en": "The quay"
+      }
+    },
+    {
+      "scene": "cadiz.cafe",
+      "after": "z7.q2-como-si",
+      "name": {
+        "es": "El Café del Ancla",
+        "en": "The Anchor Café"
+      }
+    },
+    {
+      "scene": "cadiz.imprenta",
+      "after": "z7.q3-imprenta",
+      "name": {
+        "es": "La imprenta",
+        "en": "The printing press"
+      }
+    },
+    {
+      "scene": "cadiz.torre",
+      "after": "z7.q4-torre",
+      "name": {
+        "es": "La torre mirador",
+        "en": "The watchtower"
+      }
+    },
+    {
+      "scene": "cadiz.oficina",
+      "after": "z7.q5-despacho",
+      "name": {
+        "es": "El despacho del capitán",
+        "en": "The captain’s office"
+      }
+    },
+    {
+      "scene": "cadiz.san-felipe",
+      "after": "z7.q6-venia",
+      "name": {
+        "es": "San Felipe Neri",
+        "en": "San Felipe Neri"
+      }
     }
   ],
   "leaveOut": {
