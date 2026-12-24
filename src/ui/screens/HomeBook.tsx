@@ -109,7 +109,6 @@ function MapPage({ onPlay }: { onPlay: () => void }) {
   const startQuest = useGameStore((s) => s.startQuest);
   const zoneNumber = useGameStore((s) => s.zone);
   const openZones = useGameStore((s) => s.openZones);
-  const newRegion = useGameStore((s) => s.newZone !== null);
   const book = bookContent();
   const zoneFile = book.zones.find((z) => z.zone === zoneNumber) ?? book.zones[0];
   if (!zoneFile) return null;
@@ -126,8 +125,6 @@ function MapPage({ onPlay }: { onPlay: () => void }) {
 
   return (
     <>
-      {/* A new region is the next step, so it stands above the long list of stops. */}
-      {newRegion && <ZoneTravel onTravelled={onPlay} />}
       <div className="map-top">
         <PaintedMap
           current={zoneFile.zone}
@@ -252,7 +249,7 @@ function MapPage({ onPlay }: { onPlay: () => void }) {
           )}
         </>
       )}
-      {!newRegion && <ZoneTravel onTravelled={onPlay} />}
+      <ZoneTravel onTravelled={onPlay} />
     </>
   );
 }

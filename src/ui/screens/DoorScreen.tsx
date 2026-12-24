@@ -13,7 +13,6 @@ import { useAuthStore } from '@/store/authStore';
 import { useGameStore } from '@/store/gameStore';
 import { assetUrl } from '@/ui/asset';
 import { EmailLogin } from '@/ui/components/EmailLogin';
-import { NextRegionLine } from '@/ui/components/NextRegionLine';
 import { bookContent, questTitle } from '@/ui/contentLookup';
 import { COPY } from '@/ui/copy';
 import { Icon } from '@/ui/icons';
@@ -75,22 +74,13 @@ export function DoorScreen() {
     label = COPY.door.keepPlaying;
   }
 
-  // The region is finished and the next one is open: travel is the next step.
-  const mapNext = home && !canResume && !nextQuestId && newZoneName !== null;
-  const go = () => {
-    if (mapNext) setBook('map');
-    else void startQuest(questId ?? undefined);
-  };
+  const go = () => void startQuest(questId ?? undefined);
   const offerReview = home && !canResume && due > 0;
   if (offerReview) {
     note = [COPY.home.welcome, COPY.home.reviewHelp];
     if (nextQuestId) label = COPY.home.startQuest;
   } else if (home && nextQuestId && title && !canResume) {
     note = [COPY.home.nextQuest(title.es)];
-  }
-  if (mapNext) {
-    label = ZONE_COPY.openMap;
-    if (!offerReview) note = ZONE_COPY.regionDone;
   }
 
   const goalDone = home && !offerReview && nextQuestId !== null && newWordsToday >= goal;
@@ -139,7 +129,6 @@ export function DoorScreen() {
                   {ZONE_COPY.newRegion(newZoneName)}
                 </p>
               )}
-              {home && !canResume && !nextQuestId && <NextRegionLine />}
               {offerReview && (
                 <button
                   ref={buttonRef}
