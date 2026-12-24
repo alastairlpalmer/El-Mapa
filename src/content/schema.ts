@@ -589,7 +589,7 @@ export const ZoneFileSchema = z.strictObject({
   id: id(ID_PATTERNS.zoneKey, 'z1'),
   zone: zoneNumber,
   name: LocalizedSchema,
-  cefr: z.enum(['A1', 'A2', 'B1', 'B2', 'C1']),
+  cefr: z.enum(['A1', 'A2', 'B1', 'B2', 'C1', 'C2']),
   description: EnglishTextSchema,
   characters: z.array(CharacterSchema),
   /** In play order. */
@@ -854,7 +854,7 @@ export const LookOptionSchema = z.strictObject({
   en: EnglishTextSchema,
   line: z.strictObject({ es: SpanishTextSchema, en: EnglishTextSchema }),
   /** A keepsake: the player gets it at the end of this zone. */
-  zone: z.number().int().min(1).max(6).optional(),
+  zone: z.number().int().min(1).max(12).optional(),
   /** The player gets it at this level (src/progress). */
   level: z.number().int().min(2).optional(),
 });

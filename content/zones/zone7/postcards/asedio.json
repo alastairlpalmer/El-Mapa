@@ -1,0 +1,14 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.postcard-asedio",
+  "zone": 7,
+  "title": {
+    "es": "El sitio de Cádiz",
+    "en": "The siege of Cádiz"
+  },
+  "fact": {
+    "en": "From 1810 to 1812, the French army besieged Cádiz. The city is almost an island, and British and Spanish ships kept the sea open, so it never fell. In August 1812 the French left. The real people of Cádiz speak with an Andalusian accent; in the game, everyone speaks standard Castilian."
+  },
+  "sources": ["https://en.wikipedia.org/wiki/Siege_of_C%C3%A1diz"],
+  "image": "art/book/postcard-asedio.webp"
+}

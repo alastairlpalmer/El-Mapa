@@ -1,0 +1,625 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.boss-pepa",
+  "zone": 7,
+  "title": {
+    "es": "¡Viva la Pepa!",
+    "en": "Long live “La Pepa”!"
+  },
+  "place": "cafe",
+  "minutes": 22,
+  "requires": [
+    "z7.q1-reverso",
+    "z7.q2-como-si",
+    "z7.q3-imprenta",
+    "z7.q4-torre",
+    "z7.q5-despacho",
+    "z7.q6-venia"
+  ],
+  "newWords": [
+    "z7.sostener",
+    "z7.rebatir",
+    "z7.dicho-de-otro-modo",
+    "z7.no-es-que-sino-que",
+    "z7.reconozco-que",
+    "z7.que-conste-que",
+    "z7.el-ciudadano",
+    "z7.lejos-de",
+    "z7.un-argumento-de-peso",
+    "z7.la-replica",
+    "z7.hasta-el-punto-de-que",
+    "z7.el-aplauso",
+    "z7.la-constitucion",
+    "z7.promulgar",
+    "z7.viva-la-pepa"
+  ],
+  "passAccuracy": 0.75,
+  "rewards": [
+    {
+      "kind": "postcard",
+      "postcardId": "z7.postcard-la-pepa"
+    }
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z7.boss.s1",
+      "scene": "cadiz.cafe",
+      "en": "18 March 1812, night. The Café del Ancla is full: deputies, sailors, Fermín, Pepa, Captain Hale, Rosa. Candela rings a little bell."
+    },
+    {
+      "kind": "line",
+      "id": "z7.boss.s2",
+      "speaker": "candela",
+      "es": "Señoras y señores: esta noche se debate la libertad de imprenta. Don Anselmo tiene la palabra.",
+      "en": "Ladies and gentlemen: tonight we debate freedom of the press. Don Anselmo has the floor.",
+      "words": ["z7.la-libertad-de-imprenta", "z7.la-tertulia"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.boss.s3",
+      "introduces": ["z7.sostener"],
+      "speaker": "anselmo",
+      "es": "Gracias. Sostengo, y sostendré siempre, que una prensa sin freno es un peligro para la nación.",
+      "en": "Thank you. I maintain, and I always will, that a press without limits is a danger to the nation.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.boss.s3.1",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "anselmo",
+        "es": "Sostengo que una prensa sin freno destruirá en un año lo que tardamos siglos en construir.",
+        "en": "I maintain that a press without limits will destroy in one year what took us centuries to build.",
+        "audioOnly": true
+      },
+      "answer": [
+        "Sostengo que una prensa sin freno destruirá en un año lo que tardamos siglos en construir."
+      ],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z7.sostener"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.boss.s4",
+      "introduces": ["z7.rebatir"],
+      "speaker": "candela",
+      "es": "Ahora tú. Primero repite su idea con justicia; después, intenta rebatirla.",
+      "en": "Now you. First repeat his idea fairly; then try to refute it.",
+      "words": []
+    },
+    {
+      "kind": "note",
+      "id": "z7.boss.s5",
+      "introduces": ["z7.dicho-de-otro-modo"],
+      "en": "Dicho de otro modo = put another way. Use it to paraphrase the other side: dicho de otro modo, su señoría teme que..."
+    },
+    {
+      "kind": "task",
+      "id": "z7.boss.s5.1",
+      "type": "fill_gap",
+      "check": true,
+      "text": "Dicho de otro modo, su señoría teme que la prensa ___ lo que tanto costó construir.",
+      "en": "Put another way, the honourable member fears that the press will destroy what was so hard to build.",
+      "answer": ["destruya"],
+      "instruction": "Paraphrase him: put another way, he fears the press will destroy what was so hard to build.",
+      "instructionEs": "Resume la idea de don Anselmo con justicia.",
+      "words": ["z7.dicho-de-otro-modo", "z7.rebatir", "z7.su-senoria"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.boss.s6",
+      "introduces": ["z7.no-es-que-sino-que"],
+      "speaker": "anselmo",
+      "es": "Muy amable. Pero no es que yo tema la verdad, sino que temo la mentira impresa.",
+      "en": "Very kind. But it is not that I fear the truth; rather, I fear printed lies.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.boss.s6.1",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "anselmo",
+        "es": "No es que yo tema la verdad, sino que temo la mentira impresa, que vuela más rápido.",
+        "en": "It is not that I fear the truth; rather, I fear printed lies, which fly faster.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "He fears printed lies, not the truth",
+          "correct": true
+        },
+        {
+          "en": "He fears the truth more than lies",
+          "correct": false
+        },
+        {
+          "en": "He is not afraid of anything",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z7.no-es-que-sino-que"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.boss.s7",
+      "introduces": ["z7.reconozco-que"],
+      "speaker": "pepa",
+      "es": "Ahora reconoce algo, como te enseñó Argüelles. ¡Sin miedo!",
+      "en": "Now admit something, as Argüelles taught you. Don’t be afraid!",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.boss.s7.1",
+      "type": "build_sentence",
+      "check": true,
+      "tiles": [
+        "Reconozco",
+        "que",
+        "habrá",
+        "mentiras;",
+        "no",
+        "obstante,",
+        "la",
+        "verdad",
+        "también",
+        "se",
+        "imprime.",
+        "haya",
+        "reconozca",
+        "imprimen"
+      ],
+      "answer": ["Reconozco que habrá mentiras; no obstante, la verdad también se imprime."],
+      "en": "I admit there will be lies; nevertheless, the truth is printed too.",
+      "instruction": "Concede, then rebut: I admit there will be lies; nevertheless, the truth is printed too.",
+      "instructionEs": "Concede un punto y rebate. Toca las palabras en orden.",
+      "words": ["z7.reconozco-que", "z7.no-obstante"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.boss.s8",
+      "introduces": ["z7.que-conste-que"],
+      "speaker": "candela",
+      "es": "Que conste que aquí se discute con respeto, señores.",
+      "en": "Let it be on record that here we argue with respect, gentlemen.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.boss.s8.1",
+      "type": "dialogue_choice",
+      "check": true,
+      "prompt": {
+        "speaker": "anselmo",
+        "es": "¿Y quién decide qué es verdad? ¿Un impresor?",
+        "en": "And who decides what is true? A printer?"
+      },
+      "options": [
+        {
+          "es": "Que conste que respeto su miedo. Pero no es que decida el impresor, sino que deciden los lectores.",
+          "en": "Let it be on record that I respect your fear. But it is not the printer who decides; the readers do.",
+          "correct": true
+        },
+        {
+          "es": "¡Pues claro que sí! ¿Quién se cree usted que es?",
+          "en": "Of course! Who do you think you are?",
+          "correct": false
+        },
+        {
+          "es": "Tiene razón. Mejor que lo decida el rey.",
+          "en": "You are right. Better that the king decides.",
+          "correct": false
+        }
+      ],
+      "instruction": "Answer with respect, and keep your view.",
+      "instructionEs": "Responde con respeto y mantén tu opinión.",
+      "words": ["z7.que-conste-que", "z7.no-es-que-sino-que"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.boss.s9",
+      "introduces": ["z7.el-ciudadano", "z7.lejos-de"],
+      "speaker": "hale",
+      "es": "Permítanme: en Inglaterra, la prensa libre no debilita a los ciudadanos. Lejos de eso, los hace más fuertes.",
+      "en": "Allow me: in England, the free press does not weaken the citizens. Far from it, it makes them stronger.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.boss.s9.1",
+      "type": "dialogue_choice",
+      "check": true,
+      "prompt": {
+        "speaker": "anselmo",
+        "es": "¡Qué bonito! Seguro que con periódicos libres los franceses se rinden mañana.",
+        "en": "How lovely! I am sure that with free newspapers the French will surrender tomorrow."
+      },
+      "options": [
+        {
+          "es": "Lejos de rendirse, los ciudadanos de Cádiz resisten mejor cuando saben la verdad.",
+          "en": "Far from giving up, the citizens of Cádiz hold out better when they know the truth.",
+          "correct": true
+        },
+        {
+          "es": "Pues mire, a lo mejor sí. ¿Quién sabe?",
+          "en": "Well, look, maybe so. Who knows?",
+          "correct": false
+        },
+        {
+          "es": "Eso es lo más estúpido que he oído nunca.",
+          "en": "That is the most stupid thing I have ever heard.",
+          "correct": false
+        }
+      ],
+      "instruction": "He is being ironic. Answer with a real argument.",
+      "instructionEs": "Don Anselmo usa la ironía. Responde con un argumento.",
+      "words": ["z7.lejos-de", "z7.el-ciudadano"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.boss.s9.2",
+      "type": "fill_gap",
+      "check": true,
+      "text": "Si en 1810 no se hubiera permitido la prensa libre, ningún ciudadano ___ lo que pasa en las Cortes.",
+      "en": "If the free press had not been allowed in 1810, no citizen would know what happens in the Cortes.",
+      "answer": ["sabría"],
+      "instruction": "Say that if the free press had not been allowed in 1810, no citizen would know what happens in the Cortes.",
+      "instructionEs": "Imagina el pasado para defender tu idea.",
+      "words": ["z7.el-ciudadano"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.boss.s10",
+      "introduces": ["z7.un-argumento-de-peso"],
+      "speaker": "hale",
+      "es": "Eso, como dicen ustedes, es un argumento de peso.",
+      "en": "That, as you say here, is a strong argument.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.boss.s10.1",
+      "type": "say_repeat",
+      "check": true,
+      "say": {
+        "es": "Es un argumento de peso: sin prensa libre no hay ciudadanos libres.",
+        "en": "It is a strong argument: without a free press there are no free citizens."
+      },
+      "answer": ["Es un argumento de peso: sin prensa libre no hay ciudadanos libres."],
+      "instruction": "Say it: it is a strong argument; without a free press there are no free citizens.",
+      "instructionEs": "Dilo con fuerza.",
+      "words": ["z7.un-argumento-de-peso", "z7.el-ciudadano"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.boss.s11",
+      "introduces": ["z7.la-replica"],
+      "speaker": "anselmo",
+      "es": "Pido la réplica, señor presidente.",
+      "en": "I ask for the right of reply, Mr President.",
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z7.boss.s12",
+      "introduces": ["z7.hasta-el-punto-de-que"],
+      "speaker": "anselmo",
+      "es": "Admito que su argumento es de peso. Hasta el punto de que esta noche no sé qué votaría.",
+      "en": "I admit that your argument is strong. To the point that tonight I do not know how I would vote.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.boss.s12.1",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "anselmo",
+        "es": "Me ha convencido a medias, hasta el punto de que esta noche no dormiré pensando en ello.",
+        "en": "You have half convinced me, to the point that tonight I will not sleep for thinking about it.",
+        "audioOnly": true
+      },
+      "answer": [
+        "Me ha convencido a medias, hasta el punto de que esta noche no dormiré pensando en ello."
+      ],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z7.hasta-el-punto-de-que"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.boss.s13",
+      "introduces": ["z7.el-aplauso"],
+      "speaker": "candela",
+      "es": "¡Escuchad ese aplauso! Hacía años que no oía algo así en mi café.",
+      "en": "Listen to that applause! I hadn’t heard anything like it in my café for years.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.boss.s13.1",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "candela",
+        "es": "El aplauso ha durado más que el discurso, y eso que el discurso era largo.",
+        "en": "The applause lasted longer than the speech, and the speech was long.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "The applause lasted longer than the speech",
+          "correct": true
+        },
+        {
+          "en": "Nobody applauded at all",
+          "correct": false
+        },
+        {
+          "en": "The speech was very short",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z7.el-aplauso"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.boss.s14",
+      "speaker": "fermin",
+      "es": "¡Muy bonito! Ahora, para el periódico: ¡en dos líneas!",
+      "en": "Very nice! Now, for the paper: in two lines!",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.boss.s14.1",
+      "type": "build_sentence",
+      "check": true,
+      "tiles": [
+        "Se",
+        "debatió",
+        "la",
+        "libertad",
+        "de",
+        "imprenta",
+        "hasta",
+        "el",
+        "punto",
+        "de",
+        "que",
+        "nadie",
+        "quiso",
+        "irse",
+        "a",
+        "casa.",
+        "debatieron",
+        "quisiera",
+        "quería"
+      ],
+      "answer": [
+        "Se debatió la libertad de imprenta hasta el punto de que nadie quiso irse a casa."
+      ],
+      "en": "Freedom of the press was debated to the point that nobody wanted to go home.",
+      "instruction": "Write the summary: freedom of the press was debated to the point that nobody wanted to go home.",
+      "instructionEs": "Escribe el resumen para el periódico. Toca las palabras en orden.",
+      "words": ["z7.hasta-el-punto-de-que", "z7.la-libertad-de-imprenta"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.boss.s14.2",
+      "type": "fill_gap",
+      "check": true,
+      "text": "Don Anselmo pidió la ___ y reconoció que el argumento era de peso.",
+      "en": "Don Anselmo asked for the right of reply and admitted that the argument was strong.",
+      "answer": ["réplica"],
+      "instruction": "Write: Don Anselmo asked for the right of reply and admitted that the argument was strong.",
+      "instructionEs": "Sigue con el resumen para Fermín.",
+      "words": ["z7.la-replica"]
+    },
+    {
+      "kind": "narration",
+      "id": "z7.boss.s15",
+      "scene": "cadiz.plaza",
+      "en": "19 March 1812. The Plaza de San Antonio. Wind, a grey sky, and a huge crowd. The Constitution is read aloud."
+    },
+    {
+      "kind": "line",
+      "id": "z7.boss.s16",
+      "introduces": ["z7.promulgar", "z7.la-constitucion"],
+      "speaker": "candela",
+      "es": "Hoy se promulga la Constitución. Y es San José: por eso la llaman «la Pepa».",
+      "en": "Today the Constitution is enacted. And it is Saint Joseph’s day: that is why they call it “La Pepa”.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.boss.s16.1",
+      "type": "fill_gap",
+      "check": true,
+      "text": "Hoy se ___ la Constitución en la plaza.",
+      "en": "Today the Constitution is enacted in the square.",
+      "answer": ["promulga"],
+      "instruction": "Say that today the Constitution is enacted in the square.",
+      "instructionEs": "Di qué pasa hoy en la plaza.",
+      "words": ["z7.promulgar", "z7.la-constitucion"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.boss.s17",
+      "introduces": ["z7.viva-la-pepa"],
+      "speaker": "pepa",
+      "es": "¡Como yo! Yo nací un 19 de marzo. ¡Viva la Pepa!",
+      "en": "Like me! I was born on a 19 March. Long live La Pepa!",
+      "words": []
+    },
+    {
+      "kind": "note",
+      "id": "z7.boss.s18",
+      "en": "¡Viva la Pepa! In 1812 it meant “long live the Constitution”. Today it means “anything goes”, or total chaos: aquí cada uno hace lo que quiere, ¡esto es un viva la Pepa!"
+    },
+    {
+      "kind": "task",
+      "id": "z7.boss.s18.1",
+      "type": "say_repeat",
+      "check": true,
+      "say": {
+        "es": "¡Viva la Pepa!",
+        "en": "Long live “La Pepa”!"
+      },
+      "answer": ["¡Viva la Pepa!"],
+      "instruction": "Shout it with the crowd: long live La Pepa!",
+      "instructionEs": "Grítalo con la gente de la plaza.",
+      "words": ["z7.viva-la-pepa"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.boss.s18.2",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "candela",
+        "es": "Hoy, si en una oficina cada uno hace lo que quiere, decimos que aquello es un viva la Pepa.",
+        "en": "Today, if everyone in an office does what they like, we say the place is a “viva la Pepa”.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Today it means a place where anything goes",
+          "correct": true
+        },
+        {
+          "en": "Today it means a place that is very well run",
+          "correct": false
+        },
+        {
+          "en": "Today it is a birthday song",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z7.viva-la-pepa"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.boss.s19",
+      "speaker": "rosa",
+      "es": "La Constitución duró poco. En 1814 el rey Fernando VII la anuló. Volvió en 1820, y otra vez en 1836.",
+      "en": "The Constitution did not last long. In 1814 King Fernando VII cancelled it. It came back in 1820, and again in 1836.",
+      "words": ["z7.la-constitucion"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.boss.s19.1",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "rosa",
+        "es": "Duró poco, es verdad, pero las palabras se quedan, aunque los reyes intenten borrarlas.",
+        "en": "It did not last long, it is true, but words stay, even if kings try to erase them.",
+        "audioOnly": true
+      },
+      "answer": [
+        "Duró poco, es verdad, pero las palabras se quedan, aunque los reyes intenten borrarlas."
+      ],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z7.la-constitucion"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.boss.s19.2",
+      "type": "dialogue_choice",
+      "check": true,
+      "prompt": {
+        "speaker": "rosa",
+        "es": "¿Valió la pena, si duró tan poco?",
+        "en": "Was it worth it, if it lasted so little?"
+      },
+      "options": [
+        {
+          "es": "Reconozco que duró poco. No obstante, fue la primera vez que la nación tuvo la palabra.",
+          "en": "I admit it did not last long. Nevertheless, it was the first time the nation had the floor.",
+          "correct": true
+        },
+        {
+          "es": "No, la verdad. Fue una pérdida de tiempo.",
+          "en": "No, to be honest. It was a waste of time.",
+          "correct": false
+        },
+        {
+          "es": "Bah, eso ya no le importa a nadie.",
+          "en": "Bah, nobody cares about that any more.",
+          "correct": false
+        }
+      ],
+      "instruction": "Answer Rosa honestly: concede, then give your view.",
+      "instructionEs": "Responde a Rosa con honestidad: concede y opina.",
+      "words": ["z7.reconozco-que", "z7.la-constitucion"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.boss.s19.3",
+      "type": "fill_gap",
+      "check": true,
+      "text": "Que ___ que no todos estaban de acuerdo, como don Anselmo.",
+      "en": "Let it be on record that not everyone agreed, like Don Anselmo.",
+      "answer": ["conste"],
+      "instruction": "Write for the record: not everyone agreed, like Don Anselmo.",
+      "instructionEs": "Deja constancia de la otra opinión.",
+      "words": ["z7.que-conste-que"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.boss.s19.4",
+      "type": "fill_gap",
+      "check": true,
+      "text": "Don Anselmo ___ sus ideas hasta el final, con respeto.",
+      "en": "Don Anselmo maintained his ideas to the end, with respect.",
+      "answer": ["sostuvo", "defendió"],
+      "instruction": "Say that Don Anselmo maintained his ideas to the end, with respect.",
+      "instructionEs": "Habla con justicia de don Anselmo.",
+      "words": ["z7.sostener"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.boss.s19.5",
+      "type": "fill_gap",
+      "check": true,
+      "text": "Es difícil ___ un argumento de peso.",
+      "en": "It is hard to refute a strong argument.",
+      "answer": ["rebatir"],
+      "instruction": "Say that it is hard to refute a strong argument.",
+      "instructionEs": "Di qué es difícil en un debate.",
+      "words": ["z7.rebatir", "z7.un-argumento-de-peso"]
+    },
+    {
+      "kind": "narration",
+      "id": "z7.boss.s20",
+      "en": "The back of the map is complete: a full sheet of 1812 print, every line clear."
+    },
+    {
+      "kind": "line",
+      "id": "z7.boss.s21",
+      "speaker": "rosa",
+      "es": "Duró poco. Pero las palabras se quedan. Gracias, {playerName}.",
+      "en": "It did not last long. But words stay. Thank you, {playerName}.",
+      "words": []
+    },
+    {
+      "kind": "summary",
+      "id": "z7.boss.s22",
+      "en": "You won the debate with respect, and you wrote it up in two lines. The back of the map is complete. ¡Viva la Pepa!"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.postcard-la-pepa",
+  "zone": 7,
+  "title": {
+    "es": "La Pepa, 19 de marzo de 1812",
+    "en": "La Pepa, 19 March 1812"
+  },
+  "fact": {
+    "en": "The Cortes proclaimed the Constitution in Cádiz on 19 March 1812, Saint Joseph’s day, so people called it “La Pepa”. It said that sovereignty lies with the nation. In 1814 King Fernando VII cancelled it. It came back in 1820 and in 1836. Note: the real debates took many months, and the article on the free press was passed before 19 March. The game shows one debate as a story."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Spanish_Constitution_of_1812",
+    "https://en.wikipedia.org/wiki/Cortes_of_C%C3%A1diz"
+  ],
+  "image": "art/book/postcard-pepa.webp"
+}

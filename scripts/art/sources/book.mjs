@@ -33,6 +33,8 @@ import { zone4Art } from './zone4.mjs';
 import { zone5Art } from './zone5.mjs';
 import { zone5People } from './zone5-people.mjs';
 import { zone6Art } from './zone6.mjs';
+import { zone7Art } from './zone7.mjs';
+import { zone7People } from './zone7-people.mjs';
 
 const DRAWINGS = new Map(
   [
@@ -48,6 +50,8 @@ const DRAWINGS = new Map(
     ...zone5Art,
     ...zone5People,
     ...zone6Art,
+    ...zone7Art,
+    ...zone7People,
   ].map((item) => [item.file, item.draw]),
 );
 
@@ -99,6 +103,11 @@ const BAKERY = [
 ];
 const camino = (name) => ['zone2/camino_sky_morning', `zone2/${name}_mid_base`];
 const toledo = (name, time = 'evening') => [`zone3/toledo_sky_${time}`, `zone3/${name}_mid_base`];
+/** Outside places of Cádiz have the sky under them. */
+const cadiz = (name) =>
+  ['muelle', 'torre', 'plaza'].includes(name)
+    ? ['zone7/cadiz_sky_day', `zone7/${name}_mid_base`]
+    : [`zone7/${name}_mid_base`];
 
 /** The place of each quest: the same ids as `place` in the quest files. */
 const STOPS = {
@@ -133,6 +142,14 @@ const STOPS = {
   emisora: [['zone6/emisora_mid_base'], '620 60 720 660'],
   estudio: [['zone6/estudio_mid_base'], '580 60 760 570'],
   archivo: [['zone6/archivo_mid_base'], '600 20 760 640'],
+  muelle: [cadiz('muelle'), '560 160 860 645'],
+  cafe: [cadiz('cafe'), '600 20 720 540'],
+  imprenta: [cadiz('imprenta'), '580 0 760 570'],
+  torre: [cadiz('torre'), '600 -40 720 540'],
+  oficina: [cadiz('oficina'), '560 -60 800 600'],
+  'san-felipe': [cadiz('san-felipe'), '560 -100 800 600'],
+  // The Plaza de San Antonio. Not `plaza`: that is the plaza of Villaluz.
+  'san-antonio': [cadiz('plaza'), '560 -100 800 600'],
 };
 
 const REGIONS = {
@@ -142,6 +159,7 @@ const REGIONS = {
   4: [['zone4/lago_mid_base'], '80 -60 1760 770'],
   5: [['zone5/biblioteca_mid_base'], '80 -60 1760 770'],
   6: [['zone6/emisora_mid_base'], '80 -60 1760 770'],
+  7: [cadiz('muelle'), '80 -60 1760 770'],
 };
 
 /** The books of Zone 5 are engraved, and Zone 6 is flat like a poster. The other places are painted. */
@@ -234,6 +252,25 @@ const POSTCARDS = {
         ['zone5/ch_sancho_happy', 1250, 230, 230, 490],
       ],
       '350 0 1210 756',
+      640,
+      400,
+    ),
+  asedio: () =>
+    layers(
+      [...cadiz('muelle'), ['zone7/ch_candela_happy', 400, 212, 230, 490]],
+      '160 0 1440 900',
+      640,
+      400,
+    ),
+  torres: () => layers(cadiz('torre'), '480 -120 1280 800', 640, 400),
+  tertulia: () =>
+    layers(
+      [
+        ...cadiz('san-felipe'),
+        ['zone7/ch_arguelles_happy', 400, 212, 230, 490],
+        ['zone7/ch_anselmo_rest', 1300, 212, 230, 490],
+      ],
+      '240 -80 1440 900',
       640,
       400,
     ),

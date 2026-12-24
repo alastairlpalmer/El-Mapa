@@ -1,0 +1,273 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.f2-otras-palabras",
+  "zone": 7,
+  "title": {
+    "es": "Con otras palabras",
+    "en": "In other words"
+  },
+  "place": "oficina",
+  "minutes": 12,
+  "requires": ["z7.q5-despacho"],
+  "newWords": [
+    "z7.el-decreto",
+    "z7.enrevesado",
+    "z7.aclarar",
+    "z7.es-decir",
+    "z7.o-sea",
+    "z7.en-roman-paladino",
+    "z7.vamos-que"
+  ],
+  "passAccuracy": 0.75,
+  "rewards": [],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z7.f2.s1",
+      "scene": "cadiz.oficina",
+      "en": "Hale holds a long decree. He has read it three times."
+    },
+    {
+      "kind": "line",
+      "id": "z7.f2.s2",
+      "introduces": ["z7.el-decreto", "z7.enrevesado", "z7.aclarar"],
+      "speaker": "hale",
+      "es": "Este decreto es muy enrevesado. ¿Me lo puede aclarar?",
+      "en": "This decree is very convoluted. Can you clarify it for me?",
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z7.f2.s3",
+      "speaker": "hale",
+      "es": "Escuche: «Todos los cuerpos y personas particulares tienen libertad de escribir, imprimir y publicar sus ideas políticas sin necesidad de licencia».",
+      "en": "Listen: “All bodies and private persons have the freedom to write, print and publish their political ideas without the need for a licence.”",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.f2.s3.1",
+      "type": "listen_type",
+      "prompt": {
+        "speaker": "hale",
+        "es": "Todos tienen libertad de escribir, imprimir y publicar sus ideas políticas sin necesidad de licencia.",
+        "en": "Everyone has the freedom to write, print and publish their political ideas without the need for a licence.",
+        "audioOnly": true
+      },
+      "answer": [
+        "Todos tienen libertad de escribir, imprimir y publicar sus ideas políticas sin necesidad de licencia."
+      ],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z7.el-decreto"]
+    },
+    {
+      "kind": "note",
+      "id": "z7.f2.s4",
+      "introduces": ["z7.es-decir", "z7.o-sea", "z7.en-roman-paladino"],
+      "en": "Saying it in plain words: es decir (that is to say), o sea (I mean, more informal). En román paladino = in plain Spanish."
+    },
+    {
+      "kind": "task",
+      "id": "z7.f2.s4.1",
+      "type": "fill_gap",
+      "text": "O sea, que ya no se necesita permiso para ___.",
+      "en": "I mean, you no longer need permission to publish.",
+      "answer": ["publicar", "escribir", "imprimir"],
+      "instruction": "Explain it simply: I mean, you no longer need permission to publish.",
+      "instructionEs": "Explícalo con palabras sencillas.",
+      "words": ["z7.o-sea", "z7.el-decreto"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.f2.s4.2",
+      "type": "dialogue_choice",
+      "prompt": {
+        "speaker": "hale",
+        "es": "Es decir, ¿puedo escribir que el gobierno se equivoca?",
+        "en": "That is to say, can I write that the government is wrong?"
+      },
+      "options": [
+        {
+          "es": "Sí. Es decir, puede criticar al gobierno, pero no puede calumniar a nadie.",
+          "en": "Yes. That is to say, you can criticise the government, but you cannot slander anyone.",
+          "correct": true
+        },
+        {
+          "es": "Sí, puede escribir lo que le dé la gana sobre quien quiera.",
+          "en": "Yes, you can write whatever you like about anyone.",
+          "correct": false
+        },
+        {
+          "es": "No, eso lo prohíbe el decreto.",
+          "en": "No, the decree forbids that.",
+          "correct": false
+        }
+      ],
+      "instruction": "Give Hale the exact meaning: criticism yes, slander no.",
+      "instructionEs": "Dale a Hale el sentido exacto del decreto.",
+      "words": ["z7.es-decir"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.f2.s5",
+      "speaker": "hale",
+      "es": "En román paladino, por favor. Mi español es de libro.",
+      "en": "In plain Spanish, please. My Spanish is from a book.",
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z7.f2.s6",
+      "introduces": ["z7.vamos-que"],
+      "speaker": "hale",
+      "es": "Vamos, que el impresor ya no tiene que pedir permiso a nadie. ¿Lo he dicho bien?",
+      "en": "So basically, the printer doesn’t have to ask anyone for permission now. Did I say it right?",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.f2.s6.1",
+      "type": "say_repeat",
+      "say": {
+        "es": "Vamos, que puede usted escribir lo que piense.",
+        "en": "So basically, you can write what you think."
+      },
+      "answer": ["Vamos, que puede usted escribir lo que piense."],
+      "instruction": "Say it simply: so basically, you can write what you think.",
+      "instructionEs": "Dilo de forma muy sencilla.",
+      "words": ["z7.vamos-que"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.f2.s6.2",
+      "type": "build_sentence",
+      "check": true,
+      "tiles": [
+        "Es",
+        "decir,",
+        "se",
+        "puede",
+        "publicar",
+        "sin",
+        "licencia,",
+        "pero",
+        "las",
+        "calumnias",
+        "se",
+        "castigan.",
+        "castiga",
+        "publican",
+        "puedan"
+      ],
+      "answer": ["Es decir, se puede publicar sin licencia, pero las calumnias se castigan."],
+      "en": "That is to say, you can publish without a licence, but slander is punished.",
+      "instruction": "Explain: that is to say, you can publish without a licence, but slander is punished.",
+      "instructionEs": "Explica el decreto. Toca las palabras en orden.",
+      "words": ["z7.es-decir"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.f2.s6.3",
+      "type": "fill_gap",
+      "check": true,
+      "text": "El decreto era muy ___, pero ya está claro.",
+      "en": "The decree was very convoluted, but now it is clear.",
+      "answer": ["enrevesado"],
+      "instruction": "Say that the decree was very convoluted, but now it is clear.",
+      "instructionEs": "Describe el decreto.",
+      "words": ["z7.enrevesado", "z7.el-decreto"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.f2.s6.4",
+      "type": "fill_gap",
+      "check": true,
+      "text": "¿Me lo puede ___ en román paladino?",
+      "en": "Can you clarify it for me in plain Spanish?",
+      "answer": ["aclarar", "explicar"],
+      "instruction": "Ask: can you clarify it for me in plain Spanish?",
+      "instructionEs": "Pide una explicación sencilla.",
+      "words": ["z7.aclarar", "z7.en-roman-paladino"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.f2.s6.5",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "hale",
+        "es": "O sea, que antes había que enseñar cada página a un censor, y ahora ya no.",
+        "en": "I mean, before you had to show every page to a censor, and now you don’t.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Before, a censor had to see every page; now not",
+          "correct": true
+        },
+        {
+          "en": "Now a censor must see every page",
+          "correct": false
+        },
+        {
+          "en": "There were never any censors",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z7.o-sea"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.f2.s6.6",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "hale",
+        "es": "En román paladino, el decreto dice que cualquier persona puede publicar sus ideas sin pedir permiso.",
+        "en": "In plain Spanish, the decree says that anyone can publish their ideas without asking permission.",
+        "audioOnly": true
+      },
+      "answer": [
+        "En román paladino, el decreto dice que cualquier persona puede publicar sus ideas sin pedir permiso."
+      ],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z7.en-roman-paladino", "z7.el-decreto"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.f2.s6.7",
+      "type": "match_pairs",
+      "check": true,
+      "matchWith": "en",
+      "pairs": [
+        "z7.el-decreto",
+        "z7.enrevesado",
+        "z7.aclarar",
+        "z7.es-decir",
+        "z7.o-sea",
+        "z7.en-roman-paladino",
+        "z7.vamos-que"
+      ],
+      "instruction": "Match each phrase to its meaning.",
+      "instructionEs": "Une cada expresión con su significado.",
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z7.f2.s7",
+      "speaker": "hale",
+      "es": "Ahora lo entiendo. Usted es mejor que un diccionario.",
+      "en": "Now I understand. You are better than a dictionary.",
+      "words": []
+    },
+    {
+      "kind": "summary",
+      "id": "z7.f2.s8",
+      "en": "You turned a hard decree into plain Spanish: es decir, o sea, vamos, que..."
+    }
+  ]
+}

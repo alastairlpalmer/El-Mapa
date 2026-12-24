@@ -81,6 +81,16 @@
       "grammar": "Conditional and “si” clauses",
       "zone": 6,
       "description": "Alternative histories: “Si Rosa no hubiera...” (If Rosa had not...)"
+    },
+    {
+      "id": "la-palabra",
+      "name": {
+        "es": "La Palabra",
+        "en": "The Word"
+      },
+      "grammar": "Imperfect and pluperfect subjunctive in all uses, como si, concessives, passive se, connectors and register",
+      "zone": 7,
+      "description": "Words change minds: “tener la palabra” is to have the floor. You persuade people, and their choices change."
     }
   ],
   "toolCards": [
@@ -465,6 +475,206 @@
         {
           "es": "Me pidió que te llamara.",
           "en": "She asked me to call you."
+        }
+      ]
+    },
+    {
+      "id": "subjuntivo-imperfecto-usos",
+      "title": {
+        "en": "The past subjunctive: all uses",
+        "es": "El imperfecto de subjuntivo"
+      },
+      "power": "la-palabra",
+      "zone": 7,
+      "status": "ready",
+      "summary": "After a past verb, the subjunctive goes into the past: me pidió que, no esperaba que, antes de que, para que + -ra. Every -ra form has a -se twin with the same meaning: fuera = fuese, tuviera = tuviese. Speech prefers -ra.",
+      "examples": [
+        {
+          "es": "Me pidieron que te buscara.",
+          "en": "They asked me to look for you."
+        },
+        {
+          "es": "No esperaba que la ciudad resistiera tanto.",
+          "en": "I did not expect the city to hold out so long."
+        },
+        {
+          "es": "Lo dibujé para que nadie se perdiese.",
+          "en": "I drew it so that nobody would get lost."
+        }
+      ]
+    },
+    {
+      "id": "como-si",
+      "title": {
+        "en": "As if: como si",
+        "es": "Como si"
+      },
+      "power": "la-palabra",
+      "zone": 7,
+      "status": "ready",
+      "summary": "Como si always takes the past subjunctive. Como si + -ra for the same time: habla como si fuera el dueño. Como si + hubiera + participle for an earlier time. ¡Ni que + -ra! is ironic: anyone would think...!",
+      "examples": [
+        {
+          "es": "Habla como si fuera el dueño.",
+          "en": "He talks as if he were the owner."
+        },
+        {
+          "es": "Habla como si hubiera visto al mariscal.",
+          "en": "He talks as if he had seen the marshal."
+        },
+        {
+          "es": "¡Ni que fueras de hierro!",
+          "en": "Anyone would think you were made of iron!"
+        }
+      ]
+    },
+    {
+      "id": "se-pasiva",
+      "title": {
+        "en": "Passive and impersonal se",
+        "es": "La pasiva con se"
+      },
+      "power": "la-palabra",
+      "zone": 7,
+      "status": "ready",
+      "summary": "Passive se: the thing is the subject and the verb agrees: se vende una casa, se venden libros. Impersonal se has no subject: se dice que, se ruega. Formal passive: ser + participle + por.",
+      "examples": [
+        {
+          "es": "Se busca aprendiz.",
+          "en": "Apprentice wanted."
+        },
+        {
+          "es": "Se rumorea que el mariscal está enfermo.",
+          "en": "It is rumoured that the marshal is ill."
+        },
+        {
+          "es": "El decreto fue aprobado por las Cortes.",
+          "en": "The decree was passed by the Cortes."
+        }
+      ]
+    },
+    {
+      "id": "pluscuamperfecto-subjuntivo",
+      "title": {
+        "en": "Had done: the pluperfect subjunctive",
+        "es": "El pluscuamperfecto de subjuntivo"
+      },
+      "power": "la-palabra",
+      "zone": 7,
+      "status": "ready",
+      "summary": "Hubiera (or hubiese) + participle: a past that did not happen. Si hubiera sabido, habría venido. The result can be now: si hubiera llegado, ahora tendríamos las cartas. Also: ojalá hubiera, de haberlo sabido.",
+      "examples": [
+        {
+          "es": "Si hubiera sabido que me buscabas, habría venido antes.",
+          "en": "If I had known you were looking for me, I would have come sooner."
+        },
+        {
+          "es": "Ojalá hubiera escrito más cartas.",
+          "en": "If only I had written more letters."
+        },
+        {
+          "es": "Me habría gustado que lo hubieras visto.",
+          "en": "I would have liked you to have seen it."
+        }
+      ]
+    },
+    {
+      "id": "concesivas",
+      "title": {
+        "en": "Even if, however much: concessives",
+        "es": "Las concesivas"
+      },
+      "power": "la-palabra",
+      "zone": 7,
+      "status": "ready",
+      "summary": "Aunque + indicative: a fact. Aunque + subjunctive: maybe, or it does not matter. Por mucho que, por más que, por muy + adjective + que take the subjunctive. Si bien and a pesar de que usually take the indicative.",
+      "examples": [
+        {
+          "es": "Aunque llueve, el barco saldrá.",
+          "en": "Although it is raining, the ship will leave."
+        },
+        {
+          "es": "Aunque llueva, el barco saldrá.",
+          "en": "Even if it rains, the ship will leave."
+        },
+        {
+          "es": "Por muy listo que sea, se equivoca.",
+          "en": "However clever he is, he is wrong."
+        }
+      ]
+    },
+    {
+      "id": "ser-estar-matices",
+      "title": {
+        "en": "Ser and estar: change of meaning",
+        "es": "Ser y estar: matices"
+      },
+      "power": "la-palabra",
+      "zone": 7,
+      "status": "ready",
+      "summary": "Some adjectives change meaning. Ser listo = clever; estar listo = ready. Ser atento = considerate; estar atento = paying attention. Ser verde = green; estar verde = unripe or inexperienced.",
+      "examples": [
+        {
+          "es": "El capitán es muy listo.",
+          "en": "The captain is very clever."
+        },
+        {
+          "es": "El barco está listo.",
+          "en": "The ship is ready."
+        },
+        {
+          "es": "El oficial nuevo todavía está verde.",
+          "en": "The new officer is still inexperienced."
+        }
+      ]
+    },
+    {
+      "id": "conectores-argumento",
+      "title": {
+        "en": "Connectors for an argument",
+        "es": "Conectores para argumentar"
+      },
+      "power": "la-palabra",
+      "zone": 7,
+      "status": "ready",
+      "summary": "Argüelles’s method in four steps. Repeat: si no he entendido mal. Concede: es cierto que, reconozco que. Rebut: no obstante, sin embargo. Conclude: por consiguiente, en definitiva.",
+      "examples": [
+        {
+          "es": "Si no he entendido mal, su señoría teme el desorden.",
+          "en": "If I have understood correctly, the honourable member fears disorder."
+        },
+        {
+          "es": "Reconozco que habrá abusos; no obstante, la verdad también se imprime.",
+          "en": "I admit there will be abuses; nevertheless, the truth is printed too."
+        },
+        {
+          "es": "En definitiva, el pueblo tiene derecho a leer.",
+          "en": "When all is said and done, the people have the right to read."
+        }
+      ]
+    },
+    {
+      "id": "registro",
+      "title": {
+        "en": "Register: café or Cortes",
+        "es": "El registro"
+      },
+      "power": "la-palabra",
+      "zone": 7,
+      "status": "ready",
+      "summary": "The same idea sounds different in the café and in the Cortes. Formal: usted, su señoría, permítame que discrepe, cabe señalar que. Informal: tú, o sea, vamos, que. Choose the register for the place and the person.",
+      "examples": [
+        {
+          "es": "Eso es una tontería. → Permítame que discrepe.",
+          "en": "That’s nonsense. → Allow me to disagree."
+        },
+        {
+          "es": "O sea, que no. → Por consiguiente, no.",
+          "en": "I mean, no. → Consequently, no."
+        },
+        {
+          "es": "Mira... → Cabe señalar que...",
+          "en": "Look... → It should be noted that..."
         }
       ]
     }

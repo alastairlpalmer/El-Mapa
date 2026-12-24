@@ -23,6 +23,9 @@ export const zone5Part = (name: string): TextureDef => ({ path: `art/zone5/${nam
 /** A part of a Zone 6 scene. Source: scripts/art/sources/zone6.mjs. */
 export const zone6Part = (name: string): TextureDef => ({ path: `art/zone6/${name}.webp` });
 
+/** A painted part of a Zone 7 scene (Cádiz, 1812). Source: scripts/art/sources/zone7.mjs. */
+export const zone7Part = (name: string): TextureDef => ({ path: `art/zone7/${name}.webp` });
+
 /** A person with a face that blinks, talks and reacts (art bible 9.3 and 12.2). */
 export function person(
   name: string,

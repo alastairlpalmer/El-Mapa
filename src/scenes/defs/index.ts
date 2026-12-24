@@ -8,6 +8,7 @@ import { ZONE3_SCENES } from '@/scenes/defs/zone3';
 import { ZONE4_SCENES } from '@/scenes/defs/zone4';
 import { ZONE5_SCENES } from '@/scenes/defs/zone5';
 import { ZONE6_SCENES } from '@/scenes/defs/zone6';
+import { ZONE7_SCENES } from '@/scenes/defs/zone7';
 import type { SceneDef, SceneId, TextureDef } from '@/scenes/types';
 
 /** All scenes, by the scene id that the content uses. Add a new scene here. */
@@ -25,6 +26,7 @@ export const SCENE_DEFS: Readonly<Record<SceneId, SceneDef>> = {
   ...Object.fromEntries(ZONE4_SCENES.map((def) => [def.id, def])),
   ...Object.fromEntries(ZONE5_SCENES.map((def) => [def.id, def])),
   ...Object.fromEntries(ZONE6_SCENES.map((def) => [def.id, def])),
+  ...Object.fromEntries(ZONE7_SCENES.map((def) => [def.id, def])),
 };
 
 /** The scene that shows before the app asks for one (the front door). */

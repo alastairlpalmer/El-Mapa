@@ -1,0 +1,1116 @@
+{
+  "review": "not_reviewed",
+  "zone": 7,
+  "words": [
+    {
+      "id": "z7.el-reverso",
+      "es": "el reverso",
+      "en": "the reverse side",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 7,
+      "tags": ["map"]
+    },
+    {
+      "id": "z7.el-pliego",
+      "es": "el pliego",
+      "en": "the printed sheet",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 7,
+      "tags": ["print"]
+    },
+    {
+      "id": "z7.para-que",
+      "es": "para que",
+      "en": "so that (+ subjunctive)",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["grammar"],
+      "note": "After a past verb: para que + -ra (or -se): para que nadie se perdiera."
+    },
+    {
+      "id": "z7.antes-de-que",
+      "es": "antes de que",
+      "en": "before (+ subjunctive)",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["grammar"]
+    },
+    {
+      "id": "z7.el-muelle",
+      "es": "el muelle",
+      "en": "the quay",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 7,
+      "tags": ["city", "sea"]
+    },
+    {
+      "id": "z7.desembarcar",
+      "es": "desembarcar",
+      "en": "to go ashore",
+      "partOfSpeech": "verb",
+      "zone": 7,
+      "tags": ["sea"]
+    },
+    {
+      "id": "z7.sitiado",
+      "es": "sitiado",
+      "en": "besieged",
+      "partOfSpeech": "adj",
+      "alternatives": ["sitiada"],
+      "zone": 7,
+      "tags": ["war"]
+    },
+    {
+      "id": "z7.la-bahia",
+      "es": "la bahía",
+      "en": "the bay",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 7,
+      "tags": ["sea"]
+    },
+    {
+      "id": "z7.el-asedio",
+      "es": "el asedio",
+      "en": "the siege",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 7,
+      "tags": ["war"]
+    },
+    {
+      "id": "z7.no-esperaba-que",
+      "es": "no esperaba que",
+      "en": "I did not expect that (+ subjunctive)",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["grammar"]
+    },
+    {
+      "id": "z7.fuese",
+      "es": "fuese",
+      "en": "were (written -se form of fuera)",
+      "partOfSpeech": "verb",
+      "zone": 7,
+      "tags": ["grammar"],
+      "note": "The same as fuera. The -se form is more common in writing."
+    },
+    {
+      "id": "z7.tuviese",
+      "es": "tuviese",
+      "en": "had (written -se form of tuviera)",
+      "partOfSpeech": "verb",
+      "zone": 7,
+      "tags": ["grammar"]
+    },
+    {
+      "id": "z7.me-extrano-que",
+      "es": "me extrañó que",
+      "en": "it surprised me that (+ subjunctive)",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["grammar"]
+    },
+    {
+      "id": "z7.el-forastero",
+      "es": "el forastero",
+      "en": "the newcomer from elsewhere",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la forastera"],
+      "zone": 7,
+      "tags": ["people"]
+    },
+    {
+      "id": "z7.a-toda-costa",
+      "es": "a toda costa",
+      "en": "at all costs",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["chunk"]
+    },
+    {
+      "id": "z7.la-tertulia",
+      "es": "la tertulia",
+      "en": "the regular discussion group",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 7,
+      "tags": ["people", "talk"]
+    },
+    {
+      "id": "z7.como-si-nada",
+      "es": "como si nada",
+      "en": "as if nothing were wrong",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["irony"]
+    },
+    {
+      "id": "z7.como-si-fuera",
+      "es": "como si fuera",
+      "en": "as if it were",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["grammar"],
+      "note": "Como si always takes the past subjunctive, even when you talk about now."
+    },
+    {
+      "id": "z7.ni-que-fuera",
+      "es": "¡ni que fuera...!",
+      "en": "anyone would think it was...!",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["irony"]
+    },
+    {
+      "id": "z7.tomar-el-pelo",
+      "es": "tomar el pelo",
+      "en": "to pull someone’s leg",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["idiom"]
+    },
+    {
+      "id": "z7.no-tener-pelos-en-la-lengua",
+      "es": "no tener pelos en la lengua",
+      "en": "to speak one’s mind bluntly",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["idiom"]
+    },
+    {
+      "id": "z7.la-ironia",
+      "es": "la ironía",
+      "en": "the irony",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 7,
+      "tags": ["irony"]
+    },
+    {
+      "id": "z7.el-chiste",
+      "es": "el chiste",
+      "en": "the joke",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 7,
+      "tags": ["irony"]
+    },
+    {
+      "id": "z7.menudo",
+      "es": "¡menudo...!",
+      "en": "what a...! (often ironic)",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["irony"],
+      "note": "¡Menudo valiente! usually means the opposite: not brave at all."
+    },
+    {
+      "id": "z7.como-si-hubiera-visto",
+      "es": "como si hubiera visto",
+      "en": "as if he had seen",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["grammar"]
+    },
+    {
+      "id": "z7.hacerse-el-sueco",
+      "es": "hacerse el sueco",
+      "en": "to pretend not to understand",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["idiom"]
+    },
+    {
+      "id": "z7.estar-en-las-nubes",
+      "es": "estar en las nubes",
+      "en": "to be daydreaming",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["idiom"]
+    },
+    {
+      "id": "z7.meter-la-pata",
+      "es": "meter la pata",
+      "en": "to put one’s foot in it",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["idiom"]
+    },
+    {
+      "id": "z7.de-buenas-a-primeras",
+      "es": "de buenas a primeras",
+      "en": "out of the blue",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["idiom"]
+    },
+    {
+      "id": "z7.vaya-por-dios",
+      "es": "¡vaya por Dios!",
+      "en": "oh, for heaven’s sake!",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["irony"]
+    },
+    {
+      "id": "z7.la-imprenta",
+      "es": "la imprenta",
+      "en": "the printing press",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 7,
+      "tags": ["print"]
+    },
+    {
+      "id": "z7.el-impresor",
+      "es": "el impresor",
+      "en": "the printer (person)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la impresora"],
+      "zone": 7,
+      "tags": ["print", "work"]
+    },
+    {
+      "id": "z7.la-libertad-de-imprenta",
+      "es": "la libertad de imprenta",
+      "en": "freedom of the press",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 7,
+      "tags": ["print", "politics"]
+    },
+    {
+      "id": "z7.la-censura",
+      "es": "la censura",
+      "en": "censorship",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 7,
+      "tags": ["print", "politics"]
+    },
+    {
+      "id": "z7.en-resumen",
+      "es": "en resumen",
+      "en": "to sum up",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["connector"]
+    },
+    {
+      "id": "z7.se-busca",
+      "es": "se busca",
+      "en": "wanted (on a poster)",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["print", "grammar"]
+    },
+    {
+      "id": "z7.se-prohibe",
+      "es": "se prohíbe",
+      "en": "it is forbidden",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["print", "grammar"]
+    },
+    {
+      "id": "z7.se-ruega",
+      "es": "se ruega",
+      "en": "kindly (on a notice)",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["print", "grammar"],
+      "note": "Se ruega que + subjunctive: se ruega que no fumen (please do not smoke)."
+    },
+    {
+      "id": "z7.se-rumorea-que",
+      "es": "se rumorea que",
+      "en": "it is rumoured that",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["print", "grammar"]
+    },
+    {
+      "id": "z7.fue-aprobado-por",
+      "es": "fue aprobado por",
+      "en": "was passed by",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["print", "grammar"],
+      "note": "Ser + participle + por: the formal passive. The participle agrees: la ley fue aprobada."
+    },
+    {
+      "id": "z7.la-errata",
+      "es": "la errata",
+      "en": "the misprint",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 7,
+      "tags": ["print"]
+    },
+    {
+      "id": "z7.el-ejemplar",
+      "es": "el ejemplar",
+      "en": "the single printed copy",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 7,
+      "tags": ["print"],
+      "note": "As an adjective, ejemplar means exemplary."
+    },
+    {
+      "id": "z7.lo-esencial-es-que",
+      "es": "lo esencial es que",
+      "en": "the key point is that",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["connector"]
+    },
+    {
+      "id": "z7.a-grandes-rasgos",
+      "es": "a grandes rasgos",
+      "en": "broadly speaking",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["connector"]
+    },
+    {
+      "id": "z7.en-pocas-palabras",
+      "es": "en pocas palabras",
+      "en": "in a nutshell",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["connector"]
+    },
+    {
+      "id": "z7.la-torre-vigia",
+      "es": "la torre vigía",
+      "en": "the watchtower",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 7,
+      "tags": ["city", "sea"]
+    },
+    {
+      "id": "z7.el-catalejo",
+      "es": "el catalejo",
+      "en": "the spyglass",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 7,
+      "tags": ["sea"]
+    },
+    {
+      "id": "z7.el-navio",
+      "es": "el navío",
+      "en": "the ship of the line",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 7,
+      "tags": ["sea", "war"]
+    },
+    {
+      "id": "z7.naufragar",
+      "es": "naufragar",
+      "en": "to be shipwrecked",
+      "partOfSpeech": "verb",
+      "zone": 7,
+      "tags": ["sea"]
+    },
+    {
+      "id": "z7.hubiera-llegado",
+      "es": "hubiera llegado",
+      "en": "had arrived (subjunctive)",
+      "partOfSpeech": "chunk",
+      "alternatives": ["hubiese llegado"],
+      "zone": 7,
+      "tags": ["grammar"]
+    },
+    {
+      "id": "z7.si-hubiera-sabido",
+      "es": "si hubiera sabido",
+      "en": "if I had known",
+      "partOfSpeech": "chunk",
+      "alternatives": ["si hubiese sabido"],
+      "zone": 7,
+      "tags": ["grammar"]
+    },
+    {
+      "id": "z7.a-estas-alturas",
+      "es": "a estas alturas",
+      "en": "at this stage",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["chunk"]
+    },
+    {
+      "id": "z7.ya-no-tiene-remedio",
+      "es": "ya no tiene remedio",
+      "en": "it cannot be helped now",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["chunk"]
+    },
+    {
+      "id": "z7.habria-venido",
+      "es": "habría venido",
+      "en": "I would have come",
+      "partOfSpeech": "chunk",
+      "alternatives": ["hubiera venido"],
+      "zone": 7,
+      "tags": ["grammar"]
+    },
+    {
+      "id": "z7.ojala-hubiera",
+      "es": "ojalá hubiera",
+      "en": "if only I had",
+      "partOfSpeech": "chunk",
+      "alternatives": ["ojalá hubiese"],
+      "zone": 7,
+      "tags": ["grammar"]
+    },
+    {
+      "id": "z7.me-habria-gustado-que",
+      "es": "me habría gustado que",
+      "en": "I would have liked (someone) to",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["grammar"],
+      "note": "Me habría gustado que + pluperfect subjunctive: me habría gustado que lo hubieras visto."
+    },
+    {
+      "id": "z7.haberlo-dicho",
+      "es": "¡haberlo dicho!",
+      "en": "you should have said so!",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["chunk"]
+    },
+    {
+      "id": "z7.de-haberlo-sabido",
+      "es": "de haberlo sabido",
+      "en": "had I known",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["grammar"],
+      "note": "De + haber + participle = si lo hubiera sabido."
+    },
+    {
+      "id": "z7.el-arrepentimiento",
+      "es": "el arrepentimiento",
+      "en": "the regret",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 7,
+      "tags": ["feelings"]
+    },
+    {
+      "id": "z7.lo-hecho-hecho-esta",
+      "es": "lo hecho, hecho está",
+      "en": "what’s done is done",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["chunk"]
+    },
+    {
+      "id": "z7.el-despacho",
+      "es": "el despacho",
+      "en": "the office; the dispatch",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 7,
+      "tags": ["work", "politics"]
+    },
+    {
+      "id": "z7.ser-listo",
+      "es": "ser listo",
+      "en": "to be clever",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["ser-estar"]
+    },
+    {
+      "id": "z7.estar-listo",
+      "es": "estar listo",
+      "en": "to be ready",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["ser-estar"]
+    },
+    {
+      "id": "z7.estar-verde",
+      "es": "estar verde",
+      "en": "to be inexperienced",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["ser-estar"],
+      "note": "Estar verde also means “to be unripe” (fruit). Ser verde is the colour."
+    },
+    {
+      "id": "z7.ser-atento",
+      "es": "ser atento",
+      "en": "to be considerate",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["ser-estar"]
+    },
+    {
+      "id": "z7.estar-atento",
+      "es": "estar atento",
+      "en": "to pay attention",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["ser-estar"]
+    },
+    {
+      "id": "z7.el-matiz",
+      "es": "el matiz",
+      "en": "the nuance",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 7,
+      "tags": ["language"]
+    },
+    {
+      "id": "z7.por-mucho-que",
+      "es": "por mucho que",
+      "en": "however much (+ subjunctive)",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["connector"]
+    },
+    {
+      "id": "z7.por-mas-que",
+      "es": "por más que",
+      "en": "no matter how hard",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["connector"]
+    },
+    {
+      "id": "z7.aunque-sea",
+      "es": "aunque sea",
+      "en": "even if it is",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["connector"],
+      "note": "Aunque + indicative: a fact. Aunque + subjunctive: maybe, or it does not matter."
+    },
+    {
+      "id": "z7.a-pesar-de-que",
+      "es": "a pesar de que",
+      "en": "despite the fact that",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["connector"]
+    },
+    {
+      "id": "z7.si-bien",
+      "es": "si bien",
+      "en": "although (formal)",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["connector"]
+    },
+    {
+      "id": "z7.aun-asi",
+      "es": "aun así",
+      "en": "even so",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["connector"]
+    },
+    {
+      "id": "z7.por-muy-que",
+      "es": "por muy... que",
+      "en": "however (+ adjective)",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["connector"],
+      "note": "Por muy + adjective + que + subjunctive: por muy listo que sea."
+    },
+    {
+      "id": "z7.traicionar",
+      "es": "traicionar",
+      "en": "to betray",
+      "partOfSpeech": "verb",
+      "zone": 7,
+      "tags": ["language"]
+    },
+    {
+      "id": "z7.con-la-venia",
+      "es": "con la venia",
+      "en": "with the chair’s permission",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["politics", "register"]
+    },
+    {
+      "id": "z7.el-diputado",
+      "es": "el diputado",
+      "en": "the member of parliament",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la diputada"],
+      "zone": 7,
+      "tags": ["politics", "people"]
+    },
+    {
+      "id": "z7.dado-que",
+      "es": "dado que",
+      "en": "given that",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["connector"]
+    },
+    {
+      "id": "z7.su-senoria",
+      "es": "su señoría",
+      "en": "the honourable member",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["politics", "register"],
+      "note": "Deputies speak to each other in the third person: su señoría sostiene que..."
+    },
+    {
+      "id": "z7.si-no-he-entendido-mal",
+      "es": "si no he entendido mal",
+      "en": "if I have understood correctly",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["connector"]
+    },
+    {
+      "id": "z7.no-obstante",
+      "es": "no obstante",
+      "en": "nevertheless",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["connector"]
+    },
+    {
+      "id": "z7.por-consiguiente",
+      "es": "por consiguiente",
+      "en": "consequently",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["connector"]
+    },
+    {
+      "id": "z7.la-soberania",
+      "es": "la soberanía",
+      "en": "the sovereignty",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 7,
+      "tags": ["politics"]
+    },
+    {
+      "id": "z7.la-enmienda",
+      "es": "la enmienda",
+      "en": "the amendment",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 7,
+      "tags": ["politics"]
+    },
+    {
+      "id": "z7.a-no-ser-que",
+      "es": "a no ser que",
+      "en": "unless (+ subjunctive)",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["connector"]
+    },
+    {
+      "id": "z7.con-tal-de-que",
+      "es": "con tal de que",
+      "en": "provided that (+ subjunctive)",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["connector"]
+    },
+    {
+      "id": "z7.cabe-senalar-que",
+      "es": "cabe señalar que",
+      "en": "it should be noted that",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["connector", "register"]
+    },
+    {
+      "id": "z7.en-definitiva",
+      "es": "en definitiva",
+      "en": "when all is said and done",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["connector"]
+    },
+    {
+      "id": "z7.la-tribuna",
+      "es": "la tribuna",
+      "en": "the speaker’s platform",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 7,
+      "tags": ["politics"]
+    },
+    {
+      "id": "z7.permitame-que-discrepe",
+      "es": "permítame que discrepe",
+      "en": "allow me to disagree",
+      "partOfSpeech": "chunk",
+      "alternatives": ["permítame discrepar"],
+      "zone": 7,
+      "tags": ["register"]
+    },
+    {
+      "id": "z7.sostener",
+      "es": "sostener",
+      "en": "to maintain (an argument)",
+      "partOfSpeech": "verb",
+      "zone": 7,
+      "tags": ["debate"]
+    },
+    {
+      "id": "z7.rebatir",
+      "es": "rebatir",
+      "en": "to refute",
+      "partOfSpeech": "verb",
+      "zone": 7,
+      "tags": ["debate"]
+    },
+    {
+      "id": "z7.dicho-de-otro-modo",
+      "es": "dicho de otro modo",
+      "en": "put another way",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["connector"]
+    },
+    {
+      "id": "z7.no-es-que-sino-que",
+      "es": "no es que... sino que",
+      "en": "it is not that... but rather",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["connector"],
+      "note": "No es que + subjunctive, sino que + indicative: no es que tema la verdad, sino que temo la mentira."
+    },
+    {
+      "id": "z7.reconozco-que",
+      "es": "reconozco que",
+      "en": "I admit that",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["debate"]
+    },
+    {
+      "id": "z7.que-conste-que",
+      "es": "que conste que",
+      "en": "let it be on record that",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["debate"]
+    },
+    {
+      "id": "z7.el-ciudadano",
+      "es": "el ciudadano",
+      "en": "the citizen",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la ciudadana"],
+      "zone": 7,
+      "tags": ["politics", "people"]
+    },
+    {
+      "id": "z7.lejos-de",
+      "es": "lejos de",
+      "en": "far from (doing)",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["connector"],
+      "note": "Lejos de + infinitive: lejos de rendirse (far from giving up)."
+    },
+    {
+      "id": "z7.un-argumento-de-peso",
+      "es": "un argumento de peso",
+      "en": "a strong argument",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["debate"]
+    },
+    {
+      "id": "z7.la-replica",
+      "es": "la réplica",
+      "en": "the right of reply",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 7,
+      "tags": ["debate"]
+    },
+    {
+      "id": "z7.hasta-el-punto-de-que",
+      "es": "hasta el punto de que",
+      "en": "to the point that",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["connector"]
+    },
+    {
+      "id": "z7.el-aplauso",
+      "es": "el aplauso",
+      "en": "the applause",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 7,
+      "tags": ["debate"]
+    },
+    {
+      "id": "z7.la-constitucion",
+      "es": "la constitución",
+      "en": "the constitution",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 7,
+      "tags": ["politics"]
+    },
+    {
+      "id": "z7.promulgar",
+      "es": "promulgar",
+      "en": "to enact officially",
+      "partOfSpeech": "verb",
+      "zone": 7,
+      "tags": ["politics"]
+    },
+    {
+      "id": "z7.viva-la-pepa",
+      "es": "¡viva la Pepa!",
+      "en": "anything goes!",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["idiom"],
+      "note": "Today it means “anything goes” or total chaos. In 1812 it meant “long live the Constitution”."
+    },
+    {
+      "id": "z7.el-grabado",
+      "es": "el grabado",
+      "en": "the etching",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 7,
+      "tags": ["art"]
+    },
+    {
+      "id": "z7.burlarse-de",
+      "es": "burlarse de",
+      "en": "to make fun of",
+      "partOfSpeech": "verb",
+      "zone": 7,
+      "tags": ["irony"]
+    },
+    {
+      "id": "z7.la-supersticion",
+      "es": "la superstición",
+      "en": "the superstition",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 7,
+      "tags": ["culture"]
+    },
+    {
+      "id": "z7.el-pie-de-grabado",
+      "es": "el pie de grabado",
+      "en": "the caption under a print",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 7,
+      "tags": ["art"]
+    },
+    {
+      "id": "z7.el-doble-sentido",
+      "es": "el doble sentido",
+      "en": "the double meaning",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 7,
+      "tags": ["irony", "language"]
+    },
+    {
+      "id": "z7.la-satira",
+      "es": "la sátira",
+      "en": "the satire",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 7,
+      "tags": ["irony", "art"]
+    },
+    {
+      "id": "z7.el-juramento",
+      "es": "el juramento",
+      "en": "the oath",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 7,
+      "tags": ["politics", "art"]
+    },
+    {
+      "id": "z7.jurar",
+      "es": "jurar",
+      "en": "to swear (an oath)",
+      "partOfSpeech": "verb",
+      "zone": 7,
+      "tags": ["politics"]
+    },
+    {
+      "id": "z7.la-escena",
+      "es": "la escena",
+      "en": "the scene",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 7,
+      "tags": ["art"]
+    },
+    {
+      "id": "z7.solemne",
+      "es": "solemne",
+      "en": "solemn",
+      "partOfSpeech": "adj",
+      "zone": 7,
+      "tags": ["art"]
+    },
+    {
+      "id": "z7.estar-de-pie",
+      "es": "estar de pie",
+      "en": "to be standing",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["ser-estar"]
+    },
+    {
+      "id": "z7.el-escano",
+      "es": "el escaño",
+      "en": "the parliamentary seat",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 7,
+      "tags": ["politics"]
+    },
+    {
+      "id": "z7.a-escondidas",
+      "es": "a escondidas",
+      "en": "in secret",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["chunk"]
+    },
+    {
+      "id": "z7.la-indirecta",
+      "es": "la indirecta",
+      "en": "the hint aimed at someone",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 7,
+      "tags": ["irony"]
+    },
+    {
+      "id": "z7.ruborizarse",
+      "es": "ruborizarse",
+      "en": "to blush",
+      "partOfSpeech": "verb",
+      "zone": 7,
+      "tags": ["feelings"]
+    },
+    {
+      "id": "z7.el-juego-de-palabras",
+      "es": "el juego de palabras",
+      "en": "the pun",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 7,
+      "tags": ["irony", "language"]
+    },
+    {
+      "id": "z7.el-pretendiente",
+      "es": "el pretendiente",
+      "en": "the suitor",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 7,
+      "tags": ["people"]
+    },
+    {
+      "id": "z7.dar-calabazas",
+      "es": "dar calabazas",
+      "en": "to turn down a suitor",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["idiom"]
+    },
+    {
+      "id": "z7.el-decreto",
+      "es": "el decreto",
+      "en": "the decree",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 7,
+      "tags": ["politics"]
+    },
+    {
+      "id": "z7.enrevesado",
+      "es": "enrevesado",
+      "en": "convoluted",
+      "partOfSpeech": "adj",
+      "alternatives": ["enrevesada"],
+      "zone": 7,
+      "tags": ["language"]
+    },
+    {
+      "id": "z7.aclarar",
+      "es": "aclarar",
+      "en": "to clarify",
+      "partOfSpeech": "verb",
+      "zone": 7,
+      "tags": ["language"]
+    },
+    {
+      "id": "z7.es-decir",
+      "es": "es decir",
+      "en": "that is to say",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["connector"]
+    },
+    {
+      "id": "z7.o-sea",
+      "es": "o sea",
+      "en": "I mean",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["connector"],
+      "note": "More informal than es decir."
+    },
+    {
+      "id": "z7.en-roman-paladino",
+      "es": "en román paladino",
+      "en": "in plain Spanish",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["language"]
+    },
+    {
+      "id": "z7.vamos-que",
+      "es": "vamos, que",
+      "en": "so basically",
+      "partOfSpeech": "chunk",
+      "zone": 7,
+      "tags": ["connector"],
+      "note": "Very informal. Vamos, que no vienes."
+    }
+  ]
+}

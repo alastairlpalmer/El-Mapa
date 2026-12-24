@@ -45,7 +45,7 @@ describe('real content in content/', () => {
     expect(zone1?.words).toBeDefined();
     expect(prologue).toBeDefined();
     expect(zone1?.letters.map((letter) => letter.data.id)).toContain('z1.letter-rosa-01');
-    expect(content.bundle.grammar?.data.powers).toHaveLength(8);
+    expect(content.bundle.grammar?.data.powers).toHaveLength(9);
   });
 
   it('lists the 9 quests, 3 culture lessons and the favours of Zone 1, all ready, Fiesta as listening check', () => {

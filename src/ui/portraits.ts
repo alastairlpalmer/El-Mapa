@@ -5,6 +5,7 @@ const PEOPLE = new Set([
   ...['raquel', 'yusuf', 'pedro', 'leonor', 'gonzalo', 'sara'],
   ...['aurora', 'quijote', 'sancho', 'lazaro', 'ciego', 'poeta', 'princesa'],
   ...['marta', 'leo', 'sofia', 'mateo', 'valentina', 'yolanda'],
+  ...['candela', 'fermin', 'pepa', 'hale', 'arguelles', 'anselmo'],
 ]);
 const FACES = ['rest', 'talk-a', 'talk-o', 'happy', 'puzzled'] as const;
 
