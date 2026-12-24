@@ -7,6 +7,7 @@
  */
 import type {
   GrammarFile,
+  EchoFile,
   LanternFile,
   MessagesFile,
   PlayerFile,
@@ -65,6 +66,7 @@ export interface ContentBundle {
   lantern?: Sourced<LanternFile>;
   messages?: Sourced<MessagesFile>;
   player?: Sourced<PlayerFile>;
+  echo?: Sourced<EchoFile>;
   /** true = powers.json exists but did not pass its schema. */
   grammarBroken?: boolean;
 }
@@ -1178,6 +1180,7 @@ export function summarizeContent(bundle: ContentBundle): ContentSummary {
   if (bundle.lantern) countReview(bundle.lantern.data.review);
   if (bundle.messages) countReview(bundle.messages.data.review);
   if (bundle.player) countReview(bundle.player.data.review);
+  if (bundle.echo) countReview(bundle.echo.data.review);
   for (const zone of bundle.zones) {
     if (zone.zone) {
       countReview(zone.zone.data.review);

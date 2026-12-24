@@ -245,6 +245,12 @@
   font-weight: var(--weight-bold);
 }
 
+.look-option__en .icon {
+  width: var(--space-4);
+  height: var(--space-4);
+  vertical-align: text-bottom;
+}
+
 .look-option__en {
   font-size: var(--text-sm);
   color: var(--color-text-muted);
@@ -282,6 +288,11 @@
     height: min(100%, 42rem);
   }
 
+  /* Six in a row: no skin or clothes colour is alone in a second row. */
+  .character__options:not(.character__options--wide) {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+
   .character__stage {
     grid-template-columns: 1fr;
     align-content: space-between;
@@ -308,6 +319,53 @@
   .character {
     gap: var(--space-2);
     padding: var(--space-3);
+  }
+
+  .character__tabs {
+    gap: 0;
+  }
+
+  .character__tab {
+    padding: 0 var(--space-1);
+  }
+}
+
+@media (max-width: 22rem) {
+  .character__tab {
+    font-size: var(--text-sm);
+  }
+}
+
+@media (max-width: 30rem) {
+  :root[data-text-size='large'] .character__tab {
+    font-size: var(--text-sm);
+  }
+}
+
+/* A very small or low phone: a smaller character, so the choices have room. */
+@media (max-width: 47.99rem) and (max-height: 40rem) {
+  /* With large text the choices keep some height, and the full page scrolls. */
+  .character {
+    grid-template-rows: repeat(3, max-content) minmax(12rem, 1fr) max-content;
+    overflow-y: auto;
+  }
+
+  .character__done {
+    position: sticky;
+    bottom: 0;
+  }
+
+  .character__stage {
+    padding-top: var(--space-2);
+  }
+
+  .character__stage > .avatar {
+    height: calc(var(--size-player-figure) * 0.7);
+  }
+
+  .character__says {
+    min-height: 0;
+    padding: var(--space-1) var(--space-2);
   }
 }
 

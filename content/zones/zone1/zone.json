@@ -239,6 +239,17 @@
       "place": "casa-carmen",
       "requires": ["z1.boss-fiesta"],
       "status": "ready"
+    },
+    {
+      "id": "z1.f3-cartas",
+      "kind": "side",
+      "title": {
+        "es": "Las cartas de Javi",
+        "en": "Javi’s letters"
+      },
+      "place": "plaza",
+      "requires": ["z1.q7-carta"],
+      "status": "ready"
     }
   ],
   "unlock": {

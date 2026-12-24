@@ -2,6 +2,7 @@
 export const LANTERN_COPY = {
   button: 'Night walk',
   newPage: 'New page',
+  fresh: 'New',
   intro: 'The lights are out and the words are lost in the dark. Take the lantern and find them.',
   choose: 'Where do you want to walk?',
   more: (n: number) =>

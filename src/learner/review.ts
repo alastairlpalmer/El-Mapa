@@ -59,8 +59,12 @@ export const REVIEW_TEXT = {
   summaryExtra: 'Good practice. The next review comes tomorrow.',
 } as const;
 
+/** The id of El Pozo de los Ecos, the dictation game (src/learner/echo.ts). Never saved. */
+export const ECHO_QUEST_ID = 'z1.echo-well';
+
+/** A practice round that is not a quest: the daily review or the well of echoes. */
 export function isReviewQuest(questId: string): boolean {
-  return questId === REVIEW_QUEST_ID;
+  return questId === REVIEW_QUEST_ID || questId === ECHO_QUEST_ID;
 }
 
 type Words = ReadonlyMap<WordId, Word>;

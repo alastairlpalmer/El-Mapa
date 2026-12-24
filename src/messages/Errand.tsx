@@ -3,6 +3,7 @@ import type { Message, MessagesFile } from '@/content';
 import { MESSAGES_COPY as C } from '@/messages/messagesCopy';
 import { homeOf } from '@/messages/messagesData';
 import {
+  choices,
   currentMessage,
   inBag,
   runReducer,
@@ -107,7 +108,8 @@ export function Errand({ first, file, onEnd, onLeave }: Props) {
           })}
         </ul>
         <p className="errand__stamps" data-testid="errand-stamps">
-          <Icon name="message" /> {C.stamps(stampsOf(run))}
+          <Icon name="message" /> {stampsOf(run)}
+          <span className="errand__unit">{C.unit(stampsOf(run))}</span>
         </p>
       </header>
       <Dock label={C.task} className="errand__dock">
@@ -226,7 +228,7 @@ function Pick({
       <p className="errand__line">{C.waits(characterName(message.to))}</p>
       <p className="errand__meaning">{message.en}</p>
       <ul className="errand__cards" aria-label={C.whose}>
-        {inBag(run).map((m) => {
+        {choices(run).map((m) => {
           const from = characterName(m.from);
           const out = run.wrongPicks.includes(m.id);
           return (

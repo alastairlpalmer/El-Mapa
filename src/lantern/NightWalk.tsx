@@ -426,13 +426,13 @@ function NameIt({
           <Icon name="check" />
           <span className="visually-hidden">{C.name}</span>
         </button>
+      </div>
+      <AccentBar inputRef={inputRef} onInsert={setText} />
+      <div className="night__row">
         <MicButton
           onHeard={(heard) => answer(heard, 'speech')}
           onNotCaught={() => setMessage(C.notCaught)}
         />
-      </div>
-      <AccentBar inputRef={inputRef} onInsert={setText} />
-      <div className="night__row">
         <p role="status" className="night__message">
           {message}
         </p>

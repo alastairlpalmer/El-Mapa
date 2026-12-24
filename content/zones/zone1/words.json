@@ -1623,6 +1623,42 @@
       "partOfSpeech": "chunk",
       "zone": 1,
       "tags": ["places"]
+    },
+    {
+      "id": "z1.el-sobre",
+      "es": "el sobre",
+      "en": "the envelope",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 1,
+      "tags": ["writing"]
+    },
+    {
+      "id": "z1.la-direccion",
+      "es": "la dirección",
+      "en": "the address",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 1,
+      "tags": ["writing", "places"]
+    },
+    {
+      "id": "z1.el-numero",
+      "es": "el número",
+      "en": "the number",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 1,
+      "tags": ["numbers"]
+    },
+    {
+      "id": "z1.el-buzon",
+      "es": "el buzón",
+      "en": "the letterbox",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 1,
+      "tags": ["writing", "places"]
     }
   ]
 }

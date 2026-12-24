@@ -15,6 +15,8 @@ import { WEAK_BELOW_DAYS } from '@/learner/review';
 
 /** Words to find in one walk. */
 export const TARGETS = 5;
+/** At least this many come from the zone of the place, when the player knows enough of them. */
+const LOCAL_TARGETS = 3;
 /** Other things in the dark, when the player knows enough words. */
 export const DECOYS = 3;
 /** With fewer picture words than this there is no game. */
@@ -61,7 +63,7 @@ export interface PickInput {
   neverTogether: readonly (readonly WordId[])[];
   /** Words that the background of this place already shows. */
   painted?: readonly WordId[];
-  /** The zone of the place. The other things in the dark come from it, when there are enough. */
+  /** The zone of the place. Most targets and the other things come from it, when there are enough. */
   zone?: number;
   now: Date;
   seed: number;
@@ -104,11 +106,14 @@ export function createRound(input: PickInput): Round | null {
       things.push(id);
     }
   };
+  const isLocal = (id: WordId) => input.words.get(id)?.zone === input.zone;
+  // Some words of the place first, so that the choice of the place counts.
+  const local = ranked.filter(isLocal).slice(0, POOL);
+  add(seededShuffle(local, `lantern-local:${input.seed}`), LOCAL_TARGETS);
   add(seededShuffle(ranked.slice(0, POOL), `lantern:${input.seed}`), TARGETS);
   add(ranked, TARGETS);
-  const targets = [...things];
+  const targets = seededShuffle(things, `lantern-order:${input.seed}`);
   const more = seededShuffle(ranked, `lantern-more:${input.seed}`);
-  const isLocal = (id: WordId) => input.words.get(id)?.zone === input.zone;
   add([...more.filter(isLocal), ...more], TARGETS + DECOYS);
   if (things.length < MIN_WORDS) return null;
   return {

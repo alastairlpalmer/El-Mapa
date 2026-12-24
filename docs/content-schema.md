@@ -486,6 +486,18 @@ The Spanish of the character screen. See `docs/character.md`.
 
 A tool card with `"status": "ready"` needs a `summary` and exactly 3 `examples` (`{ "es": ..., "en": ... }`). A `planned` card is a stub.
 
+## echo/echo.json
+
+El Pozo de los Ecos, the dictation game. The rounds are built from the player's words and the lines of finished quests (`src/learner/echo.ts`). This file holds only the name and one line of help.
+
+```json
+{
+  "review": "not_reviewed",
+  "title": { "es": "El Pozo de los Ecos", "en": "The Well of Echoes" },
+  "help": "Hear words and lines from your journey. Type what the echo says."
+}
+```
+
 ## List of cross-file rules
 
 | Rule name                                                                  | Level   | What it checks                                                                     |
