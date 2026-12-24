@@ -1,5 +1,6 @@
 import { useGameStore } from '@/store/gameStore';
 import { bookContent } from '@/ui/contentLookup';
+import { ModeButtonText } from '@/ui/components/ModeButtonText';
 import { Icon } from '@/ui/icons';
 import { LANTERN_COPY as C } from '@/lantern/lanternCopy';
 import { lanternFile, NO_LIGHTS, openSecrets } from '@/lantern/lanternData';
@@ -30,7 +31,8 @@ export function LanternButton() {
       data-testid="open-lantern"
       onClick={() => enter('lantern')}
     >
-      <Icon name="lantern" /> {C.button}
+      <Icon name="lantern" />
+      <ModeButtonText help={C.buttonHelp}>{C.button}</ModeButtonText>
       {fresh && <span className="mode-button__new">{C.newPage}</span>}
     </button>
   );

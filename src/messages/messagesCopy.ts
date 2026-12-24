@@ -1,6 +1,7 @@
 /** English interface text of Los recados. All Spanish comes from content/. */
 export const MESSAGES_COPY = {
   button: 'Messenger',
+  buttonHelp: 'Carry a message',
   fresh: 'New story',
   intro: 'People have messages for each other. Listen, carry them, and say them.',
   choose: 'Where do you want to carry messages?',

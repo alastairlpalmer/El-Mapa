@@ -2,13 +2,14 @@ import { Fragment, useEffect, useRef, useState } from 'react';
 import { JOURNAL_AFTER } from '@/app/home';
 import type { JournalPrompt } from '@/content/schema';
 import type { SessionRecord } from '@/engine/contracts';
+import type { QuestProgress } from '@/engine/contracts';
 import { canOpenNextZone, isQuestAvailable, isQuestComplete, sideQuests } from '@/engine/unlocks';
 import { zoneMapView } from '@/engine/zoneMap';
 import { daysPlayed, overallAccuracy, wordsByState, type WordCounts } from '@/learner/stats';
 import { useGameStore } from '@/store/gameStore';
 import { assetUrl } from '@/ui/asset';
 import { lessonPicture, stopPicture } from '@/ui/bookArt';
-import { bookContent } from '@/ui/contentLookup';
+import { bookContent, questTitle } from '@/ui/contentLookup';
 import { COPY } from '@/ui/copy';
 import { Icon, type IconName } from '@/ui/icons';
 import { PaintedMap, RegionPieces } from '@/ui/screens/BookMap';
@@ -103,17 +104,27 @@ export function HomeBook({ tab, onClose }: { tab: BookTab; onClose: () => void }
   );
 }
 
+/** The title of the first quest that a locked lesson or favour waits for. */
+function lockedBy(requires: readonly string[], questProgress: readonly QuestProgress[]) {
+  const id = requires.find((r) => !isQuestComplete(r, questProgress));
+  return id ? questTitle(id) : null;
+}
+
 function MapPage({ onPlay }: { onPlay: () => void }) {
   const questProgress = useGameStore((s) => s.questProgress);
   const progress = useGameStore((s) => s.progress);
   const startQuest = useGameStore((s) => s.startQuest);
   const zoneNumber = useGameStore((s) => s.zone);
+  const newZone = useGameStore((s) => s.newZone);
   const openZones = useGameStore((s) => s.openZones);
   const book = bookContent();
   const zoneFile = book.zones.find((z) => z.zone === zoneNumber) ?? book.zones[0];
   if (!zoneFile) return null;
   const view = zoneMapView(zoneFile, questProgress);
-  const favours = sideQuests(zoneFile, questProgress);
+  const favours = sideQuests(zoneFile, questProgress).map((f) => ({
+    ...f,
+    after: lockedBy(zoneFile.quests.find((q) => q.id === f.questId)?.requires ?? [], questProgress),
+  }));
   const next = canOpenNextZone(
     zoneFile,
     questProgress,
@@ -125,6 +136,8 @@ function MapPage({ onPlay }: { onPlay: () => void }) {
 
   return (
     <>
+      {/* A new region is the next step, so it comes first. */}
+      {newZone !== null && <ZoneTravel onTravelled={onPlay} />}
       <div className="map-top">
         <PaintedMap
           current={zoneFile.zone}
@@ -203,7 +216,9 @@ function MapPage({ onPlay }: { onPlay: () => void }) {
                   <span className="map-stop__en">{f.title.en}</span>
                 </span>
                 {f.status === 'locked' ? (
-                  <span className="map-stop__status">{C.favourLocked}</span>
+                  <span className="map-stop__status">
+                    {f.after ? C.opensAfter(f.after.es) : C.favourLocked}
+                  </span>
                 ) : (
                   <button
                     type="button"
@@ -236,7 +251,7 @@ function MapPage({ onPlay }: { onPlay: () => void }) {
           </ul>
         </>
       )}
-      <ZoneTravel onTravelled={onPlay} />
+      {newZone === null && <ZoneTravel onTravelled={onPlay} />}
     </>
   );
 }
@@ -270,6 +285,7 @@ function GalleryPage({ onPlay }: { onPlay: () => void }) {
           const done = isQuestComplete(lesson.id, questProgress);
           const open = isQuestAvailable(lesson.id, lesson.zone, questProgress);
           const status = done ? 'done' : open ? 'open' : 'locked';
+          const after = lockedBy(lesson.requires, questProgress);
           return (
             <li key={lesson.id} className="map-stop" data-status={status} data-quest={lesson.id}>
               <StopPicture picture={lessonPicture(lesson.id)} />
@@ -291,7 +307,9 @@ function GalleryPage({ onPlay }: { onPlay: () => void }) {
                   {done ? C.again : C.play}
                 </button>
               ) : (
-                <span className="map-stop__status">{C.stopStatus.locked}</span>
+                <span className="map-stop__status">
+                  {after ? C.opensAfter(after.es) : C.stopStatus.locked}
+                </span>
               )}
             </li>
           );

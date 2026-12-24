@@ -7,6 +7,44 @@
   border-radius: var(--radius-pill);
 }
 
+/* The free games on the home screen: smaller than the story button, with one line of help. */
+.door__modes > .button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-3);
+  font-size: var(--text-base);
+  text-align: left;
+}
+
+/* An odd last game fills its row. */
+.door__modes > .button:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+
+.door__modes > .button > .icon {
+  flex: none;
+}
+
+.mode-button__text {
+  display: grid;
+  min-width: 0;
+}
+
+.mode-button__help {
+  font-size: var(--text-sm);
+  font-weight: var(--weight-regular);
+  line-height: var(--leading-snug);
+}
+
+.door__modes .mode-button__new {
+  position: absolute;
+  top: calc(-1 * var(--space-2));
+  right: var(--space-2);
+}
+
 /* ---- Choose a place, and the end ---- */
 .panel.mode-card {
   width: min(100%, calc(var(--paper-max-width) * 1.6));

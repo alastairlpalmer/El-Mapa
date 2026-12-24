@@ -1,6 +1,7 @@
 import { getContent } from '@/content';
 import { useGameStore } from '@/store/gameStore';
 import { COPY } from '@/ui/copy';
+import { ModeButtonText } from '@/ui/components/ModeButtonText';
 import { Icon } from '@/ui/icons';
 
 /** The way into El Pozo de los Ecos (dictation), on the home screen. */
@@ -14,11 +15,10 @@ export function EchoButton() {
       type="button"
       className="button button--quiet door__go echo-button"
       data-testid="start-echo"
-      title={file.help}
       onClick={() => void startEcho()}
     >
-      <Icon name="well" /> <span lang="es">{file.title.es}</span>
-      <span className="visually-hidden"> · {COPY.home.echo(file.title.en)}</span>
+      <Icon name="well" />
+      <ModeButtonText help={COPY.home.echoHelp}>{file.title.en}</ModeButtonText>
     </button>
   );
 }

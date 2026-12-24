@@ -1,9 +1,5 @@
 /* Rosa's lantern: the night game. All values come from tokens.css. */
 .button.lantern-button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: var(--space-2);
   color: var(--color-on-night);
   background: var(--color-night);
   border-color: var(--color-gold);

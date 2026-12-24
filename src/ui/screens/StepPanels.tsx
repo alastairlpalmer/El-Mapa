@@ -104,7 +104,10 @@ export function TicketCard({ view, dispatch }: { view: SettingView; dispatch: Di
                   <span className="option__key" aria-hidden="true">
                     {i + 1}
                   </span>
-                  <span lang="es">{option.examples.join(' · ')}</span>
+                  <span className="ticket__choice-text">
+                    {option.en && <span className="ticket__choice-en">{option.en}</span>}
+                    <span lang="es">{option.examples.join(' · ')}</span>
+                  </span>
                 </button>
                 <AudioButtons sound={{ speak: option.examples.join(', ') }} size="small" />
               </div>
