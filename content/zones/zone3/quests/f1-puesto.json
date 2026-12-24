@@ -109,7 +109,7 @@
       "kind": "line",
       "id": "z3.f1.s5",
       "speaker": "leonor",
-      "es": "Si viene un cliente, sé simpático.",
+      "es": "Si viene un cliente, sé {g:simpático|simpática}.",
       "en": "If a customer comes, be friendly.",
       "introduces": ["z3.el-cliente"],
       "words": ["z3.simpatico"]
@@ -294,11 +294,11 @@
       "check": true,
       "prompt": {
         "speaker": "sara",
-        "es": "Eres un buen cliente.",
-        "en": "You are a good customer.",
+        "es": "Leonor tiene muchos clientes.",
+        "en": "Leonor has many customers.",
         "audioOnly": true
       },
-      "answer": ["Eres un buen cliente."],
+      "answer": ["Leonor tiene muchos clientes."],
       "instruction": "Listen, then type what you hear.",
       "instructionEs": "Escucha y escribe lo que oyes.",
       "words": ["z3.el-cliente"]
@@ -331,15 +331,15 @@
         "compró",
         "arroz",
         "y",
-        "Gonzalo",
+        "Gonzalo,",
         "la",
         "tela",
         "azul.",
         "vendo",
         "oferta"
       ],
-      "answer": ["Pedro compró arroz y Gonzalo la tela azul."],
-      "en": "Pedro bought rice and Gonzalo the blue cloth.",
+      "answer": ["Pedro compró arroz y Gonzalo, la tela azul."],
+      "en": "Pedro bought rice and Gonzalo, the blue cloth.",
       "instruction": "Say Pedro bought rice and Gonzalo bought the blue cloth. Tap the words in order.",
       "instructionEs": "Di qué compraron Pedro y Gonzalo. Toca las palabras en orden.",
       "words": ["z3.el-arroz", "z3.la-tela"]

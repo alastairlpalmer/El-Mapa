@@ -171,7 +171,7 @@
     {
       "kind": "narration",
       "id": "z1.f2.s6",
-      "en": "Behind the bakery there is a dog. But it is small and yellow. It is not Coco."
+      "en": "Behind the bakery there is a dog. But it is small and white. It is not Coco."
     },
     {
       "kind": "task",
@@ -183,11 +183,11 @@
         "es": "¿Es Coco?",
         "en": "Is it Coco?"
       },
-      "tiles": ["No,", "el", "perro", "es", "pequeño", "y", "amarillo.", "grande", "negro"],
-      "answer": ["No, el perro es pequeño y amarillo."],
-      "en": "No, the dog is small and yellow.",
-      "instruction": "Say no, the dog is small and yellow. Tap the words in order.",
-      "words": ["z1.pequeno", "z1.amarillo", "z1.el-perro"]
+      "tiles": ["No,", "el", "perro", "es", "pequeño", "y", "blanco.", "grande", "negro"],
+      "answer": ["No, el perro es pequeño y blanco."],
+      "en": "No, the dog is small and white.",
+      "instruction": "Say no, the dog is small and white. Tap the words in order.",
+      "words": ["z1.pequeno", "z1.blanco", "z1.el-perro"]
     },
     {
       "kind": "task",
