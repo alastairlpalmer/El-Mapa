@@ -3191,8 +3191,8 @@ button.chip {
 
 .challenge-stars .star--on {
   opacity: 1;
-  color: var(--color-gold);
-  fill: currentColor;
+  color: var(--color-gold-deep);
+  fill: var(--color-gold);
 }
 
 /* On a narrow screen the two buttons go on their own row under the title. */

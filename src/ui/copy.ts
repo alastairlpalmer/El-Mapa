@@ -168,7 +168,7 @@ export const COPY = {
     stopStatus: { done: 'Done', open: 'Open now', locked: 'Locked' },
     play: 'Play',
     again: 'Play again',
-    seal: 'Gold seal: no mistakes',
+    seal: 'Gold seal',
     challenge: (title: string, stars: number) =>
       `${title}: play it again, harder. Best result: ${stars} of 3 stars.`,
     favours: 'Favours',

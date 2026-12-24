@@ -312,7 +312,7 @@ function DoneActions({ questId, onPlay }: { questId: string; onPlay: () => void 
       {info && (
         <button
           type="button"
-          className="button button--small challenge-button"
+          className="button button--small button--quiet challenge-button"
           data-testid={`challenge-${questId}`}
           data-stars={stars}
           title={info.help}
