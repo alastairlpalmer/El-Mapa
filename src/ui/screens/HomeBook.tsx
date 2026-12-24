@@ -207,7 +207,11 @@ function MapPage({ onPlay }: { onPlay: () => void }) {
                 ) : (
                   <button
                     type="button"
-                    className="button button--small"
+                    className={
+                      f.status === 'done'
+                        ? 'button button--small button--quiet'
+                        : 'button button--small'
+                    }
                     onClick={() => {
                       onPlay();
                       void startQuest(f.questId);
