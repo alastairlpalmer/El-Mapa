@@ -12,6 +12,7 @@ import {
   MessagesFileSchema,
   LetterSchema,
   PlayerFileSchema,
+  ProgressFileSchema,
   PostcardSchema,
   QuestSchema,
   WordsFileSchema,
@@ -111,6 +112,12 @@ export function parseContentFiles(files: RawContentFiles, rootLabel = 'content')
     if (relPath === 'player/player.json') {
       const data = parse(file, PlayerFileSchema, raw);
       if (data) bundle.player = { file, data };
+      continue;
+    }
+
+    if (relPath === 'progress/progress.json') {
+      const data = parse(file, ProgressFileSchema, raw);
+      if (data) bundle.progress = { file, data };
       continue;
     }
 

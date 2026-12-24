@@ -2956,6 +2956,6 @@ button.chip {
   border-color: var(--color-villaluz-shadow);
 }
 
-.button.echo-button:hover {
+.button.echo-button:hover:not(:disabled) {
   background: var(--color-villaluz-indigo);
 }

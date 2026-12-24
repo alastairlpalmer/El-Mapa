@@ -15,6 +15,7 @@ import {
   type Region,
 } from '@/messages/messagesData';
 import { createRun, NO_STAMPS, saveAfter, stampsOf, type Run } from '@/messages/run';
+import { XpGained } from '@/progress/XpGained';
 import { useModeStore } from '@/modes/modeStore';
 import { ModeProgress } from '@/modes/ModeProgress';
 import { TrueStory } from '@/modes/TrueStory';
@@ -158,6 +159,7 @@ export function MessagesGame() {
               {C.done}
             </h1>
             <p className="mode-won">{C.plus(stampsOf(screen.run))}</p>
+            <XpGained />
             {purse}
             <ul className="messages-said">
               {screen.run.results.map(({ id, result }) => (

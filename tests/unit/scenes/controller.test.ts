@@ -50,6 +50,9 @@ function fakeEngine(): FakeEngine {
     setPlayer: (sprite) => {
       engine.calls.push(`player:${sprite?.key ?? 'null'}`);
     },
+    setExtras: (ids) => {
+      engine.calls.push(`extras:${ids.join()}`);
+    },
     react: (id, mood) => {
       engine.calls.push(`react:${id}:${mood}`);
     },

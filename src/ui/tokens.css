@@ -90,6 +90,10 @@
   --color-player-sky: #6f9bc4;
   --color-player-indigo: #3f5e9a;
   --color-player-plum: #7d4f78;
+  --color-player-crimson: #b8323c;
+  --color-player-ivory: #efe6d6;
+  --color-player-ink: #33363f;
+  --color-player-gold: #d8a93c;
 
   /* ---- Sepia "faded" palette (art bible 4.2). Never behind text the player must read. */
   --color-sepia-100: #f1e6d2;

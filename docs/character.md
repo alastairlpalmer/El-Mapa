@@ -20,6 +20,13 @@ The player makes their own character. Each choice is a Spanish sentence that the
 - `addressForm` (`m` or `f`) controls the Spanish words, not the look.
 - The name, the form and the look are saved when the screen closes (`savePlayer` in `src/store/gameStore.ts`).
 
+## Hats and level clothes
+
+- Some choices have a `level` in `content/player/player.json`. They open when the player reaches that level. See `docs/levels.md`.
+- Before that level, the choice is grey and shows the level. "Surprise me" does not use it.
+- `hat` is a part of the look. An old save has no hat, so it becomes `none`.
+- A hat that covers the head hides a bun.
+
 ## Spanish about the player
 
 A line about the player must be correct for both forms.

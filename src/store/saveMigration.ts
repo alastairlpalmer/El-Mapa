@@ -107,6 +107,7 @@ export const PLAYER_CONTENT_SETTINGS = {
       storiesRead: count,
     })
     .optional(),
+  levels: z.object({ seen: count, hidden: z.array(lookId).max(100) }).optional(),
   // The ids are not checked: another version of the game can have more choices (src/player/look.ts).
   character: z
     .object({
@@ -117,6 +118,8 @@ export const PLAYER_CONTENT_SETTINGS = {
       glasses: lookId,
       outfit: lookId,
       outfitColour: lookId,
+      // Newer than the rest: a look from before the levels has no hat.
+      hat: lookId.default('none'),
       keepsake: lookId,
     })
     .optional(),

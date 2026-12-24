@@ -2,7 +2,7 @@
  * The player's own character (art bible 9.6). It is made of layers that the game puts
  * on top of each other, so each choice is one small image. Order, from back to front:
  *
- *   hair-back, body, outfit, face (head and hands), beard, hair, glasses, keepsake
+ *   hair-back, body, outfit, face (head and hands), beard, hair, glasses, hat, keepsake
  *
  * All layers have the frame of an adult: 230 × 490, feet on the bottom edge.
  * The option ids are the ids in src/player/look.ts. A test compares the two lists.
@@ -66,6 +66,10 @@ export const CLOTH_COLOURS = {
   sky: '#6F9BC4',
   indigo: '#3F5E9A',
   plum: '#7D4F78',
+  crimson: '#B8323C',
+  ivory: '#EFE6D6',
+  ink: '#33363F',
+  gold: '#D8A93C',
 };
 
 const BODY = { shoulder: 48, waist: 39 };
@@ -243,6 +247,101 @@ const OUTFITS = {
     );
   },
 };
+
+Object.assign(OUTFITS, {
+  /** Dungarees over a striped top. The colour is the colour of the dungarees. */
+  overalls: (c) => {
+    const top = path(torsoShape(X, 114, 262, BODY), '#000');
+    let stripes = '';
+    for (let i = 0; i < 11; i += 1) stripes += rect(56, 128 + i * 13, 118, 4.6, '#B8453A');
+    return (
+      shoe(92, 488, '#7B5234', 44, '#3A2417') +
+      shoe(142, 488, '#7B5234', 44, '#3A2417') +
+      torso(X, 114, 262, '#F6EFE2', BODY) +
+      clip(top, stripes) +
+      sleeves('#F6EFE2', 23, 200) +
+      line('M52 168q9 5 19 1M50 184q9 5 19 1M160 169q9 4 19 -1M161 185q9 4 19 -1', '#B8453A', 4) +
+      trousers(X, 252, 468, c, { hip: 41, foot: 17 }) +
+      path('M87 176Q115 182 143 176L152 262Q115 274 78 262Z', c) +
+      path('M87 176Q100 180 106 180L100 266Q86 266 78 262Z', dark(c, 0.2), 'opacity="0.7"') +
+      line('M89 178Q84 146 95 118M141 178Q146 146 135 118', dark(c, 0.12), 9) +
+      line('M89 178Q84 146 95 118M141 178Q146 146 135 118', light(c, 0.18), 3, 'opacity="0.6"') +
+      circle(90, 181, 4.4, C.gold) +
+      circle(140, 181, 4.4, C.gold) +
+      rect(99, 197, 32, 27, dark(c, 0.14), 'rx="4"') +
+      line('M99 204H131', light(c, 0.35), 2.2) +
+      line('M78 262Q115 275 152 262', dark(c, 0.42), 2.6) +
+      line('M82 452q12 5 24 1M126 453q12 4 24 -1', light(c, 0.35), 6)
+    );
+  },
+
+  /** A suit for a day with visitors. */
+  suit: (c) =>
+    shoe(92, 488, '#3A2A24', 44, '#1E1614') +
+    shoe(142, 488, '#3A2A24', 44, '#1E1614') +
+    trousers(X, 268, 472, dark(c, 0.12), { hip: 38, foot: 14 }) +
+    torso(X, 114, 286, c, { shoulder: 50, waist: 41 }) +
+    path('M99 112L115 214L131 112Z', '#FBF6EC') +
+    path(
+      'M110 122H120L122 132L119 200L115 208L111 200L108 132Z',
+      c === CLOTH_COLOURS.crimson ? C.indigo : C.geranium,
+    ) +
+    line('M109 133H121', dark(C.geranium, 0.5), 1.8, 'opacity="0.6"') +
+    path('M98 110L82 128L90 150L84 156L115 216L104 150Z', dark(c, 0.26)) +
+    path('M132 110L148 128L140 150L146 156L115 216L126 150Z', light(c, 0.16)) +
+    line('M115 216Q113 250 116 288', dark(c, 0.5), 2.6) +
+    sleeves(c, 25, 222) +
+    line('M50 227q10 5 20 0M160 227q10 5 20 0', '#FBF6EC', 5) +
+    circle(111, 230, 3.4, dark(c, 0.5)) +
+    circle(111, 252, 3.4, dark(c, 0.5)) +
+    line('M74 246H98M132 246H156', dark(c, 0.45), 4) +
+    path('M138 168l14 -3l1 7l-14 2Z', '#FBF6EC') +
+    folds(c),
+
+  /** The long cape of a traveller, with a clasp. */
+  cape: (c) => {
+    const [d, f] = lin(
+      [
+        [0, dark(c, 0.42)],
+        [0.3, dark(c, 0.1)],
+        [0.7, c],
+        [1, light(c, 0.22)],
+      ],
+      [0, 0, 1, 0.1],
+    );
+    return (
+      d +
+      path(
+        'M76 120Q34 250 30 436Q60 452 92 446L115 200L138 446Q170 452 200 436Q196 250 154 120Z',
+        dark(c, 0.36),
+      ) +
+      shoe(92, 488, '#6B4A33', 45, '#2F2620') +
+      shoe(142, 488, '#6B4A33', 45, '#2F2620') +
+      trousers(X, 262, 472, '#4C4A48', { hip: 37, foot: 15 }) +
+      torso(X, 114, 286, '#EFE6D6', { shoulder: 47, waist: 40 }) +
+      line('M78 236Q115 246 152 236', '#7B5234', 9) +
+      rect(108, 233, 14, 13, 'none', 'rx="2" stroke="#E8C77A" stroke-width="2.6"') +
+      limb('M76 138Q58 180 60 226', '#EFE6D6', 22) +
+      limb('M154 138Q172 180 170 226', '#EFE6D6', 22) +
+      path('M100 112Q62 116 54 150Q34 270 30 436Q50 448 72 445Q76 300 96 206Q106 160 110 126Z', f) +
+      path(
+        'M130 112Q168 116 176 150Q196 270 200 436Q180 448 158 445Q154 300 134 206Q124 160 120 126Z',
+        f,
+      ) +
+      line(
+        'M60 170Q46 300 46 438M168 170Q184 300 184 438M84 220Q66 320 62 440M146 220Q164 320 168 440',
+        dark(c, 0.45),
+        2.6,
+        'opacity="0.45"',
+      ) +
+      line('M30 432Q50 444 72 441M200 432Q180 444 158 441', C.gold, 4) +
+      path('M94 108Q115 134 136 108L144 122Q115 156 86 122Z', light(c, 0.18)) +
+      line('M103 136H127', C.gold, 3) +
+      circle(103, 136, 5.4, C.gold) +
+      circle(127, 136, 5.4, C.gold)
+    );
+  },
+});
 
 // ---- Hair -------------------------------------------------------------------------
 
@@ -554,6 +653,162 @@ const BRIDGE = {
   sun: line(`M${X - 2} 66q2 -2 4 0`, '#3B2A24', 3),
 };
 
+// ---- Hats: the player gets them with the levels --------------------------------------
+
+/** The band of a hat on the head: from the left side to the right side, over the brows. */
+const shine = (d, c, w = 2.6) => line(d, light(c, 0.45), w, 'opacity="0.55"');
+const ring = (count, draw) =>
+  Array.from({ length: count }, (_, i) => {
+    const t = i / (count - 1);
+    return draw(78 + t * 74, 50 - Math.sin(t * Math.PI) * 14, t, i);
+  }).join('');
+
+const HATS = {
+  // A flat country cap.
+  cap: () => {
+    const c = '#6E6552';
+    let weave = '';
+    for (let i = 0; i < 9; i += 1)
+      weave += line(`M${70 + i * 12} 8L${58 + i * 12} 56`, dark(c, 0.4), 1.6, 'opacity="0.4"');
+    const shape = 'M74 50Q68 24 100 16Q140 10 158 32Q164 44 156 50Q116 36 74 50Z';
+    return (
+      path(shape, c) +
+      clip(path(shape, '#000'), weave + ell(94, 48, 42, 14, dark(c, 0.4), 'opacity="0.4"')) +
+      path('M74 50Q114 34 156 50Q162 58 148 56Q112 46 80 58Q68 60 74 50Z', dark(c, 0.3)) +
+      shine('M92 24Q120 14 148 28', c) +
+      circle(116, 16, 3.4, dark(c, 0.25))
+    );
+  },
+  // A beret, worn to one side.
+  beret: () => {
+    const c = '#8E2F3C';
+    return (
+      line('M122 12q2 -7 7 -8', dark(c, 0.3), 4) +
+      path('M76 48Q56 34 74 20Q104 2 146 12Q176 22 168 38Q162 48 152 48Q114 34 76 48Z', c) +
+      path('M76 48Q56 34 74 20Q80 40 152 48Q114 34 76 48Z', dark(c, 0.36), 'opacity="0.7"') +
+      line('M77 48Q115 33 152 48', dark(c, 0.5), 5) +
+      shine('M98 16Q130 8 156 24', c, 4)
+    );
+  },
+  // Straw, with a wide brim and a ribbon.
+  straw: () => {
+    const c = '#E2BE6E';
+    let weave = '';
+    for (let i = 0; i < 6; i += 1)
+      weave += line(
+        `M80 ${10 + i * 6}Q115 ${2 + i * 6} 150 ${10 + i * 6}`,
+        dark(c, 0.3),
+        1.4,
+        'opacity="0.45"',
+      );
+    const crown = 'M84 44Q80 8 115 5Q150 8 146 44Q115 32 84 44Z';
+    return (
+      path(
+        'M46 52Q60 38 84 38H146Q170 38 184 52Q160 64 146 54Q115 42 84 54Q70 64 46 52Z',
+        dark(c, 0.12),
+      ) +
+      path(
+        'M46 50Q62 36 84 37Q115 28 146 37Q168 36 184 50Q160 58 146 49Q115 37 84 49Q70 58 46 50Z',
+        c,
+      ) +
+      path(crown, light(c, 0.08)) +
+      clip(path(crown, '#000'), weave + ell(88, 30, 12, 26, dark(c, 0.3), 'opacity="0.35"')) +
+      path('M83 34Q115 20 147 34L146 44Q115 31 84 44Z', C.indigo) +
+      line('M56 50Q72 42 84 43M146 43Q160 42 174 50', dark(c, 0.35), 1.6, 'opacity="0.6"') +
+      shine('M126 12Q138 16 140 28', c)
+    );
+  },
+  // Wool, with a pompom.
+  wool: () => {
+    const c = '#2F7C86';
+    const shape = 'M80 46Q76 12 115 10Q154 12 150 46Q115 32 80 46Z';
+    return (
+      circle(115, 9, 9, C.gold) +
+      line('M109 6q5 4 11 0M108 11q7 4 13 0M115 2v13', dark(C.gold, 0.3), 1.6) +
+      path(shape, c) +
+      clip(
+        path(shape, '#000'),
+        line(
+          'M76 28L84 20L92 28L100 20L108 28L116 20L124 28L132 20L140 28L148 20L156 28',
+          '#F6EFE2',
+          4,
+        ) + ell(84, 30, 10, 26, dark(c, 0.4), 'opacity="0.4"'),
+      ) +
+      path('M78 44Q115 28 152 44L153 56Q115 41 77 56Z', '#F6EFE2') +
+      [84, 92, 100, 108, 116, 124, 132, 140, 147]
+        .map((x) =>
+          line(`M${x} ${40.5 - Math.sin(((x - 78) / 74) * Math.PI) * 6}v10`, '#C9C0B0', 1.8),
+        )
+        .join('')
+    );
+  },
+  // Flowers of the plaza.
+  flowers: () =>
+    line('M78 52Q115 24 152 52', C.oliveDark, 4) +
+    ring(12, (x, y, t, i) =>
+      ell(
+        x,
+        y + (i % 2 ? 6 : -5),
+        6.4,
+        3.4,
+        i % 2 ? C.olive : C.oliveDark,
+        `transform="rotate(${(t - 0.5) * 90 + (i % 2 ? 30 : -30)} ${x} ${y})"`,
+      ),
+    ) +
+    ring(7, (x, y, t, i) => {
+      const c = [C.geranium, '#F6EFE2', C.gold, '#D8789A'][i % 4];
+      const size = i % 2 ? 5 : 6.4;
+      let out = '';
+      for (let k = 0; k < 5; k += 1) {
+        const a = (k / 5) * Math.PI * 2 + i;
+        out += circle(
+          x + Math.cos(a) * size * 0.8,
+          y + Math.sin(a) * size * 0.8,
+          size * 0.66,
+          k < 2 ? light(c, 0.25) : c,
+        );
+      }
+      return out + circle(x, y, size * 0.42, c === C.gold ? C.wood : C.sun);
+    }),
+  // The hat of someone who goes far: felt, a leather band, a feather.
+  travel: () => {
+    const c = '#7A5638';
+    return (
+      path(
+        'M52 50Q64 34 84 38H146Q166 34 178 50Q160 62 146 53Q115 41 84 53Q70 62 52 50Z',
+        dark(c, 0.3),
+      ) +
+      path(
+        'M52 48Q66 34 84 37Q115 28 146 37Q164 34 178 48Q160 56 146 49Q115 37 84 49Q70 56 52 48Z',
+        c,
+      ) +
+      path(
+        'M85 43Q80 14 100 8Q110 5 115 11Q122 5 132 8Q150 14 145 43Q115 31 85 43Z',
+        light(c, 0.1),
+      ) +
+      path('M85 43Q80 14 100 8Q96 22 98 37Q92 39 85 43Z', dark(c, 0.3), 'opacity="0.6"') +
+      line('M115 11Q113 18 115 24', dark(c, 0.45), 2.4) +
+      path('M84 34Q115 20 146 34L146 43Q115 31 84 43Z', '#3A2417') +
+      rect(110, 25, 9, 9, 'none', 'rx="1.5" stroke="#E8C77A" stroke-width="2"') +
+      path('M138 36Q146 12 162 4Q164 22 144 38Z', C.door) +
+      line('M140 38Q150 20 160 8', light(C.door, 0.5), 1.6) +
+      shine('M126 13Q138 16 140 26', c)
+    );
+  },
+  // Laurel, in green and gold.
+  laurel: () =>
+    line('M80 56Q115 22 150 56', C.oliveDark, 3) +
+    ring(13, (x, y, t, i) => {
+      const side = t < 0.5 ? -1 : 1;
+      const c = i % 3 === 0 ? C.gold : i % 2 ? C.olive : light(C.olive, 0.22);
+      const leaf = (dy, turn, tone) =>
+        ell(x, y + dy, 8, 3.7, tone, `transform="rotate(${side * turn} ${x} ${y + dy})"`);
+      return i === 6 ? '' : leaf(4, 62, dark(c, 0.22)) + leaf(-4, -28, c);
+    }) +
+    circle(115, 35, 5, C.gold) +
+    circle(116, 34, 2, '#FFE9B8'),
+};
+
 /** One keepsake from each region. The player gets it at the end of the region. */
 const KEEPSAKES = {
   // Villaluz: a geranium from Rosa's window.
@@ -705,5 +960,6 @@ export const playerArt = [
     each(HAIR_COLOURS, (colour, hex) => [layer(`beard-${id}-${colour}`, () => draw(hex))]),
   ),
   ...each(GLASSES, (id, body) => [layer(`glasses-${id}`, () => body + BRIDGE[id])]),
+  ...each(HATS, (id, draw) => [layer(`hat-${id}`, draw)]),
   ...each(KEEPSAKES, (id, draw) => [layer(`keepsake-${id}`, draw)]),
 ];
