@@ -14,6 +14,7 @@
  * | no_speech         | Nothing was heard before the time ran out.          |
  * | error             | Any other failure (network, audio device).          |
  */
+import { create } from 'zustand';
 import type { CheckAnswer } from '@/engine/contracts';
 
 export const SPEECH_LANG = 'es-ES';
@@ -61,6 +62,14 @@ export function isSpeechSupported(): boolean {
 
 let active: RecognitionLike | null = null;
 
+/** True while the microphone listens. The music and the places are then silent. */
+export const useListening = create<{ listening: boolean }>()(() => ({ listening: false }));
+
+function setActive(recognition: RecognitionLike | null): void {
+  active = recognition;
+  useListening.setState({ listening: recognition !== null });
+}
+
 /** Stops the current listening, if any. Its promise resolves with "no_speech". */
 export function stopListening(): void {
   active?.stop();
@@ -77,7 +86,7 @@ export function listenOnce(timeoutMs = SPEECH_TIMEOUT_MS): Promise<SpeechResult>
       if (done) return;
       done = true;
       clearTimeout(timer);
-      if (active === recognition) active = null;
+      if (active === recognition) setActive(null);
       resolve(result);
     };
 
@@ -89,7 +98,7 @@ export function listenOnce(timeoutMs = SPEECH_TIMEOUT_MS): Promise<SpeechResult>
       resolve({ ok: false, reason: 'error' });
       return;
     }
-    active = recognition;
+    setActive(recognition);
     recognition.lang = SPEECH_LANG;
     recognition.interimResults = false;
     recognition.continuous = false;
