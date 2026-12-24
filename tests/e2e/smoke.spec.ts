@@ -6,8 +6,10 @@ test('the app starts at the front door and the engine renders', async ({ page })
 
   await page.goto('/');
   await expect(page.getByRole('heading', { name: 'El Mapa del Tiempo' })).toBeVisible();
-  await expect(page.getByRole('button', { name: 'Start' }).first()).toBeFocused();
   await expect(page.locator('.game-canvas[data-engine="ready"] canvas')).toBeVisible();
+  // The door in the scene is a "Start" button too, and it comes first in the page. The panel's button has the focus.
+  await expect(page.locator('.scene-hotspot[data-object-id="outside.puerta"]')).toBeVisible();
+  await expect(page.locator('.door__go', { hasText: 'Start' })).toBeFocused();
   expect(errors).toEqual([]);
 });
 

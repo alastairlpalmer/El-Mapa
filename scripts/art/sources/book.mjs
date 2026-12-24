@@ -29,6 +29,7 @@ import { zone2Art } from './zone2.mjs';
 import { zone2Words } from './zone2-words.mjs';
 import { zone3Art } from './zone3.mjs';
 import { zone3Words } from './zone3-words.mjs';
+import { zone4Art } from './zone4.mjs';
 import { zone5Art } from './zone5.mjs';
 import { zone5People } from './zone5-people.mjs';
 import { zone6Art } from './zone6.mjs';
@@ -42,6 +43,7 @@ const DRAWINGS = new Map(
     ...zone2Art,
     ...zone2Words,
     ...zone3Art,
+    ...zone4Art,
     ...zone3Words,
     ...zone5Art,
     ...zone5People,
@@ -118,6 +120,11 @@ const STOPS = {
   escuela: [toledo('escuela'), '580 90 760 570'],
   juderia: [toledo('juderia'), '580 130 760 570'],
   molino: [toledo('molino', 'night'), '640 -20 1000 750'],
+  tenochtitlan: [['zone4/lago_mid_base'], '520 60 880 660'],
+  tlatelolco: [['zone4/mercado_mid_base'], '520 100 880 660'],
+  calzada: [['zone4/calzada_mid_base'], '520 60 880 660'],
+  andes: [['zone4/andes_mid_base'], '520 60 880 660'],
+  colegio: [['zone4/colegio_mid_base'], '520 60 880 660'],
   biblioteca: [['zone5/biblioteca_mid_base'], '520 30 880 660'],
   mancha: [['zone5/mancha_mid_base'], '560 80 860 645'],
   tormes: [['zone5/tormes_mid_base'], '560 40 920 690'],
@@ -132,6 +139,7 @@ const REGIONS = {
   1: [PLAZA, '80 -60 1760 770'],
   2: [camino('albergue'), '80 -60 1760 770'],
   3: [toledo('puerta'), '80 -60 1760 770'],
+  4: [['zone4/lago_mid_base'], '80 -60 1760 770'],
   5: [['zone5/biblioteca_mid_base'], '80 -60 1760 770'],
   6: [['zone6/emisora_mid_base'], '80 -60 1760 770'],
 };

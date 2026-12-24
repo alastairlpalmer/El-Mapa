@@ -20,6 +20,7 @@ export const COPY = {
     welcome: 'Welcome',
     pitch: 'Learn the Spanish of Spain inside a story.',
     pitchMore: 'Open the door and meet the people of Villaluz.',
+    play: 'Play',
     start: 'Start',
     continue: 'Continue',
     keepPlaying: 'Play the last quest again',
@@ -267,6 +268,7 @@ export const COPY = {
     passwordRule: '8 characters or more.',
     agree: 'I am 16 or older, and I have read the privacy page.',
     haveAccount: 'I have an account',
+    logInOrCreate: 'Log in or create an account',
     confirmTitle: 'Check your email',
     confirmHelp: (email: string) =>
       `We sent a link to ${email}. Select it to finish. Look in the spam folder too.`,
@@ -276,6 +278,7 @@ export const COPY = {
     sending: 'Sending…',
     resetSent: (email: string) =>
       `If there is an account for ${email}, a link is on its way. Look in the spam folder too.`,
+    back: 'Back',
     backToLogin: 'Back to log in',
     saveNewPassword: 'Save the new password',
     saving: 'Saving…',

@@ -1728,6 +1728,30 @@ button.chip {
   border-color: var(--color-accent);
 }
 
+/* Where the progress of a player without an account is. */
+.door__local {
+  margin: 0;
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.door__local .link-button {
+  min-height: 0;
+  padding: 0;
+  font-size: inherit;
+}
+
+/* A phone on its side: a smaller title, so that both buttons are in view. */
+@media (max-height: 26rem) {
+  .screen--door:has(.door__local) .door__title {
+    width: min(100%, 22rem);
+    padding-block: var(--space-2);
+    padding-inline: 0;
+    font-size: var(--text-lg);
+    white-space: nowrap;
+  }
+}
+
 /* A form with its own title: "Welcome" above it says nothing new. */
 .door-note:has(.email-login__title) > .door-note__head {
   display: none;
