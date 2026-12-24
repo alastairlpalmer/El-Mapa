@@ -2060,14 +2060,14 @@ button.chip {
 .home__book {
   display: grid;
   /* Each name has its own width, so long names do not touch. */
-  grid-template-columns: repeat(6, auto);
+  grid-template-columns: repeat(7, auto);
   justify-content: space-between;
   gap: var(--space-1);
   padding-top: var(--space-2);
   border-top: 1px solid var(--color-border-soft);
 }
 
-/* One page of the book: the icon, and its name below. All six are in one row. */
+/* One page of the book: the icon, and its name below. All seven are in one row. */
 .home__tab {
   display: grid;
   justify-items: center;
@@ -2321,7 +2321,8 @@ button.chip {
 
   .book__tabs {
     display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
+    /* Each name has its own width, so six names fit in one row. */
+    grid-template-columns: repeat(6, auto);
     gap: var(--space-1);
   }
 
@@ -2492,11 +2493,14 @@ button.chip {
   display: grid;
 }
 
-/* A very narrow phone: three buttons in a row. */
+/* A very narrow phone: two rows of buttons. */
 @media (max-width: 23rem) {
-  .book__tabs,
-  .home__book {
+  .book__tabs {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .home__book {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
 

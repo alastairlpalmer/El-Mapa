@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { expect, test } from '@playwright/test';
 import type { Page } from '@playwright/test';
+import { skipArrival } from './player';
 
 /**
  * Plays the Prologue from the front door to the summary, like a player.
@@ -42,9 +43,13 @@ function escape(text: string): string {
 /** Does one action on the screen. Returns false at the front door. */
 async function playOneBeat(page: Page, name: string): Promise<boolean> {
   const any = page
-    .locator('.door-note, .ticket, .character, .summary, .task, .dock__primary')
+    .locator('.arrival, .door-note, .ticket, .character, .summary, .task, .dock__primary')
     .first();
   await any.waitFor();
+  if (await page.locator('.arrival').isVisible()) {
+    await skipArrival(page);
+    return true;
+  }
   if (await page.locator('.door-note').isVisible()) return false;
 
   if (await page.locator('.ticket__input').isVisible()) {
@@ -154,6 +159,7 @@ test('the Prologue plays to the end, and a reload keeps the place', async ({ pag
 test('a wrong choice gives a hint and a tried mark, with kind words', async ({ page }) => {
   await page.goto(START);
   await page.getByRole('button', { name: 'Start' }).first().click();
+  await skipArrival(page);
   await page.locator('.ticket__input').fill('Alex');
   await page.getByRole('button', { name: 'Next' }).click();
   await page.locator('.ticket__choice-button[data-value="m"]').click();

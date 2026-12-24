@@ -1,4 +1,5 @@
 import { expect, test } from '@playwright/test';
+import { skipArrival } from './player';
 
 /** Some browsers have no Spanish voice, or no speech at all. The voice files must play there. */
 test('Spanish lines play with no speech engine in the browser', async ({ page }) => {
@@ -16,6 +17,7 @@ test('Spanish lines play with no speech engine in the browser', async ({ page })
   await page.goto('/?renderer=canvas');
   expect(await page.evaluate(() => 'speechSynthesis' in window)).toBe(false);
   await page.getByRole('button', { name: 'Start' }).first().click();
+  await skipArrival(page);
   await page.locator('.ticket__input').fill('Alex');
   await page.getByRole('button', { name: 'Next' }).click();
   await page.locator('.ticket__choice-button[data-value="m"]').click();

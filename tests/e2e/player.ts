@@ -145,12 +145,21 @@ export async function installVoice(page: Page): Promise<void> {
   });
 }
 
+/** The arrival plays one time, for a new player, after the start button. */
+export async function skipArrival(page: Page): Promise<void> {
+  await page.locator('.arrival').getByRole('button', { name: 'Skip' }).click();
+}
+
 /** Does one action. Returns false at the front door. */
 export async function beat(page: Page): Promise<boolean> {
   const any = page
-    .locator('.door-note, .ticket, .character, .summary, .task, .dock__primary')
+    .locator('.arrival, .door-note, .ticket, .character, .summary, .task, .dock__primary')
     .first();
   await any.waitFor();
+  if (await page.locator('.arrival').isVisible()) {
+    await skipArrival(page);
+    return true;
+  }
   if (await page.locator('.door-note').isVisible()) return false;
   if (await page.locator('.ticket__input').isVisible()) {
     await page.locator('.ticket__input').fill(NAME);

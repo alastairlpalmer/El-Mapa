@@ -13,6 +13,8 @@ import { useModeStore } from '@/modes/modeStore';
 import { GameCanvas } from '@/scenes/GameCanvas';
 import { useSoundWorld } from '@/sound/useSoundWorld';
 import { useGameStore } from '@/store/gameStore';
+import { Arrival } from '@/story/Arrival';
+import { useArrival } from '@/story/arrivalStore';
 import { COPY } from '@/ui/copy';
 import { DoorScreen } from '@/ui/screens/DoorScreen';
 import { QuestScreen } from '@/ui/screens/QuestScreen';
@@ -33,6 +35,7 @@ export function App() {
   const error = useGameStore((s) => s.error);
   const leaveQuest = useGameStore((s) => s.leaveQuest);
   const mode = useModeStore((s) => s.mode);
+  const arriving = useArrival((s) => s.playing);
   const [settingsOpen, setSettingsOpen] = useState(false);
 
   useEffect(() => {
@@ -62,7 +65,7 @@ export function App() {
       {phase === 'door' && mode === null && <DoorScreen />}
       {phase === 'door' && mode === 'lantern' && <LanternGame />}
       {phase === 'door' && mode === 'messages' && <MessagesGame />}
-      {phase === 'quest' && <QuestScreen />}
+      {phase === 'quest' && (arriving ? <Arrival /> : <QuestScreen />)}
       <WordReward />
       <StatusChips />
 

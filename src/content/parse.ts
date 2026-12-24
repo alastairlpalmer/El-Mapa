@@ -15,6 +15,7 @@ import {
   ProgressFileSchema,
   PostcardSchema,
   QuestSchema,
+  RecapsFileSchema,
   WordsFileSchema,
   ZoneFileSchema,
 } from './schema';
@@ -94,6 +95,12 @@ export function parseContentFiles(files: RawContentFiles, rootLabel = 'content')
     if (relPath === 'echo/echo.json') {
       const data = parse(file, EchoFileSchema, raw);
       if (data) bundle.echo = { file, data };
+      continue;
+    }
+
+    if (relPath === 'story/recaps.json') {
+      const data = parse(file, RecapsFileSchema, raw);
+      if (data) bundle.recaps = { file, data };
       continue;
     }
 

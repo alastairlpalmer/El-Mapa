@@ -146,7 +146,14 @@ export const COPY = {
   book: {
     open: 'Rosa’s book',
     close: 'Close the book',
-    tabs: { map: 'Map', gallery: 'Gallery', museum: 'Museum', journal: 'Journal', stats: 'Stats' },
+    tabs: {
+      map: 'Map',
+      story: 'Story',
+      gallery: 'Gallery',
+      museum: 'Museum',
+      journal: 'Journal',
+      stats: 'Stats',
+    },
     tabsLabel: 'Pages of the book',
     // Map
     mapHelp: 'Each quest gives one map piece. All pieces show the whole region.',

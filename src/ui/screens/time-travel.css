@@ -4,16 +4,16 @@
 .time-travel {
   position: fixed;
   inset: 0;
-  z-index: 100;
+  z-index: var(--z-cinematic);
   display: grid;
   place-items: center;
   overflow: hidden;
-  background: var(--color-scrim-strong);
+  background: var(--color-night);
 }
 
 .time-travel__page {
   position: absolute;
-  inset: var(--space-6);
+  inset: var(--space-3);
   display: grid;
   place-items: center;
   overflow: hidden;
@@ -73,7 +73,7 @@
   align-self: start;
   display: grid;
   gap: var(--space-1);
-  max-inline-size: 80%;
+  max-inline-size: min(80%, 100% - var(--space-6) * 3);
   margin: 0;
   margin-block-start: calc(var(--space-6) * 2);
   padding: var(--space-3) var(--space-6);

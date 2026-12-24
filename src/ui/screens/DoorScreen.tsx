@@ -15,6 +15,7 @@ import { LevelButton } from '@/progress/LevelButton';
 import { LevelScreen } from '@/progress/LevelScreen';
 import { useAuthStore } from '@/store/authStore';
 import { useGameStore } from '@/store/gameStore';
+import { useArrival } from '@/story/arrivalStore';
 import { assetUrl } from '@/ui/asset';
 import { DoorWelcome } from '@/ui/components/DoorWelcome';
 import { bookContent, questMinutes, questTitle } from '@/ui/contentLookup';
@@ -134,7 +135,10 @@ export function DoorScreen() {
 
   const go = () => {
     if (toNewRegion) setBook('map');
-    else void startQuest(questId ?? undefined);
+    else {
+      if (firstRun) useArrival.getState().play();
+      void startQuest(questId ?? undefined);
+    }
   };
 
   return (
@@ -247,24 +251,26 @@ export function DoorScreen() {
                     <PlayerFaceIcon />
                     {PLAYER_COPY.nav}
                   </button>
-                  {(['map', 'gallery', 'museum', 'journal', 'stats'] as const).map((tab) => (
-                    <button
-                      key={tab}
-                      type="button"
-                      className="home__tab"
-                      data-testid={`book-${tab}`}
-                      onClick={() => setBook(tab)}
-                    >
-                      <Icon name={BOOK_ICONS[tab]} />
-                      {COPY.book.tabs[tab]}
-                      {(tab === 'map' || tab === 'gallery') && extras[tab] > 0 && (
-                        <span className="home__new">
-                          {extras[tab]}
-                          <span className="visually-hidden"> {COPY.home.extras}</span>
-                        </span>
-                      )}
-                    </button>
-                  ))}
+                  {(['map', 'story', 'gallery', 'museum', 'journal', 'stats'] as const).map(
+                    (tab) => (
+                      <button
+                        key={tab}
+                        type="button"
+                        className="home__tab"
+                        data-testid={`book-${tab}`}
+                        onClick={() => setBook(tab)}
+                      >
+                        <Icon name={BOOK_ICONS[tab]} />
+                        {COPY.book.tabs[tab]}
+                        {(tab === 'map' || tab === 'gallery') && extras[tab] > 0 && (
+                          <span className="home__new">
+                            {extras[tab]}
+                            <span className="visually-hidden"> {COPY.home.extras}</span>
+                          </span>
+                        )}
+                      </button>
+                    ),
+                  )}
                 </nav>
               )}
             </>

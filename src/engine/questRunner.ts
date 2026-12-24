@@ -1745,7 +1745,8 @@ function englishVisible(state: QuestRunState, ctx: QuestContext, step: Step): bo
   return automatic && !hidden;
 }
 
-function letterView(
+/** Also used by the story page, where a finished letter can be read again. */
+export function letterView(
   letter: RenderedLetter | undefined,
   letterId: string,
   shownLines: number,
