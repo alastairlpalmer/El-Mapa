@@ -10,12 +10,14 @@ import { lookKey, lookLayers } from '@/player/look';
 import { usePlayerLook } from '@/player/usePlayer';
 import { useGameStore } from '@/store/gameStore';
 import { playSpanish, useVoice } from '@/ui/audio';
-import { objectOfWord, wordObjectEntries } from '@/ui/contentLookup';
+import { bookContent, objectOfWord, wordObjectEntries } from '@/ui/contentLookup';
 import { playSound } from '@/ui/sfx';
 import { feedbackCue } from '@/app/feedbackCue';
 import { HOME_AFTER } from '@/app/home';
 import { useRewardStore } from '@/app/rewardStore';
 import { useModeStore } from '@/modes/modeStore';
+import { villageColourLevel } from '@/learner/mastery';
+import { zoneOfQuest } from '@/visit/visitData';
 
 /** The scene behind the front door and before the first quest step sets one. */
 const DOOR_SCENE = 'casa.outside';
@@ -43,7 +45,16 @@ export function useSceneDirector(): void {
   const dayScene =
     phase === 'quest' && view && view.kind !== 'finished' ? (view.sceneId ?? restScene) : restScene;
   const sceneId = modeScene ?? dayScene;
+  const visited = useModeStore((s) => s.questId);
+  const inLantern = useModeStore((s) => s.mode === 'lantern');
   const stepKey = view && view.kind !== 'finished' ? `${view.stepId}:${view.pass}` : phase;
+
+  // The lantern brings its own dark, so its places keep their painted light. A quest keeps the
+  // hour of the story: a task can ask for "good morning".
+  const world = inLantern ? 'painted' : phase === 'quest' ? 'story' : 'clock';
+  useEffect(() => {
+    sceneController.setWorldMode(world);
+  }, [world]);
 
   useEffect(() => {
     void sceneController.setScene(sceneId).catch((error: unknown) => console.error(error));
@@ -51,7 +62,7 @@ export function useSceneDirector(): void {
 
   // The player is at home between the quests.
   const look = usePlayerLook();
-  const inHall = atHome && phase === 'door' && night === null;
+  const inHall = atHome && phase === 'door' && !night && sceneId === HOME_SCENE;
   useEffect(() => {
     if (!inHall) {
       sceneController.setPlayer(null);
@@ -113,8 +124,13 @@ export function useSceneDirector(): void {
   // The village colour changes between tasks only (art bible).
   useEffect(() => {
     if (phase === 'loading' || phase === 'error') return;
-    sceneController.setVillageColour(useGameStore.getState().villageColour());
-  }, [phase, stepKey]);
+    const store = useGameStore.getState();
+    // A visit shows the colour that the player brought back to that region.
+    const words = visited ? bookContent().coreWordIds.get(zoneOfQuest(visited)) : undefined;
+    sceneController.setVillageColour(
+      words ? villageColourLevel(words, store.progress, new Date()) : store.villageColour(),
+    );
+  }, [phase, stepKey, sceneId, visited]);
 
   const focus = night || (phase === 'quest' && view?.kind === 'task');
   useEffect(() => {

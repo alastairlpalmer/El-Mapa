@@ -138,6 +138,29 @@ export function computeSceneTransform(
   };
 }
 
+/** The part of the painting that a tall view shows, from top to bottom. */
+const TALL_VIEW = { top: -100, height: 1280 } as const;
+
+/**
+ * A portrait screen with no dock: the painting fills the height and the player looks from side
+ * to side. `pan` is 0 (left end of the subject) to 1 (right end).
+ * Null = all of the subject fits already, so there is nothing to pan.
+ */
+export function panTransform(
+  canvas: Size,
+  pan: number,
+  subject: Rect = DEFAULT_SUBJECT,
+): SceneTransform | null {
+  const scale = canvas.height / TALL_VIEW.height;
+  if (canvas.height <= 0 || subject.width * scale <= canvas.width) return null;
+  const spare = subject.width * scale - canvas.width;
+  return {
+    scale,
+    offsetX: -subject.x * scale - spare * clamp(pan, 0, 1),
+    offsetY: -TALL_VIEW.top * scale,
+  };
+}
+
 /** A logical rect in CSS pixels of the canvas. */
 export function logicalToCanvasRect(rect: Rect, transform: SceneTransform): Rect {
   return {
@@ -148,11 +171,21 @@ export function logicalToCanvasRect(rect: Rect, transform: SceneTransform): Rect
   };
 }
 
+/** The part of a rect inside the canvas. A rect that is not in view, or no canvas: no change. */
+function seenPart(rect: Rect, canvas: Size): Rect {
+  const x = Math.max(rect.x, 0);
+  const y = Math.max(rect.y, 0);
+  const width = Math.min(rect.x + rect.width, canvas.width) - x;
+  const height = Math.min(rect.y + rect.height, canvas.height) - y;
+  return width > 0 && height > 0 ? { x, y, width, height } : rect;
+}
+
 /**
- * The hotspot of an object: its rect, made larger around its centre to 44 × 44 if it is smaller,
- * and moved to stay inside the canvas.
+ * The hotspot of an object: the part of its rect that the canvas shows, made larger around its
+ * centre to 44 × 44 if it is smaller, and moved to stay inside the canvas.
  */
-export function hotspotRect(rect: Rect, canvas: Size, min: number = MIN_HOTSPOT): Rect {
+export function hotspotRect(full: Rect, canvas: Size, min: number = MIN_HOTSPOT): Rect {
+  const rect = seenPart(full, canvas);
   const width = Math.max(rect.width, min);
   const height = Math.max(rect.height, min);
   let x = rect.x - (width - rect.width) / 2;

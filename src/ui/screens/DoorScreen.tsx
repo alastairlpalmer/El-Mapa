@@ -9,6 +9,7 @@ import { canOpenNextZone, openExtras } from '@/engine/unlocks';
 import { REVIEW_MAX_WORDS } from '@/learner/review';
 import { CharacterScreen } from '@/player/CharacterScreen';
 import { PLAYER_COPY } from '@/player/playerCopy';
+import { useModeStore } from '@/modes/modeStore';
 import { PlayerFaceIcon } from '@/player/PlayerFaceIcon';
 import { useAuthStore } from '@/store/authStore';
 import { useGameStore } from '@/store/gameStore';
@@ -20,6 +21,7 @@ import { ModeButtonText } from '@/ui/components/ModeButtonText';
 import { Icon } from '@/ui/icons';
 import { BOOK_ICONS, HomeBook, type BookTab } from '@/ui/screens/HomeBook';
 import { ZONE_COPY } from '@/ui/zoneCopy';
+import { HomeThings } from '@/visit/HomeThings';
 
 /** The scene object of the front door. The door hotspot does the same as the button. */
 const DOOR_OBJECT = 'outside.puerta';
@@ -55,7 +57,10 @@ export function DoorScreen() {
   const goal = useGameStore((s) => s.profile?.settings.newWordsPerDay ?? Infinity);
   const buttonRef = useRef<HTMLButtonElement>(null);
   const [character, setCharacter] = useState(false);
-  const [book, setBook] = useState<BookTab | null>(null);
+  const [book, setBook] = useState<BookTab | null>(() =>
+    useModeStore.getState().backToMap ? 'map' : null,
+  );
+  useEffect(() => useModeStore.getState().mapOpened(), []);
   useEffect(() => buttonRef.current?.focus(), [authStatus]);
   // Email first, then a code (decision 2). Without Supabase the game is local only.
   const needsLogin = authStatus === 'signedOut';
@@ -137,6 +142,7 @@ export function DoorScreen() {
       {!needsLogin && !home && (
         <SceneHotspots hotspots={[{ id: DOOR_OBJECT, label: label }]} onSelect={go} />
       )}
+      {!needsLogin && home && !character && !book && <HomeThings />}
       {!needsLogin && home && !character && !book && (
         <SceneHotspots
           hotspots={[{ id: PLAYER_OBJECT, label: PLAYER_COPY.tapFigure }]}

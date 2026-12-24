@@ -67,6 +67,8 @@ await sceneController.restoreObject('hall.mesa', 'learning');
 | `setFocusMode(on)`                    | Scrim at 25%, ambient life at 30% speed, 30% of the dust, no parallax.                        |
 | `setReducedMotion(on)`                | No parallax, no particles, no drift. Every change is a 150 ms fade.                           |
 | `setSafeRect(rect \| null)`           | The free part of the canvas (CSS pixels). The scene keeps its subject area inside it.         |
+| `setPan(0 to 1 \| null)`              | Portrait screen: a tall view that the player moves from side to side. Null = the usual fit.   |
+| `setWorldMode(mode)`                  | `clock`, `story` (the calendar only) or `painted`. The next `setScene` uses it.               |
 | `setSpeaking(id \| null)`             | Moves the mouth of a character while a voice plays.                                           |
 | `react(id, mood)`                     | `happy` or `puzzled` for under 1 s, then the face at rest.                                    |
 | `highlightObject(id \| null)`         | Gold outline. In focus mode: a soft hole in the scrim. A highlighted character = full colour. |
@@ -151,6 +153,21 @@ The share picture is the only image with text. Links show it outside the game.
 
 `person('javi')` in `defs/art.ts` gives a character that breathes, blinks, talks and reacts.
 
+## Clock and calendar
+
+Code: `src/scenes/world/`. `applyWorld` changes a definition before the scene is built.
+
+| What                | Rule                                                                                               |
+| ------------------- | -------------------------------------------------------------------------------------------------- |
+| Time of day         | Morning 6–11, afternoon 12–17 (as painted), evening 18–20, night 21–5. Art bible 6.2               |
+| Places with a clock | The list in `places.ts`: outdoor scenes that are painted by day. All other scenes stay as painted  |
+| Quests              | A quest keeps the hour of the story, because a task can ask for "Buenos días"                      |
+| Light               | One soft picture, multiplied over the scene. At night each person stands in a pool of light        |
+| December            | 1 December to 6 January: lights in the plaza, at the door and in the hall. Snow outdoors in Zone 1 |
+| Tests               | `?hour=21&date=2026-12-24` in the address of the game or of the preview page                       |
+
+`defs/spots.ts` has the place of things that are part of a painting (the church, the fountain). A visitor can touch them (`src/visit/`).
+
 ## Preview page
 
 Run `npm run dev` and open `http://localhost:5173/src/scenes/preview.html`.
@@ -165,10 +182,9 @@ Run `npm run dev` and open `http://localhost:5173/src/scenes/preview.html`.
 | Thing                       | Now                                          | Final                                                              |
 | --------------------------- | -------------------------------------------- | ------------------------------------------------------------------ |
 | All images in `assets/art/` | Interim art that code paints                 | The art source of decision 5. Atlases, normal maps (art bible 14). |
-| Sky                         | A painted image for each scene               | Real time of day                                                   |
 | Colour spread, fading       | A soft blob mask with an uneven edge         | A mask for each object                                             |
 | New outline                 | 8 flat copies of the sprite behind it (3 px) | An uneven pencil line                                              |
 | Light                       | Painted light, and glows that breathe        | Phaser lights with normal maps                                     |
 | Characters                  | One pose, 6 faces, breath                    | A rig with gestures                                                |
 
-Not built yet: phone tilt parallax, effects quality levels, high-contrast outline width, time of day, Rosa's paper tags on objects, the "light strength" row of art bible 5.4.
+Not built yet: phone tilt parallax, effects quality levels, high-contrast outline width, Rosa's paper tags on objects, the "light strength" row of art bible 5.4.

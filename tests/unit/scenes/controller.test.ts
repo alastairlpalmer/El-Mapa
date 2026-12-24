@@ -41,6 +41,12 @@ function fakeEngine(): FakeEngine {
     setSafeRect: (rect) => {
       engine.calls.push(`safe:${rect ? rect.height : 'null'}`);
     },
+    setPan: (position) => {
+      engine.calls.push(`pan:${position ?? 'null'}`);
+    },
+    setWorldMode: (mode) => {
+      engine.calls.push(`world:${mode}`);
+    },
     highlightObject: (id) => {
       engine.calls.push(`highlight:${id}`);
     },
