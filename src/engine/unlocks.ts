@@ -120,6 +120,20 @@ export function mapPieces(
   return { earned, total: main.length, complete: main.length > 0 && earned === main.length };
 }
 
+/** How many favours or culture lessons are open and not played yet: the marks on the home screen. */
+export function openExtras(
+  kind: 'side' | 'culture',
+  zoneFiles: readonly ZoneFile[],
+  questProgress: readonly QuestProgress[],
+): number {
+  return zoneFiles
+    .flatMap((zone) => zone.quests.filter((q) => q.kind === kind).map((q) => ({ zone, q })))
+    .filter(
+      ({ zone, q }) =>
+        !isQuestComplete(q.id, questProgress) && isQuestAvailable(q.id, zone, questProgress),
+    ).length;
+}
+
 /** A favour (side quest) on the map page: done, open now, or locked. */
 export interface SideQuestView {
   questId: string;

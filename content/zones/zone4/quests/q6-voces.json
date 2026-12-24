@@ -345,8 +345,8 @@
       "type": "dialogue_choice",
       "prompt": {
         "speaker": "diego",
-        "es": "¿Qué versión es la verdad?",
-        "en": "Which version is the truth?"
+        "es": "¿Cuál es la versión verdadera?",
+        "en": "Which is the true version?"
       },
       "options": [
         {
@@ -355,8 +355,8 @@
           "correct": true
         },
         {
-          "es": "Solo la carta de Cortés es verdad.",
-          "en": "Only Cortés’s letter is true.",
+          "es": "Solo la carta de Cortés dice la verdad.",
+          "en": "Only Cortés’s letter tells the truth.",
           "correct": false
         },
         {

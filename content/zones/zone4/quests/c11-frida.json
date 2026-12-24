@@ -31,10 +31,10 @@
       "kind": "line",
       "id": "z4.c11.s2",
       "speaker": "ines",
-      "es": "Frida Kahlo era mexicana. Pintaba muchos autorretratos.",
+      "es": "Frida Kahlo era mexicana. Pintó muchos autorretratos.",
       "en": "Frida Kahlo was Mexican. She painted many self-portraits.",
       "introduces": ["z4.el-autorretrato"],
-      "words": ["z3.era", "z3.pintaba"]
+      "words": ["z3.era"]
     },
     {
       "kind": "task",

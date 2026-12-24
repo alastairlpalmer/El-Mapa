@@ -40,15 +40,17 @@
       "kind": "setting",
       "id": "z1.p.s0.2",
       "setting": "addressForm",
-      "en": "How should characters talk to you?",
+      "en": "Spanish words change for a man or a woman. Which words are for you?",
       "options": [
         {
           "value": "m",
-          "examples": ["querido", "bienvenido", "encantado"]
+          "examples": ["querido", "bienvenido", "encantado"],
+          "en": "The words for a man"
         },
         {
           "value": "f",
-          "examples": ["querida", "bienvenida", "encantada"]
+          "examples": ["querida", "bienvenida", "encantada"],
+          "en": "The words for a woman"
         }
       ]
     },

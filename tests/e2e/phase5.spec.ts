@@ -65,7 +65,9 @@ test('travel to El Camino and play Zone 2 to Santiago', async ({ page }, testInf
   // Rosa's map shows the new region. Travel.
   await expect(page.getByTestId('new-region')).toContainText('El Camino');
   await page.getByTestId('book-map').click();
-  await page.getByRole('button', { name: 'Travel to El Camino' }).click();
+  const travel = page.getByRole('button', { name: 'Travel to El Camino' });
+  await expect(travel).toBeInViewport();
+  await travel.click();
   await expect(page.getByTestId('time-travel')).toBeVisible();
   await screenshot(page, 'time-travel');
   await expect(page.getByTestId('time-travel')).toBeHidden({ timeout: 10_000 });

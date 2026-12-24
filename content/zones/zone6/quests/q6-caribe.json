@@ -190,8 +190,8 @@
       "type": "fill_gap",
       "prompt": {
         "speaker": "yolanda",
-        "es": "¿Por qué me llamas?",
-        "en": "Why are you calling me?"
+        "es": "¿Sabes por qué te llamo?",
+        "en": "Do you know why I am calling you?"
       },
       "text": "Rosa me pidió que te ___.",
       "en": "Rosa asked me to call you.",

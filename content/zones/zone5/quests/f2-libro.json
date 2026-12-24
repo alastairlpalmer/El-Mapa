@@ -22,7 +22,7 @@
       "kind": "line",
       "id": "z5.f2.s2",
       "speaker": "aurora",
-      "es": "Falta un libro. Alguien lo ha llevado.",
+      "es": "Falta un libro. Alguien se lo ha llevado.",
       "en": "A book is missing. Somebody has taken it.",
       "introduces": ["z5.alguien"],
       "words": []
@@ -34,7 +34,7 @@
       "check": true,
       "prompt": {
         "speaker": "aurora",
-        "es": "Alguien lo ha llevado.",
+        "es": "Alguien se lo ha llevado.",
         "en": "Somebody has taken it.",
         "audioOnly": true
       },

@@ -235,13 +235,13 @@
       "check": true,
       "prompt": {
         "speaker": "leo",
-        "es": "¿Y tú qué le dices a Leo?",
-        "en": "And what do you say to Leo?"
+        "es": "¿Y tú qué me dices?",
+        "en": "And what do you say to me?"
       },
-      "text": "___, pero es un correo formal.",
+      "text": "Lo ___, pero es un correo formal.",
       "en": "We are sorry, but it is a formal email.",
-      "answer": ["Lamentamos"],
-      "instruction": "Tell Leo, formally, that you regret it, but it is a formal email.",
+      "answer": ["lamentamos"],
+      "instruction": "Tell Leo, formally, that you are sorry (we), but it is a formal email.",
       "instructionEs": "Contesta a Leo: lo lamentáis, pero es un correo formal.",
       "words": ["z6.lamentamos", "z6.el-correo"]
     },
@@ -255,12 +255,12 @@
         "es": "Leo, ¿puedes solucionar lo del volumen?",
         "en": "Leo, can you fix the volume?"
       },
-      "tiles": ["Leo", "puede", "solucionar", "el", "volumen", "hoy.", "queja", "lamentamos"],
-      "answer": ["Leo puede solucionar el volumen hoy."],
-      "en": "Leo can fix the volume today.",
-      "instruction": "Say, for Leo, that he can fix the volume today. Tap the words in order.",
+      "tiles": ["Leo", "puede", "solucionar", "el", "problema", "hoy.", "queja", "lamentamos"],
+      "answer": ["Leo puede solucionar el problema hoy."],
+      "en": "Leo can fix the problem today.",
+      "instruction": "Say, for Leo, that he can fix the problem today. Tap the words in order.",
       "instructionEs": "Di que Leo puede solucionarlo hoy. Toca las palabras en orden.",
-      "words": ["z6.solucionar", "z6.el-volumen"]
+      "words": ["z6.solucionar"]
     },
     {
       "kind": "task",

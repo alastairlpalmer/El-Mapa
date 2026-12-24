@@ -399,8 +399,8 @@
       "tiles": ["Sin", "embargo,", "tienes", "razón.", "porque", "miedo."],
       "answer": ["Sin embargo, tienes razón."],
       "en": "However, you are right.",
-      "instruction": "Say he is right. Tap the words in order.",
-      "instructionEs": "Di que tiene razón. Toca las palabras en orden.",
+      "instruction": "Change your mind: say that, however, he is right. Tap the words in order.",
+      "instructionEs": "Cambia de opinión: ahora tiene razón. Toca las palabras en orden.",
       "words": ["z4.sin-embargo", "z4.tienes-razon"]
     },
     {

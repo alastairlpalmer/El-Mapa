@@ -1,7 +1,7 @@
 /* Los recados: the messenger game. All values come from tokens.css. */
 .door__modes {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--space-2);
   width: 100%;
 }
@@ -15,10 +15,6 @@
 }
 
 .button.messages-button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: var(--space-2);
   color: var(--color-gold-deep);
   background: var(--color-gold-bg);
   border-color: var(--color-gold);

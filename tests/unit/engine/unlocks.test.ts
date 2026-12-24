@@ -10,6 +10,7 @@ import {
   mapPieces,
   nextQuest,
   questPassed,
+  openExtras,
   sideQuests,
 } from '@/engine/unlocks';
 import { createProgress, reviewProgress } from '@/learner/srs';
@@ -252,6 +253,15 @@ describe('side quests (favours)', () => {
       ['z1.f1', 'done'],
       ['z1.f2', 'open'],
     ]);
+  });
+
+  it('counts the favours and lessons that are open and not played', () => {
+    expect(openExtras('side', [WITH_SIDE], done('z1.p'))).toBe(0);
+    const afterBoss = ['z1.p', 'z1.q1', 'z1.q2', 'z1.boss'];
+    const open = openExtras('side', [WITH_SIDE], done(...afterBoss));
+    expect(open).toBeGreaterThan(0);
+    expect(openExtras('side', [WITH_SIDE], done(...afterBoss, 'z1.f1'))).toBe(open - 1);
+    expect(openExtras('culture', [WITH_SIDE], done(...afterBoss))).toBe(0);
   });
 
   it('a zone with no favours gives an empty list', () => {

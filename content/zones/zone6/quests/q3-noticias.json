@@ -446,8 +446,8 @@
       "check": true,
       "prompt": {
         "speaker": "marta",
-        "es": "El sesenta por ciento de los oyentes escucha en el móvil.",
-        "en": "Sixty per cent of listeners listen on their phone.",
+        "es": "El sesenta por ciento de los oyentes nos escucha en el móvil.",
+        "en": "Sixty per cent of listeners listen to us on their phone.",
         "audioOnly": true
       },
       "options": [

@@ -143,8 +143,8 @@
       },
       "options": [
         {
-          "es": "El chocolate de cacao es delicioso.",
-          "en": "Chocolate made from cacao is delicious.",
+          "es": "El chocolate de aquí es delicioso.",
+          "en": "The chocolate here is delicious.",
           "correct": true
         },
         {

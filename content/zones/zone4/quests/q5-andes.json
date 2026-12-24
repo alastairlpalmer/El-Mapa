@@ -534,7 +534,7 @@
       "en": "I hope we will have enough quinoa.",
       "answer": ["tengamos"],
       "instruction": "Say you hope we will have enough quinoa.",
-      "instructionEs": "Di que esperas bastante quinoa para todos.",
+      "instructionEs": "Desea bastante quinoa para todos.",
       "words": ["z4.tengamos", "z4.la-quinoa"],
       "hint": "tener → tengamos"
     },
