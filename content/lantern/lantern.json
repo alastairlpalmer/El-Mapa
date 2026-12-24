@@ -174,6 +174,48 @@
       "painted": ["z3.la-ciudad", "z3.la-muralla", "z1.la-puerta", "z2.el-puente"]
     },
     {
+      "scene": "toledo.calle",
+      "after": "z3.q1-ciudad",
+      "name": {
+        "es": "La calle de los oficios",
+        "en": "The street of the trades"
+      },
+      "painted": ["z2.la-calle", "z3.el-herrero", "z3.el-barrio"]
+    },
+    {
+      "scene": "toledo.zocodover",
+      "after": "z3.q2-zocodover",
+      "name": {
+        "es": "Zocodover",
+        "en": "Zocodover market"
+      },
+      "painted": ["z3.la-alfombra", "z3.el-aceite", "z3.el-arroz", "z1.la-fruta", "z1.el-mercado"]
+    },
+    {
+      "scene": "toledo.escuela",
+      "after": "z3.q3-gente",
+      "name": {
+        "es": "La escuela de traductores",
+        "en": "The school of translators"
+      },
+      "painted": [
+        "z3.la-escuela",
+        "z3.la-biblioteca",
+        "z3.la-alfombra",
+        "z1.la-ventana",
+        "z1.la-mesa"
+      ]
+    },
+    {
+      "scene": "toledo.juderia",
+      "after": "z3.q4-recuerdo",
+      "name": {
+        "es": "La judería",
+        "en": "The Jewish quarter"
+      },
+      "painted": ["z1.la-puerta", "z1.la-ventana", "z3.el-barrio"]
+    },
+    {
       "scene": "toledo.molino",
       "after": "z3.q6-noche",
       "name": {
@@ -191,6 +233,138 @@
         "z2.la-noche",
         "z2.el-rio"
       ]
+    },
+    {
+      "scene": "americas.lago",
+      "after": "z4.q1-lago",
+      "name": {
+        "es": "El lago",
+        "en": "The lake"
+      },
+      "painted": ["z4.el-lago", "z4.la-isla", "z4.el-volcan", "z2.la-montana"]
+    },
+    {
+      "scene": "americas.mercado",
+      "after": "z4.q2-tlatelolco",
+      "name": {
+        "es": "El mercado de Tlatelolco",
+        "en": "The Tlatelolco market"
+      },
+      "painted": ["z1.el-mercado"]
+    },
+    {
+      "scene": "americas.casa",
+      "after": "z4.q3-opinion",
+      "name": {
+        "es": "La casa de Citlali",
+        "en": "Citlali’s house"
+      },
+      "painted": ["z1.la-casa"]
+    },
+    {
+      "scene": "americas.calzada",
+      "after": "z4.q4-deseo",
+      "name": {
+        "es": "La calzada",
+        "en": "The causeway"
+      },
+      "painted": ["z4.el-lago", "z2.el-puente"]
+    },
+    {
+      "scene": "americas.andes",
+      "after": "z4.q5-andes",
+      "name": {
+        "es": "Los Andes",
+        "en": "The Andes"
+      },
+      "painted": ["z2.la-montana", "z4.el-valle", "z4.la-nieve"]
+    },
+    {
+      "scene": "americas.colegio",
+      "after": "z4.q6-voces",
+      "name": {
+        "es": "El colegio",
+        "en": "The college"
+      },
+      "painted": ["z3.la-escuela"]
+    },
+    {
+      "scene": "libro.biblioteca",
+      "after": "z5.q1-biblioteca",
+      "name": {
+        "es": "La biblioteca de Rosa",
+        "en": "Rosa’s library"
+      },
+      "painted": [
+        "z5.la-estanteria",
+        "z3.la-biblioteca",
+        "z3.la-alfombra",
+        "z1.la-ventana",
+        "z1.el-libro"
+      ]
+    },
+    {
+      "scene": "libro.mancha",
+      "after": "z5.q2-mancha",
+      "name": {
+        "es": "La Mancha",
+        "en": "La Mancha"
+      },
+      "painted": ["z3.el-molino", "z2.el-camino", "z2.el-campo"]
+    },
+    {
+      "scene": "libro.tormes",
+      "after": "z5.q3-lazarillo",
+      "name": {
+        "es": "El río Tormes",
+        "en": "The river Tormes"
+      },
+      "painted": ["z2.el-puente", "z2.el-rio", "z2.la-catedral"]
+    },
+    {
+      "scene": "libro.poesia",
+      "after": "z5.q4-golondrinas",
+      "name": {
+        "es": "La calle del poema",
+        "en": "The street of the poem"
+      },
+      "painted": ["z5.la-golondrina", "z5.el-balcon", "z1.la-casa"]
+    },
+    {
+      "scene": "libro.palacio",
+      "after": "z5.q5-princesa",
+      "name": {
+        "es": "El palacio de la princesa",
+        "en": "The palace of the princess"
+      },
+      "painted": ["z2.el-palacio", "z4.el-jardin"]
+    },
+    {
+      "scene": "hoy.emisora",
+      "after": "z6.q1-radio",
+      "name": {
+        "es": "La calle de la emisora",
+        "en": "The street of the radio station"
+      },
+      "painted": ["z6.la-emisora", "z2.la-calle"]
+    },
+    {
+      "scene": "hoy.estudio",
+      "after": "z6.q2-registro",
+      "name": {
+        "es": "El estudio",
+        "en": "The studio"
+      },
+      "painted": ["z6.el-microfono", "z1.la-mesa", "z1.el-reloj"]
+    },
+    {
+      "scene": "hoy.archivo",
+      "after": "z6.q4-si",
+      "name": {
+        "es": "El archivo",
+        "en": "The archive"
+      },
+      "painted": ["z6.el-archivo", "z6.la-grabacion", "z1.la-mesa", "z1.la-caja"]
     }
   ],
   "leaveOut": {
@@ -251,7 +425,25 @@
       "z6.blando",
       "z6.se-derrite",
       "z6.en-blanco-y-negro",
-      "z6.la-gira"
+      "z6.la-gira",
+      "z4.enorme",
+      "z4.flota",
+      "z4.picante",
+      "z4.dulce",
+      "z4.amargo",
+      "z4.delicioso",
+      "z4.peligroso",
+      "z4.la-paz",
+      "z4.colgante",
+      "z4.subir",
+      "z4.bajar",
+      "z4.diferente",
+      "z4.el-mismo",
+      "z4.el-miedo",
+      "z4.la-rabia",
+      "z4.la-alegria",
+      "z4.la-tristeza",
+      "z5.la-sombra"
     ]
   },
   "neverTogether": [
@@ -409,7 +601,75 @@
     ["z6.la-llamada", "z6.el-mensaje"],
     ["z6.el-correo", "z1.la-carta"],
     ["z6.la-maquina-del-tiempo", "z1.el-reloj"],
-    ["z6.la-protesta", "z6.el-concierto"]
+    ["z6.la-protesta", "z6.el-concierto"],
+    [
+      "z4.el-lago",
+      "z4.la-isla",
+      "z4.el-valle",
+      "z4.la-nieve",
+      "z2.la-montana",
+      "z4.el-volcan",
+      "z1.la-playa",
+      "z1.el-mar",
+      "z2.el-rio"
+    ],
+    ["z4.la-cuerda", "z4.el-nudo"],
+    ["z4.el-cacao", "z4.el-cacahuete"],
+    ["z4.la-ceja", "z2.el-ojo", "z2.ver"],
+    ["z4.el-barco", "z1.el-mar", "z1.la-playa"],
+    ["z4.la-flor", "z4.el-jardin"],
+    ["z4.la-semilla", "z4.el-jardin"],
+    ["z5.el-burro", "z5.el-caballo", "z4.la-llama"],
+    ["z5.el-racimo", "z5.la-uva"],
+    ["z5.la-golondrina", "z4.el-condor", "z5.el-nido"],
+    [
+      "z5.el-poema",
+      "z5.la-pagina",
+      "z5.la-mancha",
+      "z5.la-tinta",
+      "z6.el-guion",
+      "z3.la-nota",
+      "z3.el-manuscrito",
+      "z3.la-copia",
+      "z6.el-titular",
+      "z6.el-informe",
+      "z6.la-encuesta",
+      "z1.la-lista"
+    ],
+    ["z5.la-novela", "z1.el-libro", "z2.la-historia"],
+    ["z5.el-autor", "z5.el-lector", "z5.el-compositor", "z6.el-periodista"],
+    ["z5.el-caballero", "z5.el-escudero", "z5.el-ciego", "z5.el-gigante"],
+    ["z5.la-princesa", "z5.el-principe", "z3.el-rey"],
+    ["z5.la-melodia", "z1.la-musica", "z1.la-cancion"],
+    ["z5.la-estanteria", "z3.la-biblioteca", "z6.el-archivo", "z1.el-armario"],
+    [
+      "z6.el-oyente",
+      "z6.el-locutor",
+      "z6.el-microfono",
+      "z6.la-entrevista",
+      "z6.el-periodista",
+      "z6.el-cantante"
+    ],
+    ["z6.el-correo", "z1.la-carta", "z6.el-mensaje"],
+    ["z6.la-llamada", "z6.el-mensaje"],
+    ["z6.la-grabacion", "z6.la-cinta", "z6.el-disco"],
+    ["z6.la-reunion", "z6.la-entrevista", "z6.el-jefe", "z6.el-vecino"],
+    ["z6.la-maquina-del-tiempo", "z1.el-reloj"],
+    ["z6.la-protesta", "z6.el-concierto", "z4.el-publico"],
+    [
+      "z4.el-lago",
+      "z4.la-isla",
+      "z4.el-valle",
+      "z4.el-volcan",
+      "z4.la-nieve",
+      "z1.el-mar",
+      "z1.la-playa",
+      "z3.el-paisaje",
+      "z2.el-campo"
+    ],
+    ["z4.la-llama", "z4.el-condor", "z4.la-nieve", "z4.el-valle"],
+    ["z4.la-flor", "z4.el-jardin", "z4.la-semilla"],
+    ["z4.el-cacao", "z4.el-cacahuete", "z4.la-semilla"]
   ],
   "secrets": [
     {
@@ -545,6 +805,50 @@
       },
       "fact": "Velázquez painted himself in Las Meninas in 1656. On his clothes there is a red cross. It is the sign of the Order of Santiago. But he joined the order in 1659, three years later. Someone added the cross after the painting was finished. One old story says that the king himself painted it.",
       "sources": ["https://en.wikipedia.org/wiki/Las_Meninas"]
+    },
+    {
+      "id": "cacao",
+      "lights": 740,
+      "title": {
+        "es": "Dinero de chocolate",
+        "en": "Chocolate money"
+      },
+      "rosa": {
+        "es": "Un tomate, por favor. Aquí tiene: un grano de cacao.",
+        "en": "A tomato, please. Here you are: one cacao bean."
+      },
+      "fact": "In the Aztec markets, cacao beans were money. One bean bought a tomato. Thirty beans bought a rabbit, and 200 bought a turkey. There was false money too: some people took out the inside of a bean and filled it with sand.",
+      "sources": ["https://www.worldhistory.org/Chocolate_in_Mesoamerica/"]
+    },
+    {
+      "id": "cautivo",
+      "lights": 870,
+      "title": {
+        "es": "Cinco años sin libertad",
+        "en": "Five years a captive"
+      },
+      "rosa": {
+        "es": "Cervantes estaba lejos de casa, pero no perdió la esperanza.",
+        "en": "Cervantes was far from home, but he did not lose hope."
+      },
+      "fact": "Before he wrote Don Quijote, Cervantes was a soldier. In 1575, pirates took his ship on the way home to Spain. He was a captive for five years. He tried to escape several times, and each time he failed. His family and a group of friars got him free in 1580.",
+      "sources": ["https://worldhistoryedu.com/how-miguel-de-cervantes/"]
+    },
+    {
+      "id": "guernica-vuelve",
+      "lights": 1000,
+      "title": {
+        "es": "El cuadro que esperó",
+        "en": "The painting that waited"
+      },
+      "rosa": {
+        "es": "El cuadro esperó muchos años. Por fin está en casa.",
+        "en": "The painting waited many years. It is home at last."
+      },
+      "fact": "Picasso painted Guernica in 1937. From 1939 it was in a museum in New York. Picasso said that it must not go to Spain before the country was a democracy. Franco died in 1975, and the painting arrived in Madrid on 10 September 1981. Picasso did not see it: he died in 1973.",
+      "sources": [
+        "https://www.history.com/this-day-in-history/september-10/guernica-returned-to-spain"
+      ]
     }
   ],
   "clues": [
@@ -702,6 +1006,716 @@
       "word": "z1.las-castanuelas",
       "es": "Suenan en las manos: clac, clac.",
       "en": "They sound in the hands: clack, clack."
+    },
+    {
+      "word": "z2.el-peregrino",
+      "es": "Camina a Santiago con su mochila.",
+      "en": "He walks to Santiago with his backpack."
+    },
+    {
+      "word": "z2.la-peregrina",
+      "es": "Es una mujer. Camina a Santiago.",
+      "en": "She is a woman. She walks to Santiago."
+    },
+    {
+      "word": "z2.el-albergue",
+      "es": "Aquí duermen los peregrinos.",
+      "en": "Pilgrims sleep here."
+    },
+    {
+      "word": "z2.la-mochila",
+      "es": "La llevo en la espalda.",
+      "en": "I carry it on my back."
+    },
+    {
+      "word": "z2.la-concha",
+      "es": "Viene del mar y es el símbolo del Camino.",
+      "en": "It comes from the sea and it is the sign of the Camino."
+    },
+    {
+      "word": "z2.la-montana",
+      "es": "Es muy alta. En invierno está blanca.",
+      "en": "It is very high. In winter it is white."
+    },
+    {
+      "word": "z2.la-flecha",
+      "es": "Es amarilla y dice: por aquí.",
+      "en": "It is yellow and it says: this way."
+    },
+    {
+      "word": "z2.el-puente",
+      "es": "Está sobre el río y lo cruzamos.",
+      "en": "It is over the river and we cross it."
+    },
+    {
+      "word": "z2.la-calle",
+      "es": "Aquí hay casas, tiendas y coches.",
+      "en": "Here there are houses, shops and cars."
+    },
+    {
+      "word": "z2.el-rio",
+      "es": "Lleva agua al mar.",
+      "en": "It takes water to the sea."
+    },
+    {
+      "word": "z2.la-niebla",
+      "es": "Está en todas partes y no veo nada.",
+      "en": "It is everywhere and I see nothing."
+    },
+    {
+      "word": "z2.el-cielo",
+      "es": "Es azul y está encima de nosotros.",
+      "en": "It is blue and it is above us."
+    },
+    {
+      "word": "z2.el-sombrero",
+      "es": "Lo llevo en la cabeza.",
+      "en": "I wear it on my head."
+    },
+    {
+      "word": "z2.el-pie",
+      "es": "Tiene cinco dedos y va en la bota.",
+      "en": "It has five toes and it goes in the boot."
+    },
+    {
+      "word": "z2.la-pierna",
+      "es": "Tengo dos y camino con ellas.",
+      "en": "I have two and I walk with them."
+    },
+    {
+      "word": "z2.la-cabeza",
+      "es": "Aquí llevo el sombrero.",
+      "en": "This is where I wear the hat."
+    },
+    {
+      "word": "z2.la-mano",
+      "es": "Tiene cinco dedos y escribe.",
+      "en": "It has five fingers and it writes."
+    },
+    {
+      "word": "z2.el-brazo",
+      "es": "Está entre la mano y el cuerpo.",
+      "en": "It is between the hand and the body."
+    },
+    {
+      "word": "z2.la-espalda",
+      "es": "Aquí llevo la mochila.",
+      "en": "This is where I carry the backpack."
+    },
+    {
+      "word": "z2.el-ojo",
+      "es": "Con él veo el mundo.",
+      "en": "I see the world with it."
+    },
+    {
+      "word": "z2.la-nariz",
+      "es": "Está en el centro de la cara.",
+      "en": "It is in the centre of the face."
+    },
+    {
+      "word": "z2.la-boca",
+      "es": "Con ella como y hablo.",
+      "en": "I eat and speak with it."
+    },
+    {
+      "word": "z2.la-farmacia",
+      "es": "Voy allí cuando estoy enfermo.",
+      "en": "I go there when I am ill."
+    },
+    {
+      "word": "z2.el-chocolate",
+      "es": "Es dulce, es marrón y me gusta mucho.",
+      "en": "It is sweet, it is brown and I like it a lot."
+    },
+    {
+      "word": "z2.el-palacio",
+      "es": "Es la casa de un rey.",
+      "en": "It is the house of a king."
+    },
+    {
+      "word": "z2.la-iglesia",
+      "es": "Tiene una campana y está en la plaza.",
+      "en": "It has a bell and it is in the plaza."
+    },
+    {
+      "word": "z2.la-catedral",
+      "es": "Es una iglesia muy grande.",
+      "en": "It is a very big church."
+    },
+    {
+      "word": "z2.la-noche",
+      "es": "Viene después de la tarde.",
+      "en": "It comes after the afternoon."
+    },
+    {
+      "word": "z2.el-retrato",
+      "es": "Es un cuadro de una persona.",
+      "en": "It is a painting of one person."
+    },
+    {
+      "word": "z2.la-cara",
+      "es": "Tiene dos ojos, una nariz y una boca.",
+      "en": "It has two eyes, a nose and a mouth."
+    },
+    {
+      "word": "z2.el-cuadrado",
+      "es": "Tiene cuatro lados iguales.",
+      "en": "It has four equal sides."
+    },
+    {
+      "word": "z2.el-circulo",
+      "es": "Es redondo, como el sol.",
+      "en": "It is round, like the sun."
+    },
+    {
+      "word": "z2.el-triangulo",
+      "es": "Tiene tres lados.",
+      "en": "It has three sides."
+    },
+    {
+      "word": "z2.el-mosaico",
+      "es": "Muchas piezas pequeñas hacen un dibujo.",
+      "en": "Many small pieces make a picture."
+    },
+    {
+      "word": "z2.el-azulejo",
+      "es": "Es de cerámica y está en la pared.",
+      "en": "It is ceramic and it is on the wall."
+    },
+    {
+      "word": "z2.el-arquitecto",
+      "es": "Dibuja casas y edificios.",
+      "en": "He draws houses and buildings."
+    },
+    {
+      "word": "z2.el-baile",
+      "es": "Muevo el cuerpo con la música.",
+      "en": "I move my body to the music."
+    },
+    {
+      "word": "z3.la-ciudad",
+      "es": "Es más grande que un pueblo.",
+      "en": "It is bigger than a village."
+    },
+    {
+      "word": "z3.la-muralla",
+      "es": "Es de piedra y protege la ciudad.",
+      "en": "It is made of stone and it protects the city."
+    },
+    {
+      "word": "z3.el-herrero",
+      "es": "Trabaja con el fuego y el hierro.",
+      "en": "He works with fire and iron."
+    },
+    {
+      "word": "z3.la-medica",
+      "es": "Cura a los enfermos.",
+      "en": "She heals the sick."
+    },
+    {
+      "word": "z3.la-escuela",
+      "es": "Los niños van allí para aprender.",
+      "en": "Children go there to learn."
+    },
+    {
+      "word": "z3.el-manuscrito",
+      "es": "Es un libro antiguo, escrito a mano.",
+      "en": "It is an old book, written by hand."
+    },
+    {
+      "word": "z3.la-vendedora",
+      "es": "Está en el mercado y te dice el precio.",
+      "en": "She is at the market and she tells you the price."
+    },
+    {
+      "word": "z3.el-aceite",
+      "es": "Es amarillo y se hace con aceitunas.",
+      "en": "It is yellow and it is made with olives."
+    },
+    {
+      "word": "z3.la-aceituna",
+      "es": "Es pequeña y verde, y da aceite.",
+      "en": "It is small and green, and it gives oil."
+    },
+    {
+      "word": "z3.el-azucar",
+      "es": "Es blanco y dulce. Va en el café.",
+      "en": "It is white and sweet. It goes in coffee."
+    },
+    {
+      "word": "z3.el-arroz",
+      "es": "Es blanco y va en la paella.",
+      "en": "It is white and it goes in paella."
+    },
+    {
+      "word": "z3.la-alfombra",
+      "es": "Está en el suelo y tiene muchos colores.",
+      "en": "It is on the floor and it has many colours."
+    },
+    {
+      "word": "z3.la-almohada",
+      "es": "En la cama, pongo la cabeza encima.",
+      "en": "In bed, I put my head on it."
+    },
+    {
+      "word": "z3.el-algodon",
+      "es": "Es blanco y suave. Con él se hace ropa.",
+      "en": "It is white and soft. Clothes are made with it."
+    },
+    {
+      "word": "z3.el-pelo",
+      "es": "Está en la cabeza. Puede ser rubio o moreno.",
+      "en": "It is on the head. It can be blond or dark."
+    },
+    {
+      "word": "z3.la-barba",
+      "es": "Algunos hombres la tienen en la cara.",
+      "en": "Some men have it on their face."
+    },
+    {
+      "word": "z3.la-capa",
+      "es": "Me la pongo encima de la ropa cuando hace frío.",
+      "en": "I put it on over my clothes when it is cold."
+    },
+    {
+      "word": "z3.el-molino",
+      "es": "Está en el río y hace harina.",
+      "en": "It is on the river and it makes flour."
+    },
+    {
+      "word": "z3.el-astronomo",
+      "es": "Mira las estrellas por la noche.",
+      "en": "He looks at the stars at night."
+    },
+    {
+      "word": "z3.la-estrella",
+      "es": "Es pequeña y brilla en el cielo.",
+      "en": "It is small and it shines in the sky."
+    },
+    {
+      "word": "z3.la-luna",
+      "es": "Sale de noche y a veces está llena.",
+      "en": "It comes out at night and sometimes it is full."
+    },
+    {
+      "word": "z3.la-vela",
+      "es": "Da luz, pero no es una lámpara.",
+      "en": "It gives light, but it is not a lamp."
+    },
+    {
+      "word": "z3.la-biblioteca",
+      "es": "Aquí hay libros para todos.",
+      "en": "Here there are books for everyone."
+    },
+    {
+      "word": "z3.la-tormenta",
+      "es": "Trae lluvia, viento y mucho ruido.",
+      "en": "It brings rain, wind and a lot of noise."
+    },
+    {
+      "word": "z3.el-rey",
+      "es": "Vive en un palacio y tiene una corona.",
+      "en": "He lives in a palace and has a crown."
+    },
+    {
+      "word": "z3.el-laud",
+      "es": "Se parece a la guitarra, pero es más antiguo.",
+      "en": "It looks like the guitar, but it is older."
+    },
+    {
+      "word": "z3.la-flauta",
+      "es": "Es larga y suena cuando soplas.",
+      "en": "It is long and it sounds when you blow."
+    },
+    {
+      "word": "z3.el-tambor",
+      "es": "Lo toco con las manos: pum, pum.",
+      "en": "I play it with my hands: boom, boom."
+    },
+    {
+      "word": "z4.el-lago",
+      "es": "Tiene agua, pero no es el mar.",
+      "en": "It has water, but it is not the sea."
+    },
+    {
+      "word": "z4.la-isla",
+      "es": "Hay agua por todas partes a su alrededor.",
+      "en": "There is water everywhere around it."
+    },
+    {
+      "word": "z4.el-volcan",
+      "es": "Es una montaña con fuego dentro.",
+      "en": "It is a mountain with fire inside."
+    },
+    {
+      "word": "z4.el-mundo",
+      "es": "Es redondo y todos vivimos en él.",
+      "en": "It is round and we all live on it."
+    },
+    {
+      "word": "z4.la-flor",
+      "es": "Huele muy bien y crece en el jardín.",
+      "en": "It smells very good and it grows in the garden."
+    },
+    {
+      "word": "z4.el-jardin",
+      "es": "Aquí crecen las flores.",
+      "en": "Flowers grow here."
+    },
+    {
+      "word": "z4.el-maiz",
+      "es": "Es amarillo y con él se hacen tortillas.",
+      "en": "It is yellow and tortillas are made with it."
+    },
+    {
+      "word": "z4.el-aguacate",
+      "es": "Es verde por fuera y por dentro. Se usa en el guacamole.",
+      "en": "It is green outside and inside. It is used in guacamole."
+    },
+    {
+      "word": "z4.el-cacao",
+      "es": "Con sus semillas se hace el chocolate.",
+      "en": "Chocolate is made with its seeds."
+    },
+    {
+      "word": "z4.el-chile",
+      "es": "Es pequeño y rojo, y pica mucho.",
+      "en": "It is small and red, and it is very hot."
+    },
+    {
+      "word": "z4.el-cacahuete",
+      "es": "Lo abres con los dedos y comes lo que hay dentro.",
+      "en": "You open it with your fingers and eat what is inside."
+    },
+    {
+      "word": "z4.la-tortilla",
+      "es": "En México se hace con maíz.",
+      "en": "In Mexico it is made with maize."
+    },
+    {
+      "word": "z4.el-pavo",
+      "es": "Es un ave grande que no vuela muy bien.",
+      "en": "It is a big bird that does not fly very well."
+    },
+    {
+      "word": "z4.la-calabaza",
+      "es": "Es grande y naranja, y crece en el suelo.",
+      "en": "It is big and orange, and it grows on the ground."
+    },
+    {
+      "word": "z4.la-semilla",
+      "es": "Es muy pequeña, pero puede ser un árbol.",
+      "en": "It is very small, but it can be a tree."
+    },
+    {
+      "word": "z4.el-barco",
+      "es": "Viaja por el mar con el viento.",
+      "en": "It travels over the sea with the wind."
+    },
+    {
+      "word": "z4.el-regalo",
+      "es": "Te lo doy en tu cumpleaños.",
+      "en": "I give it to you on your birthday."
+    },
+    {
+      "word": "z4.el-valle",
+      "es": "Está entre dos montañas.",
+      "en": "It is between two mountains."
+    },
+    {
+      "word": "z4.la-llama",
+      "es": "Vive en los Andes y lleva cosas en la espalda.",
+      "en": "It lives in the Andes and carries things on its back."
+    },
+    {
+      "word": "z4.el-condor",
+      "es": "Es un ave enorme que vive en los Andes.",
+      "en": "It is a huge bird that lives in the Andes."
+    },
+    {
+      "word": "z4.el-puma",
+      "es": "Es un gato muy grande y salvaje.",
+      "en": "It is a very big, wild cat."
+    },
+    {
+      "word": "z4.la-cuerda",
+      "es": "Es larga y sirve para atar cosas.",
+      "en": "It is long and you tie things with it."
+    },
+    {
+      "word": "z4.la-nieve",
+      "es": "Es blanca y fría, y cae del cielo.",
+      "en": "It is white and cold, and it falls from the sky."
+    },
+    {
+      "word": "z4.el-nudo",
+      "es": "Lo haces con una cuerda y es difícil de abrir.",
+      "en": "You make it with a rope and it is hard to open."
+    },
+    {
+      "word": "z4.el-publico",
+      "es": "Mira la obra y al final aplaude.",
+      "en": "It watches the show and claps at the end."
+    },
+    {
+      "word": "z4.la-ceja",
+      "es": "Está en la cara, encima del ojo.",
+      "en": "It is on the face, above the eye."
+    },
+    {
+      "word": "z4.la-trenza",
+      "es": "Se hace con el pelo largo.",
+      "en": "You make it with long hair."
+    },
+    {
+      "word": "z5.la-estanteria",
+      "es": "Es un mueble donde ponemos los libros.",
+      "en": "It is a piece of furniture where we put books."
+    },
+    {
+      "word": "z5.la-novela",
+      "es": "Es un libro que cuenta una historia larga.",
+      "en": "It is a book that tells a long story."
+    },
+    {
+      "word": "z5.el-autor",
+      "es": "Es la persona que escribió el libro.",
+      "en": "He is the person who wrote the book."
+    },
+    {
+      "word": "z5.la-tinta",
+      "es": "Es negra, y sin ella la pluma no escribe.",
+      "en": "It is black, and without it the pen does not write."
+    },
+    {
+      "word": "z5.la-pagina",
+      "es": "Un libro tiene muchas.",
+      "en": "A book has many."
+    },
+    {
+      "word": "z5.el-lector",
+      "es": "Tiene un libro en las manos y no deja de mirarlo.",
+      "en": "He has a book in his hands and he does not stop looking at it."
+    },
+    {
+      "word": "z5.el-poema",
+      "es": "Es corto y a veces rima.",
+      "en": "It is short and sometimes it rhymes."
+    },
+    {
+      "word": "z5.el-caballero",
+      "es": "Lleva armadura y busca aventuras.",
+      "en": "He wears armour and looks for adventures."
+    },
+    {
+      "word": "z5.el-escudero",
+      "es": "Ayuda a don Quijote y se llama Sancho.",
+      "en": "He helps Don Quijote and his name is Sancho."
+    },
+    {
+      "word": "z5.el-burro",
+      "es": "Tiene las orejas largas. Sancho va sobre él.",
+      "en": "It has long ears. Sancho rides on it."
+    },
+    {
+      "word": "z5.el-caballo",
+      "es": "El de don Quijote se llama Rocinante.",
+      "en": "Don Quijote’s is called Rocinante."
+    },
+    {
+      "word": "z5.el-gigante",
+      "es": "Es un hombre tan alto como una torre.",
+      "en": "He is a man as tall as a tower."
+    },
+    {
+      "word": "z5.el-ciego",
+      "es": "No puede ver. Lázaro es su guía.",
+      "en": "He cannot see. Lázaro is his guide."
+    },
+    {
+      "word": "z5.el-racimo",
+      "es": "Es un grupo de uvas.",
+      "en": "It is a group of grapes."
+    },
+    {
+      "word": "z5.la-uva",
+      "es": "Es redonda y con ella se hace el vino.",
+      "en": "It is round and wine is made with it."
+    },
+    {
+      "word": "z5.la-golondrina",
+      "es": "Es un ave pequeña que vuelve en primavera.",
+      "en": "It is a small bird that comes back in spring."
+    },
+    {
+      "word": "z5.el-balcon",
+      "es": "Salgo a él para mirar la calle.",
+      "en": "I go out onto it to look at the street."
+    },
+    {
+      "word": "z5.el-nido",
+      "es": "Es la casa de un pájaro.",
+      "en": "It is the house of a bird."
+    },
+    {
+      "word": "z5.el-corazon",
+      "es": "Está en el pecho y nunca descansa.",
+      "en": "It is in the chest and it never rests."
+    },
+    {
+      "word": "z5.la-princesa",
+      "es": "Está triste y es la hija del rey.",
+      "en": "She is sad and she is the daughter of the king."
+    },
+    {
+      "word": "z5.la-fresa",
+      "es": "Es una fruta roja y dulce, con forma de corazón.",
+      "en": "It is a sweet red fruit in the shape of a heart."
+    },
+    {
+      "word": "z5.el-principe",
+      "es": "Es el hijo del rey.",
+      "en": "He is the son of the king."
+    },
+    {
+      "word": "z5.la-mancha",
+      "es": "Cayó tinta en el papel y no se quita.",
+      "en": "Ink fell on the paper and it does not come off."
+    },
+    {
+      "word": "z5.el-compositor",
+      "es": "Escribe música.",
+      "en": "He writes music."
+    },
+    {
+      "word": "z5.el-piano",
+      "es": "Tiene teclas blancas y negras.",
+      "en": "It has white and black keys."
+    },
+    {
+      "word": "z6.la-emisora",
+      "es": "Desde aquí salen los programas de radio.",
+      "en": "Radio programmes go out from here."
+    },
+    {
+      "word": "z6.el-oyente",
+      "es": "Escucha la radio en su casa.",
+      "en": "He listens to the radio at home."
+    },
+    {
+      "word": "z6.el-locutor",
+      "es": "Habla por la radio y todos conocen su voz.",
+      "en": "He speaks on the radio and everyone knows his voice."
+    },
+    {
+      "word": "z6.el-microfono",
+      "es": "Habla cerca de él para que te oigan.",
+      "en": "Speak close to it so that they hear you."
+    },
+    {
+      "word": "z6.el-periodista",
+      "es": "Busca noticias y hace preguntas.",
+      "en": "This person looks for news and asks questions."
+    },
+    {
+      "word": "z6.el-guion",
+      "es": "En él está escrito lo que hay que decir.",
+      "en": "What you have to say is written in it."
+    },
+    {
+      "word": "z6.la-entrevista",
+      "es": "Una persona pregunta y la otra responde.",
+      "en": "One person asks and the other answers."
+    },
+    {
+      "word": "z6.el-jefe",
+      "es": "Es quien manda en la oficina.",
+      "en": "He is the one in charge in the office."
+    },
+    {
+      "word": "z6.el-correo",
+      "es": "Lo escribo en el ordenador y llega en un segundo.",
+      "en": "I write it on the computer and it arrives in a second."
+    },
+    {
+      "word": "z6.la-reunion",
+      "es": "Todo el equipo se sienta a hablar del trabajo.",
+      "en": "The whole team sits down to talk about work."
+    },
+    {
+      "word": "z6.el-titular",
+      "es": "Son las letras grandes de una noticia.",
+      "en": "It is the big letters of a news story."
+    },
+    {
+      "word": "z6.la-sequia",
+      "es": "Hace meses que no llueve.",
+      "en": "It has not rained for months."
+    },
+    {
+      "word": "z6.la-encuesta",
+      "es": "Hace la misma pregunta a mucha gente.",
+      "en": "It asks many people the same question."
+    },
+    {
+      "word": "z6.el-archivo",
+      "es": "Aquí se guardan los documentos antiguos.",
+      "en": "Old documents are kept here."
+    },
+    {
+      "word": "z6.la-cinta",
+      "es": "Antes grabábamos la música en ella.",
+      "en": "We used to record music on it."
+    },
+    {
+      "word": "z6.la-maquina-del-tiempo",
+      "es": "Con ella podríamos volver al pasado.",
+      "en": "With it we could go back to the past."
+    },
+    {
+      "word": "z6.el-vecino",
+      "es": "Vive en la puerta de al lado.",
+      "en": "He lives next door."
+    },
+    {
+      "word": "z6.la-llamada",
+      "es": "Suena el teléfono. ¿Quién será?",
+      "en": "The phone rings. Who can it be?"
+    },
+    {
+      "word": "z6.el-mensaje",
+      "es": "Lo leo en el móvil y contesto.",
+      "en": "I read it on my phone and answer."
+    },
+    {
+      "word": "z6.el-elefante",
+      "es": "Es enorme y gris, y tiene muy buena memoria.",
+      "en": "It is huge and grey, and it has a very good memory."
+    },
+    {
+      "word": "z6.el-toro",
+      "es": "Es un animal grande con dos cuernos.",
+      "en": "It is a big animal with two horns."
+    },
+    {
+      "word": "z6.la-protesta",
+      "es": "La gente sale a la calle porque quiere un cambio.",
+      "en": "People go out on the street because they want a change."
+    },
+    {
+      "word": "z6.el-cantante",
+      "es": "Está en el escenario y todos conocen sus canciones.",
+      "en": "He is on the stage and everyone knows his songs."
+    },
+    {
+      "word": "z6.el-disco",
+      "es": "Es redondo y tiene música.",
+      "en": "It is round and it has music."
+    },
+    {
+      "word": "z6.el-concierto",
+      "es": "La gente va para escuchar música en directo.",
+      "en": "People go to hear live music."
     }
   ]
 }

@@ -285,7 +285,7 @@
       "kind": "line",
       "id": "z6.q1.s8",
       "speaker": "marta",
-      "es": "Usted sería el locutor del programa de la noche. ¿Le interesa?",
+      "es": "Usted sería {g:el locutor|la locutora} del programa de la noche. ¿Le interesa?",
       "en": "You would be the presenter of the night show. Are you interested?",
       "introduces": ["z6.el-locutor"],
       "words": ["z6.el-programa"]
@@ -410,7 +410,7 @@
       "check": true,
       "prompt": {
         "speaker": "marta",
-        "es": "Usted sería el locutor.",
+        "es": "Usted sería {g:el locutor|la locutora}.",
         "en": "You would be the presenter.",
         "audioOnly": true
       },
@@ -468,7 +468,7 @@
       "check": true,
       "prompt": {
         "speaker": "marta",
-        "es": "Bienvenido al equipo.",
+        "es": "{g:Bienvenido|Bienvenida} al equipo.",
         "en": "Welcome to the team."
       },
       "say": {

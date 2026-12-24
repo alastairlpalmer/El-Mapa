@@ -9,6 +9,8 @@ import type {
   GrammarFile,
   EchoFile,
   LanternFile,
+  MessagesFile,
+  PlayerFile,
   Letter,
   Postcard,
   Quest,
@@ -62,6 +64,8 @@ export interface ContentBundle {
   zones: ZoneBundle[];
   grammar?: Sourced<GrammarFile>;
   lantern?: Sourced<LanternFile>;
+  messages?: Sourced<MessagesFile>;
+  player?: Sourced<PlayerFile>;
   echo?: Sourced<EchoFile>;
   /** true = powers.json exists but did not pass its schema. */
   grammarBroken?: boolean;
@@ -205,6 +209,49 @@ function lanternIssues(bundle: ContentBundle): ContentIssue[] {
   return issues;
 }
 
+/** Los recados: every quest and person exists, no message is there twice, stamps are in order. */
+function messageIssues(bundle: ContentBundle): ContentIssue[] {
+  const messages = bundle.messages;
+  if (!messages) return [];
+  const issues: ContentIssue[] = [];
+  const error = (path: string, rule: string, message: string) =>
+    issues.push({ severity: 'error', file: messages.file, path, rule, message });
+  const quests = new Set(bundle.zones.flatMap((z) => z.quests.map((q) => q.data.id)));
+  const people = new Set(
+    bundle.zones.flatMap((z) => z.zone?.data.characters.map((c) => c.id) ?? []),
+  );
+  const homes = new Set<string>();
+  for (const [i, home] of messages.data.homes.entries()) {
+    if (!people.has(home.who))
+      error(`homes[${i}].who`, 'unknown-character', `no character "${home.who}"`);
+    if (homes.has(home.who))
+      error(`homes[${i}].who`, 'duplicate-id', `"${home.who}" is there twice`);
+    homes.add(home.who);
+  }
+  const ids = new Set<string>();
+  const texts = new Set<string>();
+  for (const [i, message] of messages.data.messages.entries()) {
+    const at = `messages[${i}]`;
+    if (!quests.has(message.after))
+      error(`${at}.after`, 'unknown-quest', `no quest "${message.after}"`);
+    for (const who of [message.from, message.to]) {
+      if (!homes.has(who)) error(at, 'unknown-character', `"${who}" has no place in "homes"`);
+    }
+    if (message.from === message.to) error(at, 'same-person', 'a message goes to another person');
+    if (ids.has(message.id)) error(`${at}.id`, 'duplicate-id', `"${message.id}" is there twice`);
+    if (texts.has(message.es)) error(`${at}.es`, 'duplicate-text', 'this sentence is there twice');
+    ids.add(message.id);
+    texts.add(message.es);
+  }
+  let last = 0;
+  for (const [i, stamp] of messages.data.stamps.entries()) {
+    if (stamp.stamps <= last)
+      error(`stamps[${i}].stamps`, 'stamp-order', 'must be more than on the stamp before it');
+    last = stamp.stamps;
+  }
+  return issues;
+}
+
 // ---------------------------------------------------------------------------
 // Main entry
 // ---------------------------------------------------------------------------
@@ -213,7 +260,7 @@ export function validateContent(
   bundle: ContentBundle,
   options: ValidateOptions = {},
 ): ContentIssue[] {
-  const issues: ContentIssue[] = lanternIssues(bundle);
+  const issues: ContentIssue[] = [...lanternIssues(bundle), ...messageIssues(bundle)];
   const add = (severity: Severity, file: string, path: string, rule: string, message: string) => {
     issues.push({ severity, file, path, rule, message });
   };
@@ -930,7 +977,11 @@ export function validateContent(
       }
       case 'build_sentence':
         task.answer.forEach((accepted, i) => {
-          if (!tilesCanFormAnswer(task.tiles, accepted)) {
+          // Both forms of address need their tiles.
+          const forms = (['m', 'f'] as const).map((addressForm) =>
+            renderSpanish(accepted, { playerName: '', addressForm }),
+          );
+          if (!forms.every((form) => tilesCanFormAnswer(task.tiles, form))) {
             error(
               file,
               `${path}.answer[${i}]`,
@@ -1127,6 +1178,8 @@ export function summarizeContent(bundle: ContentBundle): ContentSummary {
   };
   if (bundle.grammar) countReview(bundle.grammar.data.review);
   if (bundle.lantern) countReview(bundle.lantern.data.review);
+  if (bundle.messages) countReview(bundle.messages.data.review);
+  if (bundle.player) countReview(bundle.player.data.review);
   if (bundle.echo) countReview(bundle.echo.data.review);
   for (const zone of bundle.zones) {
     if (zone.zone) {

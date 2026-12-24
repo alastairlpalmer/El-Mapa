@@ -45,6 +45,7 @@ Spanish is the controls. Every task is an action in the game world, not a quiz s
 | `src/scenes`   | Phaser scenes and the React mount                 |
 | `src/engine`   | Quest runner, dialogue, tasks, unlocks            |
 | `src/learner`  | SRS wrapper, mastery, stats                       |
+| `src/player`   | The player's character: look, screen, faces       |
 | `src/services` | Supabase, auth, speech, answer checker            |
 | `src/store`    | Zustand stores                                    |
 | `src/ui`       | Shared components and `tokens.css`                |

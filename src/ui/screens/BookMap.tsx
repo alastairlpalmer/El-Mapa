@@ -4,6 +4,7 @@
  * facts as text, so both are hidden from screen readers.
  */
 import type { CSSProperties } from 'react';
+import { PlayerFaceIcon } from '@/player/PlayerFaceIcon';
 import { assetUrl } from '@/ui/asset';
 import { MAP_PICTURE, MAP_PINS, regionPicture } from '@/ui/bookArt';
 
@@ -27,8 +28,9 @@ export function PaintedMap({ pins, current }: { pins: readonly MapPin[]; current
             data-state={pin.zone === current ? 'here' : pin.open ? 'open' : 'locked'}
             style={{ left: `${at.x}%`, top: `${at.y}%` }}
           >
+            {pin.zone === current && <PlayerFaceIcon />}
             {pin.open && (
-              <span className="book-map__name" lang="es">
+              <span className="book-map__name" data-side={at.name} lang="es">
                 {pin.name}
               </span>
             )}

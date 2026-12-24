@@ -31,6 +31,7 @@ CACHE = pathlib.Path.home() / ".cache/el-mapa-voices"
 RELEASES = "https://github.com/k2-fsa/sherpa-onnx/releases/download"
 CHECKER = "asr-models/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8"
 CHECKER_SHA = "a2bc508667e1016024d4a335627c1f3d866a0b9e70a2279fed299b18e756e3d1"
+MIN_PACE = 0.75  # compared with the usual pace of the set. A lower number is faster
 BATCH = 16
 TAKES = 5
 GOOD = 0.8  # how close the text that the checker hears must be to the line
@@ -108,6 +109,12 @@ def score_of(line, heard):
     return difflib.SequenceMatcher(None, plain(spoken(line["text"])), plain(heard)).ratio()
 
 
+def pace_of(line, seconds):
+    """1 is the usual pace of the set. Less than 1 is faster."""
+    letters = len(re.sub(r"\W", "", line["text"]))
+    return seconds / (0.49 + 0.074 * letters)
+
+
 def read_mp3(path, rate=16000):
     raw = subprocess.run(
         ["ffmpeg", "-loglevel", "error", "-i", str(path), "-f", "s16le", "-ar", str(rate), "-ac", "1", "-"],
@@ -140,8 +147,12 @@ def make_group(tts, asr, voice, group, takes=range(TAKES)):
                     continue
                 file = OUT / f"{name}.mp3"
                 trial = OUT / f"{name}.trial"
-                write_mp3(trial, tidy(sound, tts.rate), tts.rate, voice["speed"])
-                heard = hear(asr, *read_mp3(trial))  # the finished file, as the player hears it
+                clean = tidy(sound, tts.rate)
+                pace = pace_of(line, len(clean) / tts.rate / voice["speed"])
+                # A beginner cannot follow a very fast line, so it plays slower (20 % at most).
+                write_mp3(trial, clean, tts.rate, voice["speed"] * min(1, max(0.8, pace / MIN_PACE)))
+                samples, rate = read_mp3(trial)  # the finished file, as the player hears it
+                heard = hear(asr, samples, rate)
                 score = score_of(line, heard)
                 if name not in best or score > best[name][0]:
                     best[name] = (score, heard)

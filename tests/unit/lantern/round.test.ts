@@ -75,6 +75,15 @@ describe('the words of a walk', () => {
     }
   });
 
+  it('fills the dark with other words of the same zone first', () => {
+    const base = input(40);
+    const words = new Map(base.words);
+    for (const id of ['z1.w31', 'z1.w32', 'z1.w33']) words.set(id, { ...words.get(id)!, zone: 2 });
+    const round = createRound({ ...base, words, zone: 2 })!;
+    const others = round.things.filter((id) => !round.targets.includes(id));
+    expect(others.sort()).toEqual(['z1.w31', 'z1.w32', 'z1.w33']);
+  });
+
   it('takes the words that need practice most', () => {
     const round = createRound(input(40))!;
     for (const id of round.targets) expect(Number(id.slice(4))).toBeLessThanOrEqual(9);

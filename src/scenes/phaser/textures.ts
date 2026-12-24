@@ -22,6 +22,9 @@ export const FX_TEXTURE = {
   missing: 'fx-missing',
 } as const;
 
+/** Not a power of two: WebGL repeats those, and the last row then shows above the first one. */
+const GRADIENT_HEIGHT = 100;
+
 /** Share of the blob texture radius that is solid at every angle. */
 export const BLOB_SOLID_SHARE = 0.55;
 
@@ -79,7 +82,7 @@ export function ensureFxTextures(scene: Phaser.Scene): void {
   paint(scene, FX_TEXTURE.dust, 16, (distance) => 1 - smoothstep(0.3, 1, distance));
 
   if (!scene.textures.exists(FX_TEXTURE.shade)) {
-    const height = 128;
+    const height = GRADIENT_HEIGHT;
     const texture = scene.textures.createCanvas(FX_TEXTURE.shade, 4, height);
     const gradient = texture?.context.createLinearGradient(0, 0, 0, height);
     if (texture && gradient) {
@@ -118,4 +121,21 @@ export function ensureFxTextures(scene: Phaser.Scene): void {
       texture.refresh();
     }
   }
+}
+
+/** From clear to one floor colour, from top to bottom. One texture for each colour. */
+export function floorTexture(scene: Phaser.Scene, colour: number): string {
+  const key = `fx-floor-${colour.toString(16)}`;
+  if (scene.textures.exists(key)) return key;
+  const height = GRADIENT_HEIGHT;
+  const context = scene.textures.createCanvas(key, 4, height)?.context;
+  if (!context) return FX_TEXTURE.shade;
+  const rgb = [16, 8, 0].map((shift) => (colour >> shift) & 0xff).join(', ');
+  const gradient = context.createLinearGradient(0, 0, 0, height);
+  gradient.addColorStop(0, `rgba(${rgb}, 0)`);
+  gradient.addColorStop(1, `rgba(${rgb}, 1)`);
+  context.fillStyle = gradient;
+  context.fillRect(0, 0, 4, height);
+  (scene.textures.get(key) as Phaser.Textures.CanvasTexture).refresh();
+  return key;
 }

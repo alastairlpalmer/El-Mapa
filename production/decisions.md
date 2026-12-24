@@ -57,3 +57,7 @@ The owner answered on the decisions page. Answers:
 | Colour of the faded village          | OK: make it warmer, closer to real sepia. Built: art bible 5.4.                                                            |
 
 Decision 2 is built: `src/ui/components/EmailLogin.tsx`. The Supabase login settings (code length 6, email with the code) are set with the Supabase project.
+
+## Launch (2026-12-24, waits for the owner)
+
+The owner asked for a game that is ready to launch at Christmas. "Create an account", "Forgot your password?" and "Delete my account" are built. New accounts stay closed until the owner opens them (`docs/launch.md`). This keeps decision 3 as it is today.

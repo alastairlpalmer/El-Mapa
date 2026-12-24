@@ -1,11 +1,15 @@
 import { useEffect, useState } from 'react';
-import { AccountPanel } from '@/app/AccountPanel';
+import { AccountPanel, ContentStatus } from '@/app/AccountPanel';
 import { bootstrap } from '@/app/bootstrap';
+import { NewPassword } from '@/app/NewPassword';
+import { OfflineSection } from '@/app/OfflineSection';
+import { ProblemPanel, StatusChips } from '@/app/ProblemPanel';
 import { SaveFileSection } from '@/app/SaveFileSection';
 import { useSceneDirector } from '@/app/useSceneDirector';
 import { WordReward } from '@/app/WordReward';
 import { LanternGame } from '@/lantern/LanternGame';
-import { useLanternStore } from '@/lantern/lanternStore';
+import { MessagesGame } from '@/messages/MessagesGame';
+import { useModeStore } from '@/modes/modeStore';
 import { GameCanvas } from '@/scenes/GameCanvas';
 import { useGameStore } from '@/store/gameStore';
 import { COPY } from '@/ui/copy';
@@ -27,7 +31,7 @@ export function App() {
   const phase = useGameStore((s) => s.phase);
   const error = useGameStore((s) => s.error);
   const leaveQuest = useGameStore((s) => s.leaveQuest);
-  const lantern = useLanternStore((s) => s.open);
+  const mode = useModeStore((s) => s.mode);
   const [settingsOpen, setSettingsOpen] = useState(false);
 
   useEffect(() => {
@@ -43,24 +47,24 @@ export function App() {
       {phase === 'loading' && (
         <div className="screen screen--centre">
           <p className="loading" role="status">
+            <span className="loading__compass" aria-hidden="true" />
             {COPY.loading}
           </p>
         </div>
       )}
       {phase === 'error' && (
         <div className="screen screen--centre">
-          <section className="panel" role="alert">
-            <h1>{COPY.gameTitle}</h1>
-            <p>{COPY.loadError}</p>
-            <p className="muted">{error}</p>
-          </section>
+          <ProblemPanel message={COPY.loadError} details={error} />
         </div>
       )}
-      {phase === 'door' && (lantern ? <LanternGame /> : <DoorScreen />)}
+      {phase === 'door' && mode === null && <DoorScreen />}
+      {phase === 'door' && mode === 'lantern' && <LanternGame />}
+      {phase === 'door' && mode === 'messages' && <MessagesGame />}
       {phase === 'quest' && <QuestScreen />}
       <WordReward />
+      <StatusChips />
 
-      {phase !== 'loading' && !settingsOpen && (
+      {phase !== 'loading' && !settingsOpen && mode === null && (
         <button
           type="button"
           className="gear"
@@ -82,9 +86,16 @@ export function App() {
               : null
           }
           account={<AccountPanel />}
-          saveFile={<SaveFileSection />}
+          saveFile={
+            <>
+              <SaveFileSection />
+              <OfflineSection />
+            </>
+          }
+          about={<ContentStatus />}
         />
       )}
+      <NewPassword />
     </div>
   );
 }

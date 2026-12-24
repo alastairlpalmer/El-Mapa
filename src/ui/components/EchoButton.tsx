@@ -12,7 +12,7 @@ export function EchoButton() {
   return (
     <button
       type="button"
-      className="button button--quiet door__go"
+      className="button button--quiet door__go echo-button"
       data-testid="start-echo"
       title={file.help}
       onClick={() => void startEcho()}

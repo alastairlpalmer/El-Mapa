@@ -8,6 +8,8 @@ import type { EchoFile, Quest, Reward, TaskType, WordId } from '@/content/schema
 import voiceFiles from '@/content/voiceFiles.json';
 import { findVoiceFile } from '@/content/voiceKey';
 import type {
+  AddressForm,
+  CharacterLook,
   Collectible,
   LearnerRepo,
   MasteryState,
@@ -21,6 +23,7 @@ import type {
 } from '@/engine/contracts';
 import { RATING_VALUE } from '@/engine/contracts';
 import {
+  cleanPlayerName,
   createQuestRun,
   currentView,
   questReducer,
@@ -54,6 +57,12 @@ export type GameSignal =
   | { id: number; type: 'audio_cue'; what: 'prompt' | 'answer'; rate: 'normal' | 'slow' }
   | { id: number; type: 'word_restored'; wordId: WordId }
   | { id: number; type: 'quest_completed'; questId: string };
+
+export interface PlayerPatch {
+  playerName?: string;
+  addressForm?: AddressForm;
+  character?: CharacterLook;
+}
 
 export interface GameDeps {
   repo: LearnerRepo;
@@ -112,6 +121,11 @@ export interface GameState {
   recordPractice(session: { startedAt: string; words: number; accuracy: number }): void;
   leaveQuest(): void;
   saveSettings(patch: Partial<PlayerSettings>): Promise<void>;
+  /**
+   * Saves the player's name, form of address and character. A quest that is open
+   * or saved uses the new name and form from its next step.
+   */
+  savePlayer(patch: PlayerPatch): Promise<void>;
   /** Travels to an open zone on El Mapa (Phase 5). */
   travelTo(zone: number): Promise<void>;
   /** Saves one journal page. An empty text removes the page. */
@@ -691,6 +705,31 @@ export const useGameStore = create<GameState>((set, get) => {
       const profile = get().profile;
       if (profile) set({ profile: { ...profile, settings: { ...profile.settings, ...patch } } });
       enqueue(() => r.deps.repo.saveProfile({ settings: patch }));
+      await r.queue;
+    },
+
+    async savePlayer({ playerName, addressForm, character }) {
+      const r = runtime();
+      const name = playerName === undefined ? null : cleanPlayerName(playerName);
+      const who = {
+        ...(name !== null ? { playerName: name } : {}),
+        ...(addressForm !== undefined ? { addressForm } : {}),
+      };
+      const settings: Partial<PlayerSettings> = character ? { character } : {};
+      const profile = get().profile;
+      // The saved run has its own copy of the name and the form.
+      const resume = profile?.settings.resume;
+      if (resume && Object.keys(who).length > 0) {
+        settings.resume = { ...resume, runState: { ...(resume.runState as object), ...who } };
+      }
+      if (r.run && r.ctx) {
+        r.run = { ...r.run, ...who };
+        set({ view: currentView(r.run, r.ctx) });
+      }
+      if (profile) {
+        set({ profile: { ...profile, ...who, settings: { ...profile.settings, ...settings } } });
+      }
+      enqueue(() => r.deps.repo.saveProfile({ ...who, settings }));
       await r.queue;
     },
 

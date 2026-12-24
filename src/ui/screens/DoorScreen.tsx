@@ -2,8 +2,13 @@ import { useEffect, useRef, useState, type CSSProperties } from 'react';
 import { HOME_AFTER, KITCHEN_ROOM } from '@/app/home';
 import { EchoButton } from '@/ui/components/EchoButton';
 import { LanternButton } from '@/lantern/LanternButton';
+import { MessagesButton } from '@/messages/MessagesButton';
 import { SceneHotspots } from '@/scenes/SceneHotspots';
+import { PLAYER_OBJECT } from '@/scenes/types';
 import { REVIEW_MAX_WORDS } from '@/learner/review';
+import { CharacterScreen } from '@/player/CharacterScreen';
+import { PLAYER_COPY } from '@/player/playerCopy';
+import { PlayerFaceIcon } from '@/player/PlayerFaceIcon';
 import { useAuthStore } from '@/store/authStore';
 import { useGameStore } from '@/store/gameStore';
 import { assetUrl } from '@/ui/asset';
@@ -41,6 +46,7 @@ export function DoorScreen() {
   const newWordsToday = useGameStore((s) => s.newWordsToday);
   const goal = useGameStore((s) => s.profile?.settings.newWordsPerDay ?? Infinity);
   const buttonRef = useRef<HTMLButtonElement>(null);
+  const [character, setCharacter] = useState(false);
   const [book, setBook] = useState<BookTab | null>(null);
   useEffect(() => buttonRef.current?.focus(), [authStatus]);
   // Email first, then a code (decision 2). Without Supabase the game is local only.
@@ -55,7 +61,7 @@ export function DoorScreen() {
   const questId = canResume ? resumeId : (nextQuestId ?? lastDone);
   const title = questId ? questTitle(questId) : null;
 
-  let note: readonly string[] = [];
+  let note: readonly string[] = firstRun ? [COPY.door.pitch, COPY.door.pitchMore] : [];
   let label: string = COPY.door.start;
   if (canResume && title) {
     note = [`Continue: ${title.es}.`];
@@ -84,13 +90,22 @@ export function DoorScreen() {
       {!needsLogin && !home && (
         <SceneHotspots hotspots={[{ id: DOOR_OBJECT, label: label }]} onSelect={go} />
       )}
+      {!needsLogin && home && !character && !book && (
+        <SceneHotspots
+          hotspots={[{ id: PLAYER_OBJECT, label: PLAYER_COPY.tapFigure }]}
+          onSelect={() => setCharacter(true)}
+        />
+      )}
       <div className="screen screen--door">
         <h1 className={firstRun ? 'door__title' : 'visually-hidden'} style={TITLE_STYLE}>
           {COPY.gameTitle}
         </h1>
         <section className="door-note" aria-label="Front door">
           {needsLogin ? (
-            <EmailLogin onPlayLocal={playLocal} autoFocus />
+            <>
+              <p className="door-note__head">{COPY.door.welcome}</p>
+              <EmailLogin onPlayLocal={playLocal} autoFocus />
+            </>
           ) : (
             <>
               {note.map((line, i) => (
@@ -146,10 +161,24 @@ export function DoorScreen() {
                   {COPY.home.practise}
                 </button>
               )}
-              {home && <LanternButton />}
-              {home && !canResume && <EchoButton />}
+              {home && (
+                <div className="door__modes">
+                  <MessagesButton />
+                  <LanternButton />
+                  {!canResume && <EchoButton />}
+                </div>
+              )}
               {home && (
                 <nav className="home__book" aria-label={COPY.book.open}>
+                  <button
+                    type="button"
+                    className="home__tab"
+                    data-testid="open-character"
+                    onClick={() => setCharacter(true)}
+                  >
+                    <PlayerFaceIcon />
+                    {PLAYER_COPY.nav}
+                  </button>
                   {(['map', 'gallery', 'museum', 'journal', 'stats'] as const).map((tab) => (
                     <button
                       key={tab}
@@ -168,6 +197,7 @@ export function DoorScreen() {
           )}
         </section>
       </div>
+      {character && <CharacterScreen onClose={() => setCharacter(false)} />}
       {book && <HomeBook tab={book} onClose={() => setBook(null)} />}
     </>
   );

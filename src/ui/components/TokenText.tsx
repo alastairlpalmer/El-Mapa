@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { Fragment, useState } from 'react';
 import type { WordToken } from '@/engine/dialogue';
 import { AudioButtons } from '@/ui/components/AudioButtons';
 
@@ -28,32 +28,36 @@ export function TokenText({ tokens, boldWordIds = [], onLookup, className }: Tok
           const space = i > 0 ? ' ' : '';
           if (!meaning) {
             return (
-              <span key={i}>
+              <Fragment key={i}>
                 {space}
-                {token.lead}
-                {token.text}
-                {token.trail}
-              </span>
+                <span className="token-text__word">
+                  {token.lead}
+                  {token.text}
+                  {token.trail}
+                </span>
+              </Fragment>
             );
           }
           return (
-            <span key={i}>
+            <Fragment key={i}>
               {space}
-              {token.lead}
-              <button
-                type="button"
-                className={`token${bold ? ' token--new' : ''}${open === meaning.chunk ? ' token--open' : ''}`}
-                aria-expanded={open === meaning.chunk}
-                onClick={() => {
-                  const next = open === meaning.chunk ? null : meaning.chunk;
-                  setOpen(next);
-                  if (next !== null && meaning.wordId) onLookup?.(meaning.wordId);
-                }}
-              >
-                {token.text}
-              </button>
-              {token.trail}
-            </span>
+              <span className="token-text__word">
+                {token.lead}
+                <button
+                  type="button"
+                  className={`token${bold ? ' token--new' : ''}${open === meaning.chunk ? ' token--open' : ''}`}
+                  aria-expanded={open === meaning.chunk}
+                  onClick={() => {
+                    const next = open === meaning.chunk ? null : meaning.chunk;
+                    setOpen(next);
+                    if (next !== null && meaning.wordId) onLookup?.(meaning.wordId);
+                  }}
+                >
+                  {token.text}
+                </button>
+                {token.trail}
+              </span>
+            </Fragment>
           );
         })}
       </span>

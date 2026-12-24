@@ -28,13 +28,19 @@ import {
 } from '@/scenes/motion';
 import { PALETTE } from '@/scenes/palette';
 import { ObjectView } from '@/scenes/phaser/ObjectView';
-import { FX_TEXTURE, GOLD_MARK_TEXTURE, ensureFxTextures } from '@/scenes/phaser/textures';
-import { LAYER_ORDER } from '@/scenes/types';
+import {
+  FX_TEXTURE,
+  GOLD_MARK_TEXTURE,
+  ensureFxTextures,
+  floorTexture,
+} from '@/scenes/phaser/textures';
+import { LAYER_ORDER, PLAYER_OBJECT } from '@/scenes/types';
 import type {
   AmbientDef,
   CharacterMood,
   LayerCode,
   ObjectVisualState,
+  PlayerSprite,
   Rect,
   SceneDef,
   SceneId,
@@ -60,6 +66,10 @@ export interface VillageSceneHost {
 
 export const HOST_REGISTRY_KEY = 'villageHost';
 
+/** The lower share of the painting that goes over into the plain floor. */
+const FLOOR_BLEND = 0.12;
+/** The plain floor covers this many pixels of the edge of the painting. */
+const FLOOR_OVERLAP = 3;
 const DEPTH = { slotStep: 10, objects: 5, scrim: 90, cover: 100 } as const;
 
 interface StoredState {
@@ -180,6 +190,7 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
   private focusMode = false;
   private reducedMotion = false;
   private safeRect: Rect | null = null;
+  private player: PlayerSprite | null = null;
   private highlightId: SceneObjectId | null = null;
 
   // What is on screen.
@@ -196,6 +207,9 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
   private bleedTop: Phaser.GameObjects.Rectangle | null = null;
   private bleedBottom: Phaser.GameObjects.Rectangle | null = null;
   private floorShade: Phaser.GameObjects.Image | null = null;
+  /** The end of the painted floor goes over into its mean colour. */
+  private floorBlend: Phaser.GameObjects.Image | null = null;
+  private floorRest: Phaser.GameObjects.Rectangle | null = null;
   private scrim!: Phaser.GameObjects.Rectangle;
   private scrimHole: Phaser.GameObjects.Image | null = null;
   private scrimMask: Phaser.Filters.Mask | null = null;
@@ -355,6 +369,13 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
     for (const [id, view] of this.views) view.setSpeaking(id === objectId);
   }
 
+  setPlayer(sprite: PlayerSprite | null): void {
+    if (sprite?.key === this.player?.key) return;
+    this.player = sprite;
+    const run = () => this.placePlayer();
+    this.sceneChain = this.sceneChain.then(run, run);
+  }
+
   react(objectId: SceneObjectId, mood: CharacterMood): void {
     this.views.get(objectId)?.react(mood);
   }
@@ -369,6 +390,10 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
         logicalToCanvasRect(object.rect, this.transformTo),
         this.cssSize,
       );
+    }
+    if (this.def.player && this.views.has(PLAYER_OBJECT)) {
+      const rect = logicalToCanvasRect(this.def.player, this.transformTo);
+      rects[PLAYER_OBJECT] = hotspotRect(rect, this.cssSize);
     }
     return rects;
   }
@@ -429,10 +454,66 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
     this.teardown();
     await this.loadTextures([...sceneTextures(def), GOLD_MARK_TEXTURE]);
     this.build(def);
+    await this.placePlayer();
     this.retarget(true);
     this.placeAll();
     this.host.onLayout();
     await this.fadeCover(0, timing.in);
+  }
+
+  /** Puts the player in the scene, or changes the look, or takes the player away. */
+  private async placePlayer(): Promise<void> {
+    const { def, player } = this;
+    if (def?.player && player) {
+      const paths = [...player.behind, ...Object.values(player.faces), ...player.front];
+      await this.loadTextures(paths.map((path) => ({ path })));
+    }
+    this.views.get(PLAYER_OBJECT)?.destroy();
+    this.views.delete(PLAYER_OBJECT);
+    // A newer look or scene can come while the images load: it has its own turn after this one.
+    if (def?.player && player && def === this.def && player === this.player) {
+      const keys = Object.fromEntries(
+        Object.entries(player.faces).map(([id, face]) => [id, this.paintPlayer(player, id, face)]),
+      );
+      const depth = this.objectDepth.get('char') ?? this.objectDepth.get('mid') ?? DEPTH.objects;
+      const rest = keys.rest ?? FX_TEXTURE.missing;
+      const view = new ObjectView(
+        this,
+        {
+          id: PLAYER_OBJECT,
+          kind: 'character',
+          layer: 'char',
+          texture: { path: rest },
+          rect: def.player,
+        },
+        rest,
+        this.keyFor(GOLD_MARK_TEXTURE),
+        // In front of the things of the layer.
+        depth + 0.9,
+        // The player always has full colour: the player brings the colour back.
+        objectLook('unmet', { kind: 'character', level: 1 }),
+        keys,
+      );
+      this.views.set(PLAYER_OBJECT, view);
+    }
+    this.placeAll();
+    this.host.onLayout();
+  }
+
+  /** One texture from the layers of the player, with one face. Returns its key. */
+  private paintPlayer(player: PlayerSprite, id: string, face: string): string {
+    const key = `player:${id}`;
+    if (this.textures.exists(key)) this.textures.remove(key);
+    const images = [...player.behind, face, ...player.front]
+      .map((path) => textureKey({ path }))
+      .filter((layer) => this.textures.exists(layer))
+      .map((layer) => this.textures.get(layer).getSourceImage() as HTMLImageElement);
+    const first = images[0];
+    const canvas = first && this.textures.createCanvas(key, first.width, first.height);
+    if (!canvas) return FX_TEXTURE.missing;
+    for (const image of images) canvas.context.drawImage(image, 0, 0);
+    canvas.refresh();
+    return key;
   }
 
   private fadeCover(alpha: number, duration: number): Promise<void> {
@@ -485,9 +566,13 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
     this.bleedTop?.destroy();
     this.bleedBottom?.destroy();
     this.floorShade?.destroy();
+    this.floorBlend?.destroy();
+    this.floorRest?.destroy();
     this.bleedTop = null;
     this.bleedBottom = null;
     this.floorShade = null;
+    this.floorBlend = null;
+    this.floorRest = null;
     for (const group of this.groups) group.layer.destroy();
     this.groups = [];
     this.groupByLayer.clear();
@@ -523,9 +608,16 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
     this.buildGroups(def);
     const sky = this.groupOf('sky').layer;
     this.bleedTop = this.add.rectangle(0, 0, 8, 8, def.bleed.top).setOrigin(0, 0);
-    this.bleedBottom = this.add.rectangle(0, 0, 8, 8, this.floorColour(def)).setOrigin(0, 0);
+    const floor = this.floorColour(def);
+    this.bleedBottom = this.add.rectangle(0, 0, 8, 8, floor).setOrigin(0, 0);
+    sky.add([this.bleedTop, this.bleedBottom]);
+    // On top of the painted floor, so that no row of the sky shows at its edge.
+    this.floorBlend = this.add.image(0, 0, floorTexture(this, floor)).setOrigin(0, 0);
+    this.floorRest = this.add.rectangle(0, 0, 8, 8, floor).setOrigin(0, 0);
     this.floorShade = this.add.image(0, 0, FX_TEXTURE.shade).setOrigin(0, 0);
-    sky.add([this.bleedTop, this.bleedBottom, this.floorShade]);
+    const floorParts = [this.floorBlend, this.floorRest, this.floorShade];
+    for (const part of floorParts) part.setDepth(LAYER_ORDER.indexOf('mid') * 2 + 1.5);
+    this.groupOf('mid').layer.add(floorParts);
 
     for (const sprite of def.scenery) {
       const image = this.add
@@ -755,9 +847,18 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
       this.bleedBottom.setPosition(0, middle).setSize(width, height - middle);
       // Below the painting, the floor goes into shadow.
       const edge = this.transform.offsetY + (FRAME.height + OVERSCAN.y) * this.transform.scale;
-      const rest = height - edge * ratio;
-      this.floorShade?.setVisible(rest > 1);
-      if (rest > 1) this.floorShade?.setPosition(0, edge * ratio).setDisplaySize(width, rest);
+      const start = Math.floor(edge * ratio) - FLOOR_OVERLAP;
+      const rest = height - start;
+      const blend = Math.ceil(FRAME.height * FLOOR_BLEND * unit);
+      const visible = rest > FLOOR_OVERLAP + 1;
+      this.floorBlend?.setVisible(visible);
+      this.floorRest?.setVisible(visible);
+      this.floorShade?.setVisible(visible);
+      if (visible) {
+        this.floorBlend?.setPosition(0, start - blend).setDisplaySize(width, blend);
+        this.floorRest?.setPosition(0, start).setSize(width, rest);
+        this.floorShade?.setPosition(0, start - blend).setDisplaySize(width, rest + blend);
+      }
     }
     for (const sprite of this.scenery) this.placeImage(sprite);
     for (const item of this.ambient) this.placeImage(item);

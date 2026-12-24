@@ -3,15 +3,16 @@ import { bookContent } from '@/ui/contentLookup';
 import { Icon } from '@/ui/icons';
 import { LANTERN_COPY as C } from '@/lantern/lanternCopy';
 import { lanternFile, NO_LIGHTS, openSecrets } from '@/lantern/lanternData';
-import { useLanternStore } from '@/lantern/lanternStore';
+import { useModeStore } from '@/modes/modeStore';
 import { lanternWords, MIN_WORDS } from '@/lantern/round';
 import '@/lantern/lantern.css';
+import '@/modes/modes.css';
 
 /** The way into the night game, on the home screen. */
 export function LanternButton() {
   const progress = useGameStore((s) => s.progress);
   const save = useGameStore((s) => s.profile?.settings.lantern ?? NO_LIGHTS);
-  const enter = useLanternStore((s) => s.enter);
+  const enter = useModeStore((s) => s.enter);
   const file = lanternFile();
   if (!file) return null;
   const known = lanternWords({
@@ -27,10 +28,10 @@ export function LanternButton() {
       type="button"
       className="button door__go lantern-button"
       data-testid="open-lantern"
-      onClick={enter}
+      onClick={() => enter('lantern')}
     >
       <Icon name="lantern" /> {C.button}
-      {fresh && <span className="lantern-button__new">{C.newPage}</span>}
+      {fresh && <span className="mode-button__new">{C.newPage}</span>}
     </button>
   );
 }

@@ -26,7 +26,7 @@ The game also runs without it. Then progress stays on one device only.
 
 ## D. Login settings in the dashboard
 
-The game logs in with email and password (owner decision 2, changed 2026-12-23). The game calls `signInWithPassword` only. It never signs anyone up and never sends a login email, so no email sender and no email templates are needed.
+The game logs in with email and password (owner decision 2, changed 2026-12-23). For the owner only, no email sender is needed. To open the game to other people, see `launch.md`.
 
 11. Open **Authentication > Sign In / Providers > Email**. Email must be on. Turn **Confirm email** off.
 12. Open **Authentication > Users**. Click **Add user > Create new user**. Type your email and a password. Tick **Auto Confirm User**.

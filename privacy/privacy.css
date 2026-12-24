@@ -1,0 +1,110 @@
+/* The privacy page. Colours and sizes come from the game (src/ui/tokens.css). */
+@import '@fontsource-variable/atkinson-hyperlegible-next/wght.css';
+@import '@fontsource-variable/fraunces/wght.css';
+@import '../src/ui/tokens.css';
+
+body {
+  margin: 0;
+  padding: var(--space-5) var(--space-3);
+  font-family: var(--font-ui);
+  font-size: var(--text-md);
+  line-height: var(--leading-normal);
+  color: var(--color-text);
+  background: var(--color-ink) url('/art/book/dusk.webp') center / cover fixed;
+}
+
+/* One sheet of paper with a leather edge, as Rosa's book. */
+main {
+  box-sizing: border-box;
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: var(--space-5) clamp(var(--space-4), 6vw, var(--space-7)) var(--space-6);
+  background: var(--color-letter);
+  border: var(--space-2) solid var(--color-leather);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+}
+
+h1,
+h2 {
+  margin: var(--space-6) 0 var(--space-2);
+  font-family: var(--font-title);
+  line-height: var(--leading-tight);
+  color: var(--color-ink);
+}
+
+h1 {
+  margin-top: var(--space-4);
+  font-size: var(--text-title);
+}
+
+h2 {
+  font-size: var(--text-xl);
+}
+
+a {
+  color: var(--color-link);
+}
+
+a:focus-visible {
+  outline: var(--border-width-strong) solid var(--color-focus);
+  outline-offset: var(--space-1);
+}
+
+li + li {
+  margin-top: var(--space-1);
+}
+
+table {
+  width: 100%;
+  background: var(--color-surface);
+  border-collapse: collapse;
+  border-radius: var(--radius-md);
+}
+
+th,
+td {
+  padding: var(--space-2) var(--space-3);
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--color-border-soft);
+}
+
+/* On a phone each row is one block. */
+@media (max-width: 36rem) {
+  thead {
+    display: none;
+  }
+
+  td {
+    display: block;
+    padding-block: var(--space-1);
+    border: 0;
+  }
+
+  td:first-child {
+    padding-top: var(--space-3);
+    font-weight: var(--weight-bold);
+  }
+
+  td:nth-child(2)::before {
+    content: 'Why: ';
+  }
+
+  td:nth-child(3)::before {
+    content: 'Where: ';
+  }
+
+  td + td::before {
+    color: var(--color-text-muted);
+  }
+
+  tr {
+    display: block;
+    border-bottom: 1px solid var(--color-border-soft);
+  }
+
+  td:last-child {
+    padding-bottom: var(--space-3);
+  }
+}

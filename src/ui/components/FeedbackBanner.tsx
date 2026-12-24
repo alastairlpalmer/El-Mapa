@@ -1,4 +1,5 @@
 import type { FeedbackView, HintView, TaskView } from '@/engine/questRunner';
+import { PlayerFaceIcon } from '@/player/PlayerFaceIcon';
 import { AudioButtons } from '@/ui/components/AudioButtons';
 import { COPY, correctText } from '@/ui/copy';
 import { Icon, type IconName } from '@/ui/icons';
@@ -115,6 +116,8 @@ export function FeedbackBanner({ view }: { view: TaskView }) {
           )}
           {showHint && <HintLines hint={hint} />}
         </div>
+        {/* The player says the right answer. */}
+        {feedback.speak && tone === 'correct' && <PlayerFaceIcon talks mood="happy" />}
         {feedback.speak && <AudioButtons sound={{ speak: feedback.speak }} size="small" />}
       </div>
     </div>

@@ -1,0 +1,1351 @@
+{
+  "review": "not_reviewed",
+  "title": {
+    "es": "Los recados",
+    "en": "The messages"
+  },
+  "names": ["Santiago", "Rosa"],
+  "thanks": {
+    "es": "¡Muchas gracias!",
+    "en": "Thank you very much!"
+  },
+  "homes": [
+    {
+      "who": "javi",
+      "scene": "casa.outside"
+    },
+    {
+      "who": "tomas",
+      "scene": "plaza.main"
+    },
+    {
+      "who": "carmen",
+      "scene": "panaderia.main"
+    },
+    {
+      "who": "lucia",
+      "scene": "carmen.casa"
+    },
+    {
+      "who": "pilar",
+      "scene": "reloj.torre"
+    },
+    {
+      "who": "paco",
+      "scene": "mercado.main"
+    },
+    {
+      "who": "maite",
+      "scene": "camino.albergue"
+    },
+    {
+      "who": "iker",
+      "scene": "camino.pamplona"
+    },
+    {
+      "who": "andres",
+      "scene": "camino.meseta"
+    },
+    {
+      "who": "elena",
+      "scene": "camino.leon"
+    },
+    {
+      "who": "martin",
+      "scene": "camino.cebreiro"
+    },
+    {
+      "who": "raquel",
+      "scene": "toledo.puerta"
+    },
+    {
+      "who": "pedro",
+      "scene": "toledo.calle"
+    },
+    {
+      "who": "yusuf",
+      "scene": "toledo.escuela"
+    },
+    {
+      "who": "leonor",
+      "scene": "toledo.zocodover"
+    },
+    {
+      "who": "sara",
+      "scene": "toledo.juderia"
+    },
+    {
+      "who": "gonzalo",
+      "scene": "toledo.molino"
+    },
+    {
+      "who": "citlali",
+      "scene": "americas.casa"
+    },
+    {
+      "who": "yaotl",
+      "scene": "americas.mercado"
+    },
+    {
+      "who": "sayri",
+      "scene": "americas.andes"
+    },
+    {
+      "who": "kusi",
+      "scene": "americas.andes"
+    },
+    {
+      "who": "diego",
+      "scene": "americas.colegio"
+    },
+    {
+      "who": "aurora",
+      "scene": "libro.biblioteca"
+    },
+    {
+      "who": "quijote",
+      "scene": "libro.mancha"
+    },
+    {
+      "who": "sancho",
+      "scene": "libro.mancha"
+    },
+    {
+      "who": "lazaro",
+      "scene": "libro.tormes"
+    },
+    {
+      "who": "ciego",
+      "scene": "libro.tormes"
+    },
+    {
+      "who": "poeta",
+      "scene": "libro.poesia"
+    },
+    {
+      "who": "princesa",
+      "scene": "libro.palacio"
+    },
+    {
+      "who": "marta",
+      "scene": "hoy.estudio"
+    },
+    {
+      "who": "leo",
+      "scene": "hoy.archivo"
+    },
+    {
+      "who": "sofia",
+      "scene": "hoy.estudio"
+    },
+    {
+      "who": "mateo",
+      "scene": "hoy.estudio"
+    },
+    {
+      "who": "valentina",
+      "scene": "hoy.emisora"
+    },
+    {
+      "who": "yolanda",
+      "scene": "hoy.emisora"
+    }
+  ],
+  "messages": [
+    {
+      "id": "z1-javi-1",
+      "after": "z1.q1-plaza",
+      "from": "javi",
+      "to": "tomas",
+      "es": "Una carta para ti, Tomás.",
+      "en": "A letter for you, Tomás."
+    },
+    {
+      "id": "z1-tomas-2",
+      "after": "z1.q1-plaza",
+      "from": "tomas",
+      "to": "javi",
+      "es": "Estoy bien, gracias.",
+      "en": "I am well, thank you.",
+      "also": ["Gracias, estoy bien."]
+    },
+    {
+      "id": "z1-tomas-3",
+      "after": "z1.q1-plaza",
+      "from": "tomas",
+      "to": "javi",
+      "es": "Mira la casa de Rosa.",
+      "en": "Look at Rosa’s house."
+    },
+    {
+      "id": "z1-javi-4",
+      "after": "z1.q1-plaza",
+      "from": "javi",
+      "to": "tomas",
+      "es": "Buenos días. ¿Qué tal?",
+      "en": "Good morning. How are you?"
+    },
+    {
+      "id": "z1-carmen-5",
+      "after": "z1.q2-panaderia",
+      "from": "carmen",
+      "to": "tomas",
+      "es": "Hola, Tomás. Pan y queso para ti.",
+      "en": "Hello, Tomás. Bread and cheese for you."
+    },
+    {
+      "id": "z1-tomas-6",
+      "after": "z1.q2-panaderia",
+      "from": "tomas",
+      "to": "carmen",
+      "es": "Quiero tres huevos, por favor.",
+      "en": "I want three eggs, please.",
+      "also": ["Por favor, quiero tres huevos."]
+    },
+    {
+      "id": "z1-javi-7",
+      "after": "z1.q2-panaderia",
+      "from": "javi",
+      "to": "carmen",
+      "es": "Quiero pan y queso, por favor.",
+      "en": "I want bread and cheese, please.",
+      "also": ["Quiero queso y pan, por favor."]
+    },
+    {
+      "id": "z1-carmen-8",
+      "after": "z1.q2-panaderia",
+      "from": "carmen",
+      "to": "javi",
+      "es": "El pan cuesta un euro.",
+      "en": "The bread costs one euro."
+    },
+    {
+      "id": "z1-carmen-9",
+      "after": "z1.q3-llave",
+      "from": "carmen",
+      "to": "javi",
+      "es": "La llave está en la mesa.",
+      "en": "The key is on the table."
+    },
+    {
+      "id": "z1-tomas-10",
+      "after": "z1.q3-llave",
+      "from": "tomas",
+      "to": "carmen",
+      "es": "Hay una carta debajo de la puerta.",
+      "en": "There is a letter under the door.",
+      "also": ["Debajo de la puerta hay una carta."]
+    },
+    {
+      "id": "z1-javi-11",
+      "after": "z1.q3-llave",
+      "from": "javi",
+      "to": "tomas",
+      "es": "El libro está encima de la cama.",
+      "en": "The book is on top of the bed."
+    },
+    {
+      "id": "z1-lucia-12",
+      "after": "z1.q4-familia",
+      "from": "lucia",
+      "to": "tomas",
+      "es": "Tengo un hermano pequeño.",
+      "en": "I have a little brother."
+    },
+    {
+      "id": "z1-carmen-13",
+      "after": "z1.q4-familia",
+      "from": "carmen",
+      "to": "lucia",
+      "es": "La leche está en la cocina.",
+      "en": "The milk is in the kitchen."
+    },
+    {
+      "id": "z1-lucia-14",
+      "after": "z1.q4-familia",
+      "from": "lucia",
+      "to": "carmen",
+      "es": "Mi abuela está en el dormitorio.",
+      "en": "My grandmother is in the bedroom."
+    },
+    {
+      "id": "z1-tomas-15",
+      "after": "z1.q4-familia",
+      "from": "tomas",
+      "to": "lucia",
+      "es": "La puerta azul es de mi casa.",
+      "en": "The blue door is from my house."
+    },
+    {
+      "id": "z1-paco-16",
+      "after": "z1.q5-mercado",
+      "from": "paco",
+      "to": "carmen",
+      "es": "Tengo tomates y patatas.",
+      "en": "I have tomatoes and potatoes.",
+      "also": ["Tengo patatas y tomates."]
+    },
+    {
+      "id": "z1-carmen-17",
+      "after": "z1.q5-mercado",
+      "from": "carmen",
+      "to": "paco",
+      "es": "Quiero un kilo de naranjas, por favor.",
+      "en": "I want a kilo of oranges, please."
+    },
+    {
+      "id": "z1-lucia-18",
+      "after": "z1.q5-mercado",
+      "from": "lucia",
+      "to": "paco",
+      "es": "¿Cuánto cuesta la manzana roja?",
+      "en": "How much is the red apple?"
+    },
+    {
+      "id": "z1-paco-19",
+      "after": "z1.q5-mercado",
+      "from": "paco",
+      "to": "lucia",
+      "es": "La lista está en la caja.",
+      "en": "The list is in the box."
+    },
+    {
+      "id": "z1-pilar-20",
+      "after": "z1.q6-reloj",
+      "from": "pilar",
+      "to": "tomas",
+      "es": "El reloj está bien. Son las cinco.",
+      "en": "The clock is all right. It is five o’clock."
+    },
+    {
+      "id": "z1-tomas-21",
+      "after": "z1.q6-reloj",
+      "from": "tomas",
+      "to": "pilar",
+      "es": "Hoy es viernes y son las dos.",
+      "en": "Today is Friday and it is two o’clock."
+    },
+    {
+      "id": "z1-pilar-22",
+      "after": "z1.q6-reloj",
+      "from": "pilar",
+      "to": "lucia",
+      "es": "¿Qué hora es en la plaza?",
+      "en": "What time is it in the plaza?"
+    },
+    {
+      "id": "z1-lucia-23",
+      "after": "z1.q6-reloj",
+      "from": "lucia",
+      "to": "pilar",
+      "es": "Vivo en la plaza con mi familia.",
+      "en": "I live in the plaza with my family."
+    },
+    {
+      "id": "z1-pilar-24",
+      "after": "z1.q7-carta",
+      "from": "pilar",
+      "to": "javi",
+      "es": "Escribo una carta para Rosa.",
+      "en": "I am writing a letter for Rosa."
+    },
+    {
+      "id": "z1-javi-25",
+      "after": "z1.q7-carta",
+      "from": "javi",
+      "to": "lucia",
+      "es": "Me gusta mucho el pueblo.",
+      "en": "I like the village a lot."
+    },
+    {
+      "id": "z1-lucia-26",
+      "after": "z1.q7-carta",
+      "from": "lucia",
+      "to": "tomas",
+      "es": "No me gusta la cebolla.",
+      "en": "I do not like onion."
+    },
+    {
+      "id": "z1-carmen-27",
+      "after": "z1.boss-fiesta",
+      "from": "carmen",
+      "to": "pilar",
+      "es": "La fiesta es el sábado a las ocho.",
+      "en": "The festival is on Saturday at eight."
+    },
+    {
+      "id": "z1-pilar-28",
+      "after": "z1.boss-fiesta",
+      "from": "pilar",
+      "to": "paco",
+      "es": "La música está en la plaza.",
+      "en": "The music is in the plaza."
+    },
+    {
+      "id": "z1-paco-29",
+      "after": "z1.boss-fiesta",
+      "from": "paco",
+      "to": "carmen",
+      "es": "Bailo con mi hermana en la fiesta.",
+      "en": "I dance with my sister at the festival."
+    },
+    {
+      "id": "z2-maite-1",
+      "after": "z2.q1-etapa",
+      "from": "maite",
+      "to": "iker",
+      "es": "La concha es para la mochila.",
+      "en": "The shell is for the backpack."
+    },
+    {
+      "id": "z2-iker-2",
+      "after": "z2.q1-etapa",
+      "from": "iker",
+      "to": "maite",
+      "es": "Somos dos peregrinos y un perro.",
+      "en": "We are two pilgrims and a dog."
+    },
+    {
+      "id": "z2-maite-3",
+      "after": "z2.q1-etapa",
+      "from": "maite",
+      "to": "iker",
+      "es": "La primera etapa es la montaña.",
+      "en": "The first stage is the mountain."
+    },
+    {
+      "id": "z2-iker-4",
+      "after": "z2.q2-flechas",
+      "from": "iker",
+      "to": "maite",
+      "es": "El camino está a la derecha del río.",
+      "en": "The path is to the right of the river."
+    },
+    {
+      "id": "z2-maite-5",
+      "after": "z2.q2-flechas",
+      "from": "maite",
+      "to": "iker",
+      "es": "Cruza el puente y gira a la izquierda.",
+      "en": "Cross the bridge and turn left."
+    },
+    {
+      "id": "z2-andres-6",
+      "after": "z2.q3-tiempo",
+      "from": "andres",
+      "to": "iker",
+      "es": "Hace calor. ¿Dónde está tu sombrero?",
+      "en": "It is hot. Where is your hat?"
+    },
+    {
+      "id": "z2-iker-7",
+      "after": "z2.q3-tiempo",
+      "from": "iker",
+      "to": "andres",
+      "es": "Hoy llueve y hace mucho frío.",
+      "en": "Today it is raining and it is very cold."
+    },
+    {
+      "id": "z2-maite-8",
+      "after": "z2.q3-tiempo",
+      "from": "maite",
+      "to": "andres",
+      "es": "En la montaña hay niebla.",
+      "en": "There is fog on the mountain.",
+      "also": ["Hay niebla en la montaña."]
+    },
+    {
+      "id": "z2-elena-9",
+      "after": "z2.q4-pie",
+      "from": "elena",
+      "to": "iker",
+      "es": "Descansa hoy y bebe agua, por favor.",
+      "en": "Rest today and drink water, please."
+    },
+    {
+      "id": "z2-iker-10",
+      "after": "z2.q4-pie",
+      "from": "iker",
+      "to": "elena",
+      "es": "Me duele el pie y tengo frío.",
+      "en": "My foot hurts and I am cold.",
+      "also": ["Tengo frío y me duele el pie."]
+    },
+    {
+      "id": "z2-andres-11",
+      "after": "z2.q4-pie",
+      "from": "andres",
+      "to": "elena",
+      "es": "Estoy cansado y me duele la cabeza.",
+      "en": "I am tired and my head hurts.",
+      "also": ["Me duele la cabeza y estoy cansado."]
+    },
+    {
+      "id": "z2-iker-12",
+      "after": "z2.q5-plan",
+      "from": "iker",
+      "to": "andres",
+      "es": "Mañana vamos a caminar hasta Rabanal.",
+      "en": "Tomorrow we are going to walk to Rabanal.",
+      "also": ["Vamos a caminar hasta Rabanal mañana."]
+    },
+    {
+      "id": "z2-elena-13",
+      "after": "z2.q5-plan",
+      "from": "elena",
+      "to": "maite",
+      "es": "Voy a comer chocolate en Astorga.",
+      "en": "I am going to eat chocolate in Astorga.",
+      "also": ["En Astorga voy a comer chocolate."]
+    },
+    {
+      "id": "z2-andres-14",
+      "after": "z2.q5-plan",
+      "from": "andres",
+      "to": "maite",
+      "es": "Hoy voy a dormir en el albergue.",
+      "en": "Today I am going to sleep in the hostel.",
+      "also": ["Voy a dormir en el albergue hoy."]
+    },
+    {
+      "id": "z2-maite-15",
+      "after": "z2.q5-plan",
+      "from": "maite",
+      "to": "elena",
+      "es": "Santiago está lejos y vamos a llegar mañana.",
+      "en": "Santiago is far and we are going to arrive tomorrow."
+    },
+    {
+      "id": "z2-martin-16",
+      "after": "z2.q6-ayer",
+      "from": "martin",
+      "to": "iker",
+      "es": "Ayer caminé mucho y llegué de noche.",
+      "en": "Yesterday I walked a lot and arrived at night."
+    },
+    {
+      "id": "z2-iker-17",
+      "after": "z2.q6-ayer",
+      "from": "iker",
+      "to": "martin",
+      "es": "Ayer comí pan y vi la montaña.",
+      "en": "Yesterday I ate bread and saw the mountain.",
+      "also": ["Ayer vi la montaña y comí pan."]
+    },
+    {
+      "id": "z2-martin-18",
+      "after": "z2.q6-ayer",
+      "from": "martin",
+      "to": "maite",
+      "es": "Fue un viaje muy bonito.",
+      "en": "It was a very beautiful journey."
+    },
+    {
+      "id": "z2-elena-19",
+      "after": "z2.q6-ayer",
+      "from": "elena",
+      "to": "martin",
+      "es": "¿Cuándo llegaste a la iglesia?",
+      "en": "When did you arrive at the church?"
+    },
+    {
+      "id": "z2-iker-20",
+      "after": "z2.boss-santiago",
+      "from": "iker",
+      "to": "maite",
+      "es": "Por fin llegué a la catedral.",
+      "en": "I arrived at the cathedral at last."
+    },
+    {
+      "id": "z2-maite-21",
+      "after": "z2.boss-santiago",
+      "from": "maite",
+      "to": "iker",
+      "es": "Estoy muy contenta con tu historia.",
+      "en": "I am very happy with your story."
+    },
+    {
+      "id": "z3-raquel-1",
+      "after": "z3.q1-ciudad",
+      "from": "raquel",
+      "to": "pedro",
+      "es": "Mi madre trabaja en casa. Es médica.",
+      "en": "My mother works at home. She is a doctor."
+    },
+    {
+      "id": "z3-pedro-2",
+      "after": "z3.q1-ciudad",
+      "from": "pedro",
+      "to": "raquel",
+      "es": "Trabajo en la calle con mi hermano.",
+      "en": "I work in the street with my brother.",
+      "also": ["Trabajo con mi hermano en la calle."]
+    },
+    {
+      "id": "z3-yusuf-3",
+      "after": "z3.q1-ciudad",
+      "from": "yusuf",
+      "to": "pedro",
+      "es": "Tengo un libro en árabe y en latín.",
+      "en": "I have a book in Arabic and in Latin.",
+      "also": ["Tengo un libro en latín y en árabe."]
+    },
+    {
+      "id": "z3-raquel-4",
+      "after": "z3.q1-ciudad",
+      "from": "raquel",
+      "to": "yusuf",
+      "es": "El manuscrito no está en la escuela.",
+      "en": "The manuscript is not in the school."
+    },
+    {
+      "id": "z3-leonor-5",
+      "after": "z3.q2-zocodover",
+      "from": "leonor",
+      "to": "raquel",
+      "es": "La alfombra es más cara que la almohada.",
+      "en": "The carpet is more expensive than the pillow."
+    },
+    {
+      "id": "z3-yusuf-6",
+      "after": "z3.q2-zocodover",
+      "from": "yusuf",
+      "to": "leonor",
+      "es": "Quiero arroz, azúcar y aceite.",
+      "en": "I want rice, sugar and oil."
+    },
+    {
+      "id": "z3-leonor-7",
+      "after": "z3.q2-zocodover",
+      "from": "leonor",
+      "to": "pedro",
+      "es": "El algodón es mejor y más barato.",
+      "en": "Cotton is better and cheaper.",
+      "also": ["El algodón es más barato y mejor."]
+    },
+    {
+      "id": "z3-raquel-8",
+      "after": "z3.q3-gente",
+      "from": "raquel",
+      "to": "leonor",
+      "es": "El aprendiz es alto, delgado y moreno.",
+      "en": "The apprentice is tall, thin and dark-haired."
+    },
+    {
+      "id": "z3-pedro-9",
+      "after": "z3.q3-gente",
+      "from": "pedro",
+      "to": "yusuf",
+      "es": "El hombre de la capa azul parece simpático.",
+      "en": "The man with the blue cape seems friendly."
+    },
+    {
+      "id": "z3-leonor-10",
+      "after": "z3.q3-gente",
+      "from": "leonor",
+      "to": "yusuf",
+      "es": "Vi a un hombre joven con una caja.",
+      "en": "I saw a young man with a box."
+    },
+    {
+      "id": "z3-sara-11",
+      "after": "z3.q4-recuerdo",
+      "from": "sara",
+      "to": "raquel",
+      "es": "De niña, jugaba en el río cada día.",
+      "en": "As a girl, I used to play in the river every day.",
+      "also": ["De niña, jugaba cada día en el río."]
+    },
+    {
+      "id": "z3-raquel-12",
+      "after": "z3.q4-recuerdo",
+      "from": "raquel",
+      "to": "sara",
+      "es": "Antes había un molino en este barrio.",
+      "en": "There used to be a mill in this neighbourhood.",
+      "also": ["En este barrio antes había un molino."]
+    },
+    {
+      "id": "z3-pedro-13",
+      "after": "z3.q4-recuerdo",
+      "from": "pedro",
+      "to": "sara",
+      "es": "De joven, vivía en esta calle.",
+      "en": "When I was young, I used to live in this street."
+    },
+    {
+      "id": "z3-yusuf-14",
+      "after": "z3.q5-futuro",
+      "from": "yusuf",
+      "to": "raquel",
+      "es": "Esta noche miraré las estrellas.",
+      "en": "Tonight I will look at the stars.",
+      "also": ["Miraré las estrellas esta noche."]
+    },
+    {
+      "id": "z3-raquel-15",
+      "after": "z3.q5-futuro",
+      "from": "raquel",
+      "to": "pedro",
+      "es": "Mañana lloverá, pero después hará sol.",
+      "en": "Tomorrow it will rain, but later it will be sunny."
+    },
+    {
+      "id": "z3-sara-16",
+      "after": "z3.q5-futuro",
+      "from": "sara",
+      "to": "yusuf",
+      "es": "El año que viene iré a tu escuela.",
+      "en": "Next year I will go to your school.",
+      "also": ["Iré a tu escuela el año que viene."]
+    },
+    {
+      "id": "z3-gonzalo-17",
+      "after": "z3.q6-noche",
+      "from": "gonzalo",
+      "to": "yusuf",
+      "es": "Perdón, tenía miedo de la verdad.",
+      "en": "Sorry, I was afraid of the truth."
+    },
+    {
+      "id": "z3-gonzalo-18",
+      "after": "z3.q6-noche",
+      "from": "gonzalo",
+      "to": "raquel",
+      "es": "Copiaba el libro mientras Yusuf dormía.",
+      "en": "I was copying the book while Yusuf was asleep.",
+      "also": ["Mientras Yusuf dormía, copiaba el libro."]
+    },
+    {
+      "id": "z3-yusuf-19",
+      "after": "z3.q6-noche",
+      "from": "yusuf",
+      "to": "gonzalo",
+      "es": "Mañana hablaremos de la verdad.",
+      "en": "Tomorrow we will talk about the truth.",
+      "also": ["Hablaremos de la verdad mañana."]
+    },
+    {
+      "id": "z3-sara-20",
+      "after": "z3.q6-noche",
+      "from": "sara",
+      "to": "gonzalo",
+      "es": "Cuando llegué, la vela estaba en la mesa.",
+      "en": "When I arrived, the candle was on the table.",
+      "also": ["La vela estaba en la mesa cuando llegué."]
+    },
+    {
+      "id": "z3-yusuf-21",
+      "after": "z3.boss-manuscrito",
+      "from": "yusuf",
+      "to": "leonor",
+      "es": "Guardaremos el manuscrito en la biblioteca.",
+      "en": "We will keep the manuscript in the library."
+    },
+    {
+      "id": "z4-yaotl-1",
+      "after": "z4.q1-lago",
+      "from": "yaotl",
+      "to": "citlali",
+      "es": "La canoa está en el canal, cerca del templo.",
+      "en": "The canoe is in the canal, near the temple."
+    },
+    {
+      "id": "z4-citlali-2",
+      "after": "z4.q1-lago",
+      "from": "citlali",
+      "to": "yaotl",
+      "es": "El jardín de flores flota en el lago.",
+      "en": "The flower garden floats on the lake."
+    },
+    {
+      "id": "z4-citlali-3",
+      "after": "z4.q1-lago",
+      "from": "citlali",
+      "to": "yaotl",
+      "es": "La ciudad es la más hermosa del mundo.",
+      "en": "The city is the most beautiful in the world."
+    },
+    {
+      "id": "z4-yaotl-4",
+      "after": "z4.q2-tlatelolco",
+      "from": "yaotl",
+      "to": "citlali",
+      "es": "Cambio dos aguacates por un pavo.",
+      "en": "I will swap two avocados for a turkey."
+    },
+    {
+      "id": "z4-citlali-5",
+      "after": "z4.q2-tlatelolco",
+      "from": "citlali",
+      "to": "yaotl",
+      "es": "El chile de hoy es muy picante.",
+      "en": "Today’s chilli is very hot."
+    },
+    {
+      "id": "z4-yaotl-6",
+      "after": "z4.q2-tlatelolco",
+      "from": "yaotl",
+      "to": "citlali",
+      "es": "Quiero tortillas de maíz y un chile.",
+      "en": "I want corn tortillas and a chilli.",
+      "also": ["Quiero un chile y tortillas de maíz."]
+    },
+    {
+      "id": "z4-yaotl-7",
+      "after": "z4.q3-opinion",
+      "from": "yaotl",
+      "to": "citlali",
+      "es": "Creo que los barcos son peligrosos.",
+      "en": "I think that the ships are dangerous."
+    },
+    {
+      "id": "z4-citlali-8",
+      "after": "z4.q3-opinion",
+      "from": "citlali",
+      "to": "yaotl",
+      "es": "No estoy de acuerdo: me parecen interesantes.",
+      "en": "I do not agree: they seem interesting to me."
+    },
+    {
+      "id": "z4-yaotl-9",
+      "after": "z4.q4-deseo",
+      "from": "yaotl",
+      "to": "citlali",
+      "es": "Quiero que vengas conmigo a la calzada.",
+      "en": "I want you to come with me to the causeway."
+    },
+    {
+      "id": "z4-citlali-10",
+      "after": "z4.q4-deseo",
+      "from": "citlali",
+      "to": "yaotl",
+      "es": "Espero que haya paz en la ciudad.",
+      "en": "I hope that there is peace in the city."
+    },
+    {
+      "id": "z4-sayri-11",
+      "after": "z4.q5-andes",
+      "from": "sayri",
+      "to": "kusi",
+      "es": "Corro por el valle y llego antes de la noche.",
+      "en": "I run through the valley and arrive before night."
+    },
+    {
+      "id": "z4-kusi-12",
+      "after": "z4.q5-andes",
+      "from": "kusi",
+      "to": "sayri",
+      "es": "Ten cuidado: hay nieve en el puente.",
+      "en": "Be careful: there is snow on the bridge."
+    },
+    {
+      "id": "z4-kusi-13",
+      "after": "z4.q5-andes",
+      "from": "kusi",
+      "to": "sayri",
+      "es": "Este nudo dice que tenemos veinte llamas.",
+      "en": "This knot says that we have twenty llamas."
+    },
+    {
+      "id": "z4-sayri-14",
+      "after": "z4.q5-andes",
+      "from": "sayri",
+      "to": "kusi",
+      "es": "Hay que subir la montaña antes de que llueva.",
+      "en": "We must climb the mountain before it rains.",
+      "also": ["Antes de que llueva, hay que subir la montaña."]
+    },
+    {
+      "id": "z4-diego-15",
+      "after": "z4.q6-voces",
+      "from": "diego",
+      "to": "citlali",
+      "es": "Necesito que me cuentes lo que viste.",
+      "en": "I need you to tell me what you saw."
+    },
+    {
+      "id": "z4-citlali-16",
+      "after": "z4.q6-voces",
+      "from": "citlali",
+      "to": "diego",
+      "es": "Mi versión es diferente de la de Cortés.",
+      "en": "My version is different from Cortés’s."
+    },
+    {
+      "id": "z4-yaotl-17",
+      "after": "z4.q6-voces",
+      "from": "yaotl",
+      "to": "diego",
+      "es": "Según mi hermana, el códice dice la verdad.",
+      "en": "According to my sister, the codex tells the truth.",
+      "also": ["El códice dice la verdad, según mi hermana."]
+    },
+    {
+      "id": "z4-diego-18",
+      "after": "z4.q6-voces",
+      "from": "diego",
+      "to": "yaotl",
+      "es": "Escribo la historia para que nadie la olvide.",
+      "en": "I write the history so that nobody forgets it."
+    },
+    {
+      "id": "z4-citlali-19",
+      "after": "z4.boss-relatos",
+      "from": "citlali",
+      "to": "diego",
+      "es": "Por un lado querían paz; por otro, querían oro.",
+      "en": "On the one hand they wanted peace; on the other, they wanted gold."
+    },
+    {
+      "id": "z5-quijote-1",
+      "after": "z5.q2-mancha",
+      "from": "quijote",
+      "to": "sancho",
+      "es": "Prepara el caballo: salimos esta noche.",
+      "en": "Get the horse ready: we leave tonight."
+    },
+    {
+      "id": "z5-sancho-2",
+      "after": "z5.q2-mancha",
+      "from": "sancho",
+      "to": "quijote",
+      "es": "No creo que sean gigantes, señor.",
+      "en": "I do not think that they are giants, sir."
+    },
+    {
+      "id": "z5-aurora-3",
+      "after": "z5.q2-mancha",
+      "from": "aurora",
+      "to": "quijote",
+      "es": "Su libro está en la mesa, señor.",
+      "en": "Your book is on the table, sir."
+    },
+    {
+      "id": "z5-quijote-4",
+      "after": "z5.q2-mancha",
+      "from": "quijote",
+      "to": "aurora",
+      "es": "Dudo que esos molinos sean solo molinos.",
+      "en": "I doubt that those mills are only mills."
+    },
+    {
+      "id": "z5-sancho-5",
+      "after": "z5.q2-mancha",
+      "from": "sancho",
+      "to": "aurora",
+      "es": "Mi burro tiene hambre y yo también.",
+      "en": "My donkey is hungry and so am I."
+    },
+    {
+      "id": "z5-lazaro-6",
+      "after": "z5.q3-lazarillo",
+      "from": "lazaro",
+      "to": "sancho",
+      "es": "Mi amo me da muy poco pan.",
+      "en": "My master gives me very little bread."
+    },
+    {
+      "id": "z5-ciego-7",
+      "after": "z5.q3-lazarillo",
+      "from": "ciego",
+      "to": "lazaro",
+      "es": "Me molesta que comas mis uvas.",
+      "en": "It annoys me that you eat my grapes."
+    },
+    {
+      "id": "z5-lazaro-8",
+      "after": "z5.q3-lazarillo",
+      "from": "lazaro",
+      "to": "ciego",
+      "es": "Comía las uvas de dos en dos. Lo siento.",
+      "en": "I was eating the grapes two by two. I am sorry."
+    },
+    {
+      "id": "z5-aurora-9",
+      "after": "z5.q3-lazarillo",
+      "from": "aurora",
+      "to": "lazaro",
+      "es": "Me da pena que tengas hambre.",
+      "en": "It makes me sad that you are hungry."
+    },
+    {
+      "id": "z5-poeta-10",
+      "after": "z5.q4-golondrinas",
+      "from": "poeta",
+      "to": "aurora",
+      "es": "Las golondrinas volverán mañana.",
+      "en": "The swallows will come back tomorrow.",
+      "also": ["Mañana volverán las golondrinas."]
+    },
+    {
+      "id": "z5-aurora-11",
+      "after": "z5.q4-golondrinas",
+      "from": "aurora",
+      "to": "poeta",
+      "es": "Echo de menos tus poemas de amor.",
+      "en": "I miss your love poems."
+    },
+    {
+      "id": "z5-lazaro-12",
+      "after": "z5.q4-golondrinas",
+      "from": "lazaro",
+      "to": "poeta",
+      "es": "Me alegra que escribas sobre el corazón.",
+      "en": "I am glad that you write about the heart."
+    },
+    {
+      "id": "z5-princesa-13",
+      "after": "z5.q5-princesa",
+      "from": "princesa",
+      "to": "poeta",
+      "es": "Estoy aburrida y sueño con viajar.",
+      "en": "I am bored and I dream of travelling."
+    },
+    {
+      "id": "z5-poeta-14",
+      "after": "z5.q5-princesa",
+      "from": "poeta",
+      "to": "princesa",
+      "es": "Te aconsejo que salgas al jardín.",
+      "en": "I advise you to go out to the garden."
+    },
+    {
+      "id": "z5-sancho-15",
+      "after": "z5.q5-princesa",
+      "from": "sancho",
+      "to": "princesa",
+      "es": "Es mejor que comas algo y descanses.",
+      "en": "It is better that you eat something and rest."
+    },
+    {
+      "id": "z5-princesa-16",
+      "after": "z5.q5-princesa",
+      "from": "princesa",
+      "to": "quijote",
+      "es": "Es importante que me escuche, caballero.",
+      "en": "It is important that you listen to me, sir knight."
+    },
+    {
+      "id": "z5-sancho-17",
+      "after": "z5.q6-tinta",
+      "from": "sancho",
+      "to": "aurora",
+      "es": "Había visto una sombra en la ventana.",
+      "en": "I had seen a shadow in the window."
+    },
+    {
+      "id": "z5-aurora-18",
+      "after": "z5.q6-tinta",
+      "from": "aurora",
+      "to": "princesa",
+      "es": "Cuando termines el libro, todo volverá.",
+      "en": "When you finish the book, everything will come back.",
+      "also": ["Todo volverá cuando termines el libro."]
+    },
+    {
+      "id": "z5-quijote-19",
+      "after": "z5.boss-capitulo",
+      "from": "quijote",
+      "to": "princesa",
+      "es": "Quería que mi historia fuera alegre.",
+      "en": "I wanted my story to be cheerful."
+    },
+    {
+      "id": "z6-leo-1",
+      "after": "z6.q2-registro",
+      "from": "leo",
+      "to": "marta",
+      "es": "La reunión empieza a las once, ¿vale?",
+      "en": "The meeting starts at eleven, OK?"
+    },
+    {
+      "id": "z6-marta-2",
+      "after": "z6.q2-registro",
+      "from": "marta",
+      "to": "leo",
+      "es": "Necesito que revises el micrófono del estudio.",
+      "en": "I need you to check the studio microphone."
+    },
+    {
+      "id": "z6-leo-3",
+      "after": "z6.q2-registro",
+      "from": "leo",
+      "to": "marta",
+      "es": "El correo del jefe es muy formal.",
+      "en": "The boss’s email is very formal."
+    },
+    {
+      "id": "z6-marta-4",
+      "after": "z6.q2-registro",
+      "from": "marta",
+      "to": "leo",
+      "es": "¿Podrías grabar la entrevista esta tarde?",
+      "en": "Could you record the interview this afternoon?",
+      "also": ["¿Podrías grabar esta tarde la entrevista?"]
+    },
+    {
+      "id": "z6-marta-5",
+      "after": "z6.q3-noticias",
+      "from": "marta",
+      "to": "leo",
+      "es": "Según el informe, la temperatura ha subido un grado.",
+      "en": "According to the report, the temperature has gone up by one degree.",
+      "also": ["La temperatura ha subido un grado, según el informe."]
+    },
+    {
+      "id": "z6-leo-6",
+      "after": "z6.q3-noticias",
+      "from": "leo",
+      "to": "marta",
+      "es": "Se espera que llueva todo el fin de semana.",
+      "en": "It is expected to rain all weekend."
+    },
+    {
+      "id": "z6-leo-7",
+      "after": "z6.q4-si",
+      "from": "leo",
+      "to": "marta",
+      "es": "Si tuviera más tiempo, ordenaría el archivo.",
+      "en": "If I had more time, I would tidy the archive.",
+      "also": ["Ordenaría el archivo si tuviera más tiempo."]
+    },
+    {
+      "id": "z6-marta-8",
+      "after": "z6.q4-si",
+      "from": "marta",
+      "to": "leo",
+      "es": "Si pudiera, viajaría al año 1975.",
+      "en": "If I could, I would travel to the year 1975.",
+      "also": ["Viajaría al año 1975 si pudiera."]
+    },
+    {
+      "id": "z6-sofia-9",
+      "after": "z6.q5-debate",
+      "from": "sofia",
+      "to": "mateo",
+      "es": "Desde mi punto de vista, el turismo tiene ventajas.",
+      "en": "From my point of view, tourism has advantages.",
+      "also": ["El turismo tiene ventajas, desde mi punto de vista."]
+    },
+    {
+      "id": "z6-mateo-10",
+      "after": "z6.q5-debate",
+      "from": "mateo",
+      "to": "sofia",
+      "es": "Es verdad que los alquileres han subido mucho.",
+      "en": "It is true that rents have gone up a lot."
+    },
+    {
+      "id": "z6-valentina-11",
+      "after": "z6.q5-debate",
+      "from": "valentina",
+      "to": "marta",
+      "es": "No cabe duda de que el avión contamina.",
+      "en": "There is no doubt that the plane pollutes."
+    },
+    {
+      "id": "z6-marta-12",
+      "after": "z6.q5-debate",
+      "from": "marta",
+      "to": "valentina",
+      "es": "Me gustaría que participaras en el debate.",
+      "en": "I would like you to take part in the debate."
+    },
+    {
+      "id": "z6-yolanda-13",
+      "after": "z6.q6-caribe",
+      "from": "yolanda",
+      "to": "marta",
+      "es": "Rosa me dijo que vendría a tu programa.",
+      "en": "Rosa told me that she would come to your programme."
+    },
+    {
+      "id": "z6-yolanda-14",
+      "after": "z6.q6-caribe",
+      "from": "yolanda",
+      "to": "leo",
+      "es": "Me pidió que te llamara antes de las diez.",
+      "en": "She asked me to call you before ten."
+    },
+    {
+      "id": "z6-leo-15",
+      "after": "z6.q6-caribe",
+      "from": "leo",
+      "to": "yolanda",
+      "es": "No había cobertura y perdí la llamada.",
+      "en": "There was no signal and I lost the call."
+    },
+    {
+      "id": "z6-marta-16",
+      "after": "z6.q6-caribe",
+      "from": "marta",
+      "to": "yolanda",
+      "es": "Te llamo de parte de toda la emisora.",
+      "en": "I am calling you on behalf of the whole station."
+    },
+    {
+      "id": "z6-mateo-17",
+      "after": "z6.q6-caribe",
+      "from": "mateo",
+      "to": "yolanda",
+      "es": "Sin tu llamada, no lo habríamos sabido.",
+      "en": "Without your call, we would not have known.",
+      "also": ["No lo habríamos sabido sin tu llamada."]
+    },
+    {
+      "id": "z6-valentina-18",
+      "after": "z6.boss-directo",
+      "from": "valentina",
+      "to": "leo",
+      "es": "Me gusta mucho hablar en directo.",
+      "en": "I like talking live a lot."
+    },
+    {
+      "id": "z6-sofia-19",
+      "after": "z6.boss-directo",
+      "from": "sofia",
+      "to": "marta",
+      "es": "Muchas gracias a todos y hasta la próxima.",
+      "en": "Many thanks to everyone, and until next time."
+    }
+  ],
+  "stamps": [
+    {
+      "id": "sello",
+      "stamps": 8,
+      "title": {
+        "es": "El primer sello",
+        "en": "The first stamp"
+      },
+      "rosa": {
+        "es": "La carta tiene un sello. En el sello está la reina.",
+        "en": "The letter has a stamp. The queen is on the stamp."
+      },
+      "fact": "The first stamps of Spain came out on 1 January 1850. There were five, in different colours. All of them showed Queen Isabel II. Spain had studied the British system before it printed its own.",
+      "sources": ["https://en.wikipedia.org/wiki/Postage_stamps_and_postal_history_of_Spain"],
+      "picture": "art/stamps/sello.webp"
+    },
+    {
+      "id": "reyes",
+      "stamps": 20,
+      "title": {
+        "es": "Una carta a los Reyes",
+        "en": "A letter to the Kings"
+      },
+      "rosa": {
+        "es": "Queridos Reyes Magos: soy Rosa y quiero un libro.",
+        "en": "Dear Three Kings: I am Rosa and I want a book."
+      },
+      "fact": "Children in Spain write a letter to the Three Kings: Melchor, Gaspar and Baltasar. On the night of 5 January they clean their shoes and put them where the kings can see them. Families leave water, milk and turrón (a Christmas sweet) for the kings and their camels. A child who was bad can get a piece of coal.",
+      "sources": ["https://www.donquijote.org/spanish-culture/holidays/the-three-kings/"],
+      "picture": "art/stamps/reyes.webp"
+    },
+    {
+      "id": "credencial",
+      "stamps": 40,
+      "title": {
+        "es": "El pasaporte del peregrino",
+        "en": "The pilgrim’s passport"
+      },
+      "rosa": {
+        "es": "Tengo un sello de cada pueblo.",
+        "en": "I have a stamp from every village."
+      },
+      "fact": "A pilgrim on the Camino de Santiago carries a “credencial”: a card that folds out into 14 pages. Hostels and churches put a stamp in it. At the end it shows the way that the pilgrim took. To get the certificate in Santiago, you must walk the last 100 kilometres or more.",
+      "sources": ["https://caminodesantiago.consumer.es/en/history/credential"],
+      "picture": "art/stamps/credencial.webp"
+    },
+    {
+      "id": "silbo",
+      "stamps": 70,
+      "title": {
+        "es": "Hablar sin palabras",
+        "en": "To talk without words"
+      },
+      "rosa": {
+        "es": "¡Fiu, fiu! Mi amigo está en la otra montaña.",
+        "en": "Whee, whee! My friend is on the other mountain."
+      },
+      "fact": "On the island of La Gomera, people can whistle Spanish. It is called “Silbo Gomero”. Two whistles stand for the five vowels, and four stand for the consonants. So a message can cross a deep valley. Children there have learned it at school since 1999.",
+      "sources": [
+        "https://ich.unesco.org/en/RL/whistled-language-of-the-island-of-la-gomera-canary-islands-the-silbo-gomero-00172"
+      ],
+      "picture": "art/stamps/silbo.webp"
+    },
+    {
+      "id": "kesos",
+      "stamps": 110,
+      "title": {
+        "es": "La lista de los quesos",
+        "en": "The list of cheeses"
+      },
+      "rosa": {
+        "es": "Un queso para el rey. Otro queso para mí.",
+        "en": "One cheese for the king. Another cheese for me."
+      },
+      "fact": "In the tenth century, a monk near León wrote a list on the back of an old document. He wrote which cheeses the monastery used, and why: some for work in the vineyard, some for a visit of the king. The spelling is not good Latin. It shows how people really spoke, on the way from Latin to the languages of Spain.",
+      "sources": ["https://en.wikipedia.org/wiki/Nodicia_de_kesos"],
+      "picture": "art/stamps/kesos.webp"
+    },
+    {
+      "id": "chasqui",
+      "stamps": 160,
+      "title": {
+        "es": "Mensajeros de los Andes",
+        "en": "Messengers of the Andes"
+      },
+      "rosa": {
+        "es": "Corro, corro y le doy el mensaje a otro.",
+        "en": "I run, I run and I give the message to another runner."
+      },
+      "fact": "The Incas had no horses, but their messages were fast. Runners, called “chasquis”, waited in small houses along the roads. One ran to the next house, and the next runner was ready to go on. In this way a message could travel up to 300 kilometres in one day.",
+      "sources": ["https://en.wikipedia.org/wiki/Chasqui"]
+    },
+    {
+      "id": "colon",
+      "stamps": 220,
+      "title": {
+        "es": "La carta de 1493",
+        "en": "The letter of 1493"
+      },
+      "rosa": {
+        "es": "Escribo una carta larga desde el barco.",
+        "en": "I am writing a long letter from the ship."
+      },
+      "fact": "On the way home from his first voyage, Columbus wrote a letter about the islands that he had seen. A printer in Barcelona made copies in the spring of 1493. A Latin version came out in Rome, and then in Basel, Paris and Antwerp. The letter tells only his side. The people of the islands have no voice in it. One copy of the Barcelona edition is left. It is in New York.",
+      "sources": ["https://en.wikipedia.org/wiki/Columbus%27s_letter_on_the_first_voyage"],
+      "picture": "art/stamps/colon.webp"
+    },
+    {
+      "id": "cibeles",
+      "stamps": 290,
+      "title": {
+        "es": "Un palacio para las cartas",
+        "en": "A palace for letters"
+      },
+      "rosa": {
+        "es": "¿Es un palacio? No, es la casa de las cartas.",
+        "en": "Is it a palace? No, it is the house of the letters."
+      },
+      "fact": "One of the most famous buildings in Madrid looks like a white palace. It opened on 14 March 1919 as the main office for post, telegraph and telephone. Today it is the city hall. The city council had its first meeting there in 2011.",
+      "sources": ["https://en.wikipedia.org/wiki/Palacio_de_Cibeles"],
+      "picture": "art/stamps/cibeles.webp"
+    },
+    {
+      "id": "radio",
+      "stamps": 370,
+      "title": {
+        "es": "La primera voz",
+        "en": "The first voice"
+      },
+      "rosa": {
+        "es": "¡Silencio! Habla la radio.",
+        "en": "Silence! The radio is speaking."
+      },
+      "fact": "On 14 November 1924, at half past six in the evening, Radio Barcelona began its regular programmes. It was the first radio station in Spain with a licence. Its code name was EAJ-1. From then on, one voice could reach thousands of homes at the same time.",
+      "sources": ["https://en.wikipedia.org/wiki/Cadena_SER"],
+      "picture": "art/stamps/radio.webp"
+    }
+  ]
+}

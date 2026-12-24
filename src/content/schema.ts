@@ -752,8 +752,88 @@ export const LanternFileSchema = z.strictObject({
 });
 
 // ---------------------------------------------------------------------------
+// Los recados (the messenger game)
+// ---------------------------------------------------------------------------
+
+/** One sentence that the player hears from one person and says to another. */
+export const MessageSchema = z.strictObject({
+  id: z.string().regex(/^z\d+-[a-z]+-\d+$/, 'must look like "z1-carmen-3"'),
+  /** The message is ready when this quest is complete. Its words and grammar are then known. */
+  after: QuestIdSchema,
+  from: SlugSchema,
+  to: SlugSchema,
+  es: SpanishTextSchema,
+  en: EnglishTextSchema,
+  /** Other correct word orders. */
+  also: z.array(SpanishTextSchema).min(1).optional(),
+});
+
+/** A stamp in the album: a true story about messages. */
+export const StampSchema = z.strictObject({
+  id: SlugSchema,
+  /** The stamp opens at this total. */
+  stamps: z.number().int().min(1),
+  title: LocalizedSchema,
+  rosa: LocalizedSchema,
+  fact: EnglishTextSchema,
+  sources: z.array(z.url()).min(1, 'a true story needs at least one source'),
+  /** Left out when no picture is approved (art bible 16.4). */
+  picture: ImagePathSchema.optional(),
+});
+
+export const MessagesFileSchema = z.strictObject({
+  review: ReviewStatusSchema,
+  title: LocalizedSchema,
+  /** Names that can start a sentence. They keep their capital on a word tile. */
+  names: z.array(z.string().min(1)),
+  /** What a person says when they get a message. */
+  thanks: LocalizedSchema,
+  /** Where each person is. */
+  homes: z.array(z.strictObject({ who: SlugSchema, scene: SceneIdSchema })).min(2),
+  messages: z.array(MessageSchema).min(1),
+  /** In the order of `stamps`. */
+  stamps: z.array(StampSchema).min(1),
+});
+
+// ---------------------------------------------------------------------------
+// The player's own character
+// ---------------------------------------------------------------------------
+
+/** One choice. `line` is what the character says about it: the player hears and reads it. */
+export const LookOptionSchema = z.strictObject({
+  /** The id in src/player/look.ts and in the file names of assets/art/player/. */
+  id: z.string().regex(/^[a-z0-9]+$/),
+  es: SpanishTextSchema,
+  en: EnglishTextSchema,
+  line: z.strictObject({ es: SpanishTextSchema, en: EnglishTextSchema }),
+  /** A keepsake: the player gets it at the end of this zone. */
+  zone: z.number().int().min(1).max(6).optional(),
+});
+
+export const PlayerFileSchema = z.strictObject({
+  review: ReviewStatusSchema,
+  /** The forms of address, `m` and `f`. */
+  address: z.array(LookOptionSchema).length(2),
+  parts: z
+    .array(
+      z.strictObject({
+        id: z.string().regex(/^[a-zA-Z]+$/),
+        title: LocalizedSchema,
+        options: z.array(LookOptionSchema).min(2),
+      }),
+    )
+    .min(1),
+});
+
+// ---------------------------------------------------------------------------
 // Types
 // ---------------------------------------------------------------------------
+
+export type Message = z.infer<typeof MessageSchema>;
+export type Stamp = z.infer<typeof StampSchema>;
+export type MessagesFile = z.infer<typeof MessagesFileSchema>;
+export type LookOption = z.infer<typeof LookOptionSchema>;
+export type PlayerFile = z.infer<typeof PlayerFileSchema>;
 
 export type LanternPlace = z.infer<typeof LanternPlaceSchema>;
 export type LanternSecret = z.infer<typeof LanternSecretSchema>;

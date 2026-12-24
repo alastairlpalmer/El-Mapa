@@ -1,8 +1,10 @@
 import { bookArt } from './book.mjs';
 import { casaArt } from './casa.mjs';
 import { characterArt } from './characters.mjs';
+import { playerArt } from './player.mjs';
 import { portraitArt } from './portraits.mjs';
 import { puebloArt } from './pueblo.mjs';
+import { stampArt } from './stamps.mjs';
 import { wordArt } from './words.mjs';
 import { zone1Words } from './zone1-words.mjs';
 import { zone2Art } from './zone2.mjs';
@@ -11,6 +13,7 @@ import { zone2Words } from './zone2-words.mjs';
 import { zone3Art } from './zone3.mjs';
 import { zone3People } from './zone3-people.mjs';
 import { zone3Words } from './zone3-words.mjs';
+import { zone4Words } from './zone4-words.mjs';
 import { zone5Art } from './zone5.mjs';
 import { zone5People } from './zone5-people.mjs';
 import { zone5Words } from './zone5-words.mjs';
@@ -22,6 +25,7 @@ import { zone6Words } from './zone6-words.mjs';
 export const ART = [
   ...characterArt,
   ...portraitArt,
+  ...playerArt,
   ...casaArt,
   ...puebloArt,
   ...wordArt,
@@ -32,6 +36,7 @@ export const ART = [
   ...zone3Art,
   ...zone3People,
   ...zone3Words,
+  ...zone4Words,
   ...zone5Art,
   ...zone5People,
   ...zone5Words,
@@ -40,4 +45,5 @@ export const ART = [
   ...zone6Words,
   ...zone6Cards,
   ...bookArt,
+  ...stampArt,
 ];

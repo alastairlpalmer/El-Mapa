@@ -1,9 +1,12 @@
 import { useEffect, useRef, type ReactNode } from 'react';
 import type { PlayerSettings } from '@/engine/contracts';
+import { PLAYER_COPY } from '@/player/playerCopy';
+import { PlayerCard } from '@/player/PlayerCard';
 import { useGameStore } from '@/store/gameStore';
 import { COPY } from '@/ui/copy';
-import { Icon } from '@/ui/icons';
+import { Icon, type IconName } from '@/ui/icons';
 import { playSound, useSoundStore } from '@/ui/sfx';
+import { useModal } from '@/ui/useModal';
 
 const C = COPY.settings;
 
@@ -38,6 +41,27 @@ function Segmented<T extends string | number | boolean>({
   );
 }
 
+/** One card of the panel: an icon, a title and its settings. */
+export function SettingsGroup({
+  icon,
+  title,
+  children,
+}: {
+  icon: IconName;
+  title: string;
+  children: ReactNode;
+}) {
+  return (
+    <section className="settings__card">
+      <h3 className="settings__group">
+        <Icon name={icon} />
+        {title}
+      </h3>
+      {children}
+    </section>
+  );
+}
+
 const ON_OFF = [
   { value: true, label: 'On' },
   { value: false, label: 'Off' },
@@ -49,17 +73,21 @@ export function SettingsPanel({
   onFrontDoor,
   account,
   saveFile,
+  about,
 }: {
   onClose: () => void;
   onFrontDoor: (() => void) | null;
   account?: ReactNode;
   saveFile?: ReactNode;
+  about?: ReactNode;
 }) {
   const settings = useGameStore((s) => s.profile?.settings);
   const saveSettings = useGameStore((s) => s.saveSettings);
   const soundsOn = useSoundStore((s) => s.on);
   const setSoundsOn = useSoundStore((s) => s.setOn);
   const backRef = useRef<HTMLButtonElement>(null);
+  const modalRef = useRef<HTMLDivElement>(null);
+  useModal(modalRef);
   useEffect(() => {
     backRef.current?.focus();
     const onKey = (event: KeyboardEvent) => {
@@ -73,7 +101,7 @@ export function SettingsPanel({
   const save = (patch: Partial<PlayerSettings>) => void saveSettings(patch);
 
   return (
-    <div className="modal-backdrop" onClick={onClose}>
+    <div ref={modalRef} className="modal-backdrop" onClick={onClose}>
       <section
         className="settings"
         role="dialog"
@@ -87,117 +115,125 @@ export function SettingsPanel({
             <Icon name="close" />
           </button>
         </header>
-        <button ref={backRef} type="button" className="button settings__back" onClick={onClose}>
-          {C.back}
-        </button>
-        {onFrontDoor && (
-          <button type="button" className="button button--quiet" onClick={onFrontDoor}>
-            {C.frontDoor}
+        <div className="settings__actions">
+          <button ref={backRef} type="button" className="button settings__back" onClick={onClose}>
+            {C.back}
           </button>
-        )}
-
-        <h3 className="settings__group">{C.comfort}</h3>
-        <Segmented
-          label={C.reducedMotion}
-          value={settings.reducedMotion}
-          options={ON_OFF}
-          onChange={(v) => save({ reducedMotion: v })}
-        />
-        <Segmented
-          label={C.highContrast}
-          value={settings.highContrast}
-          options={ON_OFF}
-          onChange={(v) => save({ highContrast: v })}
-        />
-        <Segmented
-          label={C.textSize}
-          value={settings.textSize}
-          options={(['small', 'standard', 'large'] as const).map((v) => ({
-            value: v,
-            label: C.textSizes[v],
-          }))}
-          onChange={(v) => save({ textSize: v })}
-        />
-        <Segmented
-          label={C.captions}
-          value={settings.captions}
-          options={[
-            { value: 'afterAnswer' as const, label: C.captionsAfter },
-            { value: 'always' as const, label: C.captionsAlways },
-          ]}
-          onChange={(v) => save({ captions: v })}
-        />
-
-        <h3 className="settings__group">{C.sound}</h3>
-        <Segmented
-          label={C.gameSounds}
-          value={soundsOn}
-          options={ON_OFF}
-          onChange={(v) => {
-            setSoundsOn(v);
-            if (v) playSound('correct');
-          }}
-        />
-        <Segmented
-          label={C.voiceSpeed}
-          value={settings.audioRate}
-          options={[
-            { value: 1, label: C.voiceNormal },
-            { value: 0.75, label: C.voiceSlower },
-          ]}
-          onChange={(v) => save({ audioRate: v })}
-        />
-        <p className="muted">{C.voicesMadeBy}</p>
-
-        <h3 className="settings__group">{C.learning}</h3>
-        <div className="setting">
-          <span className="setting__label" id="new-words-label">
-            {C.newWordsPerDay}
-          </span>
-          <span className="stepper" role="group" aria-labelledby="new-words-label">
-            <button
-              type="button"
-              className="icon-button"
-              aria-label="Fewer"
-              disabled={settings.newWordsPerDay <= 5}
-              onClick={() => save({ newWordsPerDay: settings.newWordsPerDay - 5 })}
-            >
-              ‹
+          {onFrontDoor && (
+            <button type="button" className="button button--quiet" onClick={onFrontDoor}>
+              {C.frontDoor}
             </button>
-            <output aria-live="polite">{settings.newWordsPerDay}</output>
-            <button
-              type="button"
-              className="icon-button"
-              aria-label="More"
-              disabled={settings.newWordsPerDay >= 30}
-              onClick={() => save({ newWordsPerDay: settings.newWordsPerDay + 5 })}
-            >
-              ›
-            </button>
-          </span>
+          )}
         </div>
-        <Segmented
-          label={C.englishHints}
-          value={settings.englishHints}
-          options={[
-            { value: 'onRequest' as const, label: C.englishAsk },
-            { value: 'always' as const, label: C.englishAlways },
-          ]}
-          onChange={(v) => save({ englishHints: v })}
-        />
+
+        <SettingsGroup icon="person" title={PLAYER_COPY.title}>
+          <PlayerCard />
+        </SettingsGroup>
+
+        <SettingsGroup icon="eye" title={C.comfort}>
+          <Segmented
+            label={C.reducedMotion}
+            value={settings.reducedMotion}
+            options={ON_OFF}
+            onChange={(v) => save({ reducedMotion: v })}
+          />
+          <Segmented
+            label={C.highContrast}
+            value={settings.highContrast}
+            options={ON_OFF}
+            onChange={(v) => save({ highContrast: v })}
+          />
+          <Segmented
+            label={C.textSize}
+            value={settings.textSize}
+            options={(['small', 'standard', 'large'] as const).map((v) => ({
+              value: v,
+              label: C.textSizes[v],
+            }))}
+            onChange={(v) => save({ textSize: v })}
+          />
+          <Segmented
+            label={C.captions}
+            value={settings.captions}
+            options={[
+              { value: 'afterAnswer' as const, label: C.captionsAfter },
+              { value: 'always' as const, label: C.captionsAlways },
+            ]}
+            onChange={(v) => save({ captions: v })}
+          />
+        </SettingsGroup>
+
+        <SettingsGroup icon="play" title={C.sound}>
+          <Segmented
+            label={C.gameSounds}
+            value={soundsOn}
+            options={ON_OFF}
+            onChange={(v) => {
+              setSoundsOn(v);
+              if (v) playSound('correct');
+            }}
+          />
+          <Segmented
+            label={C.voiceSpeed}
+            value={settings.audioRate}
+            options={[
+              { value: 1, label: C.voiceNormal },
+              { value: 0.75, label: C.voiceSlower },
+            ]}
+            onChange={(v) => save({ audioRate: v })}
+          />
+          <p className="muted">{C.voicesMadeBy}</p>
+        </SettingsGroup>
+
+        <SettingsGroup icon="book" title={C.learning}>
+          <div className="setting">
+            <span className="setting__label" id="new-words-label">
+              {C.newWordsPerDay}
+            </span>
+            <span className="stepper" role="group" aria-labelledby="new-words-label">
+              <button
+                type="button"
+                className="icon-button"
+                aria-label="Fewer"
+                disabled={settings.newWordsPerDay <= 5}
+                onClick={() => save({ newWordsPerDay: settings.newWordsPerDay - 5 })}
+              >
+                <Icon name="minus" />
+              </button>
+              <output aria-live="polite">{settings.newWordsPerDay}</output>
+              <button
+                type="button"
+                className="icon-button"
+                aria-label="More"
+                disabled={settings.newWordsPerDay >= 30}
+                onClick={() => save({ newWordsPerDay: settings.newWordsPerDay + 5 })}
+              >
+                <Icon name="plus" />
+              </button>
+            </span>
+          </div>
+          <Segmented
+            label={C.englishHints}
+            value={settings.englishHints}
+            options={[
+              { value: 'onRequest' as const, label: C.englishAsk },
+              { value: 'always' as const, label: C.englishAlways },
+            ]}
+            onChange={(v) => save({ englishHints: v })}
+          />
+        </SettingsGroup>
 
         {account && (
-          <>
-            <h3 className="settings__group">{C.account}</h3>
+          <SettingsGroup icon="person" title={C.account}>
             {account}
-          </>
+          </SettingsGroup>
         )}
         {saveFile && (
-          <>
-            <h3 className="settings__group">{C.saveFile}</h3>
+          <SettingsGroup icon="save" title={C.saveFile}>
             {saveFile}
-          </>
+          </SettingsGroup>
         )}
+        {about}
       </section>
     </div>
   );

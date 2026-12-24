@@ -3,10 +3,25 @@ import { fileURLToPath, URL } from 'node:url';
 import react from '@vitejs/plugin-react';
 import { defineConfig } from 'vite';
 import { VitePWA } from 'vite-plugin-pwa';
+import { offlineFiles } from './scripts/vite/offlineFiles';
+
+const path = (file: string) => fileURLToPath(new URL(file, import.meta.url));
+
+/**
+ * The server answers a missing file with the start page. That answer must not be saved.
+ * This function is copied into the service worker as text: it can use nothing from here.
+ */
+const realFilesOnly = {
+  cacheWillUpdate: async ({ response }: { response: Response }) =>
+    response.status === 200 && !response.headers.get('content-type')?.includes('text/html')
+      ? response
+      : null,
+};
 
 export default defineConfig(({ mode }) => ({
   plugins: [
     react(),
+    offlineFiles(path('./assets'), ['art', 'audio']),
     // PWA (Phase 3): the game works offline and installs on a phone.
     // The end-to-end tests build without it, so a cached old build never answers a test.
     VitePWA({
@@ -37,21 +52,44 @@ export default defineConfig(({ mode }) => ({
         ],
       },
       workbox: {
-        // All game files: code, art, fonts, voices. Content is inside the code bundle.
-        globPatterns: ['**/*.{js,css,html,svg,png,webp,woff2,json,webmanifest,mp3}'],
+        // The first visit saves the code, the fonts and the icons only (about 4 MB).
+        // Pictures and voices (more than 60 MB) are saved when the player meets them, or
+        // all together with "Download all files" in the settings.
+        globPatterns: ['**/*.{js,css,html,woff2,webmanifest}', 'icons/*'],
+        globIgnores: ['**/*{cyrillic,vietnamese}*', 'icons/share.jpg'],
         // The engine chunk is large.
         maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
         navigateFallback: '/index.html',
+        navigateFallbackDenylist: [/^\/privacy/],
         cleanupOutdatedCaches: true,
+        runtimeCaching: [
+          {
+            // The name of a voice file changes when the sound changes: a saved file stays correct.
+            urlPattern: ({ sameOrigin, url }) =>
+              sameOrigin && url.pathname.startsWith('/audio/voice/'),
+            handler: 'CacheFirst',
+            options: { cacheName: 'el-mapa-voices', plugins: [realFilesOnly] },
+          },
+          {
+            // The name of a picture stays the same: show the saved one, and get the new one.
+            urlPattern: ({ sameOrigin, url }) => sameOrigin && url.pathname.startsWith('/art/'),
+            handler: 'StaleWhileRevalidate',
+            options: { cacheName: 'el-mapa-art', plugins: [realFilesOnly] },
+          },
+        ],
       },
     }),
   ],
   // Art and audio live in assets/ (studio layout), not public/.
   publicDir: 'assets',
+  build: {
+    // The game, and the privacy page.
+    rolldownOptions: { input: [path('./index.html'), path('./privacy/index.html')] },
+  },
   resolve: {
     alias: {
-      '@': fileURLToPath(new URL('./src', import.meta.url)),
-      '@content': fileURLToPath(new URL('./content', import.meta.url)),
+      '@': path('./src'),
+      '@content': path('./content'),
     },
   },
   test: {

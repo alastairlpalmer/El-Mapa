@@ -389,14 +389,14 @@
       "check": true,
       "prompt": {
         "speaker": "marta",
-        "es": "¿Está seguro?",
+        "es": "¿Está {g:seguro|segura}?",
         "en": "Are you sure?"
       },
       "text": "No cabe ___ de que es un problema.",
       "en": "There is no doubt that it is a problem.",
       "answer": ["duda"],
       "instruction": "Say there is no doubt that it is a problem.",
-      "instructionEs": "Di que estás seguro.",
+      "instructionEs": "Di que lo tienes claro.",
       "words": ["z6.no-cabe-duda"]
     },
     {

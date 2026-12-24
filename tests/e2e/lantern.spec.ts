@@ -1,6 +1,6 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { expect, test, type Page } from '@playwright/test';
-import { screenshot, START } from './player';
+import { screenshot, START, waitForSavedSetting } from './player';
 
 /**
  * Rosa's lantern, the night game: finish the Prologue, find 5 words in the dark by
@@ -115,6 +115,7 @@ test('walk with the lantern, twice, and read the first page', async ({ page }, t
   await page.keyboard.press('Escape');
 
   // The lights are saved.
+  await waitForSavedSetting(page, 'lantern', { lights: 35, pagesRead: 1 });
   await page.reload();
   await page.getByTestId('open-lantern').click();
   await expect(page.getByTestId('lantern-lights')).toContainText('35 lights');
