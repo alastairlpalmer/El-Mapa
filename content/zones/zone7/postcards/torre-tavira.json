@@ -1,0 +1,17 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.postcard-torre-tavira",
+  "zone": 7,
+  "title": {
+    "es": "La Torre Tavira",
+    "en": "The Torre Tavira"
+  },
+  "fact": {
+    "en": "Cádiz had more than a hundred watchtowers. From them, merchants watched for their ships in the bay. The Torre Tavira is the highest. In 1778 it became the city’s official watchtower, and you can still climb it today."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Torre_Tavira",
+    "https://es.wikipedia.org/wiki/Torre_Tavira"
+  ],
+  "image": "art/book/postcard-torres.webp"
+}

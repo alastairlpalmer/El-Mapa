@@ -240,6 +240,13 @@ export const SCENE_PLACES: Readonly<Record<string, PlaceId>> = {
   'hoy.emisora': 'studio',
   'hoy.estudio': 'studio',
   'hoy.archivo': 'library',
+  'cadiz.muelle': 'lake',
+  'cadiz.cafe': 'market',
+  'cadiz.imprenta': 'library',
+  'cadiz.torre': 'tower',
+  'cadiz.oficina': 'hearth',
+  'cadiz.san-felipe': 'town',
+  'cadiz.plaza': 'fiesta',
 };
 
 /** A new scene with no line above gets the usual sound of its region. */
@@ -250,6 +257,7 @@ const REGION_PLACES: Readonly<Record<string, PlaceId>> = {
   americas: 'lake',
   libro: 'library',
   hoy: 'studio',
+  cadiz: 'town',
 };
 
 const own = <T>(table: Readonly<Record<string, T>>, key: string): T | undefined =>

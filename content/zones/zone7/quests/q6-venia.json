@@ -1,0 +1,594 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.q6-venia",
+  "zone": 7,
+  "title": {
+    "es": "Con la venia",
+    "en": "With your permission"
+  },
+  "place": "san-felipe",
+  "minutes": 20,
+  "requires": ["z7.q5-despacho"],
+  "newWords": [
+    "z7.con-la-venia",
+    "z7.el-diputado",
+    "z7.dado-que",
+    "z7.su-senoria",
+    "z7.si-no-he-entendido-mal",
+    "z7.no-obstante",
+    "z7.por-consiguiente",
+    "z7.la-soberania",
+    "z7.la-enmienda",
+    "z7.a-no-ser-que",
+    "z7.con-tal-de-que",
+    "z7.cabe-senalar-que",
+    "z7.en-definitiva",
+    "z7.la-tribuna",
+    "z7.permitame-que-discrepe"
+  ],
+  "passAccuracy": 0.75,
+  "rewards": [
+    {
+      "kind": "grammar_power",
+      "powerId": "la-palabra"
+    },
+    {
+      "kind": "friend",
+      "characterId": "arguelles"
+    },
+    {
+      "kind": "tool_card",
+      "grammarId": "conectores-argumento"
+    },
+    {
+      "kind": "tool_card",
+      "grammarId": "registro"
+    }
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z7.q6.s1",
+      "scene": "cadiz.san-felipe",
+      "en": "Candela takes you up to the public gallery of the Oratorio de San Felipe Neri. Below, the deputies sit in rows. The air is hot and loud."
+    },
+    {
+      "kind": "line",
+      "id": "z7.q6.s2",
+      "introduces": ["z7.con-la-venia"],
+      "speaker": "anselmo",
+      "es": "Con la venia, señor presidente.",
+      "en": "With your permission, Mr President.",
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z7.q6.s3",
+      "introduces": ["z7.el-diputado"],
+      "speaker": "anselmo",
+      "es": "Señores diputados: no niego que la libertad sea un bien. Pero el pueblo no está preparado.",
+      "en": "Fellow deputies: I do not deny that freedom is a good thing. But the people are not ready.",
+      "words": []
+    },
+    {
+      "kind": "note",
+      "id": "z7.q6.s4",
+      "introduces": ["z7.dado-que", "z7.su-senoria"],
+      "en": "Formal connectors. Dado que + indicative = given that. Su señoría (the honourable member): deputies speak to each other in the third person, with usted."
+    },
+    {
+      "kind": "task",
+      "id": "z7.q6.s4.1",
+      "type": "listen_type",
+      "prompt": {
+        "speaker": "anselmo",
+        "es": "Dado que el pueblo no está preparado, la libertad de imprenta solo traerá desorden y calumnias.",
+        "en": "Given that the people are not ready, freedom of the press will only bring disorder and slander.",
+        "audioOnly": true
+      },
+      "answer": [
+        "Dado que el pueblo no está preparado, la libertad de imprenta solo traerá desorden y calumnias."
+      ],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z7.dado-que", "z7.la-libertad-de-imprenta"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q6.s4.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "anselmo",
+        "es": "Su señoría sueña con un país de filósofos. ¡Ojalá lo fuéramos! Pero somos lo que somos.",
+        "en": "The honourable member dreams of a country of philosophers. If only we were! But we are what we are.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "He is being ironic: he thinks Argüelles is naive",
+          "correct": true
+        },
+        {
+          "en": "He sincerely admires Argüelles",
+          "correct": false
+        },
+        {
+          "en": "He wants everyone to study philosophy",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z7.su-senoria"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.q6.s5",
+      "introduces": ["z7.si-no-he-entendido-mal"],
+      "speaker": "arguelles",
+      "es": "Con la venia. Si no he entendido mal, su señoría sostiene que el pueblo no está preparado para leer.",
+      "en": "With your permission. If I have understood correctly, the honourable member maintains that the people are not ready to read.",
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z7.q6.s6",
+      "introduces": ["z7.no-obstante"],
+      "speaker": "arguelles",
+      "es": "Es cierto que habrá abusos. No obstante, ¿cómo va a prepararse un pueblo al que no se le deja leer?",
+      "en": "It is true that there will be abuses. Nevertheless, how can a people prepare itself if it is not allowed to read?",
+      "words": []
+    },
+    {
+      "kind": "note",
+      "id": "z7.q6.s7",
+      "en": "Argüelles’s method: 1. Repeat the other idea fairly (si no he entendido mal...). 2. Concede (es cierto que...). 3. Rebut (no obstante...). 4. Conclude (en definitiva...).",
+      "toolCard": "conectores-argumento"
+    },
+    {
+      "kind": "task",
+      "id": "z7.q6.s7.1",
+      "type": "build_sentence",
+      "tiles": [
+        "Si",
+        "no",
+        "he",
+        "entendido",
+        "mal,",
+        "su",
+        "señoría",
+        "sostiene",
+        "que",
+        "el",
+        "pueblo",
+        "no",
+        "está",
+        "preparado.",
+        "esté",
+        "es",
+        "entiendo"
+      ],
+      "answer": ["Si no he entendido mal, su señoría sostiene que el pueblo no está preparado."],
+      "en": "If I have understood correctly, the honourable member maintains that the people are not ready.",
+      "instruction": "Repeat Don Anselmo’s idea fairly: if I have understood correctly, he maintains the people are not ready.",
+      "instructionEs": "Repite la idea de don Anselmo con justicia. Toca las palabras en orden.",
+      "words": ["z7.si-no-he-entendido-mal", "z7.su-senoria"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.q6.s8",
+      "introduces": ["z7.por-consiguiente", "z7.la-soberania"],
+      "speaker": "arguelles",
+      "es": "Por consiguiente, la soberanía reside en la nación, y la nación tiene derecho a saber.",
+      "en": "Consequently, sovereignty lies with the nation, and the nation has the right to know.",
+      "words": []
+    },
+    {
+      "kind": "note",
+      "id": "z7.q6.s9",
+      "en": "Article 3 of the Constitution of 1812 says that sovereignty lies essentially in the nation. It was a new idea in Spain: before, it lay with the king."
+    },
+    {
+      "kind": "task",
+      "id": "z7.q6.s9.1",
+      "type": "fill_gap",
+      "text": "La ___ reside en la nación, no en el rey.",
+      "en": "Sovereignty lies with the nation, not with the king.",
+      "answer": ["soberanía"],
+      "instruction": "Say that sovereignty lies with the nation, not with the king.",
+      "instructionEs": "Di dónde reside el poder.",
+      "words": ["z7.la-soberania", "z3.el-rey"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.q6.s10",
+      "introduces": ["z7.la-enmienda", "z7.a-no-ser-que"],
+      "speaker": "anselmo",
+      "es": "Presento una enmienda: libertad, sí, a no ser que se ofenda a la religión o al rey.",
+      "en": "I propose an amendment: freedom, yes, unless religion or the king is offended.",
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z7.q6.s11",
+      "introduces": ["z7.con-tal-de-que"],
+      "speaker": "arguelles",
+      "es": "Con tal de que haya jueces justos, la ley protegerá a todos.",
+      "en": "Provided that there are fair judges, the law will protect everyone.",
+      "words": ["z6.la-ley"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q6.s11.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "anselmo",
+        "es": "Aceptaré la ley con tal de que se castiguen las calumnias con dureza.",
+        "en": "I will accept the law provided that slander is punished harshly.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "He will accept the law if slander is punished hard",
+          "correct": true
+        },
+        {
+          "en": "He rejects the law completely",
+          "correct": false
+        },
+        {
+          "en": "He wants slander to be legal",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z7.con-tal-de-que"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q6.s11.2",
+      "type": "fill_gap",
+      "text": "Habrá libertad, a no ser que se ___ al rey.",
+      "en": "There will be freedom, unless the king is offended.",
+      "answer": ["ofenda"],
+      "instruction": "Write Don Anselmo’s amendment: there will be freedom, unless the king is offended.",
+      "instructionEs": "Escribe la enmienda de don Anselmo.",
+      "words": ["z7.a-no-ser-que", "z7.la-enmienda"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q6.s11.3",
+      "type": "fill_gap",
+      "text": "Votaré a favor con tal de que ___ jueces justos.",
+      "en": "I will vote in favour provided that there are fair judges.",
+      "answer": ["haya"],
+      "instruction": "Say that you will vote in favour provided that there are fair judges.",
+      "instructionEs": "Pon una condición a tu voto.",
+      "words": ["z7.con-tal-de-que"]
+    },
+    {
+      "kind": "narration",
+      "id": "z7.q6.s12",
+      "en": "The session ends. In the corridor, Argüelles stops beside you. He has seen you taking notes all morning."
+    },
+    {
+      "kind": "line",
+      "id": "z7.q6.s13",
+      "introduces": ["z7.cabe-senalar-que"],
+      "speaker": "arguelles",
+      "es": "Le he visto tomar notas. Cabe señalar que pocos visitantes entienden tan bien los matices.",
+      "en": "I have seen you taking notes. It should be noted that few visitors understand the nuances so well.",
+      "words": ["z7.el-matiz"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.q6.s14",
+      "introduces": ["z7.en-definitiva"],
+      "speaker": "arguelles",
+      "es": "En definitiva, el método es sencillo: repetir, conceder, rebatir y concluir.",
+      "en": "When all is said and done, the method is simple: repeat, concede, refute and conclude.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.q6.s14.1",
+      "type": "say_repeat",
+      "say": {
+        "es": "En definitiva, la libertad de imprenta es un derecho de la nación.",
+        "en": "When all is said and done, freedom of the press is a right of the nation."
+      },
+      "answer": ["En definitiva, la libertad de imprenta es un derecho de la nación."],
+      "instruction": "Conclude like Argüelles: when all is said and done, freedom of the press is a right of the nation.",
+      "instructionEs": "Concluye como Argüelles.",
+      "words": ["z7.en-definitiva", "z7.la-libertad-de-imprenta"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.q6.s15",
+      "introduces": ["z7.la-tribuna", "z7.permitame-que-discrepe"],
+      "speaker": "arguelles",
+      "es": "Y en la tribuna nunca diga «eso es una tontería». Diga: «Permítame que discrepe».",
+      "en": "And on the platform never say “that’s nonsense”. Say: “Allow me to disagree”.",
+      "words": []
+    },
+    {
+      "kind": "note",
+      "id": "z7.q6.s16",
+      "en": "Register. In the café: «Sí, pero eso es una tontería». In the Cortes: «Permítame que discrepe, señoría». Same idea, a different world.",
+      "toolCard": "registro"
+    },
+    {
+      "kind": "task",
+      "id": "z7.q6.s16.1",
+      "type": "fill_gap",
+      "prompt": {
+        "speaker": "candela",
+        "es": "En el café diríamos: «Sí, pero eso es una tontería».",
+        "en": "In the café we would say: “Yes, but that’s nonsense”."
+      },
+      "text": "___, señoría: no obstante, cabe señalar que el pueblo quiere leer.",
+      "en": "Allow me to disagree, honourable member: nevertheless, it should be noted that the people want to read.",
+      "answer": ["Permítame que discrepe", "Permítame discrepar"],
+      "instruction": "Say it in Cortes style: allow me to disagree, honourable member; the people want to read.",
+      "instructionEs": "Dilo como en las Cortes, no como en el café.",
+      "words": ["z7.permitame-que-discrepe", "z7.cabe-senalar-que"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q6.s16.2",
+      "type": "dialogue_choice",
+      "prompt": {
+        "speaker": "anselmo",
+        "es": "La prensa libre solo sirve para insultar a la gente honrada.",
+        "en": "The free press only serves to insult honest people."
+      },
+      "options": [
+        {
+          "es": "Con la venia: es cierto que hay riesgos. No obstante, también sirve para denunciar abusos.",
+          "en": "With your permission: it is true there are risks. Nevertheless, it also serves to expose abuses.",
+          "correct": true
+        },
+        {
+          "es": "¡Venga ya, hombre! Eso es una tontería.",
+          "en": "Oh, come on! That’s nonsense.",
+          "correct": false
+        },
+        {
+          "es": "Tiene usted toda la razón, señoría.",
+          "en": "You are absolutely right, honourable member.",
+          "correct": false
+        }
+      ],
+      "instruction": "Answer in the register of the Cortes: concede, then rebut.",
+      "instructionEs": "Responde como en las Cortes: concede y rebate.",
+      "words": ["z7.con-la-venia", "z7.no-obstante"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q6.s16.3",
+      "type": "fill_gap",
+      "text": "Hacía un calor terrible; no ___, nadie salió de la sala.",
+      "en": "It was terribly hot; nevertheless, nobody left the hall.",
+      "answer": ["obstante"],
+      "instruction": "Say that it was terribly hot; nevertheless, nobody left the hall.",
+      "instructionEs": "Describe la sesión.",
+      "words": ["z7.no-obstante"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.q6.s17",
+      "speaker": "arguelles",
+      "es": "Mañana por la noche hay tertulia en el Café del Ancla. Me gustaría que usted defendiera allí la libertad de imprenta.",
+      "en": "Tomorrow night there is a discussion group at the Café del Ancla. I would like you to defend freedom of the press there.",
+      "words": ["z7.la-tertulia"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.q6.s18",
+      "speaker": "arguelles",
+      "es": "Por consiguiente, desde hoy, usted tiene la palabra.",
+      "en": "Consequently, from today, you have the floor.",
+      "words": []
+    },
+    {
+      "kind": "note",
+      "id": "z7.q6.s19",
+      "en": "La Palabra opens. Tener la palabra = to have the floor. Now your words can change minds: a vote, a headline, a ship’s orders."
+    },
+    {
+      "kind": "task",
+      "id": "z7.q6.s19.1",
+      "type": "match_pairs",
+      "matchWith": "en",
+      "pairs": [
+        "z7.el-diputado",
+        "z7.la-tribuna",
+        "z7.la-soberania",
+        "z7.la-enmienda",
+        "z7.dado-que",
+        "z7.por-consiguiente"
+      ],
+      "instruction": "Match each phrase to its meaning.",
+      "instructionEs": "Une cada expresión con su significado.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.q6.s19.2",
+      "type": "fill_gap",
+      "check": true,
+      "text": "___ que el pueblo no sabe leer, hay que abrir escuelas.",
+      "en": "Given that the people cannot read, schools must be opened.",
+      "answer": ["Dado"],
+      "instruction": "Say that given that the people cannot read, schools must be opened.",
+      "instructionEs": "Argumenta con un conector formal.",
+      "words": ["z7.dado-que"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q6.s19.3",
+      "type": "build_sentence",
+      "check": true,
+      "tiles": [
+        "Cabe",
+        "señalar",
+        "que",
+        "la",
+        "enmienda",
+        "de",
+        "su",
+        "señoría",
+        "limita",
+        "la",
+        "libertad.",
+        "limite",
+        "señala",
+        "limitaba"
+      ],
+      "answer": ["Cabe señalar que la enmienda de su señoría limita la libertad."],
+      "en": "It should be noted that the honourable member’s amendment limits freedom.",
+      "instruction": "Say that it should be noted that the honourable member’s amendment limits freedom.",
+      "instructionEs": "Critica la enmienda con elegancia. Toca las palabras en orden.",
+      "words": ["z7.cabe-senalar-que", "z7.la-enmienda", "z7.su-senoria"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q6.s19.4",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "arguelles",
+        "es": "Por consiguiente, señores diputados, la nación tiene derecho a saber lo que se decide en esta sala.",
+        "en": "Consequently, fellow deputies, the nation has the right to know what is decided in this hall.",
+        "audioOnly": true
+      },
+      "answer": [
+        "Por consiguiente, señores diputados, la nación tiene derecho a saber lo que se decide en esta sala."
+      ],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z7.por-consiguiente", "z7.el-diputado"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q6.s19.5",
+      "type": "dialogue_choice",
+      "check": true,
+      "prompt": {
+        "speaker": "anselmo",
+        "es": "La libertad de imprenta es como darle una espada a un niño.",
+        "en": "Freedom of the press is like giving a sword to a child."
+      },
+      "options": [
+        {
+          "es": "Si no he entendido mal, su señoría teme que la prensa haga daño sin querer.",
+          "en": "If I have understood correctly, the honourable member fears that the press may do harm without meaning to.",
+          "correct": true
+        },
+        {
+          "es": "O sea, que su señoría odia la libertad.",
+          "en": "So the honourable member hates freedom.",
+          "correct": false
+        },
+        {
+          "es": "Su señoría compara al pueblo con un niño, y tiene razón.",
+          "en": "The honourable member compares the people to a child, and he is right.",
+          "correct": false
+        }
+      ],
+      "instruction": "Repeat his idea fairly, before you answer it.",
+      "instructionEs": "Repite su idea con justicia antes de responder.",
+      "words": ["z7.si-no-he-entendido-mal"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q6.s19.6",
+      "type": "say_repeat",
+      "check": true,
+      "say": {
+        "es": "Con la venia, señor presidente, pido la palabra.",
+        "en": "With your permission, Mr President, I ask for the floor."
+      },
+      "answer": ["Con la venia, señor presidente, pido la palabra."],
+      "instruction": "Ask for the floor: with your permission, Mr President, I ask for the floor.",
+      "instructionEs": "Pide la palabra en las Cortes.",
+      "words": ["z7.con-la-venia"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q6.s19.7",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "anselmo",
+        "es": "Subo a la tribuna con tristeza, porque sé que esta ley será aprobada.",
+        "en": "I go up to the platform with sadness, because I know this law will be passed.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "He speaks sadly, knowing the law will pass",
+          "correct": true
+        },
+        {
+          "en": "He is happy that the law will pass",
+          "correct": false
+        },
+        {
+          "en": "He thinks the law will fail",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z7.la-tribuna"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q6.s19.8",
+      "type": "fill_gap",
+      "check": true,
+      "text": "Permítame que ___, señoría.",
+      "en": "Allow me to disagree, honourable member.",
+      "answer": ["discrepe"],
+      "instruction": "Say politely: allow me to disagree, honourable member.",
+      "instructionEs": "Discrepa con educación.",
+      "words": ["z7.permitame-que-discrepe"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q6.s19.9",
+      "type": "fill_gap",
+      "check": true,
+      "text": "En ___, el pueblo tiene derecho a leer.",
+      "en": "When all is said and done, the people have the right to read.",
+      "answer": ["definitiva"],
+      "instruction": "Conclude: when all is said and done, the people have the right to read.",
+      "instructionEs": "Concluye tu argumento.",
+      "words": ["z7.en-definitiva"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q6.s19.10",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "rosa",
+        "es": "¿Qué te ha dicho ese señor tan elegante?",
+        "en": "What did that elegant gentleman tell you?"
+      },
+      "text": "A Argüelles le gustaría que yo ___ la libertad de imprenta mañana.",
+      "en": "Argüelles would like me to defend freedom of the press tomorrow.",
+      "answer": ["defendiera", "defendiese"],
+      "instruction": "Tell Rosa: Argüelles would like me to defend freedom of the press tomorrow.",
+      "instructionEs": "Cuéntale a Rosa qué te ha pedido Argüelles.",
+      "words": ["z7.la-libertad-de-imprenta"]
+    },
+    {
+      "kind": "summary",
+      "id": "z7.q6.s20",
+      "en": "You have La Palabra, the last power of the map: repeat, concede, rebut, conclude. Tomorrow night, the tertulia."
+    }
+  ]
+}

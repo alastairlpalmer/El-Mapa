@@ -156,6 +156,30 @@
     "yolanda": {
       "voice": "woman",
       "speed": 1.05
+    },
+    "candela": {
+      "voice": "woman_low",
+      "speed": 1.05
+    },
+    "fermin": {
+      "voice": "man2_low",
+      "speed": 1
+    },
+    "pepa": {
+      "voice": "woman_high",
+      "speed": 1.05
+    },
+    "hale": {
+      "voice": "man2",
+      "speed": 0.92
+    },
+    "arguelles": {
+      "voice": "man",
+      "speed": 0.95
+    },
+    "anselmo": {
+      "voice": "man_low",
+      "speed": 0.9
     }
   }
 }

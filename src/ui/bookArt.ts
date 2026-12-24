@@ -17,9 +17,10 @@ export const MAP_PINS: Readonly<Record<number, MapPlace>> = {
   3: { x: 46, y: 43.4, name: 'left' },
   5: { x: 60, y: 65, name: 'left' },
   6: { x: 49.5, y: 34, name: 'right' },
+  7: { x: 35.5, y: 76, name: 'right' },
 };
 
-const REGIONS = [1, 2, 3, 4, 5, 6];
+const REGIONS = [1, 2, 3, 4, 5, 6, 7];
 
 /** The painting that the map pieces of a zone make. */
 export const regionPicture = (zone: number): string =>
@@ -58,6 +59,13 @@ export const STOP_PLACES: readonly string[] = [
   'emisora',
   'estudio',
   'archivo',
+  'muelle',
+  'cafe',
+  'imprenta',
+  'torre',
+  'oficina',
+  'san-felipe',
+  'san-antonio',
 ];
 
 /** The picture of each lesson of the gallery: something that the lesson talks about. */
@@ -76,6 +84,9 @@ const LESSON_PICTURES: Readonly<Record<string, string>> = {
   'z6.c12-surrealismo': 'se-derrite',
   'z6.c13-guernica': 'en-blanco-y-negro',
   'z6.c14-musica-hoy': 'el-concierto',
+  // Zone 7 has no word pictures: two pictures of earlier words that fit the lessons.
+  'z7.c15-caprichos': 'el-misterio',
+  'z7.c16-juramento': 'el-gobierno',
 };
 
 export const lessonPicture = (questId: string): string | null => {

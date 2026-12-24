@@ -1,0 +1,313 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.c15-caprichos",
+  "zone": 7,
+  "title": {
+    "es": "Los Caprichos",
+    "en": "The Caprices"
+  },
+  "place": "galeria",
+  "minutes": 10,
+  "requires": ["z7.q2-como-si"],
+  "newWords": [
+    "z7.el-grabado",
+    "z7.burlarse-de",
+    "z7.la-supersticion",
+    "z7.el-pie-de-grabado",
+    "z7.el-doble-sentido",
+    "z7.la-satira"
+  ],
+  "passAccuracy": 0.75,
+  "culture": {
+    "person": "Francisco de Goya",
+    "rights": "public_domain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Los_Caprichos",
+      "https://en.wikipedia.org/wiki/The_Sleep_of_Reason_Produces_Monsters"
+    ]
+  },
+  "rewards": [],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z7.c15.s1",
+      "scene": "casa.hall",
+      "en": "The Galería del Tiempo. Inés stands in front of a small black-and-white print."
+    },
+    {
+      "kind": "line",
+      "id": "z7.c15.s2",
+      "introduces": ["z7.el-grabado"],
+      "speaker": "ines",
+      "es": "Esto es un grabado de Goya, de 1799. Es uno de los ochenta Caprichos.",
+      "en": "This is an etching by Goya, from 1799. It is one of the eighty Caprichos.",
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z7.c15.s3",
+      "introduces": ["z7.burlarse-de", "z7.la-supersticion"],
+      "speaker": "ines",
+      "es": "Goya se burla de la sociedad de su tiempo: de los nobles, de la ignorancia y de la superstición.",
+      "en": "Goya makes fun of the society of his time: of the nobles, of ignorance and of superstition.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.c15.s3.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "ines",
+        "es": "Goya se burla de los nobles y de la gente que cree en brujas y fantasmas.",
+        "en": "Goya makes fun of the nobles and of people who believe in witches and ghosts.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "He mocks nobles and people who believe in witches",
+          "correct": true
+        },
+        {
+          "en": "He paints portraits of witches he admires",
+          "correct": false
+        },
+        {
+          "en": "He paints only landscapes",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z7.burlarse-de", "z7.la-supersticion"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.c15.s3.2",
+      "type": "fill_gap",
+      "text": "Goya se ___ de la ignorancia.",
+      "en": "Goya makes fun of ignorance.",
+      "answer": ["burla"],
+      "instruction": "Say that Goya makes fun of ignorance.",
+      "instructionEs": "Di de qué se ríe Goya.",
+      "words": ["z7.burlarse-de"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.c15.s4",
+      "introduces": ["z7.el-pie-de-grabado", "z7.el-doble-sentido"],
+      "speaker": "ines",
+      "es": "Cada grabado tiene un pie de grabado: una frase corta, a menudo con doble sentido.",
+      "en": "Each etching has a caption: a short sentence, often with a double meaning.",
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z7.c15.s5",
+      "speaker": "ines",
+      "es": "El más famoso dice: «El sueño de la razón produce monstruos».",
+      "en": "The most famous one says: “The sleep of reason produces monsters”.",
+      "words": []
+    },
+    {
+      "kind": "note",
+      "id": "z7.c15.s6",
+      "en": "El sueño means both sleep and dream. When reason sleeps, monsters come out. Or: a dream of pure reason makes monsters too. The double meaning is the point."
+    },
+    {
+      "kind": "task",
+      "id": "z7.c15.s6.1",
+      "type": "read_choose",
+      "prompt": {
+        "speaker": "ines",
+        "es": "«El sueño de la razón produce monstruos».",
+        "en": "“The sleep of reason produces monsters.”"
+      },
+      "question": {
+        "en": "Why is this caption so famous?",
+        "es": "¿Por qué es tan famoso este pie de grabado?"
+      },
+      "options": [
+        {
+          "es": "Porque «sueño» quiere decir dormir y también soñar.",
+          "en": "Because “sueño” means both sleep and dream.",
+          "correct": true
+        },
+        {
+          "es": "Porque cuenta un sueño que tuvo Goya en Cádiz.",
+          "en": "Because it tells a dream Goya had in Cádiz.",
+          "correct": false
+        },
+        {
+          "es": "Porque es el título de una canción popular.",
+          "en": "Because it is the title of a popular song.",
+          "correct": false
+        }
+      ],
+      "instruction": "Read. Then choose.",
+      "instructionEs": "Lee y elige.",
+      "words": ["z7.el-pie-de-grabado", "z7.el-doble-sentido"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.c15.s6.2",
+      "type": "dialogue_choice",
+      "prompt": {
+        "speaker": "ines",
+        "es": "¿Qué crees que quiere decir Goya?",
+        "en": "What do you think Goya means?"
+      },
+      "options": [
+        {
+          "es": "Que cuando la razón se duerme, aparecen los monstruos.",
+          "en": "That when reason falls asleep, monsters appear.",
+          "correct": true
+        },
+        {
+          "es": "Que dormir mucho es malo para la salud.",
+          "en": "That sleeping a lot is bad for your health.",
+          "correct": false
+        },
+        {
+          "es": "Que Goya tenía pesadillas todas las noches.",
+          "en": "That Goya had nightmares every night.",
+          "correct": false
+        }
+      ],
+      "instruction": "Read the caption as Goya meant it, not literally.",
+      "instructionEs": "Interpreta la frase, no la leas al pie de la letra.",
+      "words": ["z7.el-doble-sentido"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.c15.s7",
+      "introduces": ["z7.la-satira"],
+      "speaker": "ines",
+      "es": "Eso es sátira: se ríe de algo para criticarlo.",
+      "en": "That is satire: it laughs at something to criticise it.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.c15.s7.1",
+      "type": "fill_gap",
+      "text": "La ___ se ríe de algo para criticarlo.",
+      "en": "Satire laughs at something in order to criticise it.",
+      "answer": ["sátira"],
+      "instruction": "Say that satire laughs at something in order to criticise it.",
+      "instructionEs": "Explica qué es la sátira.",
+      "words": ["z7.la-satira"]
+    },
+    {
+      "kind": "narration",
+      "id": "z7.c15.s8",
+      "en": "Inés shows you a new scene in Goya’s spirit: a man in a fine coat reads a newspaper upside down, and everyone applauds him."
+    },
+    {
+      "kind": "task",
+      "id": "z7.c15.s8.1",
+      "type": "build_sentence",
+      "check": true,
+      "tiles": [
+        "¡Qué",
+        "sabio!",
+        "Todos",
+        "aplauden,",
+        "como",
+        "si",
+        "entendieran",
+        "algo.",
+        "entendiesen",
+        "entienden",
+        "entiendan",
+        "aplaudan"
+      ],
+      "answer": [
+        "¡Qué sabio! Todos aplauden, como si entendieran algo.",
+        "¡Qué sabio! Todos aplauden, como si entendiesen algo."
+      ],
+      "en": "How wise! Everyone applauds, as if they understood anything.",
+      "instruction": "Write an ironic caption: how wise! Everyone applauds, as if they understood anything.",
+      "instructionEs": "Escribe un pie de grabado irónico. Toca las palabras en orden.",
+      "words": ["z7.el-pie-de-grabado", "z7.la-satira"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.c15.s8.2",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "ines",
+        "es": "Goya hizo ochenta grabados llenos de sátira, y muchos se burlan de la superstición de su época.",
+        "en": "Goya made eighty etchings full of satire, and many make fun of the superstition of his time.",
+        "audioOnly": true
+      },
+      "answer": [
+        "Goya hizo ochenta grabados llenos de sátira, y muchos se burlan de la superstición de su época."
+      ],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z7.el-grabado", "z7.la-satira", "z7.burlarse-de", "z7.la-supersticion"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.c15.s8.3",
+      "type": "say_repeat",
+      "check": true,
+      "say": {
+        "es": "Este pie de grabado tiene doble sentido.",
+        "en": "This caption has a double meaning."
+      },
+      "answer": ["Este pie de grabado tiene doble sentido."],
+      "instruction": "Say it: this caption has a double meaning.",
+      "instructionEs": "Dilo delante del grabado.",
+      "words": ["z7.el-pie-de-grabado", "z7.el-doble-sentido"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.c15.s8.4",
+      "type": "fill_gap",
+      "check": true,
+      "text": "Es un ___ en blanco y negro.",
+      "en": "It is an etching in black and white.",
+      "answer": ["grabado"],
+      "instruction": "Say that it is an etching in black and white.",
+      "instructionEs": "Describe la obra.",
+      "words": ["z7.el-grabado"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.c15.s8.5",
+      "type": "fill_gap",
+      "check": true,
+      "text": "Esta frase tiene doble ___: dormir y soñar.",
+      "en": "This sentence has a double meaning: to sleep and to dream.",
+      "answer": ["sentido"],
+      "instruction": "Say that this sentence has a double meaning: to sleep and to dream.",
+      "instructionEs": "Explica el juego de Goya.",
+      "words": ["z7.el-doble-sentido"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.c15.s8.6",
+      "type": "match_pairs",
+      "check": true,
+      "matchWith": "en",
+      "pairs": [
+        "z7.el-grabado",
+        "z7.burlarse-de",
+        "z7.la-supersticion",
+        "z7.el-pie-de-grabado",
+        "z7.el-doble-sentido",
+        "z7.la-satira"
+      ],
+      "instruction": "Match each phrase to its meaning.",
+      "instructionEs": "Une cada expresión con su significado.",
+      "words": []
+    },
+    {
+      "kind": "summary",
+      "id": "z7.c15.s9",
+      "en": "Goya’s Caprichos: satire, captions and double meanings. You wrote an ironic caption of your own."
+    }
+  ]
+}

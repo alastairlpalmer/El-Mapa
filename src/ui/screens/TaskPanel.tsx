@@ -106,6 +106,7 @@ export function TaskPanel({ view, dispatch, openCard, setOpenCard }: TaskPanelPr
           key={view.stepId}
           text={instruction}
           english={instruction === view.instruction ? view.instructionEn : null}
+          lang={instruction === view.instruction ? view.instructionLang : 'en'}
         />
       )}
 
@@ -481,9 +482,24 @@ function TextAnswer({
 }
 
 /** The task instruction. In a zone with Spanish instructions, a tap shows the English. */
-function InstructionLine({ text, english }: { text: string; english: string | null }) {
+function InstructionLine({
+  text,
+  english,
+  lang,
+}: {
+  text: string;
+  english: string | null;
+  lang: 'en' | 'es';
+}) {
   const [open, setOpen] = useState(false);
-  if (english === null) return <p className="task__instruction">{text}</p>;
+  if (english === null) {
+    // Spanish only (zone 7 and challenges in later zones): no English to tap.
+    return (
+      <p className="task__instruction" lang={lang === 'es' ? 'es' : undefined}>
+        {text}
+      </p>
+    );
+  }
   return (
     <div className="task__instruction-row">
       <p className="task__instruction" lang="es">

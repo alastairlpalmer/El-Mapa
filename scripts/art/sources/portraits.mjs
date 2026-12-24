@@ -4,6 +4,7 @@ import { zone2Person } from './zone2-people.mjs';
 import { zone3Person } from './zone3-people.mjs';
 import { ZONE5_NAMES, zone5Person } from './zone5-people.mjs';
 import { ZONE6_NAMES, zone6Person } from './zone6-people.mjs';
+import { ZONE7_NAMES, zone7Person } from './zone7-people.mjs';
 
 /** Head and shoulders for the dialogue panel. [centre x, centre y, size] in the scene sprite. */
 const HEADS = {
@@ -39,16 +40,24 @@ const HEADS = {
   mateo: [114, 78, 138],
   valentina: [114, 74, 146],
   yolanda: [114, 72, 150],
+  candela: [114, 70, 138],
+  fermin: [116, 70, 146],
+  pepa: [114, 72, 136],
+  hale: [114, 60, 156],
+  arguelles: [114, 70, 140],
+  anselmo: [116, 70, 146],
 };
 /** The people of the zones have their own drawing functions. */
 const ZONE2 = new Set(['iker', 'txuri', 'maite', 'andres', 'elena', 'martin']);
 const ZONE3 = new Set(['raquel', 'yusuf', 'pedro', 'leonor', 'gonzalo', 'sara']);
 const ZONE5 = new Set(ZONE5_NAMES);
 const ZONE6 = new Set(ZONE6_NAMES);
+const ZONE7 = new Set(ZONE7_NAMES);
 const drawing = (name) => {
   if (ZONE2.has(name)) return zone2Person;
   if (ZONE3.has(name)) return zone3Person;
   if (ZONE6.has(name)) return zone6Person;
+  if (ZONE7.has(name)) return zone7Person;
   return ZONE5.has(name) ? zone5Person : person;
 };
 const styleOf = (name) => {
