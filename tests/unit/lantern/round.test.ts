@@ -75,13 +75,15 @@ describe('the words of a walk', () => {
     }
   });
 
-  it('fills the dark with other words of the same zone first', () => {
+  it('takes words of the same zone first', () => {
     const base = input(40);
     const words = new Map(base.words);
-    for (const id of ['z1.w31', 'z1.w32', 'z1.w33']) words.set(id, { ...words.get(id)!, zone: 2 });
+    const local = ['z1.w30', 'z1.w31', 'z1.w32', 'z1.w33', 'z1.w34', 'z1.w35'];
+    for (const id of local) words.set(id, { ...words.get(id)!, zone: 2 });
     const round = createRound({ ...base, words, zone: 2 })!;
-    const others = round.things.filter((id) => !round.targets.includes(id));
-    expect(others.sort()).toEqual(['z1.w31', 'z1.w32', 'z1.w33']);
+    // Three of the words to find are from the place too. The others are the weakest of all.
+    expect(round.targets.filter((id) => local.includes(id))).toHaveLength(3);
+    expect(round.things.filter((id) => local.includes(id)).sort()).toEqual(local);
   });
 
   it('takes the words that need practice most', () => {

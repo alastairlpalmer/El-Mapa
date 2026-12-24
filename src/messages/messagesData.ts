@@ -22,6 +22,28 @@ export function openRegions(file: MessagesFile, questProgress: readonly QuestPro
     .filter((region) => new Set(region.messages.map((m) => m.from)).size > 1);
 }
 
+/** The number of the round that mixes all zones. */
+export const MIX = 0;
+/** Known messages that a mixed round needs, so that it is not always the same. */
+const MIX_MIN = 8;
+
+/** Known messages of every zone together, or null when there are too few. All from memory. */
+export function mixedRegion(regions: readonly Region[], clean: readonly string[]): Region | null {
+  const known = regions.map((r) => r.messages.filter((m) => clean.includes(m.id)));
+  const messages = known.flat();
+  const zones = known.filter((list) => list.length > 0).length;
+  return zones > 1 && messages.length >= MIX_MIN ? { zone: MIX, messages } : null;
+}
+
+export function isComplete(region: Region, clean: readonly string[]): boolean {
+  return region.messages.every((m) => clean.includes(m.id));
+}
+
+/** All messages of a zone, also those that are not open yet. */
+export function zoneTotal(file: MessagesFile, zone: number): number {
+  return file.messages.filter((m) => zoneOfMessage(m) === zone).length;
+}
+
 export function openStories(file: MessagesFile, stamps: number): Stamp[] {
   return file.stamps.filter((s) => s.stamps <= stamps);
 }
