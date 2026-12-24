@@ -442,7 +442,7 @@
       "en": "I want you to come with me.",
       "answer": ["vengas"],
       "instruction": "Ask Citlali to come with you.",
-      "instructionEs": "Pide a Citlali que venga contigo.",
+      "instructionEs": "Pídele a Citlali que venga contigo.",
       "words": ["z4.quiero-que", "z4.vengas"],
       "hint": "venir → vengas"
     },
@@ -556,7 +556,7 @@
       "en": "I want you to talk with them.",
       "answer": ["hables"],
       "instruction": "Ask Citlali to talk with them.",
-      "instructionEs": "Pide a Citlali que hable con ellos.",
+      "instructionEs": "Pídele a Citlali que hable con ellos.",
       "words": ["z4.quiero-que", "z4.hables"],
       "hint": "hablar → hables"
     },
@@ -574,7 +574,7 @@
       "en": "I hope it will be a good day.",
       "answer": ["sea"],
       "instruction": "Say you hope today will be a good day.",
-      "instructionEs": "Di que esperas un buen día hoy.",
+      "instructionEs": "Desea un buen día para hoy.",
       "words": ["z4.espero-que", "z4.sea"],
       "hint": "ser → sea"
     },
@@ -610,7 +610,7 @@
       "en": "I hope we will be lucky.",
       "answer": ["tengamos"],
       "instruction": "Say you hope we will be lucky.",
-      "instructionEs": "Di que esperas buena suerte para los dos.",
+      "instructionEs": "Desea buena suerte para los dos.",
       "words": ["z4.espero-que", "z4.tengamos"],
       "hint": "tener → tengamos"
     },

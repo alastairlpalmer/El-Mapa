@@ -352,12 +352,12 @@
         "en": "And the change?"
       },
       "say": {
-        "es": "Toma el cambio.",
+        "es": "Aquí está el cambio.",
         "en": "Here is the change."
       },
-      "answer": ["Toma el cambio."],
+      "answer": ["Aquí está el cambio."],
       "instruction": "Give Tomás the change. Say here is the change.",
-      "words": ["z1.toma", "z1.el-cambio"]
+      "words": ["z1.esta", "z1.el-cambio"]
     },
     {
       "kind": "line",

@@ -958,8 +958,8 @@
       "after": "z5.q3-lazarillo",
       "from": "lazaro",
       "to": "ciego",
-      "es": "Comía las uvas de dos en dos. Lo siento.",
-      "en": "I was eating the grapes two by two. I am sorry."
+      "es": "Comía las uvas de tres en tres. Lo siento.",
+      "en": "I was eating the grapes three at a time. I am sorry."
     },
     {
       "id": "z5-aurora-9",
@@ -1072,8 +1072,8 @@
       "after": "z6.q2-registro",
       "from": "leo",
       "to": "marta",
-      "es": "El correo del jefe es muy formal.",
-      "en": "The boss’s email is very formal."
+      "es": "El correo de la ministra es muy formal.",
+      "en": "The minister’s email is very formal."
     },
     {
       "id": "z6-marta-4",
