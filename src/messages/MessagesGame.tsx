@@ -16,6 +16,7 @@ import {
 } from '@/messages/messagesData';
 import { createRun, NO_STAMPS, saveAfter, stampsOf, type Run } from '@/messages/run';
 import { useModeStore } from '@/modes/modeStore';
+import { ModeProgress } from '@/modes/ModeProgress';
 import { TrueStory } from '@/modes/TrueStory';
 import { useGameStore } from '@/store/gameStore';
 import { assetUrl } from '@/ui/asset';
@@ -96,6 +97,7 @@ export function MessagesGame() {
     <p className="messages-purse" data-testid="messages-stamps">
       <Icon name="message" /> {C.stamps(save.stamps)}
       <span>{toNext === null ? C.all : C.next(toNext)}</span>
+      <ModeProgress value={save.stamps} steps={file.stamps.map((s) => s.stamps)} />
     </p>
   );
 
@@ -135,7 +137,7 @@ export function MessagesGame() {
               >
                 <Icon name="journal" /> {C.album}
                 {stories.length > save.storiesRead && (
-                  <span className="mode-button__new">{C.fresh}</span>
+                  <span className="mode-button__new">{C.newStory}</span>
                 )}
               </button>
               <button type="button" className="button button--quiet" onClick={leave}>

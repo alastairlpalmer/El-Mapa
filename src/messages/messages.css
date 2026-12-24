@@ -24,11 +24,6 @@
   background: var(--color-villaluz-sun-pale);
 }
 
-.messages-button .mode-button__new {
-  color: var(--color-gold-bg);
-  background: var(--color-gold-deep);
-}
-
 .messages-purse {
   display: flex;
   flex-wrap: wrap;
@@ -169,6 +164,7 @@
 }
 
 .errand__stamps {
+  white-space: nowrap;
   display: flex;
   align-items: center;
   gap: var(--space-2);
@@ -426,4 +422,15 @@ button.stamp {
 .stamp[data-locked] > .icon {
   color: var(--color-text-muted);
   background: var(--color-surface-sunken);
+}
+
+/* A full bag needs the room on a phone. */
+@media (max-width: 480px) {
+  .errand__unit {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
 }

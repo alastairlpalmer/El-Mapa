@@ -59,7 +59,9 @@ async function build(page: Page, sentence: string): Promise<void> {
 /** Says the message with tiles, or types it when it comes from memory. */
 async function deliver(page: Page): Promise<string> {
   const id = await messageNow(page);
-  await page.locator(`[data-pick="${id}"]`).click();
+  // The last message has no choice.
+  if ((await errand(page).getAttribute('data-part')) === 'pick')
+    await page.locator(`[data-pick="${id}"]`).click();
   await expect(errand(page)).toHaveAttribute('data-part', 'say');
   const input = page.getByRole('textbox');
   if (await input.isVisible()) {

@@ -31,7 +31,7 @@ export function LanternButton() {
       onClick={() => enter('lantern')}
     >
       <Icon name="lantern" /> {C.button}
-      {fresh && <span className="mode-button__new">{C.newPage}</span>}
+      {fresh && <span className="mode-button__new">{C.fresh}</span>}
     </button>
   );
 }
