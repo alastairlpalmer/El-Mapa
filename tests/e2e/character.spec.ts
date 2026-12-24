@@ -58,6 +58,13 @@ test('make a character, change it, and keep it', async ({ page }) => {
   await expect(keepsakes.first()).toBeEnabled();
   await expect(keepsakes.last()).toBeDisabled();
 
+  // On a phone on its side the options stay in view.
+  const upright = page.viewportSize();
+  await page.setViewportSize({ width: 740, height: 340 });
+  await edit.getByRole('tab', { name: 'Hair' }).click();
+  expect((await edit.getByRole('tabpanel').boundingBox())?.height).toBeGreaterThan(150);
+  if (upright) await page.setViewportSize(upright);
+
   await edit.getByRole('tab', { name: 'Clothes' }).click();
   await edit.locator('[data-part="outfit"] .look-option').last().click();
   const look = await edit.locator('.character__stage').getAttribute('data-look');

@@ -240,19 +240,28 @@ function MapPage({ onPlay }: { onPlay: () => void }) {
           </ol>
         </section>
       )}
-      <h3 className="book__subhead">{C.nextZone}</h3>
-      {next.open ? (
-        <p>{C.nextZoneOpen}</p>
-      ) : (
+      {book.zones.some((z) => z.zone === zoneFile.zone + 1) && (
         <>
-          <p>{C.nextZoneShut}</p>
-          <ul className="book__checks">
-            <li data-ok={cond.boss}>{C.condBoss}</li>
-            <li data-ok={cond.knownShare.ok}>
-              {C.condWords(percent(cond.knownShare.value), percent(cond.knownShare.needed))}
-            </li>
-            <li data-ok={cond.listeningCheck === true}>{C.condListening}</li>
-          </ul>
+          <h3 className="book__subhead">{C.nextZone}</h3>
+          {next.open ? (
+            <p>{C.nextZoneOpen}</p>
+          ) : (
+            <>
+              <p>{C.nextZoneShut}</p>
+              <ul className="book__checks">
+                <li data-ok={cond.boss}>
+                  {C.condBoss(questTitle(zoneFile.unlock.bossQuest)?.es ?? '')}
+                </li>
+                <li data-ok={cond.knownShare.ok}>
+                  {C.condWords(
+                    Math.floor(cond.knownShare.value * 100),
+                    percent(cond.knownShare.needed),
+                  )}
+                </li>
+                <li data-ok={cond.listeningCheck === true}>{C.condListening}</li>
+              </ul>
+            </>
+          )}
         </>
       )}
       {newZone === null && <ZoneTravel onTravelled={onPlay} />}

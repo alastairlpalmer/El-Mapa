@@ -5,7 +5,7 @@
   border-color: var(--color-gold);
 }
 
-.button.lantern-button:hover {
+.button.lantern-button:hover:not(:disabled) {
   background: var(--color-villaluz-sky-night-horizon);
 }
 

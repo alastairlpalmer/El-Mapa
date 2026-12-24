@@ -10,6 +10,13 @@
   flex: 1 1 5.5rem;
 }
 
+/* A very small phone: one game in each row, so the names fit. */
+@media (max-width: 23rem) {
+  .door__modes {
+    grid-template-columns: 1fr;
+  }
+}
+
 .door__modes:empty {
   display: none;
 }
@@ -20,7 +27,7 @@
   border-color: var(--color-gold);
 }
 
-.button.messages-button:hover {
+.button.messages-button:hover:not(:disabled) {
   background: var(--color-villaluz-sun-pale);
 }
 
