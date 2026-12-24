@@ -7,6 +7,7 @@
  */
 import type {
   GrammarFile,
+  ChallengeFile,
   EchoFile,
   LanternFile,
   MessagesFile,
@@ -71,6 +72,7 @@ export interface ContentBundle {
   progress?: Sourced<ProgressFile>;
   echo?: Sourced<EchoFile>;
   recaps?: Sourced<RecapsFile>;
+  challenge?: Sourced<ChallengeFile>;
   /** true = powers.json exists but did not pass its schema. */
   grammarBroken?: boolean;
 }
@@ -1208,6 +1210,7 @@ export function summarizeContent(bundle: ContentBundle): ContentSummary {
   if (bundle.progress) countReview(bundle.progress.data.review);
   if (bundle.echo) countReview(bundle.echo.data.review);
   if (bundle.recaps) countReview(bundle.recaps.data.review);
+  if (bundle.challenge) countReview(bundle.challenge.data.review);
   for (const zone of bundle.zones) {
     if (zone.zone) {
       countReview(zone.zone.data.review);

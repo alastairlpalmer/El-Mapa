@@ -1,0 +1,10 @@
+{
+  "review": "not_reviewed",
+  "title": { "es": "Desafío", "en": "Challenge" },
+  "help": "Play a finished quest again with less help: more typing, more listening, no hints.",
+  "instructions": {
+    "listen": { "en": "Listen, then type what you hear.", "es": "Escucha y escribe lo que oyes." },
+    "write": { "en": "Write the whole sentence in Spanish.", "es": "Escribe la frase entera." }
+  },
+  "summary": "Challenge over. Your stars are on the map."
+}

@@ -168,9 +168,9 @@ export const COPY = {
     stopStatus: { done: 'Done', open: 'Open now', locked: 'Locked' },
     play: 'Play',
     again: 'Play again',
-    seal: 'Gold seal',
-    sealOpen: 'Gold seal: still to win',
-    sealHelp: 'Finish a quest with every answer right on the first try to win its gold seal.',
+    seal: 'Gold seal: no mistakes',
+    challenge: (title: string, stars: number) =>
+      `${title}: play it again, harder. Best result: ${stars} of 3 stars.`,
     favours: 'Favours',
     favoursHelp:
       'People here ask you for help. Favours practise the words you know. Play them when you like.',

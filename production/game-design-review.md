@@ -52,7 +52,7 @@ Screens: 1280 × 720 and a Pixel 7. The first question for each issue: does the 
 | 20  | The end is a list. It does not celebrate.           | Gold light, the rows come in one by one, and the new map piece shows as a picture | Done  |
 | 21  | The summary says the number of new words two times. | One time                                                                          | Done  |
 | 22  | A quest with no mistakes gets no mark.              | A gold seal on the summary and on the map                                         | Done  |
-| 23  | There is no reason to play an old quest again.      | The map shows which quests can still get the seal                                 | Done  |
+| 23  | There is no reason to play an old quest again.      | The map shows the gold seals, and the challenge stars from another thread         | Done  |
 | 24  | The summary does not say what comes next.           | A "next" line with the title of the next chapter, and a button to go on           | Done  |
 
 ## E. Story

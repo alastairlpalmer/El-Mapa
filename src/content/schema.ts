@@ -726,6 +726,35 @@ export const RecapsFileSchema = z.strictObject({
 });
 
 // ---------------------------------------------------------------------------
+// Desafío (challenge replays)
+// ---------------------------------------------------------------------------
+
+/** A task instruction in both languages. */
+const InstructionPairSchema = z.strictObject({
+  en: EnglishTextSchema.max(120),
+  es: SpanishTextSchema.max(120),
+});
+
+/**
+ * Challenge replays: a finished quest played again, harder. The tasks come from the
+ * quest. This file holds the name and the instructions of the changed tasks.
+ */
+export const ChallengeFileSchema = z.strictObject({
+  review: ReviewStatusSchema,
+  title: LocalizedSchema,
+  /** What a challenge is, in one short English sentence. */
+  help: EnglishTextSchema.max(140),
+  instructions: z.strictObject({
+    /** A choice after a sound that becomes a dictation. */
+    listen: InstructionPairSchema,
+    /** Word tiles that become a whole typed sentence. */
+    write: InstructionPairSchema,
+  }),
+  /** The last screen of a challenge, in English. */
+  summary: EnglishTextSchema.max(140),
+});
+
+// ---------------------------------------------------------------------------
 // Rosa's lantern (the night game)
 // ---------------------------------------------------------------------------
 
@@ -897,6 +926,7 @@ export type LanternSecret = z.infer<typeof LanternSecretSchema>;
 export type LanternFile = z.infer<typeof LanternFileSchema>;
 export type EchoFile = z.infer<typeof EchoFileSchema>;
 export type RecapsFile = z.infer<typeof RecapsFileSchema>;
+export type ChallengeFile = z.infer<typeof ChallengeFileSchema>;
 
 export type WordId = z.infer<typeof WordIdSchema>;
 export type QuestId = z.infer<typeof QuestIdSchema>;

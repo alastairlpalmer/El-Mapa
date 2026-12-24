@@ -7,6 +7,7 @@
 import type { z } from 'zod';
 import {
   GrammarFileSchema,
+  ChallengeFileSchema,
   EchoFileSchema,
   LanternFileSchema,
   MessagesFileSchema,
@@ -101,6 +102,12 @@ export function parseContentFiles(files: RawContentFiles, rootLabel = 'content')
     if (relPath === 'story/recaps.json') {
       const data = parse(file, RecapsFileSchema, raw);
       if (data) bundle.recaps = { file, data };
+      continue;
+    }
+
+    if (relPath === 'challenge/challenge.json') {
+      const data = parse(file, ChallengeFileSchema, raw);
+      if (data) bundle.challenge = { file, data };
       continue;
     }
 

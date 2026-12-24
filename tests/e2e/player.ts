@@ -23,6 +23,7 @@ interface Step {
   tiles?: string[];
   priceCents?: number;
   pairs?: string[];
+  prompt?: { es: string };
 }
 
 const zonesRoot = new URL('../../content/zones/', import.meta.url);
@@ -247,7 +248,10 @@ export async function beat(page: Page): Promise<boolean> {
     case 'say_repeat':
     case 'fill_gap':
     case 'listen_type': {
-      let answer = forPlayer(step?.answer?.[0] ?? '');
+      // A challenge (Desafío) turns a listening choice into a dictation of its prompt.
+      let answer = forPlayer(
+        step?.answer?.[0] ?? (type === 'listen_type' ? step?.prompt?.es : '') ?? '',
+      );
       if (answer === '{playerName}') answer = NAME;
       if (!step) {
         // Daily review: the word comes from the English meaning or the hidden prompt.

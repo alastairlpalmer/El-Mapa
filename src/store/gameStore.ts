@@ -4,7 +4,7 @@
  */
 import { create } from 'zustand';
 import { indexContent, requireContent, type ContentIndex } from '@/content';
-import type { EchoFile, Quest, Reward, TaskType, WordId } from '@/content/schema';
+import type { ChallengeFile, EchoFile, Quest, Reward, TaskType, WordId } from '@/content/schema';
 import voiceFiles from '@/content/voiceFiles.json';
 import { findVoiceFile } from '@/content/voiceKey';
 import type {
@@ -38,6 +38,12 @@ import { nextQuest } from '@/engine/unlocks';
 import { activeZone, newZone, openZones, type ZoneEntry } from '@/engine/zones';
 import { buildEchoQuest, type EchoInput } from '@/learner/echo';
 import { masteryState, villageColourLevel } from '@/learner/mastery';
+import {
+  baseQuestId,
+  buildChallengeQuest,
+  challengeStars,
+  isChallengeQuest,
+} from '@/engine/challenge';
 import {
   buildReviewQuest,
   isReviewQuest,
@@ -137,6 +143,10 @@ export interface GameState {
   startEcho(): Promise<void>;
   /** true = a round of El Pozo de los Ecos can start. */
   canEcho(): boolean;
+  /** Plays a finished quest again, harder (Desafío). Does nothing for a quest that is not finished. */
+  startChallenge(questId: string): Promise<void>;
+  /** The name and help of Desafío, or null when the content has no challenges. */
+  challengeInfo(): ChallengeFile | null;
   dispatch(action: QuestAction): void;
   /** One answer outside a quest (Rosa's lantern). It counts in the word progress like a quest answer. */
   practiseWord(wordId: WordId, rating: Rating, taskType: TaskType, correct: boolean): void;
@@ -186,6 +196,8 @@ interface Runtime {
   coreWordIds: WordId[];
   /** El Pozo de los Ecos (content/echo/echo.json). null = the game is not in the content. */
   echo: EchoFile | null;
+  /** Desafío (content/challenge/challenge.json). null = no challenges in the content. */
+  challenge: ChallengeFile | null;
   run: QuestRunState | null;
   ctx: QuestContext | null;
   sessionId: string | null;
@@ -273,6 +285,18 @@ export const useGameStore = create<GameState>((set, get) => {
   function completeQuest(event: Extract<QuestEvent, { type: 'quest_completed' }>): void {
     const r = runtime();
     const nowIso = r.deps.now().toISOString();
+    if (isChallengeQuest(event.questId)) {
+      // A challenge is not quest progress: it keeps only the best result.
+      recordSession(event);
+      const questId = baseQuestId(event.questId);
+      const old = get().profile?.settings.challenges ?? {};
+      const best = Math.max(old[questId]?.best ?? 0, event.accuracy);
+      const challenges = { ...old, [questId]: { best, stars: challengeStars(best), at: nowIso } };
+      void get().saveSettings({ challenges });
+      set(zoneFields(get().profile, get().questProgress, get().progress));
+      signal((id) => ({ id, type: 'quest_completed', questId: event.questId }));
+      return;
+    }
     if (isReviewQuest(event.questId)) {
       // A review is not a quest: no quest row, no rewards.
       recordSession(event);
@@ -388,7 +412,7 @@ export const useGameStore = create<GameState>((set, get) => {
     const r = runtime();
     const run = r.run;
     // A review is built from the due words of today: it is not resumed.
-    if (run && isReviewQuest(run.questId)) return;
+    if (run && (isReviewQuest(run.questId) || isChallengeQuest(run.questId))) return;
     const resume = run && !run.finished ? { questId: run.questId, runState: run } : null;
     const profile = get().profile;
     if (profile) set({ profile: { ...profile, settings: { ...profile.settings, resume } } });
@@ -427,10 +451,22 @@ export const useGameStore = create<GameState>((set, get) => {
     };
   }
 
-  /** Starts a practice round (the review or the well of echoes). It is never saved. */
-  function startPractice(quest: Quest): void {
+  /** Less help in a challenge: English only on request, Spanish instructions. */
+  function challengeContext(ctx: QuestContext): QuestContext {
+    return {
+      ...ctx,
+      settings: {
+        englishHints: 'onRequest',
+        captions: get().hasVoice ? 'afterAnswer' : 'always',
+      },
+      instructionMode: (ctx.zone ?? 1) >= 3 ? 'es' : 'es_on_tap',
+    };
+  }
+
+  /** Starts a practice round (the review, the well of echoes, a challenge). It is never saved. */
+  function startPractice(quest: Quest, harder = false): void {
     const r = runtime();
-    const ctx = buildContext(quest);
+    const ctx = harder ? challengeContext(buildContext(quest)) : buildContext(quest);
     r.ctx = ctx;
     r.sessionId = r.deps.uuid();
     r.sessionStartedAt = r.deps.now().toISOString();
@@ -551,6 +587,7 @@ export const useGameStore = create<GameState>((set, get) => {
             ),
           ),
           echo: checked.bundle.echo?.data ?? null,
+          challenge: checked.bundle.challenge?.data ?? null,
           coreWordIds: (zoneBundle.words?.data.words ?? [])
             .filter((w) => w.core !== false)
             .map((w) => w.id),
@@ -638,6 +675,21 @@ export const useGameStore = create<GameState>((set, get) => {
       if (!rt) return false;
       const input = echoInput();
       return input !== null && buildEchoQuest(input) !== null;
+    },
+
+    async startChallenge(questId) {
+      const r = runtime();
+      const quest = r.content.quests.get(questId);
+      const text = r.challenge;
+      const done = get().questProgress.some(
+        (q) => q.questId === questId && q.status === 'completed',
+      );
+      if (!quest || !text || !done) return;
+      startPractice(buildChallengeQuest(quest, text), true);
+    },
+
+    challengeInfo() {
+      return rt?.challenge ?? null;
     },
 
     async startReview(mode = 'due') {

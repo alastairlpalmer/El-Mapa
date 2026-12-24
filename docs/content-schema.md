@@ -518,6 +518,32 @@ The Story page in Rosa's book shows one short recap for each finished main quest
 - An id with no quest is an error (`unknown-quest`).
 - Letters come from the `letter` steps of the quest. Do not copy them here.
 
+## challenge/challenge.json
+
+Desafío, the challenge replays. Each finished quest can be played again, harder (`src/engine/challenge.ts`):
+
+| First play                           | Challenge                 |
+| ------------------------------------ | ------------------------- |
+| Word tiles (build_sentence)          | The whole sentence, typed |
+| Sound-only choice, 10 words or fewer | Type what you hear        |
+| Word cards, hints, settings          | Left out                  |
+| Pass mark of the quest               | 80%, every task counts    |
+
+Lines with a placeholder do not change. The best result is saved as 0–3 stars. This file holds the name, the help, the two new instructions and the summary.
+
+```json
+{
+  "review": "not_reviewed",
+  "title": { "es": "Desafío", "en": "Challenge" },
+  "help": "Play a finished quest again with less help: more typing, more listening, no hints.",
+  "instructions": {
+    "listen": { "en": "Listen, then type what you hear.", "es": "Escucha y escribe lo que oyes." },
+    "write": { "en": "Write the whole sentence in Spanish.", "es": "Escribe la frase entera." }
+  },
+  "summary": "Challenge over. Your stars are on the map."
+}
+```
+
 ## List of cross-file rules
 
 | Rule name                                                                  | Level   | What it checks                                                                     |
