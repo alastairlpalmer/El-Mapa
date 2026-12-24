@@ -6,6 +6,7 @@ import {
   matchSpokenOption,
   matchTranscript,
   SPEECH_LANG,
+  useListening,
 } from '@/services/speech';
 
 type Handler = ((event: never) => void) | null;
@@ -81,6 +82,18 @@ describe('speech recognition', () => {
     const broken = listenOnce();
     FakeRecognition.last?.fail('network');
     await expect(broken).resolves.toEqual({ ok: false, reason: 'error' });
+  });
+
+  it('tells the music when the microphone is open', async () => {
+    w.SpeechRecognition = FakeRecognition;
+    const first = listenOnce();
+    expect(useListening.getState().listening).toBe(true);
+    const second = listenOnce(); // Ends the first one, and stays open.
+    await first;
+    expect(useListening.getState().listening).toBe(true);
+    FakeRecognition.last?.say('hola');
+    await second;
+    expect(useListening.getState().listening).toBe(false);
   });
 
   it('stops after the time limit', async () => {

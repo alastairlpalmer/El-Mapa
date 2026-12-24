@@ -11,6 +11,7 @@ import { LanternGame } from '@/lantern/LanternGame';
 import { MessagesGame } from '@/messages/MessagesGame';
 import { useModeStore } from '@/modes/modeStore';
 import { GameCanvas } from '@/scenes/GameCanvas';
+import { useSoundWorld } from '@/sound/useSoundWorld';
 import { useGameStore } from '@/store/gameStore';
 import { COPY } from '@/ui/copy';
 import { DoorScreen } from '@/ui/screens/DoorScreen';
@@ -40,6 +41,7 @@ export function App() {
   useApplySettings();
   useSceneDirector();
   useTapSound();
+  useSoundWorld();
 
   return (
     <div className="app" data-phase={phase}>

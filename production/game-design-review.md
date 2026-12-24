@@ -15,10 +15,10 @@ Screens: 1280 × 720 and a Pixel 7. The first question for each issue: does the 
 
 | #   | Issue                                                                          | Improvement                                                                    | State |
 | --- | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------ | ----- |
-| 1   | No place has a sound. The plaza fountain, the market and the night are silent. | Background sound for each place                                                | Open  |
-| 2   | There is no music. The plan asks for one guitar that becomes a band.           | A quiet theme for each region, with more instruments as the player learns more | Open  |
-| 3   | Music can hide a voice.                                                        | Music and background go down while a voice plays or the microphone listens     | Open  |
-| 4   | One switch for all sounds.                                                     | A volume for music and a volume for places, in Settings                        | Open  |
+| 1   | No place has a sound. The plaza fountain, the market and the night are silent. | Background sound for each place                                                | Done  |
+| 2   | There is no music. The plan asks for one guitar that becomes a band.           | A quiet theme for each region, with more instruments as the player learns more | Done  |
+| 3   | Music can hide a voice.                                                        | Music and background go down while a voice plays or the microphone listens     | Done  |
+| 4   | One switch for all sounds.                                                     | A volume for music and a volume for places, in Settings                        | Done  |
 
 ## B. A living world
 

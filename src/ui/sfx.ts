@@ -3,6 +3,7 @@
  * Rules: soft, short, always quieter than a voice, and never a buzzer (task-components 1.7).
  */
 import { create } from 'zustand';
+import { sharedAudio } from '@/sound/context';
 
 export type SoundId =
   'tap' | 'correct' | 'not_yet' | 'restore' | 'paper' | 'coin' | 'complete' | 'level';
@@ -90,22 +91,18 @@ export const useSoundStore = create<SoundState>()((set) => ({
   },
 }));
 
-let context: AudioContext | null = null;
 let output: AudioNode | null = null;
 
 function ready(): { audio: AudioContext; out: AudioNode } | null {
-  if (typeof AudioContext === 'undefined') return null;
-  // Browsers allow sound only after a tap or a key. Before that, stay silent.
-  if (navigator.userActivation && !navigator.userActivation.hasBeenActive) return null;
-  if (!context || !output) {
-    context = new AudioContext();
-    const master = context.createGain();
+  const audio = sharedAudio();
+  if (!audio) return null;
+  if (output?.context !== audio) {
+    const master = audio.createGain();
     master.gain.value = MASTER;
-    master.connect(context.destination);
+    master.connect(audio.destination);
     output = master;
   }
-  if (context.state === 'suspended') void context.resume();
-  return { audio: context, out: output };
+  return { audio, out: output };
 }
 
 /** The parts of one tone: how high above the note, how loud, how long. */
