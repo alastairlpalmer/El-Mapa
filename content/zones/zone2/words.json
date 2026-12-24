@@ -910,6 +910,74 @@
       "tags": ["culture", "music"],
       "core": false,
       "image": "art/objects/baile.webp"
+    },
+    {
+      "id": "z2.corre",
+      "es": "corre",
+      "en": "run (command)",
+      "partOfSpeech": "verb",
+      "zone": 2,
+      "tags": ["commands"]
+    },
+    {
+      "id": "z2.sientate",
+      "es": "siéntate",
+      "en": "sit down (command)",
+      "partOfSpeech": "verb",
+      "zone": 2,
+      "tags": ["commands"]
+    },
+    {
+      "id": "z2.el-arbol",
+      "es": "el árbol",
+      "en": "the tree",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["nature"]
+    },
+    {
+      "id": "z2.la-fuente",
+      "es": "la fuente",
+      "en": "the fountain",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["places"]
+    },
+    {
+      "id": "z2.la-postal",
+      "es": "la postal",
+      "en": "the postcard",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["writing"]
+    },
+    {
+      "id": "z2.el-sello",
+      "es": "el sello",
+      "en": "the stamp",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 2,
+      "tags": ["writing"]
+    },
+    {
+      "id": "z2.envio",
+      "es": "envío",
+      "en": "I send",
+      "partOfSpeech": "verb",
+      "zone": 2,
+      "tags": ["writing"]
+    },
+    {
+      "id": "z2.compre",
+      "es": "compré",
+      "en": "I bought",
+      "partOfSpeech": "verb",
+      "zone": 2,
+      "tags": ["past", "shopping"]
     }
   ]
 }

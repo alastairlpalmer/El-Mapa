@@ -2,6 +2,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { cleanupDbs, freshDb } from '../services/syncTestKit';
 import { createLearnerRepo } from '@/store/learnerRepo';
 import { resetGameStore, useGameStore } from '@/store/gameStore';
+import { DEFAULT_LOOK } from '@/player/look';
 import { requireContent } from '@/content';
 import type { Quest } from '@/content/schema';
 import {
@@ -74,4 +75,47 @@ describe('the recall round in a quest', () => {
     expect(run.pos).toBe(1);
     expect(run.plan.length).toBe(quest?.data.steps.length);
   });
+});
+
+describe('the player', () => {
+  it('saves the name, the form and the character, and keeps the other settings', async () => {
+    const repo = createLearnerRepo(freshDb('player'));
+    const store = useGameStore.getState();
+    await store.init({ repo });
+    await store.saveSettings({ zone: 2, newWordsPerDay: 20 });
+    await store.savePlayer({ playerName: '  Alex ', addressForm: 'f', character: DEFAULT_LOOK });
+    const saved = await repo.getProfile();
+    expect(saved).toMatchObject({ playerName: 'Alex', addressForm: 'f' });
+    expect(saved.settings).toMatchObject({ character: DEFAULT_LOOK, zone: 2, newWordsPerDay: 20 });
+    expect(useGameStore.getState().profile?.settings.character).toEqual(DEFAULT_LOOK);
+  });
+
+  it('an empty name changes nothing', async () => {
+    const repo = createLearnerRepo(freshDb('player-empty'));
+    const store = useGameStore.getState();
+    await store.init({ repo });
+    await store.savePlayer({ playerName: 'Alex' });
+    await store.savePlayer({ playerName: '   ' });
+    expect((await repo.getProfile()).playerName).toBe('Alex');
+  });
+
+  it.each(['open', 'saved'])(
+    'a quest that is %s uses the new form and keeps its place',
+    async (when) => {
+      const repo = createLearnerRepo(freshDb(`player-run-${when}`));
+      const store = useGameStore.getState();
+      await store.init({ repo });
+      await store.savePlayer({ playerName: 'Alex', addressForm: 'm' });
+      await store.startQuest('z1.q1-plaza');
+      for (let i = 0; i < 2; i += 1) store.dispatch({ type: 'continue' });
+      const before = useGameStore.getState().profile?.settings.resume?.runState as QuestRunState;
+      if (when === 'saved') store.leaveQuest();
+      await store.savePlayer({ playerName: 'Sam', addressForm: 'f' });
+      const saved = (await repo.getProfile()).settings.resume?.runState as QuestRunState;
+      expect(saved).toEqual({ ...before, playerName: 'Sam', addressForm: 'f' });
+      await store.startQuest();
+      const now = useGameStore.getState().profile?.settings.resume?.runState as QuestRunState;
+      expect(now).toMatchObject({ pos: before.pos, playerName: 'Sam', addressForm: 'f' });
+    },
+  );
 });

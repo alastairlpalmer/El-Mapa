@@ -177,6 +177,28 @@
       "place": "galeria",
       "requires": ["z3.q2-zocodover"],
       "status": "ready"
+    },
+    {
+      "id": "z3.f1-puesto",
+      "kind": "side",
+      "title": {
+        "es": "El puesto de Leonor",
+        "en": "Leonor’s stall"
+      },
+      "place": "zocodover",
+      "requires": ["z3.q5-futuro"],
+      "status": "ready"
+    },
+    {
+      "id": "z3.f2-sara",
+      "kind": "side",
+      "title": {
+        "es": "Las historias de Sara",
+        "en": "Sara’s stories"
+      },
+      "place": "juderia",
+      "requires": ["z3.boss-manuscrito"],
+      "status": "ready"
     }
   ],
   "unlock": {

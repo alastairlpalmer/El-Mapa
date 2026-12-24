@@ -48,9 +48,10 @@ describe('real content in content/', () => {
     expect(content.bundle.grammar?.data.powers).toHaveLength(8);
   });
 
-  it('lists the 9 quests and 3 culture lessons of Zone 1, all ready, Fiesta as listening check', () => {
+  it('lists the 9 quests, 3 culture lessons and the favours of Zone 1, all ready, Fiesta as listening check', () => {
     const all = zone1?.zone?.data.quests ?? [];
-    const quests = all.filter((quest) => quest.kind !== 'culture');
+    const quests = all.filter((quest) => quest.kind !== 'culture' && quest.kind !== 'side');
+    expect(all.filter((quest) => quest.kind === 'side').length).toBeGreaterThan(0);
     expect(quests).toHaveLength(9);
     expect(all.filter((quest) => quest.kind === 'culture')).toHaveLength(3);
     expect(quests[0]?.id).toBe('z1.p-llegada');

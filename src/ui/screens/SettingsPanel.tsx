@@ -1,5 +1,7 @@
 import { useEffect, useRef, type ReactNode } from 'react';
 import type { PlayerSettings } from '@/engine/contracts';
+import { PLAYER_COPY } from '@/player/playerCopy';
+import { PlayerCard } from '@/player/PlayerCard';
 import { useGameStore } from '@/store/gameStore';
 import { COPY } from '@/ui/copy';
 import { Icon, type IconName } from '@/ui/icons';
@@ -123,6 +125,10 @@ export function SettingsPanel({
             </button>
           )}
         </div>
+
+        <SettingsGroup icon="person" title={PLAYER_COPY.title}>
+          <PlayerCard />
+        </SettingsGroup>
 
         <SettingsGroup icon="eye" title={C.comfort}>
           <Segmented

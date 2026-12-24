@@ -1,0 +1,293 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.f1-txuri",
+  "zone": 2,
+  "title": {
+    "es": "¿Dónde está Txuri?",
+    "en": "Where is Txuri?"
+  },
+  "place": "meseta",
+  "minutes": 8,
+  "requires": ["z2.q3-tiempo"],
+  "newWords": ["z2.el-arbol", "z2.la-fuente", "z2.corre", "z2.sientate"],
+  "passAccuracy": 0.7,
+  "rewards": [],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z2.f1.s1",
+      "en": "On the meseta, the wind blows hard. Txuri sees a rabbit and runs away. Iker cannot see him."
+    },
+    {
+      "kind": "line",
+      "id": "z2.f1.s2",
+      "speaker": "iker",
+      "es": "¡Txuri! ¡Para!",
+      "en": "Txuri! Stop!",
+      "words": ["z2.para"]
+    },
+    {
+      "kind": "line",
+      "id": "z2.f1.s3",
+      "speaker": "iker",
+      "es": "Hace mucho viento y no veo a Txuri.",
+      "en": "It is very windy and I cannot see Txuri.",
+      "words": ["z2.hace-viento", "z2.mucho"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.f1.s3.1",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "iker",
+        "es": "Hace mucho viento.",
+        "en": "It is very windy.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "It is very windy",
+          "correct": true
+        },
+        {
+          "en": "It is very hot",
+          "correct": false
+        },
+        {
+          "en": "It is raining a lot",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "words": ["z2.hace-viento", "z2.mucho"]
+    },
+    {
+      "kind": "line",
+      "id": "z2.f1.s4",
+      "speaker": "iker",
+      "es": "Mira, allí hay un árbol. Y allí, una fuente.",
+      "en": "Look, there is a tree over there. And over there, a fountain.",
+      "introduces": ["z2.el-arbol", "z2.la-fuente"],
+      "words": ["z1.mira"]
+    },
+    {
+      "kind": "line",
+      "id": "z2.f1.s5",
+      "speaker": "iker",
+      "es": "Txuri no está en el árbol. Está cerca de la fuente.",
+      "en": "Txuri is not at the tree. He is near the fountain.",
+      "words": ["z2.el-arbol", "z2.la-fuente", "z2.cerca"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.f1.s5.1",
+      "type": "read_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "iker",
+        "es": "Txuri no está en el árbol. Está cerca de la fuente.",
+        "en": "Txuri is not at the tree. He is near the fountain."
+      },
+      "question": {
+        "en": "Where is Txuri?"
+      },
+      "options": [
+        {
+          "en": "Near the fountain",
+          "correct": true
+        },
+        {
+          "en": "Far from the fountain",
+          "correct": false
+        },
+        {
+          "en": "At the tree",
+          "correct": false
+        }
+      ],
+      "instruction": "Read. Then choose.",
+      "words": ["z2.la-fuente", "z2.el-arbol", "z2.cerca"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.f1.s5.2",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "iker",
+        "es": "Llama a Txuri.",
+        "en": "Call Txuri."
+      },
+      "text": "¡___, Txuri!",
+      "en": "Come, Txuri!",
+      "answer": ["Ven"],
+      "instruction": "Tell Txuri to come.",
+      "words": ["z2.ven"]
+    },
+    {
+      "kind": "line",
+      "id": "z2.f1.s6",
+      "speaker": "iker",
+      "es": "No viene. Dile: ¡corre!",
+      "en": "He is not coming. Tell him: run!",
+      "introduces": ["z2.corre"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z2.f1.s6.1",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "iker",
+        "es": "Dile: ¡corre!",
+        "en": "Tell him: run!"
+      },
+      "text": "¡___, Txuri! ¡Ven!",
+      "en": "Run, Txuri! Come!",
+      "answer": ["Corre"],
+      "instruction": "Tell Txuri to run to you: run, Txuri! Come!",
+      "words": ["z2.corre", "z2.ven"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.f1.s6.2",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "iker",
+        "es": "Hay un árbol entre Txuri y tú.",
+        "en": "There is a tree between Txuri and you."
+      },
+      "tiles": ["Corre", "y", "gira", "a", "la", "izquierda.", "derecha", "para"],
+      "answer": ["Corre y gira a la izquierda."],
+      "en": "Run and turn left.",
+      "instruction": "Tell Txuri to run and turn left. Tap the words in order.",
+      "words": ["z2.corre", "z2.gira", "z2.a-la-izquierda"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.f1.s6.3",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "iker",
+        "es": "Corre, Txuri.",
+        "en": "Run, Txuri.",
+        "audioOnly": true
+      },
+      "answer": ["Corre, Txuri."],
+      "instruction": "Listen, then type what you hear.",
+      "words": ["z2.corre"]
+    },
+    {
+      "kind": "narration",
+      "id": "z2.f1.s7",
+      "en": "Txuri runs to you. He is happy and very dirty."
+    },
+    {
+      "kind": "line",
+      "id": "z2.f1.s8",
+      "speaker": "iker",
+      "es": "Ahora dile: siéntate.",
+      "en": "Now tell him: sit down.",
+      "introduces": ["z2.sientate"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z2.f1.s8.1",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "iker",
+        "es": "Dile: siéntate.",
+        "en": "Tell him: sit down."
+      },
+      "say": {
+        "es": "¡Siéntate, Txuri!",
+        "en": "Sit down, Txuri!"
+      },
+      "answer": ["¡Siéntate, Txuri!"],
+      "instruction": "Tell Txuri to sit down.",
+      "words": ["z2.sientate"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.f1.s8.2",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "iker",
+        "es": "¿Y ahora?",
+        "en": "And now?"
+      },
+      "tiles": ["Siéntate", "y", "espera.", "corre", "gira"],
+      "answer": ["Siéntate y espera."],
+      "en": "Sit down and wait.",
+      "instruction": "Tell Txuri to sit down and wait. Tap the words in order.",
+      "words": ["z2.sientate", "z2.espera"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.f1.s8.3",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "iker",
+        "es": "¡Txuri está muy contento!",
+        "en": "Txuri is very happy!"
+      },
+      "text": "___, Txuri. Muy bien.",
+      "en": "Sit down, Txuri. Very good.",
+      "answer": ["Siéntate"],
+      "instruction": "Tell Txuri again to sit down. Then say very good.",
+      "words": ["z2.sientate", "z1.muy-bien"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.f1.s8.4",
+      "type": "dialogue_choice",
+      "check": true,
+      "prompt": {
+        "speaker": "iker",
+        "es": "¿Vamos?",
+        "en": "Shall we go?"
+      },
+      "options": [
+        {
+          "es": "Sí, vamos a caminar.",
+          "en": "Yes, let us walk.",
+          "correct": true
+        },
+        {
+          "es": "No, me duele la mano.",
+          "en": "No, my hand hurts.",
+          "correct": false
+        },
+        {
+          "es": "Hace frío en la fuente.",
+          "en": "It is cold at the fountain.",
+          "correct": false
+        }
+      ],
+      "instruction": "Tell Iker that you are going to walk now.",
+      "words": ["z2.vamos-a", "z2.caminar"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.f1.s8.5",
+      "type": "match_pairs",
+      "matchWith": "en",
+      "pairs": ["z2.corre", "z2.sientate", "z2.el-arbol", "z2.la-fuente"],
+      "instruction": "Match each word to its meaning.",
+      "words": []
+    },
+    {
+      "kind": "summary",
+      "id": "z2.f1.s9",
+      "en": "Txuri is back with you. {newWordCount} new words."
+    }
+  ]
+}

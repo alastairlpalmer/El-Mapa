@@ -197,6 +197,28 @@
       "place": "galeria",
       "requires": ["z6.q6-caribe"],
       "status": "ready"
+    },
+    {
+      "id": "z6.f1-queja",
+      "kind": "side",
+      "title": {
+        "es": "La queja de un oyente",
+        "en": "A listener’s complaint"
+      },
+      "place": "emisora",
+      "requires": ["z6.q3-noticias"],
+      "status": "ready"
+    },
+    {
+      "id": "z6.f2-programa",
+      "kind": "side",
+      "title": {
+        "es": "Tu propio programa",
+        "en": "Your own programme"
+      },
+      "place": "estudio",
+      "requires": ["z6.boss-directo"],
+      "status": "ready"
     }
   ],
   "unlock": {

@@ -10,6 +10,7 @@ import { CoinsAnswer, PairsAnswer, TilesAnswer } from '@/ui/screens/Phase2Answer
 import { TeachCards } from '@/ui/screens/TeachCards';
 import { PromptRow } from '@/ui/components/PromptRow';
 import { WordCard } from '@/ui/components/WordCard';
+import { PlayerFaceIcon } from '@/player/PlayerFaceIcon';
 import { assetUrl } from '@/ui/asset';
 import { COPY } from '@/ui/copy';
 import { ZONE_COPY } from '@/ui/zoneCopy';
@@ -400,6 +401,7 @@ function TextAnswer({
       )}
       {model && (
         <div className="bubble bubble--you">
+          <PlayerFaceIcon talks mood={done ? 'happy' : null} />
           <span className="bubble__who">{COPY.dock.you}:</span>
           {!hideModel && (
             <span className="bubble__es" lang="es">

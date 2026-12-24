@@ -52,6 +52,11 @@ function escape(text: string): string {
   return text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 }
 
+/** The test player is a man: `{g:man|woman}` becomes the first word. */
+function forPlayer(text: string): string {
+  return text.replace(/\{g:([^|]*)\|[^}]*\}/g, '$1');
+}
+
 /** Summaries seen since the last reset. */
 export const counters = { summaries: 0 };
 const shot = new Set<string>();
@@ -142,7 +147,9 @@ export async function installVoice(page: Page): Promise<void> {
 
 /** Does one action. Returns false at the front door. */
 export async function beat(page: Page): Promise<boolean> {
-  const any = page.locator('.door-note, .ticket, .summary, .task, .dock__primary').first();
+  const any = page
+    .locator('.door-note, .ticket, .character, .summary, .task, .dock__primary')
+    .first();
   await any.waitFor();
   if (await page.locator('.door-note').isVisible()) return false;
   if (await page.locator('.ticket__input').isVisible()) {
@@ -152,6 +159,11 @@ export async function beat(page: Page): Promise<boolean> {
   }
   if (await page.locator('.ticket__choice-button').first().isVisible()) {
     await page.locator('.ticket__choice-button[data-value="m"]').click();
+    return true;
+  }
+  if (await page.locator('.character').isVisible()) {
+    await screenshot(page, 'first-character');
+    await page.getByRole('button', { name: 'Go to Villaluz' }).click();
     return true;
   }
   if (await page.locator('.summary').isVisible()) {
@@ -197,7 +209,7 @@ export async function beat(page: Page): Promise<boolean> {
       return true;
     }
     case 'build_sentence': {
-      const answer = step?.answer?.[0] ?? '';
+      const answer = forPlayer(step?.answer?.[0] ?? '');
       let rest = answer;
       while (rest.length > 0) {
         const tiles = page.locator('.tile:not([data-used])');
@@ -226,7 +238,7 @@ export async function beat(page: Page): Promise<boolean> {
     case 'say_repeat':
     case 'fill_gap':
     case 'listen_type': {
-      let answer = step?.answer?.[0] ?? '';
+      let answer = forPlayer(step?.answer?.[0] ?? '');
       if (answer === '{playerName}') answer = NAME;
       if (!step) {
         // Daily review: the word comes from the English meaning or the hidden prompt.
@@ -258,7 +270,7 @@ export async function beat(page: Page): Promise<boolean> {
       if (option.image) {
         await page.locator(`.option__button:has(img[alt="${option.en ?? ''}"])`).click();
       } else {
-        const label = (option.es ?? option.en ?? '').replace(/\{g:([^|]*)\|[^}]*\}/g, '$1');
+        const label = forPlayer(option.es ?? option.en ?? '');
         await page
           .locator('.option__button')
           .filter({

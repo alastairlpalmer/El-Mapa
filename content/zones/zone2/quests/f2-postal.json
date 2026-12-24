@@ -1,0 +1,330 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.f2-postal",
+  "zone": 2,
+  "title": {
+    "es": "Una postal para Maite",
+    "en": "A postcard for Maite"
+  },
+  "place": "santiago",
+  "minutes": 10,
+  "requires": ["z2.boss-santiago"],
+  "newWords": ["z2.la-postal", "z2.compre", "z2.el-sello", "z2.envio"],
+  "passAccuracy": 0.7,
+  "rewards": [],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z2.f2.s1",
+      "en": "In Santiago, Iker finds a shop with postcards. “For Maite, at the hostel in Roncesvalles,” he says. “We can write it together.”"
+    },
+    {
+      "kind": "line",
+      "id": "z2.f2.s2",
+      "speaker": "iker",
+      "es": "Mira, una postal de la catedral.",
+      "en": "Look, a postcard of the cathedral.",
+      "introduces": ["z2.la-postal"],
+      "words": ["z1.mira", "z2.la-catedral"]
+    },
+    {
+      "kind": "line",
+      "id": "z2.f2.s3",
+      "speaker": "iker",
+      "es": "Compré la postal y un sello.",
+      "en": "I bought the postcard and a stamp.",
+      "introduces": ["z2.compre", "z2.el-sello"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z2.f2.s3.1",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "iker",
+        "es": "Compré un sello.",
+        "en": "I bought a stamp.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "I bought a stamp",
+          "correct": true
+        },
+        {
+          "en": "I sent a stamp",
+          "correct": false
+        },
+        {
+          "en": "I saw a stamp",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "words": ["z2.compre", "z2.el-sello"]
+    },
+    {
+      "kind": "line",
+      "id": "z2.f2.s4",
+      "speaker": "iker",
+      "es": "Envío la postal a Maite. ¿La escribimos?",
+      "en": "I am sending the postcard to Maite. Shall we write it?",
+      "introduces": ["z2.envio"],
+      "words": ["z2.la-postal"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.f2.s4.1",
+      "type": "read_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "iker",
+        "es": "Envío la postal a Maite.",
+        "en": "I am sending the postcard to Maite."
+      },
+      "question": {
+        "en": "What is Iker doing?"
+      },
+      "options": [
+        {
+          "en": "He is sending the postcard to Maite",
+          "correct": true
+        },
+        {
+          "en": "He is reading a postcard from Maite",
+          "correct": false
+        },
+        {
+          "en": "He is buying a postcard for Elena",
+          "correct": false
+        }
+      ],
+      "instruction": "Read. Then choose.",
+      "words": ["z2.envio", "z2.la-postal"]
+    },
+    {
+      "kind": "narration",
+      "id": "z2.f2.s5",
+      "en": "Iker writes the first line. You write the rest."
+    },
+    {
+      "kind": "line",
+      "id": "z2.f2.s6",
+      "speaker": "iker",
+      "es": "«Querida Maite: ¡Hola desde Santiago!»",
+      "en": "“Dear Maite: Hello from Santiago!”",
+      "words": ["z1.querida", "z1.hola"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.f2.s6.1",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "iker",
+        "es": "¿Cuándo llegamos?",
+        "en": "When did we arrive?"
+      },
+      "text": "Ayer ___ a Santiago.",
+      "en": "Yesterday I arrived in Santiago.",
+      "answer": ["llegué"],
+      "instruction": "Write that you arrived in Santiago yesterday.",
+      "words": ["z2.ayer", "z2.llegue"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.f2.s6.2",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "iker",
+        "es": "¿Y qué viste?",
+        "en": "And what did you see?"
+      },
+      "text": "___ la catedral.",
+      "en": "I saw the cathedral.",
+      "answer": ["Vi"],
+      "instruction": "Write that you saw the cathedral.",
+      "words": ["z2.vi", "z2.la-catedral"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.f2.s6.3",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "iker",
+        "es": "¿Qué compraste?",
+        "en": "What did you buy?"
+      },
+      "text": "___ chocolate.",
+      "en": "I bought chocolate.",
+      "answer": ["Compré"],
+      "instruction": "Write that you bought chocolate.",
+      "words": ["z2.compre", "z2.el-chocolate"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.f2.s6.4",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "iker",
+        "es": "¿Y para ti?",
+        "en": "And for yourself?"
+      },
+      "text": "Para mí, ___ una concha.",
+      "en": "For myself, I bought a shell.",
+      "answer": ["compré"],
+      "instruction": "Write that you bought a shell for yourself.",
+      "words": ["z2.compre", "z2.la-concha"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.f2.s6.5",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "iker",
+        "es": "¿Cómo fue el viaje?",
+        "en": "How was the journey?"
+      },
+      "tiles": ["El", "viaje", "fue", "muy", "bonito.", "triste", "llegué"],
+      "answer": ["El viaje fue muy bonito."],
+      "en": "The journey was very nice.",
+      "instruction": "Write that the journey was very nice. Tap the words in order.",
+      "words": ["z2.el-viaje", "z2.fue", "z1.bonito"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.f2.s6.6",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "iker",
+        "es": "Y para terminar...",
+        "en": "And to finish..."
+      },
+      "text": "Un ___.",
+      "en": "A hug.",
+      "answer": ["abrazo"],
+      "instruction": "End the postcard with a hug.",
+      "words": ["z1.un-abrazo"]
+    },
+    {
+      "kind": "narration",
+      "id": "z2.f2.s7",
+      "en": "Now the postcard needs a stamp."
+    },
+    {
+      "kind": "task",
+      "id": "z2.f2.s7.1",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "iker",
+        "es": "¿Tienes el sello?",
+        "en": "Do you have the stamp?"
+      },
+      "tiles": ["Compré", "la", "postal", "y", "un", "sello.", "envío", "mapa"],
+      "answer": ["Compré la postal y un sello."],
+      "en": "I bought the postcard and a stamp.",
+      "instruction": "Say you bought the postcard and a stamp. Tap the words in order.",
+      "words": ["z2.compre", "z2.la-postal", "z2.el-sello"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.f2.s7.2",
+      "type": "dialogue_choice",
+      "check": true,
+      "prompt": {
+        "speaker": "iker",
+        "es": "¿Qué haces ahora?",
+        "en": "What are you doing now?"
+      },
+      "options": [
+        {
+          "es": "Envío la postal.",
+          "en": "I am sending the postcard.",
+          "correct": true
+        },
+        {
+          "es": "Compré un sello.",
+          "en": "I bought a stamp.",
+          "correct": false
+        },
+        {
+          "es": "Me duele el pie.",
+          "en": "My foot hurts.",
+          "correct": false
+        }
+      ],
+      "instruction": "Tell Iker you are sending the postcard.",
+      "words": ["z2.envio", "z2.la-postal"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.f2.s7.3",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "iker",
+        "es": "Dilo en voz alta.",
+        "en": "Say it out loud."
+      },
+      "say": {
+        "es": "Envío la postal a Maite.",
+        "en": "I am sending the postcard to Maite."
+      },
+      "answer": ["Envío la postal a Maite."],
+      "instruction": "Say you are sending the postcard to Maite.",
+      "words": ["z2.envio", "z2.la-postal"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.f2.s7.4",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "iker",
+        "es": "¿Y a Elena, en León?",
+        "en": "And Elena, in León?"
+      },
+      "text": "Sí, ___ una postal a Elena.",
+      "en": "Yes, I am sending a postcard to Elena.",
+      "answer": ["envío"],
+      "instruction": "Say yes, you are sending a postcard to Elena too.",
+      "words": ["z2.envio", "z2.la-postal"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.f2.s7.5",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "iker",
+        "es": "Envío la postal a Maite.",
+        "en": "I am sending the postcard to Maite.",
+        "audioOnly": true
+      },
+      "answer": ["Envío la postal a Maite."],
+      "instruction": "Listen, then type what you hear.",
+      "words": ["z2.envio"]
+    },
+    {
+      "kind": "task",
+      "id": "z2.f2.s7.6",
+      "type": "match_pairs",
+      "matchWith": "en",
+      "pairs": ["z2.la-postal", "z2.el-sello", "z2.envio", "z2.compre"],
+      "instruction": "Match each word to its meaning.",
+      "words": []
+    },
+    {
+      "kind": "summary",
+      "id": "z2.f2.s8",
+      "en": "The postcard is on its way to Roncesvalles. {newWordCount} new words."
+    }
+  ]
+}

@@ -2,7 +2,7 @@ import { Fragment, useEffect, useRef, useState } from 'react';
 import { JOURNAL_AFTER } from '@/app/home';
 import type { JournalPrompt } from '@/content/schema';
 import type { SessionRecord } from '@/engine/contracts';
-import { canOpenNextZone, isQuestAvailable, isQuestComplete } from '@/engine/unlocks';
+import { canOpenNextZone, isQuestAvailable, isQuestComplete, sideQuests } from '@/engine/unlocks';
 import { zoneMapView } from '@/engine/zoneMap';
 import { daysPlayed, overallAccuracy, wordsByState, type WordCounts } from '@/learner/stats';
 import { useGameStore } from '@/store/gameStore';
@@ -113,6 +113,7 @@ function MapPage({ onPlay }: { onPlay: () => void }) {
   const zoneFile = book.zones.find((z) => z.zone === zoneNumber) ?? book.zones[0];
   if (!zoneFile) return null;
   const view = zoneMapView(zoneFile, questProgress);
+  const favours = sideQuests(zoneFile, questProgress);
   const next = canOpenNextZone(
     zoneFile,
     questProgress,
@@ -161,23 +162,65 @@ function MapPage({ onPlay }: { onPlay: () => void }) {
               <span lang="es">{stop.title.es}</span>
               <span className="map-stop__en">{stop.title.en}</span>
             </span>
-            {stop.status === 'open' ? (
+            {stop.status === 'locked' ? (
+              <span className="map-stop__status">{C.stopStatus.locked}</span>
+            ) : (
               <button
                 type="button"
-                className="button button--small"
+                className={
+                  stop.status === 'done'
+                    ? 'button button--small button--quiet'
+                    : 'button button--small'
+                }
                 onClick={() => {
                   onPlay();
                   void startQuest(stop.questId);
                 }}
               >
-                {C.play}
+                {stop.status === 'done' ? C.again : C.play}
               </button>
-            ) : (
-              <span className="map-stop__status">{C.stopStatus[stop.status]}</span>
             )}
           </li>
         ))}
       </ol>
+      {favours.length > 0 && (
+        <section className="map-favours" aria-labelledby="map-favours-title">
+          <h3 className="book__subhead" id="map-favours-title">
+            {C.favours}
+          </h3>
+          <p className="book__help">{C.favoursHelp}</p>
+          <ol className="map-stops">
+            {favours.map((f) => (
+              <li
+                key={f.questId}
+                className="map-stop"
+                data-status={f.status}
+                data-quest={f.questId}
+              >
+                <StopPicture picture={stopPicture(f.place)} />
+                <span className="map-stop__title">
+                  <span lang="es">{f.title.es}</span>
+                  <span className="map-stop__en">{f.title.en}</span>
+                </span>
+                {f.status === 'locked' ? (
+                  <span className="map-stop__status">{C.favourLocked}</span>
+                ) : (
+                  <button
+                    type="button"
+                    className="button button--small"
+                    onClick={() => {
+                      onPlay();
+                      void startQuest(f.questId);
+                    }}
+                  >
+                    {f.status === 'done' ? C.again : C.play}
+                  </button>
+                )}
+              </li>
+            ))}
+          </ol>
+        </section>
+      )}
       <h3 className="book__subhead">{C.nextZone}</h3>
       {next.open ? (
         <p>{C.nextZoneOpen}</p>

@@ -1,0 +1,305 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.f2-libro",
+  "zone": 5,
+  "title": {
+    "es": "El libro perdido",
+    "en": "The lost book"
+  },
+  "place": "biblioteca",
+  "minutes": 10,
+  "requires": ["z5.boss-capitulo"],
+  "newWords": ["z5.alguien", "z5.la-ficha", "z5.el-prestamo", "z5.habia-leido", "z5.habia-dejado"],
+  "passAccuracy": 0.7,
+  "rewards": [],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z5.f2.s1",
+      "en": "The chapter is back. But now Aurora looks at an empty space on a shelf. A small book of Bécquer’s poems is not there."
+    },
+    {
+      "kind": "line",
+      "id": "z5.f2.s2",
+      "speaker": "aurora",
+      "es": "Falta un libro. Alguien lo ha llevado.",
+      "en": "A book is missing. Somebody has taken it.",
+      "introduces": ["z5.alguien"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z5.f2.s2.1",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "aurora",
+        "es": "Alguien lo ha llevado.",
+        "en": "Somebody has taken it.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Somebody has taken it",
+          "correct": true
+        },
+        {
+          "en": "Nobody has taken it",
+          "correct": false
+        },
+        {
+          "en": "Somebody has read it",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z5.alguien"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.f2.s3",
+      "speaker": "aurora",
+      "es": "Mira la ficha del préstamo.",
+      "en": "Look at the loan card.",
+      "introduces": ["z5.la-ficha", "z5.el-prestamo"],
+      "words": ["z1.mira"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.f2.s3.1",
+      "type": "read_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "aurora",
+        "es": "Ficha: «Rimas». Préstamo: Rosa. Fecha: hace un año.",
+        "en": "Card: “Rimas”. Loan: Rosa. Date: one year ago."
+      },
+      "question": {
+        "en": "Who had the book?"
+      },
+      "options": [
+        {
+          "en": "Rosa",
+          "correct": true
+        },
+        {
+          "en": "Aurora",
+          "correct": false
+        },
+        {
+          "en": "Sancho",
+          "correct": false
+        }
+      ],
+      "instruction": "Read. Then choose.",
+      "instructionEs": "Lee. Después, elige.",
+      "words": ["z5.la-ficha", "z5.el-prestamo"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.f2.s4",
+      "speaker": "aurora",
+      "es": "Rosa había leído ese libro muchas veces.",
+      "en": "Rosa had read that book many times.",
+      "introduces": ["z5.habia-leido"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z5.f2.s4.1",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "aurora",
+        "es": "¿Qué había hecho Rosa con el libro?",
+        "en": "What had Rosa done with the book?"
+      },
+      "text": "Rosa ___ el libro muchas veces.",
+      "en": "Rosa had read the book many times.",
+      "answer": ["había leído"],
+      "instruction": "Say Rosa had read the book many times.",
+      "instructionEs": "Di qué había hecho Rosa con el libro.",
+      "words": ["z5.habia-leido"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.f2.s5",
+      "speaker": "aurora",
+      "es": "Y antes de desaparecer, lo había dejado en algún sitio.",
+      "en": "And before she disappeared, she had left it somewhere.",
+      "introduces": ["z5.habia-dejado"],
+      "words": ["z5.desaparece"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.f2.s5.1",
+      "type": "dialogue_choice",
+      "check": true,
+      "prompt": {
+        "speaker": "aurora",
+        "es": "¿Dónde lo había dejado?",
+        "en": "Where had she left it?"
+      },
+      "options": [
+        {
+          "es": "¿Alguien había visto el libro?",
+          "en": "Had anybody seen the book?",
+          "correct": true
+        },
+        {
+          "es": "¿Alguien cierra el libro?",
+          "en": "Is anybody closing the book?",
+          "correct": false
+        },
+        {
+          "es": "¿Nadie lee poemas?",
+          "en": "Does nobody read poems?",
+          "correct": false
+        }
+      ],
+      "instruction": "Ask Aurora if somebody had seen the book.",
+      "instructionEs": "Pregunta a Aurora si alguien había visto el libro.",
+      "words": ["z5.alguien", "z5.habia-visto"]
+    },
+    {
+      "kind": "narration",
+      "id": "z5.f2.s6",
+      "en": "You look behind the shelves. On the balcony, next to a nest, there is a small book."
+    },
+    {
+      "kind": "task",
+      "id": "z5.f2.s6.1",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "aurora",
+        "es": "¿Qué ves?",
+        "en": "What do you see?"
+      },
+      "tiles": ["Rosa", "había", "dejado", "el", "libro", "en", "el", "balcón.", "leído", "nido"],
+      "answer": ["Rosa había dejado el libro en el balcón."],
+      "en": "Rosa had left the book on the balcony.",
+      "instruction": "Say that Rosa had left the book on the balcony. Tap the words in order.",
+      "instructionEs": "Di dónde había dejado Rosa el libro. Toca las palabras en orden.",
+      "words": ["z5.habia-dejado", "z5.el-balcon"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.f2.s7",
+      "speaker": "aurora",
+      "es": "¡Claro! Las golondrinas... Ella había leído el poema aquí.",
+      "en": "Of course! The swallows... She had read the poem here.",
+      "words": ["z5.la-golondrina", "z5.habia-leido"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.f2.s7.1",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "aurora",
+        "es": "¿Por qué aquí?",
+        "en": "Why here?"
+      },
+      "text": "Había ___ el poema de las golondrinas aquí.",
+      "en": "She had read the poem of the swallows here.",
+      "answer": ["leído"],
+      "instruction": "Say she had read the poem of the swallows on the balcony.",
+      "instructionEs": "Di qué había leído Rosa en el balcón.",
+      "words": ["z5.habia-leido", "z5.la-golondrina"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.f2.s7.2",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "aurora",
+        "es": "¿Y dentro del libro?",
+        "en": "And inside the book?"
+      },
+      "text": "Había ___ una nota dentro del libro.",
+      "en": "She had left a note inside the book.",
+      "answer": ["dejado"],
+      "instruction": "Say she had left a note inside the book.",
+      "instructionEs": "Di qué había dejado Rosa dentro del libro.",
+      "words": ["z5.habia-dejado", "z3.la-nota"]
+    },
+    {
+      "kind": "line",
+      "id": "z5.f2.s8",
+      "speaker": "aurora",
+      "es": "La nota dice: «Para el próximo lector. Volveré.»",
+      "en": "The note says: “For the next reader. I will come back.”",
+      "words": ["z5.el-lector", "z3.volvere"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.f2.s8.1",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "aurora",
+        "es": "¿Qué piensas?",
+        "en": "What do you think?"
+      },
+      "say": {
+        "es": "Rosa había dejado el libro para mí.",
+        "en": "Rosa had left the book for me."
+      },
+      "answer": ["Rosa había dejado el libro para mí."],
+      "instruction": "Say Rosa had left the book for you.",
+      "instructionEs": "Di para quién había dejado Rosa el libro.",
+      "words": ["z5.habia-dejado"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.f2.s8.2",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "aurora",
+        "es": "Alguien había leído la nota.",
+        "en": "Somebody had read the note.",
+        "audioOnly": true
+      },
+      "answer": ["Alguien había leído la nota."],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z5.alguien", "z5.habia-leido"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.f2.s8.3",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "aurora",
+        "es": "Escribe la ficha nueva.",
+        "en": "Write the new card."
+      },
+      "text": "Ficha del ___: el libro ha vuelto.",
+      "en": "Loan card: the book is back.",
+      "answer": ["préstamo"],
+      "instruction": "Write on the new loan card that the book is back.",
+      "instructionEs": "Escribe en la ficha que el libro ha vuelto.",
+      "words": ["z5.el-prestamo", "z5.la-ficha"]
+    },
+    {
+      "kind": "task",
+      "id": "z5.f2.s8.4",
+      "type": "match_pairs",
+      "matchWith": "en",
+      "pairs": ["z5.alguien", "z5.la-ficha", "z5.el-prestamo", "z5.habia-dejado", "z5.habia-leido"],
+      "instruction": "Match each word to its meaning.",
+      "instructionEs": "Une cada palabra con su significado.",
+      "words": []
+    },
+    {
+      "kind": "summary",
+      "id": "z5.f2.s9",
+      "en": "Bécquer’s poems are back on the shelf, with a note from Rosa. {newWordCount} new words."
+    }
+  ]
+}

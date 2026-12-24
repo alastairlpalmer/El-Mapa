@@ -948,6 +948,76 @@
       "tags": ["body", "describe"],
       "core": false,
       "image": "art/objects/la-trenza.webp"
+    },
+    {
+      "id": "z4.la-respuesta",
+      "es": "la respuesta",
+      "en": "the reply, the answer",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["writing"]
+    },
+    {
+      "id": "z4.la-salud",
+      "es": "la salud",
+      "en": "health",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["people"]
+    },
+    {
+      "id": "z4.este",
+      "es": "esté",
+      "en": "(that) he is, (that) she is (estar)",
+      "partOfSpeech": "verb",
+      "zone": 4,
+      "tags": ["subjunctive"]
+    },
+    {
+      "id": "z4.escribas",
+      "es": "escribas",
+      "en": "(that) you write",
+      "partOfSpeech": "verb",
+      "zone": 4,
+      "tags": ["subjunctive", "writing"]
+    },
+    {
+      "id": "z4.el-atajo",
+      "es": "el atajo",
+      "en": "the shortcut",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["travel"]
+    },
+    {
+      "id": "z4.rapido",
+      "es": "rápido",
+      "en": "fast, quick",
+      "partOfSpeech": "adj",
+      "alternatives": ["rápida"],
+      "zone": 4,
+      "tags": ["description"]
+    },
+    {
+      "id": "z4.seguro",
+      "es": "seguro",
+      "en": "safe; sure",
+      "partOfSpeech": "adj",
+      "alternatives": ["segura"],
+      "zone": 4,
+      "tags": ["description"]
+    },
+    {
+      "id": "z4.el-riesgo",
+      "es": "el riesgo",
+      "en": "the risk",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 4,
+      "tags": ["opinion"]
     }
   ]
 }

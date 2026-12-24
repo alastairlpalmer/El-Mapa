@@ -217,6 +217,28 @@
       "place": "galeria",
       "requires": ["z1.q6-reloj"],
       "status": "ready"
+    },
+    {
+      "id": "z1.f1-recado",
+      "kind": "side",
+      "title": {
+        "es": "El recado de Tomás",
+        "en": "Tomás’s shopping"
+      },
+      "place": "plaza",
+      "requires": ["z1.q5-mercado"],
+      "status": "ready"
+    },
+    {
+      "id": "z1.f2-perro",
+      "kind": "side",
+      "title": {
+        "es": "El perro de Lucía",
+        "en": "Lucía’s dog"
+      },
+      "place": "casa-carmen",
+      "requires": ["z1.boss-fiesta"],
+      "status": "ready"
     }
   ],
   "unlock": {

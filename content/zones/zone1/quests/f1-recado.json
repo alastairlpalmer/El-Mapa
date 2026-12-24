@@ -1,0 +1,401 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.f1-recado",
+  "zone": 1,
+  "title": {
+    "es": "El recado de Tomás",
+    "en": "Tomás’s shopping"
+  },
+  "place": "plaza",
+  "minutes": 8,
+  "requires": ["z1.q5-mercado"],
+  "newWords": ["z1.toma", "z1.la-bolsa", "z1.el-cafe", "z1.el-cambio"],
+  "passAccuracy": 0.7,
+  "rewards": [],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z1.f1.s1",
+      "en": "Tomás sits on his bench in the plaza. He cannot walk far today. He has a shopping list, and he asks you for a favour."
+    },
+    {
+      "kind": "line",
+      "id": "z1.f1.s2",
+      "speaker": "tomas",
+      "es": "¡Hola! ¿Qué tal?",
+      "en": "Hello! How are you?",
+      "words": ["z1.hola", "z1.que-tal"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.f1.s2.1",
+      "type": "dialogue_choice",
+      "check": true,
+      "prompt": {
+        "speaker": "tomas",
+        "es": "¡Hola! ¿Qué tal?",
+        "en": "Hello! How are you?"
+      },
+      "options": [
+        {
+          "es": "Muy bien, gracias. ¿Y usted?",
+          "en": "Very well, thank you. And you?",
+          "correct": true
+        },
+        {
+          "es": "Me llamo Tomás.",
+          "en": "My name is Tomás.",
+          "correct": false
+        },
+        {
+          "es": "Son las tres.",
+          "en": "It is three o’clock.",
+          "correct": false
+        }
+      ],
+      "instruction": "Answer Tomás politely.",
+      "words": ["z1.muy-bien", "z1.gracias", "z1.y-usted"]
+    },
+    {
+      "kind": "line",
+      "id": "z1.f1.s3",
+      "speaker": "tomas",
+      "es": "Bien, gracias. Mira, tengo una lista.",
+      "en": "Well, thank you. Look, I have a list.",
+      "words": ["z1.bien", "z1.mira", "z1.tengo", "z1.la-lista"]
+    },
+    {
+      "kind": "line",
+      "id": "z1.f1.s4",
+      "speaker": "tomas",
+      "es": "Toma la bolsa.",
+      "en": "Here you are: take the bag.",
+      "introduces": ["z1.toma", "z1.la-bolsa"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z1.f1.s4.1",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "tomas",
+        "es": "La bolsa.",
+        "en": "The bag.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "The bag",
+          "correct": true
+        },
+        {
+          "en": "The box",
+          "correct": false
+        },
+        {
+          "en": "The key",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "words": ["z1.la-bolsa"]
+    },
+    {
+      "kind": "line",
+      "id": "z1.f1.s5",
+      "speaker": "tomas",
+      "es": "Quiero pan, leche y café.",
+      "en": "I want bread, milk and coffee.",
+      "introduces": ["z1.el-cafe"],
+      "words": ["z1.quiero", "z1.el-pan", "z1.la-leche", "z1.y"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.f1.s5.1",
+      "type": "read_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "tomas",
+        "es": "Quiero pan, leche y café.",
+        "en": "I want bread, milk and coffee."
+      },
+      "question": {
+        "en": "What does Tomás want?"
+      },
+      "options": [
+        {
+          "en": "Bread, milk and coffee",
+          "correct": true
+        },
+        {
+          "en": "Bread, cheese and eggs",
+          "correct": false
+        },
+        {
+          "en": "Water, apples and coffee",
+          "correct": false
+        }
+      ],
+      "instruction": "Read. Then choose.",
+      "words": ["z1.el-pan", "z1.la-leche", "z1.el-cafe"]
+    },
+    {
+      "kind": "narration",
+      "id": "z1.f1.s6",
+      "en": "You go to the bakery. Carmen smiles at you."
+    },
+    {
+      "kind": "line",
+      "id": "z1.f1.s7",
+      "speaker": "carmen",
+      "es": "¡Buenos días! ¿Qué te pongo?",
+      "en": "Good morning! What can I get you?",
+      "words": ["z1.buenos-dias", "z1.que-te-pongo"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.f1.s7.1",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "carmen",
+        "es": "¿Qué te pongo?",
+        "en": "What can I get you?"
+      },
+      "text": "Quiero una barra, por ___.",
+      "en": "I want a baguette, please.",
+      "answer": ["favor"],
+      "instruction": "Ask Carmen for a baguette, please.",
+      "words": ["z1.quiero", "z1.la-barra", "z1.por-favor"]
+    },
+    {
+      "kind": "line",
+      "id": "z1.f1.s8",
+      "speaker": "carmen",
+      "es": "Son dos euros.",
+      "en": "It is two euros.",
+      "words": ["z1.dos", "z1.el-euro"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.f1.s8.1",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "carmen",
+        "es": "Son dos euros.",
+        "en": "It is two euros."
+      },
+      "text": "___, dos euros.",
+      "en": "Here you are, two euros.",
+      "answer": ["Toma"],
+      "instruction": "Give Carmen the money. Say here you are, two euros.",
+      "words": ["z1.toma", "z1.dos", "z1.el-euro"]
+    },
+    {
+      "kind": "line",
+      "id": "z1.f1.s9",
+      "speaker": "carmen",
+      "es": "Gracias. Toma el cambio: un euro.",
+      "en": "Thank you. Here is your change: one euro.",
+      "introduces": ["z1.el-cambio"],
+      "words": ["z1.gracias", "z1.toma", "z1.uno", "z1.el-euro"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.f1.s9.1",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "carmen",
+        "es": "Toma el cambio.",
+        "en": "Here is your change.",
+        "audioOnly": true
+      },
+      "answer": ["Toma el cambio."],
+      "instruction": "Listen, then type what you hear.",
+      "words": ["z1.toma", "z1.el-cambio"]
+    },
+    {
+      "kind": "narration",
+      "id": "z1.f1.s10",
+      "en": "Next, you go to the market. Paco has the coffee."
+    },
+    {
+      "kind": "line",
+      "id": "z1.f1.s11",
+      "speaker": "paco",
+      "es": "¡Hola! ¿Qué te pongo?",
+      "en": "Hello! What can I get you?",
+      "words": ["z1.hola", "z1.que-te-pongo"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.f1.s11.1",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "paco",
+        "es": "¿Qué te pongo?",
+        "en": "What can I get you?"
+      },
+      "tiles": ["Quiero", "un", "kilo", "de", "tomates", "y", "el", "café.", "leche", "dos"],
+      "answer": ["Quiero un kilo de tomates y el café."],
+      "en": "I want a kilo of tomatoes and the coffee.",
+      "instruction": "Say you want a kilo of tomatoes and the coffee. Tap the words in order.",
+      "words": ["z1.quiero", "z1.un-kilo-de", "z1.el-tomate", "z1.el-cafe"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.f1.s11.2",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "paco",
+        "es": "¿Algo más?",
+        "en": "Anything else?"
+      },
+      "text": "¿Cuánto ___ la leche?",
+      "en": "How much is the milk?",
+      "answer": ["cuesta"],
+      "instruction": "Ask how much the milk is.",
+      "words": ["z1.cuanto-cuesta", "z1.la-leche"]
+    },
+    {
+      "kind": "line",
+      "id": "z1.f1.s12",
+      "speaker": "paco",
+      "es": "La leche, un euro. El café, cuatro euros.",
+      "en": "The milk, one euro. The coffee, four euros.",
+      "words": ["z1.la-leche", "z1.el-cafe", "z1.cuatro", "z1.el-euro"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.f1.s12.1",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "paco",
+        "es": "El café, cuatro euros.",
+        "en": "The coffee, four euros.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Four euros",
+          "correct": true
+        },
+        {
+          "en": "Fourteen euros",
+          "correct": false
+        },
+        {
+          "en": "Forty euros",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "words": ["z1.cuatro", "z1.el-cafe"]
+    },
+    {
+      "kind": "narration",
+      "id": "z1.f1.s13",
+      "en": "Back in the plaza, Tomás opens the bag."
+    },
+    {
+      "kind": "line",
+      "id": "z1.f1.s14",
+      "speaker": "tomas",
+      "es": "¡Muchas gracias! ¿Y el café?",
+      "en": "Thank you very much! And the coffee?",
+      "words": ["z1.gracias", "z1.el-cafe"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.f1.s14.1",
+      "type": "dialogue_choice",
+      "check": true,
+      "prompt": {
+        "speaker": "tomas",
+        "es": "¿Dónde está el café?",
+        "en": "Where is the coffee?"
+      },
+      "options": [
+        {
+          "es": "Está en la bolsa.",
+          "en": "It is in the bag.",
+          "correct": true
+        },
+        {
+          "es": "Está en la cocina.",
+          "en": "It is in the kitchen.",
+          "correct": false
+        },
+        {
+          "es": "Es azul.",
+          "en": "It is blue.",
+          "correct": false
+        }
+      ],
+      "instruction": "Tell Tomás where the coffee is.",
+      "words": ["z1.esta", "z1.en", "z1.la-bolsa"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.f1.s14.2",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "tomas",
+        "es": "¿Y el cambio?",
+        "en": "And the change?"
+      },
+      "say": {
+        "es": "Toma el cambio.",
+        "en": "Here is the change."
+      },
+      "answer": ["Toma el cambio."],
+      "instruction": "Give Tomás the change. Say here is the change.",
+      "words": ["z1.toma", "z1.el-cambio"]
+    },
+    {
+      "kind": "line",
+      "id": "z1.f1.s15",
+      "speaker": "tomas",
+      "es": "Toma, una manzana para ti.",
+      "en": "Here you are, an apple for you.",
+      "words": ["z1.toma", "z1.la-manzana", "z1.para-ti"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.f1.s15.1",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "tomas",
+        "es": "Una manzana para ti.",
+        "en": "An apple for you."
+      },
+      "text": "Muchas ___.",
+      "en": "Thank you very much.",
+      "answer": ["gracias"],
+      "instruction": "Thank Tomás. Say thank you very much.",
+      "words": ["z1.gracias"]
+    },
+    {
+      "kind": "task",
+      "id": "z1.f1.s15.2",
+      "type": "match_pairs",
+      "matchWith": "en",
+      "pairs": ["z1.la-bolsa", "z1.el-cafe", "z1.el-cambio", "z1.toma"],
+      "instruction": "Match each word to its meaning.",
+      "words": []
+    },
+    {
+      "kind": "summary",
+      "id": "z1.f1.s16",
+      "en": "Tomás has his shopping. {newWordCount} new words."
+    }
+  ]
+}

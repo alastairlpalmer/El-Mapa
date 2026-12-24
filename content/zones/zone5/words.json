@@ -908,6 +908,91 @@
       "tags": ["music"],
       "core": false,
       "image": "art/objects/el-piano.webp"
+    },
+    {
+      "id": "z5.el-gobernador",
+      "es": "el gobernador",
+      "en": "the governor",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 5,
+      "tags": ["people", "story"]
+    },
+    {
+      "id": "z5.honrado",
+      "es": "honrado",
+      "en": "honest",
+      "partOfSpeech": "adj",
+      "alternatives": ["honrada"],
+      "zone": 5,
+      "tags": ["description"]
+    },
+    {
+      "id": "z5.humilde",
+      "es": "humilde",
+      "en": "humble",
+      "partOfSpeech": "adj",
+      "zone": 5,
+      "tags": ["description"]
+    },
+    {
+      "id": "z5.la-justicia",
+      "es": "la justicia",
+      "en": "justice",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 5,
+      "tags": ["story"]
+    },
+    {
+      "id": "z5.seas",
+      "es": "seas",
+      "en": "(that) you are (ser)",
+      "partOfSpeech": "verb",
+      "zone": 5,
+      "tags": ["subjunctive"]
+    },
+    {
+      "id": "z5.alguien",
+      "es": "alguien",
+      "en": "somebody, anybody",
+      "partOfSpeech": "other",
+      "zone": 5,
+      "tags": ["people"]
+    },
+    {
+      "id": "z5.la-ficha",
+      "es": "la ficha",
+      "en": "the index card",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 5,
+      "tags": ["library"]
+    },
+    {
+      "id": "z5.el-prestamo",
+      "es": "el préstamo",
+      "en": "the loan (of a book)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 5,
+      "tags": ["library"]
+    },
+    {
+      "id": "z5.habia-dejado",
+      "es": "había dejado",
+      "en": "I had left, she had left (something)",
+      "partOfSpeech": "verb",
+      "zone": 5,
+      "tags": ["past"]
+    },
+    {
+      "id": "z5.habia-leido",
+      "es": "había leído",
+      "en": "I had read, she had read",
+      "partOfSpeech": "verb",
+      "zone": 5,
+      "tags": ["past", "books"]
     }
   ]
 }

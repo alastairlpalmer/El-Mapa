@@ -879,6 +879,19 @@ Spanish has 5 vowel sounds that do not change. The player learns to make each so
 
 **Rule:** a character is never mocking. A reaction never makes the player feel small. If in doubt, the reaction is smaller and warmer.
 
+### 9.6 The player's character
+
+The player's character has the same style and proportions as the cast. It is always in full colour, because the player brings the colour back.
+
+| Rule      | Value                                                                                                    |
+| --------- | -------------------------------------------------------------------------------------------------------- |
+| Source    | `scripts/art/sources/player.mjs`. Command: `npm run art -- art/player/`                                  |
+| Frame     | 230 × 490 units. All layers use the same frame                                                           |
+| Layers    | Back hair, body, clothes, face (one for each mood), beard, hair, glasses, keepsake                       |
+| Colours   | 6 skin tones, 6 hair colours, 6 cloth colours. The same values are in `tokens.css` as `--color-player-*` |
+| Free look | No choice depends on the form of address. A dress, a beard or a headscarf is open to every player        |
+| Keepsakes | One for each region. The player gets it when they finish the region                                      |
+
 ---
 
 ## 10. Interface kit

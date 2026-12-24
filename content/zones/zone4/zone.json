@@ -169,6 +169,28 @@
       "place": "galeria",
       "requires": ["z4.q4-deseo"],
       "status": "ready"
+    },
+    {
+      "id": "z4.f1-carta",
+      "kind": "side",
+      "title": {
+        "es": "La carta de Diego",
+        "en": "Diego’s letter"
+      },
+      "place": "colegio",
+      "requires": ["z4.q4-deseo"],
+      "status": "ready"
+    },
+    {
+      "id": "z4.f2-ruta",
+      "kind": "side",
+      "title": {
+        "es": "La ruta de Sayri",
+        "en": "Sayri’s route"
+      },
+      "place": "andes",
+      "requires": ["z4.boss-relatos"],
+      "status": "ready"
     }
   ],
   "unlock": {

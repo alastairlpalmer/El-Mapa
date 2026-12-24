@@ -1,0 +1,314 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.f1-carta",
+  "zone": 4,
+  "title": {
+    "es": "La carta de Diego",
+    "en": "Diego’s letter"
+  },
+  "place": "colegio",
+  "minutes": 10,
+  "requires": ["z4.q4-deseo"],
+  "newWords": ["z4.la-salud", "z4.este", "z4.la-respuesta", "z4.escribas"],
+  "passAccuracy": 0.7,
+  "rewards": [],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z4.f1.s1",
+      "en": "At the college of Tlatelolco, Diego sits with a pen and an empty page. He wants to write to his mother in Spain, but he does not know how to start."
+    },
+    {
+      "kind": "line",
+      "id": "z4.f1.s2",
+      "speaker": "diego",
+      "es": "Quiero escribir a mi madre. Hace dos años que no la veo.",
+      "en": "I want to write to my mother. I have not seen her for two years.",
+      "words": ["z1.la-madre"]
+    },
+    {
+      "kind": "line",
+      "id": "z4.f1.s3",
+      "speaker": "diego",
+      "es": "Espero que mi madre esté bien. Lo importante es la salud.",
+      "en": "I hope my mother is well. The important thing is health.",
+      "introduces": ["z4.la-salud", "z4.este"],
+      "words": ["z4.espero-que", "z4.importante"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.f1.s3.1",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "diego",
+        "es": "Lo importante es la salud.",
+        "en": "The important thing is health.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "The important thing is health",
+          "correct": true
+        },
+        {
+          "en": "The important thing is money",
+          "correct": false
+        },
+        {
+          "en": "The important thing is the journey",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.la-salud", "z4.importante"]
+    },
+    {
+      "kind": "line",
+      "id": "z4.f1.s4",
+      "speaker": "diego",
+      "es": "¿Me ayudas? Empezamos así: «Querida madre: espero que estés bien.»",
+      "en": "Will you help me? We start like this: “Dear mother: I hope you are well.”",
+      "words": ["z4.espero-que", "z1.querida"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.f1.s4.1",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "diego",
+        "es": "¿Cómo está tu madre?",
+        "en": "How is your mother?"
+      },
+      "text": "Espero que mi madre ___ bien.",
+      "en": "I hope my mother is well.",
+      "answer": ["esté"],
+      "instruction": "Say, for Diego, that he hopes his mother is well.",
+      "instructionEs": "Di lo que Diego espera de su madre.",
+      "words": ["z4.espero-que", "z4.este"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.f1.s4.2",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "diego",
+        "es": "¿Y la salud?",
+        "en": "And health?"
+      },
+      "text": "Ojalá tengas buena ___.",
+      "en": "I hope you have good health.",
+      "answer": ["salud"],
+      "instruction": "Write that you hope she has good health.",
+      "instructionEs": "Escribe un deseo sobre su salud.",
+      "words": ["z3.ojala", "z4.la-salud"]
+    },
+    {
+      "kind": "line",
+      "id": "z4.f1.s5",
+      "speaker": "diego",
+      "es": "Ahora le cuento el viaje. Escribe tú: «Vi un lago enorme.»",
+      "en": "Now I tell her about the journey. You write: “I saw a huge lake.”",
+      "words": ["z4.el-lago", "z4.enorme"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.f1.s5.1",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "diego",
+        "es": "Cuéntale el viaje.",
+        "en": "Tell her about the journey."
+      },
+      "tiles": ["Vi", "un", "lago", "enorme", "y", "una", "ciudad", "hermosa.", "volcán", "dulce"],
+      "answer": ["Vi un lago enorme y una ciudad hermosa."],
+      "en": "I saw a huge lake and a beautiful city.",
+      "instruction": "Write that you saw a huge lake and a beautiful city. Tap the words in order.",
+      "instructionEs": "Escribe qué viste. Toca las palabras en orden.",
+      "words": ["z4.el-lago", "z4.enorme", "z4.hermoso", "z2.vi"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.f1.s5.2",
+      "type": "dialogue_choice",
+      "check": true,
+      "prompt": {
+        "speaker": "diego",
+        "es": "¿Le hablo de la comida?",
+        "en": "Shall I tell her about the food?"
+      },
+      "options": [
+        {
+          "es": "El chocolate de cacao es delicioso.",
+          "en": "Chocolate made from cacao is delicious.",
+          "correct": true
+        },
+        {
+          "es": "El chile es dulce.",
+          "en": "The chilli is sweet.",
+          "correct": false
+        },
+        {
+          "es": "No hay comida aquí.",
+          "en": "There is no food here.",
+          "correct": false
+        }
+      ],
+      "instruction": "Tell Diego what to write about the food.",
+      "instructionEs": "Dile a Diego qué escribir de la comida.",
+      "words": ["z4.el-cacao", "z4.delicioso"]
+    },
+    {
+      "kind": "line",
+      "id": "z4.f1.s6",
+      "speaker": "diego",
+      "es": "Al final, le pido una respuesta. Quiero que me escriba pronto.",
+      "en": "At the end, I ask her for a reply. I want her to write to me soon.",
+      "introduces": ["z4.la-respuesta", "z4.escribas"],
+      "words": ["z4.quiero-que", "z3.pronto"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.f1.s6.1",
+      "type": "read_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "diego",
+        "es": "Quiero que me escribas pronto. Espero tu respuesta.",
+        "en": "I want you to write to me soon. I am waiting for your reply."
+      },
+      "question": {
+        "en": "What does Diego ask his mother for?"
+      },
+      "options": [
+        {
+          "en": "A reply, soon",
+          "correct": true
+        },
+        {
+          "en": "A gift, soon",
+          "correct": false
+        },
+        {
+          "en": "A visit next year",
+          "correct": false
+        }
+      ],
+      "instruction": "Read. Then choose.",
+      "instructionEs": "Lee. Después, elige.",
+      "words": ["z4.la-respuesta", "z4.escribas", "z4.quiero-que"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.f1.s6.2",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "diego",
+        "es": "Pídele una respuesta.",
+        "en": "Ask her for a reply."
+      },
+      "text": "Quiero que me ___ pronto.",
+      "en": "I want you to write to me soon.",
+      "answer": ["escribas"],
+      "instruction": "Write that you want her to write to you soon.",
+      "instructionEs": "Escribe que quieres que te escriba pronto.",
+      "words": ["z4.quiero-que", "z4.escribas"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.f1.s6.3",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "diego",
+        "es": "¿Y después?",
+        "en": "And then?"
+      },
+      "tiles": ["Espero", "que", "escribas", "una", "respuesta", "larga.", "estés", "salud"],
+      "answer": ["Espero que escribas una respuesta larga."],
+      "en": "I hope you write a long reply.",
+      "instruction": "Write that you hope she writes a long reply. Tap the words in order.",
+      "instructionEs": "Escribe qué esperas. Toca las palabras en orden.",
+      "words": ["z4.espero-que", "z4.escribas", "z4.la-respuesta"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.f1.s6.4",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "diego",
+        "es": "Léela en voz alta.",
+        "en": "Read it out loud."
+      },
+      "say": {
+        "es": "Espero que mi madre esté bien y contenta.",
+        "en": "I hope my mother is well and happy."
+      },
+      "answer": ["Espero que mi madre esté bien y contenta."],
+      "instruction": "Say, for Diego: I hope my mother is well, and that she is happy.",
+      "instructionEs": "Di lo que espera Diego.",
+      "words": ["z4.este", "z2.contento"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.f1.s6.5",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "diego",
+        "es": "Ojalá esté bien.",
+        "en": "I hope she is well.",
+        "audioOnly": true
+      },
+      "answer": ["Ojalá esté bien."],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z3.ojala", "z4.este"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.f1.s6.6",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "diego",
+        "es": "Quiero que me escribas.",
+        "en": "I want you to write to me.",
+        "audioOnly": true
+      },
+      "answer": ["Quiero que me escribas."],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z4.quiero-que", "z4.escribas"]
+    },
+    {
+      "kind": "line",
+      "id": "z4.f1.s7",
+      "speaker": "diego",
+      "es": "Gracias. Ojalá la carta llegue antes de la Navidad.",
+      "en": "Thank you. I hope the letter arrives before Christmas.",
+      "words": ["z3.ojala"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.f1.s7.1",
+      "type": "match_pairs",
+      "matchWith": "en",
+      "pairs": ["z4.la-respuesta", "z4.la-salud", "z4.este", "z4.escribas"],
+      "instruction": "Match each word to its meaning.",
+      "instructionEs": "Une cada palabra con su significado.",
+      "words": []
+    },
+    {
+      "kind": "summary",
+      "id": "z4.f1.s8",
+      "en": "Diego’s letter is ready to cross the sea. {newWordCount} new words."
+    }
+  ]
+}

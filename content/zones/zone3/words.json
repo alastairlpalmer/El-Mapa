@@ -972,6 +972,94 @@
       "zone": 3,
       "tags": ["culture", "music", "imperfect"],
       "core": false
+    },
+    {
+      "id": "z3.el-puesto",
+      "es": "el puesto",
+      "en": "the market stall",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["market"]
+    },
+    {
+      "id": "z3.vendo",
+      "es": "vendo",
+      "en": "I sell",
+      "partOfSpeech": "verb",
+      "zone": 3,
+      "tags": ["market"]
+    },
+    {
+      "id": "z3.la-tela",
+      "es": "la tela",
+      "en": "the cloth, the fabric",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["market"]
+    },
+    {
+      "id": "z3.el-cliente",
+      "es": "el cliente",
+      "en": "the customer",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la clienta"],
+      "zone": 3,
+      "tags": ["market", "people"]
+    },
+    {
+      "id": "z3.la-oferta",
+      "es": "la oferta",
+      "en": "the special offer",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["market"]
+    },
+    {
+      "id": "z3.el-patio",
+      "es": "el patio",
+      "en": "the courtyard",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["house"]
+    },
+    {
+      "id": "z3.el-pozo",
+      "es": "el pozo",
+      "en": "the well (for water)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["house"]
+    },
+    {
+      "id": "z3.la-vecina",
+      "es": "la vecina",
+      "en": "the neighbour (woman)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 3,
+      "tags": ["people"]
+    },
+    {
+      "id": "z3.contaba",
+      "es": "contaba",
+      "en": "used to tell (a story)",
+      "partOfSpeech": "verb",
+      "zone": 3,
+      "tags": ["past"]
+    },
+    {
+      "id": "z3.cantaba",
+      "es": "cantaba",
+      "en": "used to sing",
+      "partOfSpeech": "verb",
+      "zone": 3,
+      "tags": ["past", "music"]
     }
   ]
 }

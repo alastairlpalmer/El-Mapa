@@ -1,5 +1,18 @@
 import type { MasteryState } from '@/engine/contracts';
 
+/** The id of the player's own character in a scene. */
+export const PLAYER_OBJECT = 'player';
+
+/** The images of the player's character (src/player/look.ts), from back to front. */
+export interface PlayerSprite {
+  /** The same for the same look. */
+  key: string;
+  behind: readonly string[];
+  /** One image for each face. */
+  faces: { rest: string } & Record<keyof CharacterFaces, string>;
+  front: readonly string[];
+}
+
 /** A scene id from the content, e.g. "casa.hall". */
 export type SceneId = string;
 /** A scene object id from the content, e.g. "hall.mesa". */
@@ -115,6 +128,8 @@ export interface SceneDef {
   subject?: Rect;
   /** Colours that fill the canvas outside the art (very tall or very wide windows). */
   bleed: { top: number; bottom: number };
+  /** Where the player's own character stands. Missing = the player is not in this scene. */
+  player?: Rect;
   scenery: readonly SceneryDef[];
   objects: readonly SceneObjectDef[];
   ambient?: readonly AmbientDef[];

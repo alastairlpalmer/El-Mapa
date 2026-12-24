@@ -6,6 +6,8 @@
 import { useEffect, useRef } from 'react';
 import type { ObjectVisualState } from '@/scenes/types';
 import { sceneController, useSceneStore } from '@/scenes/sceneStore';
+import { lookKey, lookLayers } from '@/player/look';
+import { usePlayerLook } from '@/player/usePlayer';
 import { useGameStore } from '@/store/gameStore';
 import { playSpanish, useVoice } from '@/ui/audio';
 import { objectOfWord, wordObjectEntries } from '@/ui/contentLookup';
@@ -13,7 +15,7 @@ import { playSound } from '@/ui/sfx';
 import { feedbackCue } from '@/app/feedbackCue';
 import { HOME_AFTER } from '@/app/home';
 import { useRewardStore } from '@/app/rewardStore';
-import { useLanternStore } from '@/lantern/lanternStore';
+import { useModeStore } from '@/modes/modeStore';
 
 /** The scene behind the front door and before the first quest step sets one. */
 const DOOR_SCENE = 'casa.outside';
@@ -34,16 +36,42 @@ export function useSceneDirector(): void {
   );
   // After the Prologue, the screen between sessions is the hall of La Casa.
   const restScene = atHome ? HOME_SCENE : DOOR_SCENE;
-  // Rosa's lantern shows its own place.
-  const night = useLanternStore((s) => s.sceneId);
+  // A game outside the story shows its own place.
+  const modeScene = useModeStore((s) => s.sceneId);
+  const person = useModeStore((s) => s.person);
+  const night = useModeStore((s) => s.mode === 'lantern' && s.sceneId !== null);
   const dayScene =
     phase === 'quest' && view && view.kind !== 'finished' ? (view.sceneId ?? restScene) : restScene;
-  const sceneId = night ?? dayScene;
+  const sceneId = modeScene ?? dayScene;
   const stepKey = view && view.kind !== 'finished' ? `${view.stepId}:${view.pass}` : phase;
 
   useEffect(() => {
     void sceneController.setScene(sceneId).catch((error: unknown) => console.error(error));
   }, [sceneId]);
+
+  // The player is at home between the quests.
+  const look = usePlayerLook();
+  const inHall = atHome && phase === 'door' && night === null;
+  useEffect(() => {
+    if (!inHall) {
+      sceneController.setPlayer(null);
+      return;
+    }
+    const { behind, face, front } = lookLayers(look);
+    sceneController.setPlayer({
+      key: lookKey(look),
+      behind,
+      front,
+      faces: {
+        rest: face('rest'),
+        blink: face('blink'),
+        talkA: face('talk-a'),
+        talkO: face('talk-o'),
+        happy: face('happy'),
+        puzzled: face('puzzled'),
+      },
+    });
+  }, [look, inHall]);
 
   useEffect(() => {
     sceneController.setReducedMotion(reducedMotion);
@@ -88,16 +116,16 @@ export function useSceneDirector(): void {
     sceneController.setVillageColour(useGameStore.getState().villageColour());
   }, [phase, stepKey]);
 
-  const focus = night !== null || (phase === 'quest' && view?.kind === 'task');
+  const focus = night || (phase === 'quest' && view?.kind === 'task');
   useEffect(() => {
     sceneController.setFocusMode(focus);
   }, [focus]);
 
   // Highlight: the object to name, or the speaker if the scene has them.
   const said = view?.kind === 'line' ? view.line : view?.kind === 'task' ? view.prompt : null;
-  const speakerId = said
-    ? (Object.keys(rects).find((id) => id === said.speaker || id.endsWith(`.${said.speaker}`)) ??
-      null)
+  const speaker = said?.speaker ?? person;
+  const speakerId = speaker
+    ? (Object.keys(rects).find((id) => id === speaker || id.endsWith(`.${speaker}`)) ?? null)
     : null;
   let highlight: string | null = null;
   if (view?.kind === 'task') {

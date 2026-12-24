@@ -440,7 +440,7 @@
       "kind": "line",
       "id": "z5.boss.s8",
       "speaker": "quijote",
-      "es": "Gracias, lector. Ojalá volvamos a vernos.",
+      "es": "Gracias, {g:lector|lectora}. Ojalá volvamos a vernos.",
       "en": "Thank you, reader. I hope we meet again.",
       "words": ["z3.ojala", "z5.el-lector"]
     },

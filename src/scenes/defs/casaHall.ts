@@ -11,6 +11,7 @@ import type { SceneDef } from '@/scenes/types';
 export const casaHall: SceneDef = {
   id: 'casa.hall',
   bleed: { top: PALETTE.wood, bottom: PALETTE.terracotta },
+  player: { x: 594, y: 246, width: 235, height: 500 },
   scenery: [
     {
       layer: 'sky',

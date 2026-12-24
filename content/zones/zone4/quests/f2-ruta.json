@@ -1,0 +1,307 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.f2-ruta",
+  "zone": 4,
+  "title": {
+    "es": "La ruta de Sayri",
+    "en": "Sayri’s route"
+  },
+  "place": "andes",
+  "minutes": 10,
+  "requires": ["z4.boss-relatos"],
+  "newWords": ["z4.el-atajo", "z4.rapido", "z4.seguro", "z4.el-riesgo"],
+  "passAccuracy": 0.7,
+  "rewards": [],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z4.f2.s1",
+      "en": "In the Andes, Sayri has an urgent message for Cusco. There are two roads: the long road by the valley, and a shortcut over the snow. He asks for your opinion."
+    },
+    {
+      "kind": "line",
+      "id": "z4.f2.s2",
+      "speaker": "sayri",
+      "es": "Hay un atajo por la montaña. Es más rápido.",
+      "en": "There is a shortcut over the mountain. It is faster.",
+      "introduces": ["z4.el-atajo", "z4.rapido"],
+      "words": ["z2.la-montana"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.f2.s2.1",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "sayri",
+        "es": "Es más rápido.",
+        "en": "It is faster.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "It is faster",
+          "correct": true
+        },
+        {
+          "en": "It is safer",
+          "correct": false
+        },
+        {
+          "en": "It is longer",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z4.rapido"]
+    },
+    {
+      "kind": "line",
+      "id": "z4.f2.s3",
+      "speaker": "sayri",
+      "es": "Pero hay nieve. No es seguro. Hay mucho riesgo.",
+      "en": "But there is snow. It is not safe. There is a lot of risk.",
+      "introduces": ["z4.seguro", "z4.el-riesgo"],
+      "words": ["z4.la-nieve"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.f2.s3.1",
+      "type": "read_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "sayri",
+        "es": "El atajo es rápido, pero no es seguro. El camino del valle es seguro, pero es largo.",
+        "en": "The shortcut is fast, but it is not safe. The valley road is safe, but it is long."
+      },
+      "question": {
+        "en": "What is the problem with the shortcut?"
+      },
+      "options": [
+        {
+          "en": "It is not safe",
+          "correct": true
+        },
+        {
+          "en": "It is too long",
+          "correct": false
+        },
+        {
+          "en": "It has no bridge",
+          "correct": false
+        }
+      ],
+      "instruction": "Read. Then choose.",
+      "instructionEs": "Lee. Después, elige.",
+      "words": ["z4.el-atajo", "z4.seguro", "z4.el-valle"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.f2.s3.2",
+      "type": "dialogue_choice",
+      "check": true,
+      "prompt": {
+        "speaker": "sayri",
+        "es": "¿Qué piensas?",
+        "en": "What do you think?"
+      },
+      "options": [
+        {
+          "es": "Creo que el camino del valle es más seguro.",
+          "en": "I think the valley road is safer.",
+          "correct": true
+        },
+        {
+          "es": "Creo que la nieve es dulce.",
+          "en": "I think the snow is sweet.",
+          "correct": false
+        },
+        {
+          "es": "No sé dónde está Cusco.",
+          "en": "I do not know where Cusco is.",
+          "correct": false
+        }
+      ],
+      "instruction": "Give your opinion: the valley road is safer.",
+      "instructionEs": "Da tu opinión sobre el camino del valle.",
+      "words": ["z4.creo-que", "z4.seguro", "z4.el-valle"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.f2.s3.3",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "sayri",
+        "es": "Pero el mensaje es urgente.",
+        "en": "But the message is urgent."
+      },
+      "text": "En mi opinión, el ___ es peligroso.",
+      "en": "In my opinion, the shortcut is dangerous.",
+      "answer": ["atajo"],
+      "instruction": "Say that in your opinion the shortcut is dangerous.",
+      "instructionEs": "Di tu opinión sobre el atajo.",
+      "words": ["z4.en-mi-opinion", "z4.el-atajo", "z4.peligroso"]
+    },
+    {
+      "kind": "line",
+      "id": "z4.f2.s4",
+      "speaker": "sayri",
+      "es": "Tienes razón, el riesgo es grande. Sin embargo, el valle es muy lento.",
+      "en": "You are right, the risk is big. However, the valley is very slow.",
+      "words": ["z4.tienes-razon", "z4.el-riesgo", "z4.sin-embargo"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.f2.s4.1",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "sayri",
+        "es": "¿Y si corro muy rápido por el valle?",
+        "en": "And if I run very fast through the valley?"
+      },
+      "tiles": [
+        "Estoy",
+        "de",
+        "acuerdo:",
+        "el",
+        "valle",
+        "es",
+        "seguro",
+        "y",
+        "rápido.",
+        "riesgo",
+        "nieve"
+      ],
+      "answer": ["Estoy de acuerdo: el valle es seguro y rápido."],
+      "en": "I agree: the valley is safe and fast.",
+      "instruction": "Say you agree: the valley is safe if you run fast. Tap the words in order.",
+      "instructionEs": "Di que estás de acuerdo. Toca las palabras en orden.",
+      "words": ["z4.estoy-de-acuerdo", "z4.seguro", "z4.rapido"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.f2.s4.2",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "sayri",
+        "es": "¿Por qué no el atajo?",
+        "en": "Why not the shortcut?"
+      },
+      "text": "Hay mucho ___ porque hay nieve.",
+      "en": "There is a lot of risk because there is snow.",
+      "answer": ["riesgo"],
+      "instruction": "Say there is too much risk because of the snow.",
+      "instructionEs": "Explica el riesgo del atajo.",
+      "words": ["z4.el-riesgo", "z4.porque", "z4.la-nieve"]
+    },
+    {
+      "kind": "narration",
+      "id": "z4.f2.s5",
+      "en": "Kusi, the quipu keeper, arrives with news from the valley."
+    },
+    {
+      "kind": "line",
+      "id": "z4.f2.s6",
+      "speaker": "kusi",
+      "es": "El puente colgante del valle es nuevo. Es muy seguro.",
+      "en": "The hanging bridge in the valley is new. It is very safe.",
+      "words": ["z4.colgante", "z4.seguro"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.f2.s6.1",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "kusi",
+        "es": "¿Qué dices ahora?",
+        "en": "What do you say now?"
+      },
+      "text": "El puente es ___, entonces el valle es mejor.",
+      "en": "The bridge is safe, so the valley is better.",
+      "answer": ["seguro"],
+      "instruction": "Say the bridge is safe, so the valley is better.",
+      "instructionEs": "Di por qué el valle es mejor.",
+      "words": ["z4.seguro", "z3.entonces", "z3.mejor"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.f2.s6.2",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "sayri",
+        "es": "Entonces, ¿qué hago?",
+        "en": "So, what do I do?"
+      },
+      "tiles": ["Espero", "que", "llegues", "rápido", "y", "seguro.", "atajo", "nieve"],
+      "answer": ["Espero que llegues rápido y seguro."],
+      "en": "I hope you arrive fast and safe.",
+      "instruction": "Tell Sayri you hope he arrives fast and safe. Tap the words in order.",
+      "instructionEs": "Dile a Sayri lo que esperas. Toca las palabras en orden.",
+      "words": ["z4.espero-que", "z4.rapido", "z4.seguro"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.f2.s6.3",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "sayri",
+        "es": "¿Y tú?",
+        "en": "And you?"
+      },
+      "say": {
+        "es": "El atajo es rápido, pero no es seguro.",
+        "en": "The shortcut is fast, but it is not safe."
+      },
+      "answer": ["El atajo es rápido, pero no es seguro."],
+      "instruction": "Say that the shortcut is fast but not safe.",
+      "instructionEs": "Resume tu opinión.",
+      "words": ["z4.el-atajo", "z4.rapido", "z4.seguro"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.f2.s6.4",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "sayri",
+        "es": "Es más rápido, pero hay riesgo.",
+        "en": "It is faster, but there is risk.",
+        "audioOnly": true
+      },
+      "answer": ["Es más rápido, pero hay riesgo."],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z4.rapido", "z4.el-riesgo"]
+    },
+    {
+      "kind": "line",
+      "id": "z4.f2.s7",
+      "speaker": "sayri",
+      "es": "Gracias. Voy por el valle. ¡Hasta pronto!",
+      "en": "Thank you. I am going by the valley. See you soon!",
+      "words": ["z4.el-valle"]
+    },
+    {
+      "kind": "task",
+      "id": "z4.f2.s7.1",
+      "type": "match_pairs",
+      "matchWith": "en",
+      "pairs": ["z4.el-atajo", "z4.rapido", "z4.seguro", "z4.el-riesgo"],
+      "instruction": "Match each word to its meaning.",
+      "instructionEs": "Une cada palabra con su significado.",
+      "words": []
+    },
+    {
+      "kind": "summary",
+      "id": "z4.f2.s8",
+      "en": "Sayri takes the safe road, and the message reaches Cusco. {newWordCount} new words."
+    }
+  ]
+}

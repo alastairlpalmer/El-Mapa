@@ -92,6 +92,33 @@ export interface PlayerSettings {
   letters?: Record<string, LetterEntry>;
   /** Rosa's lantern, the night game. */
   lantern?: LanternSave;
+  /** Los recados, the messenger game. */
+  messages?: MessagesSave;
+  /** The look of the player's character. Missing = the player did not make one yet. */
+  character?: CharacterLook;
+}
+
+export interface MessagesSave {
+  /** All stamps so far. They never go down. */
+  stamps: number;
+  /** Rounds that the player finished. */
+  runs: number;
+  /** Messages that the player said with no help. They can come back "from memory". */
+  clean: string[];
+  /** Stories in the album that the player opened. */
+  storiesRead: number;
+}
+
+/** One choice id for each part. The choices are in src/player/look.ts. */
+export interface CharacterLook {
+  skin: string;
+  hair: string;
+  hairColour: string;
+  beard: string;
+  glasses: string;
+  outfit: string;
+  outfitColour: string;
+  keepsake: string;
 }
 
 export interface LanternSave {

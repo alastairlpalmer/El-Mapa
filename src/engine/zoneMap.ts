@@ -24,7 +24,7 @@ export interface ZoneMapView {
 
 export function zoneMapView(zone: ZoneFile, questProgress: readonly QuestProgress[]): ZoneMapView {
   const stops = zone.quests
-    .filter((q) => q.kind !== 'culture')
+    .filter((q) => q.kind !== 'culture' && q.kind !== 'side')
     .map((q): MapStop => {
       let status: StopStatus = 'locked';
       if (isQuestComplete(q.id, questProgress)) status = 'done';

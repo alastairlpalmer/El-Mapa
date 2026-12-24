@@ -10,6 +10,8 @@
  *   is then not passed, and it is reported as 'not_defined'.
  * - The known share for the next zone counts fading words (see src/learner/mastery.ts).
  * - Culture lessons are free play. `nextQuest` skips them; La Galería in Rosa's book offers them.
+ * - Favours (kind "side") are free play too. `nextQuest` skips them, the boss and the map
+ *   pieces do not count them, and the map page lists them under the stops.
  */
 import type { Quest, WordId, ZoneFile, ZoneQuestEntry } from '@/content/schema';
 import type { QuestProgress, WordProgress } from '@/engine/contracts';
@@ -58,6 +60,7 @@ export function nextQuest(
     zoneFile.quests.find(
       (q) =>
         q.kind !== 'culture' &&
+        q.kind !== 'side' &&
         !isQuestComplete(q.id, questProgress) &&
         isQuestAvailable(q.id, zoneFile, questProgress),
     ) ?? null
@@ -115,4 +118,27 @@ export function mapPieces(
   const main = zoneFile.quests.filter((q) => q.kind === 'main');
   const earned = main.filter((q) => isQuestComplete(q.id, questProgress)).length;
   return { earned, total: main.length, complete: main.length > 0 && earned === main.length };
+}
+
+/** A favour (side quest) on the map page: done, open now, or locked. */
+export interface SideQuestView {
+  questId: string;
+  title: ZoneQuestEntry['title'];
+  place: string;
+  status: 'done' | 'open' | 'locked';
+}
+
+/** The ready favours of a zone, in play order, each with its state. */
+export function sideQuests(
+  zoneFile: ZoneFile,
+  questProgress: readonly QuestProgress[],
+): SideQuestView[] {
+  return zoneFile.quests
+    .filter((q) => q.kind === 'side' && q.status === 'ready')
+    .map((q) => {
+      let status: SideQuestView['status'] = 'locked';
+      if (isQuestComplete(q.id, questProgress)) status = 'done';
+      else if (isQuestAvailable(q.id, zoneFile, questProgress)) status = 'open';
+      return { questId: q.id, title: q.title, place: q.place, status };
+    });
 }

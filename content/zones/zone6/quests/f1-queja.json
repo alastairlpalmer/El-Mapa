@@ -1,0 +1,330 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.f1-queja",
+  "zone": 6,
+  "title": {
+    "es": "La queja de un oyente",
+    "en": "A listener’s complaint"
+  },
+  "place": "emisora",
+  "minutes": 10,
+  "requires": ["z6.q3-noticias"],
+  "newWords": ["z6.la-queja", "z6.el-volumen", "z6.le-agradezco", "z6.lamentamos", "z6.solucionar"],
+  "passAccuracy": 0.7,
+  "rewards": [],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z6.f1.s1",
+      "en": "A formal email arrives at Radio Tiempo. A listener is not happy. Marta asks you to write the reply."
+    },
+    {
+      "kind": "line",
+      "id": "z6.f1.s2",
+      "speaker": "marta",
+      "es": "Tenemos una queja de un oyente.",
+      "en": "We have a complaint from a listener.",
+      "introduces": ["z6.la-queja"],
+      "words": ["z6.el-oyente"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.f1.s3",
+      "speaker": "marta",
+      "es": "Dice que el volumen de la música es demasiado alto.",
+      "en": "He says that the volume of the music is too loud.",
+      "introduces": ["z6.el-volumen"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z6.f1.s3.1",
+      "type": "read_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "Estimados señores: el volumen de la música es demasiado alto y no se oye bien al locutor.",
+        "en": "Dear sirs: the volume of the music is too loud and you cannot hear the presenter well."
+      },
+      "question": {
+        "en": "What is the listener’s complaint?"
+      },
+      "options": [
+        {
+          "en": "The music is too loud",
+          "correct": true
+        },
+        {
+          "en": "The programme is too short",
+          "correct": false
+        },
+        {
+          "en": "The presenter speaks too fast",
+          "correct": false
+        }
+      ],
+      "instruction": "Read. Then choose.",
+      "instructionEs": "Lee. Después, elige.",
+      "words": ["z6.el-volumen", "z6.el-locutor"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.f1.s4",
+      "speaker": "marta",
+      "es": "Primero, le agradecemos el correo. Escribe: «Le agradezco su mensaje.»",
+      "en": "First, we thank him for the email. Write: “Thank you for your message.”",
+      "introduces": ["z6.le-agradezco"],
+      "words": ["z6.el-correo", "z6.el-mensaje"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.f1.s4.1",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "Estimado señor:",
+        "en": "Dear sir:"
+      },
+      "text": "Le ___ su mensaje.",
+      "en": "Thank you for your message.",
+      "answer": ["agradezco"],
+      "instruction": "Thank the listener for his message, formally.",
+      "instructionEs": "Agradece el mensaje al oyente, con usted.",
+      "words": ["z6.le-agradezco", "z6.el-mensaje"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.f1.s5",
+      "speaker": "marta",
+      "es": "Después, pedimos perdón: «Lamentamos el problema.»",
+      "en": "Then, we say sorry: “We are sorry about the problem.”",
+      "introduces": ["z6.lamentamos"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z6.f1.s5.1",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "Lamentamos el problema.",
+        "en": "We are sorry about the problem.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "We are sorry about the problem",
+          "correct": true
+        },
+        {
+          "en": "We do not understand the problem",
+          "correct": false
+        },
+        {
+          "en": "We have a new problem",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z6.lamentamos"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.f1.s5.2",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "¿Y ahora?",
+        "en": "And now?"
+      },
+      "text": "___ el problema del volumen.",
+      "en": "We are sorry about the problem with the volume.",
+      "answer": ["Lamentamos"],
+      "instruction": "Write, formally, that you are sorry about the volume.",
+      "instructionEs": "Escribe que lamentáis lo del volumen.",
+      "words": ["z6.lamentamos", "z6.el-volumen"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.f1.s6",
+      "speaker": "marta",
+      "es": "Al final, explicamos cómo lo vamos a solucionar.",
+      "en": "At the end, we explain how we are going to fix it.",
+      "introduces": ["z6.solucionar"],
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z6.f1.s6.1",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "¿Qué haremos?",
+        "en": "What will we do?"
+      },
+      "tiles": [
+        "Vamos",
+        "a",
+        "solucionar",
+        "el",
+        "problema",
+        "esta",
+        "semana.",
+        "volumen",
+        "queja"
+      ],
+      "answer": ["Vamos a solucionar el problema esta semana."],
+      "en": "We are going to fix the problem this week.",
+      "instruction": "Write that you are going to fix the problem this week. Tap the words in order.",
+      "instructionEs": "Escribe cuándo vais a solucionar el problema. Toca las palabras en orden.",
+      "words": ["z6.solucionar"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.f1.s6.2",
+      "type": "dialogue_choice",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "¿Cómo terminamos?",
+        "en": "How do we end it?"
+      },
+      "options": [
+        {
+          "es": "Atentamente, Radio Tiempo.",
+          "en": "Yours sincerely, Radio Tiempo.",
+          "correct": true
+        },
+        {
+          "es": "¡Un abrazo, tío!",
+          "en": "A hug, mate!",
+          "correct": false
+        },
+        {
+          "es": "¡Qué fuerte! Hasta luego.",
+          "en": "No way! See you later.",
+          "correct": false
+        }
+      ],
+      "instruction": "Choose the formal ending for the email.",
+      "instructionEs": "Elige la despedida formal.",
+      "words": ["z6.atentamente"]
+    },
+    {
+      "kind": "narration",
+      "id": "z6.f1.s7",
+      "en": "Leo reads your email and laughs."
+    },
+    {
+      "kind": "line",
+      "id": "z6.f1.s8",
+      "speaker": "leo",
+      "es": "Tío, ¡qué formal! Yo le diría: «Vale, bajamos la música.»",
+      "en": "Mate, how formal! I would say to him: “OK, we will turn the music down.”",
+      "words": ["z6.tio", "z6.vale"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.f1.s8.1",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "leo",
+        "es": "¿Y tú qué le dices a Leo?",
+        "en": "And what do you say to Leo?"
+      },
+      "text": "___, pero es un correo formal.",
+      "en": "We are sorry, but it is a formal email.",
+      "answer": ["Lamentamos"],
+      "instruction": "Tell Leo, formally, that you regret it, but it is a formal email.",
+      "instructionEs": "Contesta a Leo: lo lamentáis, pero es un correo formal.",
+      "words": ["z6.lamentamos", "z6.el-correo"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.f1.s8.2",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "Leo, ¿puedes solucionar lo del volumen?",
+        "en": "Leo, can you fix the volume?"
+      },
+      "tiles": ["Leo", "puede", "solucionar", "el", "volumen", "hoy.", "queja", "lamentamos"],
+      "answer": ["Leo puede solucionar el volumen hoy."],
+      "en": "Leo can fix the volume today.",
+      "instruction": "Say, for Leo, that he can fix the volume today. Tap the words in order.",
+      "instructionEs": "Di que Leo puede solucionarlo hoy. Toca las palabras en orden.",
+      "words": ["z6.solucionar", "z6.el-volumen"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.f1.s8.3",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "Lee el principio del correo.",
+        "en": "Read the start of the email."
+      },
+      "say": {
+        "es": "Le agradezco su queja.",
+        "en": "Thank you for your complaint."
+      },
+      "answer": ["Le agradezco su queja."],
+      "instruction": "Say, formally: thank you for your complaint.",
+      "instructionEs": "Agradece la queja, con usted.",
+      "words": ["z6.le-agradezco", "z6.la-queja"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.f1.s8.4",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "marta",
+        "es": "Lamentamos el problema del volumen.",
+        "en": "We are sorry about the problem with the volume.",
+        "audioOnly": true
+      },
+      "answer": ["Lamentamos el problema del volumen."],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z6.lamentamos", "z6.el-volumen"]
+    },
+    {
+      "kind": "line",
+      "id": "z6.f1.s9",
+      "speaker": "marta",
+      "es": "Perfecto. Un oyente contento es un oyente fiel.",
+      "en": "Perfect. A happy listener is a loyal listener.",
+      "words": ["z6.el-oyente"]
+    },
+    {
+      "kind": "task",
+      "id": "z6.f1.s9.1",
+      "type": "match_pairs",
+      "matchWith": "en",
+      "pairs": [
+        "z6.la-queja",
+        "z6.lamentamos",
+        "z6.el-volumen",
+        "z6.solucionar",
+        "z6.le-agradezco"
+      ],
+      "instruction": "Match each word to its meaning.",
+      "instructionEs": "Une cada palabra con su significado.",
+      "words": []
+    },
+    {
+      "kind": "summary",
+      "id": "z6.f1.s10",
+      "en": "The listener has a polite reply, and the music is not so loud. {newWordCount} new words."
+    }
+  ]
+}

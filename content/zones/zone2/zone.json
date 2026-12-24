@@ -186,6 +186,28 @@
       "place": "galeria",
       "requires": ["z2.q3-tiempo"],
       "status": "ready"
+    },
+    {
+      "id": "z2.f1-txuri",
+      "kind": "side",
+      "title": {
+        "es": "¿Dónde está Txuri?",
+        "en": "Where is Txuri?"
+      },
+      "place": "meseta",
+      "requires": ["z2.q3-tiempo"],
+      "status": "ready"
+    },
+    {
+      "id": "z2.f2-postal",
+      "kind": "side",
+      "title": {
+        "es": "Una postal para Maite",
+        "en": "A postcard for Maite"
+      },
+      "place": "santiago",
+      "requires": ["z2.boss-santiago"],
+      "status": "ready"
     }
   ],
   "unlock": {

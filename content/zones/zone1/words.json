@@ -1547,6 +1547,82 @@
       "zone": 1,
       "tags": ["culture", "music"],
       "core": false
+    },
+    {
+      "id": "z1.la-bolsa",
+      "es": "la bolsa",
+      "en": "the bag",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "zone": 1,
+      "tags": ["shopping"]
+    },
+    {
+      "id": "z1.toma",
+      "es": "toma",
+      "en": "here you are, take (command)",
+      "partOfSpeech": "verb",
+      "zone": 1,
+      "tags": ["shopping"]
+    },
+    {
+      "id": "z1.el-cafe",
+      "es": "el café",
+      "en": "the coffee",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 1,
+      "tags": ["food"]
+    },
+    {
+      "id": "z1.el-cambio",
+      "es": "el cambio",
+      "en": "the change (money)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "zone": 1,
+      "tags": ["shopping", "numbers"]
+    },
+    {
+      "id": "z1.busco",
+      "es": "busco",
+      "en": "I look for",
+      "partOfSpeech": "verb",
+      "zone": 1,
+      "tags": ["actions"]
+    },
+    {
+      "id": "z1.negro",
+      "es": "negro",
+      "en": "black",
+      "partOfSpeech": "adj",
+      "alternatives": ["negra"],
+      "zone": 1,
+      "tags": ["colours"]
+    },
+    {
+      "id": "z1.grande",
+      "es": "grande",
+      "en": "big",
+      "partOfSpeech": "adj",
+      "zone": 1,
+      "tags": ["description"]
+    },
+    {
+      "id": "z1.detras-de",
+      "es": "detrás de",
+      "en": "behind",
+      "partOfSpeech": "chunk",
+      "zone": 1,
+      "tags": ["places"]
+    },
+    {
+      "id": "z1.al-lado-de",
+      "es": "al lado de",
+      "en": "next to",
+      "partOfSpeech": "chunk",
+      "zone": 1,
+      "tags": ["places"]
     }
   ]
 }

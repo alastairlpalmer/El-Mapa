@@ -2,6 +2,7 @@ import type { MasteryState } from '@/engine/contracts';
 import type {
   CharacterMood,
   ObjectVisualState,
+  PlayerSprite,
   Rect,
   SceneId,
   SceneObjectId,
@@ -52,6 +53,8 @@ export interface SceneCommands {
   highlightObject(objectId: SceneObjectId | null): void;
   /** Moves the mouth of a character while a voice plays. Null = nobody speaks. */
   setSpeaking(objectId: SceneObjectId | null): void;
+  /** Shows the player's own character in the scenes that have a place for it. Null = nobody. */
+  setPlayer(sprite: PlayerSprite | null): void;
   /** A short reaction of a character. */
   react(objectId: SceneObjectId, mood: CharacterMood): void;
 }
@@ -135,6 +138,7 @@ export function createSceneController(): SceneController & SceneControllerHost {
       send((e) => e.setSafeRect(copy));
     },
     highlightObject: (objectId) => send((e) => e.highlightObject(objectId)),
+    setPlayer: (sprite) => send((e) => e.setPlayer(sprite)),
     // Only for now: a mouth that moves late is worse than a mouth that does not move.
     setSpeaking: (objectId) => engine?.setSpeaking(objectId),
     react: (objectId, mood) => engine?.react(objectId, mood),

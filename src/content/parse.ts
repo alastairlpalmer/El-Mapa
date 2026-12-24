@@ -8,7 +8,9 @@ import type { z } from 'zod';
 import {
   GrammarFileSchema,
   LanternFileSchema,
+  MessagesFileSchema,
   LetterSchema,
+  PlayerFileSchema,
   PostcardSchema,
   QuestSchema,
   WordsFileSchema,
@@ -90,6 +92,18 @@ export function parseContentFiles(files: RawContentFiles, rootLabel = 'content')
     if (relPath === 'lantern/lantern.json') {
       const data = parse(file, LanternFileSchema, raw);
       if (data) bundle.lantern = { file, data };
+      continue;
+    }
+
+    if (relPath === 'messages/messages.json') {
+      const data = parse(file, MessagesFileSchema, raw);
+      if (data) bundle.messages = { file, data };
+      continue;
+    }
+
+    if (relPath === 'player/player.json') {
+      const data = parse(file, PlayerFileSchema, raw);
+      if (data) bundle.player = { file, data };
       continue;
     }
 

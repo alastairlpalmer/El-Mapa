@@ -1,19 +1,22 @@
 # Status
 
-| Phase                       | State                                                                        |
-| --------------------------- | ---------------------------------------------------------------------------- |
-| 0. Setup                    | Built. Gate check not passed yet: see `gate-checks/phase-0.md`.              |
-| 1. Core engine and Prologue | Built and playable. Gate check not passed yet: see `gate-checks/phase-1.md`. |
-| 2. Home base and Quests 1–2 | Built and playable. Gate check not passed yet: see `gate-checks/phase-2.md`. |
-| 3. Full Zone 1              | Built and playable. Gate check not passed yet: see `gate-checks/phase-3.md`. |
-| 4. AI writing feedback      | Built, hidden until a Claude API key exists: see `gate-checks/phase-4.md`.   |
-| 5. Zone 2 (El Camino)       | Built and playable. Gate check not passed yet: see `gate-checks/phase-5.md`. |
-| Zone 3 (Toledo)             | Built and playable. Gate check not passed yet: see `gate-checks/zone-3.md`.  |
-| Zone 4 (Las Américas)       | Built and playable. Gate check not passed yet: see `gate-checks/zone-4.md`.  |
-| Zone 5 (La Biblioteca)      | Built and playable. Gate check not passed yet: see `gate-checks/zone-5.md`.  |
-| Zone 6 (El Mundo Hoy)       | Built and playable. Gate check not passed yet: see `gate-checks/zone-6.md`.  |
-| Rosa's lantern (night game) | Built and playable. See `docs/lantern.md`.                                   |
+| Phase                        | State                                                                                        |
+| ---------------------------- | -------------------------------------------------------------------------------------------- |
+| 0. Setup                     | Built. Gate check not passed yet: see `gate-checks/phase-0.md`.                              |
+| 1. Core engine and Prologue  | Built and playable. Gate check not passed yet: see `gate-checks/phase-1.md`.                 |
+| 2. Home base and Quests 1–2  | Built and playable. Gate check not passed yet: see `gate-checks/phase-2.md`.                 |
+| 3. Full Zone 1               | Built and playable. Gate check not passed yet: see `gate-checks/phase-3.md`.                 |
+| 4. AI writing feedback       | Built, hidden until a Claude API key exists: see `gate-checks/phase-4.md`.                   |
+| 5. Zone 2 (El Camino)        | Built and playable. Gate check not passed yet: see `gate-checks/phase-5.md`.                 |
+| Zone 3 (Toledo)              | Built and playable. Gate check not passed yet: see `gate-checks/zone-3.md`.                  |
+| Zone 4 (Las Américas)        | Built and playable. Gate check not passed yet: see `gate-checks/zone-4.md`.                  |
+| Zone 5 (La Biblioteca)       | Built and playable. Gate check not passed yet: see `gate-checks/zone-5.md`.                  |
+| Zone 6 (El Mundo Hoy)        | Built and playable. Gate check not passed yet: see `gate-checks/zone-6.md`.                  |
+| Favours (side quests)        | Two in each zone (12). Built and tested. Spanish not checked: see `native-check/favours.md`. |
+| Rosa's lantern (night game)  | Built and playable. See `docs/lantern.md`.                                                   |
+| Los recados (messenger game) | Built and playable. See `docs/messages.md`.                                                  |
+| The player's character       | Built and playable. See `docs/character.md`.                                                 |
 
 Next action: the owner plays Zone 1 and Zone 2 (`gate-checks/phase-2.md`, `phase-3.md`, `phase-5.md`). Phase 4 needs a Claude API key (`docs/ai-feedback.md`).
 
-Note: the Phase 0 profile form is now in Settings, under "Account".
+Note: the name and the form of address are on the "Your character" screen (home, "You").

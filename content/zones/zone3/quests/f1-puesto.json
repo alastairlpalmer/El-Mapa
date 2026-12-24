@@ -1,0 +1,380 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.f1-puesto",
+  "zone": 3,
+  "title": {
+    "es": "El puesto de Leonor",
+    "en": "Leonor’s stall"
+  },
+  "place": "zocodover",
+  "minutes": 10,
+  "requires": ["z3.q5-futuro"],
+  "newWords": ["z3.el-puesto", "z3.vendo", "z3.la-tela", "z3.la-oferta", "z3.el-cliente"],
+  "passAccuracy": 0.7,
+  "rewards": [],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z3.f1.s1",
+      "en": "In the Zocodover market, Leonor holds her head. She must go to the doctor. She looks at you. “Can you watch my stall for one hour?”"
+    },
+    {
+      "kind": "line",
+      "id": "z3.f1.s2",
+      "speaker": "leonor",
+      "es": "¿Puedes trabajar en mi puesto? Volveré pronto.",
+      "en": "Can you work at my stall? I will come back soon.",
+      "introduces": ["z3.el-puesto"],
+      "words": ["z3.volvere", "z3.pronto"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.f1.s2.1",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "leonor",
+        "es": "Volveré pronto.",
+        "en": "I will come back soon.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "I will come back soon",
+          "correct": true
+        },
+        {
+          "en": "I came back early",
+          "correct": false
+        },
+        {
+          "en": "I come back every day",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z3.volvere", "z3.pronto"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.f1.s3",
+      "speaker": "leonor",
+      "es": "Vendo aceite, arroz y tela.",
+      "en": "I sell olive oil, rice and cloth.",
+      "introduces": ["z3.vendo", "z3.la-tela"],
+      "words": ["z3.el-aceite", "z3.el-arroz"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.f1.s3.1",
+      "type": "read_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "leonor",
+        "es": "Vendo aceite, arroz y tela. La tela es más cara que el arroz.",
+        "en": "I sell olive oil, rice and cloth. The cloth is more expensive than the rice."
+      },
+      "question": {
+        "en": "What is the most expensive thing on the stall?"
+      },
+      "options": [
+        {
+          "en": "The cloth",
+          "correct": true
+        },
+        {
+          "en": "The rice",
+          "correct": false
+        },
+        {
+          "en": "The olive oil",
+          "correct": false
+        }
+      ],
+      "instruction": "Read. Then choose.",
+      "instructionEs": "Lee. Después, elige.",
+      "words": ["z3.la-tela", "z3.mas-que", "z3.caro"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.f1.s4",
+      "speaker": "leonor",
+      "es": "Hoy hay una oferta: dos kilos de arroz por un euro.",
+      "en": "Today there is a special offer: two kilos of rice for one euro.",
+      "introduces": ["z3.la-oferta"],
+      "words": ["z3.el-arroz"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.f1.s5",
+      "speaker": "leonor",
+      "es": "Si viene un cliente, sé simpático.",
+      "en": "If a customer comes, be friendly.",
+      "introduces": ["z3.el-cliente"],
+      "words": ["z3.simpatico"]
+    },
+    {
+      "kind": "narration",
+      "id": "z3.f1.s6",
+      "en": "Leonor leaves. Your first customer is Pedro, the blacksmith."
+    },
+    {
+      "kind": "line",
+      "id": "z3.f1.s7",
+      "speaker": "pedro",
+      "es": "Buenos días. ¿Qué vende usted aquí?",
+      "en": "Good morning. What do you sell here?",
+      "words": ["z1.buenos-dias"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.f1.s7.1",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "pedro",
+        "es": "¿Qué vende usted aquí?",
+        "en": "What do you sell here?"
+      },
+      "text": "___ aceite y arroz.",
+      "en": "I sell olive oil and rice.",
+      "answer": ["Vendo"],
+      "instruction": "Tell Pedro you sell olive oil and rice.",
+      "instructionEs": "Dile a Pedro qué vendes.",
+      "words": ["z3.vendo", "z3.el-aceite", "z3.el-arroz"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.f1.s7.2",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "pedro",
+        "es": "¿Hay alguna oferta?",
+        "en": "Is there a special offer?"
+      },
+      "text": "Sí, hay una ___: dos kilos de arroz por un euro.",
+      "en": "Yes, there is a special offer: two kilos of rice for one euro.",
+      "answer": ["oferta"],
+      "instruction": "Say yes, there is an offer: two kilos of rice for one euro.",
+      "instructionEs": "Explica la oferta del arroz.",
+      "words": ["z3.la-oferta", "z3.el-arroz"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.f1.s8",
+      "speaker": "pedro",
+      "es": "¡Qué barato! Compro dos kilos.",
+      "en": "How cheap! I will buy two kilos.",
+      "words": ["z3.barato", "z3.compro"]
+    },
+    {
+      "kind": "narration",
+      "id": "z3.f1.s9",
+      "en": "Next comes Gonzalo, Yusuf’s apprentice. He wants cloth for a cape."
+    },
+    {
+      "kind": "line",
+      "id": "z3.f1.s10",
+      "speaker": "gonzalo",
+      "es": "Busco tela para una capa. ¿Cuál es mejor?",
+      "en": "I am looking for cloth for a cape. Which one is better?",
+      "words": ["z3.la-capa", "z3.mejor"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.f1.s10.1",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "gonzalo",
+        "es": "¿Cuál es mejor?",
+        "en": "Which one is better?"
+      },
+      "tiles": ["La", "tela", "azul", "es", "mejor", "que", "la", "roja.", "menos", "cara"],
+      "answer": ["La tela azul es mejor que la roja."],
+      "en": "The blue cloth is better than the red one.",
+      "instruction": "Say the blue cloth is better than the red one. Tap the words in order.",
+      "instructionEs": "Di qué tela es mejor. Toca las palabras en orden.",
+      "words": ["z3.la-tela", "z3.mejor"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.f1.s10.2",
+      "type": "dialogue_choice",
+      "check": true,
+      "prompt": {
+        "speaker": "gonzalo",
+        "es": "¿Y es cara?",
+        "en": "And is it expensive?"
+      },
+      "options": [
+        {
+          "es": "La roja es menos cara que la azul.",
+          "en": "The red one is less expensive than the blue one.",
+          "correct": true
+        },
+        {
+          "es": "La roja es más grande que la azul.",
+          "en": "The red one is bigger than the blue one.",
+          "correct": false
+        },
+        {
+          "es": "No vendo tela.",
+          "en": "I do not sell cloth.",
+          "correct": false
+        }
+      ],
+      "instruction": "Tell Gonzalo the red cloth costs less than the blue one.",
+      "instructionEs": "Compara el precio de las telas.",
+      "words": ["z3.menos-que", "z3.caro"]
+    },
+    {
+      "kind": "line",
+      "id": "z3.f1.s11",
+      "speaker": "gonzalo",
+      "es": "Ojalá tenga bastante dinero... Sí. Compro la azul.",
+      "en": "I hope I have enough money... Yes. I will buy the blue one.",
+      "words": ["z3.ojala", "z3.compro"]
+    },
+    {
+      "kind": "narration",
+      "id": "z3.f1.s12",
+      "en": "Then Sara, Raquel’s grandmother, comes slowly to the stall."
+    },
+    {
+      "kind": "line",
+      "id": "z3.f1.s13",
+      "speaker": "sara",
+      "es": "Antes, Leonor vendía aquí todos los días. ¿Dónde está?",
+      "en": "Before, Leonor used to sell here every day. Where is she?",
+      "words": ["z3.antes"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.f1.s13.1",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "sara",
+        "es": "¿Dónde está Leonor?",
+        "en": "Where is Leonor?"
+      },
+      "text": "Leonor ___ pronto.",
+      "en": "Leonor will come back soon.",
+      "answer": ["volverá"],
+      "instruction": "Tell Sara that Leonor will come back soon.",
+      "instructionEs": "Dile a Sara cuándo volverá Leonor.",
+      "words": ["z3.pronto"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.f1.s13.2",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "sara",
+        "es": "¿Y tú qué haces aquí?",
+        "en": "And what are you doing here?"
+      },
+      "say": {
+        "es": "Hoy vendo en el puesto de Leonor.",
+        "en": "Today I am selling at Leonor’s stall."
+      },
+      "answer": ["Hoy vendo en el puesto de Leonor."],
+      "instruction": "Say you are selling at Leonor’s stall today.",
+      "instructionEs": "Di qué haces hoy.",
+      "words": ["z3.vendo", "z3.el-puesto"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.f1.s13.3",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "sara",
+        "es": "Eres un buen cliente.",
+        "en": "You are a good customer.",
+        "audioOnly": true
+      },
+      "answer": ["Eres un buen cliente."],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z3.el-cliente"]
+    },
+    {
+      "kind": "narration",
+      "id": "z3.f1.s14",
+      "en": "Leonor comes back. She counts the money and smiles."
+    },
+    {
+      "kind": "line",
+      "id": "z3.f1.s15",
+      "speaker": "leonor",
+      "es": "¡Cuántos clientes! ¿Qué vendiste?",
+      "en": "So many customers! What did you sell?",
+      "words": ["z3.el-cliente"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.f1.s15.1",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "leonor",
+        "es": "¿Qué vendiste?",
+        "en": "What did you sell?"
+      },
+      "tiles": [
+        "Pedro",
+        "compró",
+        "arroz",
+        "y",
+        "Gonzalo",
+        "la",
+        "tela",
+        "azul.",
+        "vendo",
+        "oferta"
+      ],
+      "answer": ["Pedro compró arroz y Gonzalo la tela azul."],
+      "en": "Pedro bought rice and Gonzalo the blue cloth.",
+      "instruction": "Say Pedro bought rice and Gonzalo bought the blue cloth. Tap the words in order.",
+      "instructionEs": "Di qué compraron Pedro y Gonzalo. Toca las palabras en orden.",
+      "words": ["z3.el-arroz", "z3.la-tela"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.f1.s15.2",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "leonor",
+        "es": "Gracias. ¿Volverás mañana?",
+        "en": "Thank you. Will you come back tomorrow?"
+      },
+      "text": "Sí. Mañana también ___ en tu puesto.",
+      "en": "Yes. Tomorrow I am selling at your stall too.",
+      "answer": ["vendo"],
+      "instruction": "Say yes: tomorrow you will sell at the stall again.",
+      "instructionEs": "Di que mañana también venderás.",
+      "words": ["z3.vendo", "z3.el-puesto"]
+    },
+    {
+      "kind": "task",
+      "id": "z3.f1.s15.3",
+      "type": "match_pairs",
+      "matchWith": "en",
+      "pairs": ["z3.el-puesto", "z3.vendo", "z3.la-tela", "z3.el-cliente", "z3.la-oferta"],
+      "instruction": "Match each word to its meaning.",
+      "instructionEs": "Une cada palabra con su significado.",
+      "words": []
+    },
+    {
+      "kind": "summary",
+      "id": "z3.f1.s16",
+      "en": "Leonor’s stall had a very good day. {newWordCount} new words."
+    }
+  ]
+}
