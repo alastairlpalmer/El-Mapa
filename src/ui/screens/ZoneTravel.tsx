@@ -29,7 +29,9 @@ export function ZoneTravel({ onTravelled }: { onTravelled: () => void }) {
   const fresh = useGameStore((s) => s.newZone);
   const travelTo = useGameStore((s) => s.travelTo);
   const [target, setTarget] = useState<number | null>(null);
-  const zones = bookContent().zones.filter((z) => open.includes(z.zone));
+  const zones = bookContent()
+    .zones.filter((z) => open.includes(z.zone))
+    .sort((a, b) => Number(b.zone === fresh) - Number(a.zone === fresh));
   if (zones.length < 2) return null;
   const targetFile = zones.find((z) => z.zone === target);
 

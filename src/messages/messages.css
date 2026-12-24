@@ -6,6 +6,11 @@
   width: 100%;
 }
 
+/* A single button in the last row takes the full width. */
+.door__modes > :last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+
 .door__modes:empty {
   display: none;
 }
@@ -20,7 +25,7 @@
   border-color: var(--color-gold);
 }
 
-.button.messages-button:hover {
+.button.messages-button:hover:not(:disabled) {
   background: var(--color-villaluz-sun-pale);
 }
 

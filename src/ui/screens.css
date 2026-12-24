@@ -2240,6 +2240,10 @@ button.chip {
   margin-top: var(--space-4);
 }
 
+.map-stops.map-stops--regions:first-child {
+  margin: 0 0 var(--space-4);
+}
+
 @media (max-width: 40rem) {
   .map-stops--regions .map-stop {
     grid-template-columns: auto 1fr;
