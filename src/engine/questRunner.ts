@@ -1602,6 +1602,8 @@ export interface TaskView extends ViewBase {
   instruction: string | null;
   /** The English line to show on a tap, when `instruction` is Spanish ("es_on_tap"). */
   instructionEn: string | null;
+  /** The language of `instruction`. */
+  instructionLang: 'en' | 'es';
   prompt: PromptView | null;
   /** read_choose with a letter: the full letter. */
   letter: LetterView | null;
@@ -2226,9 +2228,15 @@ export function currentView(state: QuestRunState, ctx: QuestContext): QuestView 
 function instructionLines(
   task: { instruction?: string; instructionEs?: string },
   mode: InstructionMode,
-): { instruction: string | null; instructionEn: string | null } {
+): { instruction: string | null; instructionEn: string | null; instructionLang: 'en' | 'es' } {
   const en = task.instruction ?? null;
   const es = task.instructionEs ?? null;
-  if (mode === 'en' || es === null) return { instruction: en, instructionEn: null };
-  return { instruction: es, instructionEn: mode === 'es_on_tap' ? en : null };
+  if (mode === 'en' || es === null) {
+    return { instruction: en, instructionEn: null, instructionLang: 'en' };
+  }
+  return {
+    instruction: es,
+    instructionEn: mode === 'es_on_tap' ? en : null,
+    instructionLang: 'es',
+  };
 }

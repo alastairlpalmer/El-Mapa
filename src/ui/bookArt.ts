@@ -84,6 +84,9 @@ const LESSON_PICTURES: Readonly<Record<string, string>> = {
   'z6.c12-surrealismo': 'se-derrite',
   'z6.c13-guernica': 'en-blanco-y-negro',
   'z6.c14-musica-hoy': 'el-concierto',
+  // Zone 7 has no word pictures: two pictures of earlier words that fit the lessons.
+  'z7.c15-caprichos': 'el-misterio',
+  'z7.c16-juramento': 'el-gobierno',
 };
 
 export const lessonPicture = (questId: string): string | null => {

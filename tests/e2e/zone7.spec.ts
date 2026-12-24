@@ -24,7 +24,7 @@ interface SaveFile {
   questProgress: Record<string, unknown>[];
 }
 
-test('travel to Cádiz and play Zone 7 to the Constitution', async ({ page }, testInfo) => {
+test('travel to Cadiz and play Zone 7 to the Constitution', async ({ page }, testInfo) => {
   test.setTimeout(process.env.CI ? 900_000 : 420_000);
   const errors: string[] = [];
   page.on('pageerror', (error) => errors.push(error.message));
@@ -88,10 +88,10 @@ test('travel to Cádiz and play Zone 7 to the Constitution', async ({ page }, te
   // Quest 1: the first task instruction is in Spanish, with no English.
   await expect(page.locator('.door-note')).toContainText('La otra cara del mapa');
   await page.locator('.door__go', { hasText: 'Start' }).click();
-  const row = page.locator('.task__instruction-row');
-  for (let i = 0; i < 40 && !(await row.isVisible()); i += 1) await beat(page);
-  await expect(row.locator('.task__instruction').first()).toHaveAttribute('lang', 'es');
-  await expect(row.getByRole('button', { name: 'Show in English' })).toHaveCount(0);
+  const line = page.locator('.task__instruction[lang="es"]');
+  for (let i = 0; i < 40 && !(await line.isVisible()); i += 1) await beat(page);
+  await expect(line.first()).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Show in English' })).toHaveCount(0);
   await screenshot(page, 'zone7-instruction');
   await playToDoor(page, 300);
 
@@ -117,6 +117,6 @@ test('travel to Cádiz and play Zone 7 to the Constitution', async ({ page }, te
   await page.getByRole('tab', { name: 'Museum' }).click();
   await expect(page.locator('[data-tool-card="como-si"]')).toBeVisible();
   await expect(page.locator('[data-tool-card="concesivas"]')).toBeVisible();
-  await expect(page.locator('[data-postcard="z7.postcard-pepa"]')).toBeVisible();
+  await expect(page.locator('[data-postcard="z7.postcard-la-pepa"]')).toBeVisible();
   expect(errors).toEqual([]);
 });
