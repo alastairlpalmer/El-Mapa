@@ -464,16 +464,3 @@ button.stamp {
     clip-path: inset(50%);
   }
 }
-
-/* A small phone: a full bag of four fits beside the two other parts of the bar. */
-@media (max-width: 26rem) {
-  .errand__bar,
-  .errand__bag {
-    gap: var(--space-1);
-  }
-
-  .errand__bag :is(li, .portrait, .errand__letter) {
-    width: calc(var(--space-6) + var(--space-1));
-    height: calc(var(--space-6) + var(--space-1));
-  }
-}
