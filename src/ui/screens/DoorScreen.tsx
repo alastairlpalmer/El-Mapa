@@ -16,7 +16,7 @@ import { LevelScreen } from '@/progress/LevelScreen';
 import { useAuthStore } from '@/store/authStore';
 import { useGameStore } from '@/store/gameStore';
 import { assetUrl } from '@/ui/asset';
-import { EmailLogin } from '@/ui/components/EmailLogin';
+import { DoorWelcome } from '@/ui/components/DoorWelcome';
 import { bookContent, questMinutes, questTitle } from '@/ui/contentLookup';
 import { COPY } from '@/ui/copy';
 import { ModeButtonText } from '@/ui/components/ModeButtonText';
@@ -62,7 +62,7 @@ export function DoorScreen() {
   const closeLevel = useCallback(() => setLevelOpen(false), []);
   const [book, setBook] = useState<BookTab | null>(null);
   useEffect(() => buttonRef.current?.focus(), [authStatus]);
-  // Email first, then a code (decision 2). Without Supabase the game is local only.
+  // Play now or log in. Without Supabase the game is local only.
   const needsLogin = authStatus === 'signedOut';
 
   const firstRun = !canResume && questProgress.length === 0;
@@ -157,10 +157,14 @@ export function DoorScreen() {
         </h1>
         <section className="door-note" aria-label="Front door">
           {needsLogin ? (
-            <>
-              <p className="door-note__head">{COPY.door.welcome}</p>
-              <EmailLogin onPlayLocal={playLocal} autoFocus />
-            </>
+            <DoorWelcome
+              ready={questId !== null}
+              onPlay={() => {
+                playLocal();
+                // A new player goes in at once. Others see their home first.
+                if (firstRun) go();
+              }}
+            />
           ) : (
             <>
               {home && <LevelButton onOpen={() => setLevelOpen(true)} />}

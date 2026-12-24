@@ -20,7 +20,7 @@ If the address changes, change `og:url` and `og:image` in `index.html` too.
 ## Open accounts
 
 Supabase > **Authentication > Sign In / Providers**: turn **Allow new users to sign up** on.
-The game asks the server, so **Create an account** shows on the next visit. No new build is needed.
+The game asks the server, so the front door shows **Log in or create an account** on the next visit. No new build is needed.
 
 To close accounts, turn it off. Players who have an account can still log in.
 
