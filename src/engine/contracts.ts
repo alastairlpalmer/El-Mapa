@@ -94,6 +94,8 @@ export interface PlayerSettings {
   lantern?: LanternSave;
   /** Los recados, the messenger game. */
   messages?: MessagesSave;
+  /** Best results of the challenge replays (Desafío), by the id of the written quest. */
+  challenges?: Record<string, ChallengeSave>;
   /** Levels: what the player saw, and what they put away. The XP itself is not saved. */
   levels?: LevelsSave;
   /** The look of the player's character. Missing = the player did not make one yet. */
@@ -129,6 +131,15 @@ export interface CharacterLook {
   outfitColour: string;
   hat: string;
   keepsake: string;
+}
+
+/** The best challenge result of one quest. */
+export interface ChallengeSave {
+  /** Best accuracy, 0 to 1. */
+  best: number;
+  stars: 0 | 1 | 2 | 3;
+  /** When the player last played this challenge. */
+  at: string;
 }
 
 export interface LanternSave {

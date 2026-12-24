@@ -2959,3 +2959,43 @@ button.chip {
 .button.echo-button:hover:not(:disabled) {
   background: var(--color-villaluz-indigo);
 }
+
+/* Desafío: the actions of a finished quest and the stars of its best challenge. */
+.map-stop__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: var(--space-2);
+}
+
+.button.challenge-button {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.challenge-stars {
+  display: inline-flex;
+  gap: var(--space-1);
+}
+
+.challenge-stars .star {
+  opacity: 0.45;
+}
+
+.challenge-stars .star--on {
+  opacity: 1;
+  color: var(--color-gold);
+  fill: currentColor;
+}
+
+/* On a narrow screen the two buttons go on their own row under the title. */
+@media (max-width: 40rem) {
+  .map-stop:has(.map-stop__actions) {
+    grid-template-columns: auto 1fr;
+  }
+
+  .map-stop__actions {
+    grid-column: 1 / -1;
+  }
+}

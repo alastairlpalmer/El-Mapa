@@ -14,6 +14,7 @@
 | Zone 6 (El Mundo Hoy)        | Built and playable. Gate check not passed yet: see `gate-checks/zone-6.md`.                                   |
 | Favours (side quests)        | Two in each zone, three in Zone 1 (13). Built and tested. Spanish not checked: see `native-check/favours.md`. |
 | El Pozo de los Ecos          | Dictation game from the plan: words and short lines from finished quests. Built and tested.                   |
+| Desafío (challenges)         | Every finished quest can be played again, harder: typed sentences, dictation, no hints. Best result as stars. |
 | Rosa's lantern (night game)  | Built and playable. See `docs/lantern.md`.                                                                    |
 | Los recados (messenger game) | Built and playable. See `docs/messages.md`.                                                                   |
 | The player's character       | Built and playable. See `docs/character.md`.                                                                  |

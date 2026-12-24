@@ -107,6 +107,16 @@ export const PLAYER_CONTENT_SETTINGS = {
       storiesRead: count,
     })
     .optional(),
+  challenges: z
+    .record(
+      contentId,
+      z.object({
+        best: share,
+        stars: z.union([z.literal(0), z.literal(1), z.literal(2), z.literal(3)]),
+        at: isoDate,
+      }),
+    )
+    .optional(),
   levels: z.object({ seen: count, hidden: z.array(lookId).max(100) }).optional(),
   // The ids are not checked: another version of the game can have more choices (src/player/look.ts).
   character: z

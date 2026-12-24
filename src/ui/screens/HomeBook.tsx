@@ -177,20 +177,18 @@ function MapPage({ onPlay }: { onPlay: () => void }) {
             </span>
             {stop.status === 'locked' ? (
               <span className="map-stop__status">{C.stopStatus.locked}</span>
+            ) : stop.status === 'done' ? (
+              <DoneActions questId={stop.questId} onPlay={onPlay} />
             ) : (
               <button
                 type="button"
-                className={
-                  stop.status === 'done'
-                    ? 'button button--small button--quiet'
-                    : 'button button--small'
-                }
+                className="button button--small"
                 onClick={() => {
                   onPlay();
                   void startQuest(stop.questId);
                 }}
               >
-                {stop.status === 'done' ? C.again : C.play}
+                {C.play}
               </button>
             )}
           </li>
@@ -219,20 +217,18 @@ function MapPage({ onPlay }: { onPlay: () => void }) {
                   <span className="map-stop__status">
                     {f.after ? C.opensAfter(f.after.es) : C.favourLocked}
                   </span>
+                ) : f.status === 'done' ? (
+                  <DoneActions questId={f.questId} onPlay={onPlay} />
                 ) : (
                   <button
                     type="button"
-                    className={
-                      f.status === 'done'
-                        ? 'button button--small button--quiet'
-                        : 'button button--small'
-                    }
+                    className="button button--small"
                     onClick={() => {
                       onPlay();
                       void startQuest(f.questId);
                     }}
                   >
-                    {f.status === 'done' ? C.again : C.play}
+                    {C.play}
                   </button>
                 )}
               </li>
@@ -266,6 +262,53 @@ function MapPage({ onPlay }: { onPlay: () => void }) {
       )}
       {newZone === null && <ZoneTravel onTravelled={onPlay} />}
     </>
+  );
+}
+
+/**
+ * The actions of a finished quest: play it again as it is, or as a harder challenge.
+ * The stars show the best challenge result.
+ */
+function DoneActions({ questId, onPlay }: { questId: string; onPlay: () => void }) {
+  const startQuest = useGameStore((s) => s.startQuest);
+  const startChallenge = useGameStore((s) => s.startChallenge);
+  const info = useGameStore((s) => s.challengeInfo());
+  const saved = useGameStore((s) => s.profile?.settings.challenges?.[questId]);
+  const stars = saved?.stars ?? 0;
+  return (
+    <span className="map-stop__actions">
+      <button
+        type="button"
+        className="button button--small button--quiet"
+        onClick={() => {
+          onPlay();
+          void startQuest(questId);
+        }}
+      >
+        {C.again}
+      </button>
+      {info && (
+        <button
+          type="button"
+          className="button button--small challenge-button"
+          data-testid={`challenge-${questId}`}
+          data-stars={stars}
+          title={info.help}
+          aria-label={C.challenge(info.title.es, stars)}
+          onClick={() => {
+            onPlay();
+            void startChallenge(questId);
+          }}
+        >
+          <span lang="es">{info.title.es}</span>
+          <span className="challenge-stars" aria-hidden="true">
+            {[1, 2, 3].map((n) => (
+              <Icon key={n} name="star" className={n <= stars ? 'star star--on' : 'star'} />
+            ))}
+          </span>
+        </button>
+      )}
+    </span>
   );
 }
 
@@ -308,7 +351,9 @@ function GalleryPage({ onPlay }: { onPlay: () => void }) {
                   <span className="map-stop__en">{lesson.title.en}</span>
                 )}
               </span>
-              {open ? (
+              {done ? (
+                <DoneActions questId={lesson.id} onPlay={onPlay} />
+              ) : open ? (
                 <button
                   type="button"
                   className="button button--small"
