@@ -2535,11 +2535,11 @@ button.chip {
   }
 }
 
-.map-stop__en,
 .map-stops--regions + .map-top {
   margin-top: var(--space-4);
 }
 
+.map-stop__en,
 .map-stop__status {
   color: var(--color-text-muted);
   font-size: var(--text-sm);

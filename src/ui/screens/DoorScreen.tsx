@@ -24,7 +24,8 @@ import { ZONE_COPY } from '@/ui/zoneCopy';
 /** The scene object of the front door. The door hotspot does the same as the button. */
 const DOOR_OBJECT = 'outside.puerta';
 
-const percent = (share: number) => Math.round(share * 100);
+// Down, so that the screen never says 80% while the region is still closed.
+const percent = (share: number) => Math.floor(share * 100 + 1e-9);
 
 const TITLE_STYLE = {
   '--title-scroll': `url("${assetUrl('art/book/title.webp')}")`,
@@ -95,7 +96,7 @@ export function DoorScreen() {
   // The story of this region is finished: say what opens the next one, or go there.
   const zoneFile = bookContent().zones.find((z) => z.zone === zone);
   const allDone = home && !canResume && !nextQuestId;
-  const toNewRegion = allDone && newZoneName !== null;
+  const toNewRegion = allDone && newZone !== null && newZone > zone;
   if (allDone && !offerReview && zoneFile) {
     const { conditions } = canOpenNextZone(
       zoneFile,
