@@ -17,6 +17,7 @@
 | Rosa's lantern (night game)  | Built and playable. See `docs/lantern.md`.                                                                    |
 | Los recados (messenger game) | Built and playable. See `docs/messages.md`.                                                                   |
 | The player's character       | Built and playable. See `docs/character.md`.                                                                  |
+| XP, levels and rewards       | Built and playable. See `docs/levels.md`. Spanish not checked: see `native-check/levels.md`.                  |
 
 Next action: the owner plays Zone 1 and Zone 2 (`gate-checks/phase-2.md`, `phase-3.md`, `phase-5.md`). Phase 4 needs a Claude API key (`docs/ai-feedback.md`).
 

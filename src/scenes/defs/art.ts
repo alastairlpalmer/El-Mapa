@@ -14,6 +14,9 @@ export const zone2Part = (name: string): TextureDef => ({ path: `art/zone2/${nam
 /** A painted part of a Zone 3 scene. Source: scripts/art/sources/zone3.mjs. */
 export const zone3Part = (name: string): TextureDef => ({ path: `art/zone3/${name}.webp` });
 
+/** A painted background of Zone 4: nature and food only. Source: scripts/art/sources/zone4.mjs. */
+export const zone4Part = (name: string): TextureDef => ({ path: `art/zone4/${name}.webp` });
+
 /** An engraved part of a Zone 5 scene. Source: scripts/art/sources/zone5.mjs. */
 export const zone5Part = (name: string): TextureDef => ({ path: `art/zone5/${name}.webp` });
 

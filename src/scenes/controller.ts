@@ -55,6 +55,8 @@ export interface SceneCommands {
   setSpeaking(objectId: SceneObjectId | null): void;
   /** Shows the player's own character in the scenes that have a place for it. Null = nobody. */
   setPlayer(sprite: PlayerSprite | null): void;
+  /** Shows these extra things in the scenes that have a place for them (`SceneDef.extras`). */
+  setExtras(ids: readonly SceneObjectId[]): void;
   /** A short reaction of a character. */
   react(objectId: SceneObjectId, mood: CharacterMood): void;
 }
@@ -139,6 +141,10 @@ export function createSceneController(): SceneController & SceneControllerHost {
     },
     highlightObject: (objectId) => send((e) => e.highlightObject(objectId)),
     setPlayer: (sprite) => send((e) => e.setPlayer(sprite)),
+    setExtras: (ids) => {
+      const copy = [...ids];
+      send((e) => e.setExtras(copy));
+    },
     // Only for now: a mouth that moves late is worse than a mouth that does not move.
     setSpeaking: (objectId) => engine?.setSpeaking(objectId),
     react: (objectId, mood) => engine?.react(objectId, mood),
