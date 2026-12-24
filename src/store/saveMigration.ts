@@ -97,7 +97,7 @@ export const PLAYER_CONTENT_SETTINGS = {
       }),
     )
     .optional(),
-  zone: z.number().int().min(1).max(6).optional(),
+  zone: z.number().int().min(1).max(12).optional(),
   lantern: z.object({ lights: count, walks: count, pagesRead: count }).optional(),
   messages: z
     .object({
@@ -130,7 +130,7 @@ export const PLAYER_CONTENT_SETTINGS = {
       keepsake: lookId,
     })
     .optional(),
-  visitedZones: z.array(z.number().int().min(1).max(6)).max(6).optional(),
+  visitedZones: z.array(z.number().int().min(1).max(12)).max(12).optional(),
   letters: z
     .record(
       z.string(),

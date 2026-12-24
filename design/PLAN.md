@@ -163,6 +163,7 @@ Each main grammar point is a power that changes what the player can do in the wo
 | **El Futuro** (the future) | Simple future tense | Zone 3 | The player makes predictions that open new paths. |
 | **El Deseo** (the wish) | Present subjunctive (“Quiero que...”, “Ojalá...”) | Zone 4 (start), Zone 5 (full) | Magic: wishes and requests change the world. |
 | **El Si** (the “if”) | Conditional and “si” clauses | Zone 6 | Alternative histories: “Si Rosa no hubiera...” (If Rosa had not...) |
+| **La Palabra** (the word, “the floor”) | Past subjunctive in all uses, como si, concessives, passive se, connectors, register | Zone 7 | Words change minds: the player persuades people, and their choices change. |
 
 **How a power opens**
 
@@ -218,7 +219,7 @@ The stability numbers are starting values. Tune them after playtests.
 
 ## Zone map
 
-The game has six zones, from A1 to C1. The MVP builds Zone 1 only. Zones 2–6 are a direction, and their details can change.
+The game has seven zones, from A1 to C2 (Zone 7 added in December 2026). The MVP builds Zone 1 only. Zones 2–6 are a direction, and their details can change.
 
 | Zone | CEFR | Place and time | Language themes | History, geography, literature | Final event (boss) |
 | --- | --- | --- | --- | --- | --- |
@@ -228,6 +229,7 @@ The game has six zones, from A1 to C1. The MVP builds Zone 1 only. Zones 2–6 a
 | 4. Las Américas | B1–B2 | Tenochtitlan (Mexico) and Cusco (the Andes) | Nature, food, comparing, giving opinions | Aztec and Inca civilisations. The conquest, told from more than one point of view. Nahuatl and Quechua words (chocolate, tomate, cancha) | Present two accounts of one historical event |
 | 5. La Biblioteca | B2 | A library where the player enters books | Storytelling, emotions, wishes, the subjunctive | Don Quijote, Lazarillo de Tormes, Bécquer, Rubén Darío (all public domain) | Write a new chapter of Don Quijote |
 | 6. El Mundo Hoy | C1 | Present-day Spain, Mexico, Argentina, Colombia, the Caribbean | News, debate, work, formal and informal language | Modern culture and society | Host a radio programme |
+| 7. La Otra Cara | C2 | Cádiz under French siege, 1810–1812 | Nuance, irony, wordplay, debate, register, summary and paraphrase | The Cortes de Cádiz, the Constitution of 1812 (“La Pepa”), freedom of the press | Win a public debate in a café, then report it. Outline: `design/narrative/zone7-outline.md` |
 
 **Literature and copyright**
 
@@ -262,6 +264,8 @@ Culture lessons are short, optional side levels (5–10 minutes each). In each o
 | 12 | El sueño surrealista | Salvador Dalí and Joan Miró (painters) | B2–C1 | Conditional and “si” clauses | Build a dream scene: “Si los relojes fueran blandos...” | Describe only. No copies of their works. |
 | 13 | Guernica | Pablo Picasso (painter) | C1 | History, opinion, debate | Learn about the 1937 bombing and the painting. Give and defend an opinion. | Describe only. Link to the Reina Sofía museum. |
 | 14 | Música de hoy | Modern Spanish musicians | C1 | Slang, interviews, opinions | Prepare questions for an interview on the Zone 6 radio programme | Describe only. Link to official videos outside the game. |
+| 15 | Los Caprichos | Francisco de Goya (etchings, 1799) | C2 | Irony, satire, double meaning | Find the double meaning in a caption, then write an ironic caption | Public domain |
+| 16 | El juramento | José Casado del Alisal (painting, 1863) | C2 | Passive se, ser and estar | Find people in the painting from spoken clues, then write what happened | Public domain |
 
 **Design rules**
 

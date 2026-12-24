@@ -1,0 +1,275 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.c16-juramento",
+  "zone": 7,
+  "title": {
+    "es": "El juramento",
+    "en": "The oath"
+  },
+  "place": "galeria",
+  "minutes": 10,
+  "requires": ["z7.q6-venia"],
+  "newWords": [
+    "z7.el-juramento",
+    "z7.jurar",
+    "z7.la-escena",
+    "z7.solemne",
+    "z7.estar-de-pie",
+    "z7.el-escano"
+  ],
+  "passAccuracy": 0.75,
+  "culture": {
+    "person": "José Casado del Alisal",
+    "rights": "public_domain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Juramento_de_las_Cortes_de_C%C3%A1diz_en_1810",
+      "https://en.wikipedia.org/wiki/Cortes_of_C%C3%A1diz",
+      "https://www.congreso.es/"
+    ]
+  },
+  "rewards": [],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z7.c16.s1",
+      "scene": "casa.hall",
+      "en": "Back in the Galería del Tiempo. Inés points to a large painting full of men in dark coats."
+    },
+    {
+      "kind": "line",
+      "id": "z7.c16.s2",
+      "introduces": ["z7.el-juramento"],
+      "speaker": "ines",
+      "es": "Este cuadro es de José Casado del Alisal, de 1863. Muestra el juramento de las Cortes en 1810.",
+      "en": "This painting is by José Casado del Alisal, from 1863. It shows the oath of the Cortes in 1810.",
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z7.c16.s3",
+      "introduces": ["z7.jurar"],
+      "speaker": "ines",
+      "es": "Los diputados juraron defender la nación. Se juró en una iglesia de la Isla de León.",
+      "en": "The deputies swore to defend the nation. The oath was taken in a church on the Isla de León.",
+      "words": ["z7.el-diputado"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.c16.s3.1",
+      "type": "fill_gap",
+      "text": "Los diputados ___ defender la nación.",
+      "en": "The deputies swore to defend the nation.",
+      "answer": ["juraron"],
+      "instruction": "Say that the deputies swore to defend the nation.",
+      "instructionEs": "Di qué hicieron los diputados.",
+      "words": ["z7.jurar"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.c16.s4",
+      "introduces": ["z7.la-escena", "z7.solemne", "z7.estar-de-pie"],
+      "speaker": "ines",
+      "es": "La escena es solemne: casi todos están de pie, con la mano levantada.",
+      "en": "The scene is solemn: almost everyone is standing, with a raised hand.",
+      "words": []
+    },
+    {
+      "kind": "note",
+      "id": "z7.c16.s5",
+      "en": "Ser and estar again. La escena es solemne: what it is like. Los diputados están de pie: their position at that moment. Passive se for what happened: se juró, se ve."
+    },
+    {
+      "kind": "task",
+      "id": "z7.c16.s5.1",
+      "type": "fill_gap",
+      "text": "La escena ___ solemne.",
+      "en": "The scene is solemn.",
+      "answer": ["es"],
+      "instruction": "Say that the scene is solemn.",
+      "instructionEs": "Describe el ambiente del cuadro.",
+      "words": ["z7.la-escena", "z7.solemne"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.c16.s5.2",
+      "type": "fill_gap",
+      "text": "Los diputados ___ de pie.",
+      "en": "The deputies are standing.",
+      "answer": ["están"],
+      "instruction": "Say that the deputies are standing.",
+      "instructionEs": "Describe la postura de los diputados.",
+      "words": ["z7.estar-de-pie"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.c16.s6",
+      "speaker": "ines",
+      "es": "Ahora un juego. Te doy pistas y tú buscas a la persona en el cuadro.",
+      "en": "Now a game. I give you clues and you find the person in the painting.",
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z7.c16.s7",
+      "introduces": ["z7.el-escano"],
+      "speaker": "ines",
+      "es": "Mi diputado no está en su escaño: está de pie, con el brazo derecho levantado hacia el altar.",
+      "en": "My deputy is not in his seat: he is standing, with his right arm raised towards the altar.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.c16.s7.1",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "ines",
+        "es": "Busca a un hombre que no está sentado en su escaño: está de pie, cerca del altar, y levanta la mano.",
+        "en": "Look for a man who is not sitting in his seat: he is standing near the altar, raising his hand.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "A man standing near the altar, raising his hand",
+          "correct": true
+        },
+        {
+          "en": "A man sitting in his seat, reading",
+          "correct": false
+        },
+        {
+          "en": "A man asleep at the back of the church",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z7.el-escano", "z7.estar-de-pie"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.c16.s7.2",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "ines",
+        "es": "En el cuadro se ve a los diputados de pie, con la mano derecha levantada, delante del altar.",
+        "en": "In the painting you can see the deputies standing, with their right hands raised, in front of the altar.",
+        "audioOnly": true
+      },
+      "answer": [
+        "En el cuadro se ve a los diputados de pie, con la mano derecha levantada, delante del altar."
+      ],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z7.estar-de-pie"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.c16.s7.3",
+      "type": "build_sentence",
+      "check": true,
+      "tiles": [
+        "El",
+        "24",
+        "de",
+        "septiembre",
+        "de",
+        "1810",
+        "se",
+        "juró",
+        "defender",
+        "la",
+        "nación.",
+        "jura",
+        "jurará",
+        "juraba"
+      ],
+      "answer": ["El 24 de septiembre de 1810 se juró defender la nación."],
+      "en": "On 24 September 1810, an oath was sworn to defend the nation.",
+      "instruction": "Write what happened: on 24 September 1810, an oath was sworn to defend the nation.",
+      "instructionEs": "Escribe qué pasó aquel día. Toca las palabras en orden.",
+      "words": ["z7.jurar", "z7.el-juramento"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.c16.s7.4",
+      "type": "dialogue_choice",
+      "check": true,
+      "prompt": {
+        "speaker": "ines",
+        "es": "¿Cómo describirías el ambiente del cuadro?",
+        "en": "How would you describe the mood of the painting?"
+      },
+      "options": [
+        {
+          "es": "Es una escena solemne: nadie sonríe y todos están muy serios.",
+          "en": "It is a solemn scene: nobody smiles and everyone is very serious.",
+          "correct": true
+        },
+        {
+          "es": "Es una fiesta: todos están contentísimos.",
+          "en": "It is a party: everyone is delighted.",
+          "correct": false
+        },
+        {
+          "es": "Es un cuadro aburrido, la verdad.",
+          "en": "It is a boring painting, to be honest.",
+          "correct": false
+        }
+      ],
+      "instruction": "Describe the mood of the painting.",
+      "instructionEs": "Describe el ambiente del cuadro.",
+      "words": ["z7.solemne", "z7.la-escena"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.c16.s7.5",
+      "type": "say_repeat",
+      "check": true,
+      "say": {
+        "es": "Fue un juramento solemne.",
+        "en": "It was a solemn oath."
+      },
+      "answer": ["Fue un juramento solemne."],
+      "instruction": "Say it: it was a solemn oath.",
+      "instructionEs": "Dilo con voz solemne.",
+      "words": ["z7.el-juramento", "z7.solemne"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.c16.s7.6",
+      "type": "fill_gap",
+      "check": true,
+      "text": "Cada diputado tenía su ___.",
+      "en": "Each deputy had his seat.",
+      "answer": ["escaño"],
+      "instruction": "Say that each deputy had his seat.",
+      "instructionEs": "Di qué tenía cada diputado.",
+      "words": ["z7.el-escano"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.c16.s7.7",
+      "type": "match_pairs",
+      "check": true,
+      "matchWith": "en",
+      "pairs": [
+        "z7.el-juramento",
+        "z7.jurar",
+        "z7.la-escena",
+        "z7.solemne",
+        "z7.estar-de-pie",
+        "z7.el-escano"
+      ],
+      "instruction": "Match each phrase to its meaning.",
+      "instructionEs": "Une cada expresión con su significado.",
+      "words": []
+    },
+    {
+      "kind": "summary",
+      "id": "z7.c16.s8",
+      "en": "{newWordCount} new words. The oath of the Cortes, 1810: a solemn scene. You found people from spoken clues."
+    }
+  ]
+}

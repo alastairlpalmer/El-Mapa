@@ -12,6 +12,7 @@
 | Zone 4 (Las Américas)        | Built and playable. Gate check not passed yet: see `gate-checks/zone-4.md`.                                   |
 | Zone 5 (La Biblioteca)       | Built and playable. Gate check not passed yet: see `gate-checks/zone-5.md`.                                   |
 | Zone 6 (El Mundo Hoy)        | Built and playable. Gate check not passed yet: see `gate-checks/zone-6.md`.                                   |
+| Zone 7 (La Otra Cara, C2)    | Content built (Cádiz 1812). Voices not made yet. Spanish not checked: see `native-check/zone-7.md`.           |
 | Favours (side quests)        | Two in each zone, three in Zone 1 (13). Built and tested. Spanish not checked: see `native-check/favours.md`. |
 | El Pozo de los Ecos          | Dictation game from the plan: words and short lines from finished quests. Built and tested.                   |
 | Desafío (challenges)         | Every finished quest can be played again, harder: typed sentences, dictation, no hints. Best result as stars. |

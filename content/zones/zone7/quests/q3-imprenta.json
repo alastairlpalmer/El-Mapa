@@ -1,0 +1,608 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.q3-imprenta",
+  "zone": 7,
+  "title": {
+    "es": "La imprenta",
+    "en": "The printing press"
+  },
+  "place": "imprenta",
+  "minutes": 20,
+  "requires": ["z7.q2-como-si"],
+  "newWords": [
+    "z7.la-imprenta",
+    "z7.el-impresor",
+    "z7.la-libertad-de-imprenta",
+    "z7.la-censura",
+    "z7.en-resumen",
+    "z7.se-busca",
+    "z7.se-prohibe",
+    "z7.se-ruega",
+    "z7.se-rumorea-que",
+    "z7.fue-aprobado-por",
+    "z7.la-errata",
+    "z7.el-ejemplar",
+    "z7.lo-esencial-es-que",
+    "z7.a-grandes-rasgos",
+    "z7.en-pocas-palabras"
+  ],
+  "passAccuracy": 0.75,
+  "rewards": [
+    {
+      "kind": "friend",
+      "characterId": "fermin"
+    },
+    {
+      "kind": "friend",
+      "characterId": "pepa"
+    },
+    {
+      "kind": "tool_card",
+      "grammarId": "se-pasiva"
+    }
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z7.q3.s1",
+      "scene": "cadiz.imprenta",
+      "en": "Fermín’s press: ink, paper, the smell of oil. A huge wooden press creaks with every sheet."
+    },
+    {
+      "kind": "line",
+      "id": "z7.q3.s2",
+      "introduces": ["z7.la-imprenta"],
+      "speaker": "fermin",
+      "es": "¿Tú eres {g:el traductor|la traductora}? Bien. No tengo tiempo. Esto es una imprenta, no un salón.",
+      "en": "Are you the translator? Good. I have no time. This is a printing press, not a drawing room.",
+      "words": ["z3.el-traductor"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.q3.s3",
+      "introduces": ["z7.el-impresor"],
+      "speaker": "pepa",
+      "es": "Mi padre es el mejor impresor de Cádiz. Y el más gruñón.",
+      "en": "My father is the best printer in Cádiz. And the grumpiest.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.q3.s3.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "pepa",
+        "es": "Mi padre es el mejor impresor de Cádiz, pero tiene muy mal genio por las mañanas.",
+        "en": "My father is the best printer in Cádiz, but he is very bad-tempered in the mornings.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Her father is a great printer, but grumpy in the mornings",
+          "correct": true
+        },
+        {
+          "en": "Her father sells books in the mornings",
+          "correct": false
+        },
+        {
+          "en": "Her father is the worst printer in Cádiz",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z7.el-impresor"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.q3.s4",
+      "introduces": ["z7.la-libertad-de-imprenta", "z7.la-censura"],
+      "speaker": "pepa",
+      "es": "Desde 1810 hay libertad de imprenta. Ya no hay que enseñar cada página a la censura.",
+      "en": "Since 1810 there has been freedom of the press. You no longer have to show every page to the censors.",
+      "words": []
+    },
+    {
+      "kind": "note",
+      "id": "z7.q3.s5",
+      "en": "The decree of freedom of the press was signed on 10 November 1810. Before it, censors read every page before it was printed."
+    },
+    {
+      "kind": "task",
+      "id": "z7.q3.s5.1",
+      "type": "fill_gap",
+      "prompt": {
+        "speaker": "fermin",
+        "es": "¿Sabes qué cambió en 1810?",
+        "en": "Do you know what changed in 1810?"
+      },
+      "text": "En 1810 se acabó la ___ previa.",
+      "en": "In 1810, prior censorship came to an end.",
+      "answer": ["censura"],
+      "instruction": "Say that in 1810 prior censorship came to an end.",
+      "instructionEs": "Di qué se acabó en 1810.",
+      "words": ["z7.la-censura"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.q3.s6",
+      "speaker": "fermin",
+      "es": "Escucha. Te leo una noticia inglesa y tú me la dices en dos líneas. ¡En dos líneas!",
+      "en": "Listen. I’ll read you an English news story and you tell it to me in two lines. In two lines!",
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z7.q3.s7",
+      "speaker": "fermin",
+      "es": "Varios barcos ingleses salieron de Lisboa hace cuatro días con harina, carne salada y pólvora, y si el viento no cambia llegarán antes del domingo.",
+      "en": "Several English ships left Lisbon four days ago with flour, salted meat and gunpowder, and if the wind does not change they will arrive before Sunday.",
+      "audioOnly": true,
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z7.q3.s8",
+      "introduces": ["z7.en-resumen"],
+      "speaker": "fermin",
+      "es": "Bueno. En resumen, ¿qué pasa?",
+      "en": "Well. To sum up, what is happening?",
+      "words": []
+    },
+    {
+      "kind": "note",
+      "id": "z7.q3.s9",
+      "en": "Passive se: the thing is the subject, the verb agrees. Se vende una imprenta. Se venden libros. Impersonal se: no subject. Se dice que... (people say that). Se espera que... (it is expected that).",
+      "toolCard": "se-pasiva"
+    },
+    {
+      "kind": "task",
+      "id": "z7.q3.s9.1",
+      "type": "build_sentence",
+      "tiles": [
+        "En",
+        "resumen,",
+        "se",
+        "espera",
+        "que",
+        "los",
+        "ingleses",
+        "traigan",
+        "comida",
+        "esta",
+        "semana.",
+        "traen",
+        "esperan",
+        "trajeran"
+      ],
+      "answer": ["En resumen, se espera que los ingleses traigan comida esta semana."],
+      "en": "To sum up, the English are expected to bring food this week.",
+      "instruction": "Sum it up: the English are expected to bring food this week.",
+      "instructionEs": "Resume la noticia para Fermín. Toca las palabras en orden.",
+      "words": ["z7.en-resumen"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.q3.s10",
+      "introduces": ["z7.se-busca", "z7.se-prohibe"],
+      "speaker": "pepa",
+      "es": "Ahora los anuncios. Mira: «Se busca aprendiz. Se prohíbe fumar junto a la tinta».",
+      "en": "Now the notices. Look: “Apprentice wanted. Smoking near the ink is forbidden.”",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.q3.s10.1",
+      "type": "fill_gap",
+      "prompt": {
+        "speaker": "pepa",
+        "es": "Una señora ha perdido su perro. Escribe tú el anuncio.",
+        "en": "A lady has lost her dog. You write the notice."
+      },
+      "text": "Se ___ perro blanco, perdido cerca del muelle.",
+      "en": "Wanted: a white dog, lost near the quay.",
+      "answer": ["busca"],
+      "instruction": "Write the notice: wanted, a white dog lost near the quay.",
+      "instructionEs": "Escribe el anuncio del perro perdido.",
+      "words": ["z7.se-busca", "z7.el-muelle"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q3.s10.2",
+      "type": "fill_gap",
+      "text": "Se ___ subir a la muralla de noche.",
+      "en": "Going up onto the city wall at night is forbidden.",
+      "answer": ["prohíbe"],
+      "instruction": "Write the notice: going up onto the city wall at night is forbidden.",
+      "instructionEs": "Escribe el aviso de la Junta.",
+      "words": ["z7.se-prohibe"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.q3.s11",
+      "introduces": ["z7.se-ruega"],
+      "speaker": "pepa",
+      "es": "Y para pedir algo con educación, se escribe «se ruega».",
+      "en": "And to ask for something politely, you write “se ruega”.",
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z7.q3.s12",
+      "introduces": ["z7.se-rumorea-que"],
+      "speaker": "fermin",
+      "es": "Se rumorea que los franceses van a bombardear la calle Ancha. No lo publiques hasta que se confirme.",
+      "en": "It is rumoured that the French are going to bomb the Calle Ancha. Don’t publish it until it is confirmed.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.q3.s12.1",
+      "type": "dialogue_choice",
+      "prompt": {
+        "speaker": "fermin",
+        "es": "¿Cómo escribo lo del bombardeo, si no es seguro?",
+        "en": "How do I write the bombing story, if it is not certain?"
+      },
+      "options": [
+        {
+          "es": "Se rumorea que los franceses atacarán la calle Ancha, aunque nadie lo ha confirmado.",
+          "en": "It is rumoured that the French will attack the Calle Ancha, although nobody has confirmed it.",
+          "correct": true
+        },
+        {
+          "es": "Los franceses atacarán la calle Ancha mañana por la noche.",
+          "en": "The French will attack the Calle Ancha tomorrow night.",
+          "correct": false
+        },
+        {
+          "es": "Dicen por ahí cosas, pero vete tú a saber.",
+          "en": "People say things, but who knows.",
+          "correct": false
+        }
+      ],
+      "instruction": "Write the rumour for the paper. Careful: it is not confirmed.",
+      "instructionEs": "Escribe el rumor para el periódico, con cuidado.",
+      "words": ["z7.se-rumorea-que"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.q3.s13",
+      "speaker": "fermin",
+      "es": "Y el titular de hoy: «Las Cortes aprueban el decreto». Pásalo a pasiva, que queda más serio.",
+      "en": "And today’s headline: “The Cortes pass the decree”. Put it in the passive, it sounds more serious.",
+      "words": ["z6.el-titular"]
+    },
+    {
+      "kind": "note",
+      "id": "z7.q3.s14",
+      "introduces": ["z7.fue-aprobado-por"],
+      "en": "Ser + participle + por: the passive of laws and newspapers. Las Cortes aprobaron el decreto → el decreto fue aprobado por las Cortes. The participle agrees: la ley fue aprobada."
+    },
+    {
+      "kind": "task",
+      "id": "z7.q3.s14.1",
+      "type": "fill_gap",
+      "text": "El decreto ___ por las Cortes.",
+      "en": "The decree was passed by the Cortes.",
+      "answer": ["fue aprobado"],
+      "instruction": "Write the headline in the passive: the decree was passed by the Cortes.",
+      "instructionEs": "Escribe el titular en pasiva. Faltan dos palabras.",
+      "words": ["z7.fue-aprobado-por"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q3.s14.2",
+      "type": "fill_gap",
+      "text": "La ley ___ aprobada por las Cortes en 1810.",
+      "en": "The law was passed by the Cortes in 1810.",
+      "answer": ["fue"],
+      "instruction": "Say that the law was passed by the Cortes in 1810.",
+      "instructionEs": "Completa la frase en pasiva.",
+      "words": ["z7.fue-aprobado-por", "z6.la-ley"]
+    },
+    {
+      "kind": "narration",
+      "id": "z7.q3.s15",
+      "en": "Pepa brings a fresh proof. She is laughing so hard that she cannot speak."
+    },
+    {
+      "kind": "line",
+      "id": "z7.q3.s16",
+      "introduces": ["z7.la-errata"],
+      "speaker": "pepa",
+      "es": "¡Mira esta errata! Querían poner «bello» y han puesto «vello»: «Se vende sombrero vello».",
+      "en": "Look at this misprint! They wanted “bello” (beautiful) and they put “vello” (body hair): “Hairy hat for sale”.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.q3.s16.1",
+      "type": "read_choose",
+      "prompt": {
+        "speaker": "pepa",
+        "es": "«Se vende sombrero vello, casi nuevo. Razón: calle de la Rosa, 4».",
+        "en": "“Hairy hat for sale, almost new. Enquiries: calle de la Rosa, 4.”"
+      },
+      "question": {
+        "en": "Where is the misprint?",
+        "es": "¿Dónde está la errata?"
+      },
+      "options": [
+        {
+          "es": "«Vello» tendría que ser «bello».",
+          "en": "“Vello” should be “bello” (beautiful).",
+          "correct": true
+        },
+        {
+          "es": "«Sombrero» tendría que ser «sombrera».",
+          "en": "“Sombrero” should be “sombrera”.",
+          "correct": false
+        },
+        {
+          "es": "«Casi» tendría que ser «caso».",
+          "en": "“Casi” should be “caso”.",
+          "correct": false
+        }
+      ],
+      "instruction": "Read. Then choose.",
+      "instructionEs": "Lee y elige.",
+      "words": ["z7.la-errata"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q3.s16.2",
+      "type": "listen_type",
+      "prompt": {
+        "speaker": "fermin",
+        "es": "Se ruega a los lectores que disculpen la errata de ayer, que fue culpa de la imprenta.",
+        "en": "Readers are kindly asked to excuse yesterday’s misprint, which was the press’s fault.",
+        "audioOnly": true
+      },
+      "answer": [
+        "Se ruega a los lectores que disculpen la errata de ayer, que fue culpa de la imprenta."
+      ],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z7.se-ruega", "z7.la-errata", "z7.la-imprenta"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.q3.s17",
+      "introduces": ["z7.el-ejemplar"],
+      "speaker": "pepa",
+      "es": "Y esto es un ejemplar del periódico. ¡Un ejemplar ejemplar, sin una sola errata!",
+      "en": "And this is a copy of the paper. An exemplary copy, without a single misprint!",
+      "words": []
+    },
+    {
+      "kind": "note",
+      "id": "z7.q3.s18",
+      "en": "Pepa’s pun: un ejemplar is one copy of a paper or a book. As an adjective, ejemplar means exemplary."
+    },
+    {
+      "kind": "task",
+      "id": "z7.q3.s18.1",
+      "type": "say_repeat",
+      "say": {
+        "es": "Es un ejemplar ejemplar, sin una sola errata.",
+        "en": "It is an exemplary copy, without a single misprint."
+      },
+      "answer": ["Es un ejemplar ejemplar, sin una sola errata."],
+      "instruction": "Say Pepa’s pun: an exemplary copy, without a single misprint.",
+      "instructionEs": "Repite el juego de palabras de Pepa.",
+      "words": ["z7.el-ejemplar", "z7.la-errata"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.q3.s19",
+      "introduces": ["z7.lo-esencial-es-que"],
+      "speaker": "fermin",
+      "es": "Basta de chistes. Lo esencial es que el periódico salga hoy.",
+      "en": "Enough jokes. The key point is that the paper comes out today.",
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z7.q3.s20",
+      "introduces": ["z7.a-grandes-rasgos", "z7.en-pocas-palabras"],
+      "speaker": "fermin",
+      "es": "A grandes rasgos, ya está. En pocas palabras: ¡a imprimir!",
+      "en": "Broadly speaking, it’s done. In a nutshell: let’s print!",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.q3.s20.1",
+      "type": "match_pairs",
+      "matchWith": "en",
+      "pairs": [
+        "z7.la-imprenta",
+        "z7.el-impresor",
+        "z7.el-ejemplar",
+        "z7.la-censura",
+        "z7.la-errata",
+        "z7.a-grandes-rasgos"
+      ],
+      "instruction": "Match each phrase to its meaning.",
+      "instructionEs": "Une cada expresión con su significado.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.q3.s20.2",
+      "type": "fill_gap",
+      "check": true,
+      "text": "Lo esencial es que el periódico ___ hoy.",
+      "en": "The key point is that the paper comes out today.",
+      "answer": ["salga"],
+      "instruction": "Say that the key point is that the paper comes out today.",
+      "instructionEs": "Di qué es lo más importante para Fermín.",
+      "words": ["z7.lo-esencial-es-que"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q3.s20.3",
+      "type": "build_sentence",
+      "check": true,
+      "tiles": [
+        "En",
+        "pocas",
+        "palabras,",
+        "se",
+        "necesitan",
+        "más",
+        "manos",
+        "y",
+        "menos",
+        "chistes.",
+        "necesita",
+        "chiste"
+      ],
+      "answer": ["En pocas palabras, se necesitan más manos y menos chistes."],
+      "en": "In a nutshell, more hands and fewer jokes are needed.",
+      "instruction": "Say it in a nutshell: more hands and fewer jokes are needed.",
+      "instructionEs": "Dilo en pocas palabras. Toca las palabras en orden.",
+      "words": ["z7.en-pocas-palabras"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q3.s20.4",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "fermin",
+        "es": "A grandes rasgos, la noticia es buena: se espera que el convoy llegue antes del domingo.",
+        "en": "Broadly speaking, the news is good: the convoy is expected to arrive before Sunday.",
+        "audioOnly": true
+      },
+      "answer": [
+        "A grandes rasgos, la noticia es buena: se espera que el convoy llegue antes del domingo."
+      ],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z7.a-grandes-rasgos"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q3.s20.5",
+      "type": "fill_gap",
+      "check": true,
+      "text": "Se ___ que el mariscal francés está enfermo.",
+      "en": "It is rumoured that the French marshal is ill.",
+      "answer": ["rumorea"],
+      "instruction": "Say that it is rumoured that the French marshal is ill.",
+      "instructionEs": "Escribe el rumor con cuidado.",
+      "words": ["z7.se-rumorea-que"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q3.s20.6",
+      "type": "fill_gap",
+      "check": true,
+      "text": "Se ___ a los clientes que no fumen junto a la tinta.",
+      "en": "Customers are kindly asked not to smoke near the ink.",
+      "answer": ["ruega"],
+      "instruction": "Write the polite notice: customers are kindly asked not to smoke near the ink.",
+      "instructionEs": "Escribe el aviso con educación.",
+      "words": ["z7.se-ruega"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q3.s20.7",
+      "type": "dialogue_choice",
+      "check": true,
+      "prompt": {
+        "speaker": "pepa",
+        "es": "Mi padre dice que antes la censura protegía al pueblo. ¿Tú qué piensas?",
+        "en": "My father says censorship used to protect the people. What do you think?"
+      },
+      "options": [
+        {
+          "es": "Entiendo su miedo, pero sin libertad de imprenta el pueblo no sabe la verdad.",
+          "en": "I understand his fear, but without freedom of the press the people do not know the truth.",
+          "correct": true
+        },
+        {
+          "es": "Tu padre no tiene ni idea de nada.",
+          "en": "Your father has no idea about anything.",
+          "correct": false
+        },
+        {
+          "es": "Lo que él diga. Yo no me meto.",
+          "en": "Whatever he says. I’m staying out of it.",
+          "correct": false
+        }
+      ],
+      "instruction": "Give your view with respect for Fermín.",
+      "instructionEs": "Da tu opinión con respeto.",
+      "words": ["z7.la-libertad-de-imprenta", "z7.la-censura"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q3.s20.8",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "fermin",
+        "es": "Se venden ejemplares atrasados a mitad de precio, solo hasta el sábado.",
+        "en": "Back copies are sold at half price, only until Saturday.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Old copies are half price until Saturday",
+          "correct": true
+        },
+        {
+          "en": "New copies cost double on Saturday",
+          "correct": false
+        },
+        {
+          "en": "Old copies are free for everyone",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z7.el-ejemplar"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q3.s20.9",
+      "type": "say_repeat",
+      "check": true,
+      "say": {
+        "es": "La libertad de imprenta fue aprobada por las Cortes en 1810.",
+        "en": "Freedom of the press was passed by the Cortes in 1810."
+      },
+      "answer": ["La libertad de imprenta fue aprobada por las Cortes en 1810."],
+      "instruction": "Say it: freedom of the press was passed by the Cortes in 1810.",
+      "instructionEs": "Dilo como un titular.",
+      "words": ["z7.la-libertad-de-imprenta", "z7.fue-aprobado-por"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q3.s20.10",
+      "type": "fill_gap",
+      "check": true,
+      "text": "Fermín es ___ desde hace treinta años.",
+      "en": "Fermín has been a printer for thirty years.",
+      "answer": ["impresor"],
+      "instruction": "Say that Fermín has been a printer for thirty years.",
+      "instructionEs": "Di cuál es el oficio de Fermín.",
+      "words": ["z7.el-impresor"]
+    },
+    {
+      "kind": "narration",
+      "id": "z7.q3.s21",
+      "en": "The press thumps. The paper comes out, still warm. On the back of the map, two more lines come back."
+    },
+    {
+      "kind": "summary",
+      "id": "z7.q3.s22",
+      "en": "{newWordCount} new words. You can write like a newspaper: se busca, se prohíbe, se ruega, fue aprobado por. And you can sum up: en resumen, en pocas palabras."
+    }
+  ]
+}

@@ -1,0 +1,686 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.q2-como-si",
+  "zone": 7,
+  "title": {
+    "es": "Como si nada",
+    "en": "As if nothing were wrong"
+  },
+  "place": "cafe",
+  "minutes": 20,
+  "requires": ["z7.q1-reverso"],
+  "newWords": [
+    "z7.la-tertulia",
+    "z7.como-si-nada",
+    "z7.como-si-fuera",
+    "z7.ni-que-fuera",
+    "z7.tomar-el-pelo",
+    "z7.no-tener-pelos-en-la-lengua",
+    "z7.la-ironia",
+    "z7.el-chiste",
+    "z7.menudo",
+    "z7.como-si-hubiera-visto",
+    "z7.hacerse-el-sueco",
+    "z7.estar-en-las-nubes",
+    "z7.meter-la-pata",
+    "z7.de-buenas-a-primeras",
+    "z7.vaya-por-dios"
+  ],
+  "passAccuracy": 0.75,
+  "rewards": [
+    {
+      "kind": "tool_card",
+      "grammarId": "como-si"
+    },
+    {
+      "kind": "restore_place",
+      "placeId": "cadiz.cafe"
+    }
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z7.q2.s1",
+      "scene": "cadiz.cafe",
+      "en": "The Café del Ancla. Smoke, cards, loud voices. At every table, people argue about politics."
+    },
+    {
+      "kind": "line",
+      "id": "z7.q2.s2",
+      "introduces": ["z7.la-tertulia"],
+      "speaker": "candela",
+      "es": "Este es mi café, y esta es la tertulia de los jueves. Aquí se arregla el mundo cada noche.",
+      "en": "This is my café, and this is the Thursday discussion group. Here we fix the world every night.",
+      "words": ["z1.el-cafe"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q2.s2.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "candela",
+        "es": "En la tertulia se discute de todo: de la guerra, de las Cortes y del precio del pan.",
+        "en": "In the discussion group we argue about everything: the war, the Cortes and the price of bread.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "They argue about everything: the war, parliament and bread prices",
+          "correct": true
+        },
+        {
+          "en": "They only talk about the war",
+          "correct": false
+        },
+        {
+          "en": "They play cards in silence",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z7.la-tertulia"]
+    },
+    {
+      "kind": "narration",
+      "id": "z7.q2.s3",
+      "en": "BOOM. A bomb falls into the sea, near the walls. The cups shake. Nobody stops talking."
+    },
+    {
+      "kind": "line",
+      "id": "z7.q2.s4",
+      "introduces": ["z7.como-si-nada"],
+      "speaker": "candela",
+      "es": "¿Lo ves? Cae una bomba y aquí seguimos, como si nada.",
+      "en": "You see? A bomb falls and here we carry on, as if nothing were wrong.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.q2.s4.1",
+      "type": "fill_gap",
+      "prompt": {
+        "speaker": "rosa",
+        "es": "¿Cómo pueden seguir hablando?",
+        "en": "How can they keep on talking?"
+      },
+      "text": "Cae una bomba y la gente sigue como si ___.",
+      "en": "A bomb falls and people carry on as if nothing were wrong.",
+      "answer": ["nada"],
+      "instruction": "Say that a bomb falls and people carry on as if nothing were wrong.",
+      "instructionEs": "Describe lo que hace la gente del café.",
+      "words": ["z7.como-si-nada"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.q2.s5",
+      "speaker": "pepa",
+      "es": "¡Hola! Soy Pepa. ¿Os canto la copla de las bombas? Todo Cádiz la sabe.",
+      "en": "Hi! I’m Pepa. Shall I sing you the song about the bombs? All of Cádiz knows it.",
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z7.q2.s6",
+      "speaker": "pepa",
+      "es": "Con las bombas que tiran los fanfarrones, se hacen las gaditanas tirabuzones.",
+      "en": "With the bombs the braggarts throw, the women of Cádiz curl their hair.",
+      "words": []
+    },
+    {
+      "kind": "note",
+      "id": "z7.q2.s7",
+      "en": "The siege copla laughs at the French: their bombs are so weak that the women of Cádiz use them to curl their hair. In Cádiz, humour is a way to resist."
+    },
+    {
+      "kind": "line",
+      "id": "z7.q2.s8",
+      "introduces": ["z7.como-si-fuera"],
+      "speaker": "candela",
+      "es": "Pepa canta como si fuera una fiesta. Y en el fondo lo es: reírse también es resistir.",
+      "en": "Pepa sings as if it were a party. And deep down it is: laughing is resisting too.",
+      "words": []
+    },
+    {
+      "kind": "note",
+      "id": "z7.q2.s9",
+      "en": "Como si + past subjunctive, even about now: habla como si fuera el dueño (he talks as if he were the owner). For something earlier: como si hubiera + -ado.",
+      "toolCard": "como-si"
+    },
+    {
+      "kind": "task",
+      "id": "z7.q2.s9.1",
+      "type": "fill_gap",
+      "prompt": {
+        "speaker": "candela",
+        "es": "Mira a ese señor de la esquina.",
+        "en": "Look at that man in the corner."
+      },
+      "text": "Habla como si ___ el dueño del café.",
+      "en": "He talks as if he were the owner of the café.",
+      "answer": ["fuera", "fuese"],
+      "instruction": "Say that the man talks as if he were the owner of the café.",
+      "instructionEs": "Di cómo habla el señor de la esquina.",
+      "words": ["z7.como-si-fuera"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q2.s9.2",
+      "type": "build_sentence",
+      "prompt": {
+        "speaker": "rosa",
+        "es": "Qué alegre es esta chica.",
+        "en": "What a cheerful girl."
+      },
+      "tiles": [
+        "Pepa",
+        "canta",
+        "como",
+        "si",
+        "la",
+        "guerra",
+        "fuera",
+        "una",
+        "fiesta.",
+        "fuese",
+        "es",
+        "sea",
+        "era"
+      ],
+      "answer": [
+        "Pepa canta como si la guerra fuera una fiesta.",
+        "Pepa canta como si la guerra fuese una fiesta."
+      ],
+      "en": "Pepa sings as if the war were a party.",
+      "instruction": "Say that Pepa sings as if the war were a party.",
+      "instructionEs": "Describe cómo canta Pepa. Toca las palabras en orden.",
+      "words": ["z7.como-si-fuera"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.q2.s10",
+      "speaker": "pepa",
+      "es": "¡A mí las bombas no me llegan! Soy más rápida que una bala de cañón.",
+      "en": "Bombs can’t reach me! I’m faster than a cannonball.",
+      "words": []
+    },
+    {
+      "kind": "note",
+      "id": "z7.q2.s11",
+      "introduces": ["z7.ni-que-fuera"],
+      "en": "Irony: say the opposite of what you mean, or exaggerate. ¡Ni que + past subjunctive! means “anyone would think...!”: ¡Ni que fueras de hierro! (anyone would think you were made of iron!)"
+    },
+    {
+      "kind": "task",
+      "id": "z7.q2.s11.1",
+      "type": "dialogue_choice",
+      "prompt": {
+        "speaker": "pepa",
+        "es": "¡A mí las bombas no me llegan!",
+        "en": "Bombs can’t reach me!"
+      },
+      "options": [
+        {
+          "es": "¡Ni que tuvieras un escudo mágico!",
+          "en": "Anyone would think you had a magic shield!",
+          "correct": true
+        },
+        {
+          "es": "Tienes razón, eres rapidísima.",
+          "en": "You’re right, you’re super fast.",
+          "correct": false
+        },
+        {
+          "es": "Eso es una tontería, y lo sabes.",
+          "en": "That’s nonsense, and you know it.",
+          "correct": false
+        }
+      ],
+      "instruction": "Answer Pepa with friendly irony, not agreement and not rudeness.",
+      "instructionEs": "Contesta a Pepa con ironía amable.",
+      "words": ["z7.ni-que-fuera"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q2.s11.2",
+      "type": "fill_gap",
+      "prompt": {
+        "speaker": "pepa",
+        "es": "Yo no tengo miedo de nada.",
+        "en": "I’m not afraid of anything."
+      },
+      "text": "¡Ni que ___ de hierro!",
+      "en": "Anyone would think you were made of iron!",
+      "answer": ["fueras", "fueses"],
+      "instruction": "Tease Pepa: anyone would think you were made of iron!",
+      "instructionEs": "Contesta a Pepa con ironía.",
+      "words": ["z7.ni-que-fuera"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.q2.s12",
+      "introduces": ["z7.tomar-el-pelo"],
+      "speaker": "candela",
+      "es": "Cuidado con Pepa: le encanta tomar el pelo a los forasteros.",
+      "en": "Watch out for Pepa: she loves pulling newcomers’ legs.",
+      "words": ["z7.el-forastero"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.q2.s13",
+      "introduces": ["z7.no-tener-pelos-en-la-lengua"],
+      "speaker": "pepa",
+      "es": "¿Yo? ¡Qué va! Lo que pasa es que no tengo pelos en la lengua.",
+      "en": "Me? Not at all! It’s just that I speak my mind.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.q2.s13.1",
+      "type": "fill_gap",
+      "prompt": {
+        "speaker": "rosa",
+        "es": "¿De verdad es princesa esta chica?",
+        "en": "Is this girl really a princess?"
+      },
+      "text": "Pepa siempre intenta tomar el ___ a los forasteros.",
+      "en": "Pepa always tries to pull newcomers’ legs.",
+      "answer": ["pelo"],
+      "instruction": "Say that Pepa always tries to pull newcomers’ legs.",
+      "instructionEs": "Avisa a Rosa de cómo es Pepa.",
+      "words": ["z7.tomar-el-pelo", "z7.el-forastero"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.q2.s14",
+      "introduces": ["z7.la-ironia", "z7.el-chiste"],
+      "speaker": "candela",
+      "es": "Aquí la ironía es un arte. Las mismas palabras, otro tono, y el chiste cambia.",
+      "en": "Here irony is an art. The same words, a different tone, and the joke changes.",
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z7.q2.s15",
+      "introduces": ["z7.menudo"],
+      "speaker": "candela",
+      "es": "Por ejemplo: «¡Menudo valiente!» casi nunca es un elogio.",
+      "en": "For example: “What a brave one!” is almost never praise.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.q2.s15.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "candela",
+        "es": "¡Menudo valiente estás hecho! Te has escondido debajo de la mesa.",
+        "en": "What a brave one you are! You hid under the table.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "She is mocking him: he is not brave at all",
+          "correct": true
+        },
+        {
+          "en": "She thinks he is very brave",
+          "correct": false
+        },
+        {
+          "en": "She is asking him to be brave",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z7.menudo", "z7.la-ironia"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q2.s15.2",
+      "type": "say_repeat",
+      "prompt": {
+        "speaker": "pepa",
+        "es": "Mira a ese, debajo de la mesa.",
+        "en": "Look at that one, under the table."
+      },
+      "say": {
+        "es": "¡Menudo valiente estás hecho!",
+        "en": "What a brave one you are! (ironic)"
+      },
+      "answer": ["¡Menudo valiente estás hecho!"],
+      "instruction": "Say it with an ironic tone: what a brave one you are!",
+      "instructionEs": "Dilo con tono irónico.",
+      "words": ["z7.menudo"]
+    },
+    {
+      "kind": "narration",
+      "id": "z7.q2.s16",
+      "en": "A man at the next table describes the French marshal: his boots, his voice, his horse."
+    },
+    {
+      "kind": "line",
+      "id": "z7.q2.s17",
+      "introduces": ["z7.como-si-hubiera-visto"],
+      "speaker": "candela",
+      "es": "Ese habla como si hubiera visto al mariscal francés con sus propios ojos.",
+      "en": "That one talks as if he had seen the French marshal with his own eyes.",
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z7.q2.s18",
+      "introduces": ["z7.hacerse-el-sueco"],
+      "speaker": "candela",
+      "es": "Y no ha salido de Cádiz en su vida. Cuando se lo preguntan, se hace el sueco.",
+      "en": "And he has never left Cádiz in his life. When they ask him, he pretends not to understand.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.q2.s18.1",
+      "type": "fill_gap",
+      "prompt": {
+        "speaker": "rosa",
+        "es": "¿Ese hombre conoce al mariscal?",
+        "en": "Does that man know the marshal?"
+      },
+      "text": "Habla como si ___ visto al mariscal.",
+      "en": "He talks as if he had seen the marshal.",
+      "answer": ["hubiera", "hubiese"],
+      "instruction": "Say that he talks as if he had seen the marshal.",
+      "instructionEs": "Di cómo habla ese señor del mariscal.",
+      "words": ["z7.como-si-hubiera-visto"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q2.s18.2",
+      "type": "dialogue_choice",
+      "prompt": {
+        "speaker": "candela",
+        "es": "Ahora dice que el mariscal le saludó desde la otra orilla.",
+        "en": "Now he says the marshal waved at him from the other shore."
+      },
+      "options": [
+        {
+          "es": "¡Ni que hubiera cruzado la bahía a nado!",
+          "en": "Anyone would think he had swum across the bay!",
+          "correct": true
+        },
+        {
+          "es": "Será verdad, si él lo dice.",
+          "en": "It must be true, if he says so.",
+          "correct": false
+        },
+        {
+          "es": "Ese hombre es un mentiroso y un idiota.",
+          "en": "That man is a liar and an idiot.",
+          "correct": false
+        }
+      ],
+      "instruction": "Call his bluff with irony, the Cádiz way.",
+      "instructionEs": "Responde con ironía, como en Cádiz.",
+      "words": ["z7.ni-que-fuera", "z7.la-bahia"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.q2.s19",
+      "introduces": ["z7.estar-en-las-nubes"],
+      "speaker": "rosa",
+      "es": "Perdona, estaba en las nubes. ¿Qué decías?",
+      "en": "Sorry, I was daydreaming. What were you saying?",
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z7.q2.s20",
+      "introduces": ["z7.meter-la-pata"],
+      "speaker": "candela",
+      "es": "Que no metas la pata: aquí no digas nunca que eres francesa, ni en broma.",
+      "en": "Don’t put your foot in it: here never say you’re French, not even as a joke.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.q2.s20.1",
+      "type": "fill_gap",
+      "prompt": {
+        "speaker": "candela",
+        "es": "¿Me estás escuchando o no?",
+        "en": "Are you listening to me or not?"
+      },
+      "text": "Perdona, estaba en las ___.",
+      "en": "Sorry, I was daydreaming.",
+      "answer": ["nubes"],
+      "instruction": "Say sorry: you were daydreaming.",
+      "instructionEs": "Discúlpate: no estabas escuchando.",
+      "words": ["z7.estar-en-las-nubes"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.q2.s21",
+      "introduces": ["z7.de-buenas-a-primeras"],
+      "speaker": "pepa",
+      "es": "Y de buenas a primeras, el señor se levanta y se va sin pagar.",
+      "en": "And out of the blue, the man gets up and leaves without paying.",
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z7.q2.s22",
+      "introduces": ["z7.vaya-por-dios"],
+      "speaker": "candela",
+      "es": "¡Vaya por Dios! Otro que se hace el sueco con la cuenta.",
+      "en": "Oh, for heaven’s sake! Another one who plays dumb about the bill.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.q2.s22.1",
+      "type": "match_pairs",
+      "matchWith": "en",
+      "pairs": [
+        "z7.tomar-el-pelo",
+        "z7.no-tener-pelos-en-la-lengua",
+        "z7.estar-en-las-nubes",
+        "z7.meter-la-pata",
+        "z7.hacerse-el-sueco",
+        "z7.de-buenas-a-primeras"
+      ],
+      "instruction": "Match each phrase to its meaning.",
+      "instructionEs": "Une cada expresión con su significado.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.q2.s22.2",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "candela",
+        "es": "¿Has visto lo que ha hecho?",
+        "en": "Did you see what he did?"
+      },
+      "text": "Se fue sin pagar, como si no ___ nada.",
+      "en": "He left without paying, as if nothing had happened.",
+      "answer": ["hubiera pasado", "hubiese pasado", "hubiera ocurrido", "hubiese ocurrido"],
+      "instruction": "Say that he left without paying, as if nothing had happened.",
+      "instructionEs": "Cuenta lo que hizo el señor. Faltan dos palabras.",
+      "words": ["z7.como-si-hubiera-visto"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q2.s22.3",
+      "type": "build_sentence",
+      "check": true,
+      "tiles": [
+        "El",
+        "señor",
+        "se",
+        "hace",
+        "el",
+        "sueco",
+        "cuando",
+        "le",
+        "preguntan",
+        "por",
+        "la",
+        "cuenta.",
+        "sueca",
+        "pregunta"
+      ],
+      "answer": ["El señor se hace el sueco cuando le preguntan por la cuenta."],
+      "en": "The man plays dumb when they ask him about the bill.",
+      "instruction": "Say that the man plays dumb when they ask him about the bill.",
+      "instructionEs": "Explica qué hace el señor con la cuenta. Toca las palabras en orden.",
+      "words": ["z7.hacerse-el-sueco"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q2.s22.4",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "pepa",
+        "es": "De buenas a primeras se levantó y se fue, como si la cuenta fuera de otro.",
+        "en": "Out of the blue he got up and left, as if the bill were someone else’s.",
+        "audioOnly": true
+      },
+      "answer": [
+        "De buenas a primeras se levantó y se fue, como si la cuenta fuera de otro.",
+        "De buenas a primeras se levantó y se fue, como si la cuenta fuese de otro."
+      ],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z7.de-buenas-a-primeras", "z7.como-si-fuera"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q2.s22.5",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "candela",
+        "es": "No metas la pata: aquí nadie habla de los franceses como si fueran amigos.",
+        "en": "Don’t put your foot in it: nobody here talks about the French as if they were friends.",
+        "audioOnly": true
+      },
+      "answer": [
+        "No metas la pata: aquí nadie habla de los franceses como si fueran amigos.",
+        "No metas la pata: aquí nadie habla de los franceses como si fuesen amigos."
+      ],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z7.meter-la-pata", "z7.como-si-fuera"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q2.s22.6",
+      "type": "dialogue_choice",
+      "check": true,
+      "prompt": {
+        "speaker": "candela",
+        "es": "Pepa dice que es la mejor cantante de toda Andalucía.",
+        "en": "Pepa says she is the best singer in all of Andalusia."
+      },
+      "options": [
+        {
+          "es": "¡Vaya por Dios, qué modestia la suya!",
+          "en": "Oh, for heaven’s sake, how modest of her!",
+          "correct": true
+        },
+        {
+          "es": "Seguro que tiene razón, canta muy bien.",
+          "en": "I’m sure she is right, she sings very well.",
+          "correct": false
+        },
+        {
+          "es": "Pues a mí no me gusta cómo canta.",
+          "en": "Well, I don’t like how she sings.",
+          "correct": false
+        }
+      ],
+      "instruction": "Answer with irony: tease Pepa, kindly.",
+      "instructionEs": "Responde con ironía, sin hacer daño.",
+      "words": ["z7.vaya-por-dios", "z7.la-ironia"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q2.s22.7",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "pepa",
+        "es": "Candela no tiene pelos en la lengua: si algo no le gusta, te lo dice a la cara.",
+        "en": "Candela speaks her mind: if she doesn’t like something, she tells you to your face.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "Candela says what she thinks, to your face",
+          "correct": true
+        },
+        {
+          "en": "Candela never says what she thinks",
+          "correct": false
+        },
+        {
+          "en": "Candela only talks about food",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z7.no-tener-pelos-en-la-lengua"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q2.s22.8",
+      "type": "fill_gap",
+      "check": true,
+      "text": "Pepa me contó un ___ sobre los franceses.",
+      "en": "Pepa told me a joke about the French.",
+      "answer": ["chiste"],
+      "instruction": "Say that Pepa told you a joke about the French.",
+      "instructionEs": "Cuenta qué te contó Pepa.",
+      "words": ["z7.el-chiste"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q2.s22.9",
+      "type": "say_repeat",
+      "check": true,
+      "say": {
+        "es": "Las mismas palabras, con otro tono, son pura ironía.",
+        "en": "The same words, with another tone, are pure irony."
+      },
+      "answer": ["Las mismas palabras, con otro tono, son pura ironía."],
+      "instruction": "Say it: the same words, with another tone, are pure irony.",
+      "instructionEs": "Repite la lección de Candela.",
+      "words": ["z7.la-ironia"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q2.s22.10",
+      "type": "fill_gap",
+      "check": true,
+      "text": "Esta noche hay ___ en el Café del Ancla.",
+      "en": "Tonight there is a discussion group at the Café del Ancla.",
+      "answer": ["tertulia"],
+      "instruction": "Say that tonight there is a discussion group at the Café del Ancla.",
+      "instructionEs": "Invita a Rosa a la reunión de esta noche.",
+      "words": ["z7.la-tertulia"]
+    },
+    {
+      "kind": "narration",
+      "id": "z7.q2.s23",
+      "en": "The café gets its colours back: red tiles, blue cups, yellow lamps. On the back of the map, a first line of print appears."
+    },
+    {
+      "kind": "summary",
+      "id": "z7.q2.s24",
+      "en": "{newWordCount} new words. You can hear irony and answer with it: como si fuera, ¡ni que fueras...!, ¡menudo...! The Café del Ancla has its colours again."
+    }
+  ]
+}

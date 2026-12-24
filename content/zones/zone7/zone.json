@@ -1,0 +1,251 @@
+{
+  "review": "not_reviewed",
+  "id": "z7",
+  "zone": 7,
+  "name": {
+    "es": "La Otra Cara",
+    "en": "The Other Side"
+  },
+  "cefr": "C2",
+  "description": "Cádiz in 1812, under French siege: a café, a printing press and the Cortes, the days before the Constitution.",
+  "characters": [
+    {
+      "id": "candela",
+      "name": "Candela Ortega",
+      "kind": "person",
+      "role": {
+        "en": "Owner of the Café del Ancla. Your guide in Cádiz. Warm, quick and ironic.",
+        "es": "la dueña del café"
+      }
+    },
+    {
+      "id": "fermin",
+      "name": "Fermín Lasarte",
+      "kind": "person",
+      "role": {
+        "en": "Printer and editor of the newspaper El Eco del Asedio. Gruff and impatient.",
+        "es": "el impresor"
+      }
+    },
+    {
+      "id": "pepa",
+      "name": "Pepa Lasarte",
+      "kind": "person",
+      "role": {
+        "en": "Fermín’s daughter, an apprentice typesetter. She loves puns.",
+        "es": "la aprendiz"
+      }
+    },
+    {
+      "id": "hale",
+      "name": "Captain Edmund Hale",
+      "kind": "person",
+      "role": {
+        "en": "A British naval officer. Polite and stiff. His Spanish is too literal.",
+        "es": "el capitán inglés"
+      }
+    },
+    {
+      "id": "arguelles",
+      "name": "Agustín de Argüelles",
+      "kind": "person",
+      "role": {
+        "en": "Deputy for Asturias, called “el Divino” for his speeches. His lines are game lines, not real quotes.",
+        "es": "el diputado"
+      }
+    },
+    {
+      "id": "anselmo",
+      "name": "Don Anselmo Barrionuevo",
+      "kind": "person",
+      "role": {
+        "en": "A deputy from Castilla. He defends the old order. Pompous, but sincere.",
+        "es": "el diputado conservador"
+      }
+    },
+    {
+      "id": "rosa",
+      "name": "Rosa",
+      "kind": "person",
+      "role": {
+        "en": "Tía Rosa. She travels with you this time.",
+        "es": "la tía Rosa"
+      }
+    },
+    {
+      "id": "ines",
+      "name": "Inés",
+      "kind": "person",
+      "role": {
+        "en": "A young museum guide. She leads the culture lessons.",
+        "es": "la guía del museo"
+      }
+    }
+  ],
+  "quests": [
+    {
+      "id": "z7.q1-reverso",
+      "kind": "main",
+      "title": {
+        "es": "La otra cara del mapa",
+        "en": "The other side of the map"
+      },
+      "place": "muelle",
+      "requires": [],
+      "status": "ready"
+    },
+    {
+      "id": "z7.q2-como-si",
+      "kind": "main",
+      "title": {
+        "es": "Como si nada",
+        "en": "As if nothing were wrong"
+      },
+      "place": "cafe",
+      "requires": ["z7.q1-reverso"],
+      "status": "ready"
+    },
+    {
+      "id": "z7.q3-imprenta",
+      "kind": "main",
+      "title": {
+        "es": "La imprenta",
+        "en": "The printing press"
+      },
+      "place": "imprenta",
+      "requires": ["z7.q2-como-si"],
+      "status": "ready"
+    },
+    {
+      "id": "z7.q4-torre",
+      "kind": "main",
+      "title": {
+        "es": "Lo que pudo haber sido",
+        "en": "What might have been"
+      },
+      "place": "torre",
+      "requires": ["z7.q3-imprenta"],
+      "status": "ready"
+    },
+    {
+      "id": "z7.q5-despacho",
+      "kind": "main",
+      "title": {
+        "es": "Por mucho que insista",
+        "en": "However much he insists"
+      },
+      "place": "oficina",
+      "requires": ["z7.q4-torre"],
+      "status": "ready"
+    },
+    {
+      "id": "z7.q6-venia",
+      "kind": "main",
+      "title": {
+        "es": "Con la venia",
+        "en": "With your permission"
+      },
+      "place": "san-felipe",
+      "requires": ["z7.q5-despacho"],
+      "status": "ready"
+    },
+    {
+      "id": "z7.boss-pepa",
+      "kind": "boss",
+      "title": {
+        "es": "¡Viva la Pepa!",
+        "en": "Long live “La Pepa”!"
+      },
+      "place": "cafe",
+      "requires": [
+        "z7.q1-reverso",
+        "z7.q2-como-si",
+        "z7.q3-imprenta",
+        "z7.q4-torre",
+        "z7.q5-despacho",
+        "z7.q6-venia"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "z7.c15-caprichos",
+      "kind": "culture",
+      "title": {
+        "es": "Los Caprichos",
+        "en": "The Caprices"
+      },
+      "place": "galeria",
+      "requires": ["z7.q2-como-si"],
+      "status": "ready"
+    },
+    {
+      "id": "z7.c16-juramento",
+      "kind": "culture",
+      "title": {
+        "es": "El juramento",
+        "en": "The oath"
+      },
+      "place": "galeria",
+      "requires": ["z7.q6-venia"],
+      "status": "ready"
+    },
+    {
+      "id": "z7.f1-pepa",
+      "kind": "side",
+      "title": {
+        "es": "La carta de Pepa",
+        "en": "Pepa’s letter"
+      },
+      "place": "imprenta",
+      "requires": ["z7.q3-imprenta"],
+      "status": "ready"
+    },
+    {
+      "id": "z7.f2-otras-palabras",
+      "kind": "side",
+      "title": {
+        "es": "Con otras palabras",
+        "en": "In other words"
+      },
+      "place": "oficina",
+      "requires": ["z7.q5-despacho"],
+      "status": "ready"
+    }
+  ],
+  "unlock": {
+    "zone": 7,
+    "bossQuest": "z7.boss-pepa",
+    "minKnownShare": 0.8,
+    "listeningCheck": "z7.boss-pepa"
+  },
+  "journal": [
+    {
+      "id": "de-otra-manera",
+      "after": "z7.q4-torre",
+      "en": "Write about something you would have done in another way.",
+      "starter": "Si hubiera sabido entonces lo que sé ahora,",
+      "example": "Si hubiera sabido entonces lo que sé ahora, habría estudiado español mucho antes. Ojalá hubiera viajado más. Pero lo hecho, hecho está.",
+      "words": ["z7.si-hubiera-sabido", "z7.ojala-hubiera", "z7.lo-hecho-hecho-esta"]
+    },
+    {
+      "id": "en-dos-lineas",
+      "after": "z7.q3-imprenta",
+      "en": "Sum up today’s news in two lines, like Fermín’s paper.",
+      "starter": "En resumen,",
+      "example": "En resumen, se espera buen tiempo. Se rumorea que el pan va a subir, pero nadie lo ha confirmado.",
+      "words": ["z7.en-resumen", "z7.se-rumorea-que"]
+    }
+  ],
+  "letterPrompts": [
+    {
+      "id": "carta-anselmo",
+      "after": "z7.boss-pepa",
+      "to": "anselmo",
+      "en": "Write to Don Anselmo. Concede one point, and keep your own view.",
+      "starter": "Estimado don Anselmo:",
+      "example": "Estimado don Anselmo: Reconozco que la prensa libre trae riesgos. No obstante, sigo pensando que un pueblo que lee es un pueblo libre. Que conste que respeto su opinión. Un saludo cordial.",
+      "words": ["z7.reconozco-que", "z7.no-obstante", "z7.que-conste-que"]
+    }
+  ],
+  "instructions": "es"
+}

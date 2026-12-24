@@ -1,0 +1,585 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.q1-reverso",
+  "zone": 7,
+  "title": {
+    "es": "La otra cara del mapa",
+    "en": "The other side of the map"
+  },
+  "place": "muelle",
+  "minutes": 20,
+  "requires": [],
+  "newWords": [
+    "z7.el-reverso",
+    "z7.el-pliego",
+    "z7.para-que",
+    "z7.antes-de-que",
+    "z7.el-muelle",
+    "z7.desembarcar",
+    "z7.sitiado",
+    "z7.la-bahia",
+    "z7.el-asedio",
+    "z7.no-esperaba-que",
+    "z7.fuese",
+    "z7.tuviese",
+    "z7.me-extrano-que",
+    "z7.el-forastero",
+    "z7.a-toda-costa"
+  ],
+  "passAccuracy": 0.75,
+  "rewards": [
+    {
+      "kind": "friend",
+      "characterId": "candela"
+    },
+    {
+      "kind": "tool_card",
+      "grammarId": "subjuntivo-imperfecto-usos"
+    }
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z7.q1.s1",
+      "scene": "casa.hall",
+      "en": "New Year’s Day. Rosa sits by the window with the map. Slowly, she turns it over."
+    },
+    {
+      "kind": "line",
+      "id": "z7.q1.s2",
+      "introduces": ["z7.el-reverso"],
+      "speaker": "rosa",
+      "es": "Mira el reverso del mapa, {playerName}. Nunca te lo había enseñado.",
+      "en": "Look at the back of the map, {playerName}. I had never shown it to you.",
+      "words": ["z1.el-mapa"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.q1.s3",
+      "introduces": ["z7.el-pliego"],
+      "speaker": "rosa",
+      "es": "Es un pliego de una imprenta de Cádiz. Casi no se lee nada: solo «Cádiz, 1812».",
+      "en": "It is a printed sheet from a press in Cádiz. You can hardly read anything: only “Cádiz, 1812”.",
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z7.q1.s4",
+      "introduces": ["z7.para-que"],
+      "speaker": "rosa",
+      "es": "Dibujé el mapa sobre este pliego para que nadie se perdiera en el tiempo.",
+      "en": "I drew the map on this sheet so that nobody would get lost in time.",
+      "words": ["z1.el-mapa"]
+    },
+    {
+      "kind": "note",
+      "id": "z7.q1.s5",
+      "en": "A past verb pulls the subjunctive into the past: dibujé... para que + -ra. You know fuera and tuviera. Every -ra form has a twin in -se: perdiera = perdiese. Both are correct.",
+      "toolCard": "subjuntivo-imperfecto-usos"
+    },
+    {
+      "kind": "task",
+      "id": "z7.q1.s5.1",
+      "type": "build_sentence",
+      "prompt": {
+        "speaker": "rosa",
+        "es": "¿Para qué crees que lo dibujé?",
+        "en": "Why do you think I drew it?"
+      },
+      "tiles": [
+        "Rosa",
+        "dibujó",
+        "el",
+        "mapa",
+        "para",
+        "que",
+        "nadie",
+        "se",
+        "perdiese",
+        "en",
+        "el",
+        "tiempo.",
+        "perdiera",
+        "perdía",
+        "pierda",
+        "pierde"
+      ],
+      "answer": [
+        "Rosa dibujó el mapa para que nadie se perdiese en el tiempo.",
+        "Rosa dibujó el mapa para que nadie se perdiera en el tiempo."
+      ],
+      "en": "Rosa drew the map so that nobody would get lost in time.",
+      "instruction": "Say that Rosa drew the map so that nobody would get lost in time.",
+      "instructionEs": "Di para qué dibujó Rosa el mapa. Toca las palabras en orden.",
+      "words": ["z7.para-que", "z7.el-pliego"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.q1.s6",
+      "introduces": ["z7.antes-de-que"],
+      "speaker": "rosa",
+      "es": "Me fui de Cádiz antes de que acabara todo. Nunca supe cómo terminó la historia.",
+      "en": "I left Cádiz before it all ended. I never knew how the story finished.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.q1.s6.1",
+      "type": "fill_gap",
+      "prompt": {
+        "speaker": "rosa",
+        "es": "¿Te acuerdas de lo que te he contado?",
+        "en": "Do you remember what I told you?"
+      },
+      "text": "Rosa se fue de Cádiz antes de que ___ todo.",
+      "en": "Rosa left Cádiz before it all ended.",
+      "answer": ["acabara", "acabase", "terminara"],
+      "instruction": "Say that Rosa left Cádiz before it all ended.",
+      "instructionEs": "Di cuándo se fue Rosa de Cádiz.",
+      "words": ["z7.antes-de-que"]
+    },
+    {
+      "kind": "narration",
+      "id": "z7.q1.s7",
+      "scene": "cadiz.muelle",
+      "en": "The map glows. Salt wind. Far away, a cannon fires. You stand on a stone quay, in a city under siege."
+    },
+    {
+      "kind": "line",
+      "id": "z7.q1.s8",
+      "introduces": ["z7.el-muelle", "z7.desembarcar"],
+      "speaker": "candela",
+      "es": "¡Por fin! Bienvenidos al muelle. Cuidado al desembarcar, que la piedra resbala.",
+      "en": "At last! Welcome to the quay. Careful as you come ashore, the stone is slippery.",
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z7.q1.s9",
+      "speaker": "candela",
+      "es": "Soy Candela Ortega, del Café del Ancla. Me pidieron que buscara a {g:un traductor inglés|una traductora inglesa}.",
+      "en": "I’m Candela Ortega, from the Café del Ancla. They asked me to look for an English translator.",
+      "words": ["z3.el-traductor"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q1.s9.1",
+      "type": "fill_gap",
+      "prompt": {
+        "speaker": "rosa",
+        "es": "¿Qué le han pedido a esta señora?",
+        "en": "What have they asked this lady to do?"
+      },
+      "text": "Le pidieron que me ___ en el muelle.",
+      "en": "They asked her to look for me on the quay.",
+      "answer": ["buscara", "buscase"],
+      "instruction": "Tell Rosa that they asked her to look for you on the quay.",
+      "instructionEs": "Explícale a Rosa qué le pidieron a Candela.",
+      "words": ["z7.el-muelle"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.q1.s10",
+      "speaker": "rosa",
+      "es": "Cree que eres {g:el traductor|la traductora}. Síguele la corriente, anda.",
+      "en": "She thinks you’re the translator. Play along, go on.",
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z7.q1.s11",
+      "introduces": ["z7.sitiado", "z7.la-bahia"],
+      "speaker": "candela",
+      "es": "Cádiz está sitiada desde 1810. Los franceses están al otro lado de la bahía.",
+      "en": "Cádiz has been under siege since 1810. The French are on the other side of the bay.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.q1.s11.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "candela",
+        "es": "Los franceses están al otro lado de la bahía, mirándonos.",
+        "en": "The French are on the other side of the bay, watching us.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "The French are across the bay, watching the city",
+          "correct": true
+        },
+        {
+          "en": "The French have left the bay",
+          "correct": false
+        },
+        {
+          "en": "The French are inside the city walls",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z7.la-bahia"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.q1.s12",
+      "introduces": ["z7.el-asedio", "z7.no-esperaba-que"],
+      "speaker": "candela",
+      "es": "El asedio dura ya dos años. Yo no esperaba que la ciudad resistiera tanto, la verdad.",
+      "en": "The siege has lasted two years now. I did not expect the city to hold out so long, to be honest.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.q1.s12.1",
+      "type": "listen_type",
+      "prompt": {
+        "speaker": "candela",
+        "es": "Nadie esperaba que la ciudad resistiera tanto tiempo, pero aquí seguimos, tomando café y discutiendo.",
+        "en": "Nobody expected the city to hold out so long, but here we are, drinking coffee and arguing.",
+        "audioOnly": true
+      },
+      "answer": [
+        "Nadie esperaba que la ciudad resistiera tanto tiempo, pero aquí seguimos, tomando café y discutiendo.",
+        "Nadie esperaba que la ciudad resistiese tanto tiempo, pero aquí seguimos, tomando café y discutiendo."
+      ],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z7.no-esperaba-que", "z7.el-asedio"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q1.s12.2",
+      "type": "dialogue_choice",
+      "prompt": {
+        "speaker": "candela",
+        "es": "¿Y tú qué esperabas encontrar en Cádiz?",
+        "en": "And what did you expect to find in Cádiz?"
+      },
+      "options": [
+        {
+          "es": "La verdad, no esperaba que hubiera tanta alegría en una ciudad sitiada.",
+          "en": "To be honest, I did not expect so much joy in a besieged city.",
+          "correct": true
+        },
+        {
+          "es": "No espero que haya mucha alegría en una ciudad sitiada.",
+          "en": "I don’t expect there to be much joy in a besieged city.",
+          "correct": false
+        },
+        {
+          "es": "Esperaba que no hubiera nadie. Qué fastidio de viaje.",
+          "en": "I hoped there would be nobody. What an annoying trip.",
+          "correct": false
+        }
+      ],
+      "instruction": "Answer kindly. Say you did not expect so much joy in a city under siege.",
+      "instructionEs": "Responde con amabilidad. Elige la mejor respuesta.",
+      "words": ["z7.no-esperaba-que", "z7.sitiado"]
+    },
+    {
+      "kind": "narration",
+      "id": "z7.q1.s13",
+      "en": "A sheet of paper is stuck to a barrel on the quay. The print is old and faded."
+    },
+    {
+      "kind": "line",
+      "id": "z7.q1.s14",
+      "speaker": "candela",
+      "es": "Mira, un pliego de la Junta. Léelo en voz alta, que yo sin gafas no veo nada.",
+      "en": "Look, a notice from the council. Read it aloud: without my glasses I can’t see a thing.",
+      "words": ["z7.el-pliego"]
+    },
+    {
+      "kind": "note",
+      "id": "z7.q1.s15",
+      "introduces": ["z7.fuese", "z7.tuviese"],
+      "en": "Old print uses the -se forms: fuese = fuera, tuviese = tuviera. The meaning and the time are the same. In speech, use -ra. In writing, you will see both."
+    },
+    {
+      "kind": "task",
+      "id": "z7.q1.s15.1",
+      "type": "say_repeat",
+      "say": {
+        "es": "La Junta mandó que cada vecino tuviese agua y que nadie fuese a la muralla de noche.",
+        "en": "The council ordered that every resident should have water and that nobody should go to the wall at night."
+      },
+      "answer": [
+        "La Junta mandó que cada vecino tuviese agua y que nadie fuese a la muralla de noche.",
+        "La Junta mandó que cada vecino tuviese agua y que nadie fuera a la muralla de noche.",
+        "La Junta mandó que cada vecino tuviera agua y que nadie fuese a la muralla de noche.",
+        "La Junta mandó que cada vecino tuviera agua y que nadie fuera a la muralla de noche."
+      ],
+      "instruction": "Read the notice aloud: the council ordered water for all, and no visits to the wall at night.",
+      "instructionEs": "Lee el pliego en voz alta.",
+      "words": ["z7.fuese", "z7.tuviese", "z7.el-pliego"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q1.s15.2",
+      "type": "fill_gap",
+      "prompt": {
+        "speaker": "candela",
+        "es": "¿Qué dice? ¿Se puede ir a la muralla?",
+        "en": "What does it say? Can you go to the wall?"
+      },
+      "text": "La Junta mandó que nadie ___ a la muralla de noche.",
+      "en": "The council ordered that nobody should go to the wall at night.",
+      "answer": ["fuese", "fuera"],
+      "instruction": "Say that the council ordered that nobody should go to the wall at night.",
+      "instructionEs": "Di qué mandó la Junta. Usa la forma del pliego.",
+      "words": ["z7.fuese"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.q1.s16",
+      "introduces": ["z7.me-extrano-que", "z7.el-forastero"],
+      "speaker": "candela",
+      "es": "Me extrañó que vuestro barco llegara de día. Los forasteros suelen desembarcar de noche.",
+      "en": "It surprised me that your boat arrived by day. Newcomers usually come ashore at night.",
+      "words": ["z4.el-barco"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q1.s16.1",
+      "type": "fill_gap",
+      "prompt": {
+        "speaker": "candela",
+        "es": "¿Y a ti qué te ha extrañado?",
+        "en": "And what surprised you?"
+      },
+      "text": "Me extrañó que nadie ___ miedo de las bombas.",
+      "en": "It surprised me that nobody was afraid of the bombs.",
+      "answer": ["tuviera", "tuviese"],
+      "instruction": "Say that it surprised you that nobody was afraid of the bombs.",
+      "instructionEs": "Di qué te extrañó al llegar.",
+      "words": ["z7.me-extrano-que", "z7.tuviese"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.q1.s17",
+      "speaker": "rosa",
+      "es": "Este pliego... Ojalá hubiera sabido antes cómo acababa todo esto.",
+      "en": "This sheet... If only I had known earlier how all this ended.",
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z7.q1.s18",
+      "introduces": ["z7.a-toda-costa"],
+      "speaker": "candela",
+      "es": "Os llevo al café. Y tú, a toda costa, que nadie sepa que eres {g:nuevo|nueva} en esto.",
+      "en": "I’ll take you to the café. And you: at all costs, nobody must know you’re new at this.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.q1.s18.1",
+      "type": "match_pairs",
+      "matchWith": "en",
+      "pairs": [
+        "z7.el-reverso",
+        "z7.el-pliego",
+        "z7.el-muelle",
+        "z7.la-bahia",
+        "z7.el-asedio",
+        "z7.el-forastero"
+      ],
+      "instruction": "Match each phrase to its meaning.",
+      "instructionEs": "Une cada expresión con su significado.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.q1.s18.2",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "candela",
+        "es": "¿Qué esperaban los franceses en 1810?",
+        "en": "What did the French expect in 1810?"
+      },
+      "text": "Durante el asedio, los franceses esperaban que la ciudad se ___ pronto.",
+      "en": "During the siege, the French expected the city to surrender soon.",
+      "answer": ["rindiera", "rindiese"],
+      "instruction": "Say that during the siege the French expected the city to surrender soon.",
+      "instructionEs": "Di qué esperaban los franceses.",
+      "words": ["z7.el-asedio"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q1.s18.3",
+      "type": "fill_gap",
+      "check": true,
+      "prompt": {
+        "speaker": "rosa",
+        "es": "Qué amable, esta mujer.",
+        "en": "How kind this woman is."
+      },
+      "text": "Candela vino al muelle para que no ___ solos.",
+      "en": "Candela came to the quay so that we would not be alone.",
+      "answer": ["estuviéramos", "estuviésemos"],
+      "instruction": "Say that Candela came to the quay so that we would not be alone.",
+      "instructionEs": "Di para qué vino Candela al muelle.",
+      "words": ["z7.para-que", "z7.el-muelle"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q1.s18.4",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "candela",
+        "es": "Me extrañó que los forasteros desembarcaran de día, con la bahía llena de barcos franceses.",
+        "en": "It surprised me that the newcomers came ashore by day, with the bay full of French ships.",
+        "audioOnly": true
+      },
+      "answer": [
+        "Me extrañó que los forasteros desembarcaran de día, con la bahía llena de barcos franceses.",
+        "Me extrañó que los forasteros desembarcasen de día, con la bahía llena de barcos franceses."
+      ],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z7.me-extrano-que", "z7.el-forastero", "z7.desembarcar", "z7.la-bahia"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q1.s18.5",
+      "type": "build_sentence",
+      "check": true,
+      "tiles": [
+        "No",
+        "esperaba",
+        "que",
+        "una",
+        "ciudad",
+        "sitiada",
+        "fuera",
+        "tan",
+        "alegre.",
+        "fuese",
+        "era",
+        "sea",
+        "es"
+      ],
+      "answer": [
+        "No esperaba que una ciudad sitiada fuera tan alegre.",
+        "No esperaba que una ciudad sitiada fuese tan alegre."
+      ],
+      "en": "I did not expect a besieged city to be so cheerful.",
+      "instruction": "Say that you did not expect a besieged city to be so cheerful.",
+      "instructionEs": "Di lo que no esperabas de Cádiz. Toca las palabras en orden.",
+      "words": ["z7.no-esperaba-que", "z7.sitiado", "z7.fuese"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q1.s18.6",
+      "type": "fill_gap",
+      "check": true,
+      "text": "La Junta quería que cada vecino ___ agua para un mes.",
+      "en": "The council wanted every resident to have water for a month.",
+      "answer": ["tuviese", "tuviera"],
+      "instruction": "Say that the council wanted every resident to have water for a month.",
+      "instructionEs": "Di qué quería la Junta. Puedes usar la forma del pliego.",
+      "words": ["z7.tuviese"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q1.s18.7",
+      "type": "dialogue_choice",
+      "check": true,
+      "prompt": {
+        "speaker": "rosa",
+        "es": "¿Nos vamos ya, o nos quedamos un poco?",
+        "en": "Shall we go now, or stay a bit?"
+      },
+      "options": [
+        {
+          "es": "Quedémonos. Me gustaría que viéramos el café antes de que anochezca.",
+          "en": "Let’s stay. I’d like us to see the café before it gets dark.",
+          "correct": true
+        },
+        {
+          "es": "Vámonos antes de que alguien nos vea. Aquí no se nos ha perdido nada.",
+          "en": "Let’s go before anyone sees us. We have no business here.",
+          "correct": false
+        },
+        {
+          "es": "Me da igual. Haz lo que quieras.",
+          "en": "I don’t care. Do what you like.",
+          "correct": false
+        }
+      ],
+      "instruction": "Rosa wants to know the story. Choose the answer that helps her.",
+      "instructionEs": "Rosa quiere saber cómo acaba la historia. Elige la respuesta que la ayuda.",
+      "words": ["z7.antes-de-que"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q1.s18.8",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "candela",
+        "es": "Os acompaño al café antes de que empiecen otra vez los cañonazos.",
+        "en": "I’ll take you to the café before the cannon fire starts again.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "She will take you to the café before the cannons fire again",
+          "correct": true
+        },
+        {
+          "en": "She will take you to the café after the cannons stop",
+          "correct": false
+        },
+        {
+          "en": "The cannons have stopped for good",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z7.antes-de-que"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q1.s18.9",
+      "type": "say_repeat",
+      "check": true,
+      "prompt": {
+        "speaker": "rosa",
+        "es": "Que nadie nos quite el mapa.",
+        "en": "Nobody must take the map from us."
+      },
+      "say": {
+        "es": "Hay que proteger el mapa a toda costa.",
+        "en": "We must protect the map at all costs."
+      },
+      "answer": ["Hay que proteger el mapa a toda costa."],
+      "instruction": "Say it: we must protect the map at all costs.",
+      "instructionEs": "Dilo con firmeza.",
+      "words": ["z7.a-toda-costa"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q1.s18.10",
+      "type": "fill_gap",
+      "check": true,
+      "text": "Los forasteros suelen ___ de noche.",
+      "en": "Newcomers usually come ashore at night.",
+      "answer": ["desembarcar"],
+      "instruction": "Say that newcomers usually come ashore at night.",
+      "instructionEs": "Di cuándo llegan los forasteros.",
+      "words": ["z7.desembarcar", "z7.el-forastero"]
+    },
+    {
+      "kind": "summary",
+      "id": "z7.q1.s19",
+      "en": "{newWordCount} new words. Cádiz, 1812, under siege. Candela takes you for the English translator. You can put the subjunctive in the past: para que, antes de que, no esperaba que."
+    }
+  ]
+}

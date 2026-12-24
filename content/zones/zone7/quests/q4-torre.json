@@ -1,0 +1,581 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.q4-torre",
+  "zone": 7,
+  "title": {
+    "es": "Lo que pudo haber sido",
+    "en": "What might have been"
+  },
+  "place": "torre",
+  "minutes": 20,
+  "requires": ["z7.q3-imprenta"],
+  "newWords": [
+    "z7.la-torre-vigia",
+    "z7.el-catalejo",
+    "z7.el-navio",
+    "z7.naufragar",
+    "z7.hubiera-llegado",
+    "z7.si-hubiera-sabido",
+    "z7.a-estas-alturas",
+    "z7.ya-no-tiene-remedio",
+    "z7.habria-venido",
+    "z7.ojala-hubiera",
+    "z7.me-habria-gustado-que",
+    "z7.haberlo-dicho",
+    "z7.de-haberlo-sabido",
+    "z7.el-arrepentimiento",
+    "z7.lo-hecho-hecho-esta"
+  ],
+  "passAccuracy": 0.75,
+  "rewards": [
+    {
+      "kind": "tool_card",
+      "grammarId": "pluscuamperfecto-subjuntivo"
+    },
+    {
+      "kind": "postcard",
+      "postcardId": "z7.postcard-torre-tavira"
+    }
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z7.q4.s1",
+      "scene": "cadiz.torre",
+      "en": "A narrow stair. At the top of the watchtower: the white city and the bay. A British officer is looking through a spyglass."
+    },
+    {
+      "kind": "line",
+      "id": "z7.q4.s2",
+      "introduces": ["z7.la-torre-vigia"],
+      "speaker": "hale",
+      "es": "Buenos días. Soy el capitán Hale, de la Marina británica. Esta torre vigía es mi... ¿cómo se dice? Mi ventana.",
+      "en": "Good morning. I am Captain Hale, of the British Navy. This watchtower is my... how do you say? My window.",
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z7.q4.s3",
+      "introduces": ["z7.el-catalejo"],
+      "speaker": "hale",
+      "es": "Mire usted por el catalejo. Allí, cerca de las rocas.",
+      "en": "Look through the spyglass. There, near the rocks.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.q4.s3.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "hale",
+        "es": "Desde esta torre vigía se ven todos los barcos que entran y salen de la bahía.",
+        "en": "From this watchtower you can see every ship that enters or leaves the bay.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "You can see every ship that enters or leaves the bay",
+          "correct": true
+        },
+        {
+          "en": "No ship can enter the bay today",
+          "correct": false
+        },
+        {
+          "en": "The tower is closed to visitors",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z7.la-torre-vigia", "z7.la-bahia"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.q4.s4",
+      "introduces": ["z7.el-navio", "z7.naufragar"],
+      "speaker": "hale",
+      "es": "Anoche naufragó un navío. Traía cartas de los diputados de América.",
+      "en": "Last night a ship of the line was wrecked. It was bringing letters from the deputies of America.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.q4.s4.1",
+      "type": "fill_gap",
+      "text": "Anoche ___ un navío cerca de las rocas.",
+      "en": "Last night a ship was wrecked near the rocks.",
+      "answer": ["naufragó"],
+      "instruction": "Say that last night a ship was wrecked near the rocks.",
+      "instructionEs": "Cuenta qué pasó anoche.",
+      "words": ["z7.naufragar", "z7.el-navio"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.q4.s5",
+      "introduces": ["z7.hubiera-llegado"],
+      "speaker": "hale",
+      "es": "Si el navío hubiera llegado, ahora tendríamos las cartas. Y la votación sería distinta.",
+      "en": "If the ship had arrived, we would now have the letters. And the vote would be different.",
+      "words": []
+    },
+    {
+      "kind": "note",
+      "id": "z7.q4.s6",
+      "en": "Pluperfect subjunctive: hubiera (or hubiese) + participle. It talks about a past that did not happen. A past condition can have a present result: si hubiera llegado, ahora tendríamos las cartas.",
+      "toolCard": "pluscuamperfecto-subjuntivo"
+    },
+    {
+      "kind": "task",
+      "id": "z7.q4.s6.1",
+      "type": "fill_gap",
+      "prompt": {
+        "speaker": "hale",
+        "es": "¿Qué cambia sin esas cartas?",
+        "en": "What changes without those letters?"
+      },
+      "text": "Si el navío ___, ahora tendríamos las cartas.",
+      "en": "If the ship had arrived, we would now have the letters.",
+      "answer": ["hubiera llegado", "hubiese llegado"],
+      "instruction": "Say that if the ship had arrived, you would now have the letters.",
+      "instructionEs": "Imagina el pasado. Faltan dos palabras.",
+      "words": ["z7.hubiera-llegado", "z7.el-navio"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q4.s6.2",
+      "type": "build_sentence",
+      "tiles": [
+        "Si",
+        "las",
+        "cartas",
+        "hubieran",
+        "llegado,",
+        "la",
+        "votación",
+        "habría",
+        "sido",
+        "distinta.",
+        "hubiesen",
+        "habían",
+        "llegaban",
+        "hubo"
+      ],
+      "answer": [
+        "Si las cartas hubieran llegado, la votación habría sido distinta.",
+        "Si las cartas hubiesen llegado, la votación habría sido distinta."
+      ],
+      "en": "If the letters had arrived, the vote would have been different.",
+      "instruction": "Say that if the letters had arrived, the vote would have been different.",
+      "instructionEs": "Explica qué habría pasado. Toca las palabras en orden.",
+      "words": ["z7.hubiera-llegado"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.q4.s7",
+      "introduces": ["z7.si-hubiera-sabido"],
+      "speaker": "hale",
+      "es": "Si hubiera sabido que el viento iba a cambiar, habría mandado otro barco.",
+      "en": "If I had known that the wind was going to change, I would have sent another ship.",
+      "words": []
+    },
+    {
+      "kind": "narration",
+      "id": "z7.q4.s8",
+      "en": "Hale goes down the stairs. Rosa stays by the window. She speaks quietly."
+    },
+    {
+      "kind": "line",
+      "id": "z7.q4.s9",
+      "introduces": ["z7.a-estas-alturas", "z7.ya-no-tiene-remedio"],
+      "speaker": "rosa",
+      "es": "Yo me fui de Cádiz en 1812 y nunca volví. A estas alturas, ya no tiene remedio.",
+      "en": "I left Cádiz in 1812 and I never came back. At this stage, it cannot be helped.",
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z7.q4.s10",
+      "introduces": ["z7.habria-venido"],
+      "speaker": "rosa",
+      "es": "Si hubiera sabido que me buscabas, habría venido antes.",
+      "en": "If I had known you were looking for me, I would have come sooner.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.q4.s10.1",
+      "type": "listen_type",
+      "prompt": {
+        "speaker": "rosa",
+        "es": "Si hubiera sabido que me buscabas, habría venido antes, aunque hubiera tenido que cruzar el mar.",
+        "en": "If I had known you were looking for me, I would have come sooner, even if I had had to cross the sea.",
+        "audioOnly": true
+      },
+      "answer": [
+        "Si hubiera sabido que me buscabas, habría venido antes, aunque hubiera tenido que cruzar el mar.",
+        "Si hubiera sabido que me buscabas, habría venido antes, aunque hubiese tenido que cruzar el mar.",
+        "Si hubiese sabido que me buscabas, habría venido antes, aunque hubiera tenido que cruzar el mar.",
+        "Si hubiese sabido que me buscabas, habría venido antes, aunque hubiese tenido que cruzar el mar."
+      ],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z7.si-hubiera-sabido", "z7.habria-venido"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.q4.s11",
+      "introduces": ["z7.ojala-hubiera", "z7.me-habria-gustado-que"],
+      "speaker": "rosa",
+      "es": "Ojalá hubiera escrito más cartas. Me habría gustado que mi hermana las hubiera leído.",
+      "en": "If only I had written more letters. I would have liked my sister to have read them.",
+      "words": ["z1.la-carta"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q4.s11.1",
+      "type": "dialogue_choice",
+      "prompt": {
+        "speaker": "rosa",
+        "es": "Me fui sin decir nada a nadie.",
+        "en": "I left without saying anything to anyone."
+      },
+      "options": [
+        {
+          "es": "Me habría gustado que me lo hubieras contado. Pero lo entiendo.",
+          "en": "I would have liked you to tell me. But I understand.",
+          "correct": true
+        },
+        {
+          "es": "¡Haberlo dicho! Ahora ya da igual.",
+          "en": "You should have said so! Now it doesn’t matter.",
+          "correct": false
+        },
+        {
+          "es": "Ah, vale. No pasa nada, de verdad.",
+          "en": "Oh, OK. It’s nothing, really.",
+          "correct": false
+        }
+      ],
+      "instruction": "Answer Rosa gently: say you would have liked her to tell you, and you understand.",
+      "instructionEs": "Responde a Rosa con cariño.",
+      "words": ["z7.me-habria-gustado-que"]
+    },
+    {
+      "kind": "note",
+      "id": "z7.q4.s12",
+      "introduces": ["z7.haberlo-dicho", "z7.de-haberlo-sabido"],
+      "en": "¡Haberlo dicho! = you should have said so! A reproach, often a friendly one. De haberlo sabido = had I known (= si lo hubiera sabido)."
+    },
+    {
+      "kind": "line",
+      "id": "z7.q4.s13",
+      "introduces": ["z7.el-arrepentimiento"],
+      "speaker": "rosa",
+      "es": "De haberlo sabido, te habría traído aquí mucho antes. Ese es mi arrepentimiento.",
+      "en": "Had I known, I would have brought you here much sooner. That is my regret.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.q4.s13.1",
+      "type": "say_repeat",
+      "say": {
+        "es": "De haberlo sabido, habría venido mucho antes.",
+        "en": "Had I known, I would have come much sooner."
+      },
+      "answer": ["De haberlo sabido, habría venido mucho antes."],
+      "instruction": "Say it: had I known, I would have come much sooner.",
+      "instructionEs": "Dilo con pena, como Rosa.",
+      "words": ["z7.de-haberlo-sabido", "z7.habria-venido"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q4.s13.2",
+      "type": "fill_gap",
+      "prompt": {
+        "speaker": "rosa",
+        "es": "Tenía miedo de que te aburrieras con mis historias.",
+        "en": "I was afraid you would get bored with my stories."
+      },
+      "text": "¡___ dicho! Me encantan tus historias.",
+      "en": "You should have said so! I love your stories.",
+      "answer": ["Haberlo"],
+      "instruction": "Answer Rosa: you should have said so! You love her stories.",
+      "instructionEs": "Responde a Rosa con un reproche cariñoso.",
+      "words": ["z7.haberlo-dicho"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.q4.s14",
+      "introduces": ["z7.lo-hecho-hecho-esta"],
+      "speaker": "rosa",
+      "es": "Bueno. Lo hecho, hecho está.",
+      "en": "Well. What’s done is done.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.q4.s14.1",
+      "type": "dialogue_choice",
+      "prompt": {
+        "speaker": "rosa",
+        "es": "A veces pienso que lo hice todo mal.",
+        "en": "Sometimes I think I did everything wrong."
+      },
+      "options": [
+        {
+          "es": "Lo hecho, hecho está. Y gracias a ti, yo estoy aquí.",
+          "en": "What’s done is done. And thanks to you, I am here.",
+          "correct": true
+        },
+        {
+          "es": "Pues sí, la verdad es que lo hiciste fatal.",
+          "en": "Well, yes, to be honest you did it terribly.",
+          "correct": false
+        },
+        {
+          "es": "Bueno, ya no tiene remedio. ¿Comemos?",
+          "en": "Well, it can’t be helped. Shall we eat?",
+          "correct": false
+        }
+      ],
+      "instruction": "Comfort Rosa.",
+      "instructionEs": "Consuela a Rosa.",
+      "words": ["z7.lo-hecho-hecho-esta"]
+    },
+    {
+      "kind": "narration",
+      "id": "z7.q4.s15",
+      "en": "Through the spyglass: a second ship, full sails, coming round the point. On the map, a new line appears: hope."
+    },
+    {
+      "kind": "line",
+      "id": "z7.q4.s16",
+      "speaker": "hale",
+      "es": "¡Otro navío! Si hubiera llegado anoche, habría naufragado también. Hoy el mar está tranquilo.",
+      "en": "Another ship! If it had arrived last night, it would have been wrecked too. Today the sea is calm.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.q4.s16.1",
+      "type": "match_pairs",
+      "matchWith": "en",
+      "pairs": [
+        "z7.la-torre-vigia",
+        "z7.el-catalejo",
+        "z7.el-navio",
+        "z7.naufragar",
+        "z7.el-arrepentimiento",
+        "z7.a-estas-alturas"
+      ],
+      "instruction": "Match each phrase to its meaning.",
+      "instructionEs": "Une cada expresión con su significado.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.q4.s16.2",
+      "type": "fill_gap",
+      "check": true,
+      "text": "Si ___ sabido que me buscabas, habría venido antes.",
+      "en": "If I had known you were looking for me, I would have come sooner.",
+      "answer": ["hubiera", "hubiese"],
+      "instruction": "Say that if you had known she was looking for you, you would have come sooner.",
+      "instructionEs": "Habla del pasado que no fue.",
+      "words": ["z7.si-hubiera-sabido"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q4.s16.3",
+      "type": "fill_gap",
+      "check": true,
+      "text": "Si lo hubiera sabido, ___ venido antes.",
+      "en": "If I had known it, I would have come sooner.",
+      "answer": ["habría", "hubiera", "hubiese"],
+      "instruction": "Say that if you had known, you would have come sooner.",
+      "instructionEs": "Completa la frase con el verbo que falta.",
+      "words": ["z7.habria-venido", "z7.si-hubiera-sabido"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q4.s16.4",
+      "type": "say_repeat",
+      "check": true,
+      "say": {
+        "es": "Ojalá hubiera venido antes a Cádiz.",
+        "en": "If only I had come to Cádiz sooner."
+      },
+      "answer": ["Ojalá hubiera venido antes a Cádiz.", "Ojalá hubiese venido antes a Cádiz."],
+      "instruction": "Say it, like Rosa: if only I had come to Cádiz sooner.",
+      "instructionEs": "Dilo con un poco de pena.",
+      "words": ["z7.ojala-hubiera"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q4.s16.5",
+      "type": "fill_gap",
+      "check": true,
+      "text": "Ojalá ___ hablado con mi hermana antes de irme.",
+      "en": "If only I had spoken to my sister before I left.",
+      "answer": ["hubiera", "hubiese"],
+      "instruction": "Say, like Rosa: if only I had spoken to my sister before I left.",
+      "instructionEs": "Expresa un deseo sobre el pasado.",
+      "words": ["z7.ojala-hubiera"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q4.s16.6",
+      "type": "build_sentence",
+      "check": true,
+      "prompt": {
+        "speaker": "rosa",
+        "es": "Si te hubiera traído antes...",
+        "en": "If I had brought you sooner..."
+      },
+      "tiles": [
+        "Me",
+        "habría",
+        "gustado",
+        "que",
+        "hubieras",
+        "conocido",
+        "Cádiz",
+        "en",
+        "1812.",
+        "hubieses",
+        "habías",
+        "conocías",
+        "gustaría"
+      ],
+      "answer": [
+        "Me habría gustado que hubieras conocido Cádiz en 1812.",
+        "Me habría gustado que hubieses conocido Cádiz en 1812."
+      ],
+      "en": "I would have liked you to have known Cádiz in 1812.",
+      "instruction": "Say Rosa’s words to you: I would have liked you to have known Cádiz in 1812.",
+      "instructionEs": "Di lo que dice Rosa. Toca las palabras en orden.",
+      "words": ["z7.me-habria-gustado-que"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q4.s16.7",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "hale",
+        "es": "De haberlo sabido, habría mirado por el catalejo toda la noche, sin dormir ni un minuto.",
+        "en": "Had I known, I would have looked through the spyglass all night, without sleeping a minute.",
+        "audioOnly": true
+      },
+      "answer": [
+        "De haberlo sabido, habría mirado por el catalejo toda la noche, sin dormir ni un minuto."
+      ],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z7.de-haberlo-sabido", "z7.el-catalejo"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q4.s16.8",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "rosa",
+        "es": "A estas alturas ya no tiene remedio, pero todavía podemos saber cómo acaba.",
+        "en": "At this stage it cannot be helped, but we can still find out how it ends.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "It can’t be changed, but they can still find out the ending",
+          "correct": true
+        },
+        {
+          "en": "It is too late to find out the ending",
+          "correct": false
+        },
+        {
+          "en": "They can still change the past",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z7.a-estas-alturas", "z7.ya-no-tiene-remedio"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q4.s16.9",
+      "type": "say_repeat",
+      "check": true,
+      "say": {
+        "es": "Ya no tiene remedio, pero aún podemos ayudar.",
+        "en": "It cannot be helped now, but we can still help."
+      },
+      "answer": ["Ya no tiene remedio, pero aún podemos ayudar."],
+      "instruction": "Say it: it cannot be helped now, but we can still help.",
+      "instructionEs": "Anima a Rosa.",
+      "words": ["z7.ya-no-tiene-remedio"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q4.s16.10",
+      "type": "fill_gap",
+      "check": true,
+      "text": "Si el segundo navío ___ anoche, habría naufragado también.",
+      "en": "If the second ship had arrived last night, it would have been wrecked too.",
+      "answer": ["hubiera llegado", "hubiese llegado"],
+      "instruction": "Say that if the second ship had arrived last night, it would have been wrecked too.",
+      "instructionEs": "Imagina qué habría pasado. Faltan dos palabras.",
+      "words": ["z7.hubiera-llegado", "z7.naufragar"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q4.s16.11",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "hale",
+        "es": "¡Haberlo dicho antes! Le habría prestado mi catalejo con mucho gusto.",
+        "en": "You should have said so before! I would have lent you my spyglass with pleasure.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "He would gladly have lent his spyglass, if only he had been asked",
+          "correct": true
+        },
+        {
+          "en": "He refuses to lend his spyglass",
+          "correct": false
+        },
+        {
+          "en": "He has lost his spyglass",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z7.haberlo-dicho", "z7.el-catalejo"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q4.s16.12",
+      "type": "fill_gap",
+      "check": true,
+      "text": "No siento ___, solo un poco de pena.",
+      "en": "I don’t feel regret, only a little sadness.",
+      "answer": ["arrepentimiento"],
+      "instruction": "Say that you don’t feel regret, only a little sadness.",
+      "instructionEs": "Di qué sientes y qué no sientes.",
+      "words": ["z7.el-arrepentimiento"]
+    },
+    {
+      "kind": "summary",
+      "id": "z7.q4.s17",
+      "en": "{newWordCount} new words. You can talk about a past that did not happen: si hubiera sabido, habría venido, ojalá hubiera, de haberlo sabido. Lo hecho, hecho está."
+    }
+  ]
+}

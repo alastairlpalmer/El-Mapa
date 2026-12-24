@@ -1,0 +1,614 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.q5-despacho",
+  "zone": 7,
+  "title": {
+    "es": "Por mucho que insista",
+    "en": "However much he insists"
+  },
+  "place": "oficina",
+  "minutes": 20,
+  "requires": ["z7.q4-torre"],
+  "newWords": [
+    "z7.el-despacho",
+    "z7.ser-listo",
+    "z7.estar-listo",
+    "z7.estar-verde",
+    "z7.ser-atento",
+    "z7.estar-atento",
+    "z7.el-matiz",
+    "z7.por-mucho-que",
+    "z7.por-mas-que",
+    "z7.aunque-sea",
+    "z7.a-pesar-de-que",
+    "z7.si-bien",
+    "z7.aun-asi",
+    "z7.por-muy-que",
+    "z7.traicionar"
+  ],
+  "passAccuracy": 0.75,
+  "rewards": [
+    {
+      "kind": "friend",
+      "characterId": "hale"
+    },
+    {
+      "kind": "tool_card",
+      "grammarId": "concesivas"
+    },
+    {
+      "kind": "tool_card",
+      "grammarId": "ser-estar-matices"
+    }
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z7.q5.s1",
+      "scene": "cadiz.oficina",
+      "en": "A small office near the port. Maps, ink, a pile of dispatches. Captain Hale stands up when you come in."
+    },
+    {
+      "kind": "line",
+      "id": "z7.q5.s2",
+      "introduces": ["z7.el-despacho"],
+      "speaker": "hale",
+      "es": "Pase, pase. Tengo un despacho para la Regencia y mi español es... demasiado literal.",
+      "en": "Come in, come in. I have a dispatch for the Regency and my Spanish is... too literal.",
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z7.q5.s3",
+      "introduces": ["z7.ser-listo", "z7.estar-listo"],
+      "speaker": "hale",
+      "es": "Ayer escribí «el capitán es listo» y todos se rieron. Yo quería decir que estaba preparado.",
+      "en": "Yesterday I wrote “the captain is clever” and everyone laughed. I wanted to say he was prepared.",
+      "words": []
+    },
+    {
+      "kind": "note",
+      "id": "z7.q5.s4",
+      "en": "Some adjectives change meaning with ser and estar. Ser listo = to be clever. Estar listo = to be ready. Ser atento = to be considerate. Estar atento = to pay attention. Estar verde = to be inexperienced.",
+      "toolCard": "ser-estar-matices"
+    },
+    {
+      "kind": "task",
+      "id": "z7.q5.s4.1",
+      "type": "fill_gap",
+      "prompt": {
+        "speaker": "hale",
+        "es": "Quiero decir que el barco está preparado.",
+        "en": "I want to say that the ship is prepared."
+      },
+      "text": "El barco ___ listo para salir.",
+      "en": "The ship is ready to leave.",
+      "answer": ["está"],
+      "instruction": "Write Hale’s note correctly: the ship is ready to leave.",
+      "instructionEs": "Corrige la nota de Hale.",
+      "words": ["z7.estar-listo"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q5.s4.2",
+      "type": "fill_gap",
+      "text": "El capitán Hale ___ muy listo: habla cuatro idiomas.",
+      "en": "Captain Hale is very clever: he speaks four languages.",
+      "answer": ["es"],
+      "instruction": "Say that Captain Hale is very clever: he speaks four languages.",
+      "instructionEs": "Habla de lo inteligente que es Hale.",
+      "words": ["z7.ser-listo"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.q5.s5",
+      "introduces": ["z7.estar-verde", "z7.ser-atento"],
+      "speaker": "hale",
+      "es": "Los oficiales nuevos están verdes, pero son muy atentos conmigo.",
+      "en": "The new officers are inexperienced, but they are very considerate with me.",
+      "words": []
+    },
+    {
+      "kind": "line",
+      "id": "z7.q5.s6",
+      "introduces": ["z7.estar-atento", "z7.el-matiz"],
+      "speaker": "hale",
+      "es": "Y usted, esté atento: en este despacho cada matiz importa.",
+      "en": "And you, pay attention: in this dispatch every nuance matters.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.q5.s6.1",
+      "type": "dialogue_choice",
+      "prompt": {
+        "speaker": "hale",
+        "es": "¿Cómo digo que el oficial nuevo no tiene experiencia?",
+        "en": "How do I say that the new officer has no experience?"
+      },
+      "options": [
+        {
+          "es": "El oficial nuevo todavía está un poco verde.",
+          "en": "The new officer is still a bit inexperienced.",
+          "correct": true
+        },
+        {
+          "es": "El oficial nuevo todavía es un poco verde.",
+          "en": "The new officer is still a bit green (in colour).",
+          "correct": false
+        },
+        {
+          "es": "El oficial nuevo no sabe hacer nada.",
+          "en": "The new officer can’t do anything.",
+          "correct": false
+        }
+      ],
+      "instruction": "Help Hale say it kindly and correctly: the officer has no experience yet.",
+      "instructionEs": "Ayuda a Hale a decirlo bien y con tacto.",
+      "words": ["z7.estar-verde"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q5.s6.2",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "hale",
+        "es": "Los marineros son muy atentos, pero esta noche tienen que estar atentos al viento.",
+        "en": "The sailors are very considerate, but tonight they have to watch the wind.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "The sailors are considerate, and tonight they must watch the wind",
+          "correct": true
+        },
+        {
+          "en": "The sailors are rude and careless",
+          "correct": false
+        },
+        {
+          "en": "The sailors are sleeping tonight",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z7.ser-atento", "z7.estar-atento"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.q5.s7",
+      "speaker": "hale",
+      "es": "Ahora lo difícil. Inglaterra ofrece ayuda, pero con condiciones. Y España dice que no.",
+      "en": "Now the hard part. England offers help, but with conditions. And Spain says no.",
+      "words": []
+    },
+    {
+      "kind": "narration",
+      "id": "z7.q5.s8",
+      "en": "Hale’s notes, in English: “However much the French bomb us, we will not give up.”"
+    },
+    {
+      "kind": "note",
+      "id": "z7.q5.s9",
+      "introduces": ["z7.por-mucho-que", "z7.por-mas-que"],
+      "en": "Concessives. Por mucho que / por más que + subjunctive = however much, no matter how hard. Por mucho que insista, no cambiará nada.",
+      "toolCard": "concesivas"
+    },
+    {
+      "kind": "task",
+      "id": "z7.q5.s9.1",
+      "type": "fill_gap",
+      "text": "Por mucho que nos ___ los franceses, no nos rendiremos.",
+      "en": "However much the French bomb us, we will not give up.",
+      "answer": ["bombardeen"],
+      "instruction": "Translate Hale’s note: however much the French bomb us, we will not give up.",
+      "instructionEs": "Traduce la nota de Hale.",
+      "words": ["z7.por-mucho-que"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.q5.s10",
+      "speaker": "hale",
+      "es": "Por más que lo intento, no entiendo cuándo «aunque» lleva subjuntivo.",
+      "en": "No matter how hard I try, I don’t understand when “aunque” takes the subjunctive.",
+      "words": ["z7.por-mas-que"]
+    },
+    {
+      "kind": "note",
+      "id": "z7.q5.s11",
+      "introduces": ["z7.aunque-sea", "z7.a-pesar-de-que"],
+      "en": "Aunque + indicative: a fact (aunque llueve = although it is raining). Aunque + subjunctive: maybe, or it does not matter (aunque llueva = even if it rains). A pesar de que + indicative: a fact."
+    },
+    {
+      "kind": "task",
+      "id": "z7.q5.s11.1",
+      "type": "dialogue_choice",
+      "prompt": {
+        "speaker": "hale",
+        "es": "Está lloviendo a mares, pero el barco tiene que salir hoy.",
+        "en": "It is pouring with rain, but the ship has to leave today."
+      },
+      "options": [
+        {
+          "es": "Aunque llueve, el barco saldrá hoy.",
+          "en": "Although it is raining, the ship will leave today.",
+          "correct": true
+        },
+        {
+          "es": "Aunque llueva, el barco saldrá hoy.",
+          "en": "Even if it rains, the ship will leave today.",
+          "correct": false
+        },
+        {
+          "es": "Como llueve, el barco no saldrá hoy.",
+          "en": "As it is raining, the ship will not leave today.",
+          "correct": false
+        }
+      ],
+      "instruction": "It IS raining now. Say the ship will leave anyway.",
+      "instructionEs": "Ya está lloviendo. Di que el barco saldrá igualmente.",
+      "words": ["z7.aunque-sea"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q5.s11.2",
+      "type": "fill_gap",
+      "text": "Aunque ___ viento mañana, el barco saldrá.",
+      "en": "Even if it is windy tomorrow, the ship will leave.",
+      "answer": ["haga"],
+      "instruction": "Say that even if it is windy tomorrow, the ship will leave.",
+      "instructionEs": "No sabemos qué tiempo hará. Completa la frase.",
+      "words": ["z7.aunque-sea"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.q5.s12",
+      "speaker": "hale",
+      "es": "La oferta es generosa, sí. Pero, aunque sea generosa, las Cortes no pueden aceptarla así.",
+      "en": "The offer is generous, yes. But even if it is generous, the Cortes cannot accept it like this.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.q5.s12.1",
+      "type": "build_sentence",
+      "tiles": [
+        "Aunque",
+        "la",
+        "oferta",
+        "sea",
+        "generosa,",
+        "las",
+        "Cortes",
+        "no",
+        "pueden",
+        "aceptarla",
+        "en",
+        "estas",
+        "condiciones.",
+        "es",
+        "fuera",
+        "puedan"
+      ],
+      "answer": [
+        "Aunque la oferta sea generosa, las Cortes no pueden aceptarla en estas condiciones."
+      ],
+      "en": "Even if the offer is generous, the Cortes cannot accept it under these conditions.",
+      "instruction": "Say it politely: even if the offer is generous, the Cortes cannot accept it under these conditions.",
+      "instructionEs": "Di que no, con educación. Toca las palabras en orden.",
+      "words": ["z7.aunque-sea"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.q5.s13",
+      "introduces": ["z7.si-bien", "z7.aun-asi"],
+      "speaker": "hale",
+      "es": "Si bien agradecemos la ayuda, no aceptamos órdenes. Aun así, seguimos siendo aliados.",
+      "en": "Although we are grateful for the help, we do not accept orders. Even so, we remain allies.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.q5.s13.1",
+      "type": "fill_gap",
+      "text": "Agradecemos su ayuda. Aun ___, no podemos aceptar sus condiciones.",
+      "en": "We are grateful for your help. Even so, we cannot accept your conditions.",
+      "answer": ["así"],
+      "instruction": "Write: we are grateful for your help. Even so, we cannot accept your conditions.",
+      "instructionEs": "Escribe la respuesta oficial.",
+      "words": ["z7.aun-asi"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q5.s13.2",
+      "type": "listen_type",
+      "prompt": {
+        "speaker": "hale",
+        "es": "Si bien Inglaterra es una aliada fiel, España no puede aceptar condiciones que limiten su libertad.",
+        "en": "Although England is a loyal ally, Spain cannot accept conditions that limit its freedom.",
+        "audioOnly": true
+      },
+      "answer": [
+        "Si bien Inglaterra es una aliada fiel, España no puede aceptar condiciones que limiten su libertad."
+      ],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z7.si-bien"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.q5.s14",
+      "introduces": ["z7.por-muy-que", "z7.traicionar"],
+      "speaker": "hale",
+      "es": "Otra cosa. Por muy listo que sea un traductor, siempre traiciona un poco el texto.",
+      "en": "Another thing. However clever a translator is, he always betrays the text a little.",
+      "words": ["z3.el-traductor"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q5.s14.1",
+      "type": "fill_gap",
+      "text": "Por ___ generosa que sea la oferta, no la aceptaremos.",
+      "en": "However generous the offer is, we will not accept it.",
+      "answer": ["muy"],
+      "instruction": "Write: however generous the offer is, we will not accept it.",
+      "instructionEs": "Escribe la respuesta firme.",
+      "words": ["z7.por-muy-que"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.q5.s15",
+      "speaker": "hale",
+      "es": "La hija del impresor me dijo: «Traductor, traidor». No entiendo el chiste.",
+      "en": "The printer’s daughter told me: “Translator, traitor”. I don’t get the joke.",
+      "words": ["z7.el-chiste"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q5.s15.1",
+      "type": "dialogue_choice",
+      "prompt": {
+        "speaker": "hale",
+        "es": "¿Por qué dice «traductor, traidor»?",
+        "en": "Why does she say “translator, traitor”?"
+      },
+      "options": [
+        {
+          "es": "Porque las dos palabras se parecen, y al traducir siempre se pierde algo.",
+          "en": "Because the two words sound alike, and something is always lost in translation.",
+          "correct": true
+        },
+        {
+          "es": "Porque cree que usted es un espía francés.",
+          "en": "Because she thinks you are a French spy.",
+          "correct": false
+        },
+        {
+          "es": "Porque a Pepa no le gustan los ingleses.",
+          "en": "Because Pepa does not like the English.",
+          "correct": false
+        }
+      ],
+      "instruction": "Explain the joke to Hale: the two words sound alike.",
+      "instructionEs": "Explícale el chiste a Hale.",
+      "words": ["z7.traicionar"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q5.s15.2",
+      "type": "fill_gap",
+      "text": "Un buen traductor no quiere ___ el texto.",
+      "en": "A good translator does not want to betray the text.",
+      "answer": ["traicionar"],
+      "instruction": "Say that a good translator does not want to betray the text.",
+      "instructionEs": "Defiende tu oficio.",
+      "words": ["z7.traicionar"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q5.s15.3",
+      "type": "match_pairs",
+      "matchWith": "en",
+      "pairs": [
+        "z7.ser-listo",
+        "z7.estar-listo",
+        "z7.ser-atento",
+        "z7.estar-atento",
+        "z7.estar-verde",
+        "z7.el-matiz"
+      ],
+      "instruction": "Match each phrase to its meaning.",
+      "instructionEs": "Une cada expresión con su significado.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.q5.s15.4",
+      "type": "fill_gap",
+      "check": true,
+      "text": "Por más que ___, el capitán no cambiará de idea.",
+      "en": "No matter how hard you insist, the captain will not change his mind.",
+      "answer": ["insistas", "insista", "insistan"],
+      "instruction": "Say that no matter how hard you insist, the captain will not change his mind.",
+      "instructionEs": "Avisa: Hale no va a cambiar de idea.",
+      "words": ["z7.por-mas-que"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q5.s15.5",
+      "type": "fill_gap",
+      "check": true,
+      "text": "A pesar de que el asedio ___ ya dos años, la ciudad resiste.",
+      "en": "Despite the fact that the siege has lasted two years now, the city holds out.",
+      "answer": ["dura"],
+      "instruction": "Say that despite the siege lasting two years now, the city holds out. It is a fact.",
+      "instructionEs": "Es un hecho. Completa la frase.",
+      "words": ["z7.a-pesar-de-que", "z7.el-asedio"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q5.s15.6",
+      "type": "build_sentence",
+      "check": true,
+      "tiles": [
+        "Por",
+        "mucho",
+        "que",
+        "insista",
+        "el",
+        "capitán,",
+        "las",
+        "Cortes",
+        "no",
+        "cambiarán",
+        "el",
+        "despacho.",
+        "insiste",
+        "cambien",
+        "insistiera"
+      ],
+      "answer": ["Por mucho que insista el capitán, las Cortes no cambiarán el despacho."],
+      "en": "However much the captain insists, the Cortes will not change the dispatch.",
+      "instruction": "Say that however much the captain insists, the Cortes will not change the dispatch.",
+      "instructionEs": "Di qué pasará con el despacho. Toca las palabras en orden.",
+      "words": ["z7.por-mucho-que", "z7.el-despacho"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q5.s15.7",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "hale",
+        "es": "Aunque mi español sea muy literal, siempre estoy atento a cada matiz de lo que dicen.",
+        "en": "Even if my Spanish is very literal, I always pay attention to every nuance of what people say.",
+        "audioOnly": true
+      },
+      "answer": [
+        "Aunque mi español sea muy literal, siempre estoy atento a cada matiz de lo que dicen."
+      ],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z7.aunque-sea", "z7.estar-atento", "z7.el-matiz"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q5.s15.8",
+      "type": "say_repeat",
+      "check": true,
+      "say": {
+        "es": "Si bien la oferta es generosa, aun así no podemos aceptarla.",
+        "en": "Although the offer is generous, even so we cannot accept it."
+      },
+      "answer": ["Si bien la oferta es generosa, aun así no podemos aceptarla."],
+      "instruction": "Say it, formally: although the offer is generous, even so we cannot accept it.",
+      "instructionEs": "Dilo con tono formal.",
+      "words": ["z7.si-bien", "z7.aun-asi"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q5.s15.9",
+      "type": "listen_choose",
+      "check": true,
+      "prompt": {
+        "speaker": "hale",
+        "es": "Por muy verde que esté el oficial nuevo, aprenderá rápido con usted.",
+        "en": "However inexperienced the new officer is, he will learn fast with you.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "However inexperienced the officer is, he will learn fast",
+          "correct": true
+        },
+        {
+          "en": "The new officer is very experienced",
+          "correct": false
+        },
+        {
+          "en": "The new officer will never learn",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z7.por-muy-que", "z7.estar-verde"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q5.s15.10",
+      "type": "fill_gap",
+      "check": true,
+      "text": "Hay que ___ atento a cada matiz.",
+      "en": "You have to pay attention to every nuance.",
+      "answer": ["estar"],
+      "instruction": "Say that you have to pay attention to every nuance.",
+      "instructionEs": "Da un consejo de traductor.",
+      "words": ["z7.estar-atento", "z7.el-matiz"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q5.s15.11",
+      "type": "dialogue_choice",
+      "check": true,
+      "prompt": {
+        "speaker": "hale",
+        "es": "Mi despacho dice: «Exigimos que España acepte». ¿Está bien?",
+        "en": "My dispatch says: “We demand that Spain accept”. Is that all right?"
+      },
+      "options": [
+        {
+          "es": "Es correcto, pero suena duro. Mejor: «Les rogamos que consideren nuestra oferta».",
+          "en": "It is correct, but it sounds harsh. Better: “We ask you to consider our offer.”",
+          "correct": true
+        },
+        {
+          "es": "Perfecto. Así sabrán quién manda.",
+          "en": "Perfect. That way they’ll know who is in charge.",
+          "correct": false
+        },
+        {
+          "es": "Eso está fatal. Rómpalo y empiece otra vez.",
+          "en": "That is terrible. Tear it up and start again.",
+          "correct": false
+        }
+      ],
+      "instruction": "Help Hale keep the dispatch polite.",
+      "instructionEs": "Ayuda a Hale a ser más diplomático.",
+      "words": ["z7.el-matiz", "z7.el-despacho"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.q5.s15.12",
+      "type": "say_repeat",
+      "check": true,
+      "say": {
+        "es": "Ha sido un placer, capitán. Es usted muy atento.",
+        "en": "It has been a pleasure, Captain. You are very considerate."
+      },
+      "answer": ["Ha sido un placer, capitán. Es usted muy atento."],
+      "instruction": "Say goodbye: it has been a pleasure, Captain. You are very considerate.",
+      "instructionEs": "Despídete de Hale.",
+      "words": ["z7.ser-atento"]
+    },
+    {
+      "kind": "narration",
+      "id": "z7.q5.s16",
+      "en": "Hale signs the dispatch. He bows a little, very stiffly."
+    },
+    {
+      "kind": "line",
+      "id": "z7.q5.s17",
+      "speaker": "hale",
+      "es": "Gracias. Usted es muy {g:listo|lista}. Y ahora el despacho está listo. ¡Las dos cosas!",
+      "en": "Thank you. You are very clever. And now the dispatch is ready. Both things!",
+      "words": []
+    },
+    {
+      "kind": "summary",
+      "id": "z7.q5.s18",
+      "en": "{newWordCount} new words. You can say no politely: aunque sea, por mucho que, si bien, aun así. And you know that ser listo and estar listo are not the same."
+    }
+  ]
+}

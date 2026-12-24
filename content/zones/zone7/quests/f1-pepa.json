@@ -1,0 +1,270 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.f1-pepa",
+  "zone": 7,
+  "title": {
+    "es": "La carta de Pepa",
+    "en": "Pepa’s letter"
+  },
+  "place": "imprenta",
+  "minutes": 12,
+  "requires": ["z7.q3-imprenta"],
+  "newWords": [
+    "z7.a-escondidas",
+    "z7.la-indirecta",
+    "z7.ruborizarse",
+    "z7.el-juego-de-palabras",
+    "z7.el-pretendiente",
+    "z7.dar-calabazas"
+  ],
+  "passAccuracy": 0.75,
+  "rewards": [
+    {
+      "kind": "postcard",
+      "postcardId": "z7.postcard-asedio"
+    }
+  ],
+  "steps": [
+    {
+      "kind": "narration",
+      "id": "z7.f1.s1",
+      "scene": "cadiz.imprenta",
+      "en": "Pepa pulls you behind the press. She is whispering."
+    },
+    {
+      "kind": "line",
+      "id": "z7.f1.s2",
+      "speaker": "pepa",
+      "es": "Necesito tu ayuda. Hay un marinero... y mi padre lee todas mis cartas.",
+      "en": "I need your help. There’s a sailor... and my father reads all my letters.",
+      "words": ["z1.la-carta"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.f1.s3",
+      "introduces": ["z7.a-escondidas", "z7.la-indirecta"],
+      "speaker": "pepa",
+      "es": "Quiero escribirle a escondidas, con una indirecta que mi padre no entienda.",
+      "en": "I want to write to him in secret, with a hint my father won’t understand.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.f1.s3.1",
+      "type": "fill_gap",
+      "text": "Pepa le escribe al marinero a ___.",
+      "en": "Pepa writes to the sailor in secret.",
+      "answer": ["escondidas"],
+      "instruction": "Say that Pepa writes to the sailor in secret.",
+      "instructionEs": "Cuenta cómo escribe Pepa al marinero.",
+      "words": ["z7.a-escondidas"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.f1.s4",
+      "introduces": ["z7.ruborizarse"],
+      "speaker": "pepa",
+      "es": "¡Mira, me ruborizo solo de pensarlo!",
+      "en": "Look, I blush just thinking about it!",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.f1.s4.1",
+      "type": "listen_choose",
+      "prompt": {
+        "speaker": "pepa",
+        "es": "Cada vez que pasa por la puerta, me ruborizo y hago como si estuviera leyendo.",
+        "en": "Every time he walks past the door, I blush and act as if I were reading.",
+        "audioOnly": true
+      },
+      "options": [
+        {
+          "en": "She blushes and pretends to read when he passes",
+          "correct": true
+        },
+        {
+          "en": "She runs away when he passes",
+          "correct": false
+        },
+        {
+          "en": "She shouts at him when he passes",
+          "correct": false
+        }
+      ],
+      "instruction": "Listen. Tap the right answer.",
+      "instructionEs": "Escucha. Toca la respuesta correcta.",
+      "words": ["z7.ruborizarse"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.f1.s5",
+      "introduces": ["z7.el-juego-de-palabras"],
+      "speaker": "pepa",
+      "es": "La idea es un juego de palabras: para mi padre, la carta habla de papel; para él, de amor.",
+      "en": "The idea is a pun: for my father, the letter talks about paper; for him, about love.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.f1.s5.1",
+      "type": "build_sentence",
+      "tiles": [
+        "Lo",
+        "más",
+        "valioso",
+        "de",
+        "tu",
+        "barco",
+        "no",
+        "es",
+        "el",
+        "papel,",
+        "sino",
+        "lo",
+        "que",
+        "te",
+        "espera",
+        "en",
+        "el",
+        "muelle.",
+        "esperaba",
+        "pero",
+        "barcos"
+      ],
+      "answer": ["Lo más valioso de tu barco no es el papel, sino lo que te espera en el muelle."],
+      "en": "The most valuable thing on your ship is not the paper, but what is waiting for you on the quay.",
+      "instruction": "Write the two-meaning line: the most valuable thing on your ship is not the paper, but what waits on the quay.",
+      "instructionEs": "Escribe la frase con doble sentido. Toca las palabras en orden.",
+      "words": ["z7.el-juego-de-palabras", "z7.la-indirecta", "z7.el-muelle"]
+    },
+    {
+      "kind": "line",
+      "id": "z7.f1.s6",
+      "introduces": ["z7.el-pretendiente", "z7.dar-calabazas"],
+      "speaker": "pepa",
+      "es": "Y hay otro chico, Manolo, un pretendiente muy pesado. Tengo que darle calabazas.",
+      "en": "And there’s another boy, Manolo, a very tiresome suitor. I have to turn him down.",
+      "words": []
+    },
+    {
+      "kind": "task",
+      "id": "z7.f1.s6.1",
+      "type": "dialogue_choice",
+      "prompt": {
+        "speaker": "pepa",
+        "es": "¿Cómo le doy calabazas a Manolo sin hacerle daño?",
+        "en": "How do I turn Manolo down without hurting him?"
+      },
+      "options": [
+        {
+          "es": "Eres un buen chico, Manolo, pero mi corazón ya tiene dueño.",
+          "en": "You’re a good boy, Manolo, but my heart already has an owner.",
+          "correct": true
+        },
+        {
+          "es": "Manolo, déjame en paz de una vez.",
+          "en": "Manolo, leave me alone once and for all.",
+          "correct": false
+        },
+        {
+          "es": "Quizá, Manolo... ya veremos... a lo mejor.",
+          "en": "Maybe, Manolo... we’ll see... perhaps.",
+          "correct": false
+        }
+      ],
+      "instruction": "Help Pepa say no: kind, but clear.",
+      "instructionEs": "Ayuda a Pepa a decir que no, con cariño y claridad.",
+      "words": ["z7.dar-calabazas", "z7.el-pretendiente"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.f1.s6.2",
+      "type": "fill_gap",
+      "text": "Pepa va a darle ___ a Manolo.",
+      "en": "Pepa is going to turn Manolo down.",
+      "answer": ["calabazas"],
+      "instruction": "Say that Pepa is going to turn Manolo down.",
+      "instructionEs": "Cuenta qué va a hacer Pepa con Manolo.",
+      "words": ["z7.dar-calabazas"]
+    },
+    {
+      "kind": "narration",
+      "id": "z7.f1.s7",
+      "en": "Fermín comes in. He picks up the note and reads it aloud, very seriously."
+    },
+    {
+      "kind": "task",
+      "id": "z7.f1.s7.1",
+      "type": "listen_type",
+      "check": true,
+      "prompt": {
+        "speaker": "fermin",
+        "es": "Una carta sobre papel y barcos. Muy bien, hija, por fin escribes de cosas serias.",
+        "en": "A letter about paper and ships. Very good, my girl, at last you write about serious things.",
+        "audioOnly": true
+      },
+      "answer": [
+        "Una carta sobre papel y barcos. Muy bien, hija, por fin escribes de cosas serias."
+      ],
+      "instruction": "Listen, then type what you hear.",
+      "instructionEs": "Escucha y escribe lo que oyes.",
+      "words": ["z7.la-indirecta"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.f1.s7.2",
+      "type": "say_repeat",
+      "check": true,
+      "say": {
+        "es": "Tu padre no ha entendido la indirecta.",
+        "en": "Your father has not understood the hint."
+      },
+      "answer": ["Tu padre no ha entendido la indirecta."],
+      "instruction": "Whisper to Pepa: your father has not understood the hint.",
+      "instructionEs": "Díselo a Pepa en voz baja.",
+      "words": ["z7.la-indirecta"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.f1.s7.3",
+      "type": "fill_gap",
+      "check": true,
+      "text": "Fue un ___ de palabras perfecto.",
+      "en": "It was a perfect pun.",
+      "answer": ["juego"],
+      "instruction": "Say that it was a perfect pun.",
+      "instructionEs": "Felicita a Pepa por su idea.",
+      "words": ["z7.el-juego-de-palabras"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.f1.s7.4",
+      "type": "fill_gap",
+      "check": true,
+      "text": "Pepa se ___ cuando su padre leyó la carta.",
+      "en": "Pepa blushed when her father read the letter.",
+      "answer": ["ruborizó"],
+      "instruction": "Say that Pepa blushed when her father read the letter.",
+      "instructionEs": "Cuenta qué le pasó a Pepa.",
+      "words": ["z7.ruborizarse"]
+    },
+    {
+      "kind": "task",
+      "id": "z7.f1.s7.5",
+      "type": "fill_gap",
+      "check": true,
+      "text": "Manolo es un ___ muy insistente.",
+      "en": "Manolo is a very persistent suitor.",
+      "answer": ["pretendiente"],
+      "instruction": "Say that Manolo is a very persistent suitor.",
+      "instructionEs": "Describe a Manolo.",
+      "words": ["z7.el-pretendiente"]
+    },
+    {
+      "kind": "summary",
+      "id": "z7.f1.s8",
+      "en": "{newWordCount} new words. A letter with two meanings, and a kind way to say no. Fermín did not see a thing."
+    }
+  ]
+}
