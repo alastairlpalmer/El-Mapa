@@ -493,7 +493,7 @@ El Pozo de los Ecos, the dictation game. The rounds are built from the player's 
 ```json
 {
   "review": "not_reviewed",
-  "title": { "es": "El Pozo de los Ecos", "en": "The Well of Echoes" },
+  "title": { "es": "El Pozo de los Ecos", "en": "Echo well" },
   "help": "Hear words and lines from your journey. Type what the echo says."
 }
 ```

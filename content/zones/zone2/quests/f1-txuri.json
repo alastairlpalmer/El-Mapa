@@ -75,8 +75,8 @@
       "kind": "line",
       "id": "z2.f1.s5",
       "speaker": "iker",
-      "es": "Txuri no está en el árbol. Está cerca de la fuente.",
-      "en": "Txuri is not at the tree. He is near the fountain.",
+      "es": "Txuri no está cerca del árbol. Está cerca de la fuente.",
+      "en": "Txuri is not near the tree. He is near the fountain.",
       "words": ["z2.el-arbol", "z2.la-fuente", "z2.cerca"]
     },
     {
@@ -86,8 +86,8 @@
       "check": true,
       "prompt": {
         "speaker": "iker",
-        "es": "Txuri no está en el árbol. Está cerca de la fuente.",
-        "en": "Txuri is not at the tree. He is near the fountain."
+        "es": "Txuri no está cerca del árbol. Está cerca de la fuente.",
+        "en": "Txuri is not near the tree. He is near the fountain."
       },
       "question": {
         "en": "Where is Txuri?"
@@ -102,7 +102,7 @@
           "correct": false
         },
         {
-          "en": "At the tree",
+          "en": "Near the tree",
           "correct": false
         }
       ],

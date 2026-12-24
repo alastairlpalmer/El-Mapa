@@ -1558,7 +1558,7 @@ export interface SettingView extends ViewBase {
   /** The question, in English. */
   question: string;
   /** addressForm: the two choices with example words. */
-  options: { value: AddressForm; examples: string[] }[];
+  options: { value: AddressForm; examples: string[]; en?: string }[];
   /** playerName: the longest name. */
   maxLength: number;
 }
@@ -2134,6 +2134,7 @@ export function currentView(state: QuestRunState, ctx: QuestContext): QuestView 
         options: (step.options ?? []).map((option) => ({
           value: option.value,
           examples: option.examples.map((example) => renderSpanish(example, values)),
+          ...(option.en ? { en: option.en } : {}),
         })),
         maxLength: PLAYER_NAME_MAX,
       };

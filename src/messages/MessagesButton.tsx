@@ -3,6 +3,7 @@ import { messagesFile, openRegions, openStories } from '@/messages/messagesData'
 import { NO_STAMPS } from '@/messages/run';
 import { useModeStore } from '@/modes/modeStore';
 import { useGameStore } from '@/store/gameStore';
+import { ModeButtonText } from '@/ui/components/ModeButtonText';
 import { Icon } from '@/ui/icons';
 import '@/messages/messages.css';
 import '@/modes/modes.css';
@@ -22,7 +23,8 @@ export function MessagesButton() {
       data-testid="open-messages"
       onClick={() => enter('messages')}
     >
-      <Icon name="message" /> {C.button}
+      <Icon name="message" />
+      <ModeButtonText help={C.buttonHelp}>{C.button}</ModeButtonText>
       {fresh && <span className="mode-button__new">{C.fresh}</span>}
     </button>
   );

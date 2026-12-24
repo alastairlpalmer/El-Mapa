@@ -1502,8 +1502,8 @@
     },
     {
       "word": "z4.el-nudo",
-      "es": "Lo haces con una cuerda y es difícil de abrir.",
-      "en": "You make it with a rope and it is hard to open."
+      "es": "Lo haces con una cuerda y es difícil de deshacer.",
+      "en": "You make it with a rope and it is hard to undo."
     },
     {
       "word": "z4.el-publico",

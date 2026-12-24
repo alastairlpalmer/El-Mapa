@@ -1,6 +1,7 @@
 /** English interface text of Rosa's lantern. All Spanish comes from content/. */
 export const LANTERN_COPY = {
   button: 'Night walk',
+  buttonHelp: 'Hear a clue, find the word',
   newPage: 'New page',
   fresh: 'New',
   intro: 'The lights are out and the words are lost in the dark. Take the lantern and find them.',

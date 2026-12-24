@@ -1,7 +1,7 @@
 /* Los recados: the messenger game. All values come from tokens.css. */
 .door__modes {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--space-2);
   width: 100%;
 }
@@ -10,21 +10,24 @@
   flex: 1 1 5.5rem;
 }
 
+/* A very small phone: one game in each row, so the names fit. */
+@media (max-width: 23rem) {
+  .door__modes {
+    grid-template-columns: 1fr;
+  }
+}
+
 .door__modes:empty {
   display: none;
 }
 
 .button.messages-button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: var(--space-2);
   color: var(--color-gold-deep);
   background: var(--color-gold-bg);
   border-color: var(--color-gold);
 }
 
-.button.messages-button:hover {
+.button.messages-button:hover:not(:disabled) {
   background: var(--color-villaluz-sun-pale);
 }
 
@@ -99,12 +102,19 @@
   pointer-events: none;
 }
 
+.errand__bar > .icon-button,
+.errand__stamps {
+  flex: none;
+}
+
 .errand__bar .icon-button {
   pointer-events: auto;
 }
 
 .errand__bag {
   display: flex;
+  align-items: center;
+  min-width: 0;
   gap: var(--space-2);
   margin: 0;
   padding: var(--space-1) var(--space-2);
@@ -114,12 +124,15 @@
   box-shadow: var(--shadow-md);
 }
 
+/* The faces get smaller when four of them do not fit on a small phone. */
 .errand__bag li {
   position: relative;
   display: grid;
+  flex: 0 1 auto;
   place-items: center;
   width: var(--touch-min);
-  height: var(--touch-min);
+  min-width: 0;
+  aspect-ratio: 1;
   border-radius: var(--radius-pill);
 }
 
@@ -158,6 +171,11 @@
   color: var(--color-gold-deep);
   background: var(--color-gold-bg);
   border-radius: var(--radius-pill);
+}
+
+.errand__bag :is(.portrait, .errand__letter) {
+  width: 100%;
+  height: 100%;
 }
 
 @keyframes errand-in {
@@ -211,8 +229,16 @@
   font-weight: var(--weight-regular);
 }
 
+.errand .dock__primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+}
+
 .errand__task {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-2);
 }
 
@@ -259,7 +285,7 @@
 
 .errand__cards {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(12rem, 100%), 1fr));
   gap: var(--space-2);
   margin: 0;
   padding: 0;

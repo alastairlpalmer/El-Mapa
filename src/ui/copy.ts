@@ -121,7 +121,7 @@ export const COPY = {
     title: 'La Casa',
     review: (n: number) => `Daily review: ${n} ${n === 1 ? 'word' : 'words'}`,
     reviewRound: (n: number, total: number) => `Daily review: ${n} of ${total} words`,
-    practise: 'Extra practice',
+    practise: 'Practice',
     startQuest: 'Start the next quest',
     goalDone: (n: number) =>
       `${n} new words today: your daily goal is done. You can stop here, or play more.`,
@@ -132,7 +132,15 @@ export const COPY = {
     welcome: 'Welcome home.',
     nextQuest: (quest: string) => `Next quest: ${quest}`,
     kitchenOpen: 'The kitchen is open.',
-    echo: (title: string) => `${title}: a listening game`,
+    echoHelp: 'Write what you hear',
+    practiseHelp: 'Words you know',
+    modes: 'Practise more, if you want',
+    questLine: (en: string, minutes: number | null) =>
+      minutes ? `${en} · about ${minutes} minutes` : en,
+    openMap: 'Open the map',
+    nextRegion: (now: number, need: number) =>
+      `The next region opens when you know ${need}% of the words here. Now you know ${now}%. The daily review helps most.`,
+    extras: 'to play',
   },
   book: {
     open: 'Rosa’s book',
@@ -149,15 +157,16 @@ export const COPY = {
     favoursHelp:
       'People here ask you for help. Favours practise the words you know. Play them when you like.',
     favourLocked: 'Opens later',
+    opensAfter: (quest: string) => `Opens after ${quest}`,
     galleryHelp:
       'La Galería del Tiempo: short lessons about Spanish art and music. Play them when you like.',
     nextZone: 'The next region',
     nextZoneOpen: 'The path is open.',
     nextZoneShut: 'Three things open the path:',
-    condBoss: 'Finish La Fiesta del Pueblo',
+    condBoss: (quest: string) => `Finish ${quest}`,
     condWords: (now: number, need: number) =>
       `Know ${need}% of the words of this region (now ${now}%)`,
-    condListening: 'Pass the listening check at the Fiesta',
+    condListening: 'Pass the listening check at the end of the region',
     // Museum
     postcards: 'Postcards',
     noPostcards: 'No postcards yet. Quests send them.',

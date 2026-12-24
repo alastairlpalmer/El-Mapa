@@ -297,7 +297,7 @@
       "kind": "line",
       "id": "z6.f2.s5",
       "speaker": "marta",
-      "es": "Me encanta. Empiezas el lunes. ¡Bienvenido al equipo!",
+      "es": "Me encanta. Empiezas el lunes. ¡{g:Bienvenido|Bienvenida} al equipo!",
       "en": "I love it. You start on Monday. Welcome to the team!",
       "words": ["z5.me-encanta", "z1.lunes"]
     },

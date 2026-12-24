@@ -97,3 +97,31 @@ The quests have the same number of tasks. The listening part of each final quest
 The English is hidden in these tasks. So each instruction gives the full meaning.
 
 A native speaker has not checked the new sentences.
+
+## Round 4: before the launch (24 December 2026)
+
+### The Spanish
+
+| Work                      | Result                                                                         |
+| ------------------------- | ------------------------------------------------------------------------------ |
+| Read all new Spanish text | Zones 4 to 6, the favours, the messages, the night walk and the character      |
+| Corrected                 | 36 lines, with new sound files. The list is in `native-check/launch-review.md` |
+| Not sure                  | The same file, the most important rows first. A native speaker must check it   |
+
+### The path of a new player
+
+| Problem                                                                                                  | Now                                                                             |
+| -------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
+| "querido or querida?" was the second question. A beginner cannot answer it.                              | Each choice says in English what it means                                       |
+| The next quest had only a Spanish title                                                                  | The English title and the time are below it                                     |
+| Practice, Messenger, Night walk and the well looked as important as the story, with no explanation       | They are smaller, in one group, and each has one line that says what you do     |
+| Nothing told the player that a favour or a lesson had opened                                             | A number on Map and on Gallery                                                  |
+| A locked lesson or favour did not say why                                                                | It names the quest that opens it                                                |
+| At the end of a region, the main button was "Play the last quest again", also when a new region was open | The main button is "Open the map", and the new region is at the top of the map  |
+| When the new region was still closed, the home screen did not say why                                    | It gives the share of words that the player knows, and the share that they need |
+| "The kitchen is open." stayed on the home screen for ever                                                | It shows only after the quest that opens the kitchen                            |
+
+### Rules
+
+1. The home screen has one main button. It is always the next step.
+2. A new game goes in the group below, with one line of help of at most five words.

@@ -148,8 +148,8 @@
       "kind": "line",
       "id": "z4.f2.s4",
       "speaker": "sayri",
-      "es": "Tienes razón, el riesgo es grande. Sin embargo, el valle es muy lento.",
-      "en": "You are right, the risk is big. However, the valley is very slow.",
+      "es": "Tienes razón, el riesgo es grande. Sin embargo, el camino del valle es muy largo.",
+      "en": "You are right, the risk is big. However, the valley road is very long.",
       "words": ["z4.tienes-razon", "z4.el-riesgo", "z4.sin-embargo"]
     },
     {
@@ -169,17 +169,16 @@
         "el",
         "valle",
         "es",
-        "seguro",
-        "y",
-        "rápido.",
+        "más",
+        "seguro.",
         "riesgo",
         "nieve"
       ],
-      "answer": ["Estoy de acuerdo: el valle es seguro y rápido."],
-      "en": "I agree: the valley is safe and fast.",
-      "instruction": "Say you agree: the valley is safe if you run fast. Tap the words in order.",
+      "answer": ["Estoy de acuerdo: el valle es más seguro."],
+      "en": "I agree: the valley is safer.",
+      "instruction": "Say you agree: the valley is safer. Tap the words in order.",
       "instructionEs": "Di que estás de acuerdo. Toca las palabras en orden.",
-      "words": ["z4.estoy-de-acuerdo", "z4.seguro", "z4.rapido"]
+      "words": ["z4.estoy-de-acuerdo", "z4.seguro"]
     },
     {
       "kind": "task",
@@ -238,10 +237,21 @@
         "es": "Entonces, ¿qué hago?",
         "en": "So, what do I do?"
       },
-      "tiles": ["Espero", "que", "llegues", "rápido", "y", "seguro.", "atajo", "nieve"],
-      "answer": ["Espero que llegues rápido y seguro."],
-      "en": "I hope you arrive fast and safe.",
-      "instruction": "Tell Sayri you hope he arrives fast and safe. Tap the words in order.",
+      "tiles": [
+        "Espero",
+        "que",
+        "tengas",
+        "un",
+        "viaje",
+        "rápido",
+        "y",
+        "seguro.",
+        "atajo",
+        "nieve"
+      ],
+      "answer": ["Espero que tengas un viaje rápido y seguro."],
+      "en": "I hope you have a fast and safe journey.",
+      "instruction": "Tell Sayri you hope he has a fast and safe journey. Tap the words in order.",
       "instructionEs": "Dile a Sayri lo que esperas. Toca las palabras en orden.",
       "words": ["z4.espero-que", "z4.rapido", "z4.seguro"]
     },

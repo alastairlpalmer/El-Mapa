@@ -414,8 +414,8 @@
         "es": "¿Qué pasó?",
         "en": "What happened?"
       },
-      "tiles": ["El", "ciego", "sabe", "mi", "truco.", "uvas", "pobre"],
-      "answer": ["El ciego sabe mi truco."],
+      "tiles": ["El", "ciego", "conoce", "mi", "truco.", "uvas", "pobre"],
+      "answer": ["El ciego conoce mi truco."],
       "en": "The blind man knows my trick.",
       "instruction": "Answer as Lázaro: the blind man knows your trick. Tap the words in order.",
       "instructionEs": "Di qué sabe ahora el ciego. Toca las palabras en orden.",
