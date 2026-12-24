@@ -21,7 +21,7 @@ import { TrueStory } from '@/modes/TrueStory';
 import { useGameStore } from '@/store/gameStore';
 import { assetUrl } from '@/ui/asset';
 import { stopSpanish } from '@/ui/audio';
-import { MAP_PICTURE, MAP_PINS, regionPicture } from '@/ui/bookArt';
+import { MAP_PICTURE, regionPicture } from '@/ui/bookArt';
 import { Icon } from '@/ui/icons';
 import { playSound } from '@/ui/sfx';
 import '@/messages/messages.css';
@@ -210,15 +210,13 @@ function RegionButton({
   known?: number;
   onStart: () => void;
 }) {
-  // A zone with no place on the painted map has no picture yet.
-  const picture =
-    region.zone === MIX ? MAP_PICTURE : MAP_PINS[region.zone] ? regionPicture(region.zone) : null;
+  const picture = region.zone === MIX ? MAP_PICTURE : regionPicture(region.zone);
   const total = region.messages.length;
   const complete = known === total;
   return (
     <li>
       <button type="button" className="mode-place" data-zone={region.zone} onClick={onStart}>
-        {picture && <img src={assetUrl(picture)} alt="" loading="lazy" />}
+        <img src={assetUrl(picture)} alt="" loading="lazy" />
         <span className="mode-place__name">
           <span lang="es">{name}</span>
           <small>
