@@ -20,6 +20,8 @@ type Mode = 'login' | 'create' | 'reset' | 'confirm' | 'sent';
 export interface EmailLoginProps {
   /** "Play on this device only". Leave out to hide the link. */
   onPlayLocal?: () => void;
+  /** Goes back to the card that opened the login. Leave out to hide the button. */
+  onBack?: () => void;
   /** Give the focus to the first field when it shows. */
   autoFocus?: boolean;
 }
@@ -29,7 +31,7 @@ export interface EmailLoginProps {
  * "Create an account" shows only when the server accepts new accounts.
  * After the login, the device remembers the player.
  */
-export function EmailLogin({ onPlayLocal, autoFocus }: EmailLoginProps) {
+export function EmailLogin({ onPlayLocal, onBack, autoFocus }: EmailLoginProps) {
   const id = useId();
   const [mode, setMode] = useState<Mode>('login');
   const [email, setEmail] = useState('');
@@ -185,6 +187,11 @@ export function EmailLogin({ onPlayLocal, autoFocus }: EmailLoginProps) {
         {onPlayLocal && (
           <button type="button" className="link-button" onClick={onPlayLocal}>
             {C.playLocal}
+          </button>
+        )}
+        {onBack && mode === 'login' && (
+          <button type="button" className="link-button" onClick={onBack}>
+            {C.back}
           </button>
         )}
         <a className="link-button email-login__link" href={PRIVACY_URL} target="_blank">
