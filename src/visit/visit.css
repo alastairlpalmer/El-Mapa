@@ -1,0 +1,187 @@
+/* Touch the things of a place, and the visit of a place. All values come from tokens.css. */
+.touch-things {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+/* A small light on each thing that has a name. */
+.touch-things .scene-hotspot::after {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: var(--space-3);
+  height: var(--space-3);
+  content: '';
+  background: var(--color-gold);
+  border: var(--border-width) solid var(--color-villaluz-whitewash);
+  border-radius: var(--radius-pill);
+  box-shadow: var(--shadow-md);
+  opacity: 0.9;
+  transform: translate(-50%, -50%);
+}
+
+.world-label {
+  position: absolute;
+  z-index: var(--z-sticky);
+  left: clamp(var(--label-half), var(--label-x), calc(100% - var(--label-half)));
+  top: var(--label-y);
+  transform: translateX(-50%);
+  color: var(--color-text);
+  background: var(--color-surface);
+  border: var(--border-width) solid var(--color-gold);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  pointer-events: auto;
+  animation: world-label-in var(--motion-base) var(--ease-out) both;
+}
+
+@keyframes world-label-in {
+  from {
+    opacity: 0;
+  }
+}
+
+.world-label--word {
+  --label-half: 5.5rem;
+
+  display: grid;
+  width: max-content;
+  max-width: calc(var(--label-half) * 2);
+  padding: var(--space-1) var(--space-4);
+  text-align: center;
+  pointer-events: none;
+}
+
+.world-label--word[data-above='true'] {
+  transform: translate(-50%, calc(-100% - var(--space-1)));
+}
+
+.world-label--line {
+  --label-half: min(10.5rem, 50vw - var(--space-3));
+
+  display: grid;
+  gap: var(--space-1);
+  width: calc(var(--label-half) * 2);
+  padding: var(--space-3) var(--space-4);
+}
+
+.world-label p {
+  margin: 0;
+}
+
+.world-label__es {
+  font-size: var(--text-lg);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-snug);
+}
+
+.world-label__name,
+.world-label__en {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.world-label__en {
+  font-size: var(--text-md);
+}
+
+.world-label__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+/* ---- The visit ---- */
+.visit {
+  position: absolute;
+  inset: 0;
+  z-index: var(--z-panel);
+  touch-action: none;
+  user-select: none;
+}
+
+.visit__bar {
+  position: absolute;
+  top: max(var(--space-3), env(safe-area-inset-top));
+  left: 50%;
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  width: max-content;
+  max-width: calc(100% - var(--space-3) * 2);
+  padding: var(--space-2) var(--space-3);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-soft);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  transform: translateX(-50%);
+}
+
+.visit__bar .button {
+  flex: none;
+}
+
+.visit__name {
+  min-width: 0;
+}
+
+.visit__name h1 {
+  margin: 0;
+  font-family: var(--font-title);
+  font-size: var(--text-lg);
+  line-height: var(--leading-snug);
+}
+
+.visit__name p {
+  margin: 0;
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.visit__look {
+  position: absolute;
+  right: 0;
+  bottom: max(var(--space-5), env(safe-area-inset-bottom));
+  left: 0;
+  display: flex;
+  justify-content: center;
+  gap: var(--space-5);
+  pointer-events: none;
+}
+
+.visit__look .icon-button {
+  background: var(--color-surface);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-pill);
+  box-shadow: var(--shadow-md);
+  pointer-events: auto;
+}
+
+.visit__look .icon-button:disabled {
+  opacity: 0.45;
+}
+
+.visit__left .icon {
+  transform: scaleX(-1);
+}
+
+/* ---- "Visit" beside "Play again" on the map ---- */
+.map-stop__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: var(--space-2);
+}
+
+@media (max-width: 26rem) {
+  .map-stop:has(> .map-stop__actions) {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+
+  .map-stop > .map-stop__actions {
+    grid-column: 2;
+    justify-content: flex-start;
+  }
+}

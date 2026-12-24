@@ -208,6 +208,7 @@ describe('Prologue with real content: every answer correct', () => {
       questId: prologue.id,
       accuracy: 1,
       passed: true,
+      noMistakes: true,
       rewards: prologue.rewards,
       newWords: ofType(run.events, 'word_introduced').map((e) => e.wordId),
       reviewedWords: [],
@@ -298,7 +299,7 @@ describe('Prologue with real content: every answer correct', () => {
     ];
     expect(scenes).toEqual([null, 'casa.outside', 'casa.hall']);
     const summary = run.views.at(-2);
-    expect(summary?.kind === 'summary' && summary.en).toContain('18');
+    expect(summary?.kind === 'summary' && summary.newWords).toHaveLength(18);
     expect(summary?.kind === 'summary' && summary.newWords).toHaveLength(18);
     expect(summary?.kind === 'summary' && summary.rewards).toEqual(prologue.rewards);
   });

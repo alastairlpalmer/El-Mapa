@@ -1,7 +1,7 @@
 import * as Phaser from 'phaser';
 import { clampLevel, gradeMatrix, gradeValues, isIdentity, objectLook } from '@/scenes/colour';
 import type { ObjectLook } from '@/scenes/colour';
-import type { ObjectRects, ObjectStateOptions, SceneEngine } from '@/scenes/controller';
+import type { ObjectRects, ObjectStateOptions, SceneEngine, WorldMode } from '@/scenes/controller';
 import { getSceneDef, sceneTextures, textureKey } from '@/scenes/defs';
 import {
   DEFAULT_SUBJECT,
@@ -11,6 +11,7 @@ import {
   hotspotRect,
   lerpTransform,
   logicalToCanvasRect,
+  panTransform,
   parallaxShift,
   sameTransform,
   smoothTowards,
@@ -31,9 +32,15 @@ import { ObjectView } from '@/scenes/phaser/ObjectView';
 import {
   FX_TEXTURE,
   GOLD_MARK_TEXTURE,
+  LIGHT_RECT,
   ensureFxTextures,
   floorTexture,
+  lightTexture,
+  tintedTexture,
 } from '@/scenes/phaser/textures';
+import { SCENE_SPOTS, spotId } from '@/scenes/defs/spots';
+import { applyWorld } from '@/scenes/world/applyWorld';
+import type { WorldMoment } from '@/scenes/world/clock';
 import { LAYER_ORDER, PLAYER_OBJECT } from '@/scenes/types';
 import type {
   AmbientDef,
@@ -62,6 +69,8 @@ export interface VillageSceneHost {
   onLayout: () => void;
   /** The scene can take commands. */
   onReady: (scene: VillageScene) => void;
+  /** The hour and the season of the player. */
+  moment: () => WorldMoment;
 }
 
 export const HOST_REGISTRY_KEY = 'villageHost';
@@ -147,6 +156,22 @@ function ambientShape(def: AmbientDef, random: Phaser.Math.RandomDataGenerator):
         light: true,
         life: random.realInRange(4, 6),
       };
+    case 'bulb':
+      return {
+        ...base,
+        tint: null,
+        key: FX_TEXTURE.bulb,
+        width: def.area.width,
+        height: def.area.height,
+        life: random.realInRange(4, 7),
+      };
+    case 'snow':
+      return {
+        ...base,
+        ...square(random.realInRange(5, 14)),
+        key: FX_TEXTURE.dust,
+        life: random.realInRange(7, 12),
+      };
     case 'twinkle':
       return {
         ...base,
@@ -192,6 +217,8 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
   private safeRect: Rect | null = null;
   private player: PlayerSprite | null = null;
   private extras: readonly SceneObjectId[] = [];
+  private pan: number | null = null;
+  private worldMode: WorldMode = 'clock';
   private highlightId: SceneObjectId | null = null;
 
   // What is on screen.
@@ -211,6 +238,9 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
   /** The end of the painted floor goes over into its mean colour. */
   private floorBlend: Phaser.GameObjects.Image | null = null;
   private floorRest: Phaser.GameObjects.Rectangle | null = null;
+  /** The light of the hour, over the painting and the people, under the lamps. */
+  private light: Phaser.GameObjects.Image | null = null;
+  private wires: Phaser.GameObjects.Graphics | null = null;
   private scrim!: Phaser.GameObjects.Rectangle;
   private scrimHole: Phaser.GameObjects.Image | null = null;
   private scrimMask: Phaser.Filters.Mask | null = null;
@@ -240,6 +270,9 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
     this.host = this.registry.get(HOST_REGISTRY_KEY) as VillageSceneHost;
     this.useFilters = this.renderer.type === Phaser.WEBGL;
     ensureFxTextures(this);
+    // Phaser tests the canvas for "multiply" too late, so it never uses it. Every browser has it.
+    if (this.renderer instanceof Phaser.Renderer.Canvas.CanvasRenderer)
+      this.renderer.blendModes[Phaser.BlendModes.MULTIPLY] = 'multiply';
 
     this.scrim = this.add
       .rectangle(0, 0, 8, 8, PALETTE.night)
@@ -350,6 +383,19 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
     this.retarget(false);
   }
 
+  setPan(position: number | null): void {
+    if (this.pan === position) return;
+    // A drag follows the finger. The start and the end are soft moves.
+    const drag = this.pan !== null && position !== null;
+    this.pan = position;
+    this.retarget(drag);
+    if (drag) this.host.onLayout();
+  }
+
+  setWorldMode(mode: WorldMode): void {
+    this.worldMode = mode;
+  }
+
   highlightObject(objectId: SceneObjectId | null): void {
     if (this.highlightId === objectId) return;
     const previous = this.highlightId;
@@ -394,17 +440,22 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
     const extras = (this.def.extras ?? []).filter((extra) => this.views.has(extra.id));
     for (const object of [...this.def.objects, ...extras]) {
       if (object.tappable === false) continue;
-      // The target layout, with no parallax: hotspots do not move with the pointer.
-      rects[object.id] = hotspotRect(
-        logicalToCanvasRect(object.rect, this.transformTo),
-        this.cssSize,
-      );
+      rects[object.id] = this.hotspotOf(object.rect);
     }
+    for (const spot of SCENE_SPOTS[this.def.id] ?? [])
+      rects[spotId(spot.word)] = this.hotspotOf(spot.rect, false);
     if (this.def.player && this.views.has(PLAYER_OBJECT)) {
-      const rect = logicalToCanvasRect(this.def.player, this.transformTo);
-      rects[PLAYER_OBJECT] = hotspotRect(rect, this.cssSize);
+      rects[PLAYER_OBJECT] = this.hotspotOf(this.def.player);
     }
     return rects;
+  }
+
+  private hotspotOf(rect: Rect, inside = this.pan === null): Rect {
+    // The target layout, with no parallax: hotspots do not move with the pointer.
+    const place = logicalToCanvasRect(rect, this.transformTo);
+    // A painted thing, or any thing while the player looks around, can be outside the screen.
+    const room = inside ? this.cssSize : { width: 0, height: 0 };
+    return hotspotRect(place, room);
   }
 
   getSceneId(): SceneId | null {
@@ -457,7 +508,12 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
 
   // ---- scene change -----------------------------------------------------------------
 
-  private async changeScene(def: SceneDef): Promise<void> {
+  private async changeScene(painted: SceneDef): Promise<void> {
+    const story = this.worldMode === 'story';
+    const def =
+      this.worldMode === 'painted'
+        ? painted
+        : applyWorld(painted, { ...this.host.moment(), story });
     const timing = sceneChangeTiming(this.reducedMotion);
     if (this.def) await this.fadeCover(1, timing.out);
     this.teardown();
@@ -611,6 +667,10 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
     this.floorShade?.destroy();
     this.floorBlend?.destroy();
     this.floorRest?.destroy();
+    this.light?.destroy();
+    this.light = null;
+    this.wires?.destroy();
+    this.wires = null;
     this.bleedTop = null;
     this.bleedBottom = null;
     this.floorShade = null;
@@ -673,6 +733,7 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
       this.scenery.push({ image, rect: sprite.rect, parallax: sprite.parallaxAs ?? sprite.layer });
     }
 
+    this.buildWorld(def);
     for (const ambient of def.ambient ?? []) this.buildAmbient(ambient);
 
     const markKey = this.keyFor(GOLD_MARK_TEXTURE);
@@ -699,19 +760,57 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
     this.applyCalm();
   }
 
+  /** What the clock and the calendar add: the light of the hour, and the wires of the lights. */
+  private buildWorld(def: SceneDef): void {
+    const top = this.groupOf('fx').layer;
+    if (def.light) {
+      this.light = this.add
+        .image(0, 0, lightTexture(this, def.light))
+        .setOrigin(0, 0)
+        .setBlendMode(Phaser.BlendModes.MULTIPLY)
+        // Over the people, and under every lamp and every flake.
+        .setDepth(top.depth - 1);
+    }
+    if (def.wires?.length) {
+      this.wires = this.add.graphics().setDepth(LAYER_ORDER.indexOf('fx') * 2 + 1.5);
+      this.wires.lineStyle(3, PALETTE.iron, 0.75);
+      for (const wire of def.wires) {
+        this.wires.beginPath();
+        wire.forEach(({ x, y }, i) =>
+          i === 0 ? this.wires?.moveTo(x, y) : this.wires?.lineTo(x, y),
+        );
+        this.wires.strokePath();
+      }
+      top.add(this.wires);
+    }
+  }
+
+  /** In a faded village the light is weaker, so that the returned colour stays easy to see. */
+  private showLight(): void {
+    if (!this.light || !this.def?.light) return;
+    const colour = 0.5 + 0.5 * this.shownLevel;
+    this.light.setAlpha(this.def.light.alpha * colour * (this.focusMode ? 0.7 : 1));
+  }
+
   private buildAmbient(def: AmbientDef): void {
     const group = this.groupOf(def.layer).layer;
     const random = new Phaser.Math.RandomDataGenerator([`${def.kind}:${def.area.x}:${def.area.y}`]);
     for (let i = 0; i < def.count; i += 1) {
       const shape = ambientShape(def, random);
       const key = shape.key ?? (def.texture ? this.keyFor(def.texture) : FX_TEXTURE.dust);
-      const image = this.add.image(0, 0, key).setOrigin(0, 0).setAlpha(shape.alpha);
-      if (shape.tint !== null) image.setTint(shape.tint).setTintMode(Phaser.TintModes.FILL);
+      // The canvas renderer has no tint: it gets a copy of the texture in the right colour.
+      const tinted = shape.tint !== null && !this.useFilters;
+      const image = this.add
+        .image(0, 0, tinted ? tintedTexture(this, key, shape.tint ?? 0) : key)
+        .setOrigin(0, 0)
+        .setAlpha(shape.alpha);
+      if (shape.tint !== null && !tinted)
+        image.setTint(shape.tint).setTintMode(Phaser.TintModes.FILL);
       if (shape.light) image.setBlendMode(Phaser.BlendModes.ADD);
       image.setDepth(LAYER_ORDER.indexOf(def.layer) * 2 + 2);
       group.add(image);
       const { width, height } = shape;
-      const whole = def.kind === 'glow';
+      const whole = def.kind === 'glow' || def.kind === 'bulb';
       this.ambient.push({
         def,
         image,
@@ -816,11 +915,12 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
   }
 
   private showAmbient(): void {
+    this.showLight();
     const dust = gradeValues(this.shownLevel).dust * (this.focusMode ? FOCUS.particleShare : 1);
     for (const item of this.ambient) {
       const { kind } = item.def;
       if (kind === 'drift') continue;
-      if (kind === 'glow' || kind === 'twinkle') {
+      if (kind === 'glow' || kind === 'twinkle' || kind === 'bulb') {
         // Still light in reduced motion. The colour of the light comes back with the village.
         if (this.reducedMotion) item.image.setAlpha(item.baseAlpha);
         continue;
@@ -842,11 +942,10 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
 
   /** Works out the new fit. `snap` = jump there (resize, scene change). If not: a soft move. */
   private retarget(snap: boolean): void {
-    const target = computeSceneTransform(
-      this.cssSize,
-      this.safeRect,
-      this.def?.subject ?? DEFAULT_SUBJECT,
-    );
+    const pan = this.pan === null ? null : panTransform(this.cssSize, this.pan, this.def?.subject);
+    const target =
+      pan ??
+      computeSceneTransform(this.cssSize, this.safeRect, this.def?.subject ?? DEFAULT_SUBJECT);
     const changed = !sameTransform(target, this.transformTo);
     this.transformTo = target;
     if (snap || this.reducedMotion || !this.def) {
@@ -903,6 +1002,11 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
         this.floorShade?.setPosition(0, start - blend).setDisplaySize(width, rest + blend);
       }
     }
+    if (this.light) this.placeImage({ image: this.light, rect: LIGHT_RECT, parallax: 'mid' });
+    if (this.wires) {
+      const origin = this.toCanvas({ x: 0, y: 0, width: 1, height: 1 }, 'mid');
+      this.wires.setPosition(origin.x, origin.y).setScale(unit);
+    }
     for (const sprite of this.scenery) this.placeImage(sprite);
     for (const item of this.ambient) this.placeImage(item);
     for (const view of this.views.values()) this.placeView(view, unit);
@@ -924,7 +1028,7 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
       item.age += seconds;
       const loop = (item.age % item.life) / item.life;
       const { area, velocity, kind } = item.def;
-      if (kind === 'glow') {
+      if (kind === 'glow' || kind === 'bulb') {
         // Lamps change slowly and only a little (art bible 6.1, rule 8).
         item.image.setAlpha(item.baseAlpha * (1 + 0.09 * Math.sin(loop * Math.PI * 2)));
         continue;
@@ -937,7 +1041,10 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
         this.playBloom(item);
         continue;
       }
-      const sway = kind === 'petals' ? Math.sin(loop * Math.PI * 4) * 16 : 0;
+      const sway =
+        kind === 'petals' || kind === 'snow'
+          ? Math.sin(loop * Math.PI * (kind === 'snow' ? 2 : 4)) * 16
+          : 0;
       let x = item.rect.x + (velocity.x + sway) * seconds;
       let y = item.rect.y + velocity.y * seconds;
       // Leave on one side, come back on the other side.
@@ -946,7 +1053,7 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
       if (y > area.y + area.height) y = area.y - item.rect.height;
       if (y < area.y - item.rect.height) y = area.y + area.height;
       item.rect = { ...item.rect, x, y };
-      if (kind === 'petals' || kind === 'steam') {
+      if (kind === 'petals' || kind === 'steam' || kind === 'snow') {
         // Soft at the start and at the end of the way, so nothing pops in or out.
         const way = Phaser.Math.Clamp((y - area.y) / area.height, 0, 1);
         item.image.setAlpha(item.baseAlpha * Math.sin(way * Math.PI));

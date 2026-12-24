@@ -774,3 +774,21 @@ describe('Spanish instructions', () => {
     );
   });
 });
+
+describe('story/recaps.json', () => {
+  const recaps = (id: string, text = 'You came home.') =>
+    parseContentFiles({ 'story/recaps.json': { review: 'not_reviewed', recaps: { [id]: text } } });
+
+  it('needs a quest for each recap, but not a recap for each quest', () => {
+    const { bundle, issues } = recaps('z1.q9-nobody');
+    expect(issues).toEqual([]);
+    expect(validateContent(bundle)).toContainEqual(
+      expect.objectContaining({ rule: 'unknown-quest', severity: 'error' }),
+    );
+  });
+
+  it('refuses an id that is not a quest id, and a placeholder', () => {
+    expect(recaps('the-plaza').issues[0]?.rule).toBe('schema');
+    expect(recaps('z1.q1-plaza', 'Hello {playerName}.').issues[0]?.rule).toBe('schema');
+  });
+});

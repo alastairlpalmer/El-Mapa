@@ -1,0 +1,148 @@
+/* The arrival (art bible 13.1). Values come from tokens.css. The pictures move, the text stands still. */
+.arrival {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-cinematic);
+  container-type: size;
+  overflow: hidden;
+  background: var(--color-sepia-600);
+  cursor: pointer;
+  user-select: none;
+}
+
+.arrival__picture {
+  position: absolute;
+  inset: 0;
+}
+
+.arrival__picture[data-state='next'] {
+  visibility: hidden;
+}
+
+.arrival__picture[data-state='now'] {
+  animation: arrival-in calc(var(--motion-restore) * 1.2) var(--ease-in-out) both;
+}
+
+/* One stage for the whole painted scene. --u is the size of one pixel of the scene:
+   large enough for the part to look at, and never so small that an edge shows. */
+.still {
+  --u: max(
+    min(100cqw / var(--look-w), 70cqh / var(--look-h)),
+    100cqw / var(--stage-w),
+    100cqh / var(--stage-h)
+  );
+  --width: calc(var(--u) * var(--stage-w));
+  --height: calc(var(--u) * var(--stage-h));
+  position: absolute;
+  left: clamp(100cqw - var(--width), 50cqw - var(--u) * var(--look-x), 0px);
+  top: clamp(100cqh - var(--height), 40cqh - var(--u) * var(--look-y), 0px);
+  width: var(--width);
+  height: var(--height);
+}
+
+.still__faded {
+  position: absolute;
+  inset: 0;
+  filter: sepia(0.7) saturate(0.45);
+}
+
+.still img {
+  position: absolute;
+  max-width: none;
+}
+
+.still__colour {
+  animation: arrival-in calc(var(--beat) * 0.5) var(--ease-in-out) calc(var(--beat) * 0.25) both;
+}
+
+/* Only Villaluz and the land around it: the rest of the map is for later. */
+.arrival__picture[data-beat='map'] .still__colour {
+  mask-image: radial-gradient(circle at 52% 55%, var(--color-night) 12%, transparent 46%);
+}
+
+/* The camera. It starts when the picture is on the screen. */
+.arrival__picture:not([data-state='next']) .still {
+  animation: arrival-push calc(var(--beat) * 1.4) var(--ease-linear) both;
+  transform-origin: calc(var(--u) * var(--look-x)) calc(var(--u) * var(--look-y));
+}
+
+.arrival__picture[data-beat='village']:not([data-state='next']) .still {
+  animation-name: arrival-pan;
+}
+
+.arrival__caption {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  display: grid;
+  gap: var(--space-3);
+  justify-items: center;
+  padding: var(--space-4) var(--space-4)
+    max(var(--space-5), calc(env(safe-area-inset-bottom) + var(--space-3)));
+  color: var(--color-on-night);
+  background: var(--color-night);
+}
+
+.arrival__line {
+  display: grid;
+  align-items: center;
+  /* Room for two lines, so the buttons stay in one place. */
+  min-height: calc(var(--text-xl) * var(--leading-snug) * 2);
+  max-width: 34ch;
+  margin: 0;
+  font-family: var(--font-title);
+  font-size: var(--text-xl);
+  line-height: var(--leading-snug);
+  text-align: center;
+  text-wrap: balance;
+  animation: arrival-in var(--motion-scene) var(--ease-out) both;
+}
+
+.arrival__actions {
+  display: flex;
+  gap: var(--space-3);
+}
+
+@media (max-width: 26rem) {
+  .arrival__line {
+    min-height: calc(var(--text-lg) * var(--leading-snug) * 3);
+    font-size: var(--text-lg);
+  }
+}
+
+@keyframes arrival-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes arrival-push {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.12);
+  }
+}
+
+@keyframes arrival-pan {
+  from {
+    transform: scale(1.12) translateX(3%);
+  }
+  to {
+    transform: scale(1.12) translateX(-3%);
+  }
+}
+
+/* Reduced motion: still pictures. The change is a short fade (from the tokens). */
+[data-motion='reduced'] .arrival .arrival__picture .still.still,
+[data-motion='reduced'] .arrival .still__colour {
+  animation: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root:not([data-motion='full']) .arrival .arrival__picture .still.still,
+  :root:not([data-motion='full']) .arrival .still__colour {
+    animation: none;
+  }
+}

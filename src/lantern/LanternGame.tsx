@@ -22,7 +22,6 @@ import { ModeProgress } from '@/modes/ModeProgress';
 import { TrueStory } from '@/modes/TrueStory';
 import { XpGained } from '@/progress/XpGained';
 import { useModeStore } from '@/modes/modeStore';
-import { startNight } from '@/lantern/nightSound';
 import { NightWalk } from '@/lantern/NightWalk';
 import { createRound, type Round } from '@/lantern/round';
 import '@/lantern/lantern.css';
@@ -61,7 +60,6 @@ export function LanternGame() {
   const titleRef = useRef<HTMLHeadingElement>(null);
   const file = lanternFile();
 
-  useEffect(() => startNight(), []);
   useEffect(() => titleRef.current?.focus(), [screen.kind]);
   if (!file) return null;
 

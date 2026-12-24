@@ -8,7 +8,9 @@
  * About 2.5 s, shorter with reduced motion. The player can skip it.
  */
 import { useEffect, useId, useRef, type CSSProperties } from 'react';
+import { createPortal } from 'react-dom';
 import { assetUrl } from '@/ui/asset';
+import { useModal } from '@/ui/useModal';
 import { ZONE_COPY as Z } from '@/ui/zoneCopy';
 import './time-travel.css';
 
@@ -37,12 +39,27 @@ export function TimeTravel({
     done.current = true;
     onDone();
   };
+  // The book behind is off while the effect plays.
+  const rootRef = useRef<HTMLDivElement>(null);
+  useModal(rootRef);
   useEffect(() => {
     skipRef.current?.focus();
   }, []);
+  // Escape skips the effect. It must not reach the book: that would close it and stop the journey.
+  useEffect(() => {
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key !== 'Escape') return;
+      event.stopImmediatePropagation();
+      finish();
+    };
+    window.addEventListener('keydown', onKey, true);
+    return () => window.removeEventListener('keydown', onKey, true);
+  });
 
-  return (
+  // On the page itself: inside the open book, the effect would only fill the page of the book.
+  return createPortal(
     <div
+      ref={rootRef}
       className="time-travel"
       role="dialog"
       aria-modal="true"
@@ -81,7 +98,8 @@ export function TimeTravel({
       >
         {Z.skip}
       </button>
-    </div>
+    </div>,
+    document.body,
   );
 }
 

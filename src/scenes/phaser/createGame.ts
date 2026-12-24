@@ -2,6 +2,7 @@ import * as Phaser from 'phaser';
 import { pixelRatioFor } from '@/scenes/layout';
 import { CANVAS_BACKGROUND } from '@/scenes/palette';
 import { HOST_REGISTRY_KEY, VillageScene } from '@/scenes/phaser/VillageScene';
+import { readMoment } from '@/scenes/world/clock';
 import type { VillageSceneHost } from '@/scenes/phaser/VillageScene';
 
 export interface GameOptions {
@@ -45,6 +46,7 @@ export function createGame(options: GameOptions): Promise<RunningGame> {
       pixelRatio: () => ratio,
       assetUrl: (path) => `${import.meta.env.BASE_URL}${path}`,
       onLayout: options.onLayout,
+      moment: () => readMoment(new Date(), window.location.search),
       onReady: (scene) => {
         // The canvas is drawn at device pixels and shown at CSS pixels (sharp on phones).
         observer = new ResizeObserver(() => {

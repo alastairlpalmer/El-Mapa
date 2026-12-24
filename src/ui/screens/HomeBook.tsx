@@ -1,4 +1,4 @@
-import { Fragment, useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { JOURNAL_AFTER } from '@/app/home';
 import type { JournalPrompt } from '@/content/schema';
 import type { SessionRecord } from '@/engine/contracts';
@@ -7,6 +7,8 @@ import { canOpenNextZone, isQuestAvailable, isQuestComplete, sideQuests } from '
 import { zoneMapView } from '@/engine/zoneMap';
 import { daysPlayed, overallAccuracy, wordsByState, type WordCounts } from '@/learner/stats';
 import { useGameStore } from '@/store/gameStore';
+import { MuseumPage } from '@/story/MuseumPage';
+import { StoryPage } from '@/story/StoryPage';
 import { assetUrl } from '@/ui/asset';
 import { lessonPicture, stopPicture } from '@/ui/bookArt';
 import { bookContent, questTitle } from '@/ui/contentLookup';
@@ -16,14 +18,16 @@ import { PaintedMap, RegionPieces } from '@/ui/screens/BookMap';
 import { JournalFeedback, LettersSection } from '@/ui/screens/WritingFeedback';
 import { ZoneTravel } from '@/ui/screens/ZoneTravel';
 import { useModal } from '@/ui/useModal';
+import { VisitButton } from '@/visit/VisitButton';
 
 const C = COPY.book;
 
-export type BookTab = 'map' | 'gallery' | 'museum' | 'journal' | 'stats';
-const TABS: BookTab[] = ['map', 'gallery', 'museum', 'journal', 'stats'];
+export type BookTab = 'map' | 'story' | 'gallery' | 'museum' | 'journal' | 'stats';
+const TABS: BookTab[] = ['map', 'story', 'gallery', 'museum', 'journal', 'stats'];
 
 export const BOOK_ICONS: Record<BookTab, IconName> = {
   map: 'map',
+  story: 'book',
   gallery: 'picture',
   museum: 'museum',
   journal: 'journal',
@@ -32,7 +36,7 @@ export const BOOK_ICONS: Record<BookTab, IconName> = {
 
 const percent = (share: number) => Math.round(share * 100);
 
-/** Rosa's book: El Mapa, El Museo, the journal and the stats (Phase 3). */
+/** Rosa's book: El Mapa, the story so far, El Museo, the journal and the stats (Phase 3). */
 export function HomeBook({ tab, onClose }: { tab: BookTab; onClose: () => void }) {
   const [current, setCurrent] = useState<BookTab>(tab);
   const closeRef = useRef<HTMLButtonElement>(null);
@@ -94,6 +98,7 @@ export function HomeBook({ tab, onClose }: { tab: BookTab; onClose: () => void }
           aria-labelledby={`book-tab-${current}`}
         >
           {current === 'map' && <MapPage onPlay={onClose} />}
+          {current === 'story' && <StoryPage />}
           {current === 'gallery' && <GalleryPage onPlay={onClose} />}
           {current === 'museum' && <MuseumPage />}
           {current === 'journal' && <JournalPage />}
@@ -174,6 +179,7 @@ function MapPage({ onPlay }: { onPlay: () => void }) {
             <span className="map-stop__title">
               <span lang="es">{stop.title.es}</span>
               <span className="map-stop__en">{stop.title.en}</span>
+              {stop.status === 'done' && <SealMark questId={stop.questId} />}
             </span>
             {stop.status === 'locked' ? (
               <span className="map-stop__status">{C.stopStatus.locked}</span>
@@ -212,6 +218,7 @@ function MapPage({ onPlay }: { onPlay: () => void }) {
                 <span className="map-stop__title">
                   <span lang="es">{f.title.es}</span>
                   <span className="map-stop__en">{f.title.en}</span>
+                  {f.status === 'done' && <SealMark questId={f.questId} />}
                 </span>
                 {f.status === 'locked' ? (
                   <span className="map-stop__status">
@@ -265,6 +272,20 @@ function MapPage({ onPlay }: { onPlay: () => void }) {
   );
 }
 
+/** The gold seal: the player finished this quest with no mistakes. */
+function SealMark({ questId }: { questId: string }) {
+  const won = useGameStore((s) => s.profile?.settings.seals?.includes(questId) ?? false);
+  if (!won) return null;
+  return (
+    <span className="map-stop__seal" data-won="">
+      <span className="gold-seal gold-seal--small" aria-hidden="true">
+        <Icon name="star" />
+      </span>
+      {C.seal}
+    </span>
+  );
+}
+
 /**
  * The actions of a finished quest: play it again as it is, or as a harder challenge.
  * The stars show the best challenge result.
@@ -277,6 +298,7 @@ function DoneActions({ questId, onPlay }: { questId: string; onPlay: () => void 
   const stars = saved?.stars ?? 0;
   return (
     <span className="map-stop__actions">
+      <VisitButton questId={questId} onVisit={onPlay} />
       <button
         type="button"
         className="button button--small button--quiet"
@@ -290,7 +312,7 @@ function DoneActions({ questId, onPlay }: { questId: string; onPlay: () => void 
       {info && (
         <button
           type="button"
-          className="button button--small challenge-button"
+          className="button button--small button--quiet challenge-button"
           data-testid={`challenge-${questId}`}
           data-stars={stars}
           title={info.help}
@@ -373,71 +395,6 @@ function GalleryPage({ onPlay }: { onPlay: () => void }) {
           );
         })}
       </ol>
-    </>
-  );
-}
-
-function MuseumPage() {
-  const collectibles = useGameStore((s) => s.collectibles);
-  const content = bookContent();
-  const has = (kind: string, id: string) =>
-    collectibles.some((c) => c.kind === kind && c.itemId === id);
-  const postcards = content.postcards.filter((p) => has('postcard', p.id));
-  const cards = content.toolCards.filter((t) => t.status === 'ready' && has('tool_card', t.id));
-
-  return (
-    <>
-      <h3 className="book__subhead">{C.postcards}</h3>
-      {postcards.length === 0 && <p className="book__help">{C.noPostcards}</p>}
-      <ul className="book__cards book__cards--postcards">
-        {postcards.map((p) => (
-          <li key={p.id} className="postcard" data-postcard={p.id}>
-            {p.image && (
-              <img
-                className="postcard__picture"
-                src={assetUrl(p.image)}
-                alt=""
-                width={640}
-                height={400}
-                loading="lazy"
-              />
-            )}
-            <p className="postcard__title">
-              <span lang="es">{p.title.es}</span>
-              {p.title.en !== p.title.es && ` · ${p.title.en}`}
-            </p>
-            <p>{p.fact.en}</p>
-            <p className="book__small">
-              {C.source}:{' '}
-              {p.sources.map((url, i) => (
-                <Fragment key={url}>
-                  {i > 0 && ', '}
-                  <a href={url} target="_blank" rel="noreferrer">
-                    {new URL(url).hostname}
-                  </a>
-                </Fragment>
-              ))}
-            </p>
-          </li>
-        ))}
-      </ul>
-      <h3 className="book__subhead">{C.toolCards}</h3>
-      {cards.length === 0 && <p className="book__help">{C.noToolCards}</p>}
-      <ul className="book__cards">
-        {cards.map((card) => (
-          <li key={card.id} className="tool-card" data-tool-card={card.id}>
-            <p className="postcard__title">{card.title.en}</p>
-            <p>{card.summary}</p>
-            <ul className="tool-card__examples">
-              {(card.examples ?? []).map((ex) => (
-                <li key={ex.es}>
-                  <span lang="es">{ex.es}</span> · {ex.en}
-                </li>
-              ))}
-            </ul>
-          </li>
-        ))}
-      </ul>
     </>
   );
 }

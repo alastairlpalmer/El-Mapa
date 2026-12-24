@@ -100,9 +100,10 @@ export interface AmbientDef {
    * `drift`: images that cross the area (clouds, birds). `dust`: motes in light.
    * `glow`: a light that breathes slowly. `area` is the pool of light.
    * `twinkle`: small stars. `petals`: leaves that fall. `steam`: soft puffs that rise.
-   * `bloom`: slow fireworks (art bible 12.3).
+   * `bloom`: slow fireworks (art bible 12.3). `bulb`: one light of a string of lights.
+   * `snow`: sparse flakes. Off in reduced motion.
    */
-  kind: 'drift' | 'dust' | 'glow' | 'twinkle' | 'petals' | 'steam' | 'bloom';
+  kind: 'drift' | 'dust' | 'glow' | 'twinkle' | 'petals' | 'steam' | 'bloom' | 'bulb' | 'snow';
   layer: LayerCode;
   parallaxAs?: LayerCode;
   /** The area the things move in (logical pixels). */
@@ -117,6 +118,16 @@ export interface AmbientDef {
   texture?: TextureDef;
   size?: Size;
   alpha?: number;
+}
+
+/** The light of the hour: one soft picture that is multiplied over the painting. */
+export interface SceneLight {
+  /** How strong it is in a village with full colour, 0 to 1. */
+  alpha: number;
+  /** Colours from the top of the painting (0) to its lower edge (1). */
+  stops: readonly { at: number; colour: number }[];
+  /** Pools of warm light that the dark does not cover. */
+  pools: readonly (Rect & { alpha: number })[];
 }
 
 export interface SceneDef {
@@ -135,4 +146,8 @@ export interface SceneDef {
   extras?: readonly SceneObjectDef[];
   objects: readonly SceneObjectDef[];
   ambient?: readonly AmbientDef[];
+  /** Set by the clock (src/scenes/world), not by a definition. */
+  light?: SceneLight;
+  /** Set by the calendar: the wires of the strings of lights, as points. */
+  wires?: readonly (readonly { x: number; y: number }[])[];
 }

@@ -4,6 +4,9 @@ import { AudioButtons } from '@/ui/components/AudioButtons';
 import { COPY, correctText } from '@/ui/copy';
 import { Icon, type IconName } from '@/ui/icons';
 
+/** From this many right answers in a row, the banner says so. */
+const RUN_FROM = 3;
+
 type Tone = 'correct' | 'wrong' | 'shown';
 
 function bannerText(
@@ -106,6 +109,12 @@ export function FeedbackBanner({ view }: { view: TaskView }) {
               </>
             )}
           </p>
+          {tone === 'correct' && view.progress.run >= RUN_FROM && (
+            <p className="banner__run" data-run={view.progress.run}>
+              <Icon name="star" />
+              {COPY.dock.inARow(view.progress.run)}
+            </p>
+          )}
           {feedback.model && (
             <p className="banner__hint">
               {COPY.feedback.alsoSay} <strong lang="es">{feedback.model}</strong>

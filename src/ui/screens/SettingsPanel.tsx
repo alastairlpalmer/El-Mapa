@@ -2,10 +2,12 @@ import { useEffect, useRef, type ReactNode } from 'react';
 import type { PlayerSettings } from '@/engine/contracts';
 import { PLAYER_COPY } from '@/player/playerCopy';
 import { PlayerCard } from '@/player/PlayerCard';
+import { useVolumeStore, VOLUMES } from '@/sound/settings';
 import { useGameStore } from '@/store/gameStore';
 import { COPY } from '@/ui/copy';
 import { Icon, type IconName } from '@/ui/icons';
 import { playSound, useSoundStore } from '@/ui/sfx';
+import { useQuickPaceStore } from '@/ui/quickPace';
 import { useModal } from '@/ui/useModal';
 
 const C = COPY.settings;
@@ -67,6 +69,8 @@ const ON_OFF = [
   { value: false, label: 'Off' },
 ];
 
+const VOLUME_OPTIONS = VOLUMES.map((value) => ({ value, label: C.volumes[value] }));
+
 /** The gear panel: also the pause screen (screens.md S9, simple form for Phase 1). */
 export function SettingsPanel({
   onClose,
@@ -85,6 +89,8 @@ export function SettingsPanel({
   const saveSettings = useGameStore((s) => s.saveSettings);
   const soundsOn = useSoundStore((s) => s.on);
   const setSoundsOn = useSoundStore((s) => s.setOn);
+  const volumes = useVolumeStore();
+  const quick = useQuickPaceStore();
   const backRef = useRef<HTMLButtonElement>(null);
   const modalRef = useRef<HTMLDivElement>(null);
   useModal(modalRef);
@@ -174,6 +180,19 @@ export function SettingsPanel({
             }}
           />
           <Segmented
+            label={C.music}
+            value={volumes.music}
+            options={VOLUME_OPTIONS}
+            onChange={volumes.setMusic}
+          />
+          <Segmented
+            label={C.places}
+            value={volumes.places}
+            options={VOLUME_OPTIONS}
+            onChange={volumes.setPlaces}
+          />
+          <p className="muted">{C.quietForVoices}</p>
+          <Segmented
             label={C.voiceSpeed}
             value={settings.audioRate}
             options={[
@@ -186,6 +205,8 @@ export function SettingsPanel({
         </SettingsGroup>
 
         <SettingsGroup icon="book" title={C.learning}>
+          <Segmented label={C.quickPace} value={quick.on} options={ON_OFF} onChange={quick.setOn} />
+          <p className="muted">{C.quickPaceHelp}</p>
           <div className="setting">
             <span className="setting__label" id="new-words-label">
               {C.newWordsPerDay}

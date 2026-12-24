@@ -157,17 +157,19 @@ export function LinePanel({ view, dispatch }: { view: LineStepView; dispatch: Di
         boldWordIds={view.newWords.map((w) => w.wordId)}
         onLookup={(wordId) => dispatch({ type: 'lookup', wordId })}
       />
-      {!view.line.textHidden && (
-        <button
-          type="button"
-          className="button button--quiet button--small"
-          aria-pressed={view.english.visible}
-          onClick={() => dispatch({ type: 'toggle_english' })}
-        >
-          {view.english.visible ? COPY.dock.hideEnglish : COPY.dock.english}
-        </button>
-      )}
-      <ContinueButton dispatch={dispatch} />
+      <div className="task__support">
+        {!view.line.textHidden && (
+          <button
+            type="button"
+            className="button button--quiet button--small"
+            aria-pressed={view.english.visible}
+            onClick={() => dispatch({ type: 'toggle_english' })}
+          >
+            {view.english.visible ? COPY.dock.hideEnglish : COPY.dock.english}
+          </button>
+        )}
+        <ContinueButton dispatch={dispatch} />
+      </div>
     </div>
   );
 }

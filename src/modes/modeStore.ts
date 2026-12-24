@@ -1,7 +1,7 @@
 import { create } from 'zustand';
 
-/** The games outside the story: Rosa's lantern, and Los recados. */
-export type Mode = 'lantern' | 'messages';
+/** What is outside the story: Rosa's lantern, Los recados, and a visit to a finished place. */
+export type Mode = 'lantern' | 'messages' | 'visit';
 
 interface ModeState {
   mode: Mode | null;
@@ -9,16 +9,31 @@ interface ModeState {
   sceneId: string | null;
   /** The person who speaks or listens in that place. */
   person: string | null;
-  enter: (mode: Mode) => void;
+  /** `visit` only: the finished quest whose place this is. */
+  questId: string | null;
+  /** The player comes back from a visit: the map opens again. */
+  backToMap: boolean;
+  enter: (mode: Mode, questId?: string | null) => void;
   goTo: (sceneId: string | null, person?: string | null) => void;
   leave: () => void;
+  mapOpened: () => void;
 }
 
 export const useModeStore = create<ModeState>()((set) => ({
   mode: null,
   sceneId: null,
   person: null,
-  enter: (mode) => set({ mode, sceneId: null, person: null }),
+  questId: null,
+  backToMap: false,
+  enter: (mode, questId = null) => set({ mode, sceneId: null, person: null, questId }),
   goTo: (sceneId, person = null) => set({ sceneId, person }),
-  leave: () => set({ mode: null, sceneId: null, person: null }),
+  leave: () =>
+    set((s) => ({
+      mode: null,
+      sceneId: null,
+      person: null,
+      questId: null,
+      backToMap: s.mode === 'visit',
+    })),
+  mapOpened: () => set({ backToMap: false }),
 }));

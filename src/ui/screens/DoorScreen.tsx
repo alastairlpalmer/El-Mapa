@@ -9,12 +9,14 @@ import { canOpenNextZone, openExtras } from '@/engine/unlocks';
 import { REVIEW_MAX_WORDS } from '@/learner/review';
 import { CharacterScreen } from '@/player/CharacterScreen';
 import { PLAYER_COPY } from '@/player/playerCopy';
+import { useModeStore } from '@/modes/modeStore';
 import { PlayerFaceIcon } from '@/player/PlayerFaceIcon';
 import { HomeThings } from '@/progress/HomeThings';
 import { LevelButton } from '@/progress/LevelButton';
 import { LevelScreen } from '@/progress/LevelScreen';
 import { useAuthStore } from '@/store/authStore';
 import { useGameStore } from '@/store/gameStore';
+import { useArrival } from '@/story/arrivalStore';
 import { assetUrl } from '@/ui/asset';
 import { DoorWelcome } from '@/ui/components/DoorWelcome';
 import { bookContent, questMinutes, questTitle } from '@/ui/contentLookup';
@@ -23,6 +25,7 @@ import { ModeButtonText } from '@/ui/components/ModeButtonText';
 import { Icon } from '@/ui/icons';
 import { BOOK_ICONS, HomeBook, type BookTab } from '@/ui/screens/HomeBook';
 import { ZONE_COPY } from '@/ui/zoneCopy';
+import { HomeThings as HallWords } from '@/visit/HomeThings';
 
 /** The scene object of the front door. The door hotspot does the same as the button. */
 const DOOR_OBJECT = 'outside.puerta';
@@ -60,7 +63,10 @@ export function DoorScreen() {
   const [character, setCharacter] = useState(false);
   const [levelOpen, setLevelOpen] = useState(false);
   const closeLevel = useCallback(() => setLevelOpen(false), []);
-  const [book, setBook] = useState<BookTab | null>(null);
+  const [book, setBook] = useState<BookTab | null>(() =>
+    useModeStore.getState().backToMap ? 'map' : null,
+  );
+  useEffect(() => useModeStore.getState().mapOpened(), []);
   useEffect(() => buttonRef.current?.focus(), [authStatus]);
   // Play now or log in. Without Supabase the game is local only.
   const needsLogin = authStatus === 'signedOut';
@@ -134,7 +140,10 @@ export function DoorScreen() {
 
   const go = () => {
     if (toNewRegion) setBook('map');
-    else void startQuest(questId ?? undefined);
+    else {
+      if (firstRun) useArrival.getState().play();
+      void startQuest(questId ?? undefined);
+    }
   };
 
   return (
@@ -142,6 +151,7 @@ export function DoorScreen() {
       {!needsLogin && !home && (
         <SceneHotspots hotspots={[{ id: DOOR_OBJECT, label: label }]} onSelect={go} />
       )}
+      {!needsLogin && home && !character && !book && <HallWords />}
       {!needsLogin && home && !character && !book && (
         <>
           <HomeThings />
@@ -247,24 +257,26 @@ export function DoorScreen() {
                     <PlayerFaceIcon />
                     {PLAYER_COPY.nav}
                   </button>
-                  {(['map', 'gallery', 'museum', 'journal', 'stats'] as const).map((tab) => (
-                    <button
-                      key={tab}
-                      type="button"
-                      className="home__tab"
-                      data-testid={`book-${tab}`}
-                      onClick={() => setBook(tab)}
-                    >
-                      <Icon name={BOOK_ICONS[tab]} />
-                      {COPY.book.tabs[tab]}
-                      {(tab === 'map' || tab === 'gallery') && extras[tab] > 0 && (
-                        <span className="home__new">
-                          {extras[tab]}
-                          <span className="visually-hidden"> {COPY.home.extras}</span>
-                        </span>
-                      )}
-                    </button>
-                  ))}
+                  {(['map', 'story', 'gallery', 'museum', 'journal', 'stats'] as const).map(
+                    (tab) => (
+                      <button
+                        key={tab}
+                        type="button"
+                        className="home__tab"
+                        data-testid={`book-${tab}`}
+                        onClick={() => setBook(tab)}
+                      >
+                        <Icon name={BOOK_ICONS[tab]} />
+                        {COPY.book.tabs[tab]}
+                        {(tab === 'map' || tab === 'gallery') && extras[tab] > 0 && (
+                          <span className="home__new">
+                            {extras[tab]}
+                            <span className="visually-hidden"> {COPY.home.extras}</span>
+                          </span>
+                        )}
+                      </button>
+                    ),
+                  )}
                 </nav>
               )}
             </>
