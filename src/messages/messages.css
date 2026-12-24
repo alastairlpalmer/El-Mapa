@@ -1,9 +1,13 @@
 /* Los recados: the messenger game. All values come from tokens.css. */
 .door__modes {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  display: flex;
+  flex-wrap: wrap;
   gap: var(--space-2);
   width: 100%;
+}
+
+.door__modes > * {
+  flex: 1 1 5.5rem;
 }
 
 .door__modes:empty {
@@ -334,7 +338,7 @@
 /* ---- The album ---- */
 .album {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(6rem, 1fr));
   gap: var(--space-3);
   margin: var(--space-4) 0 0;
   /* Room for the line around the open stamp. */
