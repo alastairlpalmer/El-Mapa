@@ -194,14 +194,14 @@
       "check": true,
       "prompt": {
         "speaker": "sara",
-        "es": "¿Adónde iba usted?",
-        "en": "Where did you use to go?"
+        "es": "¿Adónde iba yo?",
+        "en": "Where did I use to go?"
       },
-      "tiles": ["Sara", "siempre", "iba", "al", "pozo.", "irá", "patio"],
-      "answer": ["Sara siempre iba al pozo."],
-      "en": "Sara always used to go to the well.",
-      "instruction": "Say Sara always used to go to the well. Tap the words in order.",
-      "instructionEs": "Di adónde iba Sara. Toca las palabras en orden.",
+      "tiles": ["Usted", "siempre", "iba", "al", "pozo.", "irá", "patio"],
+      "answer": ["Usted siempre iba al pozo."],
+      "en": "You always used to go to the well.",
+      "instruction": "Tell Sara she always used to go to the well. Tap the words in order.",
+      "instructionEs": "Dile a Sara adónde iba. Toca las palabras en orden.",
       "words": ["z3.siempre", "z3.iba", "z3.el-pozo"]
     },
     {
@@ -213,7 +213,7 @@
       "kind": "line",
       "id": "z3.f2.s8",
       "speaker": "sara",
-      "es": "Y tú, de niño, ¿qué hacías?",
+      "es": "Y tú, de {g:niño|niña}, ¿qué hacías?",
       "en": "And you, as a child, what did you use to do?",
       "words": ["z3.de-nino"]
     },
@@ -227,11 +227,11 @@
         "es": "¿Cantabas?",
         "en": "Did you use to sing?"
       },
-      "text": "Sí, de niño ___ mucho.",
+      "text": "Sí, de {g:niño|niña} ___ mucho.",
       "en": "Yes, as a child I used to sing a lot.",
       "answer": ["cantaba"],
       "instruction": "Say yes, as a child you used to sing a lot.",
-      "instructionEs": "Di que de niño cantabas mucho.",
+      "instructionEs": "Di que antes cantabas mucho.",
       "words": ["z3.cantaba", "z3.de-nino"]
     },
     {

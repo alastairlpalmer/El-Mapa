@@ -150,8 +150,8 @@
           "correct": false
         },
         {
-          "es": "Tengo una experiencia de lago.",
-          "en": "I have a lake experience.",
+          "es": "Tengo experiencia en lagos.",
+          "en": "I have experience with lakes.",
           "correct": false
         }
       ],
@@ -168,7 +168,7 @@
       "kind": "line",
       "id": "z6.q1.s5",
       "speaker": "marta",
-      "es": "Muy bien. ¿Podría leer este guion en el micrófono?",
+      "es": "Muy bien. ¿Podría leer este guion al micrófono?",
       "en": "Very good. Could you read this script into the microphone?",
       "introduces": ["z6.podria", "z6.el-guion", "z6.el-microfono"],
       "words": []
@@ -211,9 +211,9 @@
         "en": "Read the script, please."
       },
       "text": "¿___ esperar un momento, por favor?",
-      "en": "Could I wait a moment, please?",
+      "en": "Could you wait a moment, please?",
       "answer": ["Podría", "Podria"],
-      "instruction": "Ask politely if you could wait a moment, please.",
+      "instruction": "Ask Marta politely if she could wait a moment, please.",
       "instructionEs": "Pide un momento con educación.",
       "words": ["z6.podria"],
       "hint": "poder → podría"
@@ -317,8 +317,8 @@
         "es": "¿Qué hace un locutor?",
         "en": "What does a presenter do?"
       },
-      "tiles": ["El", "locutor", "habla", "en", "el", "micrófono.", "guion", "emisora"],
-      "answer": ["El locutor habla en el micrófono."],
+      "tiles": ["El", "locutor", "habla", "al", "micrófono.", "guion", "emisora"],
+      "answer": ["El locutor habla al micrófono."],
       "en": "The presenter speaks into the microphone.",
       "instruction": "Say the presenter speaks into the microphone. Tap the words in order.",
       "instructionEs": "Di qué hace un locutor. Toca las palabras en orden.",
@@ -358,15 +358,17 @@
         "los",
         "oyentes",
         "escuchan",
+        "la",
+        "radio",
         "en",
         "el",
         "móvil.",
         "guion",
         "grabar"
       ],
-      "answer": ["Hoy en día, los oyentes escuchan en el móvil."],
-      "en": "Nowadays, listeners listen on their phones.",
-      "instruction": "Say that nowadays listeners listen on their phones. Tap the words in order.",
+      "answer": ["Hoy en día, los oyentes escuchan la radio en el móvil."],
+      "en": "Nowadays, listeners listen to the radio on their phones.",
+      "instruction": "Say that nowadays listeners listen to the radio on their phones. Tap the words in order.",
       "instructionEs": "Di cómo escucha la gente hoy en día. Toca las palabras en orden.",
       "words": ["z6.hoy-en-dia", "z6.el-oyente"]
     },

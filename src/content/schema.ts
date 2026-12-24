@@ -232,6 +232,8 @@ export const SettingStepSchema = z
         z.strictObject({
           value: z.enum(['m', 'f']),
           examples: z.array(SpanishTextSchema).min(1),
+          /** What the choice means, for a player who knows no Spanish yet. */
+          en: EnglishTextSchema.optional(),
         }),
       )
       .optional(),

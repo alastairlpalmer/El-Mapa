@@ -523,8 +523,8 @@
       "check": true,
       "prompt": {
         "speaker": "poeta",
-        "es": "Adiós.",
-        "en": "Goodbye."
+        "es": "¡Hola otra vez!",
+        "en": "Hello again!"
       },
       "say": {
         "es": "Me alegra que estés aquí.",

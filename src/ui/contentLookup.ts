@@ -93,6 +93,15 @@ export function questTitle(id: string): { es: string; en: string } | null {
   return lookup().questTitles.get(id) ?? null;
 }
 
+/** About how long a quest takes, from the content. */
+export function questMinutes(id: string): number | null {
+  for (const zone of getContent().bundle.zones) {
+    const quest = zone.quests.find((q) => q.data.id === id);
+    if (quest) return quest.data.minutes ?? null;
+  }
+  return null;
+}
+
 /** The Spanish text of a word, from the content. */
 export function wordText(id: string): string | null {
   return lookup().wordTexts.get(id) ?? null;
