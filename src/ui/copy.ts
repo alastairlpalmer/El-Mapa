@@ -154,10 +154,10 @@ export const COPY = {
     nextZone: 'The next region',
     nextZoneOpen: 'The path is open.',
     nextZoneShut: 'Three things open the path:',
-    condBoss: 'Finish La Fiesta del Pueblo',
+    condBoss: (quest: string) => `Finish ${quest}`,
     condWords: (now: number, need: number) =>
       `Know ${need}% of the words of this region (now ${now}%)`,
-    condListening: 'Pass the listening check at the Fiesta',
+    condListening: 'Pass the listening check at the end of the region',
     // Museum
     postcards: 'Postcards',
     noPostcards: 'No postcards yet. Quests send them.',

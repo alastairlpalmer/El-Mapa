@@ -13,6 +13,7 @@ import { useAuthStore } from '@/store/authStore';
 import { useGameStore } from '@/store/gameStore';
 import { assetUrl } from '@/ui/asset';
 import { EmailLogin } from '@/ui/components/EmailLogin';
+import { NextRegionLine } from '@/ui/components/NextRegionLine';
 import { bookContent, questTitle } from '@/ui/contentLookup';
 import { COPY } from '@/ui/copy';
 import { Icon } from '@/ui/icons';
@@ -138,6 +139,7 @@ export function DoorScreen() {
                   {ZONE_COPY.newRegion(newZoneName)}
                 </p>
               )}
+              {home && !canResume && !nextQuestId && <NextRegionLine />}
               {offerReview && (
                 <button
                   ref={buttonRef}

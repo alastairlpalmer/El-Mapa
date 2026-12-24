@@ -8,7 +8,7 @@ import { daysPlayed, overallAccuracy, wordsByState, type WordCounts } from '@/le
 import { useGameStore } from '@/store/gameStore';
 import { assetUrl } from '@/ui/asset';
 import { lessonPicture, stopPicture } from '@/ui/bookArt';
-import { bookContent } from '@/ui/contentLookup';
+import { bookContent, questTitle } from '@/ui/contentLookup';
 import { COPY } from '@/ui/copy';
 import { Icon, type IconName } from '@/ui/icons';
 import { PaintedMap, RegionPieces } from '@/ui/screens/BookMap';
@@ -210,7 +210,11 @@ function MapPage({ onPlay }: { onPlay: () => void }) {
                 ) : (
                   <button
                     type="button"
-                    className="button button--small"
+                    className={
+                      f.status === 'done'
+                        ? 'button button--small button--quiet'
+                        : 'button button--small'
+                    }
                     onClick={() => {
                       onPlay();
                       void startQuest(f.questId);
@@ -224,19 +228,28 @@ function MapPage({ onPlay }: { onPlay: () => void }) {
           </ol>
         </section>
       )}
-      <h3 className="book__subhead">{C.nextZone}</h3>
-      {next.open ? (
-        <p>{C.nextZoneOpen}</p>
-      ) : (
+      {book.zones.some((z) => z.zone === zoneFile.zone + 1) && (
         <>
-          <p>{C.nextZoneShut}</p>
-          <ul className="book__checks">
-            <li data-ok={cond.boss}>{C.condBoss}</li>
-            <li data-ok={cond.knownShare.ok}>
-              {C.condWords(percent(cond.knownShare.value), percent(cond.knownShare.needed))}
-            </li>
-            <li data-ok={cond.listeningCheck === true}>{C.condListening}</li>
-          </ul>
+          <h3 className="book__subhead">{C.nextZone}</h3>
+          {next.open ? (
+            <p>{C.nextZoneOpen}</p>
+          ) : (
+            <>
+              <p>{C.nextZoneShut}</p>
+              <ul className="book__checks">
+                <li data-ok={cond.boss}>
+                  {C.condBoss(questTitle(zoneFile.unlock.bossQuest)?.es ?? '')}
+                </li>
+                <li data-ok={cond.knownShare.ok}>
+                  {C.condWords(
+                    Math.floor(cond.knownShare.value * 100),
+                    percent(cond.knownShare.needed),
+                  )}
+                </li>
+                <li data-ok={cond.listeningCheck === true}>{C.condListening}</li>
+              </ul>
+            </>
+          )}
         </>
       )}
       {!newRegion && <ZoneTravel onTravelled={onPlay} />}

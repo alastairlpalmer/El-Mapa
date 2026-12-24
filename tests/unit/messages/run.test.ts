@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import type { Message } from '@/content/schema';
 import {
   bagSize,
+  choices,
   createRun,
   currentMessage,
   inBag,
@@ -37,7 +38,9 @@ const start = (runs = 1, clean: string[] = [], seed = 1) =>
   createRun({ messages: ALL, save: { runs, clean }, seed })!;
 const play = (run: Run, ...actions: RunAction[]) => actions.reduce(runReducer, run);
 const collected = (run: Run) => play(run, ...run.bag.map((): RunAction => ({ type: 'continue' })));
-const picked = (run: Run) => play(run, { type: 'pick', id: currentMessage(run)!.id });
+/** The player finds the message, when there is a choice. */
+const picked = (run: Run) =>
+  run.part === 'pick' ? play(run, { type: 'pick', id: currentMessage(run)!.id }) : run;
 const right: RunAction = { type: 'say', verdict: 'correct' };
 const wrong: RunAction = { type: 'say', verdict: 'wrong' };
 
@@ -64,6 +67,36 @@ describe('createRun', () => {
       // Also when the same person has new messages.
       expect(start(1, ['z1-ana-1'], seed).known).toEqual(['z1-ana-1']);
     }
+  });
+
+  it('brings back the message that the player said longest ago', () => {
+    let save = { ...NO_STAMPS, runs: 1, clean: ALL.map((m) => m.id) };
+    let before: string[] = [];
+    for (let seed = 0; seed < 20; seed += 1) {
+      let run = createRun({ messages: ALL, save, seed })!;
+      // Four people and three places: one message, at least, is not from the last round.
+      expect(run.bag.every((m) => before.includes(m.id))).toBe(false);
+      before = run.bag.map((m) => m.id);
+      run = collected(run);
+      while (run.phase !== 'end') run = play(picked(run), right, { type: 'continue' });
+      save = { ...saveAfter(save, run), runs: 1 };
+      expect(save.clean.slice(-3).sort()).toEqual([...before].sort());
+    }
+  });
+
+  it('makes a known message new again when the game had to show it', () => {
+    let run = collected(
+      start(
+        1,
+        ALL.map((m) => m.id),
+      ),
+    );
+    const id = currentMessage(run)!.id;
+    run = play(picked(run), { type: 'show' }, { type: 'continue' });
+    run = play(picked(run), wrong, right, { type: 'continue' });
+    const { clean } = saveAfter({ ...NO_STAMPS, clean: ALL.map((m) => m.id) }, run);
+    expect(clean).not.toContain(id);
+    expect(clean).toHaveLength(ALL.length - 1);
   });
 
   it('works when the player knows every message, and stops with too few', () => {
@@ -98,9 +131,23 @@ describe('runReducer', () => {
     expect(inBag(said)).toHaveLength(2);
     expect(play(said, { type: 'continue' })).toMatchObject({
       at: 1,
-      part: 'pick',
+      tries: 0,
       phase: 'deliver',
     });
+  });
+
+  it('asks who gave the message only when there is a choice', () => {
+    for (let seed = 0; seed < 30; seed += 1) {
+      let run = collected(start(6, [], seed));
+      while (run.phase !== 'end') {
+        const options = choices(run);
+        expect(options).toContain(currentMessage(run));
+        // Nobody waits for their own message.
+        expect(options.some((m) => m.from === currentMessage(run)!.to)).toBe(false);
+        expect(run.part).toBe(options.length > 1 ? 'pick' : 'say');
+        run = play(picked(run), right, { type: 'continue' });
+      }
+    }
   });
 
   it('gives more for a message from memory, and less when the player asks for tiles', () => {

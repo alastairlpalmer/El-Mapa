@@ -21,9 +21,14 @@ export const MAP_PINS: Readonly<Record<number, MapPlace>> = {
 
 const REGIONS = [1, 2, 3, 5, 6];
 
+/** Zone 4 has no region painting yet. It uses the neutral word picture of a lake. */
+const LAKE = 'art/objects/el-lago.webp';
+
 /** The painting that the map pieces of a zone make. */
-export const regionPicture = (zone: number): string =>
-  `art/book/region-${REGIONS.includes(zone) ? zone : 1}.webp`;
+export const regionPicture = (zone: number): string => {
+  if (zone === 4) return LAKE;
+  return `art/book/region-${REGIONS.includes(zone) ? zone : 1}.webp`;
+};
 
 /** The places that have a small picture. A new place needs a picture in book.mjs. */
 export const STOP_PLACES: readonly string[] = [

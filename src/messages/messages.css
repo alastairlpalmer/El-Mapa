@@ -1,14 +1,13 @@
 /* Los recados: the messenger game. All values come from tokens.css. */
 .door__modes {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  display: flex;
+  flex-wrap: wrap;
   gap: var(--space-2);
   width: 100%;
 }
 
-/* A single button in the last row takes the full width. */
-.door__modes > :last-child:nth-child(odd) {
-  grid-column: 1 / -1;
+.door__modes > * {
+  flex: 1 1 5.5rem;
 }
 
 .door__modes:empty {
@@ -27,11 +26,6 @@
 
 .button.messages-button:hover:not(:disabled) {
   background: var(--color-villaluz-sun-pale);
-}
-
-.messages-button .mode-button__new {
-  color: var(--color-gold-bg);
-  background: var(--color-gold-deep);
 }
 
 .messages-purse {
@@ -72,6 +66,13 @@
 
 .messages-said [data-result='shown'] .icon {
   color: var(--color-text-muted);
+}
+
+.messages-star {
+  flex: none;
+  margin-left: auto;
+  color: var(--color-gold-deep);
+  fill: var(--color-gold);
 }
 
 /* ---- The round ---- */
@@ -149,19 +150,6 @@
   box-shadow: none;
 }
 
-/* A small phone: a full bag fits beside the two other parts of the bar. */
-@media (max-width: 26rem) {
-  .errand__bar,
-  .errand__bag {
-    gap: var(--space-1);
-  }
-
-  .errand__bag :is(li, .portrait, .errand__letter) {
-    width: calc(var(--space-6) + var(--space-1));
-    height: calc(var(--space-6) + var(--space-1));
-  }
-}
-
 .errand__letter {
   display: grid;
   place-items: center;
@@ -180,6 +168,7 @@
 }
 
 .errand__stamps {
+  white-space: nowrap;
   display: flex;
   align-items: center;
   gap: var(--space-2);
@@ -352,7 +341,7 @@
 /* ---- The album ---- */
 .album {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(6rem, 1fr));
   gap: var(--space-3);
   margin: var(--space-4) 0 0;
   /* Room for the line around the open stamp. */
@@ -437,4 +426,28 @@ button.stamp {
 .stamp[data-locked] > .icon {
   color: var(--color-text-muted);
   background: var(--color-surface-sunken);
+}
+
+/* A full bag needs the room on a phone. */
+@media (max-width: 480px) {
+  .errand__unit {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+}
+
+/* A small phone: a full bag of four fits beside the two other parts of the bar. */
+@media (max-width: 26rem) {
+  .errand__bar,
+  .errand__bag {
+    gap: var(--space-1);
+  }
+
+  .errand__bag :is(li, .portrait, .errand__letter) {
+    width: calc(var(--space-6) + var(--space-1));
+    height: calc(var(--space-6) + var(--space-1));
+  }
 }
