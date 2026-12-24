@@ -65,6 +65,13 @@
   color: var(--color-text-muted);
 }
 
+.messages-star {
+  flex: none;
+  margin-left: auto;
+  color: var(--color-gold-deep);
+  fill: var(--color-gold);
+}
+
 /* ---- The round ---- */
 .errand {
   position: absolute;

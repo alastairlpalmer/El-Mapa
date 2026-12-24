@@ -790,6 +790,8 @@ export const MessagesFileSchema = z.strictObject({
   names: z.array(z.string().min(1)),
   /** What a person says when they get a message. */
   thanks: LocalizedSchema,
+  /** The name of the round with known messages from every zone. */
+  mix: LocalizedSchema,
   /** Where each person is. */
   homes: z.array(z.strictObject({ who: SlugSchema, scene: SceneIdSchema })).min(2),
   messages: z.array(MessageSchema).min(1),
