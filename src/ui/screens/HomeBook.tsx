@@ -1,4 +1,4 @@
-import { Fragment, useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { JOURNAL_AFTER } from '@/app/home';
 import type { JournalPrompt } from '@/content/schema';
 import type { SessionRecord } from '@/engine/contracts';
@@ -7,6 +7,8 @@ import { canOpenNextZone, isQuestAvailable, isQuestComplete, sideQuests } from '
 import { zoneMapView } from '@/engine/zoneMap';
 import { daysPlayed, overallAccuracy, wordsByState, type WordCounts } from '@/learner/stats';
 import { useGameStore } from '@/store/gameStore';
+import { MuseumPage } from '@/story/MuseumPage';
+import { StoryPage } from '@/story/StoryPage';
 import { assetUrl } from '@/ui/asset';
 import { lessonPicture, stopPicture } from '@/ui/bookArt';
 import { bookContent, questTitle } from '@/ui/contentLookup';
@@ -19,11 +21,12 @@ import { useModal } from '@/ui/useModal';
 
 const C = COPY.book;
 
-export type BookTab = 'map' | 'gallery' | 'museum' | 'journal' | 'stats';
-const TABS: BookTab[] = ['map', 'gallery', 'museum', 'journal', 'stats'];
+export type BookTab = 'map' | 'story' | 'gallery' | 'museum' | 'journal' | 'stats';
+const TABS: BookTab[] = ['map', 'story', 'gallery', 'museum', 'journal', 'stats'];
 
 export const BOOK_ICONS: Record<BookTab, IconName> = {
   map: 'map',
+  story: 'book',
   gallery: 'picture',
   museum: 'museum',
   journal: 'journal',
@@ -32,7 +35,7 @@ export const BOOK_ICONS: Record<BookTab, IconName> = {
 
 const percent = (share: number) => Math.round(share * 100);
 
-/** Rosa's book: El Mapa, El Museo, the journal and the stats (Phase 3). */
+/** Rosa's book: El Mapa, the story so far, El Museo, the journal and the stats (Phase 3). */
 export function HomeBook({ tab, onClose }: { tab: BookTab; onClose: () => void }) {
   const [current, setCurrent] = useState<BookTab>(tab);
   const closeRef = useRef<HTMLButtonElement>(null);
@@ -94,6 +97,7 @@ export function HomeBook({ tab, onClose }: { tab: BookTab; onClose: () => void }
           aria-labelledby={`book-tab-${current}`}
         >
           {current === 'map' && <MapPage onPlay={onClose} />}
+          {current === 'story' && <StoryPage />}
           {current === 'gallery' && <GalleryPage onPlay={onClose} />}
           {current === 'museum' && <MuseumPage />}
           {current === 'journal' && <JournalPage />}
@@ -328,71 +332,6 @@ function GalleryPage({ onPlay }: { onPlay: () => void }) {
           );
         })}
       </ol>
-    </>
-  );
-}
-
-function MuseumPage() {
-  const collectibles = useGameStore((s) => s.collectibles);
-  const content = bookContent();
-  const has = (kind: string, id: string) =>
-    collectibles.some((c) => c.kind === kind && c.itemId === id);
-  const postcards = content.postcards.filter((p) => has('postcard', p.id));
-  const cards = content.toolCards.filter((t) => t.status === 'ready' && has('tool_card', t.id));
-
-  return (
-    <>
-      <h3 className="book__subhead">{C.postcards}</h3>
-      {postcards.length === 0 && <p className="book__help">{C.noPostcards}</p>}
-      <ul className="book__cards book__cards--postcards">
-        {postcards.map((p) => (
-          <li key={p.id} className="postcard" data-postcard={p.id}>
-            {p.image && (
-              <img
-                className="postcard__picture"
-                src={assetUrl(p.image)}
-                alt=""
-                width={640}
-                height={400}
-                loading="lazy"
-              />
-            )}
-            <p className="postcard__title">
-              <span lang="es">{p.title.es}</span>
-              {p.title.en !== p.title.es && ` · ${p.title.en}`}
-            </p>
-            <p>{p.fact.en}</p>
-            <p className="book__small">
-              {C.source}:{' '}
-              {p.sources.map((url, i) => (
-                <Fragment key={url}>
-                  {i > 0 && ', '}
-                  <a href={url} target="_blank" rel="noreferrer">
-                    {new URL(url).hostname}
-                  </a>
-                </Fragment>
-              ))}
-            </p>
-          </li>
-        ))}
-      </ul>
-      <h3 className="book__subhead">{C.toolCards}</h3>
-      {cards.length === 0 && <p className="book__help">{C.noToolCards}</p>}
-      <ul className="book__cards">
-        {cards.map((card) => (
-          <li key={card.id} className="tool-card" data-tool-card={card.id}>
-            <p className="postcard__title">{card.title.en}</p>
-            <p>{card.summary}</p>
-            <ul className="tool-card__examples">
-              {(card.examples ?? []).map((ex) => (
-                <li key={ex.es}>
-                  <span lang="es">{ex.es}</span> · {ex.en}
-                </li>
-              ))}
-            </ul>
-          </li>
-        ))}
-      </ul>
     </>
   );
 }

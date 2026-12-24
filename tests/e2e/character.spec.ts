@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test';
-import { installVoice, playToDoor, screenshot, START } from './player';
+import { installVoice, playToDoor, screenshot, skipArrival, START } from './player';
 
 /**
  * The player's character: a new player makes one, sees it at home, changes it, and
@@ -14,6 +14,7 @@ test('make a character, change it, and keep it', async ({ page }) => {
   await page.goto(START);
   await expect(page.locator('.game-canvas[data-engine="ready"]')).toBeVisible();
   await page.getByRole('button', { name: 'Start' }).first().click();
+  await skipArrival(page);
   await page.locator('.ticket__input').fill('Alex');
   await page.getByRole('button', { name: 'Next' }).click();
   await page.locator('.ticket__choice-button[data-value="f"]').click();

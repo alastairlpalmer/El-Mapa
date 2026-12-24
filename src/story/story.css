@@ -1,0 +1,137 @@
+/* The story page and the closed frames of the museum. Values come from tokens.css. */
+.story-empty {
+  margin: var(--space-3) 0;
+  padding: var(--space-4);
+  font-family: var(--font-title);
+  text-align: center;
+  color: var(--color-text-muted);
+  border: var(--border-width) dashed var(--color-border-soft);
+  border-radius: var(--radius-md);
+}
+
+.story-parts {
+  display: grid;
+  gap: var(--space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.story-part {
+  display: grid;
+  grid-template-columns: var(--size-card-picture) minmax(0, 1fr);
+  gap: var(--space-1) var(--space-3);
+  align-items: start;
+}
+
+.story-part__picture {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border: var(--border-width-strong) solid var(--color-surface-raised);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-md);
+}
+
+.story-part__title {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--space-2);
+  align-items: baseline;
+  margin: 0;
+  font-size: var(--text-es);
+  line-height: var(--leading-snug);
+}
+
+.story-part__kind {
+  font-size: var(--text-sm);
+  font-weight: var(--weight-regular);
+  color: var(--color-text-muted);
+}
+
+.story-part__text {
+  max-width: var(--measure);
+  margin: var(--space-1) 0 0;
+}
+
+.story-letter {
+  grid-column: 1 / -1;
+}
+
+.story-letter__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+/* Under the picture is an empty column: the button stands below the text. */
+.story-letter__actions {
+  padding-left: calc(var(--size-card-picture) + var(--space-3));
+}
+
+/* Room for the seal on the upper edge. */
+.story-letter .letter {
+  margin: calc(var(--size-seal) + var(--space-2)) auto var(--space-4);
+}
+
+@media (max-width: 26rem) {
+  .story-part {
+    grid-template-columns: var(--size-object-chip) minmax(0, 1fr);
+  }
+
+  .story-letter__actions {
+    padding-left: 0;
+  }
+}
+
+/* ---- Museum --------------------------------------------------------------- */
+.museum-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--space-3);
+}
+
+.museum-head__count {
+  font-weight: var(--weight-bold);
+}
+
+.museum-closed {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 6.75rem), 1fr));
+  gap: var(--space-3);
+  margin: var(--space-3) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.museum-frame {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: var(--space-1);
+  min-height: 6.5rem;
+  padding: var(--space-3) var(--space-2);
+  font-size: var(--text-sm);
+  line-height: var(--leading-snug);
+  text-align: center;
+  color: var(--color-text-muted);
+  background: var(--color-surface-sunken);
+  border: var(--border-width) dashed var(--color-border);
+  border-radius: var(--radius-sm);
+}
+
+.museum-frame .icon {
+  width: var(--space-5);
+  height: var(--space-5);
+}
+
+.museum-frame > [lang='es'] {
+  font-weight: var(--weight-bold);
+  color: var(--color-text);
+}
+
+.museum-closed--cards .museum-frame {
+  min-height: 0;
+}

@@ -712,6 +712,20 @@ export const EchoFileSchema = z.strictObject({
 });
 
 // ---------------------------------------------------------------------------
+// The story page in Rosa's book
+// ---------------------------------------------------------------------------
+
+/** What happened in each quest, for a player who comes back after some days. */
+export const RecapsFileSchema = z.strictObject({
+  review: ReviewStatusSchema,
+  /** Quest id -> one or two English sentences in the past tense. A quest can have no recap. */
+  recaps: z.record(
+    QuestIdSchema,
+    EnglishTextSchema.max(240).refine((s) => !/[{}]/.test(s), 'a recap cannot hold placeholders'),
+  ),
+});
+
+// ---------------------------------------------------------------------------
 // Rosa's lantern (the night game)
 // ---------------------------------------------------------------------------
 
@@ -843,6 +857,7 @@ export type LanternPlace = z.infer<typeof LanternPlaceSchema>;
 export type LanternSecret = z.infer<typeof LanternSecretSchema>;
 export type LanternFile = z.infer<typeof LanternFileSchema>;
 export type EchoFile = z.infer<typeof EchoFileSchema>;
+export type RecapsFile = z.infer<typeof RecapsFileSchema>;
 
 export type WordId = z.infer<typeof WordIdSchema>;
 export type QuestId = z.infer<typeof QuestIdSchema>;

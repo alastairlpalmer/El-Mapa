@@ -59,11 +59,11 @@ Screens: 1280 × 720 and a Pixel 7. The first question for each issue: does the 
 
 | #   | Issue                                                                                 | Improvement                                                                | State |
 | --- | ------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- | ----- |
-| 25  | The mystery of Rosa starts with one sentence.                                         | A short arrival scene that the player can skip                             | Open  |
-| 26  | A player who returns after a week does not remember the story.                        | "The story so far" in the book: one short part for each finished chapter   | Open  |
-| 27  | Rosa's letters disappear after the quest.                                             | The story page keeps the letters. The player can read and hear them again  | Open  |
-| 28  | An empty Museum gives no wish to fill it.                                             | Closed frames show how many postcards wait, and which quest gives each one | Open  |
-| 29  | The journey to a new region plays inside a small box, and its text is cut on a phone. | The journey fills the screen                                               | Open  |
+| 25  | The mystery of Rosa starts with one sentence.                                         | A short arrival scene that the player can skip                             | Done  |
+| 26  | A player who returns after a week does not remember the story.                        | "The story so far" in the book: one short part for each finished chapter   | Done  |
+| 27  | Rosa's letters disappear after the quest.                                             | The story page keeps the letters. The player can read and hear them again  | Done  |
+| 28  | An empty Museum gives no wish to fill it.                                             | Closed frames show how many postcards wait, and which quest gives each one | Done  |
+| 29  | The journey to a new region plays inside a small box, and its text is cut on a phone. | The journey fills the screen                                               | Done  |
 
 ## F. Other threads
 

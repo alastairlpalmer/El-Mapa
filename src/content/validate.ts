@@ -14,6 +14,7 @@ import type {
   Letter,
   Postcard,
   Quest,
+  RecapsFile,
   Step,
   Task,
   WordsFile,
@@ -67,6 +68,7 @@ export interface ContentBundle {
   messages?: Sourced<MessagesFile>;
   player?: Sourced<PlayerFile>;
   echo?: Sourced<EchoFile>;
+  recaps?: Sourced<RecapsFile>;
   /** true = powers.json exists but did not pass its schema. */
   grammarBroken?: boolean;
 }
@@ -252,6 +254,23 @@ function messageIssues(bundle: ContentBundle): ContentIssue[] {
   return issues;
 }
 
+/** The story page: every recap belongs to a quest that is ready. A quest can have no recap. */
+function recapIssues(bundle: ContentBundle): ContentIssue[] {
+  const recaps = bundle.recaps;
+  // A zone with a broken quest file: its quest ids are not all known.
+  if (!recaps || bundle.zones.some((z) => z.broken?.includes('quests'))) return [];
+  const quests = new Set(bundle.zones.flatMap((z) => z.quests.map((q) => q.data.id)));
+  return Object.keys(recaps.data.recaps)
+    .filter((id) => !quests.has(id))
+    .map((id) => ({
+      severity: 'error',
+      file: recaps.file,
+      path: `recaps["${id}"]`,
+      rule: 'unknown-quest',
+      message: `no quest "${id}"`,
+    }));
+}
+
 // ---------------------------------------------------------------------------
 // Main entry
 // ---------------------------------------------------------------------------
@@ -260,7 +279,11 @@ export function validateContent(
   bundle: ContentBundle,
   options: ValidateOptions = {},
 ): ContentIssue[] {
-  const issues: ContentIssue[] = [...lanternIssues(bundle), ...messageIssues(bundle)];
+  const issues: ContentIssue[] = [
+    ...lanternIssues(bundle),
+    ...messageIssues(bundle),
+    ...recapIssues(bundle),
+  ];
   const add = (severity: Severity, file: string, path: string, rule: string, message: string) => {
     issues.push({ severity, file, path, rule, message });
   };
@@ -1181,6 +1204,7 @@ export function summarizeContent(bundle: ContentBundle): ContentSummary {
   if (bundle.messages) countReview(bundle.messages.data.review);
   if (bundle.player) countReview(bundle.player.data.review);
   if (bundle.echo) countReview(bundle.echo.data.review);
+  if (bundle.recaps) countReview(bundle.recaps.data.review);
   for (const zone of bundle.zones) {
     if (zone.zone) {
       countReview(zone.zone.data.review);

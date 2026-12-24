@@ -26,6 +26,7 @@ An **error** gives exit code 1 and stops `npm run build`. A **warning** is only 
 ```
 content/
   grammar/powers.json              grammar powers and tool cards
+  story/recaps.json                the story so far, for the book
   player/player.json               names and lines for the player's character
   zones/zone1/
     zone.json                      zone data, characters, quest order, unlock rule
@@ -497,6 +498,25 @@ El Pozo de los Ecos, the dictation game. The rounds are built from the player's 
   "help": "Hear words and lines from your journey. Type what the echo says."
 }
 ```
+
+## story/recaps.json
+
+The Story page in Rosa's book shows one short recap for each finished main quest and favour. The key is the quest id.
+
+```json
+{
+  "review": "not_reviewed",
+  "recaps": {
+    "z1.q1-plaza": "You met Don Tomás on his bench by the fountain. He was Rosa’s friend, and he welcomed you to Villaluz."
+  }
+}
+```
+
+- One or two English sentences, in the past tense, 240 characters or less. Say what happened. End with what is still unknown, if that fits.
+- No placeholders such as `{playerName}`.
+- A quest with no recap is not on the page. This is not an error. Culture lessons are never on the page.
+- An id with no quest is an error (`unknown-quest`).
+- Letters come from the `letter` steps of the quest. Do not copy them here.
 
 ## List of cross-file rules
 
