@@ -119,3 +119,55 @@ describe('the player', () => {
     },
   );
 });
+
+describe('XP', () => {
+  const at = (minute: number) => new Date(Date.UTC(2026, 11, 24, 10, minute));
+  async function open(name: string) {
+    let now = at(0);
+    const repo = createLearnerRepo(freshDb(name));
+    const store = useGameStore.getState();
+    await store.init({ repo, now: () => now });
+    return { repo, store, wait: (minute: number) => (now = at(minute)) };
+  }
+
+  it('counts a game at once, and gives the same XP after a reload', async () => {
+    const { store, wait } = await open('xp-game');
+    expect(store.xp()).toBe(0);
+    wait(4);
+    store.recordPractice({ startedAt: at(0).toISOString(), words: 5, accuracy: 1 });
+    // 4 minutes, 5 words, the end, and all correct.
+    expect(store.xp()).toBe(8 + 10 + 20);
+    expect(useGameStore.getState().xpGain).toMatchObject({ before: 0, after: 38 });
+    await store.reload();
+    expect(store.xp()).toBe(38);
+  });
+
+  it('counts the time of a quest that the player leaves, one time', async () => {
+    const { repo, store, wait } = await open('xp-leave');
+    await store.startQuest('z1.q1-plaza');
+    store.leaveQuest();
+    expect(store.xp()).toBe(0);
+    await store.startQuest('z1.q1-plaza');
+    wait(5);
+    store.leaveQuest();
+    store.leaveQuest();
+    expect(store.xp()).toBe(10);
+    await store.flush();
+    expect(await repo.getSessions()).toHaveLength(1);
+    expect(useGameStore.getState().newWordsToday).toBe(0);
+  });
+
+  it('counts progress from before the levels', async () => {
+    const { repo, store } = await open('xp-old');
+    const then = at(0).toISOString();
+    await repo.putQuestProgress({
+      questId: 'z1.p-llegada',
+      status: 'completed',
+      bestAccuracy: 1,
+      completedAt: then,
+      updatedAt: then,
+    });
+    await store.reload();
+    expect(store.xp()).toBe(125);
+  });
+});

@@ -191,6 +191,7 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
   private reducedMotion = false;
   private safeRect: Rect | null = null;
   private player: PlayerSprite | null = null;
+  private extras: readonly SceneObjectId[] = [];
   private highlightId: SceneObjectId | null = null;
 
   // What is on screen.
@@ -376,6 +377,13 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
     this.sceneChain = this.sceneChain.then(run, run);
   }
 
+  setExtras(ids: readonly SceneObjectId[]): void {
+    if (ids.join() === this.extras.join()) return;
+    this.extras = ids;
+    const run = () => this.placeExtras();
+    this.sceneChain = this.sceneChain.then(run, run);
+  }
+
   react(objectId: SceneObjectId, mood: CharacterMood): void {
     this.views.get(objectId)?.react(mood);
   }
@@ -383,7 +391,8 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
   getObjectRects(): ObjectRects {
     const rects: ObjectRects = {};
     if (!this.def) return rects;
-    for (const object of this.def.objects) {
+    const extras = (this.def.extras ?? []).filter((extra) => this.views.has(extra.id));
+    for (const object of [...this.def.objects, ...extras]) {
       if (object.tappable === false) continue;
       // The target layout, with no parallax: hotspots do not move with the pointer.
       rects[object.id] = hotspotRect(
@@ -455,6 +464,7 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
     await this.loadTextures([...sceneTextures(def), GOLD_MARK_TEXTURE]);
     this.build(def);
     await this.placePlayer();
+    await this.placeExtras();
     this.retarget(true);
     this.placeAll();
     this.host.onLayout();
@@ -496,6 +506,39 @@ export class VillageScene extends Phaser.Scene implements SceneEngine {
       );
       this.views.set(PLAYER_OBJECT, view);
     }
+    this.placeAll();
+    this.host.onLayout();
+  }
+
+  /** Shows the extra things that the game asks for, and takes the others away. */
+  private async placeExtras(): Promise<void> {
+    const { def, extras } = this;
+    if (!def?.extras) return;
+    const wanted = def.extras.filter((extra) => extras.includes(extra.id));
+    await this.loadTextures(wanted.map((extra) => extra.texture));
+    if (def !== this.def || extras !== this.extras) return;
+    def.extras.forEach((extra, index) => {
+      const shown = this.views.has(extra.id);
+      if (!wanted.includes(extra)) {
+        this.views.get(extra.id)?.destroy();
+        this.views.delete(extra.id);
+      } else if (!shown) {
+        // In front of the things of the layer, behind the player. A reward has full colour.
+        const depth = (this.objectDepth.get(extra.layer) ?? DEPTH.objects) + 0.5 + index * 0.01;
+        const look = objectLook('unmet', { kind: extra.kind, level: 1 });
+        const mark = this.keyFor(GOLD_MARK_TEXTURE);
+        const view = new ObjectView(
+          this,
+          extra,
+          this.keyFor(extra.texture),
+          mark,
+          depth,
+          look,
+          null,
+        );
+        this.views.set(extra.id, view);
+      }
+    });
     this.placeAll();
     this.host.onLayout();
   }

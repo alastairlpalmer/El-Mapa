@@ -4,7 +4,8 @@
  */
 import { create } from 'zustand';
 
-export type SoundId = 'tap' | 'correct' | 'not_yet' | 'restore' | 'paper' | 'coin' | 'complete';
+export type SoundId =
+  'tap' | 'correct' | 'not_yet' | 'restore' | 'paper' | 'coin' | 'complete' | 'level';
 
 /** One note: frequency in Hz, start and length in seconds, loudness from 0 to 1. */
 export interface Note {
@@ -49,6 +50,12 @@ export const SCORES: Record<Exclude<SoundId, 'paper'>, readonly Note[]> = {
     { hz: FS5, at: 0.42, length: 1.6, gain: 0.38, voice: 'pluck' },
     { hz: A4, at: 0.7, length: 1.4, gain: 0.3, voice: 'pluck' },
     { hz: A5, at: 0.84, length: 2, gain: 0.38, voice: 'pluck' },
+  ],
+  // Three bells up: a new level.
+  level: [
+    { hz: A4, at: 0, length: 0.8, gain: 0.26, voice: 'bell' },
+    { hz: D5, at: 0.14, length: 0.9, gain: 0.28, voice: 'bell' },
+    { hz: A5, at: 0.3, length: 1.6, gain: 0.3, voice: 'bell' },
   ],
 };
 

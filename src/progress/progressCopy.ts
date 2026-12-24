@@ -1,0 +1,46 @@
+/** English interface text of the levels. The Spanish is in content/progress and content/player. */
+import type { XpSource } from '@/progress/xp';
+
+export const PROGRESS_COPY = {
+  level: (level: number) => `Level ${level}`,
+  xp: (into: number, needed: number) => `${into} of ${needed} XP`,
+  open: 'See your level and rewards',
+  fresh: 'New',
+  close: 'Close',
+  title: 'Your level',
+  toNext: (xp: number, level: number) => `${xp} XP to level ${level}`,
+  total: (xp: number) => `${xp} XP in all`,
+  gain: (xp: number) => `+${xp} XP`,
+  sources: {
+    quest: 'Quest',
+    star: '90% correct',
+    words: 'Words',
+    finish: 'Finished',
+    time: 'Time',
+  } satisfies Record<XpSource, string>,
+  reached: (level: number) => `You are at level ${level}.`,
+  got: 'New for you:',
+  rewards: 'Rewards',
+  rewardsHelp: 'Select a reward to wear it, or to put it in your house.',
+  rewardCount: (have: number, all: number) => `${have} of ${all}`,
+  state: {
+    worn: 'On',
+    wear: 'Wear it',
+    inHouse: 'In the house',
+    putBack: 'Put it in the house',
+  },
+  how: 'How you get XP',
+  rules: {
+    minute: 'Each minute in a quest or a game',
+    newWord: 'Each new word',
+    practised: 'Each word or message you practise again',
+    finish: 'Finish a quest, a review or a game',
+    accurate: '90% or more correct on the first try',
+    main: 'A story quest, the first time',
+    boss: 'The last quest of a region, the first time',
+    culture: 'A lesson in the Gallery, the first time',
+    side: 'A favour, the first time',
+    star: '90% or more in a quest, the first time',
+  },
+  note: 'XP gives clothes and things for the house. Quests and regions open when you learn, not with XP.',
+} as const;
