@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState, type CSSProperties } from 'react';
 import { HOME_AFTER, KITCHEN_ROOM } from '@/app/home';
+import { EchoButton } from '@/ui/components/EchoButton';
 import { LanternButton } from '@/lantern/LanternButton';
 import { MessagesButton } from '@/messages/MessagesButton';
 import { SceneHotspots } from '@/scenes/SceneHotspots';
@@ -164,6 +165,7 @@ export function DoorScreen() {
                 <div className="door__modes">
                   <MessagesButton />
                   <LanternButton />
+                  {!canResume && <EchoButton />}
                 </div>
               )}
               {home && (
