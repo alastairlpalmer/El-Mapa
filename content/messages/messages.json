@@ -9,6 +9,10 @@
     "es": "¡Muchas gracias!",
     "en": "Thank you very much!"
   },
+  "mix": {
+    "es": "De todas partes",
+    "en": "From everywhere"
+  },
   "homes": [
     {
       "who": "javi",
@@ -414,6 +418,14 @@
       "en": "The first stage is the mountain."
     },
     {
+      "id": "z2-iker-22",
+      "after": "z2.q1-etapa",
+      "from": "iker",
+      "to": "maite",
+      "es": "La mochila es de la peregrina.",
+      "en": "The backpack belongs to the woman pilgrim."
+    },
+    {
       "id": "z2-iker-4",
       "after": "z2.q2-flechas",
       "from": "iker",
@@ -428,6 +440,23 @@
       "to": "iker",
       "es": "Cruza el puente y gira a la izquierda.",
       "en": "Cross the bridge and turn left."
+    },
+    {
+      "id": "z2-iker-23",
+      "after": "z2.q2-flechas",
+      "from": "iker",
+      "to": "maite",
+      "es": "Espera en el puente, por favor.",
+      "en": "Wait on the bridge, please.",
+      "also": ["Por favor, espera en el puente."]
+    },
+    {
+      "id": "z2-maite-24",
+      "after": "z2.q2-flechas",
+      "from": "maite",
+      "to": "iker",
+      "es": "Sigue todo recto y cruza el río.",
+      "en": "Go straight on and cross the river."
     },
     {
       "id": "z2-andres-6",
@@ -455,6 +484,15 @@
       "also": ["Hay niebla en la montaña."]
     },
     {
+      "id": "z2-andres-25",
+      "after": "z2.q3-tiempo",
+      "from": "andres",
+      "to": "maite",
+      "es": "El cielo está nublado y hace viento.",
+      "en": "The sky is cloudy and it is windy.",
+      "also": ["Hace viento y el cielo está nublado."]
+    },
+    {
       "id": "z2-elena-9",
       "after": "z2.q4-pie",
       "from": "elena",
@@ -479,6 +517,14 @@
       "es": "Estoy cansado y me duele la cabeza.",
       "en": "I am tired and my head hurts.",
       "also": ["Me duele la cabeza y estoy cansado."]
+    },
+    {
+      "id": "z2-maite-26",
+      "after": "z2.q4-pie",
+      "from": "maite",
+      "to": "elena",
+      "es": "¿Dónde está la farmacia?",
+      "en": "Where is the pharmacy?"
     },
     {
       "id": "z2-iker-12",
@@ -549,6 +595,14 @@
       "en": "When did you arrive at the church?"
     },
     {
+      "id": "z2-martin-27",
+      "after": "z2.q6-ayer",
+      "from": "martin",
+      "to": "andres",
+      "es": "La iglesia está cerca del albergue.",
+      "en": "The church is near the hostel."
+    },
+    {
       "id": "z2-iker-20",
       "after": "z2.boss-santiago",
       "from": "iker",
@@ -563,6 +617,23 @@
       "to": "iker",
       "es": "Estoy muy contenta con tu historia.",
       "en": "I am very happy with your story."
+    },
+    {
+      "id": "z2-elena-28",
+      "after": "z2.boss-santiago",
+      "from": "elena",
+      "to": "iker",
+      "es": "Por fin vi el final del camino.",
+      "en": "At last I saw the end of the path.",
+      "also": ["Vi el final del camino por fin."]
+    },
+    {
+      "id": "z2-martin-29",
+      "after": "z2.boss-santiago",
+      "from": "martin",
+      "to": "elena",
+      "es": "La historia del viaje es muy bonita.",
+      "en": "The story of the journey is very beautiful."
     },
     {
       "id": "z3-raquel-1",
@@ -599,6 +670,15 @@
       "en": "The manuscript is not in the school."
     },
     {
+      "id": "z3-pedro-22",
+      "after": "z3.q1-ciudad",
+      "from": "pedro",
+      "to": "yusuf",
+      "es": "Soy herrero y trabajo en la ciudad.",
+      "en": "I am a blacksmith and I work in the city.",
+      "also": ["Trabajo en la ciudad y soy herrero."]
+    },
+    {
       "id": "z3-leonor-5",
       "after": "z3.q2-zocodover",
       "from": "leonor",
@@ -624,6 +704,14 @@
       "also": ["El algodón es más barato y mejor."]
     },
     {
+      "id": "z3-raquel-23",
+      "after": "z3.q2-zocodover",
+      "from": "raquel",
+      "to": "leonor",
+      "es": "Las aceitunas son más baratas que el aceite.",
+      "en": "The olives are cheaper than the oil."
+    },
+    {
       "id": "z3-raquel-8",
       "after": "z3.q3-gente",
       "from": "raquel",
@@ -646,6 +734,14 @@
       "to": "yusuf",
       "es": "Vi a un hombre joven con una caja.",
       "en": "I saw a young man with a box."
+    },
+    {
+      "id": "z3-yusuf-24",
+      "after": "z3.q3-gente",
+      "from": "yusuf",
+      "to": "raquel",
+      "es": "La mujer rubia lleva una capa roja.",
+      "en": "The blonde woman is wearing a red cape."
     },
     {
       "id": "z3-sara-11",
@@ -674,6 +770,15 @@
       "en": "When I was young, I used to live in this street."
     },
     {
+      "id": "z3-sara-25",
+      "after": "z3.q4-recuerdo",
+      "from": "sara",
+      "to": "pedro",
+      "es": "Antes trabajaba en el molino cada día.",
+      "en": "I used to work in the mill every day.",
+      "also": ["Antes trabajaba cada día en el molino."]
+    },
+    {
       "id": "z3-yusuf-14",
       "after": "z3.q5-futuro",
       "from": "yusuf",
@@ -698,6 +803,15 @@
       "es": "El año que viene iré a tu escuela.",
       "en": "Next year I will go to your school.",
       "also": ["Iré a tu escuela el año que viene."]
+    },
+    {
+      "id": "z3-pedro-26",
+      "after": "z3.q5-futuro",
+      "from": "pedro",
+      "to": "leonor",
+      "es": "Volveré pronto con la nota.",
+      "en": "I will come back soon with the note.",
+      "also": ["Volveré con la nota pronto."]
     },
     {
       "id": "z3-gonzalo-17",
@@ -735,12 +849,38 @@
       "also": ["La vela estaba en la mesa cuando llegué."]
     },
     {
+      "id": "z3-pedro-27",
+      "after": "z3.q6-noche",
+      "from": "pedro",
+      "to": "gonzalo",
+      "es": "La noche estaba oscura y no había luna.",
+      "en": "The night was dark and there was no moon.",
+      "also": ["No había luna y la noche estaba oscura."]
+    },
+    {
       "id": "z3-yusuf-21",
       "after": "z3.boss-manuscrito",
       "from": "yusuf",
       "to": "leonor",
       "es": "Guardaremos el manuscrito en la biblioteca.",
       "en": "We will keep the manuscript in the library."
+    },
+    {
+      "id": "z3-leonor-28",
+      "after": "z3.boss-manuscrito",
+      "from": "leonor",
+      "to": "yusuf",
+      "es": "Por fin el misterio está resuelto.",
+      "en": "At last the mystery is solved.",
+      "also": ["El misterio está resuelto por fin."]
+    },
+    {
+      "id": "z3-gonzalo-29",
+      "after": "z3.boss-manuscrito",
+      "from": "gonzalo",
+      "to": "sara",
+      "es": "El manuscrito está en la biblioteca para siempre.",
+      "en": "The manuscript is in the library for ever."
     },
     {
       "id": "z4-yaotl-1",
@@ -765,6 +905,15 @@
       "to": "yaotl",
       "es": "La ciudad es la más hermosa del mundo.",
       "en": "The city is the most beautiful in the world."
+    },
+    {
+      "id": "z4-yaotl-20",
+      "after": "z4.q1-lago",
+      "from": "yaotl",
+      "to": "citlali",
+      "es": "En la isla hay un jardín muy hermoso.",
+      "en": "There is a very beautiful garden on the island.",
+      "also": ["Hay un jardín muy hermoso en la isla."]
     },
     {
       "id": "z4-yaotl-4",
@@ -792,6 +941,23 @@
       "also": ["Quiero un chile y tortillas de maíz."]
     },
     {
+      "id": "z4-yaotl-21",
+      "after": "z4.q2-tlatelolco",
+      "from": "yaotl",
+      "to": "citlali",
+      "es": "El cacao es amargo y la calabaza es dulce.",
+      "en": "The cacao is bitter and the pumpkin is sweet.",
+      "also": ["La calabaza es dulce y el cacao es amargo."]
+    },
+    {
+      "id": "z4-citlali-22",
+      "after": "z4.q2-tlatelolco",
+      "from": "citlali",
+      "to": "yaotl",
+      "es": "El pavo es más caro que el maíz.",
+      "en": "The turkey is more expensive than the corn."
+    },
+    {
       "id": "z4-yaotl-7",
       "after": "z4.q3-opinion",
       "from": "yaotl",
@@ -808,6 +974,23 @@
       "en": "I do not agree: they seem interesting to me."
     },
     {
+      "id": "z4-citlali-23",
+      "after": "z4.q3-opinion",
+      "from": "citlali",
+      "to": "yaotl",
+      "es": "Tienes razón: la noticia es importante.",
+      "en": "You are right: the news is important."
+    },
+    {
+      "id": "z4-yaotl-24",
+      "after": "z4.q3-opinion",
+      "from": "yaotl",
+      "to": "citlali",
+      "es": "En mi opinión, el barco es enorme.",
+      "en": "In my opinion, the ship is huge.",
+      "also": ["El barco es enorme, en mi opinión."]
+    },
+    {
       "id": "z4-yaotl-9",
       "after": "z4.q4-deseo",
       "from": "yaotl",
@@ -822,6 +1005,23 @@
       "to": "yaotl",
       "es": "Espero que haya paz en la ciudad.",
       "en": "I hope that there is peace in the city."
+    },
+    {
+      "id": "z4-citlali-25",
+      "after": "z4.q4-deseo",
+      "from": "citlali",
+      "to": "yaotl",
+      "es": "Quiero que hables con el gobernante.",
+      "en": "I want you to talk to the ruler."
+    },
+    {
+      "id": "z4-yaotl-26",
+      "after": "z4.q4-deseo",
+      "from": "yaotl",
+      "to": "citlali",
+      "es": "Espero que vuelvas pronto a la isla.",
+      "en": "I hope that you come back to the island soon.",
+      "also": ["Espero que vuelvas a la isla pronto."]
     },
     {
       "id": "z4-sayri-11",
@@ -857,6 +1057,14 @@
       "also": ["Antes de que llueva, hay que subir la montaña."]
     },
     {
+      "id": "z4-kusi-27",
+      "after": "z4.q5-andes",
+      "from": "kusi",
+      "to": "sayri",
+      "es": "La quinoa está en la terraza, cerca del puente.",
+      "en": "The quinoa is on the terrace, near the bridge."
+    },
+    {
       "id": "z4-diego-15",
       "after": "z4.q6-voces",
       "from": "diego",
@@ -890,12 +1098,37 @@
       "en": "I write the history so that nobody forgets it."
     },
     {
+      "id": "z4-diego-28",
+      "after": "z4.q6-voces",
+      "from": "diego",
+      "to": "yaotl",
+      "es": "Según el testigo, el barco era enorme.",
+      "en": "According to the witness, the ship was huge.",
+      "also": ["El barco era enorme, según el testigo."]
+    },
+    {
       "id": "z4-citlali-19",
       "after": "z4.boss-relatos",
       "from": "citlali",
       "to": "diego",
       "es": "Por un lado querían paz; por otro, querían oro.",
       "en": "On the one hand they wanted peace; on the other, they wanted gold."
+    },
+    {
+      "id": "z4-diego-29",
+      "after": "z4.boss-relatos",
+      "from": "diego",
+      "to": "citlali",
+      "es": "El público escucha los dos relatos.",
+      "en": "The audience listens to both accounts."
+    },
+    {
+      "id": "z4-yaotl-30",
+      "after": "z4.boss-relatos",
+      "from": "yaotl",
+      "to": "diego",
+      "es": "Mi conclusión: hay dos puntos de vista.",
+      "en": "My conclusion: there are two points of view."
     },
     {
       "id": "z5-quijote-1",
@@ -938,6 +1171,15 @@
       "en": "My donkey is hungry and so am I."
     },
     {
+      "id": "z5-sancho-20",
+      "after": "z5.q2-mancha",
+      "from": "sancho",
+      "to": "aurora",
+      "es": "El caballero es valiente, pero está loco.",
+      "en": "The knight is brave, but he is mad.",
+      "also": ["El caballero está loco, pero es valiente."]
+    },
+    {
       "id": "z5-lazaro-6",
       "after": "z5.q3-lazarillo",
       "from": "lazaro",
@@ -970,6 +1212,14 @@
       "en": "It makes me sad that you are hungry."
     },
     {
+      "id": "z5-ciego-21",
+      "after": "z5.q3-lazarillo",
+      "from": "ciego",
+      "to": "lazaro",
+      "es": "Eres muy astuto, pero yo también.",
+      "en": "You are very clever, but so am I."
+    },
+    {
       "id": "z5-poeta-10",
       "after": "z5.q4-golondrinas",
       "from": "poeta",
@@ -993,6 +1243,22 @@
       "to": "poeta",
       "es": "Me alegra que escribas sobre el corazón.",
       "en": "I am glad that you write about the heart."
+    },
+    {
+      "id": "z5-poeta-22",
+      "after": "z5.q4-golondrinas",
+      "from": "poeta",
+      "to": "lazaro",
+      "es": "Escribo un verso sobre el nido del balcón.",
+      "en": "I am writing a line of poetry about the nest on the balcony."
+    },
+    {
+      "id": "z5-sancho-23",
+      "after": "z5.q4-golondrinas",
+      "from": "sancho",
+      "to": "poeta",
+      "es": "No estoy enamorado: tengo hambre.",
+      "en": "I am not in love: I am hungry."
     },
     {
       "id": "z5-princesa-13",
@@ -1027,6 +1293,14 @@
       "en": "It is important that you listen to me, sir knight."
     },
     {
+      "id": "z5-aurora-24",
+      "after": "z5.q5-princesa",
+      "from": "aurora",
+      "to": "princesa",
+      "es": "Te aconsejo que escuches el poema.",
+      "en": "I advise you to listen to the poem."
+    },
+    {
       "id": "z5-sancho-17",
       "after": "z5.q6-tinta",
       "from": "sancho",
@@ -1044,12 +1318,53 @@
       "also": ["Todo volverá cuando termines el libro."]
     },
     {
+      "id": "z5-lazaro-25",
+      "after": "z5.q6-tinta",
+      "from": "lazaro",
+      "to": "aurora",
+      "es": "El título había desaparecido de la página.",
+      "en": "The title had disappeared from the page."
+    },
+    {
+      "id": "z5-quijote-26",
+      "after": "z5.q6-tinta",
+      "from": "quijote",
+      "to": "lazaro",
+      "es": "Había visto un gigante, pero era un molino.",
+      "en": "I had seen a giant, but it was a mill."
+    },
+    {
       "id": "z5-quijote-19",
       "after": "z5.boss-capitulo",
       "from": "quijote",
       "to": "princesa",
       "es": "Quería que mi historia fuera alegre.",
       "en": "I wanted my story to be cheerful."
+    },
+    {
+      "id": "z5-poeta-27",
+      "after": "z5.boss-capitulo",
+      "from": "poeta",
+      "to": "aurora",
+      "es": "Finalmente, el capítulo tiene un título.",
+      "en": "Finally, the chapter has a title.",
+      "also": ["El capítulo tiene un título, finalmente."]
+    },
+    {
+      "id": "z5-princesa-28",
+      "after": "z5.boss-capitulo",
+      "from": "princesa",
+      "to": "quijote",
+      "es": "Quería que el final fuera feliz.",
+      "en": "I wanted the ending to be happy."
+    },
+    {
+      "id": "z5-aurora-29",
+      "after": "z5.boss-capitulo",
+      "from": "aurora",
+      "to": "sancho",
+      "es": "Al principio tenía miedo, pero luego no.",
+      "en": "At first I was afraid, but not later."
     },
     {
       "id": "z6-leo-1",
@@ -1085,6 +1400,14 @@
       "also": ["¿Podrías grabar esta tarde la entrevista?"]
     },
     {
+      "id": "z6-leo-20",
+      "after": "z6.q2-registro",
+      "from": "leo",
+      "to": "marta",
+      "es": "¡Qué fuerte! El programa mola mucho.",
+      "en": "Wow! The programme is really cool."
+    },
+    {
       "id": "z6-marta-5",
       "after": "z6.q3-noticias",
       "from": "marta",
@@ -1100,6 +1423,23 @@
       "to": "marta",
       "es": "Se espera que llueva todo el fin de semana.",
       "en": "It is expected to rain all weekend."
+    },
+    {
+      "id": "z6-leo-21",
+      "after": "z6.q3-noticias",
+      "from": "leo",
+      "to": "marta",
+      "es": "La sequía es el titular de hoy.",
+      "en": "The drought is today’s headline.",
+      "also": ["El titular de hoy es la sequía."]
+    },
+    {
+      "id": "z6-marta-22",
+      "after": "z6.q3-noticias",
+      "from": "marta",
+      "to": "leo",
+      "es": "El gobierno tiene una ley sobre el agua.",
+      "en": "The government has a law about water."
     },
     {
       "id": "z6-leo-7",
@@ -1118,6 +1458,24 @@
       "es": "Si pudiera, viajaría al año 1975.",
       "en": "If I could, I would travel to the year 1975.",
       "also": ["Viajaría al año 1975 si pudiera."]
+    },
+    {
+      "id": "z6-marta-23",
+      "after": "z6.q4-si",
+      "from": "marta",
+      "to": "leo",
+      "es": "Si tuviera la cinta, haría un programa.",
+      "en": "If I had the tape, I would make a programme.",
+      "also": ["Haría un programa si tuviera la cinta."]
+    },
+    {
+      "id": "z6-leo-24",
+      "after": "z6.q4-si",
+      "from": "leo",
+      "to": "marta",
+      "es": "Si pudiera, cambiaría el título.",
+      "en": "If I could, I would change the title.",
+      "also": ["Cambiaría el título si pudiera."]
     },
     {
       "id": "z6-sofia-9",
@@ -1151,6 +1509,31 @@
       "to": "valentina",
       "es": "Me gustaría que participaras en el debate.",
       "en": "I would like you to take part in the debate."
+    },
+    {
+      "id": "z6-mateo-25",
+      "after": "z6.q5-debate",
+      "from": "mateo",
+      "to": "sofia",
+      "es": "Estoy en contra: el alquiler es muy caro.",
+      "en": "I am against it: the rent is very expensive."
+    },
+    {
+      "id": "z6-sofia-26",
+      "after": "z6.q5-debate",
+      "from": "sofia",
+      "to": "valentina",
+      "es": "El turismo sostenible es bueno para el barrio.",
+      "en": "Sustainable tourism is good for the neighbourhood."
+    },
+    {
+      "id": "z6-valentina-27",
+      "after": "z6.q5-debate",
+      "from": "valentina",
+      "to": "mateo",
+      "es": "Además, el vecino tiene razón.",
+      "en": "Besides, the neighbour is right.",
+      "also": ["El vecino tiene razón, además."]
     },
     {
       "id": "z6-yolanda-13",
@@ -1194,6 +1577,22 @@
       "also": ["No lo habríamos sabido sin tu llamada."]
     },
     {
+      "id": "z6-marta-28",
+      "after": "z6.q6-caribe",
+      "from": "marta",
+      "to": "leo",
+      "es": "Rosa me preguntó si había un mensaje.",
+      "en": "Rosa asked me if there was a message."
+    },
+    {
+      "id": "z6-valentina-29",
+      "after": "z6.q6-caribe",
+      "from": "valentina",
+      "to": "yolanda",
+      "es": "La salsa tiene un ritmo muy alegre.",
+      "en": "Salsa has a very cheerful rhythm."
+    },
+    {
       "id": "z6-valentina-18",
       "after": "z6.boss-directo",
       "from": "valentina",
@@ -1208,6 +1607,22 @@
       "to": "marta",
       "es": "Muchas gracias a todos y hasta la próxima.",
       "en": "Many thanks to everyone, and until next time."
+    },
+    {
+      "id": "z6-leo-30",
+      "after": "z6.boss-directo",
+      "from": "leo",
+      "to": "valentina",
+      "es": "Hoy nos acompaña Rosa, en directo.",
+      "en": "Today Rosa is with us, live."
+    },
+    {
+      "id": "z6-mateo-31",
+      "after": "z6.boss-directo",
+      "from": "mateo",
+      "to": "marta",
+      "es": "La despedida fue muy bonita.",
+      "en": "The goodbye was very beautiful."
     }
   ],
   "stamps": [
@@ -1228,7 +1643,7 @@
     },
     {
       "id": "reyes",
-      "stamps": 20,
+      "stamps": 25,
       "title": {
         "es": "Una carta a los Reyes",
         "en": "A letter to the Kings"
@@ -1243,7 +1658,7 @@
     },
     {
       "id": "credencial",
-      "stamps": 40,
+      "stamps": 55,
       "title": {
         "es": "El pasaporte del peregrino",
         "en": "The pilgrim’s passport"
@@ -1258,7 +1673,7 @@
     },
     {
       "id": "silbo",
-      "stamps": 70,
+      "stamps": 100,
       "title": {
         "es": "Hablar sin palabras",
         "en": "To talk without words"
@@ -1275,7 +1690,7 @@
     },
     {
       "id": "kesos",
-      "stamps": 110,
+      "stamps": 160,
       "title": {
         "es": "La lista de los quesos",
         "en": "The list of cheeses"
@@ -1290,7 +1705,7 @@
     },
     {
       "id": "chasqui",
-      "stamps": 160,
+      "stamps": 240,
       "title": {
         "es": "Mensajeros de los Andes",
         "en": "Messengers of the Andes"
@@ -1304,7 +1719,7 @@
     },
     {
       "id": "colon",
-      "stamps": 220,
+      "stamps": 340,
       "title": {
         "es": "La carta de 1493",
         "en": "The letter of 1493"
@@ -1319,7 +1734,7 @@
     },
     {
       "id": "cibeles",
-      "stamps": 290,
+      "stamps": 460,
       "title": {
         "es": "Un palacio para las cartas",
         "en": "A palace for letters"
@@ -1334,7 +1749,7 @@
     },
     {
       "id": "radio",
-      "stamps": 370,
+      "stamps": 600,
       "title": {
         "es": "La primera voz",
         "en": "The first voice"

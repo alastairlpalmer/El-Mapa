@@ -81,8 +81,15 @@ export function createRun({ messages, save, seed }: CreateInput): Run | null {
   const size = bagSize(save.runs);
   const isKnown = (m: Message) => save.clean.includes(m.id);
   const fresh = messages.filter((m) => !isKnown(m));
-  const known = seededShuffle(messages.filter(isKnown), `known:${seed}`);
   const next = seededShuffle(fresh.slice(0, POOL), `new:${seed}`);
+  // `clean` has the message that the player said longest ago first. Those come back first.
+  const oldest = messages
+    .filter(isKnown)
+    .sort((a, b) => save.clean.indexOf(a.id) - save.clean.indexOf(b.id));
+  const soon = Math.max(size, Math.ceil(oldest.length / 2));
+  const known = [...seededShuffle(oldest.slice(0, soon), `known:${seed}`), ...oldest.slice(soon)];
+  // The known message must leave room for a new one from another person.
+  const first = known.find((k) => next.some((n) => n.from !== k.from)) ?? known[0];
   const picked: Message[] = [];
   const add = (from: readonly Message[], max: number) => {
     for (const message of from) {
@@ -90,7 +97,7 @@ export function createRun({ messages, save, seed }: CreateInput): Run | null {
       if (!picked.some((m) => m.from === message.from)) picked.push(message);
     }
   };
-  add(known, 1);
+  if (first) add([first], 1);
   add(next, size);
   add(fresh, size);
   add(known, size);
@@ -127,6 +134,23 @@ export function inBag(run: Run): Message[] {
   return run.bag.filter((m) => !gone.has(m.id));
 }
 
+/** The start with each person. */
+const fresh = { tries: 0, helped: false, wrongPicks: [], part: 'pick' as const };
+
+/** Messages that can be for this person: all in the bag, but not their own. */
+export function choices(run: Run): Message[] {
+  const to = currentMessage(run)?.to;
+  return inBag(run).filter((m) => m.from !== to);
+}
+
+/** The player is with the next person. With only one possible message there is nothing to pick. */
+function arrive(run: Run, at: number): Run {
+  const next: Run = { ...run, ...fresh, phase: at < run.route.length ? 'deliver' : 'end', at };
+  const [only, ...others] = choices(next);
+  if (!only || others.length > 0) return next;
+  return { ...next, part: 'say', memory: next.known.includes(only.id) };
+}
+
 export function stampsOf(run: Run): number {
   return run.results.reduce((sum, r) => sum + STAMPS[r.result], 0);
 }
@@ -145,8 +169,6 @@ export type RunAction =
   /** The answer checker looked at the sentence. */
   | { type: 'say'; verdict: Verdict };
 
-const fresh = { tries: 0, helped: false, wrongPicks: [], part: 'pick' as const };
-
 export function runReducer(run: Run, action: RunAction): Run {
   const message = currentMessage(run);
   if (!message) return run;
@@ -154,7 +176,7 @@ export function runReducer(run: Run, action: RunAction): Run {
   if (run.phase === 'collect') {
     if (action.type !== 'continue') return run;
     const at = run.at + 1;
-    return at < run.bag.length ? { ...run, at } : { ...run, ...fresh, phase: 'deliver', at: 0 };
+    return at < run.bag.length ? { ...run, at } : arrive(run, 0);
   }
 
   const finish = (result: Result): Run => ({
@@ -165,8 +187,7 @@ export function runReducer(run: Run, action: RunAction): Run {
 
   if (run.part === 'done') {
     if (action.type !== 'continue') return run;
-    const at = run.at + 1;
-    return { ...run, ...fresh, at, phase: at < run.route.length ? 'deliver' : 'end' };
+    return arrive(run, run.at + 1);
   }
 
   if (run.part === 'pick') {
@@ -194,14 +215,21 @@ export function runReducer(run: Run, action: RunAction): Run {
   }
 }
 
-/** The save after a finished round. */
+/**
+ * The save after a finished round. A message that the player said goes to the end of `clean`,
+ * so it does not come back soon. A message that the game had to show is new again.
+ */
 export function saveAfter(save: MessagesSave, run: Run): MessagesSave {
-  const said = run.results.filter((r) => r.result === 'memory' || r.result === 'clean');
+  const now = new Map(run.results.map((r) => [r.id, r.result]));
+  const said = run.results.filter(
+    ({ id, result }) =>
+      result === 'memory' || result === 'clean' || (result === 'helped' && save.clean.includes(id)),
+  );
   return {
     ...save,
     stamps: save.stamps + stampsOf(run),
     runs: save.runs + 1,
-    clean: [...new Set([...save.clean, ...said.map((r) => r.id)])],
+    clean: [...save.clean.filter((id) => !now.has(id)), ...said.map((r) => r.id)],
   };
 }
 

@@ -4,19 +4,24 @@ import { zoneName } from '@/lantern/lanternData';
 import { Errand } from '@/messages/Errand';
 import { MESSAGES_COPY as C } from '@/messages/messagesCopy';
 import {
+  isComplete,
   messagesFile,
+  MIX,
+  mixedRegion,
   openRegions,
   openStories,
   stampsToNext,
+  zoneTotal,
   type Region,
 } from '@/messages/messagesData';
 import { createRun, NO_STAMPS, saveAfter, stampsOf, type Run } from '@/messages/run';
 import { useModeStore } from '@/modes/modeStore';
+import { ModeProgress } from '@/modes/ModeProgress';
 import { TrueStory } from '@/modes/TrueStory';
 import { useGameStore } from '@/store/gameStore';
 import { assetUrl } from '@/ui/asset';
 import { stopSpanish } from '@/ui/audio';
-import { regionPicture } from '@/ui/bookArt';
+import { MAP_PICTURE, regionPicture } from '@/ui/bookArt';
 import { Icon } from '@/ui/icons';
 import { playSound } from '@/ui/sfx';
 import '@/messages/messages.css';
@@ -25,7 +30,7 @@ import '@/modes/modes.css';
 type Screen =
   | { kind: 'lobby' }
   | { kind: 'run'; run: Run; seed: number }
-  | { kind: 'end'; run: Run; opened: boolean };
+  | { kind: 'end'; run: Run; opened: boolean; complete: number | null };
 
 const savedMessages = () => useGameStore.getState().profile?.settings.messages ?? NO_STAMPS;
 
@@ -50,6 +55,7 @@ export function MessagesGame() {
   if (!file) return null;
 
   const regions = openRegions(file, questProgress);
+  const mix = mixedRegion(regions, save.clean);
   const stories = openStories(file, save.stamps);
   const toNext = stampsToNext(file, save.stamps);
 
@@ -65,7 +71,14 @@ export function MessagesGame() {
     void saveSettings({ messages: after });
     playSound('complete');
     const opened = openStories(file, after.stamps).length > openStories(file, before.stamps).length;
-    setScreen({ kind: 'end', run, opened });
+    // The last message of a zone is known now.
+    const complete = regions.find(
+      (r) =>
+        r.messages.length === zoneTotal(file, r.zone) &&
+        isComplete(r, after.clean) &&
+        !isComplete(r, before.clean),
+    );
+    setScreen({ kind: 'end', run, opened, complete: complete?.zone ?? null });
   }
 
   function toLobby() {
@@ -84,6 +97,7 @@ export function MessagesGame() {
     <p className="messages-purse" data-testid="messages-stamps">
       <Icon name="message" /> {C.stamps(save.stamps)}
       <span>{toNext === null ? C.all : C.next(toNext)}</span>
+      <ModeProgress value={save.stamps} steps={file.stamps.map((s) => s.stamps)} />
     </p>
   );
 
@@ -102,10 +116,12 @@ export function MessagesGame() {
             {purse}
             <h2>{C.choose}</h2>
             <ul className="mode-places">
+              {mix && <RegionButton region={mix} name={file.mix.es} onStart={() => start(mix)} />}
               {regions.map((region) => (
                 <RegionButton
                   key={region.zone}
                   region={region}
+                  name={zoneName(region.zone)}
                   known={region.messages.filter((m) => save.clean.includes(m.id)).length}
                   onStart={() => start(region)}
                 />
@@ -121,7 +137,7 @@ export function MessagesGame() {
               >
                 <Icon name="journal" /> {C.album}
                 {stories.length > save.storiesRead && (
-                  <span className="mode-button__new">{C.fresh}</span>
+                  <span className="mode-button__new">{C.newStory}</span>
                 )}
               </button>
               <button type="button" className="button button--quiet" onClick={leave}>
@@ -151,6 +167,11 @@ export function MessagesGame() {
                 </li>
               ))}
             </ul>
+            {screen.complete !== null && (
+              <p className="mode-opened">
+                <Icon name="star" /> {C.complete(zoneName(screen.complete))}
+              </p>
+            )}
             {screen.opened && <p className="mode-opened">{C.opened}</p>}
             <div className="mode-actions">
               {screen.opened && (
@@ -179,21 +200,30 @@ export function MessagesGame() {
 
 function RegionButton({
   region,
+  name,
   known,
   onStart,
 }: {
   region: Region;
-  known: number;
+  name: string;
+  /** Not given for the mixed round: the player knows all of it. */
+  known?: number;
   onStart: () => void;
 }) {
+  const picture = region.zone === MIX ? MAP_PICTURE : regionPicture(region.zone);
+  const total = region.messages.length;
+  const complete = known === total;
   return (
     <li>
       <button type="button" className="mode-place" data-zone={region.zone} onClick={onStart}>
-        <img src={assetUrl(regionPicture(region.zone))} alt="" loading="lazy" />
+        <img src={assetUrl(picture)} alt="" loading="lazy" />
         <span className="mode-place__name">
-          <span lang="es">{zoneName(region.zone)}</span>
-          <small>{C.known(known, region.messages.length)}</small>
+          <span lang="es">{name}</span>
+          <small>
+            {known === undefined ? C.mix : complete ? C.allKnown(total) : C.known(known, total)}
+          </small>
         </span>
+        {complete && <Icon name="star" className="messages-star" />}
       </button>
     </li>
   );

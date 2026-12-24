@@ -18,6 +18,7 @@ import {
   zoneName,
   zoneOf,
 } from '@/lantern/lanternData';
+import { ModeProgress } from '@/modes/ModeProgress';
 import { TrueStory } from '@/modes/TrueStory';
 import { useModeStore } from '@/modes/modeStore';
 import { startNight } from '@/lantern/nightSound';
@@ -96,6 +97,7 @@ export function LanternGame() {
     <p className="lantern-lights" data-testid="lantern-lights">
       <Icon name="lantern" /> {C.lights(save.lights)}
       <span>{toNext === null ? C.allPages : C.nextPage(toNext)}</span>
+      <ModeProgress value={save.lights} steps={file.secrets.map((s) => s.lights)} />
     </p>
   );
 
