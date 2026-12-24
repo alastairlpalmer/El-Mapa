@@ -305,6 +305,10 @@ export const useGameStore = create<GameState>((set, get) => {
       ...zoneFields(get().profile, questProgress, get().progress),
     });
     enqueue(() => r.deps.repo.putQuestProgress(row));
+    const seals = get().profile?.settings.seals ?? [];
+    if (event.noMistakes && !seals.includes(event.questId)) {
+      void get().saveSettings({ seals: [...seals, event.questId] });
+    }
     for (const item of earned) enqueue(() => r.deps.repo.addCollectible(item));
     recordSession(event);
     // A quest counts one time. A later run can add the star.

@@ -64,6 +64,7 @@ export const COPY = {
     nameObjects: 'Now name them. Touch an object.',
     whatIsIt: 'What is it?',
     copyIt: 'Type it to continue.',
+    inARow: (n: number) => `${n} in a row`,
     later: 'This task comes in a later part of the game.',
     missing: 'This step is missing some content.',
     touchWord: 'Touch a word to see its meaning.',
@@ -143,6 +144,12 @@ export const COPY = {
       `The next region opens when you know ${need}% of the words here. Now you know ${now}%. The daily review helps most.`,
     extras: 'to play',
   },
+  chapter: {
+    label: (region: string, n: number, all: number) => `${region} · Chapter ${n} of ${all}`,
+    favour: (region: string) => `${region} · Favour`,
+    culture: 'La Galería del Tiempo',
+    go: 'Begin',
+  },
   book: {
     open: 'Rosa’s book',
     close: 'Close the book',
@@ -161,6 +168,9 @@ export const COPY = {
     stopStatus: { done: 'Done', open: 'Open now', locked: 'Locked' },
     play: 'Play',
     again: 'Play again',
+    seal: 'Gold seal',
+    sealOpen: 'Gold seal: still to win',
+    sealHelp: 'Finish a quest with every answer right on the first try to win its gold seal.',
     favours: 'Favours',
     favoursHelp:
       'People here ask you for help. Favours practise the words you know. Play them when you like.',
@@ -213,6 +223,8 @@ export const COPY = {
     reviewed: (n: number) => `${n} ${n === 1 ? 'word' : 'words'} practised again`,
     onMap: (place: string) => `${place} is on the map`,
     done: 'Back to La Casa',
+    seal: 'Gold seal: every answer right on the first try',
+    next: (quest: string) => `Next chapter: ${quest}`,
     saveLocal: 'Saved on this device only.',
   },
   settings: {
@@ -240,6 +252,8 @@ export const COPY = {
     voiceSlower: 'Slower',
     voicesMadeBy: 'A computer made the Spanish voices (Chatterbox, by Resemble AI).',
     learning: 'Learning',
+    quickPace: 'Quick pace',
+    quickPaceHelp: 'After a right choice, the game goes on by itself.',
     newWordsPerDay: 'New words a day',
     englishHints: 'English hints',
     englishAsk: 'Ask',

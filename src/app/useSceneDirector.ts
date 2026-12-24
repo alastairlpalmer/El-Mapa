@@ -172,10 +172,14 @@ export function useSceneDirector(): void {
   const cue = feedbackCue(view);
   const cueKey = cue?.key ?? null;
   useEffect(() => {
-    const now = feedbackCue(useGameStore.getState().view);
+    const answered = useGameStore.getState().view;
+    const now = feedbackCue(answered);
     // A tap on the hint button raises the hint level. It is not a new answer.
     if (!now || document.activeElement?.matches('[data-hint]')) return;
-    if (now.sound) playSound(now.sound);
+    if (now.sound) {
+      const run = answered?.kind === 'task' ? answered.progress.run : 0;
+      playSound(now.sound, now.sound === 'correct' ? run : 0);
+    }
     if (now.mood && speakerId) sceneController.react(speakerId, now.mood);
     // The speaker does not change inside one feedback.
     // eslint-disable-next-line react-hooks/exhaustive-deps

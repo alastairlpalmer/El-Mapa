@@ -510,7 +510,9 @@ html:not([data-motion='reduced']) .gear:hover {
 }
 
 .narration {
+  font-family: var(--font-title);
   font-size: var(--text-lg);
+  line-height: var(--leading-normal);
 }
 
 /* ---- Ink path ---------------------------------------------------------------- */
@@ -768,6 +770,15 @@ html:not([data-motion='reduced']) .gear:hover {
   gap: var(--space-2);
 }
 
+/* The feedback is directly below the answer. The word cards come after it. */
+.task > .task__cards {
+  order: 1;
+}
+
+.task > .task__support {
+  order: 2;
+}
+
 /* The first look at a word: a large picture, then the word below it. */
 .task > .task__cards.task__cards--teach {
   display: grid;
@@ -867,6 +878,22 @@ html:not([data-motion='reduced']) .gear:hover {
 .option[data-state='correct'] {
   background: var(--color-correct-bg);
   border-color: var(--color-correct-mark);
+  animation: settle var(--motion-slow) var(--ease-out);
+  animation-delay: 0ms;
+}
+
+@keyframes settle {
+  40% {
+    transform: translateY(calc(var(--motion-press) * -1));
+    box-shadow: var(--shadow-md);
+  }
+}
+
+/* A sentence needs the full width of a phone: one answer in each row. */
+@media (max-width: 30rem) {
+  .options.options--bubbles {
+    grid-template-columns: 1fr;
+  }
 }
 
 .option__button {
@@ -1230,6 +1257,26 @@ html:not([data-motion='reduced']) .gear:hover {
   font-size: var(--text-sm);
 }
 
+.banner__run {
+  display: inline-flex;
+  align-items: center;
+  justify-self: start;
+  gap: var(--space-1);
+  padding: 0 var(--space-2);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-bold);
+  color: var(--color-gold-deep);
+  background: var(--color-gold-bg);
+  border: 1px solid var(--color-gold);
+  border-radius: var(--radius-pill);
+  animation: rise-in var(--motion-base) var(--ease-out) backwards;
+}
+
+.banner__run .icon {
+  width: var(--space-4);
+  height: var(--space-4);
+}
+
 .banner__shape {
   font-family: monospace;
   letter-spacing: var(--tracking-wide);
@@ -1368,6 +1415,7 @@ html:not([data-motion='reduced']) .gear:hover {
 
 /* ---- Summary --------------------------------------------------------------------- */
 .summary {
+  position: relative;
   width: min(100%, var(--paper-max-width));
   padding: var(--space-5) var(--space-6);
   background: var(--color-letter);
@@ -1478,6 +1526,179 @@ button.chip {
 .summary .muted {
   margin: var(--space-3) 0 0;
   text-align: center;
+}
+
+/* The gold seal: a quest with every answer right on the first try. */
+.gold-seal {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: var(--size-key-large);
+  height: var(--size-key-large);
+  color: var(--color-gold-deep);
+  background: radial-gradient(circle at 35% 30%, var(--color-gold-glow), var(--color-gold) 65%);
+  border: var(--border-width-strong) double var(--color-gold-deep);
+  border-radius: var(--radius-pill);
+}
+
+.gold-seal--small {
+  width: var(--space-5);
+  height: var(--space-5);
+  border-width: 1px;
+}
+
+.gold-seal--small .icon {
+  width: var(--space-4);
+  height: var(--space-4);
+}
+
+.summary__seal {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin: 0 0 var(--space-4);
+  font-weight: var(--weight-bold);
+  color: var(--color-gold-deep);
+}
+
+.summary__seal .gold-seal {
+  animation: stamp var(--motion-slow) var(--ease-out) var(--motion-scene) backwards;
+}
+
+@keyframes stamp {
+  from {
+    transform: translateY(calc(var(--motion-distance) * -1)) rotate(-12deg) scale(1.4);
+    opacity: 0;
+  }
+}
+
+.summary__row .region-pieces {
+  margin-top: var(--space-2);
+}
+
+.summary__next {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  width: 100%;
+  margin-top: var(--space-2);
+}
+
+.summary__motes {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.summary__motes > span {
+  position: absolute;
+  left: calc(var(--mote) * 7% + 3%);
+  bottom: 0;
+  width: var(--space-2);
+  height: var(--space-2);
+  background: var(--color-gold-glow);
+  border-radius: var(--radius-pill);
+  box-shadow: 0 0 var(--space-3) var(--color-gold);
+  opacity: 0;
+  animation: mote calc(var(--motion-reward) * 2) var(--ease-out)
+    calc(mod(var(--mote) * 5, 7) * var(--motion-base)) backwards;
+}
+
+@keyframes mote {
+  25% {
+    opacity: 0.9;
+  }
+
+  to {
+    transform: translateY(-80dvh);
+    opacity: 0;
+  }
+}
+
+:root[data-motion='reduced'] .summary__motes {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .summary__motes {
+    display: none;
+  }
+}
+
+.map-stop__seal {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  margin-top: var(--space-1);
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.map-stop__seal[data-won] {
+  font-weight: var(--weight-bold);
+  color: var(--color-gold-deep);
+}
+
+.map-stop__seal:not([data-won]) .gold-seal {
+  color: var(--color-border);
+  background: none;
+  border: 1px dashed var(--color-border);
+}
+
+/* ---- Chapter card: the title of a quest -------------------------------------------- */
+.chapter {
+  position: absolute;
+  inset: 0;
+  z-index: var(--z-modal);
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  padding: var(--space-5);
+  text-align: center;
+  background: var(--color-night);
+  border: 0;
+  cursor: pointer;
+  animation: fade-in var(--motion-base) var(--ease-out);
+}
+
+.chapter__page {
+  display: grid;
+  gap: var(--space-2);
+  width: min(100%, var(--paper-max-width));
+  padding-bottom: var(--space-5);
+  overflow: hidden;
+  color: var(--color-ink);
+  background: var(--color-letter);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-page), var(--shadow-lg);
+  animation: rise-in var(--motion-scene) var(--ease-out) backwards;
+}
+
+.chapter__picture {
+  width: 100%;
+  height: auto;
+  margin-bottom: var(--space-3);
+}
+
+.chapter__label {
+  padding-inline: var(--space-4);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-bold);
+  letter-spacing: var(--tracking-wide);
+}
+
+.chapter__title {
+  padding-inline: var(--space-4);
+  font-family: var(--font-title);
+  font-size: var(--text-2xl);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-tight);
+}
+
+.chapter__en {
+  padding-inline: var(--space-4);
 }
 
 /* ---- Settings ---------------------------------------------------------------------- */
@@ -2762,15 +2983,6 @@ button.chip {
   .coins,
   .tiles {
     gap: var(--space-2);
-  }
-
-  /* The feedback is directly below the answer. The word cards come after it. */
-  .task > .task__cards {
-    order: 1;
-  }
-
-  .task > .task__support {
-    order: 2;
   }
 
   /* After the answer, the spare coins and words make room for the feedback. */

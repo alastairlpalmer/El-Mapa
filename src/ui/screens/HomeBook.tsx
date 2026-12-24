@@ -167,6 +167,9 @@ function MapPage({ onPlay }: { onPlay: () => void }) {
           <p className="book__help">{C.mapHelp}</p>
         </div>
       </div>
+      {view.stops.some((stop) => stop.status === 'done') && (
+        <p className="book__help">{C.sealHelp}</p>
+      )}
       <ol className="map-stops">
         {view.stops.map((stop) => (
           <li
@@ -179,6 +182,7 @@ function MapPage({ onPlay }: { onPlay: () => void }) {
             <span className="map-stop__title">
               <span lang="es">{stop.title.es}</span>
               <span className="map-stop__en">{stop.title.en}</span>
+              {stop.status === 'done' && <SealMark questId={stop.questId} />}
             </span>
             {stop.status === 'locked' ? (
               <span className="map-stop__status">{C.stopStatus.locked}</span>
@@ -222,6 +226,7 @@ function MapPage({ onPlay }: { onPlay: () => void }) {
                 <span className="map-stop__title">
                   <span lang="es">{f.title.es}</span>
                   <span className="map-stop__en">{f.title.en}</span>
+                  {f.status === 'done' && <SealMark questId={f.questId} />}
                 </span>
                 {f.status === 'locked' ? (
                   <span className="map-stop__status">
@@ -274,6 +279,19 @@ function MapPage({ onPlay }: { onPlay: () => void }) {
       )}
       {newZone === null && <ZoneTravel onTravelled={onPlay} />}
     </>
+  );
+}
+
+/** The gold seal of a finished quest, or its empty place. */
+function SealMark({ questId }: { questId: string }) {
+  const won = useGameStore((s) => s.profile?.settings.seals?.includes(questId) ?? false);
+  return (
+    <span className="map-stop__seal" data-won={won || undefined}>
+      <span className="gold-seal gold-seal--small" aria-hidden="true">
+        <Icon name="star" />
+      </span>
+      {won ? C.seal : C.sealOpen}
+    </span>
   );
 }
 

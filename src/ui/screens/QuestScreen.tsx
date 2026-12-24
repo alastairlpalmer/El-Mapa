@@ -1,9 +1,12 @@
-import { useEffect, useState } from 'react';
+import { useCallback, useEffect, useState } from 'react';
 import type { QuestAction, QuestView } from '@/engine/questRunner';
 import { CharacterScreen } from '@/player/CharacterScreen';
 import { SceneHotspots, type SceneHotspotItem } from '@/scenes/SceneHotspots';
 import { useGameStore } from '@/store/gameStore';
 import { playSpanish, stopSpanish, type SpanishSound } from '@/ui/audio';
+import { chapterOf } from '@/ui/chapter';
+import { ChapterCard } from '@/ui/screens/ChapterCard';
+import { useQuickPace } from '@/ui/quickPace';
 import { Dock } from '@/ui/components/Dock';
 import { LetterPaper } from '@/ui/components/LetterPaper';
 import { COPY } from '@/ui/copy';
@@ -51,6 +54,11 @@ function beatKey(view: QuestView): string {
         ? `:${view.phase === 'meet' ? 'meet' : 'go'}`
         : '';
   return `${view.stepId}:${view.pass}${extra}`;
+}
+
+/** The first step of a quest, with nothing done yet. The first-run questions have no title. */
+function isStart(view: QuestView): boolean {
+  return view.kind !== 'finished' && view.kind !== 'setting' && view.stepIndex === 0;
 }
 
 function hotspotsFor(
@@ -117,6 +125,13 @@ export function QuestScreen() {
     if (lastKind === 'setting' && !hasCharacter) setMaking(true);
   }
 
+  // A new chapter opens with its title. A quest that continues does not.
+  const [opening, setOpening] = useState(
+    () => !!view && isStart(view) && chapterOf(view.questId) !== null,
+  );
+
+  const closeCard = useCallback(() => setOpening(false), []);
+
   const key = view ? beatKey(view) : '';
   const [lastKey, setLastKey] = useState(key);
   if (key !== lastKey) {
@@ -127,7 +142,7 @@ export function QuestScreen() {
   // Each new line plays one time by itself.
   useEffect(() => {
     const current = useGameStore.getState().view;
-    if (!current || making) return;
+    if (!current || making || opening) return;
     const sound = autoSound(current);
     if (!sound) return;
     const timer = setTimeout(
@@ -138,10 +153,22 @@ export function QuestScreen() {
       clearTimeout(timer);
       stopSpanish();
     };
-  }, [key, making]);
+  }, [key, making, opening]);
+
+  useQuickPace(view, dispatch);
 
   if (making) return <CharacterScreen first onClose={() => setMaking(false)} />;
   if (!view || view.kind === 'finished') return null;
+
+  if (opening) {
+    return (
+      <ChapterCard
+        questId={view.questId}
+        sceneId={'sceneId' in view ? view.sceneId : null}
+        onDone={closeCard}
+      />
+    );
+  }
 
   const { items, select } = hotspotsFor(view, openCard);
   const onSelect = (objectId: string) => {

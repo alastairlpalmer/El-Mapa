@@ -26,6 +26,12 @@ body {
   outline-offset: 2px;
 }
 
+/* The game moves the focus to the next button. The ring shows only to a player who uses the
+   keyboard to move (src/ui/inputMode.ts). A text field always shows it. High contrast too. */
+:root[data-input='pointer']:not([data-contrast='high']) :focus-visible:not(input, textarea) {
+  outline: none;
+}
+
 button,
 input,
 select {

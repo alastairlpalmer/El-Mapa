@@ -165,10 +165,24 @@ function playPaper(audio: AudioContext, out: AudioNode): void {
   source.start();
 }
 
-export function playSound(id: SoundId): void {
+/** Steps of a pentatonic scale, in semitones: answers in a row climb it, and it always fits. */
+const CLIMB = [0, 2, 4, 7, 9, 12] as const;
+
+/** How much higher the sound of the n-th right answer in a row is. The first two are the same. */
+export function climbRatio(run: number): number {
+  const step = CLIMB[Math.min(Math.max(run - 2, 0), CLIMB.length - 1)] ?? 0;
+  return 2 ** (step / 12);
+}
+
+/** `run`: right answers in a row. Each one sounds a little higher. */
+export function playSound(id: SoundId, run = 0): void {
   if (!useSoundStore.getState().on) return;
   const engine = ready();
   if (!engine) return;
   if (id === 'paper') playPaper(engine.audio, engine.out);
-  else for (const note of SCORES[id]) playNote(engine.audio, engine.out, note);
+  else {
+    const ratio = climbRatio(run);
+    for (const note of SCORES[id])
+      playNote(engine.audio, engine.out, { ...note, hz: note.hz * ratio });
+  }
 }

@@ -108,6 +108,7 @@ export const PLAYER_CONTENT_SETTINGS = {
     })
     .optional(),
   levels: z.object({ seen: count, hidden: z.array(lookId).max(100) }).optional(),
+  seals: z.array(z.string().max(100)).max(1000).optional(),
   // The ids are not checked: another version of the game can have more choices (src/player/look.ts).
   character: z
     .object({

@@ -33,27 +33,27 @@ Screens: 1280 × 720 and a Pixel 7. The first question for each issue: does the 
 
 | #   | Issue                                                                   | Improvement                                                | State |
 | --- | ----------------------------------------------------------------------- | ---------------------------------------------------------- | ----- |
-| 9   | Each easy answer needs a second touch on "Continue".                    | "Quick pace" in Settings: a right choice goes on by itself | Open  |
-| 10  | On a laptop, the word cards push "Correct" below the edge of the panel. | The result always comes first                              | Open  |
-| 11  | The tenth right answer feels the same as the first.                     | A small run marker and a rising sound for answers in a row | Open  |
-| 12  | A run that breaks must not feel like a loss.                            | The marker goes away with no message                       | Open  |
-| 13  | A correct answer gives no movement.                                     | A short, soft movement on the right option                 | Open  |
-| 14  | Three answers show as 2 + 1 on a phone, with a hole.                    | One column for sentences                                   | Open  |
-| 15  | "Hide English" is as wide and as strong as "Continue".                  | A small button beside it                                   | Open  |
-| 16  | A strong blue ring shows around buttons that the player did not select. | The ring shows for keyboard players only                   | Open  |
-| 17  | A new scene starts behind an empty, light brown screen.                 | The next place loads before it is needed                   | Open  |
-| 18  | The narration is plain text, like a help message.                       | A storyteller style                                        | Open  |
+| 9   | Each easy answer needs a second touch on "Continue".                    | "Quick pace" in Settings: a right choice goes on by itself | Done  |
+| 10  | On a laptop, the word cards push "Correct" below the edge of the panel. | The result always comes first                              | Done  |
+| 11  | The tenth right answer feels the same as the first.                     | A small run marker and a rising sound for answers in a row | Done  |
+| 12  | A run that breaks must not feel like a loss.                            | The marker goes away with no message                       | Done  |
+| 13  | A correct answer gives no movement.                                     | A short, soft movement on the right option                 | Done  |
+| 14  | Three answers show as 2 + 1 on a phone, with a hole.                    | One column for sentences                                   | Done  |
+| 15  | "Hide English" is as wide and as strong as "Continue".                  | A small button beside it                                   | Done  |
+| 16  | A strong blue ring shows around buttons that the player did not select. | The ring shows for keyboard players only                   | Done  |
+| 17  | A new scene starts behind an empty, light brown screen.                 | The next place loads before it is needed                   | Done  |
+| 18  | The narration is plain text, like a help message.                       | A storyteller style                                        | Done  |
 
 ## D. Start and end of a quest
 
 | #   | Issue                                               | Improvement                                                                       | State |
 | --- | --------------------------------------------------- | --------------------------------------------------------------------------------- | ----- |
-| 19  | A quest starts with no opening.                     | A chapter card: region, chapter number, title, picture                            | Open  |
-| 20  | The end is a list. It does not celebrate.           | Gold light, the rows come in one by one, and the new map piece shows as a picture | Open  |
-| 21  | The summary says the number of new words two times. | One time                                                                          | Open  |
-| 22  | A quest with no mistakes gets no mark.              | A gold seal on the summary and on the map                                         | Open  |
-| 23  | There is no reason to play an old quest again.      | The map shows which quests can still get the seal                                 | Open  |
-| 24  | The summary does not say what comes next.           | A "next" line with the title of the next chapter, and a button to go on           | Open  |
+| 19  | A quest starts with no opening.                     | A chapter card: region, chapter number, title, picture                            | Done  |
+| 20  | The end is a list. It does not celebrate.           | Gold light, the rows come in one by one, and the new map piece shows as a picture | Done  |
+| 21  | The summary says the number of new words two times. | One time                                                                          | Done  |
+| 22  | A quest with no mistakes gets no mark.              | A gold seal on the summary and on the map                                         | Done  |
+| 23  | There is no reason to play an old quest again.      | The map shows which quests can still get the seal                                 | Done  |
+| 24  | The summary does not say what comes next.           | A "next" line with the title of the next chapter, and a button to go on           | Done  |
 
 ## E. Story
 

@@ -96,6 +96,8 @@ export interface PlayerSettings {
   messages?: MessagesSave;
   /** Levels: what the player saw, and what they put away. The XP itself is not saved. */
   levels?: LevelsSave;
+  /** Quests that the player finished with no mistakes: the gold seals. */
+  seals?: string[];
   /** The look of the player's character. Missing = the player did not make one yet. */
   character?: CharacterLook;
 }

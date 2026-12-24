@@ -301,6 +301,8 @@ export type QuestEvent =
       questId: string;
       accuracy: number;
       passed: boolean;
+      /** Every task was right on the first try. */
+      noMistakes: boolean;
       rewards: Reward[];
       /** Words first met in this run. */
       newWords: string[];
@@ -405,6 +407,17 @@ export function cleanPlayerName(value: string): string | null {
   const name = value.normalize('NFC').replace(/\s+/g, ' ').trim();
   const length = [...name].length;
   return length >= 1 && length <= PLAYER_NAME_MAX ? name : null;
+}
+
+/** First-try answers in a row, counted back from the newest task. A new round starts at 0. */
+function answersInARow(state: QuestRunState): number {
+  const lastMiss = state.results.findLastIndex((record) => !record.firstTryCorrect);
+  return state.results.length - 1 - lastMiss;
+}
+
+/** Every task of the quest was right on the first try, not only the counted ones. */
+function hasNoMistakes(state: QuestRunState): boolean {
+  return state.results.length > 0 && state.results.every((record) => record.firstTryCorrect);
 }
 
 function firstTryAccuracy(state: QuestRunState): { accuracy: number; count: number } {
@@ -585,6 +598,7 @@ function completeQuest(state: QuestRunState, ctx: QuestContext, events: QuestEve
     questId: ctx.quest.id,
     accuracy: outcome.accuracy,
     passed: outcome.passed,
+    noMistakes: hasNoMistakes(state),
     rewards: clone(ctx.quest.rewards),
     newWords: [...state.introduced],
     reviewedWords: state.ratedWords.filter((wordId) => !state.introduced.includes(wordId)),
@@ -1359,6 +1373,8 @@ export interface ProgressView {
   done: number;
   /** Index of the stop that is active now (0-based), or null between stops. */
   current: number | null;
+  /** Tasks in a row that were right on the first try, up to now. */
+  run: number;
 }
 
 export interface WordCardView {
@@ -1640,6 +1656,8 @@ export interface SummaryView extends ViewBase {
   newWords: WordCardView[];
   reviewedWordIds: string[];
   rewards: Reward[];
+  /** Every task was right on the first try: the gold seal. */
+  noMistakes: boolean;
 }
 
 export interface FinishedView {
@@ -1708,7 +1726,12 @@ function progressOf(state: QuestRunState, ctx: QuestContext): ProgressView {
     step !== undefined && item?.pass === 'first' && isStopStep(step)
       ? keys.indexOf(stopKey(step.id))
       : -1;
-  return { stops: keys.length, done, current: at === -1 ? null : at };
+  return {
+    stops: keys.length,
+    done,
+    current: at === -1 ? null : at,
+    run: answersInARow(state),
+  };
 }
 
 /**
@@ -2206,6 +2229,7 @@ export function currentView(state: QuestRunState, ctx: QuestContext): QuestView 
         newWords: wordCards(ctx, state.introduced),
         reviewedWordIds: state.ratedWords.filter((wordId) => !state.introduced.includes(wordId)),
         rewards: clone(ctx.quest.rewards),
+        noMistakes: hasNoMistakes(state),
       };
 
     case 'task': {

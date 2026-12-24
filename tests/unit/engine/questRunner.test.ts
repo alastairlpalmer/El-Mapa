@@ -1262,6 +1262,7 @@ describe('quest end: accuracy, repeats and the summary', () => {
         questId: 'z1.q1-test',
         accuracy: 1,
         passed: true,
+        noMistakes: true,
         rewards: [{ kind: 'map_piece', regionId: 'villaluz' }],
         newWords: [],
         reviewedWords: [id('adios'), id('dos'), id('la-mesa')],
@@ -1281,6 +1282,20 @@ describe('quest end: accuracy, repeats and the summary', () => {
     expect(game.view()).toEqual({ kind: 'finished', questId: 'z1.q1-test' });
     game.send({ type: 'continue' });
     expect(game.ignored).toBe('quest_finished');
+  });
+
+  it('counts answers in a row, and one mistake takes the gold seal away', () => {
+    const game = start(quest(fourTasks()), known);
+    answerRight(game);
+    expect(game.task().progress.run).toBe(1);
+    answerRight(game);
+    expect(game.task().progress.run).toBe(2);
+    game.send({ type: 'submit', text: 'cinco' });
+    game.send({ type: 'submit', text: 'la mesa' });
+    expect(game.task().progress.run).toBe(0);
+    game.send({ type: 'continue' });
+    while (game.view().kind === 'task') answerRight(game);
+    expect(game.view()).toMatchObject({ kind: 'summary', noMistakes: false });
   });
 
   it('a task rated "again" comes back one time before the summary, with a new rating', () => {

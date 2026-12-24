@@ -20,6 +20,7 @@ import { COPY } from '@/ui/copy';
 import { DoorScreen } from '@/ui/screens/DoorScreen';
 import { QuestScreen } from '@/ui/screens/QuestScreen';
 import { SettingsPanel, useApplySettings } from '@/ui/screens/SettingsPanel';
+import { useInputMode } from '@/ui/inputMode';
 import { useTapSound } from '@/ui/useTapSound';
 import { Icon } from '@/ui/icons';
 import '@/ui/screens.css';
@@ -33,6 +34,7 @@ const RENDERER =
 
 export function App() {
   const phase = useGameStore((s) => s.phase);
+  const questId = useGameStore((s) => s.questId);
   const error = useGameStore((s) => s.error);
   const leaveQuest = useGameStore((s) => s.leaveQuest);
   const mode = useModeStore((s) => s.mode);
@@ -45,6 +47,7 @@ export function App() {
   useApplySettings();
   useSceneDirector();
   useTapSound();
+  useInputMode();
   useSoundWorld();
 
   return (
@@ -67,7 +70,7 @@ export function App() {
       {phase === 'door' && mode === 'lantern' && <LanternGame />}
       {phase === 'door' && mode === 'messages' && <MessagesGame />}
       {phase === 'door' && mode === 'visit' && <VisitScreen />}
-      {phase === 'quest' && (arriving ? <Arrival /> : <QuestScreen />)}
+      {phase === 'quest' && (arriving ? <Arrival /> : <QuestScreen key={questId} />)}
       <WordReward />
       <StatusChips />
 
