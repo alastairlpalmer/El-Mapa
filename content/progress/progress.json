@@ -1,0 +1,70 @@
+{
+  "review": "not_reviewed",
+  "titles": [
+    { "level": 1, "es": "{g:Recién llegado|Recién llegada}", "en": "Newcomer" },
+    { "level": 5, "es": "{g:Viajero|Viajera}", "en": "Traveller" },
+    { "level": 10, "es": "{g:Vecino|Vecina}", "en": "Neighbour" },
+    { "level": 15, "es": "{g:Explorador|Exploradora}", "en": "Explorer" },
+    { "level": 20, "es": "{g:Aventurero|Aventurera}", "en": "Adventurer" },
+    { "level": 25, "es": "{g:Narrador|Narradora}", "en": "Storyteller" },
+    { "level": 30, "es": "{g:Cartógrafo|Cartógrafa}", "en": "Mapmaker" },
+    { "level": 40, "es": "{g:Maestro|Maestra} del mapa", "en": "Master of the map" },
+    { "level": 50, "es": "{g:Guardián|Guardiana} del tiempo", "en": "Guardian of time" }
+  ],
+  "home": [
+    {
+      "id": "lights",
+      "level": 2,
+      "es": "las luces",
+      "en": "string lights",
+      "line": { "es": "Las luces están encendidas.", "en": "The lights are on." }
+    },
+    {
+      "id": "cat",
+      "level": 4,
+      "es": "el gato",
+      "en": "a cat",
+      "line": {
+        "es": "El gato duerme encima de la radio.",
+        "en": "The cat is sleeping on top of the radio."
+      }
+    },
+    {
+      "id": "guitar",
+      "level": 8,
+      "es": "la guitarra",
+      "en": "a guitar",
+      "line": {
+        "es": "La guitarra está en la pared.",
+        "en": "The guitar is on the wall."
+      }
+    },
+    {
+      "id": "globe",
+      "level": 12,
+      "es": "el globo terráqueo",
+      "en": "a globe",
+      "line": {
+        "es": "El globo terráqueo está en la mesa.",
+        "en": "The globe is on the table."
+      }
+    },
+    {
+      "id": "lemon",
+      "level": 18,
+      "es": "el limonero",
+      "en": "a lemon tree",
+      "line": { "es": "El limonero tiene cinco limones.", "en": "The lemon tree has five lemons." }
+    },
+    {
+      "id": "telescope",
+      "level": 26,
+      "es": "el telescopio",
+      "en": "a telescope",
+      "line": {
+        "es": "Con el telescopio veo la luna.",
+        "en": "With the telescope I see the moon."
+      }
+    }
+  ]
+}

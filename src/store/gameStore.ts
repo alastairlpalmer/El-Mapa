@@ -54,6 +54,16 @@ import {
 import { withRecall } from '@/learner/recall';
 import { newWordsOn } from '@/learner/stats';
 import { createProgress, recordLookup, reviewProgress } from '@/learner/srs';
+import {
+  questsXp,
+  questXp,
+  sessionMinutes,
+  sessionsXp,
+  sessionXp,
+  sumXp,
+  type QuestKind,
+  type XpParts,
+} from '@/progress/xp';
 import { checkAnswer } from '@/services/answerChecker';
 
 export type GamePhase = 'loading' | 'door' | 'quest' | 'error';
@@ -63,6 +73,14 @@ export type GameSignal =
   | { id: number; type: 'audio_cue'; what: 'prompt' | 'answer'; rate: 'normal' | 'slow' }
   | { id: number; type: 'word_restored'; wordId: WordId }
   | { id: number; type: 'quest_completed'; questId: string };
+
+/** The XP of the last finished quest, review or game, for its end screen. */
+export interface XpGain {
+  parts: XpParts;
+  /** All XP before and after. */
+  before: number;
+  after: number;
+}
 
 export interface PlayerPatch {
   playerName?: string;
@@ -101,7 +119,12 @@ export interface GameState {
   hasVoice: boolean;
   /** Words met today in finished quests (for the daily goal). */
   newWordsToday: number;
+  /** The XP of all sessions. `xp()` adds the XP of the quests. */
+  sessionXp: number;
+  xpGain: XpGain | null;
 
+  /** All XP of the player. It is worked out, not saved (src/progress/xp.ts). */
+  xp(): number;
   setVoice(hasVoice: boolean): void;
   init(deps: GameDeps): Promise<void>;
   /** Reads all player data again (after sync changed the local copy). */
@@ -168,6 +191,7 @@ interface Runtime {
   content: ContentIndex;
   /** Every zone with a zone.json, in order (Phase 5). */
   zones: ZoneEntry[];
+  questKinds: ReadonlyMap<string, QuestKind>;
   /** Core words of Zone 1: the village colour. */
   coreWordIds: WordId[];
   /** El Pozo de los Ecos (content/echo/echo.json). null = the game is not in the content. */
@@ -243,8 +267,19 @@ export const useGameStore = create<GameState>((set, get) => {
       reviewedWords: event.reviewedWords.length,
       accuracy: event.accuracy,
     };
-    enqueue(() => r.deps.repo.putSession(session));
+    r.sessionId = null;
+    addSession(session);
     set((s) => ({ newWordsToday: s.newWordsToday + session.newWords }));
+  }
+
+  /** Saves a session and counts its XP. `before` = all XP before the quest or the game ended. */
+  function addSession(session: SessionRecord, before = get().xp()): void {
+    enqueue(() => runtime().deps.repo.putSession(session));
+    const parts = sessionXp(session);
+    set((s) => ({
+      sessionXp: s.sessionXp + sumXp(parts),
+      xpGain: { parts, before, after: before + sumXp(parts) },
+    }));
   }
 
   function completeQuest(event: Extract<QuestEvent, { type: 'quest_completed' }>): void {
@@ -278,6 +313,7 @@ export const useGameStore = create<GameState>((set, get) => {
       completedAt: old?.completedAt ?? nowIso,
       updatedAt: nowIso,
     };
+    const before = get().xp();
     const questProgress = [...get().questProgress.filter((q) => q.questId !== row.questId), row];
     const have = new Set(get().collectibles.map((c) => `${c.kind}:${c.itemId}`));
     const earned: Collectible[] = [];
@@ -295,6 +331,16 @@ export const useGameStore = create<GameState>((set, get) => {
     enqueue(() => r.deps.repo.putQuestProgress(row));
     for (const item of earned) enqueue(() => r.deps.repo.addCollectible(item));
     recordSession(event);
+    // A quest counts one time. A later run can add the star.
+    const had = old ? questXp(old, r.questKinds) : {};
+    const has = questXp(row, r.questKinds);
+    const { quest = 0, star = 0 } = has;
+    const parts = {
+      ...get().xpGain?.parts,
+      quest: quest - (had.quest ?? 0),
+      star: star - (had.star ?? 0),
+    };
+    set({ xpGain: { parts, before, after: get().xp() } });
     signal((id) => ({ id, type: 'quest_completed', questId: event.questId }));
   }
 
@@ -428,7 +474,7 @@ export const useGameStore = create<GameState>((set, get) => {
     });
     r.run = started.state;
     apply(started.events);
-    set({ phase: 'quest', questId: quest.id, view: currentView(r.run, ctx) });
+    set({ phase: 'quest', questId: quest.id, view: currentView(r.run, ctx), xpGain: null });
   }
 
   /** The input of a round of El Pozo de los Ecos, or null when the game is not in the content. */
@@ -476,6 +522,7 @@ export const useGameStore = create<GameState>((set, get) => {
       ...zoneFields(profile, questProgress, progress),
       canResume: Boolean(profile.settings.resume),
       newWordsToday: newWordsOn(sessions, r.deps.now()),
+      sessionXp: sessionsXp(sessions),
     });
   }
 
@@ -496,6 +543,12 @@ export const useGameStore = create<GameState>((set, get) => {
     signals: [],
     hasVoice: true,
     newWordsToday: 0,
+    sessionXp: 0,
+    xpGain: null,
+
+    xp() {
+      return rt ? get().sessionXp + questsXp(get().questProgress, rt.questKinds) : 0;
+    },
 
     setVoice(hasVoice) {
       set({ hasVoice });
@@ -524,6 +577,11 @@ export const useGameStore = create<GameState>((set, get) => {
           },
           content: indexContent(checked),
           zones,
+          questKinds: new Map(
+            zones.flatMap(({ file }) =>
+              file.quests.map((q): [string, QuestKind] => [q.id, q.kind]),
+            ),
+          ),
           echo: checked.bundle.echo?.data ?? null,
           challenge: checked.bundle.challenge?.data ?? null,
           coreWordIds: (zoneBundle.words?.data.words ?? [])
@@ -600,7 +658,7 @@ export const useGameStore = create<GameState>((set, get) => {
         }
       }
       saveResume();
-      set({ phase: 'quest', questId: quest.id, view: currentView(r.run, ctx) });
+      set({ phase: 'quest', questId: quest.id, view: currentView(r.run, ctx), xpGain: null });
     },
 
     async startEcho() {
@@ -690,12 +748,25 @@ export const useGameStore = create<GameState>((set, get) => {
         reviewedWords: words,
         accuracy,
       };
-      enqueue(() => r.deps.repo.putSession(session));
+      addSession(session);
       set(zoneFields(get().profile, get().questProgress, get().progress));
     },
 
     leaveQuest() {
       const r = runtime();
+      // The time counts too when the player stops before the end.
+      if (r.sessionId && r.sessionStartedAt) {
+        const session: SessionRecord = {
+          id: r.sessionId,
+          startedAt: r.sessionStartedAt,
+          endedAt: r.deps.now().toISOString(),
+          newWords: 0,
+          reviewedWords: 0,
+          accuracy: null,
+        };
+        r.sessionId = null;
+        if (sessionMinutes(session) > 0) addSession(session);
+      }
       // The run stays saved in the profile, so the player can continue later.
       r.run = null;
       r.ctx = null;
@@ -826,5 +897,7 @@ export function resetGameStore(): void {
     signals: [],
     hasVoice: true,
     newWordsToday: 0,
+    sessionXp: 0,
+    xpGain: null,
   });
 }

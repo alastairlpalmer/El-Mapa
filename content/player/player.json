@@ -396,6 +396,36 @@
             "es": "Llevo una chaqueta.",
             "en": "I am wearing a jacket."
           }
+        },
+        {
+          "id": "overalls",
+          "es": "un peto",
+          "en": "dungarees",
+          "line": {
+            "es": "Llevo un peto.",
+            "en": "I am wearing dungarees."
+          },
+          "level": 7
+        },
+        {
+          "id": "suit",
+          "es": "un traje",
+          "en": "a suit",
+          "line": {
+            "es": "Llevo un traje.",
+            "en": "I am wearing a suit."
+          },
+          "level": 16
+        },
+        {
+          "id": "cape",
+          "es": "una capa",
+          "en": "a cape",
+          "line": {
+            "es": "Llevo una capa.",
+            "en": "I am wearing a cape."
+          },
+          "level": 30
         }
       ]
     },
@@ -459,6 +489,134 @@
             "es": "Llevo ropa morada.",
             "en": "I am wearing purple."
           }
+        },
+        {
+          "id": "crimson",
+          "es": "rojo",
+          "en": "red",
+          "line": {
+            "es": "Llevo ropa roja.",
+            "en": "I am wearing red."
+          },
+          "level": 5
+        },
+        {
+          "id": "ivory",
+          "es": "blanco",
+          "en": "white",
+          "line": {
+            "es": "Llevo ropa blanca.",
+            "en": "I am wearing white."
+          },
+          "level": 10
+        },
+        {
+          "id": "ink",
+          "es": "negro",
+          "en": "black",
+          "line": {
+            "es": "Llevo ropa negra.",
+            "en": "I am wearing black."
+          },
+          "level": 23
+        },
+        {
+          "id": "gold",
+          "es": "dorado",
+          "en": "gold",
+          "line": {
+            "es": "Llevo ropa dorada.",
+            "en": "I am wearing gold."
+          },
+          "level": 50
+        }
+      ]
+    },
+    {
+      "id": "hat",
+      "title": {
+        "es": "El sombrero",
+        "en": "Hat"
+      },
+      "options": [
+        {
+          "id": "none",
+          "es": "nada",
+          "en": "nothing",
+          "line": {
+            "es": "No llevo sombrero.",
+            "en": "I am not wearing a hat."
+          }
+        },
+        {
+          "id": "cap",
+          "es": "una gorra",
+          "en": "a cap",
+          "line": {
+            "es": "Llevo una gorra.",
+            "en": "I am wearing a cap."
+          },
+          "level": 3
+        },
+        {
+          "id": "beret",
+          "es": "una boina",
+          "en": "a beret",
+          "line": {
+            "es": "Llevo una boina.",
+            "en": "I am wearing a beret."
+          },
+          "level": 6
+        },
+        {
+          "id": "straw",
+          "es": "un sombrero de paja",
+          "en": "a straw hat",
+          "line": {
+            "es": "Llevo un sombrero de paja.",
+            "en": "I am wearing a straw hat."
+          },
+          "level": 9
+        },
+        {
+          "id": "wool",
+          "es": "un gorro de lana",
+          "en": "a woolly hat",
+          "line": {
+            "es": "Llevo un gorro de lana.",
+            "en": "I am wearing a woolly hat."
+          },
+          "level": 14
+        },
+        {
+          "id": "flowers",
+          "es": "una corona de flores",
+          "en": "a flower crown",
+          "line": {
+            "es": "Llevo una corona de flores.",
+            "en": "I am wearing a flower crown."
+          },
+          "level": 20
+        },
+        {
+          "id": "travel",
+          "es": "un sombrero de viaje",
+          "en": "a travel hat",
+          "line": {
+            "es": "Llevo mi sombrero de viaje.",
+            "en": "I am wearing my travel hat."
+          },
+          "level": 34
+        },
+        {
+          "id": "laurel",
+          "es": "una corona de laurel",
+          "en": "a laurel crown",
+          "line": {
+            "es": "Llevo una corona de laurel.",
+            "en": "I am wearing a laurel crown."
+          },
+          "level": 40
         }
       ]
     },

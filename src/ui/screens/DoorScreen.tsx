@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type CSSProperties } from 'react';
+import { useCallback, useEffect, useRef, useState, type CSSProperties } from 'react';
 import { HOME_AFTER, KITCHEN_QUEST, KITCHEN_ROOM } from '@/app/home';
 import { EchoButton } from '@/ui/components/EchoButton';
 import { LanternButton } from '@/lantern/LanternButton';
@@ -10,6 +10,9 @@ import { REVIEW_MAX_WORDS } from '@/learner/review';
 import { CharacterScreen } from '@/player/CharacterScreen';
 import { PLAYER_COPY } from '@/player/playerCopy';
 import { PlayerFaceIcon } from '@/player/PlayerFaceIcon';
+import { HomeThings } from '@/progress/HomeThings';
+import { LevelButton } from '@/progress/LevelButton';
+import { LevelScreen } from '@/progress/LevelScreen';
 import { useAuthStore } from '@/store/authStore';
 import { useGameStore } from '@/store/gameStore';
 import { assetUrl } from '@/ui/asset';
@@ -55,6 +58,8 @@ export function DoorScreen() {
   const goal = useGameStore((s) => s.profile?.settings.newWordsPerDay ?? Infinity);
   const buttonRef = useRef<HTMLButtonElement>(null);
   const [character, setCharacter] = useState(false);
+  const [levelOpen, setLevelOpen] = useState(false);
+  const closeLevel = useCallback(() => setLevelOpen(false), []);
   const [book, setBook] = useState<BookTab | null>(null);
   useEffect(() => buttonRef.current?.focus(), [authStatus]);
   // Play now or log in. Without Supabase the game is local only.
@@ -138,10 +143,13 @@ export function DoorScreen() {
         <SceneHotspots hotspots={[{ id: DOOR_OBJECT, label: label }]} onSelect={go} />
       )}
       {!needsLogin && home && !character && !book && (
-        <SceneHotspots
-          hotspots={[{ id: PLAYER_OBJECT, label: PLAYER_COPY.tapFigure }]}
-          onSelect={() => setCharacter(true)}
-        />
+        <>
+          <HomeThings />
+          <SceneHotspots
+            hotspots={[{ id: PLAYER_OBJECT, label: PLAYER_COPY.tapFigure }]}
+            onSelect={() => setCharacter(true)}
+          />
+        </>
       )}
       <div className="screen screen--door">
         <h1 className={firstRun ? 'door__title' : 'visually-hidden'} style={TITLE_STYLE}>
@@ -159,6 +167,7 @@ export function DoorScreen() {
             />
           ) : (
             <>
+              {home && <LevelButton onOpen={() => setLevelOpen(true)} />}
               {note.map((line, i) => (
                 <p key={i} className={i === 0 ? 'door-note__head' : undefined}>
                   {line}
@@ -263,6 +272,7 @@ export function DoorScreen() {
         </section>
       </div>
       {character && <CharacterScreen onClose={() => setCharacter(false)} />}
+      {levelOpen && <LevelScreen onClose={closeLevel} />}
       {book && <HomeBook tab={book} onClose={() => setBook(null)} />}
     </>
   );

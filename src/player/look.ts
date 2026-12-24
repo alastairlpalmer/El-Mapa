@@ -14,8 +14,12 @@ export const LOOK_OPTIONS = {
   hairColour: ['black', 'brown', 'chestnut', 'blond', 'red', 'grey'],
   beard: ['none', 'short', 'full', 'moustache'],
   glasses: ['none', 'round', 'square', 'sun'],
-  outfit: ['tshirt', 'hoodie', 'shirt', 'dress', 'jacket'],
-  outfitColour: ['terracotta', 'mustard', 'olive', 'sky', 'indigo', 'plum'],
+  outfit: ['tshirt', 'hoodie', 'shirt', 'dress', 'jacket', 'overalls', 'suit', 'cape'],
+  outfitColour: [
+    ...['terracotta', 'mustard', 'olive', 'sky', 'indigo', 'plum'],
+    ...['crimson', 'ivory', 'ink', 'gold'],
+  ],
+  hat: ['none', 'cap', 'beret', 'straw', 'wool', 'flowers', 'travel', 'laurel'],
   keepsake: ['none', 'geranium', 'shell', 'star', 'scarf', 'quill', 'headphones'],
 } as const satisfies Record<keyof CharacterLook, readonly string[]>;
 
@@ -31,6 +35,7 @@ export const DEFAULT_LOOK: CharacterLook = {
   glasses: 'none',
   outfit: 'jacket',
   outfitColour: 'mustard',
+  hat: 'none',
   keepsake: 'none',
 };
 
@@ -66,9 +71,11 @@ export function lookLayers(look: CharacterLook): {
   const scarf = look.hair === 'scarf';
   const hair = `hair-${look.hair}-${scarf ? look.outfitColour : look.hairColour}`;
   const hasHair = look.hair !== 'none';
+  // A bun has no room under a hat. A crown leaves it free.
+  const flat = look.hair === 'bun' && !['none', 'flowers', 'laurel'].includes(look.hat);
   return {
     behind: [
-      ...(hasHair && look.hair !== 'buzz' ? [file(`${hair}-back`)] : []),
+      ...(hasHair && look.hair !== 'buzz' && !flat ? [file(`${hair}-back`)] : []),
       file(`body-${look.skin}`),
       file(`outfit-${look.outfit}-${look.outfitColour}`),
     ],
@@ -77,6 +84,7 @@ export function lookLayers(look: CharacterLook): {
       ...(look.beard !== 'none' ? [file(`beard-${look.beard}-${look.hairColour}`)] : []),
       ...(hasHair ? [file(hair)] : []),
       ...(look.glasses !== 'none' ? [file(`glasses-${look.glasses}`)] : []),
+      ...(look.hat !== 'none' ? [file(`hat-${look.hat}`)] : []),
       ...(look.keepsake !== 'none' ? [file(`keepsake-${look.keepsake}`)] : []),
     ],
   };
@@ -91,10 +99,17 @@ export function finishedZones(
   return new Set(zones.filter((z) => done.has(z.unlock.bossQuest)).map((z) => z.zone));
 }
 
-/** A character by chance. The keepsake stays: it is a reward, not a look. */
-export function randomLook(keepsake: string, random: () => number = Math.random): CharacterLook {
+/**
+ * A character by chance. The hat and the keepsake stay: they are rewards, not a look.
+ * `has` tells if the player has a choice. Some clothes come with a level.
+ */
+export function randomLook(
+  { hat, keepsake }: Pick<CharacterLook, 'hat' | 'keepsake'>,
+  has: (part: LookPart, id: string) => boolean = () => true,
+  random: () => number = Math.random,
+): CharacterLook {
   const pick = (part: LookPart): string => {
-    const options = LOOK_OPTIONS[part];
+    const options = LOOK_OPTIONS[part].filter((id) => has(part, id));
     return options[Math.floor(random() * options.length)] ?? DEFAULT_LOOK[part];
   };
   // Most people have no beard and no glasses.
@@ -107,6 +122,7 @@ export function randomLook(keepsake: string, random: () => number = Math.random)
     glasses: often('glasses'),
     outfit: pick('outfit'),
     outfitColour: pick('outfitColour'),
+    hat,
     keepsake,
   };
 }

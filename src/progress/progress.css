@@ -1,0 +1,320 @@
+/* Levels and XP: the badge, the bar, the line on the end screens, the level page. */
+.level-badge {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: var(--touch-min);
+  aspect-ratio: 1;
+  font-family: var(--font-title);
+  font-size: var(--text-lg);
+  font-weight: var(--weight-bold);
+  color: var(--color-gold-deep);
+  background: var(--color-gold-bg);
+  border: var(--border-width-strong) solid var(--color-gold);
+  border-radius: var(--radius-pill);
+}
+
+.level-bar {
+  display: block;
+  height: var(--space-2);
+  overflow: hidden;
+  background: var(--color-surface-sunken);
+  border: 1px solid var(--color-border-soft);
+  border-radius: var(--radius-pill);
+}
+
+.level-bar i {
+  display: block;
+  width: var(--to);
+  height: 100%;
+  background: var(--color-gold);
+  border-radius: var(--radius-pill);
+  animation: level-fill calc(var(--motion-slow) * 2) var(--ease-out) var(--motion-slow) backwards;
+}
+
+@keyframes level-fill {
+  from {
+    width: var(--from);
+  }
+}
+
+/* ---- The home screen ---- */
+.level-button {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  width: 100%;
+  min-height: var(--touch-min);
+  padding: var(--space-1);
+  font: inherit;
+  color: var(--color-text);
+  text-align: left;
+  background: transparent;
+  border: 0;
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+  transition: background-color var(--motion-fast) var(--ease-out);
+}
+
+.level-button:hover {
+  background: var(--color-accent-bg);
+}
+
+.level-button__main {
+  display: grid;
+  flex: 1;
+  gap: var(--space-1);
+  min-width: 0;
+  padding-right: var(--space-3);
+}
+
+.level-button__text {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0 var(--space-2);
+  line-height: var(--leading-snug);
+}
+
+.level-button__xp {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.level-button__new {
+  margin-left: var(--space-2);
+  padding: 0 var(--space-2);
+  font-size: var(--text-sm);
+  color: var(--color-surface);
+  background: var(--color-accent);
+  border-radius: var(--radius-pill);
+}
+
+/* ---- The end of a quest or a game ---- */
+.xp-gained {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: var(--space-3);
+  align-items: center;
+  font-size: var(--text-md);
+}
+
+.xp-gained p {
+  margin: 0;
+}
+
+.xp-gained__main {
+  display: grid;
+  gap: var(--space-1);
+}
+
+.xp-gained__sum {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0 var(--space-2);
+}
+
+.xp-gained__sum strong {
+  font-size: var(--text-lg);
+  color: var(--color-gold-deep);
+}
+
+.xp-gained__level,
+.xp-gained__parts {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.xp-gained__new {
+  grid-column: 1 / -1;
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-3);
+  background: var(--color-gold-bg);
+  border: var(--border-width) solid var(--color-gold);
+  border-radius: var(--radius-md);
+}
+
+.xp-gained__rewards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3) var(--space-5);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.xp-gained__rewards li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.xp-gained__rewards small {
+  display: block;
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.xp-gained__rewards :is(.avatar, .reward-thing) {
+  width: var(--size-key-large);
+  background: var(--color-surface-raised);
+  border-radius: var(--radius-md);
+}
+
+.mode-card .xp-gained {
+  margin-bottom: var(--space-3);
+}
+
+/* ---- A thing for the house ---- */
+.reward-thing {
+  display: grid;
+  flex: none;
+  place-items: center;
+  aspect-ratio: 1;
+  overflow: hidden;
+}
+
+.reward-thing img {
+  width: 100%;
+  height: 100%;
+  padding: var(--space-1);
+  object-fit: contain;
+}
+
+/* A long, thin picture: the middle of it is enough. */
+.reward-thing[data-thing='lights'] img {
+  object-fit: cover;
+}
+
+.look-option .reward-thing {
+  width: 4.25rem;
+  background: var(--color-gold-bg);
+  border-radius: var(--radius-md);
+}
+
+.look-option:disabled .reward-thing {
+  filter: grayscale(1);
+  opacity: 0.55;
+}
+
+/* ---- The level page ---- */
+.book.level-page {
+  grid-template-rows: auto minmax(0, 1fr);
+}
+
+.level-page__now {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: var(--space-4);
+  align-items: center;
+}
+
+.level-page__now .level-badge {
+  width: var(--size-object-chip);
+  font-size: var(--text-2xl);
+}
+
+.level-page__now p {
+  margin: 0;
+}
+
+.level-page__name {
+  font-family: var(--font-title);
+  font-size: var(--text-xl);
+  font-weight: var(--weight-bold);
+}
+
+.level-page small {
+  font-family: var(--font-ui);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-regular);
+  color: var(--color-text-muted);
+}
+
+.level-page__xp {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 var(--space-3);
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.level-page__rewards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(7rem, 1fr));
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.level-page__rewards .look-option {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  grid-template-rows: auto auto auto 1fr;
+}
+
+.level-page__rewards .level-button__new {
+  position: absolute;
+  z-index: 1;
+  top: var(--space-1);
+  right: var(--space-1);
+}
+
+.level-page__state {
+  align-self: end;
+  font-weight: var(--weight-bold);
+}
+
+.look-option[aria-pressed='true'] .level-page__state {
+  color: var(--color-accent);
+}
+
+.level-page__rules {
+  margin: 0;
+}
+
+.level-page__rules div {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-1) 0;
+  border-bottom: 1px solid var(--color-border-soft);
+}
+
+.level-page__rules dd {
+  flex: none;
+  margin: 0;
+  font-weight: var(--weight-bold);
+  color: var(--color-gold-deep);
+}
+
+/* ---- What a thing in the hall says ---- */
+.home-says {
+  position: absolute;
+  z-index: var(--z-world-label);
+  width: max-content;
+  max-width: 16rem;
+  margin: 0;
+  padding: var(--space-2) var(--space-3);
+  font-size: var(--text-es);
+  text-align: center;
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  translate: -50% 0;
+  pointer-events: none;
+  animation: rise-in var(--motion-base) var(--ease-out) both;
+}
+
+.home-says small {
+  display: block;
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}

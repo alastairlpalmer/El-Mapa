@@ -131,6 +131,8 @@ export interface SceneDef {
   /** Where the player's own character stands. Missing = the player is not in this scene. */
   player?: Rect;
   scenery: readonly SceneryDef[];
+  /** Things that the player gets with the levels. Only the ones that the game asks for are shown. */
+  extras?: readonly SceneObjectDef[];
   objects: readonly SceneObjectDef[];
   ambient?: readonly AmbientDef[];
 }
