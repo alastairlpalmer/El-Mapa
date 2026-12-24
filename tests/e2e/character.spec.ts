@@ -69,5 +69,14 @@ test('make a character, change it, and keep it', async ({ page }) => {
   await page.getByTestId('open-character').click();
   await expect(edit.getByLabel('Your name')).toHaveValue('Sam');
   await expect(edit.locator('.character__stage')).toHaveAttribute('data-look', look ?? '');
+
+  // From the settings, Escape closes only the character screen, and the change stays.
+  await page.keyboard.press('Escape');
+  await page.getByRole('button', { name: 'Settings' }).click();
+  await page.getByRole('button', { name: 'Change your character' }).click();
+  await edit.getByLabel('Your name').fill('Robin');
+  await page.keyboard.press('Escape');
+  await expect(edit).toBeHidden();
+  await expect(page.locator('.player-setting strong')).toHaveText('Robin');
   expect(errors).toEqual([]);
 });

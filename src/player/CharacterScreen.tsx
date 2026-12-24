@@ -88,10 +88,13 @@ export function CharacterScreen({
   useEffect(() => {
     titleRef.current?.focus();
     const onKey = (event: KeyboardEvent) => {
-      if (event.key === 'Escape') closeNow.current();
+      if (event.key !== 'Escape') return;
+      // Before the settings panel hears it: that panel would close too, and lose the changes.
+      event.stopImmediatePropagation();
+      closeNow.current();
     };
-    window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
+    window.addEventListener('keydown', onKey, { capture: true });
+    return () => window.removeEventListener('keydown', onKey, { capture: true });
   }, []);
 
   if (!file) return null;
