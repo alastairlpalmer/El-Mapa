@@ -20,6 +20,7 @@ import {
 } from '@/lantern/lanternData';
 import { ModeProgress } from '@/modes/ModeProgress';
 import { TrueStory } from '@/modes/TrueStory';
+import { XpGained } from '@/progress/XpGained';
 import { useModeStore } from '@/modes/modeStore';
 import { startNight } from '@/lantern/nightSound';
 import { NightWalk } from '@/lantern/NightWalk';
@@ -171,6 +172,7 @@ export function LanternGame() {
               {C.done}
             </h1>
             <p className="mode-won">{C.won(screen.round.lights)}</p>
+            <XpGained />
             {purse}
             {screen.round.again.length > 0 && (
               <p>

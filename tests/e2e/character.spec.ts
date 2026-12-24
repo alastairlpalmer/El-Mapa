@@ -66,7 +66,9 @@ test('make a character, change it, and keep it', async ({ page }) => {
   if (upright) await page.setViewportSize(upright);
 
   await edit.getByRole('tab', { name: 'Clothes' }).click();
-  await edit.locator('[data-part="outfit"] .look-option').last().click();
+  // The cape opens at a high level.
+  await expect(edit.locator('[data-part="outfit"] [data-option="cape"]')).toBeDisabled();
+  await edit.locator('[data-part="outfit"] [data-option="jacket"]').click();
   const look = await edit.locator('.character__stage').getAttribute('data-look');
   await page.keyboard.press('Escape');
   await expect(edit).toBeHidden();
@@ -80,7 +82,7 @@ test('make a character, change it, and keep it', async ({ page }) => {
   // From the settings, Escape closes only the character screen, and the change stays.
   await page.keyboard.press('Escape');
   await page.getByRole('button', { name: 'Settings' }).click();
-  await page.getByRole('button', { name: 'Change your character' }).click();
+  await page.getByRole('button', { name: 'Change your character', exact: true }).click();
   await edit.getByLabel('Your name').fill('Robin');
   await page.keyboard.press('Escape');
   await expect(edit).toBeHidden();

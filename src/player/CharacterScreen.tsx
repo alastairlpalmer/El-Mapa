@@ -6,6 +6,7 @@ import { Avatar, type AvatarProps } from '@/player/Avatar';
 import { finishedZones, lookKey, randomLook, type LookPart } from '@/player/look';
 import { PLAYER_COPY as C } from '@/player/playerCopy';
 import { usePlayerLook } from '@/player/usePlayer';
+import { useLevel } from '@/progress/useProgress';
 import { useGameStore } from '@/store/gameStore';
 import { playSpanish, stopSpanish, useVoice } from '@/ui/audio';
 import { AudioButtons } from '@/ui/components/AudioButtons';
@@ -20,6 +21,7 @@ const TAB_PARTS: Record<Tab, readonly LookPart[]> = {
   face: ['skin', 'glasses', 'beard'],
   hair: ['hair', 'hairColour'],
   clothes: ['outfit', 'outfitColour'],
+  hat: ['hat'],
   keepsake: ['keepsake'],
 };
 /** How a choice shows itself. No entry = a colour. */
@@ -28,6 +30,7 @@ const PART_VIEW: Partial<Record<LookPart, AvatarProps['view']>> = {
   beard: 'face',
   glasses: 'face',
   outfit: 'clothes',
+  hat: 'face',
   keepsake: 'chest',
 };
 /** How long the character smiles after a change. */
@@ -50,6 +53,7 @@ export function CharacterScreen({
   const savePlayer = useGameStore((s) => s.savePlayer);
   const questProgress = useGameStore((s) => s.questProgress);
   const savedLook = usePlayerLook();
+  const { level } = useLevel();
 
   const [look, setLook] = useState<CharacterLook>(savedLook);
   const [name, setName] = useState(profile?.playerName ?? '');
@@ -110,9 +114,15 @@ export function CharacterScreen({
   };
 
   const done = finishedZones(bookContent().zones, questProgress);
+  /** Why the player does not have this choice yet. Null = the player has it. */
   const lockedBy = (option: LookOption): string | null => {
+    if (option.level !== undefined && option.level > level) return C.levelLocked(option.level);
     if (option.zone === undefined || done.has(option.zone)) return null;
-    return bookContent().zones.find((z) => z.zone === option.zone)?.name.es ?? '';
+    return C.keepsakeLocked(bookContent().zones.find((z) => z.zone === option.zone)?.name.es ?? '');
+  };
+  const has = (part: LookPart, id: string) => {
+    const option = file.parts.find((p) => p.id === part)?.options.find((o) => o.id === id);
+    return option !== undefined && lockedBy(option) === null;
   };
   // Hair colour has no effect with no hair and no beard.
   const shows = (part: LookPart) =>
@@ -120,7 +130,7 @@ export function CharacterScreen({
     look.beard !== 'none' ||
     (look.hair !== 'none' && look.hair !== 'scarf');
   const tabs = (Object.keys(C.tabs) as Tab[]).filter(
-    (t) => !first || (t !== 'name' && t !== 'keepsake'),
+    (t) => !first || (t !== 'name' && t !== 'hat' && t !== 'keepsake'),
   );
 
   return (
@@ -163,7 +173,7 @@ export function CharacterScreen({
               type="button"
               className="button button--quiet button--small"
               onClick={() => {
-                setLook(randomLook(look.keepsake));
+                setLook(randomLook(look, has));
                 setSaid(null);
                 stopSpanish();
                 react();
@@ -233,27 +243,31 @@ export function CharacterScreen({
                     <span lang="es">{part.title.es}</span>{' '}
                     <span className="character__en">{part.title.en}</span>
                   </legend>
+                  {id === 'hat' && <p className="character__help">{C.hatHelp}</p>}
                   {id === 'keepsake' && <p className="character__help">{C.keepsakeHelp}</p>}
                   <div className="character__options" data-kind={view ? 'picture' : 'colour'}>
-                    {part.options.map((option) => (
-                      <OptionButton
-                        key={option.id}
-                        option={option}
-                        chosen={look[id] === option.id}
-                        locked={lockedBy(option)}
-                        picture={
-                          view ? (
-                            <Avatar look={{ ...look, [id]: option.id }} view={view} />
-                          ) : (
-                            <span
-                              className="swatch"
-                              style={{ background: `var(--color-player-${option.id})` }}
-                            />
-                          )
-                        }
-                        onChoose={() => choose(id, option)}
-                      />
-                    ))}
+                    {part.options
+                      // A new player sees only what they can choose now.
+                      .filter((option) => !first || option.level === undefined)
+                      .map((option) => (
+                        <OptionButton
+                          key={option.id}
+                          option={option}
+                          chosen={look[id] === option.id}
+                          locked={lockedBy(option)}
+                          picture={
+                            view ? (
+                              <Avatar look={{ ...look, [id]: option.id }} view={view} />
+                            ) : (
+                              <span
+                                className="swatch"
+                                style={{ background: `var(--color-player-${option.id})` }}
+                              />
+                            )
+                          }
+                          onChoose={() => choose(id, option)}
+                        />
+                      ))}
                   </div>
                 </fieldset>
               );
@@ -299,7 +313,7 @@ function OptionButton({
 }: {
   option: LookOption;
   chosen: boolean;
-  /** The name of the region that gives this choice. Null = the player has it. */
+  /** What the player needs for this choice. Null = the player has it. */
   locked?: string | null;
   picture?: React.ReactNode;
   onChoose: () => void;
@@ -322,7 +336,7 @@ function OptionButton({
           option.en
         ) : (
           <>
-            <Icon name="lock" /> {C.keepsakeLocked(locked)}
+            <Icon name="lock" /> {locked}
           </>
         )}
       </span>

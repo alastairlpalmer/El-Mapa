@@ -12,6 +12,7 @@ import type {
   LanternFile,
   MessagesFile,
   PlayerFile,
+  ProgressFile,
   Letter,
   Postcard,
   Quest,
@@ -67,6 +68,7 @@ export interface ContentBundle {
   lantern?: Sourced<LanternFile>;
   messages?: Sourced<MessagesFile>;
   player?: Sourced<PlayerFile>;
+  progress?: Sourced<ProgressFile>;
   echo?: Sourced<EchoFile>;
   challenge?: Sourced<ChallengeFile>;
   /** true = powers.json exists but did not pass its schema. */
@@ -1182,6 +1184,7 @@ export function summarizeContent(bundle: ContentBundle): ContentSummary {
   if (bundle.lantern) countReview(bundle.lantern.data.review);
   if (bundle.messages) countReview(bundle.messages.data.review);
   if (bundle.player) countReview(bundle.player.data.review);
+  if (bundle.progress) countReview(bundle.progress.data.review);
   if (bundle.echo) countReview(bundle.echo.data.review);
   if (bundle.challenge) countReview(bundle.challenge.data.review);
   for (const zone of bundle.zones) {

@@ -8,6 +8,7 @@ import type { ObjectVisualState } from '@/scenes/types';
 import { sceneController, useSceneStore } from '@/scenes/sceneStore';
 import { lookKey, lookLayers } from '@/player/look';
 import { usePlayerLook } from '@/player/usePlayer';
+import { homeObject, useHomeItems } from '@/progress/useProgress';
 import { useGameStore } from '@/store/gameStore';
 import { playSpanish, useVoice } from '@/ui/audio';
 import { objectOfWord, wordObjectEntries } from '@/ui/contentLookup';
@@ -51,7 +52,7 @@ export function useSceneDirector(): void {
 
   // The player is at home between the quests.
   const look = usePlayerLook();
-  const inHall = atHome && phase === 'door' && night === null;
+  const inHall = atHome && phase === 'door' && !night;
   useEffect(() => {
     if (!inHall) {
       sceneController.setPlayer(null);
@@ -72,6 +73,13 @@ export function useSceneDirector(): void {
       },
     });
   }, [look, inHall]);
+
+  // The things that the player got with the levels. Not in a quest: there, the things are the task.
+  const home = useHomeItems();
+  useEffect(() => {
+    const shown = inHall ? home.filter((item) => item.shown) : [];
+    sceneController.setExtras(shown.map((item) => homeObject(item.id)));
+  }, [home, inHall]);
 
   useEffect(() => {
     sceneController.setReducedMotion(reducedMotion);

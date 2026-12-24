@@ -80,6 +80,7 @@ export function collectVoiceLines(bundle: ContentBundle): VoiceLine[] {
   for (const option of [
     ...(bundle.player?.data.address ?? []),
     ...(bundle.player?.data.parts ?? []).flatMap((part) => part.options),
+    ...(bundle.progress?.data.home ?? []),
   ]) {
     add('', option.line.es);
   }

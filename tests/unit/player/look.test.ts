@@ -30,7 +30,7 @@ describe('the look of the player', () => {
     const art = (await import(/* @vite-ignore */ path)) as Record<string, Record<string, string>>;
     const css = readFileSync(resolve(process.cwd(), 'src/ui/tokens.css'), 'utf8');
     const colours = { ...art.SKINS, ...art.HAIR_COLOURS, ...art.CLOTH_COLOURS };
-    expect(Object.keys(colours)).toHaveLength(18);
+    expect(Object.keys(colours)).toHaveLength(22);
     for (const [id, hex] of Object.entries(colours)) {
       expect(css).toContain(`--color-player-${id}: ${hex.toLowerCase()};`);
     }
@@ -68,7 +68,7 @@ describe('the look of the player', () => {
 
   it('a character by chance is a real one and keeps the keepsake', () => {
     for (const value of [0, 0.3, 0.62, 0.999]) {
-      const look = randomLook('shell', () => value);
+      const look = randomLook({ hat: 'cap', keepsake: 'shell' }, undefined, () => value);
       expect(lookOf(look)).toEqual(look);
       expect(look.keepsake).toBe('shell');
     }

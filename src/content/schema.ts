@@ -841,6 +841,8 @@ export const LookOptionSchema = z.strictObject({
   line: z.strictObject({ es: SpanishTextSchema, en: EnglishTextSchema }),
   /** A keepsake: the player gets it at the end of this zone. */
   zone: z.number().int().min(1).max(12).optional(),
+  /** The player gets it at this level (src/progress). */
+  level: z.number().int().min(2).optional(),
 });
 
 export const PlayerFileSchema = z.strictObject({
@@ -859,6 +861,41 @@ export const PlayerFileSchema = z.strictObject({
 });
 
 // ---------------------------------------------------------------------------
+// Levels: the titles, and the things for the house
+// ---------------------------------------------------------------------------
+
+/** A thing for the hall of La Casa. Its place is in src/scenes/defs/casaHall.ts ("home.<id>"). */
+export const HomeItemSchema = z.strictObject({
+  id: z.string().regex(/^[a-z]+$/),
+  level: z.number().int().min(2),
+  es: SpanishTextSchema,
+  en: EnglishTextSchema,
+  /** What the player hears when they touch it. */
+  line: z.strictObject({ es: SpanishTextSchema, en: EnglishTextSchema }),
+});
+
+export const ProgressFileSchema = z.strictObject({
+  review: ReviewStatusSchema,
+  /** The name of the player's level, from this level on. In order; the first is level 1. */
+  titles: z
+    .array(
+      z.strictObject({
+        level: z.number().int().min(1),
+        es: SpanishTextSchema,
+        en: EnglishTextSchema,
+      }),
+    )
+    .min(1)
+    .refine(
+      (all) => all.every((t, i) => t.level > (all[i - 1]?.level ?? 0)) && all[0]?.level === 1,
+      {
+        message: 'the titles must be in order, and the first is for level 1',
+      },
+    ),
+  home: z.array(HomeItemSchema),
+});
+
+// ---------------------------------------------------------------------------
 // Types
 // ---------------------------------------------------------------------------
 
@@ -867,6 +904,8 @@ export type Stamp = z.infer<typeof StampSchema>;
 export type MessagesFile = z.infer<typeof MessagesFileSchema>;
 export type LookOption = z.infer<typeof LookOptionSchema>;
 export type PlayerFile = z.infer<typeof PlayerFileSchema>;
+export type HomeItem = z.infer<typeof HomeItemSchema>;
+export type ProgressFile = z.infer<typeof ProgressFileSchema>;
 
 export type LanternPlace = z.infer<typeof LanternPlaceSchema>;
 export type LanternSecret = z.infer<typeof LanternSecretSchema>;

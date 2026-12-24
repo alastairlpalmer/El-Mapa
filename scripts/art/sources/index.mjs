@@ -1,6 +1,7 @@
 import { bookArt } from './book.mjs';
 import { casaArt } from './casa.mjs';
 import { characterArt } from './characters.mjs';
+import { homeArt } from './home.mjs';
 import { playerArt } from './player.mjs';
 import { portraitArt } from './portraits.mjs';
 import { puebloArt } from './pueblo.mjs';
@@ -29,6 +30,7 @@ export const ART = [
   ...characterArt,
   ...portraitArt,
   ...playerArt,
+  ...homeArt,
   ...casaArt,
   ...puebloArt,
   ...wordArt,

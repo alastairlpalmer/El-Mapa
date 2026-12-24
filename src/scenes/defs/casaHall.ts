@@ -1,7 +1,16 @@
 import { glow, object, part } from '@/scenes/defs/art';
 import { OVERSCAN_RECT } from '@/scenes/layout';
 import { PALETTE } from '@/scenes/palette';
-import type { SceneDef } from '@/scenes/types';
+import type { Rect, SceneDef, SceneObjectDef } from '@/scenes/types';
+
+/** A thing that the player gets with a level (content/progress/progress.json). */
+const home = (id: string, rect: Rect): SceneObjectDef => ({
+  id: `home.${id}`,
+  kind: 'prop',
+  layer: 'mid',
+  texture: { path: `art/home/${id}.webp` },
+  rect,
+});
 
 /**
  * The hall of La Casa (screen S2b).
@@ -93,6 +102,16 @@ export const casaHall: SceneDef = {
       texture: object('lampara'),
       rect: { x: 1375, y: 272, width: 150, height: 430 },
     },
+  ],
+  extras: [
+    // Above the home card, and inside the part that a phone shows (not the tree and the telescope).
+    // The cat lies on the radio.
+    home('lights', { x: 560, y: 44, width: 800, height: 100 }),
+    home('cat', { x: 806, y: 312, width: 130, height: 84 }),
+    home('guitar', { x: 1278, y: 146, width: 100, height: 252 }),
+    home('globe', { x: 1062, y: 365, width: 86, height: 115 }),
+    home('lemon', { x: 1560, y: 372, width: 220, height: 340 }),
+    home('telescope', { x: 200, y: 400, width: 230, height: 326 }),
   ],
   ambient: [
     {

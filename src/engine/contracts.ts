@@ -96,8 +96,17 @@ export interface PlayerSettings {
   messages?: MessagesSave;
   /** Best results of the challenge replays (Desafío), by the id of the written quest. */
   challenges?: Record<string, ChallengeSave>;
+  /** Levels: what the player saw, and what they put away. The XP itself is not saved. */
+  levels?: LevelsSave;
   /** The look of the player's character. Missing = the player did not make one yet. */
   character?: CharacterLook;
+}
+
+export interface LevelsSave {
+  /** The level when the player last opened the level page. */
+  seen: number;
+  /** Things for the house that the player put away (ids of content/progress/progress.json). */
+  hidden: string[];
 }
 
 export interface MessagesSave {
@@ -120,6 +129,7 @@ export interface CharacterLook {
   glasses: string;
   outfit: string;
   outfitColour: string;
+  hat: string;
   keepsake: string;
 }
 
