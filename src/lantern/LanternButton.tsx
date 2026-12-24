@@ -33,7 +33,7 @@ export function LanternButton() {
     >
       <Icon name="lantern" />
       <ModeButtonText help={C.buttonHelp}>{C.button}</ModeButtonText>
-      {fresh && <span className="mode-button__new">{C.newPage}</span>}
+      {fresh && <span className="mode-button__new">{C.fresh}</span>}
     </button>
   );
 }

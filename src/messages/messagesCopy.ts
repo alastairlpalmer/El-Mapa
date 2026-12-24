@@ -2,7 +2,8 @@
 export const MESSAGES_COPY = {
   button: 'Messenger',
   buttonHelp: 'Carry a message',
-  fresh: 'New story',
+  fresh: 'New',
+  newStory: 'New story',
   intro: 'People have messages for each other. Listen, carry them, and say them.',
   choose: 'Where do you want to carry messages?',
   known: (n: number, total: number) => `${n} of ${total} known`,
@@ -13,6 +14,7 @@ export const MESSAGES_COPY = {
   home: 'Back to La Casa',
   album: 'Stamp album',
   stamps: (n: number) => `${n} ${n === 1 ? 'stamp' : 'stamps'}`,
+  unit: (n: number) => (n === 1 ? 'stamp' : 'stamps'),
   next: (n: number) => `${n} more ${n === 1 ? 'stamp opens' : 'stamps open'} the next story.`,
   all: 'You opened every story.',
   locked: (n: number) => `Opens at ${n} stamps`,

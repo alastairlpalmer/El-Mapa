@@ -1494,6 +1494,7 @@ button.chip {
 .settings {
   animation: slide-in var(--motion-base) var(--ease-out) both;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   align-content: start;
   gap: var(--space-3);
   width: min(100%, 28rem);
@@ -1598,6 +1599,14 @@ button.chip {
   border-radius: calc(var(--radius-md) - var(--size-hairline-gap));
   cursor: pointer;
   transition: background-color var(--motion-fast) var(--ease-out);
+}
+
+/* A very small phone: the longest pair still fits with large text. */
+@media (max-width: 22rem) {
+  .segmented__item {
+    padding: 0 var(--space-1);
+    font-size: var(--text-sm);
+  }
 }
 
 .segmented__item:hover {
@@ -2026,7 +2035,9 @@ button.chip {
 /* ---- Rosa's book: map, museum, journal, stats (Phase 3) ------------------ */
 .home__book {
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+  /* Each name has its own width, so long names do not touch. */
+  grid-template-columns: repeat(6, auto);
+  justify-content: space-between;
   gap: var(--space-1);
   padding-top: var(--space-2);
   border-top: 1px solid var(--color-border-soft);
@@ -2908,4 +2919,15 @@ button.chip {
 /* ---- Favours (side quests) on the map page -------------------------------- */
 .map-favours {
   margin-top: var(--space-5);
+}
+
+/* ---- El Pozo de los Ecos button (in the row of free games) ---------------- */
+.button.echo-button {
+  color: var(--color-surface-raised);
+  background: var(--color-villaluz-shadow-deep);
+  border-color: var(--color-villaluz-shadow);
+}
+
+.button.echo-button:hover {
+  background: var(--color-villaluz-indigo);
 }

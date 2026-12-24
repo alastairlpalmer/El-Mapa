@@ -21,7 +21,11 @@ Free play. It trains two skills that the night walk does not: to understand a fu
 
 - The first round has 2 messages. The next five have 3. Then 4.
 - One place is for a message that the player knows, if there is one. The others are new, in the order of the story.
-- Each person gives one message in a round.
+- The message that the player said longest ago comes back first.
+- When the game has to show a known message, it is new again.
+- Each person gives one message in a round. Nobody waits for their own message. With one possible message, the player does not pick.
+- `mix`: from 8 known messages in two zones, a round with messages from every zone. All from memory.
+- A zone where the player knows every message has a star.
 - Stamps never go down. No timer. After two wrong sentences the game shows the answer. The message comes back later.
 - A message gives no rating to the word progress, the same as a review sentence.
 - A message opens when its quest is complete.
@@ -33,6 +37,7 @@ Free play. It trains two skills that the night walk does not: to understand a fu
 | ---------- | --------------------------------------------------------------------------------------------------- |
 | `homes`    | A person and the scene where they stand                                                             |
 | `messages` | `after` = the quest. Use only words and grammar that the player met by then. `also` = other orders. |
+| `mix`      | The name of the round with all zones                                                                |
 | `names`    | Names that can start a sentence. They keep the capital on a tile.                                   |
 | `stamps`   | A story. It needs a source. The picture is optional.                                                |
 

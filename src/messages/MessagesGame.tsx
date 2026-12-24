@@ -16,11 +16,12 @@ import {
 } from '@/messages/messagesData';
 import { createRun, NO_STAMPS, saveAfter, stampsOf, type Run } from '@/messages/run';
 import { useModeStore } from '@/modes/modeStore';
+import { ModeProgress } from '@/modes/ModeProgress';
 import { TrueStory } from '@/modes/TrueStory';
 import { useGameStore } from '@/store/gameStore';
 import { assetUrl } from '@/ui/asset';
 import { stopSpanish } from '@/ui/audio';
-import { MAP_PICTURE, MAP_PINS, regionPicture } from '@/ui/bookArt';
+import { MAP_PICTURE, regionPicture } from '@/ui/bookArt';
 import { Icon } from '@/ui/icons';
 import { playSound } from '@/ui/sfx';
 import '@/messages/messages.css';
@@ -96,6 +97,7 @@ export function MessagesGame() {
     <p className="messages-purse" data-testid="messages-stamps">
       <Icon name="message" /> {C.stamps(save.stamps)}
       <span>{toNext === null ? C.all : C.next(toNext)}</span>
+      <ModeProgress value={save.stamps} steps={file.stamps.map((s) => s.stamps)} />
     </p>
   );
 
@@ -135,7 +137,7 @@ export function MessagesGame() {
               >
                 <Icon name="journal" /> {C.album}
                 {stories.length > save.storiesRead && (
-                  <span className="mode-button__new">{C.fresh}</span>
+                  <span className="mode-button__new">{C.newStory}</span>
                 )}
               </button>
               <button type="button" className="button button--quiet" onClick={leave}>
@@ -208,15 +210,13 @@ function RegionButton({
   known?: number;
   onStart: () => void;
 }) {
-  // A zone with no place on the painted map has no picture yet.
-  const picture =
-    region.zone === MIX ? MAP_PICTURE : MAP_PINS[region.zone] ? regionPicture(region.zone) : null;
+  const picture = region.zone === MIX ? MAP_PICTURE : regionPicture(region.zone);
   const total = region.messages.length;
   const complete = known === total;
   return (
     <li>
       <button type="button" className="mode-place" data-zone={region.zone} onClick={onStart}>
-        {picture && <img src={assetUrl(picture)} alt="" loading="lazy" />}
+        <img src={assetUrl(picture)} alt="" loading="lazy" />
         <span className="mode-place__name">
           <span lang="es">{name}</span>
           <small>

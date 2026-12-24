@@ -134,6 +134,23 @@ export function inBag(run: Run): Message[] {
   return run.bag.filter((m) => !gone.has(m.id));
 }
 
+/** The start with each person. */
+const fresh = { tries: 0, helped: false, wrongPicks: [], part: 'pick' as const };
+
+/** Messages that can be for this person: all in the bag, but not their own. */
+export function choices(run: Run): Message[] {
+  const to = currentMessage(run)?.to;
+  return inBag(run).filter((m) => m.from !== to);
+}
+
+/** The player is with the next person. With only one possible message there is nothing to pick. */
+function arrive(run: Run, at: number): Run {
+  const next: Run = { ...run, ...fresh, phase: at < run.route.length ? 'deliver' : 'end', at };
+  const [only, ...others] = choices(next);
+  if (!only || others.length > 0) return next;
+  return { ...next, part: 'say', memory: next.known.includes(only.id) };
+}
+
 export function stampsOf(run: Run): number {
   return run.results.reduce((sum, r) => sum + STAMPS[r.result], 0);
 }
@@ -152,8 +169,6 @@ export type RunAction =
   /** The answer checker looked at the sentence. */
   | { type: 'say'; verdict: Verdict };
 
-const fresh = { tries: 0, helped: false, wrongPicks: [], part: 'pick' as const };
-
 export function runReducer(run: Run, action: RunAction): Run {
   const message = currentMessage(run);
   if (!message) return run;
@@ -161,7 +176,7 @@ export function runReducer(run: Run, action: RunAction): Run {
   if (run.phase === 'collect') {
     if (action.type !== 'continue') return run;
     const at = run.at + 1;
-    return at < run.bag.length ? { ...run, at } : { ...run, ...fresh, phase: 'deliver', at: 0 };
+    return at < run.bag.length ? { ...run, at } : arrive(run, 0);
   }
 
   const finish = (result: Result): Run => ({
@@ -172,8 +187,7 @@ export function runReducer(run: Run, action: RunAction): Run {
 
   if (run.part === 'done') {
     if (action.type !== 'continue') return run;
-    const at = run.at + 1;
-    return { ...run, ...fresh, at, phase: at < run.route.length ? 'deliver' : 'end' };
+    return arrive(run, run.at + 1);
   }
 
   if (run.part === 'pick') {

@@ -6,6 +6,10 @@
   width: 100%;
 }
 
+.door__modes > * {
+  flex: 1 1 5.5rem;
+}
+
 .door__modes:empty {
   display: none;
 }
@@ -18,11 +22,6 @@
 
 .button.messages-button:hover {
   background: var(--color-villaluz-sun-pale);
-}
-
-.messages-button .mode-button__new {
-  color: var(--color-gold-bg);
-  background: var(--color-gold-deep);
 }
 
 .messages-purse {
@@ -165,6 +164,7 @@
 }
 
 .errand__stamps {
+  white-space: nowrap;
   display: flex;
   align-items: center;
   gap: var(--space-2);
@@ -337,7 +337,7 @@
 /* ---- The album ---- */
 .album {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(6rem, 1fr));
   gap: var(--space-3);
   margin: var(--space-4) 0 0;
   /* Room for the line around the open stamp. */
@@ -422,4 +422,15 @@ button.stamp {
 .stamp[data-locked] > .icon {
   color: var(--color-text-muted);
   background: var(--color-surface-sunken);
+}
+
+/* A full bag needs the room on a phone. */
+@media (max-width: 480px) {
+  .errand__unit {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
 }
