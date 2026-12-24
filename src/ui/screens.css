@@ -2865,3 +2865,11 @@ button.chip {
 .map-favours {
   margin-top: var(--space-5);
 }
+
+/* ---- El Pozo de los Ecos button (in the row of free games) ---------------- */
+.button.echo-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+}

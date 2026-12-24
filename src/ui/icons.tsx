@@ -32,6 +32,8 @@ const PATHS = {
   offline:
     'M4 4l16 16M7.2 18.4h9.6M6.6 18.4a4.2 4.2 0 0 1-.4-8.4M9.6 6.6a5.6 5.6 0 0 1 7.8 4.2 3.8 3.8 0 0 1 2.6 5.4',
   lock: 'M6.4 11h11.2v8.6H6.4ZM8.6 11V8.2a3.4 3.4 0 0 1 6.8 0V11',
+  /** A well with sound rings: El Pozo de los Ecos. */
+  well: 'M5 12.6h14v7.2H5ZM5 15.8h14M8.4 12.6V8.8M15.6 12.6V8.8M6.8 8.8h10.4M9.6 5.6a3.4 3.4 0 0 1 4.8 0M8 4a5.6 5.6 0 0 1 8 0',
 } as const;
 
 export type IconName = keyof typeof PATHS;

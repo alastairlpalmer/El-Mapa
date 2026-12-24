@@ -7,6 +7,7 @@
 import type { z } from 'zod';
 import {
   GrammarFileSchema,
+  EchoFileSchema,
   LanternFileSchema,
   MessagesFileSchema,
   LetterSchema,
@@ -86,6 +87,12 @@ export function parseContentFiles(files: RawContentFiles, rootLabel = 'content')
       const data = parse(file, GrammarFileSchema, raw);
       if (data) bundle.grammar = { file, data };
       else bundle.grammarBroken = true;
+      continue;
+    }
+
+    if (relPath === 'echo/echo.json') {
+      const data = parse(file, EchoFileSchema, raw);
+      if (data) bundle.echo = { file, data };
       continue;
     }
 
