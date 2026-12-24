@@ -589,14 +589,15 @@ Laptop: the card is in the centre (maximum 560 px). The hall is behind it, in it
 
 **Elements**
 
-| Row            | Content                              | Notes                                                                                |
-| -------------- | ------------------------------------ | ------------------------------------------------------------------------------------ |
-| New words      | Count + word chips (`lang="es"`).    | A tap on a chip plays the word. Not a lookup. "+12" opens the full list in the card. |
-| Reviewed words | Count.                               | 0 on day 1: the row shows "0", it is not hidden, so the layout is the same each day. |
-| Map progress   | One line + small picture of the map. | Examples below.                                                                      |
-| Days played    | "Day N in Villaluz".                 | N = count of dates in `daysPlayed`. Never "streak". Never a broken chain.            |
-| Closing line   | One line.                            | Changes by case.                                                                     |
-| Save state     | One small line.                      | See `flows.md` section 4.1.                                                          |
+| Row            | Content                              | Notes                                                                                 |
+| -------------- | ------------------------------------ | ------------------------------------------------------------------------------------- |
+| New words      | Count + word chips (`lang="es"`).    | A tap on a chip plays the word. Not a lookup. "+12" opens the full list in the card.  |
+| Reviewed words | Count.                               | 0 on day 1: the row shows "0", it is not hidden, so the layout is the same each day.  |
+| XP             | XP of this visit, the level, a bar.  | Under the new words. At a new level: the title and the rewards. See `docs/levels.md`. |
+| Map progress   | One line + small picture of the map. | Examples below.                                                                       |
+| Days played    | "Day N in Villaluz".                 | N = count of dates in `daysPlayed`. Never "streak". Never a broken chain.             |
+| Closing line   | One line.                            | Changes by case.                                                                      |
+| Save state     | One small line.                      | See `flows.md` section 4.1.                                                           |
 
 Not on this screen: accuracy percent, time played, scores, stars, comparison with other days. (Accuracy is on the stats screen in Phase 3.)
 
