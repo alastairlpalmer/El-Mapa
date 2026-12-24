@@ -26,11 +26,11 @@ The plan has no phase number for Zone 4 ("Later: Zones 3–6"). The owner asked 
 
 ## Open points
 
-| Point                                       | Owner             |
-| ------------------------------------------- | ----------------- |
-| Zone 4 art is placeholder                   | Visual work       |
-| Voices for the new lines                    | Voice work        |
-| Native-speaker review                       | Owner             |
-| Cultural adviser review (plan, zone styles) | Owner             |
-| Owner play session                          | Owner             |
-| Water-ripple time-travel effect             | Later: `IDEAS.md` |
+| Point                                                                               | Owner                      |
+| ----------------------------------------------------------------------------------- | -------------------------- |
+| Scenes are nature backgrounds only, with no people (owner decision, art bible 16.4) | Visual work, with advisers |
+| Voices for the new lines                                                            | Voice work                 |
+| Native-speaker review                                                               | Owner                      |
+| Cultural adviser review (plan, zone styles)                                         | Owner                      |
+| Owner play session                                                                  | Owner                      |
+| Water-ripple time-travel effect                                                     | Later: `IDEAS.md`          |
