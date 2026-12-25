@@ -125,3 +125,17 @@ A native speaker has not checked the new sentences.
 
 1. The home screen has one main button. It is always the next step.
 2. A new game goes in the group below, with one line of help of at most five words.
+
+## Think first (25 December 2026, the owner's request)
+
+The English is hidden by default, also for a saved game. It shows when the player presses "English", needs the second hint, or has answered.
+
+| Place                    | Before                     | Now                                                         |
+| ------------------------ | -------------------------- | ----------------------------------------------------------- |
+| Dialogue and choices     | English at a first meeting | Hidden. It shows after the answer                           |
+| Dialogue with no task    | English at a first meeting | Hidden. The button shows it                                 |
+| Cards of new words       | English at once            | Picture, sound and Spanish. The button shows the English    |
+| Letters                  | English at a first meeting | Hidden, also between two questions about the same letter    |
+| Many mistakes in a quest | English at once            | The first hint shows. The English comes with the second one |
+
+"At once" in Settings, Learning, English hints brings the English back. Instructions, menus and quest titles keep their English.

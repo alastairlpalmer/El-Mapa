@@ -789,7 +789,7 @@ function completeTask(
 
   const words = practisedWords(task);
   for (const wordId of words) {
-    // First meeting with the text and the English in view: no retrieval, so no rating.
+    // First meeting: the word card came just before, or comes now. No retrieval, so no rating.
     // name_object is a real retrieval, also directly after its card (UX 5.5).
     const firstMeeting =
       item.pass === 'first' && beat.newHere.includes(wordId) && task.type !== 'name_object';
@@ -832,6 +832,8 @@ function completeTask(
   });
   beat.phase = 'feedback';
   beat.feedback = feedback;
+  // The meaning shows after each answer, also when the player closed it before.
+  beat.englishOn = null;
   beat.result = { firstTryCorrect, rating, tries };
   // The player's own Spanish is said aloud: each answer ends with its right sound.
   if (saysAnswer(task)) events.push({ type: 'audio_cue', what: 'answer', rate: 'normal' });
@@ -1737,37 +1739,23 @@ function progressOf(state: QuestRunState, ctx: QuestContext): ProgressView {
 }
 
 /**
- * Is the English line in view? The player's own choice wins. Then support
- * level 2. Then the automatic cases (setting "always", a first meeting, more
- * support), but never for a listening line whose text is still hidden.
+ * Is the English line in view? The player thinks first: the English is hidden
+ * until the player asks for it, needs support level 2, or has answered. The
+ * setting "always" shows it at once, but never for a listening line whose text
+ * is still hidden. A letter stays hidden after an answer, because the next
+ * task often asks about the same letter.
  */
 function englishVisible(state: QuestRunState, ctx: QuestContext, step: Step): boolean {
   const beat = state.beat;
   if (beat.englishOn !== null) return beat.englishOn;
   if (beat.kind === 'task' && beat.hintLevel >= 2) return true;
 
-  let firstMeeting = beat.newHere.length > 0;
-  let hidden = false;
-  if (beat.kind === 'task' && step.kind === 'task') {
-    hidden = beat.phase !== 'feedback' && promptHidden(step, ctx);
-    if (step.type === 'name_object') {
-      firstMeeting =
-        state.introduced.includes(step.word) &&
-        (beat.phase === 'feedback' || !state.ratedWords.includes(step.word));
-    }
+  const always = ctx.settings?.englishHints === 'always';
+  if (beat.kind !== 'task' || step.kind !== 'task') return always;
+  if (beat.phase === 'feedback') {
+    return always || !(step.type === 'read_choose' && step.letter !== undefined);
   }
-  // After a listening task the meaning always shows: a player can write a sound and not know it.
-  const heard =
-    beat.kind === 'task' &&
-    step.kind === 'task' &&
-    beat.phase === 'feedback' &&
-    step.prompt?.audioOnly === true;
-  const automatic =
-    heard ||
-    ctx.settings?.englishHints === 'always' ||
-    firstMeeting ||
-    supportMode(state) === 'more';
-  return automatic && !hidden;
+  return always && !promptHidden(step, ctx);
 }
 
 /** Also used by the story page, where a finished letter can be read again. */

@@ -198,7 +198,7 @@
         "es": "¿Qué tal?",
         "en": "How are you?"
       },
-      "instruction": "Answer him. Tap the words in order.",
+      "instruction": "Say you are fine, thank him, and ask him back. Tap the words in order.",
       "tiles": ["Bien,", "gracias.", "¿Y", "usted?", "tú?"],
       "answer": ["Bien, gracias. ¿Y usted?"],
       "en": "Fine, thanks. And you?",

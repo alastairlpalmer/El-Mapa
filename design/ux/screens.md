@@ -433,11 +433,11 @@ Chunks: a tap on a word that is part of a chunk ("para" in "para ti") marks the 
 ├──── ● ─ ○ ─ ○ ─ ○ ─ ○ ─ ○ ────┤
 │ JAVI                 ▶   🐢  │  speaker name · play · play slowly
 │ Soy Javi. Soy el cartero.    │  caption (Spanish line), --text-es
-│ I am Javi. I am the postman. │  English: first meeting only, smaller
+│ I am Javi. I am the postman. │  English: only after a tap, smaller
 │ ┌──────────────────────────┐ │
 │ │        Continue          │ │  or the task's response area
 │ └──────────────────────────┘ │
-│ (EN) English                 │  only if the English line is hidden
+│ (EN) English                 │  shows the English line
 └──────────────────────────────┘
 ```
 
@@ -449,7 +449,7 @@ Chunks: a tap on a word that is part of a chunk ("para" in "para ti") marks the 
 | Depth of field, light on the speaker        | Scene   | Starts when the dialogue starts. Camera does not move while text is on screen.                                                                                  |
 | Speaker name                                | Overlay | Small label in capitals is allowed for the name only (a name, not Spanish text to learn). With the role at the first meeting: "JAVI · el cartero" after step 2. |
 | Spanish line (caption)                      | Overlay | Shows with the audio. New words of this beat are in bold. Each word can be tapped for its meaning (same popover and lookup rule as S4).                         |
-| English line                                | Overlay | Shows at the first meeting of a line that has new words. After that it is hidden. "English" button (key T) shows it.                                            |
+| English line                                | Overlay | Hidden. In a task, it shows after the answer. "English" button (key T) shows it.                                                                                |
 | Audio buttons                               | Overlay | "Play" (R), "Play slowly" (S, 0.75×). The line plays one time by itself when it appears.                                                                        |
 | "Continue"                                  | Overlay | Shows when the line has no task. Has focus.                                                                                                                     |
 | Player's own line                           | Overlay | After a correct answer the player's line shows as a second bubble, right side: "TÚ · ¡Hola!" and it is spoken by the model voice.                               |
@@ -513,7 +513,7 @@ Sequence (normal motion, about 1 second):
 │        └──────────┘          │
 ├──── ● ─ ● ─ ● ─ ● ─ ● ─ ● ────┤
 │ ✓  la puerta            ▶    │  feedback banner: tick + word + audio
-│    the door                  │  English: first meeting only
+│    the door                  │  English: only after a tap
 │ ┌──────────────────────────┐ │
 │ │        Continue          │ │  active at once
 │ └──────────────────────────┘ │
@@ -654,7 +654,7 @@ Not on this screen: accuracy percent, time played, scores, stars, comparison wit
 │ Voices  ▁▂▃▅▆  Music  ▁▂▃    │
 │ LEARNING                     │
 │ New words a day    ‹  15  ›  │
-│ English hints   Ask / Always │
+│ English  After I try/At once │
 │ YOU · ACCOUNT · KEYS · SAVE  │
 │ …                            │
 └──────────────────────────────┘
@@ -685,7 +685,7 @@ Phone: full-screen sheet, one column, groups under each other, scrolls. Laptop: 
 | Sound    | Music volume                            | Slider                              | 0–100                                                                                | 60                                                  | 1     |
 | Sound    | Sounds volume (background and effects)  | Slider                              | 0–100                                                                                | 70                                                  | 1     |
 | Learning | New words a day                         | Stepper                             | 5 to 30, step 5                                                                      | 15                                                  | 2     |
-| Learning | English hints                           | 2 buttons                           | "When I ask", "Always show"                                                          | When I ask                                          | 1     |
+| Learning | English hints                           | 2 buttons                           | "After I try", "At once"                                                             | After I try                                         | 1     |
 | You      | Player name                             | Text field + "Change"               | 1–20 characters                                                                      | —                                                   | 1     |
 | You      | How characters talk to you              | 2 choices (same as the ticket card) | querido… / querida…                                                                  | —                                                   | 1     |
 | Account  | State line                              | Text                                | See `flows.md` 4.1                                                                   | —                                                   | 1     |
@@ -702,19 +702,19 @@ Speech settings (Phase 2): "Microphone: on, off". Not in the slice.
 
 **Copy (helper lines, one each, under the control)**
 
-| Setting                                 | Helper line                                                     |
-| --------------------------------------- | --------------------------------------------------------------- |
-| Reduced motion                          | "Less movement. Short fades."                                   |
-| High contrast                           | "Stronger panels and outlines."                                 |
-| Captions                                | "Show the words of each spoken line."                           |
-| Always show captions in listening tasks | "For play with no sound. Listening tasks become reading tasks." |
-| Skip cinematics                         | "Show one picture with a caption."                              |
-| Effects quality                         | "Use Low if the game is slow on this device."                   |
-| Voice speed                             | "The speed of each line. The slow button in tasks stays."       |
-| New words a day                         | "Fewer words: shorter days. More words: faster progress."       |
-| English hints                           | "When I ask: English shows only when you press English."        |
-| How characters talk to you              | "This changes words like querido and querida."                  |
-| Take a break                            | "The game saves. You see today's summary."                      |
+| Setting                                 | Helper line                                                                |
+| --------------------------------------- | -------------------------------------------------------------------------- |
+| Reduced motion                          | "Less movement. Short fades."                                              |
+| High contrast                           | "Stronger panels and outlines."                                            |
+| Captions                                | "Show the words of each spoken line."                                      |
+| Always show captions in listening tasks | "For play with no sound. Listening tasks become reading tasks."            |
+| Skip cinematics                         | "Show one picture with a caption."                                         |
+| Effects quality                         | "Use Low if the game is slow on this device."                              |
+| Voice speed                             | "The speed of each line. The slow button in tasks stays."                  |
+| New words a day                         | "Fewer words: shorter days. More words: faster progress."                  |
+| English hints                           | "After I try: English shows when you press English, and after you answer." |
+| How characters talk to you              | "This changes words like querido and querida."                             |
+| Take a break                            | "The game saves. You see today's summary."                                 |
 
 **States**
 
