@@ -1,0 +1,153 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v12-verbos-cultos",
+  "title": {
+    "es": "Verbos cultos",
+    "en": "Refined verbs"
+  },
+  "place": "cafe",
+  "speaker": "candela",
+  "after": "z7.q6-venia",
+  "words": [
+    {
+      "slug": "vislumbrar",
+      "es": "vislumbrar",
+      "en": "to glimpse",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Ya se vislumbra el final de la crisis.",
+        "en": "The end of the crisis is now in sight."
+      },
+      "gap": "vislumbra"
+    },
+    {
+      "slug": "soslayar",
+      "es": "soslayar",
+      "en": "to sidestep",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El ministro soslayó la pregunta.",
+        "en": "The minister sidestepped the question."
+      },
+      "gap": "soslayó"
+    },
+    {
+      "slug": "esgrimir",
+      "es": "esgrimir",
+      "en": "to put forward (an argument)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Esgrimió varios argumentos de peso.",
+        "en": "He put forward several strong arguments."
+      },
+      "gap": "Esgrimió"
+    },
+    {
+      "slug": "acatar",
+      "es": "acatar",
+      "en": "to abide by",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Hay que acatar la decisión del juez.",
+        "en": "We must abide by the judge’s decision."
+      }
+    },
+    {
+      "slug": "desdenar",
+      "es": "desdeñar",
+      "en": "to scorn",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No desdeñes la ayuda de los demás.",
+        "en": "Don’t scorn other people’s help."
+      },
+      "gap": "desdeñes"
+    },
+    {
+      "slug": "menospreciar",
+      "es": "menospreciar",
+      "en": "to underestimate",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No menosprecies a tu rival.",
+        "en": "Don’t underestimate your rival."
+      },
+      "gap": "menosprecies"
+    },
+    {
+      "slug": "ensalzar",
+      "es": "ensalzar",
+      "en": "to praise highly",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "La prensa ensalzó su actuación.",
+        "en": "The press praised her performance highly."
+      },
+      "gap": "ensalzó"
+    },
+    {
+      "slug": "recabar",
+      "es": "recabar",
+      "en": "to gather (information)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Estamos recabando información sobre el caso.",
+        "en": "We are gathering information about the case."
+      },
+      "gap": "recabando"
+    },
+    {
+      "slug": "subsanar",
+      "es": "subsanar",
+      "en": "to put right",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Hay que subsanar el error cuanto antes.",
+        "en": "The mistake must be put right as soon as possible."
+      }
+    },
+    {
+      "slug": "zanjar",
+      "es": "zanjar",
+      "en": "to settle (a matter)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Zanjemos el tema de una vez.",
+        "en": "Let’s settle the matter once and for all."
+      },
+      "gap": "Zanjemos"
+    },
+    {
+      "slug": "acaparar",
+      "es": "acaparar",
+      "en": "to hog",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Siempre acapara la conversación.",
+        "en": "He always hogs the conversation."
+      },
+      "gap": "acapara"
+    },
+    {
+      "slug": "eludir",
+      "es": "eludir",
+      "en": "to evade",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Intentó eludir su responsabilidad.",
+        "en": "He tried to evade his responsibility."
+      }
+    },
+    {
+      "slug": "incurrir",
+      "es": "incurrir",
+      "en": "to incur",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Si no paga, incurrirá en una multa.",
+        "en": "If he doesn’t pay, he will incur a fine."
+      },
+      "gap": "incurrirá"
+    }
+  ]
+}

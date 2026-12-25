@@ -1,0 +1,149 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v11-actitudes",
+  "title": {
+    "es": "Formas de ser",
+    "en": "Attitudes"
+  },
+  "place": "estudio",
+  "speaker": "yolanda",
+  "after": "z6.q6-caribe",
+  "words": [
+    {
+      "slug": "esceptico",
+      "es": "escéptico",
+      "en": "sceptical",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Soy un poco escéptico con esas dietas.",
+        "en": "I’m a bit sceptical about those diets."
+      }
+    },
+    {
+      "slug": "indignado",
+      "es": "indignado",
+      "en": "outraged",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Los vecinos están indignados con el ruido.",
+        "en": "The neighbours are outraged about the noise."
+      },
+      "gap": "indignados"
+    },
+    {
+      "slug": "resignado",
+      "es": "resignado",
+      "en": "resigned",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Lo dijo con un tono resignado.",
+        "en": "He said it in a resigned tone."
+      }
+    },
+    {
+      "slug": "comprensivo",
+      "es": "comprensivo",
+      "en": "understanding",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Mi jefa es muy comprensiva.",
+        "en": "My boss is very understanding."
+      },
+      "gap": "comprensiva"
+    },
+    {
+      "slug": "desconfiado",
+      "es": "desconfiado",
+      "en": "distrustful",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Es muy desconfiado con la gente nueva.",
+        "en": "He’s very distrustful of new people."
+      }
+    },
+    {
+      "slug": "sensato",
+      "es": "sensato",
+      "en": "sensible",
+      "partOfSpeech": "adj",
+      "note": "Not “sensible” in Spanish: that means “sensitive”.",
+      "example": {
+        "es": "Es la persona más sensata que conozco.",
+        "en": "She’s the most sensible person I know."
+      },
+      "gap": "sensata"
+    },
+    {
+      "slug": "creido",
+      "es": "creído",
+      "en": "big-headed",
+      "partOfSpeech": "adj",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Desde que es famoso, está muy creído.",
+        "en": "Since he got famous, he’s very big-headed."
+      }
+    },
+    {
+      "slug": "ingenuo",
+      "es": "ingenuo",
+      "en": "naive",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "No seas ingenuo, no te van a devolver el dinero.",
+        "en": "Don’t be naive, they won’t give you the money back."
+      }
+    },
+    {
+      "slug": "rencoroso",
+      "es": "rencoroso",
+      "en": "resentful",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "No soy rencoroso, ya lo he olvidado.",
+        "en": "I don’t hold grudges, I’ve already forgotten it."
+      }
+    },
+    {
+      "slug": "cotilla",
+      "es": "cotilla",
+      "en": "nosy",
+      "partOfSpeech": "adj",
+      "note": "Also a noun: a gossip.",
+      "example": {
+        "es": "Mi vecina es muy cotilla.",
+        "en": "My neighbour is very nosy."
+      }
+    },
+    {
+      "slug": "susceptible",
+      "es": "susceptible",
+      "en": "touchy",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Hoy estás muy susceptible, ¿qué te pasa?",
+        "en": "You’re very touchy today, what’s wrong?"
+      }
+    },
+    {
+      "slug": "prepotente",
+      "es": "prepotente",
+      "en": "arrogant",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Su tono fue un poco prepotente.",
+        "en": "His tone was a bit arrogant."
+      }
+    },
+    {
+      "slug": "exigente",
+      "es": "exigente",
+      "en": "demanding",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Mi profesora de piano es muy exigente.",
+        "en": "My piano teacher is very demanding."
+      }
+    }
+  ]
+}

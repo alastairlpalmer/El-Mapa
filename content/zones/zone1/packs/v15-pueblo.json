@@ -1,0 +1,146 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v15-pueblo",
+  "title": {
+    "es": "Por el pueblo",
+    "en": "Around the village"
+  },
+  "place": "plaza",
+  "speaker": "pilar",
+  "after": "z1.q1-plaza",
+  "words": [
+    {
+      "slug": "el-ayuntamiento",
+      "es": "el ayuntamiento",
+      "en": "town hall",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Doña Pilar trabaja en el ayuntamiento.",
+        "en": "Doña Pilar works at the town hall."
+      }
+    },
+    {
+      "slug": "el-bar",
+      "es": "el bar",
+      "en": "bar",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Don Tomás toma café en el bar.",
+        "en": "Don Tomás has coffee in the bar."
+      }
+    },
+    {
+      "slug": "el-parque",
+      "es": "el parque",
+      "en": "park",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lucía juega en el parque.",
+        "en": "Lucía plays in the park."
+      }
+    },
+    {
+      "slug": "el-museo",
+      "es": "el museo",
+      "en": "museum",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El museo del pueblo es pequeño.",
+        "en": "The village museum is small."
+      }
+    },
+    {
+      "slug": "la-piscina",
+      "es": "la piscina",
+      "en": "swimming pool",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En verano vamos a la piscina.",
+        "en": "In summer we go to the swimming pool."
+      }
+    },
+    {
+      "slug": "el-centro",
+      "es": "el centro",
+      "en": "centre (of a town)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Vivo en el centro del pueblo.",
+        "en": "I live in the centre of the village."
+      }
+    },
+    {
+      "slug": "la-esquina",
+      "es": "la esquina",
+      "en": "corner",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La farmacia está en la esquina.",
+        "en": "The pharmacy is on the corner."
+      }
+    },
+    {
+      "slug": "el-kiosco",
+      "es": "el kiosco",
+      "en": "newsstand",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Compro el periódico en el kiosco.",
+        "en": "I buy the newspaper at the newsstand."
+      }
+    },
+    {
+      "slug": "la-gasolinera",
+      "es": "la gasolinera",
+      "en": "petrol station",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La gasolinera está a la salida del pueblo.",
+        "en": "The petrol station is on the way out of the village."
+      }
+    },
+    {
+      "slug": "el-estanco",
+      "es": "el estanco",
+      "en": "tobacconist’s",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "In Spain you can buy stamps there.",
+      "example": {
+        "es": "En el estanco venden sellos.",
+        "en": "They sell stamps at the tobacconist’s."
+      }
+    },
+    {
+      "slug": "el-castillo",
+      "es": "el castillo",
+      "en": "castle",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay un castillo en la montaña.",
+        "en": "There’s a castle on the mountain."
+      }
+    },
+    {
+      "slug": "la-torre",
+      "es": "la torre",
+      "en": "tower",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La torre del reloj es muy alta.",
+        "en": "The clock tower is very tall."
+      }
+    }
+  ]
+}

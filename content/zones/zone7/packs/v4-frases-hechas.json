@@ -1,0 +1,154 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v4-frases-hechas",
+  "title": {
+    "es": "Frases hechas",
+    "en": "Set phrases"
+  },
+  "place": "cafe",
+  "speaker": "candela",
+  "after": "z7.q2-como-si",
+  "words": [
+    {
+      "slug": "dar-gato-por-liebre",
+      "es": "dar gato por liebre",
+      "en": "to rip someone off",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En esa tienda te dan gato por liebre.",
+        "en": "That shop will rip you off."
+      },
+      "gap": "dan gato por liebre"
+    },
+    {
+      "slug": "estar-entre-la-espada-y-la-pared",
+      "es": "estar entre la espada y la pared",
+      "en": "to be between a rock and a hard place",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Con esta decisión estoy entre la espada y la pared.",
+        "en": "With this decision I’m between a rock and a hard place."
+      },
+      "gap": "estoy entre la espada y la pared"
+    },
+    {
+      "slug": "buscarle-tres-pies-al-gato",
+      "es": "buscarle tres pies al gato",
+      "en": "to overcomplicate things",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No le busques tres pies al gato.",
+        "en": "Don’t overcomplicate things."
+      },
+      "gap": "busques tres pies al gato"
+    },
+    {
+      "slug": "llevarse-el-gato-al-agua",
+      "es": "llevarse el gato al agua",
+      "en": "to win the day",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Al final, ella se llevó el gato al agua.",
+        "en": "In the end, she won the day."
+      },
+      "gap": "llevó el gato al agua"
+    },
+    {
+      "slug": "ser-harina-de-otro-costal",
+      "es": "ser harina de otro costal",
+      "en": "to be a different kettle of fish",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Eso ya es harina de otro costal.",
+        "en": "That’s a different kettle of fish."
+      },
+      "gap": "es harina de otro costal"
+    },
+    {
+      "slug": "no-dar-su-brazo-a-torcer",
+      "es": "no dar su brazo a torcer",
+      "en": "to refuse to back down",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi padre nunca da su brazo a torcer.",
+        "en": "My father never backs down."
+      },
+      "gap": "da su brazo a torcer"
+    },
+    {
+      "slug": "tirar-la-casa-por-la-ventana",
+      "es": "tirar la casa por la ventana",
+      "en": "to splash out",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Para la boda tiraron la casa por la ventana.",
+        "en": "They splashed out on the wedding."
+      },
+      "gap": "tiraron la casa por la ventana"
+    },
+    {
+      "slug": "dormirse-en-los-laureles",
+      "es": "dormirse en los laureles",
+      "en": "to rest on your laurels",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hemos ganado, pero no nos durmamos en los laureles.",
+        "en": "We’ve won, but let’s not rest on our laurels."
+      },
+      "gap": "durmamos en los laureles"
+    },
+    {
+      "slug": "andarse-por-las-ramas",
+      "es": "andarse por las ramas",
+      "en": "to beat about the bush",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No te andes por las ramas y dime la verdad.",
+        "en": "Don’t beat about the bush, tell me the truth."
+      },
+      "gap": "andes por las ramas"
+    },
+    {
+      "slug": "poner-el-grito-en-el-cielo",
+      "es": "poner el grito en el cielo",
+      "en": "to hit the roof",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi madre puso el grito en el cielo.",
+        "en": "My mother hit the roof."
+      },
+      "gap": "puso el grito en el cielo"
+    },
+    {
+      "slug": "pagar-el-pato",
+      "es": "pagar el pato",
+      "en": "to take the blame (unfairly)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Siempre paga el pato el más pequeño.",
+        "en": "The youngest always takes the blame."
+      },
+      "gap": "paga el pato"
+    },
+    {
+      "slug": "a-buenas-horas-mangas-verdes",
+      "es": "a buenas horas, mangas verdes",
+      "en": "too little, too late",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Ahora me ayudas? A buenas horas, mangas verdes.",
+        "en": "Now you help me? Too little, too late."
+      }
+    },
+    {
+      "slug": "no-hay-mal-que-por-bien-no-venga",
+      "es": "no hay mal que por bien no venga",
+      "en": "every cloud has a silver lining",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Perdí el tren, pero no hay mal que por bien no venga.",
+        "en": "I missed the train, but every cloud has a silver lining."
+      }
+    }
+  ]
+}

@@ -7,6 +7,8 @@
 import type { z } from 'zod';
 import {
   GrammarFileSchema,
+  PackFileSchema,
+  PacksTextSchema,
   ChallengeFileSchema,
   EchoFileSchema,
   LanternFileSchema,
@@ -22,6 +24,8 @@ import {
 } from './schema';
 import type { ContentBundle, ContentIssue, ValidateOptions, ZoneBundle } from './validate';
 import { validateContent } from './validate';
+import { expandPack, packIssues } from './packs';
+import type { PackFile } from './schema';
 
 /**
  * Raw content: path relative to the content root (with "/" separators,
@@ -61,6 +65,7 @@ export function parseContentFiles(files: RawContentFiles, rootLabel = 'content')
   const issues: ContentIssue[] = [];
   const zones = new Map<number, ZoneBundle>();
   const bundle: ContentBundle = { zones: [] };
+  const packs: { file: string; dirZone: number; data: PackFile }[] = [];
 
   const zoneFor = (dirZone: number): ZoneBundle => {
     let zone = zones.get(dirZone);
@@ -102,6 +107,12 @@ export function parseContentFiles(files: RawContentFiles, rootLabel = 'content')
     if (relPath === 'story/recaps.json') {
       const data = parse(file, RecapsFileSchema, raw);
       if (data) bundle.recaps = { file, data };
+      continue;
+    }
+
+    if (relPath === 'packs/packs.json') {
+      const data = parse(file, PacksTextSchema, raw);
+      if (data) bundle.packText = { file, data };
       continue;
     }
 
@@ -161,6 +172,10 @@ export function parseContentFiles(files: RawContentFiles, rootLabel = 'content')
       const data = parse(file, QuestSchema, raw);
       if (data) zone.quests.push({ file, data });
       else zone.broken?.push('quests');
+    } else if (/^packs\/[^/]+\.json$/.test(rest)) {
+      const data = parse(file, PackFileSchema, raw);
+      if (data) packs.push({ file, dirZone: zone.dirZone, data });
+      else zone.broken?.push('quests');
     } else if (/^letters\/[^/]+\.json$/.test(rest)) {
       const data = parse(file, LetterSchema, raw);
       if (data) zone.letters.push({ file, data });
@@ -178,6 +193,28 @@ export function parseContentFiles(files: RawContentFiles, rootLabel = 'content')
         message: 'this file is not in a known place and is not checked',
       });
     }
+  }
+
+  // Word packs become quests, words and zone entries, after all zone files are read.
+  for (const pack of packs) {
+    const zone = zoneFor(pack.dirZone);
+    for (const issue of packIssues(pack.data)) {
+      issues.push({ severity: 'error', file: pack.file, rule: 'pack', ...issue });
+    }
+    if (!bundle.packText) {
+      issues.push({
+        severity: 'error',
+        file: pack.file,
+        path: '',
+        rule: 'pack',
+        message: 'a word pack needs content/packs/packs.json',
+      });
+      continue;
+    }
+    const { quest, words, entry } = expandPack(pack.data, bundle.packText.data);
+    zone.quests.push({ file: pack.file, data: quest });
+    if (zone.words) zone.words.data.words.push(...words);
+    if (zone.zone) zone.zone.data.quests.push(entry);
   }
 
   bundle.zones = [...zones.values()].sort((a, b) => a.dirZone - b.dirZone);

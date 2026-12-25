@@ -11,9 +11,9 @@ export function chapterIn(zones: readonly ZoneFile[], questId: string): Chapter 
     const quest = zone.quests.find((q) => q.id === questId);
     if (!quest) continue;
     const base = { zone: zone.zone, region: zone.name.es };
-    if (quest.kind === 'side') return { ...base, kind: 'favour' };
+    if (quest.kind === 'side' || quest.kind === 'pack') return { ...base, kind: 'favour' };
     if (quest.kind === 'culture') return { ...base, kind: 'culture' };
-    const story = zone.quests.filter((q) => q.kind !== 'side' && q.kind !== 'culture');
+    const story = zone.quests.filter((q) => q.kind !== 'side' && q.kind !== 'culture' && q.kind !== 'pack');
     return { ...base, kind: 'chapter', number: story.indexOf(quest) + 1, total: story.length };
   }
   return null;

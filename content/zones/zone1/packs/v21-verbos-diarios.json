@@ -1,0 +1,143 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v21-verbos-diarios",
+  "title": {
+    "es": "Verbos de cada día",
+    "en": "Everyday verbs"
+  },
+  "place": "casa",
+  "speaker": "lucia",
+  "after": "z1.q7-carta",
+  "words": [
+    {
+      "slug": "deber",
+      "es": "deber",
+      "en": "must, should",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Debes descansar un poco.",
+        "en": "You should rest a bit."
+      },
+      "gap": "debes"
+    },
+    {
+      "slug": "jugar",
+      "es": "jugar",
+      "en": "to play (games, sport)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Lucía juega con el perro.",
+        "en": "Lucía plays with the dog."
+      },
+      "gap": "juega"
+    },
+    {
+      "slug": "leer",
+      "es": "leer",
+      "en": "to read",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Leo las cartas de Rosa cada noche.",
+        "en": "I read Rosa’s letters every night."
+      },
+      "gap": "leo"
+    },
+    {
+      "slug": "escuchar",
+      "es": "escuchar",
+      "en": "to listen (to)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Escucho la radio por la mañana.",
+        "en": "I listen to the radio in the morning."
+      },
+      "gap": "escucho"
+    },
+    {
+      "slug": "aprender",
+      "es": "aprender",
+      "en": "to learn",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Aprendo español en el pueblo.",
+        "en": "I’m learning Spanish in the village."
+      },
+      "gap": "aprendo"
+    },
+    {
+      "slug": "estudiar",
+      "es": "estudiar",
+      "en": "to study",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Lucía estudia en su habitación.",
+        "en": "Lucía studies in her room."
+      },
+      "gap": "estudia"
+    },
+    {
+      "slug": "traer",
+      "es": "traer",
+      "en": "to bring",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Me traes un vaso de agua?",
+        "en": "Can you bring me a glass of water?"
+      },
+      "gap": "traes"
+    },
+    {
+      "slug": "oir",
+      "es": "oír",
+      "en": "to hear",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Oyes la música de la plaza?",
+        "en": "Can you hear the music in the square?"
+      },
+      "gap": "oyes"
+    },
+    {
+      "slug": "repetir",
+      "es": "repetir",
+      "en": "to repeat",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Puedes repetir, por favor?",
+        "en": "Can you say that again, please?"
+      }
+    },
+    {
+      "slug": "olvidar",
+      "es": "olvidar",
+      "en": "to forget (something)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No olvides la llave de casa.",
+        "en": "Don’t forget the house key."
+      },
+      "gap": "olvides"
+    },
+    {
+      "slug": "contestar",
+      "es": "contestar",
+      "en": "to answer",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Rosa no contesta mis cartas.",
+        "en": "Rosa doesn’t answer my letters."
+      },
+      "gap": "contesta"
+    },
+    {
+      "slug": "usar",
+      "es": "usar",
+      "en": "to use",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Puedo usar tu bolígrafo?",
+        "en": "Can I use your pen?"
+      }
+    }
+  ]
+}

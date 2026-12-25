@@ -1,0 +1,156 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v6-ropa",
+  "title": {
+    "es": "La ropa",
+    "en": "Clothes"
+  },
+  "place": "mercado",
+  "speaker": "carmen",
+  "after": "z1.q5-mercado",
+  "words": [
+    {
+      "slug": "la-ropa",
+      "es": "la ropa",
+      "en": "clothes",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi ropa está en el armario.",
+        "en": "My clothes are in the wardrobe."
+      }
+    },
+    {
+      "slug": "la-camisa",
+      "es": "la camisa",
+      "en": "shirt",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Quiero una camisa blanca, por favor.",
+        "en": "I want a white shirt, please."
+      }
+    },
+    {
+      "slug": "la-camiseta",
+      "es": "la camiseta",
+      "en": "T-shirt",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hace calor, me pongo una camiseta.",
+        "en": "It’s hot, I’ll put on a T-shirt."
+      }
+    },
+    {
+      "slug": "los-pantalones",
+      "es": "los pantalones",
+      "en": "trousers",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mis pantalones nuevos son negros.",
+        "en": "My new trousers are black."
+      }
+    },
+    {
+      "slug": "la-falda",
+      "es": "la falda",
+      "en": "skirt",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lucía lleva una falda verde.",
+        "en": "Lucía is wearing a green skirt."
+      }
+    },
+    {
+      "slug": "el-vestido",
+      "es": "el vestido",
+      "en": "dress",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Para la fiesta llevo un vestido rojo.",
+        "en": "For the party I’m wearing a red dress."
+      }
+    },
+    {
+      "slug": "los-zapatos",
+      "es": "los zapatos",
+      "en": "shoes",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Estos zapatos son muy bonitos.",
+        "en": "These shoes are very pretty."
+      }
+    },
+    {
+      "slug": "el-abrigo",
+      "es": "el abrigo",
+      "en": "coat",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En invierno necesito un abrigo.",
+        "en": "In winter I need a coat."
+      }
+    },
+    {
+      "slug": "el-jersey",
+      "es": "el jersey",
+      "en": "jumper",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi abuela me hace un jersey.",
+        "en": "My grandmother is making me a jumper."
+      }
+    },
+    {
+      "slug": "la-chaqueta",
+      "es": "la chaqueta",
+      "en": "jacket",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Dónde está mi chaqueta azul?",
+        "en": "Where is my blue jacket?"
+      }
+    },
+    {
+      "slug": "los-calcetines",
+      "es": "los calcetines",
+      "en": "socks",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mis calcetines están debajo de la cama.",
+        "en": "My socks are under the bed."
+      }
+    },
+    {
+      "slug": "la-bufanda",
+      "es": "la bufanda",
+      "en": "scarf",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Llevo una bufanda porque hace frío.",
+        "en": "I’m wearing a scarf because it’s cold."
+      }
+    },
+    {
+      "slug": "las-botas",
+      "es": "las botas",
+      "en": "boots",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En invierno llevo botas negras.",
+        "en": "In winter I wear black boots."
+      }
+    }
+  ]
+}

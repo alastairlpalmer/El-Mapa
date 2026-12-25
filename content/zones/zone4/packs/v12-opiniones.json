@@ -1,0 +1,160 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v12-opiniones",
+  "title": {
+    "es": "Dar tu opinión",
+    "en": "Giving your opinion"
+  },
+  "place": "colegio",
+  "speaker": "diego",
+  "after": "z4.q3-opinion",
+  "words": [
+    {
+      "slug": "no-estoy-seguro",
+      "es": "no estoy seguro",
+      "en": "I’m not sure",
+      "partOfSpeech": "chunk",
+      "gap": "No estoy segura",
+      "example": {
+        "es": "No estoy segura de eso.",
+        "en": "I’m not sure about that."
+      }
+    },
+    {
+      "slug": "para-mi",
+      "es": "para mí",
+      "en": "for me (in my view)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Para mí, es la mejor película del año.",
+        "en": "For me, it’s the best film of the year."
+      }
+    },
+    {
+      "slug": "tener-sentido",
+      "es": "tener sentido",
+      "en": "to make sense",
+      "partOfSpeech": "chunk",
+      "gap": "tiene sentido",
+      "example": {
+        "es": "Eso no tiene sentido.",
+        "en": "That doesn’t make sense."
+      }
+    },
+    {
+      "slug": "yo-que-se",
+      "es": "yo qué sé",
+      "en": "who knows? (I dunno)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Dónde está Juan? Yo qué sé.",
+        "en": "Where’s Juan? Who knows."
+      }
+    },
+    {
+      "slug": "opinar",
+      "es": "opinar",
+      "en": "to think (have an opinion)",
+      "partOfSpeech": "verb",
+      "gap": "opinas",
+      "example": {
+        "es": "¿Qué opinas del nuevo alcalde?",
+        "en": "What do you think of the new mayor?"
+      }
+    },
+    {
+      "slug": "la-verdad-es-que",
+      "es": "la verdad es que",
+      "en": "the truth is that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "La verdad es que no me gusta.",
+        "en": "The truth is I don’t like it."
+      }
+    },
+    {
+      "slug": "en-absoluto",
+      "es": "en absoluto",
+      "en": "not at all (en absoluto)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No me molesta en absoluto.",
+        "en": "It doesn’t bother me at all."
+      }
+    },
+    {
+      "slug": "por-supuesto",
+      "es": "por supuesto",
+      "en": "of course (por supuesto)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Por supuesto que te ayudo.",
+        "en": "Of course I’ll help you."
+      }
+    },
+    {
+      "slug": "puede-ser",
+      "es": "puede ser",
+      "en": "could be",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Puede ser, no lo sé.",
+        "en": "Could be, I don’t know."
+      }
+    },
+    {
+      "slug": "exagerar",
+      "es": "exagerar",
+      "en": "to exaggerate",
+      "partOfSpeech": "verb",
+      "gap": "exageras",
+      "example": {
+        "es": "Siempre exageras un poco.",
+        "en": "You always exaggerate a bit."
+      }
+    },
+    {
+      "slug": "llevar-razon",
+      "es": "llevar razón",
+      "en": "to be right (llevar razón)",
+      "partOfSpeech": "chunk",
+      "gap": "llevas razón",
+      "example": {
+        "es": "En eso llevas razón.",
+        "en": "You’re right about that."
+      }
+    },
+    {
+      "slug": "equivocarse",
+      "es": "equivocarse",
+      "en": "to be wrong (make a mistake)",
+      "partOfSpeech": "verb",
+      "gap": "equivocas",
+      "example": {
+        "es": "Creo que te equivocas.",
+        "en": "I think you’re wrong."
+      }
+    },
+    {
+      "slug": "estar-convencido-de-que",
+      "es": "estar convencido de que",
+      "en": "to be convinced that",
+      "partOfSpeech": "chunk",
+      "gap": "Estoy convencida de que",
+      "example": {
+        "es": "Estoy convencida de que va a salir bien.",
+        "en": "I’m convinced it’s going to go well."
+      }
+    },
+    {
+      "slug": "me-da-la-impresion-de-que",
+      "es": "me da la impresión de que",
+      "en": "I get the feeling that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me da la impresión de que está enfadado.",
+        "en": "I get the feeling he’s angry."
+      }
+    }
+  ]
+}

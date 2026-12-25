@@ -1,0 +1,152 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v5-tareas",
+  "title": {
+    "es": "Las tareas de casa",
+    "en": "Household chores"
+  },
+  "place": "juderia",
+  "speaker": "sara",
+  "after": "z3.q2-zocodover",
+  "words": [
+    {
+      "slug": "las-tareas-domesticas",
+      "es": "las tareas domésticas",
+      "en": "household chores",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En casa compartimos las tareas domésticas.",
+        "en": "At home we share the household chores."
+      }
+    },
+    {
+      "slug": "fregar-los-platos",
+      "es": "fregar los platos",
+      "en": "to do the washing-up",
+      "partOfSpeech": "chunk",
+      "gap": "friega los platos",
+      "example": {
+        "es": "¿Quién friega los platos hoy?",
+        "en": "Who’s doing the washing-up today?"
+      }
+    },
+    {
+      "slug": "barrer",
+      "es": "barrer",
+      "en": "to sweep",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Voy a barrer la cocina.",
+        "en": "I’m going to sweep the kitchen."
+      }
+    },
+    {
+      "slug": "poner-la-lavadora",
+      "es": "poner la lavadora",
+      "en": "to put a wash on",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tengo que poner la lavadora.",
+        "en": "I have to put a wash on."
+      }
+    },
+    {
+      "slug": "tender-la-ropa",
+      "es": "tender la ropa",
+      "en": "to hang out the washing",
+      "partOfSpeech": "chunk",
+      "gap": "Tiendo la ropa",
+      "example": {
+        "es": "Tiendo la ropa en el balcón.",
+        "en": "I hang out the washing on the balcony."
+      }
+    },
+    {
+      "slug": "planchar",
+      "es": "planchar",
+      "en": "to iron",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Odio planchar camisas.",
+        "en": "I hate ironing shirts."
+      }
+    },
+    {
+      "slug": "hacer-la-cama",
+      "es": "hacer la cama",
+      "en": "to make the bed",
+      "partOfSpeech": "chunk",
+      "gap": "Haz la cama",
+      "example": {
+        "es": "Haz la cama antes de salir.",
+        "en": "Make the bed before you go out."
+      }
+    },
+    {
+      "slug": "sacar-la-basura",
+      "es": "sacar la basura",
+      "en": "to take the rubbish out",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Puedes sacar la basura esta noche?",
+        "en": "Can you take the rubbish out tonight?"
+      }
+    },
+    {
+      "slug": "el-polvo",
+      "es": "el polvo",
+      "en": "dust",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay mucho polvo en las estanterías.",
+        "en": "There’s a lot of dust on the shelves."
+      }
+    },
+    {
+      "slug": "la-aspiradora",
+      "es": "la aspiradora",
+      "en": "vacuum cleaner",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La aspiradora está en el armario.",
+        "en": "The vacuum cleaner is in the wardrobe."
+      }
+    },
+    {
+      "slug": "ordenar",
+      "es": "ordenar",
+      "en": "to tidy",
+      "partOfSpeech": "verb",
+      "gap": "Ordena",
+      "example": {
+        "es": "Ordena tu cuarto, por favor.",
+        "en": "Tidy your room, please."
+      }
+    },
+    {
+      "slug": "la-escoba",
+      "es": "la escoba",
+      "en": "broom",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La escoba está detrás de la puerta.",
+        "en": "The broom is behind the door."
+      }
+    },
+    {
+      "slug": "la-fregona",
+      "es": "la fregona",
+      "en": "mop",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pásame la fregona, se ha caído el agua.",
+        "en": "Pass me the mop, the water has spilt."
+      }
+    }
+  ]
+}

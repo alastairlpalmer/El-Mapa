@@ -1,0 +1,158 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v14-debate-publico",
+  "title": {
+    "es": "Temas de debate",
+    "en": "Public debate topics"
+  },
+  "place": "estudio",
+  "speaker": "sofia",
+  "after": "z6.q5-debate",
+  "words": [
+    {
+      "slug": "la-inmigracion",
+      "es": "la inmigración",
+      "en": "immigration",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La inmigración es un tema clave en estas elecciones.",
+        "en": "Immigration is a key issue in this election."
+      }
+    },
+    {
+      "slug": "la-vivienda",
+      "es": "la vivienda",
+      "en": "housing",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El precio de la vivienda no para de subir.",
+        "en": "The price of housing keeps going up."
+      }
+    },
+    {
+      "slug": "la-despoblacion",
+      "es": "la despoblación",
+      "en": "depopulation",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La despoblación afecta a muchos pueblos de Castilla.",
+        "en": "Depopulation affects many villages in Castile."
+      }
+    },
+    {
+      "slug": "la-sanidad",
+      "es": "la sanidad",
+      "en": "healthcare",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La sanidad pública es gratuita en España.",
+        "en": "Public healthcare is free in Spain."
+      }
+    },
+    {
+      "slug": "la-ensenanza",
+      "es": "la enseñanza",
+      "en": "education (teaching)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi hermana trabaja en la enseñanza.",
+        "en": "My sister works in education."
+      }
+    },
+    {
+      "slug": "la-jubilacion",
+      "es": "la jubilación",
+      "en": "retirement pension",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi abuelo vive de su jubilación.",
+        "en": "My grandfather lives on his pension."
+      }
+    },
+    {
+      "slug": "el-sindicato",
+      "es": "el sindicato",
+      "en": "trade union",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El sindicato ha convocado una huelga.",
+        "en": "The union has called a strike."
+      }
+    },
+    {
+      "slug": "la-reforma",
+      "es": "la reforma",
+      "en": "reform",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La reforma laboral entra en vigor mañana.",
+        "en": "The labour reform comes into force tomorrow."
+      }
+    },
+    {
+      "slug": "la-medida",
+      "es": "la medida",
+      "en": "measure (action)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El gobierno ha aprobado nuevas medidas.",
+        "en": "The government has approved new measures."
+      },
+      "gap": "medidas"
+    },
+    {
+      "slug": "la-oposicion",
+      "es": "la oposición",
+      "en": "opposition",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "“Las oposiciones” = public service exams.",
+      "example": {
+        "es": "La oposición ha votado en contra.",
+        "en": "The opposition voted against."
+      }
+    },
+    {
+      "slug": "el-consenso",
+      "es": "el consenso",
+      "en": "consensus",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No hay consenso sobre el tema.",
+        "en": "There’s no consensus on the issue."
+      }
+    },
+    {
+      "slug": "la-corrupcion",
+      "es": "la corrupción",
+      "en": "corruption",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La corrupción es lo que más preocupa a la gente.",
+        "en": "Corruption is what worries people most."
+      }
+    },
+    {
+      "slug": "la-ciudadania",
+      "es": "la ciudadanía",
+      "en": "citizens (as a whole)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La ciudadanía pide más transparencia.",
+        "en": "The public is asking for more transparency."
+      }
+    }
+  ]
+}

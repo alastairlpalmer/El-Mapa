@@ -3,7 +3,13 @@ import { JOURNAL_AFTER } from '@/app/home';
 import type { JournalPrompt } from '@/content/schema';
 import type { SessionRecord } from '@/engine/contracts';
 import type { QuestProgress } from '@/engine/contracts';
-import { canOpenNextZone, isQuestAvailable, isQuestComplete, sideQuests } from '@/engine/unlocks';
+import {
+  canOpenNextZone,
+  isQuestAvailable,
+  isQuestComplete,
+  sideQuests,
+  type SideQuestView,
+} from '@/engine/unlocks';
 import { zoneMapView } from '@/engine/zoneMap';
 import { daysPlayed, overallAccuracy, wordsByState, type WordCounts } from '@/learner/stats';
 import { useGameStore } from '@/store/gameStore';
@@ -11,7 +17,7 @@ import { MuseumPage } from '@/story/MuseumPage';
 import { StoryPage } from '@/story/StoryPage';
 import { assetUrl } from '@/ui/asset';
 import { lessonPicture, stopPicture } from '@/ui/bookArt';
-import { bookContent, questTitle } from '@/ui/contentLookup';
+import { bookContent, questNewWords, questTitle } from '@/ui/contentLookup';
 import { COPY } from '@/ui/copy';
 import { Icon, type IconName } from '@/ui/icons';
 import { PaintedMap, RegionPieces } from '@/ui/screens/BookMap';
@@ -126,6 +132,10 @@ function MapPage({ onPlay }: { onPlay: () => void }) {
   const zoneFile = book.zones.find((z) => z.zone === zoneNumber) ?? book.zones[0];
   if (!zoneFile) return null;
   const view = zoneMapView(zoneFile, questProgress);
+  const packs = sideQuests(zoneFile, questProgress, 'pack').map((f) => ({
+    ...f,
+    after: lockedBy(zoneFile.quests.find((q) => q.id === f.questId)?.requires ?? [], questProgress),
+  }));
   const favours = sideQuests(zoneFile, questProgress).map((f) => ({
     ...f,
     after: lockedBy(zoneFile.quests.find((q) => q.id === f.questId)?.requires ?? [], questProgress),
@@ -201,47 +211,23 @@ function MapPage({ onPlay }: { onPlay: () => void }) {
         ))}
       </ol>
       {favours.length > 0 && (
-        <section className="map-favours" aria-labelledby="map-favours-title">
-          <h3 className="book__subhead" id="map-favours-title">
-            {C.favours}
-          </h3>
-          <p className="book__help">{C.favoursHelp}</p>
-          <ol className="map-stops">
-            {favours.map((f) => (
-              <li
-                key={f.questId}
-                className="map-stop"
-                data-status={f.status}
-                data-quest={f.questId}
-              >
-                <StopPicture picture={stopPicture(f.place)} />
-                <span className="map-stop__title">
-                  <span lang="es">{f.title.es}</span>
-                  <span className="map-stop__en">{f.title.en}</span>
-                  {f.status === 'done' && <SealMark questId={f.questId} />}
-                </span>
-                {f.status === 'locked' ? (
-                  <span className="map-stop__status">
-                    {f.after ? C.opensAfter(f.after.es) : C.favourLocked}
-                  </span>
-                ) : f.status === 'done' ? (
-                  <DoneActions questId={f.questId} onPlay={onPlay} />
-                ) : (
-                  <button
-                    type="button"
-                    className="button button--small"
-                    onClick={() => {
-                      onPlay();
-                      void startQuest(f.questId);
-                    }}
-                  >
-                    {C.play}
-                  </button>
-                )}
-              </li>
-            ))}
-          </ol>
-        </section>
+        <ExtraList
+          id="map-favours"
+          title={C.favours}
+          help={C.favoursHelp}
+          items={favours}
+          onPlay={onPlay}
+        />
+      )}
+      {packs.length > 0 && (
+        <ExtraList
+          id="map-packs"
+          title={C.packs}
+          help={C.packsHelp}
+          items={packs}
+          onPlay={onPlay}
+          showWords
+        />
       )}
       {book.zones.some((z) => z.zone === zoneFile.zone + 1) && (
         <>
@@ -331,6 +317,73 @@ function DoneActions({ questId, onPlay }: { questId: string; onPlay: () => void 
         </button>
       )}
     </span>
+  );
+}
+
+type ExtraItem = SideQuestView & { after: { es: string; en: string } | null };
+
+/** A list of optional quests on the map page: the favours, or the word packs. */
+function ExtraList({
+  id,
+  title,
+  help,
+  items,
+  onPlay,
+  showWords = false,
+}: {
+  id: string;
+  title: string;
+  help: string;
+  items: readonly ExtraItem[];
+  onPlay: () => void;
+  showWords?: boolean;
+}) {
+  const startQuest = useGameStore((s) => s.startQuest);
+  const progress = useGameStore((s) => s.progress);
+  return (
+    <section className={`map-favours ${id}`} aria-labelledby={`${id}-title`}>
+      <h3 className="book__subhead" id={`${id}-title`}>
+        {title}
+      </h3>
+      <p className="book__help">{help}</p>
+      <ol className="map-stops">
+        {items.map((f) => {
+          const words = showWords ? questNewWords(f.questId) : [];
+          const met = words.filter((w) => progress[w] !== undefined).length;
+          return (
+            <li key={f.questId} className="map-stop" data-status={f.status} data-quest={f.questId}>
+              <StopPicture picture={stopPicture(f.place)} />
+              <span className="map-stop__title">
+                <span lang="es">{f.title.es}</span>
+                <span className="map-stop__en">
+                  {f.title.en}
+                  {showWords && ` · ${C.packWords(met, words.length)}`}
+                </span>
+                {f.status === 'done' && <SealMark questId={f.questId} />}
+              </span>
+              {f.status === 'locked' ? (
+                <span className="map-stop__status">
+                  {f.after ? C.opensAfter(f.after.es) : C.favourLocked}
+                </span>
+              ) : f.status === 'done' ? (
+                <DoneActions questId={f.questId} onPlay={onPlay} />
+              ) : (
+                <button
+                  type="button"
+                  className="button button--small"
+                  onClick={() => {
+                    onPlay();
+                    void startQuest(f.questId);
+                  }}
+                >
+                  {C.play}
+                </button>
+              )}
+            </li>
+          );
+        })}
+      </ol>
+    </section>
   );
 }
 

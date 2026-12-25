@@ -1,0 +1,151 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v11-tiempo",
+  "title": {
+    "es": "Hace buen tiempo",
+    "en": "Nice weather"
+  },
+  "place": "plaza",
+  "speaker": "tomas",
+  "after": "z1.q3-llave",
+  "words": [
+    {
+      "slug": "el-tiempo",
+      "es": "el tiempo",
+      "en": "weather (also: time)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Qué tal el tiempo en Londres?",
+        "en": "What’s the weather like in London?"
+      }
+    },
+    {
+      "slug": "la-lluvia",
+      "es": "la lluvia",
+      "en": "rain",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me gusta el ruido de la lluvia.",
+        "en": "I like the sound of the rain."
+      }
+    },
+    {
+      "slug": "la-nube",
+      "es": "la nube",
+      "en": "cloud",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay una nube negra encima del pueblo.",
+        "en": "There’s a black cloud over the village."
+      }
+    },
+    {
+      "slug": "nieva",
+      "es": "nieva",
+      "en": "it is snowing",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "En enero nieva en la montaña.",
+        "en": "In January it snows in the mountains."
+      }
+    },
+    {
+      "slug": "hace-buen-tiempo",
+      "es": "hace buen tiempo",
+      "en": "the weather is nice",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hoy hace buen tiempo, ¿vamos a la playa?",
+        "en": "The weather is nice today, shall we go to the beach?"
+      }
+    },
+    {
+      "slug": "hace-mal-tiempo",
+      "es": "hace mal tiempo",
+      "en": "the weather is bad",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hace mal tiempo, me quedo en casa.",
+        "en": "The weather is bad, I’m staying at home."
+      }
+    },
+    {
+      "slug": "hace-fresco",
+      "es": "hace fresco",
+      "en": "it is chilly",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Por la noche hace fresco en el pueblo.",
+        "en": "It’s chilly in the village at night."
+      }
+    },
+    {
+      "slug": "el-paraguas",
+      "es": "el paraguas",
+      "en": "umbrella",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Llueve, ¿tienes un paraguas?",
+        "en": "It’s raining, do you have an umbrella?"
+      }
+    },
+    {
+      "slug": "el-grado",
+      "es": "el grado",
+      "en": "degree (temperature)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hoy estamos a treinta grados.",
+        "en": "It’s thirty degrees today."
+      },
+      "gap": "grados"
+    },
+    {
+      "slug": "el-calor",
+      "es": "el calor",
+      "en": "heat",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No me gusta el calor de agosto.",
+        "en": "I don’t like the August heat."
+      }
+    },
+    {
+      "slug": "el-frio",
+      "es": "el frío",
+      "en": "cold (the noun)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con este frío no salgo de casa.",
+        "en": "In this cold I’m not leaving the house."
+      }
+    },
+    {
+      "slug": "seco",
+      "es": "seco",
+      "en": "dry",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "En verano el campo está muy seco.",
+        "en": "In summer the countryside is very dry."
+      }
+    },
+    {
+      "slug": "mojado",
+      "es": "mojado",
+      "en": "wet",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Mi abrigo está mojado por la lluvia.",
+        "en": "My coat is wet from the rain."
+      }
+    }
+  ]
+}

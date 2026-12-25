@@ -1,0 +1,173 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v4-granja",
+  "title": {
+    "es": "En la granja",
+    "en": "On the farm"
+  },
+  "place": "meseta",
+  "speaker": "andres",
+  "after": "z2.q3-tiempo",
+  "words": [
+    {
+      "slug": "el-pajaro",
+      "es": "el pájaro",
+      "en": "bird",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Por la mañana cantan los pájaros.",
+        "en": "In the morning the birds sing."
+      },
+      "gap": "pájaros"
+    },
+    {
+      "slug": "la-vaca",
+      "es": "la vaca",
+      "en": "cow",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay muchas vacas en Galicia.",
+        "en": "There are lots of cows in Galicia."
+      },
+      "gap": "vacas"
+    },
+    {
+      "slug": "la-oveja",
+      "es": "la oveja",
+      "en": "sheep",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Andrés tiene cien ovejas.",
+        "en": "Andrés has a hundred sheep."
+      },
+      "gap": "ovejas"
+    },
+    {
+      "slug": "la-gallina",
+      "es": "la gallina",
+      "en": "hen",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Las gallinas ponen huevos cada día.",
+        "en": "The hens lay eggs every day."
+      },
+      "gap": "gallinas"
+    },
+    {
+      "slug": "el-cerdo",
+      "es": "el cerdo",
+      "en": "pig",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En la granja hay tres cerdos.",
+        "en": "There are three pigs on the farm."
+      },
+      "gap": "cerdos"
+    },
+    {
+      "slug": "la-cabra",
+      "es": "la cabra",
+      "en": "goat",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La cabra come hierba en la montaña.",
+        "en": "The goat eats grass on the mountain."
+      }
+    },
+    {
+      "slug": "el-trigo",
+      "es": "el trigo",
+      "en": "wheat",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En la meseta hay mucho trigo.",
+        "en": "There’s a lot of wheat on the meseta."
+      }
+    },
+    {
+      "slug": "la-hierba",
+      "es": "la hierba",
+      "en": "grass",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La hierba está mojada por la mañana.",
+        "en": "The grass is wet in the morning."
+      }
+    },
+    {
+      "slug": "la-granja",
+      "es": "la granja",
+      "en": "farm",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Andrés vive en una granja pequeña.",
+        "en": "Andrés lives on a small farm."
+      }
+    },
+    {
+      "slug": "el-gato",
+      "es": "el gato",
+      "en": "cat",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El gato de Andrés duerme al sol.",
+        "en": "Andrés’s cat sleeps in the sun."
+      }
+    },
+    {
+      "slug": "la-tierra",
+      "es": "la tierra",
+      "en": "earth, land",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esta tierra es muy seca.",
+        "en": "This land is very dry."
+      }
+    },
+    {
+      "slug": "el-animal",
+      "es": "el animal",
+      "en": "animal",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Te gustan los animales?",
+        "en": "Do you like animals?"
+      },
+      "gap": "animales"
+    },
+    {
+      "slug": "el-agricultor",
+      "es": "el agricultor",
+      "en": "farmer",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Andrés es agricultor, como su padre.",
+        "en": "Andrés is a farmer, like his father."
+      }
+    },
+    {
+      "slug": "la-cosecha",
+      "es": "la cosecha",
+      "en": "harvest",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En agosto hay mucho trabajo con la cosecha.",
+        "en": "In August there’s a lot of work with the harvest."
+      }
+    }
+  ]
+}

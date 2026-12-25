@@ -1,0 +1,155 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v3-direcciones",
+  "title": {
+    "es": "¿Por dónde?",
+    "en": "Which way?"
+  },
+  "place": "pamplona",
+  "speaker": "iker",
+  "after": "z2.q2-flechas",
+  "words": [
+    {
+      "slug": "delante-de",
+      "es": "delante de",
+      "en": "in front of",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Te espero delante de la catedral.",
+        "en": "I’ll wait for you in front of the cathedral."
+      }
+    },
+    {
+      "slug": "enfrente-de",
+      "es": "enfrente de",
+      "en": "opposite",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El albergue está enfrente de la iglesia.",
+        "en": "The hostel is opposite the church."
+      }
+    },
+    {
+      "slug": "entre",
+      "es": "entre",
+      "en": "between",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "La farmacia está entre el bar y el banco.",
+        "en": "The pharmacy is between the bar and the bank."
+      }
+    },
+    {
+      "slug": "hasta",
+      "es": "hasta",
+      "en": "until; as far as",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Sigue todo recto hasta el puente.",
+        "en": "Go straight on as far as the bridge."
+      }
+    },
+    {
+      "slug": "desde",
+      "es": "desde",
+      "en": "from; since",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Desde la colina se ve la catedral.",
+        "en": "From the hill you can see the cathedral."
+      }
+    },
+    {
+      "slug": "aqui",
+      "es": "aquí",
+      "en": "here",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Aquí está la flecha amarilla.",
+        "en": "Here is the yellow arrow."
+      }
+    },
+    {
+      "slug": "alli",
+      "es": "allí",
+      "en": "over there",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "¿Ves la iglesia? El albergue está allí.",
+        "en": "Do you see the church? The hostel is over there."
+      }
+    },
+    {
+      "slug": "ahi",
+      "es": "ahí",
+      "en": "there (near you)",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Tu mochila está ahí, a tu lado.",
+        "en": "Your backpack is there, next to you."
+      }
+    },
+    {
+      "slug": "dentro-de",
+      "es": "dentro de",
+      "en": "inside",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "La concha está dentro de la mochila.",
+        "en": "The shell is inside the backpack."
+      }
+    },
+    {
+      "slug": "fuera-de",
+      "es": "fuera de",
+      "en": "outside",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hay un perro fuera de la iglesia.",
+        "en": "There’s a dog outside the church."
+      }
+    },
+    {
+      "slug": "la-rotonda",
+      "es": "la rotonda",
+      "en": "roundabout",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En la rotonda, sigue todo recto.",
+        "en": "At the roundabout, go straight on."
+      }
+    },
+    {
+      "slug": "como-llego-a",
+      "es": "¿cómo llego a...?",
+      "en": "how do I get to...?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Perdone, ¿cómo llego a la catedral?",
+        "en": "Excuse me, how do I get to the cathedral?"
+      },
+      "gap": "cómo llego a"
+    },
+    {
+      "slug": "arriba",
+      "es": "arriba",
+      "en": "up, upstairs",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Las camas están arriba.",
+        "en": "The beds are upstairs."
+      }
+    },
+    {
+      "slug": "abajo",
+      "es": "abajo",
+      "en": "down, downstairs",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "La cocina del albergue está abajo.",
+        "en": "The hostel kitchen is downstairs."
+      }
+    }
+  ]
+}

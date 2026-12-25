@@ -30,7 +30,8 @@ export interface Story {
   more: boolean;
 }
 
-const isChapter = (entry: ZoneQuestEntry) => entry.kind !== 'culture' && entry.kind !== 'side';
+const isChapter = (entry: ZoneQuestEntry) =>
+  entry.kind !== 'culture' && entry.kind !== 'side' && entry.kind !== 'pack';
 
 function lettersOf(quest: Quest | undefined): string[] {
   const ids = (quest?.steps ?? []).flatMap((step) => (step.kind === 'letter' ? [step.letter] : []));
@@ -46,7 +47,7 @@ export function buildStory(bundle: ContentBundle, progress: readonly QuestProgre
   const regions = zones.map(({ file, quests }) => {
     const parts = file.quests.flatMap((entry) => {
       const text = recaps[entry.id];
-      if (entry.kind === 'culture' || !text || !isQuestComplete(entry.id, progress)) return [];
+      if (entry.kind === 'culture' || entry.kind === 'pack' || !text || !isQuestComplete(entry.id, progress)) return [];
       return {
         questId: entry.id,
         title: entry.title,

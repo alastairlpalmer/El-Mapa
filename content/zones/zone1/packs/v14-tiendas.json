@@ -1,0 +1,133 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v14-tiendas",
+  "title": {
+    "es": "De compras",
+    "en": "Shopping"
+  },
+  "place": "mercado",
+  "speaker": "paco",
+  "after": "z1.q5-mercado",
+  "words": [
+    {
+      "slug": "la-tienda",
+      "es": "la tienda",
+      "en": "shop",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La tienda abre a las diez.",
+        "en": "The shop opens at ten."
+      }
+    },
+    {
+      "slug": "el-supermercado",
+      "es": "el supermercado",
+      "en": "supermarket",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El supermercado está cerca de la plaza.",
+        "en": "The supermarket is near the square."
+      }
+    },
+    {
+      "slug": "la-fruteria",
+      "es": "la frutería",
+      "en": "greengrocer’s",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Compro las naranjas en la frutería.",
+        "en": "I buy oranges at the greengrocer’s."
+      }
+    },
+    {
+      "slug": "la-carniceria",
+      "es": "la carnicería",
+      "en": "butcher’s",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La carnicería está al lado del bar.",
+        "en": "The butcher’s is next to the bar."
+      }
+    },
+    {
+      "slug": "pagar",
+      "es": "pagar",
+      "en": "to pay",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Puedo pagar con tarjeta?",
+        "en": "Can I pay by card?"
+      }
+    },
+    {
+      "slug": "costar",
+      "es": "costar",
+      "en": "to cost",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Las naranjas cuestan dos euros.",
+        "en": "The oranges cost two euros."
+      },
+      "gap": "cuestan"
+    },
+    {
+      "slug": "la-tarjeta",
+      "es": "la tarjeta",
+      "en": "card (for paying)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pago con tarjeta, por favor.",
+        "en": "I’ll pay by card, please."
+      }
+    },
+    {
+      "slug": "el-centimo",
+      "es": "el céntimo",
+      "en": "cent",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El pan cuesta noventa céntimos.",
+        "en": "The bread costs ninety cents."
+      },
+      "gap": "céntimos"
+    },
+    {
+      "slug": "algo-mas",
+      "es": "¿algo más?",
+      "en": "anything else?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Dos kilos de patatas. ¿Algo más?",
+        "en": "Two kilos of potatoes. Anything else?"
+      },
+      "gap": "algo más"
+    },
+    {
+      "slug": "aqui-tiene",
+      "es": "aquí tiene",
+      "en": "here you are (polite)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Aquí tiene su cambio, señora.",
+        "en": "Here’s your change, madam."
+      }
+    },
+    {
+      "slug": "me-pone",
+      "es": "¿me pone...?",
+      "en": "could I have...? (in a shop)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Me pone un kilo de tomates?",
+        "en": "Could I have a kilo of tomatoes?"
+      },
+      "gap": "me pone"
+    }
+  ]
+}

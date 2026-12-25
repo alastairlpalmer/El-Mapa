@@ -1,0 +1,161 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v8-ironia",
+  "title": {
+    "es": "Ironía y humor",
+    "en": "Irony and humour"
+  },
+  "place": "imprenta",
+  "speaker": "pepa",
+  "after": "z7.q4-torre",
+  "words": [
+    {
+      "slug": "lo-que-faltaba",
+      "es": "¡lo que faltaba!",
+      "en": "that’s all we needed!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ahora se va la luz. ¡Lo que faltaba!",
+        "en": "Now the power’s gone. That’s all we needed!"
+      }
+    },
+    {
+      "slug": "anda-que-no",
+      "es": "¡anda que no!",
+      "en": "you bet!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Que si hace calor? ¡Anda que no!",
+        "en": "Is it hot? You bet!"
+      }
+    },
+    {
+      "slug": "tener-gracia",
+      "es": "tener gracia",
+      "en": "to be funny",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tiene gracia que me lo digas tú.",
+        "en": "It’s funny that you of all people tell me that."
+      },
+      "gap": "Tiene gracia"
+    },
+    {
+      "slug": "ni-que-decir-tiene",
+      "es": "ni que decir tiene",
+      "en": "it goes without saying",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ni que decir tiene que estás invitada.",
+        "en": "It goes without saying that you’re invited."
+      }
+    },
+    {
+      "slug": "con-retintin",
+      "es": "con retintín",
+      "en": "with a snide tone",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me lo dijo con retintín.",
+        "en": "She said it to me with a snide tone."
+      }
+    },
+    {
+      "slug": "la-guasa",
+      "es": "la guasa",
+      "en": "teasing (mockery)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "Southern Spain.",
+      "example": {
+        "es": "En Cádiz todo se dice con guasa.",
+        "en": "In Cádiz everything is said with a teasing tone."
+      }
+    },
+    {
+      "slug": "el-sarcasmo",
+      "es": "el sarcasmo",
+      "en": "sarcasm",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No lo digas con ese sarcasmo.",
+        "en": "Don’t say it with such sarcasm."
+      }
+    },
+    {
+      "slug": "en-broma",
+      "es": "en broma",
+      "en": "as a joke",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tranquilo, lo dije en broma.",
+        "en": "Relax, I said it as a joke."
+      }
+    },
+    {
+      "slug": "picar",
+      "es": "picar",
+      "en": "to tease",
+      "partOfSpeech": "verb",
+      "note": "Also: to sting, to snack.",
+      "example": {
+        "es": "Le encanta picar a su hermano.",
+        "en": "She loves teasing her brother."
+      }
+    },
+    {
+      "slug": "ole-tu",
+      "es": "¡olé tú!",
+      "en": "good for you!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Has aprobado todo? ¡Olé tú!",
+        "en": "You passed everything? Good for you!"
+      }
+    },
+    {
+      "slug": "ahi-es-nada",
+      "es": "¡ahí es nada!",
+      "en": "no small thing!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ha corrido diez maratones, ¡ahí es nada!",
+        "en": "He’s run ten marathons, no small thing!"
+      }
+    },
+    {
+      "slug": "el-salero",
+      "es": "el salero",
+      "en": "charm (wit)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "Also: salt shaker.",
+      "example": {
+        "es": "Esa chica tiene mucho salero.",
+        "en": "That girl has a lot of charm."
+      }
+    },
+    {
+      "slug": "la-ocurrencia",
+      "es": "la ocurrencia",
+      "en": "witty remark",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¡Qué ocurrencia más buena!",
+        "en": "What a witty remark!"
+      }
+    },
+    {
+      "slug": "hacer-el-payaso",
+      "es": "hacer el payaso",
+      "en": "to clown around",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Deja de hacer el payaso, que nos miran.",
+        "en": "Stop clowning around, people are looking."
+      }
+    }
+  ]
+}

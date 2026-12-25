@@ -1,0 +1,155 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v2-oficina",
+  "title": {
+    "es": "En la oficina",
+    "en": "At the office"
+  },
+  "place": "escuela",
+  "speaker": "yusuf",
+  "after": "z3.q1-ciudad",
+  "words": [
+    {
+      "slug": "la-oficina",
+      "es": "la oficina",
+      "en": "office",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La oficina está en el centro.",
+        "en": "The office is in the centre."
+      }
+    },
+    {
+      "slug": "la-impresora",
+      "es": "la impresora",
+      "en": "printer",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La impresora no funciona otra vez.",
+        "en": "The printer isn’t working again."
+      }
+    },
+    {
+      "slug": "la-fotocopia",
+      "es": "la fotocopia",
+      "en": "photocopy",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Me haces una fotocopia, por favor?",
+        "en": "Can you make me a photocopy, please?"
+      }
+    },
+    {
+      "slug": "el-proyecto",
+      "es": "el proyecto",
+      "en": "project",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Estamos con un proyecto muy interesante.",
+        "en": "We’re working on a very interesting project."
+      }
+    },
+    {
+      "slug": "la-carpeta",
+      "es": "la carpeta",
+      "en": "folder",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los papeles están en la carpeta azul.",
+        "en": "The papers are in the blue folder."
+      }
+    },
+    {
+      "slug": "el-documento",
+      "es": "el documento",
+      "en": "document",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Te mando el documento esta tarde.",
+        "en": "I’ll send you the document this afternoon."
+      }
+    },
+    {
+      "slug": "estar-de-vacaciones",
+      "es": "estar de vacaciones",
+      "en": "to be on holiday",
+      "partOfSpeech": "chunk",
+      "gap": "está de vacaciones",
+      "example": {
+        "es": "Mi jefe está de vacaciones hasta el lunes.",
+        "en": "My boss is on holiday until Monday."
+      }
+    },
+    {
+      "slug": "el-descanso",
+      "es": "el descanso",
+      "en": "break (rest)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hacemos un descanso a las once.",
+        "en": "We take a break at eleven."
+      }
+    },
+    {
+      "slug": "llegar-tarde",
+      "es": "llegar tarde",
+      "en": "to be late",
+      "partOfSpeech": "chunk",
+      "gap": "llegado tarde",
+      "example": {
+        "es": "Perdón, he llegado tarde otra vez.",
+        "en": "Sorry, I’m late again."
+      }
+    },
+    {
+      "slug": "organizar",
+      "es": "organizar",
+      "en": "to organise",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Tengo que organizar la reunión de mañana.",
+        "en": "I have to organise tomorrow’s meeting."
+      }
+    },
+    {
+      "slug": "el-equipo",
+      "es": "el equipo",
+      "en": "team",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi equipo es pequeño pero muy bueno.",
+        "en": "My team is small but very good."
+      }
+    },
+    {
+      "slug": "la-grapadora",
+      "es": "la grapadora",
+      "en": "stapler",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Me dejas la grapadora?",
+        "en": "Can I borrow the stapler?"
+      }
+    },
+    {
+      "slug": "la-agenda",
+      "es": "la agenda",
+      "en": "diary (planner)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lo apunto en la agenda.",
+        "en": "I’ll write it in my diary."
+      }
+    }
+  ]
+}

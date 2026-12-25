@@ -1,0 +1,157 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v15-consejos",
+  "title": {
+    "es": "Dar consejos",
+    "en": "Giving advice"
+  },
+  "place": "juderia",
+  "speaker": "sara",
+  "after": "z3.q4-recuerdo",
+  "words": [
+    {
+      "slug": "deberias",
+      "es": "deberías",
+      "en": "you should",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Deberías descansar un poco más.",
+        "en": "You should rest a bit more."
+      }
+    },
+    {
+      "slug": "te-recomiendo",
+      "es": "te recomiendo",
+      "en": "I recommend (to you)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Te recomiendo este restaurante.",
+        "en": "I recommend this restaurant."
+      }
+    },
+    {
+      "slug": "por-que-no",
+      "es": "¿por qué no...?",
+      "en": "why don’t you...?",
+      "partOfSpeech": "chunk",
+      "gap": "Por qué no",
+      "example": {
+        "es": "¿Por qué no llamas a tu madre?",
+        "en": "Why don’t you call your mother?"
+      }
+    },
+    {
+      "slug": "si-yo-fuera-tu",
+      "es": "si yo fuera tú",
+      "en": "if I were you",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Si yo fuera tú, no iría.",
+        "en": "If I were you, I wouldn’t go."
+      }
+    },
+    {
+      "slug": "lo-mejor-es",
+      "es": "lo mejor es",
+      "en": "the best thing is",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo mejor es esperar un poco.",
+        "en": "The best thing is to wait a bit."
+      }
+    },
+    {
+      "slug": "intentar",
+      "es": "intentar",
+      "en": "to try",
+      "partOfSpeech": "verb",
+      "gap": "Intenta",
+      "example": {
+        "es": "Intenta dormir ocho horas.",
+        "en": "Try to sleep eight hours."
+      }
+    },
+    {
+      "slug": "tener-cuidado",
+      "es": "tener cuidado",
+      "en": "to be careful",
+      "partOfSpeech": "chunk",
+      "gap": "Ten cuidado",
+      "example": {
+        "es": "Ten cuidado con la moto.",
+        "en": "Be careful with the motorbike."
+      }
+    },
+    {
+      "slug": "vale-la-pena",
+      "es": "vale la pena",
+      "en": "it’s worth it",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Vale la pena visitar Toledo.",
+        "en": "It’s worth visiting Toledo."
+      }
+    },
+    {
+      "slug": "no-te-preocupes",
+      "es": "no te preocupes",
+      "en": "don’t worry",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No te preocupes, todo va bien.",
+        "en": "Don’t worry, everything’s fine."
+      }
+    },
+    {
+      "slug": "hacer-caso",
+      "es": "hacer caso",
+      "en": "to pay attention (to advice)",
+      "partOfSpeech": "chunk",
+      "gap": "haces caso",
+      "example": {
+        "es": "Nunca me haces caso.",
+        "en": "You never listen to me."
+      }
+    },
+    {
+      "slug": "conviene",
+      "es": "conviene",
+      "en": "it’s advisable",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Conviene reservar mesa antes.",
+        "en": "It’s a good idea to book a table first."
+      }
+    },
+    {
+      "slug": "ya-veras",
+      "es": "ya verás",
+      "en": "you’ll see",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ya verás, todo va a salir bien.",
+        "en": "You’ll see, it’s all going to be fine."
+      }
+    },
+    {
+      "slug": "lo-que-tienes-que-hacer-es",
+      "es": "lo que tienes que hacer es",
+      "en": "what you need to do is",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo que tienes que hacer es descansar.",
+        "en": "What you need to do is rest."
+      }
+    },
+    {
+      "slug": "mas-vale",
+      "es": "más vale",
+      "en": "you’d better",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Más vale llevar paraguas.",
+        "en": "You’d better take an umbrella."
+      }
+    }
+  ]
+}

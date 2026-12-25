@@ -1,0 +1,154 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v11-bienestar",
+  "title": {
+    "es": "Estar bien",
+    "en": "Well-being"
+  },
+  "place": "sevilla",
+  "speaker": "poeta",
+  "after": "z5.q4-golondrinas",
+  "words": [
+    {
+      "slug": "el-bienestar",
+      "es": "el bienestar",
+      "en": "well-being",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El deporte es bueno para el bienestar mental.",
+        "en": "Sport is good for mental well-being."
+      }
+    },
+    {
+      "slug": "desconectar",
+      "es": "desconectar",
+      "en": "to switch off (relax)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "En vacaciones necesito desconectar del todo.",
+        "en": "On holiday I need to switch off completely."
+      }
+    },
+    {
+      "slug": "la-ansiedad",
+      "es": "la ansiedad",
+      "en": "anxiety",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los exámenes le dan mucha ansiedad.",
+        "en": "Exams give him a lot of anxiety."
+      }
+    },
+    {
+      "slug": "cuidarse",
+      "es": "cuidarse",
+      "en": "to look after yourself",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Cuídate mucho y llámame.",
+        "en": "Look after yourself and call me."
+      },
+      "gap": "Cuídate"
+    },
+    {
+      "slug": "la-autoestima",
+      "es": "la autoestima",
+      "en": "self-esteem",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ese trabajo le ha subido la autoestima.",
+        "en": "That job has boosted her self-esteem."
+      }
+    },
+    {
+      "slug": "estar-en-forma",
+      "es": "estar en forma",
+      "en": "to be fit",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi tía nada todos los días y está en forma.",
+        "en": "My aunt swims every day and she’s fit."
+      },
+      "gap": "está en forma"
+    },
+    {
+      "slug": "el-insomnio",
+      "es": "el insomnio",
+      "en": "insomnia",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El café me da insomnio.",
+        "en": "Coffee gives me insomnia."
+      }
+    },
+    {
+      "slug": "relajarse",
+      "es": "relajarse",
+      "en": "to relax",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me relajo leyendo en el sofá.",
+        "en": "I relax by reading on the sofa."
+      },
+      "gap": "relajo"
+    },
+    {
+      "slug": "la-salud-mental",
+      "es": "la salud mental",
+      "en": "mental health",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay que hablar más de la salud mental.",
+        "en": "We need to talk more about mental health."
+      }
+    },
+    {
+      "slug": "trasnochar",
+      "es": "trasnochar",
+      "en": "to stay up late",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Si trasnochas, mañana estarás cansado.",
+        "en": "If you stay up late, you’ll be tired tomorrow."
+      },
+      "gap": "trasnochas"
+    },
+    {
+      "slug": "agotado",
+      "es": "agotado",
+      "en": "exhausted",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Llegué a casa agotado.",
+        "en": "I got home exhausted."
+      }
+    },
+    {
+      "slug": "el-equilibrio",
+      "es": "el equilibrio",
+      "en": "balance",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Busco un equilibrio entre el trabajo y la familia.",
+        "en": "I’m looking for a balance between work and family."
+      }
+    },
+    {
+      "slug": "sentar-bien",
+      "es": "sentar bien",
+      "en": "to do you good",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Un paseo siempre me sienta bien.",
+        "en": "A walk always does me good."
+      },
+      "gap": "sienta bien"
+    }
+  ]
+}

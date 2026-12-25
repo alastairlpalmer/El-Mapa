@@ -1,0 +1,144 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v16-tomar-la-palabra",
+  "title": {
+    "es": "Tomar la palabra",
+    "en": "Taking the floor"
+  },
+  "place": "biblioteca",
+  "speaker": "aurora",
+  "after": "z5.q6-tinta",
+  "words": [
+    {
+      "slug": "perdona-que-te-interrumpa",
+      "es": "perdona que te interrumpa",
+      "en": "sorry to interrupt",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Perdona que te interrumpa, pero tengo una pregunta.",
+        "en": "Sorry to interrupt, but I have a question."
+      }
+    },
+    {
+      "slug": "dejame-terminar",
+      "es": "déjame terminar",
+      "en": "let me finish",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Espera, déjame terminar y luego hablas tú.",
+        "en": "Wait, let me finish and then you can talk."
+      }
+    },
+    {
+      "slug": "como-iba-diciendo",
+      "es": "como iba diciendo",
+      "en": "as I was saying",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Bueno, como iba diciendo, el viaje fue genial.",
+        "en": "Well, as I was saying, the trip was great."
+      }
+    },
+    {
+      "slug": "a-eso-voy",
+      "es": "a eso voy",
+      "en": "I’m getting to that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—¿Y el dinero? —A eso voy, tranquilo.",
+        "en": "“And the money?” “I’m getting to that, relax.”"
+      }
+    },
+    {
+      "slug": "por-donde-iba",
+      "es": "¿por dónde iba?",
+      "en": "where was I?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Perdón, me he perdido. ¿Por dónde iba?",
+        "en": "Sorry, I’ve lost my thread. Where was I?"
+      }
+    },
+    {
+      "slug": "una-cosa",
+      "es": "una cosa",
+      "en": "one thing (before you go on)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Una cosa: mañana no puedo venir.",
+        "en": "One thing: I can’t come tomorrow."
+      }
+    },
+    {
+      "slug": "puedo-decir-algo",
+      "es": "¿puedo decir algo?",
+      "en": "can I say something?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Puedo decir algo antes de votar?",
+        "en": "Can I say something before we vote?"
+      },
+      "gap": "puedo decir algo"
+    },
+    {
+      "slug": "volviendo-al-tema",
+      "es": "volviendo al tema",
+      "en": "getting back to the point",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Volviendo al tema, ¿qué hacemos el sábado?",
+        "en": "Getting back to the point, what are we doing on Saturday?"
+      }
+    },
+    {
+      "slug": "como-lo-ves",
+      "es": "¿cómo lo ves?",
+      "en": "how do you see it?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Quiero cambiar de trabajo. ¿Cómo lo ves?",
+        "en": "I want to change jobs. How do you see it?"
+      }
+    },
+    {
+      "slug": "tu-que-opinas",
+      "es": "¿tú qué opinas?",
+      "en": "what’s your opinion?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Yo prefiero el tren. ¿Tú qué opinas?",
+        "en": "I prefer the train. What’s your opinion?"
+      }
+    },
+    {
+      "slug": "lo-que-quiero-decir-es-que",
+      "es": "lo que quiero decir es que",
+      "en": "what I mean is",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo que quiero decir es que necesito más tiempo.",
+        "en": "What I mean is that I need more time."
+      }
+    },
+    {
+      "slug": "dicho-esto",
+      "es": "dicho esto",
+      "en": "having said that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Es caro; dicho esto, la calidad es muy buena.",
+        "en": "It’s expensive; having said that, the quality is very good."
+      }
+    },
+    {
+      "slug": "en-resumidas-cuentas",
+      "es": "en resumidas cuentas",
+      "en": "to cut a long story short",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En resumidas cuentas, lo pasamos fatal.",
+        "en": "To cut a long story short, we had an awful time."
+      }
+    }
+  ]
+}

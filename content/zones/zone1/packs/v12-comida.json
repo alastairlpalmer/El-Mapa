@@ -1,0 +1,145 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v12-comida",
+  "title": {
+    "es": "La comida",
+    "en": "Food"
+  },
+  "place": "mercado",
+  "speaker": "paco",
+  "after": "z1.q5-mercado",
+  "words": [
+    {
+      "slug": "la-comida",
+      "es": "la comida",
+      "en": "food; lunch",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La comida en España es a las dos.",
+        "en": "Lunch in Spain is at two."
+      }
+    },
+    {
+      "slug": "la-carne",
+      "es": "la carne",
+      "en": "meat",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi hermana no come carne.",
+        "en": "My sister doesn’t eat meat."
+      }
+    },
+    {
+      "slug": "el-pescado",
+      "es": "el pescado",
+      "en": "fish (to eat)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los viernes comemos pescado.",
+        "en": "On Fridays we eat fish."
+      }
+    },
+    {
+      "slug": "el-pollo",
+      "es": "el pollo",
+      "en": "chicken",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hoy hay pollo con patatas.",
+        "en": "Today there’s chicken with potatoes."
+      }
+    },
+    {
+      "slug": "la-ensalada",
+      "es": "la ensalada",
+      "en": "salad",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Quiero una ensalada de tomate.",
+        "en": "I want a tomato salad."
+      }
+    },
+    {
+      "slug": "la-sopa",
+      "es": "la sopa",
+      "en": "soup",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La sopa está muy caliente.",
+        "en": "The soup is very hot."
+      }
+    },
+    {
+      "slug": "la-lechuga",
+      "es": "la lechuga",
+      "en": "lettuce",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Cuánto cuesta la lechuga, Paco?",
+        "en": "How much is the lettuce, Paco?"
+      }
+    },
+    {
+      "slug": "la-zanahoria",
+      "es": "la zanahoria",
+      "en": "carrot",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Al perro le gusta la zanahoria.",
+        "en": "The dog likes carrots."
+      }
+    },
+    {
+      "slug": "el-ajo",
+      "es": "el ajo",
+      "en": "garlic",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La sopa de ajo es muy rica.",
+        "en": "Garlic soup is very tasty."
+      }
+    },
+    {
+      "slug": "el-pimiento",
+      "es": "el pimiento",
+      "en": "pepper (vegetable)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Quiero un pimiento rojo y uno verde.",
+        "en": "I want a red pepper and a green one."
+      }
+    },
+    {
+      "slug": "la-pera",
+      "es": "la pera",
+      "en": "pear",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esta pera está muy dulce.",
+        "en": "This pear is very sweet."
+      }
+    },
+    {
+      "slug": "el-limon",
+      "es": "el limón",
+      "en": "lemon",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Un té con limón, por favor.",
+        "en": "A tea with lemon, please."
+      }
+    }
+  ]
+}

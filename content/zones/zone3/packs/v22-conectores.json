@@ -1,0 +1,143 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v22-conectores",
+  "title": {
+    "es": "Palabras para unir ideas",
+    "en": "Linking words"
+  },
+  "place": "escuela",
+  "speaker": "yusuf",
+  "after": "z3.q6-noche",
+  "words": [
+    {
+      "slug": "aunque",
+      "es": "aunque",
+      "en": "although",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Aunque llueve, vamos a salir.",
+        "en": "Although it’s raining, we’re going out."
+      }
+    },
+    {
+      "slug": "tampoco",
+      "es": "tampoco",
+      "en": "neither (not either)",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Yo tampoco lo sé.",
+        "en": "I don’t know either."
+      }
+    },
+    {
+      "slug": "sobre-todo",
+      "es": "sobre todo",
+      "en": "above all (especially)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me gusta la fruta, sobre todo las fresas.",
+        "en": "I like fruit, especially strawberries."
+      }
+    },
+    {
+      "slug": "en-cuanto",
+      "es": "en cuanto",
+      "en": "as soon as",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Te llamo en cuanto llegue.",
+        "en": "I’ll call you as soon as I arrive."
+      }
+    },
+    {
+      "slug": "a-pesar-de",
+      "es": "a pesar de",
+      "en": "despite",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A pesar de la lluvia, salimos.",
+        "en": "Despite the rain, we went out."
+      }
+    },
+    {
+      "slug": "despues-de",
+      "es": "después de",
+      "en": "after (doing)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Después de cenar, damos un paseo.",
+        "en": "After dinner, we go for a walk."
+      }
+    },
+    {
+      "slug": "antes-de",
+      "es": "antes de",
+      "en": "before (doing)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lávate las manos antes de comer.",
+        "en": "Wash your hands before eating."
+      }
+    },
+    {
+      "slug": "por-ejemplo",
+      "es": "por ejemplo",
+      "en": "for example",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me gustan los deportes, por ejemplo, el tenis.",
+        "en": "I like sports, for example, tennis."
+      }
+    },
+    {
+      "slug": "asi",
+      "es": "así",
+      "en": "like this (this way)",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Se hace así, mira.",
+        "en": "You do it like this, look."
+      }
+    },
+    {
+      "slug": "sino",
+      "es": "sino",
+      "en": "but rather",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "No es rojo, sino naranja.",
+        "en": "It isn’t red, but orange."
+      }
+    },
+    {
+      "slug": "cuanto-antes",
+      "es": "cuanto antes",
+      "en": "as soon as possible",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llámame cuanto antes.",
+        "en": "Call me as soon as possible."
+      }
+    },
+    {
+      "slug": "tambien",
+      "es": "también",
+      "en": "also (too)",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Yo también quiero ir.",
+        "en": "I want to go too."
+      }
+    },
+    {
+      "slug": "al-contrario",
+      "es": "al contrario",
+      "en": "on the contrary",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No me molesta, al contrario.",
+        "en": "It doesn’t bother me, on the contrary."
+      }
+    }
+  ]
+}

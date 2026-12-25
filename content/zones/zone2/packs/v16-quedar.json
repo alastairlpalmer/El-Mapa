@@ -1,0 +1,139 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v16-quedar",
+  "title": {
+    "es": "Quedar con amigos",
+    "en": "Meeting friends"
+  },
+  "place": "astorga",
+  "speaker": "maite",
+  "after": "z2.q5-plan",
+  "words": [
+    {
+      "slug": "mejor-otro-dia",
+      "es": "mejor otro día",
+      "en": "maybe another day",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hoy no puedo, mejor otro día.",
+        "en": "I can’t today, maybe another day."
+      }
+    },
+    {
+      "slug": "ya-veremos",
+      "es": "ya veremos",
+      "en": "we’ll see",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No sé si voy a ir, ya veremos.",
+        "en": "I don’t know if I’ll go, we’ll see."
+      }
+    },
+    {
+      "slug": "te-viene-bien",
+      "es": "¿te viene bien?",
+      "en": "does that suit you?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Te viene bien a las seis?",
+        "en": "Does six o’clock suit you?"
+      },
+      "gap": "te viene bien"
+    },
+    {
+      "slug": "la-proxima-vez",
+      "es": "la próxima vez",
+      "en": "next time",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "La próxima vez pago yo.",
+        "en": "Next time I’ll pay."
+      },
+      "gap": "la próxima vez"
+    },
+    {
+      "slug": "seguro-que",
+      "es": "seguro que",
+      "en": "I’m sure (that)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Seguro que mañana hace sol.",
+        "en": "I’m sure it’ll be sunny tomorrow."
+      }
+    },
+    {
+      "slug": "cuenta-conmigo",
+      "es": "cuenta conmigo",
+      "en": "count me in",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Una cena en la plaza? ¡Cuenta conmigo!",
+        "en": "Dinner in the square? Count me in!"
+      }
+    },
+    {
+      "slug": "que-buena-idea",
+      "es": "¡qué buena idea!",
+      "en": "what a good idea!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Un picnic en el campo? ¡Qué buena idea!",
+        "en": "A picnic in the countryside? What a good idea!"
+      },
+      "gap": "qué buena idea"
+    },
+    {
+      "slug": "a-que-hora-quedamos",
+      "es": "¿a qué hora quedamos?",
+      "en": "what time shall we meet?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Vale, ¿a qué hora quedamos mañana?",
+        "en": "OK, what time shall we meet tomorrow?"
+      },
+      "gap": "a qué hora quedamos"
+    },
+    {
+      "slug": "cambiar-de-planes",
+      "es": "cambiar de planes",
+      "en": "to change plans",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llueve, tenemos que cambiar de planes.",
+        "en": "It’s raining, we have to change our plans."
+      }
+    },
+    {
+      "slug": "tengo-planes",
+      "es": "tengo planes",
+      "en": "I have plans",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El sábado no puedo, tengo planes.",
+        "en": "I can’t on Saturday, I have plans."
+      }
+    },
+    {
+      "slug": "perfecto",
+      "es": "¡perfecto!",
+      "en": "perfect!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿A las ocho en la plaza? ¡Perfecto!",
+        "en": "At eight in the square? Perfect!"
+      },
+      "gap": "perfecto"
+    },
+    {
+      "slug": "estupendo",
+      "es": "¡estupendo!",
+      "en": "brilliant!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Vienes con nosotros? ¡Estupendo!",
+        "en": "You’re coming with us? Brilliant!"
+      },
+      "gap": "estupendo"
+    }
+  ]
+}

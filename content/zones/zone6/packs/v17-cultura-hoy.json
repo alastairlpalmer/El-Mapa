@@ -1,0 +1,158 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v17-cultura-hoy",
+  "title": {
+    "es": "La cultura de hoy",
+    "en": "Culture today"
+  },
+  "place": "emisora",
+  "speaker": "rosa",
+  "after": "z6.q6-caribe",
+  "words": [
+    {
+      "slug": "el-podcast",
+      "es": "el pódcast",
+      "en": "podcast",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Escucho un pódcast de historia cuando corro.",
+        "en": "I listen to a history podcast when I run."
+      }
+    },
+    {
+      "slug": "la-plataforma",
+      "es": "la plataforma",
+      "en": "streaming platform",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La serie está en todas las plataformas.",
+        "en": "The series is on every platform."
+      },
+      "gap": "plataformas"
+    },
+    {
+      "slug": "el-seguidor",
+      "es": "el seguidor",
+      "en": "follower",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tiene un millón de seguidores.",
+        "en": "She has a million followers."
+      },
+      "gap": "seguidores"
+    },
+    {
+      "slug": "viral",
+      "es": "viral",
+      "en": "viral",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "El vídeo se hizo viral en un día.",
+        "en": "The video went viral in a day."
+      }
+    },
+    {
+      "slug": "la-tendencia",
+      "es": "la tendencia",
+      "en": "trend",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Es la nueva tendencia entre los jóvenes.",
+        "en": "It’s the new trend among young people."
+      }
+    },
+    {
+      "slug": "el-contenido",
+      "es": "el contenido",
+      "en": "content",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Crea contenido sobre cocina española.",
+        "en": "He creates content about Spanish cooking."
+      }
+    },
+    {
+      "slug": "suscribirse",
+      "es": "suscribirse",
+      "en": "to subscribe",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me he suscrito a su canal.",
+        "en": "I’ve subscribed to her channel."
+      },
+      "gap": "suscrito"
+    },
+    {
+      "slug": "el-patrocinador",
+      "es": "el patrocinador",
+      "en": "sponsor",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El programa busca un nuevo patrocinador.",
+        "en": "The programme is looking for a new sponsor."
+      }
+    },
+    {
+      "slug": "el-directo",
+      "es": "el directo",
+      "en": "live stream",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "“En directo” = live.",
+      "example": {
+        "es": "Esta noche hago un directo en Instagram.",
+        "en": "Tonight I’m doing a live stream on Instagram."
+      }
+    },
+    {
+      "slug": "la-cuna",
+      "es": "la cuña",
+      "en": "radio advert",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Después de la cuña, volvemos con más música.",
+        "en": "After the advert, we’re back with more music."
+      }
+    },
+    {
+      "slug": "la-sintonia",
+      "es": "la sintonía",
+      "en": "theme tune",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Todo el mundo conoce la sintonía del programa.",
+        "en": "Everybody knows the show’s theme tune."
+      }
+    },
+    {
+      "slug": "la-emision",
+      "es": "la emisión",
+      "en": "broadcast",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La emisión se cortó por un problema técnico.",
+        "en": "The broadcast was cut off by a technical problem."
+      }
+    },
+    {
+      "slug": "el-oyente-fiel",
+      "es": "el oyente fiel",
+      "en": "loyal listener",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este premio es para cada oyente fiel.",
+        "en": "This prize is for every loyal listener."
+      }
+    }
+  ]
+}

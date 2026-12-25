@@ -1,0 +1,167 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v1-trabajo",
+  "title": {
+    "es": "El trabajo",
+    "en": "Work and jobs"
+  },
+  "place": "toledo",
+  "speaker": "pedro",
+  "words": [
+    {
+      "slug": "el-camarero",
+      "es": "el camarero",
+      "en": "waiter",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El camarero nos trae la carta.",
+        "en": "The waiter brings us the menu."
+      }
+    },
+    {
+      "slug": "el-enfermero",
+      "es": "el enfermero",
+      "en": "nurse",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "gap": "enfermera",
+      "example": {
+        "es": "Mi hermana es enfermera en un hospital.",
+        "en": "My sister is a nurse in a hospital."
+      }
+    },
+    {
+      "slug": "ganar",
+      "es": "ganar",
+      "en": "to earn",
+      "partOfSpeech": "verb",
+      "gap": "ganas",
+      "example": {
+        "es": "¿Cuánto ganas al mes?",
+        "en": "How much do you earn a month?"
+      }
+    },
+    {
+      "slug": "a-tiempo-parcial",
+      "es": "a tiempo parcial",
+      "en": "part-time",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ahora trabajo a tiempo parcial.",
+        "en": "Now I work part-time."
+      }
+    },
+    {
+      "slug": "el-bombero",
+      "es": "el bombero",
+      "en": "firefighter",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi tío es bombero en Toledo.",
+        "en": "My uncle is a firefighter in Toledo."
+      }
+    },
+    {
+      "slug": "el-cocinero",
+      "es": "el cocinero",
+      "en": "cook (chef)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El cocinero de este bar es buenísimo.",
+        "en": "The cook in this bar is really good."
+      }
+    },
+    {
+      "slug": "el-policia",
+      "es": "el policía",
+      "en": "police officer",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pregunta a ese policía.",
+        "en": "Ask that police officer."
+      }
+    },
+    {
+      "slug": "el-ingeniero",
+      "es": "el ingeniero",
+      "en": "engineer",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "gap": "ingeniera",
+      "example": {
+        "es": "Mi hija es ingeniera.",
+        "en": "My daughter is an engineer."
+      }
+    },
+    {
+      "slug": "el-electricista",
+      "es": "el electricista",
+      "en": "electrician",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Llama al electricista, no hay luz.",
+        "en": "Call the electrician, there’s no power."
+      }
+    },
+    {
+      "slug": "el-mecanico",
+      "es": "el mecánico",
+      "en": "mechanic",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El mecánico dice que el coche está bien.",
+        "en": "The mechanic says the car is fine."
+      }
+    },
+    {
+      "slug": "el-uniforme",
+      "es": "el uniforme",
+      "en": "uniform",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En el trabajo llevo uniforme.",
+        "en": "At work I wear a uniform."
+      }
+    },
+    {
+      "slug": "trabajar-de",
+      "es": "trabajar de",
+      "en": "to work as",
+      "partOfSpeech": "chunk",
+      "gap": "trabajo de",
+      "example": {
+        "es": "En verano trabajo de camarero.",
+        "en": "In summer I work as a waiter."
+      }
+    },
+    {
+      "slug": "buscar-trabajo",
+      "es": "buscar trabajo",
+      "en": "to look for work",
+      "partOfSpeech": "chunk",
+      "gap": "buscando trabajo",
+      "example": {
+        "es": "Mi hermano está buscando trabajo.",
+        "en": "My brother is looking for work."
+      }
+    },
+    {
+      "slug": "la-profesion",
+      "es": "la profesión",
+      "en": "profession",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Cuál es tu profesión?",
+        "en": "What’s your profession?"
+      }
+    }
+  ]
+}

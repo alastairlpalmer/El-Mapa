@@ -1,0 +1,161 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v6-medio-ambiente",
+  "title": {
+    "es": "El debate verde",
+    "en": "The green debate"
+  },
+  "place": "estudio",
+  "speaker": "valentina",
+  "after": "z6.q5-debate",
+  "words": [
+    {
+      "slug": "el-reciclaje",
+      "es": "el reciclaje",
+      "en": "recycling",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El reciclaje empieza en casa.",
+        "en": "Recycling starts at home."
+      }
+    },
+    {
+      "slug": "las-emisiones",
+      "es": "las emisiones",
+      "en": "emissions",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Las emisiones de los coches siguen subiendo.",
+        "en": "Car emissions keep going up."
+      }
+    },
+    {
+      "slug": "la-energia-renovable",
+      "es": "la energía renovable",
+      "en": "renewable energy",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "España produce mucha energía renovable.",
+        "en": "Spain produces a lot of renewable energy."
+      }
+    },
+    {
+      "slug": "el-combustible",
+      "es": "el combustible",
+      "en": "fuel",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El combustible está carísimo este mes.",
+        "en": "Fuel is really expensive this month."
+      }
+    },
+    {
+      "slug": "la-huella-de-carbono",
+      "es": "la huella de carbono",
+      "en": "carbon footprint",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Viajar en avión aumenta tu huella de carbono.",
+        "en": "Flying increases your carbon footprint."
+      }
+    },
+    {
+      "slug": "la-biodiversidad",
+      "es": "la biodiversidad",
+      "en": "biodiversity",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Doñana tiene una biodiversidad enorme.",
+        "en": "Doñana has huge biodiversity."
+      }
+    },
+    {
+      "slug": "el-incendio-forestal",
+      "es": "el incendio forestal",
+      "en": "wildfire",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El incendio forestal ha quemado mil hectáreas.",
+        "en": "The wildfire has burnt a thousand hectares."
+      }
+    },
+    {
+      "slug": "el-ecologista",
+      "es": "el ecologista",
+      "en": "environmentalist",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la ecologista"],
+      "note": "Also “la ecologista”.",
+      "example": {
+        "es": "Los ecologistas protestan contra el nuevo aeropuerto.",
+        "en": "Environmentalists are protesting against the new airport."
+      },
+      "gap": "ecologistas"
+    },
+    {
+      "slug": "la-deforestacion",
+      "es": "la deforestación",
+      "en": "deforestation",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La deforestación avanza cada año.",
+        "en": "Deforestation advances every year."
+      }
+    },
+    {
+      "slug": "el-efecto-invernadero",
+      "es": "el efecto invernadero",
+      "en": "greenhouse effect",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El efecto invernadero calienta el planeta.",
+        "en": "The greenhouse effect warms the planet."
+      }
+    },
+    {
+      "slug": "la-ola-de-calor",
+      "es": "la ola de calor",
+      "en": "heatwave",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este verano hemos tenido tres olas de calor.",
+        "en": "We’ve had three heatwaves this summer."
+      },
+      "gap": "olas de calor"
+    },
+    {
+      "slug": "el-coche-electrico",
+      "es": "el coche eléctrico",
+      "en": "electric car",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Cada vez hay más gente con coche eléctrico.",
+        "en": "More and more people have an electric car."
+      }
+    },
+    {
+      "slug": "el-negacionista",
+      "es": "el negacionista",
+      "en": "denier (of climate change)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los negacionistas dicen que todo es exagerado.",
+        "en": "Deniers say it’s all exaggerated."
+      },
+      "gap": "negacionistas"
+    }
+  ]
+}

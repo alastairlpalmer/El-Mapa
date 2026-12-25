@@ -1,0 +1,145 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v19-verbos-clave",
+  "title": {
+    "es": "Verbos para todo",
+    "en": "Key verbs"
+  },
+  "place": "plaza",
+  "speaker": "tomas",
+  "after": "z1.q2-panaderia",
+  "words": [
+    {
+      "slug": "ser",
+      "es": "ser",
+      "en": "to be (what or who)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Tú eres la familia de Rosa?",
+        "en": "Are you Rosa’s family?"
+      },
+      "gap": "eres"
+    },
+    {
+      "slug": "estar",
+      "es": "estar",
+      "en": "to be (where, how)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Hola, Javi, ¿dónde estás ahora?",
+        "en": "Hi, Javi, where are you now?"
+      },
+      "gap": "estás"
+    },
+    {
+      "slug": "tener",
+      "es": "tener",
+      "en": "to have",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Tienes hermanos o hermanas?",
+        "en": "Do you have brothers or sisters?"
+      },
+      "gap": "tienes"
+    },
+    {
+      "slug": "ir",
+      "es": "ir",
+      "en": "to go",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mañana voy al mercado con Paco.",
+        "en": "Tomorrow I’m going to the market with Paco."
+      },
+      "gap": "voy"
+    },
+    {
+      "slug": "hacer",
+      "es": "hacer",
+      "en": "to do, to make",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Qué haces el sábado?",
+        "en": "What are you doing on Saturday?"
+      },
+      "gap": "haces"
+    },
+    {
+      "slug": "poder",
+      "es": "poder",
+      "en": "can, to be able to",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Puedes cerrar la ventana, por favor?",
+        "en": "Can you close the window, please?"
+      },
+      "gap": "puedes"
+    },
+    {
+      "slug": "querer",
+      "es": "querer",
+      "en": "to want; to love",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Quieres un café con leche?",
+        "en": "Do you want a white coffee?"
+      },
+      "gap": "quieres"
+    },
+    {
+      "slug": "saber",
+      "es": "saber",
+      "en": "to know (facts)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Sabes dónde vive Carmen?",
+        "en": "Do you know where Carmen lives?"
+      },
+      "gap": "sabes"
+    },
+    {
+      "slug": "decir",
+      "es": "decir",
+      "en": "to say, to tell",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Qué dice la carta de Rosa?",
+        "en": "What does Rosa’s letter say?"
+      },
+      "gap": "dice"
+    },
+    {
+      "slug": "venir",
+      "es": "venir",
+      "en": "to come",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Vienes conmigo a la plaza?",
+        "en": "Are you coming to the square with me?"
+      },
+      "gap": "vienes"
+    },
+    {
+      "slug": "dar",
+      "es": "dar",
+      "en": "to give",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Te doy la llave de la casa.",
+        "en": "I’m giving you the house key."
+      },
+      "gap": "doy"
+    },
+    {
+      "slug": "vivir",
+      "es": "vivir",
+      "en": "to live",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Dónde vives, Lucía?",
+        "en": "Where do you live, Lucía?"
+      },
+      "gap": "vives"
+    }
+  ]
+}

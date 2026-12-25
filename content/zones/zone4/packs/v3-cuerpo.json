@@ -1,0 +1,136 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v3-cuerpo",
+  "title": {
+    "es": "El cuerpo",
+    "en": "The body"
+  },
+  "place": "tenochtitlan",
+  "speaker": "citlali",
+  "after": "z4.q1-lago",
+  "words": [
+    {
+      "slug": "la-garganta",
+      "es": "la garganta",
+      "en": "throat",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo dolor de garganta desde ayer.",
+        "en": "I’ve had a sore throat since yesterday."
+      }
+    },
+    {
+      "slug": "el-pecho",
+      "es": "el pecho",
+      "en": "chest",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Siento un dolor en el pecho.",
+        "en": "I feel a pain in my chest."
+      }
+    },
+    {
+      "slug": "el-estomago",
+      "es": "el estómago",
+      "en": "stomach",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me duele un poco el estómago.",
+        "en": "My stomach hurts a bit."
+      }
+    },
+    {
+      "slug": "la-muneca",
+      "es": "la muñeca",
+      "en": "wrist",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lleva el reloj en la muñeca izquierda.",
+        "en": "She wears her watch on her left wrist."
+      }
+    },
+    {
+      "slug": "el-tobillo",
+      "es": "el tobillo",
+      "en": "ankle",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo el tobillo hinchado.",
+        "en": "My ankle is swollen."
+      }
+    },
+    {
+      "slug": "la-muela",
+      "es": "la muela",
+      "en": "back tooth (molar)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me duele una muela.",
+        "en": "I’ve got toothache."
+      }
+    },
+    {
+      "slug": "el-hueso",
+      "es": "el hueso",
+      "en": "bone",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Se ha roto un hueso del pie.",
+        "en": "He’s broken a bone in his foot."
+      }
+    },
+    {
+      "slug": "el-pulmon",
+      "es": "el pulmón",
+      "en": "lung",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "gap": "pulmones",
+      "example": {
+        "es": "Fumar es malo para los pulmones.",
+        "en": "Smoking is bad for your lungs."
+      }
+    },
+    {
+      "slug": "el-musculo",
+      "es": "el músculo",
+      "en": "muscle",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "gap": "músculos",
+      "example": {
+        "es": "Me duelen los músculos después del gimnasio.",
+        "en": "My muscles ache after the gym."
+      }
+    },
+    {
+      "slug": "la-sangre",
+      "es": "la sangre",
+      "en": "blood",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No me gusta ver sangre.",
+        "en": "I don’t like seeing blood."
+      }
+    },
+    {
+      "slug": "torcerse",
+      "es": "torcerse",
+      "en": "to twist (a joint)",
+      "partOfSpeech": "verb",
+      "gap": "torcí",
+      "example": {
+        "es": "Me torcí la muñeca jugando al tenis.",
+        "en": "I twisted my wrist playing tennis."
+      }
+    }
+  ]
+}

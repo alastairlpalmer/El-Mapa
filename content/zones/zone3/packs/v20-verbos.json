@@ -1,0 +1,154 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v20-verbos",
+  "title": {
+    "es": "Verbos muy útiles",
+    "en": "Very useful verbs"
+  },
+  "place": "molino",
+  "speaker": "yusuf",
+  "after": "z3.q6-noche",
+  "words": [
+    {
+      "slug": "conseguir",
+      "es": "conseguir",
+      "en": "to manage (to get)",
+      "partOfSpeech": "verb",
+      "gap": "conseguí",
+      "example": {
+        "es": "Al final conseguí las entradas.",
+        "en": "In the end I managed to get the tickets."
+      }
+    },
+    {
+      "slug": "acordarse-de",
+      "es": "acordarse de",
+      "en": "to remember",
+      "partOfSpeech": "verb",
+      "gap": "acuerdas de",
+      "example": {
+        "es": "¿Te acuerdas de mí?",
+        "en": "Do you remember me?"
+      }
+    },
+    {
+      "slug": "tardar",
+      "es": "tardar",
+      "en": "to take (time)",
+      "partOfSpeech": "verb",
+      "gap": "tardas",
+      "example": {
+        "es": "¿Cuánto tardas en llegar?",
+        "en": "How long does it take you to get there?"
+      }
+    },
+    {
+      "slug": "soler",
+      "es": "soler",
+      "en": "to usually (do)",
+      "partOfSpeech": "verb",
+      "gap": "Suelo",
+      "example": {
+        "es": "Suelo cenar a las diez.",
+        "en": "I usually have dinner at ten."
+      }
+    },
+    {
+      "slug": "elegir",
+      "es": "elegir",
+      "en": "to choose",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No sé qué elegir.",
+        "en": "I don’t know what to choose."
+      }
+    },
+    {
+      "slug": "decidir",
+      "es": "decidir",
+      "en": "to decide",
+      "partOfSpeech": "verb",
+      "gap": "decidido",
+      "example": {
+        "es": "Todavía no he decidido nada.",
+        "en": "I still haven’t decided anything."
+      }
+    },
+    {
+      "slug": "preferir",
+      "es": "preferir",
+      "en": "to prefer",
+      "partOfSpeech": "verb",
+      "gap": "Prefieres",
+      "example": {
+        "es": "¿Prefieres playa o montaña?",
+        "en": "Do you prefer the beach or the mountains?"
+      }
+    },
+    {
+      "slug": "faltar",
+      "es": "faltar",
+      "en": "to be missing",
+      "partOfSpeech": "verb",
+      "gap": "Falta",
+      "example": {
+        "es": "Falta un tenedor en la mesa.",
+        "en": "There’s a fork missing on the table."
+      }
+    },
+    {
+      "slug": "acabar-de",
+      "es": "acabar de",
+      "en": "to have just (done)",
+      "partOfSpeech": "chunk",
+      "gap": "Acabo de",
+      "example": {
+        "es": "Acabo de llegar a casa.",
+        "en": "I’ve just got home."
+      }
+    },
+    {
+      "slug": "volver-a",
+      "es": "volver a",
+      "en": "to do again",
+      "partOfSpeech": "chunk",
+      "gap": "vuelvas a",
+      "example": {
+        "es": "No vuelvas a hacerlo.",
+        "en": "Don’t do it again."
+      }
+    },
+    {
+      "slug": "cuidar",
+      "es": "cuidar",
+      "en": "to look after",
+      "partOfSpeech": "verb",
+      "gap": "cuida",
+      "example": {
+        "es": "Mi madre cuida a mis hijos por la tarde.",
+        "en": "My mother looks after my children in the afternoon."
+      }
+    },
+    {
+      "slug": "contar-con",
+      "es": "contar con",
+      "en": "to count on",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Puedes contar con nosotros.",
+        "en": "You can count on us."
+      }
+    },
+    {
+      "slug": "echar",
+      "es": "echar",
+      "en": "to pour in (echar)",
+      "partOfSpeech": "verb",
+      "gap": "Echa",
+      "example": {
+        "es": "Echa más agua a la sopa.",
+        "en": "Put more water in the soup."
+      }
+    }
+  ]
+}

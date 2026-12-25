@@ -1,0 +1,139 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v7-colores-tallas",
+  "title": {
+    "es": "Colores y tallas",
+    "en": "Colours and sizes"
+  },
+  "place": "mercado",
+  "speaker": "lucia",
+  "after": "z1.q5-mercado",
+  "words": [
+    {
+      "slug": "rosa",
+      "es": "rosa",
+      "en": "pink",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "La camiseta rosa es de Lucía.",
+        "en": "The pink T-shirt is Lucía’s."
+      }
+    },
+    {
+      "slug": "marron",
+      "es": "marrón",
+      "en": "brown",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Tengo los ojos marrones.",
+        "en": "I have brown eyes."
+      },
+      "gap": "marrones"
+    },
+    {
+      "slug": "morado",
+      "es": "morado",
+      "en": "purple",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Me gusta mucho el color morado.",
+        "en": "I really like the colour purple."
+      }
+    },
+    {
+      "slug": "el-color",
+      "es": "el color",
+      "en": "colour",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿De qué color es la puerta?",
+        "en": "What colour is the door?"
+      }
+    },
+    {
+      "slug": "mediano",
+      "es": "mediano",
+      "en": "medium",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Quiero una camiseta mediana, por favor.",
+        "en": "I want a medium T-shirt, please."
+      },
+      "gap": "mediana"
+    },
+    {
+      "slug": "nuevo",
+      "es": "nuevo",
+      "en": "new",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Hoy llevo unos zapatos nuevos.",
+        "en": "Today I’m wearing new shoes."
+      },
+      "gap": "nuevos"
+    },
+    {
+      "slug": "viejo",
+      "es": "viejo",
+      "en": "old (for things)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Mi abrigo es muy viejo.",
+        "en": "My coat is very old."
+      }
+    },
+    {
+      "slug": "estrecho",
+      "es": "estrecho",
+      "en": "tight, narrow",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Estos pantalones son muy estrechos.",
+        "en": "These trousers are very tight."
+      },
+      "gap": "estrechos"
+    },
+    {
+      "slug": "feo",
+      "es": "feo",
+      "en": "ugly",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "¡Qué jersey tan feo!",
+        "en": "What an ugly jumper!"
+      }
+    },
+    {
+      "slug": "el-tamano",
+      "es": "el tamaño",
+      "en": "size (how big)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿De qué tamaño es la caja?",
+        "en": "How big is the box?"
+      }
+    },
+    {
+      "slug": "ancho",
+      "es": "ancho",
+      "en": "wide, baggy",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Este jersey es muy ancho.",
+        "en": "This jumper is very baggy."
+      }
+    },
+    {
+      "slug": "precioso",
+      "es": "precioso",
+      "en": "lovely, gorgeous",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "¡Qué vestido tan precioso!",
+        "en": "What a lovely dress!"
+      }
+    }
+  ]
+}

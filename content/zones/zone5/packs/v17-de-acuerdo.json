@@ -1,0 +1,154 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v17-de-acuerdo",
+  "title": {
+    "es": "Sí, no, depende",
+    "en": "Agreeing and disagreeing"
+  },
+  "place": "mancha",
+  "speaker": "quijote",
+  "after": "z5.q6-tinta",
+  "words": [
+    {
+      "slug": "ni-mucho-menos",
+      "es": "ni mucho menos",
+      "en": "far from it",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No es fácil, ni mucho menos.",
+        "en": "It isn’t easy, far from it."
+      }
+    },
+    {
+      "slug": "efectivamente",
+      "es": "efectivamente",
+      "en": "precisely",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "—¿Llegaste ayer? —Efectivamente, por la noche.",
+        "en": "“Did you arrive yesterday?” “Precisely, at night.”"
+      }
+    },
+    {
+      "slug": "sin-duda",
+      "es": "sin duda",
+      "en": "without a doubt",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Es, sin duda, el mejor restaurante del barrio.",
+        "en": "It is, without a doubt, the best restaurant in the area."
+      }
+    },
+    {
+      "slug": "totalmente",
+      "es": "totalmente",
+      "en": "totally",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Estoy totalmente de acuerdo contigo.",
+        "en": "I totally agree with you."
+      }
+    },
+    {
+      "slug": "no-del-todo",
+      "es": "no del todo",
+      "en": "not entirely",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No estoy del todo seguro.",
+        "en": "I’m not entirely sure."
+      },
+      "gap": "del todo"
+    },
+    {
+      "slug": "eso-es",
+      "es": "eso es",
+      "en": "that’s it (exactly)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—¿Quieres decir que no vienes? —Eso es.",
+        "en": "“You mean you’re not coming?” “That’s it.”"
+      }
+    },
+    {
+      "slug": "no-tiene-nada-que-ver",
+      "es": "no tiene nada que ver",
+      "en": "it has nothing to do with it",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Eso no tiene nada que ver con lo que digo.",
+        "en": "That has nothing to do with what I’m saying."
+      }
+    },
+    {
+      "slug": "yo-no-lo-veo-asi",
+      "es": "yo no lo veo así",
+      "en": "I don’t see it that way",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo siento, pero yo no lo veo así.",
+        "en": "Sorry, but I don’t see it that way."
+      }
+    },
+    {
+      "slug": "hombre-claro",
+      "es": "¡hombre, claro!",
+      "en": "well, of course!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—¿Me ayudas? —¡Hombre, claro!",
+        "en": "“Will you help me?” “Well, of course!”"
+      }
+    },
+    {
+      "slug": "en-parte",
+      "es": "en parte",
+      "en": "partly",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En parte es culpa mía.",
+        "en": "It’s partly my fault."
+      }
+    },
+    {
+      "slug": "lo-veo-dificil",
+      "es": "lo veo difícil",
+      "en": "I don’t think it’ll happen",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Terminarlo hoy? Lo veo difícil.",
+        "en": "Finish it today? I don’t think that’ll happen."
+      }
+    },
+    {
+      "slug": "eso-es-otra-cosa",
+      "es": "eso es otra cosa",
+      "en": "that’s a different matter",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ah, si pagas tú, eso es otra cosa.",
+        "en": "Oh, if you’re paying, that’s a different matter."
+      }
+    },
+    {
+      "slug": "tampoco-es-eso",
+      "es": "tampoco es eso",
+      "en": "that’s not quite it",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No digo que sea malo; tampoco es eso.",
+        "en": "I’m not saying it’s bad; that’s not quite it."
+      }
+    },
+    {
+      "slug": "lo-dudo",
+      "es": "lo dudo",
+      "en": "I doubt it",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Que llegue a tiempo? Lo dudo mucho.",
+        "en": "Him, arrive on time? I really doubt it."
+      }
+    }
+  ]
+}

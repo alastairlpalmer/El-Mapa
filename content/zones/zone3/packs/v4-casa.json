@@ -1,0 +1,156 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v4-casa",
+  "title": {
+    "es": "La vida en casa",
+    "en": "Home life"
+  },
+  "place": "juderia",
+  "speaker": "sara",
+  "after": "z3.q1-ciudad",
+  "words": [
+    {
+      "slug": "el-pasillo",
+      "es": "el pasillo",
+      "en": "corridor",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La luz del pasillo no funciona.",
+        "en": "The corridor light doesn’t work."
+      }
+    },
+    {
+      "slug": "la-calefaccion",
+      "es": "la calefacción",
+      "en": "heating",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Puedes encender la calefacción?",
+        "en": "Can you turn on the heating?"
+      }
+    },
+    {
+      "slug": "el-enchufe",
+      "es": "el enchufe",
+      "en": "plug socket",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No hay ningún enchufe cerca de la cama.",
+        "en": "There’s no socket near the bed."
+      }
+    },
+    {
+      "slug": "la-manta",
+      "es": "la manta",
+      "en": "blanket",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo frío, ¿me das una manta?",
+        "en": "I’m cold, can you give me a blanket?"
+      }
+    },
+    {
+      "slug": "quedarse-en-casa",
+      "es": "quedarse en casa",
+      "en": "to stay in (at home)",
+      "partOfSpeech": "chunk",
+      "gap": "quedarme en casa",
+      "example": {
+        "es": "Hoy prefiero quedarme en casa.",
+        "en": "Today I’d rather stay in."
+      }
+    },
+    {
+      "slug": "la-persiana",
+      "es": "la persiana",
+      "en": "blind (window)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Sube la persiana, que entre el sol.",
+        "en": "Raise the blind and let the sun in."
+      }
+    },
+    {
+      "slug": "las-sabanas",
+      "es": "las sábanas",
+      "en": "bed sheets",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hoy cambio las sábanas de la cama.",
+        "en": "Today I’m changing the sheets on the bed."
+      }
+    },
+    {
+      "slug": "la-bombilla",
+      "es": "la bombilla",
+      "en": "light bulb",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Se ha fundido la bombilla del baño.",
+        "en": "The bathroom light bulb has gone."
+      }
+    },
+    {
+      "slug": "estar-a-gusto",
+      "es": "estar a gusto",
+      "en": "to feel comfortable (at ease)",
+      "partOfSpeech": "chunk",
+      "gap": "a gusto",
+      "example": {
+        "es": "En esta casa estoy muy a gusto.",
+        "en": "I feel really at home in this house."
+      }
+    },
+    {
+      "slug": "el-trastero",
+      "es": "el trastero",
+      "en": "storage room",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Las bicis están en el trastero.",
+        "en": "The bikes are in the storage room."
+      }
+    },
+    {
+      "slug": "el-radiador",
+      "es": "el radiador",
+      "en": "radiator",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El radiador no calienta nada.",
+        "en": "The radiator isn’t heating at all."
+      }
+    },
+    {
+      "slug": "el-tendedero",
+      "es": "el tendedero",
+      "en": "clothes airer",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pon la ropa en el tendedero.",
+        "en": "Put the clothes on the airer."
+      }
+    },
+    {
+      "slug": "estar-hecho-un-desastre",
+      "es": "estar hecho un desastre",
+      "en": "to be a mess",
+      "partOfSpeech": "chunk",
+      "gap": "hecho un desastre",
+      "example": {
+        "es": "Tu cuarto está hecho un desastre.",
+        "en": "Your room is a mess."
+      }
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v2-escribir",
+  "title": {
+    "es": "Escribir bien",
+    "en": "Writing well"
+  },
+  "place": "biblioteca",
+  "speaker": "aurora",
+  "after": "z5.q1-biblioteca",
+  "words": [
+    {
+      "slug": "redactar",
+      "es": "redactar",
+      "en": "to write up (a text)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Tengo que redactar un informe para el lunes.",
+        "en": "I have to write up a report for Monday."
+      }
+    },
+    {
+      "slug": "el-esquema",
+      "es": "el esquema",
+      "en": "outline",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Antes de escribir, siempre hago un esquema.",
+        "en": "Before writing, I always make an outline."
+      }
+    },
+    {
+      "slug": "el-resumen",
+      "es": "el resumen",
+      "en": "summary",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hazme un resumen de la reunión, por favor.",
+        "en": "Give me a summary of the meeting, please."
+      }
+    },
+    {
+      "slug": "la-tilde",
+      "es": "la tilde",
+      "en": "written accent",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La palabra “canción” lleva tilde en la o.",
+        "en": "The word “canción” has an accent on the o."
+      }
+    },
+    {
+      "slug": "la-mayuscula",
+      "es": "la mayúscula",
+      "en": "capital letter",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los nombres de los países van con mayúscula.",
+        "en": "Country names take a capital letter."
+      }
+    },
+    {
+      "slug": "corregir",
+      "es": "corregir",
+      "en": "to correct",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Me puedes corregir este correo?",
+        "en": "Can you correct this email for me?"
+      }
+    },
+    {
+      "slug": "tachar",
+      "es": "tachar",
+      "en": "to cross out",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Tacha las palabras que no necesitas.",
+        "en": "Cross out the words you don’t need."
+      },
+      "gap": "Tacha"
+    },
+    {
+      "slug": "subrayar",
+      "es": "subrayar",
+      "en": "to underline",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Subraya las ideas más importantes.",
+        "en": "Underline the most important ideas."
+      },
+      "gap": "Subraya"
+    },
+    {
+      "slug": "el-margen",
+      "es": "el margen",
+      "en": "margin (of a page)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Escribe tus comentarios en el margen.",
+        "en": "Write your comments in the margin."
+      }
+    },
+    {
+      "slug": "el-folio",
+      "es": "el folio",
+      "en": "sheet of paper",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Escribe tu nombre arriba del folio.",
+        "en": "Write your name at the top of the sheet."
+      }
+    },
+    {
+      "slug": "pasar-a-limpio",
+      "es": "pasar a limpio",
+      "en": "to write out neatly",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Esta noche paso a limpio el trabajo.",
+        "en": "Tonight I’ll write the essay out neatly."
+      },
+      "gap": "paso a limpio"
+    },
+    {
+      "slug": "a-mano",
+      "es": "a mano",
+      "en": "by hand",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi abuela todavía escribe las cartas a mano.",
+        "en": "My grandmother still writes her letters by hand."
+      }
+    },
+    {
+      "slug": "la-ortografia",
+      "es": "la ortografía",
+      "en": "spelling",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tu ortografía ha mejorado mucho este año.",
+        "en": "Your spelling has improved a lot this year."
+      }
+    }
+  ]
+}

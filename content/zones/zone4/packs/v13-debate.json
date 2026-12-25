@@ -1,0 +1,159 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v13-debate",
+  "title": {
+    "es": "Debatir",
+    "en": "Debating"
+  },
+  "place": "andes",
+  "speaker": "kusi",
+  "after": "z4.q4-deseo",
+  "words": [
+    {
+      "slug": "defender",
+      "es": "defender",
+      "en": "to defend",
+      "partOfSpeech": "verb",
+      "gap": "defiende",
+      "example": {
+        "es": "Siempre defiende a su hermano.",
+        "en": "She always defends her brother."
+      }
+    },
+    {
+      "slug": "ponerse-de-acuerdo",
+      "es": "ponerse de acuerdo",
+      "en": "to agree (with each other)",
+      "partOfSpeech": "chunk",
+      "gap": "ponernos de acuerdo",
+      "example": {
+        "es": "No conseguimos ponernos de acuerdo.",
+        "en": "We couldn’t agree."
+      }
+    },
+    {
+      "slug": "la-postura",
+      "es": "la postura",
+      "en": "stance (position)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Respeto tu postura, pero no la comparto.",
+        "en": "I respect your position, but I don’t share it."
+      }
+    },
+    {
+      "slug": "en-el-fondo",
+      "es": "en el fondo",
+      "en": "deep down",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En el fondo, tienes razón.",
+        "en": "Deep down, you’re right."
+      }
+    },
+    {
+      "slug": "no-es-para-tanto",
+      "es": "no es para tanto",
+      "en": "it’s not that bad",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tranquilo, no es para tanto.",
+        "en": "Relax, it’s not that bad."
+      }
+    },
+    {
+      "slug": "lo-que-pasa-es-que",
+      "es": "lo que pasa es que",
+      "en": "the thing is that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo que pasa es que no tengo tiempo.",
+        "en": "The thing is, I don’t have time."
+      }
+    },
+    {
+      "slug": "no-crees",
+      "es": "¿no crees?",
+      "en": "don’t you think?",
+      "partOfSpeech": "chunk",
+      "gap": "no crees",
+      "example": {
+        "es": "Es un poco caro, ¿no crees?",
+        "en": "It’s a bit expensive, don’t you think?"
+      }
+    },
+    {
+      "slug": "el-problema-es-que",
+      "es": "el problema es que",
+      "en": "the problem is that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El problema es que nadie escucha.",
+        "en": "The problem is that nobody listens."
+      }
+    },
+    {
+      "slug": "a-la-larga",
+      "es": "a la larga",
+      "en": "in the long run",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A la larga, es más barato.",
+        "en": "In the long run, it’s cheaper."
+      }
+    },
+    {
+      "slug": "el-inconveniente",
+      "es": "el inconveniente",
+      "en": "drawback",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El único inconveniente es el precio.",
+        "en": "The only drawback is the price."
+      }
+    },
+    {
+      "slug": "tener-en-cuenta",
+      "es": "tener en cuenta",
+      "en": "to bear in mind",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hay que tener en cuenta el precio.",
+        "en": "You have to bear the price in mind."
+      }
+    },
+    {
+      "slug": "en-general",
+      "es": "en general",
+      "en": "in general",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En general, estoy de acuerdo contigo.",
+        "en": "In general, I agree with you."
+      }
+    },
+    {
+      "slug": "por-mi-parte",
+      "es": "por mi parte",
+      "en": "for my part",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Por mi parte, no hay ningún problema.",
+        "en": "For my part, there’s no problem at all."
+      }
+    },
+    {
+      "slug": "tener-parte-de-razon",
+      "es": "tener parte de razón",
+      "en": "to be partly right",
+      "partOfSpeech": "chunk",
+      "gap": "Tienes parte de razón",
+      "example": {
+        "es": "Tienes parte de razón, pero no toda.",
+        "en": "You’re partly right, but not completely."
+      }
+    }
+  ]
+}

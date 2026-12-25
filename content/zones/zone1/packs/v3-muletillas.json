@@ -1,0 +1,120 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v3-muletillas",
+  "title": {
+    "es": "Palabras para hablar",
+    "en": "Words for talking"
+  },
+  "place": "plaza",
+  "speaker": "javi",
+  "after": "z1.q1-plaza",
+  "words": [
+    {
+      "slug": "bueno",
+      "es": "bueno",
+      "en": "well, OK",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Bueno, hasta mañana, Javi.",
+        "en": "Well, see you tomorrow, Javi."
+      }
+    },
+    {
+      "slug": "oye",
+      "es": "oye",
+      "en": "hey, listen",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Oye, ¿tienes un momento?",
+        "en": "Hey, have you got a moment?"
+      }
+    },
+    {
+      "slug": "vamos",
+      "es": "vamos",
+      "en": "let’s go",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Vamos, Lucía, es tarde!",
+        "en": "Let’s go, Lucía, it’s late!"
+      }
+    },
+    {
+      "slug": "no-se",
+      "es": "no sé",
+      "en": "I don’t know",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No sé dónde está la llave.",
+        "en": "I don’t know where the key is."
+      }
+    },
+    {
+      "slug": "que-va",
+      "es": "¡qué va!",
+      "en": "not at all!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—¿Estás cansado? —¡Qué va!",
+        "en": "—Are you tired? —Not at all!"
+      },
+      "gap": "qué va"
+    },
+    {
+      "slug": "que-guay",
+      "es": "¡qué guay!",
+      "en": "how cool!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Tienes un perro nuevo? ¡Qué guay!",
+        "en": "You’ve got a new dog? How cool!"
+      },
+      "gap": "qué guay"
+    },
+    {
+      "slug": "y-que",
+      "es": "¿y qué?",
+      "en": "so what?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llueve, ¿y qué? Vamos a la fiesta.",
+        "en": "It’s raining, so what? Let’s go to the party."
+      },
+      "gap": "y qué"
+    },
+    {
+      "slug": "de-verdad",
+      "es": "¿de verdad?",
+      "en": "really?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿De verdad? ¿Rosa vive aquí?",
+        "en": "Really? Rosa lives here?"
+      },
+      "gap": "de verdad"
+    },
+    {
+      "slug": "ostras",
+      "es": "¡ostras!",
+      "en": "gosh!",
+      "partOfSpeech": "chunk",
+      "note": "Mild and very common in Spain.",
+      "example": {
+        "es": "¡Ostras! ¡No tengo la llave!",
+        "en": "Gosh! I don’t have the key!"
+      },
+      "gap": "ostras"
+    },
+    {
+      "slug": "venga-ya",
+      "es": "¡venga ya!",
+      "en": "no way! (I don’t believe it)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Rosa en la luna? ¡Venga ya!",
+        "en": "Rosa on the moon? No way!"
+      },
+      "gap": "venga ya"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v5-naturaleza",
+  "title": {
+    "es": "La naturaleza",
+    "en": "Nature"
+  },
+  "place": "cebreiro",
+  "speaker": "iker",
+  "after": "z2.q5-plan",
+  "words": [
+    {
+      "slug": "la-naturaleza",
+      "es": "la naturaleza",
+      "en": "nature",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En el Camino estás siempre en la naturaleza.",
+        "en": "On the Camino you are always out in nature."
+      }
+    },
+    {
+      "slug": "el-norte",
+      "es": "el norte",
+      "en": "north",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Santiago está en el norte de España.",
+        "en": "Santiago is in the north of Spain."
+      }
+    },
+    {
+      "slug": "el-sur",
+      "es": "el sur",
+      "en": "south",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Sevilla está en el sur de España.",
+        "en": "Seville is in the south of Spain."
+      }
+    },
+    {
+      "slug": "el-oeste",
+      "es": "el oeste",
+      "en": "west",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Caminamos hacia el oeste cada día.",
+        "en": "We walk west every day."
+      }
+    },
+    {
+      "slug": "el-atardecer",
+      "es": "el atardecer",
+      "en": "dusk, early evening",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El atardecer en la meseta es precioso.",
+        "en": "Dusk on the meseta is beautiful."
+      }
+    },
+    {
+      "slug": "el-aire",
+      "es": "el aire",
+      "en": "air",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Aquí el aire es muy limpio.",
+        "en": "The air here is very clean."
+      }
+    },
+    {
+      "slug": "la-planta",
+      "es": "la planta",
+      "en": "plant",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Elena tiene muchas plantas en la farmacia.",
+        "en": "Elena has lots of plants in the pharmacy."
+      },
+      "gap": "plantas"
+    },
+    {
+      "slug": "salvaje",
+      "es": "salvaje",
+      "en": "wild",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "En estas montañas hay caballos salvajes.",
+        "en": "There are wild horses in these mountains."
+      },
+      "gap": "salvajes"
+    },
+    {
+      "slug": "el-silencio",
+      "es": "el silencio",
+      "en": "silence",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me encanta el silencio de la montaña.",
+        "en": "I love the silence of the mountains."
+      }
+    },
+    {
+      "slug": "el-prado",
+      "es": "el prado",
+      "en": "meadow",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Las vacas están en el prado.",
+        "en": "The cows are in the meadow."
+      }
+    },
+    {
+      "slug": "la-roca",
+      "es": "la roca",
+      "en": "rock",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Nos sentamos en una roca para descansar.",
+        "en": "We sit on a rock to rest."
+      }
+    },
+    {
+      "slug": "el-arco-iris",
+      "es": "el arco iris",
+      "en": "rainbow",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Después de la lluvia, hay un arco iris.",
+        "en": "After the rain, there’s a rainbow."
+      }
+    },
+    {
+      "slug": "el-pino",
+      "es": "el pino",
+      "en": "pine tree",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El camino pasa por un bosque de pinos.",
+        "en": "The path goes through a pine forest."
+      },
+      "gap": "pinos"
+    }
+  ]
+}

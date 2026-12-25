@@ -8,7 +8,9 @@ import { climbRatio } from '@/ui/sfx';
 describe('chapterOf', () => {
   it('counts only the story quests of a region', () => {
     const zone = bookContent().zones[0]!;
-    const story = zone.quests.filter((q) => q.kind !== 'side' && q.kind !== 'culture');
+    const story = zone.quests.filter(
+      (q) => q.kind !== 'side' && q.kind !== 'culture' && q.kind !== 'pack',
+    );
     expect(chapterOf(story[0]!.id)).toMatchObject({ kind: 'chapter', number: 1 });
     expect(chapterOf(story.at(-1)!.id)).toMatchObject({
       number: story.length,

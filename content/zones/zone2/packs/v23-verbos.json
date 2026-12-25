@@ -1,0 +1,154 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v23-verbos",
+  "title": {
+    "es": "Verbos útiles",
+    "en": "Useful verbs"
+  },
+  "place": "santiago",
+  "speaker": "ines",
+  "after": "z2.q6-ayer",
+  "words": [
+    {
+      "slug": "abrir",
+      "es": "abrir",
+      "en": "to open",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿A qué hora abren la catedral?",
+        "en": "What time do they open the cathedral?"
+      },
+      "gap": "abren"
+    },
+    {
+      "slug": "cerrar",
+      "es": "cerrar",
+      "en": "to close",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Cierra la puerta, por favor, hace frío.",
+        "en": "Close the door, please, it’s cold."
+      },
+      "gap": "cierra"
+    },
+    {
+      "slug": "comprar",
+      "es": "comprar",
+      "en": "to buy",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Tengo que comprar pan para mañana.",
+        "en": "I have to buy bread for tomorrow."
+      }
+    },
+    {
+      "slug": "vender",
+      "es": "vender",
+      "en": "to sell",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "En esta tienda venden conchas.",
+        "en": "They sell shells in this shop."
+      },
+      "gap": "venden"
+    },
+    {
+      "slug": "cambiar",
+      "es": "cambiar",
+      "en": "to change",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Puedo cambiar la reserva?",
+        "en": "Can I change the booking?"
+      }
+    },
+    {
+      "slug": "seguir",
+      "es": "seguir",
+      "en": "to carry on; to follow",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Seguimos por el camino del río.",
+        "en": "We carry on along the river path."
+      },
+      "gap": "seguimos"
+    },
+    {
+      "slug": "parar",
+      "es": "parar",
+      "en": "to stop",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Paramos aquí para comer?",
+        "en": "Shall we stop here to eat?"
+      },
+      "gap": "paramos"
+    },
+    {
+      "slug": "recoger",
+      "es": "recoger",
+      "en": "to pick up, to collect",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Recojo la mochila y nos vamos.",
+        "en": "I’ll pick up my backpack and we’ll go."
+      },
+      "gap": "recojo"
+    },
+    {
+      "slug": "preparar",
+      "es": "preparar",
+      "en": "to prepare",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Maite prepara la cena para todos.",
+        "en": "Maite prepares dinner for everyone."
+      },
+      "gap": "prepara"
+    },
+    {
+      "slug": "explicar",
+      "es": "explicar",
+      "en": "to explain",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Me explicas el camino al albergue?",
+        "en": "Can you explain the way to the hostel?"
+      },
+      "gap": "explicas"
+    },
+    {
+      "slug": "ensenar",
+      "es": "enseñar",
+      "en": "to teach; to show",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mañana te enseño la catedral.",
+        "en": "Tomorrow I’ll show you the cathedral."
+      },
+      "gap": "enseño"
+    },
+    {
+      "slug": "compartir",
+      "es": "compartir",
+      "en": "to share",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Compartimos habitación con dos italianos.",
+        "en": "We’re sharing a room with two Italians."
+      },
+      "gap": "compartimos"
+    },
+    {
+      "slug": "contar",
+      "es": "contar",
+      "en": "to tell (a story); to count",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Martín nos cuenta su historia.",
+        "en": "Martín tells us his story."
+      },
+      "gap": "cuenta"
+    }
+  ]
+}

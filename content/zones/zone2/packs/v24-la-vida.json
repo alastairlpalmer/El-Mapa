@@ -1,0 +1,134 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v24-la-vida",
+  "title": {
+    "es": "Cosas de la vida",
+    "en": "Life events"
+  },
+  "place": "roncesvalles",
+  "speaker": "maite",
+  "after": "z2.q6-ayer",
+  "words": [
+    {
+      "slug": "la-vida",
+      "es": "la vida",
+      "en": "life",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Así es la vida, amigo.",
+        "en": "That’s life, my friend."
+      }
+    },
+    {
+      "slug": "sonreir",
+      "es": "sonreír",
+      "en": "to smile",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Maite siempre sonríe a los peregrinos.",
+        "en": "Maite always smiles at the pilgrims."
+      },
+      "gap": "sonríe"
+    },
+    {
+      "slug": "gritar",
+      "es": "gritar",
+      "en": "to shout",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No grites, el bebé está dormido.",
+        "en": "Don’t shout, the baby is asleep."
+      },
+      "gap": "grites"
+    },
+    {
+      "slug": "nacer",
+      "es": "nacer",
+      "en": "to be born",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Nací en Bilbao, en el País Vasco.",
+        "en": "I was born in Bilbao, in the Basque Country."
+      },
+      "gap": "nací"
+    },
+    {
+      "slug": "morir",
+      "es": "morir",
+      "en": "to die",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi abuelo murió el año pasado.",
+        "en": "My grandfather died last year."
+      },
+      "gap": "murió"
+    },
+    {
+      "slug": "crecer",
+      "es": "crecer",
+      "en": "to grow up; to grow",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Crecí en un pueblo pequeño.",
+        "en": "I grew up in a small village."
+      },
+      "gap": "crecí"
+    },
+    {
+      "slug": "quejarse",
+      "es": "quejarse",
+      "en": "to complain",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¡No te quejes tanto, Iker!",
+        "en": "Don’t complain so much, Iker!"
+      },
+      "gap": "quejes"
+    },
+    {
+      "slug": "darse-cuenta",
+      "es": "darse cuenta",
+      "en": "to realise",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me di cuenta de que no tenía el pasaporte.",
+        "en": "I realised I didn’t have my passport."
+      },
+      "gap": "di cuenta"
+    },
+    {
+      "slug": "jubilarse",
+      "es": "jubilarse",
+      "en": "to retire",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi padre se jubila el año que viene.",
+        "en": "My dad retires next year."
+      },
+      "gap": "jubila"
+    },
+    {
+      "slug": "la-infancia",
+      "es": "la infancia",
+      "en": "childhood",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pasé mi infancia en un pueblo de Galicia.",
+        "en": "I spent my childhood in a village in Galicia."
+      }
+    },
+    {
+      "slug": "tener-hijos",
+      "es": "tener hijos",
+      "en": "to have children",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Tienes hijos? —Sí, dos niñas.",
+        "en": "Do you have children? —Yes, two girls."
+      },
+      "gap": "tienes hijos"
+    }
+  ]
+}

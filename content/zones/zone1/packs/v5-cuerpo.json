@@ -1,0 +1,135 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v5-cuerpo",
+  "title": {
+    "es": "El cuerpo",
+    "en": "The body"
+  },
+  "place": "casa-carmen",
+  "speaker": "lucia",
+  "after": "z1.q3-llave",
+  "words": [
+    {
+      "slug": "el-cuerpo",
+      "es": "el cuerpo",
+      "en": "body",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Después de bailar, me duele todo el cuerpo.",
+        "en": "After dancing, my whole body hurts."
+      }
+    },
+    {
+      "slug": "el-diente",
+      "es": "el diente",
+      "en": "tooth",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lucía tiene un diente nuevo.",
+        "en": "Lucía has a new tooth."
+      }
+    },
+    {
+      "slug": "la-barriga",
+      "es": "la barriga",
+      "en": "tummy, belly",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El bebé tiene la barriga llena.",
+        "en": "The baby’s tummy is full."
+      }
+    },
+    {
+      "slug": "el-labio",
+      "es": "el labio",
+      "en": "lip",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con el frío tengo los labios secos.",
+        "en": "In the cold my lips are dry."
+      },
+      "gap": "labios"
+    },
+    {
+      "slug": "la-barbilla",
+      "es": "la barbilla",
+      "en": "chin",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi padre tiene una barbilla grande.",
+        "en": "My father has a big chin."
+      }
+    },
+    {
+      "slug": "la-cintura",
+      "es": "la cintura",
+      "en": "waist",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La falda es grande de cintura.",
+        "en": "The skirt is big at the waist."
+      }
+    },
+    {
+      "slug": "el-pulgar",
+      "es": "el pulgar",
+      "en": "thumb",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El bebé tiene el pulgar en la boca.",
+        "en": "The baby has its thumb in its mouth."
+      }
+    },
+    {
+      "slug": "el-talon",
+      "es": "el talón",
+      "en": "heel",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con estos zapatos me duele el talón.",
+        "en": "My heel hurts in these shoes."
+      }
+    },
+    {
+      "slug": "las-pestanas",
+      "es": "las pestañas",
+      "en": "eyelashes",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La niña tiene unas pestañas muy largas.",
+        "en": "The girl has very long eyelashes."
+      }
+    },
+    {
+      "slug": "el-cerebro",
+      "es": "el cerebro",
+      "en": "brain",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El cerebro necesita dormir.",
+        "en": "The brain needs sleep."
+      }
+    },
+    {
+      "slug": "el-ombligo",
+      "es": "el ombligo",
+      "en": "belly button",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El bebé se mira el ombligo.",
+        "en": "The baby looks at its belly button."
+      }
+    }
+  ]
+}

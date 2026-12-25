@@ -1,0 +1,171 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v18-cine-y-series",
+  "title": {
+    "es": "Cine y series",
+    "en": "Films and series"
+  },
+  "place": "galeria",
+  "speaker": "ines",
+  "after": "z5.q5-princesa",
+  "words": [
+    {
+      "slug": "el-rodaje",
+      "es": "el rodaje",
+      "en": "filming",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El rodaje de la película fue en Almería.",
+        "en": "The filming of the movie was in Almería."
+      }
+    },
+    {
+      "slug": "el-documental",
+      "es": "el documental",
+      "en": "documentary",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Anoche vi un documental sobre el Prado.",
+        "en": "Last night I watched a documentary about the Prado."
+      }
+    },
+    {
+      "slug": "la-secuela",
+      "es": "la secuela",
+      "en": "sequel",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La secuela es peor que la primera película.",
+        "en": "The sequel is worse than the first film."
+      }
+    },
+    {
+      "slug": "el-doblaje",
+      "es": "el doblaje",
+      "en": "dubbing",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En España el doblaje es muy bueno.",
+        "en": "In Spain the dubbing is very good."
+      }
+    },
+    {
+      "slug": "la-version-original",
+      "es": "la versión original",
+      "en": "original version (of a film)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Prefiero ver las pelis en versión original.",
+        "en": "I prefer to watch films in the original language."
+      },
+      "gap": "versión original"
+    },
+    {
+      "slug": "el-trailer",
+      "es": "el tráiler",
+      "en": "trailer (of a film)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El tráiler me ha encantado.",
+        "en": "I loved the trailer."
+      }
+    },
+    {
+      "slug": "la-banda-sonora",
+      "es": "la banda sonora",
+      "en": "soundtrack",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La banda sonora es preciosa.",
+        "en": "The soundtrack is beautiful."
+      }
+    },
+    {
+      "slug": "la-cartelera",
+      "es": "la cartelera",
+      "en": "what’s on (listings)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mira la cartelera a ver qué ponen hoy.",
+        "en": "Look at the listings to see what’s on today."
+      }
+    },
+    {
+      "slug": "el-episodio",
+      "es": "el episodio",
+      "en": "episode",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Solo me queda un episodio para terminarla.",
+        "en": "I’ve only got one episode left to finish it."
+      }
+    },
+    {
+      "slug": "el-reparto",
+      "es": "el reparto",
+      "en": "cast (of a film)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El reparto es estupendo.",
+        "en": "The cast is great."
+      }
+    },
+    {
+      "slug": "el-guionista",
+      "es": "el guionista",
+      "en": "scriptwriter",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la guionista"],
+      "note": "A woman: “la guionista”.",
+      "example": {
+        "es": "El guionista también dirige la película.",
+        "en": "The scriptwriter also directs the film."
+      }
+    },
+    {
+      "slug": "el-exito",
+      "es": "el éxito",
+      "en": "success",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La película fue un éxito total.",
+        "en": "The film was a total success."
+      }
+    },
+    {
+      "slug": "el-fracaso",
+      "es": "el fracaso",
+      "en": "failure",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La obra fue un fracaso de público.",
+        "en": "The play was a flop with audiences."
+      }
+    },
+    {
+      "slug": "la-peli",
+      "es": "la peli",
+      "en": "film (informal)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "Short for “la película”.",
+      "example": {
+        "es": "¿Vemos una peli esta noche?",
+        "en": "Shall we watch a film tonight?"
+      }
+    }
+  ]
+}

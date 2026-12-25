@@ -1,0 +1,154 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v9-piso",
+  "title": {
+    "es": "Buscar piso",
+    "en": "Finding a flat"
+  },
+  "place": "tenochtitlan",
+  "speaker": "citlali",
+  "after": "z4.q3-opinion",
+  "words": [
+    {
+      "slug": "alquilar",
+      "es": "alquilar",
+      "en": "to rent",
+      "partOfSpeech": "verb",
+      "gap": "Alquilamos",
+      "example": {
+        "es": "Alquilamos un apartamento cerca de la playa.",
+        "en": "We rented an apartment near the beach."
+      }
+    },
+    {
+      "slug": "el-casero",
+      "es": "el casero",
+      "en": "landlord",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El casero no contesta mis mensajes.",
+        "en": "The landlord doesn’t answer my messages."
+      }
+    },
+    {
+      "slug": "la-caldera",
+      "es": "la caldera",
+      "en": "boiler",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La caldera hace un ruido extraño.",
+        "en": "The boiler makes a strange noise."
+      }
+    },
+    {
+      "slug": "el-inquilino",
+      "es": "el inquilino",
+      "en": "tenant",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El inquilino paga el primer día del mes.",
+        "en": "The tenant pays on the first day of the month."
+      }
+    },
+    {
+      "slug": "compartir-piso",
+      "es": "compartir piso",
+      "en": "to flat-share",
+      "partOfSpeech": "chunk",
+      "gap": "Comparto piso",
+      "example": {
+        "es": "Comparto piso con dos estudiantes.",
+        "en": "I share a flat with two students."
+      }
+    },
+    {
+      "slug": "la-fianza",
+      "es": "la fianza",
+      "en": "deposit (rent)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay que pagar dos meses de fianza.",
+        "en": "You have to pay two months’ deposit."
+      }
+    },
+    {
+      "slug": "amueblado",
+      "es": "amueblado",
+      "en": "furnished",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "El apartamento está amueblado.",
+        "en": "The apartment is furnished."
+      }
+    },
+    {
+      "slug": "la-mudanza",
+      "es": "la mudanza",
+      "en": "move (house)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La mudanza es el sábado.",
+        "en": "The move is on Saturday."
+      }
+    },
+    {
+      "slug": "luminoso",
+      "es": "luminoso",
+      "en": "bright (full of light)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "El salón es muy luminoso.",
+        "en": "The living room is very bright."
+      }
+    },
+    {
+      "slug": "el-portal",
+      "es": "el portal",
+      "en": "building entrance",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Te espero en el portal.",
+        "en": "I’ll wait for you at the front door."
+      }
+    },
+    {
+      "slug": "la-comunidad-de-vecinos",
+      "es": "la comunidad de vecinos",
+      "en": "residents’ association",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La comunidad de vecinos se reúne el martes.",
+        "en": "The residents’ association meets on Tuesday."
+      }
+    },
+    {
+      "slug": "los-gastos",
+      "es": "los gastos",
+      "en": "household bills (expenses)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Los gastos están incluidos?",
+        "en": "Are the bills included?"
+      }
+    },
+    {
+      "slug": "la-cerradura",
+      "es": "la cerradura",
+      "en": "lock",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay que cambiar la cerradura.",
+        "en": "We need to change the lock."
+      }
+    }
+  ]
+}

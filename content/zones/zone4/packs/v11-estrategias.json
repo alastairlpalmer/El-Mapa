@@ -1,0 +1,150 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v11-estrategias",
+  "title": {
+    "es": "¿Cómo se dice...?",
+    "en": "Keeping the conversation going"
+  },
+  "place": "colegio",
+  "speaker": "diego",
+  "after": "z4.q1-lago",
+  "words": [
+    {
+      "slug": "como-se-dice",
+      "es": "¿cómo se dice...?",
+      "en": "how do you say...?",
+      "partOfSpeech": "chunk",
+      "gap": "Cómo se dice",
+      "example": {
+        "es": "¿Cómo se dice «fridge» en español?",
+        "en": "How do you say “fridge” in Spanish?"
+      }
+    },
+    {
+      "slug": "que-significa",
+      "es": "¿qué significa...?",
+      "en": "what does... mean?",
+      "partOfSpeech": "chunk",
+      "gap": "Qué significa",
+      "example": {
+        "es": "¿Qué significa «sobremesa»?",
+        "en": "What does “sobremesa” mean?"
+      }
+    },
+    {
+      "slug": "me-explico",
+      "es": "¿me explico?",
+      "en": "do you see what I mean?",
+      "partOfSpeech": "chunk",
+      "gap": "me explico",
+      "example": {
+        "es": "Quiero algo sencillo, ¿me explico?",
+        "en": "I want something simple, do you see what I mean?"
+      }
+    },
+    {
+      "slug": "puedes-repetir",
+      "es": "¿puedes repetir?",
+      "en": "can you repeat that?",
+      "partOfSpeech": "chunk",
+      "gap": "puedes repetir",
+      "example": {
+        "es": "Perdona, ¿puedes repetir, por favor?",
+        "en": "Sorry, can you say that again, please?"
+      }
+    },
+    {
+      "slug": "mas-despacio",
+      "es": "más despacio",
+      "en": "more slowly",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Puedes hablar más despacio?",
+        "en": "Can you speak more slowly?"
+      }
+    },
+    {
+      "slug": "no-te-he-entendido",
+      "es": "no te he entendido",
+      "en": "I didn’t understand you",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Perdona, no te he entendido bien.",
+        "en": "Sorry, I didn’t quite understand you."
+      }
+    },
+    {
+      "slug": "quiero-decir",
+      "es": "quiero decir",
+      "en": "I mean (to explain)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Quiero decir que no es fácil.",
+        "en": "I mean that it isn’t easy."
+      }
+    },
+    {
+      "slug": "la-palabra",
+      "es": "la palabra",
+      "en": "word",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No recuerdo la palabra en español.",
+        "en": "I can’t remember the word in Spanish."
+      }
+    },
+    {
+      "slug": "una-cosa-que-sirve-para",
+      "es": "una cosa que sirve para",
+      "en": "a thing you use for...",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Es una cosa que sirve para abrir botellas.",
+        "en": "It’s a thing you use to open bottles."
+      }
+    },
+    {
+      "slug": "como-se-escribe",
+      "es": "¿cómo se escribe?",
+      "en": "how do you spell it?",
+      "partOfSpeech": "chunk",
+      "gap": "Cómo se escribe",
+      "example": {
+        "es": "¿Cómo se escribe tu apellido?",
+        "en": "How do you spell your surname?"
+      }
+    },
+    {
+      "slug": "o-algo-asi",
+      "es": "o algo así",
+      "en": "or something like that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Se llama Marta o algo así.",
+        "en": "She’s called Marta or something like that."
+      }
+    },
+    {
+      "slug": "en-otras-palabras",
+      "es": "en otras palabras",
+      "en": "in other words",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En otras palabras, no hay dinero.",
+        "en": "In other words, there’s no money."
+      }
+    },
+    {
+      "slug": "me-lo-puedes-explicar",
+      "es": "¿me lo puedes explicar?",
+      "en": "can you explain it to me?",
+      "partOfSpeech": "chunk",
+      "gap": "me lo puedes explicar",
+      "example": {
+        "es": "No lo entiendo, ¿me lo puedes explicar?",
+        "en": "I don’t get it, can you explain it to me?"
+      }
+    }
+  ]
+}

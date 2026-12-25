@@ -1,0 +1,165 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v8-coloquial",
+  "title": {
+    "es": "Hablar como en la calle",
+    "en": "Street talk in Spain"
+  },
+  "place": "emisora",
+  "speaker": "leo",
+  "after": "z6.q1-radio",
+  "words": [
+    {
+      "slug": "flipar",
+      "es": "flipar",
+      "en": "to be amazed",
+      "partOfSpeech": "verb",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Flipé con el concierto de anoche.",
+        "en": "I was blown away by last night’s concert."
+      },
+      "gap": "Flipé"
+    },
+    {
+      "slug": "que-pasada",
+      "es": "¡qué pasada!",
+      "en": "how amazing!",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "¡Qué pasada de vistas tiene tu piso!",
+        "en": "What amazing views your flat has!"
+      },
+      "gap": "Qué pasada"
+    },
+    {
+      "slug": "chulo",
+      "es": "chulo",
+      "en": "cool (nice)",
+      "partOfSpeech": "adj",
+      "note": "Colloquial.",
+      "example": {
+        "es": "¡Qué camiseta más chula!",
+        "en": "What a cool T-shirt!"
+      },
+      "gap": "chula"
+    },
+    {
+      "slug": "el-curro",
+      "es": "el curro",
+      "en": "job (informal)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "Colloquial. The verb is “currar”.",
+      "example": {
+        "es": "Hoy salgo tarde del curro.",
+        "en": "I’m leaving work late today."
+      }
+    },
+    {
+      "slug": "la-pena",
+      "es": "la peña",
+      "en": "the gang (people)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Toda la peña va al concierto.",
+        "en": "The whole gang is going to the concert."
+      }
+    },
+    {
+      "slug": "mogollon",
+      "es": "mogollón",
+      "en": "loads",
+      "partOfSpeech": "other",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Había mogollón de gente en la playa.",
+        "en": "There were loads of people on the beach."
+      }
+    },
+    {
+      "slug": "cutre",
+      "es": "cutre",
+      "en": "tacky",
+      "partOfSpeech": "adj",
+      "note": "Colloquial.",
+      "example": {
+        "es": "El hotel era un poco cutre.",
+        "en": "The hotel was a bit tacky."
+      }
+    },
+    {
+      "slug": "pasarse",
+      "es": "pasarse",
+      "en": "to go too far",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Te has pasado con la broma.",
+        "en": "You went too far with the joke."
+      },
+      "gap": "pasado"
+    },
+    {
+      "slug": "pillar",
+      "es": "pillar",
+      "en": "to catch (informal)",
+      "partOfSpeech": "verb",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Pilla un taxi, que llegas tarde.",
+        "en": "Grab a taxi, you’re late."
+      },
+      "gap": "Pilla"
+    },
+    {
+      "slug": "majo",
+      "es": "majo",
+      "en": "nice (person)",
+      "partOfSpeech": "adj",
+      "note": "Colloquial, Spain.",
+      "example": {
+        "es": "Tu novio es muy majo.",
+        "en": "Your boyfriend is really nice."
+      }
+    },
+    {
+      "slug": "el-finde",
+      "es": "el finde",
+      "en": "weekend (informal)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "Colloquial.",
+      "example": {
+        "es": "¿Qué haces este finde?",
+        "en": "What are you doing this weekend?"
+      }
+    },
+    {
+      "slug": "vaya-tela",
+      "es": "¡vaya tela!",
+      "en": "unbelievable!",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Ha suspendido a toda la clase, ¡vaya tela!",
+        "en": "He failed the whole class, unbelievable!"
+      },
+      "gap": "vaya tela"
+    },
+    {
+      "slug": "estar-de-bajon",
+      "es": "estar de bajón",
+      "en": "to feel low",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Hoy estoy de bajón, no sé por qué.",
+        "en": "I’m feeling low today, I don’t know why."
+      },
+      "gap": "estoy de bajón"
+    }
+  ]
+}

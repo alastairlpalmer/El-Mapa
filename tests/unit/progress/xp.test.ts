@@ -97,6 +97,6 @@ describe('levels', () => {
     const rows = [...kinds.keys()].map((id) => quest(id, { bestAccuracy: 0.95 }));
     const { level } = levelView(questsXp(rows, kinds) + sessionsXp(rows.map(() => session())));
     expect(level).toBeGreaterThan(20);
-    expect(level).toBeLessThan(50);
+    expect(level).toBeLessThan(80);
   });
 });

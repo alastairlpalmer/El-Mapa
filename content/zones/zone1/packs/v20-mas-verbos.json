@@ -1,0 +1,155 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v20-mas-verbos",
+  "title": {
+    "es": "Más verbos",
+    "en": "More verbs"
+  },
+  "place": "plaza",
+  "speaker": "javi",
+  "after": "z1.q4-familia",
+  "words": [
+    {
+      "slug": "poner",
+      "es": "poner",
+      "en": "to put",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Dónde pongo las cartas?",
+        "en": "Where shall I put the letters?"
+      },
+      "gap": "pongo"
+    },
+    {
+      "slug": "llevar",
+      "es": "llevar",
+      "en": "to carry, to take (along)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Llevo las cartas en la bolsa.",
+        "en": "I carry the letters in my bag."
+      },
+      "gap": "llevo"
+    },
+    {
+      "slug": "tomar",
+      "es": "tomar",
+      "en": "to take; to have (food, drink)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Tomamos un café en el bar?",
+        "en": "Shall we have a coffee in the bar?"
+      },
+      "gap": "tomamos"
+    },
+    {
+      "slug": "llamar",
+      "es": "llamar",
+      "en": "to call",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Esta noche llamo a mi madre.",
+        "en": "Tonight I’m calling my mother."
+      },
+      "gap": "llamo"
+    },
+    {
+      "slug": "esperar",
+      "es": "esperar",
+      "en": "to wait (for)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Te espero en la plaza a las cinco.",
+        "en": "I’ll wait for you in the square at five."
+      },
+      "gap": "espero"
+    },
+    {
+      "slug": "ayudar",
+      "es": "ayudar",
+      "en": "to help",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Me ayudas con la bolsa?",
+        "en": "Can you help me with the bag?"
+      },
+      "gap": "ayudas"
+    },
+    {
+      "slug": "necesitar",
+      "es": "necesitar",
+      "en": "to need",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Necesito un kilo de patatas.",
+        "en": "I need a kilo of potatoes."
+      },
+      "gap": "necesito"
+    },
+    {
+      "slug": "pensar",
+      "es": "pensar",
+      "en": "to think",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿En qué piensas, Lucía?",
+        "en": "What are you thinking about, Lucía?"
+      },
+      "gap": "piensas"
+    },
+    {
+      "slug": "creer",
+      "es": "creer",
+      "en": "to believe",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Lucía no cree la historia de Javi.",
+        "en": "Lucía doesn’t believe Javi’s story."
+      },
+      "gap": "cree"
+    },
+    {
+      "slug": "entender",
+      "es": "entender",
+      "en": "to understand",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Entiendes la carta de Rosa?",
+        "en": "Do you understand Rosa’s letter?"
+      },
+      "gap": "entiendes"
+    },
+    {
+      "slug": "preguntar",
+      "es": "preguntar",
+      "en": "to ask",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Voy a preguntar a Don Tomás.",
+        "en": "I’m going to ask Don Tomás."
+      }
+    },
+    {
+      "slug": "encontrar",
+      "es": "encontrar",
+      "en": "to find",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No encuentro mis gafas.",
+        "en": "I can’t find my glasses."
+      },
+      "gap": "encuentro"
+    },
+    {
+      "slug": "mirar",
+      "es": "mirar",
+      "en": "to look (at)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Lucía mira el mapa de Rosa.",
+        "en": "Lucía looks at Rosa’s map."
+      },
+      "gap": "mira"
+    }
+  ]
+}

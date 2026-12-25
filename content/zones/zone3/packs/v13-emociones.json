@@ -1,0 +1,153 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v13-emociones",
+  "title": {
+    "es": "Las emociones",
+    "en": "Emotions"
+  },
+  "place": "juderia",
+  "speaker": "sara",
+  "after": "z3.q4-recuerdo",
+  "words": [
+    {
+      "slug": "relajado",
+      "es": "relajado",
+      "en": "relaxed",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "En vacaciones estoy más relajado.",
+        "en": "On holiday I’m more relaxed."
+      }
+    },
+    {
+      "slug": "sentirse",
+      "es": "sentirse",
+      "en": "to feel",
+      "partOfSpeech": "verb",
+      "gap": "siento",
+      "example": {
+        "es": "Hoy me siento mucho mejor.",
+        "en": "Today I feel much better."
+      }
+    },
+    {
+      "slug": "confundido",
+      "es": "confundido",
+      "en": "confused",
+      "partOfSpeech": "adj",
+      "gap": "confundida",
+      "example": {
+        "es": "Estoy un poco confundida con el horario del tren.",
+        "en": "I’m a bit confused by the train timetable."
+      }
+    },
+    {
+      "slug": "cabreado",
+      "es": "cabreado",
+      "en": "cross (annoyed)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Está cabreado con su jefe.",
+        "en": "He’s cross with his boss."
+      }
+    },
+    {
+      "slug": "la-sorpresa",
+      "es": "la sorpresa",
+      "en": "surprise",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¡Qué sorpresa verte aquí!",
+        "en": "What a surprise to see you here!"
+      }
+    },
+    {
+      "slug": "tranquilizarse",
+      "es": "tranquilizarse",
+      "en": "to calm down",
+      "partOfSpeech": "verb",
+      "gap": "Tranquilízate",
+      "example": {
+        "es": "Tranquilízate, no pasa nada.",
+        "en": "Calm down, it’s all right."
+      }
+    },
+    {
+      "slug": "enfadarse",
+      "es": "enfadarse",
+      "en": "to get angry",
+      "partOfSpeech": "verb",
+      "gap": "enfades",
+      "example": {
+        "es": "No te enfades conmigo.",
+        "en": "Don’t get angry with me."
+      }
+    },
+    {
+      "slug": "ponerse-nervioso",
+      "es": "ponerse nervioso",
+      "en": "to get nervous",
+      "partOfSpeech": "chunk",
+      "gap": "pongo nervioso",
+      "example": {
+        "es": "Me pongo nervioso en los exámenes.",
+        "en": "I get nervous in exams."
+      }
+    },
+    {
+      "slug": "preocuparse",
+      "es": "preocuparse",
+      "en": "to worry",
+      "partOfSpeech": "verb",
+      "gap": "preocupa",
+      "example": {
+        "es": "Mi madre se preocupa por todo.",
+        "en": "My mother worries about everything."
+      }
+    },
+    {
+      "slug": "molestar",
+      "es": "molestar",
+      "en": "to bother",
+      "partOfSpeech": "verb",
+      "gap": "molesta",
+      "example": {
+        "es": "¿Te molesta la música?",
+        "en": "Does the music bother you?"
+      }
+    },
+    {
+      "slug": "llevarse-un-susto",
+      "es": "llevarse un susto",
+      "en": "to get a fright",
+      "partOfSpeech": "chunk",
+      "gap": "llevé un susto",
+      "example": {
+        "es": "Me llevé un susto enorme.",
+        "en": "I got a huge fright."
+      }
+    },
+    {
+      "slug": "estresado",
+      "es": "estresado",
+      "en": "stressed out",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Estoy muy estresado con los exámenes.",
+        "en": "I’m really stressed out with exams."
+      }
+    },
+    {
+      "slug": "la-emocion",
+      "es": "la emoción",
+      "en": "emotion",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lloré de emoción.",
+        "en": "I cried with emotion."
+      }
+    }
+  ]
+}

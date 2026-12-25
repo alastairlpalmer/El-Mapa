@@ -1,0 +1,153 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v8-tiendas",
+  "title": {
+    "es": "De compras",
+    "en": "Shopping"
+  },
+  "place": "zocodover",
+  "speaker": "leonor",
+  "after": "z3.q2-zocodover",
+  "words": [
+    {
+      "slug": "el-probador",
+      "es": "el probador",
+      "en": "fitting room",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "gap": "probadores",
+      "example": {
+        "es": "¿Dónde están los probadores?",
+        "en": "Where are the fitting rooms?"
+      }
+    },
+    {
+      "slug": "probarse",
+      "es": "probarse",
+      "en": "to try on",
+      "partOfSpeech": "verb",
+      "gap": "probar",
+      "example": {
+        "es": "¿Me lo puedo probar?",
+        "en": "Can I try it on?"
+      }
+    },
+    {
+      "slug": "devolver",
+      "es": "devolver",
+      "en": "to return (an item)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Quiero devolver estos zapatos.",
+        "en": "I want to return these shoes."
+      }
+    },
+    {
+      "slug": "el-ticket",
+      "es": "el ticket",
+      "en": "till receipt",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Sin el ticket no te devuelven el dinero.",
+        "en": "Without the receipt they won’t refund you."
+      }
+    },
+    {
+      "slug": "las-rebajas",
+      "es": "las rebajas",
+      "en": "the sales",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En enero empiezan las rebajas.",
+        "en": "The sales start in January."
+      }
+    },
+    {
+      "slug": "el-descuento",
+      "es": "el descuento",
+      "en": "discount",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay un descuento del veinte por ciento.",
+        "en": "There’s a twenty percent discount."
+      }
+    },
+    {
+      "slug": "pagar-con-tarjeta",
+      "es": "pagar con tarjeta",
+      "en": "to pay by card",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Puedo pagar con tarjeta?",
+        "en": "Can I pay by card?"
+      }
+    },
+    {
+      "slug": "el-escaparate",
+      "es": "el escaparate",
+      "en": "shop window",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me encanta el vestido del escaparate.",
+        "en": "I love the dress in the window."
+      }
+    },
+    {
+      "slug": "el-centro-comercial",
+      "es": "el centro comercial",
+      "en": "shopping centre",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Vamos al centro comercial esta tarde.",
+        "en": "Let’s go to the shopping centre this afternoon."
+      }
+    },
+    {
+      "slug": "solo-estoy-mirando",
+      "es": "solo estoy mirando",
+      "en": "I’m just looking",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No, gracias, solo estoy mirando.",
+        "en": "No, thanks, I’m just looking."
+      }
+    },
+    {
+      "slug": "me-queda-bien",
+      "es": "me queda bien",
+      "en": "it suits me (fits me)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Esta chaqueta no me queda bien.",
+        "en": "This jacket doesn’t fit me well."
+      }
+    },
+    {
+      "slug": "el-dependiente",
+      "es": "el dependiente",
+      "en": "shop assistant",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El dependiente es muy amable.",
+        "en": "The shop assistant is very kind."
+      }
+    },
+    {
+      "slug": "el-carrito",
+      "es": "el carrito",
+      "en": "shopping trolley",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Coge un carrito, vamos a comprar mucho.",
+        "en": "Get a trolley, we’re buying a lot."
+      }
+    }
+  ]
+}

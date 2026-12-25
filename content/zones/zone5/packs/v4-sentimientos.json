@@ -1,0 +1,159 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v4-sentimientos",
+  "title": {
+    "es": "Lo que sientes",
+    "en": "How you feel"
+  },
+  "place": "mancha",
+  "speaker": "sancho",
+  "after": "z5.q2-mancha",
+  "words": [
+    {
+      "slug": "angustiado",
+      "es": "angustiado",
+      "en": "distressed",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Estaba angustiada porque no encontraba a su hijo.",
+        "en": "She was distressed because she couldn’t find her son."
+      },
+      "gap": "angustiada"
+    },
+    {
+      "slug": "aliviado",
+      "es": "aliviado",
+      "en": "relieved",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Me siento aliviado después de hablar con ella.",
+        "en": "I feel relieved after talking to her."
+      }
+    },
+    {
+      "slug": "molesto",
+      "es": "molesto",
+      "en": "annoyed",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Está molesto porque nadie le ha llamado.",
+        "en": "He’s annoyed because nobody has called him."
+      }
+    },
+    {
+      "slug": "frustrado",
+      "es": "frustrado",
+      "en": "frustrated",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Me siento frustrado cuando no entiendo nada.",
+        "en": "I feel frustrated when I don’t understand anything."
+      }
+    },
+    {
+      "slug": "satisfecho",
+      "es": "satisfecho",
+      "en": "satisfied",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Estoy muy satisfecha con el resultado.",
+        "en": "I’m very satisfied with the result."
+      },
+      "gap": "satisfecha"
+    },
+    {
+      "slug": "inquieto",
+      "es": "inquieto",
+      "en": "uneasy",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Estoy inquieto, mi hijo todavía no ha llegado.",
+        "en": "I’m uneasy, my son hasn’t got home yet."
+      }
+    },
+    {
+      "slug": "ofendido",
+      "es": "ofendido",
+      "en": "offended",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Se fue ofendido y no dijo nada.",
+        "en": "He left offended and said nothing."
+      }
+    },
+    {
+      "slug": "agradecido",
+      "es": "agradecido",
+      "en": "grateful",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Te estoy muy agradecido por tu ayuda.",
+        "en": "I’m very grateful for your help."
+      }
+    },
+    {
+      "slug": "desanimado",
+      "es": "desanimado",
+      "en": "discouraged",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Lleva unos días desanimado por el examen.",
+        "en": "He’s felt discouraged for a few days because of the exam."
+      }
+    },
+    {
+      "slug": "emocionado",
+      "es": "emocionado",
+      "en": "moved (emotionally)",
+      "partOfSpeech": "adj",
+      "note": "Also: excited.",
+      "example": {
+        "es": "Estaba tan emocionada que no podía hablar.",
+        "en": "She was so moved she couldn’t speak."
+      },
+      "gap": "emocionada"
+    },
+    {
+      "slug": "entusiasmado",
+      "es": "entusiasmado",
+      "en": "thrilled",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Los niños están entusiasmados con el viaje.",
+        "en": "The kids are thrilled about the trip."
+      },
+      "gap": "entusiasmados"
+    },
+    {
+      "slug": "estar-hasta-las-narices",
+      "es": "estar hasta las narices",
+      "en": "to be sick and tired",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Estoy hasta las narices de este ruido.",
+        "en": "I’m sick and tired of this noise."
+      },
+      "gap": "Estoy hasta las narices"
+    },
+    {
+      "slug": "deprimido",
+      "es": "deprimido",
+      "en": "depressed",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Lleva meses deprimido y no sale de casa.",
+        "en": "He’s been depressed for months and doesn’t go out."
+      }
+    },
+    {
+      "slug": "de-mal-humor",
+      "es": "de mal humor",
+      "en": "in a bad mood",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Por qué estás de mal humor?",
+        "en": "Why are you in a bad mood?"
+      }
+    }
+  ]
+}

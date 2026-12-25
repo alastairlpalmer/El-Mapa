@@ -1,0 +1,155 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v17-como-estoy",
+  "title": {
+    "es": "¿Cómo estás hoy?",
+    "en": "How do you feel?"
+  },
+  "place": "casa-carmen",
+  "speaker": "carmen",
+  "after": "z1.q4-familia",
+  "words": [
+    {
+      "slug": "enfermo",
+      "es": "enfermo",
+      "en": "ill",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Javi no trabaja hoy, está enfermo.",
+        "en": "Javi isn’t working today, he’s ill."
+      }
+    },
+    {
+      "slug": "libre",
+      "es": "libre",
+      "en": "free (not busy)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "¿Estás libre el sábado por la tarde?",
+        "en": "Are you free on Saturday afternoon?"
+      }
+    },
+    {
+      "slug": "harto",
+      "es": "harto",
+      "en": "fed up",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Estoy harto de la lluvia.",
+        "en": "I’m fed up with the rain."
+      }
+    },
+    {
+      "slug": "perdido",
+      "es": "perdido",
+      "en": "lost",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Perdona, estoy perdido. ¿Dónde está la plaza?",
+        "en": "Excuse me, I’m lost. Where is the square?"
+      }
+    },
+    {
+      "slug": "cerrado",
+      "es": "cerrado",
+      "en": "closed",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "El banco está cerrado hoy.",
+        "en": "The bank is closed today."
+      }
+    },
+    {
+      "slug": "lleno",
+      "es": "lleno",
+      "en": "full",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "El vaso está lleno de agua.",
+        "en": "The glass is full of water."
+      }
+    },
+    {
+      "slug": "vacio",
+      "es": "vacío",
+      "en": "empty",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "La caja de Rosa está vacía.",
+        "en": "Rosa’s box is empty."
+      },
+      "gap": "vacía"
+    },
+    {
+      "slug": "limpio",
+      "es": "limpio",
+      "en": "clean",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Hoy mi habitación está limpia.",
+        "en": "My room is clean today."
+      },
+      "gap": "limpia"
+    },
+    {
+      "slug": "caliente",
+      "es": "caliente",
+      "en": "hot (to the touch)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Cuidado, el café está muy caliente.",
+        "en": "Careful, the coffee is very hot."
+      }
+    },
+    {
+      "slug": "facil",
+      "es": "fácil",
+      "en": "easy",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Esta palabra es muy fácil.",
+        "en": "This word is very easy."
+      }
+    },
+    {
+      "slug": "dificil",
+      "es": "difícil",
+      "en": "difficult",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "La carta de Rosa es difícil de leer.",
+        "en": "Rosa’s letter is hard to read."
+      }
+    },
+    {
+      "slug": "malo",
+      "es": "malo",
+      "en": "bad (quality)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Este café es muy malo.",
+        "en": "This coffee is very bad."
+      }
+    },
+    {
+      "slug": "raro",
+      "es": "raro",
+      "en": "strange",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Es muy raro, no hay nadie en la plaza.",
+        "en": "It’s very strange, there’s nobody in the square."
+      }
+    },
+    {
+      "slug": "muy",
+      "es": "muy",
+      "en": "very",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "La casa de Rosa es muy grande.",
+        "en": "Rosa’s house is very big."
+      }
+    }
+  ]
+}

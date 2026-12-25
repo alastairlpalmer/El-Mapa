@@ -1,0 +1,165 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v8-tiempo-libre",
+  "title": {
+    "es": "El tiempo libre",
+    "en": "Free time"
+  },
+  "place": "pamplona",
+  "speaker": "iker",
+  "after": "z2.q2-flechas",
+  "words": [
+    {
+      "slug": "el-tiempo-libre",
+      "es": "el tiempo libre",
+      "en": "free time",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Qué haces en tu tiempo libre?",
+        "en": "What do you do in your free time?"
+      }
+    },
+    {
+      "slug": "la-aficion",
+      "es": "la afición",
+      "en": "hobby",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi gran afición es la fotografía.",
+        "en": "My big hobby is photography."
+      }
+    },
+    {
+      "slug": "la-serie",
+      "es": "la serie",
+      "en": "series (on TV)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Qué serie estás viendo ahora?",
+        "en": "What series are you watching now?"
+      }
+    },
+    {
+      "slug": "el-videojuego",
+      "es": "el videojuego",
+      "en": "video game",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi hermano juega a videojuegos todo el día.",
+        "en": "My brother plays video games all day."
+      },
+      "gap": "videojuegos"
+    },
+    {
+      "slug": "el-ajedrez",
+      "es": "el ajedrez",
+      "en": "chess",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi abuelo y yo jugamos al ajedrez.",
+        "en": "My grandad and I play chess."
+      }
+    },
+    {
+      "slug": "dibujar",
+      "es": "dibujar",
+      "en": "to draw",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me gusta dibujar los pueblos del Camino.",
+        "en": "I like drawing the villages on the Camino."
+      }
+    },
+    {
+      "slug": "pintar",
+      "es": "pintar",
+      "en": "to paint",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi madre pinta paisajes los domingos.",
+        "en": "My mum paints landscapes on Sundays."
+      },
+      "gap": "pinta"
+    },
+    {
+      "slug": "cantar",
+      "es": "cantar",
+      "en": "to sing",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Cantamos una canción en el albergue?",
+        "en": "Shall we sing a song in the hostel?"
+      },
+      "gap": "cantamos"
+    },
+    {
+      "slug": "tocar",
+      "es": "tocar",
+      "en": "to play (an instrument)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Maite toca la guitarra muy bien.",
+        "en": "Maite plays the guitar very well."
+      },
+      "gap": "toca"
+    },
+    {
+      "slug": "pasear",
+      "es": "pasear",
+      "en": "to stroll",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Por la tarde paseamos por el parque.",
+        "en": "In the afternoon we stroll in the park."
+      },
+      "gap": "paseamos"
+    },
+    {
+      "slug": "tomar-algo",
+      "es": "tomar algo",
+      "en": "to have a drink (out)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Vamos a tomar algo esta noche?",
+        "en": "Shall we go for a drink tonight?"
+      }
+    },
+    {
+      "slug": "ir-de-compras",
+      "es": "ir de compras",
+      "en": "to go shopping",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El sábado voy de compras con mi hermana.",
+        "en": "On Saturday I’m going shopping with my sister."
+      },
+      "gap": "voy de compras"
+    },
+    {
+      "slug": "salir-de-fiesta",
+      "es": "salir de fiesta",
+      "en": "to go out partying",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Los viernes salgo de fiesta con mis amigos.",
+        "en": "On Fridays I go out partying with my friends."
+      },
+      "gap": "salgo de fiesta"
+    },
+    {
+      "slug": "hacer-senderismo",
+      "es": "hacer senderismo",
+      "en": "to go hiking",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me encanta hacer senderismo en los Pirineos.",
+        "en": "I love hiking in the Pyrenees."
+      }
+    }
+  ]
+}

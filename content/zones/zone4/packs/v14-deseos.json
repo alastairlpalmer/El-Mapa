@@ -1,0 +1,152 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v14-deseos",
+  "title": {
+    "es": "Deseos y esperanzas",
+    "en": "Wishes and hopes"
+  },
+  "place": "calzada",
+  "speaker": "citlali",
+  "after": "z4.q4-deseo",
+  "words": [
+    {
+      "slug": "sonar-con",
+      "es": "soñar con",
+      "en": "to dream of",
+      "partOfSpeech": "verb",
+      "gap": "Sueño con",
+      "example": {
+        "es": "Sueño con vivir en Madrid.",
+        "en": "I dream of living in Madrid."
+      }
+    },
+    {
+      "slug": "me-encantaria",
+      "es": "me encantaría",
+      "en": "I’d love to",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me encantaría ir contigo.",
+        "en": "I’d love to go with you."
+      }
+    },
+    {
+      "slug": "que-te-vaya-bien",
+      "es": "¡que te vaya bien!",
+      "en": "all the best!",
+      "partOfSpeech": "chunk",
+      "gap": "que te vaya bien",
+      "example": {
+        "es": "Adiós, ¡que te vaya bien!",
+        "en": "Bye, all the best!"
+      }
+    },
+    {
+      "slug": "que-tengas-suerte",
+      "es": "¡que tengas suerte!",
+      "en": "good luck to you!",
+      "partOfSpeech": "chunk",
+      "gap": "Que tengas suerte",
+      "example": {
+        "es": "Mañana es tu examen. ¡Que tengas suerte!",
+        "en": "Your exam is tomorrow. Good luck!"
+      }
+    },
+    {
+      "slug": "que-te-mejores",
+      "es": "¡que te mejores!",
+      "en": "get well soon!",
+      "partOfSpeech": "chunk",
+      "gap": "Que te mejores",
+      "example": {
+        "es": "¿Estás malo? ¡Que te mejores!",
+        "en": "Are you ill? Get well soon!"
+      }
+    },
+    {
+      "slug": "que-lo-pases-bien",
+      "es": "¡que lo pases bien!",
+      "en": "have a good time!",
+      "partOfSpeech": "chunk",
+      "gap": "Que lo pases bien",
+      "example": {
+        "es": "¡Que lo pases bien en la fiesta!",
+        "en": "Have a good time at the party!"
+      }
+    },
+    {
+      "slug": "que-descanses",
+      "es": "¡que descanses!",
+      "en": "sleep well! (rest well)",
+      "partOfSpeech": "chunk",
+      "gap": "que descanses",
+      "example": {
+        "es": "Buenas noches, ¡que descanses!",
+        "en": "Good night, sleep well!"
+      }
+    },
+    {
+      "slug": "la-ilusion",
+      "es": "la ilusión",
+      "en": "excitement (hope)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo mucha ilusión por este viaje.",
+        "en": "I’m really looking forward to this trip."
+      }
+    },
+    {
+      "slug": "desear",
+      "es": "desear",
+      "en": "to wish",
+      "partOfSpeech": "verb",
+      "gap": "deseo",
+      "example": {
+        "es": "Te deseo mucha suerte.",
+        "en": "I wish you lots of luck."
+      }
+    },
+    {
+      "slug": "algun-dia",
+      "es": "algún día",
+      "en": "some day",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Algún día viviré en el campo.",
+        "en": "Some day I’ll live in the country."
+      }
+    },
+    {
+      "slug": "con-un-poco-de-suerte",
+      "es": "con un poco de suerte",
+      "en": "with a bit of luck",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Con un poco de suerte, llegamos a tiempo.",
+        "en": "With a bit of luck, we’ll get there on time."
+      }
+    },
+    {
+      "slug": "ojala-pudiera",
+      "es": "ojalá pudiera",
+      "en": "I wish I could",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ojalá pudiera ir, pero tengo que trabajar.",
+        "en": "I wish I could go, but I have to work."
+      }
+    },
+    {
+      "slug": "cumplirse",
+      "es": "cumplirse",
+      "en": "to come true",
+      "partOfSpeech": "verb",
+      "gap": "cumplan",
+      "example": {
+        "es": "Espero que se cumplan tus sueños.",
+        "en": "I hope your dreams come true."
+      }
+    }
+  ]
+}

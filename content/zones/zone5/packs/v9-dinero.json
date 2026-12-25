@@ -1,0 +1,155 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v9-dinero",
+  "title": {
+    "es": "Tu dinero",
+    "en": "Your money"
+  },
+  "place": "tormes",
+  "speaker": "lazaro",
+  "after": "z5.q3-lazarillo",
+  "words": [
+    {
+      "slug": "la-transferencia",
+      "es": "la transferencia",
+      "en": "bank transfer",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Te hago una transferencia esta tarde.",
+        "en": "I’ll send you a bank transfer this afternoon."
+      }
+    },
+    {
+      "slug": "derrochar",
+      "es": "derrochar",
+      "en": "to squander",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No derroches el dinero en tonterías.",
+        "en": "Don’t waste money on silly things."
+      },
+      "gap": "derroches"
+    },
+    {
+      "slug": "tacano",
+      "es": "tacaño",
+      "en": "stingy",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "No seas tacaño y paga la cena.",
+        "en": "Don’t be stingy and pay for dinner."
+      }
+    },
+    {
+      "slug": "la-deuda",
+      "es": "la deuda",
+      "en": "debt",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Por fin he pagado toda la deuda.",
+        "en": "At last I’ve paid off the whole debt."
+      }
+    },
+    {
+      "slug": "el-saldo",
+      "es": "el saldo",
+      "en": "balance (of an account)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo poco saldo en la cuenta.",
+        "en": "I have a low balance in my account."
+      }
+    },
+    {
+      "slug": "ingresar",
+      "es": "ingresar",
+      "en": "to pay in (money)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Ingresé el dinero en el banco esta mañana.",
+        "en": "I paid the money into the bank this morning."
+      },
+      "gap": "Ingresé"
+    },
+    {
+      "slug": "la-comision",
+      "es": "la comisión",
+      "en": "fee (bank)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El banco me cobra una comisión por todo.",
+        "en": "The bank charges me a fee for everything."
+      }
+    },
+    {
+      "slug": "los-intereses",
+      "es": "los intereses",
+      "en": "interest (on money)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los intereses de la deuda son altísimos.",
+        "en": "The interest on the debt is sky-high."
+      }
+    },
+    {
+      "slug": "el-recibo",
+      "es": "el recibo",
+      "en": "bill (direct debit)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El recibo del gas llega cada dos meses.",
+        "en": "The gas bill comes every two months."
+      }
+    },
+    {
+      "slug": "a-plazos",
+      "es": "a plazos",
+      "en": "in instalments",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Compré el móvil a plazos.",
+        "en": "I bought the mobile in instalments."
+      }
+    },
+    {
+      "slug": "estar-sin-blanca",
+      "es": "estar sin blanca",
+      "en": "to be broke",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Hasta final de mes estoy sin blanca.",
+        "en": "I’m broke until the end of the month."
+      },
+      "gap": "estoy sin blanca"
+    },
+    {
+      "slug": "la-cuenta-corriente",
+      "es": "la cuenta corriente",
+      "en": "current account",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo una cuenta corriente en ese banco.",
+        "en": "I have a current account at that bank."
+      }
+    },
+    {
+      "slug": "el-gasto",
+      "es": "el gasto",
+      "en": "expense",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Apunta cada gasto en una libreta.",
+        "en": "Write down every expense in a notebook."
+      }
+    }
+  ]
+}

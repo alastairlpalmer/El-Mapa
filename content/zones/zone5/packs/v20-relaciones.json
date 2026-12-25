@@ -1,0 +1,169 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v20-relaciones",
+  "title": {
+    "es": "Las relaciones",
+    "en": "Relationships"
+  },
+  "place": "palacio",
+  "speaker": "princesa",
+  "after": "z5.q5-princesa",
+  "words": [
+    {
+      "slug": "el-ex",
+      "es": "el ex",
+      "en": "ex (former partner)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la ex"],
+      "note": "Also “la ex” for a woman.",
+      "example": {
+        "es": "Me encontré con mi ex en el supermercado.",
+        "en": "I ran into my ex at the supermarket."
+      }
+    },
+    {
+      "slug": "enamorarse",
+      "es": "enamorarse",
+      "en": "to fall in love",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se enamoró de él en un viaje a Roma.",
+        "en": "She fell in love with him on a trip to Rome."
+      },
+      "gap": "enamoró"
+    },
+    {
+      "slug": "el-flechazo",
+      "es": "el flechazo",
+      "en": "love at first sight",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lo nuestro fue un flechazo.",
+        "en": "For us it was love at first sight."
+      }
+    },
+    {
+      "slug": "ligar",
+      "es": "ligar",
+      "en": "to flirt (and pull)",
+      "partOfSpeech": "verb",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Mi primo intenta ligar en todas las fiestas.",
+        "en": "My cousin tries to pull at every party."
+      }
+    },
+    {
+      "slug": "reconciliarse",
+      "es": "reconciliarse",
+      "en": "to make it up (formal)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Después de años, se reconciliaron.",
+        "en": "After years, they made up."
+      },
+      "gap": "reconciliaron"
+    },
+    {
+      "slug": "la-confianza",
+      "es": "la confianza",
+      "en": "trust",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Entre nosotros hay mucha confianza.",
+        "en": "There’s a lot of trust between us."
+      }
+    },
+    {
+      "slug": "el-carino",
+      "es": "el cariño",
+      "en": "affection",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Le tengo mucho cariño a mi profesora.",
+        "en": "I’m very fond of my teacher."
+      }
+    },
+    {
+      "slug": "la-amistad",
+      "es": "la amistad",
+      "en": "friendship",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Nuestra amistad empezó en el colegio.",
+        "en": "Our friendship began at school."
+      }
+    },
+    {
+      "slug": "el-desengano",
+      "es": "el desengaño",
+      "en": "disillusionment",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Se llevó un buen desengaño con ese chico.",
+        "en": "She was badly let down by that boy."
+      }
+    },
+    {
+      "slug": "romper-con",
+      "es": "romper con",
+      "en": "to break up with",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ana rompió con su novio en verano.",
+        "en": "Ana broke up with her boyfriend in the summer."
+      },
+      "gap": "rompió con"
+    },
+    {
+      "slug": "ponerse-de-los-nervios",
+      "es": "ponerse de los nervios",
+      "en": "to get worked up",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me pongo de los nervios cuando llega tarde.",
+        "en": "I get worked up when he’s late."
+      },
+      "gap": "pongo de los nervios"
+    },
+    {
+      "slug": "los-celos",
+      "es": "los celos",
+      "en": "jealousy",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los celos destruyen cualquier relación.",
+        "en": "Jealousy destroys any relationship."
+      }
+    },
+    {
+      "slug": "dolido",
+      "es": "dolido",
+      "en": "hurt (feelings)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Está dolida porque no la invitaste.",
+        "en": "She’s hurt because you didn’t invite her."
+      },
+      "gap": "dolida"
+    },
+    {
+      "slug": "el-suegro",
+      "es": "el suegro",
+      "en": "father-in-law",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi suegro cocina una paella buenísima.",
+        "en": "My father-in-law makes a great paella."
+      }
+    }
+  ]
+}

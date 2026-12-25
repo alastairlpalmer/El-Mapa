@@ -1,0 +1,156 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v7-utensilios",
+  "title": {
+    "es": "Las cosas de la cocina",
+    "en": "Kitchen things"
+  },
+  "place": "zocodover",
+  "speaker": "leonor",
+  "after": "z3.q2-zocodover",
+  "words": [
+    {
+      "slug": "el-microondas",
+      "es": "el microondas",
+      "en": "microwave",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pon el café en el microondas un minuto.",
+        "en": "Put the coffee in the microwave for a minute."
+      }
+    },
+    {
+      "slug": "la-sarten",
+      "es": "la sartén",
+      "en": "frying pan",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pon aceite en la sartén.",
+        "en": "Put oil in the frying pan."
+      }
+    },
+    {
+      "slug": "la-olla",
+      "es": "la olla",
+      "en": "cooking pot",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La olla es muy grande.",
+        "en": "The pot is very big."
+      }
+    },
+    {
+      "slug": "el-fregadero",
+      "es": "el fregadero",
+      "en": "kitchen sink",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Deja los platos en el fregadero.",
+        "en": "Leave the plates in the sink."
+      }
+    },
+    {
+      "slug": "el-grifo",
+      "es": "el grifo",
+      "en": "tap",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Cierra el grifo, por favor.",
+        "en": "Turn off the tap, please."
+      }
+    },
+    {
+      "slug": "el-lavavajillas",
+      "es": "el lavavajillas",
+      "en": "dishwasher",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El lavavajillas está lleno.",
+        "en": "The dishwasher is full."
+      }
+    },
+    {
+      "slug": "la-tapa",
+      "es": "la tapa",
+      "en": "lid",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pon la tapa a la olla.",
+        "en": "Put the lid on the pot."
+      }
+    },
+    {
+      "slug": "el-cazo",
+      "es": "el cazo",
+      "en": "saucepan",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Calienta la leche en un cazo.",
+        "en": "Heat the milk in a saucepan."
+      }
+    },
+    {
+      "slug": "el-abrelatas",
+      "es": "el abrelatas",
+      "en": "tin opener",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Dónde está el abrelatas?",
+        "en": "Where’s the tin opener?"
+      }
+    },
+    {
+      "slug": "el-trapo",
+      "es": "el trapo",
+      "en": "cloth (for cleaning)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Limpia la mesa con este trapo.",
+        "en": "Wipe the table with this cloth."
+      }
+    },
+    {
+      "slug": "el-cubo-de-la-basura",
+      "es": "el cubo de la basura",
+      "en": "rubbish bin",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El cubo de la basura está debajo del fregadero.",
+        "en": "The bin is under the sink."
+      }
+    },
+    {
+      "slug": "el-congelador",
+      "es": "el congelador",
+      "en": "freezer",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay helado en el congelador.",
+        "en": "There’s ice cream in the freezer."
+      }
+    },
+    {
+      "slug": "la-batidora",
+      "es": "la batidora",
+      "en": "blender",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hago el gazpacho con la batidora.",
+        "en": "I make gazpacho with the blender."
+      }
+    }
+  ]
+}

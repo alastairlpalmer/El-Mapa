@@ -1,0 +1,163 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v23-charlar",
+  "title": {
+    "es": "Para charlar",
+    "en": "Chatting"
+  },
+  "place": "toledo",
+  "speaker": "raquel",
+  "after": "z3.q2-zocodover",
+  "words": [
+    {
+      "slug": "que-te-parece",
+      "es": "¿qué te parece?",
+      "en": "what do you think?",
+      "partOfSpeech": "chunk",
+      "gap": "Qué te parece",
+      "example": {
+        "es": "¿Qué te parece el plan?",
+        "en": "What do you think of the plan?"
+      }
+    },
+    {
+      "slug": "te-apetece",
+      "es": "¿te apetece...?",
+      "en": "do you fancy...?",
+      "partOfSpeech": "chunk",
+      "gap": "Te apetece",
+      "example": {
+        "es": "¿Te apetece un café?",
+        "en": "Do you fancy a coffee?"
+      }
+    },
+    {
+      "slug": "a-lo-mejor",
+      "es": "a lo mejor",
+      "en": "maybe (a lo mejor)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A lo mejor voy mañana.",
+        "en": "Maybe I’ll go tomorrow."
+      }
+    },
+    {
+      "slug": "que-tal-si",
+      "es": "¿qué tal si...?",
+      "en": "how about...?",
+      "partOfSpeech": "chunk",
+      "gap": "Qué tal si",
+      "example": {
+        "es": "¿Qué tal si vamos al cine?",
+        "en": "How about going to the cinema?"
+      }
+    },
+    {
+      "slug": "tengo-prisa",
+      "es": "tengo prisa",
+      "en": "I’m in a hurry",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Perdona, tengo prisa.",
+        "en": "Sorry, I’m in a hurry."
+      }
+    },
+    {
+      "slug": "no-pasa-nada",
+      "es": "no pasa nada",
+      "en": "it’s no problem",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No pasa nada, otro día será.",
+        "en": "No problem, another time."
+      }
+    },
+    {
+      "slug": "ni-idea",
+      "es": "ni idea",
+      "en": "no idea",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Dónde está? Ni idea.",
+        "en": "Where is it? No idea."
+      }
+    },
+    {
+      "slug": "cuanto-tiempo",
+      "es": "¡cuánto tiempo!",
+      "en": "long time no see!",
+      "partOfSpeech": "chunk",
+      "gap": "Cuánto tiempo",
+      "example": {
+        "es": "¡Hola, Ana! ¡Cuánto tiempo!",
+        "en": "Hi, Ana! Long time no see!"
+      }
+    },
+    {
+      "slug": "que-susto",
+      "es": "¡qué susto!",
+      "en": "what a fright!",
+      "partOfSpeech": "chunk",
+      "gap": "Qué susto",
+      "example": {
+        "es": "¡Qué susto! No te había visto.",
+        "en": "What a fright! I hadn’t seen you."
+      }
+    },
+    {
+      "slug": "que-pasa",
+      "es": "¿qué pasa?",
+      "en": "what’s up?",
+      "partOfSpeech": "chunk",
+      "gap": "qué pasa",
+      "example": {
+        "es": "Hola, tío, ¿qué pasa?",
+        "en": "Hi, mate, what’s up?"
+      }
+    },
+    {
+      "slug": "que-ilusion",
+      "es": "¡qué ilusión!",
+      "en": "how exciting!",
+      "partOfSpeech": "chunk",
+      "gap": "Qué ilusión",
+      "example": {
+        "es": "¿Vienes a verme? ¡Qué ilusión!",
+        "en": "You’re coming to see me? How exciting!"
+      }
+    },
+    {
+      "slug": "madre-mia",
+      "es": "¡madre mía!",
+      "en": "oh my goodness!",
+      "partOfSpeech": "chunk",
+      "gap": "Madre mía",
+      "example": {
+        "es": "¡Madre mía, qué calor!",
+        "en": "Oh my goodness, it’s so hot!"
+      }
+    },
+    {
+      "slug": "que-casualidad",
+      "es": "¡qué casualidad!",
+      "en": "what a coincidence!",
+      "partOfSpeech": "chunk",
+      "gap": "Qué casualidad",
+      "example": {
+        "es": "¿Tú también vives aquí? ¡Qué casualidad!",
+        "en": "You live here too? What a coincidence!"
+      }
+    },
+    {
+      "slug": "no-me-lo-puedo-creer",
+      "es": "¡no me lo puedo creer!",
+      "en": "I can’t believe it!",
+      "partOfSpeech": "chunk",
+      "gap": "No me lo puedo creer",
+      "example": {
+        "es": "¿Has ganado? ¡No me lo puedo creer!",
+        "en": "You won? I can’t believe it!"
+      }
+    }
+  ]
+}

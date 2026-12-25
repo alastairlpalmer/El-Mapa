@@ -1,0 +1,146 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v7-registro-formal",
+  "title": {
+    "es": "El registro formal",
+    "en": "Formal register"
+  },
+  "place": "emisora",
+  "speaker": "marta",
+  "after": "z6.q2-registro",
+  "words": [
+    {
+      "slug": "cabe-destacar",
+      "es": "cabe destacar",
+      "en": "it is worth noting",
+      "partOfSpeech": "chunk",
+      "note": "Formal.",
+      "example": {
+        "es": "Cabe destacar el trabajo de los voluntarios.",
+        "en": "The volunteers’ work is worth noting."
+      }
+    },
+    {
+      "slug": "con-respecto-a",
+      "es": "con respecto a",
+      "en": "with regard to",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Con respecto a su queja, ya la hemos revisado.",
+        "en": "With regard to your complaint, we have already looked at it."
+      }
+    },
+    {
+      "slug": "a-continuacion",
+      "es": "a continuación",
+      "en": "next (in order)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A continuación, escuchamos al ministro.",
+        "en": "Next, we hear from the minister."
+      }
+    },
+    {
+      "slug": "asimismo",
+      "es": "asimismo",
+      "en": "also (formal)",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Asimismo, queremos dar las gracias a los oyentes.",
+        "en": "We would also like to thank our listeners."
+      }
+    },
+    {
+      "slug": "a-raiz-de",
+      "es": "a raíz de",
+      "en": "as a result of",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A raíz de la crisis, cerraron muchas tiendas.",
+        "en": "As a result of the crisis, many shops closed."
+      }
+    },
+    {
+      "slug": "en-el-marco-de",
+      "es": "en el marco de",
+      "en": "as part of",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El concierto se celebra en el marco de las fiestas.",
+        "en": "The concert takes place as part of the festivities."
+      }
+    },
+    {
+      "slug": "de-cara-a",
+      "es": "de cara a",
+      "en": "with a view to",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Estamos preparando todo de cara al verano.",
+        "en": "We’re getting everything ready for the summer."
+      },
+      "gap": "de cara al"
+    },
+    {
+      "slug": "con-motivo-de",
+      "es": "con motivo de",
+      "en": "on the occasion of",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Con motivo de su aniversario, la emisora regala entradas.",
+        "en": "To mark its anniversary, the station is giving away tickets."
+      }
+    },
+    {
+      "slug": "llevar-a-cabo",
+      "es": "llevar a cabo",
+      "en": "to carry out",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El estudio se llevó a cabo en diez ciudades.",
+        "en": "The study was carried out in ten cities."
+      },
+      "gap": "llevó a cabo"
+    },
+    {
+      "slug": "por-parte-de",
+      "es": "por parte de",
+      "en": "on the part of",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hubo muchas quejas por parte de los vecinos.",
+        "en": "There were many complaints from the neighbours."
+      }
+    },
+    {
+      "slug": "en-relacion-con",
+      "es": "en relación con",
+      "en": "in relation to",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Le llamo en relación con su solicitud.",
+        "en": "I’m calling you about your application."
+      }
+    },
+    {
+      "slug": "cabe-recordar-que",
+      "es": "cabe recordar que",
+      "en": "it should be remembered that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Cabe recordar que la entrada es gratuita.",
+        "en": "It should be remembered that entry is free."
+      }
+    },
+    {
+      "slug": "en-lo-que-respecta-a",
+      "es": "en lo que respecta a",
+      "en": "as far as … is concerned",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En lo que respecta a los precios, no habrá cambios.",
+        "en": "As far as prices are concerned, there will be no changes."
+      }
+    }
+  ]
+}

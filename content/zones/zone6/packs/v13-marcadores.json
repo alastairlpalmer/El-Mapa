@@ -1,0 +1,145 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v13-marcadores",
+  "title": {
+    "es": "Las muletillas",
+    "en": "Discourse markers"
+  },
+  "place": "estudio",
+  "speaker": "yolanda",
+  "after": "z6.q4-si",
+  "words": [
+    {
+      "slug": "en-fin",
+      "es": "en fin",
+      "en": "oh well",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En fin, mañana será otro día.",
+        "en": "Oh well, tomorrow is another day."
+      }
+    },
+    {
+      "slug": "pues-nada",
+      "es": "pues nada",
+      "en": "well, that’s that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Pues nada, me voy ya. Hasta mañana.",
+        "en": "Well, that’s that, I’m off. See you tomorrow."
+      }
+    },
+    {
+      "slug": "o-asi",
+      "es": "o así",
+      "en": "or so",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llegamos a las diez o así.",
+        "en": "We’ll arrive at ten or so."
+      }
+    },
+    {
+      "slug": "por-asi-decirlo",
+      "es": "por así decirlo",
+      "en": "so to speak",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Es, por así decirlo, el jefe sin título.",
+        "en": "He is, so to speak, the boss without the title."
+      }
+    },
+    {
+      "slug": "ya-ves",
+      "es": "ya ves",
+      "en": "there you go",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ya ves, otra vez sin vacaciones.",
+        "en": "There you go, no holidays again."
+      }
+    },
+    {
+      "slug": "encima",
+      "es": "encima",
+      "en": "on top of that",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Llegó tarde y encima sin regalo.",
+        "en": "He came late, and without a present on top of that."
+      }
+    },
+    {
+      "slug": "y-tal",
+      "es": "y tal",
+      "en": "and so on (informal)",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Hablamos del trabajo y tal.",
+        "en": "We talked about work and so on."
+      }
+    },
+    {
+      "slug": "o-lo-que-sea",
+      "es": "o lo que sea",
+      "en": "or whatever",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Trae vino, cerveza o lo que sea.",
+        "en": "Bring wine, beer or whatever."
+      }
+    },
+    {
+      "slug": "eh",
+      "es": "¿eh?",
+      "en": "eh?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mañana no llegues tarde, ¿eh?",
+        "en": "Don’t be late tomorrow, eh?"
+      }
+    },
+    {
+      "slug": "me-entiendes",
+      "es": "¿me entiendes?",
+      "en": "do you know what I mean?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No es mala persona, ¿me entiendes?",
+        "en": "He’s not a bad person, do you know what I mean?"
+      }
+    },
+    {
+      "slug": "bueno-pues",
+      "es": "bueno, pues",
+      "en": "right then",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Bueno, pues, empezamos.",
+        "en": "Right then, let’s begin."
+      }
+    },
+    {
+      "slug": "es-decir-que",
+      "es": "es decir, que",
+      "en": "so what you’re saying is",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Es decir, que no vienes.",
+        "en": "So what you’re saying is you’re not coming."
+      }
+    },
+    {
+      "slug": "hala",
+      "es": "hala",
+      "en": "wow (Spain)",
+      "partOfSpeech": "other",
+      "note": "Colloquial, Spain.",
+      "example": {
+        "es": "Hala, ¡qué casa más grande!",
+        "en": "Wow, what a big house!"
+      }
+    }
+  ]
+}

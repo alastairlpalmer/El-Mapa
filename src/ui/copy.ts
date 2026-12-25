@@ -176,6 +176,10 @@ export const COPY = {
     favoursHelp:
       'People here ask you for help. Favours practise the words you know. Play them when you like.',
     favourLocked: 'Opens later',
+    packs: 'Word packs',
+    packsHelp:
+      'Pages of Rosa’s dictionary: everyday words, each in a real sentence. They come back in your daily review.',
+    packWords: (met: number, total: number) => `${met} of ${total} words`,
     opensAfter: (quest: string) => `Opens after ${quest}`,
     galleryHelp:
       'La Galería del Tiempo: short lessons about Spanish art and music. Play them when you like.',

@@ -1,0 +1,22 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v1-desayuno",
+  "title": { "es": "El desayuno", "en": "Breakfast" },
+  "place": "casa-carmen",
+  "speaker": "carmen",
+  "after": "z1.q2-panaderia",
+  "words": [
+    { "slug": "el-desayuno", "es": "el desayuno", "en": "breakfast", "gender": "m", "partOfSpeech": "noun", "example": { "es": "El desayuno está en la mesa.", "en": "Breakfast is on the table." } },
+    { "slug": "el-zumo", "es": "el zumo", "en": "juice", "gender": "m", "partOfSpeech": "noun", "example": { "es": "Quiero un zumo de naranja.", "en": "I want an orange juice." } },
+    { "slug": "la-tostada", "es": "la tostada", "en": "toast", "gender": "f", "partOfSpeech": "noun", "example": { "es": "Una tostada con tomate, por favor.", "en": "Toast with tomato, please." } },
+    { "slug": "la-mantequilla", "es": "la mantequilla", "en": "butter", "gender": "f", "partOfSpeech": "noun", "example": { "es": "¿Hay mantequilla en la cocina?", "en": "Is there butter in the kitchen?" } },
+    { "slug": "el-te", "es": "el té", "en": "tea", "gender": "m", "partOfSpeech": "noun", "example": { "es": "Mi abuela toma té con leche.", "en": "My grandmother drinks tea with milk." } },
+    { "slug": "la-taza", "es": "la taza", "en": "cup", "gender": "f", "partOfSpeech": "noun", "example": { "es": "La taza es azul.", "en": "The cup is blue." } },
+    { "slug": "el-vaso", "es": "el vaso", "en": "glass (for drinking)", "gender": "m", "partOfSpeech": "noun", "example": { "es": "Un vaso de agua, por favor.", "en": "A glass of water, please." } },
+    { "slug": "el-plato", "es": "el plato", "en": "plate", "gender": "m", "partOfSpeech": "noun", "example": { "es": "El plato está encima de la mesa.", "en": "The plate is on top of the table." } },
+    { "slug": "la-cuchara", "es": "la cuchara", "en": "spoon", "gender": "f", "partOfSpeech": "noun", "example": { "es": "No tengo cuchara para el café.", "en": "I don’t have a spoon for the coffee." } },
+    { "slug": "el-tenedor", "es": "el tenedor", "en": "fork", "gender": "m", "partOfSpeech": "noun", "example": { "es": "El tenedor está al lado del plato.", "en": "The fork is next to the plate." } },
+    { "slug": "el-cuchillo", "es": "el cuchillo", "en": "knife", "gender": "m", "partOfSpeech": "noun", "example": { "es": "¿Dónde está el cuchillo?", "en": "Where is the knife?" } },
+    { "slug": "desayunar", "es": "desayunar", "en": "to have breakfast", "partOfSpeech": "verb", "gap": "desayuno", "example": { "es": "Yo desayuno a las ocho.", "en": "I have breakfast at eight." } }
+  ]
+}

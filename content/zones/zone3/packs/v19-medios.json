@@ -1,0 +1,145 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v19-medios",
+  "title": {
+    "es": "Prensa, cine y tele",
+    "en": "Media"
+  },
+  "place": "escuela",
+  "speaker": "yusuf",
+  "after": "z3.q5-futuro",
+  "words": [
+    {
+      "slug": "el-periodico",
+      "es": "el periódico",
+      "en": "newspaper",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi abuelo lee el periódico cada mañana.",
+        "en": "My grandfather reads the paper every morning."
+      }
+    },
+    {
+      "slug": "la-revista",
+      "es": "la revista",
+      "en": "magazine",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Compro una revista para el tren.",
+        "en": "I’m buying a magazine for the train."
+      }
+    },
+    {
+      "slug": "la-pelicula",
+      "es": "la película",
+      "en": "film",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Anoche vimos una película de miedo.",
+        "en": "Last night we watched a horror film."
+      }
+    },
+    {
+      "slug": "el-anuncio",
+      "es": "el anuncio",
+      "en": "advert",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "gap": "anuncios",
+      "example": {
+        "es": "Hay demasiados anuncios en la tele.",
+        "en": "There are too many adverts on TV."
+      }
+    },
+    {
+      "slug": "el-presentador",
+      "es": "el presentador",
+      "en": "TV presenter",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El presentador habla muy rápido.",
+        "en": "The presenter talks very fast."
+      }
+    },
+    {
+      "slug": "famoso",
+      "es": "famoso",
+      "en": "famous",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Es un actor muy famoso.",
+        "en": "He’s a very famous actor."
+      }
+    },
+    {
+      "slug": "el-actor",
+      "es": "el actor",
+      "en": "actor",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ese actor sale en muchas series.",
+        "en": "That actor is in lots of series."
+      }
+    },
+    {
+      "slug": "la-publicidad",
+      "es": "la publicidad",
+      "en": "advertising",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi hermana trabaja en publicidad.",
+        "en": "My sister works in advertising."
+      }
+    },
+    {
+      "slug": "la-prensa",
+      "es": "la prensa",
+      "en": "the press",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La prensa habla mucho del tema.",
+        "en": "The press is talking a lot about it."
+      }
+    },
+    {
+      "slug": "salir-en-la-tele",
+      "es": "salir en la tele",
+      "en": "to be on TV",
+      "partOfSpeech": "chunk",
+      "gap": "salió en la tele",
+      "example": {
+        "es": "Mi primo salió en la tele.",
+        "en": "My cousin was on TV."
+      }
+    },
+    {
+      "slug": "la-tele",
+      "es": "la tele",
+      "en": "telly",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Qué ponen hoy en la tele?",
+        "en": "What’s on telly today?"
+      }
+    },
+    {
+      "slug": "la-radio",
+      "es": "la radio",
+      "en": "radio",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Escucho la radio en el coche.",
+        "en": "I listen to the radio in the car."
+      }
+    }
+  ]
+}

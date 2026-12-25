@@ -1,0 +1,166 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v17-ciudad",
+  "title": {
+    "es": "La vida en la ciudad",
+    "en": "City life"
+  },
+  "place": "toledo",
+  "speaker": "raquel",
+  "after": "z3.q5-futuro",
+  "words": [
+    {
+      "slug": "el-atasco",
+      "es": "el atasco",
+      "en": "traffic jam",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay un atasco enorme en la autovía.",
+        "en": "There’s a huge traffic jam on the motorway."
+      }
+    },
+    {
+      "slug": "el-trafico",
+      "es": "el tráfico",
+      "en": "traffic",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay mucho tráfico a esta hora.",
+        "en": "There’s a lot of traffic at this time."
+      }
+    },
+    {
+      "slug": "el-metro",
+      "es": "el metro",
+      "en": "underground (metro)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Voy al trabajo en metro.",
+        "en": "I go to work on the underground."
+      }
+    },
+    {
+      "slug": "la-parada",
+      "es": "la parada",
+      "en": "stop (bus)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La parada está enfrente del banco.",
+        "en": "The stop is opposite the bank."
+      }
+    },
+    {
+      "slug": "el-semaforo",
+      "es": "el semáforo",
+      "en": "traffic lights",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Gira a la derecha en el semáforo.",
+        "en": "Turn right at the traffic lights."
+      }
+    },
+    {
+      "slug": "la-acera",
+      "es": "la acera",
+      "en": "pavement",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ve por la acera, por favor.",
+        "en": "Walk on the pavement, please."
+      }
+    },
+    {
+      "slug": "el-ascensor",
+      "es": "el ascensor",
+      "en": "lift",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El ascensor no funciona otra vez.",
+        "en": "The lift isn’t working again."
+      }
+    },
+    {
+      "slug": "el-ruido",
+      "es": "el ruido",
+      "en": "noise",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay mucho ruido en esta calle.",
+        "en": "There’s a lot of noise in this street."
+      }
+    },
+    {
+      "slug": "el-aparcamiento",
+      "es": "el aparcamiento",
+      "en": "car park",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No hay aparcamiento en el centro.",
+        "en": "There’s no parking in the centre."
+      }
+    },
+    {
+      "slug": "aparcar",
+      "es": "aparcar",
+      "en": "to park",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Es imposible aparcar aquí.",
+        "en": "It’s impossible to park here."
+      }
+    },
+    {
+      "slug": "el-ambiente",
+      "es": "el ambiente",
+      "en": "atmosphere (vibe)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me encanta el ambiente de este barrio.",
+        "en": "I love the atmosphere in this neighbourhood."
+      }
+    },
+    {
+      "slug": "el-polideportivo",
+      "es": "el polideportivo",
+      "en": "sports centre",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Voy al polideportivo a nadar.",
+        "en": "I go to the sports centre to swim."
+      }
+    },
+    {
+      "slug": "la-zona-peatonal",
+      "es": "la zona peatonal",
+      "en": "pedestrian area",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El centro es zona peatonal.",
+        "en": "The centre is a pedestrian area."
+      }
+    },
+    {
+      "slug": "la-comisaria",
+      "es": "la comisaría",
+      "en": "police station",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La comisaría está en esta calle.",
+        "en": "The police station is on this street."
+      }
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v1-problemas-viaje",
+  "title": {
+    "es": "Problemas de viaje",
+    "en": "Travel problems"
+  },
+  "place": "calzada",
+  "speaker": "sayri",
+  "words": [
+    {
+      "slug": "el-retraso",
+      "es": "el retraso",
+      "en": "delay",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El vuelo lleva dos horas de retraso.",
+        "en": "The flight is two hours late."
+      }
+    },
+    {
+      "slug": "cancelar",
+      "es": "cancelar",
+      "en": "to cancel",
+      "partOfSpeech": "verb",
+      "gap": "cancelado",
+      "example": {
+        "es": "Han cancelado el tren por la nieve.",
+        "en": "They’ve cancelled the train because of the snow."
+      }
+    },
+    {
+      "slug": "el-vuelo",
+      "es": "el vuelo",
+      "en": "flight",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi vuelo sale a las seis de la mañana.",
+        "en": "My flight leaves at six in the morning."
+      }
+    },
+    {
+      "slug": "la-maleta",
+      "es": "la maleta",
+      "en": "suitcase",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi maleta pesa demasiado.",
+        "en": "My suitcase is too heavy."
+      }
+    },
+    {
+      "slug": "el-equipaje",
+      "es": "el equipaje",
+      "en": "luggage",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Han perdido mi equipaje en Madrid.",
+        "en": "They’ve lost my luggage in Madrid."
+      }
+    },
+    {
+      "slug": "la-reserva",
+      "es": "la reserva",
+      "en": "booking",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo una reserva a nombre de García.",
+        "en": "I have a booking under the name García."
+      }
+    },
+    {
+      "slug": "el-anden",
+      "es": "el andén",
+      "en": "platform",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El tren sale del andén cuatro.",
+        "en": "The train leaves from platform four."
+      }
+    },
+    {
+      "slug": "el-billete",
+      "es": "el billete",
+      "en": "ticket (travel)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "He comprado el billete por internet.",
+        "en": "I bought the ticket online."
+      }
+    },
+    {
+      "slug": "la-tarjeta-de-embarque",
+      "es": "la tarjeta de embarque",
+      "en": "boarding pass",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Enséñeme la tarjeta de embarque, por favor.",
+        "en": "Show me your boarding pass, please."
+      }
+    },
+    {
+      "slug": "hacer-transbordo",
+      "es": "hacer transbordo",
+      "en": "to change (trains)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hay que hacer transbordo en Atocha.",
+        "en": "You have to change at Atocha."
+      }
+    },
+    {
+      "slug": "perderse",
+      "es": "perderse",
+      "en": "to get lost",
+      "partOfSpeech": "verb",
+      "gap": "perdimos",
+      "example": {
+        "es": "Nos perdimos en el centro de Lisboa.",
+        "en": "We got lost in the centre of Lisbon."
+      }
+    },
+    {
+      "slug": "el-control-de-seguridad",
+      "es": "el control de seguridad",
+      "en": "security check",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pasamos el control de seguridad muy rápido.",
+        "en": "We got through security very quickly."
+      }
+    },
+    {
+      "slug": "la-cola",
+      "es": "la cola",
+      "en": "queue",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Odio hacer cola en el aeropuerto.",
+        "en": "I hate queuing at the airport."
+      }
+    },
+    {
+      "slug": "el-aeropuerto",
+      "es": "el aeropuerto",
+      "en": "airport",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El aeropuerto está lejos del centro.",
+        "en": "The airport is a long way from the centre."
+      }
+    }
+  ]
+}

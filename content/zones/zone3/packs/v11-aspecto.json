@@ -1,0 +1,151 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v11-aspecto",
+  "title": {
+    "es": "El aspecto",
+    "en": "Appearance"
+  },
+  "place": "juderia",
+  "speaker": "raquel",
+  "after": "z3.q3-gente",
+  "words": [
+    {
+      "slug": "fuerte",
+      "es": "fuerte",
+      "en": "strong",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Es un chico alto y fuerte.",
+        "en": "He’s a tall, strong boy."
+      }
+    },
+    {
+      "slug": "calvo",
+      "es": "calvo",
+      "en": "bald",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Mi tío está calvo.",
+        "en": "My uncle is bald."
+      }
+    },
+    {
+      "slug": "el-bigote",
+      "es": "el bigote",
+      "en": "moustache",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi abuelo tenía bigote.",
+        "en": "My grandfather had a moustache."
+      }
+    },
+    {
+      "slug": "rizado",
+      "es": "rizado",
+      "en": "curly",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Mi hija tiene el pelo rizado.",
+        "en": "My daughter has curly hair."
+      }
+    },
+    {
+      "slug": "liso",
+      "es": "liso",
+      "en": "straight (hair)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Tiene el pelo liso y negro.",
+        "en": "She has straight black hair."
+      }
+    },
+    {
+      "slug": "pelirrojo",
+      "es": "pelirrojo",
+      "en": "red-haired",
+      "partOfSpeech": "adj",
+      "gap": "pelirroja",
+      "example": {
+        "es": "Su hija es pelirroja.",
+        "en": "His daughter is a redhead."
+      }
+    },
+    {
+      "slug": "la-altura",
+      "es": "la altura",
+      "en": "height",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Qué altura tienes?",
+        "en": "How tall are you?"
+      }
+    },
+    {
+      "slug": "parecerse-a",
+      "es": "parecerse a",
+      "en": "to look like (someone)",
+      "partOfSpeech": "verb",
+      "gap": "pareces",
+      "example": {
+        "es": "Te pareces mucho a tu madre.",
+        "en": "You look a lot like your mother."
+      }
+    },
+    {
+      "slug": "el-tatuaje",
+      "es": "el tatuaje",
+      "en": "tattoo",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lleva un tatuaje en el brazo.",
+        "en": "He has a tattoo on his arm."
+      }
+    },
+    {
+      "slug": "las-pecas",
+      "es": "las pecas",
+      "en": "freckles",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tiene la cara llena de pecas.",
+        "en": "Her face is full of freckles."
+      }
+    },
+    {
+      "slug": "las-canas",
+      "es": "las canas",
+      "en": "grey hairs",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi padre ya tiene muchas canas.",
+        "en": "My father already has a lot of grey hair."
+      }
+    },
+    {
+      "slug": "el-flequillo",
+      "es": "el flequillo",
+      "en": "fringe (hair)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me he cortado el flequillo.",
+        "en": "I’ve cut my fringe."
+      }
+    },
+    {
+      "slug": "de-estatura-media",
+      "es": "de estatura media",
+      "en": "of medium height",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Es un hombre de estatura media.",
+        "en": "He’s a man of medium height."
+      }
+    }
+  ]
+}

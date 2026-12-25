@@ -1,0 +1,168 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v9-instituciones",
+  "title": {
+    "es": "Las instituciones",
+    "en": "Institutions"
+  },
+  "place": "san-felipe",
+  "speaker": "anselmo",
+  "after": "z7.q5-despacho",
+  "words": [
+    {
+      "slug": "el-congreso",
+      "es": "el Congreso",
+      "en": "Congress (lower house)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "“El Congreso de los Diputados”.",
+      "example": {
+        "es": "El Congreso vota la ley mañana.",
+        "en": "Congress votes on the law tomorrow."
+      }
+    },
+    {
+      "slug": "el-senado",
+      "es": "el Senado",
+      "en": "Senate",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La ley pasa ahora al Senado.",
+        "en": "The law now goes to the Senate."
+      }
+    },
+    {
+      "slug": "el-poder-judicial",
+      "es": "el poder judicial",
+      "en": "judiciary",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El poder judicial debe ser independiente.",
+        "en": "The judiciary must be independent."
+      }
+    },
+    {
+      "slug": "la-legislatura",
+      "es": "la legislatura",
+      "en": "parliamentary term",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Es la última ley de la legislatura.",
+        "en": "It’s the last law of the parliamentary term."
+      }
+    },
+    {
+      "slug": "la-mocion-de-censura",
+      "es": "la moción de censura",
+      "en": "motion of no confidence",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La oposición presenta una moción de censura.",
+        "en": "The opposition is tabling a motion of no confidence."
+      }
+    },
+    {
+      "slug": "el-sufragio",
+      "es": "el sufragio",
+      "en": "suffrage",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Las españolas votaron por primera vez con sufragio universal en 1933.",
+        "en": "Spanish women first voted under universal suffrage in 1933."
+      }
+    },
+    {
+      "slug": "el-estado-de-derecho",
+      "es": "el estado de derecho",
+      "en": "rule of law",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En un estado de derecho nadie está por encima de la ley.",
+        "en": "Under the rule of law, nobody is above the law."
+      }
+    },
+    {
+      "slug": "el-defensor-del-pueblo",
+      "es": "el Defensor del Pueblo",
+      "en": "Ombudsman",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Presenté una queja ante el Defensor del Pueblo.",
+        "en": "I lodged a complaint with the Ombudsman."
+      }
+    },
+    {
+      "slug": "derogar",
+      "es": "derogar",
+      "en": "to repeal",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El Parlamento derogó la ley en 2010.",
+        "en": "Parliament repealed the law in 2010."
+      },
+      "gap": "derogó"
+    },
+    {
+      "slug": "vetar",
+      "es": "vetar",
+      "en": "to veto",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El presidente vetó la propuesta.",
+        "en": "The president vetoed the proposal."
+      },
+      "gap": "vetó"
+    },
+    {
+      "slug": "la-monarquia-parlamentaria",
+      "es": "la monarquía parlamentaria",
+      "en": "parliamentary monarchy",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "España es una monarquía parlamentaria.",
+        "en": "Spain is a parliamentary monarchy."
+      }
+    },
+    {
+      "slug": "el-escrutinio",
+      "es": "el escrutinio",
+      "en": "vote count",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El escrutinio terminó a medianoche.",
+        "en": "The vote count finished at midnight."
+      }
+    },
+    {
+      "slug": "el-pleno",
+      "es": "el pleno",
+      "en": "plenary session",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El pleno del ayuntamiento es el jueves.",
+        "en": "The town council’s plenary session is on Thursday."
+      }
+    },
+    {
+      "slug": "la-investidura",
+      "es": "la investidura",
+      "en": "investiture vote",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mañana es la votación de investidura.",
+        "en": "Tomorrow is the investiture vote."
+      }
+    }
+  ]
+}

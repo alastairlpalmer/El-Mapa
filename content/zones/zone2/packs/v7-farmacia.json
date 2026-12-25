@@ -1,0 +1,157 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v7-farmacia",
+  "title": {
+    "es": "En la farmacia",
+    "en": "At the pharmacy"
+  },
+  "place": "leon",
+  "speaker": "elena",
+  "after": "z2.q4-pie",
+  "words": [
+    {
+      "slug": "la-pastilla",
+      "es": "la pastilla",
+      "en": "pill, tablet",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Toma una pastilla cada ocho horas.",
+        "en": "Take one pill every eight hours."
+      }
+    },
+    {
+      "slug": "la-receta",
+      "es": "la receta",
+      "en": "prescription; recipe",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Para este jarabe necesitas receta.",
+        "en": "You need a prescription for this syrup."
+      }
+    },
+    {
+      "slug": "la-crema",
+      "es": "la crema",
+      "en": "cream",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pon esta crema en el pie dos veces al día.",
+        "en": "Put this cream on your foot twice a day."
+      }
+    },
+    {
+      "slug": "la-ampolla",
+      "es": "la ampolla",
+      "en": "blister",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo una ampolla en el pie.",
+        "en": "I have a blister on my foot."
+      }
+    },
+    {
+      "slug": "la-herida",
+      "es": "la herida",
+      "en": "wound, cut",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lava bien la herida con agua.",
+        "en": "Wash the cut well with water."
+      }
+    },
+    {
+      "slug": "el-dedo-del-pie",
+      "es": "el dedo del pie",
+      "en": "toe",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me duele mucho el dedo del pie.",
+        "en": "My toe really hurts."
+      }
+    },
+    {
+      "slug": "el-protector-solar",
+      "es": "el protector solar",
+      "en": "sun cream",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ponte protector solar, hace mucho sol.",
+        "en": "Put on sun cream, it’s very sunny."
+      }
+    },
+    {
+      "slug": "la-aspirina",
+      "es": "la aspirina",
+      "en": "aspirin",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Tienes una aspirina? Me duele la cabeza.",
+        "en": "Do you have an aspirin? I’ve got a headache."
+      }
+    },
+    {
+      "slug": "el-dolor-de-muelas",
+      "es": "el dolor de muelas",
+      "en": "toothache",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo dolor de muelas desde ayer.",
+        "en": "I’ve had toothache since yesterday."
+      }
+    },
+    {
+      "slug": "la-picadura",
+      "es": "la picadura",
+      "en": "bite (of an insect)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esta picadura de mosquito me pica mucho.",
+        "en": "This mosquito bite is really itchy."
+      }
+    },
+    {
+      "slug": "el-mosquito",
+      "es": "el mosquito",
+      "en": "mosquito",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En el río hay muchos mosquitos.",
+        "en": "There are lots of mosquitoes by the river."
+      },
+      "gap": "mosquitos"
+    },
+    {
+      "slug": "la-quemadura",
+      "es": "la quemadura",
+      "en": "burn (on the skin)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo una quemadura de sol en la espalda.",
+        "en": "I have sunburn on my back."
+      }
+    },
+    {
+      "slug": "el-panuelo",
+      "es": "el pañuelo",
+      "en": "tissue, handkerchief",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Me das un pañuelo, por favor?",
+        "en": "Can you give me a tissue, please?"
+      }
+    }
+  ]
+}

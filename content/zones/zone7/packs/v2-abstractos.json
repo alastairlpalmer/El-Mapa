@@ -1,0 +1,167 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v2-abstractos",
+  "title": {
+    "es": "Palabras abstractas",
+    "en": "Abstract nouns"
+  },
+  "place": "cafe",
+  "speaker": "rosa",
+  "after": "z7.q2-como-si",
+  "words": [
+    {
+      "slug": "la-incertidumbre",
+      "es": "la incertidumbre",
+      "en": "uncertainty",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Vivimos tiempos de mucha incertidumbre.",
+        "en": "We live in times of great uncertainty."
+      }
+    },
+    {
+      "slug": "la-sensatez",
+      "es": "la sensatez",
+      "en": "good sense",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pido un poco de sensatez a todos.",
+        "en": "I’m asking everyone for a little good sense."
+      }
+    },
+    {
+      "slug": "la-convivencia",
+      "es": "la convivencia",
+      "en": "living together",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La convivencia con mi hermano no es fácil.",
+        "en": "Living with my brother isn’t easy."
+      }
+    },
+    {
+      "slug": "la-trayectoria",
+      "es": "la trayectoria",
+      "en": "career (path)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tiene una trayectoria larga en el teatro.",
+        "en": "She has a long career in the theatre."
+      }
+    },
+    {
+      "slug": "el-planteamiento",
+      "es": "el planteamiento",
+      "en": "framing (of an issue)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tu planteamiento del problema es demasiado simple.",
+        "en": "The way you frame the problem is too simple."
+      }
+    },
+    {
+      "slug": "la-perspectiva",
+      "es": "la perspectiva",
+      "en": "perspective",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay que verlo con perspectiva.",
+        "en": "You have to see it with some perspective."
+      }
+    },
+    {
+      "slug": "la-coherencia",
+      "es": "la coherencia",
+      "en": "consistency",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Le falta coherencia entre lo que dice y lo que hace.",
+        "en": "There’s no consistency between what he says and does."
+      }
+    },
+    {
+      "slug": "la-ambiguedad",
+      "es": "la ambigüedad",
+      "en": "ambiguity",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La ambigüedad del texto confunde a todos.",
+        "en": "The ambiguity of the text confuses everyone."
+      }
+    },
+    {
+      "slug": "la-eficacia",
+      "es": "la eficacia",
+      "en": "effectiveness",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Nadie duda de la eficacia de la vacuna.",
+        "en": "Nobody doubts the effectiveness of the vaccine."
+      }
+    },
+    {
+      "slug": "el-rigor",
+      "es": "el rigor",
+      "en": "rigour",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Es un trabajo hecho con mucho rigor.",
+        "en": "It’s a piece of work done with great rigour."
+      }
+    },
+    {
+      "slug": "la-vigencia",
+      "es": "la vigencia",
+      "en": "relevance (still valid)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Sus ideas mantienen su vigencia hoy.",
+        "en": "Her ideas are still relevant today."
+      }
+    },
+    {
+      "slug": "la-idiosincrasia",
+      "es": "la idiosincrasia",
+      "en": "character (of a people)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El humor es parte de la idiosincrasia gaditana.",
+        "en": "Humour is part of the character of Cádiz."
+      }
+    },
+    {
+      "slug": "el-afan",
+      "es": "el afán",
+      "en": "eagerness",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lo hizo con afán de ayudar.",
+        "en": "He did it out of eagerness to help."
+      }
+    },
+    {
+      "slug": "la-desidia",
+      "es": "la desidia",
+      "en": "neglect (apathy)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La desidia del ayuntamiento es increíble.",
+        "en": "The town hall’s neglect is incredible."
+      }
+    }
+  ]
+}

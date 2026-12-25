@@ -1,0 +1,156 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v13-a-la-mesa",
+  "title": {
+    "es": "A la mesa",
+    "en": "At the table"
+  },
+  "place": "panaderia",
+  "speaker": "carmen",
+  "after": "z1.q2-panaderia",
+  "words": [
+    {
+      "slug": "beber",
+      "es": "beber",
+      "en": "to drink",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Qué quieres beber con la comida?",
+        "en": "What do you want to drink with your meal?"
+      }
+    },
+    {
+      "slug": "el-vino",
+      "es": "el vino",
+      "en": "wine",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Un vaso de vino tinto, por favor.",
+        "en": "A glass of red wine, please."
+      }
+    },
+    {
+      "slug": "la-cerveza",
+      "es": "la cerveza",
+      "en": "beer",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi padre toma una cerveza en el bar.",
+        "en": "My father has a beer in the bar."
+      }
+    },
+    {
+      "slug": "la-sal",
+      "es": "la sal",
+      "en": "salt",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Me pasas la sal, por favor?",
+        "en": "Can you pass me the salt, please?"
+      }
+    },
+    {
+      "slug": "el-yogur",
+      "es": "el yogur",
+      "en": "yogurt",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Desayuno un yogur con fruta.",
+        "en": "I have a yogurt with fruit for breakfast."
+      }
+    },
+    {
+      "slug": "la-galleta",
+      "es": "la galleta",
+      "en": "biscuit",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lucía come una galleta de chocolate.",
+        "en": "Lucía is eating a chocolate biscuit."
+      }
+    },
+    {
+      "slug": "el-bocadillo",
+      "es": "el bocadillo",
+      "en": "sandwich (in a roll)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Para el viaje, un bocadillo de queso.",
+        "en": "For the trip, a cheese sandwich."
+      }
+    },
+    {
+      "slug": "la-cena",
+      "es": "la cena",
+      "en": "dinner",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La cena está lista, ¡a la mesa!",
+        "en": "Dinner is ready, come to the table!"
+      }
+    },
+    {
+      "slug": "la-tarta",
+      "es": "la tarta",
+      "en": "cake",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Carmen hace una tarta de manzana.",
+        "en": "Carmen is making an apple cake."
+      }
+    },
+    {
+      "slug": "el-helado",
+      "es": "el helado",
+      "en": "ice cream",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En verano tomo un helado cada día.",
+        "en": "In summer I have an ice cream every day."
+      }
+    },
+    {
+      "slug": "tener-hambre",
+      "es": "tener hambre",
+      "en": "to be hungry",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Tienes hambre? Hay pan en la cocina.",
+        "en": "Are you hungry? There’s bread in the kitchen."
+      },
+      "gap": "tienes hambre"
+    },
+    {
+      "slug": "tener-sed",
+      "es": "tener sed",
+      "en": "to be thirsty",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tengo sed, ¿me das un vaso de agua?",
+        "en": "I’m thirsty, can you give me a glass of water?"
+      },
+      "gap": "tengo sed"
+    },
+    {
+      "slug": "la-magdalena",
+      "es": "la magdalena",
+      "en": "small sponge cake",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Carmen hace magdalenas cada mañana.",
+        "en": "Carmen makes small sponge cakes every morning."
+      },
+      "gap": "magdalenas"
+    }
+  ]
+}

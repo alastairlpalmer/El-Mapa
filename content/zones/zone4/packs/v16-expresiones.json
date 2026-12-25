@@ -1,0 +1,155 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v16-expresiones",
+  "title": {
+    "es": "Expresiones con dar, echar y tener",
+    "en": "Everyday expressions"
+  },
+  "place": "calzada",
+  "speaker": "citlali",
+  "after": "z4.q5-andes",
+  "words": [
+    {
+      "slug": "tener-ganas-de",
+      "es": "tener ganas de",
+      "en": "to feel like (look forward to)",
+      "partOfSpeech": "chunk",
+      "gap": "Tengo ganas de",
+      "example": {
+        "es": "Tengo ganas de verte.",
+        "en": "I’m looking forward to seeing you."
+      }
+    },
+    {
+      "slug": "dar-igual",
+      "es": "dar igual",
+      "en": "to not mind (be all the same)",
+      "partOfSpeech": "chunk",
+      "gap": "da igual",
+      "example": {
+        "es": "Me da igual el color.",
+        "en": "I don’t mind what colour."
+      }
+    },
+    {
+      "slug": "hacer-falta",
+      "es": "hacer falta",
+      "en": "to be needed",
+      "partOfSpeech": "chunk",
+      "gap": "hace falta",
+      "example": {
+        "es": "No hace falta traer nada.",
+        "en": "There’s no need to bring anything."
+      }
+    },
+    {
+      "slug": "dar-la-vuelta",
+      "es": "dar la vuelta",
+      "en": "to turn round",
+      "partOfSpeech": "chunk",
+      "gap": "Da la vuelta",
+      "example": {
+        "es": "Da la vuelta en la rotonda.",
+        "en": "Turn round at the roundabout."
+      }
+    },
+    {
+      "slug": "dar-un-paseo",
+      "es": "dar un paseo",
+      "en": "to go for a walk",
+      "partOfSpeech": "chunk",
+      "gap": "Damos un paseo",
+      "example": {
+        "es": "¿Damos un paseo por el parque?",
+        "en": "Shall we go for a walk in the park?"
+      }
+    },
+    {
+      "slug": "echar-un-vistazo",
+      "es": "echar un vistazo",
+      "en": "to have a look",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Puedes echar un vistazo a mi trabajo?",
+        "en": "Can you have a look at my work?"
+      }
+    },
+    {
+      "slug": "echar-la-culpa",
+      "es": "echar la culpa",
+      "en": "to blame",
+      "partOfSpeech": "chunk",
+      "gap": "echa la culpa",
+      "example": {
+        "es": "Siempre me echa la culpa a mí.",
+        "en": "She always blames me."
+      }
+    },
+    {
+      "slug": "tener-lugar",
+      "es": "tener lugar",
+      "en": "to take place",
+      "partOfSpeech": "chunk",
+      "gap": "tendrá lugar",
+      "example": {
+        "es": "La boda tendrá lugar en junio.",
+        "en": "The wedding will take place in June."
+      }
+    },
+    {
+      "slug": "dar-miedo",
+      "es": "dar miedo",
+      "en": "to be scary",
+      "partOfSpeech": "chunk",
+      "gap": "da miedo",
+      "example": {
+        "es": "Esa película me da miedo.",
+        "en": "That film scares me."
+      }
+    },
+    {
+      "slug": "estar-a-punto-de",
+      "es": "estar a punto de",
+      "en": "to be about to",
+      "partOfSpeech": "chunk",
+      "gap": "a punto de",
+      "example": {
+        "es": "Estoy a punto de salir.",
+        "en": "I’m about to go out."
+      }
+    },
+    {
+      "slug": "tener-que-ver",
+      "es": "tener que ver",
+      "en": "to have to do with",
+      "partOfSpeech": "chunk",
+      "gap": "tiene que ver",
+      "example": {
+        "es": "¿Qué tiene que ver eso con esto?",
+        "en": "What has that got to do with this?"
+      }
+    },
+    {
+      "slug": "caer-mal",
+      "es": "caer mal",
+      "en": "to dislike (a person)",
+      "partOfSpeech": "chunk",
+      "gap": "cae mal",
+      "example": {
+        "es": "Me cae mal el novio de mi hermana.",
+        "en": "I don’t like my sister’s boyfriend."
+      }
+    },
+    {
+      "slug": "dar-las-gracias",
+      "es": "dar las gracias",
+      "en": "to say thank you",
+      "partOfSpeech": "chunk",
+      "gap": "darte las gracias",
+      "example": {
+        "es": "Quiero darte las gracias por todo.",
+        "en": "I want to thank you for everything."
+      }
+    }
+  ]
+}

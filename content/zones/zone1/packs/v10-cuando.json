@@ -1,0 +1,160 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v10-cuando",
+  "title": {
+    "es": "¿Cuándo?",
+    "en": "When?"
+  },
+  "place": "torre-reloj",
+  "speaker": "tomas",
+  "after": "z1.q6-reloj",
+  "words": [
+    {
+      "slug": "a-veces",
+      "es": "a veces",
+      "en": "sometimes",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A veces como en la plaza.",
+        "en": "Sometimes I eat in the square."
+      }
+    },
+    {
+      "slug": "nunca",
+      "es": "nunca",
+      "en": "never",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Nunca tomo café por la noche.",
+        "en": "I never drink coffee at night."
+      }
+    },
+    {
+      "slug": "tarde",
+      "es": "tarde",
+      "en": "late",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Es muy tarde, me voy a casa.",
+        "en": "It’s very late, I’m going home."
+      }
+    },
+    {
+      "slug": "temprano",
+      "es": "temprano",
+      "en": "early",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Mañana me levanto temprano.",
+        "en": "Tomorrow I’m getting up early."
+      }
+    },
+    {
+      "slug": "la-semana",
+      "es": "la semana",
+      "en": "week",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Voy al mercado dos veces a la semana.",
+        "en": "I go to the market twice a week."
+      }
+    },
+    {
+      "slug": "el-mes",
+      "es": "el mes",
+      "en": "month",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pago el piso cada mes.",
+        "en": "I pay for the flat every month."
+      }
+    },
+    {
+      "slug": "el-dia",
+      "es": "el día",
+      "en": "day",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hoy es un día muy bonito.",
+        "en": "Today is a very nice day."
+      }
+    },
+    {
+      "slug": "la-hora",
+      "es": "la hora",
+      "en": "hour",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Espero una hora en la plaza.",
+        "en": "I wait for an hour in the square."
+      }
+    },
+    {
+      "slug": "el-minuto",
+      "es": "el minuto",
+      "en": "minute",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El pan está listo en diez minutos.",
+        "en": "The bread is ready in ten minutes."
+      },
+      "gap": "minutos"
+    },
+    {
+      "slug": "por-la-manana",
+      "es": "por la mañana",
+      "en": "in the morning",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Por la mañana tomo un café.",
+        "en": "In the morning I have a coffee."
+      }
+    },
+    {
+      "slug": "por-la-tarde",
+      "es": "por la tarde",
+      "en": "in the afternoon",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Por la tarde voy a la plaza.",
+        "en": "In the afternoon I go to the square."
+      }
+    },
+    {
+      "slug": "el-fin-de-semana",
+      "es": "el fin de semana",
+      "en": "weekend",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El fin de semana no trabajo.",
+        "en": "At the weekend I don’t work."
+      }
+    },
+    {
+      "slug": "todavia",
+      "es": "todavía",
+      "en": "still, yet",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Todavía no tengo la llave.",
+        "en": "I still don’t have the key."
+      }
+    },
+    {
+      "slug": "otra-vez",
+      "es": "otra vez",
+      "en": "again",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Hoy llueve otra vez en el pueblo!",
+        "en": "It’s raining in the village again today!"
+      }
+    }
+  ]
+}

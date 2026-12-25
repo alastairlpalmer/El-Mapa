@@ -1,0 +1,156 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v6-cocinar",
+  "title": {
+    "es": "Cocinar",
+    "en": "Cooking"
+  },
+  "place": "zocodover",
+  "speaker": "leonor",
+  "after": "z3.q2-zocodover",
+  "words": [
+    {
+      "slug": "freir",
+      "es": "freír",
+      "en": "to fry",
+      "partOfSpeech": "verb",
+      "gap": "Fríe",
+      "example": {
+        "es": "Fríe las patatas en aceite de oliva.",
+        "en": "Fry the potatoes in olive oil."
+      }
+    },
+    {
+      "slug": "hervir",
+      "es": "hervir",
+      "en": "to boil",
+      "partOfSpeech": "verb",
+      "gap": "hierve",
+      "example": {
+        "es": "Primero hierve el agua.",
+        "en": "First boil the water."
+      }
+    },
+    {
+      "slug": "asar",
+      "es": "asar",
+      "en": "to roast",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Vamos a asar unas sardinas.",
+        "en": "We’re going to roast some sardines."
+      }
+    },
+    {
+      "slug": "cortar",
+      "es": "cortar",
+      "en": "to cut",
+      "partOfSpeech": "verb",
+      "gap": "Corta",
+      "example": {
+        "es": "Corta la cebolla en trozos pequeños.",
+        "en": "Cut the onion into small pieces."
+      }
+    },
+    {
+      "slug": "pelar",
+      "es": "pelar",
+      "en": "to peel",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Me ayudas a pelar las patatas?",
+        "en": "Will you help me peel the potatoes?"
+      }
+    },
+    {
+      "slug": "mezclar",
+      "es": "mezclar",
+      "en": "to mix",
+      "partOfSpeech": "verb",
+      "gap": "Mezcla",
+      "example": {
+        "es": "Mezcla los huevos con el azúcar.",
+        "en": "Mix the eggs with the sugar."
+      }
+    },
+    {
+      "slug": "anadir",
+      "es": "añadir",
+      "en": "to add",
+      "partOfSpeech": "verb",
+      "gap": "Añade",
+      "example": {
+        "es": "Añade un poco de sal.",
+        "en": "Add a little salt."
+      }
+    },
+    {
+      "slug": "probar",
+      "es": "probar",
+      "en": "to taste (try food)",
+      "partOfSpeech": "verb",
+      "gap": "Prueba",
+      "example": {
+        "es": "Prueba la sopa, ¿está buena?",
+        "en": "Taste the soup, is it good?"
+      }
+    },
+    {
+      "slug": "quemarse",
+      "es": "quemarse",
+      "en": "to get burnt",
+      "partOfSpeech": "verb",
+      "gap": "quemando",
+      "example": {
+        "es": "¡Se está quemando el arroz!",
+        "en": "The rice is burning!"
+      }
+    },
+    {
+      "slug": "calentar",
+      "es": "calentar",
+      "en": "to heat up",
+      "partOfSpeech": "verb",
+      "gap": "Calienta",
+      "example": {
+        "es": "Calienta la leche, por favor.",
+        "en": "Heat up the milk, please."
+      }
+    },
+    {
+      "slug": "crudo",
+      "es": "crudo",
+      "en": "raw",
+      "partOfSpeech": "adj",
+      "gap": "cruda",
+      "example": {
+        "es": "La carne está cruda todavía.",
+        "en": "The meat is still raw."
+      }
+    },
+    {
+      "slug": "la-cucharada",
+      "es": "la cucharada",
+      "en": "spoonful",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "gap": "cucharadas",
+      "example": {
+        "es": "Añade dos cucharadas de azúcar.",
+        "en": "Add two spoonfuls of sugar."
+      }
+    },
+    {
+      "slug": "el-ingrediente",
+      "es": "el ingrediente",
+      "en": "ingredient",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "gap": "ingredientes",
+      "example": {
+        "es": "¿Qué ingredientes necesitas?",
+        "en": "What ingredients do you need?"
+      }
+    }
+  ]
+}

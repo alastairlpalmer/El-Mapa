@@ -1,0 +1,155 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v13-verbos-hablar",
+  "title": {
+    "es": "Verbos de la vida diaria",
+    "en": "Verbs for daily life"
+  },
+  "place": "mancha",
+  "speaker": "sancho",
+  "after": "z5.q5-princesa",
+  "words": [
+    {
+      "slug": "enterarse",
+      "es": "enterarse",
+      "en": "to find out",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Te has enterado de la noticia?",
+        "en": "Have you heard the news?"
+      },
+      "gap": "enterado"
+    },
+    {
+      "slug": "agradecer",
+      "es": "agradecer",
+      "en": "to thank (for something)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Te agradezco mucho la ayuda.",
+        "en": "Thank you very much for the help."
+      },
+      "gap": "agradezco"
+    },
+    {
+      "slug": "arrepentirse",
+      "es": "arrepentirse",
+      "en": "to regret",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No me arrepiento de nada.",
+        "en": "I don’t regret anything."
+      },
+      "gap": "arrepiento"
+    },
+    {
+      "slug": "comprometerse",
+      "es": "comprometerse",
+      "en": "to commit (yourself)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me comprometo a llegar a tiempo.",
+        "en": "I promise to arrive on time."
+      },
+      "gap": "comprometo"
+    },
+    {
+      "slug": "disculparse",
+      "es": "disculparse",
+      "en": "to apologise",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se disculpó por llegar tarde.",
+        "en": "He apologised for being late."
+      },
+      "gap": "disculpó"
+    },
+    {
+      "slug": "insistir",
+      "es": "insistir",
+      "en": "to insist",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Si insistes, voy contigo.",
+        "en": "If you insist, I’ll go with you."
+      },
+      "gap": "insistes"
+    },
+    {
+      "slug": "negarse",
+      "es": "negarse",
+      "en": "to refuse",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se negó a pagar la cuenta.",
+        "en": "He refused to pay the bill."
+      },
+      "gap": "negó"
+    },
+    {
+      "slug": "aportar",
+      "es": "aportar",
+      "en": "to contribute",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Cada uno aporta algo a la cena.",
+        "en": "Everyone brings something to the dinner."
+      },
+      "gap": "aporta"
+    },
+    {
+      "slug": "destacar",
+      "es": "destacar",
+      "en": "to stand out",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Su hija destaca en matemáticas.",
+        "en": "Her daughter stands out at maths."
+      },
+      "gap": "destaca"
+    },
+    {
+      "slug": "rechazar",
+      "es": "rechazar",
+      "en": "to turn down",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Rechazó la oferta de trabajo.",
+        "en": "She turned down the job offer."
+      },
+      "gap": "Rechazó"
+    },
+    {
+      "slug": "asumir",
+      "es": "asumir",
+      "en": "to take on (responsibility)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Tienes que asumir tus errores.",
+        "en": "You have to own up to your mistakes."
+      }
+    },
+    {
+      "slug": "adaptarse",
+      "es": "adaptarse",
+      "en": "to adapt",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me he adaptado bien a la ciudad.",
+        "en": "I’ve adapted well to the city."
+      },
+      "gap": "adaptado"
+    },
+    {
+      "slug": "sospechar",
+      "es": "sospechar",
+      "en": "to suspect",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Sospecho que no nos ha dicho la verdad.",
+        "en": "I suspect he hasn’t told us the truth."
+      },
+      "gap": "Sospecho"
+    }
+  ]
+}

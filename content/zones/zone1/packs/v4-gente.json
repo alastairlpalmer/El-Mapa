@@ -1,0 +1,167 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v4-gente",
+  "title": {
+    "es": "La gente",
+    "en": "People"
+  },
+  "place": "casa-carmen",
+  "speaker": "lucia",
+  "after": "z1.q4-familia",
+  "words": [
+    {
+      "slug": "el-hijo",
+      "es": "el hijo",
+      "en": "son",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi hijo tiene diez años.",
+        "en": "My son is ten years old."
+      }
+    },
+    {
+      "slug": "la-hija",
+      "es": "la hija",
+      "en": "daughter",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lucía es la hija de Carmen.",
+        "en": "Lucía is Carmen’s daughter."
+      }
+    },
+    {
+      "slug": "la-tia",
+      "es": "la tía",
+      "en": "aunt",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Rosa es la tía de mi madre.",
+        "en": "Rosa is my mother’s aunt."
+      }
+    },
+    {
+      "slug": "el-primo",
+      "es": "el primo",
+      "en": "cousin (male)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi primo vive en Madrid.",
+        "en": "My cousin lives in Madrid."
+      }
+    },
+    {
+      "slug": "el-marido",
+      "es": "el marido",
+      "en": "husband",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El marido de Pilar es muy alto.",
+        "en": "Pilar’s husband is very tall."
+      }
+    },
+    {
+      "slug": "el-nino",
+      "es": "el niño",
+      "en": "child (boy)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El niño come una manzana.",
+        "en": "The boy is eating an apple."
+      }
+    },
+    {
+      "slug": "los-padres",
+      "es": "los padres",
+      "en": "parents",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mis padres viven en Londres.",
+        "en": "My parents live in London."
+      }
+    },
+    {
+      "slug": "el-bebe",
+      "es": "el bebé",
+      "en": "baby",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El bebé duerme en su cama.",
+        "en": "The baby is sleeping in its bed."
+      }
+    },
+    {
+      "slug": "la-gente",
+      "es": "la gente",
+      "en": "people",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hoy hay mucha gente en la plaza.",
+        "en": "There are lots of people in the square today."
+      }
+    },
+    {
+      "slug": "el-amigo",
+      "es": "el amigo",
+      "en": "friend (male)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Javi es un buen amigo de Rosa.",
+        "en": "Javi is a good friend of Rosa’s."
+      }
+    },
+    {
+      "slug": "la-amiga",
+      "es": "la amiga",
+      "en": "friend (female)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi amiga Ana vive en Sevilla.",
+        "en": "My friend Ana lives in Seville."
+      }
+    },
+    {
+      "slug": "la-novia",
+      "es": "la novia",
+      "en": "girlfriend",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La novia de Javi es de Madrid.",
+        "en": "Javi’s girlfriend is from Madrid."
+      }
+    },
+    {
+      "slug": "la-senora",
+      "es": "la señora",
+      "en": "lady, Mrs",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La señora quiere dos barras de pan.",
+        "en": "The lady wants two loaves of bread."
+      }
+    },
+    {
+      "slug": "el-chico",
+      "es": "el chico",
+      "en": "boy, young man",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Quién es ese chico de la plaza?",
+        "en": "Who is that boy in the square?"
+      }
+    }
+  ]
+}

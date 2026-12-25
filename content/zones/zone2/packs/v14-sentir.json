@@ -1,0 +1,138 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v14-sentir",
+  "title": {
+    "es": "Cómo me siento",
+    "en": "How I feel"
+  },
+  "place": "roncesvalles",
+  "speaker": "maite",
+  "after": "z2.q3-tiempo",
+  "words": [
+    {
+      "slug": "me-siento",
+      "es": "me siento",
+      "en": "I feel",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hoy me siento mucho mejor.",
+        "en": "Today I feel much better."
+      }
+    },
+    {
+      "slug": "animo",
+      "es": "¡ánimo!",
+      "en": "keep going! cheer up!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Ánimo, peregrino, ya queda poco!",
+        "en": "Keep going, pilgrim, not far now!"
+      },
+      "gap": "ánimo"
+    },
+    {
+      "slug": "que-rabia",
+      "es": "¡qué rabia!",
+      "en": "how annoying!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Qué rabia, el albergue está completo!",
+        "en": "How annoying, the hostel is full!"
+      },
+      "gap": "qué rabia"
+    },
+    {
+      "slug": "orgulloso",
+      "es": "orgulloso",
+      "en": "proud",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Estoy muy orgulloso de ti.",
+        "en": "I’m very proud of you."
+      }
+    },
+    {
+      "slug": "celoso",
+      "es": "celoso",
+      "en": "jealous",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Txuri está celoso del otro perro.",
+        "en": "Txuri is jealous of the other dog."
+      }
+    },
+    {
+      "slug": "agobiado",
+      "es": "agobiado",
+      "en": "stressed, overwhelmed",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Estoy agobiado, tengo mucho trabajo.",
+        "en": "I’m stressed, I have a lot of work."
+      }
+    },
+    {
+      "slug": "de-buen-humor",
+      "es": "de buen humor",
+      "en": "in a good mood",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hoy Iker está de buen humor.",
+        "en": "Iker is in a good mood today."
+      }
+    },
+    {
+      "slug": "me-pone-triste",
+      "es": "me pone triste",
+      "en": "it makes me sad",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "La lluvia me pone triste.",
+        "en": "The rain makes me sad."
+      }
+    },
+    {
+      "slug": "llevarse-bien",
+      "es": "llevarse bien",
+      "en": "to get on well",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me llevo muy bien con Iker.",
+        "en": "I get on really well with Iker."
+      },
+      "gap": "llevo muy bien"
+    },
+    {
+      "slug": "decepcionado",
+      "es": "decepcionado",
+      "en": "disappointed",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Estoy un poco decepcionado con la cena.",
+        "en": "I’m a bit disappointed with the dinner."
+      }
+    },
+    {
+      "slug": "aburrirse",
+      "es": "aburrirse",
+      "en": "to get bored",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "En el autobús me aburro mucho.",
+        "en": "I get really bored on the bus."
+      },
+      "gap": "aburro"
+    },
+    {
+      "slug": "tener-sueno",
+      "es": "tener sueño",
+      "en": "to be sleepy",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tengo sueño, me voy a la cama.",
+        "en": "I’m sleepy, I’m going to bed."
+      },
+      "gap": "tengo sueño"
+    }
+  ]
+}

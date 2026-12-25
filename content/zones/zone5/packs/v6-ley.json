@@ -1,0 +1,155 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v6-ley",
+  "title": {
+    "es": "La ley y los derechos",
+    "en": "Law and rights"
+  },
+  "place": "mancha",
+  "speaker": "quijote",
+  "after": "z5.q3-lazarillo",
+  "words": [
+    {
+      "slug": "el-derecho",
+      "es": "el derecho",
+      "en": "right (legal)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Todos tenemos derecho a una casa digna.",
+        "en": "Everyone has the right to a decent home."
+      }
+    },
+    {
+      "slug": "la-obligacion",
+      "es": "la obligación",
+      "en": "obligation",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Votar no es solo un derecho; también es una obligación.",
+        "en": "Voting isn’t only a right; it’s also an obligation."
+      }
+    },
+    {
+      "slug": "el-juez",
+      "es": "el juez",
+      "en": "judge",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la jueza", "jueza"],
+      "note": "A woman: “la jueza”.",
+      "example": {
+        "es": "El juez escuchó a los dos testigos.",
+        "en": "The judge listened to both witnesses."
+      }
+    },
+    {
+      "slug": "el-juicio",
+      "es": "el juicio",
+      "en": "trial",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El juicio empieza la semana que viene.",
+        "en": "The trial starts next week."
+      }
+    },
+    {
+      "slug": "el-jurado",
+      "es": "el jurado",
+      "en": "jury",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El jurado tardó dos días en decidir.",
+        "en": "The jury took two days to decide."
+      }
+    },
+    {
+      "slug": "denunciar",
+      "es": "denunciar",
+      "en": "to report (to the police)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Fui a la comisaría a denunciar el robo.",
+        "en": "I went to the police station to report the theft."
+      }
+    },
+    {
+      "slug": "el-delito",
+      "es": "el delito",
+      "en": "crime",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mentir a un juez es un delito.",
+        "en": "Lying to a judge is a crime."
+      }
+    },
+    {
+      "slug": "la-multa",
+      "es": "la multa",
+      "en": "fine (penalty)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me han puesto una multa por aparcar mal.",
+        "en": "I got a fine for parking badly."
+      }
+    },
+    {
+      "slug": "la-carcel",
+      "es": "la cárcel",
+      "en": "prison",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pasó dos años en la cárcel.",
+        "en": "He spent two years in prison."
+      }
+    },
+    {
+      "slug": "culpable",
+      "es": "culpable",
+      "en": "guilty",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "El jurado lo declaró culpable.",
+        "en": "The jury found him guilty."
+      }
+    },
+    {
+      "slug": "inocente",
+      "es": "inocente",
+      "en": "innocent",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Él siempre dijo que era inocente.",
+        "en": "He always said he was innocent."
+      }
+    },
+    {
+      "slug": "cumplir",
+      "es": "cumplir",
+      "en": "to comply with",
+      "partOfSpeech": "verb",
+      "note": "Also: to turn (an age): “cumplo treinta”.",
+      "example": {
+        "es": "Hay que cumplir las normas del edificio.",
+        "en": "You have to follow the rules of the building."
+      }
+    },
+    {
+      "slug": "el-robo",
+      "es": "el robo",
+      "en": "theft",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ha habido un robo en el piso de arriba.",
+        "en": "There has been a theft in the flat upstairs."
+      }
+    }
+  ]
+}

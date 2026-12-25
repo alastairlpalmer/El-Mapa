@@ -1,0 +1,165 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v10-tramites",
+  "title": {
+    "es": "Los trámites",
+    "en": "Red tape"
+  },
+  "place": "colegio",
+  "speaker": "diego",
+  "after": "z4.q3-opinion",
+  "words": [
+    {
+      "slug": "el-tramite",
+      "es": "el trámite",
+      "en": "procedure (red tape)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Es un trámite muy sencillo.",
+        "en": "It’s a very simple procedure."
+      }
+    },
+    {
+      "slug": "la-cita-previa",
+      "es": "la cita previa",
+      "en": "official appointment",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Sin cita previa no te atienden.",
+        "en": "Without an appointment they won’t see you."
+      }
+    },
+    {
+      "slug": "rellenar",
+      "es": "rellenar",
+      "en": "to fill in",
+      "partOfSpeech": "verb",
+      "gap": "Rellene",
+      "example": {
+        "es": "Rellene este papel, por favor.",
+        "en": "Fill in this paper, please."
+      }
+    },
+    {
+      "slug": "el-formulario",
+      "es": "el formulario",
+      "en": "form (to fill in)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El formulario está en la página web.",
+        "en": "The form is on the website."
+      }
+    },
+    {
+      "slug": "el-dni",
+      "es": "el DNI",
+      "en": "ID card (Spain)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Me enseña su DNI?",
+        "en": "Can you show me your ID card?"
+      }
+    },
+    {
+      "slug": "el-pasaporte",
+      "es": "el pasaporte",
+      "en": "passport",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No encuentro mi pasaporte.",
+        "en": "I can’t find my passport."
+      }
+    },
+    {
+      "slug": "renovar",
+      "es": "renovar",
+      "en": "to renew",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Tengo que renovar el carné de conducir.",
+        "en": "I have to renew my driving licence."
+      }
+    },
+    {
+      "slug": "caducado",
+      "es": "caducado",
+      "en": "expired",
+      "partOfSpeech": "adj",
+      "gap": "caducada",
+      "example": {
+        "es": "Tu tarjeta está caducada.",
+        "en": "Your card has expired."
+      }
+    },
+    {
+      "slug": "la-ventanilla",
+      "es": "la ventanilla",
+      "en": "counter window",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Vaya a la ventanilla número tres.",
+        "en": "Go to window number three."
+      }
+    },
+    {
+      "slug": "la-firma",
+      "es": "la firma",
+      "en": "signature",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Falta su firma aquí abajo.",
+        "en": "Your signature is missing down here."
+      }
+    },
+    {
+      "slug": "firmar",
+      "es": "firmar",
+      "en": "to sign",
+      "partOfSpeech": "verb",
+      "gap": "Firme",
+      "example": {
+        "es": "Firme aquí, por favor.",
+        "en": "Sign here, please."
+      }
+    },
+    {
+      "slug": "empadronarse",
+      "es": "empadronarse",
+      "en": "to register as a resident",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Hay que empadronarse en el ayuntamiento.",
+        "en": "You have to register at the town hall."
+      }
+    },
+    {
+      "slug": "el-funcionario",
+      "es": "el funcionario",
+      "en": "civil servant",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El funcionario me pidió otro papel.",
+        "en": "The civil servant asked me for another paper."
+      }
+    },
+    {
+      "slug": "el-papeleo",
+      "es": "el papeleo",
+      "en": "paperwork",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¡Cuánto papeleo para nada!",
+        "en": "So much paperwork for nothing!"
+      }
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v3-economia",
+  "title": {
+    "es": "La economía",
+    "en": "The economy"
+  },
+  "place": "estudio",
+  "speaker": "mateo",
+  "after": "z6.q3-noticias",
+  "words": [
+    {
+      "slug": "la-economia",
+      "es": "la economía",
+      "en": "economy",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La economía española ha crecido este año.",
+        "en": "The Spanish economy has grown this year."
+      }
+    },
+    {
+      "slug": "la-crisis",
+      "es": "la crisis",
+      "en": "crisis",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mucha gente perdió su casa en la crisis.",
+        "en": "Many people lost their homes in the crisis."
+      }
+    },
+    {
+      "slug": "la-inflacion",
+      "es": "la inflación",
+      "en": "inflation",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La inflación ha bajado al tres por ciento.",
+        "en": "Inflation has fallen to three per cent."
+      }
+    },
+    {
+      "slug": "el-crecimiento",
+      "es": "el crecimiento",
+      "en": "growth",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los expertos esperan un crecimiento lento.",
+        "en": "Experts expect slow growth."
+      }
+    },
+    {
+      "slug": "la-tasa-de-desempleo",
+      "es": "la tasa de desempleo",
+      "en": "unemployment rate",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La tasa de desempleo ha bajado un punto.",
+        "en": "The unemployment rate has fallen by one point."
+      }
+    },
+    {
+      "slug": "la-inversion",
+      "es": "la inversión",
+      "en": "investment",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El gobierno anuncia una gran inversión en trenes.",
+        "en": "The government announces a big investment in trains."
+      }
+    },
+    {
+      "slug": "invertir",
+      "es": "invertir",
+      "en": "to invest",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Prefiero invertir en mi formación.",
+        "en": "I prefer to invest in my education."
+      }
+    },
+    {
+      "slug": "el-consumo",
+      "es": "el consumo",
+      "en": "consumer spending",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El consumo cae en enero, después de las fiestas.",
+        "en": "Spending falls in January, after the holidays."
+      }
+    },
+    {
+      "slug": "la-recesion",
+      "es": "la recesión",
+      "en": "recession",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Algunos expertos temen una recesión.",
+        "en": "Some experts fear a recession."
+      }
+    },
+    {
+      "slug": "los-beneficios",
+      "es": "los beneficios",
+      "en": "profits",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "Also: benefits.",
+      "example": {
+        "es": "La empresa ha tenido beneficios récord.",
+        "en": "The company has had record profits."
+      }
+    },
+    {
+      "slug": "las-perdidas",
+      "es": "las pérdidas",
+      "en": "losses",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El banco anunció pérdidas millonarias.",
+        "en": "The bank announced losses of millions."
+      }
+    },
+    {
+      "slug": "encarecerse",
+      "es": "encarecerse",
+      "en": "to get more expensive",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "La vivienda se ha encarecido mucho.",
+        "en": "Housing has become much more expensive."
+      },
+      "gap": "encarecido"
+    },
+    {
+      "slug": "el-coste-de-la-vida",
+      "es": "el coste de la vida",
+      "en": "cost of living",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El coste de la vida en Madrid es muy alto.",
+        "en": "The cost of living in Madrid is very high."
+      }
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v9-servicios",
+  "title": {
+    "es": "El banco, Correos y las reparaciones",
+    "en": "Bank, post and repairs"
+  },
+  "place": "toledo",
+  "speaker": "raquel",
+  "after": "z3.q3-gente",
+  "words": [
+    {
+      "slug": "abrir-una-cuenta",
+      "es": "abrir una cuenta",
+      "en": "to open an account",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Quiero abrir una cuenta, por favor.",
+        "en": "I’d like to open an account, please."
+      }
+    },
+    {
+      "slug": "sacar-dinero",
+      "es": "sacar dinero",
+      "en": "to withdraw cash",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tengo que sacar dinero antes de ir.",
+        "en": "I have to get some cash out before I go."
+      }
+    },
+    {
+      "slug": "el-paquete",
+      "es": "el paquete",
+      "en": "parcel",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ha llegado un paquete para ti.",
+        "en": "A parcel has arrived for you."
+      }
+    },
+    {
+      "slug": "la-averia",
+      "es": "la avería",
+      "en": "breakdown (fault)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay una avería en la lavadora.",
+        "en": "The washing machine has broken down."
+      }
+    },
+    {
+      "slug": "arreglar",
+      "es": "arreglar",
+      "en": "to fix (repair)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Puedes arreglar mi bici?",
+        "en": "Can you fix my bike?"
+      }
+    },
+    {
+      "slug": "el-fontanero",
+      "es": "el fontanero",
+      "en": "plumber",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Viene el fontanero a las cinco.",
+        "en": "The plumber is coming at five."
+      }
+    },
+    {
+      "slug": "el-taller",
+      "es": "el taller",
+      "en": "garage (car repair)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El coche está en el taller.",
+        "en": "The car is at the garage."
+      }
+    },
+    {
+      "slug": "la-tintoreria",
+      "es": "la tintorería",
+      "en": "dry cleaner’s",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Dejo la chaqueta en la tintorería.",
+        "en": "I’m leaving the jacket at the dry cleaner’s."
+      }
+    },
+    {
+      "slug": "funcionar",
+      "es": "funcionar",
+      "en": "to work (machine)",
+      "partOfSpeech": "verb",
+      "gap": "funciona",
+      "example": {
+        "es": "La impresora no funciona.",
+        "en": "The printer isn’t working."
+      }
+    },
+    {
+      "slug": "el-cerrajero",
+      "es": "el cerrajero",
+      "en": "locksmith",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Llama al cerrajero, no puedo entrar.",
+        "en": "Call the locksmith, I can’t get in."
+      }
+    },
+    {
+      "slug": "el-codigo-postal",
+      "es": "el código postal",
+      "en": "postcode",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Cuál es tu código postal?",
+        "en": "What’s your postcode?"
+      }
+    }
+  ]
+}

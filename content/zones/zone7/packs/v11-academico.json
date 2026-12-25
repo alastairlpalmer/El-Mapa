@@ -1,0 +1,152 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v11-academico",
+  "title": {
+    "es": "Lengua académica",
+    "en": "Academic language"
+  },
+  "place": "imprenta",
+  "speaker": "rosa",
+  "after": "z7.q6-venia",
+  "words": [
+    {
+      "slug": "la-tesis",
+      "es": "la tesis",
+      "en": "thesis",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Está terminando la tesis doctoral.",
+        "en": "She’s finishing her doctoral thesis."
+      }
+    },
+    {
+      "slug": "el-marco-teorico",
+      "es": "el marco teórico",
+      "en": "theoretical framework",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El marco teórico del trabajo es sólido.",
+        "en": "The paper’s theoretical framework is solid."
+      }
+    },
+    {
+      "slug": "la-bibliografia",
+      "es": "la bibliografía",
+      "en": "bibliography",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Añade la bibliografía al final.",
+        "en": "Add the bibliography at the end."
+      }
+    },
+    {
+      "slug": "la-metodologia",
+      "es": "la metodología",
+      "en": "methodology",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La metodología del estudio no está clara.",
+        "en": "The study’s methodology isn’t clear."
+      }
+    },
+    {
+      "slug": "la-premisa",
+      "es": "la premisa",
+      "en": "premise",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Partimos de una premisa falsa.",
+        "en": "We started from a false premise."
+      }
+    },
+    {
+      "slug": "sintetizar",
+      "es": "sintetizar",
+      "en": "to synthesise",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Intenta sintetizar las ideas en un párrafo.",
+        "en": "Try to synthesise the ideas in one paragraph."
+      }
+    },
+    {
+      "slug": "argumentar",
+      "es": "argumentar",
+      "en": "to argue (a case)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Tienes que argumentar mejor tu postura.",
+        "en": "You need to argue your position better."
+      }
+    },
+    {
+      "slug": "deducir",
+      "es": "deducir",
+      "en": "to deduce",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "De los datos se deduce que el plan funciona.",
+        "en": "From the data it follows that the plan works."
+      },
+      "gap": "deduce"
+    },
+    {
+      "slug": "inferir",
+      "es": "inferir",
+      "en": "to infer",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Qué podemos inferir de este texto?",
+        "en": "What can we infer from this text?"
+      }
+    },
+    {
+      "slug": "cotejar",
+      "es": "cotejar",
+      "en": "to compare (texts)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Hay que cotejar las dos versiones.",
+        "en": "We have to compare the two versions."
+      }
+    },
+    {
+      "slug": "el-enfoque",
+      "es": "el enfoque",
+      "en": "approach",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me gusta el enfoque de tu trabajo.",
+        "en": "I like the approach of your paper."
+      }
+    },
+    {
+      "slug": "el-apartado",
+      "es": "el apartado",
+      "en": "section (of a text)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lo explico en el apartado tres.",
+        "en": "I explain it in section three."
+      }
+    },
+    {
+      "slug": "la-nota-al-pie",
+      "es": "la nota al pie",
+      "en": "footnote",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La fuente aparece en la nota al pie.",
+        "en": "The source appears in the footnote."
+      }
+    }
+  ]
+}

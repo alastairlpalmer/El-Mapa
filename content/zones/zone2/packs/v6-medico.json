@@ -1,0 +1,131 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v6-medico",
+  "title": {
+    "es": "En el médico",
+    "en": "At the doctor’s"
+  },
+  "place": "leon",
+  "speaker": "elena",
+  "after": "z2.q4-pie",
+  "words": [
+    {
+      "slug": "el-centro-de-salud",
+      "es": "el centro de salud",
+      "en": "health centre",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Si te duele mucho, ve al centro de salud.",
+        "en": "If it hurts a lot, go to the health centre."
+      }
+    },
+    {
+      "slug": "la-alergia",
+      "es": "la alergia",
+      "en": "allergy",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo alergia a los gatos.",
+        "en": "I’m allergic to cats."
+      }
+    },
+    {
+      "slug": "mareado",
+      "es": "mareado",
+      "en": "dizzy",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Con este calor estoy un poco mareado.",
+        "en": "In this heat I feel a bit dizzy."
+      }
+    },
+    {
+      "slug": "que-te-pasa",
+      "es": "¿qué te pasa?",
+      "en": "what’s wrong?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Estás muy pálido, ¿qué te pasa?",
+        "en": "You look very pale, what’s wrong?"
+      },
+      "gap": "qué te pasa"
+    },
+    {
+      "slug": "me-encuentro-mal",
+      "es": "me encuentro mal",
+      "en": "I feel ill",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hoy no camino, me encuentro mal.",
+        "en": "I’m not walking today, I feel ill."
+      }
+    },
+    {
+      "slug": "donde-te-duele",
+      "es": "¿dónde te duele?",
+      "en": "where does it hurt?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A ver, ¿dónde te duele exactamente?",
+        "en": "Let’s see, where exactly does it hurt?"
+      },
+      "gap": "dónde te duele"
+    },
+    {
+      "slug": "la-medicina",
+      "es": "la medicina",
+      "en": "medicine",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Toma esta medicina después de comer.",
+        "en": "Take this medicine after eating."
+      }
+    },
+    {
+      "slug": "toser",
+      "es": "toser",
+      "en": "to cough",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Iker tose mucho por la noche.",
+        "en": "Iker coughs a lot at night."
+      },
+      "gap": "tose"
+    },
+    {
+      "slug": "estornudar",
+      "es": "estornudar",
+      "en": "to sneeze",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Con las flores estornudo todo el día.",
+        "en": "With the flowers I sneeze all day."
+      },
+      "gap": "estornudo"
+    },
+    {
+      "slug": "doler",
+      "es": "doler",
+      "en": "to hurt, to ache",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Te duelen los pies?",
+        "en": "Do your feet hurt?"
+      },
+      "gap": "duelen"
+    },
+    {
+      "slug": "grave",
+      "es": "grave",
+      "en": "serious (an illness)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Tranquilo, no es nada grave.",
+        "en": "Don’t worry, it’s nothing serious."
+      }
+    }
+  ]
+}

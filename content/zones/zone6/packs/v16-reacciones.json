@@ -1,0 +1,145 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v16-reacciones",
+  "title": {
+    "es": "Reaccionar",
+    "en": "Reacting"
+  },
+  "place": "estudio",
+  "speaker": "yolanda",
+  "after": "z6.q6-caribe",
+  "words": [
+    {
+      "slug": "que-me-dices",
+      "es": "¡qué me dices!",
+      "en": "really? (surprise)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Que te ha tocado la lotería? ¡Qué me dices!",
+        "en": "You’ve won the lottery? Really?"
+      }
+    },
+    {
+      "slug": "anda-ya",
+      "es": "¡anda ya!",
+      "en": "come off it!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Tú, madrugar? ¡Anda ya!",
+        "en": "You, get up early? Come off it!"
+      }
+    },
+    {
+      "slug": "que-remedio",
+      "es": "¡qué remedio!",
+      "en": "what choice do I have?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—¿Trabajas el domingo? —¡Qué remedio!",
+        "en": "“Are you working on Sunday?” “What choice do I have?”"
+      }
+    },
+    {
+      "slug": "ya-era-hora",
+      "es": "¡ya era hora!",
+      "en": "about time!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Ya era hora! Llevo una hora esperando.",
+        "en": "About time! I’ve been waiting for an hour."
+      }
+    },
+    {
+      "slug": "que-le-vamos-a-hacer",
+      "es": "¡qué le vamos a hacer!",
+      "en": "oh well, what can you do!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ha llovido toda la semana, ¡qué le vamos a hacer!",
+        "en": "It’s rained all week, what can you do!"
+      }
+    },
+    {
+      "slug": "que-alivio",
+      "es": "¡qué alivio!",
+      "en": "what a relief!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El examen ha ido bien, ¡qué alivio!",
+        "en": "The exam went well, what a relief!"
+      }
+    },
+    {
+      "slug": "no-hay-derecho",
+      "es": "¡no hay derecho!",
+      "en": "it’s not fair!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Nos han subido el alquiler otra vez. ¡No hay derecho!",
+        "en": "They’ve put our rent up again. It’s not fair!"
+      }
+    },
+    {
+      "slug": "faltaria-mas",
+      "es": "¡faltaría más!",
+      "en": "but of course!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—¿Te importa ayudarme? —¡Faltaría más!",
+        "en": "“Would you mind helping me?” “But of course!”"
+      }
+    },
+    {
+      "slug": "que-corte",
+      "es": "¡qué corte!",
+      "en": "how awkward!",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Le llamé por otro nombre, ¡qué corte!",
+        "en": "I called him by the wrong name, how awkward!"
+      }
+    },
+    {
+      "slug": "menuda-faena",
+      "es": "¡menuda faena!",
+      "en": "what a pain!",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Se me ha roto el móvil, ¡menuda faena!",
+        "en": "My phone has broken, what a pain!"
+      }
+    },
+    {
+      "slug": "no-puede-ser",
+      "es": "¡no puede ser!",
+      "en": "it can’t be!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Has suspendido otra vez? ¡No puede ser!",
+        "en": "You failed again? It can’t be!"
+      }
+    },
+    {
+      "slug": "que-barbaridad",
+      "es": "¡qué barbaridad!",
+      "en": "how awful!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Diez euros por un café? ¡Qué barbaridad!",
+        "en": "Ten euros for a coffee? That’s outrageous!"
+      }
+    },
+    {
+      "slug": "ni-en-suenos",
+      "es": "¡ni en sueños!",
+      "en": "I wish!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—¿Te vas de vacaciones? —¡Ni en sueños!",
+        "en": "“Are you going on holiday?” “I wish!”"
+      }
+    }
+  ]
+}

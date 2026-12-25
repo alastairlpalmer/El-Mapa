@@ -1,0 +1,143 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v20-telefono",
+  "title": {
+    "es": "Al teléfono",
+    "en": "On the phone"
+  },
+  "place": "meseta",
+  "speaker": "iker",
+  "after": "z2.q3-tiempo",
+  "words": [
+    {
+      "slug": "el-telefono",
+      "es": "el teléfono",
+      "en": "telephone",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Me das tu número de teléfono?",
+        "en": "Can you give me your phone number?"
+      }
+    },
+    {
+      "slug": "la-llamada-perdida",
+      "es": "la llamada perdida",
+      "en": "missed call",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo tres llamadas perdidas de mi madre.",
+        "en": "I have three missed calls from my mum."
+      },
+      "gap": "llamadas perdidas"
+    },
+    {
+      "slug": "mandar",
+      "es": "mandar",
+      "en": "to send",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Te mando una foto de la catedral.",
+        "en": "I’ll send you a photo of the cathedral."
+      },
+      "gap": "mando"
+    },
+    {
+      "slug": "marcar",
+      "es": "marcar",
+      "en": "to dial; to score",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Marca el número y espera.",
+        "en": "Dial the number and wait."
+      },
+      "gap": "marca"
+    },
+    {
+      "slug": "diga",
+      "es": "¿diga?",
+      "en": "hello? (answering the phone)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Diga? Sí, soy yo, Iker.",
+        "en": "Hello? Yes, it’s me, Iker."
+      },
+      "gap": "diga"
+    },
+    {
+      "slug": "de-parte-de-quien",
+      "es": "¿de parte de quién?",
+      "en": "who’s calling?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Un momento, ¿de parte de quién?",
+        "en": "One moment, who’s calling?"
+      },
+      "gap": "de parte de quién"
+    },
+    {
+      "slug": "te-llamo-luego",
+      "es": "te llamo luego",
+      "en": "I’ll call you later",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ahora no puedo hablar, te llamo luego.",
+        "en": "I can’t talk now, I’ll call you later."
+      }
+    },
+    {
+      "slug": "estar-comunicando",
+      "es": "estar comunicando",
+      "en": "to be engaged (a phone line)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llamo a Maite, pero está comunicando.",
+        "en": "I’m calling Maite, but the line is engaged."
+      },
+      "gap": "está comunicando"
+    },
+    {
+      "slug": "el-audio",
+      "es": "el audio",
+      "en": "voice message",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Te mando un audio, es más fácil.",
+        "en": "I’ll send you a voice message, it’s easier."
+      }
+    },
+    {
+      "slug": "sin-bateria",
+      "es": "sin batería",
+      "en": "out of battery",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi móvil está sin batería.",
+        "en": "My phone is out of battery."
+      }
+    },
+    {
+      "slug": "apagar",
+      "es": "apagar",
+      "en": "to turn off",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Por favor, apagad los móviles en la iglesia.",
+        "en": "Please turn off your phones in the church."
+      },
+      "gap": "apagad"
+    },
+    {
+      "slug": "encender",
+      "es": "encender",
+      "en": "to turn on",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Puedes encender la luz?",
+        "en": "Can you turn on the light?"
+      }
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v2-cortesia",
+  "title": {
+    "es": "Las buenas maneras",
+    "en": "Good manners"
+  },
+  "place": "plaza",
+  "speaker": "tomas",
+  "after": "z1.p-llegada",
+  "words": [
+    {
+      "slug": "de-nada",
+      "es": "de nada",
+      "en": "you’re welcome",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—Gracias por el pan. —De nada.",
+        "en": "—Thanks for the bread. —You’re welcome."
+      }
+    },
+    {
+      "slug": "perdona",
+      "es": "perdona",
+      "en": "excuse me (to a friend)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Perdona, ¿dónde está la plaza?",
+        "en": "Excuse me, where is the square?"
+      }
+    },
+    {
+      "slug": "lo-siento",
+      "es": "lo siento",
+      "en": "I am sorry",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo siento, no tengo cambio.",
+        "en": "I’m sorry, I don’t have any change."
+      }
+    },
+    {
+      "slug": "como-estas",
+      "es": "¿cómo estás?",
+      "en": "how are you doing? (to a friend)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hola, Lucía, ¿cómo estás?",
+        "en": "Hi, Lucía, how are you doing?"
+      },
+      "gap": "cómo estás"
+    },
+    {
+      "slug": "igualmente",
+      "es": "igualmente",
+      "en": "likewise",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "—Mucho gusto. —Igualmente, señor.",
+        "en": "—Nice to meet you. —Likewise, sir."
+      }
+    },
+    {
+      "slug": "buen-provecho",
+      "es": "buen provecho",
+      "en": "enjoy your meal",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "La sopa está en la mesa. ¡Buen provecho!",
+        "en": "The soup is on the table. Enjoy your meal!"
+      }
+    },
+    {
+      "slug": "hasta-pronto",
+      "es": "hasta pronto",
+      "en": "see you soon",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Adiós, Carmen. ¡Hasta pronto!",
+        "en": "Bye, Carmen. See you soon!"
+      }
+    },
+    {
+      "slug": "nos-vemos",
+      "es": "nos vemos",
+      "en": "see you (around)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Nos vemos mañana en la plaza.",
+        "en": "See you tomorrow in the square."
+      }
+    },
+    {
+      "slug": "que-bien",
+      "es": "¡qué bien!",
+      "en": "how nice!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Hoy hay fiesta? ¡Qué bien!",
+        "en": "Is there a party today? How nice!"
+      },
+      "gap": "qué bien"
+    },
+    {
+      "slug": "un-momento",
+      "es": "un momento",
+      "en": "just a moment",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Un momento, por favor, ahora vengo.",
+        "en": "Just a moment, please, I’m coming."
+      },
+      "gap": "un momento"
+    },
+    {
+      "slug": "claro",
+      "es": "claro",
+      "en": "sure, of course",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "—¿Vienes a la fiesta? —¡Claro!",
+        "en": "—Are you coming to the party? —Of course!"
+      }
+    },
+    {
+      "slug": "con-mucho-gusto",
+      "es": "con mucho gusto",
+      "en": "with pleasure",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—¿Me ayudas? —Sí, con mucho gusto.",
+        "en": "—Will you help me? —Yes, with pleasure."
+      }
+    },
+    {
+      "slug": "que-amable",
+      "es": "¡qué amable!",
+      "en": "how kind!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Un café para mí? ¡Qué amable!",
+        "en": "A coffee for me? How kind!"
+      },
+      "gap": "qué amable"
+    }
+  ]
+}
