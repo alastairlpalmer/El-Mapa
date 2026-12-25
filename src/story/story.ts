@@ -47,7 +47,13 @@ export function buildStory(bundle: ContentBundle, progress: readonly QuestProgre
   const regions = zones.map(({ file, quests }) => {
     const parts = file.quests.flatMap((entry) => {
       const text = recaps[entry.id];
-      if (entry.kind === 'culture' || entry.kind === 'pack' || !text || !isQuestComplete(entry.id, progress)) return [];
+      if (
+        entry.kind === 'culture' ||
+        entry.kind === 'pack' ||
+        !text ||
+        !isQuestComplete(entry.id, progress)
+      )
+        return [];
       return {
         questId: entry.id,
         title: entry.title,

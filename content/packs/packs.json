@@ -1,7 +1,10 @@
 {
   "review": "not_reviewed",
   "instructions": {
-    "meaning": { "en": "A new word. What does it mean?", "es": "Una palabra nueva. ¿Qué significa?" },
+    "meaning": {
+      "en": "A new word. What does it mean?",
+      "es": "Una palabra nueva. ¿Qué significa?"
+    },
     "gap": { "en": "Fill the gap:", "es": "Escribe la palabra que falta." },
     "recall": { "en": "Write it in Spanish:", "es": "Escríbelo en español." },
     "build": { "en": "Build the sentence:", "es": "Ordena la frase." },
