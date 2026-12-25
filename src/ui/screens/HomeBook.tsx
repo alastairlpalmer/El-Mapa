@@ -341,7 +341,7 @@ function ExtraList({
   const startQuest = useGameStore((s) => s.startQuest);
   const progress = useGameStore((s) => s.progress);
   return (
-    <section className={`map-favours ${id}`} aria-labelledby={`${id}-title`}>
+    <section className={`map-extras ${id}`} aria-labelledby={`${id}-title`}>
       <h3 className="book__subhead" id={`${id}-title`}>
         {title}
       </h3>
