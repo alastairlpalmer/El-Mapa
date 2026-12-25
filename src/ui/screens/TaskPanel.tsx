@@ -50,7 +50,7 @@ export function TaskPanel({ view, dispatch, openCard, setOpenCard }: TaskPanelPr
         event.preventDefault();
       } else if (key === 'h' && view.hint.next) {
         dispatch({ type: view.hint.next === 'hint' ? 'request_hint' : 'show_answer' });
-      } else if (key === 't') {
+      } else if (key === 't' && view.phase !== 'meet') {
         dispatch({ type: 'toggle_english' });
       } else if (view.response.mode === 'options' && view.phase === 'answer') {
         const options = view.response.options;
@@ -147,7 +147,7 @@ export function TaskPanel({ view, dispatch, openCard, setOpenCard }: TaskPanelPr
       {view.phase !== 'meet' && view.newWords.length > 0 && view.phase === 'feedback' && (
         <div className="task__cards">
           {view.newWords.map((word) => (
-            <WordCard key={word.wordId} word={word} compact />
+            <WordCard key={word.wordId} word={word} compact english="shown" />
           ))}
         </div>
       )}

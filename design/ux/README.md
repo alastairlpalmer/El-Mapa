@@ -25,7 +25,7 @@ Source: `design/PLAN.md`. If this folder and the plan disagree, the plan wins un
 | Dock          | The overlay panel that holds dialogue or a task. Bottom of the screen on phone portrait and laptop. Right side on phone landscape.           |
 | Hotspot       | An invisible DOM button on top of a scene object. It makes the object usable with touch, mouse, keyboard and screen reader.                  |
 | Beat          | One moment in a quest step with one thing to do. Example: one line of the letter, or one object to name.                                     |
-| First meeting | The first time the player sees a word. Picture, audio, Spanish text and English show together.                                               |
+| First meeting | The first time the player sees a word. Picture, audio and Spanish text show together. A button shows the English.                            |
 | Support       | Help that the game adds: hint, English meaning, slow audio, first letter.                                                                    |
 | Token         | A CSS variable from `src/ui/tokens.css`. These documents name tokens by role, for example `--color-correct`. The art bible gives the values. |
 
@@ -47,7 +47,7 @@ Each principle comes from the plan. Each one has a test that a reviewer can appl
 | 10  | **The world is the interface.** The gear is the only fixed icon.      | Menu = the front door. Level select = the map. Progress = colour. All other controls are in the dock or are objects in the scene. |
 | 11  | **Calm during tasks.**                                                | Focus mode is on: dim background, no camera movement, no particles behind text, quiet background sound.                           |
 | 12  | **Readability wins.**                                                 | All Spanish that the player must read is on a clean panel, in `--font-ui`, at `--text-es` (18 px or more). Never in sepia.        |
-| 13  | **Meaning first.** Picture, then sound, then text. English is a hint. | After the first meeting, English is hidden until the player asks.                                                                 |
+| 13  | **Meaning first.** Picture, then sound, then text. English is a hint. | English is hidden until the player asks or answers.                                                                               |
 | 14  | **Colour is a reward, not the only signal.**                          | Each state has an icon or text too. Correct = green + tick + text. Wrong = orange + icon + hint text.                             |
 | 15  | **All input methods are equal.**                                      | Each action works with touch, mouse and keyboard. Each speaking task works with typing. Each drag has a tap alternative.          |
 

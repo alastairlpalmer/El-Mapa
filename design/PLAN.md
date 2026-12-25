@@ -46,7 +46,7 @@ The game teaches from zero with meaning first: picture, then sound, then written
 **Teaching principles**
 
 1. **Comprehensible input.** Content is only a little above the player’s level. Each new screen adds a maximum of 3 new words.
-2. **Meaning before form.** Each new word comes with an image, audio and text together. English is a hint only. After the first meeting with a word, the English hint is hidden until the player asks for it.
+2. **Meaning before form.** Each new word comes with an image, audio and text together. English is a hint only. The player thinks first: the English is hidden, also at the first meeting, until the player asks for it or answers (owner, 25 December 2026).
 3. **Spaced repetition.** The FSRS algorithm (library: ts-fsrs) schedules when each word comes back for review.
 4. **Retrieval practice.** The player must produce words (type, say, build), not only recognise them.
 5. **Chunks before rules.** The game teaches useful phrases as one unit first. Examples: “Me llamo...”, “Quiero...”, “¿Cuánto cuesta?”
@@ -214,7 +214,7 @@ The stability numbers are starting values. Tune them after playtests.
 
 **Adaptive support**
 
-- If accuracy in a quest is less than 70%, the game adds support: more images, slower audio, English hints shown.
+- If accuracy in a quest is less than 70%, the game adds support: more images, slower audio, the first hint shown.
 - If accuracy is more than 95%, the game removes support: fewer hints, normal audio speed.
 
 ## Zone map

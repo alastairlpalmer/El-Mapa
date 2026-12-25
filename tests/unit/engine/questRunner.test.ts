@@ -322,7 +322,7 @@ describe('name_object', () => {
       audioAllowed: false,
       status: 'current',
     });
-    expect(view.english.visible).toBe(true); // first meeting
+    expect(view.english.visible).toBe(false); // think first, also at a first meeting
     expect(JSON.stringify(view)).not.toContain('la mesa'); // the answer is not in the view
     expect(view.newWords).toEqual([]); // the label closes while the player names the object
 
@@ -571,13 +571,13 @@ describe('say_repeat', () => {
     expect(view.prompt).toMatchObject({
       speaker: 'javi',
       es: 'Uno para Alex.',
-      en: 'One for Alex.',
+      en: null,
       textHidden: false,
     });
     expect(view.response).toMatchObject({
       mode: 'text',
       accentBar: true,
-      model: { es: 'Gracias.', en: 'Thank you.', speak: 'Gracias.', hideOnInput: false },
+      model: { es: 'Gracias.', en: null, speak: 'Gracias.', hideOnInput: false },
     });
     expect(view.newWords.map((c) => c.wordId)).toEqual([id('gracias')]);
     expect(ofType(game.events, 'word_introduced')).toEqual([
@@ -685,18 +685,18 @@ describe('fill_gap', () => {
 });
 
 describe('dialogue_choice', () => {
-  it('shows Spanish options, the English at a first meeting, and completes on the right choice', () => {
+  it('hides the English at a first meeting, completes on the right choice, then shows the English', () => {
     const game = start(quest([dialogue({ introduces: [id('adios')] }), summary()]));
     let view = game.task();
     expect(view.prompt).toMatchObject({
       es: '¡Adiós, Alex!',
-      en: 'Goodbye, Alex!',
+      en: null,
       speak: '¡Adiós, Alex!',
     });
     expect(view.response.mode).toBe('options');
     if (view.response.mode !== 'options') return;
     expect(view.response.options.map((o) => o.text?.lang)).toEqual(['es', 'es']);
-    expect(view.response.options.every((o) => o.gloss !== null && o.state === 'active')).toBe(true);
+    expect(view.response.options.every((o) => o.gloss === null && o.state === 'active')).toBe(true);
     expect(view.response.onlyOptionId).toBeNull();
 
     game.send({ type: 'submit', text: 'adiós' });
@@ -705,7 +705,7 @@ describe('dialogue_choice', () => {
     expect(game.ignored).toBe('unknown_option');
 
     const events = game.send({ type: 'choose', optionId: correctOption(view, game) });
-    expect(ofType(events, 'word_reviewed')).toEqual([]); // first meeting, English in view
+    expect(ofType(events, 'word_reviewed')).toEqual([]); // first meeting
     expect(ofType(events, 'task_completed')[0]).toMatchObject({
       firstTryCorrect: true,
       inputMode: 'tap',
@@ -713,6 +713,8 @@ describe('dialogue_choice', () => {
     });
     view = game.task();
     expect(view.feedback).toMatchObject({ kind: 'correct', answer: '¡Adiós!', speak: '¡Adiós!' });
+    expect(view.prompt?.en).toBe('Goodbye, Alex!');
+    expect(view.english.visible).toBe(true);
     expect(
       view.response.mode === 'options' &&
         view.response.options.filter((o) => o.state === 'correct'),
@@ -1082,10 +1084,10 @@ describe('settings steps', () => {
       line: {
         speaker: 'tomas',
         es: 'Bienvenida, Мария.',
-        en: 'Welcome, Мария.',
+        en: null,
         speak: 'Bienvenida, Мария.',
       },
-      english: { visible: true },
+      english: { visible: false },
     });
     expect(view.kind === 'line' && view.newWords.map((c) => c.wordId)).toEqual([id('uno')]);
     game.send({ type: 'continue' });
@@ -1129,6 +1131,17 @@ describe('settings steps', () => {
 });
 
 describe('English line, scene and progress', () => {
+  it('shows the English after the answer, also when the player closed it before', () => {
+    const game = start(quest([dialogue(), summary()]), { knownWordIds: new Set([id('adios')]) });
+    game.send({ type: 'toggle_english' });
+    game.send({ type: 'toggle_english' });
+    expect(game.task().english.visible).toBe(false);
+    game.send({ type: 'choose', optionId: correctOption(game.task(), game) });
+    expect(game.task().english.visible).toBe(true);
+    game.send({ type: 'toggle_english' });
+    expect(game.task().english.visible).toBe(false);
+  });
+
   it('shows English always with the setting, and lets the player hide it', () => {
     const game = start(quest([dialogue(), summary()]), {
       knownWordIds: new Set([id('adios')]),
@@ -1369,7 +1382,7 @@ describe('quest end: accuracy, repeats and the summary', () => {
       slowFirstPlay: true,
       hint: { level: 1 },
     });
-    expect(view.english.visible).toBe(true);
+    expect(view.english.visible).toBe(false);
     const one = answerRight(game);
     expect(ofType(one, 'word_reviewed')[0]).toMatchObject({ rating: 'hard', correct: true }); // hint in view
     view = game.task();
@@ -1433,7 +1446,7 @@ describe('quest end: accuracy, repeats and the summary', () => {
       slowFirstPlay: true,
       hint: { level: 1, text: 'He is leaving.' },
     });
-    expect(view.english.visible).toBe(true);
+    expect(view.english.visible).toBe(false);
     const events = answerRight(weak);
     expect(ofType(events, 'task_completed')[0]).toMatchObject({
       firstTryCorrect: true,

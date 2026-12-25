@@ -1160,6 +1160,26 @@ html:not([data-motion='reduced']) .gear:hover {
   color: var(--color-text-muted);
 }
 
+/* The English is behind this button, so that the player thinks first. */
+.word-card__ask {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  min-height: var(--touch-min);
+  padding: 0 var(--space-2);
+  font: inherit;
+  font-size: var(--text-sm);
+  color: var(--color-accent);
+  background: transparent;
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+}
+
+.word-card__ask:hover {
+  background: var(--color-accent-bg);
+}
+
 .word-card__note {
   font-size: var(--text-sm);
   color: var(--color-text-muted);

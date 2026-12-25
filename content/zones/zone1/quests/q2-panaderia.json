@@ -91,7 +91,7 @@
         "es": "¡Buenos días! ¿Qué te pongo?",
         "en": "Good morning! What can I get you?"
       },
-      "instruction": "Ask for bread. Tap the words in order.",
+      "instruction": "Say you want bread, please. Tap the words in order.",
       "tiles": ["Quiero", "pan,", "por", "favor.", "leche"],
       "answer": ["Quiero pan, por favor."],
       "en": "I want bread, please.",
