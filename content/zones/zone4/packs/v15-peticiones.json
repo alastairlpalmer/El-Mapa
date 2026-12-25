@@ -21,17 +21,6 @@
       }
     },
     {
-      "slug": "podrias",
-      "es": "¿podrías...?",
-      "en": "could you...?",
-      "partOfSpeech": "chunk",
-      "gap": "Podrías",
-      "example": {
-        "es": "¿Podrías ayudarme con esto?",
-        "en": "Could you help me with this?"
-      }
-    },
-    {
       "slug": "me-harias-un-favor",
       "es": "¿me harías un favor?",
       "en": "would you do me a favour?",
@@ -40,17 +29,6 @@
       "example": {
         "es": "Oye, ¿me harías un favor?",
         "en": "Hey, would you do me a favour?"
-      }
-    },
-    {
-      "slug": "me-dejas",
-      "es": "¿me dejas...?",
-      "en": "can I borrow...?",
-      "partOfSpeech": "chunk",
-      "gap": "Me dejas",
-      "example": {
-        "es": "¿Me dejas tu boli un momento?",
-        "en": "Can I borrow your pen for a moment?"
       }
     },
     {
@@ -73,17 +51,6 @@
       "example": {
         "es": "¿Le importa si abro la ventana?",
         "en": "Do you mind if I open the window?"
-      }
-    },
-    {
-      "slug": "me-pasas",
-      "es": "¿me pasas...?",
-      "en": "can you pass me...?",
-      "partOfSpeech": "chunk",
-      "gap": "Me pasas",
-      "example": {
-        "es": "¿Me pasas la sal?",
-        "en": "Can you pass me the salt?"
       }
     },
     {
@@ -126,16 +93,6 @@
       "example": {
         "es": "¿Nos pones dos cafés con leche?",
         "en": "Could we have two white coffees?"
-      }
-    },
-    {
-      "slug": "sin-problema",
-      "es": "sin problema",
-      "en": "no problem (sin problema)",
-      "partOfSpeech": "chunk",
-      "example": {
-        "es": "¿Me ayudas? —Claro, sin problema.",
-        "en": "Can you help me? —Sure, no problem."
       }
     }
   ]

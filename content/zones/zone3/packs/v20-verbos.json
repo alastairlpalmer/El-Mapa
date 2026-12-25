@@ -21,28 +21,6 @@
       }
     },
     {
-      "slug": "acordarse-de",
-      "es": "acordarse de",
-      "en": "to remember",
-      "partOfSpeech": "verb",
-      "gap": "acuerdas de",
-      "example": {
-        "es": "¿Te acuerdas de mí?",
-        "en": "Do you remember me?"
-      }
-    },
-    {
-      "slug": "tardar",
-      "es": "tardar",
-      "en": "to take (time)",
-      "partOfSpeech": "verb",
-      "gap": "tardas",
-      "example": {
-        "es": "¿Cuánto tardas en llegar?",
-        "en": "How long does it take you to get there?"
-      }
-    },
-    {
       "slug": "soler",
       "es": "soler",
       "en": "to usually (do)",
@@ -54,38 +32,6 @@
       }
     },
     {
-      "slug": "elegir",
-      "es": "elegir",
-      "en": "to choose",
-      "partOfSpeech": "verb",
-      "example": {
-        "es": "No sé qué elegir.",
-        "en": "I don’t know what to choose."
-      }
-    },
-    {
-      "slug": "decidir",
-      "es": "decidir",
-      "en": "to decide",
-      "partOfSpeech": "verb",
-      "gap": "decidido",
-      "example": {
-        "es": "Todavía no he decidido nada.",
-        "en": "I still haven’t decided anything."
-      }
-    },
-    {
-      "slug": "preferir",
-      "es": "preferir",
-      "en": "to prefer",
-      "partOfSpeech": "verb",
-      "gap": "Prefieres",
-      "example": {
-        "es": "¿Prefieres playa o montaña?",
-        "en": "Do you prefer the beach or the mountains?"
-      }
-    },
-    {
       "slug": "faltar",
       "es": "faltar",
       "en": "to be missing",
@@ -94,28 +40,6 @@
       "example": {
         "es": "Falta un tenedor en la mesa.",
         "en": "There’s a fork missing on the table."
-      }
-    },
-    {
-      "slug": "acabar-de",
-      "es": "acabar de",
-      "en": "to have just (done)",
-      "partOfSpeech": "chunk",
-      "gap": "Acabo de",
-      "example": {
-        "es": "Acabo de llegar a casa.",
-        "en": "I’ve just got home."
-      }
-    },
-    {
-      "slug": "volver-a",
-      "es": "volver a",
-      "en": "to do again",
-      "partOfSpeech": "chunk",
-      "gap": "vuelvas a",
-      "example": {
-        "es": "No vuelvas a hacerlo.",
-        "en": "Don’t do it again."
       }
     },
     {
@@ -148,6 +72,72 @@
       "example": {
         "es": "Echa más agua a la sopa.",
         "en": "Put more water in the soup."
+      }
+    },
+    {
+      "slug": "quitarse",
+      "es": "quitarse",
+      "en": "to take off (clothes)",
+      "partOfSpeech": "verb",
+      "gap": "Quítate",
+      "example": {
+        "es": "Quítate los zapatos en casa.",
+        "en": "Take your shoes off at home."
+      }
+    },
+    {
+      "slug": "prestar",
+      "es": "prestar",
+      "en": "to lend",
+      "partOfSpeech": "verb",
+      "gap": "prestas",
+      "example": {
+        "es": "¿Me prestas tu bici?",
+        "en": "Will you lend me your bike?"
+      }
+    },
+    {
+      "slug": "mudarse",
+      "es": "mudarse",
+      "en": "to move house",
+      "partOfSpeech": "verb",
+      "gap": "mudamos",
+      "example": {
+        "es": "Nos mudamos a Madrid en verano.",
+        "en": "We’re moving to Madrid in the summer."
+      }
+    },
+    {
+      "slug": "maquillarse",
+      "es": "maquillarse",
+      "en": "to put on make-up",
+      "partOfSpeech": "verb",
+      "gap": "maquillo",
+      "example": {
+        "es": "Me maquillo un poco para la boda.",
+        "en": "I put on a little make-up for the wedding."
+      }
+    },
+    {
+      "slug": "secarse",
+      "es": "secarse",
+      "en": "to dry yourself",
+      "partOfSpeech": "verb",
+      "gap": "Sécate",
+      "example": {
+        "es": "Sécate el pelo, que hace frío.",
+        "en": "Dry your hair, it’s cold."
+      }
+    },
+    {
+      "slug": "caerse",
+      "es": "caerse",
+      "en": "to fall over",
+      "partOfSpeech": "verb",
+      "gap": "caí",
+      "example": {
+        "es": "Ayer me caí en la calle.",
+        "en": "Yesterday I fell over in the street."
       }
     }
   ]

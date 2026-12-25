@@ -21,16 +21,6 @@
       }
     },
     {
-      "slug": "me-encantaria",
-      "es": "me encantaría",
-      "en": "I’d love to",
-      "partOfSpeech": "chunk",
-      "example": {
-        "es": "Me encantaría ir contigo.",
-        "en": "I’d love to go with you."
-      }
-    },
-    {
       "slug": "que-te-vaya-bien",
       "es": "¡que te vaya bien!",
       "en": "all the best!",
@@ -50,28 +40,6 @@
       "example": {
         "es": "Mañana es tu examen. ¡Que tengas suerte!",
         "en": "Your exam is tomorrow. Good luck!"
-      }
-    },
-    {
-      "slug": "que-te-mejores",
-      "es": "¡que te mejores!",
-      "en": "get well soon!",
-      "partOfSpeech": "chunk",
-      "gap": "Que te mejores",
-      "example": {
-        "es": "¿Estás malo? ¡Que te mejores!",
-        "en": "Are you ill? Get well soon!"
-      }
-    },
-    {
-      "slug": "que-lo-pases-bien",
-      "es": "¡que lo pases bien!",
-      "en": "have a good time!",
-      "partOfSpeech": "chunk",
-      "gap": "Que lo pases bien",
-      "example": {
-        "es": "¡Que lo pases bien en la fiesta!",
-        "en": "Have a good time at the party!"
       }
     },
     {
@@ -105,16 +73,6 @@
       "example": {
         "es": "Te deseo mucha suerte.",
         "en": "I wish you lots of luck."
-      }
-    },
-    {
-      "slug": "algun-dia",
-      "es": "algún día",
-      "en": "some day",
-      "partOfSpeech": "chunk",
-      "example": {
-        "es": "Algún día viviré en el campo.",
-        "en": "Some day I’ll live in the country."
       }
     },
     {

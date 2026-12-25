@@ -87,18 +87,6 @@
       }
     },
     {
-      "slug": "la-moneda",
-      "es": "la moneda",
-      "en": "coin",
-      "gender": "f",
-      "partOfSpeech": "noun",
-      "gap": "monedas",
-      "example": {
-        "es": "No tengo monedas para el parquímetro.",
-        "en": "I haven’t got coins for the parking meter."
-      }
-    },
-    {
       "slug": "la-paga",
       "es": "la paga",
       "en": "pocket money",
@@ -118,16 +106,6 @@
       "example": {
         "es": "¿Pagamos a medias?",
         "en": "Shall we split the bill?"
-      }
-    },
-    {
-      "slug": "carisimo",
-      "es": "carísimo",
-      "en": "really expensive",
-      "partOfSpeech": "adj",
-      "example": {
-        "es": "Este restaurante es carísimo.",
-        "en": "This restaurant is really expensive."
       }
     },
     {

@@ -2,24 +2,13 @@
   "review": "not_reviewed",
   "id": "z4.v3-cuerpo",
   "title": {
-    "es": "El cuerpo",
-    "en": "The body"
+    "es": "El cuerpo y la salud",
+    "en": "Body and health"
   },
   "place": "tenochtitlan",
   "speaker": "citlali",
   "after": "z4.q1-lago",
   "words": [
-    {
-      "slug": "la-garganta",
-      "es": "la garganta",
-      "en": "throat",
-      "gender": "f",
-      "partOfSpeech": "noun",
-      "example": {
-        "es": "Tengo dolor de garganta desde ayer.",
-        "en": "I’ve had a sore throat since yesterday."
-      }
-    },
     {
       "slug": "el-pecho",
       "es": "el pecho",
@@ -29,17 +18,6 @@
       "example": {
         "es": "Siento un dolor en el pecho.",
         "en": "I feel a pain in my chest."
-      }
-    },
-    {
-      "slug": "el-estomago",
-      "es": "el estómago",
-      "en": "stomach",
-      "gender": "m",
-      "partOfSpeech": "noun",
-      "example": {
-        "es": "Me duele un poco el estómago.",
-        "en": "My stomach hurts a bit."
       }
     },
     {
@@ -111,17 +89,6 @@
       }
     },
     {
-      "slug": "la-sangre",
-      "es": "la sangre",
-      "en": "blood",
-      "gender": "f",
-      "partOfSpeech": "noun",
-      "example": {
-        "es": "No me gusta ver sangre.",
-        "en": "I don’t like seeing blood."
-      }
-    },
-    {
       "slug": "torcerse",
       "es": "torcerse",
       "en": "to twist (a joint)",
@@ -130,6 +97,61 @@
       "example": {
         "es": "Me torcí la muñeca jugando al tenis.",
         "en": "I twisted my wrist playing tennis."
+      }
+    },
+    {
+      "slug": "el-jarabe",
+      "es": "el jarabe",
+      "en": "cough syrup",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este jarabe sabe fatal.",
+        "en": "This syrup tastes awful."
+      }
+    },
+    {
+      "slug": "la-tirita",
+      "es": "la tirita",
+      "en": "sticking plaster",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Tienes una tirita?",
+        "en": "Have you got a plaster?"
+      }
+    },
+    {
+      "slug": "la-ambulancia",
+      "es": "la ambulancia",
+      "en": "ambulance",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¡Llama a una ambulancia, rápido!",
+        "en": "Call an ambulance, quick!"
+      }
+    },
+    {
+      "slug": "vomitar",
+      "es": "vomitar",
+      "en": "to be sick (vomit)",
+      "partOfSpeech": "verb",
+      "gap": "vomitado",
+      "example": {
+        "es": "El niño ha vomitado dos veces.",
+        "en": "The child has been sick twice."
+      }
+    },
+    {
+      "slug": "el-termometro",
+      "es": "el termómetro",
+      "en": "thermometer",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Dónde está el termómetro?",
+        "en": "Where’s the thermometer?"
       }
     }
   ]

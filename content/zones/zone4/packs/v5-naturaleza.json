@@ -10,28 +10,6 @@
   "after": "z4.q2-tlatelolco",
   "words": [
     {
-      "slug": "el-bosque",
-      "es": "el bosque",
-      "en": "forest",
-      "gender": "m",
-      "partOfSpeech": "noun",
-      "example": {
-        "es": "Fuimos a pasear por el bosque.",
-        "en": "We went for a walk in the forest."
-      }
-    },
-    {
-      "slug": "la-costa",
-      "es": "la costa",
-      "en": "coast",
-      "gender": "f",
-      "partOfSpeech": "noun",
-      "example": {
-        "es": "Pasamos el verano en la costa gallega.",
-        "en": "We spent the summer on the Galician coast."
-      }
-    },
-    {
       "slug": "la-cueva",
       "es": "la cueva",
       "en": "cave",
@@ -84,18 +62,6 @@
       "example": {
         "es": "Tengo una piedra en el zapato.",
         "en": "I’ve got a stone in my shoe."
-      }
-    },
-    {
-      "slug": "la-hoja",
-      "es": "la hoja",
-      "en": "leaf",
-      "gender": "f",
-      "partOfSpeech": "noun",
-      "gap": "hojas",
-      "example": {
-        "es": "En otoño caen las hojas de los árboles.",
-        "en": "In autumn the leaves fall from the trees."
       }
     },
     {

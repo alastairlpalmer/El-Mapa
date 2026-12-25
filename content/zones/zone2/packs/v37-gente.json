@@ -1,0 +1,162 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v37-gente",
+  "title": {
+    "es": "Cómo es la gente",
+    "en": "What people are like"
+  },
+  "place": "astorga",
+  "speaker": "maite",
+  "after": "z2.q5-plan",
+  "words": [
+    {
+      "slug": "casarse",
+      "es": "casarse",
+      "en": "to get married",
+      "partOfSpeech": "verb",
+      "gap": "casamos",
+      "example": {
+        "es": "Nos casamos el año que viene.",
+        "en": "We’re getting married next year."
+      }
+    },
+    {
+      "slug": "la-boda",
+      "es": "la boda",
+      "en": "wedding",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La boda es en un pueblo de Toledo.",
+        "en": "The wedding is in a village near Toledo."
+      }
+    },
+    {
+      "slug": "quedar-con",
+      "es": "quedar con",
+      "en": "to meet up with",
+      "partOfSpeech": "chunk",
+      "gap": "quedado con",
+      "example": {
+        "es": "He quedado con Ana a las ocho.",
+        "en": "I’ve arranged to meet Ana at eight."
+      }
+    },
+    {
+      "slug": "el-beso",
+      "es": "el beso",
+      "en": "kiss",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Dame un beso antes de irte.",
+        "en": "Give me a kiss before you go."
+      }
+    },
+    {
+      "slug": "el-companero-de-piso",
+      "es": "el compañero de piso",
+      "en": "flatmate",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi compañero de piso cocina fatal.",
+        "en": "My flatmate is a terrible cook."
+      }
+    },
+    {
+      "slug": "timido",
+      "es": "tímido",
+      "en": "shy",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "De pequeño era muy tímido.",
+        "en": "As a child I was very shy."
+      }
+    },
+    {
+      "slug": "gracioso",
+      "es": "gracioso",
+      "en": "funny",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Tu amigo es muy gracioso.",
+        "en": "Your friend is very funny."
+      }
+    },
+    {
+      "slug": "trabajador",
+      "es": "trabajador",
+      "en": "hard-working",
+      "partOfSpeech": "adj",
+      "gap": "trabajadora",
+      "example": {
+        "es": "Es una chica muy trabajadora.",
+        "en": "She’s a very hard-working girl."
+      }
+    },
+    {
+      "slug": "educado",
+      "es": "educado",
+      "en": "polite",
+      "partOfSpeech": "adj",
+      "gap": "educados",
+      "example": {
+        "es": "Tus hijos son muy educados.",
+        "en": "Your children are very polite."
+      }
+    },
+    {
+      "slug": "generoso",
+      "es": "generoso",
+      "en": "generous",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Es muy generoso con sus amigos.",
+        "en": "He’s very generous with his friends."
+      }
+    },
+    {
+      "slug": "calvo",
+      "es": "calvo",
+      "en": "bald",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Mi tío está calvo.",
+        "en": "My uncle is bald."
+      }
+    },
+    {
+      "slug": "el-bigote",
+      "es": "el bigote",
+      "en": "moustache",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi abuelo tenía bigote.",
+        "en": "My grandfather had a moustache."
+      }
+    },
+    {
+      "slug": "rizado",
+      "es": "rizado",
+      "en": "curly",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Mi hija tiene el pelo rizado.",
+        "en": "My daughter has curly hair."
+      }
+    },
+    {
+      "slug": "pelirrojo",
+      "es": "pelirrojo",
+      "en": "red-haired",
+      "partOfSpeech": "adj",
+      "gap": "pelirroja",
+      "example": {
+        "es": "Su hija es pelirroja.",
+        "en": "His daughter is a redhead."
+      }
+    }
+  ]
+}

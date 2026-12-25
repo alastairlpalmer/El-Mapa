@@ -65,17 +65,6 @@
       }
     },
     {
-      "slug": "el-pasaporte",
-      "es": "el pasaporte",
-      "en": "passport",
-      "gender": "m",
-      "partOfSpeech": "noun",
-      "example": {
-        "es": "No encuentro mi pasaporte.",
-        "en": "I can’t find my passport."
-      }
-    },
-    {
       "slug": "renovar",
       "es": "renovar",
       "en": "to renew",

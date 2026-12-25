@@ -141,6 +141,26 @@
         "es": "¿Es posible hablar con Doña Pilar?",
         "en": "Is it possible to speak to Doña Pilar?"
       }
+    },
+    {
+      "slug": "amable",
+      "es": "amable",
+      "en": "kind",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Tu madre es muy amable.",
+        "en": "Your mother is very kind."
+      }
+    },
+    {
+      "slug": "fuerte",
+      "es": "fuerte",
+      "en": "strong",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Es un chico alto y fuerte.",
+        "en": "He’s a tall, strong boy."
+      }
     }
   ]
 }

@@ -1,0 +1,132 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v30-de-compras",
+  "title": {
+    "es": "De compras",
+    "en": "Shopping"
+  },
+  "place": "leon",
+  "speaker": "iker",
+  "after": "z2.q4-pie",
+  "words": [
+    {
+      "slug": "probarse",
+      "es": "probarse",
+      "en": "to try on",
+      "partOfSpeech": "verb",
+      "gap": "probar",
+      "example": {
+        "es": "¿Me lo puedo probar?",
+        "en": "Can I try it on?"
+      }
+    },
+    {
+      "slug": "pagar-con-tarjeta",
+      "es": "pagar con tarjeta",
+      "en": "to pay by card",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Puedo pagar con tarjeta?",
+        "en": "Can I pay by card?"
+      }
+    },
+    {
+      "slug": "las-rebajas",
+      "es": "las rebajas",
+      "en": "the sales",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En enero empiezan las rebajas.",
+        "en": "The sales start in January."
+      }
+    },
+    {
+      "slug": "devolver",
+      "es": "devolver",
+      "en": "to return (an item)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Quiero devolver estos zapatos.",
+        "en": "I want to return these shoes."
+      }
+    },
+    {
+      "slug": "el-probador",
+      "es": "el probador",
+      "en": "fitting room",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "gap": "probadores",
+      "example": {
+        "es": "¿Dónde están los probadores?",
+        "en": "Where are the fitting rooms?"
+      }
+    },
+    {
+      "slug": "el-centro-comercial",
+      "es": "el centro comercial",
+      "en": "shopping centre",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Vamos al centro comercial esta tarde.",
+        "en": "Let’s go to the shopping centre this afternoon."
+      }
+    },
+    {
+      "slug": "el-dependiente",
+      "es": "el dependiente",
+      "en": "shop assistant",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El dependiente es muy amable.",
+        "en": "The shop assistant is very kind."
+      }
+    },
+    {
+      "slug": "la-moneda",
+      "es": "la moneda",
+      "en": "coin",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "gap": "monedas",
+      "example": {
+        "es": "No tengo monedas para el parquímetro.",
+        "en": "I haven’t got coins for the parking meter."
+      }
+    },
+    {
+      "slug": "carisimo",
+      "es": "carísimo",
+      "en": "really expensive",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Este restaurante es carísimo.",
+        "en": "This restaurant is really expensive."
+      }
+    },
+    {
+      "slug": "sacar-dinero",
+      "es": "sacar dinero",
+      "en": "to withdraw cash",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tengo que sacar dinero antes de ir.",
+        "en": "I have to get some cash out before I go."
+      }
+    },
+    {
+      "slug": "el-paquete",
+      "es": "el paquete",
+      "en": "parcel",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ha llegado un paquete para ti.",
+        "en": "A parcel has arrived for you."
+      }
+    }
+  ]
+}

@@ -10,28 +10,6 @@
   "after": "z4.q5-andes",
   "words": [
     {
-      "slug": "tener-ganas-de",
-      "es": "tener ganas de",
-      "en": "to feel like (look forward to)",
-      "partOfSpeech": "chunk",
-      "gap": "Tengo ganas de",
-      "example": {
-        "es": "Tengo ganas de verte.",
-        "en": "I’m looking forward to seeing you."
-      }
-    },
-    {
-      "slug": "dar-igual",
-      "es": "dar igual",
-      "en": "to not mind (be all the same)",
-      "partOfSpeech": "chunk",
-      "gap": "da igual",
-      "example": {
-        "es": "Me da igual el color.",
-        "en": "I don’t mind what colour."
-      }
-    },
-    {
       "slug": "hacer-falta",
       "es": "hacer falta",
       "en": "to be needed",
@@ -51,17 +29,6 @@
       "example": {
         "es": "Da la vuelta en la rotonda.",
         "en": "Turn round at the roundabout."
-      }
-    },
-    {
-      "slug": "dar-un-paseo",
-      "es": "dar un paseo",
-      "en": "to go for a walk",
-      "partOfSpeech": "chunk",
-      "gap": "Damos un paseo",
-      "example": {
-        "es": "¿Damos un paseo por el parque?",
-        "en": "Shall we go for a walk in the park?"
       }
     },
     {

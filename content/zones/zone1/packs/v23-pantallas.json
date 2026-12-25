@@ -1,0 +1,100 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v23-pantallas",
+  "title": {
+    "es": "Pantallas y noticias",
+    "en": "Screens and news"
+  },
+  "place": "casa",
+  "speaker": "javi",
+  "after": "z1.q3-llave",
+  "words": [
+    {
+      "slug": "el-ordenador",
+      "es": "el ordenador",
+      "en": "computer",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi ordenador es muy lento.",
+        "en": "My computer is very slow."
+      }
+    },
+    {
+      "slug": "el-movil",
+      "es": "el móvil",
+      "en": "mobile phone",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Me dejas tu móvil un momento?",
+        "en": "Can I borrow your phone for a moment?"
+      }
+    },
+    {
+      "slug": "la-tele",
+      "es": "la tele",
+      "en": "telly",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Qué ponen hoy en la tele?",
+        "en": "What’s on telly today?"
+      }
+    },
+    {
+      "slug": "la-pelicula",
+      "es": "la película",
+      "en": "film",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Anoche vimos una película de miedo.",
+        "en": "Last night we watched a horror film."
+      }
+    },
+    {
+      "slug": "la-radio",
+      "es": "la radio",
+      "en": "radio",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Escucho la radio en el coche.",
+        "en": "I listen to the radio in the car."
+      }
+    },
+    {
+      "slug": "el-periodico",
+      "es": "el periódico",
+      "en": "newspaper",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi abuelo lee el periódico cada mañana.",
+        "en": "My grandfather reads the paper every morning."
+      }
+    },
+    {
+      "slug": "la-revista",
+      "es": "la revista",
+      "en": "magazine",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Compro una revista para el tren.",
+        "en": "I’m buying a magazine for the train."
+      }
+    },
+    {
+      "slug": "famoso",
+      "es": "famoso",
+      "en": "famous",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Es un actor muy famoso.",
+        "en": "He’s a very famous actor."
+      }
+    }
+  ]
+}

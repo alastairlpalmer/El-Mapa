@@ -10,27 +10,6 @@
   "after": "z4.q5-andes",
   "words": [
     {
-      "slug": "hacer-ejercicio",
-      "es": "hacer ejercicio",
-      "en": "to exercise",
-      "partOfSpeech": "chunk",
-      "example": {
-        "es": "Intento hacer ejercicio tres veces por semana.",
-        "en": "I try to exercise three times a week."
-      }
-    },
-    {
-      "slug": "el-gimnasio",
-      "es": "el gimnasio",
-      "en": "gym",
-      "gender": "m",
-      "partOfSpeech": "noun",
-      "example": {
-        "es": "Voy al gimnasio después del trabajo.",
-        "en": "I go to the gym after work."
-      }
-    },
-    {
       "slug": "ponerse-a-dieta",
       "es": "ponerse a dieta",
       "en": "to go on a diet",
@@ -39,26 +18,6 @@
       "example": {
         "es": "Me he puesto a dieta.",
         "en": "I’ve gone on a diet."
-      }
-    },
-    {
-      "slug": "sano",
-      "es": "sano",
-      "en": "healthy",
-      "partOfSpeech": "adj",
-      "example": {
-        "es": "En casa comemos muy sano.",
-        "en": "At home we eat very healthily."
-      }
-    },
-    {
-      "slug": "fumar",
-      "es": "fumar",
-      "en": "to smoke",
-      "partOfSpeech": "verb",
-      "example": {
-        "es": "Aquí no se puede fumar.",
-        "en": "You can’t smoke here."
       }
     },
     {
@@ -105,17 +64,6 @@
       }
     },
     {
-      "slug": "hacer-deporte",
-      "es": "hacer deporte",
-      "en": "to do sport",
-      "partOfSpeech": "chunk",
-      "gap": "Hago deporte",
-      "example": {
-        "es": "Hago deporte los fines de semana.",
-        "en": "I do sport at the weekend."
-      }
-    },
-    {
       "slug": "el-peso",
       "es": "el peso",
       "en": "weight",
@@ -124,17 +72,6 @@
       "example": {
         "es": "He perdido peso este mes.",
         "en": "I’ve lost weight this month."
-      }
-    },
-    {
-      "slug": "andar",
-      "es": "andar",
-      "en": "to walk (andar)",
-      "partOfSpeech": "verb",
-      "gap": "Ando",
-      "example": {
-        "es": "Ando una hora cada día.",
-        "en": "I walk for an hour every day."
       }
     },
     {

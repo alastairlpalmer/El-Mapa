@@ -72,17 +72,6 @@
       }
     },
     {
-      "slug": "tener-cuidado",
-      "es": "tener cuidado",
-      "en": "to be careful",
-      "partOfSpeech": "chunk",
-      "gap": "Ten cuidado",
-      "example": {
-        "es": "Ten cuidado con la moto.",
-        "en": "Be careful with the motorbike."
-      }
-    },
-    {
       "slug": "vale-la-pena",
       "es": "vale la pena",
       "en": "it’s worth it",
@@ -90,16 +79,6 @@
       "example": {
         "es": "Vale la pena visitar Toledo.",
         "en": "It’s worth visiting Toledo."
-      }
-    },
-    {
-      "slug": "no-te-preocupes",
-      "es": "no te preocupes",
-      "en": "don’t worry",
-      "partOfSpeech": "chunk",
-      "example": {
-        "es": "No te preocupes, todo va bien.",
-        "en": "Don’t worry, everything’s fine."
       }
     },
     {

@@ -1,0 +1,136 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v24-trabajos",
+  "title": {
+    "es": "Trabajos y estudios",
+    "en": "Jobs and school"
+  },
+  "place": "plaza",
+  "speaker": "pilar",
+  "after": "z1.q4-familia",
+  "words": [
+    {
+      "slug": "el-camarero",
+      "es": "el camarero",
+      "en": "waiter",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El camarero nos trae la carta.",
+        "en": "The waiter brings us the menu."
+      }
+    },
+    {
+      "slug": "el-policia",
+      "es": "el policía",
+      "en": "police officer",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pregunta a ese policía.",
+        "en": "Ask that police officer."
+      }
+    },
+    {
+      "slug": "el-cocinero",
+      "es": "el cocinero",
+      "en": "cook (chef)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El cocinero de este bar es buenísimo.",
+        "en": "The cook in this bar is really good."
+      }
+    },
+    {
+      "slug": "el-enfermero",
+      "es": "el enfermero",
+      "en": "nurse",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "gap": "enfermera",
+      "example": {
+        "es": "Mi hermana es enfermera en un hospital.",
+        "en": "My sister is a nurse in a hospital."
+      }
+    },
+    {
+      "slug": "la-oficina",
+      "es": "la oficina",
+      "en": "office",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La oficina está en el centro.",
+        "en": "The office is in the centre."
+      }
+    },
+    {
+      "slug": "la-universidad",
+      "es": "la universidad",
+      "en": "university",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Estudio Historia en la universidad.",
+        "en": "I study History at university."
+      }
+    },
+    {
+      "slug": "el-examen",
+      "es": "el examen",
+      "en": "exam",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mañana tengo un examen de inglés.",
+        "en": "Tomorrow I have an English exam."
+      }
+    },
+    {
+      "slug": "los-deberes",
+      "es": "los deberes",
+      "en": "homework",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los niños hacen los deberes después de comer.",
+        "en": "The children do their homework after lunch."
+      }
+    },
+    {
+      "slug": "el-alumno",
+      "es": "el alumno",
+      "en": "pupil (student)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "gap": "alumnos",
+      "example": {
+        "es": "Hay veinte alumnos en la clase.",
+        "en": "There are twenty pupils in the class."
+      }
+    },
+    {
+      "slug": "el-hospital",
+      "es": "el hospital",
+      "en": "hospital",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi abuela está en el hospital.",
+        "en": "My grandmother is in hospital."
+      }
+    },
+    {
+      "slug": "el-dentista",
+      "es": "el dentista",
+      "en": "dentist",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo cita con el dentista.",
+        "en": "I have an appointment with the dentist."
+      }
+    }
+  ]
+}

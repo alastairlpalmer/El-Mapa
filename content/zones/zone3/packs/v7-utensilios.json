@@ -10,28 +10,6 @@
   "after": "z3.q2-zocodover",
   "words": [
     {
-      "slug": "el-microondas",
-      "es": "el microondas",
-      "en": "microwave",
-      "gender": "m",
-      "partOfSpeech": "noun",
-      "example": {
-        "es": "Pon el café en el microondas un minuto.",
-        "en": "Put the coffee in the microwave for a minute."
-      }
-    },
-    {
-      "slug": "la-sarten",
-      "es": "la sartén",
-      "en": "frying pan",
-      "gender": "f",
-      "partOfSpeech": "noun",
-      "example": {
-        "es": "Pon aceite en la sartén.",
-        "en": "Put oil in the frying pan."
-      }
-    },
-    {
       "slug": "la-olla",
       "es": "la olla",
       "en": "cooking pot",
@@ -51,17 +29,6 @@
       "example": {
         "es": "Deja los platos en el fregadero.",
         "en": "Leave the plates in the sink."
-      }
-    },
-    {
-      "slug": "el-grifo",
-      "es": "el grifo",
-      "en": "tap",
-      "gender": "m",
-      "partOfSpeech": "noun",
-      "example": {
-        "es": "Cierra el grifo, por favor.",
-        "en": "Turn off the tap, please."
       }
     },
     {

@@ -20,17 +20,6 @@
       }
     },
     {
-      "slug": "la-racion",
-      "es": "la ración",
-      "en": "portion (to share)",
-      "gender": "f",
-      "partOfSpeech": "noun",
-      "example": {
-        "es": "Pedimos una ración de calamares.",
-        "en": "We ordered a portion of squid."
-      }
-    },
-    {
       "slug": "el-menu-del-dia",
       "es": "el menú del día",
       "en": "set lunch menu",
@@ -64,28 +53,6 @@
       }
     },
     {
-      "slug": "la-cana",
-      "es": "la caña",
-      "en": "small beer",
-      "gender": "f",
-      "partOfSpeech": "noun",
-      "example": {
-        "es": "Una caña y un vino, por favor.",
-        "en": "A small beer and a wine, please."
-      }
-    },
-    {
-      "slug": "la-tortilla-de-patatas",
-      "es": "la tortilla de patatas",
-      "en": "Spanish omelette",
-      "gender": "f",
-      "partOfSpeech": "noun",
-      "example": {
-        "es": "Mi madre hace la mejor tortilla de patatas.",
-        "en": "My mother makes the best Spanish omelette."
-      }
-    },
-    {
       "slug": "el-cocido",
       "es": "el cocido",
       "en": "chickpea stew",
@@ -105,50 +72,6 @@
       "example": {
         "es": "La merienda es a las seis.",
         "en": "The afternoon snack is at six."
-      }
-    },
-    {
-      "slug": "que-aproveche",
-      "es": "¡que aproveche!",
-      "en": "enjoy your meal!",
-      "partOfSpeech": "chunk",
-      "gap": "Que aproveche",
-      "example": {
-        "es": "¡Que aproveche! —Gracias, igualmente.",
-        "en": "Enjoy your meal! —Thanks, you too."
-      }
-    },
-    {
-      "slug": "invitar",
-      "es": "invitar",
-      "en": "to treat (pay for someone)",
-      "partOfSpeech": "verb",
-      "gap": "invito",
-      "example": {
-        "es": "Hoy invito yo.",
-        "en": "It’s my treat today."
-      }
-    },
-    {
-      "slug": "la-propina",
-      "es": "la propina",
-      "en": "tip (money)",
-      "gender": "f",
-      "partOfSpeech": "noun",
-      "example": {
-        "es": "En España la propina no es obligatoria.",
-        "en": "In Spain tipping isn’t compulsory."
-      }
-    },
-    {
-      "slug": "la-cuenta",
-      "es": "la cuenta",
-      "en": "the bill (restaurant)",
-      "gender": "f",
-      "partOfSpeech": "noun",
-      "example": {
-        "es": "¿Nos trae la cuenta, por favor?",
-        "en": "Could you bring us the bill, please?"
       }
     }
   ]

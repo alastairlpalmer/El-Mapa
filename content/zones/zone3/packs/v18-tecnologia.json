@@ -10,28 +10,6 @@
   "after": "z3.q5-futuro",
   "words": [
     {
-      "slug": "el-ordenador",
-      "es": "el ordenador",
-      "en": "computer",
-      "gender": "m",
-      "partOfSpeech": "noun",
-      "example": {
-        "es": "Mi ordenador es muy lento.",
-        "en": "My computer is very slow."
-      }
-    },
-    {
-      "slug": "el-movil",
-      "es": "el móvil",
-      "en": "mobile phone",
-      "gender": "m",
-      "partOfSpeech": "noun",
-      "example": {
-        "es": "¿Me dejas tu móvil un momento?",
-        "en": "Can I borrow your phone for a moment?"
-      }
-    },
-    {
       "slug": "la-contrasena",
       "es": "la contraseña",
       "en": "password",

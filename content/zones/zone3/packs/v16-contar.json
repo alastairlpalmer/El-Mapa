@@ -20,26 +20,6 @@
       }
     },
     {
-      "slug": "de-pronto",
-      "es": "de pronto",
-      "en": "all of a sudden",
-      "partOfSpeech": "chunk",
-      "example": {
-        "es": "De pronto, se apagó la luz.",
-        "en": "All of a sudden, the light went out."
-      }
-    },
-    {
-      "slug": "mas-tarde",
-      "es": "más tarde",
-      "en": "later on",
-      "partOfSpeech": "chunk",
-      "example": {
-        "es": "Más tarde volvimos a casa.",
-        "en": "Later on we went back home."
-      }
-    },
-    {
       "slug": "en-ese-momento",
       "es": "en ese momento",
       "en": "at that moment",
@@ -47,16 +27,6 @@
       "example": {
         "es": "En ese momento sonó el teléfono.",
         "en": "At that moment the phone rang."
-      }
-    },
-    {
-      "slug": "al-dia-siguiente",
-      "es": "al día siguiente",
-      "en": "the next day",
-      "partOfSpeech": "chunk",
-      "example": {
-        "es": "Al día siguiente, todo estaba tranquilo.",
-        "en": "The next day, everything was calm."
       }
     },
     {
@@ -78,16 +48,6 @@
       "example": {
         "es": "Ocurrió hace muchos años.",
         "en": "It happened many years ago."
-      }
-    },
-    {
-      "slug": "por-suerte",
-      "es": "por suerte",
-      "en": "luckily",
-      "partOfSpeech": "chunk",
-      "example": {
-        "es": "Por suerte, nadie se hizo daño.",
-        "en": "Luckily, nobody got hurt."
       }
     },
     {

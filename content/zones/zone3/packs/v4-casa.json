@@ -2,35 +2,13 @@
   "review": "not_reviewed",
   "id": "z3.v4-casa",
   "title": {
-    "es": "La vida en casa",
-    "en": "Home life"
+    "es": "La casa y las tareas",
+    "en": "The house and chores"
   },
   "place": "juderia",
   "speaker": "sara",
   "after": "z3.q1-ciudad",
   "words": [
-    {
-      "slug": "el-pasillo",
-      "es": "el pasillo",
-      "en": "corridor",
-      "gender": "m",
-      "partOfSpeech": "noun",
-      "example": {
-        "es": "La luz del pasillo no funciona.",
-        "en": "The corridor light doesn’t work."
-      }
-    },
-    {
-      "slug": "la-calefaccion",
-      "es": "la calefacción",
-      "en": "heating",
-      "gender": "f",
-      "partOfSpeech": "noun",
-      "example": {
-        "es": "¿Puedes encender la calefacción?",
-        "en": "Can you turn on the heating?"
-      }
-    },
     {
       "slug": "el-enchufe",
       "es": "el enchufe",
@@ -40,28 +18,6 @@
       "example": {
         "es": "No hay ningún enchufe cerca de la cama.",
         "en": "There’s no socket near the bed."
-      }
-    },
-    {
-      "slug": "la-manta",
-      "es": "la manta",
-      "en": "blanket",
-      "gender": "f",
-      "partOfSpeech": "noun",
-      "example": {
-        "es": "Tengo frío, ¿me das una manta?",
-        "en": "I’m cold, can you give me a blanket?"
-      }
-    },
-    {
-      "slug": "quedarse-en-casa",
-      "es": "quedarse en casa",
-      "en": "to stay in (at home)",
-      "partOfSpeech": "chunk",
-      "gap": "quedarme en casa",
-      "example": {
-        "es": "Hoy prefiero quedarme en casa.",
-        "en": "Today I’d rather stay in."
       }
     },
     {
@@ -150,6 +106,72 @@
       "example": {
         "es": "Tu cuarto está hecho un desastre.",
         "en": "Your room is a mess."
+      }
+    },
+    {
+      "slug": "las-tareas-domesticas",
+      "es": "las tareas domésticas",
+      "en": "household chores",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En casa compartimos las tareas domésticas.",
+        "en": "At home we share the household chores."
+      }
+    },
+    {
+      "slug": "tender-la-ropa",
+      "es": "tender la ropa",
+      "en": "to hang out the washing",
+      "partOfSpeech": "chunk",
+      "gap": "Tiendo la ropa",
+      "example": {
+        "es": "Tiendo la ropa en el balcón.",
+        "en": "I hang out the washing on the balcony."
+      }
+    },
+    {
+      "slug": "el-polvo",
+      "es": "el polvo",
+      "en": "dust",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay mucho polvo en las estanterías.",
+        "en": "There’s a lot of dust on the shelves."
+      }
+    },
+    {
+      "slug": "la-aspiradora",
+      "es": "la aspiradora",
+      "en": "vacuum cleaner",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La aspiradora está en el armario.",
+        "en": "The vacuum cleaner is in the wardrobe."
+      }
+    },
+    {
+      "slug": "la-escoba",
+      "es": "la escoba",
+      "en": "broom",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La escoba está detrás de la puerta.",
+        "en": "The broom is behind the door."
+      }
+    },
+    {
+      "slug": "la-fregona",
+      "es": "la fregona",
+      "en": "mop",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pásame la fregona, se ha caído el agua.",
+        "en": "Pass me the mop, the water has spilt."
       }
     }
   ]

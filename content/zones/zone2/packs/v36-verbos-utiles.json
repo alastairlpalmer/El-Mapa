@@ -1,0 +1,161 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v36-verbos-utiles",
+  "title": {
+    "es": "Verbos útiles",
+    "en": "Useful verbs"
+  },
+  "place": "cebreiro",
+  "speaker": "andres",
+  "after": "z2.q6-ayer",
+  "words": [
+    {
+      "slug": "elegir",
+      "es": "elegir",
+      "en": "to choose",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No sé qué elegir.",
+        "en": "I don’t know what to choose."
+      }
+    },
+    {
+      "slug": "decidir",
+      "es": "decidir",
+      "en": "to decide",
+      "partOfSpeech": "verb",
+      "gap": "decidido",
+      "example": {
+        "es": "Todavía no he decidido nada.",
+        "en": "I still haven’t decided anything."
+      }
+    },
+    {
+      "slug": "tardar",
+      "es": "tardar",
+      "en": "to take (time)",
+      "partOfSpeech": "verb",
+      "gap": "tardas",
+      "example": {
+        "es": "¿Cuánto tardas en llegar?",
+        "en": "How long does it take you to get there?"
+      }
+    },
+    {
+      "slug": "acordarse-de",
+      "es": "acordarse de",
+      "en": "to remember",
+      "partOfSpeech": "verb",
+      "gap": "acuerdas de",
+      "example": {
+        "es": "¿Te acuerdas de mí?",
+        "en": "Do you remember me?"
+      }
+    },
+    {
+      "slug": "volver-a",
+      "es": "volver a",
+      "en": "to do again",
+      "partOfSpeech": "chunk",
+      "gap": "vuelvas a",
+      "example": {
+        "es": "No vuelvas a hacerlo.",
+        "en": "Don’t do it again."
+      }
+    },
+    {
+      "slug": "acabar-de",
+      "es": "acabar de",
+      "en": "to have just (done)",
+      "partOfSpeech": "chunk",
+      "gap": "Acabo de",
+      "example": {
+        "es": "Acabo de llegar a casa.",
+        "en": "I’ve just got home."
+      }
+    },
+    {
+      "slug": "llorar",
+      "es": "llorar",
+      "en": "to cry",
+      "partOfSpeech": "verb",
+      "gap": "llora",
+      "example": {
+        "es": "El niño llora porque tiene hambre.",
+        "en": "The child is crying because he’s hungry."
+      }
+    },
+    {
+      "slug": "reirse",
+      "es": "reírse",
+      "en": "to laugh",
+      "partOfSpeech": "verb",
+      "gap": "reímos",
+      "example": {
+        "es": "Siempre nos reímos mucho juntos.",
+        "en": "We always laugh a lot together."
+      }
+    },
+    {
+      "slug": "darse-prisa",
+      "es": "darse prisa",
+      "en": "to hurry up",
+      "partOfSpeech": "chunk",
+      "gap": "Date prisa",
+      "example": {
+        "es": "Date prisa, que perdemos el tren.",
+        "en": "Hurry up, we’ll miss the train."
+      }
+    },
+    {
+      "slug": "aunque",
+      "es": "aunque",
+      "en": "although",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Aunque llueve, vamos a salir.",
+        "en": "Although it’s raining, we’re going out."
+      }
+    },
+    {
+      "slug": "sobre-todo",
+      "es": "sobre todo",
+      "en": "above all (especially)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me gusta la fruta, sobre todo las fresas.",
+        "en": "I like fruit, especially strawberries."
+      }
+    },
+    {
+      "slug": "al-dia-siguiente",
+      "es": "al día siguiente",
+      "en": "the next day",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Al día siguiente, todo estaba tranquilo.",
+        "en": "The next day, everything was calm."
+      }
+    },
+    {
+      "slug": "de-pronto",
+      "es": "de pronto",
+      "en": "all of a sudden",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "De pronto, se apagó la luz.",
+        "en": "All of a sudden, the light went out."
+      }
+    },
+    {
+      "slug": "por-suerte",
+      "es": "por suerte",
+      "en": "luckily",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Por suerte, nadie se hizo daño.",
+        "en": "Luckily, nobody got hurt."
+      }
+    }
+  ]
+}

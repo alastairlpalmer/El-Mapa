@@ -10,28 +10,6 @@
   "after": "z4.q1-lago",
   "words": [
     {
-      "slug": "como-se-dice",
-      "es": "¿cómo se dice...?",
-      "en": "how do you say...?",
-      "partOfSpeech": "chunk",
-      "gap": "Cómo se dice",
-      "example": {
-        "es": "¿Cómo se dice «fridge» en español?",
-        "en": "How do you say “fridge” in Spanish?"
-      }
-    },
-    {
-      "slug": "que-significa",
-      "es": "¿qué significa...?",
-      "en": "what does... mean?",
-      "partOfSpeech": "chunk",
-      "gap": "Qué significa",
-      "example": {
-        "es": "¿Qué significa «sobremesa»?",
-        "en": "What does “sobremesa” mean?"
-      }
-    },
-    {
       "slug": "me-explico",
       "es": "¿me explico?",
       "en": "do you see what I mean?",
@@ -40,37 +18,6 @@
       "example": {
         "es": "Quiero algo sencillo, ¿me explico?",
         "en": "I want something simple, do you see what I mean?"
-      }
-    },
-    {
-      "slug": "puedes-repetir",
-      "es": "¿puedes repetir?",
-      "en": "can you repeat that?",
-      "partOfSpeech": "chunk",
-      "gap": "puedes repetir",
-      "example": {
-        "es": "Perdona, ¿puedes repetir, por favor?",
-        "en": "Sorry, can you say that again, please?"
-      }
-    },
-    {
-      "slug": "mas-despacio",
-      "es": "más despacio",
-      "en": "more slowly",
-      "partOfSpeech": "chunk",
-      "example": {
-        "es": "¿Puedes hablar más despacio?",
-        "en": "Can you speak more slowly?"
-      }
-    },
-    {
-      "slug": "no-te-he-entendido",
-      "es": "no te he entendido",
-      "en": "I didn’t understand you",
-      "partOfSpeech": "chunk",
-      "example": {
-        "es": "Perdona, no te he entendido bien.",
-        "en": "Sorry, I didn’t quite understand you."
       }
     },
     {
@@ -84,17 +31,6 @@
       }
     },
     {
-      "slug": "la-palabra",
-      "es": "la palabra",
-      "en": "word",
-      "gender": "f",
-      "partOfSpeech": "noun",
-      "example": {
-        "es": "No recuerdo la palabra en español.",
-        "en": "I can’t remember the word in Spanish."
-      }
-    },
-    {
       "slug": "una-cosa-que-sirve-para",
       "es": "una cosa que sirve para",
       "en": "a thing you use for...",
@@ -102,17 +38,6 @@
       "example": {
         "es": "Es una cosa que sirve para abrir botellas.",
         "en": "It’s a thing you use to open bottles."
-      }
-    },
-    {
-      "slug": "como-se-escribe",
-      "es": "¿cómo se escribe?",
-      "en": "how do you spell it?",
-      "partOfSpeech": "chunk",
-      "gap": "Cómo se escribe",
-      "example": {
-        "es": "¿Cómo se escribe tu apellido?",
-        "en": "How do you spell your surname?"
       }
     },
     {

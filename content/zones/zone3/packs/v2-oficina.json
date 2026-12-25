@@ -10,17 +10,6 @@
   "after": "z3.q1-ciudad",
   "words": [
     {
-      "slug": "la-oficina",
-      "es": "la oficina",
-      "en": "office",
-      "gender": "f",
-      "partOfSpeech": "noun",
-      "example": {
-        "es": "La oficina está en el centro.",
-        "en": "The office is in the centre."
-      }
-    },
-    {
       "slug": "la-impresora",
       "es": "la impresora",
       "en": "printer",
@@ -76,17 +65,6 @@
       }
     },
     {
-      "slug": "estar-de-vacaciones",
-      "es": "estar de vacaciones",
-      "en": "to be on holiday",
-      "partOfSpeech": "chunk",
-      "gap": "está de vacaciones",
-      "example": {
-        "es": "Mi jefe está de vacaciones hasta el lunes.",
-        "en": "My boss is on holiday until Monday."
-      }
-    },
-    {
       "slug": "el-descanso",
       "es": "el descanso",
       "en": "break (rest)",
@@ -95,17 +73,6 @@
       "example": {
         "es": "Hacemos un descanso a las once.",
         "en": "We take a break at eleven."
-      }
-    },
-    {
-      "slug": "llegar-tarde",
-      "es": "llegar tarde",
-      "en": "to be late",
-      "partOfSpeech": "chunk",
-      "gap": "llegado tarde",
-      "example": {
-        "es": "Perdón, he llegado tarde otra vez.",
-        "en": "Sorry, I’m late again."
       }
     },
     {

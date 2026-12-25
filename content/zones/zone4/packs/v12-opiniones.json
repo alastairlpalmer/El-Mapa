@@ -10,27 +10,6 @@
   "after": "z4.q3-opinion",
   "words": [
     {
-      "slug": "no-estoy-seguro",
-      "es": "no estoy seguro",
-      "en": "I’m not sure",
-      "partOfSpeech": "chunk",
-      "gap": "No estoy segura",
-      "example": {
-        "es": "No estoy segura de eso.",
-        "en": "I’m not sure about that."
-      }
-    },
-    {
-      "slug": "para-mi",
-      "es": "para mí",
-      "en": "for me (in my view)",
-      "partOfSpeech": "chunk",
-      "example": {
-        "es": "Para mí, es la mejor película del año.",
-        "en": "For me, it’s the best film of the year."
-      }
-    },
-    {
       "slug": "tener-sentido",
       "es": "tener sentido",
       "en": "to make sense",
@@ -63,16 +42,6 @@
       }
     },
     {
-      "slug": "la-verdad-es-que",
-      "es": "la verdad es que",
-      "en": "the truth is that",
-      "partOfSpeech": "chunk",
-      "example": {
-        "es": "La verdad es que no me gusta.",
-        "en": "The truth is I don’t like it."
-      }
-    },
-    {
       "slug": "en-absoluto",
       "es": "en absoluto",
       "en": "not at all (en absoluto)",
@@ -80,26 +49,6 @@
       "example": {
         "es": "No me molesta en absoluto.",
         "en": "It doesn’t bother me at all."
-      }
-    },
-    {
-      "slug": "por-supuesto",
-      "es": "por supuesto",
-      "en": "of course (por supuesto)",
-      "partOfSpeech": "chunk",
-      "example": {
-        "es": "Por supuesto que te ayudo.",
-        "en": "Of course I’ll help you."
-      }
-    },
-    {
-      "slug": "puede-ser",
-      "es": "puede ser",
-      "en": "could be",
-      "partOfSpeech": "chunk",
-      "example": {
-        "es": "Puede ser, no lo sé.",
-        "en": "Could be, I don’t know."
       }
     },
     {

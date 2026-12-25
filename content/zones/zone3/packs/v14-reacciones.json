@@ -10,17 +10,6 @@
   "after": "z3.q4-recuerdo",
   "words": [
     {
-      "slug": "que-pena",
-      "es": "¡qué pena!",
-      "en": "what a shame!",
-      "partOfSpeech": "chunk",
-      "gap": "Qué pena",
-      "example": {
-        "es": "¿No puedes venir? ¡Qué pena!",
-        "en": "You can’t come? What a shame!"
-      }
-    },
-    {
       "slug": "menos-mal",
       "es": "¡menos mal!",
       "en": "thank goodness!",
@@ -29,27 +18,6 @@
       "example": {
         "es": "¡Menos mal que has llegado!",
         "en": "Thank goodness you’ve arrived!"
-      }
-    },
-    {
-      "slug": "me-alegro",
-      "es": "me alegro",
-      "en": "I’m glad",
-      "partOfSpeech": "chunk",
-      "example": {
-        "es": "¿Ya estás bien? Me alegro mucho.",
-        "en": "You’re better now? I’m so glad."
-      }
-    },
-    {
-      "slug": "que-suerte",
-      "es": "¡qué suerte!",
-      "en": "how lucky!",
-      "partOfSpeech": "chunk",
-      "gap": "Qué suerte",
-      "example": {
-        "es": "¿Te vas a Italia? ¡Qué suerte!",
-        "en": "You’re going to Italy? How lucky!"
       }
     },
     {
@@ -75,28 +43,6 @@
       }
     },
     {
-      "slug": "no-me-digas",
-      "es": "¡no me digas!",
-      "en": "you don’t say!",
-      "partOfSpeech": "chunk",
-      "gap": "No me digas",
-      "example": {
-        "es": "¿Se casa tu hermano? ¡No me digas!",
-        "en": "Your brother’s getting married? You don’t say!"
-      }
-    },
-    {
-      "slug": "vaya",
-      "es": "¡vaya!",
-      "en": "oh no! (vaya)",
-      "partOfSpeech": "chunk",
-      "gap": "Vaya",
-      "example": {
-        "es": "¡Vaya! Me he dejado el móvil en casa.",
-        "en": "Oh no! I’ve left my phone at home."
-      }
-    },
-    {
       "slug": "que-asco",
       "es": "¡qué asco!",
       "en": "how disgusting!",
@@ -108,38 +54,6 @@
       }
     },
     {
-      "slug": "que-raro",
-      "es": "¡qué raro!",
-      "en": "how strange!",
-      "partOfSpeech": "chunk",
-      "gap": "Qué raro",
-      "example": {
-        "es": "¿No ha llamado? ¡Qué raro!",
-        "en": "He hasn’t called? How strange!"
-      }
-    },
-    {
-      "slug": "enhorabuena",
-      "es": "¡enhorabuena!",
-      "en": "congratulations!",
-      "partOfSpeech": "chunk",
-      "gap": "Enhorabuena",
-      "example": {
-        "es": "¿Has aprobado? ¡Enhorabuena!",
-        "en": "You passed? Congratulations!"
-      }
-    },
-    {
-      "slug": "lo-siento-mucho",
-      "es": "lo siento mucho",
-      "en": "I’m so sorry",
-      "partOfSpeech": "chunk",
-      "example": {
-        "es": "Lo siento mucho, no puedo ir.",
-        "en": "I’m so sorry, I can’t go."
-      }
-    },
-    {
       "slug": "ni-hablar",
       "es": "¡ni hablar!",
       "en": "no way! (refusal)",
@@ -148,6 +62,71 @@
       "example": {
         "es": "¿Dejarte mi coche? ¡Ni hablar!",
         "en": "Lend you my car? No way!"
+      }
+    },
+    {
+      "slug": "a-lo-mejor",
+      "es": "a lo mejor",
+      "en": "maybe (a lo mejor)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A lo mejor voy mañana.",
+        "en": "Maybe I’ll go tomorrow."
+      }
+    },
+    {
+      "slug": "que-tal-si",
+      "es": "¿qué tal si...?",
+      "en": "how about...?",
+      "partOfSpeech": "chunk",
+      "gap": "Qué tal si",
+      "example": {
+        "es": "¿Qué tal si vamos al cine?",
+        "en": "How about going to the cinema?"
+      }
+    },
+    {
+      "slug": "que-susto",
+      "es": "¡qué susto!",
+      "en": "what a fright!",
+      "partOfSpeech": "chunk",
+      "gap": "Qué susto",
+      "example": {
+        "es": "¡Qué susto! No te había visto.",
+        "en": "What a fright! I hadn’t seen you."
+      }
+    },
+    {
+      "slug": "que-ilusion",
+      "es": "¡qué ilusión!",
+      "en": "how exciting!",
+      "partOfSpeech": "chunk",
+      "gap": "Qué ilusión",
+      "example": {
+        "es": "¿Vienes a verme? ¡Qué ilusión!",
+        "en": "You’re coming to see me? How exciting!"
+      }
+    },
+    {
+      "slug": "que-casualidad",
+      "es": "¡qué casualidad!",
+      "en": "what a coincidence!",
+      "partOfSpeech": "chunk",
+      "gap": "Qué casualidad",
+      "example": {
+        "es": "¿Tú también vives aquí? ¡Qué casualidad!",
+        "en": "You live here too? What a coincidence!"
+      }
+    },
+    {
+      "slug": "no-me-lo-puedo-creer",
+      "es": "¡no me lo puedo creer!",
+      "en": "I can’t believe it!",
+      "partOfSpeech": "chunk",
+      "gap": "No me lo puedo creer",
+      "example": {
+        "es": "¿Has ganado? ¡No me lo puedo creer!",
+        "en": "You won? I can’t believe it!"
       }
     }
   ]

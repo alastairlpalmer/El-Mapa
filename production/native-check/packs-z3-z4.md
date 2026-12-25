@@ -10,7 +10,7 @@ All are `not_reviewed`. Please check these first.
 | 3    | v14-reacciones    | `¡anda!` = "well I never!"               | Gloss OK?                                           |
 | 3    | v16-contar        | `total, que`                             | OK as a chunk with the comma?                       |
 | 3    | v15-consejos      | `conviene`                               | Natural as a stand-alone chunk?                     |
-| 3    | v23-charlar       | `pues`, `¿sabes?`                        | Glosses short enough?                               |
+| 3    | v14 (was v23-charlar)       | `pues`, `¿sabes?`                        | Glosses short enough?                               |
 | 4    | v8-dinero         | `tirado de precio`, `ser un robo`        | Natural and not too slangy?                         |
 | 4    | v11-estrategias   | `una cosa que sirve para`                | OK as a learner chunk?                              |
 | 4    | v20-conversar     | `en plan` example "Fue en plan sorpresa" | Natural?                                            |

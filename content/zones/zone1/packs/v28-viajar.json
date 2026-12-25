@@ -1,0 +1,111 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v28-viajar",
+  "title": {
+    "es": "Viajar",
+    "en": "Travelling"
+  },
+  "place": "plaza",
+  "speaker": "javi",
+  "after": "z1.q7-carta",
+  "words": [
+    {
+      "slug": "el-billete",
+      "es": "el billete",
+      "en": "ticket (travel)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "He comprado el billete por internet.",
+        "en": "I bought the ticket online."
+      }
+    },
+    {
+      "slug": "la-maleta",
+      "es": "la maleta",
+      "en": "suitcase",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi maleta pesa demasiado.",
+        "en": "My suitcase is too heavy."
+      }
+    },
+    {
+      "slug": "el-aeropuerto",
+      "es": "el aeropuerto",
+      "en": "airport",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El aeropuerto está lejos del centro.",
+        "en": "The airport is a long way from the centre."
+      }
+    },
+    {
+      "slug": "el-pasaporte",
+      "es": "el pasaporte",
+      "en": "passport",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No encuentro mi pasaporte.",
+        "en": "I can’t find my passport."
+      }
+    },
+    {
+      "slug": "el-vuelo",
+      "es": "el vuelo",
+      "en": "flight",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi vuelo sale a las seis de la mañana.",
+        "en": "My flight leaves at six in the morning."
+      }
+    },
+    {
+      "slug": "el-metro",
+      "es": "el metro",
+      "en": "underground (metro)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Voy al trabajo en metro.",
+        "en": "I go to work on the underground."
+      }
+    },
+    {
+      "slug": "la-parada",
+      "es": "la parada",
+      "en": "stop (bus)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La parada está enfrente del banco.",
+        "en": "The stop is opposite the bank."
+      }
+    },
+    {
+      "slug": "hacer-la-maleta",
+      "es": "hacer la maleta",
+      "en": "to pack (a suitcase)",
+      "partOfSpeech": "chunk",
+      "gap": "hecho la maleta",
+      "example": {
+        "es": "Todavía no he hecho la maleta.",
+        "en": "I still haven’t packed."
+      }
+    },
+    {
+      "slug": "de-ida-y-vuelta",
+      "es": "de ida y vuelta",
+      "en": "return (ticket)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Un billete de ida y vuelta a Sevilla, por favor.",
+        "en": "A return ticket to Seville, please."
+      }
+    }
+  ]
+}

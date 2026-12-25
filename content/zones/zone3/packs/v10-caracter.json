@@ -10,36 +10,6 @@
   "after": "z3.q3-gente",
   "words": [
     {
-      "slug": "amable",
-      "es": "amable",
-      "en": "kind",
-      "partOfSpeech": "adj",
-      "example": {
-        "es": "Tu madre es muy amable.",
-        "en": "Your mother is very kind."
-      }
-    },
-    {
-      "slug": "timido",
-      "es": "tímido",
-      "en": "shy",
-      "partOfSpeech": "adj",
-      "example": {
-        "es": "De pequeño era muy tímido.",
-        "en": "As a child I was very shy."
-      }
-    },
-    {
-      "slug": "gracioso",
-      "es": "gracioso",
-      "en": "funny",
-      "partOfSpeech": "adj",
-      "example": {
-        "es": "Tu amigo es muy gracioso.",
-        "en": "Your friend is very funny."
-      }
-    },
-    {
       "slug": "vago",
       "es": "vago",
       "en": "lazy",
@@ -47,28 +17,6 @@
       "example": {
         "es": "No seas vago y ayúdame.",
         "en": "Don’t be lazy, help me."
-      }
-    },
-    {
-      "slug": "trabajador",
-      "es": "trabajador",
-      "en": "hard-working",
-      "partOfSpeech": "adj",
-      "gap": "trabajadora",
-      "example": {
-        "es": "Es una chica muy trabajadora.",
-        "en": "She’s a very hard-working girl."
-      }
-    },
-    {
-      "slug": "educado",
-      "es": "educado",
-      "en": "polite",
-      "partOfSpeech": "adj",
-      "gap": "educados",
-      "example": {
-        "es": "Tus hijos son muy educados.",
-        "en": "Your children are very polite."
       }
     },
     {
@@ -89,16 +37,6 @@
       "example": {
         "es": "Mi hermano es muy cabezota.",
         "en": "My brother is very stubborn."
-      }
-    },
-    {
-      "slug": "generoso",
-      "es": "generoso",
-      "en": "generous",
-      "partOfSpeech": "adj",
-      "example": {
-        "es": "Es muy generoso con sus amigos.",
-        "en": "He’s very generous with his friends."
       }
     },
     {

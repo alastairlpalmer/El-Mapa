@@ -1,0 +1,123 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v27-fiesta",
+  "title": {
+    "es": "En el bar y de fiesta",
+    "en": "At the bar and partying"
+  },
+  "place": "plaza",
+  "speaker": "carmen",
+  "after": "z1.q7-carta",
+  "words": [
+    {
+      "slug": "la-cana",
+      "es": "la caña",
+      "en": "small beer",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Una caña y un vino, por favor.",
+        "en": "A small beer and a wine, please."
+      }
+    },
+    {
+      "slug": "la-cuenta",
+      "es": "la cuenta",
+      "en": "the bill (restaurant)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Nos trae la cuenta, por favor?",
+        "en": "Could you bring us the bill, please?"
+      }
+    },
+    {
+      "slug": "la-racion",
+      "es": "la ración",
+      "en": "portion (to share)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pedimos una ración de calamares.",
+        "en": "We ordered a portion of squid."
+      }
+    },
+    {
+      "slug": "la-propina",
+      "es": "la propina",
+      "en": "tip (money)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En España la propina no es obligatoria.",
+        "en": "In Spain tipping isn’t compulsory."
+      }
+    },
+    {
+      "slug": "la-tortilla-de-patatas",
+      "es": "la tortilla de patatas",
+      "en": "Spanish omelette",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi madre hace la mejor tortilla de patatas.",
+        "en": "My mother makes the best Spanish omelette."
+      }
+    },
+    {
+      "slug": "invitar",
+      "es": "invitar",
+      "en": "to treat (pay for someone)",
+      "partOfSpeech": "verb",
+      "gap": "invito",
+      "example": {
+        "es": "Hoy invito yo.",
+        "en": "It’s my treat today."
+      }
+    },
+    {
+      "slug": "que-aproveche",
+      "es": "¡que aproveche!",
+      "en": "enjoy your meal!",
+      "partOfSpeech": "chunk",
+      "gap": "Que aproveche",
+      "example": {
+        "es": "¡Que aproveche! —Gracias, igualmente.",
+        "en": "Enjoy your meal! —Thanks, you too."
+      }
+    },
+    {
+      "slug": "el-cumpleanos",
+      "es": "el cumpleaños",
+      "en": "birthday",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mañana es mi cumpleaños.",
+        "en": "Tomorrow is my birthday."
+      }
+    },
+    {
+      "slug": "el-novio",
+      "es": "el novio",
+      "en": "boyfriend",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi novio se llama Javi.",
+        "en": "My boyfriend is called Javi."
+      }
+    },
+    {
+      "slug": "el-mejor-amigo",
+      "es": "el mejor amigo",
+      "en": "best friend",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Carlos es mi mejor amigo desde el colegio.",
+        "en": "Carlos has been my best friend since school."
+      }
+    }
+  ]
+}

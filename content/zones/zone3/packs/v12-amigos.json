@@ -2,24 +2,13 @@
   "review": "not_reviewed",
   "id": "z3.v12-amigos",
   "title": {
-    "es": "Amigos y pareja",
-    "en": "Friends and relationships"
+    "es": "Amigos y emociones",
+    "en": "Friends and feelings"
   },
   "place": "toledo",
   "speaker": "gonzalo",
   "after": "z3.q3-gente",
   "words": [
-    {
-      "slug": "el-novio",
-      "es": "el novio",
-      "en": "boyfriend",
-      "gender": "m",
-      "partOfSpeech": "noun",
-      "example": {
-        "es": "Mi novio se llama Javi.",
-        "en": "My boyfriend is called Javi."
-      }
-    },
     {
       "slug": "el-conocido",
       "es": "el conocido",
@@ -29,17 +18,6 @@
       "example": {
         "es": "No es un amigo, es un conocido.",
         "en": "He’s not a friend, he’s an acquaintance."
-      }
-    },
-    {
-      "slug": "casarse",
-      "es": "casarse",
-      "en": "to get married",
-      "partOfSpeech": "verb",
-      "gap": "casamos",
-      "example": {
-        "es": "Nos casamos el año que viene.",
-        "en": "We’re getting married next year."
       }
     },
     {
@@ -54,50 +32,6 @@
       }
     },
     {
-      "slug": "quedar-con",
-      "es": "quedar con",
-      "en": "to meet up with",
-      "partOfSpeech": "chunk",
-      "gap": "quedado con",
-      "example": {
-        "es": "He quedado con Ana a las ocho.",
-        "en": "I’ve arranged to meet Ana at eight."
-      }
-    },
-    {
-      "slug": "la-boda",
-      "es": "la boda",
-      "en": "wedding",
-      "gender": "f",
-      "partOfSpeech": "noun",
-      "example": {
-        "es": "La boda es en un pueblo de Toledo.",
-        "en": "The wedding is in a village near Toledo."
-      }
-    },
-    {
-      "slug": "el-mejor-amigo",
-      "es": "el mejor amigo",
-      "en": "best friend",
-      "gender": "m",
-      "partOfSpeech": "noun",
-      "example": {
-        "es": "Carlos es mi mejor amigo desde el colegio.",
-        "en": "Carlos has been my best friend since school."
-      }
-    },
-    {
-      "slug": "el-companero-de-piso",
-      "es": "el compañero de piso",
-      "en": "flatmate",
-      "gender": "m",
-      "partOfSpeech": "noun",
-      "example": {
-        "es": "Mi compañero de piso cocina fatal.",
-        "en": "My flatmate is a terrible cook."
-      }
-    },
-    {
       "slug": "presentar",
       "es": "presentar",
       "en": "to introduce (someone)",
@@ -106,28 +40,6 @@
       "example": {
         "es": "Te presento a mi amiga Lucía.",
         "en": "Let me introduce my friend Lucía."
-      }
-    },
-    {
-      "slug": "el-beso",
-      "es": "el beso",
-      "en": "kiss",
-      "gender": "m",
-      "partOfSpeech": "noun",
-      "example": {
-        "es": "Dame un beso antes de irte.",
-        "en": "Give me a kiss before you go."
-      }
-    },
-    {
-      "slug": "el-cumpleanos",
-      "es": "el cumpleaños",
-      "en": "birthday",
-      "gender": "m",
-      "partOfSpeech": "noun",
-      "example": {
-        "es": "Mañana es mi cumpleaños.",
-        "en": "Tomorrow is my birthday."
       }
     },
     {
@@ -162,6 +74,71 @@
       "example": {
         "es": "Abrázame fuerte.",
         "en": "Hug me tight."
+      }
+    },
+    {
+      "slug": "confundido",
+      "es": "confundido",
+      "en": "confused",
+      "partOfSpeech": "adj",
+      "gap": "confundida",
+      "example": {
+        "es": "Estoy un poco confundida con el horario del tren.",
+        "en": "I’m a bit confused by the train timetable."
+      }
+    },
+    {
+      "slug": "cabreado",
+      "es": "cabreado",
+      "en": "cross (annoyed)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Está cabreado con su jefe.",
+        "en": "He’s cross with his boss."
+      }
+    },
+    {
+      "slug": "tranquilizarse",
+      "es": "tranquilizarse",
+      "en": "to calm down",
+      "partOfSpeech": "verb",
+      "gap": "Tranquilízate",
+      "example": {
+        "es": "Tranquilízate, no pasa nada.",
+        "en": "Calm down, it’s all right."
+      }
+    },
+    {
+      "slug": "molestar",
+      "es": "molestar",
+      "en": "to bother",
+      "partOfSpeech": "verb",
+      "gap": "molesta",
+      "example": {
+        "es": "¿Te molesta la música?",
+        "en": "Does the music bother you?"
+      }
+    },
+    {
+      "slug": "llevarse-un-susto",
+      "es": "llevarse un susto",
+      "en": "to get a fright",
+      "partOfSpeech": "chunk",
+      "gap": "llevé un susto",
+      "example": {
+        "es": "Me llevé un susto enorme.",
+        "en": "I got a huge fright."
+      }
+    },
+    {
+      "slug": "la-emocion",
+      "es": "la emoción",
+      "en": "emotion",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lloré de emoción.",
+        "en": "I cried with emotion."
       }
     }
   ]

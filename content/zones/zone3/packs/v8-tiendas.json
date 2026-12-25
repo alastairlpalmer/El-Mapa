@@ -2,46 +2,13 @@
   "review": "not_reviewed",
   "id": "z3.v8-tiendas",
   "title": {
-    "es": "De compras",
-    "en": "Shopping"
+    "es": "Tiendas y servicios",
+    "en": "Shops and services"
   },
   "place": "zocodover",
   "speaker": "leonor",
   "after": "z3.q2-zocodover",
   "words": [
-    {
-      "slug": "el-probador",
-      "es": "el probador",
-      "en": "fitting room",
-      "gender": "m",
-      "partOfSpeech": "noun",
-      "gap": "probadores",
-      "example": {
-        "es": "¿Dónde están los probadores?",
-        "en": "Where are the fitting rooms?"
-      }
-    },
-    {
-      "slug": "probarse",
-      "es": "probarse",
-      "en": "to try on",
-      "partOfSpeech": "verb",
-      "gap": "probar",
-      "example": {
-        "es": "¿Me lo puedo probar?",
-        "en": "Can I try it on?"
-      }
-    },
-    {
-      "slug": "devolver",
-      "es": "devolver",
-      "en": "to return (an item)",
-      "partOfSpeech": "verb",
-      "example": {
-        "es": "Quiero devolver estos zapatos.",
-        "en": "I want to return these shoes."
-      }
-    },
     {
       "slug": "el-ticket",
       "es": "el ticket",
@@ -51,17 +18,6 @@
       "example": {
         "es": "Sin el ticket no te devuelven el dinero.",
         "en": "Without the receipt they won’t refund you."
-      }
-    },
-    {
-      "slug": "las-rebajas",
-      "es": "las rebajas",
-      "en": "the sales",
-      "gender": "f",
-      "partOfSpeech": "noun",
-      "example": {
-        "es": "En enero empiezan las rebajas.",
-        "en": "The sales start in January."
       }
     },
     {
@@ -76,16 +32,6 @@
       }
     },
     {
-      "slug": "pagar-con-tarjeta",
-      "es": "pagar con tarjeta",
-      "en": "to pay by card",
-      "partOfSpeech": "chunk",
-      "example": {
-        "es": "¿Puedo pagar con tarjeta?",
-        "en": "Can I pay by card?"
-      }
-    },
-    {
       "slug": "el-escaparate",
       "es": "el escaparate",
       "en": "shop window",
@@ -94,17 +40,6 @@
       "example": {
         "es": "Me encanta el vestido del escaparate.",
         "en": "I love the dress in the window."
-      }
-    },
-    {
-      "slug": "el-centro-comercial",
-      "es": "el centro comercial",
-      "en": "shopping centre",
-      "gender": "m",
-      "partOfSpeech": "noun",
-      "example": {
-        "es": "Vamos al centro comercial esta tarde.",
-        "en": "Let’s go to the shopping centre this afternoon."
       }
     },
     {
@@ -128,17 +63,6 @@
       }
     },
     {
-      "slug": "el-dependiente",
-      "es": "el dependiente",
-      "en": "shop assistant",
-      "gender": "m",
-      "partOfSpeech": "noun",
-      "example": {
-        "es": "El dependiente es muy amable.",
-        "en": "The shop assistant is very kind."
-      }
-    },
-    {
       "slug": "el-carrito",
       "es": "el carrito",
       "en": "shopping trolley",
@@ -147,6 +71,103 @@
       "example": {
         "es": "Coge un carrito, vamos a comprar mucho.",
         "en": "Get a trolley, we’re buying a lot."
+      }
+    },
+    {
+      "slug": "abrir-una-cuenta",
+      "es": "abrir una cuenta",
+      "en": "to open an account",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Quiero abrir una cuenta, por favor.",
+        "en": "I’d like to open an account, please."
+      }
+    },
+    {
+      "slug": "la-averia",
+      "es": "la avería",
+      "en": "breakdown (fault)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay una avería en la lavadora.",
+        "en": "The washing machine has broken down."
+      }
+    },
+    {
+      "slug": "arreglar",
+      "es": "arreglar",
+      "en": "to fix (repair)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Puedes arreglar mi bici?",
+        "en": "Can you fix my bike?"
+      }
+    },
+    {
+      "slug": "el-fontanero",
+      "es": "el fontanero",
+      "en": "plumber",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Viene el fontanero a las cinco.",
+        "en": "The plumber is coming at five."
+      }
+    },
+    {
+      "slug": "el-taller",
+      "es": "el taller",
+      "en": "garage (car repair)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El coche está en el taller.",
+        "en": "The car is at the garage."
+      }
+    },
+    {
+      "slug": "la-tintoreria",
+      "es": "la tintorería",
+      "en": "dry cleaner’s",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Dejo la chaqueta en la tintorería.",
+        "en": "I’m leaving the jacket at the dry cleaner’s."
+      }
+    },
+    {
+      "slug": "funcionar",
+      "es": "funcionar",
+      "en": "to work (machine)",
+      "partOfSpeech": "verb",
+      "gap": "funciona",
+      "example": {
+        "es": "La impresora no funciona.",
+        "en": "The printer isn’t working."
+      }
+    },
+    {
+      "slug": "el-cerrajero",
+      "es": "el cerrajero",
+      "en": "locksmith",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Llama al cerrajero, no puedo entrar.",
+        "en": "Call the locksmith, I can’t get in."
+      }
+    },
+    {
+      "slug": "el-codigo-postal",
+      "es": "el código postal",
+      "en": "postcode",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Cuál es tu código postal?",
+        "en": "What’s your postcode?"
       }
     }
   ]

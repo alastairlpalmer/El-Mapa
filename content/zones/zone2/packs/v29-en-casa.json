@@ -1,0 +1,163 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v29-en-casa",
+  "title": {
+    "es": "Las tareas de casa",
+    "en": "Housework"
+  },
+  "place": "roncesvalles",
+  "speaker": "maite",
+  "after": "z2.q1-etapa",
+  "words": [
+    {
+      "slug": "fregar-los-platos",
+      "es": "fregar los platos",
+      "en": "to do the washing-up",
+      "partOfSpeech": "chunk",
+      "gap": "friega los platos",
+      "example": {
+        "es": "¿Quién friega los platos hoy?",
+        "en": "Who’s doing the washing-up today?"
+      }
+    },
+    {
+      "slug": "hacer-la-cama",
+      "es": "hacer la cama",
+      "en": "to make the bed",
+      "partOfSpeech": "chunk",
+      "gap": "Haz la cama",
+      "example": {
+        "es": "Haz la cama antes de salir.",
+        "en": "Make the bed before you go out."
+      }
+    },
+    {
+      "slug": "planchar",
+      "es": "planchar",
+      "en": "to iron",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Odio planchar camisas.",
+        "en": "I hate ironing shirts."
+      }
+    },
+    {
+      "slug": "sacar-la-basura",
+      "es": "sacar la basura",
+      "en": "to take the rubbish out",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Puedes sacar la basura esta noche?",
+        "en": "Can you take the rubbish out tonight?"
+      }
+    },
+    {
+      "slug": "poner-la-lavadora",
+      "es": "poner la lavadora",
+      "en": "to put a wash on",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tengo que poner la lavadora.",
+        "en": "I have to put a wash on."
+      }
+    },
+    {
+      "slug": "ordenar",
+      "es": "ordenar",
+      "en": "to tidy",
+      "partOfSpeech": "verb",
+      "gap": "Ordena",
+      "example": {
+        "es": "Ordena tu cuarto, por favor.",
+        "en": "Tidy your room, please."
+      }
+    },
+    {
+      "slug": "barrer",
+      "es": "barrer",
+      "en": "to sweep",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Voy a barrer la cocina.",
+        "en": "I’m going to sweep the kitchen."
+      }
+    },
+    {
+      "slug": "el-pasillo",
+      "es": "el pasillo",
+      "en": "corridor",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La luz del pasillo no funciona.",
+        "en": "The corridor light doesn’t work."
+      }
+    },
+    {
+      "slug": "la-calefaccion",
+      "es": "la calefacción",
+      "en": "heating",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Puedes encender la calefacción?",
+        "en": "Can you turn on the heating?"
+      }
+    },
+    {
+      "slug": "la-manta",
+      "es": "la manta",
+      "en": "blanket",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo frío, ¿me das una manta?",
+        "en": "I’m cold, can you give me a blanket?"
+      }
+    },
+    {
+      "slug": "quedarse-en-casa",
+      "es": "quedarse en casa",
+      "en": "to stay in (at home)",
+      "partOfSpeech": "chunk",
+      "gap": "quedarme en casa",
+      "example": {
+        "es": "Hoy prefiero quedarme en casa.",
+        "en": "Today I’d rather stay in."
+      }
+    },
+    {
+      "slug": "el-microondas",
+      "es": "el microondas",
+      "en": "microwave",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pon el café en el microondas un minuto.",
+        "en": "Put the coffee in the microwave for a minute."
+      }
+    },
+    {
+      "slug": "la-sarten",
+      "es": "la sartén",
+      "en": "frying pan",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pon aceite en la sartén.",
+        "en": "Put oil in the frying pan."
+      }
+    },
+    {
+      "slug": "el-grifo",
+      "es": "el grifo",
+      "en": "tap",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Cierra el grifo, por favor.",
+        "en": "Turn off the tap, please."
+      }
+    }
+  ]
+}

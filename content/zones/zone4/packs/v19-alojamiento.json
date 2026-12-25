@@ -64,17 +64,6 @@
       }
     },
     {
-      "slug": "la-excursion",
-      "es": "la excursión",
-      "en": "day trip",
-      "gender": "f",
-      "partOfSpeech": "noun",
-      "example": {
-        "es": "Mañana hacemos una excursión a Segovia.",
-        "en": "Tomorrow we’re doing a day trip to Segovia."
-      }
-    },
-    {
       "slug": "la-oficina-de-turismo",
       "es": "la oficina de turismo",
       "en": "tourist office",
@@ -86,27 +75,6 @@
       }
     },
     {
-      "slug": "hacer-la-maleta",
-      "es": "hacer la maleta",
-      "en": "to pack (a suitcase)",
-      "partOfSpeech": "chunk",
-      "gap": "hecho la maleta",
-      "example": {
-        "es": "Todavía no he hecho la maleta.",
-        "en": "I still haven’t packed."
-      }
-    },
-    {
-      "slug": "de-ida-y-vuelta",
-      "es": "de ida y vuelta",
-      "en": "return (ticket)",
-      "partOfSpeech": "chunk",
-      "example": {
-        "es": "Un billete de ida y vuelta a Sevilla, por favor.",
-        "en": "A return ticket to Seville, please."
-      }
-    },
-    {
       "slug": "el-destino",
       "es": "el destino",
       "en": "destination",
@@ -115,17 +83,6 @@
       "example": {
         "es": "¿Cuál es tu destino favorito?",
         "en": "What’s your favourite destination?"
-      }
-    },
-    {
-      "slug": "disfrutar",
-      "es": "disfrutar",
-      "en": "to enjoy",
-      "partOfSpeech": "verb",
-      "gap": "Disfrutad",
-      "example": {
-        "es": "¡Disfrutad mucho del viaje!",
-        "en": "Enjoy the trip!"
       }
     },
     {

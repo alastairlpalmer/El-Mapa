@@ -10,39 +10,6 @@
   "after": "z3.q5-futuro",
   "words": [
     {
-      "slug": "el-periodico",
-      "es": "el periódico",
-      "en": "newspaper",
-      "gender": "m",
-      "partOfSpeech": "noun",
-      "example": {
-        "es": "Mi abuelo lee el periódico cada mañana.",
-        "en": "My grandfather reads the paper every morning."
-      }
-    },
-    {
-      "slug": "la-revista",
-      "es": "la revista",
-      "en": "magazine",
-      "gender": "f",
-      "partOfSpeech": "noun",
-      "example": {
-        "es": "Compro una revista para el tren.",
-        "en": "I’m buying a magazine for the train."
-      }
-    },
-    {
-      "slug": "la-pelicula",
-      "es": "la película",
-      "en": "film",
-      "gender": "f",
-      "partOfSpeech": "noun",
-      "example": {
-        "es": "Anoche vimos una película de miedo.",
-        "en": "Last night we watched a horror film."
-      }
-    },
-    {
       "slug": "el-anuncio",
       "es": "el anuncio",
       "en": "advert",
@@ -63,16 +30,6 @@
       "example": {
         "es": "El presentador habla muy rápido.",
         "en": "The presenter talks very fast."
-      }
-    },
-    {
-      "slug": "famoso",
-      "es": "famoso",
-      "en": "famous",
-      "partOfSpeech": "adj",
-      "example": {
-        "es": "Es un actor muy famoso.",
-        "en": "He’s a very famous actor."
       }
     },
     {
@@ -117,28 +74,6 @@
       "example": {
         "es": "Mi primo salió en la tele.",
         "en": "My cousin was on TV."
-      }
-    },
-    {
-      "slug": "la-tele",
-      "es": "la tele",
-      "en": "telly",
-      "gender": "f",
-      "partOfSpeech": "noun",
-      "example": {
-        "es": "¿Qué ponen hoy en la tele?",
-        "en": "What’s on telly today?"
-      }
-    },
-    {
-      "slug": "la-radio",
-      "es": "la radio",
-      "en": "radio",
-      "gender": "f",
-      "partOfSpeech": "noun",
-      "example": {
-        "es": "Escucho la radio en el coche.",
-        "en": "I listen to the radio in the car."
       }
     }
   ]

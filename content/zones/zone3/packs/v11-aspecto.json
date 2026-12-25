@@ -10,47 +10,6 @@
   "after": "z3.q3-gente",
   "words": [
     {
-      "slug": "fuerte",
-      "es": "fuerte",
-      "en": "strong",
-      "partOfSpeech": "adj",
-      "example": {
-        "es": "Es un chico alto y fuerte.",
-        "en": "He’s a tall, strong boy."
-      }
-    },
-    {
-      "slug": "calvo",
-      "es": "calvo",
-      "en": "bald",
-      "partOfSpeech": "adj",
-      "example": {
-        "es": "Mi tío está calvo.",
-        "en": "My uncle is bald."
-      }
-    },
-    {
-      "slug": "el-bigote",
-      "es": "el bigote",
-      "en": "moustache",
-      "gender": "m",
-      "partOfSpeech": "noun",
-      "example": {
-        "es": "Mi abuelo tenía bigote.",
-        "en": "My grandfather had a moustache."
-      }
-    },
-    {
-      "slug": "rizado",
-      "es": "rizado",
-      "en": "curly",
-      "partOfSpeech": "adj",
-      "example": {
-        "es": "Mi hija tiene el pelo rizado.",
-        "en": "My daughter has curly hair."
-      }
-    },
-    {
       "slug": "liso",
       "es": "liso",
       "en": "straight (hair)",
@@ -58,17 +17,6 @@
       "example": {
         "es": "Tiene el pelo liso y negro.",
         "en": "She has straight black hair."
-      }
-    },
-    {
-      "slug": "pelirrojo",
-      "es": "pelirrojo",
-      "en": "red-haired",
-      "partOfSpeech": "adj",
-      "gap": "pelirroja",
-      "example": {
-        "es": "Su hija es pelirroja.",
-        "en": "His daughter is a redhead."
       }
     },
     {
