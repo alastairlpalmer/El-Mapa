@@ -135,5 +135,61 @@
       },
       "gap": "darte explicaciones"
     }
+  ],
+  "chat": [
+    {
+      "es": "Ayer te esperé una hora en el café y no viniste.",
+      "en": "Yesterday I waited an hour for you at the café and you didn’t come.",
+      "reply": {
+        "es": "Lo siento mucho. Fue un malentendido con la hora.",
+        "en": "I’m really sorry. It was a mix-up about the time."
+      },
+      "wrong": [
+        {
+          "es": "Me encanta ese café, es muy bonito.",
+          "en": "I love that café, it’s very nice."
+        },
+        {
+          "es": "Vivo allí desde el año pasado.",
+          "en": "I’ve lived there since last year."
+        }
+      ]
+    },
+    {
+      "es": "Ya, pero podías haberme llamado.",
+      "en": "Sure, but you could have called me.",
+      "reply": {
+        "es": "Tienes razón, culpa mía. No era mi intención.",
+        "en": "You’re right, my fault. I didn’t mean to."
+      },
+      "wrong": [
+        {
+          "es": "Tienes razón, el tren es más rápido.",
+          "en": "You’re right, the train is quicker."
+        },
+        {
+          "es": "Sí, la tortilla lleva cebolla.",
+          "en": "Yes, the tortilla has onion."
+        }
+      ]
+    },
+    {
+      "es": "Bueno, vale. Pero la próxima vez avísame.",
+      "en": "Well, OK. But next time let me know.",
+      "reply": {
+        "es": "Claro. Te prometo que no volverá a pasar.",
+        "en": "Of course. I promise it won’t happen again."
+      },
+      "wrong": [
+        {
+          "es": "Claro. El museo cierra los lunes.",
+          "en": "Sure. The museum closes on Mondays."
+        },
+        {
+          "es": "Claro. Mi hermana vive en Puebla.",
+          "en": "Sure. My sister lives in Puebla."
+        }
+      ]
+    }
   ]
 }

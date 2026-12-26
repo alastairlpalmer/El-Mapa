@@ -164,5 +164,61 @@
       },
       "gap": "está de un humor de perros"
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Qué tal lo llevas? Te veo mala cara.",
+      "en": "How are you coping? You look rough.",
+      "reply": {
+        "es": "Regular. Estoy hasta arriba de trabajo.",
+        "en": "So-so. I’m snowed under with work."
+      },
+      "wrong": [
+        {
+          "es": "Dos billetes para Salamanca, por favor.",
+          "en": "Two tickets to Salamanca, please."
+        },
+        {
+          "es": "Sí, el río es muy bonito aquí.",
+          "en": "Yes, the river is very pretty here."
+        }
+      ]
+    },
+    {
+      "es": "Pues mi amo está de un humor de perros hoy.",
+      "en": "Well, my master is in a filthy mood today.",
+      "reply": {
+        "es": "¿Y eso? ¿Qué le pasa?",
+        "en": "How come? What’s wrong with him?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, me encantan las películas.",
+          "en": "Yes, I love films."
+        },
+        {
+          "es": "No, hoy no tengo clase de inglés.",
+          "en": "No, I’ve got no English class today."
+        }
+      ]
+    },
+    {
+      "es": "Le robé una salchicha. Y ahora me siento culpable.",
+      "en": "I stole a sausage from him. And now I feel guilty.",
+      "reply": {
+        "es": "Pídele perdón y se acaba el mal rollo.",
+        "en": "Say sorry and the bad vibes will be over."
+      },
+      "wrong": [
+        {
+          "es": "El tren de Madrid sale a las cinco.",
+          "en": "The Madrid train leaves at five."
+        },
+        {
+          "es": "Sí, mi tía vive en una casa grande.",
+          "en": "Yes, my aunt lives in a big house."
+        }
+      ]
+    }
   ]
 }

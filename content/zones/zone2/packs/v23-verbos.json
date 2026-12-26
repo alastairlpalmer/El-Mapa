@@ -150,5 +150,61 @@
       },
       "gap": "cuenta"
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Sabes a qué hora abren las tiendas?",
+      "en": "Do you know what time the shops open?",
+      "reply": {
+        "es": "Creo que a las diez. Quiero comprar recuerdos.",
+        "en": "At ten, I think. I want to buy souvenirs."
+      },
+      "wrong": [
+        {
+          "es": "Porque estoy muy {g:cansado|cansada}.",
+          "en": "Because I’m very tired."
+        },
+        {
+          "es": "En el norte de Galicia, cerca de Lugo.",
+          "en": "In the north of Galicia, near Lugo."
+        }
+      ]
+    },
+    {
+      "es": "En la Rúa do Franco venden cosas muy bonitas.",
+      "en": "They sell really nice things on Rúa do Franco.",
+      "reply": {
+        "es": "Genial. ¿Me explicas cómo llegar?",
+        "en": "Great. Can you tell me how to get there?"
+      },
+      "wrong": [
+        {
+          "es": "No, mi hermano es más alto.",
+          "en": "No, my brother is taller."
+        },
+        {
+          "es": "Sí, ayer dormí nueve horas.",
+          "en": "Yes, I slept nine hours yesterday."
+        }
+      ]
+    },
+    {
+      "es": "Mejor vamos juntos. ¿Paramos a tomar un café antes?",
+      "en": "Let’s go together. Shall we stop for a coffee first?",
+      "reply": {
+        "es": "Sí, y compartimos un trozo de tarta.",
+        "en": "Yes, and let’s share a piece of cake."
+      },
+      "wrong": [
+        {
+          "es": "No, mi habitación está arriba.",
+          "en": "No, my room is upstairs."
+        },
+        {
+          "es": "Sí, el tren va a Madrid.",
+          "en": "Yes, the train goes to Madrid."
+        }
+      ]
+    }
   ]
 }

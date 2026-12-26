@@ -163,5 +163,61 @@
       },
       "gap": "despisté"
     }
+  ],
+  "chat": [
+    {
+      "es": "Tienes cara de preocupación. ¿Qué te pasa?",
+      "en": "You look worried. What’s wrong?",
+      "reply": {
+        "es": "Ayer me despisté y perdí el tren.",
+        "en": "Yesterday I got distracted and missed the train."
+      },
+      "wrong": [
+        {
+          "es": "Me encantan los libros de historia.",
+          "en": "I love history books."
+        },
+        {
+          "es": "En la calle Mayor, número diez.",
+          "en": "On Calle Mayor, number ten."
+        }
+      ]
+    },
+    {
+      "es": "No te rayes. Hay más trenes.",
+      "en": "Don’t overthink it. There are more trains.",
+      "reply": {
+        "es": "Ya, pero llegué tarde a una entrevista.",
+        "en": "Yes, but I was late for an interview."
+      },
+      "wrong": [
+        {
+          "es": "Ya, pero a mí me gusta más el té.",
+          "en": "Yes, but I prefer tea."
+        },
+        {
+          "es": "Sí, la cena está en la nevera.",
+          "en": "Yes, dinner is in the fridge."
+        }
+      ]
+    },
+    {
+      "es": "Vaya. Pero no te rindas; habrá más entrevistas.",
+      "en": "Oh. But don’t give up; there will be more interviews.",
+      "reply": {
+        "es": "Tienes razón. No me conformo con un no.",
+        "en": "You’re right. I won’t settle for a no."
+      },
+      "wrong": [
+        {
+          "es": "No, el museo abre a las diez.",
+          "en": "No, the museum opens at ten."
+        },
+        {
+          "es": "Sí, mi madre hace un pan buenísimo.",
+          "en": "Yes, my mum makes amazing bread."
+        }
+      ]
+    }
   ]
 }

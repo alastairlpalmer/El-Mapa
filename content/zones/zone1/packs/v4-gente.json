@@ -163,5 +163,61 @@
         "en": "Who is that boy in the square?"
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Quién es la señora de la foto?",
+      "en": "Who’s the lady in the photo?",
+      "reply": {
+        "es": "Es mi tía Rosa, de joven.",
+        "en": "It’s my aunt Rosa, when she was young."
+      },
+      "wrong": [
+        {
+          "es": "Son las cinco y cuarto.",
+          "en": "It’s quarter past five."
+        },
+        {
+          "es": "Sí, el pan está muy rico.",
+          "en": "Yes, the bread is very tasty."
+        }
+      ]
+    },
+    {
+      "es": "¡Qué guapa! ¿Y el chico que está con ella?",
+      "en": "She’s so pretty! And the young man with her?",
+      "reply": {
+        "es": "No sé. ¿Un amigo?",
+        "en": "I don’t know. A friend?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, mañana voy al mercado.",
+          "en": "Yes, I’m going to the market tomorrow."
+        },
+        {
+          "es": "No, hoy no hace calor.",
+          "en": "No, it isn’t hot today."
+        }
+      ]
+    },
+    {
+      "es": "¿Y tú tienes hermanos?",
+      "en": "And do you have brothers and sisters?",
+      "reply": {
+        "es": "No, pero tengo un primo de tu edad.",
+        "en": "No, but I have a cousin your age."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el bar está en la esquina.",
+          "en": "Yes, the bar is on the corner."
+        },
+        {
+          "es": "No, mi perro no come pan.",
+          "en": "No, my dog doesn’t eat bread."
+        }
+      ]
+    }
   ]
 }

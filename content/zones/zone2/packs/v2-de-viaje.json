@@ -165,5 +165,61 @@
       },
       "gap": "kilómetros"
     }
+  ],
+  "chat": [
+    {
+      "es": "Pamplona está llena de turistas hoy. ¿Qué visitamos primero?",
+      "en": "Pamplona is full of tourists today. What shall we visit first?",
+      "reply": {
+        "es": "La catedral. Lo dice la guía.",
+        "en": "The cathedral. The guidebook says so."
+      },
+      "wrong": [
+        {
+          "es": "Sí, ya tengo mucha hambre.",
+          "en": "Yes, I’m very hungry already."
+        },
+        {
+          "es": "Ayer, a las diez de la noche.",
+          "en": "Yesterday, at ten at night."
+        }
+      ]
+    },
+    {
+      "es": "Vale. Hay una visita guiada a las once.",
+      "en": "OK. There’s a guided tour at eleven.",
+      "reply": {
+        "es": "¡Genial! ¿Vamos con el grupo?",
+        "en": "Great! Shall we go with the group?"
+      },
+      "wrong": [
+        {
+          "es": "No, mi hermana es médica.",
+          "en": "No, my sister is a doctor."
+        },
+        {
+          "es": "Sí, la sopa está muy rica.",
+          "en": "Yes, the soup is delicious."
+        }
+      ]
+    },
+    {
+      "es": "¿Y mañana sigues hacia Puente la Reina?",
+      "en": "And tomorrow do you carry on to Puente la Reina?",
+      "reply": {
+        "es": "Sí, son unos veinticuatro kilómetros.",
+        "en": "Yes, it’s about twenty-four kilometres."
+      },
+      "wrong": [
+        {
+          "es": "No, gracias, ya he comido.",
+          "en": "No, thanks, I’ve already eaten."
+        },
+        {
+          "es": "Sí, me gusta mucho el color azul.",
+          "en": "Yes, I really like the colour blue."
+        }
+      ]
+    }
   ]
 }

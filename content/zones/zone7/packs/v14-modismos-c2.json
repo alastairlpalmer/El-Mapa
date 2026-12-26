@@ -159,5 +159,61 @@
       },
       "gap": "arrima el ascua a su sardina"
     }
+  ],
+  "chat": [
+    {
+      "es": "Mi padre ha perdido el texto del periódico. ¡Y me toca sacar las castañas del fuego!",
+      "en": "My father lost the paper’s text. And I must pull his chestnuts out of the fire!",
+      "reply": {
+        "es": "¡Vaya! ¿Y vas a decírselo claramente?",
+        "en": "Oh dear! And are you going to tell him straight?"
+      },
+      "wrong": [
+        {
+          "es": "No, el café de hoy está demasiado dulce.",
+          "en": "No, today’s coffee is too sweet."
+        },
+        {
+          "es": "Sí, mi tía llega mañana en barco.",
+          "en": "Yes, my aunt arrives by ship tomorrow."
+        }
+      ]
+    },
+    {
+      "es": "No sé cómo. Se enfada a la primera de cambio.",
+      "en": "I don’t know how. He gets angry at the drop of a hat.",
+      "reply": {
+        "es": "Pues hay que tener mano izquierda. Díselo con cariño.",
+        "en": "Then you need to be tactful. Tell him kindly."
+      },
+      "wrong": [
+        {
+          "es": "Pues mañana vamos al mercado muy temprano.",
+          "en": "Then tomorrow we’ll go to the market very early."
+        },
+        {
+          "es": "Sí, el barco inglés lleva tres días en el puerto.",
+          "en": "Yes, the English ship has been in port for three days."
+        }
+      ]
+    },
+    {
+      "es": "¿Y si le digo que no pasa nada, que fue culpa del viento?",
+      "en": "And what if I tell him it’s nothing, that the wind was to blame?",
+      "reply": {
+        "es": "No, no le dores la píldora. Dile la verdad.",
+        "en": "No, don’t sugar the pill. Tell him the truth."
+      },
+      "wrong": [
+        {
+          "es": "No, el café de Candela abre a las siete.",
+          "en": "No, Candela’s café opens at seven."
+        },
+        {
+          "es": "Sí, las gaviotas comen pescado del muelle.",
+          "en": "Yes, the seagulls eat fish from the quay."
+        }
+      ]
+    }
   ]
 }

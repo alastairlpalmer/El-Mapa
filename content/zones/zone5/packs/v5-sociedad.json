@@ -158,5 +158,61 @@
         "en": "Taxes have gone up again."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Dicen que pronto hay elecciones en el pueblo.",
+      "en": "They say there are elections in the village soon.",
+      "reply": {
+        "es": "Sí, en mayo. ¿Tú vas a votar?",
+        "en": "Yes, in May. Are you going to vote?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, me gusta el queso curado.",
+          "en": "Yes, I like cured cheese."
+        },
+        {
+          "es": "No, mi hermana no tiene perro.",
+          "en": "No, my sister hasn’t got a dog."
+        }
+      ]
+    },
+    {
+      "es": "¡Por supuesto! Quiero un alcalde justo y valiente.",
+      "en": "Of course! I want a fair, brave mayor.",
+      "reply": {
+        "es": "Yo también. Hay mucha pobreza en la zona.",
+        "en": "Me too. There’s a lot of poverty in the area."
+      },
+      "wrong": [
+        {
+          "es": "No, el tren llega a las diez.",
+          "en": "No, the train arrives at ten."
+        },
+        {
+          "es": "Sí, mañana voy a la piscina.",
+          "en": "Yes, I’m going to the pool tomorrow."
+        }
+      ]
+    },
+    {
+      "es": "Es verdad. ¿Y qué debe hacer el nuevo alcalde?",
+      "en": "True. And what should the new mayor do?",
+      "reply": {
+        "es": "Bajar los impuestos a la gente pobre.",
+        "en": "Lower taxes for poor people."
+      },
+      "wrong": [
+        {
+          "es": "En la plaza, al lado de la iglesia.",
+          "en": "In the square, next to the church."
+        },
+        {
+          "es": "Porque mi coche es muy viejo.",
+          "en": "Because my car is very old."
+        }
+      ]
+    }
   ]
 }

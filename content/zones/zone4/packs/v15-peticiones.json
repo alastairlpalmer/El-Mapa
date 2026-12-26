@@ -95,5 +95,61 @@
         "en": "Could we have two white coffees?"
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Buenas! ¿Qué os pongo?",
+      "en": "Hi! What can I get you?",
+      "reply": {
+        "es": "Nos pones dos cañas y una de patatas bravas.",
+        "en": "Could we have two small beers and some patatas bravas?"
+      },
+      "wrong": [
+        {
+          "es": "Vivimos en el centro desde marzo.",
+          "en": "We’ve lived in the centre since March."
+        },
+        {
+          "es": "Mi hermana trabaja en un hospital.",
+          "en": "My sister works in a hospital."
+        }
+      ]
+    },
+    {
+      "es": "Marchando. ¿Algo más?",
+      "en": "Coming right up. Anything else?",
+      "reply": {
+        "es": "Sí. Si no es mucha molestia, ¿te importaría bajar la música?",
+        "en": "Yes. If it’s no trouble, would you mind turning the music down?"
+      },
+      "wrong": [
+        {
+          "es": "Sí. Mi abuelo tiene noventa años y vive solo.",
+          "en": "Yes. My grandad is ninety and lives alone."
+        },
+        {
+          "es": "Sí. El examen de ayer fue muy difícil, la verdad.",
+          "en": "Yes. Yesterday’s exam was really hard, to be honest."
+        }
+      ]
+    },
+    {
+      "es": "Claro, ahora mismo. ¿Queréis algo de postre?",
+      "en": "Sure, right away. Do you want any dessert?",
+      "reply": {
+        "es": "No, gracias. ¿Me cobras, por favor?",
+        "en": "No, thanks. Can I pay, please?"
+      },
+      "wrong": [
+        {
+          "es": "No, gracias. ¿Dónde está la playa?",
+          "en": "No, thanks. Where’s the beach?"
+        },
+        {
+          "es": "No, gracias. Ya tengo coche.",
+          "en": "No, thanks. I’ve already got a car."
+        }
+      ]
+    }
   ]
 }

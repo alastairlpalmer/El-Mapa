@@ -150,5 +150,61 @@
         "en": "The church is from the twelfth century."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Perdona, ¿qué día es hoy?",
+      "en": "Sorry, what day is it today?",
+      "reply": {
+        "es": "Es jueves, veinticinco de julio.",
+        "en": "It’s Thursday, the twenty-fifth of July."
+      },
+      "wrong": [
+        {
+          "es": "Es de mi abuelo, es muy antiguo.",
+          "en": "It’s my grandad’s, it’s very old."
+        },
+        {
+          "es": "En el norte, cerca del mar.",
+          "en": "In the north, near the sea."
+        }
+      ]
+    },
+    {
+      "es": "¡Es el día de Santiago! Es festivo en Galicia.",
+      "en": "It’s Saint James’s Day! It’s a public holiday in Galicia.",
+      "reply": {
+        "es": "¡Qué suerte! Me encanta el verano aquí.",
+        "en": "How lucky! I love summer here."
+      },
+      "wrong": [
+        {
+          "es": "No, gracias, ya tengo una.",
+          "en": "No, thanks, I’ve already got one."
+        },
+        {
+          "es": "Sí, el autobús llega tarde.",
+          "en": "Yes, the bus is late."
+        }
+      ]
+    },
+    {
+      "es": "¿Y cuándo vuelves a casa?",
+      "en": "And when are you going back home?",
+      "reply": {
+        "es": "A finales de agosto, creo.",
+        "en": "At the end of August, I think."
+      },
+      "wrong": [
+        {
+          "es": "En tren, con mi hermano.",
+          "en": "By train, with my brother."
+        },
+        {
+          "es": "Sí, la catedral es muy alta.",
+          "en": "Yes, the cathedral is very tall."
+        }
+      ]
+    }
   ]
 }

@@ -169,5 +169,61 @@
         "en": "Her testimony was key in the trial."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Hoy el tribunal ha juzgado al impresor del barrio por un artículo.",
+      "en": "Today the court tried the local printer over an article.",
+      "reply": {
+        "es": "¿Y qué pedía el fiscal?",
+        "en": "And what was the prosecutor asking for?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, el pescado viene de Sanlúcar.",
+          "en": "Yes, the fish comes from Sanlúcar."
+        },
+        {
+          "es": "No, mi hermano no sabe leer.",
+          "en": "No, my brother can’t read."
+        }
+      ]
+    },
+    {
+      "es": "Dos años de cárcel. Pero no había ninguna prueba sólida.",
+      "en": "Two years in prison. But there was no solid evidence.",
+      "reply": {
+        "es": "Entonces debe valer la presunción de inocencia.",
+        "en": "Then the presumption of innocence must apply."
+      },
+      "wrong": [
+        {
+          "es": "Entonces vamos al café de Candela a cenar.",
+          "en": "Then let’s go to Candela’s café for dinner."
+        },
+        {
+          "es": "Sí, el barco inglés salió esta mañana del puerto.",
+          "en": "Yes, the English ship left the port this morning."
+        }
+      ]
+    },
+    {
+      "es": "Eso mismo defendí yo. Y al final, el juez lo absolvió.",
+      "en": "That’s exactly what I argued. And in the end, the judge acquitted him.",
+      "reply": {
+        "es": "¡Menos mal! Es una sentencia justa.",
+        "en": "Thank goodness! It’s a fair ruling."
+      },
+      "wrong": [
+        {
+          "es": "No, la tinta negra se acabó ayer.",
+          "en": "No, the black ink ran out yesterday."
+        },
+        {
+          "es": "Sí, mañana hay mercado en la plaza.",
+          "en": "Yes, there’s a market in the square tomorrow."
+        }
+      ]
+    }
   ]
 }

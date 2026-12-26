@@ -131,5 +131,61 @@
         "en": "With a split day, I eat at home and go back at four."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Qué tal tu nuevo trabajo? ¿Tienes contrato indefinido?",
+      "en": "How’s your new job? Have you got a permanent contract?",
+      "reply": {
+        "es": "No, de momento es un contrato temporal.",
+        "en": "No, for now it’s a temporary contract."
+      },
+      "wrong": [
+        {
+          "es": "No, mi hermana prefiere el mar.",
+          "en": "No, my sister prefers the sea."
+        },
+        {
+          "es": "Sí, el partido empieza a las nueve.",
+          "en": "Yes, the match starts at nine."
+        }
+      ]
+    },
+    {
+      "es": "Bueno, es un comienzo. ¿Y el ambiente laboral?",
+      "en": "Well, it’s a start. And the working atmosphere?",
+      "reply": {
+        "es": "Muy bueno. Mis compañeros son muy simpáticos.",
+        "en": "Very good. My colleagues are very nice."
+      },
+      "wrong": [
+        {
+          "es": "En la calle Alcalá, cerca del metro.",
+          "en": "On Calle Alcalá, near the metro."
+        },
+        {
+          "es": "Dos semanas en agosto, como siempre.",
+          "en": "Two weeks in August, as always."
+        }
+      ]
+    },
+    {
+      "es": "¡Qué bien! ¿Y el horario?",
+      "en": "Great! And the hours?",
+      "reply": {
+        "es": "Tengo jornada partida, así que como allí.",
+        "en": "I have a split working day, so I eat there."
+      },
+      "wrong": [
+        {
+          "es": "Tengo dos gatos y un perro en casa.",
+          "en": "I’ve got two cats and a dog at home."
+        },
+        {
+          "es": "Sí, el autobús para en la esquina.",
+          "en": "Yes, the bus stops at the corner."
+        }
+      ]
+    }
   ]
 }

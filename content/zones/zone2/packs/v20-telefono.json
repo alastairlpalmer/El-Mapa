@@ -139,5 +139,61 @@
         "en": "Can you turn on the light?"
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Tienes tres llamadas perdidas en el móvil.",
+      "en": "You’ve got three missed calls on your mobile.",
+      "reply": {
+        "es": "Sí, son de mi madre. Está preocupada.",
+        "en": "Yes, they’re from my mum. She’s worried."
+      },
+      "wrong": [
+        {
+          "es": "No, el pan está en la mesa.",
+          "en": "No, the bread is on the table."
+        },
+        {
+          "es": "Sí, caminé seis horas ayer.",
+          "en": "Yes, I walked for six hours yesterday."
+        }
+      ]
+    },
+    {
+      "es": "¿Por qué no la llamas?",
+      "en": "Why don’t you call her?",
+      "reply": {
+        "es": "Lo intento, pero está comunicando.",
+        "en": "I’m trying, but the line is engaged."
+      },
+      "wrong": [
+        {
+          "es": "Porque el bar abre a las ocho.",
+          "en": "Because the bar opens at eight."
+        },
+        {
+          "es": "Porque me gusta más el verano.",
+          "en": "Because I like summer better."
+        }
+      ]
+    },
+    {
+      "es": "Pues mándale un audio.",
+      "en": "Then send her a voice message.",
+      "reply": {
+        "es": "No puedo, estoy sin batería.",
+        "en": "I can’t, my battery’s dead."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la catedral es preciosa.",
+          "en": "Yes, the cathedral is beautiful."
+        },
+        {
+          "es": "No, la mochila pesa poco.",
+          "en": "No, the rucksack is light."
+        }
+      ]
+    }
   ]
 }

@@ -133,5 +133,61 @@
       },
       "gap": "Qué frío"
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Qué frío hace hoy! ¿Tienes frío?",
+      "en": "It’s so cold today! Are you cold?",
+      "reply": {
+        "es": "Sí, un poco. Necesito un abrigo.",
+        "en": "Yes, a bit. I need a coat."
+      },
+      "wrong": [
+        {
+          "es": "No, mi tía no está en casa.",
+          "en": "No, my aunt isn’t at home."
+        },
+        {
+          "es": "Sí, el pan es de Carmen.",
+          "en": "Yes, the bread is Carmen’s."
+        }
+      ]
+    },
+    {
+      "es": "Mi perro no quiere salir. Creo que está malo.",
+      "en": "My dog doesn’t want to go out. I think he’s ill.",
+      "reply": {
+        "es": "¡Pobre! ¿Lo llevas al veterinario?",
+        "en": "Poor thing! Are you taking him to the vet?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, el tren sale a las ocho.",
+          "en": "Yes, the train leaves at eight."
+        },
+        {
+          "es": "No, prefiero el café solo.",
+          "en": "No, I prefer black coffee."
+        }
+      ]
+    },
+    {
+      "es": "Mejor mañana. Hoy hace demasiado frío para salir.",
+      "en": "Better tomorrow. It’s too cold to go out today.",
+      "reply": {
+        "es": "Sí, tienes razón. Mejor mañana.",
+        "en": "Yes, you’re right. Tomorrow is better."
+      },
+      "wrong": [
+        {
+          "es": "No, mi madre es de Toledo.",
+          "en": "No, my mother is from Toledo."
+        },
+        {
+          "es": "Sí, dos kilos de naranjas.",
+          "en": "Yes, two kilos of oranges."
+        }
+      ]
+    }
   ]
 }

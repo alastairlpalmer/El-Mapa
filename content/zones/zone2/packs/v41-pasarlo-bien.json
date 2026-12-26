@@ -130,5 +130,61 @@
       },
       "gap": "me voy"
     }
+  ],
+  "chat": [
+    {
+      "es": "Esta noche vamos a la discoteca. ¿Te animas?",
+      "en": "We’re going to the club tonight. Are you up for it?",
+      "reply": {
+        "es": "Sí, pero primero tengo que cambiarme.",
+        "en": "Yes, but first I need to get changed."
+      },
+      "wrong": [
+        {
+          "es": "No, el agua está muy fría.",
+          "en": "No, the water is very cold."
+        },
+        {
+          "es": "Sí, mi tío vive en Cuenca.",
+          "en": "Yes, my uncle lives in Cuenca."
+        }
+      ]
+    },
+    {
+      "es": "Vale. ¿Picamos algo antes?",
+      "en": "OK. Shall we have a bite to eat first?",
+      "reply": {
+        "es": "Sí, unas tapas en la plaza.",
+        "en": "Yes, some tapas in the square."
+      },
+      "wrong": [
+        {
+          "es": "No, mi coche es pequeño.",
+          "en": "No, my car is small."
+        },
+        {
+          "es": "Sí, tengo tres primos.",
+          "en": "Yes, I’ve got three cousins."
+        }
+      ]
+    },
+    {
+      "es": "Perfecto. Te espero abajo en diez minutos.",
+      "en": "Perfect. I’ll wait for you downstairs in ten minutes.",
+      "reply": {
+        "es": "Vale, me arreglo y bajo.",
+        "en": "OK, I’ll get ready and come down."
+      },
+      "wrong": [
+        {
+          "es": "No, la bici es de mi hermano.",
+          "en": "No, the bike is my brother’s."
+        },
+        {
+          "es": "Sí, el museo es gratis.",
+          "en": "Yes, the museum is free."
+        }
+      ]
+    }
   ]
 }

@@ -116,5 +116,61 @@
       },
       "gap": "venga ya"
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Oye! Tengo una carta de Rosa para ti.",
+      "en": "Hey! I’ve got a letter from Rosa for you.",
+      "reply": {
+        "es": "¿De verdad? ¡Qué bien!",
+        "en": "Really? Great!"
+      },
+      "wrong": [
+        {
+          "es": "Sí, el bar cierra a las doce.",
+          "en": "Yes, the bar closes at twelve."
+        },
+        {
+          "es": "No, mi hermano es más alto.",
+          "en": "No, my brother is taller."
+        }
+      ]
+    },
+    {
+      "es": "Sí, mira. ¿Tú sabes dónde está Rosa?",
+      "en": "Yes, look. Do you know where Rosa is?",
+      "reply": {
+        "es": "No sé. Nadie lo sabe.",
+        "en": "I don’t know. Nobody knows."
+      },
+      "wrong": [
+        {
+          "es": "Sí, dos cafés, por favor.",
+          "en": "Yes, two coffees, please."
+        },
+        {
+          "es": "Me gusta mucho el verano.",
+          "en": "I really like summer."
+        }
+      ]
+    },
+    {
+      "es": "Mañana voy a la ciudad en moto. ¿Vienes conmigo?",
+      "en": "Tomorrow I’m going to the city by motorbike. Are you coming?",
+      "reply": {
+        "es": "¡Qué guay! Claro que voy.",
+        "en": "How cool! Of course I’m coming."
+      },
+      "wrong": [
+        {
+          "es": "Es de mi prima, se llama Ana.",
+          "en": "It’s my cousin’s, her name is Ana."
+        },
+        {
+          "es": "El pan está en la mesa.",
+          "en": "The bread is on the table."
+        }
+      ]
+    }
   ]
 }

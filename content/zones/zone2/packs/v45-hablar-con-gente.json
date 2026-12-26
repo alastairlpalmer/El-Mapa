@@ -164,5 +164,61 @@
       },
       "gap": "quién sabe"
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Hola! ¿Qué tal el viaje?",
+      "en": "Hi! How was the journey?",
+      "reply": {
+        "es": "Muy bien. ¿A que no sabes a quién vi?",
+        "en": "Very good. You’ll never guess who I saw."
+      },
+      "wrong": [
+        {
+          "es": "Sí, a las nueve en la plaza.",
+          "en": "Yes, at nine in the square."
+        },
+        {
+          "es": "No, prefiero el pescado.",
+          "en": "No, I prefer fish."
+        }
+      ]
+    },
+    {
+      "es": "¡Ni idea! ¿A quién?",
+      "en": "No idea! Who?",
+      "reply": {
+        "es": "¡A Iker! Y luego cenamos con él.",
+        "en": "Iker! And then we had dinner with him."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la ducha está libre.",
+          "en": "Yes, the shower is free."
+        },
+        {
+          "es": "No, mañana no trabajo.",
+          "en": "No, I’m not working tomorrow."
+        }
+      ]
+    },
+    {
+      "es": "¡Cuánto me alegro! ¿Y ahora qué vas a hacer?",
+      "en": "I’m so glad! And what are you going to do now?",
+      "reply": {
+        "es": "Tengo ganas de llegar a Santiago.",
+        "en": "I really want to get to Santiago."
+      },
+      "wrong": [
+        {
+          "es": "Es azul y muy pequeña.",
+          "en": "It’s blue and very small."
+        },
+        {
+          "es": "Con mi madre, el domingo.",
+          "en": "With my mum, on Sunday."
+        }
+      ]
+    }
   ]
 }

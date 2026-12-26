@@ -134,5 +134,61 @@
       },
       "gap": "tengo sueño"
     }
+  ],
+  "chat": [
+    {
+      "es": "Buenos días. Hoy estás de buen humor, ¿no?",
+      "en": "Morning. You’re in a good mood today, aren’t you?",
+      "reply": {
+        "es": "Sí, me siento muy bien hoy.",
+        "en": "Yes, I feel really good today."
+      },
+      "wrong": [
+        {
+          "es": "No, el baño está al fondo.",
+          "en": "No, the bathroom is at the back."
+        },
+        {
+          "es": "Sí, voy con mi hermano.",
+          "en": "Yes, I’m going with my brother."
+        }
+      ]
+    },
+    {
+      "es": "Ayer caminaste treinta kilómetros. ¡Qué bien!",
+      "en": "Yesterday you walked thirty kilometres. Well done!",
+      "reply": {
+        "es": "Sí, estoy muy {g:orgulloso|orgullosa}.",
+        "en": "Yes, I’m very proud."
+      },
+      "wrong": [
+        {
+          "es": "No, mi mochila es la azul.",
+          "en": "No, my rucksack is the blue one."
+        },
+        {
+          "es": "Sí, a las siete en la plaza.",
+          "en": "Yes, at seven in the square."
+        }
+      ]
+    },
+    {
+      "es": "Pero hoy llueve mucho y no podemos salir.",
+      "en": "But it’s pouring today and we can’t go out.",
+      "reply": {
+        "es": "¡Qué rabia! Quería caminar hoy.",
+        "en": "How annoying! I wanted to walk today."
+      },
+      "wrong": [
+        {
+          "es": "Sí, gracias, está muy rico.",
+          "en": "Yes, thanks, it’s delicious."
+        },
+        {
+          "es": "No, tengo dos en la mochila.",
+          "en": "No, I’ve got two in my rucksack."
+        }
+      ]
+    }
   ]
 }

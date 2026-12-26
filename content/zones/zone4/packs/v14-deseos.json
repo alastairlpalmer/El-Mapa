@@ -106,5 +106,61 @@
         "en": "I hope your dreams come true."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Mañana tengo la entrevista para el trabajo de mis sueños.",
+      "en": "Tomorrow I’ve got the interview for my dream job.",
+      "reply": {
+        "es": "¡Qué ilusión! ¡Que tengas suerte!",
+        "en": "How exciting! Good luck!"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué pena! ¿Ya no quedan entradas?",
+          "en": "What a pity! Are there no tickets left?"
+        },
+        {
+          "es": "Vale, te espero en la estación.",
+          "en": "OK, I’ll wait for you at the station."
+        }
+      ]
+    },
+    {
+      "es": "Gracias. Sueño con ese puesto desde hace años.",
+      "en": "Thanks. I’ve dreamt of that job for years.",
+      "reply": {
+        "es": "Seguro que te lo dan. Te lo mereces.",
+        "en": "I’m sure they’ll give it to you. You deserve it."
+      },
+      "wrong": [
+        {
+          "es": "Seguro que llueve. Coge el paraguas.",
+          "en": "It’s bound to rain. Take your umbrella."
+        },
+        {
+          "es": "Seguro que está cerrado. Es domingo.",
+          "en": "It’s bound to be closed. It’s Sunday."
+        }
+      ]
+    },
+    {
+      "es": "Bueno, me voy a dormir pronto. ¡Hasta mañana!",
+      "en": "Well, I’m going to bed early. See you tomorrow!",
+      "reply": {
+        "es": "¡Hasta mañana, que descanses!",
+        "en": "See you tomorrow, sleep well!"
+      },
+      "wrong": [
+        {
+          "es": "¡Hasta luego, que aproveche!",
+          "en": "See you, enjoy your meal!"
+        },
+        {
+          "es": "¡Claro, el bar está abierto!",
+          "en": "Sure, the bar is open!"
+        }
+      ]
+    }
   ]
 }

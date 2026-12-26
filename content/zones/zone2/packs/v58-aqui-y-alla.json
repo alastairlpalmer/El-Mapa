@@ -129,5 +129,61 @@
         "en": "I’ve never ever seen so much rain."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Cuál es el próximo pueblo?",
+      "en": "What’s the next village?",
+      "reply": {
+        "es": "Liñares, a tres kilómetros.",
+        "en": "Liñares, three kilometres away."
+      },
+      "wrong": [
+        {
+          "es": "Sí, me gusta el queso de aquí.",
+          "en": "Yes, I like the cheese here."
+        },
+        {
+          "es": "No, ayer dormí muy bien.",
+          "en": "No, I slept very well yesterday."
+        }
+      ]
+    },
+    {
+      "es": "¿Y dónde comemos? Aquí todo el mundo come pulpo.",
+      "en": "And where shall we eat? Everyone here eats octopus.",
+      "reply": {
+        "es": "En algún sitio con vistas, ¿no?",
+        "en": "Somewhere with a view, right?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, nací en junio, como mi padre.",
+          "en": "Yes, I was born in June, like my dad."
+        },
+        {
+          "es": "No, mi hermano es más bajo.",
+          "en": "No, my brother is shorter."
+        }
+      ]
+    },
+    {
+      "es": "Vale. ¿Y has probado el queso del Cebreiro?",
+      "en": "OK. And have you tried Cebreiro cheese?",
+      "reply": {
+        "es": "No, jamás lo he probado.",
+        "en": "No, I’ve never ever tried it."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el albergue está lleno.",
+          "en": "Yes, the hostel is full."
+        },
+        {
+          "es": "No, mañana voy a Sarria.",
+          "en": "No, tomorrow I’m going to Sarria."
+        }
+      ]
+    }
   ]
 }

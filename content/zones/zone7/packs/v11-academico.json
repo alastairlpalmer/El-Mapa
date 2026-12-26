@@ -148,5 +148,61 @@
         "en": "The source appears in the footnote."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Escribo un trabajo sobre la Constitución de 1812. Mi tesis es que cambió España.",
+      "en": "I’m writing a paper on the 1812 Constitution. My thesis is that it changed Spain.",
+      "reply": {
+        "es": "Interesante. ¿Y en qué fuentes te basas?",
+        "en": "Interesting. And what sources are you basing it on?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, el pan de esta panadería es excelente.",
+          "en": "Yes, the bread from this bakery is excellent."
+        },
+        {
+          "es": "No, el barco sale del muelle a las seis.",
+          "en": "No, the ship leaves the quay at six."
+        }
+      ]
+    },
+    {
+      "es": "En los diarios de las Cortes. Ahora tengo que cotejar varias ediciones.",
+      "en": "On the records of the Cortes. Now I have to compare several editions.",
+      "reply": {
+        "es": "Si quieres, te ayudo a revisar la bibliografía.",
+        "en": "If you like, I’ll help you check the bibliography."
+      },
+      "wrong": [
+        {
+          "es": "Si quieres, mañana vamos a la playa de la Caleta.",
+          "en": "If you like, we’ll go to La Caleta beach tomorrow."
+        },
+        {
+          "es": "Prefiero el vino de Jerez al de Rioja.",
+          "en": "I prefer sherry to Rioja."
+        }
+      ]
+    },
+    {
+      "es": "¡Gracias! Lo más difícil es el enfoque.",
+      "en": "Thanks! The hardest part is the approach.",
+      "reply": {
+        "es": "Yo empezaría por explicar la metodología.",
+        "en": "I’d start by explaining the methodology."
+      },
+      "wrong": [
+        {
+          "es": "La imprenta de Fermín abre a las ocho.",
+          "en": "Fermín’s print shop opens at eight."
+        },
+        {
+          "es": "Mi tía vive en una casa cerca del puerto.",
+          "en": "My aunt lives in a house near the port."
+        }
+      ]
+    }
   ]
 }

@@ -158,5 +158,61 @@
       },
       "gap": "qué os pongo"
     }
+  ],
+  "chat": [
+    {
+      "es": "En León, con cada bebida te ponen una tapa gratis. ¿Qué pedimos?",
+      "en": "In León you get a free tapa with every drink. What shall we order?",
+      "reply": {
+        "es": "Unas patatas bravas y unos calamares.",
+        "en": "Some patatas bravas and some squid."
+      },
+      "wrong": [
+        {
+          "es": "Mañana, después de la catedral.",
+          "en": "Tomorrow, after the cathedral."
+        },
+        {
+          "es": "Sí, mi hermano vive en León.",
+          "en": "Yes, my brother lives in León."
+        }
+      ]
+    },
+    {
+      "es": "¿Y para beber? ¿Una caña?",
+      "en": "And to drink? A small beer?",
+      "reply": {
+        "es": "No, para mí un agua con gas.",
+        "en": "No, a sparkling water for me."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la estación está cerca.",
+          "en": "Yes, the station is near."
+        },
+        {
+          "es": "No, el hotel está completo.",
+          "en": "No, the hotel is full."
+        }
+      ]
+    },
+    {
+      "es": "Están muy buenas. ¿Pedimos otra ronda?",
+      "en": "They’re really good. Shall we order another round?",
+      "reply": {
+        "es": "Vale, pero esta vez invito yo.",
+        "en": "OK, but this time it’s on me."
+      },
+      "wrong": [
+        {
+          "es": "No, vivo en el centro de Bilbao.",
+          "en": "No, I live in the centre of Bilbao."
+        },
+        {
+          "es": "Sí, llegamos ayer por la tarde.",
+          "en": "Yes, we arrived yesterday afternoon."
+        }
+      ]
+    }
   ]
 }

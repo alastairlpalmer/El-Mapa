@@ -142,5 +142,61 @@
         "en": "In December we eat with the whole family."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Cuándo empezaste el Camino?",
+      "en": "When did you start the Camino?",
+      "reply": {
+        "es": "Salí en abril y ya estamos en mayo.",
+        "en": "I set off in April and it’s already May."
+      },
+      "wrong": [
+        {
+          "es": "Con dos amigos de Madrid.",
+          "en": "With two friends from Madrid."
+        },
+        {
+          "es": "En la mochila, con el agua.",
+          "en": "In my rucksack, with the water."
+        }
+      ]
+    },
+    {
+      "es": "¿Y cuándo es tu cumpleaños?",
+      "en": "And when’s your birthday?",
+      "reply": {
+        "es": "En octubre, el día tres.",
+        "en": "In October, on the third."
+      },
+      "wrong": [
+        {
+          "es": "Sí, me encanta el pulpo.",
+          "en": "Yes, I love octopus."
+        },
+        {
+          "es": "No, vivo cerca del río.",
+          "en": "No, I live near the river."
+        }
+      ]
+    },
+    {
+      "es": "Yo quiero volver aquí en verano. ¿Y tú?",
+      "en": "I want to come back here in summer. And you?",
+      "reply": {
+        "es": "Yo prefiero venir en septiembre.",
+        "en": "I’d rather come in September."
+      },
+      "wrong": [
+        {
+          "es": "Yo tomo un café con leche.",
+          "en": "I’ll have a white coffee."
+        },
+        {
+          "es": "Yo vivo con mi hermana.",
+          "en": "I live with my sister."
+        }
+      ]
+    }
   ]
 }

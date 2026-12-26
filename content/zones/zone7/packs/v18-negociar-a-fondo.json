@@ -139,5 +139,61 @@
         "en": "Before I go, I want to tie up the loose ends."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Llevamos una semana de tira y afloja con los ingleses por el contrato de víveres.",
+      "en": "We’ve had a week of give and take with the English over the supplies contract.",
+      "reply": {
+        "es": "¿Y dónde está exactamente el problema?",
+        "en": "And where exactly is the problem?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, el pescado de Candela es fresquísimo.",
+          "en": "Yes, Candela’s fish is really fresh."
+        },
+        {
+          "es": "No, mi hermano vive en Sevilla.",
+          "en": "No, my brother lives in Seville."
+        }
+      ]
+    },
+    {
+      "es": "El quid de la cuestión es el precio. Estamos en un punto muerto.",
+      "en": "The crux of the matter is the price. We’re at a deadlock.",
+      "reply": {
+        "es": "¿Y no hay margen de maniobra?",
+        "en": "And is there no room for manoeuvre?"
+      },
+      "wrong": [
+        {
+          "es": "¿Y no hay pan en la despensa?",
+          "en": "And is there no bread in the pantry?"
+        },
+        {
+          "es": "Sí, la sesión empieza a las diez.",
+          "en": "Yes, the session starts at ten."
+        }
+      ]
+    },
+    {
+      "es": "Poco. Podemos ofrecer más tiempo de pago como contrapartida.",
+      "en": "Not much. We can offer more time to pay as something in return.",
+      "reply": {
+        "es": "Buena idea. Pero ojo con la letra pequeña.",
+        "en": "Good idea. But watch out for the small print."
+      },
+      "wrong": [
+        {
+          "es": "No, el café de la plaza cierra pronto.",
+          "en": "No, the café in the square closes early."
+        },
+        {
+          "es": "Sí, el capitán Hale habla muy despacio.",
+          "en": "Yes, Captain Hale speaks very slowly."
+        }
+      ]
+    }
   ]
 }

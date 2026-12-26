@@ -150,5 +150,61 @@
       },
       "gap": "alcanzado"
     }
+  ],
+  "chat": [
+    {
+      "es": "Yo valoro el valor por encima de todo. ¿Y tú?",
+      "en": "I value courage above all. And you?",
+      "reply": {
+        "es": "Yo, la sinceridad. No soporto las mentiras.",
+        "en": "Me, honesty. I can’t stand lies."
+      },
+      "wrong": [
+        {
+          "es": "Yo, el pescado. No como mucha carne.",
+          "en": "Me, fish. I don’t eat much meat."
+        },
+        {
+          "es": "A las seis, si no llueve mucho.",
+          "en": "At six, if it doesn’t rain much."
+        }
+      ]
+    },
+    {
+      "es": "Bien dicho. ¿Y qué querías lograr en este viaje?",
+      "en": "Well said. And what did you want to achieve on this trip?",
+      "reply": {
+        "es": "Superar mi miedo a hablar en español.",
+        "en": "To get over my fear of speaking Spanish."
+      },
+      "wrong": [
+        {
+          "es": "Un bocadillo de jamón y una cerveza.",
+          "en": "A ham sandwich and a beer."
+        },
+        {
+          "es": "En la estación, junto a la puerta.",
+          "en": "At the station, by the door."
+        }
+      ]
+    },
+    {
+      "es": "¿Y lo has conseguido?",
+      "en": "And have you managed it?",
+      "reply": {
+        "es": "Poco a poco. Ya me atrevo a pedir en los bares.",
+        "en": "Little by little. I now dare to order in bars."
+      },
+      "wrong": [
+        {
+          "es": "No, mi hermano trabaja en un banco.",
+          "en": "No, my brother works in a bank."
+        },
+        {
+          "es": "Sí, el tren llega a las nueve y media.",
+          "en": "Yes, the train arrives at half past nine."
+        }
+      ]
+    }
   ]
 }

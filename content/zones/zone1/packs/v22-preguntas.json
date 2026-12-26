@@ -149,5 +149,61 @@
       },
       "gap": "cómo se llama"
     }
+  ],
+  "chat": [
+    {
+      "es": "¿De quién es esta bici?",
+      "en": "Whose bike is this?",
+      "reply": {
+        "es": "Es mía. Es nueva.",
+        "en": "It’s mine. It’s new."
+      },
+      "wrong": [
+        {
+          "es": "A las cinco, en la plaza.",
+          "en": "At five, in the plaza."
+        },
+        {
+          "es": "Muy bien, gracias. ¿Y tú?",
+          "en": "Very well, thanks. And you?"
+        }
+      ]
+    },
+    {
+      "es": "¡Qué bonita! ¿Adónde vas con ella?",
+      "en": "How nice! Where are you going on it?",
+      "reply": {
+        "es": "Al río. ¿Vienes conmigo?",
+        "en": "To the river. Are you coming with me?"
+      },
+      "wrong": [
+        {
+          "es": "Es de color azul.",
+          "en": "It’s blue."
+        },
+        {
+          "es": "Sí, tengo dos hermanas.",
+          "en": "Yes, I have two sisters."
+        }
+      ]
+    },
+    {
+      "es": "¡Sí! ¿A qué hora salimos?",
+      "en": "Yes! What time do we leave?",
+      "reply": {
+        "es": "Ahora mismo. ¿Dónde está tu bici?",
+        "en": "Right now. Where’s your bike?"
+      },
+      "wrong": [
+        {
+          "es": "Es mi prima, se llama Ana.",
+          "en": "She’s my cousin, her name is Ana."
+        },
+        {
+          "es": "Sí, el pan está en la mesa.",
+          "en": "Yes, the bread is on the table."
+        }
+      ]
+    }
   ]
 }

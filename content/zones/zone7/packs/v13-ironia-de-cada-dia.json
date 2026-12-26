@@ -146,5 +146,61 @@
       },
       "gap": "qué poca vergüenza"
     }
+  ],
+  "chat": [
+    {
+      "es": "El capitán inglés quiere que le sirva el té a las cinco en el muelle.",
+      "en": "The English captain wants me to serve him tea at five on the quay.",
+      "reply": {
+        "es": "¿En el muelle? ¿A santo de qué?",
+        "en": "On the quay? Why on earth?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi hermano es pescador en Rota.",
+          "en": "Yes, my brother is a fisherman in Rota."
+        },
+        {
+          "es": "No, prefiero el pescado frito.",
+          "en": "No, I prefer fried fish."
+        }
+      ]
+    },
+    {
+      "es": "Dice que así ve los barcos. ¡Y encima de que voy, quiere que lleve las sillas!",
+      "en": "He says he can watch the ships. And on top of me going, he wants me to bring chairs!",
+      "reply": {
+        "es": "¡Manda narices! ¿Y te va a pagar algo?",
+        "en": "It beggars belief! And is he going to pay you anything?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, la feria empieza el lunes por la tarde.",
+          "en": "Yes, the fair starts on Monday afternoon."
+        },
+        {
+          "es": "No, el periódico de Fermín sale los martes.",
+          "en": "No, Fermín’s paper comes out on Tuesdays."
+        }
+      ]
+    },
+    {
+      "es": "Dice que la vista ya es suficiente pago.",
+      "en": "He says the view is payment enough.",
+      "reply": {
+        "es": "¡Qué poca vergüenza! Que pague como todo el mundo.",
+        "en": "How shameless! He should pay like everyone else."
+      },
+      "wrong": [
+        {
+          "es": "Sí, las gaviotas vuelan muy bajo hoy.",
+          "en": "Yes, the seagulls are flying very low today."
+        },
+        {
+          "es": "No, la tinta de la imprenta se ha secado.",
+          "en": "No, the print shop ink has dried up."
+        }
+      ]
+    }
   ]
 }

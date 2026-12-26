@@ -162,5 +162,61 @@
         "en": "He’s a swot, he always gets top marks."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Mi hermana pequeña hace la selectividad en junio.",
+      "en": "My little sister is doing the university entrance exam in June.",
+      "reply": {
+        "es": "¿Está nerviosa? Es un examen difícil.",
+        "en": "Is she nervous? It’s a hard exam."
+      },
+      "wrong": [
+        {
+          "es": "¿Está abierta? Necesito comprar pan.",
+          "en": "Is it open? I need to buy bread."
+        },
+        {
+          "es": "¿Es tuya? Es muy bonita.",
+          "en": "Is it yours? It’s very pretty."
+        }
+      ]
+    },
+    {
+      "es": "Un poco. Va a clases particulares de matemáticas.",
+      "en": "A bit. She’s having private maths lessons.",
+      "reply": {
+        "es": "Buena idea. Yo también las necesitaba en el instituto.",
+        "en": "Good idea. I needed them too at secondary school."
+      },
+      "wrong": [
+        {
+          "es": "Buena idea. Mi perro duerme en el sofá.",
+          "en": "Good idea. My dog sleeps on the sofa."
+        },
+        {
+          "es": "Buena idea. El tren sale del andén dos.",
+          "en": "Good idea. The train leaves from platform two."
+        }
+      ]
+    },
+    {
+      "es": "Y luego quiere estudiar un año en Italia.",
+      "en": "And then she wants to study for a year in Italy.",
+      "reply": {
+        "es": "¡Qué bien! Con una beca Erasmus, ¿no?",
+        "en": "Great! With an Erasmus grant, right?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué bien! Con mucho tomate, ¿no?",
+          "en": "Great! With lots of tomato, right?"
+        },
+        {
+          "es": "¡Qué bien! En el tercer piso, ¿no?",
+          "en": "Great! On the third floor, right?"
+        }
+      ]
+    }
   ]
 }

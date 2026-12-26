@@ -95,5 +95,61 @@
         "en": "He’s a man of medium height."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Esta es tu madre? ¡Te pareces mucho a ella!",
+      "en": "Is this your mum? You look a lot like her!",
+      "reply": {
+        "es": "Sí, tenemos las mismas pecas.",
+        "en": "Yes, we have the same freckles."
+      },
+      "wrong": [
+        {
+          "es": "No, hoy no tengo hambre, gracias.",
+          "en": "No, I’m not hungry today, thanks."
+        },
+        {
+          "es": "Sí, la compré en las rebajas.",
+          "en": "Yes, I bought it in the sales."
+        }
+      ]
+    },
+    {
+      "es": "¿Y tu padre? ¿Es alto como tú?",
+      "en": "And your dad? Is he tall like you?",
+      "reply": {
+        "es": "No, es de estatura media y ya tiene canas.",
+        "en": "No, he’s of medium height and already has grey hairs."
+      },
+      "wrong": [
+        {
+          "es": "No, trabaja en un banco del centro.",
+          "en": "No, he works in a bank in the centre."
+        },
+        {
+          "es": "Sí, vamos al cine todos los viernes.",
+          "en": "Yes, we go to the cinema every Friday."
+        }
+      ]
+    },
+    {
+      "es": "Yo quiero cambiar de look. ¿Qué me recomiendas?",
+      "en": "I want a new look. What do you recommend?",
+      "reply": {
+        "es": "Córtate el flequillo. Te quedará genial.",
+        "en": "Get a fringe cut. It’ll look great on you."
+      },
+      "wrong": [
+        {
+          "es": "Toma el autobús doce, para aquí.",
+          "en": "Take the number twelve bus, it stops here."
+        },
+        {
+          "es": "Pide la sopa, está buenísima.",
+          "en": "Order the soup, it’s really good."
+        }
+      ]
+    }
   ]
 }

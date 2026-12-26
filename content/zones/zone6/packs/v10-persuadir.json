@@ -143,5 +143,61 @@
         "en": "Your reasoning has a flaw."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Quiero que participes en el debate de mañana. No te arrepentirás.",
+      "en": "I want you to take part in tomorrow’s debate. You won’t regret it.",
+      "reply": {
+        "es": "No sé… Mi español todavía no es perfecto.",
+        "en": "I don’t know… My Spanish isn’t perfect yet."
+      },
+      "wrong": [
+        {
+          "es": "Sí, ese restaurante es carísimo.",
+          "en": "Yes, that restaurant is really expensive."
+        },
+        {
+          "es": "Me encanta tu chaqueta, ¿es nueva?",
+          "en": "I love your jacket, is it new?"
+        }
+      ]
+    },
+    {
+      "es": "Míralo así: es la mejor práctica posible.",
+      "en": "Look at it this way: it’s the best practice there is.",
+      "reply": {
+        "es": "Visto así, tiene sentido, pero me da miedo.",
+        "en": "Put like that, it makes sense, but I’m scared."
+      },
+      "wrong": [
+        {
+          "es": "Lo siento, hoy no tengo tiempo para comer.",
+          "en": "Sorry, I’ve got no time to eat today."
+        },
+        {
+          "es": "El tren de Puebla sale a las seis.",
+          "en": "The train to Puebla leaves at six."
+        }
+      ]
+    },
+    {
+      "es": "Es normal. Pero te lo aseguro: lo harás muy bien.",
+      "en": "That’s normal. But I assure you: you’ll do very well.",
+      "reply": {
+        "es": "Vale. Sabes persuadir a cualquiera.",
+        "en": "OK. You can persuade anyone."
+      },
+      "wrong": [
+        {
+          "es": "No, la reunión es en la sala dos.",
+          "en": "No, the meeting is in room two."
+        },
+        {
+          "es": "Sí, compré el pan en la panadería.",
+          "en": "Yes, I bought the bread at the bakery."
+        }
+      ]
+    }
   ]
 }

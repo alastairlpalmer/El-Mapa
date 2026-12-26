@@ -155,5 +155,61 @@
         "en": "The competition has lowered its prices."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Qué tal en el trabajo? Tienes cara de sueño.",
+      "en": "How’s work? You look sleepy.",
+      "reply": {
+        "es": "Estoy a tope. Hago muchas horas extra.",
+        "en": "I’m working flat out. I do lots of overtime."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la sopa lleva mucha sal.",
+          "en": "Yes, the soup has lots of salt in it."
+        },
+        {
+          "es": "No, mi primo vive en Bilbao.",
+          "en": "No, my cousin lives in Bilbao."
+        }
+      ]
+    },
+    {
+      "es": "¿Y no puedes trabajar desde casa?",
+      "en": "And can’t you work from home?",
+      "reply": {
+        "es": "Sí, los viernes teletrabajo.",
+        "en": "Yes, on Fridays I work from home."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el jardín tiene muchas flores.",
+          "en": "Yes, the garden has lots of flowers."
+        },
+        {
+          "es": "No, mi hermano es más alto.",
+          "en": "No, my brother is taller."
+        }
+      ]
+    },
+    {
+      "es": "Bien. ¿Y cuándo termina el proyecto?",
+      "en": "Good. And when does the project finish?",
+      "reply": {
+        "es": "El plazo termina el lunes.",
+        "en": "The time limit ends on Monday."
+      },
+      "wrong": [
+        {
+          "es": "Con mi hermana y su novio.",
+          "en": "With my sister and her boyfriend."
+        },
+        {
+          "es": "Porque no me gusta el café.",
+          "en": "Because I don’t like coffee."
+        }
+      ]
+    }
   ]
 }

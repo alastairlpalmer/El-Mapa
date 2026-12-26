@@ -153,5 +153,61 @@
       },
       "gap": "morro tiene"
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Qué tal la cena de anoche? Dicen que el sitio es la leche.",
+      "en": "How was last night’s dinner? They say the place is amazing.",
+      "reply": {
+        "es": "¡Genial! Nos pusimos las botas.",
+        "en": "Great! We stuffed ourselves."
+      },
+      "wrong": [
+        {
+          "es": "En autobús, que es más barato.",
+          "en": "By bus, because it’s cheaper."
+        },
+        {
+          "es": "Mañana, a eso de las diez.",
+          "en": "Tomorrow, at about ten."
+        }
+      ]
+    },
+    {
+      "es": "¿Y fue mi señor?",
+      "en": "And did my master go?",
+      "reply": {
+        "es": "Sí, y montó un pollo porque no había vino.",
+        "en": "Yes, and he kicked up a fuss because there was no wine."
+      },
+      "wrong": [
+        {
+          "es": "No, prefiero el pescado a la plancha.",
+          "en": "No, I prefer grilled fish."
+        },
+        {
+          "es": "Sí, el museo abre a las nueve.",
+          "en": "Yes, the museum opens at nine."
+        }
+      ]
+    },
+    {
+      "es": "¡Qué vergüenza! ¿Y el camarero qué dijo?",
+      "en": "How embarrassing! And what did the waiter say?",
+      "reply": {
+        "es": "Nada. Se puso como un tomate.",
+        "en": "Nothing. He went as red as a beetroot."
+      },
+      "wrong": [
+        {
+          "es": "Dos cafés y una tostada, por favor.",
+          "en": "Two coffees and a piece of toast, please."
+        },
+        {
+          "es": "En la calle de al lado, creo.",
+          "en": "In the next street, I think."
+        }
+      ]
+    }
   ]
 }

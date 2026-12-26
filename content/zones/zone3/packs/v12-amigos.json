@@ -141,5 +141,61 @@
         "en": "I cried with emotion."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Esta noche viene mi pandilla. ¿Te vienes?",
+      "en": "My group of friends is coming tonight. Want to come?",
+      "reply": {
+        "es": "Vale, pero no conozco a nadie.",
+        "en": "OK, but I don’t know anyone."
+      },
+      "wrong": [
+        {
+          "es": "No, la farmacia está cerrada.",
+          "en": "No, the chemist’s is closed."
+        },
+        {
+          "es": "Sí, el tren llega a las tres.",
+          "en": "Yes, the train arrives at three."
+        }
+      ]
+    },
+    {
+      "es": "Tranquilo, yo te presento a todos. Son muy majos.",
+      "en": "Don’t worry, I’ll introduce you to everyone. They’re really nice.",
+      "reply": {
+        "es": "Genial. ¿Son colegas del trabajo?",
+        "en": "Great. Are they mates from work?"
+      },
+      "wrong": [
+        {
+          "es": "Genial. ¿Me pasas la sal, por favor?",
+          "en": "Great. Can you pass me the salt, please?"
+        },
+        {
+          "es": "Genial. ¿A qué hora abre el banco?",
+          "en": "Great. What time does the bank open?"
+        }
+      ]
+    },
+    {
+      "es": "No, son amigos del barrio. ¿Estás bien? Te noto un poco raro.",
+      "en": "No, they’re friends from my area. Are you OK? You seem a bit odd.",
+      "reply": {
+        "es": "Sí, es que esta tarde me llevé un susto con el coche.",
+        "en": "Yes, it’s just that I got a fright with the car this afternoon."
+      },
+      "wrong": [
+        {
+          "es": "Sí, es que mi casa tiene tres habitaciones.",
+          "en": "Yes, it’s just that my house has three bedrooms."
+        },
+        {
+          "es": "Sí, es que el pescado está muy fresco hoy.",
+          "en": "Yes, it’s just that the fish is very fresh today."
+        }
+      ]
+    }
   ]
 }

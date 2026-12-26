@@ -155,5 +155,61 @@
         "en": "You’re partly right, but not completely."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Mi hermano dice que el turismo es malo para el pueblo. ¿Tú qué piensas?",
+      "en": "My brother says tourism is bad for the village. What do you think?",
+      "reply": {
+        "es": "Pues no es para tanto. Trae trabajo y dinero.",
+        "en": "Well, it’s not that bad. It brings work and money."
+      },
+      "wrong": [
+        {
+          "es": "Pues hoy no tengo hambre, gracias.",
+          "en": "Well, I’m not hungry today, thanks."
+        },
+        {
+          "es": "Pues mi coche está en el taller.",
+          "en": "Well, my car is at the garage."
+        }
+      ]
+    },
+    {
+      "es": "Sí, pero también sube el precio de los pisos, ¿no crees?",
+      "en": "Yes, but it also pushes up flat prices, don’t you think?",
+      "reply": {
+        "es": "Tienes parte de razón. Es un inconveniente.",
+        "en": "You’re partly right. It’s a drawback."
+      },
+      "wrong": [
+        {
+          "es": "Sí, he comprado un kilo de tomates.",
+          "en": "Yes, I’ve bought a kilo of tomatoes."
+        },
+        {
+          "es": "No, el concierto empieza a las diez.",
+          "en": "No, the concert starts at ten."
+        }
+      ]
+    },
+    {
+      "es": "Entonces, ¿qué hacemos? ¿Prohibimos los hoteles?",
+      "en": "So what do we do? Ban hotels?",
+      "reply": {
+        "es": "No, pero hay que pensar en el pueblo a la larga.",
+        "en": "No, but we have to think about the village in the long run."
+      },
+      "wrong": [
+        {
+          "es": "No, pero la falda me queda un poco grande.",
+          "en": "No, but the skirt is a bit big on me."
+        },
+        {
+          "es": "No, pero mi abuela vive en la sierra.",
+          "en": "No, but my grandma lives in the mountains."
+        }
+      ]
+    }
   ]
 }

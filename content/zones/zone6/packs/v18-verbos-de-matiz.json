@@ -162,5 +162,61 @@
       },
       "gap": "topé con"
     }
+  ],
+  "chat": [
+    {
+      "es": "Estamos barajando dos nombres para el nuevo programa.",
+      "en": "We’re considering two names for the new show.",
+      "reply": {
+        "es": "¿Cuáles? Me encantaría oírlos.",
+        "en": "Which ones? I’d love to hear them."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el ascensor no funciona otra vez.",
+          "en": "Yes, the lift isn’t working again."
+        },
+        {
+          "es": "No, mi madre llega el jueves.",
+          "en": "No, my mum arrives on Thursday."
+        }
+      ]
+    },
+    {
+      "es": "«Voces de hoy» o «Radio abierta». Hay que sopesar bien los dos.",
+      "en": "“Voices of today” or “Open radio”. We need to weigh both up carefully.",
+      "reply": {
+        "es": "Intuyo que «Radio abierta» gustará más.",
+        "en": "I sense “Open radio” will be more popular."
+      },
+      "wrong": [
+        {
+          "es": "Yo prefiero el té con limón.",
+          "en": "I prefer tea with lemon."
+        },
+        {
+          "es": "Mañana tengo cita con el dentista.",
+          "en": "I’ve got a dentist’s appointment tomorrow."
+        }
+      ]
+    },
+    {
+      "es": "Puede ser. Pero el equipo prefiere «Voces de hoy».",
+      "en": "Maybe. But the team prefers “Voices of today”.",
+      "reply": {
+        "es": "Entonces no hay que descartar ninguno todavía.",
+        "en": "Then we shouldn’t rule out either of them yet."
+      },
+      "wrong": [
+        {
+          "es": "Entonces vamos al cine esta noche.",
+          "en": "Then let’s go to the cinema tonight."
+        },
+        {
+          "es": "No, mi piso está lejos del centro.",
+          "en": "No, my flat is far from the centre."
+        }
+      ]
+    }
   ]
 }

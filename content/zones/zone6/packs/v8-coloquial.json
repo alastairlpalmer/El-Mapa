@@ -161,5 +161,61 @@
       },
       "gap": "estoy de bajón"
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Qué tal el finde?",
+      "en": "How was the weekend?",
+      "reply": {
+        "es": "¡Genial! Fui a un concierto con la peña del curro.",
+        "en": "Great! I went to a gig with the gang from work."
+      },
+      "wrong": [
+        {
+          "es": "En el bar de la esquina, a las ocho.",
+          "en": "In the bar on the corner, at eight."
+        },
+        {
+          "es": "No, mi madre no tiene móvil.",
+          "en": "No, my mum hasn’t got a mobile."
+        }
+      ]
+    },
+    {
+      "es": "¡Qué envidia! ¿Y qué tal estuvo?",
+      "en": "So jealous! And how was it?",
+      "reply": {
+        "es": "¡Flipé! Había mogollón de gente.",
+        "en": "I was amazed! There were loads of people."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el micro está roto otra vez.",
+          "en": "Yes, the mic is broken again."
+        },
+        {
+          "es": "Dos cañas y unas bravas.",
+          "en": "Two small beers and some patatas bravas."
+        }
+      ]
+    },
+    {
+      "es": "Yo me quedé en casa. Estoy de bajón.",
+      "en": "I stayed at home. I’m feeling low.",
+      "reply": {
+        "es": "Vaya. El próximo finde te vienes, ¿vale?",
+        "en": "Oh. Next weekend you’re coming, OK?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, el estudio dos está libre ahora.",
+          "en": "Yes, studio two is free now."
+        },
+        {
+          "es": "No, prefiero la camiseta negra.",
+          "en": "No, I prefer the black T-shirt."
+        }
+      ]
+    }
   ]
 }

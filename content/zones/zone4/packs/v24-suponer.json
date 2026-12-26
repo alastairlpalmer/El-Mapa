@@ -132,5 +132,61 @@
         "en": "Let’s say it isn’t my favourite dish."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Marta no ha llegado todavía. ¿Dónde estará?",
+      "en": "Marta hasn’t arrived yet. Where can she be?",
+      "reply": {
+        "es": "Vete a saber. Seguramente hay mucho tráfico.",
+        "en": "Heaven knows. There’s most likely lots of traffic."
+      },
+      "wrong": [
+        {
+          "es": "Me gusta más el pescado que la carne.",
+          "en": "I like fish more than meat."
+        },
+        {
+          "es": "Mañana tengo el día libre, por fin.",
+          "en": "I’ve got the day off tomorrow, at last."
+        }
+      ]
+    },
+    {
+      "es": "Puede ser. ¿Crees que vendrá a cenar?",
+      "en": "Could be. Do you think she’ll come for dinner?",
+      "reply": {
+        "es": "Casi seguro. Nunca se pierde una cena.",
+        "en": "Almost certainly. She never misses a dinner."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el tren sale del andén cuatro.",
+          "en": "Yes, the train leaves from platform four."
+        },
+        {
+          "es": "No, mi coche es de color azul.",
+          "en": "No, my car is blue."
+        }
+      ]
+    },
+    {
+      "es": "¿Y cuánto tiempo crees que va a tardar?",
+      "en": "And how long do you think she’ll take?",
+      "reply": {
+        "es": "Diez minutos como mucho.",
+        "en": "Ten minutes at most."
+      },
+      "wrong": [
+        {
+          "es": "Tres kilos de naranjas, por favor.",
+          "en": "Three kilos of oranges, please."
+        },
+        {
+          "es": "Con mi hermana y mi primo.",
+          "en": "With my sister and my cousin."
+        }
+      ]
+    }
   ]
 }

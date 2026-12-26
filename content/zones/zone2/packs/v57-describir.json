@@ -122,5 +122,61 @@
         "en": "Are you prepared for the Camino?"
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Qué llevas en esa mochila tan grande?",
+      "en": "What have you got in that big rucksack?",
+      "reply": {
+        "es": "Solo lo útil: agua, ropa y un mapa.",
+        "en": "Only what’s useful: water, clothes and a map."
+      },
+      "wrong": [
+        {
+          "es": "En el bar de la plaza, a las ocho.",
+          "en": "In the bar on the square, at eight."
+        },
+        {
+          "es": "Sí, mi padre es de Burgos.",
+          "en": "Yes, my father is from Burgos."
+        }
+      ]
+    },
+    {
+      "es": "Muy práctico. Yo llevo un bastón de madera, muy típico de aquí.",
+      "en": "Very practical. I use a wooden stick, very typical here.",
+      "reply": {
+        "es": "Es muy bonito. ¿Lo hiciste tú?",
+        "en": "It’s lovely. Did you make it?"
+      },
+      "wrong": [
+        {
+          "es": "No, el autobús es más rápido.",
+          "en": "No, the bus is faster."
+        },
+        {
+          "es": "Sí, tengo dos hermanas.",
+          "en": "Yes, I’ve got two sisters."
+        }
+      ]
+    },
+    {
+      "es": "¿Todo listo para la etapa de mañana?",
+      "en": "All set for tomorrow’s stage?",
+      "reply": {
+        "es": "Sí, todo está preparado.",
+        "en": "Yes, everything’s ready."
+      },
+      "wrong": [
+        {
+          "es": "No, gracias, ya he cenado.",
+          "en": "No, thanks, I’ve had dinner."
+        },
+        {
+          "es": "Sí, mi casa es grande.",
+          "en": "Yes, my house is big."
+        }
+      ]
+    }
   ]
 }

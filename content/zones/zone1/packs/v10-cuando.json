@@ -156,5 +156,61 @@
         "en": "It’s raining in the village again today!"
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Vienes a la plaza por la mañana?",
+      "en": "Do you come to the plaza in the morning?",
+      "reply": {
+        "es": "A veces. Me gusta pasear temprano.",
+        "en": "Sometimes. I like to go for a walk early."
+      },
+      "wrong": [
+        {
+          "es": "Es mi prima, se llama Ana.",
+          "en": "She’s my cousin, her name is Ana."
+        },
+        {
+          "es": "No, prefiero el pan blanco.",
+          "en": "No, I prefer white bread."
+        }
+      ]
+    },
+    {
+      "es": "Hoy llego tarde a casa. ¿Qué hora es?",
+      "en": "I’m late home today. What time is it?",
+      "reply": {
+        "es": "Son las dos. Todavía es pronto.",
+        "en": "It’s two o’clock. It’s still early."
+      },
+      "wrong": [
+        {
+          "es": "Tengo dos hermanos y un perro.",
+          "en": "I have two brothers and a dog."
+        },
+        {
+          "es": "Sí, me gusta mucho el queso.",
+          "en": "Yes, I really like cheese."
+        }
+      ]
+    },
+    {
+      "es": "¿Y cuándo vuelves a la ciudad?",
+      "en": "And when are you going back to the city?",
+      "reply": {
+        "es": "El mes que viene, creo.",
+        "en": "Next month, I think."
+      },
+      "wrong": [
+        {
+          "es": "Con mi tía, en su coche.",
+          "en": "With my aunt, in her car."
+        },
+        {
+          "es": "Un café con leche, gracias.",
+          "en": "A white coffee, thanks."
+        }
+      ]
+    }
   ]
 }

@@ -139,5 +139,61 @@
         "en": "I'd say he's about forty."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Por lo que veo, te gusta Sevilla.",
+      "en": "From what I can see, you like Seville.",
+      "reply": {
+        "es": "Mucho. A primera vista, es preciosa.",
+        "en": "A lot. At first sight, it’s beautiful."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el lunes tengo un examen.",
+          "en": "Yes, I’ve got an exam on Monday."
+        },
+        {
+          "es": "No, el agua está demasiado fría.",
+          "en": "No, the water is too cold."
+        }
+      ]
+    },
+    {
+      "es": "¿Sabes dónde vivía yo?",
+      "en": "Do you know where I used to live?",
+      "reply": {
+        "es": "Según tengo entendido, cerca de la catedral.",
+        "en": "From what I understand, near the cathedral."
+      },
+      "wrong": [
+        {
+          "es": "Con mucho azúcar y un poco de leche.",
+          "en": "With lots of sugar and a bit of milk."
+        },
+        {
+          "es": "Me duele un poco la cabeza hoy.",
+          "en": "I’ve got a bit of a headache today."
+        }
+      ]
+    },
+    {
+      "es": "¡Exacto! ¿Y crees que mañana lloverá?",
+      "en": "Exactly! And do you think it’ll rain tomorrow?",
+      "reply": {
+        "es": "No me extrañaría. El cielo está muy gris.",
+        "en": "I wouldn’t be surprised. The sky is very grey."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la tienda está en la esquina.",
+          "en": "Yes, the shop is on the corner."
+        },
+        {
+          "es": "Me encantan los perros grandes y tranquilos.",
+          "en": "I love big, calm dogs."
+        }
+      ]
+    }
   ]
 }

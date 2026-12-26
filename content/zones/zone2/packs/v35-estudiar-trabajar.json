@@ -97,5 +97,61 @@
         "en": "Sorry, I’m late again."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Mi hermana está de vacaciones. ¡Ha aprobado todo!",
+      "en": "My sister is on holiday. She’s passed everything!",
+      "reply": {
+        "es": "¡Qué bien! ¿Qué estudia?",
+        "en": "Great! What’s she studying?"
+      },
+      "wrong": [
+        {
+          "es": "No, gracias, tengo prisa.",
+          "en": "No, thanks, I’m in a hurry."
+        },
+        {
+          "es": "Sí, la mochila es nueva.",
+          "en": "Yes, the rucksack is new."
+        }
+      ]
+    },
+    {
+      "es": "Medicina. Su asignatura favorita es la biología.",
+      "en": "Medicine. Her favourite subject is biology.",
+      "reply": {
+        "es": "Es una profesión muy bonita.",
+        "en": "It’s a lovely profession."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mañana llueve otra vez.",
+          "en": "Yes, it’s raining again tomorrow."
+        },
+        {
+          "es": "No, el bar está cerrado.",
+          "en": "No, the bar is closed."
+        }
+      ]
+    },
+    {
+      "es": "¿Y tú? ¿Trabajas o estudias?",
+      "en": "And you? Do you work or study?",
+      "reply": {
+        "es": "Ahora estoy buscando trabajo.",
+        "en": "Right now I’m looking for work."
+      },
+      "wrong": [
+        {
+          "es": "Con leche y sin azúcar.",
+          "en": "With milk and no sugar."
+        },
+        {
+          "es": "En el segundo piso, a la izquierda.",
+          "en": "On the second floor, on the left."
+        }
+      ]
+    }
   ]
 }

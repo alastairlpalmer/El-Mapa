@@ -151,5 +151,61 @@
       },
       "gap": "acciones"
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Has visto el recibo de la luz de este mes?",
+      "en": "Have you seen this month’s electricity bill?",
+      "reply": {
+        "es": "Sí, ¡nos ha costado un dineral!",
+        "en": "Yes, it’s cost us a fortune!"
+      },
+      "wrong": [
+        {
+          "es": "Sí, me encantan los perros grandes.",
+          "en": "Yes, I love big dogs."
+        },
+        {
+          "es": "No, mi tren llega a las siete.",
+          "en": "No, my train arrives at seven."
+        }
+      ]
+    },
+    {
+      "es": "Con la subida de precios, no sé cómo vamos a ahorrar.",
+      "en": "With prices going up, I don’t know how we’ll save.",
+      "reply": {
+        "es": "Ya. Y el banco ha subido la cuota de la hipoteca.",
+        "en": "I know. And the bank has raised the mortgage payment."
+      },
+      "wrong": [
+        {
+          "es": "Ya. Mi hermana prefiere la playa.",
+          "en": "I know. My sister prefers the beach."
+        },
+        {
+          "es": "Ya. El cine está al lado del parque.",
+          "en": "I know. The cinema is next to the park."
+        }
+      ]
+    },
+    {
+      "es": "¡Qué rollo! Por cierto, ¿cómo pagamos al fontanero?",
+      "en": "What a drag! By the way, how shall we pay the plumber?",
+      "reply": {
+        "es": "Mejor en efectivo, es más fácil.",
+        "en": "Better in cash, it’s easier."
+      },
+      "wrong": [
+        {
+          "es": "Mejor en tren, es más rápido.",
+          "en": "Better by train, it’s quicker."
+        },
+        {
+          "es": "Mejor el martes, por la tarde.",
+          "en": "Better on Tuesday, in the afternoon."
+        }
+      ]
+    }
   ]
 }

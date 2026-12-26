@@ -105,5 +105,61 @@
         "en": "I get the feeling he’s angry."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Quieren prohibir los móviles en clase. ¿Tú qué opinas?",
+      "en": "They want to ban phones in class. What do you think?",
+      "reply": {
+        "es": "Me parece bien. Tiene sentido, la verdad.",
+        "en": "I think it’s fine. It makes sense, really."
+      },
+      "wrong": [
+        {
+          "es": "Vivo con dos compañeros de piso.",
+          "en": "I live with two flatmates."
+        },
+        {
+          "es": "Llego a las nueve, más o menos.",
+          "en": "I’ll arrive at nine, more or less."
+        }
+      ]
+    },
+    {
+      "es": "Pues yo creo que los alumnos se van a enfadar mucho.",
+      "en": "Well, I think the students are going to get really angry.",
+      "reply": {
+        "es": "Exageras un poco. Al principio, quizás.",
+        "en": "You’re exaggerating a bit. At first, maybe."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el autobús pasa cada diez minutos.",
+          "en": "Yes, the bus comes every ten minutes."
+        },
+        {
+          "es": "No, mi piso está en el quinto.",
+          "en": "No, my flat is on the fifth floor."
+        }
+      ]
+    },
+    {
+      "es": "Bueno, puede ser. Además, así hablarán más entre ellos.",
+      "en": "Well, maybe. And this way they’ll talk to each other more.",
+      "reply": {
+        "es": "En eso llevas razón, la verdad.",
+        "en": "You’re right about that, really."
+      },
+      "wrong": [
+        {
+          "es": "En el tercero, al lado del ascensor.",
+          "en": "On the third floor, next to the lift."
+        },
+        {
+          "es": "Por la mañana, antes del trabajo.",
+          "en": "In the morning, before work."
+        }
+      ]
+    }
   ]
 }

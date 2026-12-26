@@ -154,5 +154,61 @@
         "en": "This prize is for every loyal listener."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Sabes que la emisora tiene ahora un pódcast?",
+      "en": "Did you know the station has a podcast now?",
+      "reply": {
+        "es": "¡Sí! Ya me he suscrito.",
+        "en": "Yes! I’ve already subscribed."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la tienda cierra a las ocho.",
+          "en": "Yes, the shop closes at eight."
+        },
+        {
+          "es": "No, mi hermana no come carne.",
+          "en": "No, my sister doesn’t eat meat."
+        }
+      ]
+    },
+    {
+      "es": "Yo antes solo escuchaba la radio. Ahora todo es contenido en el móvil.",
+      "en": "I used to just listen to the radio. Now it’s all content on your phone.",
+      "reply": {
+        "es": "Es verdad. Pero la radio sigue teniendo su magia.",
+        "en": "True. But radio still has its magic."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el tren de Toledo es muy rápido y cómodo.",
+          "en": "Yes, the Toledo train is very fast and comfortable."
+        },
+        {
+          "es": "No, prefiero las gambas a la plancha.",
+          "en": "No, I prefer grilled prawns."
+        }
+      ]
+    },
+    {
+      "es": "Me alegra oír eso. Llevo cuarenta años escuchando esta emisora.",
+      "en": "I’m glad to hear that. I’ve listened to this station for forty years.",
+      "reply": {
+        "es": "¡Vaya! Eres una oyente fiel.",
+        "en": "Wow! You’re a loyal listener."
+      },
+      "wrong": [
+        {
+          "es": "¡Vaya! El museo está cerrado hoy.",
+          "en": "Oh! The museum is closed today."
+        },
+        {
+          "es": "Sí, mi abuelo era pescador.",
+          "en": "Yes, my grandfather was a fisherman."
+        }
+      ]
+    }
   ]
 }

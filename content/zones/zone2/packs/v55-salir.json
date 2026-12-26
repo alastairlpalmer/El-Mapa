@@ -161,5 +161,61 @@
         "en": "On Sundays we go up into the hills."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Este sábado vamos de excursión al monte. ¿Te vienes?",
+      "en": "This Saturday we’re going on a trip to the hills. Coming?",
+      "reply": {
+        "es": "¡Claro! ¿Vamos a acampar?",
+        "en": "Sure! Are we going to camp?"
+      },
+      "wrong": [
+        {
+          "es": "No, la cena es a las diez.",
+          "en": "No, dinner is at ten."
+        },
+        {
+          "es": "Sí, mi hermana se llama Ana.",
+          "en": "Yes, my sister is called Ana."
+        }
+      ]
+    },
+    {
+      "es": "Sí, llevo la tienda de campaña. Y mi hermano toca la guitarra.",
+      "en": "Yes, I’m bringing the tent. And my brother plays the guitar.",
+      "reply": {
+        "es": "¡Genial! Yo llevo la cámara.",
+        "en": "Great! I’ll bring the camera."
+      },
+      "wrong": [
+        {
+          "es": "No, el tren va a Madrid.",
+          "en": "No, the train goes to Madrid."
+        },
+        {
+          "es": "Sí, ayer llovió mucho.",
+          "en": "Yes, it rained a lot yesterday."
+        }
+      ]
+    },
+    {
+      "es": "¡Perfecto! ¿Y qué te gusta hacer en el monte?",
+      "en": "Perfect! And what do you like doing in the hills?",
+      "reply": {
+        "es": "Me encanta montar en bici.",
+        "en": "I love riding a bike."
+      },
+      "wrong": [
+        {
+          "es": "A las ocho, en la plaza.",
+          "en": "At eight, in the square."
+        },
+        {
+          "es": "Con leche y sin azúcar.",
+          "en": "With milk and no sugar."
+        }
+      ]
+    }
   ]
 }

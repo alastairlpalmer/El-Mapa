@@ -152,5 +152,61 @@
         "en": "Going to therapy has helped me a lot."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Tienes ojeras. ¿Duermes bien?",
+      "en": "You’ve got bags under your eyes. Are you sleeping well?",
+      "reply": {
+        "es": "No mucho. Y creo que tengo las defensas bajas.",
+        "en": "Not much. And I think I’m run down."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el archivo tiene dos plantas.",
+          "en": "Yes, the archive has two floors."
+        },
+        {
+          "es": "Prefiero el té verde con miel.",
+          "en": "I prefer green tea with honey."
+        }
+      ]
+    },
+    {
+      "es": "Necesitas unos días para recargar las pilas.",
+      "en": "You need a few days to recharge your batteries.",
+      "reply": {
+        "es": "Tienes razón. Este fin de semana me voy al campo.",
+        "en": "You’re right. This weekend I’m going to the countryside."
+      },
+      "wrong": [
+        {
+          "es": "No, mi hermano trabaja en un banco.",
+          "en": "No, my brother works in a bank."
+        },
+        {
+          "es": "Sí, el concierto fue increíble.",
+          "en": "Yes, the concert was incredible."
+        }
+      ]
+    },
+    {
+      "es": "Muy bien. Y si sigue el dolor de espalda, prueba la fisioterapia.",
+      "en": "Good. And if your back still hurts, try physiotherapy.",
+      "reply": {
+        "es": "Buena idea, pero en la pública hay lista de espera.",
+        "en": "Good idea, but in the public system there’s a waiting list."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi abuela hace un pan riquísimo.",
+          "en": "Yes, my grandmother makes delicious bread."
+        },
+        {
+          "es": "No, el museo está cerrado los martes.",
+          "en": "No, the museum is closed on Tuesdays."
+        }
+      ]
+    }
   ]
 }

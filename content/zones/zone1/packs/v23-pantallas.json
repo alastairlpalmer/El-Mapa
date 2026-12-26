@@ -96,5 +96,61 @@
         "en": "He’s a very famous actor."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Toma, tu periódico de hoy.",
+      "en": "Here’s your newspaper for today.",
+      "reply": {
+        "es": "Gracias, Javi. ¿Y la revista?",
+        "en": "Thanks, Javi. And the magazine?"
+      },
+      "wrong": [
+        {
+          "es": "No, el tren va a Madrid.",
+          "en": "No, the train goes to Madrid."
+        },
+        {
+          "es": "Sí, mi gato es muy grande.",
+          "en": "Yes, my cat is very big."
+        }
+      ]
+    },
+    {
+      "es": "Mañana. Oye, esta noche hay una película en la plaza.",
+      "en": "Tomorrow. Hey, there’s a film in the plaza tonight.",
+      "reply": {
+        "es": "¡Qué guay! ¿A qué hora empieza?",
+        "en": "How cool! What time does it start?"
+      },
+      "wrong": [
+        {
+          "es": "No, el pan es de ayer.",
+          "en": "No, the bread is from yesterday."
+        },
+        {
+          "es": "Sí, tengo dos primos.",
+          "en": "Yes, I have two cousins."
+        }
+      ]
+    },
+    {
+      "es": "A las diez. ¿Cómo te aviso si llueve?",
+      "en": "At ten. How do I let you know if it rains?",
+      "reply": {
+        "es": "Llámame al móvil.",
+        "en": "Call me on my mobile."
+      },
+      "wrong": [
+        {
+          "es": "Con leche y sin azúcar.",
+          "en": "With milk and no sugar."
+        },
+        {
+          "es": "En la mesa de la cocina.",
+          "en": "On the kitchen table."
+        }
+      ]
+    }
   ]
 }

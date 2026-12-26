@@ -152,5 +152,61 @@
       },
       "gap": "estaban en el ajo"
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Qué te pasa? Tienes una cara…",
+      "en": "What’s up with you? You look awful…",
+      "reply": {
+        "es": "No he pegado ojo. Mañana tengo un examen.",
+        "en": "I haven’t slept a wink. I’ve got an exam tomorrow."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el micro ya está encendido.",
+          "en": "Yes, the mic is already on."
+        },
+        {
+          "es": "Dos bocadillos de tortilla, por favor.",
+          "en": "Two omelette sandwiches, please."
+        }
+      ]
+    },
+    {
+      "es": "¿Y cómo lo llevas?",
+      "en": "And how’s it going?",
+      "reply": {
+        "es": "Fatal. No doy pie con bola con la gramática.",
+        "en": "Terrible. I get everything wrong with the grammar."
+      },
+      "wrong": [
+        {
+          "es": "En la segunda planta, al lado del estudio.",
+          "en": "On the second floor, next to the studio."
+        },
+        {
+          "es": "Mañana a las ocho, en la puerta.",
+          "en": "Tomorrow at eight, at the door."
+        }
+      ]
+    },
+    {
+      "es": "Venga, no tires la toalla. Esta noche repasamos juntos.",
+      "en": "Come on, don’t throw in the towel. We’ll revise together tonight.",
+      "reply": {
+        "es": "¡Gracias! Así seguro que todo va sobre ruedas.",
+        "en": "Thanks! That way it’s sure to go smoothly."
+      },
+      "wrong": [
+        {
+          "es": "No, el bar de abajo cierra en agosto.",
+          "en": "No, the bar downstairs closes in August."
+        },
+        {
+          "es": "Sí, mi hermano juega al fútbol los sábados.",
+          "en": "Yes, my brother plays football on Saturdays."
+        }
+      ]
+    }
   ]
 }

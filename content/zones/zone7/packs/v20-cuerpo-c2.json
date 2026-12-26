@@ -153,5 +153,61 @@
       },
       "gap": "no tengo el cuerpo para fiestas"
     }
+  ],
+  "chat": [
+    {
+      "es": "A mi edad, todo son achaques: la espalda, las rodillas…",
+      "en": "At my age it’s all ailments: my back, my knees…",
+      "reply": {
+        "es": "Bueno, es el desgaste normal de la edad.",
+        "en": "Well, it’s the normal wear and tear of age."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la sesión empieza a las diez.",
+          "en": "Yes, the session starts at ten."
+        },
+        {
+          "es": "No, el barco ya ha salido del puerto.",
+          "en": "No, the ship has already left port."
+        }
+      ]
+    },
+    {
+      "es": "Eres muy amable. Pero anoche tuve una migraña terrible.",
+      "en": "You’re very kind. But last night I had a terrible migraine.",
+      "reply": {
+        "es": "¡Vaya! ¿Y has podido dormir algo?",
+        "en": "Oh dear! And did you manage to sleep at all?"
+      },
+      "wrong": [
+        {
+          "es": "¡Vaya! ¿Y cuánto cuesta el pescado?",
+          "en": "Oh! And how much is the fish?"
+        },
+        {
+          "es": "No, prefiero el vino de Jerez.",
+          "en": "No, I prefer sherry."
+        }
+      ]
+    },
+    {
+      "es": "Poco. Y hoy tengo que hablar en las Cortes.",
+      "en": "A little. And today I have to speak in the Cortes.",
+      "reply": {
+        "es": "Pues cuidado con la somnolencia en pleno discurso.",
+        "en": "Well, watch out for drowsiness in the middle of your speech."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi hermana vive cerca de la catedral.",
+          "en": "Yes, my sister lives near the cathedral."
+        },
+        {
+          "es": "No, el café de Candela está cerrado hoy.",
+          "en": "No, Candela’s café is closed today."
+        }
+      ]
+    }
   ]
 }

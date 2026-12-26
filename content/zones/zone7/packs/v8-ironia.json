@@ -157,5 +157,61 @@
         "en": "Stop clowning around, people are looking."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Se ha roto la prensa! ¡Lo que faltaba!",
+      "en": "The press has broken! That’s all we needed!",
+      "reply": {
+        "es": "¿Otra vez? ¿Y tu padre lo sabe?",
+        "en": "Again? And does your father know?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, el mercado abre los sábados.",
+          "en": "Yes, the market opens on Saturdays."
+        },
+        {
+          "es": "No, prefiero el vino blanco.",
+          "en": "No, I prefer white wine."
+        }
+      ]
+    },
+    {
+      "es": "Sí. Y me ha dicho, con retintín: «Seguro que has sido tú».",
+      "en": "Yes. And he said to me, with a snide tone: “I bet it was you.”",
+      "reply": {
+        "es": "¡Qué injusto! Pero lo diría en broma, ¿no?",
+        "en": "How unfair! But he was probably joking, wasn’t he?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué bonito! El sol sale por el mar.",
+          "en": "How lovely! The sun rises over the sea."
+        },
+        {
+          "es": "Sí, la Caleta está llena de barcas.",
+          "en": "Yes, La Caleta is full of boats."
+        }
+      ]
+    },
+    {
+      "es": "Ojalá. Mi padre no tiene mucho humor.",
+      "en": "I hope so. My father hasn’t got much of a sense of humour.",
+      "reply": {
+        "es": "Pues tú tienes salero de sobra.",
+        "en": "Well, you’ve got charm to spare."
+      },
+      "wrong": [
+        {
+          "es": "No, la tinta roja se ha acabado.",
+          "en": "No, the red ink has run out."
+        },
+        {
+          "es": "Sí, mi primo llega mañana de Sevilla.",
+          "en": "Yes, my cousin arrives from Seville tomorrow."
+        }
+      ]
+    }
   ]
 }

@@ -161,5 +161,61 @@
       },
       "gap": "hay sitio"
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Hola! ¿Buscas habitación? El hotel está completo hoy.",
+      "en": "Hi! Looking for a room? The hotel is full today.",
+      "reply": {
+        "es": "Vaya. ¿Y en el albergue hay sitio?",
+        "en": "Oh no. Is there room in the hostel?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, me encanta la tortilla.",
+          "en": "Yes, I love Spanish omelette."
+        },
+        {
+          "es": "No, ayer fui al museo.",
+          "en": "No, I went to the museum yesterday."
+        }
+      ]
+    },
+    {
+      "es": "Sí, queda una litera arriba. ¿Tienes saco de dormir?",
+      "en": "Yes, there’s a top bunk left. Have you got a sleeping bag?",
+      "reply": {
+        "es": "Sí, lo llevo en la mochila.",
+        "en": "Yes, I’ve got it in my rucksack."
+      },
+      "wrong": [
+        {
+          "es": "No, prefiero el vino blanco.",
+          "en": "No, I prefer white wine."
+        },
+        {
+          "es": "Sí, son las diez y cuarto.",
+          "en": "Yes, it’s quarter past ten."
+        }
+      ]
+    },
+    {
+      "es": "Muy bien. La ducha está al fondo.",
+      "en": "Great. The shower is at the end.",
+      "reply": {
+        "es": "Gracias. ¿Me das una toalla?",
+        "en": "Thanks. Can you give me a towel?"
+      },
+      "wrong": [
+        {
+          "es": "Vale, el lunes por la mañana.",
+          "en": "OK, on Monday morning."
+        },
+        {
+          "es": "Sí, mi madre es de Navarra.",
+          "en": "Yes, my mother is from Navarre."
+        }
+      ]
+    }
   ]
 }

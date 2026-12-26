@@ -153,5 +153,61 @@
         "en": "Can you give me a tissue, please?"
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Hola, ¿qué necesitas?",
+      "en": "Hi, what do you need?",
+      "reply": {
+        "es": "Tengo una ampolla en el dedo del pie.",
+        "en": "I’ve got a blister on my toe."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mañana voy a Astorga.",
+          "en": "Yes, tomorrow I’m going to Astorga."
+        },
+        {
+          "es": "No, mi hermana es mayor.",
+          "en": "No, my sister is older."
+        }
+      ]
+    },
+    {
+      "es": "Toma, esta crema es muy buena. ¿Algo más?",
+      "en": "Here, this cream is very good. Anything else?",
+      "reply": {
+        "es": "Sí, una picadura de mosquito en el brazo.",
+        "en": "Yes, a mosquito bite on my arm."
+      },
+      "wrong": [
+        {
+          "es": "No, el autobús llega tarde.",
+          "en": "No, the bus is late."
+        },
+        {
+          "es": "Sí, la paella está buenísima.",
+          "en": "Yes, the paella is really good."
+        }
+      ]
+    },
+    {
+      "es": "Para eso, esta otra crema. ¿Y para el sol?",
+      "en": "For that, this other cream. And for the sun?",
+      "reply": {
+        "es": "Sí, también un protector solar.",
+        "en": "Yes, some sun cream too."
+      },
+      "wrong": [
+        {
+          "es": "No, mi padre vive en Bilbao.",
+          "en": "No, my father lives in Bilbao."
+        },
+        {
+          "es": "Sí, tengo dos entradas.",
+          "en": "Yes, I’ve got two tickets."
+        }
+      ]
+    }
   ]
 }

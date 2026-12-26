@@ -132,5 +132,61 @@
         "en": "We met up in the Obradoiro square."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Hola! ¿Qué tal el fin de semana?",
+      "en": "Hi! How was your weekend?",
+      "reply": {
+        "es": "¡Genial! Lo pasé bien en A Coruña.",
+        "en": "Great! I had a good time in A Coruña."
+      },
+      "wrong": [
+        {
+          "es": "Dos cafés y una tostada, por favor.",
+          "en": "Two coffees and some toast, please."
+        },
+        {
+          "es": "Vivo en el centro, cerca de la catedral.",
+          "en": "I live in the centre, near the cathedral."
+        }
+      ]
+    },
+    {
+      "es": "¿Y qué hiciste allí?",
+      "en": "And what did you do there?",
+      "reply": {
+        "es": "Fuimos al puerto y comimos pulpo. ¡Me encantó!",
+        "en": "We went to the port and ate octopus. I loved it!"
+      },
+      "wrong": [
+        {
+          "es": "Mañana a las ocho, en la estación.",
+          "en": "Tomorrow at eight, at the station."
+        },
+        {
+          "es": "No, gracias, ya he desayunado.",
+          "en": "No, thanks, I’ve already had breakfast."
+        }
+      ]
+    },
+    {
+      "es": "¿Y la cámara? ¿Hiciste muchas fotos?",
+      "en": "And the camera? Did you take lots of photos?",
+      "reply": {
+        "es": "No, se me olvidó en el hotel.",
+        "en": "No, I forgot it at the hotel."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el tren sale a las cinco.",
+          "en": "Yes, the train leaves at five."
+        },
+        {
+          "es": "No, mi hermano vive en Vigo.",
+          "en": "No, my brother lives in Vigo."
+        }
+      ]
+    }
   ]
 }

@@ -161,5 +161,61 @@
         "en": "I love hiking in the Pyrenees."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Qué haces en tu tiempo libre?",
+      "en": "What do you do in your free time?",
+      "reply": {
+        "es": "Me gusta dibujar y ver alguna serie.",
+        "en": "I like drawing and watching a series."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi tren sale a las tres.",
+          "en": "Yes, my train leaves at three."
+        },
+        {
+          "es": "No, la habitación es doble.",
+          "en": "No, the room is a double."
+        }
+      ]
+    },
+    {
+      "es": "Yo juego al ajedrez con mi abuelo.",
+      "en": "I play chess with my grandad.",
+      "reply": {
+        "es": "¡Qué bien! ¿Quién gana?",
+        "en": "Great! Who wins?"
+      },
+      "wrong": [
+        {
+          "es": "No, el bar está lleno.",
+          "en": "No, the bar is full."
+        },
+        {
+          "es": "Sí, ayer comí pulpo.",
+          "en": "Yes, I had octopus yesterday."
+        }
+      ]
+    },
+    {
+      "es": "Él, siempre. Oye, ¿vamos a tomar algo?",
+      "en": "Him, always. Hey, shall we go for a drink?",
+      "reply": {
+        "es": "Vale, y luego paseamos por el centro.",
+        "en": "OK, and then let’s stroll round the centre."
+      },
+      "wrong": [
+        {
+          "es": "No, mi hermano es más alto.",
+          "en": "No, my brother is taller."
+        },
+        {
+          "es": "Sí, la llave está en la mesa.",
+          "en": "Yes, the key is on the table."
+        }
+      ]
+    }
   ]
 }

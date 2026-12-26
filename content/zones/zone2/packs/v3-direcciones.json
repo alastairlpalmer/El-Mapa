@@ -151,5 +151,61 @@
         "en": "The hostel kitchen is downstairs."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Buscas algo?",
+      "en": "Are you looking for something?",
+      "reply": {
+        "es": "Sí. ¿Cómo llego a la plaza del Castillo?",
+        "en": "Yes. How do I get to the Plaza del Castillo?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, mañana es mi cumpleaños.",
+          "en": "Yes, tomorrow is my birthday."
+        },
+        {
+          "es": "No, gracias, no fumo desde hace años.",
+          "en": "No, thanks, I haven’t smoked for years."
+        }
+      ]
+    },
+    {
+      "es": "Sigue recto hasta la rotonda y gira a la izquierda.",
+      "en": "Go straight on to the roundabout and turn left.",
+      "reply": {
+        "es": "Vale. ¿Está lejos de aquí?",
+        "en": "OK. Is it far from here?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, la sopa está fría.",
+          "en": "Yes, the soup is cold."
+        },
+        {
+          "es": "No, mi madre es enfermera.",
+          "en": "No, my mother is a nurse."
+        }
+      ]
+    },
+    {
+      "es": "No, cinco minutos. ¿Quedamos luego en el café Iruña?",
+      "en": "No, five minutes. Shall we meet later at Café Iruña?",
+      "reply": {
+        "es": "Vale, te espero delante de la puerta.",
+        "en": "OK, I’ll wait for you in front of the door."
+      },
+      "wrong": [
+        {
+          "es": "No, prefiero el té con limón.",
+          "en": "No, I prefer tea with lemon."
+        },
+        {
+          "es": "Sí, tengo veinte euros.",
+          "en": "Yes, I’ve got twenty euros."
+        }
+      ]
+    }
   ]
 }

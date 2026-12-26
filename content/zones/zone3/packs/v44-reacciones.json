@@ -121,5 +121,61 @@
         "en": "Take that! I passed."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¡He aprobado el carné de conducir!",
+      "en": "I’ve passed my driving test!",
+      "reply": {
+        "es": "¡Me alegro mucho! ¡Enhorabuena!",
+        "en": "I’m really pleased! Congratulations!"
+      },
+      "wrong": [
+        {
+          "es": "Vale, nos vemos a las cinco.",
+          "en": "OK, see you at five."
+        },
+        {
+          "es": "No, gracias, no tengo sed.",
+          "en": "No, thanks, I’m not thirsty."
+        }
+      ]
+    },
+    {
+      "es": "Gracias. Pero, uf, ayer rayé el coche de mi padre.",
+      "en": "Thanks. But, phew, yesterday I scratched my dad’s car.",
+      "reply": {
+        "es": "¡Qué mala suerte! ¿Se enfadó mucho?",
+        "en": "What bad luck! Did he get very angry?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué bien! ¿Es tu cumpleaños?",
+          "en": "Great! Is it your birthday?"
+        },
+        {
+          "es": "¡Qué rico! ¿Lo has hecho tú?",
+          "en": "Yummy! Did you make it?"
+        }
+      ]
+    },
+    {
+      "es": "No, se rio. Dice que él hizo lo mismo a mi edad.",
+      "en": "No, he laughed. He says he did the same at my age.",
+      "reply": {
+        "es": "¡Qué gracia! Tu padre es muy majo.",
+        "en": "How funny! Your dad is really nice."
+      },
+      "wrong": [
+        {
+          "es": "¡Qué susto! Pensaba que eras otro.",
+          "en": "What a fright! I thought you were someone else."
+        },
+        {
+          "es": "¡Qué rico! Me encanta este pastel.",
+          "en": "Yummy! I love this cake."
+        }
+      ]
+    }
   ]
 }

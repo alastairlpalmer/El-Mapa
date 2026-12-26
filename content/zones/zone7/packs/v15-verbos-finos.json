@@ -162,5 +162,61 @@
       },
       "gap": "rehúye"
     }
+  ],
+  "chat": [
+    {
+      "es": "Los diputados ningunearon mi periódico en la sesión de ayer.",
+      "en": "The deputies belittled my newspaper in yesterday’s session.",
+      "reply": {
+        "es": "¡Qué injusto! ¿Por qué?",
+        "en": "How unfair! Why?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, el pan está recién hecho.",
+          "en": "Yes, the bread is freshly made."
+        },
+        {
+          "es": "No, el mar está tranquilo hoy.",
+          "en": "No, the sea is calm today."
+        }
+      ]
+    },
+    {
+      "es": "Dicen que exageramos. Y nuestro socio se desentendió de todo.",
+      "en": "They say we exaggerate. And our partner washed his hands of it all.",
+      "reply": {
+        "es": "Vaya. ¿Y cómo lo encajó Pepa?",
+        "en": "Oh dear. And how did Pepa take it?"
+      },
+      "wrong": [
+        {
+          "es": "Vaya. ¿Y a qué hora sale el barco?",
+          "en": "Oh. And what time does the ship leave?"
+        },
+        {
+          "es": "Sí, mañana hace mucho viento de levante.",
+          "en": "Yes, tomorrow there’s a strong east wind."
+        }
+      ]
+    },
+    {
+      "es": "Mal. Pero no nos queda otra que apechugar.",
+      "en": "Badly. But we’ve no choice but to grin and bear it.",
+      "reply": {
+        "es": "Pues yo me inclino por seguir publicando.",
+        "en": "Well, I lean towards carrying on publishing."
+      },
+      "wrong": [
+        {
+          "es": "Pues yo quiero un café con leche.",
+          "en": "Well, I want a white coffee."
+        },
+        {
+          "es": "Sí, el capitán inglés vive cerca del muelle.",
+          "en": "Yes, the English captain lives near the quay."
+        }
+      ]
+    }
   ]
 }

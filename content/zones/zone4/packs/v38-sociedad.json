@@ -157,5 +157,61 @@
         "en": "That’s age discrimination."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Los sábados hago voluntariado en una ONG.",
+      "en": "On Saturdays I volunteer at an NGO.",
+      "reply": {
+        "es": "¡Qué bien! ¿Y qué hacéis allí?",
+        "en": "Great! And what do you do there?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué bien! ¿Y cuánto cuesta el kilo?",
+          "en": "Great! And how much is it a kilo?"
+        },
+        {
+          "es": "¡Qué pena! ¿Y no hay otro tren?",
+          "en": "What a pity! And is there no other train?"
+        }
+      ]
+    },
+    {
+      "es": "Ayudamos a familias de refugiados con la comida y el idioma.",
+      "en": "We help refugee families with food and the language.",
+      "reply": {
+        "es": "Me parece genial. ¿Necesitáis más voluntarios?",
+        "en": "I think that’s great. Do you need more volunteers?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, me encanta el pescado frito.",
+          "en": "Yes, I love fried fish."
+        },
+        {
+          "es": "No, mi piso no tiene balcón.",
+          "en": "No, my flat has no balcony."
+        }
+      ]
+    },
+    {
+      "es": "¡Claro! Y si no tienes tiempo, también puedes ayudar con dinero.",
+      "en": "Sure! And if you don’t have time, you can also help with money.",
+      "reply": {
+        "es": "Vale. Dono algo cada mes y voy cuando pueda.",
+        "en": "OK. I’ll donate something each month and go when I can."
+      },
+      "wrong": [
+        {
+          "es": "Vale. Compro el pan y vuelvo enseguida.",
+          "en": "OK. I’ll buy the bread and come straight back."
+        },
+        {
+          "es": "Vale. Me ducho y salimos a cenar.",
+          "en": "OK. I’ll shower and we’ll go out for dinner."
+        }
+      ]
+    }
   ]
 }

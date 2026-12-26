@@ -140,5 +140,61 @@
       },
       "gap": "huele a"
     }
+  ],
+  "chat": [
+    {
+      "es": "Mmm, esto huele a canela. ¿Qué estás haciendo?",
+      "en": "Mmm, this smells of cinnamon. What are you making?",
+      "reply": {
+        "es": "Un bizcocho. Estoy aprendiendo a hacer repostería.",
+        "en": "A sponge cake. I’m learning to bake."
+      },
+      "wrong": [
+        {
+          "es": "En el segundo piso, a la izquierda, al lado del ascensor.",
+          "en": "On the second floor, on the left, next to the lift."
+        },
+        {
+          "es": "Con mi hermana y su novio, que vive en Toledo.",
+          "en": "With my sister and her boyfriend, who lives in Toledo."
+        }
+      ]
+    },
+    {
+      "es": "¡Qué rico! ¿Y para qué sirve esa máquina?",
+      "en": "Yummy! And what’s that machine for?",
+      "reply": {
+        "es": "Para mezclar la masa. Es muy práctica.",
+        "en": "For mixing the dough. It’s very handy."
+      },
+      "wrong": [
+        {
+          "es": "Para el martes, si puede ser.",
+          "en": "For Tuesday, if possible."
+        },
+        {
+          "es": "Para mi hermano, es su cumpleaños.",
+          "en": "For my brother, it’s his birthday."
+        }
+      ]
+    },
+    {
+      "es": "Oye, mi abuela siempre pregunta por ti.",
+      "en": "Hey, my grandma always asks after you.",
+      "reply": {
+        "es": "¡Qué maja! Paso por su casa mañana con un trozo.",
+        "en": "How sweet! I’ll drop by her house tomorrow with a slice."
+      },
+      "wrong": [
+        {
+          "es": "¡Qué pena! El tren ya ha salido de la estación.",
+          "en": "What a pity! The train has already left the station."
+        },
+        {
+          "es": "¡Qué bien! Mi coche ya funciona otra vez.",
+          "en": "Great! My car works again."
+        }
+      ]
+    }
   ]
 }

@@ -128,5 +128,61 @@
         "en": "This coffee isn’t bad."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Hola! ¿Qué tal estás hoy?",
+      "en": "Hi! How are you today?",
+      "reply": {
+        "es": "Pues tirando. Estoy un poco {g:cansado|cansada}.",
+        "en": "Getting by. I’m a bit tired."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la tienda está en la plaza.",
+          "en": "Yes, the shop is in the plaza."
+        },
+        {
+          "es": "No, mi hermano vive en Madrid.",
+          "en": "No, my brother lives in Madrid."
+        }
+      ]
+    },
+    {
+      "es": "¿Por qué? ¿Duermes mal?",
+      "en": "Why? Are you sleeping badly?",
+      "reply": {
+        "es": "Sí, estoy {g:preocupado|preocupada} por mi tía.",
+        "en": "Yes, I’m worried about my aunt."
+      },
+      "wrong": [
+        {
+          "es": "No, prefiero el pan blanco.",
+          "en": "No, I prefer white bread."
+        },
+        {
+          "es": "Sí, son las diez y media.",
+          "en": "Yes, it’s half past ten."
+        }
+      ]
+    },
+    {
+      "es": "Yo también pienso mucho en Rosa. ¿Y estás bien aquí?",
+      "en": "I think about Rosa a lot too. And are you all right here?",
+      "reply": {
+        "es": "Sí, aquí estoy muy feliz.",
+        "en": "Yes, I’m very happy here."
+      },
+      "wrong": [
+        {
+          "es": "No, el horno está muy caliente.",
+          "en": "No, the oven is very hot."
+        },
+        {
+          "es": "Sí, dos barras de pan, por favor.",
+          "en": "Yes, two loaves of bread, please."
+        }
+      ]
+    }
   ]
 }

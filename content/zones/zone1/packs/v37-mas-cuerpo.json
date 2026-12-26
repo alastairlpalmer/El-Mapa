@@ -152,5 +152,61 @@
         "en": "My grandmother’s hip hurts."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Ay! ¿Qué te pasa? ¿Te has caído?",
+      "en": "Oh! What’s wrong? Have you fallen?",
+      "reply": {
+        "es": "Sí, en la calle. Me duele la rodilla.",
+        "en": "Yes, in the street. My knee hurts."
+      },
+      "wrong": [
+        {
+          "es": "No, prefiero el pan integral.",
+          "en": "No, I prefer wholemeal bread."
+        },
+        {
+          "es": "Sí, mañana voy a Madrid.",
+          "en": "Yes, I’m going to Madrid tomorrow."
+        }
+      ]
+    },
+    {
+      "es": "Siéntate. ¿Te duele algo más?",
+      "en": "Sit down. Does anything else hurt?",
+      "reply": {
+        "es": "Sí, el codo y este dedo.",
+        "en": "Yes, my elbow and this finger."
+      },
+      "wrong": [
+        {
+          "es": "No, vivo en la casa de Rosa.",
+          "en": "No, I live in Rosa’s house."
+        },
+        {
+          "es": "Sí, son las cinco y diez.",
+          "en": "Yes, it’s ten past five."
+        }
+      ]
+    },
+    {
+      "es": "Toma, hielo para la rodilla. ¿Mejor?",
+      "en": "Here, ice for your knee. Better?",
+      "reply": {
+        "es": "Sí, gracias. Pero me duele el hombro.",
+        "en": "Yes, thanks. But my shoulder hurts."
+      },
+      "wrong": [
+        {
+          "es": "No, el bar está cerrado hoy.",
+          "en": "No, the bar is closed today."
+        },
+        {
+          "es": "Sí, tengo dos primos en Madrid.",
+          "en": "Yes, I have two cousins in Madrid."
+        }
+      ]
+    }
   ]
 }

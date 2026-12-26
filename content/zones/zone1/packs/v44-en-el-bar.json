@@ -154,5 +154,61 @@
         "en": "I love nuts."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Qué tomas? Yo, un cortado.",
+      "en": "What are you having? A cortado for me.",
+      "reply": {
+        "es": "Para mí, un descafeinado.",
+        "en": "A decaf for me."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi casa está al lado.",
+          "en": "Yes, my house is next door."
+        },
+        {
+          "es": "No, hoy no trabajo.",
+          "en": "No, I’m not working today."
+        }
+      ]
+    },
+    {
+      "es": "¿Comemos algo? Aquí el pincho de tortilla es famoso.",
+      "en": "Shall we eat something? The omelette pincho here is famous.",
+      "reply": {
+        "es": "Vale, y unas aceitunas también.",
+        "en": "OK, and some olives too."
+      },
+      "wrong": [
+        {
+          "es": "No, el tren sale a las once.",
+          "en": "No, the train leaves at eleven."
+        },
+        {
+          "es": "Sí, mi abuelo es de aquí.",
+          "en": "Yes, my grandfather is from here."
+        }
+      ]
+    },
+    {
+      "es": "¿Y algo frío para beber?",
+      "en": "And something cold to drink?",
+      "reply": {
+        "es": "Sí, un refresco de limón.",
+        "en": "Yes, a lemon soft drink."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la tienda está cerrada.",
+          "en": "Yes, the shop is closed."
+        },
+        {
+          "es": "No, mi tía vive en Burgos.",
+          "en": "No, my aunt lives in Burgos."
+        }
+      ]
+    }
   ]
 }

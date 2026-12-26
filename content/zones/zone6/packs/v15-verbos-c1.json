@@ -145,5 +145,61 @@
         "en": "I can’t guarantee you anything."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "En el programa de hoy queremos abordar el problema de la vivienda.",
+      "en": "In today’s show we want to tackle the housing problem.",
+      "reply": {
+        "es": "Buena idea. Es un tema que preocupa a todo el mundo.",
+        "en": "Good idea. It’s an issue that worries everyone."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el locutor nuevo es muy simpático.",
+          "en": "Yes, the new presenter is very nice."
+        },
+        {
+          "es": "No, ya he desayunado en casa, gracias.",
+          "en": "No, I’ve already had breakfast at home, thanks."
+        }
+      ]
+    },
+    {
+      "es": "Pero el invitado ha cancelado. ¿Podemos prescindir de él?",
+      "en": "But the guest has cancelled. Can we do without him?",
+      "reply": {
+        "es": "Creo que sí. Podemos recurrir a los mensajes de los oyentes.",
+        "en": "I think so. We can turn to the listeners’ messages."
+      },
+      "wrong": [
+        {
+          "es": "No, la panadería abre a las siete de la mañana.",
+          "en": "No, the bakery opens at seven in the morning."
+        },
+        {
+          "es": "Sí, mi tía tiene una casa en la sierra.",
+          "en": "Yes, my aunt has a house in the mountains."
+        }
+      ]
+    },
+    {
+      "es": "Me gusta. Pero eso implica más trabajo para Leo.",
+      "en": "I like it. But that involves more work for Leo.",
+      "reply": {
+        "es": "No pasa nada. Yo le ayudo a agilizar las llamadas.",
+        "en": "No problem. I’ll help him speed up the calls."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la película dura dos horas y media.",
+          "en": "Yes, the film lasts two and a half hours."
+        },
+        {
+          "es": "No, prefiero las vacaciones en invierno.",
+          "en": "No, I prefer holidays in winter."
+        }
+      ]
+    }
   ]
 }

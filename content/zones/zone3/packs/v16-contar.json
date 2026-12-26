@@ -91,5 +91,61 @@
         "en": "So anyway, we didn’t go to the cinema."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Tienes alguna anécdota divertida de tus viajes?",
+      "en": "Have you got a funny story from your travels?",
+      "reply": {
+        "es": "Sí. Resulta que una vez perdí el tren en Sevilla.",
+        "en": "Yes. It turns out I once missed the train in Seville."
+      },
+      "wrong": [
+        {
+          "es": "Sí, pero los martes cierran pronto.",
+          "en": "Yes, but on Tuesdays they close early."
+        },
+        {
+          "es": "No, la camisa es de algodón.",
+          "en": "No, the shirt is cotton."
+        }
+      ]
+    },
+    {
+      "es": "¿Y qué hiciste? ¿Qué ocurrió después?",
+      "en": "And what did you do? What happened next?",
+      "reply": {
+        "es": "Pues a los pocos minutos pasó otro tren.",
+        "en": "Well, a few minutes later another train came."
+      },
+      "wrong": [
+        {
+          "es": "Pues mi madre cocina muy bien.",
+          "en": "Well, my mum cooks very well."
+        },
+        {
+          "es": "Pues el piso tiene dos baños.",
+          "en": "Well, the flat has two bathrooms."
+        }
+      ]
+    },
+    {
+      "es": "¡Qué suerte! ¿Y llegaste a tiempo?",
+      "en": "How lucky! And did you get there on time?",
+      "reply": {
+        "es": "No, por desgracia llegué tarde a la boda.",
+        "en": "No, unfortunately I was late for the wedding."
+      },
+      "wrong": [
+        {
+          "es": "No, prefiero el verde, es más bonito.",
+          "en": "No, I prefer the green one, it’s nicer."
+        },
+        {
+          "es": "No, mi perro no come pescado.",
+          "en": "No, my dog doesn’t eat fish."
+        }
+      ]
+    }
   ]
 }

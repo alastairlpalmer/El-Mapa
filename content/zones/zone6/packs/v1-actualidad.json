@@ -155,5 +155,61 @@
         "en": "I need a reliable source before I publish it."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Acaba de llegar una noticia de última hora: dimite el alcalde.",
+      "en": "Breaking news just in: the mayor is resigning.",
+      "reply": {
+        "es": "¿Es seguro? ¿Lo ha confirmado alguna fuente fiable?",
+        "en": "Is it certain? Has a reliable source confirmed it?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, el estudio está en la tercera planta.",
+          "en": "Yes, the studio is on the third floor."
+        },
+        {
+          "es": "No, prefiero el café sin azúcar, gracias.",
+          "en": "No, I prefer my coffee without sugar, thanks."
+        }
+      ]
+    },
+    {
+      "es": "Todavía no. Por eso te pido que no lo difundas aún.",
+      "en": "Not yet. That’s why I’m asking you not to spread it yet.",
+      "reply": {
+        "es": "Entendido. Podría ser un bulo.",
+        "en": "Understood. It could be a hoax."
+      },
+      "wrong": [
+        {
+          "es": "Vale, el lunes empiezo las vacaciones.",
+          "en": "OK, my holidays start on Monday."
+        },
+        {
+          "es": "Sí, mi hermana trabaja en la tele.",
+          "en": "Yes, my sister works in TV."
+        }
+      ]
+    },
+    {
+      "es": "Exacto. El ayuntamiento dará una rueda de prensa a las doce.",
+      "en": "Exactly. The town hall is giving a press conference at twelve.",
+      "reply": {
+        "es": "Hasta entonces, esperaremos el comunicado oficial.",
+        "en": "Until then, we’ll wait for the official statement."
+      },
+      "wrong": [
+        {
+          "es": "No, el ascensor lleva una semana roto.",
+          "en": "No, the lift has been broken for a week."
+        },
+        {
+          "es": "Me encanta esa canción, la ponen mucho.",
+          "en": "I love that song, they play it a lot."
+        }
+      ]
+    }
   ]
 }

@@ -156,5 +156,61 @@
         "en": "Do you have a pet?"
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Tienes mascota?",
+      "en": "Do you have a pet?",
+      "reply": {
+        "es": "No, pero me gustan los perros.",
+        "en": "No, but I like dogs."
+      },
+      "wrong": [
+        {
+          "es": "Sí, son las cuatro y media.",
+          "en": "Yes, it’s half past four."
+        },
+        {
+          "es": "No, el pan es de mi madre.",
+          "en": "No, the bread is my mum’s."
+        }
+      ]
+    },
+    {
+      "es": "Yo tengo un conejo. Se llama Copito.",
+      "en": "I’ve got a rabbit. He’s called Copito.",
+      "reply": {
+        "es": "¡Qué bonito! ¿Es blanco?",
+        "en": "How sweet! Is he white?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, mañana voy a Madrid.",
+          "en": "Yes, I’m going to Madrid tomorrow."
+        },
+        {
+          "es": "No, no tengo hambre.",
+          "en": "No, I’m not hungry."
+        }
+      ]
+    },
+    {
+      "es": "¡Sí! ¡Ay! ¡Hay una araña en tu brazo!",
+      "en": "Yes! Oh! There’s a spider on your arm!",
+      "reply": {
+        "es": "¡Tranquila! Es solo una mosca.",
+        "en": "Calm down! It’s only a fly."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi casa es la de la esquina.",
+          "en": "Yes, my house is the one on the corner."
+        },
+        {
+          "es": "No, tengo dos hermanos.",
+          "en": "No, I have two brothers."
+        }
+      ]
+    }
   ]
 }

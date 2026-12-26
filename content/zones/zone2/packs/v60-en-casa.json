@@ -162,5 +162,61 @@
         "en": "The socks are in the chest of drawers."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Me voy unos días. Cierra con llave al salir, ¿vale?",
+      "en": "I’m away for a few days. Lock up when you go out, OK?",
+      "reply": {
+        "es": "¡Claro! ¿Algo más?",
+        "en": "Of course! Anything else?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi tren llega tarde.",
+          "en": "Yes, my train is late."
+        },
+        {
+          "es": "No, la sopa está fría.",
+          "en": "No, the soup is cold."
+        }
+      ]
+    },
+    {
+      "es": "Riega las plantas, por favor. Sobre todo, la maceta grande.",
+      "en": "Water the plants, please. Above all, the big flowerpot.",
+      "reply": {
+        "es": "Vale. ¿Y si alguien llama a la puerta?",
+        "en": "OK. And what if someone knocks at the door?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, me encanta el chocolate negro.",
+          "en": "Yes, I love dark chocolate."
+        },
+        {
+          "es": "No, mi hermano trabaja hoy.",
+          "en": "No, my brother is working today."
+        }
+      ]
+    },
+    {
+      "es": "Será el portero, con las cartas.",
+      "en": "That’ll be the porter, with the post.",
+      "reply": {
+        "es": "Vale. ¿Y el agua caliente funciona?",
+        "en": "OK. And does the hot water work?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, nací en un pueblo pequeño.",
+          "en": "Yes, I was born in a small village."
+        },
+        {
+          "es": "No, mañana voy a Pamplona.",
+          "en": "No, tomorrow I’m going to Pamplona."
+        }
+      ]
+    }
   ]
 }

@@ -149,5 +149,61 @@
         "en": "From now on, meetings will be on Tuesdays."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "La nueva Constitución dice que la soberanía reside en la nación.",
+      "en": "The new Constitution says sovereignty lies with the nation.",
+      "reply": {
+        "es": "En efecto, y eso lo cambia todo.",
+        "en": "Indeed, and that changes everything."
+      },
+      "wrong": [
+        {
+          "es": "En la calle Ancha, cerca del café de Candela.",
+          "en": "On Calle Ancha, near Candela’s café."
+        },
+        {
+          "es": "No, el pescado de hoy está un poco caro.",
+          "en": "No, today’s fish is a bit expensive."
+        }
+      ]
+    },
+    {
+      "es": "Ahora bien, muchos diputados no están de acuerdo.",
+      "en": "That said, many deputies disagree.",
+      "reply": {
+        "es": "¿Y qué harás si votan en contra?",
+        "en": "And what will you do if they vote against it?"
+      },
+      "wrong": [
+        {
+          "es": "¿Y qué hora es en Londres ahora?",
+          "en": "And what time is it in London now?"
+        },
+        {
+          "es": "Sí, la imprenta de Fermín es pequeña.",
+          "en": "Yes, Fermín’s print shop is small."
+        }
+      ]
+    },
+    {
+      "es": "Seguiré defendiendo la libertad de imprenta, siempre y cuando me dejen hablar.",
+      "en": "I’ll keep defending press freedom, as long as they let me speak.",
+      "reply": {
+        "es": "Así pues, mañana te escucharemos en la sesión.",
+        "en": "Thus, tomorrow we’ll hear you in the session."
+      },
+      "wrong": [
+        {
+          "es": "No, mi tía prefiere el vino dulce.",
+          "en": "No, my aunt prefers sweet wine."
+        },
+        {
+          "es": "Sí, el capitán inglés vive en la torre.",
+          "en": "Yes, the English captain lives in the tower."
+        }
+      ]
+    }
   ]
 }

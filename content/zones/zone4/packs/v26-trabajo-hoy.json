@@ -155,5 +155,61 @@
         "en": "When I left the company they gave me my final pay."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Sigues yendo a la oficina todos los días?",
+      "en": "Do you still go to the office every day?",
+      "reply": {
+        "es": "No, ahora trabajo en remoto dos días a la semana.",
+        "en": "No, now I work remotely two days a week."
+      },
+      "wrong": [
+        {
+          "es": "No, mi hermano es más alto que yo.",
+          "en": "No, my brother is taller than me."
+        },
+        {
+          "es": "No, prefiero el vino tinto, gracias.",
+          "en": "No, I prefer red wine, thanks."
+        }
+      ]
+    },
+    {
+      "es": "¡Qué suerte! Yo hago turno de noche y estoy quemado.",
+      "en": "Lucky you! I work night shifts and I’m burnt out.",
+      "reply": {
+        "es": "Vaya. ¿Por qué no pides un horario flexible?",
+        "en": "Oh dear. Why don’t you ask for flexible hours?"
+      },
+      "wrong": [
+        {
+          "es": "Vaya. ¿Tu casa tiene jardín?",
+          "en": "Oh. Does your house have a garden?"
+        },
+        {
+          "es": "Vaya. ¿Por qué no compras pan integral?",
+          "en": "Oh. Why don’t you buy wholemeal bread?"
+        }
+      ]
+    },
+    {
+      "es": "Buena idea. Y quiero irme un mes a Perú.",
+      "en": "Good idea. And I want to go to Peru for a month.",
+      "reply": {
+        "es": "Pues tienes que coger vacaciones pronto.",
+        "en": "Then you need to take holiday soon."
+      },
+      "wrong": [
+        {
+          "es": "Pues tienes que probar la tarta de queso.",
+          "en": "Then you have to try the cheesecake."
+        },
+        {
+          "es": "Pues tienes que llamar al fontanero.",
+          "en": "Then you have to call the plumber."
+        }
+      ]
+    }
   ]
 }

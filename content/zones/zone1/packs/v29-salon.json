@@ -164,5 +164,61 @@
         "en": "Where is the TV remote?"
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Qué grande es el salón de tu tía!",
+      "en": "Your aunt’s living room is so big!",
+      "reply": {
+        "es": "Sí, y el sofá es muy cómodo.",
+        "en": "Yes, and the sofa is very comfortable."
+      },
+      "wrong": [
+        {
+          "es": "No, hoy no tengo deberes.",
+          "en": "No, I don’t have homework today."
+        },
+        {
+          "es": "Sí, mi padre es camarero.",
+          "en": "Yes, my father is a waiter."
+        }
+      ]
+    },
+    {
+      "es": "Hace frío aquí. ¿Hay una estufa?",
+      "en": "It’s cold in here. Is there a heater?",
+      "reply": {
+        "es": "Sí, está al lado de la escalera.",
+        "en": "Yes, it’s next to the stairs."
+      },
+      "wrong": [
+        {
+          "es": "No, mi abuelo vive en Burgos.",
+          "en": "No, my grandfather lives in Burgos."
+        },
+        {
+          "es": "Sí, la tienda abre a las diez.",
+          "en": "Yes, the shop opens at ten."
+        }
+      ]
+    },
+    {
+      "es": "¡Quiero ver la tele! ¿Dónde está el mando?",
+      "en": "I want to watch telly! Where’s the remote?",
+      "reply": {
+        "es": "Creo que está en el cajón.",
+        "en": "I think it’s in the drawer."
+      },
+      "wrong": [
+        {
+          "es": "Tiene diez años, como tú.",
+          "en": "It’s ten years old, like you."
+        },
+        {
+          "es": "Sí, me gusta mucho el fútbol.",
+          "en": "Yes, I really like football."
+        }
+      ]
+    }
   ]
 }

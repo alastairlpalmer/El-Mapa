@@ -126,5 +126,61 @@
       },
       "gap": "cómo se pronuncia"
     }
+  ],
+  "chat": [
+    {
+      "es": "Esta noche vamos al Húmedo a tapear.",
+      "en": "Tonight we’re going to the Húmedo for tapas.",
+      "reply": {
+        "es": "Perdona, no te entiendo. ¿Qué quieres decir?",
+        "en": "Sorry, I don’t understand you. What do you mean?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi hermano vive aquí desde enero.",
+          "en": "Yes, my brother has lived here since January."
+        },
+        {
+          "es": "No, los lunes está cerrado.",
+          "en": "No, it’s closed on Mondays."
+        }
+      ]
+    },
+    {
+      "es": "Ir de bar en bar y comer tapas. ¡Es muy leonés!",
+      "en": "Going from bar to bar and eating tapas. It’s very León!",
+      "reply": {
+        "es": "¡Genial! ¿Me lo repites más despacio?",
+        "en": "Great! Can you say it again more slowly?"
+      },
+      "wrong": [
+        {
+          "es": "No, la estación está lejos.",
+          "en": "No, the station is far."
+        },
+        {
+          "es": "Sí, tengo frío en las manos.",
+          "en": "Yes, my hands are cold."
+        }
+      ]
+    },
+    {
+      "es": "Claro: de bar en bar. Y la tapa es gratis con cada bebida.",
+      "en": "Sure: from bar to bar. And the tapa is free with every drink.",
+      "reply": {
+        "es": "¿Lo dices en serio? ¡Qué bien!",
+        "en": "Do you mean it? Great!"
+      },
+      "wrong": [
+        {
+          "es": "No, mi abuelo es de Vigo.",
+          "en": "No, my grandad is from Vigo."
+        },
+        {
+          "es": "Sí, la habitación es doble.",
+          "en": "Yes, the room is a double."
+        }
+      ]
+    }
   ]
 }

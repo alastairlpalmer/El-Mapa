@@ -107,5 +107,61 @@
         "en": "A return ticket to Seville, please."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Te vas de viaje? ¡Llevas una maleta!",
+      "en": "Are you off on a trip? You’ve got a suitcase!",
+      "reply": {
+        "es": "Sí, voy a Madrid unos días.",
+        "en": "Yes, I’m going to Madrid for a few days."
+      },
+      "wrong": [
+        {
+          "es": "No, el pan es de Carmen.",
+          "en": "No, the bread is Carmen’s."
+        },
+        {
+          "es": "Sí, tengo un perro marrón.",
+          "en": "Yes, I have a brown dog."
+        }
+      ]
+    },
+    {
+      "es": "¿Vas en autobús? La parada está en la plaza.",
+      "en": "Are you going by bus? The stop is in the plaza.",
+      "reply": {
+        "es": "Sí, ya tengo el billete.",
+        "en": "Yes, I’ve already got the ticket."
+      },
+      "wrong": [
+        {
+          "es": "No, mi abuela es de Sevilla.",
+          "en": "No, my grandmother is from Seville."
+        },
+        {
+          "es": "Sí, la sopa está muy rica.",
+          "en": "Yes, the soup is very tasty."
+        }
+      ]
+    },
+    {
+      "es": "¿Solo de ida?",
+      "en": "Just one way?",
+      "reply": {
+        "es": "No, de ida y vuelta. Vuelvo el lunes.",
+        "en": "No, a return. I’m back on Monday."
+      },
+      "wrong": [
+        {
+          "es": "Sí, en la mesa de la cocina.",
+          "en": "Yes, on the kitchen table."
+        },
+        {
+          "es": "No, prefiero el café con leche.",
+          "en": "No, I prefer white coffee."
+        }
+      ]
+    }
   ]
 }

@@ -148,5 +148,61 @@
         "en": "She studied journalism in Madrid."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Al parecer, ha habido un incendio en el centro.",
+      "en": "It seems there’s been a fire in the centre.",
+      "reply": {
+        "es": "¿Lo damos en el boletín de las tres?",
+        "en": "Shall we put it in the three o’clock bulletin?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi hermana tiene un perro nuevo.",
+          "en": "Yes, my sister has a new dog."
+        },
+        {
+          "es": "No, gracias, ya he comido.",
+          "en": "No, thanks, I’ve already eaten."
+        }
+      ]
+    },
+    {
+      "es": "Sí, pero primero hay que confirmarlo con fuentes oficiales.",
+      "en": "Yes, but first we must confirm it with official sources.",
+      "reply": {
+        "es": "Vale. Llamo a los bomberos ahora mismo.",
+        "en": "OK. I’ll call the fire brigade right now."
+      },
+      "wrong": [
+        {
+          "es": "Vale. Me gusta mucho tu bufanda.",
+          "en": "OK. I really like your scarf."
+        },
+        {
+          "es": "Sí, el metro va muy lleno hoy.",
+          "en": "Yes, the metro is very full today."
+        }
+      ]
+    },
+    {
+      "es": "Muy bien. Así se trabaja en esta redacción.",
+      "en": "Good. That’s how we work in this newsroom.",
+      "reply": {
+        "es": "Claro. Aquí no somos una cadena sensacionalista.",
+        "en": "Of course. We’re not a sensationalist channel here."
+      },
+      "wrong": [
+        {
+          "es": "No, el ascensor está al fondo del pasillo.",
+          "en": "No, the lift is at the end of the corridor."
+        },
+        {
+          "es": "Sí, mi abuelo vivía en un pueblo de Soria.",
+          "en": "Yes, my grandfather lived in a village in Soria."
+        }
+      ]
+    }
   ]
 }

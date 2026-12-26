@@ -150,5 +150,61 @@
         "en": "I missed the train, but every cloud has a silver lining."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "En el mercado nuevo te dan gato por liebre. Yo compro siempre en el viejo.",
+      "en": "At the new market they rip you off. I always buy at the old one.",
+      "reply": {
+        "es": "¿Ah, sí? ¿Qué te pasó?",
+        "en": "Really? What happened?"
+      },
+      "wrong": [
+        {
+          "es": "No, la imprenta está cerrada hoy.",
+          "en": "No, the print shop is closed today."
+        },
+        {
+          "es": "Sí, el barco llegó anoche de Cuba.",
+          "en": "Yes, the ship arrived from Cuba last night."
+        }
+      ]
+    },
+    {
+      "es": "Me vendieron sardinas de ayer como frescas. Y al protestar, el vendedor puso el grito en el cielo.",
+      "en": "They sold me yesterday’s sardines as fresh. When I complained, he hit the roof.",
+      "reply": {
+        "es": "¡Qué cara! ¿Y te devolvió el dinero?",
+        "en": "What a nerve! And did he give you your money back?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, la sesión de las Cortes terminó tarde.",
+          "en": "Yes, the session of the Cortes ended late."
+        },
+        {
+          "es": "No, prefiero el vino de Sanlúcar.",
+          "en": "No, I prefer the wine from Sanlúcar."
+        }
+      ]
+    },
+    {
+      "es": "Al final sí. Pero no da su brazo a torcer fácilmente.",
+      "en": "In the end, yes. But he doesn’t back down easily.",
+      "reply": {
+        "es": "Pues fuiste tú la que se llevó el gato al agua.",
+        "en": "Well, it was you who won the day."
+      },
+      "wrong": [
+        {
+          "es": "No, el pan de hoy está un poco duro.",
+          "en": "No, today’s bread is a bit hard."
+        },
+        {
+          "es": "Sí, mi primo trabaja en el puerto de Cádiz.",
+          "en": "Yes, my cousin works in the port of Cádiz."
+        }
+      ]
+    }
   ]
 }

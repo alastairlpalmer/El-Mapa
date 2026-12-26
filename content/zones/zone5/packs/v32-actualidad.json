@@ -154,5 +154,61 @@
         "en": "The rescue of the climbers lasted all night."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Has leído el periódico? Anoche hubo un apagón en toda la ciudad.",
+      "en": "Have you read the paper? There was a blackout across the city last night.",
+      "reply": {
+        "es": "Sí, fue por el temporal, ¿no?",
+        "en": "Yes, it was because of the storm, wasn’t it?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, me gusta mucho la paella.",
+          "en": "Yes, I really like paella."
+        },
+        {
+          "es": "No, mi hermano tiene doce años.",
+          "en": "No, my brother is twelve."
+        }
+      ]
+    },
+    {
+      "es": "Eso dice el portavoz del ayuntamiento. También hay inundaciones en el sur.",
+      "en": "So says the town hall spokesperson. There are floods in the south too.",
+      "reply": {
+        "es": "¡Qué horror! ¿Hay gente atrapada?",
+        "en": "How awful! Are people trapped?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué bien! Mañana me voy de vacaciones.",
+          "en": "Great! I’m going on holiday tomorrow."
+        },
+        {
+          "es": "No, mi piso tiene dos baños.",
+          "en": "No, my flat has two bathrooms."
+        }
+      ]
+    },
+    {
+      "es": "Sí, pero ya hay equipos trabajando.",
+      "en": "Yes, but teams are already working.",
+      "reply": {
+        "es": "Menos mal. Espero que el rescate vaya rápido.",
+        "en": "Thank goodness. I hope the rescue goes quickly."
+      },
+      "wrong": [
+        {
+          "es": "No, prefiero el vestido verde.",
+          "en": "No, I prefer the green dress."
+        },
+        {
+          "es": "Sí, mi abuelo vive en un pueblo pequeño.",
+          "en": "Yes, my grandfather lives in a small village."
+        }
+      ]
+    }
   ]
 }

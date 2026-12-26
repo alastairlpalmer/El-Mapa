@@ -135,5 +135,61 @@
         "en": "What a lovely dress!"
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Mira esta camiseta! ¿Te gusta el color?",
+      "en": "Look at this T-shirt! Do you like the colour?",
+      "reply": {
+        "es": "Sí, el morado me encanta.",
+        "en": "Yes, I love purple."
+      },
+      "wrong": [
+        {
+          "es": "No, mi casa está en la plaza.",
+          "en": "No, my house is in the plaza."
+        },
+        {
+          "es": "Sí, son las diez y cuarto.",
+          "en": "Yes, it’s quarter past ten."
+        }
+      ]
+    },
+    {
+      "es": "¿Qué talla necesitas?",
+      "en": "What size do you need?",
+      "reply": {
+        "es": "Mediana, creo.",
+        "en": "Medium, I think."
+      },
+      "wrong": [
+        {
+          "es": "En el bar, a las tres.",
+          "en": "At the bar, at three."
+        },
+        {
+          "es": "Mi tío, el de Burgos.",
+          "en": "My uncle, the one from Burgos."
+        }
+      ]
+    },
+    {
+      "es": "¿Y estos zapatos? Son nuevos.",
+      "en": "And these shoes? They’re new.",
+      "reply": {
+        "es": "Son bonitos, pero un poco estrechos.",
+        "en": "They’re nice, but a bit tight."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi primo es de Toledo.",
+          "en": "Yes, my cousin is from Toledo."
+        },
+        {
+          "es": "No, el café está muy frío.",
+          "en": "No, the coffee is very cold."
+        }
+      ]
+    }
   ]
 }

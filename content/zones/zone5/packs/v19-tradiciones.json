@@ -153,5 +153,61 @@
         "en": "The fireworks start at midnight."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "En abril llega la Feria de Sevilla. ¿Vas a venir?",
+      "en": "In April the Seville Fair comes. Are you coming?",
+      "reply": {
+        "es": "Sí, me encantaría. ¿Qué se hace allí?",
+        "en": "Yes, I’d love to. What do people do there?"
+      },
+      "wrong": [
+        {
+          "es": "No, mi coche es rojo y viejo.",
+          "en": "No, my car is red and old."
+        },
+        {
+          "es": "Sí, ayer comí paella con Ana.",
+          "en": "Yes, I had paella with Ana yesterday."
+        }
+      ]
+    },
+    {
+      "es": "Se baila, se come y se pasea a caballo. Es una tradición muy antigua.",
+      "en": "You dance, eat and ride horses. It’s a very old tradition.",
+      "reply": {
+        "es": "¡Qué bonito! ¿Y hay fuegos artificiales al final?",
+        "en": "How lovely! And are there fireworks at the end?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué pena! Mi hermano no tiene trabajo.",
+          "en": "What a shame! My brother has no job."
+        },
+        {
+          "es": "Vale, te llamo el martes por la tarde.",
+          "en": "OK, I’ll phone you on Tuesday afternoon."
+        }
+      ]
+    },
+    {
+      "es": "Sí, el último día. ¿Y en tu país, qué fiestas celebráis?",
+      "en": "Yes, on the last day. And in your country, what festivals do you celebrate?",
+      "reply": {
+        "es": "Sobre todo la Nochevieja, con amigos.",
+        "en": "Mostly New Year’s Eve, with friends."
+      },
+      "wrong": [
+        {
+          "es": "Dos kilos de tomates y un melón.",
+          "en": "Two kilos of tomatoes and a melon."
+        },
+        {
+          "es": "En el tercer piso, a la derecha.",
+          "en": "On the third floor, on the right."
+        }
+      ]
+    }
   ]
 }

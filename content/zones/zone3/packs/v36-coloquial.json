@@ -158,5 +158,61 @@
         "en": "What a cheek he has! He’s always late."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Has visto mis zapatillas nuevas?",
+      "en": "Have you seen my new trainers?",
+      "reply": {
+        "es": "¡Sí! Me molan un montón.",
+        "en": "Yes! I think they’re dead cool."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la cena está en el horno.",
+          "en": "Yes, dinner is in the oven."
+        },
+        {
+          "es": "No, mi tren sale de Atocha.",
+          "en": "No, my train leaves from Atocha."
+        }
+      ]
+    },
+    {
+      "es": "Gracias. ¿Vienes al concierto del sábado?",
+      "en": "Thanks. Are you coming to Saturday’s concert?",
+      "reply": {
+        "es": "Claro. El año pasado aluciné con ese grupo.",
+        "en": "Sure. Last year I was blown away by that band."
+      },
+      "wrong": [
+        {
+          "es": "Claro. Mi piso está en el centro.",
+          "en": "Sure. My flat is in the centre."
+        },
+        {
+          "es": "Claro. Mi abuela hace unas croquetas buenísimas.",
+          "en": "Sure. My grandma makes great croquettes."
+        }
+      ]
+    },
+    {
+      "es": "¡Genial! Y luego vamos a la fiesta de Marta.",
+      "en": "Great! And then we’ll go to Marta’s party.",
+      "reply": {
+        "es": "Perfecto. Su casa es flipante, tiene terraza.",
+        "en": "Perfect. Her place is amazing, it’s got a terrace."
+      },
+      "wrong": [
+        {
+          "es": "Perfecto. El médico abre a las nueve.",
+          "en": "Perfect. The doctor opens at nine."
+        },
+        {
+          "es": "Perfecto. Mi hermano juega al tenis.",
+          "en": "Perfect. My brother plays tennis."
+        }
+      ]
+    }
   ]
 }

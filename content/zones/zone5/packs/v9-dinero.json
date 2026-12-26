@@ -151,5 +151,61 @@
         "en": "Write down every expense in a notebook."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Me dejas dos euros? Estoy sin blanca.",
+      "en": "Can you lend me two euros? I’m broke.",
+      "reply": {
+        "es": "Vale, pero no los derroches en dulces.",
+        "en": "OK, but don’t squander them on sweets."
+      },
+      "wrong": [
+        {
+          "es": "No, el autobús es azul y blanco.",
+          "en": "No, the bus is blue and white."
+        },
+        {
+          "es": "Sí, mi madre trabaja en Correos.",
+          "en": "Yes, my mum works at the post office."
+        }
+      ]
+    },
+    {
+      "es": "¡Gracias! Mi amo es tan tacaño… No me paga nada.",
+      "en": "Thanks! My master is so stingy… He pays me nothing.",
+      "reply": {
+        "es": "¡Qué horror! ¿Y no le pides el dinero?",
+        "en": "That’s awful! And don’t you ask him for the money?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, la catedral es muy antigua.",
+          "en": "Yes, the cathedral is very old."
+        },
+        {
+          "es": "No, prefiero la playa en septiembre.",
+          "en": "No, I prefer the beach in September."
+        }
+      ]
+    },
+    {
+      "es": "Sí, pero dice que el pan le cuesta mucho.",
+      "en": "Yes, but he says bread costs him a lot.",
+      "reply": {
+        "es": "Pues el pan no es un gasto, ¡es comida!",
+        "en": "Well, bread isn’t an expense, it’s food!"
+      },
+      "wrong": [
+        {
+          "es": "Pues mi tren sale a las nueve.",
+          "en": "Well, my train leaves at nine."
+        },
+        {
+          "es": "Sí, mi primo toca la guitarra.",
+          "en": "Yes, my cousin plays the guitar."
+        }
+      ]
+    }
   ]
 }

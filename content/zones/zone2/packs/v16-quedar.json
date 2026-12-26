@@ -135,5 +135,61 @@
       },
       "gap": "estupendo"
     }
+  ],
+  "chat": [
+    {
+      "es": "Esta noche hay música en la plaza. ¿Vienes?",
+      "en": "There’s music in the square tonight. Are you coming?",
+      "reply": {
+        "es": "¡Qué buena idea! Cuenta conmigo.",
+        "en": "What a good idea! Count me in."
+      },
+      "wrong": [
+        {
+          "es": "No, la ducha está al fondo.",
+          "en": "No, the shower is at the back."
+        },
+        {
+          "es": "Sí, ayer comí en ese bar.",
+          "en": "Yes, I ate at that bar yesterday."
+        }
+      ]
+    },
+    {
+      "es": "Genial. ¿Te viene bien a las nueve?",
+      "en": "Great. Does nine suit you?",
+      "reply": {
+        "es": "Sí, ¡perfecto! Nos vemos allí.",
+        "en": "Yes, perfect! See you there."
+      },
+      "wrong": [
+        {
+          "es": "No, gracias, no bebo café.",
+          "en": "No, thanks, I don’t drink coffee."
+        },
+        {
+          "es": "Sí, es mi primera vez aquí.",
+          "en": "Yes, it’s my first time here."
+        }
+      ]
+    },
+    {
+      "es": "¿Y mañana? ¿Cenamos también?",
+      "en": "And tomorrow? Shall we have dinner too?",
+      "reply": {
+        "es": "Mañana no, tengo planes.",
+        "en": "Not tomorrow, I have plans."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la sopa está muy caliente.",
+          "en": "Yes, the soup is very hot."
+        },
+        {
+          "es": "No, el museo está a la derecha.",
+          "en": "No, the museum is on the right."
+        }
+      ]
+    }
   ]
 }

@@ -157,5 +157,61 @@
       },
       "gap": "negacionistas"
     }
+  ],
+  "chat": [
+    {
+      "es": "Este verano hemos tenido tres olas de calor.",
+      "en": "This summer we’ve had three heatwaves.",
+      "reply": {
+        "es": "Sí, y encima hubo un incendio forestal enorme.",
+        "en": "Yes, and on top of that there was a huge wildfire."
+      },
+      "wrong": [
+        {
+          "es": "Sí, me encanta el café de Colombia.",
+          "en": "Yes, I love Colombian coffee."
+        },
+        {
+          "es": "No, el laboratorio cierra a las cinco.",
+          "en": "No, the lab closes at five."
+        }
+      ]
+    },
+    {
+      "es": "Por eso hay que reducir las emisiones ya.",
+      "en": "That’s why we must cut emissions now.",
+      "reply": {
+        "es": "De acuerdo. ¿Y cómo empiezo yo?",
+        "en": "Agreed. And how do I start?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi primo vive en Bogotá.",
+          "en": "Yes, my cousin lives in Bogotá."
+        },
+        {
+          "es": "Dos kilos de patatas, por favor.",
+          "en": "Two kilos of potatoes, please."
+        }
+      ]
+    },
+    {
+      "es": "Con pequeños gestos: menos avión, más tren…",
+      "en": "With small things: less flying, more train…",
+      "reply": {
+        "es": "Vale. Quiero reducir mi huella de carbono.",
+        "en": "OK. I want to reduce my carbon footprint."
+      },
+      "wrong": [
+        {
+          "es": "No, mañana no tengo clase.",
+          "en": "No, I’ve got no class tomorrow."
+        },
+        {
+          "es": "Sí, el museo está muy cerca.",
+          "en": "Yes, the museum is very close."
+        }
+      ]
+    }
   ]
 }

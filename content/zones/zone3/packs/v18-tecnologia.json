@@ -141,5 +141,61 @@
         "en": "I’ll send you the link by message."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Oye, ¿sabes la contraseña del wifi?",
+      "en": "Hey, do you know the wifi password?",
+      "reply": {
+        "es": "Sí, está en la pizarra, al lado de la puerta.",
+        "en": "Yes, it’s on the board, next to the door."
+      },
+      "wrong": [
+        {
+          "es": "No, hoy no ceno en casa, ceno con mis padres.",
+          "en": "No, I’m not eating at home today, I’m eating with my parents."
+        },
+        {
+          "es": "Sí, mi tío vive en Valencia, cerca de la playa.",
+          "en": "Yes, my uncle lives in Valencia, near the beach."
+        }
+      ]
+    },
+    {
+      "es": "Gracias. Uf, me queda muy poca batería.",
+      "en": "Thanks. Ugh, I’ve got very little battery left.",
+      "reply": {
+        "es": "Toma, te dejo mi cargador.",
+        "en": "Here, you can borrow my charger."
+      },
+      "wrong": [
+        {
+          "es": "Toma, la sopa está caliente.",
+          "en": "Here, the soup is hot."
+        },
+        {
+          "es": "Vale, el lunes no hay clase.",
+          "en": "OK, there’s no class on Monday."
+        }
+      ]
+    },
+    {
+      "es": "¿Y cómo puedo ver las notas del examen?",
+      "en": "And how can I see the exam marks?",
+      "reply": {
+        "es": "Te mando el enlace por el móvil.",
+        "en": "I’ll send you the link on my phone."
+      },
+      "wrong": [
+        {
+          "es": "Te veo mañana en la estación.",
+          "en": "See you tomorrow at the station."
+        },
+        {
+          "es": "Te invito a un café esta tarde.",
+          "en": "I’ll buy you a coffee this afternoon."
+        }
+      ]
+    }
   ]
 }

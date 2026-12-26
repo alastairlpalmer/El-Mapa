@@ -149,5 +149,61 @@
         "en": "The ticket inspector asked for my ticket twice."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Tienes que facturar la maleta?",
+      "en": "Do you have to check in your suitcase?",
+      "reply": {
+        "es": "Sí, es muy grande. ¿Dónde está el mostrador?",
+        "en": "Yes, it’s very big. Where’s the desk?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi hermana es muy simpática.",
+          "en": "Yes, my sister is very nice."
+        },
+        {
+          "es": "No, prefiero el pescado a la plancha.",
+          "en": "No, I prefer grilled fish."
+        }
+      ]
+    },
+    {
+      "es": "Allí, al fondo. Oye, nuestro vuelo sale retrasado.",
+      "en": "Over there, at the back. Hey, our flight is delayed.",
+      "reply": {
+        "es": "¡Vaya! ¿Cuánto tiempo?",
+        "en": "Oh no! How long?"
+      },
+      "wrong": [
+        {
+          "es": "¡Vaya! ¿De qué color es?",
+          "en": "Oh! What colour is it?"
+        },
+        {
+          "es": "¡Vaya! ¿Cuántos años tiene?",
+          "en": "Oh! How old is he?"
+        }
+      ]
+    },
+    {
+      "es": "Dos horas. Y hacemos escala en Madrid. ¿Esperamos en un café?",
+      "en": "Two hours. And we have a stopover in Madrid. Shall we wait in a café?",
+      "reply": {
+        "es": "Mejor en la sala de espera, hay sitio.",
+        "en": "Better in the waiting room, there’s space."
+      },
+      "wrong": [
+        {
+          "es": "Mejor en verano, hace más calor.",
+          "en": "Better in summer, it’s warmer."
+        },
+        {
+          "es": "Mejor con leche y un poco de azúcar.",
+          "en": "Better with milk and a little sugar."
+        }
+      ]
+    }
   ]
 }

@@ -158,5 +158,61 @@
         "en": "His daughter is a redhead."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Mi hermano se casa en junio! ¿Vienes a la boda?",
+      "en": "My brother’s getting married in June! Coming to the wedding?",
+      "reply": {
+        "es": "¡Claro! ¿Cómo es su novia?",
+        "en": "Of course! What’s his fiancée like?"
+      },
+      "wrong": [
+        {
+          "es": "No, el tren va a Burgos.",
+          "en": "No, the train goes to Burgos."
+        },
+        {
+          "es": "Sí, ayer comí cocido.",
+          "en": "Yes, I had stew yesterday."
+        }
+      ]
+    },
+    {
+      "es": "Es muy trabajadora y un poco tímida.",
+      "en": "She’s very hard-working and a bit shy.",
+      "reply": {
+        "es": "¿Y tu hermano? ¿Cómo es?",
+        "en": "And your brother? What’s he like?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, la tienda abre a las diez.",
+          "en": "Yes, the shop opens at ten."
+        },
+        {
+          "es": "No, tengo dos maletas.",
+          "en": "No, I’ve got two suitcases."
+        }
+      ]
+    },
+    {
+      "es": "Es muy gracioso, pero ya está un poco calvo.",
+      "en": "He’s very funny, but he’s already a bit bald.",
+      "reply": {
+        "es": "Como mi padre, pero con bigote.",
+        "en": "Like my dad, but with a moustache."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la cena está en la mesa.",
+          "en": "Yes, dinner is on the table."
+        },
+        {
+          "es": "No, vivo en el segundo piso.",
+          "en": "No, I live on the second floor."
+        }
+      ]
+    }
   ]
 }

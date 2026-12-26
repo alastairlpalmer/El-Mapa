@@ -127,5 +127,61 @@
         "en": "Don’t worry, it’s nothing serious."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Hola, soy la médica del centro de salud. ¿Qué te pasa?",
+      "en": "Hi, I’m the doctor at the health centre. What’s wrong?",
+      "reply": {
+        "es": "Me encuentro mal desde ayer.",
+        "en": "I’ve felt ill since yesterday."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el tren sale a las tres.",
+          "en": "Yes, the train leaves at three."
+        },
+        {
+          "es": "No, prefiero el pescado.",
+          "en": "No, I prefer fish."
+        }
+      ]
+    },
+    {
+      "es": "¿Dónde te duele?",
+      "en": "Where does it hurt?",
+      "reply": {
+        "es": "Me duelen los ojos y estornudo mucho.",
+        "en": "My eyes hurt and I sneeze a lot."
+      },
+      "wrong": [
+        {
+          "es": "Con mi amiga, en el hotel.",
+          "en": "With my friend, at the hotel."
+        },
+        {
+          "es": "A las ocho, después de cenar.",
+          "en": "At eight, after dinner."
+        }
+      ]
+    },
+    {
+      "es": "Creo que tienes alergia a alguna planta. No es grave.",
+      "en": "I think you’re allergic to some plant. It’s not serious.",
+      "reply": {
+        "es": "Menos mal. ¿Necesito alguna medicina?",
+        "en": "Thank goodness. Do I need any medicine?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi habitación tiene balcón.",
+          "en": "Yes, my room has a balcony."
+        },
+        {
+          "es": "No, el museo es gratis.",
+          "en": "No, the museum is free."
+        }
+      ]
+    }
   ]
 }

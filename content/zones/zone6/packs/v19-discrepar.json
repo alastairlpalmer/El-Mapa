@@ -150,5 +150,61 @@
         "en": "The best book of the year? That's debatable."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Para mí, el coche eléctrico es la solución a todo.",
+      "en": "For me, the electric car is the answer to everything.",
+      "reply": {
+        "es": "Yo no diría tanto. También contamina al fabricarlo.",
+        "en": "I wouldn’t go that far. Making it pollutes too."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el laboratorio cierra a las seis.",
+          "en": "Yes, the lab closes at six."
+        },
+        {
+          "es": "No, mi prima vive en Medellín.",
+          "en": "No, my cousin lives in Medellín."
+        }
+      ]
+    },
+    {
+      "es": "Es verdad, pero contamina mucho menos que uno de gasolina.",
+      "en": "True, but it pollutes much less than a petrol one.",
+      "reply": {
+        "es": "Ahí te doy la razón. Pero lo mejor es el transporte público.",
+        "en": "I’ll grant you that. But public transport is best."
+      },
+      "wrong": [
+        {
+          "es": "Gracias, el café está buenísimo esta mañana.",
+          "en": "Thanks, the coffee is excellent this morning."
+        },
+        {
+          "es": "Sí, mañana voy al médico a las diez y media.",
+          "en": "Yes, I’m going to the doctor at half past ten tomorrow."
+        }
+      ]
+    },
+    {
+      "es": "Bueno, eso es discutible. Depende de la ciudad, ¿no?",
+      "en": "Well, that’s debatable. It depends on the city, doesn’t it?",
+      "reply": {
+        "es": "Hasta cierto punto. En las grandes ciudades es clave.",
+        "en": "Up to a point. In big cities it’s key."
+      },
+      "wrong": [
+        {
+          "es": "No, el tren de las cinco va lleno.",
+          "en": "No, the five o’clock train is full."
+        },
+        {
+          "es": "Sí, mi hermano estudia biología.",
+          "en": "Yes, my brother studies biology."
+        }
+      ]
+    }
   ]
 }

@@ -153,5 +153,61 @@
       },
       "gap": "cada cuánto"
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Desde cuándo caminas?",
+      "en": "How long have you been walking?",
+      "reply": {
+        "es": "Desde hace tres semanas.",
+        "en": "For three weeks."
+      },
+      "wrong": [
+        {
+          "es": "En el bar, con unos amigos.",
+          "en": "In the bar, with some friends."
+        },
+        {
+          "es": "Sí, el café está caliente.",
+          "en": "Yes, the coffee is hot."
+        }
+      ]
+    },
+    {
+      "es": "Yo hice el Camino de joven, hace siglos.",
+      "en": "I did the Camino when I was young, ages ago.",
+      "reply": {
+        "es": "¿Y ha cambiado mucho desde entonces?",
+        "en": "And has it changed much since then?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, tengo dos hijos pequeños.",
+          "en": "Yes, I’ve got two small children."
+        },
+        {
+          "es": "No, la ducha está ocupada.",
+          "en": "No, the shower is taken."
+        }
+      ]
+    },
+    {
+      "es": "Muchísimo. Hay más gente que en aquella época.",
+      "en": "Hugely. There are more people than back then.",
+      "reply": {
+        "es": "Sí, y últimamente hay más todavía.",
+        "en": "Yes, and lately there are even more."
+      },
+      "wrong": [
+        {
+          "es": "No, mi tren sale de Lugo.",
+          "en": "No, my train leaves from Lugo."
+        },
+        {
+          "es": "Sí, la sopa lleva pollo.",
+          "en": "Yes, the soup has chicken in it."
+        }
+      ]
+    }
   ]
 }

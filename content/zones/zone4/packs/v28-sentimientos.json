@@ -141,5 +141,61 @@
       },
       "gap": "tomes a mal"
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Echas de menos tu pueblo?",
+      "en": "Do you miss your home town?",
+      "reply": {
+        "es": "Sí, a veces siento mucha nostalgia.",
+        "en": "Yes, sometimes I feel very nostalgic."
+      },
+      "wrong": [
+        {
+          "es": "No, mi coche es eléctrico.",
+          "en": "No, my car is electric."
+        },
+        {
+          "es": "Sí, me compré una chaqueta azul.",
+          "en": "Yes, I bought a blue jacket."
+        }
+      ]
+    },
+    {
+      "es": "Te entiendo. Yo a veces siento soledad aquí en la ciudad.",
+      "en": "I understand. I sometimes feel lonely here in the city.",
+      "reply": {
+        "es": "Es normal. Ten paciencia y llámame cuando quieras.",
+        "en": "It’s normal. Be patient and call me whenever you like."
+      },
+      "wrong": [
+        {
+          "es": "Es normal. Ponte crema, hace mucho sol.",
+          "en": "It’s normal. Put on sun cream, it’s very sunny."
+        },
+        {
+          "es": "Es normal. Pide la cuenta, ya es tarde.",
+          "en": "It’s normal. Ask for the bill, it’s late."
+        }
+      ]
+    },
+    {
+      "es": "Gracias. Eres un amor. ¿Y tu familia qué tal?",
+      "en": "Thanks. You’re a sweetheart. And how’s your family?",
+      "reply": {
+        "es": "Bien. Mi hermana acaba de terminar la carrera. ¡Qué orgullo!",
+        "en": "Fine. My sister has just finished her degree. So proud!"
+      },
+      "wrong": [
+        {
+          "es": "Bien. El hotel tiene una piscina enorme y un jardín precioso.",
+          "en": "Fine. The hotel has a huge pool and a lovely garden."
+        },
+        {
+          "es": "Bien. La tienda abre a las diez y cierra a las ocho.",
+          "en": "Fine. The shop opens at ten and closes at eight."
+        }
+      ]
+    }
   ]
 }

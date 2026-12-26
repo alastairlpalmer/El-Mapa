@@ -162,5 +162,61 @@
       },
       "gap": "chivo"
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Quién se ha comido mis galletas? ¡Estaban aquí!",
+      "en": "Who’s eaten my biscuits? They were here!",
+      "reply": {
+        "es": "Creo que se las zampó el nuevo becario.",
+        "en": "I think the new intern wolfed them down."
+      },
+      "wrong": [
+        {
+          "es": "Creo que mañana llueve en Madrid.",
+          "en": "I think it’ll rain in Madrid tomorrow."
+        },
+        {
+          "es": "Sí, el estudio dos está libre.",
+          "en": "Yes, studio two is free."
+        }
+      ]
+    },
+    {
+      "es": "¡Qué morro! Siempre está gorroneando.",
+      "en": "What a cheek! He’s always scrounging.",
+      "reply": {
+        "es": "Y encima se escaquea cuando hay que limpiar.",
+        "en": "And on top of that he skives off when there’s cleaning."
+      },
+      "wrong": [
+        {
+          "es": "No, el concierto fue el viernes pasado.",
+          "en": "No, the concert was last Friday."
+        },
+        {
+          "es": "Sí, el micro nuevo suena genial.",
+          "en": "Yes, the new mic sounds great."
+        }
+      ]
+    },
+    {
+      "es": "¿Se lo digo a Marta?",
+      "en": "Shall I tell Marta?",
+      "reply": {
+        "es": "Yo no me chivo, pero tú verás.",
+        "en": "I don’t snitch, but it’s up to you."
+      },
+      "wrong": [
+        {
+          "es": "No, la reunión es a las cinco y media.",
+          "en": "No, the meeting is at half past five."
+        },
+        {
+          "es": "Sí, el café de la máquina está malo.",
+          "en": "Yes, the coffee from the machine is bad."
+        }
+      ]
+    }
   ]
 }

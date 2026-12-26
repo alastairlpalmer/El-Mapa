@@ -167,5 +167,61 @@
       },
       "gap": "Qué haces"
     }
+  ],
+  "chat": [
+    {
+      "es": "Necesito tu nombre y tu apellido para el paquete.",
+      "en": "I need your first name and surname for the parcel.",
+      "reply": {
+        "es": "Claro. Te lo escribo aquí.",
+        "en": "Sure. I’ll write it down for you here."
+      },
+      "wrong": [
+        {
+          "es": "Sí, hace mucho frío hoy.",
+          "en": "Yes, it’s very cold today."
+        },
+        {
+          "es": "No, mi perro es muy pequeño.",
+          "en": "No, my dog is very small."
+        }
+      ]
+    },
+    {
+      "es": "¡Gracias! Oye, ¿cuántos idiomas hablas?",
+      "en": "Thanks! Hey, how many languages do you speak?",
+      "reply": {
+        "es": "Dos: inglés y un poco de español.",
+        "en": "Two: English and a bit of Spanish."
+      },
+      "wrong": [
+        {
+          "es": "Sí, vivo en la calle Mayor.",
+          "en": "Yes, I live on Calle Mayor."
+        },
+        {
+          "es": "No, hoy no tengo tiempo.",
+          "en": "No, I don’t have time today."
+        }
+      ]
+    },
+    {
+      "es": "¡Muy bien! ¿Y tienes pareja?",
+      "en": "Very good! And do you have a partner?",
+      "reply": {
+        "es": "No, estoy {g:soltero|soltera}.",
+        "en": "No, I’m single."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el paquete es grande.",
+          "en": "Yes, the parcel is big."
+        },
+        {
+          "es": "No, no me gusta el café.",
+          "en": "No, I don’t like coffee."
+        }
+      ]
+    }
   ]
 }

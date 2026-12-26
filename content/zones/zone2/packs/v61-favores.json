@@ -155,5 +155,61 @@
       },
       "gap": "necesitas algo"
     }
+  ],
+  "chat": [
+    {
+      "es": "Perdona la molestia. ¿Me haces un favor?",
+      "en": "Sorry to bother you. Can you do me a favour?",
+      "reply": {
+        "es": "Claro. ¿Necesitas algo?",
+        "en": "Of course. Do you need anything?"
+      },
+      "wrong": [
+        {
+          "es": "No, ayer fui al cine.",
+          "en": "No, I went to the cinema yesterday."
+        },
+        {
+          "es": "Sí, la catedral es enorme.",
+          "en": "Yes, the cathedral is huge."
+        }
+      ]
+    },
+    {
+      "es": "¿Me ayudas a llevar esta maleta al hotel?",
+      "en": "Will you help me take this suitcase to the hotel?",
+      "reply": {
+        "es": "Sin problema. Yo me encargo.",
+        "en": "No problem. I’ll take care of it."
+      },
+      "wrong": [
+        {
+          "es": "No, gracias, ya tengo uno.",
+          "en": "No, thanks, I’ve already got one."
+        },
+        {
+          "es": "Sí, el pulpo está muy rico.",
+          "en": "Yes, the octopus is delicious."
+        }
+      ]
+    },
+    {
+      "es": "¡Gracias! Eres un sol. Te debo una.",
+      "en": "Thanks! You’re an angel. I owe you one.",
+      "reply": {
+        "es": "No hay de qué, Maite.",
+        "en": "Don’t mention it, Maite."
+      },
+      "wrong": [
+        {
+          "es": "Sí, a las ocho en la plaza.",
+          "en": "Yes, at eight in the square."
+        },
+        {
+          "es": "No, mi madre no viene.",
+          "en": "No, my mother isn’t coming."
+        }
+      ]
+    }
   ]
 }

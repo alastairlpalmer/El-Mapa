@@ -149,5 +149,61 @@
       },
       "gap": "incurrirá"
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Oíste ayer a Argüelles? Ensalzó la libertad de imprenta durante dos horas.",
+      "en": "Did you hear Argüelles yesterday? He praised press freedom for two hours.",
+      "reply": {
+        "es": "Sí. Esgrimió argumentos muy sólidos.",
+        "en": "Yes. He put forward very solid arguments."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el pescado frito de aquí es el mejor.",
+          "en": "Yes, the fried fish here is the best."
+        },
+        {
+          "es": "No, el barco de Londres llegó con retraso.",
+          "en": "No, the London ship arrived late."
+        }
+      ]
+    },
+    {
+      "es": "Lo malo es que acapara la palabra y nadie más habla.",
+      "en": "The trouble is he hogs the floor and nobody else speaks.",
+      "reply": {
+        "es": "Ya, pero no desdeñes su talento.",
+        "en": "Yes, but don’t scorn his talent."
+      },
+      "wrong": [
+        {
+          "es": "Ya, pero mi prima llega el martes.",
+          "en": "Yes, but my cousin arrives on Tuesday."
+        },
+        {
+          "es": "Sí, el vino blanco está muy frío.",
+          "en": "Yes, the white wine is very cold."
+        }
+      ]
+    },
+    {
+      "es": "Bueno, bueno. Zanjemos el tema y tómate un café.",
+      "en": "All right, all right. Let’s settle the matter and have a coffee.",
+      "reply": {
+        "es": "De acuerdo. No pienso eludir un café gratis.",
+        "en": "Agreed. I won’t evade a free coffee."
+      },
+      "wrong": [
+        {
+          "es": "No, la imprenta está en la otra calle.",
+          "en": "No, the print shop is in the other street."
+        },
+        {
+          "es": "Sí, el capitán inglés habla muy despacio.",
+          "en": "Yes, the English captain speaks very slowly."
+        }
+      ]
+    }
   ]
 }

@@ -164,5 +164,61 @@
         "en": "I can’t find my wallet!"
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Esta tarde vamos de tiendas, ¿vale?",
+      "en": "We’re going round the shops this afternoon, OK?",
+      "reply": {
+        "es": "¡Sí! Necesito unos vaqueros nuevos.",
+        "en": "Yes! I need some new jeans."
+      },
+      "wrong": [
+        {
+          "es": "No, ayer llovió todo el día.",
+          "en": "No, it rained all day yesterday."
+        },
+        {
+          "es": "Sí, la sopa está caliente.",
+          "en": "Yes, the soup is hot."
+        }
+      ]
+    },
+    {
+      "es": "Hay una tienda de ropa muy buena en la calle Ancha.",
+      "en": "There’s a great clothes shop on Calle Ancha.",
+      "reply": {
+        "es": "Perfecto. Y también quiero unos guantes.",
+        "en": "Perfect. And I also want some gloves."
+      },
+      "wrong": [
+        {
+          "es": "No, mi hijo tiene cinco años.",
+          "en": "No, my son is five."
+        },
+        {
+          "es": "Sí, el autobús es el siete.",
+          "en": "Yes, the bus is the number seven."
+        }
+      ]
+    },
+    {
+      "es": "¿Guantes? ¡Pero si hace calor!",
+      "en": "Gloves? But it’s hot!",
+      "reply": {
+        "es": "Para el invierno. Y también busco una cartera.",
+        "en": "For the winter. And I’m also looking for a wallet."
+      },
+      "wrong": [
+        {
+          "es": "En la plaza, a las cinco y media.",
+          "en": "In the square, at half past five."
+        },
+        {
+          "es": "Con mi hermana, en tren desde Madrid.",
+          "en": "With my sister, by train from Madrid."
+        }
+      ]
+    }
   ]
 }

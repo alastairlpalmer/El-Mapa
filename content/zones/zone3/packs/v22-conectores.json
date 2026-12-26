@@ -69,5 +69,61 @@
         "en": "It doesn’t bother me, on the contrary."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Al final vas a la excursión a pesar de la lluvia?",
+      "en": "Are you going on the trip after all, despite the rain?",
+      "reply": {
+        "es": "Sí, no me importa mojarme un poco.",
+        "en": "Yes, I don’t mind getting a bit wet."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el profesor es muy simpático.",
+          "en": "Yes, the teacher is very nice."
+        },
+        {
+          "es": "No, ya he comprado el pan.",
+          "en": "No, I’ve already bought the bread."
+        }
+      ]
+    },
+    {
+      "es": "¿No te parece aburrido ir al museo?",
+      "en": "Don’t you think going to the museum is boring?",
+      "reply": {
+        "es": "No, al contrario. Así aprendo cosas nuevas.",
+        "en": "No, quite the opposite. This way I learn new things."
+      },
+      "wrong": [
+        {
+          "es": "No, el tren es más barato que el coche.",
+          "en": "No, the train is cheaper than the car."
+        },
+        {
+          "es": "No, mi hermana vive sola en Madrid.",
+          "en": "No, my sister lives alone in Madrid."
+        }
+      ]
+    },
+    {
+      "es": "Vale. Te aviso cuando sepa la hora de salida.",
+      "en": "OK. I’ll let you know when I know the departure time.",
+      "reply": {
+        "es": "Gracias. Llámame en cuanto lo sepas.",
+        "en": "Thanks. Call me as soon as you know."
+      },
+      "wrong": [
+        {
+          "es": "Gracias. Ponme un café con leche.",
+          "en": "Thanks. A white coffee for me, please."
+        },
+        {
+          "es": "Gracias. Me encanta tu chaqueta.",
+          "en": "Thanks. I love your jacket."
+        }
+      ]
+    }
   ]
 }

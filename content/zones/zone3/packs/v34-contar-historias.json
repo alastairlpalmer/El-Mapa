@@ -131,5 +131,61 @@
         "en": "I broke it by accident."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Qué tal el fin de semana en Madrid?",
+      "en": "How was the weekend in Madrid?",
+      "reply": {
+        "es": "Fatal. Nada más llegar, perdí la cartera.",
+        "en": "Awful. As soon as I arrived, I lost my wallet."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el lunes empiezo el curso.",
+          "en": "Yes, I start the course on Monday."
+        },
+        {
+          "es": "No, prefiero la falda roja.",
+          "en": "No, I prefer the red skirt."
+        }
+      ]
+    },
+    {
+      "es": "¡No me digas! ¿Y qué hiciste?",
+      "en": "No way! And what did you do?",
+      "reply": {
+        "es": "Imagínate. Fui a la comisaría y, para colmo, empezó a llover.",
+        "en": "Imagine. I went to the police station and, to top it all, it started to rain."
+      },
+      "wrong": [
+        {
+          "es": "Es de algodón y cuesta solo veinte euros, mira.",
+          "en": "It’s cotton and it only costs twenty euros, look."
+        },
+        {
+          "es": "Vivo en el tercero, a la derecha, al lado del bar.",
+          "en": "I live on the third floor, on the right, next to the bar."
+        }
+      ]
+    },
+    {
+      "es": "¡Qué mala suerte! ¿Y la encontraste?",
+      "en": "What bad luck! And did you find it?",
+      "reply": {
+        "es": "Sí, al rato me llamó un señor muy amable.",
+        "en": "Yes, a while later a very kind man called me."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la tienda abre a las diez.",
+          "en": "Yes, the shop opens at ten."
+        },
+        {
+          "es": "Sí, me gusta más el azul.",
+          "en": "Yes, I like the blue one better."
+        }
+      ]
+    }
   ]
 }

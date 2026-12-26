@@ -164,5 +164,61 @@
         "en": "Ex-ministers in big companies: the revolving door."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Tú vienes del futuro. ¿Cómo se vota allí?",
+      "en": "You come from the future. How do people vote there?",
+      "reply": {
+        "es": "Cada cuatro años, más o menos. Antes hay una campaña electoral.",
+        "en": "Every four years, more or less. Before that there’s an election campaign."
+      },
+      "wrong": [
+        {
+          "es": "Con mucho azúcar y un poco de canela, por favor.",
+          "en": "With lots of sugar and a little cinnamon, please."
+        },
+        {
+          "es": "En el barco de mi tío, que sale mañana temprano.",
+          "en": "On my uncle’s ship, which leaves early tomorrow."
+        }
+      ]
+    },
+    {
+      "es": "¿Y un partido gobierna solo?",
+      "en": "And does one party govern alone?",
+      "reply": {
+        "es": "Solo si tiene mayoría absoluta. Si no, hace una coalición.",
+        "en": "Only if it has an absolute majority. If not, it forms a coalition."
+      },
+      "wrong": [
+        {
+          "es": "Solo los domingos por la mañana, después de misa.",
+          "en": "Only on Sunday mornings, after mass."
+        },
+        {
+          "es": "Sí, el capitán del puerto es muy amable.",
+          "en": "Yes, the harbour master is very kind."
+        }
+      ]
+    },
+    {
+      "es": "¿Y si a uno no le gusta ningún partido?",
+      "en": "And what if you don’t like any party?",
+      "reply": {
+        "es": "Puede no votar o depositar un voto en blanco.",
+        "en": "You can not vote, or cast a blank vote."
+      },
+      "wrong": [
+        {
+          "es": "Entonces vamos al café de Candela.",
+          "en": "Then let’s go to Candela’s café."
+        },
+        {
+          "es": "No, el periódico de Fermín sale mañana.",
+          "en": "No, Fermín’s paper comes out tomorrow."
+        }
+      ]
+    }
   ]
 }

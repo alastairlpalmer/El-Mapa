@@ -124,5 +124,61 @@
         "en": "It’s raining again today. That’s life."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Mañana hay una etapa de treinta kilómetros.",
+      "en": "Tomorrow there’s a thirty-kilometre stage.",
+      "reply": {
+        "es": "Ya lo sé. Es muy larga.",
+        "en": "I know. It’s very long."
+      },
+      "wrong": [
+        {
+          "es": "Sí, me gusta con azúcar.",
+          "en": "Yes, I like it with sugar."
+        },
+        {
+          "es": "No, mi casa está en el centro.",
+          "en": "No, my house is in the centre."
+        }
+      ]
+    },
+    {
+      "es": "¿Salimos a las seis? ¿Te parece?",
+      "en": "Shall we leave at six? Is that OK with you?",
+      "reply": {
+        "es": "Vale. De hecho, prefiero salir pronto.",
+        "en": "OK. In fact, I’d rather leave early."
+      },
+      "wrong": [
+        {
+          "es": "No, la camiseta es azul.",
+          "en": "No, the T-shirt is blue."
+        },
+        {
+          "es": "Sí, la farmacia está cerrada.",
+          "en": "Yes, the pharmacy is closed."
+        }
+      ]
+    },
+    {
+      "es": "¿Llevamos comida para el camino?",
+      "en": "Shall we take food for the way?",
+      "reply": {
+        "es": "No hace falta, hay bares en los pueblos.",
+        "en": "No need, there are bars in the villages."
+      },
+      "wrong": [
+        {
+          "es": "Sí, nací en mayo, en un pueblo pequeño.",
+          "en": "Yes, I was born in May, in a small village."
+        },
+        {
+          "es": "No, mi hermano vive en Lugo.",
+          "en": "No, my brother lives in Lugo."
+        }
+      ]
+    }
   ]
 }

@@ -151,5 +151,61 @@
         "en": "My daughter always gets good marks."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿A qué te dedicas? Yo trabajo de mecánico aquí en Toledo.",
+      "en": "What do you do? I work as a mechanic here in Toledo.",
+      "reply": {
+        "es": "Trabajo a tiempo parcial y también estudio.",
+        "en": "I work part-time and I study too."
+      },
+      "wrong": [
+        {
+          "es": "Prefiero el tren, es más cómodo.",
+          "en": "I prefer the train, it’s more comfortable."
+        },
+        {
+          "es": "Sí, mi hermana vive en Madrid.",
+          "en": "Yes, my sister lives in Madrid."
+        }
+      ]
+    },
+    {
+      "es": "¿Ah, sí? ¿Qué carrera estudias?",
+      "en": "Oh really? What degree are you studying?",
+      "reply": {
+        "es": "Ingeniería. Es dura, pero me gusta mucho.",
+        "en": "Engineering. It’s hard, but I really like it."
+      },
+      "wrong": [
+        {
+          "es": "Los lunes y los jueves, por la tarde.",
+          "en": "On Mondays and Thursdays, in the afternoon."
+        },
+        {
+          "es": "Con leche y sin azúcar, por favor.",
+          "en": "With milk and no sugar, please."
+        }
+      ]
+    },
+    {
+      "es": "¿Y cómo pagas los estudios? Las matrículas son caras.",
+      "en": "And how do you pay for your studies? Fees are expensive.",
+      "reply": {
+        "es": "Tengo una beca, por suerte.",
+        "en": "I’ve got a grant, luckily."
+      },
+      "wrong": [
+        {
+          "es": "Voy andando, está muy cerca.",
+          "en": "I walk, it’s very close."
+        },
+        {
+          "es": "Me levanto a las siete y media.",
+          "en": "I get up at half past seven."
+        }
+      ]
+    }
   ]
 }

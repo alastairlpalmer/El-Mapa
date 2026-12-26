@@ -144,5 +144,61 @@
         "en": "Don't come to the match, you're a jinx."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Mi amo no me da casi nada de comer. ¡Es un rácano!",
+      "en": "My master gives me hardly anything to eat. He’s so tight-fisted!",
+      "reply": {
+        "es": "¡Pobre! ¿Y por qué no buscas otro amo?",
+        "en": "Poor you! Why don’t you look for another master?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi hermana se casa en junio.",
+          "en": "Yes, my sister is getting married in June."
+        },
+        {
+          "es": "No, el tren no para en Ávila.",
+          "en": "No, the train doesn’t stop in Ávila."
+        }
+      ]
+    },
+    {
+      "es": "Porque es testarudo y no me deja ir.",
+      "en": "Because he’s headstrong and won’t let me go.",
+      "reply": {
+        "es": "Vaya. Además de rácano, ¡es un caradura!",
+        "en": "Wow. As well as stingy, he’s a cheeky so-and-so!"
+      },
+      "wrong": [
+        {
+          "es": "Sí, las naranjas están muy dulces.",
+          "en": "Yes, the oranges are very sweet."
+        },
+        {
+          "es": "No, mi piso es pequeño pero bonito.",
+          "en": "No, my flat is small but nice."
+        }
+      ]
+    },
+    {
+      "es": "¡Ja! Pero no se lo digas. Es muy quisquilloso.",
+      "en": "Ha! But don’t tell him. He’s very touchy.",
+      "reply": {
+        "es": "Tranquilo, no se lo diré. No soy tan borde.",
+        "en": "Don’t worry, I won’t tell him. I’m not that rude."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el autobús llega a las tres y cuarto.",
+          "en": "Yes, the bus arrives at a quarter past three."
+        },
+        {
+          "es": "No, nunca he estado en Barcelona.",
+          "en": "No, I’ve never been to Barcelona."
+        }
+      ]
+    }
   ]
 }

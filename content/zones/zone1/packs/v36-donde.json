@@ -149,5 +149,61 @@
         "en": "I live at the end of the street."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Dónde está mi pelota? No la veo.",
+      "en": "Where’s my ball? I can’t see it.",
+      "reply": {
+        "es": "Mira debajo del sofá.",
+        "en": "Look under the sofa."
+      },
+      "wrong": [
+        {
+          "es": "Tiene diez años y es rubia.",
+          "en": "She’s ten and she’s blonde."
+        },
+        {
+          "es": "Sí, me gusta mucho el pan.",
+          "en": "Yes, I really like bread."
+        }
+      ]
+    },
+    {
+      "es": "¡Aquí está! ¿Jugamos dentro o en el jardín?",
+      "en": "Here it is! Shall we play inside or in the garden?",
+      "reply": {
+        "es": "En el jardín. Hace sol.",
+        "en": "In the garden. It’s sunny."
+      },
+      "wrong": [
+        {
+          "es": "No, mi tío es médico.",
+          "en": "No, my uncle is a doctor."
+        },
+        {
+          "es": "A las ocho y media.",
+          "en": "At half past eight."
+        }
+      ]
+    },
+    {
+      "es": "¿Dónde está el jardín? ¿Por aquí?",
+      "en": "Where’s the garden? Around here?",
+      "reply": {
+        "es": "No, está detrás de la casa.",
+        "en": "No, it’s behind the house."
+      },
+      "wrong": [
+        {
+          "es": "Sí, son dos euros, gracias.",
+          "en": "Yes, it’s two euros, thanks."
+        },
+        {
+          "es": "No, mi perro es marrón.",
+          "en": "No, my dog is brown."
+        }
+      ]
+    }
   ]
 }

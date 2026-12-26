@@ -150,5 +150,61 @@
         "en": "I can’t do two things at the same time."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "La biblioteca cierra antes hoy debido a la tormenta.",
+      "en": "The library closes early today due to the storm.",
+      "reply": {
+        "es": "Vaya. Pues me llevo el libro a casa, ¿puedo?",
+        "en": "Oh. Then I’ll take the book home, may I?"
+      },
+      "wrong": [
+        {
+          "es": "Vaya. Mi hermano también estudia música.",
+          "en": "Oh. My brother studies music too."
+        },
+        {
+          "es": "Sí, me gusta el café con leche.",
+          "en": "Yes, I like white coffee."
+        }
+      ]
+    },
+    {
+      "es": "Claro. Pero devuélvelo el lunes; de lo contrario, pagas una multa.",
+      "en": "Sure. But bring it back on Monday; otherwise you pay a fine.",
+      "reply": {
+        "es": "Vale. Lo traigo el viernes, por si acaso.",
+        "en": "OK. I’ll bring it on Friday, just in case."
+      },
+      "wrong": [
+        {
+          "es": "Vale. Me encanta el pescado frito.",
+          "en": "OK. I love fried fish."
+        },
+        {
+          "es": "No, mi casa está muy lejos del mar.",
+          "en": "No, my house is very far from the sea."
+        }
+      ]
+    },
+    {
+      "es": "Perfecto. ¿Sueles venir por la mañana o por la tarde?",
+      "en": "Perfect. Do you usually come in the morning or the afternoon?",
+      "reply": {
+        "es": "Por lo general vengo por la tarde.",
+        "en": "Generally I come in the afternoon."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi tía Rosa tenía muchos libros.",
+          "en": "Yes, my aunt Rosa had lots of books."
+        },
+        {
+          "es": "No, nunca he estado en Sevilla.",
+          "en": "No, I’ve never been to Seville."
+        }
+      ]
+    }
   ]
 }

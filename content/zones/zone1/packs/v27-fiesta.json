@@ -119,5 +119,61 @@
         "en": "Carlos has been my best friend since school."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Hoy es mi cumpleaños! ¿Tomamos algo en el bar?",
+      "en": "It’s my birthday today! Shall we have a drink at the bar?",
+      "reply": {
+        "es": "¡Felicidades! Sí, una caña para mí.",
+        "en": "Happy birthday! Yes, a small beer for me."
+      },
+      "wrong": [
+        {
+          "es": "Tengo dos hermanos mayores.",
+          "en": "I have two older brothers."
+        },
+        {
+          "es": "Es la calle de la iglesia.",
+          "en": "It’s the church street."
+        }
+      ]
+    },
+    {
+      "es": "¿Pedimos una ración de tortilla de patatas?",
+      "en": "Shall we order a portion of Spanish omelette?",
+      "reply": {
+        "es": "¡Sí! Me encanta la tortilla.",
+        "en": "Yes! I love omelette."
+      },
+      "wrong": [
+        {
+          "es": "No, el autobús es a las ocho.",
+          "en": "No, the bus is at eight."
+        },
+        {
+          "es": "Sí, mi tía es muy alta.",
+          "en": "Yes, my aunt is very tall."
+        }
+      ]
+    },
+    {
+      "es": "¡La cuenta, por favor! Hoy pago yo, es mi día.",
+      "en": "The bill, please! I’m paying today, it’s my day.",
+      "reply": {
+        "es": "Gracias. Pues yo dejo la propina.",
+        "en": "Thanks. Then I’ll leave the tip."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el museo está cerrado hoy.",
+          "en": "Yes, the museum is closed today."
+        },
+        {
+          "es": "No, mi hermano no tiene coche.",
+          "en": "No, my brother doesn’t have a car."
+        }
+      ]
+    }
   ]
 }

@@ -157,5 +157,61 @@
       },
       "gap": "profe"
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Qué tal el examen de ayer?",
+      "en": "How was yesterday’s exam?",
+      "reply": {
+        "es": "¡Saqué muy buena nota! Estoy muy {g:contento|contenta}.",
+        "en": "I got a really good mark! I’m really happy."
+      },
+      "wrong": [
+        {
+          "es": "Muy rico, con mucho ajo, tomate y un poco de pan.",
+          "en": "Very tasty, with lots of garlic, tomato and a bit of bread."
+        },
+        {
+          "es": "Rojo, con las ruedas negras y los asientos grises.",
+          "en": "Red, with black wheels and grey seats."
+        }
+      ]
+    },
+    {
+      "es": "¡Enhorabuena! ¿Cómo estudiaste?",
+      "en": "Congratulations! How did you study?",
+      "reply": {
+        "es": "Con los apuntes de una compañera. Son muy buenos.",
+        "en": "With a classmate’s notes. They’re very good."
+      },
+      "wrong": [
+        {
+          "es": "En autobús, porque el metro estaba cerrado.",
+          "en": "By bus, because the metro was closed."
+        },
+        {
+          "es": "Con mi abuela, que vive en el pueblo.",
+          "en": "With my grandma, who lives in the village."
+        }
+      ]
+    },
+    {
+      "es": "Pues el próximo examen tiene mucho más temario.",
+      "en": "Well, the next exam has a lot more to learn.",
+      "reply": {
+        "es": "Lo sé. Este mes me toca hincar los codos.",
+        "en": "I know. This month I’ve got to study hard."
+      },
+      "wrong": [
+        {
+          "es": "Lo sé. Mi hermano se casa en abril.",
+          "en": "I know. My brother is getting married in April."
+        },
+        {
+          "es": "Lo sé. Este restaurante es muy caro.",
+          "en": "I know. This restaurant is very expensive."
+        }
+      ]
+    }
   ]
 }

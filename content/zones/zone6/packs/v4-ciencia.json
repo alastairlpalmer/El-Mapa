@@ -154,5 +154,61 @@
       },
       "gap": "científicos"
     }
+  ],
+  "chat": [
+    {
+      "es": "En el laboratorio estamos investigando el agua de los ríos.",
+      "en": "In the lab we’re researching river water.",
+      "reply": {
+        "es": "¡Qué interesante! ¿Qué buscáis?",
+        "en": "How interesting! What are you looking for?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi hermana estudia Derecho.",
+          "en": "Yes, my sister studies law."
+        },
+        {
+          "es": "No, prefiero el zumo sin hielo.",
+          "en": "No, I prefer juice without ice."
+        }
+      ]
+    },
+    {
+      "es": "Plásticos muy pequeños. Tenemos una hipótesis sobre su origen.",
+      "en": "Tiny plastics. We have a hypothesis about where they come from.",
+      "reply": {
+        "es": "¿Y cómo vais a comprobar si es cierta?",
+        "en": "And how will you check if it’s true?"
+      },
+      "wrong": [
+        {
+          "es": "¿Y a qué hora sale tu avión mañana?",
+          "en": "And what time does your plane leave tomorrow?"
+        },
+        {
+          "es": "Sí, el restaurante está lleno.",
+          "en": "Yes, the restaurant is full."
+        }
+      ]
+    },
+    {
+      "es": "Con un experimento en tres ríos distintos.",
+      "en": "With an experiment in three different rivers.",
+      "reply": {
+        "es": "Si funciona, será un gran avance.",
+        "en": "If it works, it’ll be a big breakthrough."
+      },
+      "wrong": [
+        {
+          "es": "Si llueve, nos quedamos en casa.",
+          "en": "If it rains, we’ll stay at home."
+        },
+        {
+          "es": "No, mi abuelo vive en Cali.",
+          "en": "No, my grandfather lives in Cali."
+        }
+      ]
+    }
   ]
 }

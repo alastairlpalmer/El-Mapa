@@ -157,5 +157,61 @@
         "en": "The price is not negotiable."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Te vendo mi bici por doscientos euros. ¿Te interesa?",
+      "en": "I’ll sell you my bike for two hundred euros. Interested?",
+      "reply": {
+        "es": "Me interesa, pero es mucho. ¿Te puedo hacer una contraoferta?",
+        "en": "I’m interested, but it’s a lot. Can I make you a counter-offer?"
+      },
+      "wrong": [
+        {
+          "es": "No, gracias, ya he comido en el bar de la esquina.",
+          "en": "No, thanks, I’ve already eaten at the bar on the corner."
+        },
+        {
+          "es": "Sí, mi hermana trabaja en un banco en el centro.",
+          "en": "Yes, my sister works in a bank in the centre."
+        }
+      ]
+    },
+    {
+      "es": "Venga. Puedo negociar. ¿Cuánto me ofreces?",
+      "en": "Go on. I can negotiate. How much are you offering?",
+      "reply": {
+        "es": "Ciento cincuenta, a cambio de recogerla hoy mismo.",
+        "en": "A hundred and fifty, in exchange for picking it up today."
+      },
+      "wrong": [
+        {
+          "es": "En el tercer piso, a la izquierda.",
+          "en": "On the third floor, on the left."
+        },
+        {
+          "es": "Porque mañana tengo un examen.",
+          "en": "Because I’ve got an exam tomorrow."
+        }
+      ]
+    },
+    {
+      "es": "Ciento setenta y te regalo el candado.",
+      "en": "A hundred and seventy and I’ll throw in the lock.",
+      "reply": {
+        "es": "Vale, ¡trato hecho!",
+        "en": "OK, it’s a deal!"
+      },
+      "wrong": [
+        {
+          "es": "No, el gato es de mi vecina.",
+          "en": "No, the cat is my neighbour’s."
+        },
+        {
+          "es": "Sí, la tienda abre a las diez.",
+          "en": "Yes, the shop opens at ten."
+        }
+      ]
+    }
   ]
 }

@@ -140,5 +140,61 @@
       },
       "gap": "Estoy fatal"
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Qué sonrisa! Hoy tienes buena cara.",
+      "en": "What a smile! You look well today.",
+      "reply": {
+        "es": "Sí, he dormido muy bien.",
+        "en": "Yes, I slept really well."
+      },
+      "wrong": [
+        {
+          "es": "No, el bar abre tarde.",
+          "en": "No, the bar opens late."
+        },
+        {
+          "es": "Sí, mi primo es de Vigo.",
+          "en": "Yes, my cousin is from Vigo."
+        }
+      ]
+    },
+    {
+      "es": "Pues Iker está de malas. No habla con nadie.",
+      "en": "Well, Iker is grumpy today. He isn’t talking to anyone.",
+      "reply": {
+        "es": "¿Qué le pasa? ¿Está enfadado?",
+        "en": "What’s wrong with him? Is he angry?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, la toalla es mía.",
+          "en": "Yes, the towel is mine."
+        },
+        {
+          "es": "No, mañana voy en bus.",
+          "en": "No, tomorrow I’m going by bus."
+        }
+      ]
+    },
+    {
+      "es": "Le duele la rodilla y no puede caminar.",
+      "en": "His knee hurts and he can’t walk.",
+      "reply": {
+        "es": "¡Pobre! Seguro que mañana está más animado.",
+        "en": "Poor thing! I’m sure he’ll be in better spirits tomorrow."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la cena es a las ocho y media.",
+          "en": "Yes, dinner is at half past eight."
+        },
+        {
+          "es": "No, la mochila es de mi hermana.",
+          "en": "No, the rucksack is my sister’s."
+        }
+      ]
+    }
   ]
 }

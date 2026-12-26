@@ -153,5 +153,61 @@
       },
       "gap": "acostumbrado a"
     }
+  ],
+  "chat": [
+    {
+      "es": "Esta noche vemos una película. Trata de un pintor de Toledo.",
+      "en": "We’re watching a film tonight. It’s about a painter from Toledo.",
+      "reply": {
+        "es": "¡Qué interesante! ¿Puedo ir con vosotros?",
+        "en": "How interesting! Can I come with you?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué pena! Mi coche está en el taller.",
+          "en": "What a pity! My car is at the garage."
+        },
+        {
+          "es": "¡Qué bien! Me gusta mucho la paella.",
+          "en": "Great! I really like paella."
+        }
+      ]
+    },
+    {
+      "es": "Claro. Mi hermano insiste en verla en el cine.",
+      "en": "Sure. My brother insists on seeing it at the cinema.",
+      "reply": {
+        "es": "Vale, pero depende de la hora.",
+        "en": "OK, but it depends on the time."
+      },
+      "wrong": [
+        {
+          "es": "Vale, pero el pescado no me gusta.",
+          "en": "OK, but I don’t like fish."
+        },
+        {
+          "es": "Vale, pero mi gato está enfermo.",
+          "en": "OK, but my cat is ill."
+        }
+      ]
+    },
+    {
+      "es": "Empieza a las diez. Yo compro las palomitas. ¿Y la bebida?",
+      "en": "It starts at ten. I’ll buy the popcorn. And the drinks?",
+      "reply": {
+        "es": "Tranquilo, voy a por unos refrescos.",
+        "en": "Don’t worry, I’ll go and get some soft drinks."
+      },
+      "wrong": [
+        {
+          "es": "Tranquilo, el examen es mañana.",
+          "en": "Don’t worry, the exam is tomorrow."
+        },
+        {
+          "es": "Tranquilo, mi casa está muy cerca.",
+          "en": "Don’t worry, my house is very close."
+        }
+      ]
+    }
   ]
 }

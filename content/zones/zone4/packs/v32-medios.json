@@ -145,5 +145,61 @@
       },
       "gap": "está en boca de todos"
     }
+  ],
+  "chat": [
+    {
+      "es": "Tengo que darte una noticia: ¡me han contratado en una cadena de radio!",
+      "en": "I’ve got news for you: I’ve been hired by a radio station!",
+      "reply": {
+        "es": "¡Enhorabuena! ¿Qué vas a hacer allí?",
+        "en": "Congratulations! What are you going to do there?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, la compré en una tienda del centro.",
+          "en": "Yes, I bought it in a shop in the centre."
+        },
+        {
+          "es": "No, el autobús no pasa por aquí.",
+          "en": "No, the bus doesn’t come this way."
+        }
+      ]
+    },
+    {
+      "es": "Voy a preparar un programa de debate con tertulianos.",
+      "en": "I’m going to put together a debate show with pundits.",
+      "reply": {
+        "es": "¡Qué bien! ¿Lo retransmite la tele también?",
+        "en": "Great! Is it on TV live too?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué bien! ¿Tu perro es muy grande?",
+          "en": "Great! Is your dog very big?"
+        },
+        {
+          "es": "¡Qué bien! ¿Has comprado fruta?",
+          "en": "Great! Have you bought fruit?"
+        }
+      ]
+    },
+    {
+      "es": "No, solo la radio. Y empezamos con una exclusiva.",
+      "en": "No, just radio. And we’re starting with an exclusive.",
+      "reply": {
+        "es": "¡Genial! Seguro que pronto está en boca de todos.",
+        "en": "Great! I bet it’ll soon be the talk of the town."
+      },
+      "wrong": [
+        {
+          "es": "¡Genial! Seguro que mañana hace sol.",
+          "en": "Great! I bet it’ll be sunny tomorrow."
+        },
+        {
+          "es": "¡Genial! Seguro que el tren llega tarde.",
+          "en": "Great! I bet the train will be late."
+        }
+      ]
+    }
   ]
 }

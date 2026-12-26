@@ -154,5 +154,61 @@
         "en": "Where’s the thermometer?"
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Por qué cojeas? ¿Qué te ha pasado?",
+      "en": "Why are you limping? What happened?",
+      "reply": {
+        "es": "Me torcí el tobillo jugando al fútbol.",
+        "en": "I twisted my ankle playing football."
+      },
+      "wrong": [
+        {
+          "es": "Me compré unas gafas de sol nuevas.",
+          "en": "I bought some new sunglasses."
+        },
+        {
+          "es": "Me encanta este restaurante italiano.",
+          "en": "I love this Italian restaurant."
+        }
+      ]
+    },
+    {
+      "es": "¡Ay! ¿Te has roto algún hueso?",
+      "en": "Ouch! Have you broken a bone?",
+      "reply": {
+        "es": "No, por suerte. Pero me duelen todos los músculos.",
+        "en": "No, luckily. But all my muscles ache."
+      },
+      "wrong": [
+        {
+          "es": "No, gracias. Ya tengo bolsa.",
+          "en": "No, thanks. I’ve already got a bag."
+        },
+        {
+          "es": "No, mi hermano vive en Quito.",
+          "en": "No, my brother lives in Quito."
+        }
+      ]
+    },
+    {
+      "es": "Menos mal. ¿Y te ha dicho algo el médico?",
+      "en": "Thank goodness. And did the doctor tell you anything?",
+      "reply": {
+        "es": "Que descanse y ponga hielo en el tobillo.",
+        "en": "To rest and put ice on my ankle."
+      },
+      "wrong": [
+        {
+          "es": "Que el vestido es demasiado caro.",
+          "en": "That the dress is too expensive."
+        },
+        {
+          "es": "Que mañana va a hacer mucho sol.",
+          "en": "That it’s going to be very sunny tomorrow."
+        }
+      ]
+    }
   ]
 }

@@ -121,5 +121,61 @@
         "en": "The sunset on the beach is beautiful."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Mañana subimos a la colina para ver el amanecer. ¿Te apuntas?",
+      "en": "Tomorrow we’re climbing the hill to see the dawn. Want to come?",
+      "reply": {
+        "es": "¡Claro! ¿A qué hora salimos?",
+        "en": "Sure! What time do we leave?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi abuela vive en Cuzco.",
+          "en": "Yes, my grandma lives in Cuzco."
+        },
+        {
+          "es": "No, la camisa es de algodón.",
+          "en": "No, the shirt is cotton."
+        }
+      ]
+    },
+    {
+      "es": "A las cinco. Y con suerte vemos un águila.",
+      "en": "At five. And with luck we’ll see an eagle.",
+      "reply": {
+        "es": "¡Qué ilusión! Nunca he visto una de cerca.",
+        "en": "How exciting! I’ve never seen one up close."
+      },
+      "wrong": [
+        {
+          "es": "¡Qué pena! El pescado está muy caro.",
+          "en": "What a pity! Fish is very expensive."
+        },
+        {
+          "es": "¡Qué rico! ¿Lleva mucho ajo?",
+          "en": "Yummy! Has it got lots of garlic?"
+        }
+      ]
+    },
+    {
+      "es": "Después podemos comer junto al río. ¿Te parece bien?",
+      "en": "Afterwards we can eat by the river. Sound good?",
+      "reply": {
+        "es": "Perfecto. Comemos en la orilla, a la sombra.",
+        "en": "Perfect. We’ll eat on the riverbank, in the shade."
+      },
+      "wrong": [
+        {
+          "es": "Perfecto. Mi hermano estudia medicina.",
+          "en": "Perfect. My brother studies medicine."
+        },
+        {
+          "es": "Perfecto. La camisa me queda grande.",
+          "en": "Perfect. The shirt is too big for me."
+        }
+      ]
+    }
   ]
 }

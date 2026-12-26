@@ -85,5 +85,61 @@
         "en": "This food has a lot of fat."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Te veo muy bien. ¿Haces deporte?",
+      "en": "You look really well. Do you do sport?",
+      "reply": {
+        "es": "Sí, corro tres días a la semana. Es mi rutina.",
+        "en": "Yes, I run three days a week. It’s my routine."
+      },
+      "wrong": [
+        {
+          "es": "No, el tren llega a las dos.",
+          "en": "No, the train arrives at two."
+        },
+        {
+          "es": "Sí, la camisa es de mi padre.",
+          "en": "Yes, the shirt is my dad’s."
+        }
+      ]
+    },
+    {
+      "es": "¡Qué bien! Yo me canso muchísimo cuando corro.",
+      "en": "Great! I get really tired when I run.",
+      "reply": {
+        "es": "Al principio es normal. Empieza poco a poco.",
+        "en": "It’s normal at first. Start slowly."
+      },
+      "wrong": [
+        {
+          "es": "Al principio de la calle, a la derecha.",
+          "en": "At the start of the street, on the right."
+        },
+        {
+          "es": "Por la tarde, después de comer.",
+          "en": "In the afternoon, after lunch."
+        }
+      ]
+    },
+    {
+      "es": "Vale. ¿Y comes con menos grasa?",
+      "en": "OK. And do you eat less fat?",
+      "reply": {
+        "es": "Sí, y también intento dejar de comer dulces.",
+        "en": "Yes, and I’m also trying to stop eating sweets."
+      },
+      "wrong": [
+        {
+          "es": "Sí, y también intento aprender a tocar la guitarra.",
+          "en": "Yes, and I’m also trying to learn the guitar."
+        },
+        {
+          "es": "Sí, y también llamo a mi abuela cada domingo.",
+          "en": "Yes, and I also call my grandma every Sunday."
+        }
+      ]
+    }
   ]
 }

@@ -71,5 +71,61 @@
         "en": "I don’t get it, can you explain it to me?"
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Qué necesitas? Te veo buscando algo.",
+      "en": "What do you need? You look like you’re searching for something.",
+      "reply": {
+        "es": "Busco una cosa que sirve para abrir botellas de vino.",
+        "en": "I’m looking for a thing you use to open wine bottles."
+      },
+      "wrong": [
+        {
+          "es": "Tengo veinte años y soy de Toledo.",
+          "en": "I’m twenty and I’m from Toledo."
+        },
+        {
+          "es": "Me gusta más el verde que el azul.",
+          "en": "I like green more than blue."
+        }
+      ]
+    },
+    {
+      "es": "¡Ah, un sacacorchos! En otras palabras, vas a beber vino, ¿eh?",
+      "en": "Ah, a corkscrew! In other words, you’re going to drink wine, eh?",
+      "reply": {
+        "es": "Sí, tengo una cena con amigos. Una fiesta, o algo así.",
+        "en": "Yes, I’ve got a dinner with friends. A party, or something like that."
+      },
+      "wrong": [
+        {
+          "es": "No, el tren llega a las cinco y media.",
+          "en": "No, the train arrives at half past five."
+        },
+        {
+          "es": "Sí, mi primo trabaja en un banco.",
+          "en": "Yes, my cousin works in a bank."
+        }
+      ]
+    },
+    {
+      "es": "Por cierto, ¿has entendido lo de la reunión de mañana?",
+      "en": "By the way, did you understand the thing about tomorrow’s meeting?",
+      "reply": {
+        "es": "No del todo. ¿Me lo puedes explicar otra vez?",
+        "en": "Not quite. Can you explain it to me again?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, vivo en el centro desde hace años.",
+          "en": "Yes, I’ve lived in the centre for years."
+        },
+        {
+          "es": "No, el restaurante cierra los martes.",
+          "en": "No, the restaurant closes on Tuesdays."
+        }
+      ]
+    }
   ]
 }

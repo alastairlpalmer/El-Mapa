@@ -142,5 +142,61 @@
       },
       "gap": "morosos"
     }
+  ],
+  "chat": [
+    {
+      "es": "Este mes la luz y el gas están por las nubes.",
+      "en": "This month electricity and gas are sky-high.",
+      "reply": {
+        "es": "Ya. Tendremos que apretarnos el cinturón.",
+        "en": "I know. We’ll have to tighten our belts."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el archivo tiene muchos documentos viejos.",
+          "en": "Yes, the archive has lots of old documents."
+        },
+        {
+          "es": "No, prefiero la tortilla sin cebolla.",
+          "en": "No, I prefer omelette without onion."
+        }
+      ]
+    },
+    {
+      "es": "Sí. Y encima hay que pagar la comunidad.",
+      "en": "Yes. And on top of that we have to pay the service charge.",
+      "reply": {
+        "es": "¿Y cuánto es al mes, más o menos?",
+        "en": "And how much is it a month, roughly?"
+      },
+      "wrong": [
+        {
+          "es": "A las ocho, en la puerta del cine.",
+          "en": "At eight, at the cinema door."
+        },
+        {
+          "es": "Sí, mi amiga es profesora.",
+          "en": "Yes, my friend is a teacher."
+        }
+      ]
+    },
+    {
+      "es": "Ochenta euros. ¿Y las vacaciones de agosto?",
+      "en": "Eighty euros. And the August holidays?",
+      "reply": {
+        "es": "Este año no podemos permitirnos un viaje.",
+        "en": "This year we can’t afford a trip."
+      },
+      "wrong": [
+        {
+          "es": "Mi gato duerme en el sofá del salón.",
+          "en": "My cat sleeps on the living-room sofa."
+        },
+        {
+          "es": "Sí, el banco abre a las ocho y media.",
+          "en": "Yes, the bank opens at half past eight."
+        }
+      ]
+    }
   ]
 }

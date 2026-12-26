@@ -162,5 +162,61 @@
         "en": "In winter we go skiing in the Pyrenees."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Viste el partido de Osasuna ayer?",
+      "en": "Did you see the Osasuna match yesterday?",
+      "reply": {
+        "es": "Sí. ¡Qué pena, empataron al final!",
+        "en": "Yes. What a shame, they drew at the end!"
+      },
+      "wrong": [
+        {
+          "es": "No, la catedral cierra pronto.",
+          "en": "No, the cathedral closes early."
+        },
+        {
+          "es": "Sí, vivo en un piso pequeño.",
+          "en": "Yes, I live in a small flat."
+        }
+      ]
+    },
+    {
+      "es": "¡Y el árbitro no vio el gol!",
+      "en": "And the referee didn’t see the goal!",
+      "reply": {
+        "es": "Ya, fue un desastre. ¿Tú juegas al fútbol?",
+        "en": "Yeah, it was a disaster. Do you play football?"
+      },
+      "wrong": [
+        {
+          "es": "No, gracias, no tengo sed.",
+          "en": "No, thanks, I’m not thirsty."
+        },
+        {
+          "es": "Sí, el hotel tiene piscina.",
+          "en": "Yes, the hotel has a pool."
+        }
+      ]
+    },
+    {
+      "es": "Antes sí. ¿Y tú? ¿Haces algún deporte?",
+      "en": "I used to. And you? Do you do any sport?",
+      "reply": {
+        "es": "Sí, nado tres veces por semana.",
+        "en": "Yes, I swim three times a week."
+      },
+      "wrong": [
+        {
+          "es": "No, la cama es muy cómoda.",
+          "en": "No, the bed is very comfortable."
+        },
+        {
+          "es": "Sí, mi madre es de Bilbao.",
+          "en": "Yes, my mother is from Bilbao."
+        }
+      ]
+    }
   ]
 }

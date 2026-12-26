@@ -131,5 +131,61 @@
         "en": "My father is very fussy about food."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Mi perro Lobo es muy cariñoso. ¿Quieres acariciarlo?",
+      "en": "My dog Lobo is very affectionate. Want to stroke him?",
+      "reply": {
+        "es": "¡Sí! Es muy guapo.",
+        "en": "Yes! He’s very handsome."
+      },
+      "wrong": [
+        {
+          "es": "No, el tren llega tarde.",
+          "en": "No, the train is late."
+        },
+        {
+          "es": "Sí, comí lentejas.",
+          "en": "Yes, I had lentils."
+        }
+      ]
+    },
+    {
+      "es": "Mi mujer es muy habladora, y yo, muy callado.",
+      "en": "My wife is very chatty, and I’m very quiet.",
+      "reply": {
+        "es": "Como mis padres. ¡Son muy distintos!",
+        "en": "Like my parents. They’re very different!"
+      },
+      "wrong": [
+        {
+          "es": "Sí, la mochila pesa mucho.",
+          "en": "Yes, the rucksack is very heavy."
+        },
+        {
+          "es": "No, el albergue está lejos.",
+          "en": "No, the hostel is far."
+        }
+      ]
+    },
+    {
+      "es": "Mañana hay tormenta. Pero bueno, yo soy optimista.",
+      "en": "There’s a storm tomorrow. But hey, I’m an optimist.",
+      "reply": {
+        "es": "Yo también. ¡No hay que ser pesimista!",
+        "en": "Me too. No need to be a pessimist!"
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi hija tiene doce años.",
+          "en": "Yes, my daughter is twelve."
+        },
+        {
+          "es": "No, gracias, ya he bebido agua.",
+          "en": "No, thanks, I’ve already had water."
+        }
+      ]
+    }
   ]
 }

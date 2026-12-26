@@ -163,5 +163,61 @@
       },
       "gap": "qué tiempo"
     }
+  ],
+  "chat": [
+    {
+      "es": "Hoy hemos caminado treinta kilómetros. ¡Menudo día!",
+      "en": "We’ve walked thirty kilometres today. What a day!",
+      "reply": {
+        "es": "¡Sí! ¡Y qué calor!",
+        "en": "Yes! And it’s so hot!"
+      },
+      "wrong": [
+        {
+          "es": "No, mi hermano es profesor.",
+          "en": "No, my brother is a teacher."
+        },
+        {
+          "es": "Sí, la llave es mía.",
+          "en": "Yes, the key is mine."
+        }
+      ]
+    },
+    {
+      "es": "¿Quieres agua?",
+      "en": "Do you want some water?",
+      "reply": {
+        "es": "Sí, por favor. ¡Qué sed!",
+        "en": "Yes, please. I’m so thirsty!"
+      },
+      "wrong": [
+        {
+          "es": "Sí, en tren desde Burgos.",
+          "en": "Yes, by train from Burgos."
+        },
+        {
+          "es": "No, ayer fui al cine.",
+          "en": "No, I went to the cinema yesterday."
+        }
+      ]
+    },
+    {
+      "es": "Toma. Y ahora a cenar, ¿no?",
+      "en": "Here. And now dinner, right?",
+      "reply": {
+        "es": "¡Sí, vamos! ¡Qué hambre!",
+        "en": "Yes, let’s go! I’m so hungry!"
+      },
+      "wrong": [
+        {
+          "es": "No, mi abuela es de Soria.",
+          "en": "No, my grandma is from Soria."
+        },
+        {
+          "es": "Sí, la toalla es azul.",
+          "en": "Yes, the towel is blue."
+        }
+      ]
+    }
   ]
 }

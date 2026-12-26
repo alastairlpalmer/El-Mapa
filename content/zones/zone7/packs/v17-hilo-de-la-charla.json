@@ -139,5 +139,61 @@
         "en": "Her boyfriend, incidentally, is charming."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Cádiz está llena de gente de todas partes. Sin ir más lejos, en este café hay tres idiomas.",
+      "en": "Cádiz is full of people from everywhere. In this very café there are three languages.",
+      "reply": {
+        "es": "Es verdad. Y hablando de idiomas, ¿tú cuántos hablas?",
+        "en": "True. And speaking of languages, how many do you speak?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, el barco llega esta noche al muelle.",
+          "en": "Yes, the ship reaches the quay tonight."
+        },
+        {
+          "es": "No, la imprenta no abre los domingos.",
+          "en": "No, the print shop doesn’t open on Sundays."
+        }
+      ]
+    },
+    {
+      "es": "Tres, más o menos. Aunque, a decir verdad, mi inglés es malo.",
+      "en": "Three, more or less. Although, to tell the truth, my English is bad.",
+      "reply": {
+        "es": "Pues el capitán Hale dice que lo hablas muy bien.",
+        "en": "Well, Captain Hale says you speak it very well."
+      },
+      "wrong": [
+        {
+          "es": "Pues mañana vamos a la playa de la Caleta.",
+          "en": "Well, tomorrow we’ll go to La Caleta beach."
+        },
+        {
+          "es": "Sí, el café de Candela es el mejor de Cádiz.",
+          "en": "Yes, Candela’s café is the best in Cádiz."
+        }
+      ]
+    },
+    {
+      "es": "Hale es muy amable. Volviendo a lo de antes, ¿y tu español?",
+      "en": "Hale is very kind. Getting back to what we were saying, and your Spanish?",
+      "reply": {
+        "es": "Cada día mejor. Y, dicho sea de paso, gracias a ti.",
+        "en": "Better every day. And, incidentally, thanks to you."
+      },
+      "wrong": [
+        {
+          "es": "En el segundo piso, al lado de la ventana.",
+          "en": "On the second floor, by the window."
+        },
+        {
+          "es": "Porque el pescado estaba un poco caro.",
+          "en": "Because the fish was a bit expensive."
+        }
+      ]
+    }
   ]
 }

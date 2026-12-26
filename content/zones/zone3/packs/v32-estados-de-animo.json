@@ -145,5 +145,61 @@
         "en": "After the trip I’m shattered."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Estoy rayado con el examen del lunes.",
+      "en": "I’m worried about Monday’s exam.",
+      "reply": {
+        "es": "¿Por qué? Has estudiado mucho.",
+        "en": "Why? You’ve studied a lot."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi primo vive en Lugo.",
+          "en": "Yes, my cousin lives in Lugo."
+        },
+        {
+          "es": "No, el autobús no para aquí.",
+          "en": "No, the bus doesn’t stop here."
+        }
+      ]
+    },
+    {
+      "es": "Ya, pero estoy hecho polvo y no me concentro.",
+      "en": "I know, but I’m shattered and I can’t concentrate.",
+      "reply": {
+        "es": "Pues no te comas la cabeza. Descansa un poco.",
+        "en": "Well, don’t overthink it. Have a little rest."
+      },
+      "wrong": [
+        {
+          "es": "Pues mi gato come pescado.",
+          "en": "Well, my cat eats fish."
+        },
+        {
+          "es": "Pues el tren sale a las seis.",
+          "en": "Well, the train leaves at six."
+        }
+      ]
+    },
+    {
+      "es": "Gracias. ¿Y tú cómo estás? Te veo un poco triste.",
+      "en": "Thanks. And how are you? You look a bit sad.",
+      "reply": {
+        "es": "Sí, estoy de bajón por el trabajo.",
+        "en": "Yes, I’m feeling down because of work."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la tortilla está buenísima.",
+          "en": "Yes, the tortilla is delicious."
+        },
+        {
+          "es": "Sí, mi piso es muy luminoso.",
+          "en": "Yes, my flat is very bright."
+        }
+      ]
+    }
   ]
 }

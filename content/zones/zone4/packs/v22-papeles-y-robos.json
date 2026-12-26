@@ -152,5 +152,61 @@
         "en": "Ask at lost property, maybe it’s there."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Qué te pasa? Tienes mala cara.",
+      "en": "What’s up? You don’t look well.",
+      "reply": {
+        "es": "Me han robado la cartera en el metro.",
+        "en": "My wallet’s been stolen on the metro."
+      },
+      "wrong": [
+        {
+          "es": "Me encanta este barrio, es tranquilo.",
+          "en": "I love this area, it’s quiet."
+        },
+        {
+          "es": "Tengo clase de baile a las siete.",
+          "en": "I’ve got a dance class at seven."
+        }
+      ]
+    },
+    {
+      "es": "¡Qué horror! Hay muchos carteristas por aquí.",
+      "en": "How awful! There are lots of pickpockets round here.",
+      "reply": {
+        "es": "Sí, y llevaba dentro el carné de identidad.",
+        "en": "Yes, and my ID card was in it."
+      },
+      "wrong": [
+        {
+          "es": "Sí, y el pescado estaba muy rico.",
+          "en": "Yes, and the fish was very tasty."
+        },
+        {
+          "es": "Sí, y mi hermano toca la guitarra.",
+          "en": "Yes, and my brother plays the guitar."
+        }
+      ]
+    },
+    {
+      "es": "Tienes que ir a la comisaría ahora mismo.",
+      "en": "You have to go to the police station right now.",
+      "reply": {
+        "es": "Ya lo sé. Voy a poner una denuncia.",
+        "en": "I know. I’m going to file a police report."
+      },
+      "wrong": [
+        {
+          "es": "Ya lo sé. Voy a comprar un regalo.",
+          "en": "I know. I’m going to buy a present."
+        },
+        {
+          "es": "Ya lo sé. Voy a cortarme el pelo.",
+          "en": "I know. I’m going to get my hair cut."
+        }
+      ]
+    }
   ]
 }

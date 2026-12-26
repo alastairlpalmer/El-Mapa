@@ -119,5 +119,61 @@
         "en": "The book is on the bedside table."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Hola! ¿Qué tal la casa de tu tía?",
+      "en": "Hi! How’s your aunt’s house?",
+      "reply": {
+        "es": "Muy bien. Tiene una chimenea preciosa.",
+        "en": "Very good. It has a lovely fireplace."
+      },
+      "wrong": [
+        {
+          "es": "No, el tren sale a las once.",
+          "en": "No, the train leaves at eleven."
+        },
+        {
+          "es": "Sí, dos kilos, por favor.",
+          "en": "Yes, two kilos, please."
+        }
+      ]
+    },
+    {
+      "es": "¿Y el tejado? Con la lluvia, a veces hay problemas.",
+      "en": "And the roof? With the rain, there are problems sometimes.",
+      "reply": {
+        "es": "Sí, entra agua en el baño.",
+        "en": "Yes, water gets into the bathroom."
+      },
+      "wrong": [
+        {
+          "es": "No, mi hermana es médica.",
+          "en": "No, my sister is a doctor."
+        },
+        {
+          "es": "Sí, me gusta el café solo.",
+          "en": "Yes, I like black coffee."
+        }
+      ]
+    },
+    {
+      "es": "Mi hermano te puede ayudar. ¿Lo llamo?",
+      "en": "My brother can help you. Shall I call him?",
+      "reply": {
+        "es": "Sí, por favor. La ducha tampoco funciona.",
+        "en": "Yes, please. The shower doesn’t work either."
+      },
+      "wrong": [
+        {
+          "es": "No, el pan está en la mesa.",
+          "en": "No, the bread is on the table."
+        },
+        {
+          "es": "Sí, mi perro se llama Toby.",
+          "en": "Yes, my dog is called Toby."
+        }
+      ]
+    }
   ]
 }

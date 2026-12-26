@@ -156,5 +156,61 @@
       },
       "gap": "Publica"
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Me han hackeado la cuenta de Instagram!",
+      "en": "My Instagram account has been hacked!",
+      "reply": {
+        "es": "¡Qué horror! ¿Has cambiado la contraseña?",
+        "en": "How awful! Have you changed the password?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué bien! ¿Es tu cumpleaños hoy?",
+          "en": "Great! Is it your birthday today?"
+        },
+        {
+          "es": "¡Qué rico! ¿Lo has hecho tú?",
+          "en": "Yummy! Did you make it?"
+        }
+      ]
+    },
+    {
+      "es": "Sí, pero alguien ha subido fotos raras a mi perfil.",
+      "en": "Yes, but someone has put weird photos on my profile.",
+      "reply": {
+        "es": "Bórralas y avisa a tus amigos. Puede ser un virus.",
+        "en": "Delete them and warn your friends. It could be a virus."
+      },
+      "wrong": [
+        {
+          "es": "Me encanta, es de color rojo.",
+          "en": "I love it, it’s red."
+        },
+        {
+          "es": "Mi hermano vive en Barcelona.",
+          "en": "My brother lives in Barcelona."
+        }
+      ]
+    },
+    {
+      "es": "Vale. ¿Y si me sigue escribiendo esa cuenta rara?",
+      "en": "OK. And if that weird account keeps writing to me?",
+      "reply": {
+        "es": "Pues tienes que bloquear esa cuenta ya.",
+        "en": "Then you have to block that account right now."
+      },
+      "wrong": [
+        {
+          "es": "Pues tienes que comprar un abrigo ya.",
+          "en": "Then you have to buy a coat right now."
+        },
+        {
+          "es": "Pues tienes que probar esta tarta.",
+          "en": "Then you have to try this cake."
+        }
+      ]
+    }
   ]
 }

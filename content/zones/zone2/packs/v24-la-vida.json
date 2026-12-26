@@ -130,5 +130,61 @@
       },
       "gap": "tienes hijos"
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Dónde naciste tú?",
+      "en": "Where were you born?",
+      "reply": {
+        "es": "Nací en un pueblo pequeño y crecí allí.",
+        "en": "I was born in a small village and grew up there."
+      },
+      "wrong": [
+        {
+          "es": "En la mochila, con mi agua.",
+          "en": "In my rucksack, with my water."
+        },
+        {
+          "es": "A las siete, después de cenar.",
+          "en": "At seven, after dinner."
+        }
+      ]
+    },
+    {
+      "es": "Yo pasé toda mi infancia aquí, en Navarra. ¿Tienes hijos?",
+      "en": "I spent my whole childhood here in Navarre. Have you got children?",
+      "reply": {
+        "es": "No, todavía no. ¿Y tú?",
+        "en": "No, not yet. And you?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, el bocadillo es de queso.",
+          "en": "Yes, the sandwich is cheese."
+        },
+        {
+          "es": "No, prefiero caminar de noche.",
+          "en": "No, I prefer walking at night."
+        }
+      ]
+    },
+    {
+      "es": "Dos. Y mi marido se jubila este año.",
+      "en": "Two. And my husband retires this year.",
+      "reply": {
+        "es": "¡Qué bien! Una nueva vida.",
+        "en": "Great! A new life."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la farmacia está cerca.",
+          "en": "Yes, the pharmacy is close."
+        },
+        {
+          "es": "No, hace frío fuera.",
+          "en": "No, it’s cold outside."
+        }
+      ]
+    }
   ]
 }

@@ -160,5 +160,61 @@
       },
       "gap": "está en el quinto pino"
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Qué elegancia! Vienes de punta en blanco.",
+      "en": "How elegant! You’re dressed up to the nines.",
+      "reply": {
+        "es": "Sí, tengo una entrevista. Estoy hasta el gorro de buscar trabajo.",
+        "en": "Yes, I’ve got an interview. I’m fed up to the back teeth with job hunting."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el programa de ayer fue larguísimo y aburrido.",
+          "en": "Yes, yesterday’s show was really long and boring."
+        },
+        {
+          "es": "No, prefiero el arroz con habichuelas de mi abuela.",
+          "en": "No, I prefer my grandmother’s rice and beans."
+        }
+      ]
+    },
+    {
+      "es": "¡Suerte! ¿Y dónde está la empresa?",
+      "en": "Good luck! And where’s the company?",
+      "reply": {
+        "es": "Está en el quinto pino, a una hora en autobús.",
+        "en": "It’s in the back of beyond, an hour by bus."
+      },
+      "wrong": [
+        {
+          "es": "Está muy rica, gracias por la receta.",
+          "en": "It’s delicious, thanks for the recipe."
+        },
+        {
+          "es": "El jueves, después del informativo.",
+          "en": "On Thursday, after the news."
+        }
+      ]
+    },
+    {
+      "es": "¡Vaya! Pero si el trabajo es bueno, vale la pena.",
+      "en": "Wow! But if the job is good, it’s worth it.",
+      "reply": {
+        "es": "Sí, me viene como anillo al dedo.",
+        "en": "Yes, it suits me perfectly."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi primo vive en Mayagüez.",
+          "en": "Yes, my cousin lives in Mayagüez."
+        },
+        {
+          "es": "No, el ascensor no funciona hoy.",
+          "en": "No, the lift isn’t working today."
+        }
+      ]
+    }
   ]
 }

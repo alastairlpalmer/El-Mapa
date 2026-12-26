@@ -152,5 +152,61 @@
         "en": "What ingredients do you need?"
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Hoy hacemos tortilla. ¿Me ayudas a pelar las patatas?",
+      "en": "Today we’re making tortilla. Will you help me peel the potatoes?",
+      "reply": {
+        "es": "Claro. ¿Dónde está el cuchillo?",
+        "en": "Sure. Where’s the knife?"
+      },
+      "wrong": [
+        {
+          "es": "Claro. Mi hermano vive en Bilbao.",
+          "en": "Sure. My brother lives in Bilbao."
+        },
+        {
+          "es": "No, el autobús es más barato.",
+          "en": "No, the bus is cheaper."
+        }
+      ]
+    },
+    {
+      "es": "Aquí. Después fríe las patatas con un poco de cebolla.",
+      "en": "Here. Then fry the potatoes with a bit of onion.",
+      "reply": {
+        "es": "Vale. ¿Hay que añadir sal?",
+        "en": "OK. Do I need to add salt?"
+      },
+      "wrong": [
+        {
+          "es": "Vale. ¿Y a qué hora sale el tren?",
+          "en": "OK. And what time does the train leave?"
+        },
+        {
+          "es": "Vale. ¿Tu prima es médica?",
+          "en": "OK. Is your cousin a doctor?"
+        }
+      ]
+    },
+    {
+      "es": "Sí, un poco. ¡Cuidado! ¡Huele a quemado!",
+      "en": "Yes, a little. Careful! Something smells burnt!",
+      "reply": {
+        "es": "¡Uy! Lo siento, se están quemando.",
+        "en": "Oops! Sorry, they’re burning."
+      },
+      "wrong": [
+        {
+          "es": "¡Uy! Lo siento, no tengo cambio.",
+          "en": "Oops! Sorry, I haven’t got change."
+        },
+        {
+          "es": "¡Uy! Lo siento, hoy no puedo salir.",
+          "en": "Oops! Sorry, I can’t go out today."
+        }
+      ]
+    }
   ]
 }

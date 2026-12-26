@@ -162,5 +162,61 @@
         "en": "He’s a tall, strong boy."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Uf, esta caja es muy pesada.",
+      "en": "Phew, this box is really heavy.",
+      "reply": {
+        "es": "Te ayudo. Soy bastante fuerte.",
+        "en": "I’ll help you. I’m quite strong."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi casa es muy pequeña.",
+          "en": "Yes, my house is very small."
+        },
+        {
+          "es": "No, hoy no hace nada de frío.",
+          "en": "No, it isn’t cold at all today."
+        }
+      ]
+    },
+    {
+      "es": "Es para Lucía. ¿La conoces?",
+      "en": "It’s for Lucía. Do you know her?",
+      "reply": {
+        "es": "Sí, es muy divertida y muy lista.",
+        "en": "Yes, she’s very funny and very clever."
+      },
+      "wrong": [
+        {
+          "es": "No, el bar abre a las ocho.",
+          "en": "No, the bar opens at eight."
+        },
+        {
+          "es": "Sí, dos cafés con leche.",
+          "en": "Yes, two white coffees."
+        }
+      ]
+    },
+    {
+      "es": "¿Y el vecino de enfrente? ¿Cómo es?",
+      "en": "And the neighbour across the street? What’s he like?",
+      "reply": {
+        "es": "Es muy amable y simpático.",
+        "en": "He’s very kind and nice."
+      },
+      "wrong": [
+        {
+          "es": "Vive en el número tres.",
+          "en": "He lives at number three."
+        },
+        {
+          "es": "Vuelve mañana por la tarde.",
+          "en": "He’s back tomorrow afternoon."
+        }
+      ]
+    }
   ]
 }

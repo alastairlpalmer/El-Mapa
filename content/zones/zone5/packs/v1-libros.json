@@ -164,5 +164,61 @@
         "en": "I read the book in one go."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Te he visto hojeando esa novela. ¿De qué va la trama?",
+      "en": "I saw you leafing through that novel. What’s the plot about?",
+      "reply": {
+        "es": "Va de un pescador que busca a su hermano en Cádiz.",
+        "en": "It’s about a fisherman looking for his brother in Cádiz."
+      },
+      "wrong": [
+        {
+          "es": "La compré ayer en una tienda del centro.",
+          "en": "I bought it yesterday in a shop in town."
+        },
+        {
+          "es": "Prefiero leer por la noche, en la cama.",
+          "en": "I prefer reading at night, in bed."
+        }
+      ]
+    },
+    {
+      "es": "¿Y te gusta el protagonista?",
+      "en": "And do you like the main character?",
+      "reply": {
+        "es": "Mucho. Me enganché desde el primer capítulo.",
+        "en": "A lot. I got hooked from the first chapter."
+      },
+      "wrong": [
+        {
+          "es": "No, la biblioteca cierra a las ocho.",
+          "en": "No, the library closes at eight."
+        },
+        {
+          "es": "Sí, cuesta unos veinte euros, más o menos.",
+          "en": "Yes, it costs about twenty euros, more or less."
+        }
+      ]
+    },
+    {
+      "es": "¡Qué bien! Entonces la terminarás pronto, ¿no?",
+      "en": "Great! So you’ll finish it soon, right?",
+      "reply": {
+        "es": "Sí, creo que la voy a leer de un tirón.",
+        "en": "Yes, I think I’ll read it in one go."
+      },
+      "wrong": [
+        {
+          "es": "No, todavía no he comprado el billete.",
+          "en": "No, I haven’t bought the ticket yet."
+        },
+        {
+          "es": "Sí, mi hermana vive cerca del puerto.",
+          "en": "Yes, my sister lives near the port."
+        }
+      ]
+    }
   ]
 }

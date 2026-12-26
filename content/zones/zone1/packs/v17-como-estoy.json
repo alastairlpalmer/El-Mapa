@@ -151,5 +151,61 @@
         "en": "Rosa’s house is very big."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Hola. ¿Estás bien? Tienes mala cara.",
+      "en": "Hi. Are you all right? You don’t look well.",
+      "reply": {
+        "es": "Estoy un poco {g:enfermo|enferma}.",
+        "en": "I’m a bit ill."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el pan está en la mesa.",
+          "en": "Yes, the bread is on the table."
+        },
+        {
+          "es": "No, vivo con mis padres.",
+          "en": "No, I live with my parents."
+        }
+      ]
+    },
+    {
+      "es": "Lo siento. Toma, esta sopa está caliente.",
+      "en": "I’m sorry. Here, this soup is hot.",
+      "reply": {
+        "es": "Gracias, Carmen. Eres muy amable.",
+        "en": "Thanks, Carmen. You’re very kind."
+      },
+      "wrong": [
+        {
+          "es": "No, mi perro es negro y blanco.",
+          "en": "No, my dog is black and white."
+        },
+        {
+          "es": "Sí, tengo clase a las diez.",
+          "en": "Yes, I have class at ten."
+        }
+      ]
+    },
+    {
+      "es": "¿Mañana trabajas?",
+      "en": "Are you working tomorrow?",
+      "reply": {
+        "es": "No, mañana estoy libre.",
+        "en": "No, I’m free tomorrow."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la sopa está rica.",
+          "en": "Yes, the soup is tasty."
+        },
+        {
+          "es": "No, mi madre es de Burgos.",
+          "en": "No, my mother is from Burgos."
+        }
+      ]
+    }
   ]
 }

@@ -134,5 +134,61 @@
         "en": "Maite called a little while ago."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Cuándo llegaste a O Cebreiro?",
+      "en": "When did you get to O Cebreiro?",
+      "reply": {
+        "es": "Anoche, muy tarde y con lluvia.",
+        "en": "Last night, very late and in the rain."
+      },
+      "wrong": [
+        {
+          "es": "En el bar, con unos amigos.",
+          "en": "In the bar, with some friends."
+        },
+        {
+          "es": "Con queso y un poco de pan.",
+          "en": "With cheese and a bit of bread."
+        }
+      ]
+    },
+    {
+      "es": "Yo subí hace dos días. ¿Habías estado aquí antes?",
+      "en": "I came up two days ago. Had you been here before?",
+      "reply": {
+        "es": "Sí, una vez, hace mucho.",
+        "en": "Yes, once, a long time ago."
+      },
+      "wrong": [
+        {
+          "es": "No, prefiero el vino tinto.",
+          "en": "No, I prefer red wine."
+        },
+        {
+          "es": "Sí, a las nueve en punto.",
+          "en": "Yes, at nine on the dot."
+        }
+      ]
+    },
+    {
+      "es": "¿Y cuándo fue la última vez?",
+      "en": "And when was the last time?",
+      "reply": {
+        "es": "Fue el año pasado, en verano.",
+        "en": "It was last year, in summer."
+      },
+      "wrong": [
+        {
+          "es": "Con mi hermano y dos amigos.",
+          "en": "With my brother and two friends."
+        },
+        {
+          "es": "En la mochila, al lado del agua.",
+          "en": "In my rucksack, next to the water."
+        }
+      ]
+    }
   ]
 }

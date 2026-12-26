@@ -145,5 +145,61 @@
         "en": "For now I live with my aunt."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Mañana es mi examen de conducir!",
+      "en": "Tomorrow is my driving test!",
+      "reply": {
+        "es": "¡Suerte! Seguro que apruebas.",
+        "en": "Good luck! I’m sure you’ll pass."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el pan está en el horno.",
+          "en": "Yes, the bread is in the oven."
+        },
+        {
+          "es": "No, mi abuela no tiene gato.",
+          "en": "No, my grandmother doesn’t have a cat."
+        }
+      ]
+    },
+    {
+      "es": "Gracias. Toma, una magdalena. Es nueva.",
+      "en": "Thanks. Here, a magdalena. It’s a new one.",
+      "reply": {
+        "es": "¡Mmm! ¡Qué rico!",
+        "en": "Mmm! How tasty!"
+      },
+      "wrong": [
+        {
+          "es": "No, vivo en la calle Mayor.",
+          "en": "No, I live on Calle Mayor."
+        },
+        {
+          "es": "Sí, mañana a las ocho.",
+          "en": "Yes, tomorrow at eight."
+        }
+      ]
+    },
+    {
+      "es": "Me voy a la tienda. ¿Quedamos luego en la plaza?",
+      "en": "I’m off to the shop. Shall we meet later in the plaza?",
+      "reply": {
+        "es": "Vale, a las siete. ¡Cuídate!",
+        "en": "OK, at seven. Take care!"
+      },
+      "wrong": [
+        {
+          "es": "Sí, el museo es muy grande.",
+          "en": "Yes, the museum is very big."
+        },
+        {
+          "es": "No, el tren va a Madrid.",
+          "en": "No, the train goes to Madrid."
+        }
+      ]
+    }
   ]
 }

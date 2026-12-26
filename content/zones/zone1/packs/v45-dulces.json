@@ -130,5 +130,61 @@
         "en": "Carmen buys a lot of flour."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Buenos días! Hoy tengo bizcocho de limón.",
+      "en": "Good morning! I’ve got lemon sponge cake today.",
+      "reply": {
+        "es": "¡Qué rico! ¿Lo haces tú?",
+        "en": "Yum! Do you make it yourself?"
+      },
+      "wrong": [
+        {
+          "es": "No, mi hermana vive aquí.",
+          "en": "No, my sister lives here."
+        },
+        {
+          "es": "Sí, a las tres y cuarto.",
+          "en": "Yes, at quarter past three."
+        }
+      ]
+    },
+    {
+      "es": "Sí, con harina, huevos y azúcar. ¿Quieres probar?",
+      "en": "Yes, with flour, eggs and sugar. Want to try some?",
+      "reply": {
+        "es": "Sí, gracias. ¿Con un poco de nata?",
+        "en": "Yes, thanks. With a bit of cream?"
+      },
+      "wrong": [
+        {
+          "es": "No, el museo está cerrado.",
+          "en": "No, the museum is closed."
+        },
+        {
+          "es": "Sí, mi tío tiene un perro.",
+          "en": "Yes, my uncle has a dog."
+        }
+      ]
+    },
+    {
+      "es": "¡Claro! ¿Y para mañana? ¿Te guardo algo?",
+      "en": "Of course! And for tomorrow? Shall I keep something for you?",
+      "reply": {
+        "es": "Sí, un cruasán, por favor.",
+        "en": "Yes, a croissant, please."
+      },
+      "wrong": [
+        {
+          "es": "No, mañana voy en autobús.",
+          "en": "No, tomorrow I’m going by bus."
+        },
+        {
+          "es": "Sí, mi prima tiene diez años.",
+          "en": "Yes, my cousin is ten."
+        }
+      ]
+    }
   ]
 }

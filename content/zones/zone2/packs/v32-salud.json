@@ -130,5 +130,61 @@
         "en": "Are you ill? Get well soon!"
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Hola. ¿Qué tal? Tienes mala cara.",
+      "en": "Hi. How are you? You don’t look well.",
+      "reply": {
+        "es": "No muy bien. Tengo fiebre y tos.",
+        "en": "Not very well. I’ve got a fever and a cough."
+      },
+      "wrong": [
+        {
+          "es": "Sí, voy a Astorga en tren.",
+          "en": "Yes, I’m going to Astorga by train."
+        },
+        {
+          "es": "En la plaza, a las cinco.",
+          "en": "In the square, at five."
+        }
+      ]
+    },
+    {
+      "es": "¿Te duele la garganta?",
+      "en": "Does your throat hurt?",
+      "reply": {
+        "es": "Sí, mucho, y tengo dolor de cabeza.",
+        "en": "Yes, a lot, and I’ve got a headache."
+      },
+      "wrong": [
+        {
+          "es": "No, la habitación está arriba.",
+          "en": "No, the room is upstairs."
+        },
+        {
+          "es": "No, mi madre se llama Rosa.",
+          "en": "No, my mother’s name is Rosa."
+        }
+      ]
+    },
+    {
+      "es": "Creo que es la gripe. Tienes que descansar.",
+      "en": "I think it’s flu. You need to rest.",
+      "reply": {
+        "es": "Vale. ¿No es solo un resfriado?",
+        "en": "OK. Isn’t it just a cold?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, me encantan las croquetas.",
+          "en": "Yes, I love croquettes."
+        },
+        {
+          "es": "No, el museo abre a las diez.",
+          "en": "No, the museum opens at ten."
+        }
+      ]
+    }
   ]
 }

@@ -152,5 +152,61 @@
         "en": "The nurse gives me an injection."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Hola. ¿No te encuentras bien?",
+      "en": "Hi. Aren’t you feeling well?",
+      "reply": {
+        "es": "No mucho. Tengo tos y me duele la cabeza.",
+        "en": "Not really. I’ve got a cough and a headache."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la catedral es preciosa.",
+          "en": "Yes, the cathedral is beautiful."
+        },
+        {
+          "es": "No, el autobús sale a las tres.",
+          "en": "No, the bus leaves at three."
+        }
+      ]
+    },
+    {
+      "es": "Creo que es un catarro. ¿Tienes fiebre?",
+      "en": "I think it’s a cold. Have you got a temperature?",
+      "reply": {
+        "es": "Un poco. Y mucho cansancio.",
+        "en": "A little. And I’m really tired."
+      },
+      "wrong": [
+        {
+          "es": "Sí, me gusta el chocolate.",
+          "en": "Yes, I like chocolate."
+        },
+        {
+          "es": "No, el bar está cerrado.",
+          "en": "No, the bar is closed."
+        }
+      ]
+    },
+    {
+      "es": "No es grave. Pero hoy descansa, ¿vale?",
+      "en": "It’s not serious. But rest today, OK?",
+      "reply": {
+        "es": "Vale, hoy voy a guardar cama.",
+        "en": "OK, I’ll stay in bed today."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mañana es mi cumpleaños.",
+          "en": "Yes, tomorrow is my birthday."
+        },
+        {
+          "es": "No, prefiero la falda azul.",
+          "en": "No, I prefer the blue skirt."
+        }
+      ]
+    }
   ]
 }

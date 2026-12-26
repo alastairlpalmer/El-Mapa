@@ -121,5 +121,61 @@
         "en": "See? Just what I was telling you."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Qué calor hace hoy en Toledo!",
+      "en": "It’s so hot in Toledo today!",
+      "reply": {
+        "es": "¡Ni que lo digas! No se puede salir a la calle.",
+        "en": "Tell me about it! You can’t go outside."
+      },
+      "wrong": [
+        {
+          "es": "¡Qué bien! Mañana empiezo a trabajar.",
+          "en": "Great! I start work tomorrow."
+        },
+        {
+          "es": "Sí, mi hermana tiene dos hijos.",
+          "en": "Yes, my sister has two children."
+        }
+      ]
+    },
+    {
+      "es": "Y dicen que mañana vamos a llegar a cuarenta grados.",
+      "en": "And they say tomorrow we’ll hit forty degrees.",
+      "reply": {
+        "es": "¿En serio? ¡Yo me voy a la piscina!",
+        "en": "Seriously? I’m off to the pool!"
+      },
+      "wrong": [
+        {
+          "es": "Vale, ponme un café con leche.",
+          "en": "OK, a white coffee for me."
+        },
+        {
+          "es": "No, el libro es de mi primo.",
+          "en": "No, the book is my cousin’s."
+        }
+      ]
+    },
+    {
+      "es": "Buena idea. Como te decía, esta ciudad en verano es un horno.",
+      "en": "Good idea. Like I said, this city is an oven in summer.",
+      "reply": {
+        "es": "Eso digo yo. Deberíamos ir a la playa.",
+        "en": "That’s what I say. We should go to the beach."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el pescado está muy fresco.",
+          "en": "Yes, the fish is very fresh."
+        },
+        {
+          "es": "No, mi hermano no sabe nadar.",
+          "en": "No, my brother can’t swim."
+        }
+      ]
+    }
   ]
 }

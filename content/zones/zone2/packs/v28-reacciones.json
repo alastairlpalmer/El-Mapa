@@ -159,5 +159,61 @@
         "en": "Do you fancy a coffee?"
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Cuánto tiempo! ¿Cómo estás?",
+      "en": "Long time no see! How are you?",
+      "reply": {
+        "es": "¡Muy bien! Ayer aprobé el examen de español.",
+        "en": "Very well! I passed my Spanish exam yesterday."
+      },
+      "wrong": [
+        {
+          "es": "En la plaza, al lado del bar.",
+          "en": "In the square, next to the bar."
+        },
+        {
+          "es": "No, gracias, no tengo sed ahora mismo.",
+          "en": "No, thanks, I’m not thirsty right now."
+        }
+      ]
+    },
+    {
+      "es": "¡No me digas! ¡Enhorabuena!",
+      "en": "You don’t say! Congratulations!",
+      "reply": {
+        "es": "Gracias. ¿Te apetece un café para celebrarlo?",
+        "en": "Thanks. Do you fancy a coffee to celebrate?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, el tren llega a las seis.",
+          "en": "Yes, the train arrives at six."
+        },
+        {
+          "es": "No, mi hermano es profesor.",
+          "en": "No, my brother is a teacher."
+        }
+      ]
+    },
+    {
+      "es": "Lo siento, ahora no puedo. Tengo prisa.",
+      "en": "Sorry, I can’t right now. I’m in a hurry.",
+      "reply": {
+        "es": "Vale, no pasa nada. ¡Otro día!",
+        "en": "OK, no problem. Another day!"
+      },
+      "wrong": [
+        {
+          "es": "Sí, me encanta el chocolate.",
+          "en": "Yes, I love chocolate."
+        },
+        {
+          "es": "No, la llave está en la mesa.",
+          "en": "No, the key is on the table."
+        }
+      ]
+    }
   ]
 }

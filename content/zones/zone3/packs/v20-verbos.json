@@ -140,5 +140,61 @@
         "en": "Yesterday I fell over in the street."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Hola! Pasa, pasa. Quítate el abrigo, que aquí hace calor.",
+      "en": "Hi! Come in. Take your coat off, it’s warm in here.",
+      "reply": {
+        "es": "Gracias. ¡Qué casa tan bonita!",
+        "en": "Thanks. What a lovely house!"
+      },
+      "wrong": [
+        {
+          "es": "Gracias. El banco cierra a las dos.",
+          "en": "Thanks. The bank closes at two."
+        },
+        {
+          "es": "No, el examen fue muy fácil.",
+          "en": "No, the exam was very easy."
+        }
+      ]
+    },
+    {
+      "es": "Gracias. Nos mudamos aquí en mayo. ¿Tú vienes mucho por este barrio?",
+      "en": "Thanks. We moved here in May. Do you come round here much?",
+      "reply": {
+        "es": "No mucho. Suelo quedarme por el centro.",
+        "en": "Not much. I usually stay around the centre."
+      },
+      "wrong": [
+        {
+          "es": "No mucho. Mi hijo tiene seis años.",
+          "en": "Not much. My son is six."
+        },
+        {
+          "es": "Sí, la tortilla lleva cebolla.",
+          "en": "Yes, the tortilla has onion in it."
+        }
+      ]
+    },
+    {
+      "es": "Oye, si un día necesitas ayuda con algo, ya sabes.",
+      "en": "Hey, if you ever need help with anything, you know.",
+      "reply": {
+        "es": "Gracias. Sé que puedo contar con vosotros.",
+        "en": "Thanks. I know I can count on you."
+      },
+      "wrong": [
+        {
+          "es": "Gracias. Ya he comprado los billetes.",
+          "en": "Thanks. I’ve already bought the tickets."
+        },
+        {
+          "es": "Gracias. El café está muy caliente.",
+          "en": "Thanks. The coffee is very hot."
+        }
+      ]
+    }
   ]
 }
