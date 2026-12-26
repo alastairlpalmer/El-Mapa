@@ -1,0 +1,216 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v68-formas-y-medidas",
+  "title": {
+    "es": "Formas y medidas",
+    "en": "Shapes and measures"
+  },
+  "place": "zocodover",
+  "speaker": "leonor",
+  "after": "z3.q1-ciudad",
+  "words": [
+    {
+      "slug": "rectangular",
+      "es": "rectangular",
+      "en": "rectangular",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Busco un espejo rectangular para el baño.",
+        "en": "I’m looking for a rectangular mirror for the bathroom."
+      }
+    },
+    {
+      "slug": "alargado",
+      "es": "alargado",
+      "en": "long and thin",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Son unas mesas alargadas, para mucha gente.",
+        "en": "They’re long tables, for lots of people."
+      },
+      "gap": "alargadas"
+    },
+    {
+      "slug": "puntiagudo",
+      "es": "puntiagudo",
+      "en": "pointed",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Lleva unos zapatos puntiagudos muy raros.",
+        "en": "She’s wearing some very odd pointed shoes."
+      },
+      "gap": "puntiagudos"
+    },
+    {
+      "slug": "hueco",
+      "es": "hueco",
+      "en": "hollow",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Este tronco está hueco por dentro.",
+        "en": "This trunk is hollow inside."
+      }
+    },
+    {
+      "slug": "diminuto",
+      "es": "diminuto",
+      "en": "tiny",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Viven en un piso diminuto en el centro.",
+        "en": "They live in a tiny flat in the centre."
+      }
+    },
+    {
+      "slug": "torcido",
+      "es": "torcido",
+      "en": "crooked",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Esa foto está torcida, ¿no?",
+        "en": "That photo is crooked, isn’t it?"
+      },
+      "gap": "torcida"
+    },
+    {
+      "slug": "ovalado",
+      "es": "ovalado",
+      "en": "oval",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Tiene la cara ovalada, como su madre.",
+        "en": "She has an oval face, like her mother."
+      },
+      "gap": "ovalada"
+    },
+    {
+      "slug": "recto",
+      "es": "recto",
+      "en": "straight (line)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Dibuja una línea recta con la regla.",
+        "en": "Draw a straight line with the ruler."
+      },
+      "gap": "recta"
+    },
+    {
+      "slug": "curvo",
+      "es": "curvo",
+      "en": "curved",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "El respaldo de la silla es curvo.",
+        "en": "The back of the chair is curved."
+      }
+    },
+    {
+      "slug": "el-centimetro",
+      "es": "el centímetro",
+      "en": "centimetre",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "A la cortina le sobran dos centímetros.",
+        "en": "The curtain is two centimetres too long."
+      },
+      "gap": "centímetros"
+    },
+    {
+      "slug": "el-milimetro",
+      "es": "el milímetro",
+      "en": "millimetre",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Está todo medido al milímetro.",
+        "en": "Everything is measured to the millimetre."
+      }
+    },
+    {
+      "slug": "la-forma",
+      "es": "la forma",
+      "en": "shape",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me encanta la forma de esta jarra.",
+        "en": "I love the shape of this jug."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Mira estas jarras de barro. ¿Te gusta alguna?",
+      "en": "Look at these clay jugs. Do you like any?",
+      "reply": {
+        "es": "Sí, me encanta la forma de esa.",
+        "en": "Yes, I love the shape of that one."
+      },
+      "wrong": [
+        {
+          "es": "Sí, me encanta el sabor de ese.",
+          "en": "Yes, I love the taste of that one."
+        },
+        {
+          "es": "Sí, me encanta la hora de esa.",
+          "en": "Yes, I love the time of that one."
+        }
+      ]
+    },
+    {
+      "es": "¿Cuál? ¿La redonda o la alargada?",
+      "en": "Which one? The round one or the long one?",
+      "reply": {
+        "es": "La ovalada. La otra está un poco torcida, ¿no?",
+        "en": "The oval one. The other is a bit crooked, isn’t it?"
+      },
+      "wrong": [
+        {
+          "es": "La de las nueve. El tren sale pronto, ¿no?",
+          "en": "The nine o’clock one. The train leaves early, doesn’t it?"
+        },
+        {
+          "es": "La de rayas. Mi camisa es azul, ¿no?",
+          "en": "The striped one. My shirt is blue, isn’t it?"
+        }
+      ]
+    },
+    {
+      "es": "Es hecha a mano, por eso no es perfecta.",
+      "en": "It’s handmade, that’s why it isn’t perfect.",
+      "reply": {
+        "es": "Me gusta así. No todo tiene que ser recto.",
+        "en": "I like it like that. Not everything has to be straight."
+      },
+      "wrong": [
+        {
+          "es": "Me gusta así. No todo tiene que ser dulce.",
+          "en": "I like it like that. Not everything has to be sweet."
+        },
+        {
+          "es": "Me gusta así. No todo tiene que ser caro.",
+          "en": "I like it like that. Not everything has to be expensive."
+        }
+      ]
+    },
+    {
+      "es": "Es bastante alta. ¿Te cabe en la estantería?",
+      "en": "It’s quite tall. Will it fit on your shelf?",
+      "reply": {
+        "es": "Sí, me quedan treinta centímetros libres.",
+        "en": "Yes, I have thirty centimetres free."
+      },
+      "wrong": [
+        {
+          "es": "Sí, me quedan treinta minutos libres.",
+          "en": "Yes, I have thirty minutes free."
+        },
+        {
+          "es": "Sí, me quedan treinta euros en la cartera.",
+          "en": "Yes, I have thirty euros left in my wallet."
+        }
+      ]
+    }
+  ]
+}

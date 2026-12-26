@@ -1,0 +1,222 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v96-la-tele",
+  "title": {
+    "es": "Delante de la tele",
+    "en": "In front of the telly"
+  },
+  "place": "molino",
+  "speaker": "gonzalo",
+  "after": "z3.q5-futuro",
+  "words": [
+    {
+      "slug": "el-concursante",
+      "es": "el concursante",
+      "en": "contestant",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la concursante"],
+      "example": {
+        "es": "El concursante ha ganado diez mil euros.",
+        "en": "The contestant has won ten thousand euros."
+      }
+    },
+    {
+      "slug": "el-reality",
+      "es": "el reality",
+      "en": "reality show",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No soporto los realities de la tele.",
+        "en": "I can’t stand reality shows on TV."
+      },
+      "gap": "realities"
+    },
+    {
+      "slug": "el-videoclip",
+      "es": "el videoclip",
+      "en": "music video",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El videoclip ya tiene un millón de visitas.",
+        "en": "The music video already has a million views."
+      }
+    },
+    {
+      "slug": "la-repeticion",
+      "es": "la repetición",
+      "en": "replay",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mira la repetición: ¡era penalti!",
+        "en": "Look at the replay: it was a penalty!"
+      }
+    },
+    {
+      "slug": "el-capitulo-final",
+      "es": "el capítulo final",
+      "en": "final episode",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esta noche echan el capítulo final.",
+        "en": "They’re showing the final episode tonight."
+      }
+    },
+    {
+      "slug": "el-final-feliz",
+      "es": "el final feliz",
+      "en": "happy ending",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me gustan las películas con final feliz.",
+        "en": "I like films with a happy ending."
+      }
+    },
+    {
+      "slug": "el-actor-secundario",
+      "es": "el actor secundario",
+      "en": "supporting actor",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El actor secundario es mejor que el protagonista.",
+        "en": "The supporting actor is better than the lead."
+      }
+    },
+    {
+      "slug": "la-version-doblada",
+      "es": "la versión doblada",
+      "en": "dubbed version",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Prefiero la versión original a la versión doblada.",
+        "en": "I prefer the original version to the dubbed one."
+      }
+    },
+    {
+      "slug": "el-critico",
+      "es": "el crítico",
+      "en": "critic",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "A los críticos no les gustó nada.",
+        "en": "The critics didn’t like it at all."
+      },
+      "gap": "críticos"
+    },
+    {
+      "slug": "la-sesion-de-tarde",
+      "es": "la sesión de tarde",
+      "en": "matinee",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Vamos a la sesión de tarde, que es más barata.",
+        "en": "Let’s go to the afternoon showing, it’s cheaper."
+      }
+    },
+    {
+      "slug": "el-drama",
+      "es": "el drama",
+      "en": "drama",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Es un drama muy triste; lloré mucho.",
+        "en": "It’s a very sad drama; I cried a lot."
+      }
+    },
+    {
+      "slug": "el-dibujo-animado",
+      "es": "el dibujo animado",
+      "en": "cartoon",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi sobrino ve un dibujo animado antes de dormir.",
+        "en": "My nephew watches a cartoon before bed."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Qué ves? ¿Otro reality?",
+      "en": "What are you watching? Another reality show?",
+      "reply": {
+        "es": "No, es un concurso. El concursante va a ganar.",
+        "en": "No, it’s a quiz show. The contestant is going to win."
+      },
+      "wrong": [
+        {
+          "es": "No, es un pastel. El horno está muy caliente.",
+          "en": "No, it’s a cake. The oven is very hot."
+        },
+        {
+          "es": "No, es un autobús. El conductor va rápido.",
+          "en": "No, it’s a bus. The driver is going fast."
+        }
+      ]
+    },
+    {
+      "es": "Después echan el capítulo final de mi serie.",
+      "en": "Afterwards they’re showing the final episode of my series.",
+      "reply": {
+        "es": "¿En versión original o en la versión doblada?",
+        "en": "In the original or the dubbed version?"
+      },
+      "wrong": [
+        {
+          "es": "¿Con patatas o con ensalada?",
+          "en": "With chips or with salad?"
+        },
+        {
+          "es": "¿En metro o en autobús?",
+          "en": "By metro or by bus?"
+        }
+      ]
+    },
+    {
+      "es": "Doblada. ¿Crees que tendrá final feliz?",
+      "en": "Dubbed. Do you think it’ll have a happy ending?",
+      "reply": {
+        "es": "Ni idea, pero los críticos dicen que es muy buena.",
+        "en": "No idea, but the critics say it’s very good."
+      },
+      "wrong": [
+        {
+          "es": "Ni idea, pero los vecinos dicen que hace frío.",
+          "en": "No idea, but the neighbours say it’s cold."
+        },
+        {
+          "es": "Ni idea, pero los médicos dicen que es sano.",
+          "en": "No idea, but doctors say it’s healthy."
+        }
+      ]
+    },
+    {
+      "es": "Pues quédate a verla. Prepara palomitas.",
+      "en": "Then stay and watch it. Make some popcorn.",
+      "reply": {
+        "es": "Vale, pero si es un drama, no lloro, ¿eh?",
+        "en": "OK, but if it’s a drama, I’m not crying, OK?"
+      },
+      "wrong": [
+        {
+          "es": "Vale, pero si es un perro, no lo saco, ¿eh?",
+          "en": "OK, but if it’s a dog, I’m not walking it, OK?"
+        },
+        {
+          "es": "Vale, pero si es un lunes, no madrugo, ¿eh?",
+          "en": "OK, but if it’s a Monday, I’m not getting up early, OK?"
+        }
+      ]
+    }
+  ]
+}

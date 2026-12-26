@@ -1,0 +1,231 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v114-buen-camino",
+  "title": {
+    "es": "¡Buen camino!",
+    "en": "Have a good Camino!"
+  },
+  "place": "roncesvalles",
+  "speaker": "maite",
+  "after": "z2.q1-etapa",
+  "words": [
+    {
+      "slug": "buen-camino",
+      "es": "¡buen camino!",
+      "en": "have a good Camino!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Adiós, chicos. ¡Buen camino!",
+        "en": "Bye, guys. Have a good Camino!"
+      },
+      "gap": "buen camino"
+    },
+    {
+      "slug": "hacer-el-camino",
+      "es": "hacer el camino",
+      "en": "to walk the Camino",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Este verano quiero hacer el camino con mi hermana.",
+        "en": "This summer I want to walk the Camino with my sister."
+      }
+    },
+    {
+      "slug": "credencial",
+      "es": "la credencial",
+      "en": "pilgrim passport",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Sin credencial no puedes dormir en el albergue.",
+        "en": "Without a pilgrim passport you can’t sleep in the hostel."
+      }
+    },
+    {
+      "slug": "sellar",
+      "es": "sellar",
+      "en": "to stamp",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Me sellas la credencial, por favor?",
+        "en": "Could you stamp my pilgrim passport, please?"
+      },
+      "gap": "sellas"
+    },
+    {
+      "slug": "flecha-amarilla",
+      "es": "la flecha amarilla",
+      "en": "yellow arrow",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Sigue la flecha amarilla y no te pierdes.",
+        "en": "Follow the yellow arrow and you won’t get lost."
+      }
+    },
+    {
+      "slug": "vieira",
+      "es": "la vieira",
+      "en": "scallop shell",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "The symbol of the Camino. Also: la concha.",
+      "example": {
+        "es": "Llevo una vieira colgada de la mochila.",
+        "en": "I’ve got a scallop shell hanging from my rucksack."
+      }
+    },
+    {
+      "slug": "albergue-municipal",
+      "es": "el albergue municipal",
+      "en": "council-run hostel",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El albergue municipal cuesta solo diez euros.",
+        "en": "The council-run hostel only costs ten euros."
+      }
+    },
+    {
+      "slug": "hospitalero",
+      "es": "el hospitalero",
+      "en": "hostel warden (volunteer)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "A woman: la hospitalera.",
+      "example": {
+        "es": "El hospitalero nos ha hecho la cena.",
+        "en": "The hostel warden made us dinner."
+      }
+    },
+    {
+      "slug": "donativo",
+      "es": "el donativo",
+      "en": "donation",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Aquí no hay precio. Es un donativo.",
+        "en": "There’s no price here. It’s a donation."
+      }
+    },
+    {
+      "slug": "etapa-reina",
+      "es": "la etapa reina",
+      "en": "toughest stage",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mañana es la etapa reina: subimos a O Cebreiro.",
+        "en": "Tomorrow is the toughest stage: we climb to O Cebreiro."
+      }
+    },
+    {
+      "slug": "compostela",
+      "es": "la compostela",
+      "en": "Compostela (certificate)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con cien kilómetros andando te dan la compostela.",
+        "en": "If you walk a hundred kilometres they give you the Compostela."
+      }
+    },
+    {
+      "slug": "botafumeiro",
+      "es": "el botafumeiro",
+      "en": "botafumeiro (giant censer)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En la catedral vimos volar el botafumeiro.",
+        "en": "In the cathedral we saw the botafumeiro swing."
+      }
+    },
+    {
+      "slug": "kilometro-cero",
+      "es": "el kilómetro cero",
+      "en": "kilometre zero",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En Finisterre está el kilómetro cero del camino.",
+        "en": "Kilometre zero of the Camino is in Finisterre."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Hola! ¿Es tu primer día en el camino?",
+      "en": "Hi! Is it your first day on the Camino?",
+      "reply": {
+        "es": "Sí. Quiero hacer el camino hasta Santiago.",
+        "en": "Yes. I want to walk the Camino all the way to Santiago."
+      },
+      "wrong": [
+        {
+          "es": "Sí. Quiero comprar un regalo para mi madre.",
+          "en": "Yes. I want to buy a present for my mum."
+        },
+        {
+          "es": "Sí. Quiero ver una película de miedo.",
+          "en": "Yes. I want to watch a horror film."
+        }
+      ]
+    },
+    {
+      "es": "¡Qué ilusión! ¿Tienes la credencial?",
+      "en": "How exciting! Have you got your pilgrim passport?",
+      "reply": {
+        "es": "Sí, aquí está. ¿Me la sellas?",
+        "en": "Yes, here it is. Will you stamp it for me?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, aquí está. ¿Me la cortas?",
+          "en": "Yes, here it is. Will you cut it for me?"
+        },
+        {
+          "es": "Sí, aquí está. ¿Me la calientas?",
+          "en": "Yes, here it is. Will you heat it up for me?"
+        }
+      ]
+    },
+    {
+      "es": "Claro. Mañana sal temprano y sigue la flecha amarilla.",
+      "en": "Of course. Tomorrow leave early and follow the yellow arrow.",
+      "reply": {
+        "es": "Vale. ¿Y cuánto es la cama?",
+        "en": "OK. And how much is the bed?"
+      },
+      "wrong": [
+        {
+          "es": "Vale. ¿Y de qué color es?",
+          "en": "OK. And what colour is it?"
+        },
+        {
+          "es": "Vale. ¿Y cuántos años tiene?",
+          "en": "OK. And how old is he?"
+        }
+      ]
+    },
+    {
+      "es": "Aquí no hay precio. Lo que tú quieras.",
+      "en": "There’s no price here. Whatever you like.",
+      "reply": {
+        "es": "¡Muchas gracias! Dejo un donativo en la caja.",
+        "en": "Thanks a lot! I’ll leave a donation in the box."
+      },
+      "wrong": [
+        {
+          "es": "¡Muchas gracias! Me pongo el bañador en la playa.",
+          "en": "Thanks a lot! I’ll put my swimsuit on at the beach."
+        },
+        {
+          "es": "¡Muchas gracias! Compro dos kilos de tomates.",
+          "en": "Thanks a lot! I’ll buy two kilos of tomatoes."
+        }
+      ]
+    }
+  ]
+}

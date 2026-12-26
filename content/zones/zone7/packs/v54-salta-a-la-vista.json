@@ -1,0 +1,208 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v54-salta-a-la-vista",
+  "title": {
+    "es": "Salta a la vista",
+    "en": "It is plain to see"
+  },
+  "place": "san-felipe",
+  "speaker": "arguelles",
+  "after": "z7.boss-pepa",
+  "words": [
+    {
+      "slug": "no-me-parece-de-recibo",
+      "es": "no me parece de recibo",
+      "en": "I don't find it acceptable",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No me parece de recibo que nos traten así.",
+        "en": "I don't find it acceptable that they treat us like this."
+      }
+    },
+    {
+      "slug": "a-mi-entender",
+      "es": "a mi entender",
+      "en": "as I understand it",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A mi entender, la ley es injusta.",
+        "en": "As I understand it, the law is unfair."
+      }
+    },
+    {
+      "slug": "me-reservo-la-opinion",
+      "es": "me reservo la opinión",
+      "en": "I'll keep my opinion to myself",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Sobre su novio, me reservo la opinión.",
+        "en": "About her boyfriend, I'll keep my opinion to myself."
+      }
+    },
+    {
+      "slug": "doy-fe",
+      "es": "doy fe",
+      "en": "I can vouch for it",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Es la mejor tortilla de Cádiz, doy fe.",
+        "en": "It's the best omelette in Cádiz, I can vouch for it."
+      }
+    },
+    {
+      "slug": "sin-lugar-a-dudas",
+      "es": "sin lugar a dudas",
+      "en": "beyond any doubt",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Es, sin lugar a dudas, el mejor alcalde que hemos tenido.",
+        "en": "He is beyond any doubt the best mayor we've had."
+      }
+    },
+    {
+      "slug": "huelga-decir",
+      "es": "huelga decir",
+      "en": "needless to say",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Huelga decir que estáis todos invitados.",
+        "en": "Needless to say, you are all invited."
+      }
+    },
+    {
+      "slug": "cabe-preguntarse",
+      "es": "cabe preguntarse",
+      "en": "one may well ask",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Cabe preguntarse quién se beneficia de esto.",
+        "en": "One may well ask who benefits from this."
+      }
+    },
+    {
+      "slug": "no-es-descabellado",
+      "es": "no es descabellado",
+      "en": "it's not far-fetched",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No es descabellado pensar que ganemos.",
+        "en": "It's not far-fetched to think we might win."
+      }
+    },
+    {
+      "slug": "salta-a-la-vista",
+      "es": "salta a la vista",
+      "en": "it's plain to see",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Salta a la vista que está enamorado.",
+        "en": "It's plain to see that he is in love."
+      }
+    },
+    {
+      "slug": "es-de-cajon",
+      "es": "es de cajón",
+      "en": "it's a no-brainer",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Si llueve, no hay partido: es de cajón.",
+        "en": "If it rains, there's no match: it's a no-brainer."
+      }
+    },
+    {
+      "slug": "no-tiene-vuelta-de-hoja",
+      "es": "no tiene vuelta de hoja",
+      "en": "there's no two ways about it",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hay que pagar la multa, no tiene vuelta de hoja.",
+        "en": "The fine has to be paid, there's no two ways about it."
+      }
+    },
+    {
+      "slug": "caer-por-su-propio-peso",
+      "es": "caer por su propio peso",
+      "en": "to be self-evident",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Que necesitamos más médicos cae por su propio peso.",
+        "en": "That we need more doctors is self-evident."
+      },
+      "gap": "cae por su propio peso"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Ya tenemos Constitución! ¿Qué opina de ella?",
+      "en": "We have a Constitution at last! What do you think of it?",
+      "reply": {
+        "es": "Salta a la vista que es un gran paso.",
+        "en": "It's plain to see that it's a big step."
+      },
+      "wrong": [
+        {
+          "es": "Salta a la vista que es un gato negro.",
+          "en": "It's plain to see that it's a black cat."
+        },
+        {
+          "es": "Salta a la vista que es un día de lluvia.",
+          "en": "It's plain to see that it's a rainy day."
+        }
+      ]
+    },
+    {
+      "es": "Don Anselmo dice que el pueblo no está preparado.",
+      "en": "Don Anselmo says the people are not ready.",
+      "reply": {
+        "es": "No me parece de recibo decir eso del pueblo.",
+        "en": "I don't find it acceptable to say that about the people."
+      },
+      "wrong": [
+        {
+          "es": "No me parece de cuero ese bolso tan barato.",
+          "en": "That cheap bag doesn't look like leather to me."
+        },
+        {
+          "es": "No me parece de aquí ese señor tan alto.",
+          "en": "That tall man doesn't seem to be from here."
+        }
+      ]
+    },
+    {
+      "es": "Y huelga decir que la libertad no se puede negociar.",
+      "en": "And needless to say, freedom cannot be negotiated.",
+      "reply": {
+        "es": "Eso cae por su propio peso.",
+        "en": "That is self-evident."
+      },
+      "wrong": [
+        {
+          "es": "Eso cae en domingo este año.",
+          "en": "That falls on a Sunday this year."
+        },
+        {
+          "es": "Eso cae muy lejos de aquí.",
+          "en": "That is very far from here."
+        }
+      ]
+    },
+    {
+      "es": "¿Cree usted que la Constitución durará muchos años?",
+      "en": "Do you think the Constitution will last many years?",
+      "reply": {
+        "es": "Sobre eso, mejor me reservo la opinión.",
+        "en": "On that, I'd better keep my opinion to myself."
+      },
+      "wrong": [
+        {
+          "es": "Sobre eso, mejor me pongo el abrigo.",
+          "en": "On that, I'd better put my coat on."
+        },
+        {
+          "es": "Sobre eso, mejor me como la tostada.",
+          "en": "On that, I'd better eat my toast."
+        }
+      ]
+    }
+  ]
+}

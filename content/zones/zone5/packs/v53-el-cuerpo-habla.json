@@ -1,0 +1,218 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v53-el-cuerpo-habla",
+  "title": {
+    "es": "El cuerpo también habla",
+    "en": "Body language"
+  },
+  "place": "galeria",
+  "speaker": "ines",
+  "after": "z5.q5-princesa",
+  "words": [
+    {
+      "slug": "achuchar",
+      "es": "achuchar",
+      "en": "to give a big hug",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Ven aquí, que te voy a achuchar.",
+        "en": "Come here, I'm going to give you a big hug."
+      }
+    },
+    {
+      "slug": "sacar-la-lengua",
+      "es": "sacar la lengua",
+      "en": "to stick your tongue out",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El niño me sacó la lengua en el autobús.",
+        "en": "The boy stuck his tongue out at me on the bus."
+      },
+      "gap": "sacó la lengua"
+    },
+    {
+      "slug": "chasquear-los-dedos",
+      "es": "chasquear los dedos",
+      "en": "to snap your fingers",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No me chasquees los dedos, que no soy un camarero.",
+        "en": "Don't snap your fingers at me, I'm not a waiter."
+      },
+      "gap": "chasquees los dedos"
+    },
+    {
+      "slug": "hacer-una-mueca",
+      "es": "hacer una mueca",
+      "en": "to pull a face",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hizo una mueca al probar el café.",
+        "en": "He pulled a face when he tasted the coffee."
+      },
+      "gap": "Hizo una mueca"
+    },
+    {
+      "slug": "tirar-de",
+      "es": "tirar de",
+      "en": "to pull (on)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No tires de la puerta, que hay que empujar.",
+        "en": "Don't pull the door, you have to push."
+      },
+      "gap": "tires de"
+    },
+    {
+      "slug": "coger-en-brazos",
+      "es": "coger en brazos",
+      "en": "to pick up (in your arms)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Está cansado, cógelo en brazos.",
+        "en": "He's tired, pick him up."
+      },
+      "gap": "cógelo en brazos"
+    },
+    {
+      "slug": "dar-un-codazo",
+      "es": "dar un codazo",
+      "en": "to elbow",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En el metro, un señor me dio un codazo sin querer.",
+        "en": "On the metro, a man elbowed me by accident."
+      },
+      "gap": "dio un codazo"
+    },
+    {
+      "slug": "dar-una-patada",
+      "es": "dar una patada",
+      "en": "to kick",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El niño le dio una patada al balón y rompió la ventana.",
+        "en": "The boy kicked the ball and broke the window."
+      },
+      "gap": "dio una patada"
+    },
+    {
+      "slug": "dar-un-empujon",
+      "es": "dar un empujón",
+      "en": "to give a push",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Dame un empujón, que el coche no arranca.",
+        "en": "Give me a push, the car won't start."
+      },
+      "gap": "Dame un empujón"
+    },
+    {
+      "slug": "dar-un-traspie",
+      "es": "dar un traspié",
+      "en": "to trip (stumble)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Di un traspié en la escalera y casi me caigo.",
+        "en": "I tripped on the stairs and nearly fell."
+      },
+      "gap": "Di un traspié"
+    },
+    {
+      "slug": "pegar-un-bote",
+      "es": "pegar un bote",
+      "en": "to jump (with surprise)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Cuando sonó el timbre, pegué un bote.",
+        "en": "When the doorbell rang, I jumped."
+      },
+      "gap": "pegué un bote"
+    },
+    {
+      "slug": "dar-un-portazo",
+      "es": "dar un portazo",
+      "en": "to slam the door",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Se enfadó y se fue dando un portazo.",
+        "en": "She got angry and left, slamming the door."
+      },
+      "gap": "dando un portazo"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Mira este cuadro. ¿Ves al niño? Parece que va a sacar la lengua.",
+      "en": "Look at this painting. See the boy? He looks like he's going to stick his tongue out.",
+      "reply": {
+        "es": "Sí, y su madre lo quiere coger en brazos.",
+        "en": "Yes, and his mum wants to pick him up."
+      },
+      "wrong": [
+        {
+          "es": "Sí, y su madre trabaja en un hospital.",
+          "en": "Yes, and his mum works in a hospital."
+        },
+        {
+          "es": "Sí, y su madre se llama Carmen.",
+          "en": "Yes, and his mum is called Carmen."
+        }
+      ]
+    },
+    {
+      "es": "¿Y el señor del fondo? ¡Qué cara tan rara!",
+      "en": "And the man at the back? What a strange face!",
+      "reply": {
+        "es": "Parece que va a hacer una mueca.",
+        "en": "Looks like he's about to pull a face."
+      },
+      "wrong": [
+        {
+          "es": "Parece que va a la estación.",
+          "en": "Looks like he's going to the station."
+        },
+        {
+          "es": "Parece que vive en Cádiz.",
+          "en": "Looks like he lives in Cádiz."
+        }
+      ]
+    },
+    {
+      "es": "Y la niña de la derecha quiere tirar de su capa.",
+      "en": "And the girl on the right wants to pull his cape.",
+      "reply": {
+        "es": "¡Y él le va a dar una patada!",
+        "en": "And he's going to kick her!"
+      },
+      "wrong": [
+        {
+          "es": "¡Y él le va a dar un regalo!",
+          "en": "And he's going to give her a present!"
+        },
+        {
+          "es": "¡Y él le va a dar las gracias!",
+          "en": "And he's going to thank her!"
+        }
+      ]
+    },
+    {
+      "es": "¡Qué imaginación tienes! Bueno, me voy. ¿Un abrazo?",
+      "en": "What an imagination you have! Well, I'm off. A hug?",
+      "reply": {
+        "es": "¡Claro! Ven, que te voy a achuchar.",
+        "en": "Of course! Come here, I'm going to give you a big hug."
+      },
+      "wrong": [
+        {
+          "es": "¡Claro! Ven, que te voy a peinar.",
+          "en": "Of course! Come here, I'm going to comb your hair."
+        },
+        {
+          "es": "¡Claro! Ven, que te voy a cobrar.",
+          "en": "Of course! Come here, I'm going to charge you."
+        }
+      ]
+    }
+  ]
+}

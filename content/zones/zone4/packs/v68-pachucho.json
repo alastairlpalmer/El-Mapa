@@ -1,0 +1,233 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v68-pachucho",
+  "title": {
+    "es": "Resfriados y otros males",
+    "en": "Colds and bugs"
+  },
+  "place": "andes",
+  "speaker": "kusi",
+  "after": "z4.q5-andes",
+  "words": [
+    {
+      "slug": "constiparse",
+      "es": "constiparse",
+      "en": "to get a cold",
+      "partOfSpeech": "verb",
+      "note": "Not “constipated”.",
+      "example": {
+        "es": "Me constipé por salir sin abrigo.",
+        "en": "I caught a cold by going out without a coat."
+      },
+      "gap": "constipé"
+    },
+    {
+      "slug": "tener-mocos",
+      "es": "tener mocos",
+      "en": "to have a runny nose",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El niño tiene mocos desde el lunes.",
+        "en": "The boy has had a runny nose since Monday."
+      },
+      "gap": "tiene mocos"
+    },
+    {
+      "slug": "tener-la-nariz-tapada",
+      "es": "tener la nariz tapada",
+      "en": "to have a blocked nose",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tengo la nariz tapada y no huelo nada.",
+        "en": "My nose is blocked and I can’t smell anything."
+      },
+      "gap": "Tengo la nariz tapada"
+    },
+    {
+      "slug": "el-escalofrio",
+      "es": "el escalofrío",
+      "en": "shiver",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo escalofríos y me duele todo.",
+        "en": "I’ve got the shivers and everything hurts."
+      },
+      "gap": "escalofríos"
+    },
+    {
+      "slug": "contagiarse",
+      "es": "contagiarse",
+      "en": "to catch (an illness from someone)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me contagié de mi hermana.",
+        "en": "I caught it from my sister."
+      },
+      "gap": "contagié"
+    },
+    {
+      "slug": "ponerse-malo",
+      "es": "ponerse malo",
+      "en": "to get sick",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El niño se puso malo en el colegio.",
+        "en": "The boy fell ill at school."
+      },
+      "gap": "puso malo"
+    },
+    {
+      "slug": "la-diarrea",
+      "es": "la diarrea",
+      "en": "diarrhoea",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Algo me sentó mal y tengo diarrea.",
+        "en": "Something disagreed with me and I have diarrhoea."
+      }
+    },
+    {
+      "slug": "el-estrenimiento",
+      "es": "el estreñimiento",
+      "en": "constipation",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Para el estreñimiento, come más fruta.",
+        "en": "For constipation, eat more fruit."
+      }
+    },
+    {
+      "slug": "la-muleta",
+      "es": "la muleta",
+      "en": "crutch",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tuvo que ir con muletas un mes.",
+        "en": "She had to use crutches for a month."
+      },
+      "gap": "muletas"
+    },
+    {
+      "slug": "tener-el-cuerpo-cortado",
+      "es": "tener el cuerpo cortado",
+      "en": "to feel achy (coming down with something)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tengo el cuerpo cortado, creo que me estoy poniendo malo.",
+        "en": "I feel achy, I think I’m getting ill."
+      },
+      "gap": "Tengo el cuerpo cortado"
+    },
+    {
+      "slug": "estar-incubando-algo",
+      "es": "estar incubando algo",
+      "en": "to be coming down with something",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Estoy cansadísimo, debo de estar incubando algo.",
+        "en": "I’m exhausted, I must be coming down with something."
+      },
+      "gap": "estar incubando algo"
+    },
+    {
+      "slug": "quedarse-afonico",
+      "es": "quedarse afónico",
+      "en": "to lose your voice",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Grité tanto en el concierto que me quedé afónico.",
+        "en": "I shouted so much at the concert that I lost my voice."
+      },
+      "gap": "quedé afónico"
+    },
+    {
+      "slug": "el-dolor-de-oidos",
+      "es": "el dolor de oídos",
+      "en": "earache",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El niño no ha dormido por el dolor de oídos.",
+        "en": "The boy hasn’t slept because of earache."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Tienes mala cara. ¿Te encuentras bien?",
+      "en": "You look unwell. Are you feeling all right?",
+      "reply": {
+        "es": "No mucho. Me constipé ayer en el camino.",
+        "en": "Not really. I caught a cold yesterday on the road."
+      },
+      "wrong": [
+        {
+          "es": "No mucho. Me compré ayer un sombrero.",
+          "en": "Not really. I bought a hat yesterday."
+        },
+        {
+          "es": "No mucho. Me corté ayer el pelo.",
+          "en": "Not really. I had my hair cut yesterday."
+        }
+      ]
+    },
+    {
+      "es": "Aquí arriba hace mucho frío. ¿Tienes fiebre?",
+      "en": "It’s very cold up here. Do you have a fever?",
+      "reply": {
+        "es": "Fiebre no, pero tengo escalofríos.",
+        "en": "No fever, but I have the shivers."
+      },
+      "wrong": [
+        {
+          "es": "Fiebre no, pero tengo hambre.",
+          "en": "No fever, but I’m hungry."
+        },
+        {
+          "es": "Fiebre no, pero tengo dos hermanos.",
+          "en": "No fever, but I have two brothers."
+        }
+      ]
+    },
+    {
+      "es": "Seguro que alguien te lo ha pegado.",
+      "en": "I bet someone passed it on to you.",
+      "reply": {
+        "es": "Puede ser. Me contagié de algún viajero.",
+        "en": "Could be. I caught it from some traveller."
+      },
+      "wrong": [
+        {
+          "es": "Puede ser. Me equivoqué de calle.",
+          "en": "Could be. I took the wrong street."
+        },
+        {
+          "es": "Puede ser. Me compré algún recuerdo.",
+          "en": "Could be. I bought some souvenir."
+        }
+      ]
+    },
+    {
+      "es": "Descansa hoy y bebe mucha agua caliente.",
+      "en": "Rest today and drink lots of hot water.",
+      "reply": {
+        "es": "Vale, que tengo la nariz tapada y no huelo nada.",
+        "en": "OK, my nose is blocked and I can’t smell anything."
+      },
+      "wrong": [
+        {
+          "es": "Vale, que tengo la casa limpia y no hay nada.",
+          "en": "OK, my house is clean and there’s nothing."
+        },
+        {
+          "es": "Vale, que tengo el coche lleno y no cabe nada.",
+          "en": "OK, my car is full and nothing fits."
+        }
+      ]
+    }
+  ]
+}

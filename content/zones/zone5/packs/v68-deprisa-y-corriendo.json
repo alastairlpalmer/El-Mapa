@@ -1,0 +1,193 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v68-deprisa-y-corriendo",
+  "title": {
+    "es": "Deprisa y corriendo",
+    "en": "In a mad rush"
+  },
+  "place": "mancha",
+  "speaker": "sancho",
+  "after": "z5.q4-golondrinas",
+  "words": [
+    {
+      "slug": "a-la-carrera",
+      "es": "a la carrera",
+      "en": "on the hoof (in a rush)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Desayuno a la carrera todos los días.",
+        "en": "I eat breakfast on the run every day."
+      }
+    },
+    {
+      "slug": "a-toda-prisa",
+      "es": "a toda prisa",
+      "en": "in a great hurry",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Salió de casa a toda prisa y se dejó las llaves.",
+        "en": "She left home in a great hurry and forgot her keys."
+      }
+    },
+    {
+      "slug": "a-toda-pastilla",
+      "es": "a toda pastilla",
+      "en": "flat out (very fast)",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Iba en la moto a toda pastilla.",
+        "en": "He was going at full speed on his motorbike."
+      }
+    },
+    {
+      "slug": "en-el-acto",
+      "es": "en el acto",
+      "en": "on the spot",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Le despidieron en el acto.",
+        "en": "They fired him on the spot."
+      }
+    },
+    {
+      "slug": "de-milagro",
+      "es": "de milagro",
+      "en": "by some miracle",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llegamos al tren de milagro.",
+        "en": "We made the train by some miracle."
+      }
+    },
+    {
+      "slug": "a-la-de-ya",
+      "es": "a la de ya",
+      "en": "right now (no delay)",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Quiero el informe a la de ya.",
+        "en": "I want the report right now."
+      }
+    },
+    {
+      "slug": "ir-con-la-lengua-fuera",
+      "es": "ir con la lengua fuera",
+      "en": "to be run off your feet",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Esta semana voy con la lengua fuera.",
+        "en": "This week I'm run off my feet."
+      },
+      "gap": "voy con la lengua fuera"
+    },
+    {
+      "slug": "ir-justo-de-tiempo",
+      "es": "ir justo de tiempo",
+      "en": "to be pushed for time",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Vamos justos de tiempo, coge un taxi.",
+        "en": "We're pushed for time, get a taxi."
+      },
+      "gap": "Vamos justos de tiempo"
+    },
+    {
+      "slug": "meter-prisa",
+      "es": "meter prisa",
+      "en": "to rush (someone)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No me metas prisa, que me pongo nervioso.",
+        "en": "Don't rush me, it makes me nervous."
+      },
+      "gap": "metas prisa"
+    },
+    {
+      "slug": "echar-a-correr",
+      "es": "echar a correr",
+      "en": "to break into a run",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Cuando vio al perro, echó a correr.",
+        "en": "When she saw the dog, she broke into a run."
+      },
+      "gap": "echó a correr"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Corre! Mi amo ha visto otro gigante y ha salido a toda pastilla.",
+      "en": "Quick! My master has seen another giant and has gone off at full speed.",
+      "reply": {
+        "es": "¿Otra vez? ¿Y se ha llevado el caballo?",
+        "en": "Again? And has he taken the horse?"
+      },
+      "wrong": [
+        {
+          "es": "¿Otra vez? ¿Y se ha cortado el pelo?",
+          "en": "Again? And has he had his hair cut?"
+        },
+        {
+          "es": "¿Otra vez? ¿Y te ha subido el sueldo?",
+          "en": "Again? And has he given you a pay rise?"
+        }
+      ]
+    },
+    {
+      "es": "Sí, se ha ido a toda prisa, sin desayunar.",
+      "en": "Yes, he left in a great hurry, without breakfast.",
+      "reply": {
+        "es": "Pues vamos, a ver si lo alcanzamos de milagro.",
+        "en": "Let's go, then, maybe by some miracle we'll catch him."
+      },
+      "wrong": [
+        {
+          "es": "Pues vamos, a ver si hay entradas para el cine.",
+          "en": "Let's go, then, maybe there are cinema tickets."
+        },
+        {
+          "es": "Pues vamos, a ver si abren el banco.",
+          "en": "Let's go, then, maybe the bank will open."
+        }
+      ]
+    },
+    {
+      "es": "¡Uf! Lo hemos encontrado justo antes de que atacara.",
+      "en": "Phew! We found him just before he attacked.",
+      "reply": {
+        "es": "Sí, ¡y a la carrera, como siempre!",
+        "en": "Yes, and in a mad rush, as always!"
+      },
+      "wrong": [
+        {
+          "es": "Sí, ¡y en autobús, como siempre!",
+          "en": "Yes, and by bus, as always!"
+        },
+        {
+          "es": "Sí, ¡y con leche, como siempre!",
+          "en": "Yes, and with milk, as always!"
+        }
+      ]
+    },
+    {
+      "es": "¡Mira! Era un molino, claro. ¿Y ahora qué?",
+      "en": "Look! It was a windmill, of course. And now what?",
+      "reply": {
+        "es": "Ahora nos vamos a casa en el acto.",
+        "en": "Now we go home right this minute."
+      },
+      "wrong": [
+        {
+          "es": "Ahora nos comemos una paella.",
+          "en": "Now we eat a paella."
+        },
+        {
+          "es": "Ahora nos ponemos el bañador.",
+          "en": "Now we put on our swimsuits."
+        }
+      ]
+    }
+  ]
+}

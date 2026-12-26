@@ -1,0 +1,231 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v82-pareja-y-amigos",
+  "title": {
+    "es": "Amor y amistad",
+    "en": "Love and friendship"
+  },
+  "place": "juderia",
+  "speaker": "sara",
+  "after": "z3.q3-gente",
+  "words": [
+    {
+      "slug": "el-exnovio",
+      "es": "el exnovio",
+      "en": "ex-boyfriend",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la exnovia"],
+      "example": {
+        "es": "Me encontré a mi exnovio en el súper.",
+        "en": "I ran into my ex-boyfriend at the supermarket."
+      }
+    },
+    {
+      "slug": "salir-juntos",
+      "es": "salir juntos",
+      "en": "to go out together",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llevan tres meses saliendo juntos.",
+        "en": "They’ve been going out together for three months."
+      },
+      "gap": "saliendo juntos"
+    },
+    {
+      "slug": "irse-a-vivir-juntos",
+      "es": "irse a vivir juntos",
+      "en": "to move in together",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Después de dos años, se fueron a vivir juntos.",
+        "en": "After two years they moved in together."
+      },
+      "gap": "se fueron a vivir juntos"
+    },
+    {
+      "slug": "pedir-matrimonio",
+      "es": "pedir matrimonio",
+      "en": "to ask to marry",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Le pidió matrimonio en lo alto de la torre.",
+        "en": "He asked her to marry him at the top of the tower."
+      },
+      "gap": "pidió matrimonio"
+    },
+    {
+      "slug": "el-amor-de-mi-vida",
+      "es": "el amor de mi vida",
+      "en": "the love of my life",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tu abuelo fue el amor de mi vida.",
+        "en": "Your grandfather was the love of my life."
+      }
+    },
+    {
+      "slug": "el-primer-amor",
+      "es": "el primer amor",
+      "en": "first love",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Nunca se olvida el primer amor.",
+        "en": "You never forget your first love."
+      }
+    },
+    {
+      "slug": "darse-un-tiempo",
+      "es": "darse un tiempo",
+      "en": "to take a break (couple)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No lo han dejado, se están dando un tiempo.",
+        "en": "They haven’t split up, they’re taking a break."
+      },
+      "gap": "dando un tiempo"
+    },
+    {
+      "slug": "dejarlo",
+      "es": "dejarlo",
+      "en": "to break up",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Marta y su novio lo han dejado.",
+        "en": "Marta and her boyfriend have broken up."
+      },
+      "gap": "lo han dejado"
+    },
+    {
+      "slug": "la-caricia",
+      "es": "la caricia",
+      "en": "caress",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El bebé se duerme con una caricia.",
+        "en": "The baby falls asleep when you stroke him."
+      }
+    },
+    {
+      "slug": "tener-detalles",
+      "es": "tener detalles",
+      "en": "to be thoughtful",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi marido tiene muchos detalles conmigo.",
+        "en": "My husband is very thoughtful towards me."
+      },
+      "gap": "tiene muchos detalles"
+    },
+    {
+      "slug": "tener-en-comun",
+      "es": "tener en común",
+      "en": "to have in common",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi hermano y yo no tenemos nada en común.",
+        "en": "My brother and I have nothing in common."
+      },
+      "gap": "en común"
+    },
+    {
+      "slug": "el-amigo-intimo",
+      "es": "el amigo íntimo",
+      "en": "close friend",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Es mi amiga íntima desde el colegio.",
+        "en": "She’s been my close friend since school."
+      },
+      "gap": "amiga íntima"
+    },
+    {
+      "slug": "mantener-el-contacto",
+      "es": "mantener el contacto",
+      "en": "to stay in touch",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Aunque vive lejos, mantenemos el contacto.",
+        "en": "Although she lives far away, we stay in touch."
+      },
+      "gap": "mantenemos el contacto"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Sabes? Mi nieta y su novio se van a vivir juntos.",
+      "en": "You know what? My granddaughter and her boyfriend are moving in together.",
+      "reply": {
+        "es": "¡Qué bien! ¿Cuánto tiempo llevan saliendo juntos?",
+        "en": "How nice! How long have they been going out together?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué bien! ¿Cuánto tiempo tarda el autobús?",
+          "en": "How nice! How long does the bus take?"
+        },
+        {
+          "es": "¡Qué bien! ¿Cuánto cuesta el kilo de tomates?",
+          "en": "How nice! How much is a kilo of tomatoes?"
+        }
+      ]
+    },
+    {
+      "es": "Dos años. Una vez se dieron un tiempo, pero volvieron.",
+      "en": "Two years. They took a break once, but they got back together.",
+      "reply": {
+        "es": "Pues seguro que tienen mucho en común.",
+        "en": "Well, I’m sure they have a lot in common."
+      },
+      "wrong": [
+        {
+          "es": "Pues seguro que mañana hace mucho calor.",
+          "en": "Well, I’m sure it’ll be very hot tomorrow."
+        },
+        {
+          "es": "Pues seguro que el museo cierra a las seis.",
+          "en": "Well, I’m sure the museum closes at six."
+        }
+      ]
+    },
+    {
+      "es": "Sí, y él tiene muchos detalles con ella. Me recuerda a tu abuelo.",
+      "en": "Yes, and he’s very thoughtful towards her. He reminds me of my husband.",
+      "reply": {
+        "es": "¿Fue tu primer amor?",
+        "en": "Was he your first love?"
+      },
+      "wrong": [
+        {
+          "es": "¿Fue tu primer coche?",
+          "en": "Was it your first car?"
+        },
+        {
+          "es": "¿Fue tu primer trabajo?",
+          "en": "Was it your first job?"
+        }
+      ]
+    },
+    {
+      "es": "Sí. Y el amor de mi vida.",
+      "en": "Yes. And the love of my life.",
+      "reply": {
+        "es": "¡Qué bonito! ¿Y cómo te pidió matrimonio?",
+        "en": "How lovely! And how did he ask you to marry him?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué bonito! ¿Y cómo se hace la paella?",
+          "en": "How lovely! And how do you make paella?"
+        },
+        {
+          "es": "¡Qué bonito! ¿Y cómo se va a la estación?",
+          "en": "How lovely! And how do you get to the station?"
+        }
+      ]
+    }
+  ]
+}

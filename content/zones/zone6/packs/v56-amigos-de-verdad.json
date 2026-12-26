@@ -1,0 +1,230 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v56-amigos-de-verdad",
+  "title": {
+    "es": "Amigos de verdad",
+    "en": "True friends"
+  },
+  "place": "estudio",
+  "speaker": "yolanda",
+  "after": "z6.q6-caribe",
+  "words": [
+    {
+      "slug": "encarinarse",
+      "es": "encariñarse",
+      "en": "to grow fond of",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me he encariñado con el perro de mi vecino.",
+        "en": "I've grown fond of my neighbour's dog."
+      },
+      "gap": "encariñado"
+    },
+    {
+      "slug": "distanciarse",
+      "es": "distanciarse",
+      "en": "to drift apart",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Con los años, nos fuimos distanciando.",
+        "en": "Over the years, we drifted apart."
+      },
+      "gap": "distanciando"
+    },
+    {
+      "slug": "quedar-como-amigos",
+      "es": "quedar como amigos",
+      "en": "to stay friends (after a break-up)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Cortamos, pero quedamos como amigos.",
+        "en": "We split up, but we stayed friends."
+      },
+      "gap": "quedamos como amigos"
+    },
+    {
+      "slug": "amigo-de-toda-la-vida",
+      "es": "el amigo de toda la vida",
+      "en": "lifelong friend",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Javi es mi amigo de toda la vida.",
+        "en": "Javi is my lifelong friend."
+      },
+      "gap": "amigo de toda la vida"
+    },
+    {
+      "slug": "abrirse",
+      "es": "abrirse",
+      "en": "to open up (emotionally)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Le cuesta mucho abrirse con la gente.",
+        "en": "He finds it very hard to open up to people."
+      }
+    },
+    {
+      "slug": "contar-con-alguien",
+      "es": "contar con alguien",
+      "en": "to count on someone",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Para lo que necesites, cuenta conmigo.",
+        "en": "Whatever you need, you can count on me."
+      },
+      "gap": "cuenta conmigo"
+    },
+    {
+      "slug": "apoyarse-en",
+      "es": "apoyarse en",
+      "en": "to lean on",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "En los malos momentos me apoyo en mi hermana.",
+        "en": "In bad times I lean on my sister."
+      },
+      "gap": "apoyo en"
+    },
+    {
+      "slug": "dar-la-cara-por",
+      "es": "dar la cara por",
+      "en": "to stand up for",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Siempre da la cara por sus amigos.",
+        "en": "He always stands up for his friends."
+      },
+      "gap": "da la cara por"
+    },
+    {
+      "slug": "a-las-duras-y-a-las-maduras",
+      "es": "a las duras y a las maduras",
+      "en": "through thick and thin",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Un amigo está a las duras y a las maduras.",
+        "en": "A friend is there through thick and thin."
+      }
+    },
+    {
+      "slug": "confidencia",
+      "es": "la confidencia",
+      "en": "confidence (secret shared)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me hizo una confidencia que no puedo contar.",
+        "en": "She told me something in confidence that I can't repeat."
+      }
+    },
+    {
+      "slug": "conocer-de-vista",
+      "es": "conocer de vista",
+      "en": "to know by sight",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "A tu novio lo conozco de vista.",
+        "en": "I know your boyfriend by sight."
+      },
+      "gap": "conozco de vista"
+    },
+    {
+      "slug": "ser-intimos",
+      "es": "ser íntimos",
+      "en": "to be close friends",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Somos íntimos desde el colegio.",
+        "en": "We have been close friends since school."
+      },
+      "gap": "íntimos"
+    },
+    {
+      "slug": "amigo-del-alma",
+      "es": "el amigo del alma",
+      "en": "best friend in the world",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pedro es mi amigo del alma.",
+        "en": "Pedro is my best friend in the world."
+      },
+      "gap": "amigo del alma"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Mañana viene a verme Carlos, mi amigo de toda la vida.",
+      "en": "Tomorrow Carlos, my lifelong friend, is coming to see me.",
+      "reply": {
+        "es": "¡Qué bien! ¿Hace mucho que no os veis?",
+        "en": "How lovely! Has it been long since you saw each other?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué bien! ¿Cuánto cuesta el billete?",
+          "en": "Great! How much is the ticket?"
+        },
+        {
+          "es": "¡Qué bien! ¿Llevas paraguas hoy?",
+          "en": "Great! Have you got an umbrella today?"
+        }
+      ]
+    },
+    {
+      "es": "Dos años. Con la distancia, nos hemos ido distanciando.",
+      "en": "Two years. With the distance, we have drifted apart.",
+      "reply": {
+        "es": "Es normal. Pero una amiga así está a las duras y a las maduras.",
+        "en": "That's normal. But a friend like that is there through thick and thin."
+      },
+      "wrong": [
+        {
+          "es": "Es normal. Pero la tienda cierra a las nueve.",
+          "en": "That is normal. But the shop closes at nine."
+        },
+        {
+          "es": "Es normal. Pero la paella lleva mucho arroz.",
+          "en": "That is normal. But paella has a lot of rice."
+        }
+      ]
+    },
+    {
+      "es": "Sí. Cuando murió mi padre, siempre pude abrirme con él.",
+      "en": "Yes. When my father died, I could always open up to him.",
+      "reply": {
+        "es": "Eso es lo importante: un amigo que da la cara por ti.",
+        "en": "That's what matters: a friend who stands up for you."
+      },
+      "wrong": [
+        {
+          "es": "Eso es lo importante: un piso que tiene mucha luz.",
+          "en": "That's what matters: a flat that gets lots of light."
+        },
+        {
+          "es": "Eso es lo importante: una sopa que está caliente.",
+          "en": "That's what matters: a soup that is hot."
+        }
+      ]
+    },
+    {
+      "es": "¿Y tú? ¿Tienes a alguien así aquí en el Caribe?",
+      "en": "And you? Do you have someone like that here in the Caribbean?",
+      "reply": {
+        "es": "Todavía no, pero ya me he encariñado con vosotros.",
+        "en": "Not yet, but I've already grown fond of you all."
+      },
+      "wrong": [
+        {
+          "es": "Todavía no, pero ya me he comprado un abrigo nuevo.",
+          "en": "Not yet, but I've already bought a new coat."
+        },
+        {
+          "es": "Todavía no, pero ya me he comido la tostada entera.",
+          "en": "Not yet, but I've already eaten the whole piece of toast."
+        }
+      ]
+    }
+  ]
+}

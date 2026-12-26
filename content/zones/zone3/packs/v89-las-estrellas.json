@@ -1,0 +1,241 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v89-las-estrellas",
+  "title": {
+    "es": "Mirar las estrellas",
+    "en": "Stargazing"
+  },
+  "place": "molino",
+  "speaker": "yusuf",
+  "after": "z3.q6-noche",
+  "words": [
+    {
+      "slug": "el-planeta",
+      "es": "el planeta",
+      "en": "planet",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Desde aquí se ve un planeta muy brillante.",
+        "en": "From here you can see a very bright planet."
+      }
+    },
+    {
+      "slug": "el-universo",
+      "es": "el universo",
+      "en": "universe",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El universo es más grande de lo que imaginamos.",
+        "en": "The universe is bigger than we imagine."
+      }
+    },
+    {
+      "slug": "el-espacio",
+      "es": "el espacio",
+      "en": "space (outer)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "De mayor quiero viajar al espacio.",
+        "en": "When I grow up I want to travel to space."
+      }
+    },
+    {
+      "slug": "el-telescopio",
+      "es": "el telescopio",
+      "en": "telescope",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con el telescopio se ven las montañas de la luna.",
+        "en": "With the telescope you can see the moon’s mountains."
+      }
+    },
+    {
+      "slug": "la-estrella-fugaz",
+      "es": "la estrella fugaz",
+      "en": "shooting star",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¡Mira, una estrella fugaz!",
+        "en": "Look, a shooting star!"
+      }
+    },
+    {
+      "slug": "pedir-un-deseo",
+      "es": "pedir un deseo",
+      "en": "to make a wish",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Cierra los ojos y pide un deseo.",
+        "en": "Close your eyes and make a wish."
+      },
+      "gap": "pide un deseo"
+    },
+    {
+      "slug": "la-luna-llena",
+      "es": "la luna llena",
+      "en": "full moon",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esta noche hay luna llena.",
+        "en": "There’s a full moon tonight."
+      }
+    },
+    {
+      "slug": "el-eclipse",
+      "es": "el eclipse",
+      "en": "eclipse",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El próximo eclipse se verá desde España.",
+        "en": "The next eclipse will be visible from Spain."
+      }
+    },
+    {
+      "slug": "la-orbita",
+      "es": "la órbita",
+      "en": "orbit",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La Tierra tarda un año en hacer su órbita.",
+        "en": "The Earth takes a year to complete its orbit."
+      }
+    },
+    {
+      "slug": "el-cometa",
+      "es": "el cometa",
+      "en": "comet",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El cometa pasa cada setenta años.",
+        "en": "The comet passes every seventy years."
+      }
+    },
+    {
+      "slug": "la-constelacion",
+      "es": "la constelación",
+      "en": "constellation",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esa constelación se llama Orión.",
+        "en": "That constellation is called Orion."
+      }
+    },
+    {
+      "slug": "el-satelite",
+      "es": "el satélite",
+      "en": "satellite",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Eso no es una estrella, es un satélite.",
+        "en": "That isn’t a star, it’s a satellite."
+      }
+    },
+    {
+      "slug": "el-horizonte",
+      "es": "el horizonte",
+      "en": "horizon",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El sol se esconde por el horizonte.",
+        "en": "The sun goes down over the horizon."
+      }
+    },
+    {
+      "slug": "brillar",
+      "es": "brillar",
+      "en": "to shine",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Esta noche las estrellas brillan mucho.",
+        "en": "Tonight the stars are shining brightly."
+      },
+      "gap": "brillan"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Ven al molino esta noche. Vamos a mirar el cielo con el telescopio.",
+      "en": "Come to the mill tonight. We’re going to look at the sky with the telescope.",
+      "reply": {
+        "es": "¡Qué bien! ¿Se ven los planetas?",
+        "en": "Great! Can you see the planets?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué bien! ¿Se puede pagar con tarjeta?",
+          "en": "Great! Can you pay by card?"
+        },
+        {
+          "es": "¡Qué bien! ¿Se come bien allí?",
+          "en": "Great! Is the food good there?"
+        }
+      ]
+    },
+    {
+      "es": "Sí, y esa luz que brilla tanto es Venus.",
+      "en": "Yes, and that light shining so much is Venus.",
+      "reply": {
+        "es": "¿Y esa que se mueve? ¿Es un satélite?",
+        "en": "And that one moving? Is it a satellite?"
+      },
+      "wrong": [
+        {
+          "es": "¿Y esa que se mueve? ¿Es una tortilla?",
+          "en": "And that one moving? Is it an omelette?"
+        },
+        {
+          "es": "¿Y esa que se mueve? ¿Es tu hermana?",
+          "en": "And that one moving? Is it your sister?"
+        }
+      ]
+    },
+    {
+      "es": "Exacto. Y aquellas estrellas forman una constelación.",
+      "en": "Exactly. And those stars form a constellation.",
+      "reply": {
+        "es": "¡Mira, una estrella fugaz!",
+        "en": "Look, a shooting star!"
+      },
+      "wrong": [
+        {
+          "es": "¡Mira, una tienda abierta!",
+          "en": "Look, a shop that’s open!"
+        },
+        {
+          "es": "¡Mira, un taxi libre!",
+          "en": "Look, a free taxi!"
+        }
+      ]
+    },
+    {
+      "es": "¡Rápido, cierra los ojos!",
+      "en": "Quick, close your eyes!",
+      "reply": {
+        "es": "Vale. Voy a pedir un deseo.",
+        "en": "OK. I’m going to make a wish."
+      },
+      "wrong": [
+        {
+          "es": "Vale. Voy a pedir una pizza.",
+          "en": "OK. I’m going to order a pizza."
+        },
+        {
+          "es": "Vale. Voy a pedir la cuenta.",
+          "en": "OK. I’m going to ask for the bill."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v53-a-dedo",
+  "title": {
+    "es": "A dedo",
+    "en": "Hand-picked"
+  },
+  "place": "oficina",
+  "speaker": "hale",
+  "after": "z7.q5-despacho",
+  "words": [
+    {
+      "slug": "favoritismo",
+      "es": "el favoritismo",
+      "en": "favouritism",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En esa empresa hay mucho favoritismo.",
+        "en": "There is a lot of favouritism at that company."
+      }
+    },
+    {
+      "slug": "amiguismo",
+      "es": "el amiguismo",
+      "en": "cronyism",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El amiguismo es el cáncer de la política.",
+        "en": "Cronyism is the cancer of politics."
+      }
+    },
+    {
+      "slug": "peloteo",
+      "es": "el peloteo",
+      "en": "sucking up",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No soporto el peloteo de algunos compañeros.",
+        "en": "I can't stand some colleagues sucking up."
+      }
+    },
+    {
+      "slug": "tener-padrinos",
+      "es": "tener padrinos",
+      "en": "to have connections (string-pullers)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Consiguió la plaza porque tiene padrinos.",
+        "en": "He got the post because he has friends in high places."
+      },
+      "gap": "tiene padrinos"
+    },
+    {
+      "slug": "bailar-el-agua",
+      "es": "bailar el agua",
+      "en": "to fawn over",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se pasa el día bailándole el agua al director.",
+        "en": "He spends all day fawning over the director."
+      },
+      "gap": "bailándole el agua"
+    },
+    {
+      "slug": "hacer-la-rosca",
+      "es": "hacer la rosca",
+      "en": "to sweet-talk (for favours)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Le está haciendo la rosca para que le suba el sueldo.",
+        "en": "He's buttering him up to get a pay rise."
+      },
+      "gap": "haciendo la rosca"
+    },
+    {
+      "slug": "trato-de-favor",
+      "es": "el trato de favor",
+      "en": "preferential treatment",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No quiero ningún trato de favor por ser tu hijo.",
+        "en": "I don't want any preferential treatment for being your son."
+      }
+    },
+    {
+      "slug": "a-dedo",
+      "es": "a dedo",
+      "en": "hand-picked (without due process)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Al nuevo director lo pusieron a dedo.",
+        "en": "The new director was hand-picked."
+      }
+    },
+    {
+      "slug": "aprovechado",
+      "es": "el aprovechado",
+      "en": "freeloader (opportunist)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Es un aprovechado: nunca paga una ronda.",
+        "en": "He's a freeloader: he never pays for a round."
+      },
+      "gap": "aprovechado"
+    },
+    {
+      "slug": "vivir-del-cuento",
+      "es": "vivir del cuento",
+      "en": "to live off others (without working)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Lleva años viviendo del cuento.",
+        "en": "He's been living off others for years."
+      },
+      "gap": "viviendo del cuento"
+    },
+    {
+      "slug": "gorron",
+      "es": "el gorrón",
+      "en": "scrounger",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ese gorrón siempre se apunta cuando invitas tú.",
+        "en": "That scrounger always tags along when you are paying."
+      },
+      "gap": "gorrón"
+    },
+    {
+      "slug": "sablista",
+      "es": "el sablista",
+      "en": "sponger (who borrows money)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No le prestes más, que es un sablista.",
+        "en": "Don't lend him any more, he's a sponger."
+      },
+      "gap": "sablista"
+    }
+  ],
+  "chat": [
+    {
+      "es": "En mi barco, el nuevo oficial es el sobrino del almirante.",
+      "en": "On my ship, the new officer is the admiral's nephew.",
+      "reply": {
+        "es": "Vamos, que lo han puesto a dedo.",
+        "en": "In other words, he was hand-picked."
+      },
+      "wrong": [
+        {
+          "es": "Vamos, que lo han puesto en el horno.",
+          "en": "In other words, they put it in the oven."
+        },
+        {
+          "es": "Vamos, que lo han puesto de color azul.",
+          "en": "In other words, they painted it blue."
+        }
+      ]
+    },
+    {
+      "es": "Exacto. Y no sabe ni hacer un nudo.",
+      "en": "Exactly. And he can't even tie a knot.",
+      "reply": {
+        "es": "Eso es favoritismo y amiguismo. Aquí también pasa.",
+        "en": "That's favouritism and cronyism. It happens here too."
+      },
+      "wrong": [
+        {
+          "es": "Eso es pescado y marisco. Aquí también se come.",
+          "en": "That's fish and seafood. People eat it here too."
+        },
+        {
+          "es": "Eso es un barco y un bote. Aquí también hay muchos.",
+          "en": "That's a ship and a boat. There are lots here too."
+        }
+      ]
+    },
+    {
+      "es": "Y todo el día le hace la rosca a su tío.",
+      "en": "And all day he butters up his uncle.",
+      "reply": {
+        "es": "Claro, sin peloteo no llegaría a nada.",
+        "en": "Of course, without sucking up he'd get nowhere."
+      },
+      "wrong": [
+        {
+          "es": "Claro, sin paraguas no saldría a la calle.",
+          "en": "Of course, without an umbrella he wouldn't go out."
+        },
+        {
+          "es": "Claro, sin azúcar no tomaría el café.",
+          "en": "Of course, without sugar he wouldn't drink the coffee."
+        }
+      ]
+    },
+    {
+      "es": "¿Y qué hago yo, que no tengo amigos en el Almirantazgo?",
+      "en": "And what do I do, who have no friends in the Admiralty?",
+      "reply": {
+        "es": "Usted siga trabajando bien. No necesita tener padrinos.",
+        "en": "You keep working well. You don't need to have friends in high places."
+      },
+      "wrong": [
+        {
+          "es": "Usted siga comiendo bien. No necesita comprar pan.",
+          "en": "You keep eating well. You don't need to buy bread."
+        },
+        {
+          "es": "Usted siga durmiendo bien. No necesita una almohada.",
+          "en": "You keep sleeping well. You don't need a pillow."
+        }
+      ]
+    }
+  ]
+}

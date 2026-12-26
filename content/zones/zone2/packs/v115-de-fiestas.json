@@ -1,0 +1,221 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v115-de-fiestas",
+  "title": {
+    "es": "De fiestas",
+    "en": "At the festival"
+  },
+  "place": "pamplona",
+  "speaker": "iker",
+  "after": "z2.q2-flechas",
+  "words": [
+    {
+      "slug": "chupinazo",
+      "es": "el chupinazo",
+      "en": "opening rocket (of a fiesta)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El chupinazo es a las doce en punto.",
+        "en": "The opening rocket is at twelve on the dot."
+      }
+    },
+    {
+      "slug": "encierro",
+      "es": "el encierro",
+      "en": "bull run",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El encierro empieza a las ocho de la mañana.",
+        "en": "The bull run starts at eight in the morning."
+      }
+    },
+    {
+      "slug": "panuelo-rojo",
+      "es": "el pañuelo rojo",
+      "en": "red neckerchief",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En San Fermín todos llevan el pañuelo rojo.",
+        "en": "At San Fermín everyone wears the red neckerchief."
+      }
+    },
+    {
+      "slug": "plaza-de-toros",
+      "es": "la plaza de toros",
+      "en": "bullring",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los conciertos son en la plaza de toros.",
+        "en": "The concerts are in the bullring."
+      }
+    },
+    {
+      "slug": "gigantes-y-cabezudos",
+      "es": "los gigantes y cabezudos",
+      "en": "giants and big-heads (parade)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "A los niños les encantan los gigantes y cabezudos.",
+        "en": "Kids love the giants and big-heads."
+      }
+    },
+    {
+      "slug": "desfile",
+      "es": "el desfile",
+      "en": "parade",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Vamos a ver el desfile desde el balcón.",
+        "en": "Let’s watch the parade from the balcony."
+      }
+    },
+    {
+      "slug": "carroza",
+      "es": "la carroza",
+      "en": "float (in a parade)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los Reyes Magos van en una carroza.",
+        "en": "The Three Kings ride on a float."
+      }
+    },
+    {
+      "slug": "orquesta",
+      "es": "la orquesta",
+      "en": "band (dance band)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Por la noche toca una orquesta en la plaza.",
+        "en": "At night a band plays in the square."
+      }
+    },
+    {
+      "slug": "charanga",
+      "es": "la charanga",
+      "en": "brass band (street)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La charanga va por las calles con música.",
+        "en": "The brass band goes through the streets playing."
+      }
+    },
+    {
+      "slug": "los-reyes-magos",
+      "es": "los Reyes Magos",
+      "en": "the Three Kings",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["los reyes magos"],
+      "example": {
+        "es": "Los Reyes Magos traen los regalos a los niños.",
+        "en": "The Three Kings bring the children their presents."
+      }
+    },
+    {
+      "slug": "el-dia-de-reyes",
+      "es": "el día de Reyes",
+      "en": "Epiphany (6 January)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["el día de reyes"],
+      "example": {
+        "es": "El día de Reyes comemos roscón.",
+        "en": "On Epiphany we eat roscón."
+      }
+    },
+    {
+      "slug": "comerse-las-uvas",
+      "es": "comerse las uvas",
+      "en": "to eat the twelve grapes",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "En Nochevieja nos comemos las uvas con las campanadas.",
+        "en": "On New Year’s Eve we eat the grapes with the chimes."
+      },
+      "gap": "nos comemos las uvas"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Mañana empiezan las fiestas de San Fermín! ¿Vienes al chupinazo?",
+      "en": "The San Fermín festival starts tomorrow! Are you coming to the opening rocket?",
+      "reply": {
+        "es": "¡Claro! ¿A qué hora es?",
+        "en": "Of course! What time is it?"
+      },
+      "wrong": [
+        {
+          "es": "¡Claro! ¿Cuánto cuesta?",
+          "en": "Of course! How much is it?"
+        },
+        {
+          "es": "¡Claro! ¿Dónde está?",
+          "en": "Of course! Where is it?"
+        }
+      ]
+    },
+    {
+      "es": "A las doce. Y ponte el pañuelo rojo, que es la tradición.",
+      "en": "At twelve. And wear the red neckerchief, it’s tradition.",
+      "reply": {
+        "es": "Vale. ¿Y tú vas a correr el encierro?",
+        "en": "OK. And are you going to run with the bulls?"
+      },
+      "wrong": [
+        {
+          "es": "Vale. ¿Y tú vas a estudiar mañana?",
+          "en": "OK. And are you going to study tomorrow?"
+        },
+        {
+          "es": "Vale. ¿Y tú vas a cocinar la paella?",
+          "en": "OK. And are you going to cook the paella?"
+        }
+      ]
+    },
+    {
+      "es": "¡Ni loco! Yo prefiero ver los gigantes y cabezudos. ¿En tu país hay fiestas así?",
+      "en": "No way! I’d rather watch the giants and big-heads. Any festivals like this back home?",
+      "reply": {
+        "es": "No tanto. Allí solo hay algún desfile.",
+        "en": "Not really. There’s just the odd parade there."
+      },
+      "wrong": [
+        {
+          "es": "No tanto. Allí solo hay un hospital.",
+          "en": "Not really. There’s just one hospital there."
+        },
+        {
+          "es": "No tanto. Allí solo hay pescado.",
+          "en": "Not really. There’s just fish there."
+        }
+      ]
+    },
+    {
+      "es": "Pues por la noche hay baile en la plaza. ¿Vienes?",
+      "en": "Well, at night there’s dancing in the square. Coming?",
+      "reply": {
+        "es": "¡Sí! Me encanta la música de orquesta.",
+        "en": "Yes! I love dance band music."
+      },
+      "wrong": [
+        {
+          "es": "¡Sí! Me encanta la sopa de pescado.",
+          "en": "Yes! I love fish soup."
+        },
+        {
+          "es": "¡Sí! Me encanta la ropa de lana.",
+          "en": "Yes! I love woollen clothes."
+        }
+      ]
+    }
+  ]
+}

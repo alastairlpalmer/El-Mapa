@@ -1,0 +1,228 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v50-dejar-en-visto",
+  "title": {
+    "es": "Dejar en visto",
+    "en": "Left on read"
+  },
+  "place": "estudio",
+  "speaker": "leo",
+  "after": "z6.q2-registro",
+  "words": [
+    {
+      "slug": "doble-check",
+      "es": "el doble check",
+      "en": "blue ticks (message read)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tiene el doble check, así que lo ha leído.",
+        "en": "It's got the blue ticks, so she has read it."
+      }
+    },
+    {
+      "slug": "devolver-la-llamada",
+      "es": "devolver la llamada",
+      "en": "to return a call",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Estoy en una reunión, luego te devuelvo la llamada.",
+        "en": "I'm in a meeting, I'll call you back later."
+      },
+      "gap": "devuelvo la llamada"
+    },
+    {
+      "slug": "buzon-de-voz",
+      "es": "el buzón de voz",
+      "en": "voicemail",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Llamo a Pablo, pero me salta el buzón de voz.",
+        "en": "I'm calling Pablo, but it goes to voicemail."
+      }
+    },
+    {
+      "slug": "no-se-oye-bien",
+      "es": "no se oye bien",
+      "en": "the line is bad",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Perdona, no se oye bien, ¿me lo repites?",
+        "en": "Sorry, the line is bad, can you say it again?"
+      }
+    },
+    {
+      "slug": "ponerse-al-telefono",
+      "es": "ponerse al teléfono",
+      "en": "to come to the phone",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi padre no quiere ponerse al teléfono.",
+        "en": "My father doesn't want to come to the phone."
+      }
+    },
+    {
+      "slug": "dejar-en-visto",
+      "es": "dejar en visto",
+      "en": "to leave on read",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me ha dejado en visto desde esta mañana.",
+        "en": "He's left me on read since this morning."
+      },
+      "gap": "dejado en visto"
+    },
+    {
+      "slug": "manos-libres",
+      "es": "el manos libres",
+      "en": "hands-free (phone kit)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Si conduces, habla siempre con el manos libres.",
+        "en": "If you are driving, always talk hands-free."
+      }
+    },
+    {
+      "slug": "emoticono",
+      "es": "el emoticono",
+      "en": "smiley (icon)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Solo me ha contestado con un emoticono.",
+        "en": "He only answered me with an emoji."
+      }
+    },
+    {
+      "slug": "bloquearse",
+      "es": "bloquearse",
+      "en": "to freeze (a device)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El móvil se me bloquea cada dos minutos.",
+        "en": "My phone freezes every two minutes."
+      },
+      "gap": "bloquea"
+    },
+    {
+      "slug": "tono-de-llamada",
+      "es": "el tono de llamada",
+      "en": "ringtone",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Cambia el tono de llamada, que es horrible.",
+        "en": "Change your ringtone, it's horrible."
+      }
+    },
+    {
+      "slug": "etiquetar",
+      "es": "etiquetar",
+      "en": "to tag (in a post)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No me etiquetes en esa foto, salgo fatal.",
+        "en": "Don't tag me in that photo, I look awful."
+      },
+      "gap": "etiquetes"
+    },
+    {
+      "slug": "dejar-de-seguir",
+      "es": "dejar de seguir",
+      "en": "to unfollow",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "He dejado de seguir a mi ex en las redes.",
+        "en": "I've unfollowed my ex on social media."
+      },
+      "gap": "dejado de seguir"
+    },
+    {
+      "slug": "meme",
+      "es": "el meme",
+      "en": "meme",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi tío manda un meme cada mañana.",
+        "en": "My uncle sends a meme every morning."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Oye, te he llamado tres veces. ¿No te salta el buzón de voz?",
+      "en": "Hey, I called you three times. Doesn't it go to your voicemail?",
+      "reply": {
+        "es": "Sí, perdona. Iba a devolver la llamada ahora.",
+        "en": "Yes, sorry. I was going to call you back now."
+      },
+      "wrong": [
+        {
+          "es": "Sí, perdona. La pizza lleva queso y tomate.",
+          "en": "Yes, sorry. The pizza has cheese and tomato."
+        },
+        {
+          "es": "Sí, perdona. Mi hermana es médica en Bilbao.",
+          "en": "Yes, sorry. My sister is a doctor in Bilbao."
+        }
+      ]
+    },
+    {
+      "es": "Vale. ¿Y has visto lo que ha puesto Marta en el grupo?",
+      "en": "OK. And have you seen what Marta posted in the group?",
+      "reply": {
+        "es": "No, el móvil se me bloquea todo el rato.",
+        "en": "No, my phone keeps freezing all the time."
+      },
+      "wrong": [
+        {
+          "es": "No, el museo abre a las diez y media.",
+          "en": "No, the museum opens at half past ten."
+        },
+        {
+          "es": "No, la sopa está demasiado caliente.",
+          "en": "No, the soup is too hot."
+        }
+      ]
+    },
+    {
+      "es": "Pues contéstale pronto, que odia que la dejen en visto.",
+      "en": "Well, answer her soon, she hates being left on read.",
+      "reply": {
+        "es": "Ahora mismo. Le mando un emoticono y ya.",
+        "en": "Right now. I'll send her an emoji and that's it."
+      },
+      "wrong": [
+        {
+          "es": "Ahora mismo. Me pongo el abrigo y salgo.",
+          "en": "Right now. I'll put my coat on and go."
+        },
+        {
+          "es": "Ahora mismo. Pongo el agua a hervir.",
+          "en": "Right now. I'll put the water on to boil."
+        }
+      ]
+    },
+    {
+      "es": "¿Un emoticono solo? ¡Hazlo mejor! Y otra cosa: ¿me oyes bien?",
+      "en": "Just an emoji? Do better! And another thing: can you hear me OK?",
+      "reply": {
+        "es": "Fatal. Aquí no se oye bien, te llamo luego.",
+        "en": "Terribly. The line is bad here, I'll call you later."
+      },
+      "wrong": [
+        {
+          "es": "Fatal. Aquí no se come bien, vamos a otro sitio.",
+          "en": "Terribly. The food's bad here, let's go somewhere else."
+        },
+        {
+          "es": "Fatal. Aquí no se duerme bien, hay mucho ruido.",
+          "en": "Terribly. You can't sleep well here, it's very noisy."
+        }
+      ]
+    }
+  ]
+}

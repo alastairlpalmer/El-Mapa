@@ -1,0 +1,217 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v54-la-ropa",
+  "title": {
+    "es": "Cuidar la ropa",
+    "en": "Looking after clothes"
+  },
+  "place": "palacio",
+  "speaker": "princesa",
+  "after": "z5.q5-princesa",
+  "words": [
+    {
+      "slug": "desabrochar",
+      "es": "desabrochar",
+      "en": "to unbutton",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Desabróchate el abrigo, que aquí hace calor.",
+        "en": "Undo your coat, it's warm in here."
+      },
+      "gap": "Desabróchate"
+    },
+    {
+      "slug": "abrochar",
+      "es": "abrochar",
+      "en": "to fasten (buttons)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Abróchate la chaqueta, que hace frío.",
+        "en": "Do up your jacket, it's cold."
+      },
+      "gap": "Abróchate"
+    },
+    {
+      "slug": "descolorido",
+      "es": "descolorido",
+      "en": "faded",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Mis vaqueros favoritos ya están descoloridos.",
+        "en": "My favourite jeans are faded now."
+      },
+      "gap": "descoloridos"
+    },
+    {
+      "slug": "holgado",
+      "es": "holgado",
+      "en": "loose-fitting",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Para el yoga, mejor ropa holgada.",
+        "en": "For yoga, loose clothes are best."
+      },
+      "gap": "holgada"
+    },
+    {
+      "slug": "descoserse",
+      "es": "descoserse",
+      "en": "to come unstitched",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se me ha descosido el bolsillo del pantalón.",
+        "en": "My trouser pocket has come unstitched."
+      },
+      "gap": "descosido"
+    },
+    {
+      "slug": "coser",
+      "es": "coser",
+      "en": "to sew",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi abuela sabe coser de todo.",
+        "en": "My grandma can sew anything."
+      }
+    },
+    {
+      "slug": "agujero",
+      "es": "el agujero",
+      "en": "hole",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tienes un agujero en el calcetín.",
+        "en": "You've got a hole in your sock."
+      }
+    },
+    {
+      "slug": "a-juego",
+      "es": "a juego",
+      "en": "matching",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lleva un bolso y unos zapatos a juego.",
+        "en": "She's wearing a bag and matching shoes."
+      }
+    },
+    {
+      "slug": "ir-hecho-un-pincel",
+      "es": "ir hecho un pincel",
+      "en": "to look really smart",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hoy vas hecho un pincel.",
+        "en": "You look really smart today."
+      },
+      "gap": "vas hecho un pincel"
+    },
+    {
+      "slug": "dobladillo",
+      "es": "el dobladillo",
+      "en": "hem",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El dobladillo de la falda está torcido.",
+        "en": "The hem of the skirt is crooked."
+      }
+    },
+    {
+      "slug": "quedar-como-un-guante",
+      "es": "quedar como un guante",
+      "en": "to fit like a glove",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Este vestido te queda como un guante.",
+        "en": "This dress fits you like a glove."
+      },
+      "gap": "queda como un guante"
+    },
+    {
+      "slug": "dar-de-si",
+      "es": "dar de sí",
+      "en": "to stretch (get baggy)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El jersey ha dado de sí después de lavarlo.",
+        "en": "The jumper has stretched after washing."
+      },
+      "gap": "dado de sí"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Mañana hay baile en palacio y se me ha descosido una manga.",
+      "en": "There's a ball at the palace tomorrow and a sleeve has come unstitched.",
+      "reply": {
+        "es": "Tranquila, yo sé coser un poco.",
+        "en": "Don't worry, I can sew a bit."
+      },
+      "wrong": [
+        {
+          "es": "Tranquila, yo sé conducir un poco.",
+          "en": "Don't worry, I can drive a bit."
+        },
+        {
+          "es": "Tranquila, yo sé cantar un poco.",
+          "en": "Don't worry, I can sing a bit."
+        }
+      ]
+    },
+    {
+      "es": "¿Y qué zapatos me pongo? ¿Los dorados?",
+      "en": "And which shoes shall I wear? The gold ones?",
+      "reply": {
+        "es": "Sí, que van a juego con el vestido.",
+        "en": "Yes, they match the dress."
+      },
+      "wrong": [
+        {
+          "es": "Sí, que van a llegar a las once.",
+          "en": "Yes, they're arriving at eleven."
+        },
+        {
+          "es": "Sí, que van a cerrar el banco.",
+          "en": "Yes, they're going to close the bank."
+        }
+      ]
+    },
+    {
+      "es": "¿Y este vestido es demasiado ancho?",
+      "en": "And is this dress too loose?",
+      "reply": {
+        "es": "No, es holgado, pero te queda bien.",
+        "en": "No, it's loose, but it suits you."
+      },
+      "wrong": [
+        {
+          "es": "No, es martes, pero te llamo luego.",
+          "en": "No, it's Tuesday, but I'll call you later."
+        },
+        {
+          "es": "No, es mío, pero te lo regalo.",
+          "en": "No, it's mine, but I'll give it to you."
+        }
+      ]
+    },
+    {
+      "es": "¡Ay! Y mi chal favorito tiene un agujero.",
+      "en": "Oh no! And my favourite shawl has a hole in it.",
+      "reply": {
+        "es": "Ponte otro, que ese está muy descolorido.",
+        "en": "Wear another one, that one's very faded."
+      },
+      "wrong": [
+        {
+          "es": "Ponte otro, que ese está en Francia.",
+          "en": "Wear another one, that one's in France."
+        },
+        {
+          "es": "Ponte otro, que ese está muy lejos.",
+          "en": "Wear another one, that one's very far away."
+        }
+      ]
+    }
+  ]
+}

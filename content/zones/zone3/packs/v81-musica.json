@@ -1,0 +1,239 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v81-musica",
+  "title": {
+    "es": "Música y voces",
+    "en": "Music and voices"
+  },
+  "place": "galeria",
+  "speaker": "ines",
+  "after": "z3.q5-futuro",
+  "words": [
+    {
+      "slug": "el-instrumento",
+      "es": "el instrumento",
+      "en": "musical instrument",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Tocas algún instrumento?",
+        "en": "Do you play any instrument?"
+      }
+    },
+    {
+      "slug": "desafinar",
+      "es": "desafinar",
+      "en": "to sing out of tune",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Canto en la ducha, pero desafino mucho.",
+        "en": "I sing in the shower, but I’m really out of tune."
+      },
+      "gap": "desafino"
+    },
+    {
+      "slug": "afinar",
+      "es": "afinar",
+      "en": "to tune",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Espera, que tengo que afinar la guitarra.",
+        "en": "Wait, I need to tune the guitar."
+      }
+    },
+    {
+      "slug": "el-coro",
+      "es": "el coro",
+      "en": "choir",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi abuela canta en el coro de la iglesia.",
+        "en": "My grandmother sings in the church choir."
+      }
+    },
+    {
+      "slug": "ensayar",
+      "es": "ensayar",
+      "en": "to rehearse",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El grupo ensaya los jueves por la tarde.",
+        "en": "The band rehearses on Thursday afternoons."
+      },
+      "gap": "ensaya"
+    },
+    {
+      "slug": "el-karaoke",
+      "es": "el karaoke",
+      "en": "karaoke",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Después de cenar, nos fuimos al karaoke.",
+        "en": "After dinner we went to karaoke."
+      }
+    },
+    {
+      "slug": "el-album",
+      "es": "el álbum",
+      "en": "album",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Su último álbum es buenísimo.",
+        "en": "Their latest album is great."
+      }
+    },
+    {
+      "slug": "tararear",
+      "es": "tararear",
+      "en": "to hum",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Siempre tarareas esa canción.",
+        "en": "You’re always humming that song."
+      },
+      "gap": "tarareas"
+    },
+    {
+      "slug": "el-estribillo",
+      "es": "el estribillo",
+      "en": "chorus (of a song)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No sé la letra, solo el estribillo.",
+        "en": "I don’t know the words, only the chorus."
+      }
+    },
+    {
+      "slug": "la-voz",
+      "es": "la voz",
+      "en": "voice",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tiene una voz preciosa.",
+        "en": "She has a beautiful voice."
+      }
+    },
+    {
+      "slug": "tener-buen-oido",
+      "es": "tener buen oído",
+      "en": "to have a good ear",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tienes buen oído, deberías cantar.",
+        "en": "You have a good ear, you should sing."
+      },
+      "gap": "Tienes buen oído"
+    },
+    {
+      "slug": "el-violin",
+      "es": "el violín",
+      "en": "violin",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi sobrina toca el violín.",
+        "en": "My niece plays the violin."
+      }
+    },
+    {
+      "slug": "el-flamenco",
+      "es": "el flamenco",
+      "en": "flamenco",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En Sevilla vimos un espectáculo de flamenco.",
+        "en": "In Seville we saw a flamenco show."
+      }
+    },
+    {
+      "slug": "emocionante",
+      "es": "emocionante",
+      "en": "exciting",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "El concierto fue muy emocionante.",
+        "en": "The concert was very exciting."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Esta noche canta el coro en la catedral. ¿Vienes?",
+      "en": "The choir is singing in the cathedral tonight. Are you coming?",
+      "reply": {
+        "es": "¡Claro! Debe de ser emocionante.",
+        "en": "Of course! It must be exciting."
+      },
+      "wrong": [
+        {
+          "es": "¡Claro! Debe de ser de cuero.",
+          "en": "Of course! It must be leather."
+        },
+        {
+          "es": "¡Claro! Debe de ser muy picante.",
+          "en": "Of course! It must be very spicy."
+        }
+      ]
+    },
+    {
+      "es": "Yo canté allí de joven. ¿Tú tocas algún instrumento?",
+      "en": "I sang there when I was young. Do you play an instrument?",
+      "reply": {
+        "es": "Un poco el violín, pero desafino bastante.",
+        "en": "A bit of violin, but I’m quite out of tune."
+      },
+      "wrong": [
+        {
+          "es": "Un poco de pan, pero sin mantequilla.",
+          "en": "A bit of bread, but without butter."
+        },
+        {
+          "es": "Un poco el lunes, pero no el martes.",
+          "en": "A bit on Monday, but not on Tuesday."
+        }
+      ]
+    },
+    {
+      "es": "Seguro que no. Te he oído tararear y tienes buen oído.",
+      "en": "I’m sure you’re not. I’ve heard you hum and you have a good ear.",
+      "reply": {
+        "es": "Gracias, pero solo me sé los estribillos.",
+        "en": "Thanks, but I only know the choruses."
+      },
+      "wrong": [
+        {
+          "es": "Gracias, pero solo me sé el camino.",
+          "en": "Thanks, but I only know the way."
+        },
+        {
+          "es": "Gracias, pero solo me queda un euro.",
+          "en": "Thanks, but I only have one euro left."
+        }
+      ]
+    },
+    {
+      "es": "Pues el viernes hay karaoke en el bar. ¿Te animas?",
+      "en": "Well, there’s karaoke at the bar on Friday. Fancy it?",
+      "reply": {
+        "es": "¡Vale! Pero primero tengo que ensayar.",
+        "en": "OK! But first I have to rehearse."
+      },
+      "wrong": [
+        {
+          "es": "¡Vale! Pero primero tengo que fregar.",
+          "en": "OK! But first I have to wash up."
+        },
+        {
+          "es": "¡Vale! Pero primero tengo que comer.",
+          "en": "OK! But first I have to eat."
+        }
+      ]
+    }
+  ]
+}

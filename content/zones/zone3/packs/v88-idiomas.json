@@ -1,0 +1,240 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v88-idiomas",
+  "title": {
+    "es": "Aprender idiomas",
+    "en": "Learning languages"
+  },
+  "place": "escuela",
+  "speaker": "yusuf",
+  "after": "z3.q3-gente",
+  "words": [
+    {
+      "slug": "la-traduccion",
+      "es": "la traducción",
+      "en": "translation",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La traducción de este libro es muy buena.",
+        "en": "The translation of this book is very good."
+      }
+    },
+    {
+      "slug": "el-significado",
+      "es": "el significado",
+      "en": "meaning",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No sé el significado de esta palabra.",
+        "en": "I don’t know the meaning of this word."
+      }
+    },
+    {
+      "slug": "significar",
+      "es": "significar",
+      "en": "to mean",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Qué significa «madrugar»?",
+        "en": "What does “madrugar” mean?"
+      },
+      "gap": "significa"
+    },
+    {
+      "slug": "deletrear",
+      "es": "deletrear",
+      "en": "to spell",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Me lo puedes deletrear, por favor?",
+        "en": "Can you spell it for me, please?"
+      }
+    },
+    {
+      "slug": "la-pronunciacion",
+      "es": "la pronunciación",
+      "en": "pronunciation",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tu pronunciación ha mejorado mucho.",
+        "en": "Your pronunciation has improved a lot."
+      }
+    },
+    {
+      "slug": "el-vocabulario",
+      "es": "el vocabulario",
+      "en": "vocabulary",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Leo mucho para aprender vocabulario.",
+        "en": "I read a lot to learn vocabulary."
+      }
+    },
+    {
+      "slug": "la-gramatica",
+      "es": "la gramática",
+      "en": "grammar",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La gramática del español no es tan difícil.",
+        "en": "Spanish grammar isn’t that difficult."
+      }
+    },
+    {
+      "slug": "la-lengua-materna",
+      "es": "la lengua materna",
+      "en": "mother tongue",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi lengua materna es el árabe.",
+        "en": "My mother tongue is Arabic."
+      }
+    },
+    {
+      "slug": "bilingue",
+      "es": "bilingüe",
+      "en": "bilingual",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Mis hijos son bilingües.",
+        "en": "My children are bilingual."
+      },
+      "gap": "bilingües"
+    },
+    {
+      "slug": "nativo",
+      "es": "nativo",
+      "en": "native (speaker)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Habla español como un nativo.",
+        "en": "She speaks Spanish like a native."
+      }
+    },
+    {
+      "slug": "con-soltura",
+      "es": "con soltura",
+      "en": "fluently",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ya hablas con soltura, ¡enhorabuena!",
+        "en": "You already speak fluently, congratulations!"
+      }
+    },
+    {
+      "slug": "concentrarse",
+      "es": "concentrarse",
+      "en": "to concentrate",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Con este ruido no me puedo concentrar.",
+        "en": "With this noise I can’t concentrate."
+      },
+      "gap": "concentrar"
+    },
+    {
+      "slug": "el-sinonimo",
+      "es": "el sinónimo",
+      "en": "synonym",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "«Coche» y «automóvil» son sinónimos.",
+        "en": "“Coche” and “automóvil” are synonyms."
+      },
+      "gap": "sinónimos"
+    },
+    {
+      "slug": "la-palabrota",
+      "es": "la palabrota",
+      "en": "swear word",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No digas palabrotas delante de los niños.",
+        "en": "Don’t swear in front of the children."
+      },
+      "gap": "palabrotas"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Tu español ha mejorado mucho. ¿Cómo lo haces?",
+      "en": "Your Spanish has improved a lot. How do you do it?",
+      "reply": {
+        "es": "Leo mucho y apunto el vocabulario nuevo.",
+        "en": "I read a lot and note down new vocabulary."
+      },
+      "wrong": [
+        {
+          "es": "Duermo mucho y como poco por la noche.",
+          "en": "I sleep a lot and eat little at night."
+        },
+        {
+          "es": "Corro mucho y voy al gimnasio los lunes.",
+          "en": "I run a lot and go to the gym on Mondays."
+        }
+      ]
+    },
+    {
+      "es": "Muy bien. ¿Y la gramática? ¿Te cuesta?",
+      "en": "Very good. And grammar? Do you find it hard?",
+      "reply": {
+        "es": "Un poco. Y la pronunciación de la «r» también.",
+        "en": "A bit. And pronouncing the “r” too."
+      },
+      "wrong": [
+        {
+          "es": "Un poco. Y el precio del pan también.",
+          "en": "A bit. And the price of bread too."
+        },
+        {
+          "es": "Un poco. Y el tráfico de la mañana también.",
+          "en": "A bit. And the morning traffic too."
+        }
+      ]
+    },
+    {
+      "es": "Es normal. Mi lengua materna es el árabe, y a mí me costó años.",
+      "en": "It’s normal. My mother tongue is Arabic, and it took me years.",
+      "reply": {
+        "es": "¿Y ahora eres bilingüe?",
+        "en": "And are you bilingual now?"
+      },
+      "wrong": [
+        {
+          "es": "¿Y ahora eres camarero?",
+          "en": "And are you a waiter now?"
+        },
+        {
+          "es": "¿Y ahora eres vegetariano?",
+          "en": "And are you vegetarian now?"
+        }
+      ]
+    },
+    {
+      "es": "Casi. Pero tú también llegarás a hablar con soltura.",
+      "en": "Almost. But you’ll also get to speak fluently.",
+      "reply": {
+        "es": "Ojalá. Quiero hablar con soltura, como un nativo.",
+        "en": "I hope so. I want to speak fluently, like a native."
+      },
+      "wrong": [
+        {
+          "es": "Ojalá. Quiero comer pronto, como un niño.",
+          "en": "I hope so. I want to eat early, like a child."
+        },
+        {
+          "es": "Ojalá. Quiero dormir mucho, como un gato.",
+          "en": "I hope so. I want to sleep a lot, like a cat."
+        }
+      ]
+    }
+  ]
+}

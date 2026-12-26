@@ -1,0 +1,225 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v39-buscarse-la-vida",
+  "title": {
+    "es": "Buscarse la vida",
+    "en": "Getting by"
+  },
+  "place": "muelle",
+  "speaker": "candela",
+  "after": "z7.q1-reverso",
+  "words": [
+    {
+      "slug": "apanarselas",
+      "es": "apañárselas",
+      "en": "to muddle through",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No sé cómo te las apañas con tres hijos y dos trabajos.",
+        "en": "I don't know how you muddle through with three kids and two jobs."
+      },
+      "gap": "las apañas"
+    },
+    {
+      "slug": "buscarse-la-vida",
+      "es": "buscarse la vida",
+      "en": "to fend for yourself",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Desde los dieciséis tuvo que buscarse la vida.",
+        "en": "From sixteen he had to fend for himself."
+      }
+    },
+    {
+      "slug": "salir-del-paso",
+      "es": "salir del paso",
+      "en": "to get out of a fix",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Le dije una excusa para salir del paso.",
+        "en": "I gave him an excuse to get out of a fix."
+      }
+    },
+    {
+      "slug": "capear-el-temporal",
+      "es": "capear el temporal",
+      "en": "to weather the storm",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "La empresa capeó el temporal sin despedir a nadie.",
+        "en": "The company weathered the storm without sacking anyone."
+      },
+      "gap": "capeó el temporal"
+    },
+    {
+      "slug": "atolladero",
+      "es": "el atolladero",
+      "en": "jam (tight spot)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No sé cómo vamos a salir de este atolladero.",
+        "en": "I don't know how we're going to get out of this jam."
+      }
+    },
+    {
+      "slug": "ingeniarselas",
+      "es": "ingeniárselas",
+      "en": "to find a way (cleverly)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se las ingenió para entrar sin entrada.",
+        "en": "He found a way to get in without a ticket."
+      },
+      "gap": "las ingenió"
+    },
+    {
+      "slug": "dar-con-la-tecla",
+      "es": "dar con la tecla",
+      "en": "to hit on the right solution",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Por fin hemos dado con la tecla.",
+        "en": "At last we've hit on the right solution."
+      },
+      "gap": "dado con la tecla"
+    },
+    {
+      "slug": "sacarse-de-la-manga",
+      "es": "sacarse de la manga",
+      "en": "to pull out of a hat",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se sacó de la manga una solución brillante.",
+        "en": "He pulled a brilliant solution out of a hat."
+      },
+      "gap": "sacó de la manga"
+    },
+    {
+      "slug": "hacer-numeros",
+      "es": "hacer números",
+      "en": "to crunch the numbers",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Hemos hecho números y no nos llega para el viaje.",
+        "en": "We've done the sums and we can't afford the trip."
+      },
+      "gap": "hecho números"
+    },
+    {
+      "slug": "hacer-malabares",
+      "es": "hacer malabares",
+      "en": "to juggle (money, time)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Hago malabares para pagar el alquiler.",
+        "en": "I have to juggle things to pay the rent."
+      },
+      "gap": "hago malabares"
+    },
+    {
+      "slug": "estirar-el-dinero",
+      "es": "estirar el dinero",
+      "en": "to make money go further",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi abuela sabía estirar el dinero como nadie.",
+        "en": "My grandmother knew how to make money go further than anyone."
+      }
+    },
+    {
+      "slug": "tirar-para-adelante",
+      "es": "tirar para adelante",
+      "en": "to keep going (carry on)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Con lo que hay, hay que tirar para adelante.",
+        "en": "With what we have, we have to keep going."
+      }
+    },
+    {
+      "slug": "con-lo-puesto",
+      "es": "con lo puesto",
+      "en": "with only the clothes on your back",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llegaron a Cádiz con lo puesto.",
+        "en": "They arrived in Cádiz with only the clothes on their backs."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Con el asedio, el café va fatal. No sé cómo voy a pagar.",
+      "en": "With the siege, the café is doing badly. I don't know how I'll pay.",
+      "reply": {
+        "es": "Tú siempre te las apañas, ya lo verás.",
+        "en": "You always muddle through, you'll see."
+      },
+      "wrong": [
+        {
+          "es": "Tú siempre te las comes, que están ricas.",
+          "en": "You always eat them, they're tasty."
+        },
+        {
+          "es": "Tú siempre te las pones, que son bonitas.",
+          "en": "You always wear them, they're pretty."
+        }
+      ]
+    },
+    {
+      "es": "Eso espero. Llevo semanas haciendo malabares con las cuentas.",
+      "en": "I hope so. I've been juggling the accounts for weeks.",
+      "reply": {
+        "es": "¿Has hecho números para ver cuánto te falta?",
+        "en": "Have you done the sums to see how much you are short?"
+      },
+      "wrong": [
+        {
+          "es": "¿Has hecho la cama antes de salir de casa?",
+          "en": "Did you make the bed before leaving the house?"
+        },
+        {
+          "es": "¿Has hecho la compra en el mercado nuevo?",
+          "en": "Did you do the shopping at the new market?"
+        }
+      ]
+    },
+    {
+      "es": "Sí. Si vendo más cenas, puedo salir del paso este mes.",
+      "en": "Yes. If I sell more dinners, I can get out of the fix this month.",
+      "reply": {
+        "es": "Pues tú sabes estirar el dinero mejor que nadie.",
+        "en": "Well, you know how to make money go further than anyone."
+      },
+      "wrong": [
+        {
+          "es": "Pues tú sabes nadar en el mar mejor que nadie.",
+          "en": "Well, you know how to swim in the sea better than anyone."
+        },
+        {
+          "es": "Pues tú sabes cantar flamenco mejor que nadie.",
+          "en": "Well, you know how to sing flamenco better than anyone."
+        }
+      ]
+    },
+    {
+      "es": "Gracias. En Cádiz siempre hemos tenido que buscarnos la vida.",
+      "en": "Thanks. In Cádiz we've always had to fend for ourselves.",
+      "reply": {
+        "es": "Y siempre habéis sabido capear el temporal.",
+        "en": "And you've always known how to weather the storm."
+      },
+      "wrong": [
+        {
+          "es": "Y siempre habéis sabido pintar la fachada.",
+          "en": "And you've always known how to paint the front."
+        },
+        {
+          "es": "Y siempre habéis sabido cocinar el arroz.",
+          "en": "And you've always known how to cook the rice."
+        }
+      ]
+    }
+  ]
+}

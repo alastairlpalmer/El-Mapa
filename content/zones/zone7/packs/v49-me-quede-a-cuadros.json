@@ -1,0 +1,191 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v49-me-quede-a-cuadros",
+  "title": {
+    "es": "Me quedé a cuadros",
+    "en": "I was gobsmacked"
+  },
+  "place": "muelle",
+  "speaker": "hale",
+  "after": "z7.q1-reverso",
+  "words": [
+    {
+      "slug": "alucino",
+      "es": "¡alucino!",
+      "en": "I can't believe it!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Te han dado el puesto? ¡Alucino!",
+        "en": "They've given you the job? I can't believe it!"
+      }
+    },
+    {
+      "slug": "quien-lo-iba-a-decir",
+      "es": "¡quién lo iba a decir!",
+      "en": "who would have thought it!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tu hermano casado y con hijos, ¡quién lo iba a decir!",
+        "en": "Your brother married with kids, who would have thought it!"
+      }
+    },
+    {
+      "slug": "quedarse-helado",
+      "es": "quedarse helado",
+      "en": "to be frozen (with shock)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Al oír la noticia, me quedé helado.",
+        "en": "When I heard the news, I froze."
+      },
+      "gap": "quedé helado"
+    },
+    {
+      "slug": "no-salir-de-su-asombro",
+      "es": "no salir de su asombro",
+      "en": "to be unable to get over it",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Todavía no salgo de mi asombro.",
+        "en": "I still can't get over it."
+      },
+      "gap": "no salgo de mi asombro"
+    },
+    {
+      "slug": "boquiabierto",
+      "es": "boquiabierto",
+      "en": "open-mouthed",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Nos dejó a todos boquiabiertos con su discurso.",
+        "en": "He left us all open-mouthed with his speech."
+      },
+      "gap": "boquiabiertos"
+    },
+    {
+      "slug": "pasmado",
+      "es": "pasmado",
+      "en": "stunned",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Se quedó pasmado mirando el mar.",
+        "en": "He stood stunned looking at the sea."
+      }
+    },
+    {
+      "slug": "atonito",
+      "es": "atónito",
+      "en": "astonished",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "El público miraba atónito al mago.",
+        "en": "The audience watched the magician, astonished."
+      }
+    },
+    {
+      "slug": "estupefacto",
+      "es": "estupefacto",
+      "en": "dumbfounded",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Me dejó estupefacto con su respuesta.",
+        "en": "His answer left me dumbfounded."
+      }
+    },
+    {
+      "slug": "no-me-lo-esperaba",
+      "es": "no me lo esperaba",
+      "en": "I didn't see that coming",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Que se van a vivir a Australia? No me lo esperaba.",
+        "en": "They're moving to Australia? I didn't see that coming."
+      }
+    },
+    {
+      "slug": "dejar-de-piedra",
+      "es": "dejar de piedra",
+      "en": "to leave stunned",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "La noticia me dejó de piedra.",
+        "en": "The news left me stunned."
+      },
+      "gap": "dejó de piedra"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Hoy una señora me ha dado un beso en el muelle. ¡Sin conocerme!",
+      "en": "Today a lady kissed me on the quay. Without knowing me!",
+      "reply": {
+        "es": "¡Alucino! ¿Y usted qué hizo?",
+        "en": "I can't believe it! And what did you do?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué rico! ¿Y usted qué pidió?",
+          "en": "Delicious! And what did you order?"
+        },
+        {
+          "es": "¡Qué frío! ¿Y usted qué se puso?",
+          "en": "How cold! And what did you wear?"
+        }
+      ]
+    },
+    {
+      "es": "Nada. Me quedé helado, como una estatua.",
+      "en": "Nothing. I froze, like a statue.",
+      "reply": {
+        "es": "Normal. Yo también me habría quedado pasmado.",
+        "en": "Of course. I would have been stunned too."
+      },
+      "wrong": [
+        {
+          "es": "Normal. Yo también me habría comprado un sombrero.",
+          "en": "Of course. I would have bought a hat too."
+        },
+        {
+          "es": "Normal. Yo también me habría ido a Sevilla.",
+          "en": "Of course. I would have gone to Seville too."
+        }
+      ]
+    },
+    {
+      "es": "Luego me dijo que me confundió con su hijo. ¡Su hijo!",
+      "en": "Then she said she mistook me for her son. Her son!",
+      "reply": {
+        "es": "¡Quién lo iba a decir! ¿Se parece a usted?",
+        "en": "Who would have thought it! Does he look like you?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué bien huele! ¿Es pan recién hecho?",
+          "en": "It smells great! Is it freshly baked bread?"
+        },
+        {
+          "es": "¡Qué tarde es! ¿Cerramos la tienda?",
+          "en": "It's so late! Shall we close the shop?"
+        }
+      ]
+    },
+    {
+      "es": "Dice que es idéntico a mí. Todavía no salgo de mi asombro.",
+      "en": "She says he's identical to me. I still can't get over it.",
+      "reply": {
+        "es": "Yo tampoco, capitán. Me ha dejado estupefacto.",
+        "en": "Me neither, captain. It's left me dumbfounded."
+      },
+      "wrong": [
+        {
+          "es": "Yo tampoco, capitán. Me ha dejado las llaves.",
+          "en": "Me neither, captain. She's left me the keys."
+        },
+        {
+          "es": "Yo tampoco, capitán. Me ha dejado un pastel.",
+          "en": "Me neither, captain. She's left me a cake."
+        }
+      ]
+    }
+  ]
+}

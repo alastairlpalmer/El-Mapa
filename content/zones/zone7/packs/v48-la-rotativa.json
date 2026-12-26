@@ -1,0 +1,229 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v48-la-rotativa",
+  "title": {
+    "es": "La rotativa",
+    "en": "The printing press"
+  },
+  "place": "imprenta",
+  "speaker": "fermin",
+  "after": "z7.q3-imprenta",
+  "words": [
+    {
+      "slug": "corrector-de-pruebas",
+      "es": "el corrector de pruebas",
+      "en": "proofreader",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El corrector de pruebas no vio la errata del titular.",
+        "en": "The proofreader didn't spot the typo in the headline."
+      }
+    },
+    {
+      "slug": "panfleto",
+      "es": "el panfleto",
+      "en": "pamphlet (propaganda)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Repartían panfletos contra el gobierno.",
+        "en": "They were handing out pamphlets against the government."
+      },
+      "gap": "panfletos"
+    },
+    {
+      "slug": "fe-de-erratas",
+      "es": "la fe de erratas",
+      "en": "corrections notice",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mañana publicamos una fe de erratas.",
+        "en": "Tomorrow we publish a corrections notice."
+      }
+    },
+    {
+      "slug": "pie-de-foto",
+      "es": "el pie de foto",
+      "en": "caption",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El pie de foto tiene el nombre mal escrito.",
+        "en": "The caption has the name spelt wrong."
+      }
+    },
+    {
+      "slug": "hemeroteca",
+      "es": "la hemeroteca",
+      "en": "newspaper archive",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Busqué la noticia en la hemeroteca.",
+        "en": "I looked up the story in the newspaper archive."
+      }
+    },
+    {
+      "slug": "linea-editorial",
+      "es": "la línea editorial",
+      "en": "editorial line",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ese periódico ha cambiado de línea editorial.",
+        "en": "That newspaper has changed its editorial line."
+      }
+    },
+    {
+      "slug": "amarillismo",
+      "es": "el amarillismo",
+      "en": "gutter journalism",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esa revista vive del amarillismo.",
+        "en": "That magazine lives off gutter journalism."
+      }
+    },
+    {
+      "slug": "rotativa",
+      "es": "la rotativa",
+      "en": "rotary press",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La rotativa funciona toda la noche.",
+        "en": "The rotary press runs all night."
+      }
+    },
+    {
+      "slug": "maquetar",
+      "es": "maquetar",
+      "en": "to lay out (pages)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Tengo que maquetar la portada antes de las doce.",
+        "en": "I have to lay out the front page before twelve."
+      }
+    },
+    {
+      "slug": "plagio",
+      "es": "el plagio",
+      "en": "plagiarism",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El artículo era un plagio descarado.",
+        "en": "The article was blatant plagiarism."
+      }
+    },
+    {
+      "slug": "plagiar",
+      "es": "plagiar",
+      "en": "to plagiarise",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Le acusaron de plagiar una novela inglesa.",
+        "en": "They accused him of plagiarising an English novel."
+      }
+    },
+    {
+      "slug": "tipografo",
+      "es": "el tipógrafo",
+      "en": "typesetter",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El tipógrafo encontró tres errores en la página.",
+        "en": "The typesetter found three mistakes on the page."
+      }
+    },
+    {
+      "slug": "dejar-en-el-tintero",
+      "es": "dejar en el tintero",
+      "en": "to leave unsaid",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No quiero dejar nada en el tintero.",
+        "en": "I don't want to leave anything unsaid."
+      },
+      "gap": "dejar nada en el tintero"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Esta noche la rotativa no para! Mañana sale un número especial.",
+      "en": "Tonight the press won't stop! Tomorrow there's a special issue.",
+      "reply": {
+        "es": "¿Y ya está maquetada la portada?",
+        "en": "And is the front page laid out yet?"
+      },
+      "wrong": [
+        {
+          "es": "¿Y ya está fregada la cocina?",
+          "en": "And is the kitchen washed up yet?"
+        },
+        {
+          "es": "¿Y ya está regada la planta?",
+          "en": "And is the plant watered yet?"
+        }
+      ]
+    },
+    {
+      "es": "Casi. Pero el pie de foto de la página dos está mal.",
+      "en": "Nearly. But the caption on page two is wrong.",
+      "reply": {
+        "es": "Se lo digo al tipógrafo ahora mismo.",
+        "en": "I'll tell the typesetter right now."
+      },
+      "wrong": [
+        {
+          "es": "Se lo digo al panadero ahora mismo.",
+          "en": "I'll tell the baker right now."
+        },
+        {
+          "es": "Se lo digo a mi abuela ahora mismo.",
+          "en": "I'll tell my grandmother right now."
+        }
+      ]
+    },
+    {
+      "es": "Y el error de ayer... habrá que publicar una fe de erratas.",
+      "en": "And yesterday's mistake... we'll have to publish a corrections notice.",
+      "reply": {
+        "es": "Mejor eso que perder la confianza de los lectores.",
+        "en": "Better that than losing the readers’ trust."
+      },
+      "wrong": [
+        {
+          "es": "Mejor eso que perder el barco de las ocho.",
+          "en": "Better that than missing the eight o'clock boat."
+        },
+        {
+          "es": "Mejor eso que comer pescado todos los días.",
+          "en": "Better that than eating fish every day."
+        }
+      ]
+    },
+    {
+      "es": "Lo que de verdad defiendo con este periódico es una cosa.",
+      "en": "What I really stand for with this paper is one thing.",
+      "reply": {
+        "es": "Lo sé: contar la verdad sin dejar nada en el tintero.",
+        "en": "I know: telling the truth without leaving anything unsaid."
+      },
+      "wrong": [
+        {
+          "es": "Lo sé: comer sardinas sin quitarles las espinas.",
+          "en": "I know: eating sardines without taking the bones out."
+        },
+        {
+          "es": "Lo sé: bañarse en el mar sin mojarse el pelo.",
+          "en": "I know: swimming in the sea without getting your hair wet."
+        }
+      ]
+    }
+  ]
+}

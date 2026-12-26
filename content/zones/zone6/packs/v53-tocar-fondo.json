@@ -1,0 +1,217 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v53-tocar-fondo",
+  "title": {
+    "es": "Tocar fondo",
+    "en": "Hitting rock bottom"
+  },
+  "place": "archivo",
+  "speaker": "sofia",
+  "after": "z6.q4-si",
+  "words": [
+    {
+      "slug": "depresion",
+      "es": "la depresión",
+      "en": "depression",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi tío pasó una depresión después del divorcio.",
+        "en": "My uncle went through depression after the divorce."
+      }
+    },
+    {
+      "slug": "ir-al-psicologo",
+      "es": "ir al psicólogo",
+      "en": "to see a psychologist",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Desde que voy al psicólogo, estoy mucho mejor.",
+        "en": "Since I started seeing a psychologist, I'm much better."
+      },
+      "gap": "voy al psicólogo"
+    },
+    {
+      "slug": "ataque-de-ansiedad",
+      "es": "el ataque de ansiedad",
+      "en": "anxiety attack",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En el metro le dio un ataque de ansiedad.",
+        "en": "She had an anxiety attack on the metro."
+      }
+    },
+    {
+      "slug": "tocar-fondo",
+      "es": "tocar fondo",
+      "en": "to hit rock bottom",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Cuando tocó fondo, decidió pedir ayuda.",
+        "en": "When he hit rock bottom, he decided to ask for help."
+      },
+      "gap": "tocó fondo"
+    },
+    {
+      "slug": "somnifero",
+      "es": "el somnífero",
+      "en": "sleeping pill",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No quiero tomar un somnífero cada noche.",
+        "en": "I don't want to take a sleeping pill every night."
+      }
+    },
+    {
+      "slug": "ansiolitico",
+      "es": "el ansiolítico",
+      "en": "anti-anxiety pill",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El médico le recetó un ansiolítico suave.",
+        "en": "The doctor prescribed her a mild anti-anxiety pill."
+      }
+    },
+    {
+      "slug": "hacerse-un-chequeo",
+      "es": "hacerse un chequeo",
+      "en": "to have a check-up",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "A partir de los cincuenta, conviene hacerse un chequeo cada año.",
+        "en": "After fifty, it is wise to have a check-up every year."
+      }
+    },
+    {
+      "slug": "desmayarse",
+      "es": "desmayarse",
+      "en": "to faint",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Hacía tanto calor que una señora se desmayó.",
+        "en": "It was so hot that a lady fainted."
+      },
+      "gap": "desmayó"
+    },
+    {
+      "slug": "adiccion",
+      "es": "la adicción",
+      "en": "addiction",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La adicción al móvil es un problema serio.",
+        "en": "Phone addiction is a serious problem."
+      }
+    },
+    {
+      "slug": "desengancharse",
+      "es": "desengancharse",
+      "en": "to kick the habit",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Le costó dos años desengancharse del tabaco.",
+        "en": "It took him two years to kick the smoking habit."
+      }
+    },
+    {
+      "slug": "ludopatia",
+      "es": "la ludopatía",
+      "en": "gambling addiction",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La ludopatía destroza muchas familias.",
+        "en": "Gambling addiction destroys many families."
+      }
+    },
+    {
+      "slug": "mala-racha",
+      "es": "la mala racha",
+      "en": "bad patch",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Estoy pasando una mala racha en el trabajo.",
+        "en": "I'm going through a bad patch at work."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Últimamente no tienes buena cara. ¿Estás bien?",
+      "en": "You haven't looked well lately. Are you OK?",
+      "reply": {
+        "es": "No mucho. Estoy pasando una mala racha.",
+        "en": "Not really. I'm going through a bad patch."
+      },
+      "wrong": [
+        {
+          "es": "No mucho. Prefiero el café con leche.",
+          "en": "Not really. I prefer white coffee."
+        },
+        {
+          "es": "No mucho. El tren sale a las cinco.",
+          "en": "Not really. The train leaves at five."
+        }
+      ]
+    },
+    {
+      "es": "Vaya. ¿Duermes bien, por lo menos?",
+      "en": "Oh dear. Are you sleeping well, at least?",
+      "reply": {
+        "es": "Fatal. El médico quiere darme un somnífero.",
+        "en": "Terribly. The doctor wants to give me a sleeping pill."
+      },
+      "wrong": [
+        {
+          "es": "Fatal. Mi hermano quiere comprarse un piso.",
+          "en": "Terribly. My brother wants to buy a flat."
+        },
+        {
+          "es": "Fatal. La tienda no tiene mi talla.",
+          "en": "Terribly. The shop doesn't have my size."
+        }
+      ]
+    },
+    {
+      "es": "Yo pasé por algo parecido. Ir al psicólogo me ayudó mucho.",
+      "en": "I went through something similar. Seeing a psychologist helped me a lot.",
+      "reply": {
+        "es": "¿De verdad? A lo mejor pido cita. No quiero acabar con una depresión.",
+        "en": "Really? Maybe I'll book an appointment. I don't want to end up depressed."
+      },
+      "wrong": [
+        {
+          "es": "¿De verdad? A lo mejor pinto la cocina. No me gusta nada el blanco.",
+          "en": "Really? Maybe I'll paint the kitchen. I don't like white at all."
+        },
+        {
+          "es": "¿De verdad? A lo mejor me corto el pelo. Lo tengo larguísimo ya.",
+          "en": "Really? Maybe I'll get my hair cut. It's really long now."
+        }
+      ]
+    },
+    {
+      "es": "Hazlo. No hace falta tocar fondo para pedir ayuda.",
+      "en": "Do it. You don't need to hit rock bottom to ask for help.",
+      "reply": {
+        "es": "Tienes razón. Voy a ir al psicólogo esta semana.",
+        "en": "You're right. I'm going to see a psychologist this week."
+      },
+      "wrong": [
+        {
+          "es": "Tienes razón. Voy a ir a la playa esta semana.",
+          "en": "You're right. I'm going to go to the beach this week."
+        },
+        {
+          "es": "Tienes razón. Voy a comprar pan esta tarde.",
+          "en": "You're right. I'm going to buy bread this afternoon."
+        }
+      ]
+    }
+  ]
+}

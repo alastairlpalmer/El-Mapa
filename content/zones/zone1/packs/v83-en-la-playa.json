@@ -1,0 +1,198 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v83-en-la-playa",
+  "title": {
+    "es": "En la playa",
+    "en": "At the beach"
+  },
+  "place": "plaza",
+  "speaker": "lucia",
+  "after": "z1.boss-fiesta",
+  "words": [
+    {
+      "slug": "el-flotador",
+      "es": "el flotador",
+      "en": "rubber ring (for swimming)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi hermano pequeño nada con flotador.",
+        "en": "My little brother swims with a rubber ring."
+      }
+    },
+    {
+      "slug": "hacer-pie",
+      "es": "hacer pie",
+      "en": "to touch the bottom (in water)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Cuidado, Lucía, aquí no haces pie.",
+        "en": "Careful, Lucía, you can’t touch the bottom here."
+      },
+      "gap": "haces pie"
+    },
+    {
+      "slug": "el-cangrejo",
+      "es": "el cangrejo",
+      "en": "crab",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay un cangrejo debajo de la piedra.",
+        "en": "There’s a crab under the stone."
+      }
+    },
+    {
+      "slug": "nos-banamos",
+      "es": "¿nos bañamos?",
+      "en": "shall we go for a swim?",
+      "partOfSpeech": "chunk",
+      "alternatives": ["nos bañamos"],
+      "example": {
+        "es": "Hace mucho calor. ¿Nos bañamos?",
+        "en": "It’s very hot. Shall we go for a swim?"
+      },
+      "gap": "nos bañamos"
+    },
+    {
+      "slug": "meterse-en-el-agua",
+      "es": "meterse en el agua",
+      "en": "to get into the water",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No quiero meterme en el agua, está fría.",
+        "en": "I don’t want to get into the water, it’s cold."
+      },
+      "gap": "meterme en el agua"
+    },
+    {
+      "slug": "tirarse-al-agua",
+      "es": "tirarse al agua",
+      "en": "to jump into the water",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¡Vamos! Nos tiramos al agua a la de tres.",
+        "en": "Come on! We jump into the water on three."
+      },
+      "gap": "tiramos al agua"
+    },
+    {
+      "slug": "la-colchoneta",
+      "es": "la colchoneta",
+      "en": "lilo (inflatable mattress)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi colchoneta es azul y muy grande.",
+        "en": "My lilo is blue and very big."
+      }
+    },
+    {
+      "slug": "esta-helada",
+      "es": "¡está helada!",
+      "en": "it’s freezing! (the water)",
+      "partOfSpeech": "chunk",
+      "alternatives": ["está helada"],
+      "example": {
+        "es": "No me baño. ¡El agua está helada!",
+        "en": "I’m not going in. The water’s freezing!"
+      },
+      "gap": "está helada"
+    },
+    {
+      "slug": "el-salvavidas",
+      "es": "el salvavidas",
+      "en": "lifebuoy; life jacket",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El socorrista tiene un salvavidas naranja.",
+        "en": "The lifeguard has an orange lifebuoy."
+      }
+    },
+    {
+      "slug": "el-agua-esta-buenisima",
+      "es": "el agua está buenísima",
+      "en": "the water’s lovely",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Báñate, el agua está buenísima.",
+        "en": "Get in, the water’s lovely."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Qué calor! ¿Nos bañamos?",
+      "en": "So hot! Shall we go for a swim?",
+      "reply": {
+        "es": "¡Vale! ¿Llevas el flotador?",
+        "en": "OK! Have you got your rubber ring?"
+      },
+      "wrong": [
+        {
+          "es": "¡Vale! ¿Tienes una cebolla?",
+          "en": "OK! Have you got an onion?"
+        },
+        {
+          "es": "¡Vale! ¿Es tu cumpleaños?",
+          "en": "OK! Is it your birthday?"
+        }
+      ]
+    },
+    {
+      "es": "No, ya sé nadar. ¡Y tengo una colchoneta!",
+      "en": "No, I can swim now. And I’ve got a lilo!",
+      "reply": {
+        "es": "¡Qué bien! Yo también quiero subir.",
+        "en": "Great! I want to get on too."
+      },
+      "wrong": [
+        {
+          "es": "¡Qué bien! Yo tengo un gato.",
+          "en": "Great! I’ve got a cat."
+        },
+        {
+          "es": "¡Qué bien! El tren sale a las tres.",
+          "en": "Great! The train leaves at three."
+        }
+      ]
+    },
+    {
+      "es": "¡Ay! ¿Qué es eso en el agua? ¿Es un cangrejo?",
+      "en": "Oh! What’s that in the water? Is it a crab?",
+      "reply": {
+        "es": "No, es una bolsa de plástico.",
+        "en": "No, it’s a plastic bag."
+      },
+      "wrong": [
+        {
+          "es": "No, es mi tía de Valencia.",
+          "en": "No, it’s my aunt from Valencia."
+        },
+        {
+          "es": "No, es a las nueve en punto.",
+          "en": "No, it’s at nine o’clock sharp."
+        }
+      ]
+    },
+    {
+      "es": "¡Menos mal! Entonces, ¿cómo está el agua?",
+      "en": "Phew! So, how’s the water?",
+      "reply": {
+        "es": "¡Ven! El agua está buenísima.",
+        "en": "Come on! The water’s lovely."
+      },
+      "wrong": [
+        {
+          "es": "¡Ven! La cena está en la mesa.",
+          "en": "Come on! Dinner is on the table."
+        },
+        {
+          "es": "¡Ven! El autobús está aquí.",
+          "en": "Come on! The bus is here."
+        }
+      ]
+    }
+  ]
+}

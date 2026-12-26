@@ -1,0 +1,215 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v91-noches-largas",
+  "title": {
+    "es": "Noches largas",
+    "en": "Long nights"
+  },
+  "place": "colegio",
+  "speaker": "diego",
+  "after": "z4.q6-voces",
+  "words": [
+    {
+      "slug": "desvelarse",
+      "es": "desvelarse",
+      "en": "to lie awake",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me desvelé a las tres y ya no dormí.",
+        "en": "I woke at three and didn’t sleep again."
+      },
+      "gap": "desvelé"
+    },
+    {
+      "slug": "dar-vueltas-en-la-cama",
+      "es": "dar vueltas en la cama",
+      "en": "to toss and turn",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Estuve toda la noche dando vueltas en la cama.",
+        "en": "I spent all night tossing and turning."
+      },
+      "gap": "dando vueltas en la cama"
+    },
+    {
+      "slug": "el-sonambulo",
+      "es": "el sonámbulo",
+      "en": "sleepwalker",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi hermano era sonámbulo de pequeño.",
+        "en": "My brother was a sleepwalker as a child."
+      },
+      "gap": "sonámbulo"
+    },
+    {
+      "slug": "tener-el-sueno-ligero",
+      "es": "tener el sueño ligero",
+      "en": "to be a light sleeper",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tengo el sueño muy ligero, cualquier ruido me despierta.",
+        "en": "I’m a very light sleeper, any noise wakes me."
+      },
+      "gap": "Tengo el sueño muy ligero"
+    },
+    {
+      "slug": "dormir-a-pierna-suelta",
+      "es": "dormir a pierna suelta",
+      "en": "to sleep like a baby",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Después de la excursión dormí a pierna suelta.",
+        "en": "After the trip I slept like a baby."
+      },
+      "gap": "dormí a pierna suelta"
+    },
+    {
+      "slug": "caerse-de-sueno",
+      "es": "caerse de sueño",
+      "en": "to be dead on your feet",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me voy a la cama, que me caigo de sueño.",
+        "en": "I’m off to bed, I’m dead on my feet."
+      },
+      "gap": "caigo de sueño"
+    },
+    {
+      "slug": "la-funda-de-la-almohada",
+      "es": "la funda de la almohada",
+      "en": "pillowcase",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Cambia la funda de la almohada, por favor.",
+        "en": "Change the pillowcase, please."
+      }
+    },
+    {
+      "slug": "el-camison",
+      "es": "el camisón",
+      "en": "nightdress",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi abuela siempre dormía con camisón.",
+        "en": "My grandmother always slept in a nightdress."
+      }
+    },
+    {
+      "slug": "el-sueno-atrasado",
+      "es": "el sueño atrasado",
+      "en": "lost sleep",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este fin de semana voy a recuperar el sueño atrasado.",
+        "en": "This weekend I’m going to catch up on lost sleep."
+      }
+    },
+    {
+      "slug": "dormir-del-tiron",
+      "es": "dormir del tirón",
+      "en": "to sleep right through",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Anoche dormí del tirón, ocho horas.",
+        "en": "Last night I slept right through, eight hours."
+      },
+      "gap": "dormí del tirón"
+    },
+    {
+      "slug": "hablar-en-suenos",
+      "es": "hablar en sueños",
+      "en": "to talk in your sleep",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi marido habla en sueños.",
+        "en": "My husband talks in his sleep."
+      },
+      "gap": "habla en sueños"
+    },
+    {
+      "slug": "el-ronquido",
+      "es": "el ronquido",
+      "en": "snore",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Sus ronquidos se oyen desde el pasillo.",
+        "en": "His snores can be heard from the hall."
+      },
+      "gap": "ronquidos"
+    },
+    {
+      "slug": "los-tapones-para-los-oidos",
+      "es": "los tapones para los oídos",
+      "en": "earplugs",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Sin tapones para los oídos no puedo dormir.",
+        "en": "I can’t sleep without earplugs."
+      },
+      "gap": "tapones para los oídos"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Tienes mala cara. ¿Has dormido bien en el colegio?",
+      "en": "You don’t look well. Did you sleep well at the college?",
+      "reply": {
+        "es": "No mucho. Me desvelé a las cuatro.",
+        "en": "Not much. I woke at four and couldn’t sleep."
+      },
+      "wrong": [
+        {
+          "es": "No mucho. Me compré un sombrero.",
+          "en": "Not much. I bought a hat."
+        },
+        {
+          "es": "No mucho. Me gusta el chocolate.",
+          "en": "Not much. I like chocolate."
+        }
+      ]
+    },
+    {
+      "es": "Las campanas suenan muy pronto aquí. ¿Tuviste alguna pesadilla?",
+      "en": "The bells ring very early here. Did you have a nightmare?",
+      "reply": {
+        "es": "No, pero tengo el sueño muy ligero y oigo todo.",
+        "en": "No, but I’m a very light sleeper and I hear everything."
+      },
+      "wrong": [
+        {
+          "es": "No, pero tengo el pelo muy largo y lo lavo todo.",
+          "en": "No, but I have very long hair and wash it all."
+        },
+        {
+          "es": "No, pero tengo la casa muy lejos y lo pago todo.",
+          "en": "No, but my house is very far and I pay for everything."
+        }
+      ]
+    },
+    {
+      "es": "Esta noche te doy una manta más y una celda tranquila.",
+      "en": "Tonight I’ll give you an extra blanket and a quiet cell.",
+      "reply": {
+        "es": "Gracias. Hoy seguro que me caigo de sueño.",
+        "en": "Thanks. Today I’ll surely be dead on my feet."
+      },
+      "wrong": [
+        {
+          "es": "Gracias. Hoy seguro que me caigo de la bici.",
+          "en": "Thanks. Today I’ll surely fall off my bike."
+        },
+        {
+          "es": "Gracias. Hoy seguro que me como una pizza.",
+          "en": "Thanks. Today I’ll surely eat a pizza."
+        }
+      ]
+    }
+  ]
+}

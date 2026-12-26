@@ -1,0 +1,176 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v67-al-telefono",
+  "title": {
+    "es": "Al teléfono",
+    "en": "On the phone"
+  },
+  "place": "galeria",
+  "speaker": "ines",
+  "after": "z4.q2-tlatelolco",
+  "words": [
+    {
+      "slug": "descolgar",
+      "es": "descolgar",
+      "en": "to pick up (the phone)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Llamé tres veces y nadie descolgó.",
+        "en": "I called three times and nobody picked up."
+      },
+      "gap": "descolgó"
+    },
+    {
+      "slug": "colgar-el-telefono",
+      "es": "colgar el teléfono",
+      "en": "to hang up",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No me cuelgues el teléfono, por favor.",
+        "en": "Don’t hang up on me, please."
+      },
+      "gap": "cuelgues el teléfono"
+    },
+    {
+      "slug": "no-se-te-oye",
+      "es": "no se te oye",
+      "en": "I can’t hear you (on the phone)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No se te oye nada, hay mucho ruido.",
+        "en": "I can’t hear you at all, there’s a lot of noise."
+      }
+    },
+    {
+      "slug": "poner-el-altavoz",
+      "es": "poner el altavoz",
+      "en": "to put on speaker",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Voy a poner el altavoz para que te oiga mi madre.",
+        "en": "I’ll put you on speaker so my mum can hear you."
+      }
+    },
+    {
+      "slug": "equivocarse-de-numero",
+      "es": "equivocarse de número",
+      "en": "to dial the wrong number",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Perdone, me he equivocado de número.",
+        "en": "Sorry, I’ve dialled the wrong number."
+      },
+      "gap": "equivocado de número"
+    },
+    {
+      "slug": "la-pantalla-rota",
+      "es": "la pantalla rota",
+      "en": "cracked screen",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Llevo un mes con la pantalla rota.",
+        "en": "I’ve had a cracked screen for a month."
+      }
+    },
+    {
+      "slug": "quedarse-sin-saldo",
+      "es": "quedarse sin saldo",
+      "en": "to run out of credit",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me he quedado sin saldo, ¿me dejas el móvil?",
+        "en": "I’ve run out of credit, can I use your phone?"
+      },
+      "gap": "quedado sin saldo"
+    },
+    {
+      "slug": "recargar-el-movil",
+      "es": "recargar el móvil",
+      "en": "to top up your phone",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tengo que recargar el móvil antes del viaje.",
+        "en": "I need to top up my phone before the trip."
+      }
+    },
+    {
+      "slug": "poner-el-movil-en-silencio",
+      "es": "poner el móvil en silencio",
+      "en": "to put your phone on silent",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Pon el móvil en silencio en el cine.",
+        "en": "Put your phone on silent in the cinema."
+      },
+      "gap": "Pon el móvil en silencio"
+    },
+    {
+      "slug": "hacer-una-videollamada",
+      "es": "hacer una videollamada",
+      "en": "to make a video call",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Los domingos hago una videollamada con mis padres.",
+        "en": "On Sundays I video call my parents."
+      },
+      "gap": "hago una videollamada"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Diga? ¿Hola? No se te oye bien.",
+      "en": "Hello? Hello? I can’t hear you well.",
+      "reply": {
+        "es": "Perdona, estoy en el metro. ¿Te hago una videollamada luego?",
+        "en": "Sorry, I’m on the underground. Shall I video call you later?"
+      },
+      "wrong": [
+        {
+          "es": "Perdona, estoy en el metro. ¿Te traigo un regalo luego?",
+          "en": "Sorry, I’m on the underground. Shall I bring you a present later?"
+        },
+        {
+          "es": "Perdona, estoy en el metro. ¿Te preparo la cena luego?",
+          "en": "Sorry, I’m on the underground. Shall I make you dinner later?"
+        }
+      ]
+    },
+    {
+      "es": "¡Por fin! Te he llamado tres veces y nadie respondía.",
+      "en": "At last! I’ve called you three times and nobody answered.",
+      "reply": {
+        "es": "Lo siento, tengo el móvil con la pantalla rota.",
+        "en": "Sorry, my phone has a cracked screen."
+      },
+      "wrong": [
+        {
+          "es": "Lo siento, tengo la casa con la puerta verde.",
+          "en": "Sorry, my house has a green door."
+        },
+        {
+          "es": "Lo siento, tengo el coche con el depósito lleno.",
+          "en": "Sorry, my car has a full tank."
+        }
+      ]
+    },
+    {
+      "es": "Vale. Mañana a las diez en el museo, ¿de acuerdo?",
+      "en": "OK. Tomorrow at ten at the museum, all right?",
+      "reply": {
+        "es": "Perfecto. Te dejo, que me he quedado sin saldo.",
+        "en": "Perfect. I’ll go, I’ve run out of credit."
+      },
+      "wrong": [
+        {
+          "es": "Perfecto. Te dejo, que se me ha quemado la tortilla.",
+          "en": "Perfect. I’ll go, my omelette has burnt."
+        },
+        {
+          "es": "Perfecto. Te dejo, que se me escapa el autobús.",
+          "en": "Perfect. I’ll go, I’m about to miss the bus."
+        }
+      ]
+    }
+  ]
+}

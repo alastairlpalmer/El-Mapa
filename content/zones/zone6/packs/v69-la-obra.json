@@ -1,0 +1,219 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v69-la-obra",
+  "title": {
+    "es": "Estamos de obras",
+    "en": "We have the builders in"
+  },
+  "place": "archivo",
+  "speaker": "rosa",
+  "after": "z6.boss-directo",
+  "words": [
+    {
+      "slug": "reforma-integral",
+      "es": "la reforma integral",
+      "en": "complete renovation",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Le hemos hecho una reforma integral al piso.",
+        "en": "We have done a complete renovation of the flat."
+      }
+    },
+    {
+      "slug": "mano-de-obra",
+      "es": "la mano de obra",
+      "en": "labour (cost of work)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lo más caro es la mano de obra, no el material.",
+        "en": "The most expensive part is the labour, not the materials."
+      }
+    },
+    {
+      "slug": "albanil",
+      "es": "el albañil",
+      "en": "builder (bricklayer)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El albañil viene mañana a las ocho.",
+        "en": "The builder is coming tomorrow at eight."
+      }
+    },
+    {
+      "slug": "pedir-presupuesto",
+      "es": "pedir presupuesto",
+      "en": "to ask for a quote",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Antes de decidir, pide presupuesto a tres empresas.",
+        "en": "Before you decide, ask three firms for a quote."
+      },
+      "gap": "pide presupuesto"
+    },
+    {
+      "slug": "gotele",
+      "es": "el gotelé",
+      "en": "stippled wall finish",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lo primero que hicimos fue quitar el gotelé.",
+        "en": "The first thing we did was remove the stippled finish."
+      }
+    },
+    {
+      "slug": "alicatar",
+      "es": "alicatar",
+      "en": "to tile",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Han alicatado la cocina hasta el techo.",
+        "en": "They have tiled the kitchen up to the ceiling."
+      },
+      "gap": "alicatado"
+    },
+    {
+      "slug": "tuberia",
+      "es": "la tubería",
+      "en": "pipe",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Se ha roto una tubería y hay agua por todas partes.",
+        "en": "A pipe has burst and there is water everywhere."
+      }
+    },
+    {
+      "slug": "mancha-de-humedad",
+      "es": "la mancha de humedad",
+      "en": "damp patch",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ha salido una mancha de humedad en el techo.",
+        "en": "A damp patch has appeared on the ceiling."
+      }
+    },
+    {
+      "slug": "lijar",
+      "es": "lijar",
+      "en": "to sand (down)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Hay que lijar la puerta antes de pintarla.",
+        "en": "You have to sand the door before painting it."
+      }
+    },
+    {
+      "slug": "saltar-los-plomos",
+      "es": "saltar los plomos",
+      "en": "to trip the fuses",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Si enchufas el horno y la plancha, saltan los plomos.",
+        "en": "If you plug in the oven and the iron, the fuses trip."
+      },
+      "gap": "saltan los plomos"
+    },
+    {
+      "slug": "chapuzas",
+      "es": "el chapuzas",
+      "en": "botcher (bad workman)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El fontanero era un chapuzas y ahora gotea todo.",
+        "en": "The plumber was a botcher and now everything drips."
+      },
+      "gap": "chapuzas"
+    },
+    {
+      "slug": "desague",
+      "es": "el desagüe",
+      "en": "drain",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El desagüe de la ducha está atascado.",
+        "en": "The shower drain is blocked."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Qué desastre de casa! Tengo una mancha de humedad enorme en el salón.",
+      "en": "My house is a disaster! I've got a huge damp patch in the living room.",
+      "reply": {
+        "es": "A lo mejor es una tubería rota. ¿Has llamado a alguien?",
+        "en": "Maybe it's a broken pipe. Have you called anyone?"
+      },
+      "wrong": [
+        {
+          "es": "A lo mejor es una película vieja. ¿La has visto?",
+          "en": "Maybe it's an old film. Have you seen it?"
+        },
+        {
+          "es": "A lo mejor es una tienda nueva. ¿Has entrado?",
+          "en": "Maybe it's a new shop. Have you been in?"
+        }
+      ]
+    },
+    {
+      "es": "Vino un fontanero, pero era un chapuzas. ¡Ahora está peor!",
+      "en": "A plumber came, but he was a botcher. Now it is worse!",
+      "reply": {
+        "es": "Pues pide presupuesto a una empresa seria.",
+        "en": "Then ask a proper firm for a quote."
+      },
+      "wrong": [
+        {
+          "es": "Pues pide la cuenta y vámonos a casa.",
+          "en": "Then ask for the bill and let's go home."
+        },
+        {
+          "es": "Pues pide una ración de calamares.",
+          "en": "Then order a plate of squid."
+        }
+      ]
+    },
+    {
+      "es": "Sí, y de paso quiero quitar el gotelé de todas las paredes.",
+      "en": "Yes, and while I am at it I want to remove the stippling from all the walls.",
+      "reply": {
+        "es": "Buena idea, pero la mano de obra es cara.",
+        "en": "Good idea, but the labour is expensive."
+      },
+      "wrong": [
+        {
+          "es": "Buena idea, pero el autobús va muy lleno.",
+          "en": "Good idea, but the bus is very full."
+        },
+        {
+          "es": "Buena idea, pero la playa está muy lejos.",
+          "en": "Good idea, but the beach is very far."
+        }
+      ]
+    },
+    {
+      "es": "Y encima esta mañana se ha ido la luz otra vez.",
+      "en": "And on top of that the power went off again this morning.",
+      "reply": {
+        "es": "Será que saltan los plomos con tantos aparatos.",
+        "en": "It must be the fuses tripping with so many appliances."
+      },
+      "wrong": [
+        {
+          "es": "Será que salen los niños del colegio a las cinco.",
+          "en": "It must be the kids coming out of school at five."
+        },
+        {
+          "es": "Será que suben los precios del pan en verano.",
+          "en": "It must be bread prices going up in summer."
+        }
+      ]
+    }
+  ]
+}

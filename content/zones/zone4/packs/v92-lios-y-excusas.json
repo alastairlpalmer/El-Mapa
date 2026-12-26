@@ -1,0 +1,190 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v92-lios-y-excusas",
+  "title": {
+    "es": "Líos y excusas",
+    "en": "Rows and excuses"
+  },
+  "place": "tlatelolco",
+  "speaker": "yaotl",
+  "after": "z4.q6-voces",
+  "words": [
+    {
+      "slug": "la-excusa",
+      "es": "la excusa",
+      "en": "excuse",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Siempre tiene una excusa para no venir.",
+        "en": "He always has an excuse not to come."
+      }
+    },
+    {
+      "slug": "el-pretexto",
+      "es": "el pretexto",
+      "en": "pretext",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Usó el trabajo como pretexto para irse pronto.",
+        "en": "He used work as a pretext to leave early."
+      }
+    },
+    {
+      "slug": "la-sospecha",
+      "es": "la sospecha",
+      "en": "suspicion",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo la sospecha de que nos mienten.",
+        "en": "I have a suspicion they’re lying to us."
+      }
+    },
+    {
+      "slug": "la-confusion",
+      "es": "la confusión",
+      "en": "mix-up",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ha sido una confusión, el pedido era para otra mesa.",
+        "en": "It was a mix-up, the order was for another table."
+      }
+    },
+    {
+      "slug": "la-pelea",
+      "es": "la pelea",
+      "en": "fight",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hubo una pelea a la salida del bar.",
+        "en": "There was a fight outside the bar."
+      }
+    },
+    {
+      "slug": "dejar-de-hablarse",
+      "es": "dejar de hablarse",
+      "en": "to stop speaking to each other",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mis tíos dejaron de hablarse hace diez años.",
+        "en": "My aunt and uncle stopped speaking ten years ago."
+      },
+      "gap": "dejaron de hablarse"
+    },
+    {
+      "slug": "la-reconciliacion",
+      "es": "la reconciliación",
+      "en": "reconciliation",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La reconciliación llegó en la boda de su hija.",
+        "en": "The reconciliation came at their daughter’s wedding."
+      }
+    },
+    {
+      "slug": "caer-gordo",
+      "es": "caer gordo",
+      "en": "to really get on your nerves",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ese presentador me cae gordo.",
+        "en": "That presenter really gets on my nerves."
+      },
+      "gap": "cae gordo"
+    },
+    {
+      "slug": "coger-mania",
+      "es": "coger manía",
+      "en": "to take a dislike",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El profesor me ha cogido manía.",
+        "en": "The teacher has taken a dislike to me."
+      },
+      "gap": "cogido manía"
+    },
+    {
+      "slug": "la-tirria",
+      "es": "la tirria",
+      "en": "strong dislike",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Le tiene tirria a su cuñado.",
+        "en": "He has a grudge against his brother-in-law."
+      }
+    },
+    {
+      "slug": "el-mosqueo",
+      "es": "el mosqueo",
+      "en": "annoyance",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Se le pasó el mosqueo después de comer.",
+        "en": "His annoyance passed after lunch."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Sabes? Mi vecino y yo hemos dejado de hablarnos.",
+      "en": "You know what? My neighbour and I have stopped talking.",
+      "reply": {
+        "es": "¡Vaya! ¿Ha habido alguna pelea?",
+        "en": "Oh no! Has there been a fight?"
+      },
+      "wrong": [
+        {
+          "es": "¡Vaya! ¿Ha habido algún partido?",
+          "en": "Oh no! Has there been a match?"
+        },
+        {
+          "es": "¡Vaya! ¿Ha habido alguna boda?",
+          "en": "Oh no! Has there been a wedding?"
+        }
+      ]
+    },
+    {
+      "es": "Más o menos. Dice que le robé un pavo, pero fue una confusión.",
+      "en": "Sort of. He says I stole a turkey, but it was a mix-up.",
+      "reply": {
+        "es": "Y ahora le tiene tirria a todo tu puesto.",
+        "en": "And now he has a grudge against your whole stall."
+      },
+      "wrong": [
+        {
+          "es": "Y ahora le tiene miedo a todo tu perro.",
+          "en": "And now he’s afraid of your whole dog."
+        },
+        {
+          "es": "Y ahora le tiene ganas a toda tu comida.",
+          "en": "And now he fancies all your food."
+        }
+      ]
+    },
+    {
+      "es": "Exacto. ¿Qué hago? ¿Le regalo un pavo?",
+      "en": "Exactly. What do I do? Do I give him a turkey?",
+      "reply": {
+        "es": "Buena idea. Así se le pasa el mosqueo.",
+        "en": "Good idea. That way his annoyance will pass."
+      },
+      "wrong": [
+        {
+          "es": "Buena idea. Así se le pasa el invierno.",
+          "en": "Good idea. That way his winter will pass."
+        },
+        {
+          "es": "Buena idea. Así se le pasa el autobús.",
+          "en": "Good idea. That way his bus will pass."
+        }
+      ]
+    }
+  ]
+}

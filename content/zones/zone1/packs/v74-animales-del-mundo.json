@@ -1,0 +1,221 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v74-animales-del-mundo",
+  "title": {
+    "es": "Animales del mundo",
+    "en": "Animals of the world"
+  },
+  "place": "plaza",
+  "speaker": "lucia",
+  "after": "z1.q3-llave",
+  "words": [
+    {
+      "slug": "el-pollito",
+      "es": "el pollito",
+      "en": "chick",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La gallina tiene seis pollitos.",
+        "en": "The hen has six chicks."
+      },
+      "gap": "pollitos"
+    },
+    {
+      "slug": "la-jirafa",
+      "es": "la jirafa",
+      "en": "giraffe",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La jirafa tiene el cuello muy largo.",
+        "en": "The giraffe has a very long neck."
+      }
+    },
+    {
+      "slug": "el-tigre",
+      "es": "el tigre",
+      "en": "tiger",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El tigre es naranja y negro.",
+        "en": "The tiger is orange and black."
+      }
+    },
+    {
+      "slug": "el-delfin",
+      "es": "el delfín",
+      "en": "dolphin",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En el mar vemos un delfín.",
+        "en": "We see a dolphin in the sea."
+      }
+    },
+    {
+      "slug": "la-ballena",
+      "es": "la ballena",
+      "en": "whale",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La ballena es un animal muy grande.",
+        "en": "The whale is a very big animal."
+      }
+    },
+    {
+      "slug": "el-tiburon",
+      "es": "el tiburón",
+      "en": "shark",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Hay tiburones en esta playa?",
+        "en": "Are there sharks on this beach?"
+      },
+      "gap": "tiburones"
+    },
+    {
+      "slug": "la-foca",
+      "es": "la foca",
+      "en": "seal (animal)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La foca nada muy rápido.",
+        "en": "The seal swims very fast."
+      }
+    },
+    {
+      "slug": "el-cocodrilo",
+      "es": "el cocodrilo",
+      "en": "crocodile",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El cocodrilo tiene muchos dientes.",
+        "en": "The crocodile has a lot of teeth."
+      }
+    },
+    {
+      "slug": "el-pinguino",
+      "es": "el pingüino",
+      "en": "penguin",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El pingüino no puede volar.",
+        "en": "The penguin can’t fly."
+      }
+    },
+    {
+      "slug": "la-cebra",
+      "es": "la cebra",
+      "en": "zebra",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La cebra es blanca y negra.",
+        "en": "The zebra is black and white."
+      }
+    },
+    {
+      "slug": "el-canguro",
+      "es": "el canguro",
+      "en": "kangaroo",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El canguro es de Australia.",
+        "en": "The kangaroo comes from Australia."
+      }
+    },
+    {
+      "slug": "el-zoo",
+      "es": "el zoo",
+      "en": "zoo",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El domingo vamos al zoo de Madrid.",
+        "en": "On Sunday we’re going to Madrid Zoo."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Mira mi libro de animales. ¿Cuál te gusta más?",
+      "en": "Look at my animal book. Which one do you like best?",
+      "reply": {
+        "es": "Me gusta mucho el delfín.",
+        "en": "I really like the dolphin."
+      },
+      "wrong": [
+        {
+          "es": "Me gusta mucho el jamón.",
+          "en": "I really like ham."
+        },
+        {
+          "es": "Son las cuatro y cuarto.",
+          "en": "It’s quarter past four."
+        }
+      ]
+    },
+    {
+      "es": "A mí me encanta la jirafa. ¡Tiene el cuello muy largo!",
+      "en": "I love the giraffe. It has a very long neck!",
+      "reply": {
+        "es": "Sí, y el tigre es muy bonito.",
+        "en": "Yes, and the tiger is very pretty."
+      },
+      "wrong": [
+        {
+          "es": "Sí, y la farmacia está cerca.",
+          "en": "Yes, and the chemist’s is near."
+        },
+        {
+          "es": "Sí, y mañana es domingo.",
+          "en": "Yes, and tomorrow is Sunday."
+        }
+      ]
+    },
+    {
+      "es": "¿Sabes? En el zoo de Madrid hay un cocodrilo muy grande.",
+      "en": "You know what? In Madrid Zoo there’s a very big crocodile.",
+      "reply": {
+        "es": "¿De verdad? ¡Qué miedo!",
+        "en": "Really? How scary!"
+      },
+      "wrong": [
+        {
+          "es": "¿De verdad? ¿Tu madre es profesora?",
+          "en": "Really? Is your mother a teacher?"
+        },
+        {
+          "es": "¿De verdad? Son las tres.",
+          "en": "Really? It’s three o’clock."
+        }
+      ]
+    },
+    {
+      "es": "¡Y hay focas y pingüinos! ¿Vamos un día?",
+      "en": "And there are seals and penguins! Shall we go one day?",
+      "reply": {
+        "es": "¡Vale! Me encanta el zoo.",
+        "en": "OK! I love the zoo."
+      },
+      "wrong": [
+        {
+          "es": "¡Vale! Me encanta el queso.",
+          "en": "OK! I love cheese."
+        },
+        {
+          "es": "¡Vale! Me encanta el otoño.",
+          "en": "OK! I love autumn."
+        }
+      ]
+    }
+  ]
+}

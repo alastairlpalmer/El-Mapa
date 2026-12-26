@@ -1,0 +1,209 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v110-en-la-consulta",
+  "title": {
+    "es": "En la consulta",
+    "en": "At the clinic"
+  },
+  "place": "leon",
+  "speaker": "elena",
+  "after": "z2.q5-plan",
+  "words": [
+    {
+      "slug": "tener-nauseas",
+      "es": "tener náuseas",
+      "en": "to feel sick (nausea)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Tengo náuseas desde esta mañana.",
+        "en": "I’ve felt sick since this morning."
+      },
+      "gap": "tengo náuseas"
+    },
+    {
+      "slug": "me-mareo",
+      "es": "me mareo",
+      "en": "I get travel-sick",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En el autobús siempre me mareo.",
+        "en": "I always get travel-sick on the bus."
+      }
+    },
+    {
+      "slug": "higado",
+      "es": "el hígado",
+      "en": "liver",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Beber tanto es malo para el hígado.",
+        "en": "Drinking so much is bad for your liver."
+      }
+    },
+    {
+      "slug": "sarpullido",
+      "es": "el sarpullido",
+      "en": "rash",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me ha salido un sarpullido en el brazo.",
+        "en": "I’ve come out in a rash on my arm."
+      }
+    },
+    {
+      "slug": "romperse-una-pierna",
+      "es": "romperse una pierna",
+      "en": "to break a leg",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi primo se rompió una pierna esquiando.",
+        "en": "My cousin broke a leg skiing."
+      },
+      "gap": "se rompió una pierna"
+    },
+    {
+      "slug": "muletas",
+      "es": "las muletas",
+      "en": "crutches",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tiene que andar con muletas un mes.",
+        "en": "He has to walk on crutches for a month."
+      },
+      "gap": "muletas"
+    },
+    {
+      "slug": "silla-de-ruedas",
+      "es": "la silla de ruedas",
+      "en": "wheelchair",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi abuelo va en silla de ruedas.",
+        "en": "My grandad uses a wheelchair."
+      }
+    },
+    {
+      "slug": "empaste",
+      "es": "el empaste",
+      "en": "filling (in a tooth)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El dentista me ha hecho un empaste.",
+        "en": "The dentist has given me a filling."
+      }
+    },
+    {
+      "slug": "oculista",
+      "es": "el oculista",
+      "en": "eye doctor",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Veo mal de lejos. Voy al oculista.",
+        "en": "I can’t see well at a distance. I’m going to the eye doctor."
+      }
+    },
+    {
+      "slug": "enfermera",
+      "es": "la enfermera",
+      "en": "nurse (woman)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "A man is el enfermero.",
+      "example": {
+        "es": "La enfermera me ha tomado la tensión.",
+        "en": "The nurse took my blood pressure."
+      }
+    },
+    {
+      "slug": "es-grave",
+      "es": "¿es grave?",
+      "en": "is it serious?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me duele mucho. ¿Es grave?",
+        "en": "It really hurts. Is it serious?"
+      },
+      "gap": "es grave"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Buenas tardes. ¿Qué te pasa?",
+      "en": "Good afternoon. What’s the matter?",
+      "reply": {
+        "es": "Me ha salido un sarpullido en el cuello.",
+        "en": "I’ve come out in a rash on my neck."
+      },
+      "wrong": [
+        {
+          "es": "Me ha salido un trabajo en Madrid.",
+          "en": "I’ve got a job in Madrid."
+        },
+        {
+          "es": "Me ha tocado un premio en la feria.",
+          "en": "I won a prize at the fair."
+        }
+      ]
+    },
+    {
+      "es": "A ver… ¿Te pica? ¿Tienes también náuseas o fiebre?",
+      "en": "Let’s see… Does it itch? Have you also got nausea or a temperature?",
+      "reply": {
+        "es": "Me pica mucho, pero no tengo náuseas.",
+        "en": "It itches a lot, but I don’t feel sick."
+      },
+      "wrong": [
+        {
+          "es": "Me gusta mucho, pero no tengo dinero.",
+          "en": "I like it a lot, but I haven’t got money."
+        },
+        {
+          "es": "Me queda bien, pero no tengo tiempo.",
+          "en": "It fits me, but I haven’t got time."
+        }
+      ]
+    },
+    {
+      "es": "Seguro que es por el sol o por una planta. No es del hígado.",
+      "en": "I’m sure it’s the sun or a plant. It isn’t your liver.",
+      "reply": {
+        "es": "¿Es grave?",
+        "en": "Is it serious?"
+      },
+      "wrong": [
+        {
+          "es": "¿Es tuyo?",
+          "en": "Is it yours?"
+        },
+        {
+          "es": "¿Es gratis?",
+          "en": "Is it free?"
+        }
+      ]
+    },
+    {
+      "es": "No. Con esta crema, en tres días se te va. ¿Algo más?",
+      "en": "No. With this cream, it’ll go in three days. Anything else?",
+      "reply": {
+        "es": "Sí, que en el autobús me mareo.",
+        "en": "Yes, I get travel-sick on the bus."
+      },
+      "wrong": [
+        {
+          "es": "Sí, que en el museo hay cola.",
+          "en": "Yes, there’s a queue at the museum."
+        },
+        {
+          "es": "Sí, que en la tienda hay rebajas.",
+          "en": "Yes, there’s a sale on at the shop."
+        }
+      ]
+    }
+  ]
+}

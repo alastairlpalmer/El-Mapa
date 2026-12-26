@@ -1,0 +1,213 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v61-cocinar-en-casa",
+  "title": {
+    "es": "Cocinar en casa",
+    "en": "Cooking at home"
+  },
+  "place": "tlatelolco",
+  "speaker": "yaotl",
+  "after": "z4.q2-tlatelolco",
+  "words": [
+    {
+      "slug": "sazonar",
+      "es": "sazonar",
+      "en": "to season (food)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Sazona la carne antes de meterla en el horno.",
+        "en": "Season the meat before you put it in the oven."
+      },
+      "gap": "Sazona"
+    },
+    {
+      "slug": "el-chorro",
+      "es": "el chorro",
+      "en": "splash (of liquid)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Echa un chorro de aceite a la sartén.",
+        "en": "Pour a splash of oil into the frying pan."
+      }
+    },
+    {
+      "slug": "el-cucharon",
+      "es": "el cucharón",
+      "en": "ladle",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Sirve la sopa con el cucharón.",
+        "en": "Serve the soup with the ladle."
+      }
+    },
+    {
+      "slug": "el-tarro",
+      "es": "el tarro",
+      "en": "glass jar",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Guardo el café en un tarro de cristal.",
+        "en": "I keep the coffee in a glass jar."
+      }
+    },
+    {
+      "slug": "precalentar",
+      "es": "precalentar",
+      "en": "to preheat",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Precalienta el horno diez minutos.",
+        "en": "Preheat the oven for ten minutes."
+      },
+      "gap": "Precalienta"
+    },
+    {
+      "slug": "untar",
+      "es": "untar",
+      "en": "to spread (on bread)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Unta el pan con un poco de tomate.",
+        "en": "Spread a little tomato on the bread."
+      },
+      "gap": "Unta"
+    },
+    {
+      "slug": "empanar",
+      "es": "empanar",
+      "en": "to coat in breadcrumbs",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Empana los filetes con huevo y pan rallado.",
+        "en": "Coat the steaks in egg and breadcrumbs."
+      },
+      "gap": "Empana"
+    },
+    {
+      "slug": "las-tijeras-de-cocina",
+      "es": "las tijeras de cocina",
+      "en": "kitchen scissors",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Corta el pollo con las tijeras de cocina.",
+        "en": "Cut the chicken with the kitchen scissors."
+      }
+    },
+    {
+      "slug": "el-papel-film",
+      "es": "el papel film",
+      "en": "cling film",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tapa el bol con papel film.",
+        "en": "Cover the bowl with cling film."
+      }
+    },
+    {
+      "slug": "triturar",
+      "es": "triturar",
+      "en": "to blend",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Tritura las verduras para hacer una crema.",
+        "en": "Blend the vegetables to make a soup."
+      },
+      "gap": "Tritura"
+    },
+    {
+      "slug": "la-rodaja",
+      "es": "la rodaja",
+      "en": "slice (round)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Corta el tomate en rodajas finas.",
+        "en": "Cut the tomato into thin slices."
+      },
+      "gap": "rodajas"
+    },
+    {
+      "slug": "el-relleno",
+      "es": "el relleno",
+      "en": "filling",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El relleno de las empanadillas es de atún.",
+        "en": "The filling of the pasties is tuna."
+      }
+    },
+    {
+      "slug": "espolvorear",
+      "es": "espolvorear",
+      "en": "to sprinkle",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Espolvorea un poco de azúcar por encima.",
+        "en": "Sprinkle a bit of sugar on top."
+      },
+      "gap": "Espolvorea"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Hoy cocino yo. ¿Me ayudas con las tortillas de maíz?",
+      "en": "I’m cooking today. Will you help me with the corn tortillas?",
+      "reply": {
+        "es": "Claro. ¿Hay que espolvorear un poco de sal?",
+        "en": "Sure. Do we need to sprinkle a bit of salt?"
+      },
+      "wrong": [
+        {
+          "es": "Claro. ¿Hay que llamar a un taxi?",
+          "en": "Sure. Do we need to call a taxi?"
+        },
+        {
+          "es": "Claro. ¿Hay que pagar la entrada?",
+          "en": "Sure. Do we need to pay to get in?"
+        }
+      ]
+    },
+    {
+      "es": "Sí, un poco. ¿Y qué ponemos de relleno?",
+      "en": "Yes, a little. And what shall we use as a filling?",
+      "reply": {
+        "es": "Frijoles, y un chorro de salsa por encima.",
+        "en": "Beans, and a splash of sauce on top."
+      },
+      "wrong": [
+        {
+          "es": "Un sombrero, y unos zapatos por encima.",
+          "en": "A hat, and some shoes on top."
+        },
+        {
+          "es": "Dos sillas, y una mesa por encima.",
+          "en": "Two chairs, and a table on top."
+        }
+      ]
+    },
+    {
+      "es": "¿Y en España cómo coméis el pan por la mañana?",
+      "en": "And in Spain how do you eat bread in the morning?",
+      "reply": {
+        "es": "Nos gusta untar el pan con tomate y aceite.",
+        "en": "We like to spread tomato and oil on the bread."
+      },
+      "wrong": [
+        {
+          "es": "Nos gusta pasear por el parque con el perro.",
+          "en": "We like to walk in the park with the dog."
+        },
+        {
+          "es": "Nos gusta ver la tele con toda la familia.",
+          "en": "We like to watch TV with the whole family."
+        }
+      ]
+    }
+  ]
+}

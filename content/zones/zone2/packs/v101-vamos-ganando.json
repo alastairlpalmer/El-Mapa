@@ -1,0 +1,229 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v101-vamos-ganando",
+  "title": {
+    "es": "¿Qué deporte haces?",
+    "en": "What sport do you do?"
+  },
+  "place": "astorga",
+  "speaker": "iker",
+  "after": "z2.q5-plan",
+  "words": [
+    {
+      "slug": "delantero",
+      "es": "el delantero",
+      "en": "striker",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El delantero ha fallado un gol facilísimo.",
+        "en": "The striker has missed a really easy goal."
+      }
+    },
+    {
+      "slug": "grada",
+      "es": "la grada",
+      "en": "stand (in a stadium)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Nos sentamos en la grada de abajo.",
+        "en": "We sat in the lower stand."
+      }
+    },
+    {
+      "slug": "pitar",
+      "es": "pitar",
+      "en": "to blow the whistle",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El árbitro ha pitado penalti.",
+        "en": "The referee has given a penalty."
+      },
+      "gap": "pitado"
+    },
+    {
+      "slug": "expulsar",
+      "es": "expulsar",
+      "en": "to send off",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Han expulsado al portero en el minuto diez.",
+        "en": "They sent off the goalkeeper in the tenth minute."
+      },
+      "gap": "expulsado"
+    },
+    {
+      "slug": "medalla",
+      "es": "la medalla",
+      "en": "medal",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi hermana ganó una medalla de natación.",
+        "en": "My sister won a swimming medal."
+      }
+    },
+    {
+      "slug": "estiramientos",
+      "es": "los estiramientos",
+      "en": "stretches",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Después de correr, haz estiramientos.",
+        "en": "After running, do some stretches."
+      },
+      "gap": "estiramientos"
+    },
+    {
+      "slug": "tarjeta-amarilla",
+      "es": "la tarjeta amarilla",
+      "en": "yellow card",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ya tiene una tarjeta amarilla. Cuidado.",
+        "en": "He’s already got a yellow card. Careful."
+      }
+    },
+    {
+      "slug": "record",
+      "es": "el récord",
+      "en": "record (best ever)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ha batido el récord de España.",
+        "en": "She’s broken the Spanish record."
+      }
+    },
+    {
+      "slug": "escalar",
+      "es": "escalar",
+      "en": "to climb (rock)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Los fines de semana vamos a escalar.",
+        "en": "At weekends we go climbing."
+      }
+    },
+    {
+      "slug": "esqui",
+      "es": "el esquí",
+      "en": "skiing",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En invierno hacemos esquí en los Pirineos.",
+        "en": "In winter we go skiing in the Pyrenees."
+      }
+    },
+    {
+      "slug": "pescar",
+      "es": "pescar",
+      "en": "to fish",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi abuelo va a pescar al río.",
+        "en": "My grandad goes fishing in the river."
+      }
+    },
+    {
+      "slug": "cana-de-pescar",
+      "es": "la caña de pescar",
+      "en": "fishing rod",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me han regalado una caña de pescar.",
+        "en": "They’ve given me a fishing rod."
+      }
+    },
+    {
+      "slug": "bici-de-montana",
+      "es": "la bici de montaña",
+      "en": "mountain bike",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hago el camino en bici de montaña.",
+        "en": "I’m doing the Way by mountain bike."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Mira la tele! El delantero del Athletic se ha caído.",
+      "en": "Look at the telly! The Athletic striker has fallen over.",
+      "reply": {
+        "es": "¿Y el árbitro no ha pitado nada?",
+        "en": "And the referee hasn’t blown for anything?"
+      },
+      "wrong": [
+        {
+          "es": "¿Y el museo no abre hoy?",
+          "en": "And isn’t the museum open today?"
+        },
+        {
+          "es": "¿Y la farmacia no tiene tiritas?",
+          "en": "And hasn’t the chemist’s got plasters?"
+        }
+      ]
+    },
+    {
+      "es": "Sí, tarjeta amarilla para el otro. ¿A ti te gusta el fútbol?",
+      "en": "Yes, a yellow card for the other guy. Do you like football?",
+      "reply": {
+        "es": "No mucho. Prefiero escalar o ir en bici.",
+        "en": "Not much. I’d rather go climbing or cycling."
+      },
+      "wrong": [
+        {
+          "es": "No mucho. Prefiero el pescado o la carne.",
+          "en": "Not much. I’d rather have fish or meat."
+        },
+        {
+          "es": "No mucho. Prefiero el autobús o el tren.",
+          "en": "Not much. I’d rather take the bus or the train."
+        }
+      ]
+    },
+    {
+      "es": "¡Qué guay! Yo en invierno hago esquí con mi padre. ¿Y en verano?",
+      "en": "Cool! In winter I go skiing with my dad. And in summer?",
+      "reply": {
+        "es": "En verano voy a pescar con mi abuelo.",
+        "en": "In summer I go fishing with my grandad."
+      },
+      "wrong": [
+        {
+          "es": "En verano llueve mucho en el norte.",
+          "en": "In summer it rains a lot in the north."
+        },
+        {
+          "es": "En verano cierran muchas tiendas.",
+          "en": "In summer a lot of shops close."
+        }
+      ]
+    },
+    {
+      "es": "¡Ja! ¿Y pescáis mucho?",
+      "en": "Ha! And do you catch a lot?",
+      "reply": {
+        "es": "Casi nada, pero tengo una caña de pescar nueva.",
+        "en": "Hardly anything, but I’ve got a new fishing rod."
+      },
+      "wrong": [
+        {
+          "es": "Casi nada, pero tengo un piso nuevo en Madrid.",
+          "en": "Hardly anything, but I’ve got a new flat in Madrid."
+        },
+        {
+          "es": "Casi nada, pero tengo una tos muy fuerte.",
+          "en": "Hardly anything, but I’ve got a really bad cough."
+        }
+      ]
+    }
+  ]
+}

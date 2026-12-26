@@ -1,0 +1,220 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v78-en-la-cocina",
+  "title": {
+    "es": "En la cocina de Carmen",
+    "en": "In Carmen’s kitchen"
+  },
+  "place": "panaderia",
+  "speaker": "carmen",
+  "after": "z1.q6-reloj",
+  "words": [
+    {
+      "slug": "el-rallador",
+      "es": "el rallador",
+      "en": "grater",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Usa el rallador para el queso.",
+        "en": "Use the grater for the cheese."
+      }
+    },
+    {
+      "slug": "el-abrebotellas",
+      "es": "el abrebotellas",
+      "en": "bottle opener",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No puedo abrir la cerveza sin abrebotellas.",
+        "en": "I can’t open the beer without a bottle opener."
+      }
+    },
+    {
+      "slug": "el-papel",
+      "es": "el papel",
+      "en": "paper",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No tengo papel para escribir la lista.",
+        "en": "I haven’t got paper to write the list."
+      }
+    },
+    {
+      "slug": "los-cubiertos",
+      "es": "los cubiertos",
+      "en": "cutlery",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pon los cubiertos en la mesa.",
+        "en": "Put the cutlery on the table."
+      }
+    },
+    {
+      "slug": "el-papel-de-horno",
+      "es": "el papel de horno",
+      "en": "baking paper",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pon papel de horno en la bandeja.",
+        "en": "Put baking paper on the tray."
+      }
+    },
+    {
+      "slug": "el-mechero",
+      "es": "el mechero",
+      "en": "lighter",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Tienes un mechero para las velas?",
+        "en": "Have you got a lighter for the candles?"
+      }
+    },
+    {
+      "slug": "las-cerillas",
+      "es": "las cerillas",
+      "en": "matches",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Las cerillas están en el cajón.",
+        "en": "The matches are in the drawer."
+      }
+    },
+    {
+      "slug": "el-fuego",
+      "es": "el fuego",
+      "en": "fire; heat (for cooking)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pon la leche al fuego.",
+        "en": "Put the milk on the heat."
+      }
+    },
+    {
+      "slug": "la-vitroceramica",
+      "es": "la vitrocerámica",
+      "en": "ceramic hob",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Limpio la vitrocerámica después de cenar.",
+        "en": "I clean the hob after dinner."
+      }
+    },
+    {
+      "slug": "el-posavasos",
+      "es": "el posavasos",
+      "en": "coaster",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pon el vaso en el posavasos.",
+        "en": "Put the glass on the coaster."
+      }
+    },
+    {
+      "slug": "quemar",
+      "es": "quemar",
+      "en": "to burn",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¡Cuidado, la sartén quema!",
+        "en": "Careful, the frying pan is burning hot!"
+      },
+      "gap": "quema"
+    },
+    {
+      "slug": "que-bien-huele",
+      "es": "¡qué bien huele!",
+      "en": "it smells so good!",
+      "partOfSpeech": "chunk",
+      "alternatives": ["qué bien huele"],
+      "example": {
+        "es": "¡Qué bien huele la tortilla!",
+        "en": "The omelette smells so good!"
+      },
+      "gap": "Qué bien huele"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Voy a hacer una tortilla. ¿Pones los cubiertos en la mesa?",
+      "en": "I’m making an omelette. Will you put the cutlery on the table?",
+      "reply": {
+        "es": "Claro. ¿Tenedores y cuchillos?",
+        "en": "Sure. Forks and knives?"
+      },
+      "wrong": [
+        {
+          "es": "Claro, mañana es sábado.",
+          "en": "Sure, tomorrow is Saturday."
+        },
+        {
+          "es": "Claro, mi primo es médico.",
+          "en": "Sure, my cousin is a doctor."
+        }
+      ]
+    },
+    {
+      "es": "Gracias. Y para la ensalada, queso... ¿Dónde está el rallador?",
+      "en": "Thanks. And cheese for the salad... Where’s the grater?",
+      "reply": {
+        "es": "Creo que está en el cajón.",
+        "en": "I think it’s in the drawer."
+      },
+      "wrong": [
+        {
+          "es": "Creo que es la una y media.",
+          "en": "I think it’s half past one."
+        },
+        {
+          "es": "Creo que mi tía es de Sevilla.",
+          "en": "I think my aunt is from Seville."
+        }
+      ]
+    },
+    {
+      "es": "Mi cocina es de gas. ¿Tienes un mechero?",
+      "en": "My cooker is gas. Have you got a lighter?",
+      "reply": {
+        "es": "No, pero hay cerillas en la mesa.",
+        "en": "No, but there are matches on the table."
+      },
+      "wrong": [
+        {
+          "es": "No, pero hay pan en la tienda.",
+          "en": "No, but there’s bread in the shop."
+        },
+        {
+          "es": "No, pero mi hermana es alta.",
+          "en": "No, but my sister is tall."
+        }
+      ]
+    },
+    {
+      "es": "¡Ya está la tortilla! ¿Te gusta el olor?",
+      "en": "The omelette is ready! Do you like the smell?",
+      "reply": {
+        "es": "¡Sí! ¡Qué bien huele!",
+        "en": "Yes! It smells so good!"
+      },
+      "wrong": [
+        {
+          "es": "¡Sí! ¡Qué frío hace!",
+          "en": "Yes! It’s so cold!"
+        },
+        {
+          "es": "¡Sí! ¡Qué lejos está!",
+          "en": "Yes! It’s so far!"
+        }
+      ]
+    }
+  ]
+}

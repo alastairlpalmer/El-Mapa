@@ -1,0 +1,229 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v47-la-doble-moral",
+  "title": {
+    "es": "La doble moral",
+    "en": "Double standards"
+  },
+  "place": "san-felipe",
+  "speaker": "arguelles",
+  "after": "z7.q6-venia",
+  "words": [
+    {
+      "slug": "etica",
+      "es": "la ética",
+      "en": "ethics",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Es una cuestión de ética, no de dinero.",
+        "en": "It's a question of ethics, not money."
+      }
+    },
+    {
+      "slug": "integridad",
+      "es": "la integridad",
+      "en": "integrity",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Es un juez de una integridad absoluta.",
+        "en": "He is a judge of absolute integrity."
+      }
+    },
+    {
+      "slug": "desfachatez",
+      "es": "la desfachatez",
+      "en": "brazen cheek (nerve)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¡Qué desfachatez! Me pide dinero y no me lo devuelve.",
+        "en": "What a nerve! He asks me for money and never pays it back."
+      }
+    },
+    {
+      "slug": "dignidad",
+      "es": "la dignidad",
+      "en": "dignity",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Perdió el trabajo, pero no la dignidad.",
+        "en": "He lost his job, but not his dignity."
+      }
+    },
+    {
+      "slug": "hipocresia",
+      "es": "la hipocresía",
+      "en": "hypocrisy",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Criticar a otros por lo mismo que haces es pura hipocresía.",
+        "en": "Criticising others for what you do yourself is pure hypocrisy."
+      }
+    },
+    {
+      "slug": "honradez",
+      "es": "la honradez",
+      "en": "honesty (integrity)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Sus vecinos valoran su honradez por encima de todo.",
+        "en": "His neighbours value his honesty above all."
+      }
+    },
+    {
+      "slug": "escrupulo",
+      "es": "el escrúpulo",
+      "en": "scruple",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Es un hombre sin escrúpulos.",
+        "en": "He is a man without scruples."
+      },
+      "gap": "escrúpulos"
+    },
+    {
+      "slug": "doble-moral",
+      "es": "la doble moral",
+      "en": "double standards",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me molesta la doble moral de algunos políticos.",
+        "en": "The double standards of some politicians annoy me."
+      }
+    },
+    {
+      "slug": "impunidad",
+      "es": "la impunidad",
+      "en": "impunity",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No podemos permitir la impunidad de los corruptos.",
+        "en": "We cannot allow corrupt people to act with impunity."
+      }
+    },
+    {
+      "slug": "decencia",
+      "es": "la decencia",
+      "en": "decency",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Un poco de decencia, por favor: aquí hay niños.",
+        "en": "A little decency, please: there are children here."
+      }
+    },
+    {
+      "slug": "cinismo",
+      "es": "el cinismo",
+      "en": "cynicism",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Habla de honradez con un cinismo increíble.",
+        "en": "He talks about honesty with incredible cynicism."
+      }
+    },
+    {
+      "slug": "mezquino",
+      "es": "mezquino",
+      "en": "petty (mean-spirited)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Fue un gesto mezquino no invitarla.",
+        "en": "Not inviting her was a petty gesture."
+      }
+    },
+    {
+      "slug": "ruin",
+      "es": "ruin",
+      "en": "despicable",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Engañar a una anciana es lo más ruin que hay.",
+        "en": "Cheating an old lady is the most despicable thing there is."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Don Anselmo dice que la ley no es para los nobles. ¿Qué le parece?",
+      "en": "Don Anselmo says the law is not for nobles. What do you think?",
+      "reply": {
+        "es": "Me parece una doble moral inaceptable.",
+        "en": "I think it is unacceptable double standards."
+      },
+      "wrong": [
+        {
+          "es": "Me parece una sopa demasiado salada.",
+          "en": "I think it is a far too salty soup."
+        },
+        {
+          "es": "Me parece una calle muy estrecha.",
+          "en": "I think it is a very narrow street."
+        }
+      ]
+    },
+    {
+      "es": "Exacto. Si unos pueden robar y otros no, eso es impunidad.",
+      "en": "Exactly. If some can steal and others cannot, that is impunity.",
+      "reply": {
+        "es": "Y la justicia pierde toda su dignidad.",
+        "en": "And justice loses all its dignity."
+      },
+      "wrong": [
+        {
+          "es": "Y la cocina pierde todo su color.",
+          "en": "And the kitchen loses all its colour."
+        },
+        {
+          "es": "Y la playa pierde toda su arena.",
+          "en": "And the beach loses all its sand."
+        }
+      ]
+    },
+    {
+      "es": "Lo peor es que él habla de virtud con un cinismo enorme.",
+      "en": "The worst thing is he talks about virtue with enormous cynicism.",
+      "reply": {
+        "es": "Es hipocresía. Y además, un poco mezquino.",
+        "en": "It's hypocrisy. And a bit petty too."
+      },
+      "wrong": [
+        {
+          "es": "Es miércoles. Y además, un poco nublado.",
+          "en": "It's Wednesday. And a bit cloudy too."
+        },
+        {
+          "es": "Es pescado. Y además, un poco caro.",
+          "en": "It's fish. And a bit expensive too."
+        }
+      ]
+    },
+    {
+      "es": "¿Y qué debe tener un buen diputado, según usted?",
+      "en": "And what should a good deputy have, in your view?",
+      "reply": {
+        "es": "Sobre todo, honradez y respeto al pueblo.",
+        "en": "Above all, honesty and respect for the people."
+      },
+      "wrong": [
+        {
+          "es": "Sobre todo, zapatos y paraguas negros.",
+          "en": "Above all, shoes and black umbrellas."
+        },
+        {
+          "es": "Sobre todo, aceite y sal en la mesa.",
+          "en": "Above all, oil and salt on the table."
+        }
+      ]
+    }
+  ]
+}

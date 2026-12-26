@@ -1,0 +1,207 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v62-de-viaje",
+  "title": {
+    "es": "De viaje en coche",
+    "en": "On a road trip"
+  },
+  "place": "biblioteca",
+  "speaker": "aurora",
+  "after": "z5.q5-princesa",
+  "words": [
+    {
+      "slug": "maletero",
+      "es": "el maletero",
+      "en": "boot (of a car)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mete las maletas en el maletero.",
+        "en": "Put the suitcases in the boot."
+      }
+    },
+    {
+      "slug": "capo",
+      "es": "el capó",
+      "en": "bonnet (of a car)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Sale humo del capó: para el coche.",
+        "en": "There's smoke coming from the bonnet: pull over."
+      }
+    },
+    {
+      "slug": "retrovisor",
+      "es": "el retrovisor",
+      "en": "rear-view mirror",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mira por el retrovisor antes de salir.",
+        "en": "Look in the rear-view mirror before you pull out."
+      }
+    },
+    {
+      "slug": "rueda-de-repuesto",
+      "es": "la rueda de repuesto",
+      "en": "spare wheel",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La rueda de repuesto está debajo del maletero.",
+        "en": "The spare wheel is under the boot."
+      }
+    },
+    {
+      "slug": "motor",
+      "es": "el motor",
+      "en": "engine",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El motor hace un ruido raro.",
+        "en": "The engine is making a strange noise."
+      }
+    },
+    {
+      "slug": "dar-marcha-atras",
+      "es": "dar marcha atrás",
+      "en": "to reverse",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Da marcha atrás, que no cabes.",
+        "en": "Back up, you won't fit."
+      },
+      "gap": "Da marcha atrás"
+    },
+    {
+      "slug": "desvio",
+      "es": "el desvío",
+      "en": "diversion (road)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay un desvío por obras en la autovía.",
+        "en": "There's a diversion for roadworks on the motorway."
+      }
+    },
+    {
+      "slug": "cercanias",
+      "es": "el cercanías",
+      "en": "commuter train",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Cojo el cercanías todos los días para ir a trabajar.",
+        "en": "I take the commuter train to work every day."
+      }
+    },
+    {
+      "slug": "guia-de-viaje",
+      "es": "la guía de viaje",
+      "en": "travel guidebook",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Según la guía de viaje, el castillo cierra los lunes.",
+        "en": "According to the guidebook, the castle is closed on Mondays."
+      }
+    },
+    {
+      "slug": "hacer-turismo",
+      "es": "hacer turismo",
+      "en": "to go sightseeing",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Este verano queremos hacer turismo por Asturias.",
+        "en": "This summer we want to go sightseeing around Asturias."
+      }
+    },
+    {
+      "slug": "entretenerse",
+      "es": "entretenerse",
+      "en": "to keep yourself amused",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "En el tren, ¿cómo te entretienes?",
+        "en": "How do you keep yourself amused on the train?"
+      },
+      "gap": "entretienes"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Este verano quiero hacer turismo por Galicia en coche.",
+      "en": "This summer I want to go sightseeing around Galicia by car.",
+      "reply": {
+        "es": "¡Qué bien! ¿Llevas una buena guía de viaje?",
+        "en": "Great! Have you got a good guidebook?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué bien! ¿Llevas una tortilla de patatas?",
+          "en": "Great! Are you taking a Spanish omelette?"
+        },
+        {
+          "es": "¡Qué bien! ¿Tienes el número del dentista?",
+          "en": "Great! Have you got the dentist's number?"
+        }
+      ]
+    },
+    {
+      "es": "Sí, y muchos libros. Ya tengo el maletero lleno.",
+      "en": "Yes, and lots of books. The boot is already full.",
+      "reply": {
+        "es": "¿Y has mirado la rueda de repuesto?",
+        "en": "And have you checked the spare wheel?"
+      },
+      "wrong": [
+        {
+          "es": "¿Y has visto la película de anoche?",
+          "en": "And did you see the film last night?"
+        },
+        {
+          "es": "¿Y has llamado a tu hermano hoy?",
+          "en": "And have you called your brother today?"
+        }
+      ]
+    },
+    {
+      "es": "Sí. Pero el coche es viejo y el motor hace ruido.",
+      "en": "Yes. But the car is old and the engine is noisy.",
+      "reply": {
+        "es": "Pues llévalo al taller antes de salir.",
+        "en": "Then take it to the garage before you go."
+      },
+      "wrong": [
+        {
+          "es": "Pues llévalo a la playa antes de comer.",
+          "en": "Then take it to the beach before lunch."
+        },
+        {
+          "es": "Pues llévalo a tu madre antes de cenar.",
+          "en": "Then take it to your mother before dinner."
+        }
+      ]
+    },
+    {
+      "es": "¿Y qué hago en el viaje si me aburro?",
+      "en": "And what do I do on the trip if I get bored?",
+      "reply": {
+        "es": "Pon la radio, así te entretienes.",
+        "en": "Put the radio on, that'll keep you amused."
+      },
+      "wrong": [
+        {
+          "es": "Pon la mesa, así comemos pronto.",
+          "en": "Lay the table, then we'll eat early."
+        },
+        {
+          "es": "Pon la lavadora, así tienes ropa.",
+          "en": "Put the washing on, then you'll have clothes."
+        }
+      ]
+    }
+  ]
+}

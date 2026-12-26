@@ -1,0 +1,218 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v95-la-tele",
+  "title": {
+    "es": "¿Qué ponen en la tele?",
+    "en": "What’s on TV?"
+  },
+  "place": "astorga",
+  "speaker": "ines",
+  "after": "z2.q4-pie",
+  "words": [
+    {
+      "slug": "poner-la-tele",
+      "es": "poner la tele",
+      "en": "to put the telly on",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Pongo la tele? Empieza el fútbol.",
+        "en": "Shall I put the telly on? The football’s starting."
+      },
+      "gap": "pongo la tele"
+    },
+    {
+      "slug": "televisor",
+      "es": "el televisor",
+      "en": "TV set",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Nos hemos comprado un televisor más grande.",
+        "en": "We’ve bought a bigger TV set."
+      }
+    },
+    {
+      "slug": "telediario",
+      "es": "el telediario",
+      "en": "TV news",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mis padres ven el telediario mientras comen.",
+        "en": "My parents watch the news while they eat."
+      }
+    },
+    {
+      "slug": "concurso",
+      "es": "el concurso",
+      "en": "quiz show (contest)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "A mi abuela le encantan los concursos de la tele.",
+        "en": "My grandma loves quiz shows on TV."
+      },
+      "gap": "concursos"
+    },
+    {
+      "slug": "subir-el-volumen",
+      "es": "subir el volumen",
+      "en": "to turn up the volume",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No oigo nada. ¿Puedes subir el volumen?",
+        "en": "I can’t hear a thing. Can you turn it up?"
+      }
+    },
+    {
+      "slug": "bajar-el-volumen",
+      "es": "bajar el volumen",
+      "en": "to turn down the volume",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Baja el volumen, que el niño duerme.",
+        "en": "Turn it down, the baby’s asleep."
+      },
+      "gap": "baja el volumen"
+    },
+    {
+      "slug": "cambiar-de-canal",
+      "es": "cambiar de canal",
+      "en": "to change the channel",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Qué aburrido. ¿Cambiamos de canal?",
+        "en": "How boring. Shall we change the channel?"
+      },
+      "gap": "cambiamos de canal"
+    },
+    {
+      "slug": "sonido",
+      "es": "el sonido",
+      "en": "sound",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La imagen está bien, pero no hay sonido.",
+        "en": "The picture is fine, but there’s no sound."
+      }
+    },
+    {
+      "slug": "imagen",
+      "es": "la imagen",
+      "en": "picture (on screen)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con esta antena la imagen se ve fatal.",
+        "en": "With this aerial the picture looks awful."
+      }
+    },
+    {
+      "slug": "antena",
+      "es": "la antena",
+      "en": "aerial",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con el viento se ha movido la antena.",
+        "en": "The wind has moved the aerial."
+      }
+    },
+    {
+      "slug": "doblado",
+      "es": "doblado",
+      "en": "dubbed",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "En España casi todo lo ponen doblado.",
+        "en": "In Spain they show almost everything dubbed."
+      }
+    },
+    {
+      "slug": "pelicula-de-miedo",
+      "es": "la película de miedo",
+      "en": "horror film",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No puedo dormir después de una película de miedo.",
+        "en": "I can’t sleep after a horror film."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Pongo la tele un rato?",
+      "en": "Shall I put the telly on for a bit?",
+      "reply": {
+        "es": "Vale. ¿Qué ponen? ¿El telediario?",
+        "en": "OK. What’s on? The news?"
+      },
+      "wrong": [
+        {
+          "es": "Vale. ¿Qué hora es? ¿Las tres?",
+          "en": "OK. What time is it? Three?"
+        },
+        {
+          "es": "Vale. ¿Dónde está? ¿En León?",
+          "en": "OK. Where is it? In León?"
+        }
+      ]
+    },
+    {
+      "es": "No, ahora hay un concurso. O una película de miedo.",
+      "en": "No, there’s a quiz show now. Or a horror film.",
+      "reply": {
+        "es": "El concurso, por favor. Si veo miedo, no duermo.",
+        "en": "The quiz show, please. If I watch horror, I won’t sleep."
+      },
+      "wrong": [
+        {
+          "es": "El tren, por favor. Si voy andando, llego tarde.",
+          "en": "The train, please. If I walk, I’ll be late."
+        },
+        {
+          "es": "La sopa, por favor. Si como carne, me siento mal.",
+          "en": "The soup, please. If I eat meat, I feel ill."
+        }
+      ]
+    },
+    {
+      "es": "Vale. Uy, no se oye nada.",
+      "en": "OK. Oops, you can’t hear anything.",
+      "reply": {
+        "es": "Espera, voy a subir el volumen.",
+        "en": "Wait, I’m going to turn up the volume."
+      },
+      "wrong": [
+        {
+          "es": "Espera, voy a comprar el pan.",
+          "en": "Wait, I’m going to buy the bread."
+        },
+        {
+          "es": "Espera, voy a hacer la cama.",
+          "en": "Wait, I’m going to make the bed."
+        }
+      ]
+    },
+    {
+      "es": "Ahora sí. ¿En tu país ven las películas en versión original?",
+      "en": "That’s better. In your country do they watch films in the original?",
+      "reply": {
+        "es": "Sí. Aquí casi todo está doblado.",
+        "en": "Yes. Here almost everything is dubbed."
+      },
+      "wrong": [
+        {
+          "es": "Sí. Aquí casi todo está cerrado.",
+          "en": "Yes. Here almost everything is closed."
+        },
+        {
+          "es": "Sí. Aquí casi todo es muy caro.",
+          "en": "Yes. Here almost everything is very expensive."
+        }
+      ]
+    }
+  ]
+}

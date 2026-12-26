@@ -1,0 +1,207 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v109-el-chaqueton",
+  "title": {
+    "es": "El chaquetón",
+    "en": "The winter coat"
+  },
+  "place": "leon",
+  "speaker": "elena",
+  "after": "z2.q4-pie",
+  "words": [
+    {
+      "slug": "chaqueton",
+      "es": "el chaquetón",
+      "en": "short winter coat",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ponte el chaquetón, que hace frío.",
+        "en": "Put your winter coat on, it’s cold."
+      }
+    },
+    {
+      "slug": "cazadora",
+      "es": "la cazadora",
+      "en": "bomber jacket",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi cazadora de cuero tiene veinte años.",
+        "en": "My leather jacket is twenty years old."
+      }
+    },
+    {
+      "slug": "pantalones-cortos",
+      "es": "los pantalones cortos",
+      "en": "shorts",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En verano solo llevo pantalones cortos.",
+        "en": "In summer I only wear shorts."
+      }
+    },
+    {
+      "slug": "sujetador",
+      "es": "el sujetador",
+      "en": "bra",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Busco un sujetador deportivo.",
+        "en": "I’m looking for a sports bra."
+      }
+    },
+    {
+      "slug": "abrocharse",
+      "es": "abrocharse",
+      "en": "to do up (buttons, zip)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Abróchate el abrigo, que hace viento.",
+        "en": "Do your coat up, it’s windy."
+      },
+      "gap": "abróchate"
+    },
+    {
+      "slug": "desabrocharse",
+      "es": "desabrocharse",
+      "en": "to undo (buttons)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Hace calor, me desabrocho la camisa.",
+        "en": "It’s hot, I’m undoing my shirt."
+      },
+      "gap": "me desabrocho"
+    },
+    {
+      "slug": "ir-arreglado",
+      "es": "ir arreglado",
+      "en": "to be dressed up",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Para la boda vamos todos muy arreglados.",
+        "en": "For the wedding we’re all going dressed up."
+      },
+      "gap": "vamos todos muy arreglados"
+    },
+    {
+      "slug": "ir-de-sport",
+      "es": "ir de sport",
+      "en": "to dress casually",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "En el trabajo puedo ir de sport.",
+        "en": "At work I can dress casually."
+      }
+    },
+    {
+      "slug": "lentillas",
+      "es": "las lentillas",
+      "en": "contact lenses",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hoy no llevo gafas, llevo lentillas.",
+        "en": "Today I’m not wearing glasses, I’ve got contact lenses in."
+      }
+    },
+    {
+      "slug": "chaleco",
+      "es": "el chaleco",
+      "en": "waistcoat (gilet)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lleva un chaleco debajo de la chaqueta.",
+        "en": "He’s wearing a waistcoat under his jacket."
+      }
+    },
+    {
+      "slug": "leotardos",
+      "es": "los leotardos",
+      "en": "thick tights",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ponle los leotardos a la niña, que hace frío.",
+        "en": "Put the girl’s tights on, it’s cold."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Hola! Esta noche hace mucho frío en León. ¿Tienes abrigo?",
+      "en": "Hi! It’s really cold in León tonight. Have you got a coat?",
+      "reply": {
+        "es": "Solo una cazadora. No pensé que hacía tanto frío.",
+        "en": "Only a jacket. I didn’t think it would be so cold."
+      },
+      "wrong": [
+        {
+          "es": "Solo un hermano. Vive en Sevilla.",
+          "en": "Only one brother. He lives in Seville."
+        },
+        {
+          "es": "Solo un billete. Es para mañana.",
+          "en": "Only one ticket. It’s for tomorrow."
+        }
+      ]
+    },
+    {
+      "es": "Pues en la tienda de mi prima hay chaquetones muy baratos.",
+      "en": "Well, my cousin’s shop has really cheap winter coats.",
+      "reply": {
+        "es": "¿Un chaquetón? ¡Buena idea!",
+        "en": "A winter coat? Good idea!"
+      },
+      "wrong": [
+        {
+          "es": "¿Una tirita? ¡Qué pena!",
+          "en": "A plaster? What a shame!"
+        },
+        {
+          "es": "¿Un tren? ¡Qué tarde!",
+          "en": "A train? How late!"
+        }
+      ]
+    },
+    {
+      "es": "Y no vayas en pantalones cortos, ¡que estamos en noviembre!",
+      "en": "And don’t go around in shorts, it’s November!",
+      "reply": {
+        "es": "Ya, ya. Mañana me pongo leotardos debajo.",
+        "en": "I know, I know. Tomorrow I’ll wear thick tights underneath."
+      },
+      "wrong": [
+        {
+          "es": "Ya, ya. Mañana me corto el pelo.",
+          "en": "I know, I know. Tomorrow I’m getting my hair cut."
+        },
+        {
+          "es": "Ya, ya. Mañana como en casa.",
+          "en": "I know, I know. Tomorrow I’m eating at home."
+        }
+      ]
+    },
+    {
+      "es": "Pues vamos a la tienda. Y abróchate, que hace viento.",
+      "en": "Let’s go to the shop, then. And do your coat up, it’s windy.",
+      "reply": {
+        "es": "Vale. Me abrocho la cazadora y vamos.",
+        "en": "OK. I’ll zip up my jacket and let’s go."
+      },
+      "wrong": [
+        {
+          "es": "Vale. Me lavo los dientes y me acuesto.",
+          "en": "OK. I’ll brush my teeth and go to bed."
+        },
+        {
+          "es": "Vale. Me quedo en casa y leo.",
+          "en": "OK. I’ll stay at home and read."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v71-asi-es",
+  "title": {
+    "es": "Así es",
+    "en": "That’s right"
+  },
+  "place": "plaza",
+  "speaker": "tomas",
+  "after": "z1.q1-plaza",
+  "words": [
+    {
+      "slug": "asi-es",
+      "es": "así es",
+      "en": "that’s right (that’s how it is)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—¿Vives en la casa de Rosa? —Sí, así es.",
+        "en": "—Do you live in Rosa’s house? —Yes, that’s right."
+      }
+    },
+    {
+      "slug": "no-es-verdad",
+      "es": "no es verdad",
+      "en": "that’s not true",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No es verdad, el pan no es caro.",
+        "en": "That’s not true, the bread isn’t expensive."
+      }
+    },
+    {
+      "slug": "creo-que-no",
+      "es": "creo que no",
+      "en": "I think not",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—¿Llueve mañana? —Creo que no.",
+        "en": "—Will it rain tomorrow? —I think not."
+      }
+    },
+    {
+      "slug": "eso-creo",
+      "es": "eso creo",
+      "en": "I think so (so I believe)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—¿El bar abre hoy? —Eso creo.",
+        "en": "—Is the bar open today? —I think so."
+      }
+    },
+    {
+      "slug": "esta-bien",
+      "es": "está bien",
+      "en": "all right (that’s fine)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Está bien, mañana voy contigo.",
+        "en": "All right, I’ll go with you tomorrow."
+      }
+    },
+    {
+      "slug": "bien-hecho",
+      "es": "¡bien hecho!",
+      "en": "well done! (good job)",
+      "partOfSpeech": "chunk",
+      "alternatives": ["bien hecho"],
+      "example": {
+        "es": "¡Bien hecho! El reloj funciona otra vez.",
+        "en": "Well done! The clock works again."
+      },
+      "gap": "bien hecho"
+    },
+    {
+      "slug": "da-igual",
+      "es": "da igual",
+      "en": "it makes no difference",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Da igual, mañana lo hacemos.",
+        "en": "It makes no difference, we’ll do it tomorrow."
+      }
+    },
+    {
+      "slug": "me-gusta-mas",
+      "es": "me gusta más",
+      "en": "I like it better",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me gusta más el café que el té.",
+        "en": "I like coffee better than tea."
+      }
+    },
+    {
+      "slug": "que-prefieres",
+      "es": "¿qué prefieres?",
+      "en": "what do you prefer?",
+      "partOfSpeech": "chunk",
+      "alternatives": ["qué prefieres"],
+      "example": {
+        "es": "¿Qué prefieres, playa o montaña?",
+        "en": "What do you prefer, beach or mountains?"
+      },
+      "gap": "qué prefieres"
+    },
+    {
+      "slug": "cierto",
+      "es": "cierto",
+      "en": "true; certain",
+      "partOfSpeech": "adj",
+      "alternatives": ["cierta"],
+      "example": {
+        "es": "Es cierto, la plaza es muy bonita.",
+        "en": "It’s true, the plaza is very pretty."
+      }
+    },
+    {
+      "slug": "lo-se",
+      "es": "lo sé",
+      "en": "I know (that)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo sé, hoy el bar está cerrado.",
+        "en": "I know, the bar is closed today."
+      }
+    },
+    {
+      "slug": "pues-si",
+      "es": "pues sí",
+      "en": "well, yes (actually, yes)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—¿Te gusta el pueblo? —Pues sí, mucho.",
+        "en": "—Do you like the village? —Well, yes, a lot."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Este pueblo es el más bonito de España. ¿No crees?",
+      "en": "This village is the prettiest in Spain. Don’t you think?",
+      "reply": {
+        "es": "Pues sí. ¡Es precioso!",
+        "en": "Well, yes. It’s lovely!"
+      },
+      "wrong": [
+        {
+          "es": "Son las ocho y media.",
+          "en": "It’s half past eight."
+        },
+        {
+          "es": "No, tengo tres hermanos.",
+          "en": "No, I’ve got three brothers."
+        }
+      ]
+    },
+    {
+      "es": "Pero hoy hace un tiempo horrible, ¿verdad?",
+      "en": "But the weather is awful today, isn’t it?",
+      "reply": {
+        "es": "No es verdad. Mira, ya sale el sol.",
+        "en": "That’s not true. Look, the sun’s coming out."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el bar abre a las diez.",
+          "en": "Yes, the bar opens at ten."
+        },
+        {
+          "es": "No, mi tía vive en Sevilla.",
+          "en": "No, my aunt lives in Seville."
+        }
+      ]
+    },
+    {
+      "es": "Bueno, bueno. ¿Qué prefieres, el verano o el invierno?",
+      "en": "Well, well. What do you prefer, summer or winter?",
+      "reply": {
+        "es": "Me gusta más el verano, la verdad.",
+        "en": "I like summer better, to be honest."
+      },
+      "wrong": [
+        {
+          "es": "Mi hermano tiene once años, la verdad.",
+          "en": "My brother is eleven, to be honest."
+        },
+        {
+          "es": "Vivo en la calle Mayor, la verdad.",
+          "en": "I live on Calle Mayor, to be honest."
+        }
+      ]
+    },
+    {
+      "es": "Yo también. ¡En verano no hay que llevar abrigo!",
+      "en": "Me too. In summer you don’t need a coat!",
+      "reply": {
+        "es": "Es cierto. El verano es mejor.",
+        "en": "It’s true. Summer is better."
+      },
+      "wrong": [
+        {
+          "es": "Es tarde. El tren sale ya.",
+          "en": "It’s late. The train is leaving now."
+        },
+        {
+          "es": "Es caro. No tengo dinero.",
+          "en": "It’s expensive. I haven’t got money."
+        }
+      ]
+    }
+  ]
+}

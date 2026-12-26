@@ -1,0 +1,217 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v37-de-sopeton",
+  "title": {
+    "es": "De sopetón",
+    "en": "Out of the blue"
+  },
+  "place": "imprenta",
+  "speaker": "pepa",
+  "after": "z7.q3-imprenta",
+  "words": [
+    {
+      "slug": "de-improviso",
+      "es": "de improviso",
+      "en": "unexpectedly",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mis suegros se presentaron de improviso a cenar.",
+        "en": "My in-laws turned up unexpectedly for dinner."
+      }
+    },
+    {
+      "slug": "a-tientas",
+      "es": "a tientas",
+      "en": "by feel (groping)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Se fue la luz y bajé la escalera a tientas.",
+        "en": "The power went and I felt my way down the stairs."
+      }
+    },
+    {
+      "slug": "a-la-postre",
+      "es": "a la postre",
+      "en": "in the end (ultimately)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo que parecía un error fue, a la postre, un acierto.",
+        "en": "What looked like a mistake was, in the end, a success."
+      }
+    },
+    {
+      "slug": "a-duras-penas",
+      "es": "a duras penas",
+      "en": "only just (with difficulty)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llegamos a duras penas a fin de mes.",
+        "en": "We only just make it to the end of the month."
+      }
+    },
+    {
+      "slug": "de-sopeton",
+      "es": "de sopetón",
+      "en": "all of a sudden (bluntly)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me lo soltó de sopetón, sin anestesia.",
+        "en": "He told me out of the blue, without warning."
+      }
+    },
+    {
+      "slug": "a-hurtadillas",
+      "es": "a hurtadillas",
+      "en": "on the sly",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Salió de casa a hurtadillas para ir a la fiesta.",
+        "en": "She slipped out of the house on the sly to go to the party."
+      }
+    },
+    {
+      "slug": "a-la-desesperada",
+      "es": "a la desesperada",
+      "en": "in desperation",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo intentaron a la desesperada en el último minuto.",
+        "en": "They tried it in desperation in the last minute."
+      }
+    },
+    {
+      "slug": "de-refilon",
+      "es": "de refilón",
+      "en": "out of the corner of your eye",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo vi de refilón al salir del metro.",
+        "en": "I glimpsed him out of the corner of my eye leaving the metro."
+      }
+    },
+    {
+      "slug": "a-bocajarro",
+      "es": "a bocajarro",
+      "en": "point-blank (bluntly)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me preguntó a bocajarro si estaba embarazada.",
+        "en": "She asked me point-blank if I was pregnant."
+      }
+    },
+    {
+      "slug": "de-soslayo",
+      "es": "de soslayo",
+      "en": "sideways (askance)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me miraba de soslayo, sin fiarse de mí.",
+        "en": "He was looking at me sideways, not trusting me."
+      }
+    },
+    {
+      "slug": "aposta",
+      "es": "aposta",
+      "en": "on purpose (colloquial)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo ha roto aposta, estoy seguro.",
+        "en": "He broke it on purpose, I'm sure."
+      }
+    },
+    {
+      "slug": "a-voz-en-grito",
+      "es": "a voz en grito",
+      "en": "at the top of your voice",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Iba cantando a voz en grito por la calle.",
+        "en": "He was singing at the top of his voice down the street."
+      }
+    },
+    {
+      "slug": "de-oidas",
+      "es": "de oídas",
+      "en": "by hearsay",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No lo conozco, solo lo sé de oídas.",
+        "en": "I don't know him, I only know of him by hearsay."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Mi padre me ha dicho de sopetón que me caso en primavera!",
+      "en": "My father has told me out of the blue that I am getting married in spring!",
+      "reply": {
+        "es": "¿Así, sin avisar? ¿Y quién es el novio?",
+        "en": "Just like that, without warning? And who is the groom?"
+      },
+      "wrong": [
+        {
+          "es": "¿De verdad? ¿Y cuánto cuesta el kilo?",
+          "en": "Really? And how much is it per kilo?"
+        },
+        {
+          "es": "¿En serio? ¿Y a qué hora sale el barco?",
+          "en": "Seriously? And what time does the boat leave?"
+        }
+      ]
+    },
+    {
+      "es": "Un tal Ramón. Solo lo conozco de oídas.",
+      "en": "Some guy called Ramón. I only know him by hearsay.",
+      "reply": {
+        "es": "Pues búscalo y míralo bien, aunque sea de refilón.",
+        "en": "Well, find him and take a good look, even if only out of the corner of your eye."
+      },
+      "wrong": [
+        {
+          "es": "Pues cómpralo y cocínalo bien, con mucho ajo.",
+          "en": "Well, buy it and cook it well, with lots of garlic."
+        },
+        {
+          "es": "Pues lávalo y sécalo bien, que está sucio.",
+          "en": "Well, wash it and dry it well, it's dirty."
+        }
+      ]
+    },
+    {
+      "es": "Ya lo vi ayer, a hurtadillas, desde la ventana. ¡Ni me saludó!",
+      "en": "I saw him yesterday on the sly, from the window. He didn't even say hello!",
+      "reply": {
+        "es": "A lo mejor no te vio. No creo que lo hiciera aposta.",
+        "en": "Maybe he didn't see you. I don't think he did it on purpose."
+      },
+      "wrong": [
+        {
+          "es": "A lo mejor llueve. No creo que salga el sol hoy.",
+          "en": "Maybe it'll rain. I don't think the sun will come out today."
+        },
+        {
+          "es": "A lo mejor está cerrado. No creo que abran hoy.",
+          "en": "Maybe it's closed. I don't think they'll open today."
+        }
+      ]
+    },
+    {
+      "es": "¿Y qué hago? ¿Se lo digo a mi padre directamente?",
+      "en": "And what do I do? Do I tell my father directly?",
+      "reply": {
+        "es": "Sí, pero con calma. No se lo digas a bocajarro.",
+        "en": "Yes, but calmly. Don't say it to him point-blank."
+      },
+      "wrong": [
+        {
+          "es": "Sí, pero con leche. No se lo des tan caliente.",
+          "en": "Yes, but with milk. Don't give it to him so hot."
+        },
+        {
+          "es": "Sí, pero con sal. No se lo pongas tan soso.",
+          "en": "Yes, but with salt. Don't make it so bland."
+        }
+      ]
+    }
+  ]
+}

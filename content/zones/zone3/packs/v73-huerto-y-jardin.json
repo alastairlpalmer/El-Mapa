@@ -1,0 +1,241 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v73-huerto-y-jardin",
+  "title": {
+    "es": "En el jardín",
+    "en": "In the garden"
+  },
+  "place": "molino",
+  "speaker": "pedro",
+  "after": "z3.q4-recuerdo",
+  "words": [
+    {
+      "slug": "cultivar",
+      "es": "cultivar",
+      "en": "to grow (crops)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "En el pueblo cultivan sus propias verduras.",
+        "en": "In the village they grow their own vegetables."
+      },
+      "gap": "cultivan"
+    },
+    {
+      "slug": "plantar",
+      "es": "plantar",
+      "en": "to plant",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Este año hemos plantado lechugas.",
+        "en": "This year we’ve planted lettuces."
+      },
+      "gap": "plantado"
+    },
+    {
+      "slug": "florecer",
+      "es": "florecer",
+      "en": "to bloom",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Aquí los árboles florecen en febrero.",
+        "en": "Here the trees bloom in February."
+      },
+      "gap": "florecen"
+    },
+    {
+      "slug": "el-cesped",
+      "es": "el césped",
+      "en": "lawn",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los domingos mi padre corta el césped.",
+        "en": "On Sundays my father mows the lawn."
+      }
+    },
+    {
+      "slug": "el-tronco",
+      "es": "el tronco",
+      "en": "tree trunk",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El tronco de este árbol es enorme.",
+        "en": "The trunk of this tree is huge."
+      }
+    },
+    {
+      "slug": "podar",
+      "es": "podar",
+      "en": "to prune",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Hay que podar los árboles en invierno.",
+        "en": "You have to prune the trees in winter."
+      }
+    },
+    {
+      "slug": "marchitarse",
+      "es": "marchitarse",
+      "en": "to wilt",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se me han marchitado las flores.",
+        "en": "My flowers have wilted."
+      },
+      "gap": "marchitado"
+    },
+    {
+      "slug": "el-bicho",
+      "es": "el bicho",
+      "en": "bug (creepy-crawly)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay un bicho en la lechuga.",
+        "en": "There’s a bug in the lettuce."
+      }
+    },
+    {
+      "slug": "el-rosal",
+      "es": "el rosal",
+      "en": "rose bush",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Cuidado con el rosal, que pincha.",
+        "en": "Careful with the rose bush, it’s prickly."
+      }
+    },
+    {
+      "slug": "el-geranio",
+      "es": "el geranio",
+      "en": "geranium",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi madre tiene el balcón lleno de geranios.",
+        "en": "My mother’s balcony is full of geraniums."
+      },
+      "gap": "geranios"
+    },
+    {
+      "slug": "la-regadera",
+      "es": "la regadera",
+      "en": "watering can",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Llena la regadera en la fuente.",
+        "en": "Fill the watering can at the fountain."
+      }
+    },
+    {
+      "slug": "la-encina",
+      "es": "la encina",
+      "en": "holm oak",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esta encina tiene más de cien años.",
+        "en": "This holm oak is over a hundred years old."
+      }
+    },
+    {
+      "slug": "la-higuera",
+      "es": "la higuera",
+      "en": "fig tree",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En verano comemos higos de la higuera.",
+        "en": "In summer we eat figs from the fig tree."
+      }
+    },
+    {
+      "slug": "el-almendro",
+      "es": "el almendro",
+      "en": "almond tree",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El almendro ya tiene flores blancas.",
+        "en": "The almond tree already has white flowers."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Mira mi jardín. ¿Qué te parece?",
+      "en": "Look at my garden. What do you think?",
+      "reply": {
+        "es": "¡Qué bonito! ¿Esa encina es muy vieja?",
+        "en": "How lovely! Is that holm oak very old?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué bonito! ¿A qué hora cenas?",
+          "en": "How lovely! What time do you have dinner?"
+        },
+        {
+          "es": "¡Qué bonito! ¿Dónde está el baño?",
+          "en": "How lovely! Where’s the bathroom?"
+        }
+      ]
+    },
+    {
+      "es": "Más de cien años. Y la higuera la plantó mi abuelo.",
+      "en": "Over a hundred years. And my grandfather planted the fig tree.",
+      "reply": {
+        "es": "¡Qué tronco tan grande tiene!",
+        "en": "What a big trunk it has!"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué frío tan raro hace!",
+          "en": "What strange cold weather!"
+        },
+        {
+          "es": "¡Qué coche tan grande tiene!",
+          "en": "What a big car he has!"
+        }
+      ]
+    },
+    {
+      "es": "Con este calor, las flores se marchitan enseguida.",
+      "en": "In this heat, the flowers wilt straight away.",
+      "reply": {
+        "es": "¿Riego los geranios con la regadera?",
+        "en": "Shall I water the geraniums with the watering can?"
+      },
+      "wrong": [
+        {
+          "es": "¿Frío los huevos con un poco de aceite?",
+          "en": "Shall I fry the eggs in a bit of oil?"
+        },
+        {
+          "es": "¿Meto la tarta en el horno un rato?",
+          "en": "Shall I put the cake in the oven for a bit?"
+        }
+      ]
+    },
+    {
+      "es": "Sí, gracias. Y luego, ¿me ayudas a podar el rosal?",
+      "en": "Yes, thanks. And then, will you help me prune the rose bush?",
+      "reply": {
+        "es": "Claro, pero el rosal pincha mucho.",
+        "en": "Sure, but the rose bush is very prickly."
+      },
+      "wrong": [
+        {
+          "es": "Claro, pero la sopa quema mucho.",
+          "en": "Sure, but the soup is very hot."
+        },
+        {
+          "es": "Claro, pero el tren tarda mucho.",
+          "en": "Sure, but the train takes ages."
+        }
+      ]
+    }
+  ]
+}

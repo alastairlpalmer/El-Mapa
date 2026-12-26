@@ -1,0 +1,218 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v52-descanse-en-paz",
+  "title": {
+    "es": "Descanse en paz",
+    "en": "Rest in peace"
+  },
+  "place": "torre",
+  "speaker": "rosa",
+  "after": "z7.q4-torre",
+  "words": [
+    {
+      "slug": "esquela",
+      "es": "la esquela",
+      "en": "death notice",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Vi la esquela de su padre en el periódico.",
+        "en": "I saw his father's death notice in the paper."
+      }
+    },
+    {
+      "slug": "luto",
+      "es": "el luto",
+      "en": "mourning",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En el pueblo, las viudas guardaban luto toda la vida.",
+        "en": "In the village, widows stayed in mourning all their lives."
+      },
+      "gap": "luto"
+    },
+    {
+      "slug": "pesame",
+      "es": "el pésame",
+      "en": "condolences",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Fui a darle el pésame a la familia.",
+        "en": "I went to offer my condolences to the family."
+      }
+    },
+    {
+      "slug": "te-acompano-en-el-sentimiento",
+      "es": "te acompaño en el sentimiento",
+      "en": "I'm so sorry for your loss",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me he enterado de lo de tu madre. Te acompaño en el sentimiento.",
+        "en": "I heard about your mother. I'm so sorry for your loss."
+      }
+    },
+    {
+      "slug": "descanse-en-paz",
+      "es": "descanse en paz",
+      "en": "may he rest in peace",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Era un buen hombre, que descanse en paz.",
+        "en": "He was a good man, may he rest in peace."
+      }
+    },
+    {
+      "slug": "difunto",
+      "es": "el difunto",
+      "en": "the deceased",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El difunto era muy conocido en el barrio.",
+        "en": "The deceased was well known in the neighbourhood."
+      }
+    },
+    {
+      "slug": "enviudar",
+      "es": "enviudar",
+      "en": "to be widowed",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi abuela enviudó muy joven.",
+        "en": "My grandmother was widowed very young."
+      },
+      "gap": "enviudó"
+    },
+    {
+      "slug": "incinerar",
+      "es": "incinerar",
+      "en": "to cremate",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Quería que lo incineraran y no enterraran.",
+        "en": "He wanted to be cremated, not buried."
+      },
+      "gap": "incineraran"
+    },
+    {
+      "slug": "cenizas",
+      "es": "las cenizas",
+      "en": "ashes (of the dead)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Echaron sus cenizas al mar, como él quería.",
+        "en": "They scattered his ashes at sea, as he wanted."
+      }
+    },
+    {
+      "slug": "corona-de-flores",
+      "es": "la corona de flores",
+      "en": "funeral wreath",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los compañeros de trabajo mandaron una corona de flores.",
+        "en": "His workmates sent a funeral wreath."
+      }
+    },
+    {
+      "slug": "nicho",
+      "es": "el nicho",
+      "en": "burial niche",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mis abuelos están en el mismo nicho.",
+        "en": "My grandparents are in the same burial niche."
+      }
+    },
+    {
+      "slug": "dar-sepultura",
+      "es": "dar sepultura",
+      "en": "to lay to rest",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Le dieron sepultura en su pueblo natal.",
+        "en": "He was laid to rest in his home village."
+      },
+      "gap": "dieron sepultura"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Ha muerto el viejo marinero del muelle. Lo conocía desde niña.",
+      "en": "The old sailor at the quay has died. I knew him since I was a girl.",
+      "reply": {
+        "es": "Lo siento mucho, Rosa. Te acompaño en el sentimiento.",
+        "en": "I'm so sorry, Rosa. I'm so sorry for your loss."
+      },
+      "wrong": [
+        {
+          "es": "Me alegro mucho, Rosa. Te invito a un café.",
+          "en": "I'm very glad, Rosa. I'll buy you a coffee."
+        },
+        {
+          "es": "Qué bien, Rosa. Mañana vamos a la playa.",
+          "en": "Great, Rosa. Tomorrow we're going to the beach."
+        }
+      ]
+    },
+    {
+      "es": "Gracias. Su familia ha puesto la esquela en el periódico.",
+      "en": "Thanks. His family has put the death notice in the paper.",
+      "reply": {
+        "es": "¿Vas a ir a darles el pésame?",
+        "en": "Are you going to offer them your condolences?"
+      },
+      "wrong": [
+        {
+          "es": "¿Vas a ir a comprarles el pan?",
+          "en": "Are you going to buy them the bread?"
+        },
+        {
+          "es": "¿Vas a ir a pintarles la casa?",
+          "en": "Are you going to paint their house?"
+        }
+      ]
+    },
+    {
+      "es": "Sí. Y él quería que echaran sus cenizas en la bahía.",
+      "en": "Yes. And he wanted his ashes scattered in the bay.",
+      "reply": {
+        "es": "Es bonito. Así se queda con el mar para siempre.",
+        "en": "That's lovely. That way he stays with the sea forever."
+      },
+      "wrong": [
+        {
+          "es": "Es caro. Así no se compra otro coche nunca.",
+          "en": "It's expensive. That way he'll never buy another car."
+        },
+        {
+          "es": "Es lejos. Así no llega a tiempo al trabajo.",
+          "en": "It's far. That way he won't get to work on time."
+        }
+      ]
+    },
+    {
+      "es": "Era un hombre bueno, de los de antes.",
+      "en": "He was a good man, one of the old kind.",
+      "reply": {
+        "es": "Pues que descanse en paz.",
+        "en": "Well, may he rest in peace."
+      },
+      "wrong": [
+        {
+          "es": "Pues que aproveche la cena.",
+          "en": "Well, enjoy your dinner."
+        },
+        {
+          "es": "Pues que tengas buen viaje.",
+          "en": "Well, have a good trip."
+        }
+      ]
+    }
+  ]
+}

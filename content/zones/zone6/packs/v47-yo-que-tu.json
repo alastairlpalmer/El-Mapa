@@ -1,0 +1,217 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v47-yo-que-tu",
+  "title": {
+    "es": "Yo que tú...",
+    "en": "If I were you..."
+  },
+  "place": "estudio",
+  "speaker": "valentina",
+  "after": "z6.q5-debate",
+  "words": [
+    {
+      "slug": "a-mi-juicio",
+      "es": "a mi juicio",
+      "en": "in my judgement",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A mi juicio, el plan tiene un fallo grave.",
+        "en": "In my judgement, the plan has a serious flaw."
+      }
+    },
+    {
+      "slug": "no-se-yo",
+      "es": "no sé yo",
+      "en": "I'm not so sure",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Que va a dejar de fumar? No sé yo...",
+        "en": "He's going to stop smoking? I'm not so sure..."
+      }
+    },
+    {
+      "slug": "tengo-mis-dudas",
+      "es": "tengo mis dudas",
+      "en": "I have my doubts",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Dice que vendrá, pero tengo mis dudas.",
+        "en": "He says he will come, but I have my doubts."
+      }
+    },
+    {
+      "slug": "tengo-la-sensacion-de-que",
+      "es": "tengo la sensación de que",
+      "en": "I have a sense that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tengo la sensación de que nos están mintiendo.",
+        "en": "I get the feeling that they are lying to us."
+      }
+    },
+    {
+      "slug": "no-me-cabe-duda",
+      "es": "no me cabe duda",
+      "en": "I have no doubt",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No me cabe duda de que lo harás muy bien.",
+        "en": "I have no doubt that you'll do it very well."
+      }
+    },
+    {
+      "slug": "sin-duda-alguna",
+      "es": "sin duda alguna",
+      "en": "without any doubt",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Es, sin duda alguna, el mejor restaurante del barrio.",
+        "en": "It's without any doubt the best restaurant in the area."
+      }
+    },
+    {
+      "slug": "a-priori",
+      "es": "a priori",
+      "en": "at first sight (in principle)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A priori, la idea no parece mala.",
+        "en": "In principle, the idea does not seem bad."
+      }
+    },
+    {
+      "slug": "hasta-donde-yo-se",
+      "es": "hasta donde yo sé",
+      "en": "to the best of my knowledge",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hasta donde yo sé, la tienda abre los domingos.",
+        "en": "As far as I know, the shop opens on Sundays."
+      }
+    },
+    {
+      "slug": "yo-que-tu",
+      "es": "yo que tú",
+      "en": "if I were in your shoes",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Yo que tú, no le diría nada todavía.",
+        "en": "If I were you, I wouldn't tell him anything yet."
+      }
+    },
+    {
+      "slug": "que-quieres-que-te-diga",
+      "es": "qué quieres que te diga",
+      "en": "what can I say",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Qué quieres que te diga, a mí no me convence.",
+        "en": "What can I say, it doesn't convince me."
+      }
+    },
+    {
+      "slug": "no-te-quepa-duda",
+      "es": "no te quepa duda",
+      "en": "make no mistake",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Volverá a llamar, no te quepa duda.",
+        "en": "She will call again, make no mistake."
+      }
+    },
+    {
+      "slug": "me-juego-lo-que-quieras",
+      "es": "me juego lo que quieras",
+      "en": "I'll bet you anything",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me juego lo que quieras a que llega tarde.",
+        "en": "I'll bet you anything he arrives late."
+      }
+    },
+    {
+      "slug": "lo-cierto-es-que",
+      "es": "lo cierto es que",
+      "en": "the fact is that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo cierto es que no lo había pensado.",
+        "en": "The truth is that I hadn't thought of it."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Me han ofrecido dirigir un programa en Bogotá. ¿Qué opinas?",
+      "en": "I've been offered a show to run in Bogotá. What do you think?",
+      "reply": {
+        "es": "A mi juicio, es una oportunidad estupenda.",
+        "en": "In my judgement, it is a great opportunity."
+      },
+      "wrong": [
+        {
+          "es": "A mi juicio, la sopa necesita más sal.",
+          "en": "In my judgement, the soup needs more salt."
+        },
+        {
+          "es": "A mi juicio, el autobús es más barato.",
+          "en": "In my judgement, the bus is cheaper."
+        }
+      ]
+    },
+    {
+      "es": "Ya, pero no sé yo si estoy preparada.",
+      "en": "Yes, but I'm not so sure I'm ready.",
+      "reply": {
+        "es": "Pues yo no tengo ninguna duda. Sin duda alguna, lo estás.",
+        "en": "Well, I don't have any doubt. Without any doubt, you are."
+      },
+      "wrong": [
+        {
+          "es": "Pues yo prefiero la camiseta azul, la verdad.",
+          "en": "Well, I prefer the blue T-shirt, to be honest."
+        },
+        {
+          "es": "Pues mi primo se casa en abril con una chica de Lugo.",
+          "en": "Well, my cousin is marrying a girl from Lugo in April."
+        }
+      ]
+    },
+    {
+      "es": "Lo cierto es que me da miedo irme tan lejos.",
+      "en": "The truth is that I'm scared of going so far away.",
+      "reply": {
+        "es": "Lo entiendo, pero yo que tú, lo intentaría.",
+        "en": "I understand, but if I were you, I'd give it a go."
+      },
+      "wrong": [
+        {
+          "es": "Lo entiendo, pero el museo cierra a las ocho.",
+          "en": "I understand, but the museum closes at eight."
+        },
+        {
+          "es": "Lo entiendo, pero a mí me gusta más el té.",
+          "en": "I understand, but I like tea better."
+        }
+      ]
+    },
+    {
+      "es": "¿Y crees que me irá bien allí?",
+      "en": "And do you think it will go well for me there?",
+      "reply": {
+        "es": "Seguro que sí. No te quepa duda.",
+        "en": "I'm sure it will. Make no mistake."
+      },
+      "wrong": [
+        {
+          "es": "Seguro que sí. Está en la nevera.",
+          "en": "I'm sure it is. It's in the fridge."
+        },
+        {
+          "es": "Seguro que sí. Son las tres y media.",
+          "en": "I'm sure it is. It's half past three."
+        }
+      ]
+    }
+  ]
+}

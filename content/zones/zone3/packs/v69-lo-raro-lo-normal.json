@@ -1,0 +1,218 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v69-lo-raro-lo-normal",
+  "title": {
+    "es": "Lo raro y lo normal",
+    "en": "The odd thing and the usual thing"
+  },
+  "place": "escuela",
+  "speaker": "yusuf",
+  "after": "z3.boss-manuscrito",
+  "words": [
+    {
+      "slug": "lo-raro",
+      "es": "lo raro",
+      "en": "the strange thing",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo raro es que nadie ha visto nada.",
+        "en": "The strange thing is that nobody has seen anything."
+      }
+    },
+    {
+      "slug": "lo-normal",
+      "es": "lo normal",
+      "en": "the usual thing",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo normal aquí es cenar a las nueve.",
+        "en": "The usual thing here is to have dinner at nine."
+      }
+    },
+    {
+      "slug": "lo-unico",
+      "es": "lo único",
+      "en": "the only thing",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo único que quiero es dormir.",
+        "en": "The only thing I want is to sleep."
+      }
+    },
+    {
+      "slug": "lo-de-menos",
+      "es": "lo de menos",
+      "en": "the least of it",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El precio es lo de menos.",
+        "en": "The price is the least of it."
+      }
+    },
+    {
+      "slug": "lo-demas",
+      "es": "lo demás",
+      "en": "the rest (of things)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tú trae el pan, que lo demás lo pongo yo.",
+        "en": "You bring the bread, I’ll get the rest."
+      }
+    },
+    {
+      "slug": "los-demas",
+      "es": "los demás",
+      "en": "other people",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No pienses tanto en lo que dicen los demás.",
+        "en": "Don’t think so much about what other people say."
+      }
+    },
+    {
+      "slug": "el-resto",
+      "es": "el resto",
+      "en": "the remainder",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me como la mitad y el resto lo guardo.",
+        "en": "I’ll eat half and keep the remainder."
+      }
+    },
+    {
+      "slug": "cada-uno",
+      "es": "cada uno",
+      "en": "each one",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Cada uno paga lo suyo.",
+        "en": "Each one pays for their own."
+      }
+    },
+    {
+      "slug": "cualquiera",
+      "es": "cualquiera",
+      "en": "anyone (at all)",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Eso lo sabe cualquiera.",
+        "en": "Anyone knows that."
+      }
+    },
+    {
+      "slug": "cuando-sea",
+      "es": "cuando sea",
+      "en": "whenever",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llámame cuando sea, no me molestas.",
+        "en": "Call me whenever, you won’t bother me."
+      }
+    },
+    {
+      "slug": "donde-sea",
+      "es": "donde sea",
+      "en": "anywhere at all",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Con este sueño, duermo donde sea.",
+        "en": "I’m so sleepy, I’d sleep anywhere at all."
+      }
+    },
+    {
+      "slug": "de-mas",
+      "es": "de más",
+      "en": "extra (one too many)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Has puesto un plato de más en la mesa.",
+        "en": "You’ve put one plate too many on the table."
+      }
+    },
+    {
+      "slug": "a-causa-de",
+      "es": "a causa de",
+      "en": "because of",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Cerraron la carretera a causa de la nieve.",
+        "en": "They closed the road because of the snow."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Lo raro es que el manuscrito estaba aquí ayer.",
+      "en": "The strange thing is that the manuscript was here yesterday.",
+      "reply": {
+        "es": "¿Y lo demás? ¿Falta algo más?",
+        "en": "And the rest? Is anything else missing?"
+      },
+      "wrong": [
+        {
+          "es": "¿Y la cena? ¿Comemos algo ya?",
+          "en": "And dinner? Shall we eat now?"
+        },
+        {
+          "es": "¿Y el tiempo? ¿Va a llover?",
+          "en": "And the weather? Is it going to rain?"
+        }
+      ]
+    },
+    {
+      "es": "No, lo único que falta es el manuscrito.",
+      "en": "No, the only thing missing is the manuscript.",
+      "reply": {
+        "es": "Entonces los demás libros están bien.",
+        "en": "So the other books are fine."
+      },
+      "wrong": [
+        {
+          "es": "Entonces mañana estoy libre todo el día.",
+          "en": "So I’m free all day tomorrow."
+        },
+        {
+          "es": "Entonces la sopa está muy rica.",
+          "en": "So the soup is very tasty."
+        }
+      ]
+    },
+    {
+      "es": "¿Quién crees que ha sido?",
+      "en": "Who do you think it was?",
+      "reply": {
+        "es": "Podría ser cualquiera de la escuela.",
+        "en": "It could be anyone at the school."
+      },
+      "wrong": [
+        {
+          "es": "Podría ser la una de la tarde.",
+          "en": "It could be one in the afternoon."
+        },
+        {
+          "es": "Podría ser un poco más barato.",
+          "en": "It could be a bit cheaper."
+        }
+      ]
+    },
+    {
+      "es": "Mañana lo buscamos. ¿A qué hora te viene bien?",
+      "en": "We’ll look for it tomorrow. What time suits you?",
+      "reply": {
+        "es": "Cuando sea, estoy libre todo el día.",
+        "en": "Whenever, I’m free all day."
+      },
+      "wrong": [
+        {
+          "es": "Con leche, tomo café todo el día.",
+          "en": "With milk, I drink coffee all day."
+        },
+        {
+          "es": "En tren, viajo mucho por trabajo.",
+          "en": "By train, I travel a lot for work."
+        }
+      ]
+    }
+  ]
+}

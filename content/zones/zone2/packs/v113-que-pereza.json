@@ -1,0 +1,217 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v113-que-pereza",
+  "title": {
+    "es": "¡Qué pereza!",
+    "en": "I can’t be bothered!"
+  },
+  "place": "santiago",
+  "speaker": "iker",
+  "after": "z2.boss-santiago",
+  "words": [
+    {
+      "slug": "que-pereza",
+      "es": "qué pereza",
+      "en": "what a drag",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mañana me levanto a las seis. ¡Qué pereza!",
+        "en": "Tomorrow I’m up at six. What a drag!"
+      }
+    },
+    {
+      "slug": "me-da-pereza",
+      "es": "me da pereza",
+      "en": "I’m too lazy to",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me da pereza salir con esta lluvia.",
+        "en": "I can’t be bothered to go out in this rain."
+      }
+    },
+    {
+      "slug": "me-da-verguenza",
+      "es": "me da vergüenza",
+      "en": "I’m too embarrassed",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me da vergüenza cantar delante de la gente.",
+        "en": "I’m too embarrassed to sing in front of people."
+      }
+    },
+    {
+      "slug": "me-pone-de-los-nervios",
+      "es": "me pone de los nervios",
+      "en": "it gets on my nerves",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ese ruido me pone de los nervios.",
+        "en": "That noise gets on my nerves."
+      }
+    },
+    {
+      "slug": "me-agobia",
+      "es": "me agobia",
+      "en": "it stresses me out",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me agobia tanta gente en el metro.",
+        "en": "So many people on the underground stresses me out."
+      }
+    },
+    {
+      "slug": "me-relaja",
+      "es": "me relaja",
+      "en": "it relaxes me",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Andar por el campo me relaja mucho.",
+        "en": "Walking in the country really relaxes me."
+      }
+    },
+    {
+      "slug": "me-aburre",
+      "es": "me aburre",
+      "en": "it bores me",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El fútbol me aburre un montón.",
+        "en": "Football bores me to death."
+      }
+    },
+    {
+      "slug": "que-fastidio",
+      "es": "qué fastidio",
+      "en": "what a pain",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Se ha cancelado el tren. ¡Qué fastidio!",
+        "en": "The train’s been cancelled. What a pain!"
+      }
+    },
+    {
+      "slug": "me-muero-de-hambre",
+      "es": "me muero de hambre",
+      "en": "I’m starving",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Comemos ya? Me muero de hambre.",
+        "en": "Shall we eat now? I’m starving."
+      }
+    },
+    {
+      "slug": "me-muero-de-sueno",
+      "es": "me muero de sueño",
+      "en": "I’m so sleepy",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me voy a la cama, me muero de sueño.",
+        "en": "I’m going to bed, I’m so sleepy."
+      }
+    },
+    {
+      "slug": "estoy-deseando",
+      "es": "estoy deseando",
+      "en": "I can’t wait (to)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Estoy deseando ver a mi familia.",
+        "en": "I can’t wait to see my family."
+      }
+    },
+    {
+      "slug": "que-ganas",
+      "es": "qué ganas",
+      "en": "I can’t wait!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Mañana vamos a la playa? ¡Qué ganas!",
+        "en": "We’re going to the beach tomorrow? I can’t wait!"
+      }
+    },
+    {
+      "slug": "lo-que-sea",
+      "es": "lo que sea",
+      "en": "whatever (anything)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Qué quieres beber? Lo que sea, me da igual.",
+        "en": "What do you want to drink? Whatever, I don’t mind."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Por fin en Santiago! ¿Qué tal estás?",
+      "en": "Santiago at last! How are you?",
+      "reply": {
+        "es": "Muy bien, pero me muero de hambre.",
+        "en": "Great, but I’m starving."
+      },
+      "wrong": [
+        {
+          "es": "Muy bien, pero el sofá es azul.",
+          "en": "Great, but the sofa is blue."
+        },
+        {
+          "es": "Muy bien, pero mi tía vive en Lugo.",
+          "en": "Great, but my aunt lives in Lugo."
+        }
+      ]
+    },
+    {
+      "es": "Yo también. ¿Qué te apetece comer?",
+      "en": "Me too. What do you fancy eating?",
+      "reply": {
+        "es": "Lo que sea, pero cerca de aquí.",
+        "en": "Whatever, but near here."
+      },
+      "wrong": [
+        {
+          "es": "El martes, pero por la tarde.",
+          "en": "On Tuesday, but in the afternoon."
+        },
+        {
+          "es": "En verde, pero más grande.",
+          "en": "In green, but bigger."
+        }
+      ]
+    },
+    {
+      "es": "Hay un bar en la plaza, pero hay mucha cola. ¡Qué fastidio!",
+      "en": "There’s a bar in the square, but there’s a long queue. What a pain!",
+      "reply": {
+        "es": "Uf, hacer cola me pone de los nervios.",
+        "en": "Ugh, queuing gets on my nerves."
+      },
+      "wrong": [
+        {
+          "es": "Uf, ese cuadro es de Picasso.",
+          "en": "Ugh, that painting is by Picasso."
+        },
+        {
+          "es": "Uf, ese tren va a Madrid.",
+          "en": "Ugh, that train goes to Madrid."
+        }
+      ]
+    },
+    {
+      "es": "Pues vamos al de mi primo. Mañana vuelvo a casa. ¿Y tú?",
+      "en": "Let’s go to my cousin’s, then. Tomorrow I’m going home. And you?",
+      "reply": {
+        "es": "Yo también. Estoy deseando ver a mi familia.",
+        "en": "Me too. I can’t wait to see my family."
+      },
+      "wrong": [
+        {
+          "es": "Yo también. Estoy {g:harto|harta} de la tele.",
+          "en": "Me too. I’m fed up with the TV."
+        },
+        {
+          "es": "Yo también. Estoy en la cola del banco.",
+          "en": "Me too. I’m in the queue at the bank."
+        }
+      ]
+    }
+  ]
+}

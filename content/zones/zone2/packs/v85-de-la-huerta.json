@@ -1,0 +1,208 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v85-de-la-huerta",
+  "title": {
+    "es": "De la huerta",
+    "en": "From the vegetable garden"
+  },
+  "place": "meseta",
+  "speaker": "andres",
+  "after": "z2.q1-etapa",
+  "words": [
+    {
+      "slug": "madurar",
+      "es": "madurar",
+      "en": "to ripen",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Con este sol, los tomates maduran rápido.",
+        "en": "With this sun, the tomatoes ripen quickly."
+      },
+      "gap": "maduran"
+    },
+    {
+      "slug": "calabacin",
+      "es": "el calabacín",
+      "en": "courgette",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hoy cenamos calabacín con queso.",
+        "en": "Tonight we’re having courgette with cheese."
+      }
+    },
+    {
+      "slug": "berenjena",
+      "es": "la berenjena",
+      "en": "aubergine",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La berenjena frita está buenísima.",
+        "en": "Fried aubergine is really good."
+      }
+    },
+    {
+      "slug": "espinacas",
+      "es": "las espinacas",
+      "en": "spinach",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "A mi hijo no le gustan las espinacas.",
+        "en": "My son doesn’t like spinach."
+      }
+    },
+    {
+      "slug": "guisantes",
+      "es": "los guisantes",
+      "en": "peas",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Echa los guisantes al arroz.",
+        "en": "Put the peas in the rice."
+      }
+    },
+    {
+      "slug": "judias-verdes",
+      "es": "las judías verdes",
+      "en": "green beans",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Para cenar hay judías verdes con patatas.",
+        "en": "For dinner there are green beans with potatoes."
+      }
+    },
+    {
+      "slug": "champinones",
+      "es": "los champiñones",
+      "en": "mushrooms (button)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Compra champiñones para la pizza.",
+        "en": "Buy mushrooms for the pizza."
+      }
+    },
+    {
+      "slug": "setas",
+      "es": "las setas",
+      "en": "wild mushrooms",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En otoño vamos al monte a buscar setas.",
+        "en": "In autumn we go to the hills to look for wild mushrooms."
+      }
+    },
+    {
+      "slug": "coliflor",
+      "es": "la coliflor",
+      "en": "cauliflower",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La coliflor huele fatal cuando la cueces.",
+        "en": "Cauliflower smells awful when you boil it."
+      }
+    },
+    {
+      "slug": "puerro",
+      "es": "el puerro",
+      "en": "leek",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con un puerro y patatas hago una crema.",
+        "en": "With a leek and potatoes I make a soup."
+      }
+    },
+    {
+      "slug": "perejil",
+      "es": "el perejil",
+      "en": "parsley",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Echa un poco de perejil por encima.",
+        "en": "Sprinkle a bit of parsley on top."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Mira mi huerto. ¿Te gusta?",
+      "en": "Look at my vegetable garden. Do you like it?",
+      "reply": {
+        "es": "¡Qué bonito! ¿Eso es una berenjena?",
+        "en": "How lovely! Is that an aubergine?"
+      },
+      "wrong": [
+        {
+          "es": "No, gracias, ya he desayunado.",
+          "en": "No, thanks, I’ve already had breakfast."
+        },
+        {
+          "es": "Sí, el autobús sale a las ocho.",
+          "en": "Yes, the bus leaves at eight."
+        }
+      ]
+    },
+    {
+      "es": "Sí, y calabacín. Este año sembramos en abril.",
+      "en": "Yes, and courgette. This year we sowed in April.",
+      "reply": {
+        "es": "¿Y los tomates ya maduran?",
+        "en": "And are the tomatoes ripening yet?"
+      },
+      "wrong": [
+        {
+          "es": "¿Y cuánto cuesta la habitación?",
+          "en": "And how much is the room?"
+        },
+        {
+          "es": "¿Y a qué hora cierra el museo?",
+          "en": "And what time does the museum close?"
+        }
+      ]
+    },
+    {
+      "es": "Casi. Con el sol maduran rápido. ¿Quieres llevarte algo?",
+      "en": "Almost. With the sun they ripen fast. Want to take something?",
+      "reply": {
+        "es": "Sí, gracias. Me encantan las espinacas.",
+        "en": "Yes, thanks. I love spinach."
+      },
+      "wrong": [
+        {
+          "es": "No, me duele mucho la rodilla.",
+          "en": "No, my knee really hurts."
+        },
+        {
+          "es": "Sí, mañana voy a la oficina.",
+          "en": "Yes, tomorrow I’m going to the office."
+        }
+      ]
+    },
+    {
+      "es": "Toma. ¿Y cómo las vas a cocinar?",
+      "en": "Here you go. And how are you going to cook them?",
+      "reply": {
+        "es": "Con ajo y un poco de perejil.",
+        "en": "With garlic and a bit of parsley."
+      },
+      "wrong": [
+        {
+          "es": "En el tren de las nueve.",
+          "en": "On the nine o’clock train."
+        },
+        {
+          "es": "Con mi hermana y su novio.",
+          "en": "With my sister and her boyfriend."
+        }
+      ]
+    }
+  ]
+}

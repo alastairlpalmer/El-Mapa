@@ -1,0 +1,212 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v78-pequenos-desastres",
+  "title": {
+    "es": "Pequeños desastres",
+    "en": "Little accidents"
+  },
+  "place": "tenochtitlan",
+  "speaker": "citlali",
+  "after": "z4.q4-deseo",
+  "words": [
+    {
+      "slug": "derramar",
+      "es": "derramar",
+      "en": "to spill",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "He derramado el café sobre el teclado.",
+        "en": "I’ve spilt my coffee on the keyboard."
+      },
+      "gap": "derramado"
+    },
+    {
+      "slug": "salpicar",
+      "es": "salpicar",
+      "en": "to splash",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El coche me salpicó al pasar por el charco.",
+        "en": "The car splashed me going through the puddle."
+      },
+      "gap": "salpicó"
+    },
+    {
+      "slug": "volcar",
+      "es": "volcar",
+      "en": "to knock over",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El perro volcó el vaso de agua.",
+        "en": "The dog knocked over the glass of water."
+      },
+      "gap": "volcó"
+    },
+    {
+      "slug": "golpear",
+      "es": "golpear",
+      "en": "to hit",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "La puerta se cerró y me golpeó la mano.",
+        "en": "The door shut and hit my hand."
+      },
+      "gap": "golpeó"
+    },
+    {
+      "slug": "chocarse",
+      "es": "chocarse",
+      "en": "to bump into each other",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Nos chocamos en la puerta de la cocina.",
+        "en": "We bumped into each other at the kitchen door."
+      },
+      "gap": "chocamos"
+    },
+    {
+      "slug": "tropezarse",
+      "es": "tropezarse",
+      "en": "to trip up",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me tropecé con la alfombra y casi me caigo.",
+        "en": "I tripped on the rug and nearly fell."
+      },
+      "gap": "tropecé"
+    },
+    {
+      "slug": "rasgar",
+      "es": "rasgar",
+      "en": "to tear (cloth, paper)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se me rasgó el pantalón al saltar la valla.",
+        "en": "My trousers tore when I jumped the fence."
+      },
+      "gap": "rasgó"
+    },
+    {
+      "slug": "esconder",
+      "es": "esconder",
+      "en": "to hide (something)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Dónde has escondido las llaves?",
+        "en": "Where have you hidden the keys?"
+      },
+      "gap": "escondido"
+    },
+    {
+      "slug": "lanzar",
+      "es": "lanzar",
+      "en": "to throw",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Lanza la pelota más alto.",
+        "en": "Throw the ball higher."
+      },
+      "gap": "Lanza"
+    },
+    {
+      "slug": "atrapar",
+      "es": "atrapar",
+      "en": "to catch",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El gato atrapó un ratón en el jardín.",
+        "en": "The cat caught a mouse in the garden."
+      },
+      "gap": "atrapó"
+    },
+    {
+      "slug": "esquivar",
+      "es": "esquivar",
+      "en": "to dodge",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Esquivé la pelota por un pelo.",
+        "en": "I dodged the ball by a hair."
+      },
+      "gap": "Esquivé"
+    },
+    {
+      "slug": "desenvolver",
+      "es": "desenvolver",
+      "en": "to unwrap",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Los niños desenvolvieron los regalos en un minuto.",
+        "en": "The children unwrapped the presents in a minute."
+      },
+      "gap": "desenvolvieron"
+    },
+    {
+      "slug": "agitar",
+      "es": "agitar",
+      "en": "to shake (a bottle)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Agita el bote antes de usarlo.",
+        "en": "Shake the bottle before using it."
+      },
+      "gap": "Agita"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Qué te ha pasado en la rodilla?",
+      "en": "What happened to your knee?",
+      "reply": {
+        "es": "Me tropecé con una piedra en la calzada.",
+        "en": "I tripped on a stone on the causeway."
+      },
+      "wrong": [
+        {
+          "es": "Me compré un sombrero en la calzada.",
+          "en": "I bought a hat on the causeway."
+        },
+        {
+          "es": "Me comí una manzana en la calzada.",
+          "en": "I ate an apple on the causeway."
+        }
+      ]
+    },
+    {
+      "es": "¡Y además tienes la ropa empapada! ¿Te has caído al agua?",
+      "en": "And your clothes are soaked too! Did you fall in the water?",
+      "reply": {
+        "es": "No, una canoa pasó muy rápido y me salpicó.",
+        "en": "No, a canoe went past very fast and splashed me."
+      },
+      "wrong": [
+        {
+          "es": "No, una canoa pasó muy rápido y me saludó.",
+          "en": "No, a canoe went past very fast and waved at me."
+        },
+        {
+          "es": "No, una canoa pasó muy rápido y me invitó.",
+          "en": "No, a canoe went past very fast and invited me."
+        }
+      ]
+    },
+    {
+      "es": "Ven, siéntate aquí. ¿Quieres una bebida?",
+      "en": "Come, sit here. Do you want a drink?",
+      "reply": {
+        "es": "Sí, pero ojo: hoy ya he derramado dos vasos.",
+        "en": "Yes, but watch out: today I’ve already spilt two glasses."
+      },
+      "wrong": [
+        {
+          "es": "Sí, pero ojo: hoy ya he leído dos libros.",
+          "en": "Yes, but watch out: today I’ve already read two books."
+        },
+        {
+          "es": "Sí, pero ojo: hoy ya he visto dos películas.",
+          "en": "Yes, but watch out: today I’ve already seen two films."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v91-bichos",
+  "title": {
+    "es": "Bichos",
+    "en": "Creepy-crawlies and birds"
+  },
+  "place": "meseta",
+  "speaker": "andres",
+  "after": "z2.q3-tiempo",
+  "words": [
+    {
+      "slug": "insecto",
+      "es": "el insecto",
+      "en": "insect",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En verano entran muchos insectos por la ventana.",
+        "en": "In summer lots of insects come in through the window."
+      },
+      "gap": "insectos"
+    },
+    {
+      "slug": "avispa",
+      "es": "la avispa",
+      "en": "wasp",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¡Cuidado, hay una avispa en tu vaso!",
+        "en": "Careful, there’s a wasp in your glass!"
+      }
+    },
+    {
+      "slug": "caracol",
+      "es": "el caracol",
+      "en": "snail",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Después de la lluvia salen los caracoles.",
+        "en": "After the rain the snails come out."
+      },
+      "gap": "caracoles"
+    },
+    {
+      "slug": "lagartija",
+      "es": "la lagartija",
+      "en": "small lizard",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay una lagartija tomando el sol en la piedra.",
+        "en": "There’s a little lizard sunbathing on the stone."
+      }
+    },
+    {
+      "slug": "cucaracha",
+      "es": "la cucaracha",
+      "en": "cockroach",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¡Qué asco, una cucaracha en la cocina!",
+        "en": "Gross, a cockroach in the kitchen!"
+      }
+    },
+    {
+      "slug": "gusano",
+      "es": "el gusano",
+      "en": "worm",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esta manzana tiene un gusano.",
+        "en": "This apple has a worm in it."
+      }
+    },
+    {
+      "slug": "pulga",
+      "es": "la pulga",
+      "en": "flea",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El perro tiene pulgas otra vez.",
+        "en": "The dog has fleas again."
+      },
+      "gap": "pulgas"
+    },
+    {
+      "slug": "rana",
+      "es": "la rana",
+      "en": "frog",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Por la noche se oyen las ranas en el río.",
+        "en": "At night you can hear the frogs in the river."
+      },
+      "gap": "ranas"
+    },
+    {
+      "slug": "rata",
+      "es": "la rata",
+      "en": "rat",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "He visto una rata enorme en el granero.",
+        "en": "I saw a huge rat in the barn."
+      }
+    },
+    {
+      "slug": "paloma",
+      "es": "la paloma",
+      "en": "pigeon (dove)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En la plaza hay cientos de palomas.",
+        "en": "There are hundreds of pigeons in the square."
+      },
+      "gap": "palomas"
+    },
+    {
+      "slug": "ciguena",
+      "es": "la cigüeña",
+      "en": "stork",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La cigüeña tiene el nido en la torre de la iglesia.",
+        "en": "The stork has its nest on the church tower."
+      }
+    },
+    {
+      "slug": "escarabajo",
+      "es": "el escarabajo",
+      "en": "beetle",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay un escarabajo negro en mi bota.",
+        "en": "There’s a black beetle in my boot."
+      }
+    },
+    {
+      "slug": "pluma",
+      "es": "la pluma",
+      "en": "feather",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi hija colecciona plumas de pájaros.",
+        "en": "My daughter collects birds’ feathers."
+      },
+      "gap": "plumas"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Mira arriba, en la torre!",
+      "en": "Look up, on the tower!",
+      "reply": {
+        "es": "¡Una cigüeña! ¡Qué grande es!",
+        "en": "A stork! It’s so big!"
+      },
+      "wrong": [
+        {
+          "es": "¡Un billete! ¿Ese es tu tren?",
+          "en": "A ticket! Is that your train?"
+        },
+        {
+          "es": "¡Una farmacia! ¿Está abierta?",
+          "en": "A chemist’s! Is it open?"
+        }
+      ]
+    },
+    {
+      "es": "Sí, vuelven cada año en febrero. Aquí en el campo hay muchos bichos.",
+      "en": "Yes, they come back every February. Out here there are lots of creatures.",
+      "reply": {
+        "es": "Ya. Ayer vi una lagartija en mi mochila.",
+        "en": "I know. Yesterday I saw a little lizard in my rucksack."
+      },
+      "wrong": [
+        {
+          "es": "Ya. Ayer cené con mis primos.",
+          "en": "I know. Yesterday I had dinner with my cousins."
+        },
+        {
+          "es": "Ya. Ayer me compré unos vaqueros.",
+          "en": "I know. Yesterday I bought some jeans."
+        }
+      ]
+    },
+    {
+      "es": "Esas no hacen nada. Las avispas sí pican. ¿Te dan miedo los insectos?",
+      "en": "Those are harmless. Wasps do sting. Are you scared of insects?",
+      "reply": {
+        "es": "No mucho, pero una cucaracha me da asco.",
+        "en": "Not really, but a cockroach disgusts me."
+      },
+      "wrong": [
+        {
+          "es": "No mucho, pero el examen es difícil.",
+          "en": "Not really, but the exam is hard."
+        },
+        {
+          "es": "No mucho, pero el hotel es caro.",
+          "en": "Not really, but the hotel is expensive."
+        }
+      ]
+    },
+    {
+      "es": "A mí también. ¿Y qué te gusta más del campo?",
+      "en": "Me too. And what do you like most about the countryside?",
+      "reply": {
+        "es": "Por la noche, oír las ranas del río.",
+        "en": "At night, hearing the frogs in the river."
+      },
+      "wrong": [
+        {
+          "es": "Por la mañana, coger el metro.",
+          "en": "In the morning, taking the underground."
+        },
+        {
+          "es": "Por la tarde, ir de compras.",
+          "en": "In the afternoon, going shopping."
+        }
+      ]
+    }
+  ]
+}

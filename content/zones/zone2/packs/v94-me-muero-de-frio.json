@@ -1,0 +1,205 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v94-me-muero-de-frio",
+  "title": {
+    "es": "Me muero de frío",
+    "en": "I’m freezing"
+  },
+  "place": "cebreiro",
+  "speaker": "martin",
+  "after": "z2.q6-ayer",
+  "words": [
+    {
+      "slug": "me-muero-de-frio",
+      "es": "me muero de frío",
+      "en": "I’m freezing (cold)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Cierra la puerta, que me muero de frío.",
+        "en": "Close the door, I’m freezing."
+      }
+    },
+    {
+      "slug": "tiritar",
+      "es": "tiritar",
+      "en": "to shiver",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El niño está tiritando. Dale una manta.",
+        "en": "The boy is shivering. Give him a blanket."
+      },
+      "gap": "tiritando"
+    },
+    {
+      "slug": "congelarse",
+      "es": "congelarse",
+      "en": "to freeze (a person, water)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Sin guantes se me congelan las manos.",
+        "en": "Without gloves my hands freeze."
+      },
+      "gap": "se me congelan"
+    },
+    {
+      "slug": "encender-la-chimenea",
+      "es": "encender la chimenea",
+      "en": "to light the fire",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Esta noche encendemos la chimenea.",
+        "en": "Tonight we’ll light the fire."
+      },
+      "gap": "encendemos la chimenea"
+    },
+    {
+      "slug": "llovizna",
+      "es": "la llovizna",
+      "en": "drizzle",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No es lluvia fuerte, es solo llovizna.",
+        "en": "It isn’t heavy rain, it’s just drizzle."
+      }
+    },
+    {
+      "slug": "chaparron",
+      "es": "el chaparrón",
+      "en": "downpour (shower)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Nos ha pillado un chaparrón en el camino.",
+        "en": "We got caught in a downpour on the way."
+      }
+    },
+    {
+      "slug": "se-ha-nublado",
+      "es": "se ha nublado",
+      "en": "it’s clouded over",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Esta mañana hacía sol, pero se ha nublado.",
+        "en": "This morning it was sunny, but it’s clouded over."
+      }
+    },
+    {
+      "slug": "despejarse",
+      "es": "despejarse",
+      "en": "to clear up (sky)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Por la tarde se despeja el cielo.",
+        "en": "In the afternoon the sky clears."
+      },
+      "gap": "se despeja"
+    },
+    {
+      "slug": "tronar",
+      "es": "tronar",
+      "en": "to thunder",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Está tronando. Viene una tormenta.",
+        "en": "It’s thundering. A storm is coming."
+      },
+      "gap": "tronando"
+    },
+    {
+      "slug": "barro",
+      "es": "el barro",
+      "en": "mud",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo las botas llenas de barro.",
+        "en": "My boots are covered in mud."
+      }
+    },
+    {
+      "slug": "resbaladizo",
+      "es": "resbaladizo",
+      "en": "slippery",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Cuidado, el suelo está resbaladizo.",
+        "en": "Careful, the floor is slippery."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Entra, entra! ¡Qué manera de llover!",
+      "en": "Come in, come in! What rain!",
+      "reply": {
+        "es": "Sí, me ha pillado un chaparrón en el monte.",
+        "en": "Yes, I got caught in a downpour on the hill."
+      },
+      "wrong": [
+        {
+          "es": "Sí, me ha llamado mi jefe esta mañana.",
+          "en": "Yes, my boss called me this morning."
+        },
+        {
+          "es": "Sí, me he comprado unas gafas nuevas.",
+          "en": "Yes, I’ve bought some new glasses."
+        }
+      ]
+    },
+    {
+      "es": "Esta mañana hacía sol, pero luego se ha nublado. Aquí es así.",
+      "en": "It was sunny this morning, but then it clouded over. That’s how it is here.",
+      "reply": {
+        "es": "Y ahora está tronando. ¡Qué miedo!",
+        "en": "And now it’s thundering. How scary!"
+      },
+      "wrong": [
+        {
+          "es": "Y ahora está cerrado. ¡Qué pena!",
+          "en": "And now it’s closed. What a shame!"
+        },
+        {
+          "es": "Y ahora está de rebajas. ¡Qué bien!",
+          "en": "And now it’s on sale. Great!"
+        }
+      ]
+    },
+    {
+      "es": "Estás tiritando. Quítate esa capa llena de barro.",
+      "en": "You’re shivering. Take off that cloak covered in mud.",
+      "reply": {
+        "es": "Gracias. Es que tengo mucho frío.",
+        "en": "Thanks. I’m really cold."
+      },
+      "wrong": [
+        {
+          "es": "Gracias. Es que no tengo hambre.",
+          "en": "Thanks. I’m just not hungry."
+        },
+        {
+          "es": "Gracias. Es que no sé nadar.",
+          "en": "Thanks. I just can’t swim."
+        }
+      ]
+    },
+    {
+      "es": "Siéntate aquí. Voy a encender la chimenea.",
+      "en": "Sit here. I’m going to light the fire.",
+      "reply": {
+        "es": "¡Gracias! Me muero de frío.",
+        "en": "Thanks! I’m freezing."
+      },
+      "wrong": [
+        {
+          "es": "¡Gracias! Me encanta la playa.",
+          "en": "Thanks! I love the beach."
+        },
+        {
+          "es": "¡Gracias! Me voy de compras.",
+          "en": "Thanks! I’m going shopping."
+        }
+      ]
+    }
+  ]
+}

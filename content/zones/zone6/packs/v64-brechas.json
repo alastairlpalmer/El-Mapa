@@ -1,0 +1,221 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v64-brechas",
+  "title": {
+    "es": "Brechas y techos",
+    "en": "Gaps and ceilings"
+  },
+  "place": "estudio",
+  "speaker": "sofia",
+  "after": "z6.q5-debate",
+  "words": [
+    {
+      "slug": "clasismo",
+      "es": "el clasismo",
+      "en": "class prejudice",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En ese colegio hay mucho clasismo.",
+        "en": "There is a lot of class prejudice at that school."
+      }
+    },
+    {
+      "slug": "machismo",
+      "es": "el machismo",
+      "en": "sexism (male chauvinism)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El machismo todavía está muy presente en el fútbol.",
+        "en": "Sexism is still very present in football."
+      }
+    },
+    {
+      "slug": "feminismo",
+      "es": "el feminismo",
+      "en": "feminism",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El feminismo ha cambiado mucho la sociedad española.",
+        "en": "Feminism has changed Spanish society a lot."
+      }
+    },
+    {
+      "slug": "brecha-salarial",
+      "es": "la brecha salarial",
+      "en": "pay gap",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La brecha salarial entre hombres y mujeres sigue ahí.",
+        "en": "The pay gap between men and women is still there."
+      }
+    },
+    {
+      "slug": "xenofobia",
+      "es": "la xenofobia",
+      "en": "xenophobia",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay que plantar cara a la xenofobia.",
+        "en": "We have to stand up to xenophobia."
+      }
+    },
+    {
+      "slug": "techo-de-cristal",
+      "es": "el techo de cristal",
+      "en": "glass ceiling",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ella rompió el techo de cristal en su empresa.",
+        "en": "She broke the glass ceiling at her company."
+      }
+    },
+    {
+      "slug": "edadismo",
+      "es": "el edadismo",
+      "en": "ageism",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con cincuenta años no le contratan: eso es edadismo.",
+        "en": "At fifty nobody hires him: that's ageism."
+      }
+    },
+    {
+      "slug": "precariedad",
+      "es": "la precariedad",
+      "en": "job insecurity",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La precariedad hace imposible ahorrar.",
+        "en": "Job insecurity makes it impossible to save."
+      }
+    },
+    {
+      "slug": "mileurista",
+      "es": "el mileurista",
+      "en": "person earning about 1,000 a month",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con veinte años de experiencia, sigo siendo mileurista.",
+        "en": "With twenty years' experience, I still earn a thousand a month."
+      },
+      "gap": "mileurista"
+    },
+    {
+      "slug": "alquiler-social",
+      "es": "el alquiler social",
+      "en": "social housing rent",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Han pedido un piso de alquiler social.",
+        "en": "They have applied for a flat at social rent."
+      },
+      "gap": "alquiler social"
+    },
+    {
+      "slug": "paridad",
+      "es": "la paridad",
+      "en": "gender parity",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El nuevo gobierno respeta la paridad.",
+        "en": "The new government respects gender parity."
+      }
+    },
+    {
+      "slug": "acoso-laboral",
+      "es": "el acoso laboral",
+      "en": "workplace bullying",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Denunció a su jefe por acoso laboral.",
+        "en": "She reported her boss for workplace bullying."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Hoy hablamos de igualdad. ¿Crees que hay brecha salarial en España?",
+      "en": "Today we talk about equality. Do you think there is a pay gap in Spain?",
+      "reply": {
+        "es": "Sí, todavía existe, aunque cada vez es menor.",
+        "en": "Yes, it still exists, though it is getting smaller."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la tortilla de patatas lleva huevo y cebolla.",
+          "en": "Yes, Spanish omelette has egg and onion."
+        },
+        {
+          "es": "Sí, el metro de Madrid abre a las seis.",
+          "en": "Yes, the Madrid metro opens at six."
+        }
+      ]
+    },
+    {
+      "es": "¿Y por qué hay tan pocas mujeres en los puestos altos?",
+      "en": "And why are there so few women in top jobs?",
+      "reply": {
+        "es": "Por el techo de cristal y por el machismo de siempre.",
+        "en": "Because of the glass ceiling and the same old sexism."
+      },
+      "wrong": [
+        {
+          "es": "Por el autobús de las ocho y por el tráfico.",
+          "en": "Because of the eight o'clock bus and the traffic."
+        },
+        {
+          "es": "Por la playa de Cádiz y por el buen tiempo.",
+          "en": "Because of the beach in Cádiz and the good weather."
+        }
+      ]
+    },
+    {
+      "es": "A los jóvenes tampoco les va muy bien, ¿no?",
+      "en": "Young people aren't doing very well either, are they?",
+      "reply": {
+        "es": "No. Con tanta precariedad, no se pueden ir de casa.",
+        "en": "No. With so much job insecurity, they can't leave home."
+      },
+      "wrong": [
+        {
+          "es": "No. Con tanta lluvia, no se pueden secar la ropa.",
+          "en": "No. With so much rain, they can't dry the washing."
+        },
+        {
+          "es": "No. Con tanto azúcar, no se pueden comer la tarta.",
+          "en": "No. With so much sugar, they can't eat the cake."
+        }
+      ]
+    },
+    {
+      "es": "Mi sobrino es ingeniero y gana mil euros al mes.",
+      "en": "My nephew is an engineer and earns a thousand euros a month.",
+      "reply": {
+        "es": "Como tantos otros. Es otro mileurista más.",
+        "en": "Like so many others. Just another thousand-a-month earner."
+      },
+      "wrong": [
+        {
+          "es": "Como tantos otros. Es otro domingo más.",
+          "en": "Like so many others. Just another Sunday."
+        },
+        {
+          "es": "Como tantos otros. Es otro bocadillo más.",
+          "en": "Like so many others. Just another sandwich."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v58-criar-y-cuidar",
+  "title": {
+    "es": "Criar y cuidar",
+    "en": "Raising and caring"
+  },
+  "place": "archivo",
+  "speaker": "marta",
+  "after": "z6.q4-si",
+  "words": [
+    {
+      "slug": "malcriar",
+      "es": "malcriar",
+      "en": "to spoil (a child, badly)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Los abuelos lo están malcriando con tantos caprichos.",
+        "en": "His grandparents are spoiling him with so many treats."
+      },
+      "gap": "malcriando"
+    },
+    {
+      "slug": "permiso-de-paternidad",
+      "es": "el permiso de paternidad",
+      "en": "paternity leave",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi marido se ha cogido el permiso de paternidad.",
+        "en": "My husband has taken paternity leave."
+      }
+    },
+    {
+      "slug": "volver-al-nido",
+      "es": "volver al nido",
+      "en": "to move back in with your parents",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Tras el divorcio, tuvo que volver al nido.",
+        "en": "After the divorce, he had to move back in with his parents."
+      }
+    },
+    {
+      "slug": "consentir",
+      "es": "consentir",
+      "en": "to let (a child) have everything",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No le consientas todo, que luego se enfada.",
+        "en": "Don't let him have everything, or he'll get angry later."
+      },
+      "gap": "consientas"
+    },
+    {
+      "slug": "custodia",
+      "es": "la custodia",
+      "en": "custody",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tienen la custodia compartida de los niños.",
+        "en": "They have shared custody of the children."
+      }
+    },
+    {
+      "slug": "repartir-las-tareas",
+      "es": "repartir las tareas",
+      "en": "to share the chores",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "En casa repartimos las tareas a medias.",
+        "en": "At home we share the chores fifty-fifty."
+      },
+      "gap": "repartimos las tareas"
+    },
+    {
+      "slug": "casarse-por-lo-civil",
+      "es": "casarse por lo civil",
+      "en": "to have a civil wedding",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se casaron por lo civil en el ayuntamiento.",
+        "en": "They had a civil wedding at the town hall."
+      },
+      "gap": "casaron por lo civil"
+    },
+    {
+      "slug": "emanciparse",
+      "es": "emanciparse",
+      "en": "to fly the nest",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "En España, los jóvenes se emancipan muy tarde.",
+        "en": "In Spain, young people leave home very late."
+      },
+      "gap": "emancipan"
+    },
+    {
+      "slug": "residencia-de-ancianos",
+      "es": "la residencia de ancianos",
+      "en": "care home",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi abuelo vive en una residencia de ancianos.",
+        "en": "My grandfather lives in a care home."
+      }
+    },
+    {
+      "slug": "cuidador",
+      "es": "el cuidador",
+      "en": "carer",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El cuidador viene a casa tres horas al día.",
+        "en": "The carer comes to the house three hours a day."
+      }
+    },
+    {
+      "slug": "cuidar-de",
+      "es": "cuidar de",
+      "en": "to take care of (someone)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi hermana cuida de mi madre desde el accidente.",
+        "en": "My sister has looked after my mother since the accident."
+      },
+      "gap": "cuida de"
+    },
+    {
+      "slug": "abuelo-canguro",
+      "es": "el abuelo canguro",
+      "en": "grandparent who babysits",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Sin el abuelo canguro, no podríamos trabajar los dos.",
+        "en": "Without Grandad babysitting, we couldn't both work."
+      },
+      "gap": "abuelo canguro"
+    },
+    {
+      "slug": "pensionista",
+      "es": "el pensionista",
+      "en": "pensioner",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los pensionistas viajan más baratos en tren.",
+        "en": "Pensioners travel more cheaply by train."
+      },
+      "gap": "pensionistas"
+    },
+    {
+      "slug": "jubilacion-anticipada",
+      "es": "la jubilación anticipada",
+      "en": "early retirement",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi padre pidió la jubilación anticipada a los sesenta.",
+        "en": "My father took early retirement at sixty."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Mi madre tiene ochenta y ocho años. Es pensionista y vive sola.",
+      "en": "My mother is eighty-eight. She is a pensioner and lives alone.",
+      "reply": {
+        "es": "¿Y quién cuida de ella durante el día?",
+        "en": "And who looks after her during the day?"
+      },
+      "wrong": [
+        {
+          "es": "¿Y quién paga la cena esta noche?",
+          "en": "And who is paying for dinner tonight?"
+        },
+        {
+          "es": "¿Y quién ganó el partido de ayer?",
+          "en": "And who won yesterday's match?"
+        }
+      ]
+    },
+    {
+      "es": "Viene un cuidador por las mañanas, pero no es suficiente.",
+      "en": "A carer comes in the mornings, but it is not enough.",
+      "reply": {
+        "es": "¿Habéis pensado en una residencia de ancianos?",
+        "en": "Have you thought about a care home?"
+      },
+      "wrong": [
+        {
+          "es": "¿Habéis pensado en pintar la cocina de azul?",
+          "en": "Have you thought about painting the kitchen blue?"
+        },
+        {
+          "es": "¿Habéis pensado en comprar un perro grande?",
+          "en": "Have you thought about buying a big dog?"
+        }
+      ]
+    },
+    {
+      "es": "Sí, pero ella no quiere. Además, mi hermano y yo nunca nos ponemos de acuerdo.",
+      "en": "Yes, but she does not want to. And my brother and I never agree.",
+      "reply": {
+        "es": "Lo mejor es repartir las tareas entre los dos.",
+        "en": "The best thing is to share the chores between you."
+      },
+      "wrong": [
+        {
+          "es": "Lo mejor es llevar paraguas por si llueve.",
+          "en": "The best thing is to take an umbrella in case it rains."
+        },
+        {
+          "es": "Lo mejor es pedir la paella para cuatro.",
+          "en": "The best thing is to order paella for four."
+        }
+      ]
+    },
+    {
+      "es": "Tienes razón. Ella nos cuidó tanto de pequeños, y ahora...",
+      "en": "You are right. She took such care of us when we were little, and now...",
+      "reply": {
+        "es": "Pues ahora os toca cuidar de ella a vosotros.",
+        "en": "Well, now it's your turn to take care of her."
+      },
+      "wrong": [
+        {
+          "es": "Pues ahora os toca fregar los platos a vosotros.",
+          "en": "Well, now it's your turn to wash the dishes."
+        },
+        {
+          "es": "Pues ahora os toca bajar la basura a vosotros.",
+          "en": "Well, now it's your turn to take the rubbish out."
+        }
+      ]
+    }
+  ]
+}

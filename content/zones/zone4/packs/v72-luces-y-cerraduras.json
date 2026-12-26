@@ -1,0 +1,198 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v72-luces-y-cerraduras",
+  "title": {
+    "es": "Luces y cerraduras",
+    "en": "Locks and lights"
+  },
+  "place": "tenochtitlan",
+  "speaker": "citlali",
+  "after": "z4.q3-opinion",
+  "words": [
+    {
+      "slug": "echar-la-llave",
+      "es": "echar la llave",
+      "en": "to lock the door",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Has echado la llave al salir?",
+        "en": "Did you lock the door when you left?"
+      },
+      "gap": "echado la llave"
+    },
+    {
+      "slug": "el-pestillo",
+      "es": "el pestillo",
+      "en": "latch",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pon el pestillo, que la puerta se abre sola.",
+        "en": "Put the latch on, the door opens by itself."
+      }
+    },
+    {
+      "slug": "la-mirilla",
+      "es": "la mirilla",
+      "en": "peephole",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mira por la mirilla antes de abrir.",
+        "en": "Look through the peephole before you open."
+      }
+    },
+    {
+      "slug": "el-fusible",
+      "es": "el fusible",
+      "en": "fuse",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay que cambiar un fusible del cuadro.",
+        "en": "A fuse in the fuse box needs changing."
+      }
+    },
+    {
+      "slug": "la-regleta",
+      "es": "la regleta",
+      "en": "power strip",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Enchufa el cargador en la regleta.",
+        "en": "Plug the charger into the power strip."
+      }
+    },
+    {
+      "slug": "el-alargador",
+      "es": "el alargador",
+      "en": "extension lead",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El cable no llega, necesito un alargador.",
+        "en": "The cable doesn’t reach, I need an extension lead."
+      }
+    },
+    {
+      "slug": "subir-la-persiana",
+      "es": "subir la persiana",
+      "en": "to raise the blind",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Sube la persiana, que no se ve nada.",
+        "en": "Put the blind up, you can’t see a thing."
+      },
+      "gap": "Sube la persiana"
+    },
+    {
+      "slug": "el-toldo",
+      "es": "el toldo",
+      "en": "awning",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En verano abrimos el toldo de la terraza.",
+        "en": "In summer we open the awning on the terrace."
+      }
+    },
+    {
+      "slug": "la-bombona-de-butano",
+      "es": "la bombona de butano",
+      "en": "gas bottle",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "The orange gas bottles used in many Spanish homes.",
+      "example": {
+        "es": "Se ha acabado la bombona de butano y no hay agua caliente.",
+        "en": "The gas bottle has run out and there’s no hot water."
+      }
+    },
+    {
+      "slug": "la-plaza-de-garaje",
+      "es": "la plaza de garaje",
+      "en": "parking space (in a garage)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El piso tiene plaza de garaje y trastero.",
+        "en": "The flat has a parking space and a storage room."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "En tu casa, ¿cómo cierras la puerta por la noche?",
+      "en": "In your house, how do you shut the door at night?",
+      "reply": {
+        "es": "Echo la llave y pongo el pestillo.",
+        "en": "I lock it and put the latch on."
+      },
+      "wrong": [
+        {
+          "es": "Hago la cena y pongo la mesa.",
+          "en": "I make dinner and lay the table."
+        },
+        {
+          "es": "Leo un libro y apago el móvil.",
+          "en": "I read a book and turn off my phone."
+        }
+      ]
+    },
+    {
+      "es": "¿Y si alguien llama de noche?",
+      "en": "And if someone knocks at night?",
+      "reply": {
+        "es": "Primero miro por la mirilla, claro.",
+        "en": "First I look through the peephole, of course."
+      },
+      "wrong": [
+        {
+          "es": "Primero me lavo los dientes, claro.",
+          "en": "First I brush my teeth, of course."
+        },
+        {
+          "es": "Primero desayuno algo, claro.",
+          "en": "First I have something for breakfast, of course."
+        }
+      ]
+    },
+    {
+      "es": "Aquí no tenemos puertas así. Ni luz, solo fuego.",
+      "en": "We don’t have doors like that here. Or lights, only fire.",
+      "reply": {
+        "es": "Pues así nunca necesitas un alargador.",
+        "en": "Well, that way you never need an extension lead."
+      },
+      "wrong": [
+        {
+          "es": "Pues así nunca necesitas una bicicleta.",
+          "en": "Well, that way you never need a bicycle."
+        },
+        {
+          "es": "Pues así nunca necesitas un abogado.",
+          "en": "Well, that way you never need a lawyer."
+        }
+      ]
+    },
+    {
+      "es": "¿Y en verano? Aquí el sol entra por todas partes.",
+      "en": "And in summer? Here the sun gets in everywhere.",
+      "reply": {
+        "es": "En casa abrimos el toldo de la terraza.",
+        "en": "At home we open the awning on the terrace."
+      },
+      "wrong": [
+        {
+          "es": "En casa comemos sopa de pescado.",
+          "en": "At home we eat fish soup."
+        },
+        {
+          "es": "En casa vemos la tele después de cenar.",
+          "en": "At home we watch TV after dinner."
+        }
+      ]
+    }
+  ]
+}

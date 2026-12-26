@@ -1,0 +1,221 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v84-chuches",
+  "title": {
+    "es": "Chuches y dulces",
+    "en": "Sweets and treats"
+  },
+  "place": "panaderia",
+  "speaker": "lucia",
+  "after": "z1.q1-plaza",
+  "words": [
+    {
+      "slug": "las-chuches",
+      "es": "las chuches",
+      "en": "sweets (Spain, informal)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los domingos compro chuches en el kiosco.",
+        "en": "On Sundays I buy sweets at the kiosk."
+      }
+    },
+    {
+      "slug": "el-bombon",
+      "es": "el bombón",
+      "en": "chocolate (one, filled)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi abuela me da un bombón.",
+        "en": "My grandma gives me a chocolate."
+      }
+    },
+    {
+      "slug": "la-piruleta",
+      "es": "la piruleta",
+      "en": "lollipop",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lucía quiere una piruleta de fresa.",
+        "en": "Lucía wants a strawberry lollipop."
+      }
+    },
+    {
+      "slug": "el-regaliz",
+      "es": "el regaliz",
+      "en": "liquorice",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En el cine como regaliz rojo.",
+        "en": "At the cinema I eat red liquorice."
+      }
+    },
+    {
+      "slug": "el-polo",
+      "es": "el polo",
+      "en": "ice lolly",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hace calor. ¿Quieres un polo de limón?",
+        "en": "It’s hot. Do you want a lemon ice lolly?"
+      }
+    },
+    {
+      "slug": "el-cucurucho",
+      "es": "el cucurucho",
+      "en": "cone (ice cream)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Un helado de chocolate en cucurucho, por favor.",
+        "en": "A chocolate ice cream in a cone, please."
+      }
+    },
+    {
+      "slug": "la-tarrina",
+      "es": "la tarrina",
+      "en": "tub (ice cream)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Para mí, una tarrina de fresa.",
+        "en": "For me, a strawberry tub."
+      }
+    },
+    {
+      "slug": "la-rosquilla",
+      "es": "la rosquilla",
+      "en": "rosquilla (ring doughnut)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Carmen hace rosquillas los domingos.",
+        "en": "Carmen makes rosquillas on Sundays."
+      },
+      "gap": "rosquillas"
+    },
+    {
+      "slug": "los-bunuelos",
+      "es": "los buñuelos",
+      "en": "buñuelos (fritters)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En noviembre comemos buñuelos de crema.",
+        "en": "In November we eat cream buñuelos."
+      }
+    },
+    {
+      "slug": "la-torrija",
+      "es": "la torrija",
+      "en": "torrija (Spanish French toast)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En Semana Santa mi madre hace torrijas.",
+        "en": "At Easter my mother makes torrijas."
+      },
+      "gap": "torrijas"
+    },
+    {
+      "slug": "la-gaseosa",
+      "es": "la gaseosa",
+      "en": "lemonade (clear, fizzy)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Un vino con gaseosa, por favor.",
+        "en": "A wine with lemonade, please."
+      }
+    },
+    {
+      "slug": "la-chocolatina",
+      "es": "la chocolatina",
+      "en": "chocolate bar",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo una chocolatina en la mochila.",
+        "en": "I’ve got a chocolate bar in my rucksack."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Mira! Mamá hace torrijas hoy. ¿Te gustan?",
+      "en": "Look! Mum’s making torrijas today. Do you like them?",
+      "reply": {
+        "es": "¡Sí! Me encantan.",
+        "en": "Yes! I love them."
+      },
+      "wrong": [
+        {
+          "es": "¡Sí! Es lunes.",
+          "en": "Yes! It’s Monday."
+        },
+        {
+          "es": "¡Sí! Vivo cerca del río.",
+          "en": "Yes! I live near the river."
+        }
+      ]
+    },
+    {
+      "es": "Yo prefiero las chuches. ¿Quieres una piruleta?",
+      "en": "I prefer sweets. Do you want a lollipop?",
+      "reply": {
+        "es": "No, gracias. Mejor un bombón.",
+        "en": "No thanks. A chocolate would be better."
+      },
+      "wrong": [
+        {
+          "es": "No, gracias. Mejor el martes.",
+          "en": "No thanks. Tuesday is better."
+        },
+        {
+          "es": "No, gracias. Mejor en tren.",
+          "en": "No thanks. Better by train."
+        }
+      ]
+    },
+    {
+      "es": "Toma. Y después, ¿vamos a por un helado?",
+      "en": "Here you go. And afterwards, shall we go and get an ice cream?",
+      "reply": {
+        "es": "¡Vale! Yo quiero un polo de limón.",
+        "en": "OK! I want a lemon ice lolly."
+      },
+      "wrong": [
+        {
+          "es": "¡Vale! Yo quiero un kilo de patatas.",
+          "en": "OK! I want a kilo of potatoes."
+        },
+        {
+          "es": "¡Vale! Yo tengo dos hermanas.",
+          "en": "OK! I’ve got two sisters."
+        }
+      ]
+    },
+    {
+      "es": "Yo quiero chocolate. ¿Y tú? ¿Cucurucho o tarrina?",
+      "en": "I want chocolate. And you? Cone or tub?",
+      "reply": {
+        "es": "Para mí, una tarrina.",
+        "en": "A tub for me."
+      },
+      "wrong": [
+        {
+          "es": "Para mí, a las cinco.",
+          "en": "For me, at five."
+        },
+        {
+          "es": "Para mí, el autobús.",
+          "en": "For me, the bus."
+        }
+      ]
+    }
+  ]
+}

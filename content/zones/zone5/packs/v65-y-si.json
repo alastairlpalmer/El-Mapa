@@ -1,0 +1,179 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v65-y-si",
+  "title": {
+    "es": "¿Y si...?",
+    "en": "What if...?"
+  },
+  "place": "mancha",
+  "speaker": "quijote",
+  "after": "z5.q6-tinta",
+  "words": [
+    {
+      "slug": "suponiendo-que",
+      "es": "suponiendo que",
+      "en": "assuming that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Suponiendo que llegue a tiempo, iremos al cine.",
+        "en": "Assuming she gets here on time, we'll go to the cinema."
+      }
+    },
+    {
+      "slug": "en-ese-caso",
+      "es": "en ese caso",
+      "en": "in that case",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿No viene Ana? En ese caso, cenamos tú y yo.",
+        "en": "Ana isn't coming? In that case, it's dinner for you and me."
+      }
+    },
+    {
+      "slug": "de-ser-asi",
+      "es": "de ser así",
+      "en": "if that's the case",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Puede que llueva; de ser así, cancelamos la excursión.",
+        "en": "It might rain; if so, we'll cancel the trip."
+      }
+    },
+    {
+      "slug": "no-vaya-a-ser-que",
+      "es": "no vaya a ser que",
+      "en": "in case (lest)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llévate el paraguas, no vaya a ser que llueva.",
+        "en": "Take your umbrella, just in case it rains."
+      }
+    },
+    {
+      "slug": "digan-lo-que-digan",
+      "es": "digan lo que digan",
+      "en": "whatever they say",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Digan lo que digan, yo me caso con él.",
+        "en": "Whatever they say, I'm marrying him."
+      }
+    },
+    {
+      "slug": "pega",
+      "es": "la pega",
+      "en": "snag (drawback)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El piso es bonito; la pega es que no tiene ascensor.",
+        "en": "The flat is nice; the snag is it has no lift."
+      }
+    },
+    {
+      "slug": "certeza",
+      "es": "la certeza",
+      "en": "certainty",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No tengo la certeza, pero creo que vendrá.",
+        "en": "I'm not certain, but I think she'll come."
+      }
+    },
+    {
+      "slug": "a-menos-que",
+      "es": "a menos que",
+      "en": "unless (formal)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Iremos a la playa, a menos que llueva.",
+        "en": "We'll go to the beach, unless it rains."
+      }
+    },
+    {
+      "slug": "a-riesgo-de",
+      "es": "a riesgo de",
+      "en": "at the risk of",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A riesgo de parecer pesado, te lo repito.",
+        "en": "At the risk of being a pain, I'll say it again."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Mañana voy a luchar contra el Caballero de la Blanca Luna.",
+      "en": "Tomorrow I'm going to fight the Knight of the White Moon.",
+      "reply": {
+        "es": "¿Y si pierdes? En ese caso, ¿qué pasa?",
+        "en": "And if you lose? In that case, what happens?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué bien! Mañana tengo dentista.",
+          "en": "Great! I've got the dentist tomorrow."
+        },
+        {
+          "es": "¡Qué rico! Me encanta el chocolate.",
+          "en": "Yummy! I love chocolate."
+        }
+      ]
+    },
+    {
+      "es": "Si pierdo, tengo que volver a casa. Esa es la pega.",
+      "en": "If I lose, I have to go home. That's the snag.",
+      "reply": {
+        "es": "Pues lleva otra espada, no vaya a ser que se rompa.",
+        "en": "Then take another sword, just in case it breaks."
+      },
+      "wrong": [
+        {
+          "es": "Pues lleva el coche al taller, que hace ruido.",
+          "en": "Then take the car to the garage, it's noisy."
+        },
+        {
+          "es": "Pues lleva a tu madre al cine, que le gusta.",
+          "en": "Then take your mother to the cinema, she likes it."
+        }
+      ]
+    },
+    {
+      "es": "Sancho dice que es una locura, que no voy a ganar.",
+      "en": "Sancho says it's madness, that I won't win.",
+      "reply": {
+        "es": "Digan lo que digan, tú eres muy valiente.",
+        "en": "Whatever they say, you're very brave."
+      },
+      "wrong": [
+        {
+          "es": "Digan lo que digan, la playa está lejos.",
+          "en": "Whatever they say, the beach is far away."
+        },
+        {
+          "es": "Digan lo que digan, el pan está duro.",
+          "en": "Whatever they say, the bread is stale."
+        }
+      ]
+    },
+    {
+      "es": "Gracias. ¿Y tú crees que voy a ganar?",
+      "en": "Thanks. And do you think I'll win?",
+      "reply": {
+        "es": "No tengo la certeza, pero espero que sí.",
+        "en": "I'm not certain, but I hope so."
+      },
+      "wrong": [
+        {
+          "es": "No tengo la llave, pero espero que sí.",
+          "en": "I haven't got the key, but I hope so."
+        },
+        {
+          "es": "No tengo el coche, pero espero que sí.",
+          "en": "I haven't got the car, but I hope so."
+        }
+      ]
+    }
+  ]
+}

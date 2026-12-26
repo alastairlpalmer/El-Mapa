@@ -1,0 +1,219 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v78-rellenar-impresos",
+  "title": {
+    "es": "Rellenar un impreso",
+    "en": "Filling in a form"
+  },
+  "place": "escuela",
+  "speaker": "yusuf",
+  "after": "z3.q3-gente",
+  "words": [
+    {
+      "slug": "el-impreso",
+      "es": "el impreso",
+      "en": "form (on paper)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Rellena este impreso y fírmalo abajo.",
+        "en": "Fill in this form and sign it at the bottom."
+      }
+    },
+    {
+      "slug": "la-fecha-de-nacimiento",
+      "es": "la fecha de nacimiento",
+      "en": "date of birth",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Aquí pon tu fecha de nacimiento.",
+        "en": "Put your date of birth here."
+      }
+    },
+    {
+      "slug": "el-estado-civil",
+      "es": "el estado civil",
+      "en": "marital status",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En estado civil pongo «soltero».",
+        "en": "For marital status I put “single”."
+      }
+    },
+    {
+      "slug": "la-nacionalidad",
+      "es": "la nacionalidad",
+      "en": "nationality",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo la doble nacionalidad.",
+        "en": "I have dual nationality."
+      }
+    },
+    {
+      "slug": "el-segundo-apellido",
+      "es": "el segundo apellido",
+      "en": "second surname",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En España usamos también el segundo apellido.",
+        "en": "In Spain we also use the second surname."
+      }
+    },
+    {
+      "slug": "en-mayusculas",
+      "es": "en mayúsculas",
+      "en": "in capital letters",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Escribe el nombre en mayúsculas, por favor.",
+        "en": "Write your name in capital letters, please."
+      }
+    },
+    {
+      "slug": "marcar-con-una-cruz",
+      "es": "marcar con una cruz",
+      "en": "to tick (a box)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Marca con una cruz la respuesta correcta.",
+        "en": "Tick the right answer."
+      },
+      "gap": "Marca con una cruz"
+    },
+    {
+      "slug": "el-lugar-de-nacimiento",
+      "es": "el lugar de nacimiento",
+      "en": "place of birth",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lugar de nacimiento: Toledo.",
+        "en": "Place of birth: Toledo."
+      }
+    },
+    {
+      "slug": "la-ocupacion",
+      "es": "la ocupación",
+      "en": "occupation",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En ocupación pon «estudiante».",
+        "en": "For occupation put “student”."
+      }
+    },
+    {
+      "slug": "el-campo-obligatorio",
+      "es": "el campo obligatorio",
+      "en": "required field",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los campos obligatorios llevan un asterisco.",
+        "en": "Required fields have an asterisk."
+      },
+      "gap": "campos obligatorios"
+    },
+    {
+      "slug": "la-seguridad-social",
+      "es": "la seguridad social",
+      "en": "social security",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Tienes número de la Seguridad Social?",
+        "en": "Do you have a social security number?"
+      }
+    },
+    {
+      "slug": "el-resguardo",
+      "es": "el resguardo",
+      "en": "receipt (proof)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Guarda el resguardo hasta que llegue la tarjeta.",
+        "en": "Keep the receipt until the card arrives."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Para la matrícula tienes que rellenar este impreso.",
+      "en": "To enrol you have to fill in this form.",
+      "reply": {
+        "es": "Vale. ¿Lo escribo en mayúsculas?",
+        "en": "OK. Shall I write it in capital letters?"
+      },
+      "wrong": [
+        {
+          "es": "Vale. ¿Lo frío con aceite?",
+          "en": "OK. Shall I fry it in oil?"
+        },
+        {
+          "es": "Vale. ¿Lo meto en la nevera?",
+          "en": "OK. Shall I put it in the fridge?"
+        }
+      ]
+    },
+    {
+      "es": "Sí. Primero tu nombre y la fecha de nacimiento.",
+      "en": "Yes. First your name and date of birth.",
+      "reply": {
+        "es": "Ya está. ¿Y en estado civil qué pongo?",
+        "en": "Done. And what do I put for marital status?"
+      },
+      "wrong": [
+        {
+          "es": "Ya está. ¿Y en la sopa qué pongo?",
+          "en": "Done. And what do I put in the soup?"
+        },
+        {
+          "es": "Ya está. ¿Y en la tele qué ponen?",
+          "en": "Done. And what’s on TV?"
+        }
+      ]
+    },
+    {
+      "es": "Marca con una cruz: soltero, casado…",
+      "en": "Tick the box: single, married…",
+      "reply": {
+        "es": "Vale. ¿Y aquí la nacionalidad?",
+        "en": "OK. And my nationality here?"
+      },
+      "wrong": [
+        {
+          "es": "Vale. ¿Y aquí la propina?",
+          "en": "OK. And the tip here?"
+        },
+        {
+          "es": "Vale. ¿Y aquí la cena?",
+          "en": "OK. And dinner here?"
+        }
+      ]
+    },
+    {
+      "es": "Eso es. Y al final te doy un papel para ti.",
+      "en": "That’s it. And at the end I’ll give you a slip for you.",
+      "reply": {
+        "es": "Perfecto. Guardo el resguardo en la cartera.",
+        "en": "Perfect. I’ll keep the receipt in my wallet."
+      },
+      "wrong": [
+        {
+          "es": "Perfecto. Guardo la tortilla en la nevera.",
+          "en": "Perfect. I’ll keep the tortilla in the fridge."
+        },
+        {
+          "es": "Perfecto. Guardo el abrigo en el armario.",
+          "en": "Perfect. I’ll keep my coat in the wardrobe."
+        }
+      ]
+    }
+  ]
+}

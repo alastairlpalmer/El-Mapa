@@ -1,0 +1,223 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v73-para-la-cena",
+  "title": {
+    "es": "Para la cena",
+    "en": "For dinner"
+  },
+  "place": "mercado",
+  "speaker": "carmen",
+  "after": "z1.q5-mercado",
+  "words": [
+    {
+      "slug": "la-morcilla",
+      "es": "la morcilla",
+      "en": "black pudding",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La morcilla de Burgos es muy famosa.",
+        "en": "Black pudding from Burgos is very famous."
+      }
+    },
+    {
+      "slug": "la-sepia",
+      "es": "la sepia",
+      "en": "cuttlefish",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Quiero sepia a la plancha, por favor.",
+        "en": "I’d like grilled cuttlefish, please."
+      }
+    },
+    {
+      "slug": "el-huevo-frito",
+      "es": "el huevo frito",
+      "en": "fried egg",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me encantan las patatas con huevo frito.",
+        "en": "I love chips with a fried egg."
+      },
+      "gap": "huevo frito"
+    },
+    {
+      "slug": "el-huevo-cocido",
+      "es": "el huevo cocido",
+      "en": "boiled egg (hard)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pon un huevo cocido en la ensalada.",
+        "en": "Put a boiled egg in the salad."
+      },
+      "gap": "huevo cocido"
+    },
+    {
+      "slug": "la-ensaladilla",
+      "es": "la ensaladilla",
+      "en": "Russian salad (ensaladilla)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Una tapa de ensaladilla, por favor.",
+        "en": "A tapa of Russian salad, please."
+      }
+    },
+    {
+      "slug": "el-queso-fresco",
+      "es": "el queso fresco",
+      "en": "fresh cheese",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Desayuno pan con queso fresco.",
+        "en": "I have bread with fresh cheese for breakfast."
+      }
+    },
+    {
+      "slug": "la-leche-desnatada",
+      "es": "la leche desnatada",
+      "en": "skimmed milk",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi padre toma leche desnatada.",
+        "en": "My father drinks skimmed milk."
+      }
+    },
+    {
+      "slug": "el-yogur-natural",
+      "es": "el yogur natural",
+      "en": "plain yogurt",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tomo un yogur natural con miel.",
+        "en": "I have a plain yogurt with honey."
+      }
+    },
+    {
+      "slug": "el-brocoli",
+      "es": "el brócoli",
+      "en": "broccoli",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El brócoli es muy bueno para la salud.",
+        "en": "Broccoli is very good for your health."
+      }
+    },
+    {
+      "slug": "la-alcachofa",
+      "es": "la alcachofa",
+      "en": "artichoke",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Las alcachofas de Navarra son muy buenas.",
+        "en": "Artichokes from Navarre are very good."
+      },
+      "gap": "alcachofas"
+    },
+    {
+      "slug": "los-esparragos",
+      "es": "los espárragos",
+      "en": "asparagus",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ponme una lata de espárragos, por favor.",
+        "en": "Give me a tin of asparagus, please."
+      }
+    },
+    {
+      "slug": "rico",
+      "es": "rico",
+      "en": "tasty",
+      "partOfSpeech": "adj",
+      "alternatives": ["rica", "ricos", "ricas"],
+      "example": {
+        "es": "La sopa de mi madre está muy rica.",
+        "en": "My mother’s soup is very tasty."
+      },
+      "gap": "rica"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Hoy hago la cena para todos. ¿Te gusta la sepia?",
+      "en": "I’m making dinner for everyone today. Do you like cuttlefish?",
+      "reply": {
+        "es": "Sí, me encanta, sobre todo a la plancha.",
+        "en": "Yes, I love it, especially grilled."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el autobús llega a las nueve.",
+          "en": "Yes, the bus arrives at nine."
+        },
+        {
+          "es": "No, mi hermano vive en Bilbao.",
+          "en": "No, my brother lives in Bilbao."
+        }
+      ]
+    },
+    {
+      "es": "A Lucía no le gusta el pescado. ¿Qué hago para ella?",
+      "en": "Lucía doesn’t like fish. What shall I make for her?",
+      "reply": {
+        "es": "¿Patatas con huevo frito?",
+        "en": "Chips with a fried egg?"
+      },
+      "wrong": [
+        {
+          "es": "¿Mañana a las cinco?",
+          "en": "Tomorrow at five?"
+        },
+        {
+          "es": "¿Con tu prima Ana?",
+          "en": "With your cousin Ana?"
+        }
+      ]
+    },
+    {
+      "es": "¡Buena idea! ¿Y de primero? ¿Ensaladilla o espárragos?",
+      "en": "Good idea! And for the first course? Russian salad or asparagus?",
+      "reply": {
+        "es": "Ensaladilla, que me encanta.",
+        "en": "Russian salad, I love it."
+      },
+      "wrong": [
+        {
+          "es": "El invierno, que me encanta.",
+          "en": "Winter, I love it."
+        },
+        {
+          "es": "Tu perro, que me encanta.",
+          "en": "Your dog, I love it."
+        }
+      ]
+    },
+    {
+      "es": "Ya está la cena. Prueba. ¿Qué tal está?",
+      "en": "Dinner’s ready. Try it. How is it?",
+      "reply": {
+        "es": "¡Está muy rica, Carmen!",
+        "en": "It’s very tasty, Carmen!"
+      },
+      "wrong": [
+        {
+          "es": "¡Está muy lejos, Carmen!",
+          "en": "It’s very far, Carmen!"
+        },
+        {
+          "es": "¡Está muy nublado, Carmen!",
+          "en": "It’s very cloudy, Carmen!"
+        }
+      ]
+    }
+  ]
+}

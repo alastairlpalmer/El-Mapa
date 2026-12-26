@@ -1,0 +1,216 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v70-de-visita",
+  "title": {
+    "es": "¡Qué alegría verte!",
+    "en": "So good to see you!"
+  },
+  "place": "casa-carmen",
+  "speaker": "carmen",
+  "after": "z1.q4-familia",
+  "words": [
+    {
+      "slug": "que-alegria-verte",
+      "es": "¡qué alegría verte!",
+      "en": "so good to see you!",
+      "partOfSpeech": "chunk",
+      "alternatives": ["qué alegría verte"],
+      "example": {
+        "es": "¡Hola, Rosa! ¡Qué alegría verte por aquí!",
+        "en": "Hi, Rosa! So good to see you here!"
+      },
+      "gap": "qué alegría verte"
+    },
+    {
+      "slug": "adelante",
+      "es": "adelante",
+      "en": "come in (go ahead)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—¿Se puede? —Sí, adelante.",
+        "en": "—Can I come in? —Yes, come in."
+      }
+    },
+    {
+      "slug": "que-casa-mas-bonita",
+      "es": "¡qué casa más bonita!",
+      "en": "what a lovely house!",
+      "partOfSpeech": "chunk",
+      "alternatives": ["qué casa más bonita"],
+      "example": {
+        "es": "¡Hola, Carmen! ¡Qué casa más bonita!",
+        "en": "Hi, Carmen! What a lovely house!"
+      },
+      "gap": "qué casa más bonita"
+    },
+    {
+      "slug": "el-perchero",
+      "es": "el perchero",
+      "en": "coat rack",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Deja el abrigo en el perchero.",
+        "en": "Leave your coat on the coat rack."
+      }
+    },
+    {
+      "slug": "quieres-beber-algo",
+      "es": "¿quieres beber algo?",
+      "en": "would you like a drink?",
+      "partOfSpeech": "chunk",
+      "alternatives": ["quieres beber algo"],
+      "example": {
+        "es": "Siéntate. ¿Quieres beber algo?",
+        "en": "Sit down. Would you like a drink?"
+      },
+      "gap": "quieres beber algo"
+    },
+    {
+      "slug": "aqui-tienes",
+      "es": "aquí tienes",
+      "en": "here you go",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Aquí tienes tu café con leche.",
+        "en": "Here’s your white coffee."
+      }
+    },
+    {
+      "slug": "el-cojin",
+      "es": "el cojín",
+      "en": "cushion",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pon el cojín en el sofá.",
+        "en": "Put the cushion on the sofa."
+      }
+    },
+    {
+      "slug": "la-tetera",
+      "es": "la tetera",
+      "en": "teapot",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La tetera está en la cocina.",
+        "en": "The teapot is in the kitchen."
+      }
+    },
+    {
+      "slug": "muy-amable",
+      "es": "muy amable",
+      "en": "very kind (of you)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Gracias por el regalo, muy amable.",
+        "en": "Thanks for the present, very kind of you."
+      }
+    },
+    {
+      "slug": "muchas-gracias",
+      "es": "muchas gracias",
+      "en": "thank you very much",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Muchas gracias por la cena.",
+        "en": "Thank you very much for dinner."
+      }
+    },
+    {
+      "slug": "mil-gracias",
+      "es": "mil gracias",
+      "en": "thanks a million",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Mil gracias por tu ayuda!",
+        "en": "Thanks a million for your help!"
+      }
+    },
+    {
+      "slug": "de-visita",
+      "es": "de visita",
+      "en": "visiting (on a visit)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi abuela está de visita en casa.",
+        "en": "My grandma is visiting us at home."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Hola! ¡Qué alegría verte! Adelante.",
+      "en": "Hi! So good to see you! Come in.",
+      "reply": {
+        "es": "Muchas gracias, Carmen. ¡Qué casa más bonita!",
+        "en": "Thank you very much, Carmen. What a lovely house!"
+      },
+      "wrong": [
+        {
+          "es": "Muchas gracias. El autobús sale a las tres.",
+          "en": "Thanks a lot. The bus leaves at three."
+        },
+        {
+          "es": "Muchas gracias. Mi abuelo tiene ochenta años.",
+          "en": "Thanks a lot. My grandad is eighty."
+        }
+      ]
+    },
+    {
+      "es": "Deja el abrigo en el perchero. ¿Quieres un cojín?",
+      "en": "Leave your coat on the rack. Do you want a cushion?",
+      "reply": {
+        "es": "Sí, gracias. Muy amable.",
+        "en": "Yes, thanks. Very kind of you."
+      },
+      "wrong": [
+        {
+          "es": "Sí, gracias. Son las cinco.",
+          "en": "Yes, thanks. It’s five o’clock."
+        },
+        {
+          "es": "Sí, gracias. Soy de Londres.",
+          "en": "Yes, thanks. I’m from London."
+        }
+      ]
+    },
+    {
+      "es": "¿Quieres beber algo? Tengo té en la tetera.",
+      "en": "Would you like a drink? I’ve got tea in the teapot.",
+      "reply": {
+        "es": "Sí, por favor. Me encanta el té.",
+        "en": "Yes, please. I love tea."
+      },
+      "wrong": [
+        {
+          "es": "No, el museo está cerrado hoy.",
+          "en": "No, the museum is closed today."
+        },
+        {
+          "es": "Sí, mi hermana vive en Madrid.",
+          "en": "Yes, my sister lives in Madrid."
+        }
+      ]
+    },
+    {
+      "es": "Aquí tienes. Y hay galletas en la mesa.",
+      "en": "Here you go. And there are biscuits on the table.",
+      "reply": {
+        "es": "¡Mil gracias! Qué ricas.",
+        "en": "Thanks a million! They’re lovely."
+      },
+      "wrong": [
+        {
+          "es": "¡Vale! Hoy es martes.",
+          "en": "OK! Today is Tuesday."
+        },
+        {
+          "es": "¡Hola! Vivo en Madrid.",
+          "en": "Hi! I live in Madrid."
+        }
+      ]
+    }
+  ]
+}

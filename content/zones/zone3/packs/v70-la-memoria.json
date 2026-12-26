@@ -1,0 +1,235 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v70-la-memoria",
+  "title": {
+    "es": "¿Cómo se llamaba?",
+    "en": "What was it called?"
+  },
+  "place": "juderia",
+  "speaker": "sara",
+  "after": "z3.q4-recuerdo",
+  "words": [
+    {
+      "slug": "como-se-llamaba",
+      "es": "¿cómo se llamaba?",
+      "en": "what was it called?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Aquel bar de la plaza… ¿cómo se llamaba?",
+        "en": "That bar in the square… what was it called?"
+      }
+    },
+    {
+      "slug": "como-era",
+      "es": "¿cómo era?",
+      "en": "how did it go?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "La canción de aquel verano… ¿cómo era?",
+        "en": "That summer’s song… how did it go?"
+      }
+    },
+    {
+      "slug": "tenerlo-en-la-punta-de-la-lengua",
+      "es": "tenerlo en la punta de la lengua",
+      "en": "to have it on the tip of your tongue",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo tengo en la punta de la lengua, espera.",
+        "en": "It’s on the tip of my tongue, wait."
+      },
+      "gap": "Lo tengo en la punta de la lengua"
+    },
+    {
+      "slug": "se-me-ha-ido-de-la-cabeza",
+      "es": "se me ha ido de la cabeza",
+      "en": "it slipped my mind",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Perdona, se me ha ido de la cabeza.",
+        "en": "Sorry, it slipped my mind."
+      }
+    },
+    {
+      "slug": "venir-a-la-cabeza",
+      "es": "venir a la cabeza",
+      "en": "to come to mind",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ahora mismo no me viene a la cabeza.",
+        "en": "It doesn’t come to mind right now."
+      },
+      "gap": "viene a la cabeza"
+    },
+    {
+      "slug": "eso-me-recuerda-a",
+      "es": "eso me recuerda a",
+      "en": "that reminds me of",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Eso me recuerda a mi infancia.",
+        "en": "That reminds me of my childhood."
+      }
+    },
+    {
+      "slug": "olvidadizo",
+      "es": "olvidadizo",
+      "en": "forgetful",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Con los años me he vuelto muy olvidadiza.",
+        "en": "Over the years I’ve become very forgetful."
+      },
+      "gap": "olvidadiza"
+    },
+    {
+      "slug": "tener-buena-memoria",
+      "es": "tener buena memoria",
+      "en": "to have a good memory",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi nieta tiene buena memoria para las caras.",
+        "en": "My granddaughter has a good memory for faces."
+      },
+      "gap": "tiene buena memoria"
+    },
+    {
+      "slug": "refrescar-la-memoria",
+      "es": "refrescar la memoria",
+      "en": "to jog your memory",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mira la foto, a ver si te refresca la memoria.",
+        "en": "Look at the photo, see if it jogs your memory."
+      },
+      "gap": "refresca la memoria"
+    },
+    {
+      "slug": "perder-el-hilo",
+      "es": "perder el hilo",
+      "en": "to lose the thread",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Perdona, he perdido el hilo. ¿Qué decías?",
+        "en": "Sorry, I’ve lost the thread. What were you saying?"
+      },
+      "gap": "perdido el hilo"
+    },
+    {
+      "slug": "borroso",
+      "es": "borroso",
+      "en": "blurry",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "De aquel verano lo recuerdo todo borroso.",
+        "en": "I remember that summer all blurry."
+      }
+    },
+    {
+      "slug": "vagamente",
+      "es": "vagamente",
+      "en": "vaguely",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Recuerdo vagamente aquella casa.",
+        "en": "I vaguely remember that house."
+      }
+    },
+    {
+      "slug": "tener-memoria-de-pez",
+      "es": "tener memoria de pez",
+      "en": "to have a memory like a sieve",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo siento, tengo memoria de pez.",
+        "en": "Sorry, I have a memory like a sieve."
+      },
+      "gap": "tengo memoria de pez"
+    },
+    {
+      "slug": "distraerse",
+      "es": "distraerse",
+      "en": "to lose focus",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me distraigo con cualquier ruido.",
+        "en": "I get distracted by any noise."
+      },
+      "gap": "distraigo"
+    }
+  ],
+  "chat": [
+    {
+      "es": "De joven había un baile en la plaza. ¿Cómo se llamaba?",
+      "en": "When I was young there was a dance in the square. What was it called?",
+      "reply": {
+        "es": "No sé. ¿No te viene a la cabeza?",
+        "en": "I don’t know. Doesn’t it come to mind?"
+      },
+      "wrong": [
+        {
+          "es": "No sé. ¿No te viene bien el martes?",
+          "en": "I don’t know. Doesn’t Tuesday suit you?"
+        },
+        {
+          "es": "No sé. ¿No te gusta el café?",
+          "en": "I don’t know. Don’t you like coffee?"
+        }
+      ]
+    },
+    {
+      "es": "No… Lo tengo en la punta de la lengua.",
+      "en": "No… It’s on the tip of my tongue.",
+      "reply": {
+        "es": "Mira esta foto, a ver si te refresca la memoria.",
+        "en": "Look at this photo, see if it jogs your memory."
+      },
+      "wrong": [
+        {
+          "es": "Mira este pan, a ver si te quita el hambre.",
+          "en": "Look at this bread, see if it fills you up."
+        },
+        {
+          "es": "Mira este abrigo, a ver si te quita el frío.",
+          "en": "Look at this coat, see if it warms you up."
+        }
+      ]
+    },
+    {
+      "es": "¡Ahora caigo! El baile de San Juan. ¡Qué olvidadiza estoy!",
+      "en": "Now I get it! The San Juan dance. I’m so forgetful!",
+      "reply": {
+        "es": "Tranquila, eso nos pasa a todos.",
+        "en": "Don’t worry, that happens to all of us."
+      },
+      "wrong": [
+        {
+          "es": "Tranquila, eso no se come.",
+          "en": "Don’t worry, you don’t eat that."
+        },
+        {
+          "es": "Tranquila, eso está en la nevera.",
+          "en": "Don’t worry, that’s in the fridge."
+        }
+      ]
+    },
+    {
+      "es": "Uy, ¿de qué hablábamos? He perdido el hilo.",
+      "en": "Oops, what were we talking about? I’ve lost the thread.",
+      "reply": {
+        "es": "Del baile. Eso me recuerda a las fiestas de mi pueblo.",
+        "en": "The dance. That reminds me of the fiestas in my village."
+      },
+      "wrong": [
+        {
+          "es": "Del médico. Tengo cita a las diez y media.",
+          "en": "The doctor. I have an appointment at half ten."
+        },
+        {
+          "es": "Del tiempo. Mañana va a hacer mucho calor.",
+          "en": "The weather. Tomorrow it’s going to be very hot."
+        }
+      ]
+    }
+  ]
+}

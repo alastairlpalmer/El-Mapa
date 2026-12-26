@@ -1,0 +1,201 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v80-acertar-y-repartir",
+  "title": {
+    "es": "Acertar y repartir",
+    "en": "Getting it right"
+  },
+  "place": "andes",
+  "speaker": "kusi",
+  "after": "z4.q5-andes",
+  "words": [
+    {
+      "slug": "acertar",
+      "es": "acertar",
+      "en": "to guess right",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¡Has acertado! Tengo treinta años.",
+        "en": "You’ve guessed right! I’m thirty."
+      },
+      "gap": "acertado"
+    },
+    {
+      "slug": "fallar",
+      "es": "fallar",
+      "en": "to fail (someone)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No me falles, que cuento contigo.",
+        "en": "Don’t let me down, I’m counting on you."
+      },
+      "gap": "falles"
+    },
+    {
+      "slug": "disimular",
+      "es": "disimular",
+      "en": "to act as if nothing is wrong",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No disimules, sé que estás enfadado.",
+        "en": "Don’t pretend, I know you’re angry."
+      },
+      "gap": "disimules"
+    },
+    {
+      "slug": "aceptar",
+      "es": "aceptar",
+      "en": "to accept",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Al final aceptó el trabajo en Bilbao.",
+        "en": "In the end she accepted the job in Bilbao."
+      },
+      "gap": "aceptó"
+    },
+    {
+      "slug": "distinguir",
+      "es": "distinguir",
+      "en": "to tell apart",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No distingo a los gemelos.",
+        "en": "I can’t tell the twins apart."
+      },
+      "gap": "distingo"
+    },
+    {
+      "slug": "comparar",
+      "es": "comparar",
+      "en": "to compare",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No compares, cada uno es como es.",
+        "en": "Don’t compare, everyone is who they are."
+      },
+      "gap": "compares"
+    },
+    {
+      "slug": "repartir",
+      "es": "repartir",
+      "en": "to share out",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Repartimos la pizza entre todos.",
+        "en": "We shared the pizza out between everyone."
+      },
+      "gap": "Repartimos"
+    },
+    {
+      "slug": "juntar",
+      "es": "juntar",
+      "en": "to put together",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Juntamos dos mesas para la cena.",
+        "en": "We put two tables together for dinner."
+      },
+      "gap": "Juntamos"
+    },
+    {
+      "slug": "separar",
+      "es": "separar",
+      "en": "to separate (things)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Separa la ropa blanca de la de color.",
+        "en": "Separate the whites from the colours."
+      },
+      "gap": "Separa"
+    },
+    {
+      "slug": "el-fallo",
+      "es": "el fallo",
+      "en": "slip-up",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ha sido un fallo mío, perdona.",
+        "en": "It was my slip-up, sorry."
+      }
+    },
+    {
+      "slug": "clasificar",
+      "es": "clasificar",
+      "en": "to sort",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Clasifica las fotos por años.",
+        "en": "Sort the photos by year."
+      },
+      "gap": "Clasifica"
+    },
+    {
+      "slug": "agrupar",
+      "es": "agrupar",
+      "en": "to group",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Agrupa a los alumnos de cuatro en cuatro.",
+        "en": "Put the pupils in groups of four."
+      },
+      "gap": "Agrupa"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Con estos nudos sumo todo lo que tiene la ciudad.",
+      "en": "With these knots I add up everything the city has.",
+      "reply": {
+        "es": "¡Qué difícil! Yo no distingo un nudo de otro.",
+        "en": "How hard! I can’t tell one knot from another."
+      },
+      "wrong": [
+        {
+          "es": "¡Qué difícil! Yo no conozco a tu hermano.",
+          "en": "How hard! I don’t know your brother."
+        },
+        {
+          "es": "¡Qué difícil! Yo no bebo café por la noche.",
+          "en": "How hard! I don’t drink coffee at night."
+        }
+      ]
+    },
+    {
+      "es": "¿Cuántos nudos hay en estas dos cuerdas?",
+      "en": "How many knots are there on these two strings?",
+      "reply": {
+        "es": "Si las juntamos, diría que hay cuarenta.",
+        "en": "If we put them together, I’d say there are forty."
+      },
+      "wrong": [
+        {
+          "es": "Si las lavamos, diría que están limpias.",
+          "en": "If we wash them, I’d say they’re clean."
+        },
+        {
+          "es": "Si las vendemos, diría que son caras.",
+          "en": "If we sell them, I’d say they’re expensive."
+        }
+      ]
+    },
+    {
+      "es": "¡Cuarenta y uno! Casi.",
+      "en": "Forty-one! Nearly.",
+      "reply": {
+        "es": "Vaya, por uno. ¡Casi he acertado!",
+        "en": "Oh, by one. I nearly guessed right!"
+      },
+      "wrong": [
+        {
+          "es": "Vaya, por uno. ¡Casi he cenado!",
+          "en": "Oh, by one. I nearly had dinner!"
+        },
+        {
+          "es": "Vaya, por uno. ¡Casi he nadado!",
+          "en": "Oh, by one. I nearly swam!"
+        }
+      ]
+    }
+  ]
+}

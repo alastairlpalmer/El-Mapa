@@ -1,0 +1,206 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v96-no-funciona",
+  "title": {
+    "es": "No funciona",
+    "en": "It isn’t working"
+  },
+  "place": "leon",
+  "speaker": "iker",
+  "after": "z2.q4-pie",
+  "words": [
+    {
+      "slug": "no-funciona",
+      "es": "no funciona",
+      "en": "it doesn’t work",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El ascensor no funciona. Subimos andando.",
+        "en": "The lift isn’t working. We’ll walk up."
+      }
+    },
+    {
+      "slug": "se-ha-colgado",
+      "es": "se ha colgado",
+      "en": "it’s frozen (computer)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El ordenador se ha colgado otra vez.",
+        "en": "The computer has frozen again."
+      }
+    },
+    {
+      "slug": "icono",
+      "es": "el icono",
+      "en": "icon",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Toca el icono de la cámara.",
+        "en": "Tap the camera icon."
+      }
+    },
+    {
+      "slug": "pantalla-tactil",
+      "es": "la pantalla táctil",
+      "en": "touch screen",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La pantalla táctil no responde.",
+        "en": "The touch screen isn’t responding."
+      }
+    },
+    {
+      "slug": "escanear",
+      "es": "escanear",
+      "en": "to scan",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Me puedes escanear este papel?",
+        "en": "Can you scan this paper for me?"
+      }
+    },
+    {
+      "slug": "bateria-externa",
+      "es": "la batería externa",
+      "en": "power bank",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Siempre llevo una batería externa para el móvil.",
+        "en": "I always carry a power bank for my phone."
+      }
+    },
+    {
+      "slug": "selfi",
+      "es": "el selfi",
+      "en": "selfie",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["el selfie"],
+      "example": {
+        "es": "Vamos a hacernos un selfi delante de la catedral.",
+        "en": "Let’s take a selfie in front of the cathedral."
+      }
+    },
+    {
+      "slug": "conexion",
+      "es": "la conexión",
+      "en": "connection (internet)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Aquí la conexión es muy mala.",
+        "en": "The connection here is really bad."
+      }
+    },
+    {
+      "slug": "modo-silencio",
+      "es": "el modo silencio",
+      "en": "silent mode",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En el cine, pon el móvil en modo silencio.",
+        "en": "At the cinema, put your phone on silent."
+      }
+    },
+    {
+      "slug": "el-codigo-qr",
+      "es": "el código QR",
+      "en": "QR code",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["el código qr"],
+      "example": {
+        "es": "Para ver la carta, escanea el código QR.",
+        "en": "To see the menu, scan the QR code."
+      }
+    },
+    {
+      "slug": "se-ha-bloqueado",
+      "es": "se ha bloqueado",
+      "en": "it’s locked (phone)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "He puesto mal el PIN y se ha bloqueado.",
+        "en": "I put in the wrong PIN and it’s locked."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Qué rabia! Mi móvil no funciona.",
+      "en": "How annoying! My phone isn’t working.",
+      "reply": {
+        "es": "¿Qué le pasa? ¿Se ha colgado?",
+        "en": "What’s wrong with it? Has it frozen?"
+      },
+      "wrong": [
+        {
+          "es": "¿Qué le pasa? ¿Tiene hambre?",
+          "en": "What’s wrong with him? Is he hungry?"
+        },
+        {
+          "es": "¿Qué le pasa? ¿Está de vacaciones?",
+          "en": "What’s wrong with her? Is she on holiday?"
+        }
+      ]
+    },
+    {
+      "es": "Sí. Toco la pantalla táctil y no hace nada.",
+      "en": "Yes. I touch the screen and it does nothing.",
+      "reply": {
+        "es": "Pulsa el botón de apagar un rato.",
+        "en": "Hold down the off button for a bit."
+      },
+      "wrong": [
+        {
+          "es": "Pide la cuenta al camarero.",
+          "en": "Ask the waiter for the bill."
+        },
+        {
+          "es": "Pon la mesa para cuatro.",
+          "en": "Lay the table for four."
+        }
+      ]
+    },
+    {
+      "es": "¡Ya funciona! Pero tengo tres llamadas perdidas de mi madre.",
+      "en": "It works now! But I’ve got three missed calls from my mum.",
+      "reply": {
+        "es": "Toca el icono verde y llámala.",
+        "en": "Tap the green icon and call her."
+      },
+      "wrong": [
+        {
+          "es": "Compra el pan y vuelve a casa.",
+          "en": "Buy the bread and go back home."
+        },
+        {
+          "es": "Pide la cuenta y vamos.",
+          "en": "Ask for the bill and let’s go."
+        }
+      ]
+    },
+    {
+      "es": "Sí: quiere una foto de los dos en León.",
+      "en": "Yes: she wants a photo of us both in León.",
+      "reply": {
+        "es": "Pues venga, hacemos un selfi.",
+        "en": "Come on, then, let’s take a selfie."
+      },
+      "wrong": [
+        {
+          "es": "Pues venga, hacemos la compra.",
+          "en": "Come on, then, let’s do the shopping."
+        },
+        {
+          "es": "Pues venga, hacemos los deberes.",
+          "en": "Come on, then, let’s do the homework."
+        }
+      ]
+    }
+  ]
+}

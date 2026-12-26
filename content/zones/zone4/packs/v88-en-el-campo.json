@@ -1,0 +1,215 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v88-en-el-campo",
+  "title": {
+    "es": "En el campo",
+    "en": "Life on the land"
+  },
+  "place": "andes",
+  "speaker": "sayri",
+  "after": "z4.boss-relatos",
+  "words": [
+    {
+      "slug": "la-finca",
+      "es": "la finca",
+      "en": "country estate",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mis tíos tienen una finca con caballos.",
+        "en": "My aunt and uncle have a country estate with horses."
+      }
+    },
+    {
+      "slug": "cosechar",
+      "es": "cosechar",
+      "en": "to harvest",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Este año hemos cosechado muy poco por la sequía.",
+        "en": "This year we’ve harvested very little because of the drought."
+      },
+      "gap": "cosechado"
+    },
+    {
+      "slug": "el-ganadero",
+      "es": "el ganadero",
+      "en": "livestock farmer",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los ganaderos se quejan del precio de la leche.",
+        "en": "Livestock farmers complain about the price of milk."
+      },
+      "gap": "ganaderos"
+    },
+    {
+      "slug": "el-pastor",
+      "es": "el pastor",
+      "en": "shepherd",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El pastor baja con las ovejas en otoño.",
+        "en": "The shepherd comes down with the sheep in autumn."
+      }
+    },
+    {
+      "slug": "el-rebano",
+      "es": "el rebaño",
+      "en": "flock",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Un rebaño de cabras cortó la carretera.",
+        "en": "A flock of goats blocked the road."
+      }
+    },
+    {
+      "slug": "la-colmena",
+      "es": "la colmena",
+      "en": "beehive",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi vecino tiene diez colmenas y vende miel.",
+        "en": "My neighbour has ten beehives and sells honey."
+      },
+      "gap": "colmenas"
+    },
+    {
+      "slug": "la-vina",
+      "es": "la viña",
+      "en": "vineyard",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Paseamos entre las viñas de La Rioja.",
+        "en": "We walked among the vineyards of La Rioja."
+      },
+      "gap": "viñas"
+    },
+    {
+      "slug": "la-vendimia",
+      "es": "la vendimia",
+      "en": "grape harvest",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En septiembre ayudo con la vendimia.",
+        "en": "In September I help with the grape harvest."
+      }
+    },
+    {
+      "slug": "el-campesino",
+      "es": "el campesino",
+      "en": "farm worker",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi bisabuelo era campesino en Jaén.",
+        "en": "My great-grandfather was a farm worker in Jaén."
+      }
+    },
+    {
+      "slug": "la-huerta",
+      "es": "la huerta",
+      "en": "market garden",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En la huerta de Valencia hay naranjos.",
+        "en": "In the Valencia market gardens there are orange trees."
+      }
+    },
+    {
+      "slug": "el-corral",
+      "es": "el corral",
+      "en": "farmyard",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Las gallinas están en el corral.",
+        "en": "The hens are in the farmyard."
+      }
+    },
+    {
+      "slug": "la-cuadra",
+      "es": "la cuadra",
+      "en": "stable",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los caballos duermen en la cuadra.",
+        "en": "The horses sleep in the stable."
+      }
+    },
+    {
+      "slug": "el-espantapajaros",
+      "es": "el espantapájaros",
+      "en": "scarecrow",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pusimos un espantapájaros en el campo de trigo.",
+        "en": "We put a scarecrow in the wheat field."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Mi padre es campesino. Cultiva patatas de cien colores.",
+      "en": "My father is a farm worker. He grows potatoes of a hundred colours.",
+      "reply": {
+        "es": "¡Qué bonito! Mi abuelo también tiene una huerta.",
+        "en": "How lovely! My grandad also has a market garden."
+      },
+      "wrong": [
+        {
+          "es": "¡Qué bonito! Mi abuelo también tiene un taxi.",
+          "en": "How lovely! My grandad also has a taxi."
+        },
+        {
+          "es": "¡Qué bonito! Mi abuelo también tiene un móvil.",
+          "en": "How lovely! My grandad also has a mobile."
+        }
+      ]
+    },
+    {
+      "es": "¿Y qué cultiváis en tu tierra?",
+      "en": "And what do you grow in your land?",
+      "reply": {
+        "es": "Mucho trigo, y uvas. En septiembre es la vendimia.",
+        "en": "Lots of wheat, and grapes. In September it’s the grape harvest."
+      },
+      "wrong": [
+        {
+          "es": "Mucho metro, y coches. En septiembre es la vuelta al cole.",
+          "en": "Lots of metro, and cars. In September it’s back to school."
+        },
+        {
+          "es": "Mucho fútbol, y series. En septiembre empieza la liga.",
+          "en": "Lots of football, and series. In September the league starts."
+        }
+      ]
+    },
+    {
+      "es": "Aquí las llamas suben con los pastores a la montaña.",
+      "en": "Here the llamas go up the mountain with the herders.",
+      "reply": {
+        "es": "En España, en otoño, se ve algún rebaño de ovejas.",
+        "en": "In Spain, in autumn, you see the odd flock of sheep."
+      },
+      "wrong": [
+        {
+          "es": "En España, en otoño, se ve algún partido de tenis.",
+          "en": "In Spain, in autumn, you see the odd tennis match."
+        },
+        {
+          "es": "En España, en otoño, se ve alguna película de miedo.",
+          "en": "In Spain, in autumn, you see the odd horror film."
+        }
+      ]
+    }
+  ]
+}

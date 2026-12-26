@@ -1,0 +1,220 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v99-echar-una-partida",
+  "title": {
+    "es": "¿Echamos una partida?",
+    "en": "Fancy a game?"
+  },
+  "place": "roncesvalles",
+  "speaker": "maite",
+  "after": "z2.q2-flechas",
+  "words": [
+    {
+      "slug": "echar-una-partida",
+      "es": "echar una partida",
+      "en": "to play a game (of cards, etc.)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Echamos una partida de cartas?",
+        "en": "Shall we play a game of cards?"
+      },
+      "gap": "echamos una partida"
+    },
+    {
+      "slug": "parchis",
+      "es": "el parchís",
+      "en": "ludo (parcheesi)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los domingos jugamos al parchís en familia.",
+        "en": "On Sundays we play ludo as a family."
+      }
+    },
+    {
+      "slug": "dados",
+      "es": "los dados",
+      "en": "dice",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tira los dados, te toca a ti.",
+        "en": "Throw the dice, it’s your go."
+      }
+    },
+    {
+      "slug": "tablero",
+      "es": "el tablero",
+      "en": "board (for games)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pon el tablero en la mesa.",
+        "en": "Put the board on the table."
+      }
+    },
+    {
+      "slug": "casilla",
+      "es": "la casilla",
+      "en": "square (on a board)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con un cinco, avanzas cinco casillas.",
+        "en": "With a five, you move five squares."
+      },
+      "gap": "casillas"
+    },
+    {
+      "slug": "baraja",
+      "es": "la baraja",
+      "en": "pack of cards",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "In Spain: the Spanish deck, with 40 or 48 cards.",
+      "example": {
+        "es": "Saca la baraja del cajón.",
+        "en": "Get the pack of cards out of the drawer."
+      }
+    },
+    {
+      "slug": "repartir-las-cartas",
+      "es": "repartir las cartas",
+      "en": "to deal (the cards)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Ahora reparto yo las cartas.",
+        "en": "Now I’ll deal the cards."
+      },
+      "gap": "reparto"
+    },
+    {
+      "slug": "hacer-trampa",
+      "es": "hacer trampa",
+      "en": "to cheat (in a game)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¡No vale, estás haciendo trampa!",
+        "en": "That’s not fair, you’re cheating!"
+      },
+      "gap": "haciendo trampa"
+    },
+    {
+      "slug": "te-toca",
+      "es": "te toca",
+      "en": "it’s your turn",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Venga, te toca. ¿Qué carta tiras?",
+        "en": "Come on, it’s your turn. Which card are you playing?"
+      }
+    },
+    {
+      "slug": "a-quien-le-toca",
+      "es": "¿a quién le toca?",
+      "en": "whose turn is it?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me he perdido. ¿A quién le toca?",
+        "en": "I’ve lost track. Whose turn is it?"
+      },
+      "gap": "a quién le toca"
+    },
+    {
+      "slug": "domino",
+      "es": "el dominó",
+      "en": "dominoes",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En el bar los abuelos juegan al dominó.",
+        "en": "In the bar the old men play dominoes."
+      }
+    },
+    {
+      "slug": "crucigrama",
+      "es": "el crucigrama",
+      "en": "crossword",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Cada mañana hago el crucigrama del periódico.",
+        "en": "Every morning I do the newspaper crossword."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Llueve mucho. ¿Echamos una partida?",
+      "en": "It’s pouring. Fancy a game?",
+      "reply": {
+        "es": "Vale. ¿Tienes una baraja?",
+        "en": "OK. Have you got a pack of cards?"
+      },
+      "wrong": [
+        {
+          "es": "Vale. ¿Tienes una tirita?",
+          "en": "OK. Have you got a plaster?"
+        },
+        {
+          "es": "Vale. ¿Tienes una habitación?",
+          "en": "OK. Have you got a room?"
+        }
+      ]
+    },
+    {
+      "es": "Sí, y también el parchís. ¿Qué prefieres?",
+      "en": "Yes, and ludo too. Which do you prefer?",
+      "reply": {
+        "es": "El parchís. ¿Dónde están los dados?",
+        "en": "Ludo. Where are the dice?"
+      },
+      "wrong": [
+        {
+          "es": "El autobús. ¿Dónde está la parada?",
+          "en": "The bus. Where’s the stop?"
+        },
+        {
+          "es": "La sopa. ¿Dónde está la sal?",
+          "en": "The soup. Where’s the salt?"
+        }
+      ]
+    },
+    {
+      "es": "Aquí. Yo con las fichas amarillas. ¡Un seis! Oye, ¿a quién le toca ahora?",
+      "en": "Here. I’ll be yellow. A six! Hey, whose turn is it now?",
+      "reply": {
+        "es": "Ahora me toca a mí… ¡Otro seis!",
+        "en": "It’s my turn now… Another six!"
+      },
+      "wrong": [
+        {
+          "es": "Ahora estoy en la estación.",
+          "en": "Now I’m at the station."
+        },
+        {
+          "es": "Ahora vivo en un piso.",
+          "en": "Now I live in a flat."
+        }
+      ]
+    },
+    {
+      "es": "¿Otro seis? Tú estás haciendo trampa…",
+      "en": "Another six? You’re cheating…",
+      "reply": {
+        "es": "¡Qué va! Yo no sé hacer trampa.",
+        "en": "No way! I don’t even know how to cheat."
+      },
+      "wrong": [
+        {
+          "es": "¡Qué va! Yo no sé hablar inglés.",
+          "en": "No way! I can’t speak English."
+        },
+        {
+          "es": "¡Qué va! Yo no sé hacer paella.",
+          "en": "No way! I can’t make paella."
+        }
+      ]
+    }
+  ]
+}

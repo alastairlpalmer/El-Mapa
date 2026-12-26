@@ -1,0 +1,217 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v69-de-camino",
+  "title": {
+    "es": "Estoy de camino",
+    "en": "On my way"
+  },
+  "place": "plaza",
+  "speaker": "javi",
+  "after": "z1.p-llegada",
+  "words": [
+    {
+      "slug": "por-donde-vas",
+      "es": "¿por dónde vas?",
+      "en": "where have you got to?",
+      "partOfSpeech": "chunk",
+      "alternatives": ["por dónde vas"],
+      "example": {
+        "es": "Ya estoy en el bar. ¿Por dónde vas?",
+        "en": "I’m at the bar already. Where have you got to?"
+      },
+      "gap": "por dónde vas"
+    },
+    {
+      "slug": "ahora-voy",
+      "es": "ahora voy",
+      "en": "I’m coming (in a moment)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Un momento, mamá, ahora voy.",
+        "en": "Just a moment, Mum, I’m coming."
+      }
+    },
+    {
+      "slug": "ahora-vuelvo",
+      "es": "ahora vuelvo",
+      "en": "I’ll be right back",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Voy a la panadería. Ahora vuelvo.",
+        "en": "I’m going to the bakery. I’ll be right back."
+      }
+    },
+    {
+      "slug": "ya-llego",
+      "es": "ya llego",
+      "en": "I’m almost there",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ya llego, estoy en la plaza.",
+        "en": "I’m nearly there, I’m in the plaza."
+      }
+    },
+    {
+      "slug": "he-llegado",
+      "es": "he llegado",
+      "en": "I’ve arrived",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mamá, ya he llegado a casa.",
+        "en": "Mum, I’ve got home now."
+      }
+    },
+    {
+      "slug": "un-momentito",
+      "es": "un momentito",
+      "en": "just a sec",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Un momentito, que busco las llaves.",
+        "en": "Just a sec, I’m looking for the keys."
+      }
+    },
+    {
+      "slug": "te-veo",
+      "es": "te veo",
+      "en": "I can see you",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Hola, Javi! Te veo desde aquí.",
+        "en": "Hi, Javi! I can see you from here."
+      }
+    },
+    {
+      "slug": "donde-estas",
+      "es": "¿dónde estás?",
+      "en": "where are you?",
+      "partOfSpeech": "chunk",
+      "alternatives": ["dónde estás"],
+      "example": {
+        "es": "Hola, Javi. ¿Dónde estás?",
+        "en": "Hi, Javi. Where are you?"
+      },
+      "gap": "dónde estás"
+    },
+    {
+      "slug": "adonde-vas",
+      "es": "¿adónde vas?",
+      "en": "where are you going?",
+      "partOfSpeech": "chunk",
+      "alternatives": ["adónde vas"],
+      "example": {
+        "es": "¿Adónde vas tan temprano?",
+        "en": "Where are you going so early?"
+      },
+      "gap": "adónde vas"
+    },
+    {
+      "slug": "de-donde-vienes",
+      "es": "¿de dónde vienes?",
+      "en": "where are you coming from?",
+      "partOfSpeech": "chunk",
+      "alternatives": ["de dónde vienes"],
+      "example": {
+        "es": "¿De dónde vienes con esa bolsa?",
+        "en": "Where are you coming from with that bag?"
+      },
+      "gap": "de dónde vienes"
+    },
+    {
+      "slug": "nos-vemos-alli",
+      "es": "nos vemos allí",
+      "en": "see you there",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A las seis en el bar. Nos vemos allí.",
+        "en": "Six o’clock at the bar. See you there."
+      }
+    },
+    {
+      "slug": "tienes-tiempo",
+      "es": "¿tienes tiempo?",
+      "en": "have you got time?",
+      "partOfSpeech": "chunk",
+      "alternatives": ["tienes tiempo"],
+      "example": {
+        "es": "¿Tienes tiempo para un café?",
+        "en": "Have you got time for a coffee?"
+      },
+      "gap": "tienes tiempo"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Hola! ¿Dónde estás?",
+      "en": "Hi! Where are you?",
+      "reply": {
+        "es": "En casa, pero ahora voy.",
+        "en": "At home, but I’m coming now."
+      },
+      "wrong": [
+        {
+          "es": "Estoy bien, gracias. ¿Y tú?",
+          "en": "I’m fine, thanks. And you?"
+        },
+        {
+          "es": "Tengo dos gatos y un perro.",
+          "en": "I’ve got two cats and a dog."
+        }
+      ]
+    },
+    {
+      "es": "Yo estoy en la plaza. Hoy tengo muchas cartas.",
+      "en": "I’m in the plaza. I’ve got lots of letters today.",
+      "reply": {
+        "es": "Tranquilo. ¿Tienes tiempo para un café?",
+        "en": "No worries. Have you got time for a coffee?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, el pan está muy bueno.",
+          "en": "Yes, the bread is very good."
+        },
+        {
+          "es": "No, me gusta más el verano.",
+          "en": "No, I like summer better."
+        }
+      ]
+    },
+    {
+      "es": "Sí, un café rápido. ¿En el bar de la esquina?",
+      "en": "Yes, a quick coffee. At the bar on the corner?",
+      "reply": {
+        "es": "Vale, nos vemos allí.",
+        "en": "OK, see you there."
+      },
+      "wrong": [
+        {
+          "es": "Vale, tengo un hermano.",
+          "en": "OK, I’ve got a brother."
+        },
+        {
+          "es": "Vale, me llamo Sam.",
+          "en": "OK, my name is Sam."
+        }
+      ]
+    },
+    {
+      "es": "Yo ya estoy en el bar. ¿Por dónde vas?",
+      "en": "I’m at the bar now. Where have you got to?",
+      "reply": {
+        "es": "¡Ya llego! Estoy en la esquina.",
+        "en": "I’m almost there! I’m on the corner."
+      },
+      "wrong": [
+        {
+          "es": "Sí, ya está. Es muy barato.",
+          "en": "Yes, that’s it. It’s very cheap."
+        },
+        {
+          "es": "Sí, ya sé. Es mi prima.",
+          "en": "Yes, I know. She’s my cousin."
+        }
+      ]
+    }
+  ]
+}

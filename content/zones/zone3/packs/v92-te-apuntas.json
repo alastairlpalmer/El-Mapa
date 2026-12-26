@@ -1,0 +1,217 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v92-te-apuntas",
+  "title": {
+    "es": "¿Te apuntas?",
+    "en": "Are you in?"
+  },
+  "place": "toledo",
+  "speaker": "raquel",
+  "after": "z3.q6-noche",
+  "words": [
+    {
+      "slug": "te-apuntas",
+      "es": "¿te apuntas?",
+      "en": "are you in? (to a plan)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Vamos al cine esta noche. ¿Te apuntas?",
+        "en": "We’re going to the cinema tonight. Are you in?"
+      }
+    },
+    {
+      "slug": "paso",
+      "es": "paso",
+      "en": "count me out",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Al fútbol con este frío? Paso.",
+        "en": "Football in this cold? Count me out."
+      }
+    },
+    {
+      "slug": "no-me-da-la-vida",
+      "es": "no me da la vida",
+      "en": "I don’t have time for everything",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Entre el trabajo y los niños, no me da la vida.",
+        "en": "Between work and the kids, there aren’t enough hours."
+      }
+    },
+    {
+      "slug": "me-encantaria-pero",
+      "es": "me encantaría, pero",
+      "en": "I’d love to, but",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me encantaría, pero ya tengo planes.",
+        "en": "I’d love to, but I already have plans."
+      }
+    },
+    {
+      "slug": "para-otra-vez",
+      "es": "para otra vez",
+      "en": "next time, then",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hoy no puedo. ¡Para otra vez!",
+        "en": "I can’t today. Next time, then!"
+      }
+    },
+    {
+      "slug": "cuanto-tiempo-sin-verte",
+      "es": "¡cuánto tiempo sin verte!",
+      "en": "it’s been ages!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Hola, Pedro! ¡Cuánto tiempo sin verte!",
+        "en": "Hi, Pedro! Long time no see!"
+      }
+    },
+    {
+      "slug": "ahi-estare",
+      "es": "ahí estaré",
+      "en": "I’ll be there",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿A las nueve en la plaza? Ahí estaré.",
+        "en": "Nine o’clock in the square? I’ll be there."
+      }
+    },
+    {
+      "slug": "empezad-sin-mi",
+      "es": "empezad sin mí",
+      "en": "start without me",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llego tarde, empezad sin mí.",
+        "en": "I’m running late, start without me."
+      }
+    },
+    {
+      "slug": "vienes-o-que",
+      "es": "¿vienes o qué?",
+      "en": "are you coming or not?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Venga, que nos vamos. ¿Vienes o qué?",
+        "en": "Come on, we’re leaving. Are you coming or not?"
+      }
+    },
+    {
+      "slug": "voy-para-alla",
+      "es": "voy para allá",
+      "en": "I’m on my way",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Vale, voy para allá.",
+        "en": "OK, I’m on my way."
+      }
+    },
+    {
+      "slug": "llego-en-cinco-minutos",
+      "es": "llego en cinco minutos",
+      "en": "I’ll be there in five",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Estoy en el autobús, llego en cinco minutos.",
+        "en": "I’m on the bus, I’ll be there in five."
+      }
+    },
+    {
+      "slug": "te-recojo",
+      "es": "¿te recojo?",
+      "en": "shall I pick you up?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tengo el coche. ¿Te recojo?",
+        "en": "I’ve got the car. Shall I pick you up?"
+      }
+    },
+    {
+      "slug": "te-acerco",
+      "es": "te acerco",
+      "en": "I’ll give you a lift",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Si quieres, te acerco a casa.",
+        "en": "If you like, I’ll give you a lift home."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Hola! ¡Cuánto tiempo sin verte! ¿Qué tal todo?",
+      "en": "Hi! Long time no see! How’s everything?",
+      "reply": {
+        "es": "Bien, pero con mucho trabajo. No me da la vida.",
+        "en": "Fine, but lots of work. There aren’t enough hours."
+      },
+      "wrong": [
+        {
+          "es": "Bien, pero con mucha sal. No me gusta nada.",
+          "en": "Fine, but with lots of salt. I don’t like it at all."
+        },
+        {
+          "es": "Bien, pero con mucho tráfico. No hay aparcamiento.",
+          "en": "Fine, but lots of traffic. There’s no parking."
+        }
+      ]
+    },
+    {
+      "es": "Esta noche cenamos en el barrio de San Juan. ¿Te apuntas?",
+      "en": "Tonight we’re having dinner in San Juan. Are you in?",
+      "reply": {
+        "es": "Me encantaría, pero me pilla lejos.",
+        "en": "I’d love to, but it’s out of my way."
+      },
+      "wrong": [
+        {
+          "es": "Me encantaría, pero es de algodón.",
+          "en": "I’d love to, but it’s made of cotton."
+        },
+        {
+          "es": "Me encantaría, pero mide dos metros.",
+          "en": "I’d love to, but it’s two metres long."
+        }
+      ]
+    },
+    {
+      "es": "No te preocupes, tengo el coche. ¿Te recojo?",
+      "en": "Don’t worry, I’ve got the car. Shall I pick you up?",
+      "reply": {
+        "es": "¡Genial! Pues sí, ahí estaré.",
+        "en": "Great! Then yes, I’ll be there."
+      },
+      "wrong": [
+        {
+          "es": "¡Genial! Pues sí, está muy salado.",
+          "en": "Great! Then yes, it’s very salty."
+        },
+        {
+          "es": "¡Genial! Pues sí, tengo dos hermanos.",
+          "en": "Great! Then yes, I have two brothers."
+        }
+      ]
+    },
+    {
+      "es": "Paso por ti a las nueve. Si llego tarde, te llamo.",
+      "en": "I’ll come by for you at nine. If I’m late, I’ll call you.",
+      "reply": {
+        "es": "Perfecto. Cuando estés abajo, bajo: llego en cinco minutos.",
+        "en": "Perfect. When you’re downstairs, I’ll come down: I’ll be there in five."
+      },
+      "wrong": [
+        {
+          "es": "Perfecto. Cuando estés abajo, cocino: hay lentejas.",
+          "en": "Perfect. When you’re downstairs, I’ll cook: there are lentils."
+        },
+        {
+          "es": "Perfecto. Cuando estés abajo, nado: hace calor.",
+          "en": "Perfect. When you’re downstairs, I’ll swim: it’s hot."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v90-educar",
+  "title": {
+    "es": "Educar a los hijos",
+    "en": "Bringing up children"
+  },
+  "place": "colegio",
+  "speaker": "diego",
+  "after": "z4.boss-relatos",
+  "words": [
+    {
+      "slug": "educar",
+      "es": "educar",
+      "en": "to raise (well)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Lo han educado muy bien, es muy amable.",
+        "en": "They’ve brought him up very well, he’s very kind."
+      },
+      "gap": "educado"
+    },
+    {
+      "slug": "castigar",
+      "es": "castigar",
+      "en": "to punish",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Lo castigaron sin salir el fin de semana.",
+        "en": "They grounded him for the weekend."
+      },
+      "gap": "castigaron"
+    },
+    {
+      "slug": "el-castigo",
+      "es": "el castigo",
+      "en": "punishment",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El castigo fue no ver la tele una semana.",
+        "en": "The punishment was no TV for a week."
+      }
+    },
+    {
+      "slug": "portarse-mal",
+      "es": "portarse mal",
+      "en": "to misbehave",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Si se porta mal, no hay postre.",
+        "en": "If he misbehaves, there’s no pudding."
+      },
+      "gap": "porta mal"
+    },
+    {
+      "slug": "obedecer",
+      "es": "obedecer",
+      "en": "to obey",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Este perro no obedece a nadie.",
+        "en": "This dog doesn’t obey anyone."
+      },
+      "gap": "obedece"
+    },
+    {
+      "slug": "dar-ejemplo",
+      "es": "dar ejemplo",
+      "en": "to set an example",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Los padres tienen que dar ejemplo.",
+        "en": "Parents have to set an example."
+      }
+    },
+    {
+      "slug": "travieso",
+      "es": "travieso",
+      "en": "naughty",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Mi sobrino es muy travieso.",
+        "en": "My nephew is very naughty."
+      }
+    },
+    {
+      "slug": "la-travesura",
+      "es": "la travesura",
+      "en": "prank (by a child)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Qué travesura has hecho ahora?",
+        "en": "What prank have you got up to now?"
+      }
+    },
+    {
+      "slug": "ser-un-trasto",
+      "es": "ser un trasto",
+      "en": "to be a little terror",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Este niño es un trasto, no para quieto.",
+        "en": "This child is a little terror, he never keeps still."
+      },
+      "gap": "es un trasto"
+    },
+    {
+      "slug": "la-edad-del-pavo",
+      "es": "la edad del pavo",
+      "en": "awkward teenage phase",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi hija está en la edad del pavo.",
+        "en": "My daughter is at the awkward teenage age."
+      }
+    },
+    {
+      "slug": "la-adolescencia",
+      "es": "la adolescencia",
+      "en": "adolescence",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La adolescencia es una etapa difícil.",
+        "en": "Adolescence is a difficult stage."
+      }
+    },
+    {
+      "slug": "cambiar-el-panal",
+      "es": "cambiar el pañal",
+      "en": "to change a nappy",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Le cambias tú el pañal esta vez?",
+        "en": "Will you change his nappy this time?"
+      },
+      "gap": "cambias tú el pañal"
+    },
+    {
+      "slug": "el-carrito-de-bebe",
+      "es": "el carrito de bebé",
+      "en": "pushchair",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No cabe el carrito de bebé en el ascensor.",
+        "en": "The pushchair doesn’t fit in the lift."
+      }
+    },
+    {
+      "slug": "las-canicas",
+      "es": "las canicas",
+      "en": "marbles",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi padre jugaba a las canicas en la calle.",
+        "en": "My dad used to play marbles in the street."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Aquí en el colegio los chicos estudian, rezan y trabajan.",
+      "en": "Here at the college the boys study, pray and work.",
+      "reply": {
+        "es": "¿Y ninguno se porta mal?",
+        "en": "And none of them misbehaves?"
+      },
+      "wrong": [
+        {
+          "es": "¿Y ninguno se pone el abrigo?",
+          "en": "And none of them puts a coat on?"
+        },
+        {
+          "es": "¿Y ninguno se compra zapatos?",
+          "en": "And none of them buys shoes?"
+        }
+      ]
+    },
+    {
+      "es": "Alguno es un poco travieso. Ayer uno escondió mis libros.",
+      "en": "Some are a bit naughty. Yesterday one hid my books.",
+      "reply": {
+        "es": "¡Ja, ja! ¿Y cuál fue el castigo?",
+        "en": "Ha ha! And what was the punishment?"
+      },
+      "wrong": [
+        {
+          "es": "¡Ja, ja! ¿Y cuál fue el precio?",
+          "en": "Ha ha! And what was the price?"
+        },
+        {
+          "es": "¡Ja, ja! ¿Y cuál fue el menú?",
+          "en": "Ha ha! And what was the menu?"
+        }
+      ]
+    },
+    {
+      "es": "Copiar cien líneas. Pero yo prefiero hablar con ellos.",
+      "en": "Copying a hundred lines. But I prefer to talk to them.",
+      "reply": {
+        "es": "Haces bien. Lo mejor es dar ejemplo.",
+        "en": "You’re right. The best thing is to set an example."
+      },
+      "wrong": [
+        {
+          "es": "Haces bien. Lo mejor es ir en tren.",
+          "en": "You’re right. The best thing is to go by train."
+        },
+        {
+          "es": "Haces bien. Lo mejor es comer fruta.",
+          "en": "You’re right. The best thing is to eat fruit."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v61-cada-uno-es-como-es",
+  "title": {
+    "es": "Cada uno es como es",
+    "en": "Personalities"
+  },
+  "place": "palacio",
+  "speaker": "princesa",
+  "after": "z5.q6-tinta",
+  "words": [
+    {
+      "slug": "lloron",
+      "es": "llorón",
+      "en": "whiny (crybaby)",
+      "partOfSpeech": "adj",
+      "note": "A woman: llorona.",
+      "example": {
+        "es": "No seas llorón, que no es para tanto.",
+        "en": "Don't be such a crybaby, it's not that bad."
+      }
+    },
+    {
+      "slug": "grunon",
+      "es": "gruñón",
+      "en": "grumpy",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Mi abuelo es un poco gruñón por las mañanas.",
+        "en": "My grandad is a bit grumpy in the mornings."
+      }
+    },
+    {
+      "slug": "currante",
+      "es": "currante",
+      "en": "hard-grafting",
+      "partOfSpeech": "adj",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Su hermana es muy currante, no para nunca.",
+        "en": "Her sister is a real grafter, she never stops."
+      }
+    },
+    {
+      "slug": "atrevido",
+      "es": "atrevido",
+      "en": "daring",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Es muy atrevida: se tiró en paracaídas.",
+        "en": "She's very daring: she went skydiving."
+      },
+      "gap": "atrevida"
+    },
+    {
+      "slug": "cumplidor",
+      "es": "cumplidor",
+      "en": "reliable (keeps their word)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Es muy cumplidor: si dice que viene, viene.",
+        "en": "He's very reliable: if he says he'll come, he comes."
+      }
+    },
+    {
+      "slug": "formal",
+      "es": "formal",
+      "en": "well-behaved (responsible)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Mi hijo es muy formal, nunca da problemas.",
+        "en": "My son is very responsible, he never causes trouble."
+      }
+    },
+    {
+      "slug": "chapado-a-la-antigua",
+      "es": "chapado a la antigua",
+      "en": "old-fashioned (in views)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mis padres son un poco chapados a la antigua.",
+        "en": "My parents are a bit old-fashioned."
+      },
+      "gap": "chapados a la antigua"
+    },
+    {
+      "slug": "echado-para-adelante",
+      "es": "echado para adelante",
+      "en": "go-getting (bold)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Es muy echada para adelante: lo intenta todo.",
+        "en": "She's a real go-getter: she tries everything."
+      },
+      "gap": "echada para adelante"
+    },
+    {
+      "slug": "buena-gente",
+      "es": "buena gente",
+      "en": "a good sort",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tu novio es buena gente.",
+        "en": "Your boyfriend is a good sort."
+      }
+    },
+    {
+      "slug": "un-trozo-de-pan",
+      "es": "un trozo de pan",
+      "en": "a heart of gold",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi tía es un trozo de pan.",
+        "en": "My aunt has a heart of gold."
+      }
+    },
+    {
+      "slug": "estirado",
+      "es": "estirado",
+      "en": "stuck-up",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Su novia es un poco estirada, no saluda a nadie.",
+        "en": "His girlfriend is a bit stuck-up, she doesn't say hello to anyone."
+      },
+      "gap": "estirada"
+    },
+    {
+      "slug": "repelente",
+      "es": "repelente",
+      "en": "insufferable know-it-all",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Es un niño muy repelente: lo sabe todo.",
+        "en": "He's a real little know-it-all: he knows everything."
+      }
+    },
+    {
+      "slug": "macarra",
+      "es": "macarra",
+      "en": "loutish (flashy tough guy)",
+      "partOfSpeech": "adj",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Va de macarra, pero es buen chico.",
+        "en": "He acts the tough guy, but he's a good lad."
+      }
+    },
+    {
+      "slug": "cabezon",
+      "es": "cabezón",
+      "en": "stubborn as a mule",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "No seas cabezón y escúchame.",
+        "en": "Don't be pig-headed, listen to me."
+      }
+    },
+    {
+      "slug": "perfeccionista",
+      "es": "perfeccionista",
+      "en": "perfectionist",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Es tan perfeccionista que nunca acaba nada.",
+        "en": "She's such a perfectionist that she never finishes anything."
+      }
+    },
+    {
+      "slug": "dar-guerra",
+      "es": "dar guerra",
+      "en": "to be a handful",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Este niño da mucha guerra.",
+        "en": "This child is a real handful."
+      },
+      "gap": "da mucha guerra"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Mi padre, el rey, es muy gruñón. No me deja salir.",
+      "en": "My father, the king, is very grumpy. He won't let me go out.",
+      "reply": {
+        "es": "Será que está chapado a la antigua.",
+        "en": "He must be old-fashioned."
+      },
+      "wrong": [
+        {
+          "es": "Será que está cerrado los domingos.",
+          "en": "It must be closed on Sundays."
+        },
+        {
+          "es": "Será que está en la nevera.",
+          "en": "It must be in the fridge."
+        }
+      ]
+    },
+    {
+      "es": "Sí... Y mi prometido es un príncipe muy estirado.",
+      "en": "Yes... And my fiancé is a very stuck-up prince.",
+      "reply": {
+        "es": "Pues busca a alguien que sea buena gente.",
+        "en": "Then find someone who's a good sort."
+      },
+      "wrong": [
+        {
+          "es": "Pues busca a alguien que tenga coche.",
+          "en": "Then find someone who has a car."
+        },
+        {
+          "es": "Pues busca a alguien que sepa nadar.",
+          "en": "Then find someone who can swim."
+        }
+      ]
+    },
+    {
+      "es": "Hay un paje que es un trozo de pan. Y muy atrevido.",
+      "en": "There's a page who has a heart of gold. And he's very daring.",
+      "reply": {
+        "es": "¡Qué bien! ¿Y es currante?",
+        "en": "Great! And is he a hard worker?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué pena! ¿Y se ha muerto?",
+          "en": "What a shame! And has he died?"
+        },
+        {
+          "es": "¡Qué frío! ¿Y la calefacción?",
+          "en": "How cold! And the heating?"
+        }
+      ]
+    },
+    {
+      "es": "Muchísimo. Si promete algo, siempre lo hace.",
+      "en": "Very. If he promises something, he always does it.",
+      "reply": {
+        "es": "Entonces es muy cumplidor. ¡Me gusta!",
+        "en": "Then he's very reliable. I like him!"
+      },
+      "wrong": [
+        {
+          "es": "Entonces es muy caro. ¡No lo compres!",
+          "en": "Then it's very expensive. Don't buy it!"
+        },
+        {
+          "es": "Entonces es muy tarde. ¡Vete a dormir!",
+          "en": "Then it's very late. Go to sleep!"
+        }
+      ]
+    }
+  ]
+}

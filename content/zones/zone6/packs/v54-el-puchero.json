@@ -1,0 +1,217 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v54-el-puchero",
+  "title": {
+    "es": "El puchero",
+    "en": "The stew pot"
+  },
+  "place": "archivo",
+  "speaker": "rosa",
+  "after": "z6.q1-radio",
+  "words": [
+    {
+      "slug": "rehogar",
+      "es": "rehogar",
+      "en": "to sauté gently",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Rehoga la cebolla hasta que esté transparente.",
+        "en": "Sauté the onion gently until it is see-through."
+      },
+      "gap": "rehoga"
+    },
+    {
+      "slug": "sofrito",
+      "es": "el sofrito",
+      "en": "fried onion and tomato base",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El secreto del arroz está en el sofrito.",
+        "en": "The secret of the rice is in the onion and tomato base."
+      }
+    },
+    {
+      "slug": "olla-expres",
+      "es": "la olla exprés",
+      "en": "pressure cooker",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con la olla exprés, los garbanzos se hacen en media hora.",
+        "en": "In the pressure cooker, chickpeas cook in half an hour."
+      }
+    },
+    {
+      "slug": "puchero",
+      "es": "el puchero",
+      "en": "stew pot",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi abuela hacía el puchero los domingos.",
+        "en": "My grandmother made the stew pot on Sundays."
+      }
+    },
+    {
+      "slug": "guiso",
+      "es": "el guiso",
+      "en": "stew",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este guiso está mejor al día siguiente.",
+        "en": "This stew is better the next day."
+      }
+    },
+    {
+      "slug": "guisar",
+      "es": "guisar",
+      "en": "to stew (cook slowly)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "A mi padre le encanta guisar para toda la familia.",
+        "en": "My father loves cooking stews for the whole family."
+      }
+    },
+    {
+      "slug": "dejar-reposar",
+      "es": "dejar reposar",
+      "en": "to leave to rest",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Deja reposar la masa una hora antes de hornearla.",
+        "en": "Leave the dough to rest for an hour before baking it."
+      },
+      "gap": "deja reposar"
+    },
+    {
+      "slug": "recalentar",
+      "es": "recalentar",
+      "en": "to reheat",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Recalienta la sopa en el microondas.",
+        "en": "Reheat the soup in the microwave."
+      },
+      "gap": "recalienta"
+    },
+    {
+      "slug": "fecha-de-caducidad",
+      "es": "la fecha de caducidad",
+      "en": "use-by date",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mira la fecha de caducidad del yogur.",
+        "en": "Check the use-by date on the yoghurt."
+      }
+    },
+    {
+      "slug": "a-la-brasa",
+      "es": "a la brasa",
+      "en": "chargrilled",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Pedimos chuletas a la brasa y una ensalada.",
+        "en": "We ordered chargrilled chops and a salad."
+      }
+    },
+    {
+      "slug": "chup-chup",
+      "es": "el chup chup",
+      "en": "slow simmer",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Deja las lentejas al chup chup una hora.",
+        "en": "Leave the lentils on a slow simmer for an hour."
+      }
+    },
+    {
+      "slug": "pasarse-de-sal",
+      "es": "pasarse de sal",
+      "en": "to oversalt",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Lo siento, me pasé de sal con el arroz.",
+        "en": "Sorry, I oversalted the rice."
+      },
+      "gap": "pasé de sal"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Me ayudas con el guiso? Hoy vienen tus primos a comer.",
+      "en": "Will you help me with the stew? Your cousins are coming for lunch today.",
+      "reply": {
+        "es": "Claro. ¿Empiezo por el sofrito?",
+        "en": "Sure. Shall I start with the onion and tomato base?"
+      },
+      "wrong": [
+        {
+          "es": "Claro. ¿Empiezo por el segundo capítulo?",
+          "en": "Sure. Shall I start with the second chapter?"
+        },
+        {
+          "es": "Claro. ¿Te llevo a la estación?",
+          "en": "Sure. Shall I take you to the station?"
+        }
+      ]
+    },
+    {
+      "es": "Sí. Primero rehoga la cebolla, despacito.",
+      "en": "Yes. First sauté the onion gently, nice and slow.",
+      "reply": {
+        "es": "Vale. ¿Y luego lo meto todo en la olla exprés?",
+        "en": "OK. And then I put it all in the pressure cooker?"
+      },
+      "wrong": [
+        {
+          "es": "Vale. ¿Y luego me pongo la chaqueta azul?",
+          "en": "OK. And then I put on the blue jacket?"
+        },
+        {
+          "es": "Vale. ¿Y luego te mando las fotos del viaje?",
+          "en": "OK. And then I send you the photos from the trip?"
+        }
+      ]
+    },
+    {
+      "es": "No, este se hace al chup chup, en el puchero de barro.",
+      "en": "No, this one is done on a slow simmer, in the clay pot.",
+      "reply": {
+        "es": "¡Qué rico huele! ¿Le pongo más sal?",
+        "en": "It smells lovely! Shall I add more salt?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué bonito es! ¿Lo has pintado tú?",
+          "en": "It's so pretty! Did you paint it?"
+        },
+        {
+          "es": "¡Qué frío hace! ¿Cierro la ventana?",
+          "en": "It's so cold! Shall I close the window?"
+        }
+      ]
+    },
+    {
+      "es": "Poca, que tu tío no puede tomar mucha sal.",
+      "en": "Just a little, your uncle can't have much salt.",
+      "reply": {
+        "es": "Vale, poca. Ayer me pasé de sal con las lentejas.",
+        "en": "OK, just a little. Yesterday I oversalted the lentils."
+      },
+      "wrong": [
+        {
+          "es": "Vale, poca. Ayer me compré unas botas negras.",
+          "en": "OK, just a little. Yesterday I bought some black boots."
+        },
+        {
+          "es": "Vale, poca. Ayer me quedé en casa con la gripe.",
+          "en": "OK, just a little. Yesterday I stayed home with flu."
+        }
+      ]
+    }
+  ]
+}

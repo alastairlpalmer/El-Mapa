@@ -1,0 +1,221 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v66-pelo-y-cuidados",
+  "title": {
+    "es": "El pelo y otros cuidados",
+    "en": "Hair and grooming"
+  },
+  "place": "calzada",
+  "speaker": "citlali",
+  "after": "z4.q4-deseo",
+  "words": [
+    {
+      "slug": "cortarse-el-pelo",
+      "es": "cortarse el pelo",
+      "en": "to get a haircut",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mañana voy a cortarme el pelo.",
+        "en": "Tomorrow I’m going to get my hair cut."
+      },
+      "gap": "cortarme el pelo"
+    },
+    {
+      "slug": "cortar-las-puntas",
+      "es": "cortar las puntas",
+      "en": "to trim the ends",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Solo quiero que me corte las puntas.",
+        "en": "I just want you to trim the ends."
+      },
+      "gap": "corte las puntas"
+    },
+    {
+      "slug": "tenirse",
+      "es": "teñirse",
+      "en": "to dye your hair",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi madre se tiñe el pelo cada mes.",
+        "en": "My mum dyes her hair every month."
+      },
+      "gap": "tiñe"
+    },
+    {
+      "slug": "el-tinte",
+      "es": "el tinte",
+      "en": "hair dye",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me he comprado un tinte castaño.",
+        "en": "I’ve bought a brown hair dye."
+      }
+    },
+    {
+      "slug": "las-mechas",
+      "es": "las mechas",
+      "en": "highlights (hair)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Se ha hecho mechas rubias.",
+        "en": "She’s had blonde highlights done."
+      }
+    },
+    {
+      "slug": "la-coleta",
+      "es": "la coleta",
+      "en": "ponytail",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hoy llevo coleta porque hace calor.",
+        "en": "Today I’m wearing a ponytail because it’s hot."
+      }
+    },
+    {
+      "slug": "despeinado",
+      "es": "despeinado",
+      "en": "with messy hair",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Vas despeinado, ¿te acabas de levantar?",
+        "en": "Your hair is a mess, have you just got up?"
+      }
+    },
+    {
+      "slug": "la-laca",
+      "es": "la laca",
+      "en": "hairspray",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me eché tanta laca que no se movía ni un pelo.",
+        "en": "I used so much hairspray that not a hair moved."
+      }
+    },
+    {
+      "slug": "secarse-el-pelo",
+      "es": "secarse el pelo",
+      "en": "to dry your hair",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Sécate el pelo antes de salir, que hace frío.",
+        "en": "Dry your hair before you go out, it’s cold."
+      },
+      "gap": "Sécate el pelo"
+    },
+    {
+      "slug": "canoso",
+      "es": "canoso",
+      "en": "grey-haired",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Mi abuelo está muy canoso.",
+        "en": "My grandad is very grey."
+      }
+    },
+    {
+      "slug": "la-cuchilla",
+      "es": "la cuchilla",
+      "en": "razor blade",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Se me ha olvidado la cuchilla de afeitar.",
+        "en": "I’ve forgotten my razor blade."
+      }
+    },
+    {
+      "slug": "depilarse",
+      "es": "depilarse",
+      "en": "to remove body hair",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "En verano me depilo más a menudo.",
+        "en": "In summer I wax more often."
+      },
+      "gap": "depilo"
+    },
+    {
+      "slug": "cortarse-las-unas",
+      "es": "cortarse las uñas",
+      "en": "to cut your nails",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Córtate las uñas, que las tienes muy largas.",
+        "en": "Cut your nails, they’re very long."
+      },
+      "gap": "Córtate las uñas"
+    },
+    {
+      "slug": "la-colonia",
+      "es": "la colonia",
+      "en": "cologne",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¡Qué bien hueles! ¿Qué colonia llevas?",
+        "en": "You smell great! What cologne are you wearing?"
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Qué pelo tan largo llevas! ¿No te lo cortas?",
+      "en": "What long hair you have! Don’t you cut it?",
+      "reply": {
+        "es": "Sí, la semana que viene voy a cortarme el pelo.",
+        "en": "Yes, next week I’m going to get my hair cut."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la semana que viene voy a cambiar de piso.",
+          "en": "Yes, next week I’m going to move flat."
+        },
+        {
+          "es": "Sí, la semana que viene voy a ver a mi tía.",
+          "en": "Yes, next week I’m going to see my aunt."
+        }
+      ]
+    },
+    {
+      "es": "Yo nunca me lo corto mucho. Solo las puntas.",
+      "en": "I never cut mine much. Just the ends.",
+      "reply": {
+        "es": "A mí también me gusta largo, y con coleta.",
+        "en": "I like it long too, and in a ponytail."
+      },
+      "wrong": [
+        {
+          "es": "A mí también me gusta el café, y con leche.",
+          "en": "I like coffee too, and with milk."
+        },
+        {
+          "es": "A mí también me gusta el tren, y con vistas.",
+          "en": "I like the train too, and with views."
+        }
+      ]
+    },
+    {
+      "es": "Mi abuela ya tiene el pelo blanco, pero no se lo tiñe.",
+      "en": "My grandmother’s hair is white now, but she doesn’t dye it.",
+      "reply": {
+        "es": "Hace bien. Mi abuelo también está canoso y le queda bien.",
+        "en": "She’s right. My grandad is grey too and it suits him."
+      },
+      "wrong": [
+        {
+          "es": "Hace bien. Mi abuelo también está jubilado y vive en Cádiz.",
+          "en": "She’s right. My grandad is retired too and lives in Cádiz."
+        },
+        {
+          "es": "Hace bien. Mi abuelo también come churros los domingos.",
+          "en": "She’s right. My grandad eats churros on Sundays too."
+        }
+      ]
+    }
+  ]
+}
