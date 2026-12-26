@@ -1,0 +1,155 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v27-dinero-hoy",
+  "title": {
+    "es": "Precios e impuestos",
+    "en": "Prices and taxes"
+  },
+  "place": "tlatelolco",
+  "speaker": "yaotl",
+  "after": "z4.q4-deseo",
+  "words": [
+    {
+      "slug": "el-iva",
+      "es": "el IVA",
+      "en": "VAT",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿El precio lleva el IVA incluido?",
+        "en": "Does the price include VAT?"
+      },
+      "gap": "IVA"
+    },
+    {
+      "slug": "la-declaracion-de-la-renta",
+      "es": "la declaración de la renta",
+      "en": "tax return",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En mayo hago la declaración de la renta.",
+        "en": "In May I do my tax return."
+      }
+    },
+    {
+      "slug": "endeudarse",
+      "es": "endeudarse",
+      "en": "to get into debt",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se endeudaron para comprar la casa.",
+        "en": "They got into debt to buy the house."
+      },
+      "gap": "endeudaron"
+    },
+    {
+      "slug": "el-ahorro",
+      "es": "el ahorro",
+      "en": "saving",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El ahorro es difícil con estos sueldos.",
+        "en": "Saving is hard with these wages."
+      }
+    },
+    {
+      "slug": "subir-los-precios",
+      "es": "subir los precios",
+      "en": "to put prices up",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Han vuelto a subir los precios del aceite.",
+        "en": "They’ve put up the price of olive oil again."
+      }
+    },
+    {
+      "slug": "la-subida-de-precios",
+      "es": "la subida de precios",
+      "en": "price rise",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Todos hablan de la subida de precios.",
+        "en": "Everyone is talking about the price rise."
+      }
+    },
+    {
+      "slug": "el-tipo-de-interes",
+      "es": "el tipo de interés",
+      "en": "interest rate",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El banco ha subido el tipo de interés.",
+        "en": "The bank has raised the interest rate."
+      }
+    },
+    {
+      "slug": "la-cuota",
+      "es": "la cuota",
+      "en": "monthly payment (fee)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La cuota del gimnasio es de treinta euros.",
+        "en": "The gym fee is thirty euros."
+      }
+    },
+    {
+      "slug": "domiciliar",
+      "es": "domiciliar",
+      "en": "to pay by direct debit",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Puedes domiciliar los recibos en tu cuenta.",
+        "en": "You can pay the bills by direct debit from your account."
+      }
+    },
+    {
+      "slug": "el-recibo-de-la-luz",
+      "es": "el recibo de la luz",
+      "en": "electricity bill",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El recibo de la luz ha subido mucho este invierno.",
+        "en": "The electricity bill has gone up a lot this winter."
+      }
+    },
+    {
+      "slug": "en-efectivo",
+      "es": "en efectivo",
+      "en": "in cash",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Paga con tarjeta o en efectivo?",
+        "en": "Are you paying by card or in cash?"
+      }
+    },
+    {
+      "slug": "un-dineral",
+      "es": "un dineral",
+      "en": "a fortune",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Esa boda les costó un dineral.",
+        "en": "That wedding cost them a fortune."
+      }
+    },
+    {
+      "slug": "las-acciones",
+      "es": "las acciones",
+      "en": "shares",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ha invertido sus ahorros en acciones.",
+        "en": "He’s invested his savings in shares."
+      },
+      "gap": "acciones"
+    }
+  ]
+}

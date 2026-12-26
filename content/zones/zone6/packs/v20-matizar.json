@@ -1,0 +1,153 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v20-matizar",
+  "title": {
+    "es": "Matizar",
+    "en": "Adding shades of meaning"
+  },
+  "place": "emisora",
+  "speaker": "leo",
+  "after": "z6.q2-registro",
+  "words": [
+    {
+      "slug": "sea-como-sea",
+      "es": "sea como sea",
+      "en": "whatever the case",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Sea como sea, hay que tomar una decisión hoy.",
+        "en": "Be that as it may, we must make a decision today."
+      }
+    },
+    {
+      "slug": "en-cierto-modo",
+      "es": "en cierto modo",
+      "en": "in a way",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En cierto modo, los dos tenéis razón.",
+        "en": "In a way, you're both right."
+      }
+    },
+    {
+      "slug": "en-terminos-generales",
+      "es": "en términos generales",
+      "en": "on the whole",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En términos generales, el año ha ido bien.",
+        "en": "On the whole, the year has gone well."
+      }
+    },
+    {
+      "slug": "mas-bien",
+      "es": "más bien",
+      "en": "rather",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No es tímido; más bien es reservado.",
+        "en": "He isn't shy; rather, he's reserved."
+      }
+    },
+    {
+      "slug": "en-todo-caso",
+      "es": "en todo caso",
+      "en": "at any rate",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En todo caso, avísame antes de venir.",
+        "en": "At any rate, let me know before you come."
+      }
+    },
+    {
+      "slug": "dentro-de-lo-que-cabe",
+      "es": "dentro de lo que cabe",
+      "en": "all things considered",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Dentro de lo que cabe, estamos bien.",
+        "en": "All things considered, we're fine."
+      }
+    },
+    {
+      "slug": "si-acaso",
+      "es": "si acaso",
+      "en": "if anything",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No es caro; si acaso, un poco pequeño.",
+        "en": "It isn't expensive; if anything, a bit small."
+      }
+    },
+    {
+      "slug": "en-su-defecto",
+      "es": "en su defecto",
+      "en": "failing that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llama a la directora o, en su defecto, a su ayudante.",
+        "en": "Call the director or, failing that, her assistant."
+      }
+    },
+    {
+      "slug": "a-efectos-practicos",
+      "es": "a efectos prácticos",
+      "en": "for practical purposes",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A efectos prácticos, es como si viviera aquí.",
+        "en": "For practical purposes, it's as if he lived here."
+      }
+    },
+    {
+      "slug": "a-todas-luces",
+      "es": "a todas luces",
+      "en": "clearly (by any measure)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Fue, a todas luces, un error.",
+        "en": "It was clearly a mistake."
+      }
+    },
+    {
+      "slug": "por-lo-pronto",
+      "es": "por lo pronto",
+      "en": "for starters (for now)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Por lo pronto, no vamos a cambiar nada.",
+        "en": "For the time being, we won't change anything."
+      }
+    },
+    {
+      "slug": "en-vista-de",
+      "es": "en vista de",
+      "en": "given (in view of)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En vista de lo ocurrido, cancelamos la fiesta.",
+        "en": "In view of what happened, we're cancelling the party."
+      }
+    },
+    {
+      "slug": "a-la-hora-de",
+      "es": "a la hora de",
+      "en": "when it comes to",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A la hora de pagar, nadie tiene dinero.",
+        "en": "When it comes to paying, nobody has any money."
+      }
+    },
+    {
+      "slug": "en-la-medida-de-lo-posible",
+      "es": "en la medida de lo posible",
+      "en": "as far as possible",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En la medida de lo posible, intenta llegar pronto.",
+        "en": "As far as possible, try to arrive early."
+      }
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v27-asi-lo-digo",
+  "title": {
+    "es": "Así se reacciona",
+    "en": "Reactions"
+  },
+  "place": "estudio",
+  "speaker": "yolanda",
+  "after": "z6.q6-caribe",
+  "words": [
+    {
+      "slug": "lo-dicho",
+      "es": "lo dicho",
+      "en": "as agreed then",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo dicho: nos vemos el viernes a las ocho.",
+        "en": "As agreed: see you on Friday at eight."
+      }
+    },
+    {
+      "slug": "ya-decia-yo",
+      "es": "ya decía yo",
+      "en": "I thought as much",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ya decía yo que esto era demasiado barato.",
+        "en": "I thought as much: this was too cheap."
+      }
+    },
+    {
+      "slug": "mira-por-donde",
+      "es": "mira por dónde",
+      "en": "well, what do you know",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mira por dónde, al final ha venido.",
+        "en": "Well, what do you know, she came in the end."
+      }
+    },
+    {
+      "slug": "y-punto",
+      "es": "y punto",
+      "en": "and that's that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hoy no sales, y punto.",
+        "en": "You're not going out today, and that's that."
+      }
+    },
+    {
+      "slug": "tal-cual",
+      "es": "tal cual",
+      "en": "just like that (word for word)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me lo dijo tal cual, sin rodeos.",
+        "en": "He told me just like that, straight out."
+      }
+    },
+    {
+      "slug": "lo-tipico",
+      "es": "lo típico",
+      "en": "the usual",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—¿Qué tal la fiesta? —Lo típico: música y mucha gente.",
+        "en": "“How was the party?” “The usual: music and lots of people.”"
+      }
+    },
+    {
+      "slug": "a-buenas-horas",
+      "es": "a buenas horas",
+      "en": "a bit late now!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Ahora me lo dices? ¡A buenas horas!",
+        "en": "Now you tell me? A bit late now!"
+      }
+    },
+    {
+      "slug": "pues-mira",
+      "es": "pues mira",
+      "en": "well, look",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Pues mira, no lo sé, la verdad.",
+        "en": "Well, look, I really don't know."
+      }
+    },
+    {
+      "slug": "que-cruz",
+      "es": "¡qué cruz!",
+      "en": "what a cross to bear!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Otra vez se ha roto la lavadora. ¡Qué cruz!",
+        "en": "The washing machine has broken again. What a cross to bear!"
+      },
+      "gap": "qué cruz"
+    },
+    {
+      "slug": "lo-que-hay-que-oir",
+      "es": "¡lo que hay que oír!",
+      "en": "the things you hear!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Que el café es malo para todo? ¡Lo que hay que oír!",
+        "en": "Coffee is bad for everything? The things you hear!"
+      },
+      "gap": "lo que hay que oír"
+    },
+    {
+      "slug": "por-los-pelos",
+      "es": "por los pelos",
+      "en": "by a whisker",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Cogí el tren por los pelos.",
+        "en": "I caught the train by a whisker."
+      }
+    },
+    {
+      "slug": "del-tiron",
+      "es": "del tirón",
+      "en": "straight through (non-stop)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me leí la novela del tirón.",
+        "en": "I read the novel in one go."
+      }
+    },
+    {
+      "slug": "no-hay-color",
+      "es": "no hay color",
+      "en": "there's no comparison",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Tortilla de mi madre o del bar? No hay color.",
+        "en": "My mother's omelette or the bar's? There's no comparison."
+      }
+    }
+  ]
+}

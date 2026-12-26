@@ -1,0 +1,134 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v62-pensar",
+  "title": {
+    "es": "Pensar y recordar",
+    "en": "Thinking and remembering"
+  },
+  "place": "santiago",
+  "speaker": "martin",
+  "after": "z2.boss-santiago",
+  "words": [
+    {
+      "slug": "dudar",
+      "es": "dudar",
+      "en": "to doubt",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Lo dudo, Iker siempre llega tarde.",
+        "en": "I doubt it, Iker is always late."
+      },
+      "gap": "dudo"
+    },
+    {
+      "slug": "notar",
+      "es": "notar",
+      "en": "to notice, to sense",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Noto que estás triste hoy.",
+        "en": "I can tell you’re sad today."
+      },
+      "gap": "Noto"
+    },
+    {
+      "slug": "reconocer",
+      "es": "reconocer",
+      "en": "to recognise",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No te reconocí con esas gafas.",
+        "en": "I didn’t recognise you with those glasses."
+      },
+      "gap": "reconocí"
+    },
+    {
+      "slug": "recordar",
+      "es": "recordar",
+      "en": "to remember; to remind",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Me recuerdas tu nombre, por favor?",
+        "en": "Can you remind me of your name, please?"
+      },
+      "gap": "recuerdas"
+    },
+    {
+      "slug": "creerse",
+      "es": "creerse",
+      "en": "to believe (fully)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No me creo nada de esa historia.",
+        "en": "I don’t believe a word of that story."
+      },
+      "gap": "creo"
+    },
+    {
+      "slug": "decidirse",
+      "es": "decidirse",
+      "en": "to make up your mind",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Pizza o pasta? No me decido.",
+        "en": "Pizza or pasta? I can’t make up my mind."
+      },
+      "gap": "decido"
+    },
+    {
+      "slug": "interesarse",
+      "es": "interesarse",
+      "en": "to take an interest",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi hijo se interesa mucho por la historia.",
+        "en": "My son takes a lot of interest in history."
+      },
+      "gap": "interesa"
+    },
+    {
+      "slug": "pensarselo",
+      "es": "pensárselo",
+      "en": "to think it over",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No sé, me lo tengo que pensar.",
+        "en": "I don’t know, I have to think it over."
+      },
+      "gap": "pensar"
+    },
+    {
+      "slug": "cambiar-de-idea",
+      "es": "cambiar de idea",
+      "en": "to change your mind (about a plan)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "He cambiado de idea, no voy.",
+        "en": "I’ve changed my mind, I’m not going."
+      },
+      "gap": "cambiado de idea"
+    },
+    {
+      "slug": "estar-seguro",
+      "es": "estar seguro",
+      "en": "to be certain",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Estás seguro? Yo creo que es por aquí.",
+        "en": "Are you sure? I think it’s this way."
+      },
+      "gap": "Estás seguro"
+    },
+    {
+      "slug": "tener-claro",
+      "es": "tener claro",
+      "en": "to be clear (about something)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Tengo claro que quiero vivir en España.",
+        "en": "I’m clear that I want to live in Spain."
+      },
+      "gap": "Tengo claro"
+    }
+  ]
+}

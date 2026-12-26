@@ -1,0 +1,156 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v25-argumentar",
+  "title": {
+    "es": "Argumentar",
+    "en": "Making a case"
+  },
+  "place": "colegio",
+  "speaker": "diego",
+  "after": "z4.q3-opinion",
+  "words": [
+    {
+      "slug": "en-cambio",
+      "es": "en cambio",
+      "en": "on the other hand (whereas)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Yo soy de ciudad; mi hermano, en cambio, prefiere el campo.",
+        "en": "I’m a city person; my brother, on the other hand, prefers the country."
+      }
+    },
+    {
+      "slug": "siempre-que",
+      "es": "siempre que",
+      "en": "provided that",
+      "partOfSpeech": "chunk",
+      "note": "Takes the subjunctive.",
+      "example": {
+        "es": "Puedes venir siempre que avises antes.",
+        "en": "You can come as long as you let me know first."
+      }
+    },
+    {
+      "slug": "en-caso-de-que",
+      "es": "en caso de que",
+      "en": "in case",
+      "partOfSpeech": "chunk",
+      "note": "Takes the subjunctive.",
+      "example": {
+        "es": "En caso de que llueva, lo hacemos dentro.",
+        "en": "In case it rains, we’ll do it inside."
+      }
+    },
+    {
+      "slug": "por-lo-tanto",
+      "es": "por lo tanto",
+      "en": "therefore",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Está enfermo; por lo tanto, no viene.",
+        "en": "He’s ill; therefore, he isn’t coming."
+      }
+    },
+    {
+      "slug": "para-empezar",
+      "es": "para empezar",
+      "en": "to begin with",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Para empezar, el piso es demasiado caro.",
+        "en": "To begin with, the flat is too expensive."
+      }
+    },
+    {
+      "slug": "para-terminar",
+      "es": "para terminar",
+      "en": "to finish (finally)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Y para terminar, quiero daros las gracias.",
+        "en": "And to finish, I want to thank you."
+      }
+    },
+    {
+      "slug": "al-fin-y-al-cabo",
+      "es": "al fin y al cabo",
+      "en": "at the end of the day",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Al fin y al cabo, es tu decisión.",
+        "en": "At the end of the day, it’s your decision."
+      }
+    },
+    {
+      "slug": "es-mas",
+      "es": "es más",
+      "en": "what’s more",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No me gusta; es más, me parece injusto.",
+        "en": "I don’t like it; what’s more, I think it’s unfair."
+      }
+    },
+    {
+      "slug": "no-solo",
+      "es": "no solo",
+      "en": "not only",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No solo es guapo, sino también simpático.",
+        "en": "He’s not only good-looking, but nice too."
+      }
+    },
+    {
+      "slug": "o-sea-que",
+      "es": "o sea que",
+      "en": "so (in other words)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "O sea que no vienes, ¿no?",
+        "en": "So you’re not coming, right?"
+      }
+    },
+    {
+      "slug": "el-argumento",
+      "es": "el argumento",
+      "en": "argument (reason)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tu argumento no me convence.",
+        "en": "Your argument doesn’t convince me."
+      }
+    },
+    {
+      "slug": "por-una-parte",
+      "es": "por una parte",
+      "en": "on the one hand",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Por una parte, el sueldo es bueno; por otra, el horario no.",
+        "en": "On the one hand, the pay is good; on the other, the hours aren’t."
+      }
+    },
+    {
+      "slug": "en-conclusion",
+      "es": "en conclusión",
+      "en": "in conclusion",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En conclusión, el proyecto necesita más dinero.",
+        "en": "In conclusion, the project needs more money."
+      }
+    },
+    {
+      "slug": "en-concreto",
+      "es": "en concreto",
+      "en": "specifically",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Busco un libro en concreto.",
+        "en": "I’m looking for one book in particular."
+      }
+    }
+  ]
+}

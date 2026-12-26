@@ -1,0 +1,125 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v42-conversar",
+  "title": {
+    "es": "Llevar la conversación",
+    "en": "Keeping a chat going"
+  },
+  "place": "toledo",
+  "speaker": "raquel",
+  "after": "z3.q6-noche",
+  "words": [
+    {
+      "slug": "a-proposito",
+      "es": "a propósito",
+      "en": "on purpose",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No lo hizo a propósito.",
+        "en": "He didn’t do it on purpose."
+      }
+    },
+    {
+      "slug": "como-te-decia",
+      "es": "como te decía",
+      "en": "like I said",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Como te decía, el piso es muy bonito.",
+        "en": "As I was saying, the flat is very nice."
+      }
+    },
+    {
+      "slug": "en-serio",
+      "es": "en serio",
+      "en": "seriously",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿En serio? No me lo creo.",
+        "en": "Seriously? I don’t believe it."
+      }
+    },
+    {
+      "slug": "mejor-dicho",
+      "es": "mejor dicho",
+      "en": "or rather",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Vuelvo el lunes, mejor dicho, el martes.",
+        "en": "I’m back on Monday, or rather, Tuesday."
+      }
+    },
+    {
+      "slug": "ni-que-lo-digas",
+      "es": "ni que lo digas",
+      "en": "tell me about it",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Qué calor! ¡Ni que lo digas!",
+        "en": "It’s so hot! Tell me about it!"
+      }
+    },
+    {
+      "slug": "eso-digo-yo",
+      "es": "eso digo yo",
+      "en": "that’s what I say",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Por qué no vamos en tren? Eso digo yo.",
+        "en": "Why don’t we go by train? That’s what I say."
+      }
+    },
+    {
+      "slug": "que-dices",
+      "es": "qué dices",
+      "en": "you’re kidding",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "¿Que se casa? ¡Qué dices!",
+        "en": "He’s getting married? You’re kidding!"
+      }
+    },
+    {
+      "slug": "vamos-a-ver",
+      "es": "vamos a ver",
+      "en": "let’s see",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Vamos a ver, ¿qué ha pasado aquí?",
+        "en": "Let’s see, what’s happened here?"
+      }
+    },
+    {
+      "slug": "sea-lo-que-sea",
+      "es": "sea lo que sea",
+      "en": "whatever it is",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Sea lo que sea, lo arreglamos juntos.",
+        "en": "Whatever it is, we’ll fix it together."
+      }
+    },
+    {
+      "slug": "no-fastidies",
+      "es": "no fastidies",
+      "en": "you’re joking (no way)",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "¿Han cerrado el bar? ¡No fastidies!",
+        "en": "They’ve closed the bar? You’re joking!"
+      }
+    },
+    {
+      "slug": "lo-que-te-decia",
+      "es": "lo que te decía",
+      "en": "what I was telling you",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Ves? Lo que te decía.",
+        "en": "See? Just what I was telling you."
+      }
+    }
+  ]
+}

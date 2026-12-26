@@ -1,0 +1,145 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v40-verbos-se",
+  "title": {
+    "es": "Verbos con se",
+    "en": "Verbs with se"
+  },
+  "place": "molino",
+  "speaker": "raquel",
+  "after": "z3.q5-futuro",
+  "words": [
+    {
+      "slug": "olvidarse-de",
+      "es": "olvidarse de",
+      "en": "to forget about",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me olvidé de tu cumpleaños, lo siento.",
+        "en": "I forgot your birthday, I’m sorry."
+      },
+      "gap": "olvidé de"
+    },
+    {
+      "slug": "alegrarse-de",
+      "es": "alegrarse de",
+      "en": "to be glad about",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me alegro de verte.",
+        "en": "I’m glad to see you."
+      },
+      "gap": "alegro de"
+    },
+    {
+      "slug": "preocuparse-por",
+      "es": "preocuparse por",
+      "en": "to worry about",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi madre se preocupa por todo.",
+        "en": "My mother worries about everything."
+      },
+      "gap": "preocupa por"
+    },
+    {
+      "slug": "encontrarse-con",
+      "es": "encontrarse con",
+      "en": "to bump into",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me encontré con tu madre en el súper.",
+        "en": "I bumped into your mother at the supermarket."
+      },
+      "gap": "encontré con"
+    },
+    {
+      "slug": "darse-la-vuelta",
+      "es": "darse la vuelta",
+      "en": "to turn around",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me di la vuelta y no había nadie.",
+        "en": "I turned around and there was nobody there."
+      },
+      "gap": "di la vuelta"
+    },
+    {
+      "slug": "reirse-de",
+      "es": "reírse de",
+      "en": "to laugh at",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No te rías de mí.",
+        "en": "Don’t laugh at me."
+      },
+      "gap": "rías de"
+    },
+    {
+      "slug": "equivocarse-de",
+      "es": "equivocarse de",
+      "en": "to get the wrong",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me equivoqué de tren.",
+        "en": "I got the wrong train."
+      },
+      "gap": "equivoqué de"
+    },
+    {
+      "slug": "dejarse",
+      "es": "dejarse",
+      "en": "to leave behind",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me he dejado las llaves en casa.",
+        "en": "I’ve left my keys at home."
+      },
+      "gap": "dejado"
+    },
+    {
+      "slug": "meterse-en",
+      "es": "meterse en",
+      "en": "to get into",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No te metas en sus asuntos.",
+        "en": "Don’t get mixed up in their business."
+      },
+      "gap": "metas en"
+    },
+    {
+      "slug": "dedicarse-a",
+      "es": "dedicarse a",
+      "en": "to do for a living",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿A qué te dedicas?",
+        "en": "What do you do for a living?"
+      },
+      "gap": "dedicas"
+    },
+    {
+      "slug": "fiarse-de",
+      "es": "fiarse de",
+      "en": "to trust (rely on)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No me fío de ese hombre.",
+        "en": "I don’t trust that man."
+      },
+      "gap": "fío de"
+    },
+    {
+      "slug": "acercarse-a",
+      "es": "acercarse a",
+      "en": "to go up to",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se acercó a mí en la calle.",
+        "en": "He came up to me in the street."
+      },
+      "gap": "acercó a"
+    }
+  ]
+}

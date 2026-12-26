@@ -1,0 +1,125 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v44-reacciones",
+  "title": {
+    "es": "Reaccionar",
+    "en": "Reacting"
+  },
+  "place": "molino",
+  "speaker": "gonzalo",
+  "after": "z3.boss-manuscrito",
+  "words": [
+    {
+      "slug": "anda",
+      "es": "anda",
+      "en": "come off it",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Anda! ¿Tú por aquí?",
+        "en": "Well! Fancy seeing you here!"
+      }
+    },
+    {
+      "slug": "que-gracia",
+      "es": "qué gracia",
+      "en": "how funny",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Qué gracia tiene tu hijo!",
+        "en": "Your son is so funny!"
+      }
+    },
+    {
+      "slug": "que-lastima",
+      "es": "qué lástima",
+      "en": "what a shame",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Qué lástima que no puedas venir!",
+        "en": "What a shame you can’t come!"
+      }
+    },
+    {
+      "slug": "que-curioso",
+      "es": "qué curioso",
+      "en": "how interesting (odd)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Qué curioso! No lo sabía.",
+        "en": "How interesting! I didn’t know that."
+      }
+    },
+    {
+      "slug": "tranqui",
+      "es": "tranqui",
+      "en": "chill",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial for tranquilo.",
+      "example": {
+        "es": "Tranqui, yo lo arreglo.",
+        "en": "Chill, I’ll sort it."
+      }
+    },
+    {
+      "slug": "que-horror",
+      "es": "qué horror",
+      "en": "how awful",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Qué horror de tráfico!",
+        "en": "What awful traffic!"
+      }
+    },
+    {
+      "slug": "me-alegro-mucho",
+      "es": "me alegro mucho",
+      "en": "I’m really pleased",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Has aprobado? ¡Me alegro mucho!",
+        "en": "You passed? I’m really pleased!"
+      }
+    },
+    {
+      "slug": "que-mas-da",
+      "es": "qué más da",
+      "en": "what does it matter",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Rojo o azul? ¡Qué más da!",
+        "en": "Red or blue? What does it matter!"
+      }
+    },
+    {
+      "slug": "que-mala-suerte",
+      "es": "qué mala suerte",
+      "en": "what bad luck",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Qué mala suerte, perdimos el tren!",
+        "en": "What bad luck, we missed the train!"
+      }
+    },
+    {
+      "slug": "uf",
+      "es": "uf",
+      "en": "phew",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "¡Uf, qué calor hace!",
+        "en": "Phew, it’s so hot!"
+      }
+    },
+    {
+      "slug": "toma-ya",
+      "es": "toma ya",
+      "en": "take that",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "¡Toma ya! He aprobado.",
+        "en": "Take that! I passed."
+      }
+    }
+  ]
+}

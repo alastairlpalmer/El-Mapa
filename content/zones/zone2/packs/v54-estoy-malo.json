@@ -1,0 +1,156 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v54-estoy-malo",
+  "title": {
+    "es": "Estoy malo",
+    "en": "Feeling ill"
+  },
+  "place": "leon",
+  "speaker": "elena",
+  "after": "z2.q4-pie",
+  "words": [
+    {
+      "slug": "encontrarse-bien",
+      "es": "encontrarse bien",
+      "en": "to feel well",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Te encuentras bien? Estás muy blanco.",
+        "en": "Are you feeling all right? You’re very pale."
+      },
+      "gap": "encuentras bien"
+    },
+    {
+      "slug": "ponerse-bueno",
+      "es": "ponerse bueno",
+      "en": "to get well again",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Descansa y ponte bueno pronto.",
+        "en": "Rest and get well soon."
+      },
+      "gap": "ponte bueno"
+    },
+    {
+      "slug": "mejorarse",
+      "es": "mejorarse",
+      "en": "to get better (health)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi abuelo se está mejorando poco a poco.",
+        "en": "My grandfather is getting better little by little."
+      },
+      "gap": "mejorando"
+    },
+    {
+      "slug": "el-catarro",
+      "es": "el catarro",
+      "en": "head cold",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo un catarro muy fuerte.",
+        "en": "I’ve got a really bad cold."
+      }
+    },
+    {
+      "slug": "guardar-cama",
+      "es": "guardar cama",
+      "en": "to stay in bed (when ill)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Tienes que guardar cama dos días.",
+        "en": "You have to stay in bed for two days."
+      }
+    },
+    {
+      "slug": "el-cansancio",
+      "es": "el cansancio",
+      "en": "tiredness",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Es normal tener cansancio después del Camino.",
+        "en": "It’s normal to feel tired after the Camino."
+      }
+    },
+    {
+      "slug": "la-escayola",
+      "es": "la escayola",
+      "en": "plaster cast",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo el brazo en escayola.",
+        "en": "My arm is in plaster."
+      }
+    },
+    {
+      "slug": "torcerse-el-tobillo",
+      "es": "torcerse el tobillo",
+      "en": "to twist your ankle",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me torcí el tobillo en la montaña.",
+        "en": "I twisted my ankle in the mountains."
+      },
+      "gap": "torcí el tobillo"
+    },
+    {
+      "slug": "tener-tos",
+      "es": "tener tos",
+      "en": "to have a cough",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Tengo tos desde el lunes.",
+        "en": "I’ve had a cough since Monday."
+      },
+      "gap": "Tengo tos"
+    },
+    {
+      "slug": "estar-constipado",
+      "es": "estar constipado",
+      "en": "to be bunged up with a cold",
+      "partOfSpeech": "verb",
+      "note": "In Spain \"constipado\" means having a cold.",
+      "example": {
+        "es": "No puedo ir, estoy constipado.",
+        "en": "I can’t go, I’ve got a cold."
+      },
+      "gap": "estoy constipado"
+    },
+    {
+      "slug": "me-pica",
+      "es": "me pica",
+      "en": "it itches",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me pica mucho la pierna.",
+        "en": "My leg is really itchy."
+      },
+      "gap": "Me pica"
+    },
+    {
+      "slug": "sangrar",
+      "es": "sangrar",
+      "en": "to bleed",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Te sangra la nariz.",
+        "en": "Your nose is bleeding."
+      },
+      "gap": "sangra"
+    },
+    {
+      "slug": "la-inyeccion",
+      "es": "la inyección",
+      "en": "injection",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La enfermera me pone una inyección.",
+        "en": "The nurse gives me an injection."
+      }
+    }
+  ]
+}

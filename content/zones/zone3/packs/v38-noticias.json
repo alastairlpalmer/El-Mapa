@@ -1,0 +1,123 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v38-noticias",
+  "title": {
+    "es": "Las noticias",
+    "en": "The news"
+  },
+  "place": "escuela",
+  "speaker": "yusuf",
+  "after": "z3.q5-futuro",
+  "words": [
+    {
+      "slug": "emitir",
+      "es": "emitir",
+      "en": "to broadcast",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Emiten el programa los domingos.",
+        "en": "They broadcast the show on Sundays."
+      },
+      "gap": "Emiten"
+    },
+    {
+      "slug": "el-articulo",
+      "es": "el artículo",
+      "en": "article",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "He leído un artículo muy interesante.",
+        "en": "I’ve read a really interesting article."
+      }
+    },
+    {
+      "slug": "la-portada",
+      "es": "la portada",
+      "en": "front page",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La foto salió en la portada del periódico.",
+        "en": "The photo was on the front page of the paper."
+      }
+    },
+    {
+      "slug": "informar",
+      "es": "informar",
+      "en": "to report",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "La radio informa del tráfico cada hora.",
+        "en": "The radio reports on the traffic every hour."
+      },
+      "gap": "informa"
+    },
+    {
+      "slug": "el-espectador",
+      "es": "el espectador",
+      "en": "viewer",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los espectadores votan por teléfono.",
+        "en": "The viewers vote by phone."
+      },
+      "gap": "espectadores"
+    },
+    {
+      "slug": "el-suplemento",
+      "es": "el suplemento",
+      "en": "supplement (of a paper)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El domingo el periódico trae un suplemento de viajes.",
+        "en": "On Sundays the paper comes with a travel supplement."
+      }
+    },
+    {
+      "slug": "estar-al-dia",
+      "es": "estar al día",
+      "en": "to be up to date",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Leo la prensa para estar al día.",
+        "en": "I read the papers to keep up to date."
+      }
+    },
+    {
+      "slug": "la-ultima-hora",
+      "es": "la última hora",
+      "en": "latest news",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Os contamos la última hora del incendio.",
+        "en": "Here’s the latest news on the fire."
+      },
+      "gap": "última hora"
+    },
+    {
+      "slug": "estar-informado",
+      "es": "estar informado",
+      "en": "to be well informed",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me gusta estar bien informada.",
+        "en": "I like to be well informed."
+      },
+      "gap": "estar bien informada"
+    },
+    {
+      "slug": "zapear",
+      "es": "zapear",
+      "en": "to channel-hop",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Deja de zapear, que me mareo.",
+        "en": "Stop channel-hopping, it’s making me dizzy."
+      }
+    }
+  ]
+}

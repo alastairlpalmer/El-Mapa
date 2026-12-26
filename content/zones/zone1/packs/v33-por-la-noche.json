@@ -1,0 +1,144 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v33-por-la-noche",
+  "title": {
+    "es": "Por la noche",
+    "en": "At night"
+  },
+  "place": "casa",
+  "speaker": "lucia",
+  "after": "z1.q4-familia",
+  "words": [
+    {
+      "slug": "acostarse",
+      "es": "acostarse",
+      "en": "to go to bed",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me acuesto a las once.",
+        "en": "I go to bed at eleven."
+      },
+      "gap": "acuesto"
+    },
+    {
+      "slug": "dormirse",
+      "es": "dormirse",
+      "en": "to fall asleep",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Lucía se duerme en el sofá.",
+        "en": "Lucía falls asleep on the sofa."
+      },
+      "gap": "duerme"
+    },
+    {
+      "slug": "sonar",
+      "es": "soñar",
+      "en": "to dream",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Sueño con el mar todas las noches.",
+        "en": "I dream about the sea every night."
+      },
+      "gap": "Sueño"
+    },
+    {
+      "slug": "roncar",
+      "es": "roncar",
+      "en": "to snore",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi abuelo ronca mucho.",
+        "en": "My grandfather snores a lot."
+      },
+      "gap": "ronca"
+    },
+    {
+      "slug": "bostezar",
+      "es": "bostezar",
+      "en": "to yawn",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Por qué bostezas? ¿Tienes sueño?",
+        "en": "Why are you yawning? Are you sleepy?"
+      },
+      "gap": "bostezas"
+    },
+    {
+      "slug": "banarse",
+      "es": "bañarse",
+      "en": "to have a bath",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Los niños se bañan por la noche.",
+        "en": "The children have a bath at night."
+      },
+      "gap": "bañan"
+    },
+    {
+      "slug": "el-pijama",
+      "es": "el pijama",
+      "en": "pyjamas",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me pongo el pijama y leo.",
+        "en": "I put my pyjamas on and read."
+      }
+    },
+    {
+      "slug": "las-zapatillas",
+      "es": "las zapatillas",
+      "en": "slippers",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "Also trainers.",
+      "example": {
+        "es": "¿Dónde están mis zapatillas?",
+        "en": "Where are my slippers?"
+      }
+    },
+    {
+      "slug": "el-colchon",
+      "es": "el colchón",
+      "en": "mattress",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este colchón es muy cómodo.",
+        "en": "This mattress is very comfortable."
+      }
+    },
+    {
+      "slug": "apagar-la-luz",
+      "es": "apagar la luz",
+      "en": "to turn off the light",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Puedes apagar la luz, por favor?",
+        "en": "Can you turn off the light, please?"
+      }
+    },
+    {
+      "slug": "que-duermas-bien",
+      "es": "que duermas bien",
+      "en": "sleep well",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Buenas noches, Lucía. Que duermas bien.",
+        "en": "Good night, Lucía. Sleep well."
+      }
+    },
+    {
+      "slug": "echar-la-siesta",
+      "es": "echar la siesta",
+      "en": "to have a siesta",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi abuela echa la siesta después de comer.",
+        "en": "My grandmother has a nap after lunch."
+      },
+      "gap": "echa la siesta"
+    }
+  ]
+}

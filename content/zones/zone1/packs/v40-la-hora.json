@@ -1,0 +1,147 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v40-la-hora",
+  "title": {
+    "es": "La hora",
+    "en": "Telling the time"
+  },
+  "place": "torre-reloj",
+  "speaker": "tomas",
+  "after": "z1.q6-reloj",
+  "words": [
+    {
+      "slug": "y-cuarto",
+      "es": "y cuarto",
+      "en": "quarter past",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Son las cinco y cuarto.",
+        "en": "It’s quarter past five."
+      }
+    },
+    {
+      "slug": "menos-cuarto",
+      "es": "menos cuarto",
+      "en": "quarter to",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Son las ocho menos cuarto.",
+        "en": "It’s quarter to eight."
+      }
+    },
+    {
+      "slug": "de-la-manana",
+      "es": "de la mañana",
+      "en": "in the morning (with a time)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llego a las diez de la mañana.",
+        "en": "I arrive at ten in the morning."
+      }
+    },
+    {
+      "slug": "de-la-noche",
+      "es": "de la noche",
+      "en": "at night (with a time)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Cenamos a las diez de la noche.",
+        "en": "We have dinner at ten at night."
+      }
+    },
+    {
+      "slug": "la-madrugada",
+      "es": "la madrugada",
+      "en": "early hours (after midnight)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me acuesto a las dos de la madrugada.",
+        "en": "I go to bed at two in the morning."
+      }
+    },
+    {
+      "slug": "el-mediodia",
+      "es": "el mediodía",
+      "en": "midday",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Nos vemos al mediodía.",
+        "en": "See you at midday."
+      }
+    },
+    {
+      "slug": "la-medianoche",
+      "es": "la medianoche",
+      "en": "midnight",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La fiesta termina a medianoche.",
+        "en": "The party ends at midnight."
+      }
+    },
+    {
+      "slug": "por-la-noche",
+      "es": "por la noche",
+      "en": "at night",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Por la noche leo un poco.",
+        "en": "At night I read a little."
+      }
+    },
+    {
+      "slug": "el-rato",
+      "es": "el rato",
+      "en": "while (short time)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Espera un rato, por favor.",
+        "en": "Wait a while, please."
+      }
+    },
+    {
+      "slug": "dentro-de-poco",
+      "es": "dentro de poco",
+      "en": "soon (in a little while)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El tren sale dentro de poco.",
+        "en": "The train leaves soon."
+      }
+    },
+    {
+      "slug": "hace",
+      "es": "hace",
+      "en": "ago",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Rosa se fue hace un año.",
+        "en": "Rosa left a year ago."
+      }
+    },
+    {
+      "slug": "todos-los-dias",
+      "es": "todos los días",
+      "en": "every day (all days)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Voy a la panadería todos los días.",
+        "en": "I go to the bakery every day."
+      }
+    },
+    {
+      "slug": "casi-nunca",
+      "es": "casi nunca",
+      "en": "hardly ever",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Casi nunca veo la tele.",
+        "en": "I hardly ever watch TV."
+      }
+    }
+  ]
+}

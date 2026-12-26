@@ -1,0 +1,158 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v44-en-el-bar",
+  "title": {
+    "es": "En el bar",
+    "en": "At the bar"
+  },
+  "place": "plaza",
+  "speaker": "carmen",
+  "after": "z1.q2-panaderia",
+  "words": [
+    {
+      "slug": "el-refresco",
+      "es": "el refresco",
+      "en": "soft drink",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Para mí, un refresco de naranja.",
+        "en": "For me, an orange soft drink."
+      }
+    },
+    {
+      "slug": "el-cortado",
+      "es": "el cortado",
+      "en": "coffee with a dash of milk",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Un cortado y un zumo, por favor.",
+        "en": "A cortado and a juice, please."
+      }
+    },
+    {
+      "slug": "el-descafeinado",
+      "es": "el descafeinado",
+      "en": "decaf coffee",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Por la noche tomo descafeinado.",
+        "en": "At night I drink decaf."
+      }
+    },
+    {
+      "slug": "el-tinto",
+      "es": "el tinto",
+      "en": "red wine (a glass)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["el vino tinto"],
+      "example": {
+        "es": "Un tinto, por favor.",
+        "en": "A glass of red, please."
+      }
+    },
+    {
+      "slug": "el-agua-del-grifo",
+      "es": "el agua del grifo",
+      "en": "tap water",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "Feminine, but it takes el.",
+      "example": {
+        "es": "¿Me pone agua del grifo?",
+        "en": "Can I have tap water?"
+      }
+    },
+    {
+      "slug": "la-infusion",
+      "es": "la infusión",
+      "en": "herbal tea",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi madre toma una infusión de menta.",
+        "en": "My mother has a mint tea."
+      }
+    },
+    {
+      "slug": "el-pincho",
+      "es": "el pincho",
+      "en": "bar snack (pincho)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Un pincho de tortilla, por favor.",
+        "en": "A slice of tortilla, please."
+      }
+    },
+    {
+      "slug": "el-bocata",
+      "es": "el bocata",
+      "en": "sandwich (informal)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me como un bocata de queso.",
+        "en": "I’m having a cheese sandwich."
+      }
+    },
+    {
+      "slug": "las-aceitunas",
+      "es": "las aceitunas",
+      "en": "olives",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Nos pone unas aceitunas?",
+        "en": "Can we have some olives?"
+      }
+    },
+    {
+      "slug": "las-patatas-fritas",
+      "es": "las patatas fritas",
+      "en": "chips, crisps",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Un filete con patatas fritas.",
+        "en": "A steak with chips."
+      }
+    },
+    {
+      "slug": "el-filete",
+      "es": "el filete",
+      "en": "steak (thin)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El filete está muy hecho.",
+        "en": "The steak is well done."
+      }
+    },
+    {
+      "slug": "la-hamburguesa",
+      "es": "la hamburguesa",
+      "en": "burger",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lucía quiere una hamburguesa.",
+        "en": "Lucía wants a burger."
+      }
+    },
+    {
+      "slug": "los-frutos-secos",
+      "es": "los frutos secos",
+      "en": "nuts",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me encantan los frutos secos.",
+        "en": "I love nuts."
+      }
+    }
+  ]
+}

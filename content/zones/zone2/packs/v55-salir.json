@@ -1,0 +1,165 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v55-salir",
+  "title": {
+    "es": "Planes para salir",
+    "en": "Things to do"
+  },
+  "place": "astorga",
+  "speaker": "ines",
+  "after": "z2.q5-plan",
+  "words": [
+    {
+      "slug": "el-ocio",
+      "es": "el ocio",
+      "en": "leisure",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En Madrid hay mucho ocio por la noche.",
+        "en": "There’s lots to do in Madrid at night."
+      }
+    },
+    {
+      "slug": "ir-de-excursion",
+      "es": "ir de excursión",
+      "en": "to go on a day trip",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El domingo vamos de excursión a la montaña.",
+        "en": "On Sunday we’re going on a trip to the mountains."
+      },
+      "gap": "vamos de excursión"
+    },
+    {
+      "slug": "jugar-a-las-cartas",
+      "es": "jugar a las cartas",
+      "en": "to play cards",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Los abuelos juegan a las cartas en el bar.",
+        "en": "The old men play cards in the bar."
+      },
+      "gap": "juegan a las cartas"
+    },
+    {
+      "slug": "el-teatro",
+      "es": "el teatro",
+      "en": "theatre",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esta noche vamos al teatro.",
+        "en": "Tonight we’re going to the theatre."
+      }
+    },
+    {
+      "slug": "la-entrada",
+      "es": "la entrada",
+      "en": "ticket (for a show)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ya tengo las entradas para el concierto.",
+        "en": "I’ve already got the tickets for the concert."
+      },
+      "gap": "entradas"
+    },
+    {
+      "slug": "montar-en-bici",
+      "es": "montar en bici",
+      "en": "to ride a bike",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Sabes montar en bici?",
+        "en": "Can you ride a bike?"
+      }
+    },
+    {
+      "slug": "el-camping",
+      "es": "el camping",
+      "en": "campsite",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Dormimos en un camping cerca de la playa.",
+        "en": "We sleep at a campsite near the beach."
+      }
+    },
+    {
+      "slug": "acampar",
+      "es": "acampar",
+      "en": "to camp",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Se puede acampar aquí?",
+        "en": "Can you camp here?"
+      }
+    },
+    {
+      "slug": "la-tienda-de-campana",
+      "es": "la tienda de campaña",
+      "en": "tent",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi tienda de campaña es muy pequeña.",
+        "en": "My tent is very small."
+      }
+    },
+    {
+      "slug": "hacer-fotos",
+      "es": "hacer fotos",
+      "en": "to take photos",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Iker hace fotos de todo.",
+        "en": "Iker takes photos of everything."
+      },
+      "gap": "hace fotos"
+    },
+    {
+      "slug": "tocar-la-guitarra",
+      "es": "tocar la guitarra",
+      "en": "to play the guitar",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi hermano toca la guitarra muy bien.",
+        "en": "My brother plays the guitar very well."
+      },
+      "gap": "toca la guitarra"
+    },
+    {
+      "slug": "tomar-el-sol",
+      "es": "tomar el sol",
+      "en": "to sunbathe",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "En verano me encanta tomar el sol.",
+        "en": "In summer I love sunbathing."
+      }
+    },
+    {
+      "slug": "ir-de-pesca",
+      "es": "ir de pesca",
+      "en": "to go fishing",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi abuelo va de pesca al río.",
+        "en": "My grandfather goes fishing in the river."
+      },
+      "gap": "va de pesca"
+    },
+    {
+      "slug": "el-monte",
+      "es": "el monte",
+      "en": "the hills (wild land)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los domingos subimos al monte.",
+        "en": "On Sundays we go up into the hills."
+      }
+    }
+  ]
+}

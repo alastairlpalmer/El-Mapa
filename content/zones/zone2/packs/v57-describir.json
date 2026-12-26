@@ -1,0 +1,126 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v57-describir",
+  "title": {
+    "es": "Describir cosas",
+    "en": "Describing things"
+  },
+  "place": "meseta",
+  "speaker": "andres",
+  "after": "z2.q3-tiempo",
+  "words": [
+    {
+      "slug": "util",
+      "es": "útil",
+      "en": "useful",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Este mapa es muy útil.",
+        "en": "This map is very useful."
+      }
+    },
+    {
+      "slug": "inutil",
+      "es": "inútil",
+      "en": "useless",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Esta linterna es inútil, no funciona.",
+        "en": "This torch is useless, it doesn’t work."
+      }
+    },
+    {
+      "slug": "practico",
+      "es": "práctico",
+      "en": "practical",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "La mochila pequeña es más práctica.",
+        "en": "The small backpack is more practical."
+      },
+      "gap": "práctica"
+    },
+    {
+      "slug": "normal",
+      "es": "normal",
+      "en": "normal",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Es normal estar cansado después de caminar.",
+        "en": "It’s normal to be tired after walking."
+      }
+    },
+    {
+      "slug": "distinto",
+      "es": "distinto",
+      "en": "not the same",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Este pueblo es distinto a los otros.",
+        "en": "This village is not like the others."
+      }
+    },
+    {
+      "slug": "parecido",
+      "es": "parecido",
+      "en": "similar",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Tu mochila es parecida a la mía.",
+        "en": "Your backpack is similar to mine."
+      },
+      "gap": "parecida"
+    },
+    {
+      "slug": "tipico",
+      "es": "típico",
+      "en": "typical",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "El pulpo es un plato típico de Galicia.",
+        "en": "Octopus is a typical dish from Galicia."
+      }
+    },
+    {
+      "slug": "amplio",
+      "es": "amplio",
+      "en": "spacious",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "El salón de mi casa es muy amplio.",
+        "en": "The living room in my house is very spacious."
+      }
+    },
+    {
+      "slug": "extrano",
+      "es": "extraño",
+      "en": "odd",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Es extraño, Iker no contesta al móvil.",
+        "en": "It’s odd, Iker isn’t answering his phone."
+      }
+    },
+    {
+      "slug": "propio",
+      "es": "propio",
+      "en": "own",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Quiero tener mi propia casa.",
+        "en": "I want to have my own house."
+      },
+      "gap": "propia"
+    },
+    {
+      "slug": "preparado",
+      "es": "preparado",
+      "en": "prepared",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "¿Estás preparado para el Camino?",
+        "en": "Are you prepared for the Camino?"
+      }
+    }
+  ]
+}

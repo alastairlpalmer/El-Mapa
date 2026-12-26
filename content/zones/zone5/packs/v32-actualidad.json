@@ -1,0 +1,158 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v32-actualidad",
+  "title": {
+    "es": "La actualidad",
+    "en": "Current affairs"
+  },
+  "place": "biblioteca",
+  "speaker": "aurora",
+  "after": "z5.q5-princesa",
+  "words": [
+    {
+      "slug": "el-paro",
+      "es": "el paro",
+      "en": "unemployment",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi primo está en el paro desde marzo.",
+        "en": "My cousin has been unemployed since March."
+      }
+    },
+    {
+      "slug": "el-recorte",
+      "es": "el recorte",
+      "en": "cut (spending)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Han anunciado más recortes en educación.",
+        "en": "They've announced more cuts in education."
+      },
+      "gap": "recortes"
+    },
+    {
+      "slug": "la-dimision",
+      "es": "la dimisión",
+      "en": "resignation (from a post)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El ministro ha presentado su dimisión.",
+        "en": "The minister has handed in his resignation."
+      }
+    },
+    {
+      "slug": "el-portavoz",
+      "es": "el portavoz",
+      "en": "spokesperson",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Según el portavoz, no habrá cambios.",
+        "en": "According to the spokesperson, there will be no changes."
+      }
+    },
+    {
+      "slug": "el-sondeo",
+      "es": "el sondeo",
+      "en": "opinion poll",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Según el último sondeo, el partido baja.",
+        "en": "According to the latest poll, the party is falling."
+      }
+    },
+    {
+      "slug": "el-pacto",
+      "es": "el pacto",
+      "en": "pact",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los dos partidos han firmado un pacto.",
+        "en": "The two parties have signed a pact."
+      }
+    },
+    {
+      "slug": "el-apagon",
+      "es": "el apagón",
+      "en": "blackout (power cut)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Anoche hubo un apagón en todo el barrio.",
+        "en": "Last night there was a blackout in the whole area."
+      }
+    },
+    {
+      "slug": "el-temporal",
+      "es": "el temporal",
+      "en": "storm (spell of bad weather)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El temporal ha cerrado varias carreteras.",
+        "en": "The storm has closed several roads."
+      }
+    },
+    {
+      "slug": "la-inundacion",
+      "es": "la inundación",
+      "en": "flood",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Las lluvias han causado inundaciones en el sur.",
+        "en": "The rain has caused floods in the south."
+      },
+      "gap": "inundaciones"
+    },
+    {
+      "slug": "el-desahucio",
+      "es": "el desahucio",
+      "en": "eviction",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los vecinos intentaron parar el desahucio.",
+        "en": "The neighbours tried to stop the eviction."
+      }
+    },
+    {
+      "slug": "la-patronal",
+      "es": "la patronal",
+      "en": "employers' association",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La patronal no acepta la subida del salario.",
+        "en": "The employers won't accept the pay rise."
+      }
+    },
+    {
+      "slug": "el-subsidio",
+      "es": "el subsidio",
+      "en": "benefit (payment)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Cobra un subsidio desde que perdió el trabajo.",
+        "en": "He gets a benefit since he lost his job."
+      }
+    },
+    {
+      "slug": "el-rescate",
+      "es": "el rescate",
+      "en": "rescue (operation)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El rescate de los montañeros duró toda la noche.",
+        "en": "The rescue of the climbers lasted all night."
+      }
+    }
+  ]
+}

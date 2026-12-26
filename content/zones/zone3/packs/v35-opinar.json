@@ -1,0 +1,126 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v35-opinar",
+  "title": {
+    "es": "Dar tu opinión",
+    "en": "Giving your view"
+  },
+  "place": "escuela",
+  "speaker": "yusuf",
+  "after": "z3.q4-recuerdo",
+  "words": [
+    {
+      "slug": "me-parece-fatal",
+      "es": "me parece fatal",
+      "en": "I think it’s awful",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me parece fatal que no te avise.",
+        "en": "I think it’s awful that he doesn’t tell you."
+      }
+    },
+    {
+      "slug": "estar-a-favor",
+      "es": "estar a favor",
+      "en": "to be in favour",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Estoy a favor de cerrar el centro a los coches.",
+        "en": "I’m in favour of closing the centre to cars."
+      },
+      "gap": "Estoy a favor"
+    },
+    {
+      "slug": "estar-convencido",
+      "es": "estar convencido",
+      "en": "to be sure",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Estoy convencida de que es verdad.",
+        "en": "I’m sure it’s true."
+      },
+      "gap": "Estoy convencida"
+    },
+    {
+      "slug": "me-extrana",
+      "es": "me extraña",
+      "en": "I find it strange",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me extraña que no haya llamado.",
+        "en": "I find it strange that he hasn’t called."
+      }
+    },
+    {
+      "slug": "me-sorprende",
+      "es": "me sorprende",
+      "en": "it surprises me",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me sorprende que estés aquí.",
+        "en": "I’m surprised you’re here."
+      }
+    },
+    {
+      "slug": "me-molesta",
+      "es": "me molesta",
+      "en": "it bothers me",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me molesta el ruido de la calle.",
+        "en": "The noise from the street bothers me."
+      }
+    },
+    {
+      "slug": "me-preocupa",
+      "es": "me preocupa",
+      "en": "I’m worried about",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me preocupa mi abuelo, está muy mayor.",
+        "en": "I’m worried about my grandfather, he’s very old."
+      }
+    },
+    {
+      "slug": "me-fastidia",
+      "es": "me fastidia",
+      "en": "it annoys me",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me fastidia mucho perder.",
+        "en": "I really hate losing."
+      }
+    },
+    {
+      "slug": "a-mi-parecer",
+      "es": "a mi parecer",
+      "en": "in my view",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A mi parecer, el plan es bueno.",
+        "en": "In my view, the plan is good."
+      }
+    },
+    {
+      "slug": "es-lo-que-hay",
+      "es": "es lo que hay",
+      "en": "it is what it is",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No me gusta, pero es lo que hay.",
+        "en": "I don’t like it, but it is what it is."
+      }
+    },
+    {
+      "slug": "estar-en-contra",
+      "es": "estar en contra",
+      "en": "to be against",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Estoy en contra de la idea.",
+        "en": "I’m against the idea."
+      },
+      "gap": "Estoy en contra"
+    }
+  ]
+}

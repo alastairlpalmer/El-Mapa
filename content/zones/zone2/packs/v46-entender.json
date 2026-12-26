@@ -1,0 +1,130 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v46-entender",
+  "title": {
+    "es": "¿Qué quieres decir?",
+    "en": "Understanding each other"
+  },
+  "place": "leon",
+  "speaker": "ines",
+  "after": "z2.q3-tiempo",
+  "words": [
+    {
+      "slug": "que-quieres-decir",
+      "es": "¿qué quieres decir?",
+      "en": "what do you mean?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No te entiendo bien. ¿Qué quieres decir?",
+        "en": "I don’t quite follow you. What do you mean?"
+      },
+      "gap": "qué quieres decir"
+    },
+    {
+      "slug": "de-que-hablas",
+      "es": "¿de qué hablas?",
+      "en": "what are you talking about?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿De qué hablas? Yo no he dicho eso.",
+        "en": "What are you talking about? I didn’t say that."
+      },
+      "gap": "de qué hablas"
+    },
+    {
+      "slug": "me-lo-repites",
+      "es": "¿me lo repites?",
+      "en": "can you say it again?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Perdona, ¿me lo repites más despacio?",
+        "en": "Sorry, can you say it again more slowly?"
+      },
+      "gap": "me lo repites"
+    },
+    {
+      "slug": "no-te-entiendo",
+      "es": "no te entiendo",
+      "en": "I don’t understand you",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo siento, no te entiendo.",
+        "en": "I’m sorry, I don’t understand you."
+      }
+    },
+    {
+      "slug": "no-entiendo-nada",
+      "es": "no entiendo nada",
+      "en": "I don’t understand a thing",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hablas muy rápido, no entiendo nada.",
+        "en": "You speak very fast, I don’t understand a thing."
+      }
+    },
+    {
+      "slug": "lo-dices-en-serio",
+      "es": "¿lo dices en serio?",
+      "en": "do you mean it?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Te vas mañana? ¿Lo dices en serio?",
+        "en": "You’re leaving tomorrow? Do you mean it?"
+      },
+      "gap": "lo dices en serio"
+    },
+    {
+      "slug": "y-ahora-que",
+      "es": "¿y ahora qué?",
+      "en": "now what?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hemos perdido el autobús. ¿Y ahora qué?",
+        "en": "We’ve missed the bus. Now what?"
+      },
+      "gap": "y ahora qué"
+    },
+    {
+      "slug": "y-que-mas",
+      "es": "¿y qué más?",
+      "en": "and what else?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tenemos pan y queso. ¿Y qué más?",
+        "en": "We’ve got bread and cheese. And what else?"
+      },
+      "gap": "y qué más"
+    },
+    {
+      "slug": "dejalo",
+      "es": "déjalo",
+      "en": "forget it, leave it",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Déjalo, no es importante.",
+        "en": "Forget it, it’s not important."
+      }
+    },
+    {
+      "slug": "ya-esta-bien",
+      "es": "ya está bien",
+      "en": "that’s quite enough",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Ya está bien de quejarte!",
+        "en": "That’s quite enough complaining!"
+      }
+    },
+    {
+      "slug": "como-se-pronuncia",
+      "es": "¿cómo se pronuncia?",
+      "en": "how do you pronounce it?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Cómo se pronuncia esta palabra?",
+        "en": "How do you pronounce this word?"
+      },
+      "gap": "cómo se pronuncia"
+    }
+  ]
+}

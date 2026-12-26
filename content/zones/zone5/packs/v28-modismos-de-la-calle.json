@@ -1,0 +1,157 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v28-modismos-de-la-calle",
+  "title": {
+    "es": "Modismos de la calle",
+    "en": "Street idioms"
+  },
+  "place": "sevilla",
+  "speaker": "sancho",
+  "after": "z5.q4-golondrinas",
+  "words": [
+    {
+      "slug": "no-tener-ni-idea",
+      "es": "no tener ni idea",
+      "en": "to have no idea",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No tengo ni idea de dónde están las llaves.",
+        "en": "I have no idea where the keys are."
+      },
+      "gap": "No tengo ni idea"
+    },
+    {
+      "slug": "montar-un-pollo",
+      "es": "montar un pollo",
+      "en": "to kick up a fuss",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Montó un pollo en el restaurante porque la sopa estaba fría.",
+        "en": "He kicked up a fuss in the restaurant because the soup was cold."
+      },
+      "gap": "Montó un pollo"
+    },
+    {
+      "slug": "ser-un-rollo",
+      "es": "ser un rollo",
+      "en": "to be a bore",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "La conferencia fue un rollo.",
+        "en": "The talk was a bore."
+      },
+      "gap": "fue un rollo"
+    },
+    {
+      "slug": "ponerse-como-un-tomate",
+      "es": "ponerse como un tomate",
+      "en": "to go as red as a beetroot",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Cuando le hablé de ti, se puso como un tomate.",
+        "en": "When I mentioned you, he went as red as a beetroot."
+      },
+      "gap": "puso como un tomate"
+    },
+    {
+      "slug": "pasarse-de-la-raya",
+      "es": "pasarse de la raya",
+      "en": "to overstep the mark",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Esta vez te has pasado de la raya.",
+        "en": "This time you've overstepped the mark."
+      },
+      "gap": "pasado de la raya"
+    },
+    {
+      "slug": "ponerse-las-botas",
+      "es": "ponerse las botas",
+      "en": "to stuff oneself",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En la boda nos pusimos las botas.",
+        "en": "We stuffed ourselves at the wedding."
+      },
+      "gap": "pusimos las botas"
+    },
+    {
+      "slug": "quedarse-con-la-boca-abierta",
+      "es": "quedarse con la boca abierta",
+      "en": "to be left open-mouthed",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Cuando lo vi, me quedé con la boca abierta.",
+        "en": "When I saw it, my jaw dropped."
+      },
+      "gap": "quedé con la boca abierta"
+    },
+    {
+      "slug": "estar-como-pez-en-el-agua",
+      "es": "estar como pez en el agua",
+      "en": "to be in one's element",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En la cocina, mi padre está como pez en el agua.",
+        "en": "In the kitchen, my father is in his element."
+      },
+      "gap": "está como pez en el agua"
+    },
+    {
+      "slug": "no-pegar-ni-golpe",
+      "es": "no pegar ni golpe",
+      "en": "to not lift a finger",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi hermano no pega ni golpe en casa.",
+        "en": "My brother doesn't lift a finger at home."
+      },
+      "gap": "no pega ni golpe"
+    },
+    {
+      "slug": "cortar-el-bacalao",
+      "es": "cortar el bacalao",
+      "en": "to call the shots",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En esta casa, quien corta el bacalao es mi abuela.",
+        "en": "In this house, my grandmother calls the shots."
+      },
+      "gap": "corta el bacalao"
+    },
+    {
+      "slug": "poner-verde",
+      "es": "poner verde",
+      "en": "to tear (someone) to pieces",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En cuanto se fue, lo pusieron verde.",
+        "en": "As soon as he left, they tore him to pieces."
+      },
+      "gap": "pusieron verde"
+    },
+    {
+      "slug": "ser-la-leche",
+      "es": "ser la leche",
+      "en": "to be amazing (colloq)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Este pueblo es la leche: tiene de todo.",
+        "en": "This village is amazing: it has everything."
+      },
+      "gap": "es la leche"
+    },
+    {
+      "slug": "tener-morro",
+      "es": "tener morro",
+      "en": "to have a cheek",
+      "partOfSpeech": "chunk",
+      "alternatives": ["tener mucho morro"],
+      "example": {
+        "es": "¡Qué morro tiene! Se ha comido mi bocadillo.",
+        "en": "What a cheek he has! He's eaten my sandwich."
+      },
+      "gap": "morro tiene"
+    }
+  ]
+}

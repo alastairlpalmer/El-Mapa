@@ -1,0 +1,163 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v14-modismos-c2",
+  "title": {
+    "es": "Modismos finos",
+    "en": "Subtle idioms"
+  },
+  "place": "cafe",
+  "speaker": "pepa",
+  "after": "z7.q2-como-si",
+  "words": [
+    {
+      "slug": "tener-mano-izquierda",
+      "es": "tener mano izquierda",
+      "en": "to be tactful",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Para tratar con clientes difíciles, hay que tener mano izquierda.",
+        "en": "To deal with difficult clients, you need tact."
+      }
+    },
+    {
+      "slug": "hacer-de-tripas-corazon",
+      "es": "hacer de tripas corazón",
+      "en": "to steel oneself",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hice de tripas corazón y le dije la verdad.",
+        "en": "I steeled myself and told him the truth."
+      },
+      "gap": "Hice de tripas corazón"
+    },
+    {
+      "slug": "nadar-entre-dos-aguas",
+      "es": "nadar entre dos aguas",
+      "en": "to sit on the fence",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Siempre nada entre dos aguas; nunca dice lo que piensa.",
+        "en": "He always sits on the fence; he never says what he thinks."
+      },
+      "gap": "nada entre dos aguas"
+    },
+    {
+      "slug": "ver-las-orejas-al-lobo",
+      "es": "ver las orejas al lobo",
+      "en": "to see danger coming",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Cuando vio las orejas al lobo, empezó a ahorrar.",
+        "en": "When he saw danger coming, he started saving."
+      },
+      "gap": "vio las orejas al lobo"
+    },
+    {
+      "slug": "rizar-el-rizo",
+      "es": "rizar el rizo",
+      "en": "to gild the lily (overdo it)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No rices el rizo; el plan ya está bien así.",
+        "en": "Don't overcomplicate things; the plan is fine as it is."
+      },
+      "gap": "rices el rizo"
+    },
+    {
+      "slug": "a-la-primera-de-cambio",
+      "es": "a la primera de cambio",
+      "en": "at the drop of a hat",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ese coche se estropea a la primera de cambio.",
+        "en": "That car breaks down at the drop of a hat."
+      }
+    },
+    {
+      "slug": "poner-el-dedo-en-la-llaga",
+      "es": "poner el dedo en la llaga",
+      "en": "to touch a raw nerve",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Con esa pregunta pusiste el dedo en la llaga.",
+        "en": "With that question you touched a raw nerve."
+      },
+      "gap": "pusiste el dedo en la llaga"
+    },
+    {
+      "slug": "marear-la-perdiz",
+      "es": "marear la perdiz",
+      "en": "to go round in circles (stall)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Deja de marear la perdiz y decide de una vez.",
+        "en": "Stop going round in circles and decide once and for all."
+      }
+    },
+    {
+      "slug": "curarse-en-salud",
+      "es": "curarse en salud",
+      "en": "to play it safe",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me curo en salud y llevo paraguas.",
+        "en": "I'm playing it safe and taking an umbrella."
+      },
+      "gap": "curo en salud"
+    },
+    {
+      "slug": "hacer-su-agosto",
+      "es": "hacer su agosto",
+      "en": "to make a killing",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Con este calor, las heladerías hacen su agosto.",
+        "en": "In this heat, ice-cream shops are making a killing."
+      },
+      "gap": "hacen su agosto"
+    },
+    {
+      "slug": "a-trancas-y-barrancas",
+      "es": "a trancas y barrancas",
+      "en": "in fits and starts (with great effort)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Terminé la carrera a trancas y barrancas.",
+        "en": "I finished my degree with great effort, in fits and starts."
+      }
+    },
+    {
+      "slug": "sacar-las-castanas-del-fuego",
+      "es": "sacar las castañas del fuego",
+      "en": "to pull someone's chestnuts out of the fire",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Siempre le saco yo las castañas del fuego.",
+        "en": "I'm always the one who gets him out of trouble."
+      },
+      "gap": "saco yo las castañas del fuego"
+    },
+    {
+      "slug": "dorar-la-pildora",
+      "es": "dorar la píldora",
+      "en": "to sugar the pill",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No me dores la píldora y dime la verdad.",
+        "en": "Don't sugar the pill, just tell me the truth."
+      },
+      "gap": "dores la píldora"
+    },
+    {
+      "slug": "arrimar-el-ascua-a-su-sardina",
+      "es": "arrimar el ascua a su sardina",
+      "en": "to look after number one",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Cada uno arrima el ascua a su sardina.",
+        "en": "Everyone looks after number one."
+      },
+      "gap": "arrima el ascua a su sardina"
+    }
+  ]
+}

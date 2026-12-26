@@ -1,0 +1,158 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v30-nevera",
+  "title": {
+    "es": "La nevera y la lavadora",
+    "en": "The fridge and the washing machine"
+  },
+  "place": "casa-carmen",
+  "speaker": "carmen",
+  "after": "z1.q4-familia",
+  "words": [
+    {
+      "slug": "la-nevera",
+      "es": "la nevera",
+      "en": "fridge",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "alternatives": ["el frigorífico"],
+      "example": {
+        "es": "La leche está en la nevera.",
+        "en": "The milk is in the fridge."
+      }
+    },
+    {
+      "slug": "la-lavadora",
+      "es": "la lavadora",
+      "en": "washing machine",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La lavadora hace mucho ruido.",
+        "en": "The washing machine makes a lot of noise."
+      }
+    },
+    {
+      "slug": "la-secadora",
+      "es": "la secadora",
+      "en": "tumble dryer",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No tenemos secadora en casa.",
+        "en": "We don’t have a tumble dryer at home."
+      }
+    },
+    {
+      "slug": "el-horno",
+      "es": "el horno",
+      "en": "oven",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El pan está en el horno.",
+        "en": "The bread is in the oven."
+      }
+    },
+    {
+      "slug": "la-cafetera",
+      "es": "la cafetera",
+      "en": "coffee maker",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Has puesto la cafetera?",
+        "en": "Have you put the coffee maker on?"
+      }
+    },
+    {
+      "slug": "la-basura",
+      "es": "la basura",
+      "en": "rubbish",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La basura huele fatal.",
+        "en": "The rubbish smells awful."
+      }
+    },
+    {
+      "slug": "el-cubo",
+      "es": "el cubo",
+      "en": "bucket",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Necesito un cubo con agua.",
+        "en": "I need a bucket of water."
+      }
+    },
+    {
+      "slug": "la-botella",
+      "es": "la botella",
+      "en": "bottle",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay una botella de agua en la mesa.",
+        "en": "There is a bottle of water on the table."
+      }
+    },
+    {
+      "slug": "la-lata",
+      "es": "la lata",
+      "en": "tin (can)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Abre la lata de atún, por favor.",
+        "en": "Open the tin of tuna, please."
+      }
+    },
+    {
+      "slug": "el-bote",
+      "es": "el bote",
+      "en": "jar",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El azúcar está en ese bote.",
+        "en": "The sugar is in that jar."
+      }
+    },
+    {
+      "slug": "limpiar",
+      "es": "limpiar",
+      "en": "to clean",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Hoy limpio yo la cocina.",
+        "en": "Today I’m cleaning the kitchen."
+      },
+      "gap": "limpio"
+    },
+    {
+      "slug": "cocinar",
+      "es": "cocinar",
+      "en": "to cook",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi padre cocina muy bien.",
+        "en": "My father cooks very well."
+      },
+      "gap": "cocina"
+    },
+    {
+      "slug": "fregar",
+      "es": "fregar",
+      "en": "to wash up",
+      "partOfSpeech": "verb",
+      "note": "Also: to mop (the floor).",
+      "example": {
+        "es": "¿Quién friega hoy?",
+        "en": "Who is washing up today?"
+      },
+      "gap": "friega"
+    }
+  ]
+}

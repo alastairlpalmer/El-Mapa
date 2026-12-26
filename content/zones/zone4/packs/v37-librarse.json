@@ -1,0 +1,144 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v37-librarse",
+  "title": {
+    "es": "Quitarse problemas de encima",
+    "en": "Getting rid of things"
+  },
+  "place": "andes",
+  "speaker": "kusi",
+  "after": "z4.boss-relatos",
+  "words": [
+    {
+      "slug": "librarse-de",
+      "es": "librarse de",
+      "en": "to get out of",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me libré de fregar los platos.",
+        "en": "I got out of doing the dishes."
+      },
+      "gap": "libré de"
+    },
+    {
+      "slug": "deshacerse-de",
+      "es": "deshacerse de",
+      "en": "to get rid of",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Tengo que deshacerme de ropa vieja.",
+        "en": "I need to get rid of some old clothes."
+      },
+      "gap": "deshacerme de"
+    },
+    {
+      "slug": "hartarse-de",
+      "es": "hartarse de",
+      "en": "to get fed up with",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me harté de esperar y me fui.",
+        "en": "I got fed up with waiting and left."
+      },
+      "gap": "harté de"
+    },
+    {
+      "slug": "huir-de",
+      "es": "huir de",
+      "en": "to flee",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Huyeron de la guerra con lo puesto.",
+        "en": "They fled the war with only what they were wearing."
+      },
+      "gap": "Huyeron de"
+    },
+    {
+      "slug": "presumir-de",
+      "es": "presumir de",
+      "en": "to show off about",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Siempre presume de su coche nuevo.",
+        "en": "He’s always showing off about his new car."
+      },
+      "gap": "presume de"
+    },
+    {
+      "slug": "mezclarse-con",
+      "es": "mezclarse con",
+      "en": "to mix with",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No le gusta mezclarse con la gente del barrio.",
+        "en": "He doesn’t like mixing with people from the area."
+      }
+    },
+    {
+      "slug": "quitarse-de-encima",
+      "es": "quitarse de encima",
+      "en": "to get off one’s back",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Por fin me he quitado el examen de encima.",
+        "en": "I’ve finally got the exam out of the way."
+      },
+      "gap": "quitado el examen de encima"
+    },
+    {
+      "slug": "salir-adelante",
+      "es": "salir adelante",
+      "en": "to get through (pull through)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Con esfuerzo, la familia salió adelante.",
+        "en": "With hard work, the family pulled through."
+      },
+      "gap": "salió adelante"
+    },
+    {
+      "slug": "plantar-cara",
+      "es": "plantar cara",
+      "en": "to stand up to",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Le plantó cara a su jefe.",
+        "en": "She stood up to her boss."
+      },
+      "gap": "plantó cara"
+    },
+    {
+      "slug": "sacar-partido-de",
+      "es": "sacar partido de",
+      "en": "to make the most of",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hay que sacar partido del buen tiempo.",
+        "en": "We have to make the most of the good weather."
+      },
+      "gap": "sacar partido del"
+    },
+    {
+      "slug": "salir-perdiendo",
+      "es": "salir perdiendo",
+      "en": "to lose out",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Si no negocias, sales perdiendo.",
+        "en": "If you don’t negotiate, you lose out."
+      },
+      "gap": "sales perdiendo"
+    },
+    {
+      "slug": "ir-tirando",
+      "es": "ir tirando",
+      "en": "to keep going (get by)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Qué tal? Vamos tirando.",
+        "en": "How’s it going? We’re getting by."
+      },
+      "gap": "Vamos tirando"
+    }
+  ]
+}

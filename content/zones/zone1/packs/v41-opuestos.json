@@ -1,0 +1,158 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v41-opuestos",
+  "title": {
+    "es": "Al contrario",
+    "en": "Opposites"
+  },
+  "place": "plaza",
+  "speaker": "javi",
+  "after": "z1.q2-panaderia",
+  "words": [
+    {
+      "slug": "largo",
+      "es": "largo",
+      "en": "long",
+      "partOfSpeech": "adj",
+      "alternatives": ["larga"],
+      "example": {
+        "es": "Este camino es muy largo.",
+        "en": "This path is very long."
+      }
+    },
+    {
+      "slug": "corto",
+      "es": "corto",
+      "en": "short (length)",
+      "partOfSpeech": "adj",
+      "alternatives": ["corta"],
+      "example": {
+        "es": "Este pantalón es muy corto.",
+        "en": "These trousers are very short."
+      }
+    },
+    {
+      "slug": "gordo",
+      "es": "gordo",
+      "en": "fat",
+      "partOfSpeech": "adj",
+      "alternatives": ["gorda"],
+      "example": {
+        "es": "Mi gato está muy gordo.",
+        "en": "My cat is very fat."
+      }
+    },
+    {
+      "slug": "guapo",
+      "es": "guapo",
+      "en": "good-looking",
+      "partOfSpeech": "adj",
+      "alternatives": ["guapa"],
+      "example": {
+        "es": "¡Qué guapa estás hoy!",
+        "en": "You look lovely today!"
+      },
+      "gap": "guapa"
+    },
+    {
+      "slug": "sucio",
+      "es": "sucio",
+      "en": "dirty",
+      "partOfSpeech": "adj",
+      "alternatives": ["sucia"],
+      "example": {
+        "es": "El suelo está sucio.",
+        "en": "The floor is dirty."
+      }
+    },
+    {
+      "slug": "moderno",
+      "es": "moderno",
+      "en": "modern",
+      "partOfSpeech": "adj",
+      "alternatives": ["moderna"],
+      "example": {
+        "es": "Tu piso es muy moderno.",
+        "en": "Your flat is very modern."
+      }
+    },
+    {
+      "slug": "antiguo",
+      "es": "antiguo",
+      "en": "old (antique)",
+      "partOfSpeech": "adj",
+      "alternatives": ["antigua"],
+      "example": {
+        "es": "La torre es muy antigua.",
+        "en": "The tower is very old."
+      },
+      "gap": "antigua"
+    },
+    {
+      "slug": "incomodo",
+      "es": "incómodo",
+      "en": "uncomfortable",
+      "partOfSpeech": "adj",
+      "alternatives": ["incómoda"],
+      "example": {
+        "es": "Esta silla es muy incómoda.",
+        "en": "This chair is very uncomfortable."
+      },
+      "gap": "incómoda"
+    },
+    {
+      "slug": "necesario",
+      "es": "necesario",
+      "en": "necessary",
+      "partOfSpeech": "adj",
+      "alternatives": ["necesaria"],
+      "example": {
+        "es": "No es necesario, gracias.",
+        "en": "It isn’t necessary, thanks."
+      }
+    },
+    {
+      "slug": "verdadero",
+      "es": "verdadero",
+      "en": "true (real)",
+      "partOfSpeech": "adj",
+      "alternatives": ["verdadera"],
+      "example": {
+        "es": "Es una historia verdadera.",
+        "en": "It’s a true story."
+      },
+      "gap": "verdadera"
+    },
+    {
+      "slug": "falso",
+      "es": "falso",
+      "en": "false",
+      "partOfSpeech": "adj",
+      "alternatives": ["falsa"],
+      "example": {
+        "es": "Eso es falso.",
+        "en": "That’s false."
+      }
+    },
+    {
+      "slug": "imposible",
+      "es": "imposible",
+      "en": "impossible",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Hoy es imposible, pero mañana sí.",
+        "en": "Today’s impossible, but tomorrow’s fine."
+      }
+    },
+    {
+      "slug": "gratis",
+      "es": "gratis",
+      "en": "free (no cost)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "La entrada es gratis.",
+        "en": "Entry is free."
+      }
+    }
+  ]
+}

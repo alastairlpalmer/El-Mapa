@@ -1,0 +1,166 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v23-verbos-de-la-calle",
+  "title": {
+    "es": "Verbos de la calle",
+    "en": "Street verbs"
+  },
+  "place": "estudio",
+  "speaker": "leo",
+  "after": "z6.q2-registro",
+  "words": [
+    {
+      "slug": "chafar",
+      "es": "chafar",
+      "en": "to spoil (a surprise)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¡Me has chafado la sorpresa!",
+        "en": "You've spoilt my surprise!"
+      },
+      "gap": "chafado"
+    },
+    {
+      "slug": "pringar",
+      "es": "pringar",
+      "en": "to get lumbered",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Como siempre, pringo yo con los platos.",
+        "en": "As usual, I get lumbered with the dishes."
+      },
+      "gap": "pringo"
+    },
+    {
+      "slug": "largarse",
+      "es": "largarse",
+      "en": "to clear off",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me largo, que mañana madrugo.",
+        "en": "I'm off, I've got an early start tomorrow."
+      },
+      "gap": "largo"
+    },
+    {
+      "slug": "zamparse",
+      "es": "zamparse",
+      "en": "to wolf down",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se zampó la pizza entera en diez minutos.",
+        "en": "He wolfed down the whole pizza in ten minutes."
+      },
+      "gap": "zampó"
+    },
+    {
+      "slug": "gorronear",
+      "es": "gorronear",
+      "en": "to scrounge",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Siempre está gorroneando comida a los compañeros.",
+        "en": "He's always scrounging food off his colleagues."
+      },
+      "gap": "gorroneando"
+    },
+    {
+      "slug": "vacilar",
+      "es": "vacilar",
+      "en": "to wind up (tease)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No me vaciles, que hoy no estoy de humor.",
+        "en": "Don't wind me up, I'm not in the mood today."
+      },
+      "gap": "vaciles"
+    },
+    {
+      "slug": "chinchar",
+      "es": "chinchar",
+      "en": "to needle (pester)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Deja de chinchar a tu hermana.",
+        "en": "Stop needling your sister."
+      }
+    },
+    {
+      "slug": "escaquearse",
+      "es": "escaquearse",
+      "en": "to skive off",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Siempre se escaquea cuando hay que limpiar.",
+        "en": "He always skives off when there's cleaning to do."
+      },
+      "gap": "escaquea"
+    },
+    {
+      "slug": "mangar",
+      "es": "mangar",
+      "en": "to nick (steal)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me han mangado la bici delante de casa.",
+        "en": "Someone's nicked my bike outside my house."
+      },
+      "gap": "mangado"
+    },
+    {
+      "slug": "liarla",
+      "es": "liarla",
+      "en": "to make a mess of things",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¡La has liado buena con ese mensaje!",
+        "en": "You've really messed things up with that message!"
+      },
+      "gap": "La has liado"
+    },
+    {
+      "slug": "currarselo",
+      "es": "currárselo",
+      "en": "to really work at it",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¡Qué tarta tan bonita! Te lo has currado.",
+        "en": "What a lovely cake! You've really gone to town."
+      },
+      "gap": "Te lo has currado"
+    },
+    {
+      "slug": "pillarse",
+      "es": "pillarse",
+      "en": "to fall for (someone)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se ha pillado por una chica de su clase.",
+        "en": "He's fallen for a girl in his class."
+      },
+      "gap": "pillado"
+    },
+    {
+      "slug": "empollar",
+      "es": "empollar",
+      "en": "to cram (study)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me pasé el fin de semana empollando para el examen.",
+        "en": "I spent the weekend cramming for the exam."
+      },
+      "gap": "empollando"
+    },
+    {
+      "slug": "chivarse",
+      "es": "chivarse",
+      "en": "to tell on (snitch)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Si haces trampa, me chivo a la profesora.",
+        "en": "If you cheat, I'll tell the teacher on you."
+      },
+      "gap": "chivo"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v39-me-hace-ilusion",
+  "title": {
+    "es": "Me hace ilusión",
+    "en": "What I like and hate"
+  },
+  "place": "pamplona",
+  "speaker": "iker",
+  "after": "z2.q1-etapa",
+  "words": [
+    {
+      "slug": "me-hace-ilusion",
+      "es": "me hace ilusión",
+      "en": "I’m really looking forward to it",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me hace ilusión llegar a Santiago.",
+        "en": "I’m really looking forward to getting to Santiago."
+      }
+    },
+    {
+      "slug": "me-hace-gracia",
+      "es": "me hace gracia",
+      "en": "I find it funny",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me hace gracia cómo habla tu abuelo.",
+        "en": "I find the way your grandfather talks funny."
+      }
+    },
+    {
+      "slug": "no-me-hace-gracia",
+      "es": "no me hace gracia",
+      "en": "I don’t find it funny",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No me hace gracia caminar con lluvia.",
+        "en": "I’m not keen on walking in the rain."
+      }
+    },
+    {
+      "slug": "me-da-rabia",
+      "es": "me da rabia",
+      "en": "it makes me so cross",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me da rabia perder el autobús.",
+        "en": "It makes me so cross to miss the bus."
+      }
+    },
+    {
+      "slug": "me-da-asco",
+      "es": "me da asco",
+      "en": "it makes me feel sick",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El pescado crudo me da asco.",
+        "en": "Raw fish makes me feel sick."
+      }
+    },
+    {
+      "slug": "me-da-envidia",
+      "es": "me da envidia",
+      "en": "it makes me jealous",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tu casa con jardín me da envidia.",
+        "en": "Your house with a garden makes me jealous."
+      }
+    },
+    {
+      "slug": "me-mola",
+      "es": "me mola",
+      "en": "I really like it (slang)",
+      "partOfSpeech": "chunk",
+      "note": "Informal, Spain.",
+      "example": {
+        "es": "Me mola mucho tu mochila nueva.",
+        "en": "I really like your new backpack."
+      }
+    },
+    {
+      "slug": "me-chifla",
+      "es": "me chifla",
+      "en": "I’m crazy about it",
+      "partOfSpeech": "chunk",
+      "note": "Informal.",
+      "example": {
+        "es": "Me chifla el chocolate con churros.",
+        "en": "I’m crazy about chocolate with churros."
+      }
+    },
+    {
+      "slug": "que-te-apetece",
+      "es": "¿qué te apetece?",
+      "en": "what do you fancy?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hoy invito yo. ¿Qué te apetece?",
+        "en": "It’s on me today. What do you fancy?"
+      },
+      "gap": "qué te apetece"
+    },
+    {
+      "slug": "me-pone-nervioso",
+      "es": "me pone nervioso",
+      "en": "it makes me nervous",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El ruido del tráfico me pone nervioso.",
+        "en": "The noise of the traffic makes me nervous."
+      }
+    },
+    {
+      "slug": "odiar",
+      "es": "odiar",
+      "en": "to hate",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Odio levantarme tan temprano.",
+        "en": "I hate getting up so early."
+      },
+      "gap": "Odio"
+    },
+    {
+      "slug": "no-me-gusta-nada",
+      "es": "no me gusta nada",
+      "en": "I don’t like it at all",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El café frío no me gusta nada.",
+        "en": "I don’t like cold coffee at all."
+      }
+    }
+  ]
+}

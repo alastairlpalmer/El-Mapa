@@ -1,0 +1,134 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v41-pasarlo-bien",
+  "title": {
+    "es": "Salir por ahí",
+    "en": "Going out"
+  },
+  "place": "pamplona",
+  "speaker": "iker",
+  "after": "z2.q1-etapa",
+  "words": [
+    {
+      "slug": "animarse",
+      "es": "animarse",
+      "en": "to feel up to (doing something)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Te animas a venir esta noche?",
+        "en": "Do you feel like coming tonight?"
+      },
+      "gap": "animas"
+    },
+    {
+      "slug": "arreglarse",
+      "es": "arreglarse",
+      "en": "to get ready (to go out)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me arreglo y salgo en diez minutos.",
+        "en": "I’ll get ready and be out in ten minutes."
+      },
+      "gap": "arreglo"
+    },
+    {
+      "slug": "cambiarse",
+      "es": "cambiarse",
+      "en": "to get changed",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Espera, voy a cambiarme de ropa.",
+        "en": "Wait, I’m going to get changed."
+      },
+      "gap": "cambiarme"
+    },
+    {
+      "slug": "la-discoteca",
+      "es": "la discoteca",
+      "en": "nightclub",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La discoteca abre a las doce.",
+        "en": "The nightclub opens at twelve."
+      }
+    },
+    {
+      "slug": "cumplir-anos",
+      "es": "cumplir años",
+      "en": "to have a birthday",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mañana cumplo treinta años.",
+        "en": "Tomorrow I turn thirty."
+      },
+      "gap": "cumplo"
+    },
+    {
+      "slug": "regalar",
+      "es": "regalar",
+      "en": "to give (as a present)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Qué le regalamos a Maite?",
+        "en": "What shall we give Maite?"
+      },
+      "gap": "regalamos"
+    },
+    {
+      "slug": "picar-algo",
+      "es": "picar algo",
+      "en": "to have a bite to eat",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Picamos algo antes de cenar?",
+        "en": "Shall we have a bite before dinner?"
+      },
+      "gap": "Picamos algo"
+    },
+    {
+      "slug": "las-fiestas",
+      "es": "las fiestas",
+      "en": "the town fiestas",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En julio son las fiestas de Pamplona.",
+        "en": "In July it’s the Pamplona fiestas."
+      }
+    },
+    {
+      "slug": "irse-de-vacaciones",
+      "es": "irse de vacaciones",
+      "en": "to go on holiday",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "En agosto nos vamos de vacaciones.",
+        "en": "In August we’re going on holiday."
+      },
+      "gap": "vamos de vacaciones"
+    },
+    {
+      "slug": "vamonos",
+      "es": "¡vámonos!",
+      "en": "let’s go!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ya es tarde. ¡Vámonos!",
+        "en": "It’s late now. Let’s go!"
+      },
+      "gap": "vámonos"
+    },
+    {
+      "slug": "me-voy",
+      "es": "¡me voy!",
+      "en": "I’m off!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Me voy! Nos vemos mañana.",
+        "en": "I’m off! See you tomorrow."
+      },
+      "gap": "me voy"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v29-cuerpo-y-mente",
+  "title": {
+    "es": "Cuerpo y mente",
+    "en": "Body and mind"
+  },
+  "place": "archivo",
+  "speaker": "sofia",
+  "after": "z6.q4-si",
+  "words": [
+    {
+      "slug": "la-recaida",
+      "es": "la recaída",
+      "en": "relapse",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Estaba mejor, pero ha tenido una recaída.",
+        "en": "She was better, but she's had a relapse."
+      }
+    },
+    {
+      "slug": "recargar-las-pilas",
+      "es": "recargar las pilas",
+      "en": "to recharge one's batteries",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Necesito una semana en la playa para recargar las pilas.",
+        "en": "I need a week at the beach to recharge my batteries."
+      }
+    },
+    {
+      "slug": "ponerse-como-nuevo",
+      "es": "ponerse como nuevo",
+      "en": "to be as good as new",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Con este reposo te pondrás como nuevo.",
+        "en": "With this rest you'll be as good as new."
+      },
+      "gap": "pondrás como nuevo"
+    },
+    {
+      "slug": "el-duelo",
+      "es": "el duelo",
+      "en": "grief (mourning)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Cada persona vive el duelo a su manera.",
+        "en": "Each person goes through grief in their own way."
+      }
+    },
+    {
+      "slug": "tener-las-defensas-bajas",
+      "es": "tener las defensas bajas",
+      "en": "to be run down (weak immunity)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En invierno siempre tengo las defensas bajas.",
+        "en": "In winter I'm always run down."
+      },
+      "gap": "tengo las defensas bajas"
+    },
+    {
+      "slug": "el-sedentarismo",
+      "es": "el sedentarismo",
+      "en": "sedentary lifestyle",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El sedentarismo es un problema en las ciudades.",
+        "en": "Lack of exercise is a problem in cities."
+      }
+    },
+    {
+      "slug": "las-ojeras",
+      "es": "las ojeras",
+      "en": "bags under the eyes",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¡Qué ojeras tienes! ¿No duermes?",
+        "en": "What bags under your eyes! Don't you sleep?"
+      },
+      "gap": "ojeras"
+    },
+    {
+      "slug": "estar-hecho-un-trapo",
+      "es": "estar hecho un trapo",
+      "en": "to be worn out (like a rag)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Después de la mudanza, estoy hecho un trapo.",
+        "en": "After the move, I'm worn out."
+      },
+      "gap": "estoy hecho un trapo"
+    },
+    {
+      "slug": "la-automedicacion",
+      "es": "la automedicación",
+      "en": "self-medication",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La automedicación con antibióticos es peligrosa.",
+        "en": "Self-medication with antibiotics is dangerous."
+      }
+    },
+    {
+      "slug": "la-lista-de-espera",
+      "es": "la lista de espera",
+      "en": "waiting list",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay seis meses de lista de espera para operarse.",
+        "en": "There's a six-month waiting list for the operation."
+      }
+    },
+    {
+      "slug": "el-estado-de-animo",
+      "es": "el estado de ánimo",
+      "en": "state of mind (mood)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El tiempo influye en mi estado de ánimo.",
+        "en": "The weather affects my mood."
+      }
+    },
+    {
+      "slug": "la-fisioterapia",
+      "es": "la fisioterapia",
+      "en": "physiotherapy",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Después del esguince, hice un mes de fisioterapia.",
+        "en": "After the sprain, I did a month of physio."
+      }
+    },
+    {
+      "slug": "la-terapia",
+      "es": "la terapia",
+      "en": "therapy",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ir a terapia me ha ayudado mucho.",
+        "en": "Going to therapy has helped me a lot."
+      }
+    }
+  ]
+}

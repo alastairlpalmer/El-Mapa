@@ -1,0 +1,136 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v24-suponer",
+  "title": {
+    "es": "Suponer y dudar",
+    "en": "Guessing and doubting"
+  },
+  "place": "tenochtitlan",
+  "speaker": "citlali",
+  "after": "z4.q2-tlatelolco",
+  "words": [
+    {
+      "slug": "estoy-seguro-de-que",
+      "es": "estoy seguro de que",
+      "en": "I’m sure that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Estoy segura de que te va a gustar.",
+        "en": "I’m sure you’re going to like it."
+      },
+      "gap": "Estoy segura de que"
+    },
+    {
+      "slug": "supongo-que",
+      "es": "supongo que",
+      "en": "I suppose",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Supongo que vendrá más tarde.",
+        "en": "I suppose he’ll come later."
+      }
+    },
+    {
+      "slug": "a-saber",
+      "es": "a saber",
+      "en": "who can tell",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Cuándo vuelve? A saber.",
+        "en": "When is he coming back? Who can tell."
+      }
+    },
+    {
+      "slug": "seguramente",
+      "es": "seguramente",
+      "en": "most likely",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Seguramente está en el trabajo.",
+        "en": "He’s most likely at work."
+      }
+    },
+    {
+      "slug": "es-probable-que",
+      "es": "es probable que",
+      "en": "it’s likely that",
+      "partOfSpeech": "chunk",
+      "note": "Takes the subjunctive.",
+      "example": {
+        "es": "Es probable que lleguemos tarde.",
+        "en": "We’ll probably be late."
+      }
+    },
+    {
+      "slug": "es-posible-que",
+      "es": "es posible que",
+      "en": "it’s possible that",
+      "partOfSpeech": "chunk",
+      "note": "Takes the subjunctive.",
+      "example": {
+        "es": "Es posible que cierren la tienda.",
+        "en": "They might close the shop."
+      }
+    },
+    {
+      "slug": "casi-seguro",
+      "es": "casi seguro",
+      "en": "almost certainly",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Casi seguro que llueve mañana.",
+        "en": "It’s almost certainly going to rain tomorrow."
+      }
+    },
+    {
+      "slug": "lo-mas-seguro-es-que",
+      "es": "lo más seguro es que",
+      "en": "the most likely thing is",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo más seguro es que se le haya olvidado.",
+        "en": "Most likely he’s forgotten."
+      }
+    },
+    {
+      "slug": "me-imagino-que",
+      "es": "me imagino que",
+      "en": "I imagine that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me imagino que estás cansada.",
+        "en": "I imagine you’re tired."
+      }
+    },
+    {
+      "slug": "vete-a-saber",
+      "es": "vete a saber",
+      "en": "heaven knows",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Dónde lo ha comprado? Vete a saber.",
+        "en": "Where did he buy it? Heaven knows."
+      }
+    },
+    {
+      "slug": "como-mucho",
+      "es": "como mucho",
+      "en": "at most",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tardo veinte minutos, como mucho.",
+        "en": "I’ll take twenty minutes at most."
+      }
+    },
+    {
+      "slug": "digamos-que",
+      "es": "digamos que",
+      "en": "let’s say",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Digamos que no es mi plato favorito.",
+        "en": "Let’s say it isn’t my favourite dish."
+      }
+    }
+  ]
+}

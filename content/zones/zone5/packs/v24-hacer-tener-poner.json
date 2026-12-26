@@ -1,0 +1,167 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v24-hacer-tener-poner",
+  "title": {
+    "es": "Hacer, tener y poner",
+    "en": "Hacer, tener and poner"
+  },
+  "place": "mancha",
+  "speaker": "quijote",
+  "after": "z5.q2-mancha",
+  "words": [
+    {
+      "slug": "hacer-hincapie",
+      "es": "hacer hincapié",
+      "en": "to stress (a point)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El profesor hizo hincapié en la gramática.",
+        "en": "The teacher stressed grammar."
+      },
+      "gap": "hizo hincapié"
+    },
+    {
+      "slug": "hacerse-a-la-idea",
+      "es": "hacerse a la idea",
+      "en": "to come to terms with",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Todavía no me hago a la idea de que te vas.",
+        "en": "I still can't get used to the idea that you're leaving."
+      },
+      "gap": "hago a la idea"
+    },
+    {
+      "slug": "tener-buena-pinta",
+      "es": "tener buena pinta",
+      "en": "to look good (appetising)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Esa tortilla tiene buena pinta.",
+        "en": "That omelette looks good."
+      },
+      "gap": "tiene buena pinta"
+    },
+    {
+      "slug": "tener-mala-pata",
+      "es": "tener mala pata",
+      "en": "to have rotten luck",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tuvimos mala pata: llovió todo el fin de semana.",
+        "en": "We were unlucky: it rained all weekend."
+      },
+      "gap": "Tuvimos mala pata"
+    },
+    {
+      "slug": "poner-de-los-nervios",
+      "es": "poner de los nervios",
+      "en": "to get on one's nerves",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ese ruido me pone de los nervios.",
+        "en": "That noise gets on my nerves."
+      },
+      "gap": "pone de los nervios"
+    },
+    {
+      "slug": "poner-en-duda",
+      "es": "poner en duda",
+      "en": "to call into question",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Nadie pone en duda que trabaja mucho.",
+        "en": "Nobody questions that she works hard."
+      },
+      "gap": "pone en duda"
+    },
+    {
+      "slug": "ponerse-al-dia",
+      "es": "ponerse al día",
+      "en": "to catch up",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tenemos que quedar para ponernos al día.",
+        "en": "We must meet up to catch up."
+      },
+      "gap": "ponernos al día"
+    },
+    {
+      "slug": "llevarse-un-disgusto",
+      "es": "llevarse un disgusto",
+      "en": "to get upset (bad news)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Se llevó un disgusto enorme con la noticia.",
+        "en": "She was really upset by the news."
+      },
+      "gap": "llevó un disgusto"
+    },
+    {
+      "slug": "hacer-el-ridiculo",
+      "es": "hacer el ridículo",
+      "en": "to make a fool of oneself",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Bailé en la boda e hice el ridículo.",
+        "en": "I danced at the wedding and made a fool of myself."
+      },
+      "gap": "hice el ridículo"
+    },
+    {
+      "slug": "hacerse-ilusiones",
+      "es": "hacerse ilusiones",
+      "en": "to get one's hopes up",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No te hagas ilusiones, que es muy difícil.",
+        "en": "Don't get your hopes up, it's very hard."
+      },
+      "gap": "hagas ilusiones"
+    },
+    {
+      "slug": "hacer-gracia",
+      "es": "hacer gracia",
+      "en": "to amuse",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A mi abuelo le hacen gracia tus chistes.",
+        "en": "My grandad finds your jokes funny."
+      },
+      "gap": "hacen gracia"
+    },
+    {
+      "slug": "llevarse-un-chasco",
+      "es": "llevarse un chasco",
+      "en": "to be let down",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Fui a ver el concierto y me llevé un chasco.",
+        "en": "I went to see the concert and was let down."
+      },
+      "gap": "llevé un chasco"
+    },
+    {
+      "slug": "poner-al-corriente",
+      "es": "poner al corriente",
+      "en": "to bring up to speed",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mañana te pongo al corriente de todo.",
+        "en": "Tomorrow I'll bring you up to speed on everything."
+      },
+      "gap": "pongo al corriente"
+    },
+    {
+      "slug": "ponerse-en-lo-peor",
+      "es": "ponerse en lo peor",
+      "en": "to fear the worst",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No contestaba al teléfono y me puse en lo peor.",
+        "en": "He wasn't answering the phone and I feared the worst."
+      },
+      "gap": "puse en lo peor"
+    }
+  ]
+}

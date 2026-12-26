@@ -1,0 +1,143 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v18-negociar-a-fondo",
+  "title": {
+    "es": "Negociar a fondo",
+    "en": "Hard bargaining"
+  },
+  "place": "oficina",
+  "speaker": "arguelles",
+  "after": "z7.q5-despacho",
+  "words": [
+    {
+      "slug": "el-tira-y-afloja",
+      "es": "el tira y afloja",
+      "en": "give and take (tug of war)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Después de mucho tira y afloja, firmaron.",
+        "en": "After a lot of give and take, they signed."
+      }
+    },
+    {
+      "slug": "la-letra-pequena",
+      "es": "la letra pequeña",
+      "en": "small print",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lee siempre la letra pequeña antes de firmar.",
+        "en": "Always read the small print before signing."
+      }
+    },
+    {
+      "slug": "el-margen-de-maniobra",
+      "es": "el margen de maniobra",
+      "en": "room for manoeuvre",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con este presupuesto no tenemos margen de maniobra.",
+        "en": "With this budget we have no room for manoeuvre."
+      }
+    },
+    {
+      "slug": "el-punto-muerto",
+      "es": "el punto muerto",
+      "en": "deadlock (stalemate)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Las negociaciones están en un punto muerto.",
+        "en": "The negotiations are deadlocked."
+      }
+    },
+    {
+      "slug": "la-contrapartida",
+      "es": "la contrapartida",
+      "en": "something in return",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Y qué nos dan como contrapartida?",
+        "en": "And what do they give us in return?"
+      }
+    },
+    {
+      "slug": "rescindir",
+      "es": "rescindir",
+      "en": "to terminate (a contract)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "La empresa ha decidido rescindir el contrato.",
+        "en": "The company has decided to terminate the contract."
+      }
+    },
+    {
+      "slug": "prorrogar",
+      "es": "prorrogar",
+      "en": "to extend (a deadline)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Han prorrogado el plazo hasta junio.",
+        "en": "They've extended the deadline until June."
+      },
+      "gap": "prorrogado"
+    },
+    {
+      "slug": "el-quid-de-la-cuestion",
+      "es": "el quid de la cuestión",
+      "en": "the crux of the matter",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ahí está el quid de la cuestión.",
+        "en": "That's the crux of the matter."
+      }
+    },
+    {
+      "slug": "poner-sobre-la-mesa",
+      "es": "poner sobre la mesa",
+      "en": "to put on the table",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hoy vamos a poner sobre la mesa todas las opciones.",
+        "en": "Today we're going to put all the options on the table."
+      }
+    },
+    {
+      "slug": "cerrar-un-trato",
+      "es": "cerrar un trato",
+      "en": "to close a deal",
+      "partOfSpeech": "chunk",
+      "alternatives": ["cerrar el trato"],
+      "example": {
+        "es": "Cerramos el trato con un apretón de manos.",
+        "en": "We closed the deal with a handshake."
+      },
+      "gap": "Cerramos el trato"
+    },
+    {
+      "slug": "llegar-a-buen-puerto",
+      "es": "llegar a buen puerto",
+      "en": "to come to a successful end",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Espero que las negociaciones lleguen a buen puerto.",
+        "en": "I hope the negotiations end successfully."
+      },
+      "gap": "lleguen a buen puerto"
+    },
+    {
+      "slug": "atar-los-cabos-sueltos",
+      "es": "atar los cabos sueltos",
+      "en": "to tie up loose ends",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Antes de irme, quiero atar los cabos sueltos.",
+        "en": "Before I go, I want to tie up the loose ends."
+      }
+    }
+  ]
+}

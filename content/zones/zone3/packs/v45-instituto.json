@@ -1,0 +1,166 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v45-instituto",
+  "title": {
+    "es": "Del instituto a la universidad",
+    "en": "From school to university"
+  },
+  "place": "escuela",
+  "speaker": "gonzalo",
+  "after": "z3.q5-futuro",
+  "words": [
+    {
+      "slug": "el-instituto",
+      "es": "el instituto",
+      "en": "secondary school",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi hija empieza el instituto en septiembre.",
+        "en": "My daughter starts secondary school in September."
+      }
+    },
+    {
+      "slug": "el-bachillerato",
+      "es": "el bachillerato",
+      "en": "sixth form (Spain)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "The last two years of school, age 16 to 18.",
+      "example": {
+        "es": "Después del bachillerato quiere estudiar Medicina.",
+        "en": "After sixth form she wants to study medicine."
+      }
+    },
+    {
+      "slug": "la-selectividad",
+      "es": "la selectividad",
+      "en": "university entrance exam",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "alternatives": ["la EBAU", "la PAU"],
+      "note": "Its official name now is la EBAU or la PAU.",
+      "example": {
+        "es": "Estoy muy nerviosa por la selectividad.",
+        "en": "I’m really nervous about the university entrance exam."
+      }
+    },
+    {
+      "slug": "la-fp",
+      "es": "la FP",
+      "en": "vocational training",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "Short for formación profesional.",
+      "example": {
+        "es": "Mi primo hizo una FP de cocina.",
+        "en": "My cousin did a vocational course in cooking."
+      },
+      "gap": "FP"
+    },
+    {
+      "slug": "la-tutoria",
+      "es": "la tutoría",
+      "en": "tutorial (office hours)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El profesor tiene tutoría los martes.",
+        "en": "The teacher has office hours on Tuesdays."
+      }
+    },
+    {
+      "slug": "las-clases-particulares",
+      "es": "las clases particulares",
+      "en": "private lessons",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Doy clases particulares de inglés.",
+        "en": "I give private English lessons."
+      },
+      "gap": "clases particulares"
+    },
+    {
+      "slug": "el-companero-de-clase",
+      "es": "el compañero de clase",
+      "en": "classmate",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me encontré con un compañero de clase del instituto.",
+        "en": "I ran into a classmate from school."
+      }
+    },
+    {
+      "slug": "la-recuperacion",
+      "es": "la recuperación",
+      "en": "resit (exam)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo la recuperación de mates en junio.",
+        "en": "I have the maths resit in June."
+      }
+    },
+    {
+      "slug": "el-erasmus",
+      "es": "el erasmus",
+      "en": "Erasmus exchange",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "Also the student: \"es un erasmus\".",
+      "example": {
+        "es": "Hice el erasmus en Italia.",
+        "en": "I did my Erasmus exchange in Italy."
+      }
+    },
+    {
+      "slug": "la-residencia-de-estudiantes",
+      "es": "la residencia de estudiantes",
+      "en": "student hall",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El primer año viví en una residencia de estudiantes.",
+        "en": "In my first year I lived in a student hall."
+      }
+    },
+    {
+      "slug": "el-colegio-mayor",
+      "es": "el colegio mayor",
+      "en": "hall of residence",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "A university residence with its own activities.",
+      "example": {
+        "es": "En el colegio mayor hay normas muy estrictas.",
+        "en": "The hall of residence has very strict rules."
+      }
+    },
+    {
+      "slug": "hacer-novillos",
+      "es": "hacer novillos",
+      "en": "to skip class",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Hicimos novillos para ir a la playa.",
+        "en": "We skipped class to go to the beach."
+      },
+      "gap": "Hicimos novillos"
+    },
+    {
+      "slug": "el-empollon",
+      "es": "el empollón",
+      "en": "swot",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Es un empollón, siempre saca dieces.",
+        "en": "He’s a swot, he always gets top marks."
+      }
+    }
+  ]
+}

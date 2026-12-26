@@ -1,0 +1,149 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v32-medios",
+  "title": {
+    "es": "Radio y prensa",
+    "en": "Radio and press"
+  },
+  "place": "galeria",
+  "speaker": "ines",
+  "after": "z4.q5-andes",
+  "words": [
+    {
+      "slug": "retransmitir",
+      "es": "retransmitir",
+      "en": "to broadcast live",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "La tele retransmite el partido a las nueve.",
+        "en": "TV is showing the match live at nine."
+      },
+      "gap": "retransmite"
+    },
+    {
+      "slug": "la-prensa-rosa",
+      "es": "la prensa rosa",
+      "en": "gossip press",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi tía lee la prensa rosa en la peluquería.",
+        "en": "My aunt reads the gossip magazines at the hairdresser’s."
+      },
+      "gap": "prensa rosa"
+    },
+    {
+      "slug": "el-spoiler",
+      "es": "el spoiler",
+      "en": "spoiler",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¡Nada de spoilers, que no la he visto!",
+        "en": "No spoilers, I haven’t seen it!"
+      },
+      "gap": "spoilers"
+    },
+    {
+      "slug": "el-tertuliano",
+      "es": "el tertuliano",
+      "en": "TV pundit",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los tertulianos opinan de todo.",
+        "en": "The pundits have an opinion on everything."
+      },
+      "gap": "tertulianos"
+    },
+    {
+      "slug": "el-columnista",
+      "es": "el columnista",
+      "en": "columnist",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me gusta mucho ese columnista de El País.",
+        "en": "I really like that columnist in El País."
+      }
+    },
+    {
+      "slug": "la-cadena-de-radio",
+      "es": "la cadena de radio",
+      "en": "radio station",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Trabaja en una cadena de radio local.",
+        "en": "She works at a local radio station."
+      }
+    },
+    {
+      "slug": "el-telespectador",
+      "es": "el telespectador",
+      "en": "TV viewer",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Millones de telespectadores vieron la final.",
+        "en": "Millions of viewers watched the final."
+      },
+      "gap": "telespectadores"
+    },
+    {
+      "slug": "la-publicacion",
+      "es": "la publicación",
+      "en": "post (online)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Su última publicación tiene mil \"me gusta\".",
+        "en": "Her last post has a thousand likes."
+      }
+    },
+    {
+      "slug": "la-exclusiva",
+      "es": "la exclusiva",
+      "en": "exclusive (story)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La revista tiene la exclusiva de la boda.",
+        "en": "The magazine has the exclusive on the wedding."
+      }
+    },
+    {
+      "slug": "dar-una-noticia",
+      "es": "dar una noticia",
+      "en": "to break the news",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tengo que darte una noticia importante.",
+        "en": "I have to tell you some important news."
+      },
+      "gap": "darte una noticia"
+    },
+    {
+      "slug": "la-tirada",
+      "es": "la tirada",
+      "en": "print run",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El periódico tiene una tirada de cien mil ejemplares.",
+        "en": "The paper has a print run of a hundred thousand copies."
+      }
+    },
+    {
+      "slug": "estar-en-boca-de-todos",
+      "es": "estar en boca de todos",
+      "en": "to be the talk of the town",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Esa serie está en boca de todos.",
+        "en": "That series is the talk of the town."
+      },
+      "gap": "está en boca de todos"
+    }
+  ]
+}

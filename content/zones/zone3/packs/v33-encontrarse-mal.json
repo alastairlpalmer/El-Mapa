@@ -1,0 +1,145 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v33-encontrarse-mal",
+  "title": {
+    "es": "Encontrarse mal",
+    "en": "Feeling ill"
+  },
+  "place": "juderia",
+  "speaker": "sara",
+  "after": "z3.q3-gente",
+  "words": [
+    {
+      "slug": "la-mascarilla",
+      "es": "la mascarilla",
+      "en": "face mask",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Si estás resfriado, ponte la mascarilla.",
+        "en": "If you have a cold, put your mask on."
+      }
+    },
+    {
+      "slug": "el-dolor-de-garganta",
+      "es": "el dolor de garganta",
+      "en": "sore throat",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo dolor de garganta desde ayer.",
+        "en": "I’ve had a sore throat since yesterday."
+      },
+      "gap": "dolor de garganta"
+    },
+    {
+      "slug": "resfriarse",
+      "es": "resfriarse",
+      "en": "to catch a cold",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me he resfriado en el autobús.",
+        "en": "I’ve caught a cold on the bus."
+      },
+      "gap": "resfriado"
+    },
+    {
+      "slug": "el-ibuprofeno",
+      "es": "el ibuprofeno",
+      "en": "ibuprofen",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tómate un ibuprofeno y descansa.",
+        "en": "Take an ibuprofen and rest."
+      }
+    },
+    {
+      "slug": "hacerse-dano",
+      "es": "hacerse daño",
+      "en": "to hurt oneself",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me he hecho daño en la rodilla.",
+        "en": "I’ve hurt my knee."
+      },
+      "gap": "hecho daño"
+    },
+    {
+      "slug": "pedir-cita",
+      "es": "pedir cita",
+      "en": "to ask for an appointment",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tengo que pedir cita con el médico.",
+        "en": "I have to make an appointment with the doctor."
+      }
+    },
+    {
+      "slug": "alergico",
+      "es": "alérgico",
+      "en": "allergic",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Soy alérgica a los gatos.",
+        "en": "I’m allergic to cats."
+      },
+      "gap": "alérgica"
+    },
+    {
+      "slug": "el-paracetamol",
+      "es": "el paracetamol",
+      "en": "paracetamol",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Para la fiebre, mejor un paracetamol.",
+        "en": "For the fever, a paracetamol is better."
+      }
+    },
+    {
+      "slug": "el-estres",
+      "es": "el estrés",
+      "en": "stress",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El estrés me quita el sueño.",
+        "en": "Stress keeps me awake."
+      }
+    },
+    {
+      "slug": "coger-frio",
+      "es": "coger frío",
+      "en": "to catch a chill",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Abrígate, que vas a coger frío.",
+        "en": "Wrap up, you’ll catch a chill."
+      }
+    },
+    {
+      "slug": "el-analisis",
+      "es": "el análisis",
+      "en": "medical test",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mañana me hacen un análisis en ayunas.",
+        "en": "Tomorrow I’m having a test before breakfast."
+      },
+      "gap": "análisis"
+    },
+    {
+      "slug": "la-radiografia",
+      "es": "la radiografía",
+      "en": "X-ray",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me han hecho una radiografía del pie.",
+        "en": "They’ve X-rayed my foot."
+      }
+    }
+  ]
+}

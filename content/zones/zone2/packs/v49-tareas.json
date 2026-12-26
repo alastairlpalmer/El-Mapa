@@ -1,0 +1,133 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v49-tareas",
+  "title": {
+    "es": "Las tareas de casa",
+    "en": "Housework"
+  },
+  "place": "roncesvalles",
+  "speaker": "maite",
+  "after": "z2.q1-etapa",
+  "words": [
+    {
+      "slug": "las-tareas-de-casa",
+      "es": "las tareas de casa",
+      "en": "housework",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En casa compartimos las tareas de casa.",
+        "en": "At home we share the housework."
+      }
+    },
+    {
+      "slug": "la-ropa-sucia",
+      "es": "la ropa sucia",
+      "en": "dirty clothes",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pon la ropa sucia en esta bolsa.",
+        "en": "Put the dirty clothes in this bag."
+      }
+    },
+    {
+      "slug": "la-ropa-limpia",
+      "es": "la ropa limpia",
+      "en": "clean clothes",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La ropa limpia está encima de la cama.",
+        "en": "The clean clothes are on the bed."
+      }
+    },
+    {
+      "slug": "doblar-la-ropa",
+      "es": "doblar la ropa",
+      "en": "to fold the clothes",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi hijo me ayuda a doblar la ropa.",
+        "en": "My son helps me fold the clothes."
+      }
+    },
+    {
+      "slug": "la-plancha",
+      "es": "la plancha",
+      "en": "iron (for clothes)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¡Cuidado, la plancha está muy caliente!",
+        "en": "Careful, the iron is very hot!"
+      }
+    },
+    {
+      "slug": "la-percha",
+      "es": "la percha",
+      "en": "coat hanger",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Cuelga la chaqueta en una percha.",
+        "en": "Hang the jacket on a hanger."
+      }
+    },
+    {
+      "slug": "la-pinza",
+      "es": "la pinza",
+      "en": "clothes peg",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Necesito más pinzas para la ropa.",
+        "en": "I need more clothes pegs."
+      },
+      "gap": "pinzas"
+    },
+    {
+      "slug": "quitar-el-polvo",
+      "es": "quitar el polvo",
+      "en": "to dust",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Los sábados quito el polvo en casa.",
+        "en": "On Saturdays I dust at home."
+      },
+      "gap": "quito el polvo"
+    },
+    {
+      "slug": "pasar-la-aspiradora",
+      "es": "pasar la aspiradora",
+      "en": "to vacuum",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Paso la aspiradora todos los días.",
+        "en": "I vacuum every day."
+      },
+      "gap": "Paso la aspiradora"
+    },
+    {
+      "slug": "quitar-la-mesa",
+      "es": "quitar la mesa",
+      "en": "to clear the table",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Me ayudas a quitar la mesa?",
+        "en": "Can you help me clear the table?"
+      }
+    },
+    {
+      "slug": "el-detergente",
+      "es": "el detergente",
+      "en": "washing powder",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No queda detergente para la lavadora.",
+        "en": "There’s no washing powder left for the machine."
+      }
+    }
+  ]
+}

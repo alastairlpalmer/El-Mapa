@@ -1,0 +1,160 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v46-animales",
+  "title": {
+    "es": "Animales",
+    "en": "Animals"
+  },
+  "place": "casa-carmen",
+  "speaker": "lucia",
+  "after": "z1.q1-plaza",
+  "words": [
+    {
+      "slug": "el-pez",
+      "es": "el pez",
+      "en": "fish (live)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo un pez rojo en casa.",
+        "en": "I have a goldfish at home."
+      }
+    },
+    {
+      "slug": "el-conejo",
+      "es": "el conejo",
+      "en": "rabbit",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lucía tiene un conejo blanco.",
+        "en": "Lucía has a white rabbit."
+      }
+    },
+    {
+      "slug": "el-pato",
+      "es": "el pato",
+      "en": "duck",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay patos en el río.",
+        "en": "There are ducks in the river."
+      },
+      "gap": "patos"
+    },
+    {
+      "slug": "la-mosca",
+      "es": "la mosca",
+      "en": "fly (insect)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay una mosca en mi sopa.",
+        "en": "There’s a fly in my soup."
+      }
+    },
+    {
+      "slug": "la-abeja",
+      "es": "la abeja",
+      "en": "bee",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No tengas miedo de la abeja.",
+        "en": "Don’t be afraid of the bee."
+      }
+    },
+    {
+      "slug": "la-arana",
+      "es": "la araña",
+      "en": "spider",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay una araña en el techo.",
+        "en": "There’s a spider on the ceiling."
+      }
+    },
+    {
+      "slug": "la-hormiga",
+      "es": "la hormiga",
+      "en": "ant",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay hormigas en la mesa.",
+        "en": "There are ants on the table."
+      },
+      "gap": "hormigas"
+    },
+    {
+      "slug": "la-mariposa",
+      "es": "la mariposa",
+      "en": "butterfly",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¡Mira, una mariposa amarilla!",
+        "en": "Look, a yellow butterfly!"
+      }
+    },
+    {
+      "slug": "el-leon",
+      "es": "el león",
+      "en": "lion",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El león es el rey de los animales.",
+        "en": "The lion is the king of the animals."
+      }
+    },
+    {
+      "slug": "el-oso",
+      "es": "el oso",
+      "en": "bear",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi hermano tiene un oso de peluche.",
+        "en": "My brother has a teddy bear."
+      }
+    },
+    {
+      "slug": "el-mono",
+      "es": "el mono",
+      "en": "monkey",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lucía quiere ver los monos.",
+        "en": "Lucía wants to see the monkeys."
+      },
+      "gap": "monos"
+    },
+    {
+      "slug": "la-serpiente",
+      "es": "la serpiente",
+      "en": "snake",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo miedo de las serpientes.",
+        "en": "I’m afraid of snakes."
+      },
+      "gap": "serpientes"
+    },
+    {
+      "slug": "la-mascota",
+      "es": "la mascota",
+      "en": "pet",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Tienes mascota?",
+        "en": "Do you have a pet?"
+      }
+    }
+  ]
+}

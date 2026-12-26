@@ -1,0 +1,144 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v47-sentimientos",
+  "title": {
+    "es": "Cómo me siento",
+    "en": "How I feel"
+  },
+  "place": "roncesvalles",
+  "speaker": "maite",
+  "after": "z2.q3-tiempo",
+  "words": [
+    {
+      "slug": "la-verguenza",
+      "es": "la vergüenza",
+      "en": "embarrassment; shame",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me da vergüenza hablar en público.",
+        "en": "I’m embarrassed to speak in public."
+      }
+    },
+    {
+      "slug": "los-nervios",
+      "es": "los nervios",
+      "en": "nerves",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Antes de un examen tengo nervios.",
+        "en": "I get nervous before an exam."
+      }
+    },
+    {
+      "slug": "el-enfado",
+      "es": "el enfado",
+      "en": "anger, annoyance",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ya se me ha pasado el enfado.",
+        "en": "I’m not angry any more."
+      }
+    },
+    {
+      "slug": "la-sonrisa",
+      "es": "la sonrisa",
+      "en": "smile",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Maite tiene una sonrisa muy bonita.",
+        "en": "Maite has a very nice smile."
+      }
+    },
+    {
+      "slug": "estar-de-buenas",
+      "es": "estar de buenas",
+      "en": "to be in a cheerful mood",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Hoy el jefe está de buenas.",
+        "en": "The boss is in a cheerful mood today."
+      },
+      "gap": "está de buenas"
+    },
+    {
+      "slug": "estar-de-malas",
+      "es": "estar de malas",
+      "en": "to be grumpy (today)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No le hables, hoy está de malas.",
+        "en": "Don’t talk to him, he’s grumpy today."
+      },
+      "gap": "está de malas"
+    },
+    {
+      "slug": "ponerse-triste",
+      "es": "ponerse triste",
+      "en": "to get sad",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me pongo triste cuando me despido de alguien.",
+        "en": "I get sad when I say goodbye to someone."
+      },
+      "gap": "pongo triste"
+    },
+    {
+      "slug": "ponerse-contento",
+      "es": "ponerse contento",
+      "en": "to be pleased",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi madre se pone contenta cuando la llamo.",
+        "en": "My mother is pleased when I call her."
+      },
+      "gap": "pone contenta"
+    },
+    {
+      "slug": "estar-agotado",
+      "es": "estar agotado",
+      "en": "to be exhausted",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Después de treinta kilómetros estoy agotado.",
+        "en": "After thirty kilometres I’m exhausted."
+      },
+      "gap": "estoy agotado"
+    },
+    {
+      "slug": "tener-buena-cara",
+      "es": "tener buena cara",
+      "en": "to look well",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Hoy tienes muy buena cara.",
+        "en": "You look really well today."
+      },
+      "gap": "buena cara"
+    },
+    {
+      "slug": "animado",
+      "es": "animado",
+      "en": "in good spirits",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Iker está muy animado esta mañana.",
+        "en": "Iker is in very good spirits this morning."
+      }
+    },
+    {
+      "slug": "estar-fatal",
+      "es": "estar fatal",
+      "en": "to feel awful",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Estoy fatal, no he dormido nada.",
+        "en": "I feel awful, I haven’t slept at all."
+      },
+      "gap": "Estoy fatal"
+    }
+  ]
+}

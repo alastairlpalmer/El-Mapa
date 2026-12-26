@@ -1,0 +1,159 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v21-fauna-humana",
+  "title": {
+    "es": "Fauna humana",
+    "en": "The human zoo"
+  },
+  "place": "cafe",
+  "speaker": "pepa",
+  "after": "z7.boss-pepa",
+  "words": [
+    {
+      "slug": "el-sabelotodo",
+      "es": "el sabelotodo",
+      "en": "know-it-all",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No soporto a los sabelotodos.",
+        "en": "I can't stand know-it-alls."
+      },
+      "gap": "sabelotodos"
+    },
+    {
+      "slug": "el-pringado",
+      "es": "el pringado",
+      "en": "mug (sucker)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Siempre me toca a mí: soy el pringado del grupo.",
+        "en": "It's always me: I'm the mug of the group."
+      }
+    },
+    {
+      "slug": "el-cenizo",
+      "es": "el cenizo",
+      "en": "doom-monger",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No seas cenizo, que todo va a salir bien.",
+        "en": "Don't be a doom-monger, everything will be fine."
+      }
+    },
+    {
+      "slug": "el-agonias",
+      "es": "el agonías",
+      "en": "worrier",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi padre es un agonías: siempre piensa lo peor.",
+        "en": "My father is a worrier: he always thinks the worst."
+      }
+    },
+    {
+      "slug": "el-pelmazo",
+      "es": "el pelmazo",
+      "en": "crashing bore",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El vecino es un pelmazo; habla sin parar.",
+        "en": "The neighbour is a crashing bore; he never stops talking."
+      }
+    },
+    {
+      "slug": "el-vividor",
+      "es": "el vividor",
+      "en": "freeloader (bon vivant)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Es un vividor: nunca ha trabajado.",
+        "en": "He's a freeloader: he's never worked."
+      }
+    },
+    {
+      "slug": "el-trepa",
+      "es": "el trepa",
+      "en": "social climber (careerist)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En la oficina todos saben que es un trepa.",
+        "en": "At the office everyone knows he's a climber."
+      }
+    },
+    {
+      "slug": "el-chupoptero",
+      "es": "el chupóptero",
+      "en": "leech (parasite)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ese chupóptero vive del dinero de sus padres.",
+        "en": "That leech lives off his parents' money."
+      }
+    },
+    {
+      "slug": "el-bocazas",
+      "es": "el bocazas",
+      "en": "bigmouth",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No se lo cuentes, que es un bocazas.",
+        "en": "Don't tell him, he's a bigmouth."
+      }
+    },
+    {
+      "slug": "el-manitas",
+      "es": "el manitas",
+      "en": "handyman (good with hands)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi abuela es una manitas: lo arregla todo.",
+        "en": "My grandmother is very handy: she fixes everything."
+      },
+      "gap": "manitas"
+    },
+    {
+      "slug": "el-mandamas",
+      "es": "el mandamás",
+      "en": "top dog (big boss)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Quién es el mandamás aquí?",
+        "en": "Who's the top dog here?"
+      }
+    },
+    {
+      "slug": "el-nino-de-papa",
+      "es": "el niño de papá",
+      "en": "daddy's boy",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Es un niño de papá; nunca le ha faltado de nada.",
+        "en": "He's a daddy's boy; he's never gone without anything."
+      }
+    },
+    {
+      "slug": "el-metomentodo",
+      "es": "el metomentodo",
+      "en": "busybody",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La vecina es una metomentodo.",
+        "en": "The neighbour is a busybody."
+      },
+      "gap": "metomentodo"
+    }
+  ]
+}

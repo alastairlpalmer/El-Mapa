@@ -1,0 +1,145 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v28-sentimientos",
+  "title": {
+    "es": "Sentimientos",
+    "en": "Feelings"
+  },
+  "place": "calzada",
+  "speaker": "citlali",
+  "after": "z4.q4-deseo",
+  "words": [
+    {
+      "slug": "la-nostalgia",
+      "es": "la nostalgia",
+      "en": "nostalgia",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esta canción me da nostalgia.",
+        "en": "This song makes me nostalgic."
+      }
+    },
+    {
+      "slug": "la-envidia",
+      "es": "la envidia",
+      "en": "envy",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Le tiene envidia a su hermana.",
+        "en": "She’s jealous of her sister."
+      }
+    },
+    {
+      "slug": "envidiar",
+      "es": "envidiar",
+      "en": "to envy",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Te envidio, yo también quiero ir a Italia.",
+        "en": "I envy you, I want to go to Italy too."
+      },
+      "gap": "envidio"
+    },
+    {
+      "slug": "guardar-rencor",
+      "es": "guardar rencor",
+      "en": "to hold a grudge",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No le guardo rencor, ya pasó.",
+        "en": "I don’t hold a grudge against him, it’s over."
+      },
+      "gap": "guardo rencor"
+    },
+    {
+      "slug": "la-frustracion",
+      "es": "la frustración",
+      "en": "frustration",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Entiendo tu frustración.",
+        "en": "I understand your frustration."
+      }
+    },
+    {
+      "slug": "la-paciencia",
+      "es": "la paciencia",
+      "en": "patience",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay que tener paciencia con los niños.",
+        "en": "You have to be patient with children."
+      }
+    },
+    {
+      "slug": "la-gratitud",
+      "es": "la gratitud",
+      "en": "gratitude",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Te escribo para mostrarte mi gratitud.",
+        "en": "I’m writing to show you my gratitude."
+      }
+    },
+    {
+      "slug": "la-soledad",
+      "es": "la soledad",
+      "en": "loneliness",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Muchos mayores sufren la soledad.",
+        "en": "Many old people suffer from loneliness."
+      }
+    },
+    {
+      "slug": "sentirse-solo",
+      "es": "sentirse solo",
+      "en": "to feel lonely",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Desde que se fue, me siento sola.",
+        "en": "Since she left, I feel lonely."
+      },
+      "gap": "me siento sola"
+    },
+    {
+      "slug": "el-orgullo",
+      "es": "el orgullo",
+      "en": "pride",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Es un orgullo trabajar contigo.",
+        "en": "It’s an honour to work with you."
+      }
+    },
+    {
+      "slug": "la-ternura",
+      "es": "la ternura",
+      "en": "tenderness",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mira a su hijo con mucha ternura.",
+        "en": "She looks at her son with great tenderness."
+      }
+    },
+    {
+      "slug": "tomarse-a-mal",
+      "es": "tomarse a mal",
+      "en": "to take badly",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No te lo tomes a mal, es una broma.",
+        "en": "Don’t take it badly, it’s a joke."
+      },
+      "gap": "tomes a mal"
+    }
+  ]
+}

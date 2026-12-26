@@ -1,0 +1,160 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v59-contar",
+  "title": {
+    "es": "Contar cosas",
+    "en": "Telling a story"
+  },
+  "place": "cebreiro",
+  "speaker": "martin",
+  "after": "z2.q6-ayer",
+  "words": [
+    {
+      "slug": "sabes-que",
+      "es": "¿sabes qué?",
+      "en": "guess what?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Sabes qué? Hoy he visto a tu hermano.",
+        "en": "Guess what? I saw your brother today."
+      },
+      "gap": "sabes qué"
+    },
+    {
+      "slug": "la-broma",
+      "es": "la broma",
+      "en": "joke (trick)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No te enfades, es una broma.",
+        "en": "Don’t get angry, it’s a joke."
+      }
+    },
+    {
+      "slug": "gastar-una-broma",
+      "es": "gastar una broma",
+      "en": "to play a joke (on someone)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mis amigos me gastaron una broma.",
+        "en": "My friends played a joke on me."
+      },
+      "gap": "gastaron una broma"
+    },
+    {
+      "slug": "contar-un-chiste",
+      "es": "contar un chiste",
+      "en": "to tell a joke",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi abuelo siempre cuenta un chiste en la cena.",
+        "en": "My grandfather always tells a joke at dinner."
+      },
+      "gap": "cuenta un chiste"
+    },
+    {
+      "slug": "ya-me-imagino",
+      "es": "ya me imagino",
+      "en": "I can imagine",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—Fue un día horrible. —Ya me imagino.",
+        "en": "—It was an awful day. —I can imagine."
+      }
+    },
+    {
+      "slug": "a-la-manana-siguiente",
+      "es": "a la mañana siguiente",
+      "en": "the next morning",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A la mañana siguiente seguimos el Camino.",
+        "en": "The next morning we carried on along the Camino."
+      }
+    },
+    {
+      "slug": "la-noche-anterior",
+      "es": "la noche anterior",
+      "en": "the night before",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "La noche anterior no dormí nada.",
+        "en": "The night before I didn’t sleep at all."
+      },
+      "gap": "la noche anterior"
+    },
+    {
+      "slug": "el-dia-anterior",
+      "es": "el día anterior",
+      "en": "the day before",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El día anterior llovió muchísimo.",
+        "en": "The day before it rained a lot."
+      },
+      "gap": "el día anterior"
+    },
+    {
+      "slug": "ayer-mismo",
+      "es": "ayer mismo",
+      "en": "only yesterday",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ayer mismo hablé con mi madre.",
+        "en": "I spoke to my mother only yesterday."
+      }
+    },
+    {
+      "slug": "te-imaginas",
+      "es": "¿te imaginas?",
+      "en": "can you imagine?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Te imaginas vivir aquí en 1211?",
+        "en": "Can you imagine living here in 1211?"
+      },
+      "gap": "te imaginas"
+    },
+    {
+      "slug": "justo",
+      "es": "justo",
+      "en": "just (exactly)",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Justo ahora te iba a llamar.",
+        "en": "I was just about to call you."
+      }
+    },
+    {
+      "slug": "a-solas",
+      "es": "a solas",
+      "en": "alone, in private",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Quiero hablar contigo a solas.",
+        "en": "I want to talk to you in private."
+      }
+    },
+    {
+      "slug": "lo-mejor",
+      "es": "lo mejor",
+      "en": "the best thing",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo mejor del Camino es la gente.",
+        "en": "The best thing about the Camino is the people."
+      }
+    },
+    {
+      "slug": "lo-peor",
+      "es": "lo peor",
+      "en": "the worst thing",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo peor del viaje fue la lluvia.",
+        "en": "The worst thing about the trip was the rain."
+      }
+    }
+  ]
+}

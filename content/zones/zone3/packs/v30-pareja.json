@@ -1,0 +1,146 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v30-pareja",
+  "title": {
+    "es": "La pareja",
+    "en": "Couples"
+  },
+  "place": "juderia",
+  "speaker": "sara",
+  "after": "z3.q3-gente",
+  "words": [
+    {
+      "slug": "la-pareja",
+      "es": "la pareja",
+      "en": "partner (couple)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Vivo con mi pareja en un piso pequeño.",
+        "en": "I live with my partner in a small flat."
+      }
+    },
+    {
+      "slug": "salir-con",
+      "es": "salir con",
+      "en": "to go out with",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi hermana sale con un chico de Bilbao.",
+        "en": "My sister is going out with a guy from Bilbao."
+      },
+      "gap": "sale con"
+    },
+    {
+      "slug": "cortar-con",
+      "es": "cortar con",
+      "en": "to split up with",
+      "partOfSpeech": "verb",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Ha cortado con su novio después de tres años.",
+        "en": "She’s split up with her boyfriend after three years."
+      },
+      "gap": "cortado con"
+    },
+    {
+      "slug": "separarse",
+      "es": "separarse",
+      "en": "to separate",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mis padres se separaron cuando yo era pequeño.",
+        "en": "My parents separated when I was little."
+      },
+      "gap": "separaron"
+    },
+    {
+      "slug": "el-divorcio",
+      "es": "el divorcio",
+      "en": "divorce",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El divorcio fue muy difícil para todos.",
+        "en": "The divorce was very hard for everyone."
+      }
+    },
+    {
+      "slug": "el-matrimonio",
+      "es": "el matrimonio",
+      "en": "marriage",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Llevan cuarenta años de matrimonio.",
+        "en": "They’ve been married for forty years."
+      }
+    },
+    {
+      "slug": "pelearse",
+      "es": "pelearse",
+      "en": "to fight (argue)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mis hermanos se pelean por todo.",
+        "en": "My brothers fight about everything."
+      },
+      "gap": "pelean"
+    },
+    {
+      "slug": "discutir",
+      "es": "discutir",
+      "en": "to argue",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No quiero discutir contigo.",
+        "en": "I don’t want to argue with you."
+      }
+    },
+    {
+      "slug": "estar-pillado",
+      "es": "estar pillado",
+      "en": "to be smitten",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Está muy pillado por ella.",
+        "en": "He’s really smitten with her."
+      },
+      "gap": "pillado"
+    },
+    {
+      "slug": "estar-enamorado",
+      "es": "estar enamorado",
+      "en": "to be in love",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Está enamorado de su vecina.",
+        "en": "He’s in love with his neighbour."
+      },
+      "gap": "Está enamorado"
+    },
+    {
+      "slug": "la-primera-cita",
+      "es": "la primera cita",
+      "en": "first date",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En la primera cita fuimos al cine.",
+        "en": "On our first date we went to the cinema."
+      }
+    },
+    {
+      "slug": "hacer-buena-pareja",
+      "es": "hacer buena pareja",
+      "en": "to make a good couple",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hacéis muy buena pareja.",
+        "en": "You make a really good couple."
+      },
+      "gap": "Hacéis muy buena pareja"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v21-sentimientos-hondos",
+  "title": {
+    "es": "Sentimientos hondos",
+    "en": "Deep feelings"
+  },
+  "place": "archivo",
+  "speaker": "rosa",
+  "after": "z6.q4-si",
+  "words": [
+    {
+      "slug": "la-anoranza",
+      "es": "la añoranza",
+      "en": "longing",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Siento añoranza de los veranos en el pueblo.",
+        "en": "I long for the summers in the village."
+      }
+    },
+    {
+      "slug": "el-rencor",
+      "es": "el rencor",
+      "en": "grudge",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No le guardo rencor; ya pasó.",
+        "en": "I don't hold a grudge against him; it's over."
+      }
+    },
+    {
+      "slug": "la-resignacion",
+      "es": "la resignación",
+      "en": "resigned acceptance",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Aceptó la noticia con resignación.",
+        "en": "She accepted the news with resignation."
+      }
+    },
+    {
+      "slug": "el-desconcierto",
+      "es": "el desconcierto",
+      "en": "bewilderment",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Su respuesta causó desconcierto en la sala.",
+        "en": "His answer caused bewilderment in the room."
+      }
+    },
+    {
+      "slug": "la-impotencia",
+      "es": "la impotencia",
+      "en": "helplessness",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Sentí mucha impotencia al no poder ayudarla.",
+        "en": "I felt very helpless at not being able to help her."
+      }
+    },
+    {
+      "slug": "el-agobio",
+      "es": "el agobio",
+      "en": "overwhelmed feeling",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¡Qué agobio! Tengo mil cosas que hacer.",
+        "en": "I feel so overwhelmed! I have a thousand things to do."
+      }
+    },
+    {
+      "slug": "la-complicidad",
+      "es": "la complicidad",
+      "en": "rapport (closeness)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Entre las dos hermanas hay mucha complicidad.",
+        "en": "There's a strong bond between the two sisters."
+      }
+    },
+    {
+      "slug": "el-despecho",
+      "es": "el despecho",
+      "en": "spite",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lo hizo por despecho, no por amor.",
+        "en": "He did it out of spite, not out of love."
+      }
+    },
+    {
+      "slug": "sentirse-fuera-de-lugar",
+      "es": "sentirse fuera de lugar",
+      "en": "to feel out of place",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En aquella fiesta me sentí fuera de lugar.",
+        "en": "At that party I felt out of place."
+      },
+      "gap": "sentí fuera de lugar"
+    },
+    {
+      "slug": "sentirse-arropado",
+      "es": "sentirse arropado",
+      "en": "to feel supported",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Con mi familia cerca, me siento arropada.",
+        "en": "With my family nearby, I feel supported."
+      },
+      "gap": "siento arropada"
+    },
+    {
+      "slug": "tener-el-corazon-en-un-puno",
+      "es": "tener el corazón en un puño",
+      "en": "to have one's heart in one's mouth",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hasta que llamó, tuve el corazón en un puño.",
+        "en": "Until she called, my heart was in my mouth."
+      },
+      "gap": "tuve el corazón en un puño"
+    },
+    {
+      "slug": "no-caber-en-si-de-alegria",
+      "es": "no caber en sí de alegría",
+      "en": "to be overjoyed",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Cuando aprobó, no cabía en sí de alegría.",
+        "en": "When she passed, she was overjoyed."
+      },
+      "gap": "no cabía en sí de alegría"
+    },
+    {
+      "slug": "venirse-abajo",
+      "es": "venirse abajo",
+      "en": "to fall apart (emotionally)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Al oír la noticia, se vino abajo.",
+        "en": "On hearing the news, he fell apart."
+      },
+      "gap": "vino abajo"
+    },
+    {
+      "slug": "tener-mala-conciencia",
+      "es": "tener mala conciencia",
+      "en": "to have a guilty conscience",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tengo mala conciencia por no haber ido a verla.",
+        "en": "I have a guilty conscience about not visiting her."
+      },
+      "gap": "Tengo mala conciencia"
+    }
+  ]
+}

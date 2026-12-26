@@ -1,0 +1,123 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v63-comer-dormir-moverse",
+  "title": {
+    "es": "Comer, dormir, moverse",
+    "en": "Eat, sleep, move"
+  },
+  "place": "meseta",
+  "speaker": "andres",
+  "after": "z2.q4-pie",
+  "words": [
+    {
+      "slug": "comerse",
+      "es": "comerse",
+      "en": "to eat up (all of it)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Txuri se ha comido mi bocadillo.",
+        "en": "Txuri has eaten my sandwich."
+      },
+      "gap": "comido"
+    },
+    {
+      "slug": "beberse",
+      "es": "beberse",
+      "en": "to drink up",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me he bebido toda el agua.",
+        "en": "I’ve drunk all the water."
+      },
+      "gap": "bebido"
+    },
+    {
+      "slug": "tomarse",
+      "es": "tomarse",
+      "en": "to have (a drink, a pill)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Tómate un café, te vas a sentir mejor.",
+        "en": "Have a coffee, you’ll feel better."
+      },
+      "gap": "Tómate"
+    },
+    {
+      "slug": "darse-un-bano",
+      "es": "darse un baño",
+      "en": "to have a swim; to have a bath",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Nos damos un baño en el río?",
+        "en": "Shall we have a swim in the river?"
+      },
+      "gap": "damos un baño"
+    },
+    {
+      "slug": "sudar",
+      "es": "sudar",
+      "en": "to sweat",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Con este calor sudo mucho.",
+        "en": "In this heat I sweat a lot."
+      },
+      "gap": "sudo"
+    },
+    {
+      "slug": "jugar-al-futbol",
+      "es": "jugar al fútbol",
+      "en": "to play football",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Los niños juegan al fútbol en la plaza.",
+        "en": "The children play football in the square."
+      },
+      "gap": "juegan al fútbol"
+    },
+    {
+      "slug": "hacer-yoga",
+      "es": "hacer yoga",
+      "en": "to do yoga",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Hago yoga dos veces por semana.",
+        "en": "I do yoga twice a week."
+      },
+      "gap": "Hago yoga"
+    },
+    {
+      "slug": "el-ejercicio",
+      "es": "el ejercicio",
+      "en": "exercise",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El médico dice que necesito más ejercicio.",
+        "en": "The doctor says I need more exercise."
+      }
+    },
+    {
+      "slug": "acostarse-tarde",
+      "es": "acostarse tarde",
+      "en": "to go to bed late",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Los sábados me acuesto tarde.",
+        "en": "On Saturdays I go to bed late."
+      },
+      "gap": "acuesto tarde"
+    },
+    {
+      "slug": "quedarse-con-hambre",
+      "es": "quedarse con hambre",
+      "en": "to still be hungry",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Con un bocadillo me quedo con hambre.",
+        "en": "With one sandwich I’m still hungry."
+      },
+      "gap": "quedo con hambre"
+    }
+  ]
+}

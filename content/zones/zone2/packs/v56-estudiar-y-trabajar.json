@@ -1,0 +1,159 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v56-estudiar-y-trabajar",
+  "title": {
+    "es": "Estudiar y trabajar",
+    "en": "Study and work"
+  },
+  "place": "santiago",
+  "speaker": "ines",
+  "after": "z2.q5-plan",
+  "words": [
+    {
+      "slug": "la-goma",
+      "es": "la goma",
+      "en": "rubber (for pencil)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Me dejas una goma?",
+        "en": "Can you lend me a rubber?"
+      }
+    },
+    {
+      "slug": "el-error",
+      "es": "el error",
+      "en": "mistake",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo tres errores en el examen.",
+        "en": "I’ve got three mistakes in the exam."
+      },
+      "gap": "errores"
+    },
+    {
+      "slug": "la-falta",
+      "es": "la falta",
+      "en": "spelling mistake",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tu carta tiene muchas faltas.",
+        "en": "Your letter has a lot of spelling mistakes."
+      },
+      "gap": "faltas"
+    },
+    {
+      "slug": "hacer-un-examen",
+      "es": "hacer un examen",
+      "en": "to take an exam",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mañana hago un examen de historia.",
+        "en": "Tomorrow I’m taking a history exam."
+      },
+      "gap": "hago un examen"
+    },
+    {
+      "slug": "la-clase-particular",
+      "es": "la clase particular",
+      "en": "private lesson",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo clases particulares de matemáticas.",
+        "en": "I have private maths lessons."
+      },
+      "gap": "clases particulares"
+    },
+    {
+      "slug": "el-estuche",
+      "es": "el estuche",
+      "en": "pencil case",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mis lápices están en el estuche.",
+        "en": "My pencils are in the pencil case."
+      }
+    },
+    {
+      "slug": "el-aula",
+      "es": "el aula",
+      "en": "classroom",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "Feminine, but it uses \"el\": el aula, las aulas.",
+      "example": {
+        "es": "El aula de inglés está en el primer piso.",
+        "en": "The English classroom is on the first floor."
+      }
+    },
+    {
+      "slug": "aprender-de-memoria",
+      "es": "aprender de memoria",
+      "en": "to learn by heart",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Tengo que aprender el poema de memoria.",
+        "en": "I have to learn the poem by heart."
+      },
+      "gap": "de memoria"
+    },
+    {
+      "slug": "se-puede",
+      "es": "¿se puede?",
+      "en": "may I come in?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Se puede? Perdón por llegar tarde.",
+        "en": "May I come in? Sorry I’m late."
+      },
+      "gap": "se puede"
+    },
+    {
+      "slug": "ganar-dinero",
+      "es": "ganar dinero",
+      "en": "to earn money",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "En verano gano dinero en un bar.",
+        "en": "In summer I earn money in a bar."
+      },
+      "gap": "gano dinero"
+    },
+    {
+      "slug": "hacer-horas-extra",
+      "es": "hacer horas extra",
+      "en": "to work overtime",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Esta semana hago horas extra.",
+        "en": "This week I’m working overtime."
+      },
+      "gap": "hago horas extra"
+    },
+    {
+      "slug": "el-horario-de-trabajo",
+      "es": "el horario de trabajo",
+      "en": "working hours",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi horario de trabajo es de nueve a cinco.",
+        "en": "My working hours are nine to five."
+      }
+    },
+    {
+      "slug": "imprimir",
+      "es": "imprimir",
+      "en": "to print",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Puedes imprimir el billete?",
+        "en": "Can you print the ticket?"
+      }
+    }
+  ]
+}

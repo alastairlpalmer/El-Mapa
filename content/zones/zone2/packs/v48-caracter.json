@@ -1,0 +1,135 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v48-caracter",
+  "title": {
+    "es": "¿Qué carácter tiene?",
+    "en": "Personality"
+  },
+  "place": "meseta",
+  "speaker": "andres",
+  "after": "z2.q3-tiempo",
+  "words": [
+    {
+      "slug": "carinoso",
+      "es": "cariñoso",
+      "en": "affectionate",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Mi abuela es muy cariñosa.",
+        "en": "My grandmother is very affectionate."
+      },
+      "gap": "cariñosa"
+    },
+    {
+      "slug": "puntual",
+      "es": "puntual",
+      "en": "punctual",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Andrés es muy puntual, siempre llega a las ocho.",
+        "en": "Andrés is very punctual, he always arrives at eight."
+      }
+    },
+    {
+      "slug": "mentiroso",
+      "es": "mentiroso",
+      "en": "liar",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "No te creo, eres un mentiroso.",
+        "en": "I don’t believe you, you’re a liar."
+      }
+    },
+    {
+      "slug": "callado",
+      "es": "callado",
+      "en": "quiet (person)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Iker está muy callado por las mañanas.",
+        "en": "Iker is very quiet in the mornings."
+      }
+    },
+    {
+      "slug": "hablador",
+      "es": "hablador",
+      "en": "chatty",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Mi vecina es muy habladora.",
+        "en": "My neighbour is very chatty."
+      },
+      "gap": "habladora"
+    },
+    {
+      "slug": "cobarde",
+      "es": "cobarde",
+      "en": "cowardly",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "No seas cobarde, el agua no está fría.",
+        "en": "Don’t be a coward, the water isn’t cold."
+      }
+    },
+    {
+      "slug": "responsable",
+      "es": "responsable",
+      "en": "responsible",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Mi hija es muy responsable con sus estudios.",
+        "en": "My daughter is very responsible about her studies."
+      }
+    },
+    {
+      "slug": "desordenado",
+      "es": "desordenado",
+      "en": "messy, untidy (person)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Mi hermano es muy desordenado.",
+        "en": "My brother is very messy."
+      }
+    },
+    {
+      "slug": "optimista",
+      "es": "optimista",
+      "en": "optimistic",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Soy optimista, todo va a salir bien.",
+        "en": "I’m optimistic, everything is going to be fine."
+      }
+    },
+    {
+      "slug": "pesimista",
+      "es": "pesimista",
+      "en": "pessimistic",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "No seas tan pesimista, hombre.",
+        "en": "Don’t be so pessimistic, come on."
+      }
+    },
+    {
+      "slug": "paciente",
+      "es": "paciente",
+      "en": "patient (calm)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Hay que ser paciente con los niños.",
+        "en": "You have to be patient with children."
+      }
+    },
+    {
+      "slug": "maniatico",
+      "es": "maniático",
+      "en": "fussy",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Mi padre es muy maniático con la comida.",
+        "en": "My father is very fussy about food."
+      }
+    }
+  ]
+}

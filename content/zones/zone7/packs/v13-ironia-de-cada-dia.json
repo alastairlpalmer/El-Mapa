@@ -1,0 +1,150 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v13-ironia-de-cada-dia",
+  "title": {
+    "es": "Ironía de cada día",
+    "en": "Everyday irony"
+  },
+  "place": "muelle",
+  "speaker": "candela",
+  "after": "z7.q1-reverso",
+  "words": [
+    {
+      "slug": "como-quien-no-quiere-la-cosa",
+      "es": "como quien no quiere la cosa",
+      "en": "casually (on the sly)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Como quien no quiere la cosa, me pidió dinero.",
+        "en": "Casually, as if it were nothing, he asked me for money."
+      }
+    },
+    {
+      "slug": "manda-narices",
+      "es": "¡manda narices!",
+      "en": "it beggars belief!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Manda narices que ahora la culpa sea mía!",
+        "en": "It beggars belief that now it's my fault!"
+      },
+      "gap": "Manda narices"
+    },
+    {
+      "slug": "encima-de-que",
+      "es": "encima de que",
+      "en": "on top of the fact that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Encima de que te ayudo, te quejas.",
+        "en": "I'm helping you, and on top of that you complain."
+      }
+    },
+    {
+      "slug": "menos-lobos",
+      "es": "¡menos lobos!",
+      "en": "yeah, right! (stop exaggerating)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Que corriste cuarenta kilómetros? ¡Menos lobos!",
+        "en": "You ran forty kilometres? Yeah, right!"
+      },
+      "gap": "Menos lobos"
+    },
+    {
+      "slug": "no-te-digo-nada",
+      "es": "no te digo nada",
+      "en": "I'll say no more",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Y luego apareció su ex... no te digo nada.",
+        "en": "And then her ex turned up... I'll say no more."
+      }
+    },
+    {
+      "slug": "a-santo-de-que",
+      "es": "¿a santo de qué?",
+      "en": "why on earth?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿A santo de qué me hablas en ese tono?",
+        "en": "Why on earth are you talking to me in that tone?"
+      },
+      "gap": "A santo de qué"
+    },
+    {
+      "slug": "hasta-ahi-podiamos-llegar",
+      "es": "¡hasta ahí podíamos llegar!",
+      "en": "that's going too far!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Pagar yo su cena? ¡Hasta ahí podíamos llegar!",
+        "en": "Me pay for his dinner? That's going too far!"
+      },
+      "gap": "Hasta ahí podíamos llegar"
+    },
+    {
+      "slug": "tiene-gracia",
+      "es": "tiene gracia",
+      "en": "it's funny (ironic)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tiene gracia que tú me hables de puntualidad.",
+        "en": "It's funny you of all people talking to me about punctuality."
+      }
+    },
+    {
+      "slug": "para-mas-inri",
+      "es": "para más inri",
+      "en": "to add insult to injury",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Perdí el tren y, para más inri, empezó a llover.",
+        "en": "I missed the train and, to add insult to injury, it started raining."
+      }
+    },
+    {
+      "slug": "no-te-fastidia",
+      "es": "¡no te fastidia!",
+      "en": "well, obviously!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—¿Quieres cobrar las horas extra? —¡No te fastidia!",
+        "en": "“Do you want to be paid for the overtime?” “Well, obviously!”"
+      },
+      "gap": "No te fastidia"
+    },
+    {
+      "slug": "habrase-visto",
+      "es": "¡habrase visto!",
+      "en": "the nerve of it!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Se ha colado delante de mí. ¡Habrase visto!",
+        "en": "He's jumped the queue in front of me. The nerve of it!"
+      },
+      "gap": "Habrase visto"
+    },
+    {
+      "slug": "lo-nunca-visto",
+      "es": "lo nunca visto",
+      "en": "unheard of",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Un tren puntual en agosto: lo nunca visto.",
+        "en": "A train on time in August: unheard of."
+      }
+    },
+    {
+      "slug": "que-poca-verguenza",
+      "es": "¡qué poca vergüenza!",
+      "en": "how shameless!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me ha cobrado el doble. ¡Qué poca vergüenza!",
+        "en": "He's charged me double. How shameless!"
+      },
+      "gap": "qué poca vergüenza"
+    }
+  ]
+}

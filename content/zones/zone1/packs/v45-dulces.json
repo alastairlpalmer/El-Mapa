@@ -1,0 +1,134 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v45-dulces",
+  "title": {
+    "es": "Cosas dulces",
+    "en": "Sweet things"
+  },
+  "place": "panaderia",
+  "speaker": "carmen",
+  "after": "z1.q2-panaderia",
+  "words": [
+    {
+      "slug": "el-cruasan",
+      "es": "el cruasán",
+      "en": "croissant",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Un cruasán y un café, por favor.",
+        "en": "A croissant and a coffee, please."
+      }
+    },
+    {
+      "slug": "el-bizcocho",
+      "es": "el bizcocho",
+      "en": "sponge cake",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este bizcocho es de limón.",
+        "en": "This sponge cake is lemon."
+      }
+    },
+    {
+      "slug": "el-pastel",
+      "es": "el pastel",
+      "en": "cake (small, from a shop)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Qué pastel quieres?",
+        "en": "Which cake do you want?"
+      }
+    },
+    {
+      "slug": "el-bollo",
+      "es": "el bollo",
+      "en": "sweet bun",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Para desayunar tomo un bollo.",
+        "en": "For breakfast I have a sweet bun."
+      }
+    },
+    {
+      "slug": "la-mermelada",
+      "es": "la mermelada",
+      "en": "jam",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Una tostada con mermelada, por favor.",
+        "en": "Toast with jam, please."
+      }
+    },
+    {
+      "slug": "la-miel",
+      "es": "la miel",
+      "en": "honey",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pongo miel en el té.",
+        "en": "I put honey in my tea."
+      }
+    },
+    {
+      "slug": "los-churros",
+      "es": "los churros",
+      "en": "churros",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los domingos desayunamos churros.",
+        "en": "On Sundays we have churros for breakfast."
+      }
+    },
+    {
+      "slug": "el-flan",
+      "es": "el flan",
+      "en": "crème caramel",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "De postre, flan.",
+        "en": "Crème caramel for dessert."
+      }
+    },
+    {
+      "slug": "las-natillas",
+      "es": "las natillas",
+      "en": "custard",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "A Lucía le encantan las natillas.",
+        "en": "Lucía loves custard."
+      }
+    },
+    {
+      "slug": "la-nata",
+      "es": "la nata",
+      "en": "cream (dairy)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Quieres el café con nata?",
+        "en": "Do you want your coffee with cream?"
+      }
+    },
+    {
+      "slug": "la-harina",
+      "es": "la harina",
+      "en": "flour",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Carmen compra mucha harina.",
+        "en": "Carmen buys a lot of flour."
+      }
+    }
+  ]
+}

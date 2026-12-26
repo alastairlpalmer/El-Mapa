@@ -1,0 +1,135 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v22-el-curro",
+  "title": {
+    "es": "La vida laboral",
+    "en": "Working life"
+  },
+  "place": "emisora",
+  "speaker": "mateo",
+  "after": "z6.q3-noticias",
+  "words": [
+    {
+      "slug": "el-plazo-de-entrega",
+      "es": "el plazo de entrega",
+      "en": "submission deadline",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El plazo de entrega termina el viernes a las dos.",
+        "en": "The submission deadline ends on Friday at two."
+      }
+    },
+    {
+      "slug": "la-carga-de-trabajo",
+      "es": "la carga de trabajo",
+      "en": "workload",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este mes la carga de trabajo es enorme.",
+        "en": "This month the workload is huge."
+      }
+    },
+    {
+      "slug": "el-contrato-indefinido",
+      "es": "el contrato indefinido",
+      "en": "permanent contract",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Por fin me han hecho un contrato indefinido.",
+        "en": "They've finally given me a permanent contract."
+      }
+    },
+    {
+      "slug": "el-contrato-temporal",
+      "es": "el contrato temporal",
+      "en": "temporary contract",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lleva años encadenando contratos temporales.",
+        "en": "He's had one temporary contract after another for years."
+      },
+      "gap": "contratos temporales"
+    },
+    {
+      "slug": "la-excedencia",
+      "es": "la excedencia",
+      "en": "leave of absence",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ha pedido una excedencia para cuidar a su hijo.",
+        "en": "She's asked for leave to look after her son."
+      }
+    },
+    {
+      "slug": "el-ambiente-laboral",
+      "es": "el ambiente laboral",
+      "en": "working atmosphere",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El sueldo no es alto, pero el ambiente laboral es bueno.",
+        "en": "The pay isn't high, but the working atmosphere is good."
+      }
+    },
+    {
+      "slug": "a-media-jornada",
+      "es": "a media jornada",
+      "en": "working half days",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Trabajo a media jornada, solo por las mañanas.",
+        "en": "I work part-time, only in the mornings."
+      }
+    },
+    {
+      "slug": "trabajar-por-turnos",
+      "es": "trabajar por turnos",
+      "en": "to do shift work",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi hermano trabaja por turnos en el hospital.",
+        "en": "My brother does shift work at the hospital."
+      },
+      "gap": "trabaja por turnos"
+    },
+    {
+      "slug": "ir-con-retraso",
+      "es": "ir con retraso",
+      "en": "to be behind schedule",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Vamos con retraso con el proyecto.",
+        "en": "We're behind schedule with the project."
+      },
+      "gap": "Vamos con retraso"
+    },
+    {
+      "slug": "estar-desbordado",
+      "es": "estar desbordado",
+      "en": "to be overwhelmed (with work)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Este mes estoy desbordada; no puedo más.",
+        "en": "This month I'm overwhelmed; I can't take any more."
+      },
+      "gap": "estoy desbordada"
+    },
+    {
+      "slug": "la-jornada-partida",
+      "es": "la jornada partida",
+      "en": "split working day",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "morning and afternoon, with a long lunch break",
+      "example": {
+        "es": "Con la jornada partida, como en casa y vuelvo a las cuatro.",
+        "en": "With a split day, I eat at home and go back at four."
+      }
+    }
+  ]
+}

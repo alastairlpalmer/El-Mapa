@@ -1,0 +1,160 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v31-redes",
+  "title": {
+    "es": "Internet y redes",
+    "en": "Internet and social media"
+  },
+  "place": "colegio",
+  "speaker": "diego",
+  "after": "z4.q5-andes",
+  "words": [
+    {
+      "slug": "los-datos-personales",
+      "es": "los datos personales",
+      "en": "personal data",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No des tus datos personales a cualquiera.",
+        "en": "Don’t give your personal data to just anyone."
+      },
+      "gap": "datos personales"
+    },
+    {
+      "slug": "hackear",
+      "es": "hackear",
+      "en": "to hack",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me han hackeado la cuenta de correo.",
+        "en": "My email account has been hacked."
+      },
+      "gap": "hackeado"
+    },
+    {
+      "slug": "el-virus",
+      "es": "el virus",
+      "en": "virus (computer)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El ordenador tiene un virus.",
+        "en": "The computer has a virus."
+      }
+    },
+    {
+      "slug": "adjuntar",
+      "es": "adjuntar",
+      "en": "to attach (a file)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Te adjunto el documento en el correo.",
+        "en": "I’m attaching the document to the email."
+      },
+      "gap": "adjunto"
+    },
+    {
+      "slug": "el-correo-basura",
+      "es": "el correo basura",
+      "en": "spam (email)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tu mensaje estaba en el correo basura.",
+        "en": "Your message was in the spam folder."
+      },
+      "gap": "correo basura"
+    },
+    {
+      "slug": "las-noticias-falsas",
+      "es": "las noticias falsas",
+      "en": "fake news",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay muchas noticias falsas en las redes.",
+        "en": "There’s a lot of fake news on social media."
+      },
+      "gap": "noticias falsas"
+    },
+    {
+      "slug": "el-influencer",
+      "es": "el influencer",
+      "en": "influencer",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ese influencer tiene un millón de seguidores.",
+        "en": "That influencer has a million followers."
+      }
+    },
+    {
+      "slug": "hacerse-viral",
+      "es": "hacerse viral",
+      "en": "to go viral",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Su vídeo se hizo viral en un día.",
+        "en": "Her video went viral in a day."
+      },
+      "gap": "hizo viral"
+    },
+    {
+      "slug": "el-comentario",
+      "es": "el comentario",
+      "en": "comment",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ha dejado un comentario muy simpático.",
+        "en": "She’s left a very nice comment."
+      }
+    },
+    {
+      "slug": "el-perfil",
+      "es": "el perfil",
+      "en": "profile",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Cambia la foto de tu perfil.",
+        "en": "Change your profile photo."
+      }
+    },
+    {
+      "slug": "bloquear",
+      "es": "bloquear",
+      "en": "to block",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Le he bloqueado, no paraba de escribirme.",
+        "en": "I’ve blocked him, he wouldn’t stop messaging me."
+      },
+      "gap": "bloqueado"
+    },
+    {
+      "slug": "la-notificacion",
+      "es": "la notificación",
+      "en": "notification",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Quito las notificaciones por la noche.",
+        "en": "I turn off notifications at night."
+      },
+      "gap": "notificaciones"
+    },
+    {
+      "slug": "publicar",
+      "es": "publicar",
+      "en": "to publish (online)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Publica una foto cada día.",
+        "en": "She posts a photo every day."
+      },
+      "gap": "Publica"
+    }
+  ]
+}

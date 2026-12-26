@@ -1,0 +1,156 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v37-ordenador",
+  "title": {
+    "es": "El ordenador y el móvil",
+    "en": "Computer and phone"
+  },
+  "place": "escuela",
+  "speaker": "gonzalo",
+  "after": "z3.q5-futuro",
+  "words": [
+    {
+      "slug": "la-tableta",
+      "es": "la tableta",
+      "en": "tablet (device)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi abuela lee el periódico en la tableta.",
+        "en": "My grandmother reads the paper on her tablet."
+      }
+    },
+    {
+      "slug": "cargar",
+      "es": "cargar",
+      "en": "to charge",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Tengo que cargar el móvil.",
+        "en": "I have to charge my phone."
+      }
+    },
+    {
+      "slug": "quedarse-sin-bateria",
+      "es": "quedarse sin batería",
+      "en": "to run out of battery",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me he quedado sin batería.",
+        "en": "My battery has died."
+      },
+      "gap": "quedado sin batería"
+    },
+    {
+      "slug": "el-correo-electronico",
+      "es": "el correo electrónico",
+      "en": "email",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Te mando la foto por correo electrónico.",
+        "en": "I’ll send you the photo by email."
+      }
+    },
+    {
+      "slug": "el-wasap",
+      "es": "el wasap",
+      "en": "WhatsApp message",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "Colloquial spelling.",
+      "example": {
+        "es": "Te mando un wasap cuando llegue.",
+        "en": "I’ll send you a message when I arrive."
+      },
+      "gap": "wasap"
+    },
+    {
+      "slug": "el-teclado",
+      "es": "el teclado",
+      "en": "keyboard",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El teclado de este portátil es pequeño.",
+        "en": "This laptop’s keyboard is small."
+      }
+    },
+    {
+      "slug": "el-raton",
+      "es": "el ratón",
+      "en": "mouse (computer)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El ratón no va, necesita pilas.",
+        "en": "The mouse isn’t working, it needs batteries."
+      }
+    },
+    {
+      "slug": "guardar",
+      "es": "guardar",
+      "en": "to save (a file)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No te olvides de guardar el documento.",
+        "en": "Don’t forget to save the document."
+      }
+    },
+    {
+      "slug": "borrar",
+      "es": "borrar",
+      "en": "to delete",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "He borrado las fotos sin querer.",
+        "en": "I’ve deleted the photos by mistake."
+      },
+      "gap": "borrado"
+    },
+    {
+      "slug": "la-actualizacion",
+      "es": "la actualización",
+      "en": "update",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El móvil está instalando una actualización.",
+        "en": "The phone is installing an update."
+      }
+    },
+    {
+      "slug": "subir-una-foto",
+      "es": "subir una foto",
+      "en": "to post a photo",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ha subido una foto de la playa.",
+        "en": "She’s posted a photo of the beach."
+      },
+      "gap": "subido una foto"
+    },
+    {
+      "slug": "reiniciar",
+      "es": "reiniciar",
+      "en": "to restart",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Reinicia el ordenador y ya está.",
+        "en": "Restart the computer and that’s it."
+      },
+      "gap": "Reinicia"
+    },
+    {
+      "slug": "no-va",
+      "es": "no va",
+      "en": "it’s not working",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "El wifi no va.",
+        "en": "The wifi isn’t working."
+      }
+    }
+  ]
+}
