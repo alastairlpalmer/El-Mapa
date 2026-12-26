@@ -1,0 +1,144 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v26-muletillas",
+  "title": {
+    "es": "Muletillas con matiz",
+    "en": "Little words with a nuance"
+  },
+  "place": "tormes",
+  "speaker": "ciego",
+  "after": "z5.q3-lazarillo",
+  "words": [
+    {
+      "slug": "de-todas-formas",
+      "es": "de todas formas",
+      "en": "anyway (all the same)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "De todas formas, te llamo mañana y lo hablamos.",
+        "en": "Anyway, I'll call you tomorrow and we'll talk."
+      }
+    },
+    {
+      "slug": "que-conste",
+      "es": "que conste",
+      "en": "for the record",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Que conste que yo te lo dije.",
+        "en": "For the record, I told you so."
+      }
+    },
+    {
+      "slug": "eso-si",
+      "es": "eso sí",
+      "en": "mind you",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Es un piso pequeño; eso sí, tiene mucha luz.",
+        "en": "It's a small flat; mind you, it gets lots of light."
+      }
+    },
+    {
+      "slug": "digamos",
+      "es": "digamos",
+      "en": "let's say",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llegó, digamos, un poco tarde.",
+        "en": "He arrived, let's say, a bit late."
+      }
+    },
+    {
+      "slug": "no-te-creas",
+      "es": "no te creas",
+      "en": "it's not as you think",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No te creas, no es tan fácil como parece.",
+        "en": "Don't be fooled, it's not as easy as it looks."
+      },
+      "gap": "No te creas"
+    },
+    {
+      "slug": "tu-veras",
+      "es": "tú verás",
+      "en": "it's up to you",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tú verás lo que haces; yo ya te he avisado.",
+        "en": "It's up to you; I've already warned you."
+      }
+    },
+    {
+      "slug": "alla-tu",
+      "es": "allá tú",
+      "en": "that's your lookout",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Si no quieres venir, allá tú.",
+        "en": "If you don't want to come, that's your lookout."
+      }
+    },
+    {
+      "slug": "ni-de-broma",
+      "es": "ni de broma",
+      "en": "not a chance",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Bañarme en el mar en enero? Ni de broma.",
+        "en": "Swim in the sea in January? Not a chance."
+      }
+    },
+    {
+      "slug": "lo-malo-es-que",
+      "es": "lo malo es que",
+      "en": "the trouble is",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El piso me encanta; lo malo es que está lejos.",
+        "en": "I love the flat; the trouble is it's far away."
+      }
+    },
+    {
+      "slug": "lo-bueno-es-que",
+      "es": "lo bueno es que",
+      "en": "the good thing is",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo bueno es que mañana no trabajamos.",
+        "en": "The good thing is we're not working tomorrow."
+      }
+    },
+    {
+      "slug": "de-entrada",
+      "es": "de entrada",
+      "en": "at first (to begin with)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "De entrada me pareció raro, pero luego me gustó.",
+        "en": "At first it seemed strange, but then I liked it."
+      }
+    },
+    {
+      "slug": "en-principio",
+      "es": "en principio",
+      "en": "in principle",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En principio vengo, pero te confirmo mañana.",
+        "en": "In principle I'm coming, but I'll confirm tomorrow."
+      }
+    },
+    {
+      "slug": "lo-que-tu-digas",
+      "es": "lo que tú digas",
+      "en": "whatever you say",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Vale, vale, lo que tú digas.",
+        "en": "OK, OK, whatever you say."
+      }
+    }
+  ]
+}

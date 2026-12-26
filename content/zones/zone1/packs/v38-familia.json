@@ -1,0 +1,157 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v38-familia",
+  "title": {
+    "es": "Toda la familia",
+    "en": "The whole family"
+  },
+  "place": "casa-carmen",
+  "speaker": "lucia",
+  "after": "z1.q4-familia",
+  "words": [
+    {
+      "slug": "el-sobrino",
+      "es": "el sobrino",
+      "en": "nephew",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi sobrino tiene tres años.",
+        "en": "My nephew is three years old."
+      }
+    },
+    {
+      "slug": "la-sobrina",
+      "es": "la sobrina",
+      "en": "niece",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi sobrina vive en Madrid.",
+        "en": "My niece lives in Madrid."
+      }
+    },
+    {
+      "slug": "la-prima",
+      "es": "la prima",
+      "en": "cousin (female)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi prima es muy simpática.",
+        "en": "My cousin is very nice."
+      }
+    },
+    {
+      "slug": "el-nieto",
+      "es": "el nieto",
+      "en": "grandson",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Don Tomás habla de su nieto.",
+        "en": "Don Tomás talks about his grandson."
+      }
+    },
+    {
+      "slug": "la-nieta",
+      "es": "la nieta",
+      "en": "granddaughter",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi nieta tiene diez años.",
+        "en": "My granddaughter is ten."
+      }
+    },
+    {
+      "slug": "los-nietos",
+      "es": "los nietos",
+      "en": "grandchildren",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mis abuelos tienen cinco nietos.",
+        "en": "My grandparents have five grandchildren."
+      }
+    },
+    {
+      "slug": "los-abuelos",
+      "es": "los abuelos",
+      "en": "grandparents",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los domingos comemos con los abuelos.",
+        "en": "On Sundays we have lunch with my grandparents."
+      }
+    },
+    {
+      "slug": "la-suegra",
+      "es": "la suegra",
+      "en": "mother-in-law",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi suegra cocina muy bien.",
+        "en": "My mother-in-law cooks very well."
+      }
+    },
+    {
+      "slug": "el-cunado",
+      "es": "el cuñado",
+      "en": "brother-in-law",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi cuñado trabaja en un banco.",
+        "en": "My brother-in-law works in a bank."
+      }
+    },
+    {
+      "slug": "la-cunada",
+      "es": "la cuñada",
+      "en": "sister-in-law",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi cuñada viene a la fiesta.",
+        "en": "My sister-in-law is coming to the party."
+      }
+    },
+    {
+      "slug": "el-gemelo",
+      "es": "el gemelo",
+      "en": "twin",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "Also used as an adjective: hermano gemelo.",
+      "example": {
+        "es": "Mi amiga tiene un hermano gemelo.",
+        "en": "My friend has a twin brother."
+      }
+    },
+    {
+      "slug": "el-bisabuelo",
+      "es": "el bisabuelo",
+      "en": "great-grandfather",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi bisabuelo tiene noventa años.",
+        "en": "My great-grandfather is ninety."
+      }
+    },
+    {
+      "slug": "el-familiar",
+      "es": "el familiar",
+      "en": "relative",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Es un familiar de Rosa.",
+        "en": "He’s a relative of Rosa’s."
+      }
+    }
+  ]
+}

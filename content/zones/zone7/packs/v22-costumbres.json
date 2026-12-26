@@ -1,0 +1,167 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v22-costumbres",
+  "title": {
+    "es": "Costumbres de aquí",
+    "en": "Local customs"
+  },
+  "place": "muelle",
+  "speaker": "candela",
+  "after": "z7.boss-pepa",
+  "words": [
+    {
+      "slug": "castizo",
+      "es": "castizo",
+      "en": "quintessentially Madrid (traditional)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Es un bar muy castizo, de los de toda la vida.",
+        "en": "It's a really traditional bar, the old-fashioned kind."
+      }
+    },
+    {
+      "slug": "el-duende",
+      "es": "el duende",
+      "en": "magic (of flamenco)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esa cantaora tiene duende.",
+        "en": "That flamenco singer has real magic."
+      }
+    },
+    {
+      "slug": "la-picaresca",
+      "es": "la picaresca",
+      "en": "craftiness (dodging rules)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En este país la picaresca es casi un arte.",
+        "en": "In this country, craftiness is almost an art."
+      }
+    },
+    {
+      "slug": "el-esperpento",
+      "es": "el esperpento",
+      "en": "grotesque spectacle",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "from Valle-Inclán's style of grotesque theatre",
+      "example": {
+        "es": "Aquel pleno fue un esperpento.",
+        "en": "That council meeting was a grotesque spectacle."
+      }
+    },
+    {
+      "slug": "la-movida-madrilena",
+      "es": "la movida madrileña",
+      "en": "the Madrid scene (1980s)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mis padres vivieron la movida madrileña.",
+        "en": "My parents lived through the Madrid scene of the eighties."
+      }
+    },
+    {
+      "slug": "el-tapeo",
+      "es": "el tapeo",
+      "en": "going round tapas bars",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El barrio es famoso por el tapeo.",
+        "en": "The neighbourhood is famous for its tapas bars."
+      }
+    },
+    {
+      "slug": "el-vermu",
+      "es": "el vermú",
+      "en": "vermouth (pre-lunch drink)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los domingos quedamos para el vermú.",
+        "en": "On Sundays we meet for a pre-lunch vermouth."
+      }
+    },
+    {
+      "slug": "el-botellon",
+      "es": "el botellón",
+      "en": "outdoor drinking session",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El ayuntamiento ha prohibido el botellón en el parque.",
+        "en": "The council has banned outdoor drinking in the park."
+      }
+    },
+    {
+      "slug": "la-tuna",
+      "es": "la tuna",
+      "en": "student minstrel band",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En la boda tocó una tuna.",
+        "en": "A student minstrel band played at the wedding."
+      }
+    },
+    {
+      "slug": "las-fiestas-patronales",
+      "es": "las fiestas patronales",
+      "en": "patron saint's festival",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En agosto son las fiestas patronales del pueblo.",
+        "en": "The village's patron saint's festival is in August."
+      }
+    },
+    {
+      "slug": "el-chiringuito",
+      "es": "el chiringuito",
+      "en": "beach bar",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Comimos pescado en un chiringuito de la playa.",
+        "en": "We had fish at a beach bar."
+      }
+    },
+    {
+      "slug": "veranear",
+      "es": "veranear",
+      "en": "to spend the summer",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "De pequeños, veraneábamos en Galicia.",
+        "en": "When we were little, we spent our summers in Galicia."
+      },
+      "gap": "veraneábamos"
+    },
+    {
+      "slug": "la-caseta",
+      "es": "la caseta",
+      "en": "booth (fair)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En la Feria de Abril, cada familia tiene su caseta.",
+        "en": "At the April Fair, each family has its own booth."
+      }
+    },
+    {
+      "slug": "el-pregon",
+      "es": "el pregón",
+      "en": "opening speech (festival)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este año da el pregón de las fiestas una actriz.",
+        "en": "This year an actress gives the festival opening speech."
+      }
+    }
+  ]
+}

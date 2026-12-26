@@ -1,0 +1,166 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v23-dar",
+  "title": {
+    "es": "Con el verbo dar",
+    "en": "Phrases with dar"
+  },
+  "place": "mancha",
+  "speaker": "quijote",
+  "after": "z5.q2-mancha",
+  "words": [
+    {
+      "slug": "dar-por-hecho",
+      "es": "dar por hecho",
+      "en": "to take for granted",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Di por hecho que venías, por eso no te llamé.",
+        "en": "I took it for granted you were coming, so I didn't call."
+      },
+      "gap": "Di por hecho"
+    },
+    {
+      "slug": "dar-largas",
+      "es": "dar largas",
+      "en": "to keep putting (someone) off",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Le pido el dinero y siempre me da largas.",
+        "en": "I ask him for the money and he always puts me off."
+      },
+      "gap": "da largas"
+    },
+    {
+      "slug": "dar-la-cara",
+      "es": "dar la cara",
+      "en": "to face the music",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Si te equivocas, tienes que dar la cara.",
+        "en": "If you make a mistake, you have to face the music."
+      }
+    },
+    {
+      "slug": "darse-por-vencido",
+      "es": "darse por vencido",
+      "en": "to admit defeat",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No me doy por vencido tan fácilmente.",
+        "en": "I don't admit defeat so easily."
+      },
+      "gap": "doy por vencido"
+    },
+    {
+      "slug": "dar-el-visto-bueno",
+      "es": "dar el visto bueno",
+      "en": "to give the go-ahead",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El jefe ya ha dado el visto bueno al proyecto.",
+        "en": "The boss has already given the project the go-ahead."
+      },
+      "gap": "dado el visto bueno"
+    },
+    {
+      "slug": "dar-senales-de-vida",
+      "es": "dar señales de vida",
+      "en": "to show signs of life",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hace meses que no da señales de vida.",
+        "en": "He hasn't been in touch for months."
+      },
+      "gap": "da señales de vida"
+    },
+    {
+      "slug": "dar-el-pego",
+      "es": "dar el pego",
+      "en": "to pass for the real thing",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El bolso es falso, pero da el pego.",
+        "en": "The bag is fake, but it passes for the real thing."
+      },
+      "gap": "da el pego"
+    },
+    {
+      "slug": "dar-la-talla",
+      "es": "dar la talla",
+      "en": "to measure up",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Es su primer trabajo, pero da la talla.",
+        "en": "It's her first job, but she measures up."
+      },
+      "gap": "da la talla"
+    },
+    {
+      "slug": "dar-planton",
+      "es": "dar plantón",
+      "en": "to not show up (on someone)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Quedamos a las ocho y me dio plantón.",
+        "en": "We arranged to meet at eight and he stood me up."
+      },
+      "gap": "dio plantón"
+    },
+    {
+      "slug": "dar-mala-espina",
+      "es": "dar mala espina",
+      "en": "to have a bad feeling about",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ese negocio me da mala espina.",
+        "en": "I have a bad feeling about that business."
+      },
+      "gap": "da mala espina"
+    },
+    {
+      "slug": "dar-un-toque",
+      "es": "dar un toque",
+      "en": "to give (someone) a shout",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Cuando llegues, dame un toque.",
+        "en": "When you get there, give me a shout."
+      },
+      "gap": "dame un toque"
+    },
+    {
+      "slug": "darse-un-capricho",
+      "es": "darse un capricho",
+      "en": "to treat oneself",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hoy me he dado un capricho y me he comprado un libro.",
+        "en": "Today I treated myself and bought a book."
+      },
+      "gap": "dado un capricho"
+    },
+    {
+      "slug": "dar-que-pensar",
+      "es": "dar que pensar",
+      "en": "to give food for thought",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo que dijo me dio que pensar.",
+        "en": "What she said gave me food for thought."
+      },
+      "gap": "dio que pensar"
+    },
+    {
+      "slug": "dar-coba",
+      "es": "dar coba",
+      "en": "to butter up",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No me des coba, que no te voy a dejar el coche.",
+        "en": "Don't butter me up, I'm not lending you the car."
+      },
+      "gap": "des coba"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v21-viaje-con-lios",
+  "title": {
+    "es": "Un viaje con líos",
+    "en": "A trip gone wrong"
+  },
+  "place": "calzada",
+  "speaker": "sayri",
+  "words": [
+    {
+      "slug": "retrasarse",
+      "es": "retrasarse",
+      "en": "to be delayed",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El vuelo se ha retrasado dos horas por la niebla.",
+        "en": "The flight has been delayed two hours because of the fog."
+      },
+      "gap": "retrasado"
+    },
+    {
+      "slug": "perder-el-tren",
+      "es": "perder el tren",
+      "en": "to miss the train",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Si no corres, vas a perder el tren.",
+        "en": "If you don’t run, you’re going to miss the train."
+      }
+    },
+    {
+      "slug": "la-cancelacion",
+      "es": "la cancelación",
+      "en": "cancellation",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Nos avisaron de la cancelación por un mensaje.",
+        "en": "They told us about the cancellation by text."
+      }
+    },
+    {
+      "slug": "facturar",
+      "es": "facturar",
+      "en": "to check in (a bag)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Tengo que facturar la maleta grande.",
+        "en": "I have to check in the big suitcase."
+      }
+    },
+    {
+      "slug": "la-puerta-de-embarque",
+      "es": "la puerta de embarque",
+      "en": "boarding gate",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Han cambiado la puerta de embarque a última hora.",
+        "en": "They’ve changed the boarding gate at the last minute."
+      }
+    },
+    {
+      "slug": "hacer-escala",
+      "es": "hacer escala",
+      "en": "to have a stopover",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hacemos escala en Lisboa antes de llegar.",
+        "en": "We have a stopover in Lisbon before we arrive."
+      },
+      "gap": "Hacemos escala"
+    },
+    {
+      "slug": "el-billete-de-ida-y-vuelta",
+      "es": "el billete de ida y vuelta",
+      "en": "return ticket",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Un billete de ida y vuelta a Sevilla, por favor.",
+        "en": "A return ticket to Seville, please."
+      }
+    },
+    {
+      "slug": "el-mostrador",
+      "es": "el mostrador",
+      "en": "counter (desk)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pregunte en el mostrador de la compañía.",
+        "en": "Ask at the airline’s desk."
+      }
+    },
+    {
+      "slug": "la-consigna",
+      "es": "la consigna",
+      "en": "left-luggage office",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Dejamos las mochilas en la consigna de la estación.",
+        "en": "We left our rucksacks at the station’s left-luggage office."
+      }
+    },
+    {
+      "slug": "devolver-el-dinero",
+      "es": "devolver el dinero",
+      "en": "to give a refund",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Si cancelan el vuelo, te tienen que devolver el dinero.",
+        "en": "If they cancel the flight, they have to refund you."
+      }
+    },
+    {
+      "slug": "el-seguro-de-viaje",
+      "es": "el seguro de viaje",
+      "en": "travel insurance",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Menos mal que teníamos seguro de viaje.",
+        "en": "Luckily we had travel insurance."
+      },
+      "gap": "seguro de viaje"
+    },
+    {
+      "slug": "la-sala-de-espera",
+      "es": "la sala de espera",
+      "en": "waiting room",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pasamos la noche en la sala de espera del aeropuerto.",
+        "en": "We spent the night in the airport waiting room."
+      }
+    },
+    {
+      "slug": "el-revisor",
+      "es": "el revisor",
+      "en": "ticket inspector",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El revisor me pidió el billete dos veces.",
+        "en": "The ticket inspector asked for my ticket twice."
+      }
+    }
+  ]
+}

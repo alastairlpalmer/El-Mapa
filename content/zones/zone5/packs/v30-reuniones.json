@@ -1,0 +1,143 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v30-reuniones",
+  "title": {
+    "es": "Reuniones de trabajo",
+    "en": "Work meetings"
+  },
+  "place": "palacio",
+  "speaker": "princesa",
+  "after": "z5.q5-princesa",
+  "words": [
+    {
+      "slug": "el-orden-del-dia",
+      "es": "el orden del día",
+      "en": "agenda (meeting)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Qué temas hay en el orden del día?",
+        "en": "What's on the agenda?"
+      }
+    },
+    {
+      "slug": "el-acta",
+      "es": "el acta",
+      "en": "minutes (meeting)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "el acta is feminine: las actas",
+      "example": {
+        "es": "¿Quién escribe el acta de la reunión?",
+        "en": "Who's taking the minutes of the meeting?"
+      }
+    },
+    {
+      "slug": "la-lluvia-de-ideas",
+      "es": "la lluvia de ideas",
+      "en": "brainstorm",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Empezamos con una lluvia de ideas, ¿vale?",
+        "en": "Let's start with a brainstorm, OK?"
+      }
+    },
+    {
+      "slug": "ruegos-y-preguntas",
+      "es": "ruegos y preguntas",
+      "en": "any other business",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Pasamos al último punto: ruegos y preguntas.",
+        "en": "Let's move on to the last item: any other business."
+      }
+    },
+    {
+      "slug": "estar-reunido",
+      "es": "estar reunido",
+      "en": "to be in a meeting",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo siento, la directora está reunida.",
+        "en": "Sorry, the director is in a meeting."
+      },
+      "gap": "está reunida"
+    },
+    {
+      "slug": "ponerse-en-contacto",
+      "es": "ponerse en contacto",
+      "en": "to get in touch",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me pondré en contacto con usted esta semana.",
+        "en": "I'll get in touch with you this week."
+      },
+      "gap": "pondré en contacto"
+    },
+    {
+      "slug": "tomar-nota",
+      "es": "tomar nota",
+      "en": "to take note",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tomo nota y te respondo mañana.",
+        "en": "I'll make a note and get back to you tomorrow."
+      },
+      "gap": "Tomo nota"
+    },
+    {
+      "slug": "hacer-un-seguimiento",
+      "es": "hacer un seguimiento",
+      "en": "to follow up",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Vamos a hacer un seguimiento del proyecto cada semana.",
+        "en": "We'll follow up on the project every week."
+      }
+    },
+    {
+      "slug": "delegar",
+      "es": "delegar",
+      "en": "to delegate",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Tienes que aprender a delegar.",
+        "en": "You need to learn to delegate."
+      }
+    },
+    {
+      "slug": "el-encargo",
+      "es": "el encargo",
+      "en": "commission (task)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo un encargo urgente para mañana.",
+        "en": "I have an urgent job for tomorrow."
+      }
+    },
+    {
+      "slug": "convocar",
+      "es": "convocar",
+      "en": "to call (a meeting)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Han convocado una reunión para el lunes.",
+        "en": "They've called a meeting for Monday."
+      },
+      "gap": "convocado"
+    },
+    {
+      "slug": "la-fecha-tope",
+      "es": "la fecha tope",
+      "en": "cut-off date",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La fecha tope para mandar el informe es el viernes.",
+        "en": "The cut-off date for sending the report is Friday."
+      }
+    }
+  ]
+}

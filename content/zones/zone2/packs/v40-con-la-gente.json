@@ -1,0 +1,144 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v40-con-la-gente",
+  "title": {
+    "es": "Con la gente",
+    "en": "Getting on with people"
+  },
+  "place": "pamplona",
+  "speaker": "maite",
+  "after": "z2.q2-flechas",
+  "words": [
+    {
+      "slug": "me-cae-bien",
+      "es": "me cae bien",
+      "en": "I like him/her (a person)",
+      "partOfSpeech": "chunk",
+      "note": "For people: \"me cae bien Ana\" = I like Ana.",
+      "example": {
+        "es": "Tu amiga Rosa me cae bien.",
+        "en": "I like your friend Rosa."
+      }
+    },
+    {
+      "slug": "me-cae-mal",
+      "es": "me cae mal",
+      "en": "I don’t like him/her (a person)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ese chico me cae mal, no sé por qué.",
+        "en": "I don’t like that guy, I don’t know why."
+      }
+    },
+    {
+      "slug": "portarse",
+      "es": "portarse",
+      "en": "to behave",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Txuri se porta muy bien hoy.",
+        "en": "Txuri is behaving very well today."
+      },
+      "gap": "porta"
+    },
+    {
+      "slug": "mentir",
+      "es": "mentir",
+      "en": "to lie (not tell the truth)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No me mientas, por favor.",
+        "en": "Don’t lie to me, please."
+      },
+      "gap": "mientas"
+    },
+    {
+      "slug": "prometer",
+      "es": "prometer",
+      "en": "to promise",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Te prometo que vuelvo pronto.",
+        "en": "I promise I’ll be back soon."
+      },
+      "gap": "prometo"
+    },
+    {
+      "slug": "saludar",
+      "es": "saludar",
+      "en": "to greet, to say hello to",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Maite saluda a todos los peregrinos.",
+        "en": "Maite says hello to all the pilgrims."
+      },
+      "gap": "saluda"
+    },
+    {
+      "slug": "besar",
+      "es": "besar",
+      "en": "to kiss",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El niño besa a su abuela.",
+        "en": "The boy kisses his grandmother."
+      },
+      "gap": "besa"
+    },
+    {
+      "slug": "enamorarse-de",
+      "es": "enamorarse de",
+      "en": "to fall in love with",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me enamoré de una chica de Pamplona.",
+        "en": "I fell in love with a girl from Pamplona."
+      },
+      "gap": "enamoré de"
+    },
+    {
+      "slug": "tener-celos",
+      "es": "tener celos",
+      "en": "to feel jealous",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi hijo tiene celos del bebé.",
+        "en": "My son is jealous of the baby."
+      },
+      "gap": "tiene celos"
+    },
+    {
+      "slug": "hacerse-amigos",
+      "es": "hacerse amigos",
+      "en": "to become friends",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Iker y yo nos hicimos amigos en el Camino.",
+        "en": "Iker and I became friends on the Camino."
+      },
+      "gap": "hicimos amigos"
+    },
+    {
+      "slug": "conocerse",
+      "es": "conocerse",
+      "en": "to meet (each other)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Nos conocimos en un albergue.",
+        "en": "We met at a hostel."
+      },
+      "gap": "conocimos"
+    },
+    {
+      "slug": "la-cita-a-ciegas",
+      "es": "la cita a ciegas",
+      "en": "blind date",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esta noche tengo una cita a ciegas.",
+        "en": "Tonight I have a blind date."
+      }
+    }
+  ]
+}

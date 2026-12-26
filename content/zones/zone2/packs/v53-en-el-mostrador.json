@@ -1,0 +1,152 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v53-en-el-mostrador",
+  "title": {
+    "es": "En el mostrador",
+    "en": "At the counter"
+  },
+  "place": "astorga",
+  "speaker": "elena",
+  "after": "z2.q5-plan",
+  "words": [
+    {
+      "slug": "cuanto-es",
+      "es": "¿cuánto es?",
+      "en": "how much is it (in all)?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Cuánto es todo, por favor?",
+        "en": "How much is it all, please?"
+      },
+      "gap": "cuánto es"
+    },
+    {
+      "slug": "quien-es-el-ultimo",
+      "es": "¿quién es el último?",
+      "en": "who’s last in the queue?",
+      "partOfSpeech": "chunk",
+      "note": "Say this when you join a queue in a shop in Spain.",
+      "example": {
+        "es": "Buenos días, ¿quién es el último?",
+        "en": "Good morning, who’s last in the queue?"
+      },
+      "gap": "quién es el último"
+    },
+    {
+      "slug": "cuanto-le-debo",
+      "es": "¿cuánto le debo?",
+      "en": "what do I owe you?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Cuánto le debo por los cafés?",
+        "en": "What do I owe you for the coffees?"
+      },
+      "gap": "cuánto le debo"
+    },
+    {
+      "slug": "con-tarjeta-o-en-efectivo",
+      "es": "¿con tarjeta o en efectivo?",
+      "en": "card or cash?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—¿Con tarjeta o en efectivo? —Con tarjeta.",
+        "en": "—Card or cash? —Card."
+      },
+      "gap": "con tarjeta o en efectivo"
+    },
+    {
+      "slug": "que-le-pongo",
+      "es": "¿qué le pongo?",
+      "en": "what would you like? (formal)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Buenos días, señora, ¿qué le pongo?",
+        "en": "Good morning, madam, what would you like?"
+      },
+      "gap": "qué le pongo"
+    },
+    {
+      "slug": "pongame",
+      "es": "póngame",
+      "en": "I’d like (in a shop)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Póngame medio kilo de tomates.",
+        "en": "I’d like half a kilo of tomatoes."
+      }
+    },
+    {
+      "slug": "me-lo-llevo",
+      "es": "me lo llevo",
+      "en": "I’ll take it",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me gusta mucho. Me lo llevo.",
+        "en": "I like it a lot. I’ll take it."
+      }
+    },
+    {
+      "slug": "me-lo-envuelve",
+      "es": "¿me lo envuelve?",
+      "en": "can you wrap it?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Es un regalo, ¿me lo envuelve?",
+        "en": "It’s a present, can you wrap it?"
+      },
+      "gap": "me lo envuelve"
+    },
+    {
+      "slug": "lo-tiene-en-otra-talla",
+      "es": "¿lo tiene en otra talla?",
+      "en": "do you have it in another size?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Es pequeño. ¿Lo tiene en otra talla?",
+        "en": "It’s small. Do you have it in another size?"
+      },
+      "gap": "lo tiene en otra talla"
+    },
+    {
+      "slug": "eso-es-todo",
+      "es": "eso es todo",
+      "en": "that’s all",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No, gracias, eso es todo.",
+        "en": "No, thanks, that’s all."
+      }
+    },
+    {
+      "slug": "estar-de-oferta",
+      "es": "estar de oferta",
+      "en": "to be on offer",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Hoy las naranjas están de oferta.",
+        "en": "Oranges are on offer today."
+      },
+      "gap": "están de oferta"
+    },
+    {
+      "slug": "me-queda-grande",
+      "es": "me queda grande",
+      "en": "it’s too big for me",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "La chaqueta me queda grande.",
+        "en": "The jacket is too big for me."
+      }
+    },
+    {
+      "slug": "me-queda-pequeno",
+      "es": "me queda pequeño",
+      "en": "it’s too small for me",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Este jersey me queda pequeño.",
+        "en": "This jumper is too small for me."
+      }
+    }
+  ]
+}

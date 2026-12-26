@@ -1,0 +1,134 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v24-cambios",
+  "title": {
+    "es": "Ponerse, volverse, quedarse",
+    "en": "Becoming and changing"
+  },
+  "place": "toledo",
+  "speaker": "raquel",
+  "after": "z3.q1-ciudad",
+  "words": [
+    {
+      "slug": "ponerse",
+      "es": "ponerse",
+      "en": "to get (a feeling)",
+      "partOfSpeech": "verb",
+      "note": "Sudden change of mood or colour.",
+      "example": {
+        "es": "Me pongo roja cuando hablo en público.",
+        "en": "I go red when I speak in public."
+      },
+      "gap": "pongo"
+    },
+    {
+      "slug": "volverse",
+      "es": "volverse",
+      "en": "to become (for good)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Desde que es famoso, se ha vuelto muy raro.",
+        "en": "Since he got famous, he’s become very strange."
+      },
+      "gap": "vuelto"
+    },
+    {
+      "slug": "hacerse",
+      "es": "hacerse",
+      "en": "to become (by effort)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Quiere hacerse médica, como su madre.",
+        "en": "She wants to become a doctor, like her mother."
+      }
+    },
+    {
+      "slug": "quedarse",
+      "es": "quedarse",
+      "en": "to stay",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Esta noche me quedo en casa, estoy cansada.",
+        "en": "Tonight I’m staying in, I’m tired."
+      },
+      "gap": "quedo"
+    },
+    {
+      "slug": "quedarse-con",
+      "es": "quedarse con",
+      "en": "to keep",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Quédate con el cambio.",
+        "en": "Keep the change."
+      },
+      "gap": "Quédate con"
+    },
+    {
+      "slug": "quedarse-dormido",
+      "es": "quedarse dormido",
+      "en": "to oversleep",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hoy me he quedado dormido y he llegado tarde.",
+        "en": "I overslept today and arrived late."
+      },
+      "gap": "quedado dormido"
+    },
+    {
+      "slug": "quedarse-sin",
+      "es": "quedarse sin",
+      "en": "to run out of",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Nos hemos quedado sin leche.",
+        "en": "We’ve run out of milk."
+      },
+      "gap": "quedado sin"
+    },
+    {
+      "slug": "marcharse",
+      "es": "marcharse",
+      "en": "to leave (a place)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Es tarde, me marcho ya.",
+        "en": "It’s late, I’m off now."
+      },
+      "gap": "marcho"
+    },
+    {
+      "slug": "llevarse",
+      "es": "llevarse",
+      "en": "to take away",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Llévate un paraguas, va a llover.",
+        "en": "Take an umbrella, it’s going to rain."
+      },
+      "gap": "Llévate"
+    },
+    {
+      "slug": "ponerse-a",
+      "es": "ponerse a",
+      "en": "to start to",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "De repente se puso a llorar.",
+        "en": "Suddenly she started to cry."
+      },
+      "gap": "puso a"
+    },
+    {
+      "slug": "cambiar-de",
+      "es": "cambiar de",
+      "en": "to change (something)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Ha cambiado de trabajo tres veces este año.",
+        "en": "He’s changed jobs three times this year."
+      },
+      "gap": "cambiado de"
+    }
+  ]
+}

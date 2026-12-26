@@ -1,0 +1,168 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v45-hablar-con-gente",
+  "title": {
+    "es": "Hablar con la gente",
+    "en": "Small talk"
+  },
+  "place": "roncesvalles",
+  "speaker": "maite",
+  "after": "z2.q2-flechas",
+  "words": [
+    {
+      "slug": "que-tal-te-va",
+      "es": "¿qué tal te va?",
+      "en": "how’s it going for you?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Qué tal te va en el trabajo nuevo?",
+        "en": "How’s it going in the new job?"
+      },
+      "gap": "qué tal te va"
+    },
+    {
+      "slug": "que-ha-pasado",
+      "es": "¿qué ha pasado?",
+      "en": "what’s happened?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Qué ha pasado? ¿Por qué lloras?",
+        "en": "What’s happened? Why are you crying?"
+      },
+      "gap": "qué ha pasado"
+    },
+    {
+      "slug": "como-que-no",
+      "es": "¿cómo que no?",
+      "en": "what do you mean, no?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Cómo que no hay habitaciones?",
+        "en": "What do you mean there are no rooms?"
+      },
+      "gap": "cómo que no"
+    },
+    {
+      "slug": "te-importa",
+      "es": "¿te importa?",
+      "en": "do you mind?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Te importa cerrar la ventana?",
+        "en": "Do you mind closing the window?"
+      },
+      "gap": "te importa"
+    },
+    {
+      "slug": "no-te-rayes",
+      "es": "¡no te rayes!",
+      "en": "don’t stress about it!",
+      "partOfSpeech": "chunk",
+      "note": "Informal, said by young people in Spain.",
+      "example": {
+        "es": "Es solo un examen, ¡no te rayes!",
+        "en": "It’s only an exam, don’t stress about it!"
+      },
+      "gap": "no te rayes"
+    },
+    {
+      "slug": "tener-ganas",
+      "es": "tener ganas",
+      "en": "to really want (to)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Tengo ganas de ver a mi familia.",
+        "en": "I really want to see my family."
+      },
+      "gap": "Tengo ganas"
+    },
+    {
+      "slug": "cuanto-me-alegro",
+      "es": "¡cuánto me alegro!",
+      "en": "I’m so glad!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Ya estás mejor? ¡Cuánto me alegro!",
+        "en": "You’re better now? I’m so glad!"
+      },
+      "gap": "cuánto me alegro"
+    },
+    {
+      "slug": "a-por-ello",
+      "es": "¡a por ello!",
+      "en": "go for it!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Quieres hacer el Camino? ¡A por ello!",
+        "en": "You want to do the Camino? Go for it!"
+      },
+      "gap": "a por ello"
+    },
+    {
+      "slug": "que-tal-el-viaje",
+      "es": "¿qué tal el viaje?",
+      "en": "how was the journey?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hola, Iker. ¿Qué tal el viaje?",
+        "en": "Hi, Iker. How was the journey?"
+      },
+      "gap": "qué tal el viaje"
+    },
+    {
+      "slug": "que-estas-haciendo",
+      "es": "¿qué estás haciendo?",
+      "en": "what are you up to (right now)?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Oye, ¿qué estás haciendo ahí?",
+        "en": "Hey, what are you doing there?"
+      },
+      "gap": "qué estás haciendo"
+    },
+    {
+      "slug": "donde-has-estado",
+      "es": "¿dónde has estado?",
+      "en": "where have you been?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Dónde has estado toda la tarde?",
+        "en": "Where have you been all afternoon?"
+      },
+      "gap": "dónde has estado"
+    },
+    {
+      "slug": "y-luego",
+      "es": "¿y luego?",
+      "en": "and then what?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—Primero fuimos al bar. —¿Y luego?",
+        "en": "—First we went to the bar. —And then what?"
+      },
+      "gap": "y luego"
+    },
+    {
+      "slug": "a-que-no-sabes",
+      "es": "¿a que no sabes?",
+      "en": "you’ll never guess",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿A que no sabes quién está aquí?",
+        "en": "You’ll never guess who’s here!"
+      },
+      "gap": "a que no sabes"
+    },
+    {
+      "slug": "quien-sabe",
+      "es": "¿quién sabe?",
+      "en": "who knows?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Mañana hará sol? ¿Quién sabe?",
+        "en": "Will it be sunny tomorrow? Who knows?"
+      },
+      "gap": "quién sabe"
+    }
+  ]
+}

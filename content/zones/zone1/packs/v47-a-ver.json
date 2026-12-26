@@ -1,0 +1,114 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v47-a-ver",
+  "title": {
+    "es": "A ver, pues...",
+    "en": "Let’s see, well..."
+  },
+  "place": "plaza",
+  "speaker": "tomas",
+  "after": "z1.q1-plaza",
+  "words": [
+    {
+      "slug": "a-ver",
+      "es": "a ver",
+      "en": "let’s see (well...)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A ver, ¿dónde está la llave?",
+        "en": "Let’s see, where is the key?"
+      }
+    },
+    {
+      "slug": "pues",
+      "es": "pues",
+      "en": "well (so)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Pues no sé, la verdad.",
+        "en": "Well, I don’t know, to be honest."
+      }
+    },
+    {
+      "slug": "sabes",
+      "es": "¿sabes?",
+      "en": "you know?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Es muy simpática, ¿sabes?",
+        "en": "She’s very nice, you know?"
+      },
+      "gap": "sabes"
+    },
+    {
+      "slug": "asi-que",
+      "es": "así que",
+      "en": "so (therefore)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llueve, así que me quedo en casa.",
+        "en": "It’s raining, so I’m staying at home."
+      }
+    },
+    {
+      "slug": "venga",
+      "es": "venga",
+      "en": "come on",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Venga, vamos a comer.",
+        "en": "Come on, let’s go and eat."
+      }
+    },
+    {
+      "slug": "es-que",
+      "es": "es que",
+      "en": "it’s just that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Es que no tengo tiempo.",
+        "en": "It’s just that I don’t have time."
+      }
+    },
+    {
+      "slug": "ya-esta",
+      "es": "ya está",
+      "en": "that’s it, done",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ya está, la mesa está limpia.",
+        "en": "Done, the table is clean."
+      }
+    },
+    {
+      "slug": "total",
+      "es": "total",
+      "en": "in the end, so anyway",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Total, que me quedo en casa.",
+        "en": "So anyway, I’m staying at home."
+      }
+    },
+    {
+      "slug": "igual",
+      "es": "igual",
+      "en": "maybe (informal)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Igual llueve mañana.",
+        "en": "Maybe it’ll rain tomorrow."
+      }
+    },
+    {
+      "slug": "me-da-igual",
+      "es": "me da igual",
+      "en": "it’s all the same to me",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—¿Té o café? —Me da igual.",
+        "en": "“Tea or coffee?” “I don’t mind.”"
+      }
+    }
+  ]
+}

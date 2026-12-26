@@ -1,0 +1,136 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v50-por-la-ciudad",
+  "title": {
+    "es": "Por la ciudad",
+    "en": "Around town"
+  },
+  "place": "pamplona",
+  "speaker": "iker",
+  "after": "z2.q2-flechas",
+  "words": [
+    {
+      "slug": "el-paso-de-cebra",
+      "es": "el paso de cebra",
+      "en": "zebra crossing",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Cruzamos por el paso de cebra.",
+        "en": "We cross at the zebra crossing."
+      }
+    },
+    {
+      "slug": "el-cruce",
+      "es": "el cruce",
+      "en": "junction, crossroads",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En el cruce, gira a la izquierda.",
+        "en": "At the junction, turn left."
+      }
+    },
+    {
+      "slug": "la-calle-peatonal",
+      "es": "la calle peatonal",
+      "en": "pedestrian street",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La calle peatonal está llena de tiendas.",
+        "en": "The pedestrian street is full of shops."
+      }
+    },
+    {
+      "slug": "el-tunel",
+      "es": "el túnel",
+      "en": "tunnel",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El tren pasa por un túnel muy largo.",
+        "en": "The train goes through a very long tunnel."
+      }
+    },
+    {
+      "slug": "la-avenida",
+      "es": "la avenida",
+      "en": "avenue",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Vivo en una avenida muy grande.",
+        "en": "I live on a very big avenue."
+      }
+    },
+    {
+      "slug": "el-rascacielos",
+      "es": "el rascacielos",
+      "en": "skyscraper",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En Pamplona no hay rascacielos.",
+        "en": "There are no skyscrapers in Pamplona."
+      }
+    },
+    {
+      "slug": "la-farola",
+      "es": "la farola",
+      "en": "street lamp",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Te espero debajo de la farola.",
+        "en": "I’ll wait for you under the street lamp."
+      }
+    },
+    {
+      "slug": "la-papelera",
+      "es": "la papelera",
+      "en": "litter bin",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay una papelera en la esquina.",
+        "en": "There’s a bin on the corner."
+      }
+    },
+    {
+      "slug": "la-obra",
+      "es": "la obra",
+      "en": "roadworks; building work",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay obras en esta calle.",
+        "en": "There are roadworks in this street."
+      },
+      "gap": "obras"
+    },
+    {
+      "slug": "el-peaton",
+      "es": "el peatón",
+      "en": "pedestrian",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los peatones cruzan en verde.",
+        "en": "Pedestrians cross on green."
+      },
+      "gap": "peatones"
+    },
+    {
+      "slug": "el-casco-antiguo",
+      "es": "el casco antiguo",
+      "en": "old town",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El casco antiguo de Pamplona es precioso.",
+        "en": "Pamplona’s old town is beautiful."
+      }
+    }
+  ]
+}

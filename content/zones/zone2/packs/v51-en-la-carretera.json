@@ -1,0 +1,165 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v51-en-la-carretera",
+  "title": {
+    "es": "Bus, tren y coche",
+    "en": "Bus, train and car"
+  },
+  "place": "leon",
+  "speaker": "iker",
+  "after": "z2.q4-pie",
+  "words": [
+    {
+      "slug": "el-abono",
+      "es": "el abono",
+      "en": "travel pass",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con el abono el metro es más barato.",
+        "en": "With a travel pass the metro is cheaper."
+      }
+    },
+    {
+      "slug": "bajarse",
+      "es": "bajarse",
+      "en": "to get off",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Nos bajamos en la próxima parada.",
+        "en": "We get off at the next stop."
+      },
+      "gap": "bajamos"
+    },
+    {
+      "slug": "subirse",
+      "es": "subirse",
+      "en": "to get on",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Súbete al autobús, ¡rápido!",
+        "en": "Get on the bus, quick!"
+      },
+      "gap": "Súbete"
+    },
+    {
+      "slug": "el-trayecto",
+      "es": "el trayecto",
+      "en": "journey (one stretch)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El trayecto en autobús es muy largo.",
+        "en": "The bus journey is very long."
+      }
+    },
+    {
+      "slug": "la-linea",
+      "es": "la línea",
+      "en": "line (bus, metro)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Coge la línea tres del metro.",
+        "en": "Take metro line three."
+      }
+    },
+    {
+      "slug": "el-vagon",
+      "es": "el vagón",
+      "en": "carriage (of a train)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi asiento está en el vagón cinco.",
+        "en": "My seat is in carriage five."
+      }
+    },
+    {
+      "slug": "ir-andando",
+      "es": "ir andando",
+      "en": "to walk (there), to go on foot",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Está cerca, podemos ir andando.",
+        "en": "It’s close, we can walk there."
+      }
+    },
+    {
+      "slug": "el-carne-de-conducir",
+      "es": "el carné de conducir",
+      "en": "driving licence",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Tienes el carné de conducir?",
+        "en": "Have you got a driving licence?"
+      }
+    },
+    {
+      "slug": "sacarse-el-carne",
+      "es": "sacarse el carné",
+      "en": "to pass your driving test",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi hija se sacó el carné ayer.",
+        "en": "My daughter passed her driving test yesterday."
+      },
+      "gap": "sacó el carné"
+    },
+    {
+      "slug": "la-autopista",
+      "es": "la autopista",
+      "en": "motorway",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Por la autopista llegamos antes.",
+        "en": "We’ll get there sooner on the motorway."
+      }
+    },
+    {
+      "slug": "echar-gasolina",
+      "es": "echar gasolina",
+      "en": "to fill up (with petrol)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Tenemos que echar gasolina antes de salir.",
+        "en": "We have to fill up before we leave."
+      }
+    },
+    {
+      "slug": "el-pinchazo",
+      "es": "el pinchazo",
+      "en": "puncture",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo un pinchazo en la bici.",
+        "en": "I’ve got a puncture on my bike."
+      }
+    },
+    {
+      "slug": "la-rueda",
+      "es": "la rueda",
+      "en": "wheel; tyre",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La rueda del coche está mal.",
+        "en": "The car’s tyre is in a bad way."
+      }
+    },
+    {
+      "slug": "poner-una-multa",
+      "es": "poner una multa",
+      "en": "to give a fine",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "La policía me puso una multa.",
+        "en": "The police gave me a fine."
+      },
+      "gap": "puso una multa"
+    }
+  ]
+}

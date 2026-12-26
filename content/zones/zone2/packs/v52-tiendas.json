@@ -1,0 +1,168 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v52-tiendas",
+  "title": {
+    "es": "Las tiendas",
+    "en": "Shops"
+  },
+  "place": "leon",
+  "speaker": "elena",
+  "after": "z2.q4-pie",
+  "words": [
+    {
+      "slug": "la-pescaderia",
+      "es": "la pescadería",
+      "en": "fishmonger’s",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La pescadería abre a las nueve.",
+        "en": "The fishmonger’s opens at nine."
+      }
+    },
+    {
+      "slug": "la-ferreteria",
+      "es": "la ferretería",
+      "en": "hardware shop",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Necesito un martillo, voy a la ferretería.",
+        "en": "I need a hammer, I’m going to the hardware shop."
+      }
+    },
+    {
+      "slug": "la-zapateria",
+      "es": "la zapatería",
+      "en": "shoe shop",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay rebajas en la zapatería.",
+        "en": "There’s a sale at the shoe shop."
+      }
+    },
+    {
+      "slug": "la-joyeria",
+      "es": "la joyería",
+      "en": "jeweller’s",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Compré el anillo en una joyería de León.",
+        "en": "I bought the ring at a jeweller’s in León."
+      }
+    },
+    {
+      "slug": "la-drogueria",
+      "es": "la droguería",
+      "en": "household goods shop",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "Sells cleaning things and soap.",
+      "example": {
+        "es": "El jabón lo venden en la droguería.",
+        "en": "They sell soap at the household shop."
+      }
+    },
+    {
+      "slug": "la-tienda-de-ropa",
+      "es": "la tienda de ropa",
+      "en": "clothes shop",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Trabajo en una tienda de ropa.",
+        "en": "I work in a clothes shop."
+      }
+    },
+    {
+      "slug": "la-cesta",
+      "es": "la cesta",
+      "en": "basket",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pon la fruta en la cesta.",
+        "en": "Put the fruit in the basket."
+      }
+    },
+    {
+      "slug": "la-vuelta",
+      "es": "la vuelta",
+      "en": "change (money back)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Quédese con la vuelta.",
+        "en": "Keep the change."
+      }
+    },
+    {
+      "slug": "la-marca",
+      "es": "la marca",
+      "en": "brand",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿De qué marca son tus zapatillas?",
+        "en": "What brand are your trainers?"
+      }
+    },
+    {
+      "slug": "ir-de-tiendas",
+      "es": "ir de tiendas",
+      "en": "to go round the shops",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Esta tarde vamos de tiendas.",
+        "en": "This afternoon we’re going round the shops."
+      },
+      "gap": "vamos de tiendas"
+    },
+    {
+      "slug": "los-vaqueros",
+      "es": "los vaqueros",
+      "en": "jeans",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me compro unos vaqueros nuevos.",
+        "en": "I’m buying some new jeans."
+      }
+    },
+    {
+      "slug": "los-guantes",
+      "es": "los guantes",
+      "en": "gloves",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hace frío, ponte los guantes.",
+        "en": "It’s cold, put your gloves on."
+      }
+    },
+    {
+      "slug": "el-bolso",
+      "es": "el bolso",
+      "en": "handbag",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi madre lleva un bolso rojo.",
+        "en": "My mother has a red handbag."
+      }
+    },
+    {
+      "slug": "la-cartera",
+      "es": "la cartera",
+      "en": "wallet",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¡No encuentro mi cartera!",
+        "en": "I can’t find my wallet!"
+      }
+    }
+  ]
+}

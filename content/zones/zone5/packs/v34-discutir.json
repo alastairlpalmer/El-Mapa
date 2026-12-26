@@ -1,0 +1,147 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v34-discutir",
+  "title": {
+    "es": "Discutir sin pelear",
+    "en": "Arguing without fighting"
+  },
+  "place": "biblioteca",
+  "speaker": "ines",
+  "after": "z5.boss-capitulo",
+  "words": [
+    {
+      "slug": "llevar-la-contraria",
+      "es": "llevar la contraria",
+      "en": "to contradict (always)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi hermano siempre me lleva la contraria.",
+        "en": "My brother always contradicts me."
+      },
+      "gap": "lleva la contraria"
+    },
+    {
+      "slug": "irse-del-tema",
+      "es": "irse del tema",
+      "en": "to go off topic",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Perdona, me estoy yendo del tema.",
+        "en": "Sorry, I'm going off topic."
+      },
+      "gap": "yendo del tema"
+    },
+    {
+      "slug": "a-ver-si-me-explico",
+      "es": "a ver si me explico",
+      "en": "let me put it another way",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A ver si me explico: no es que no quiera ir.",
+        "en": "Let me put it another way: it's not that I don't want to go."
+      }
+    },
+    {
+      "slug": "eso-es-otra-historia",
+      "es": "eso es otra historia",
+      "en": "that's another story",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Viajar está bien, pero vivir fuera es otra historia.",
+        "en": "Travelling is fine, but living abroad is another story."
+      },
+      "gap": "es otra historia"
+    },
+    {
+      "slug": "de-eso-nada",
+      "es": "de eso nada",
+      "en": "nothing of the sort",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Que pago yo la cena? De eso nada.",
+        "en": "Me pay for dinner? Nothing of the sort."
+      }
+    },
+    {
+      "slug": "en-eso-tienes-razon",
+      "es": "en eso tienes razón",
+      "en": "you're right there",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En eso tienes razón, no lo había pensado.",
+        "en": "You're right there, I hadn't thought of it."
+      }
+    },
+    {
+      "slug": "visto-asi",
+      "es": "visto así",
+      "en": "put like that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Visto así, tienes razón.",
+        "en": "Put like that, you're right."
+      }
+    },
+    {
+      "slug": "te-lo-compro",
+      "es": "te lo compro",
+      "en": "I'll buy that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Vale, te lo compro: es buena idea.",
+        "en": "OK, I'll buy that: it's a good idea."
+      }
+    },
+    {
+      "slug": "no-digo-que-no",
+      "es": "no digo que no",
+      "en": "I'm not saying no",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No digo que no, pero déjame pensarlo.",
+        "en": "I'm not saying no, but let me think about it."
+      }
+    },
+    {
+      "slug": "no-tiene-por-que",
+      "es": "no tiene por qué",
+      "en": "not necessarily",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Que sea caro no tiene por qué ser mejor.",
+        "en": "Being expensive doesn't necessarily make it better."
+      },
+      "gap": "no tiene por qué"
+    },
+    {
+      "slug": "depende-de-como-lo-mires",
+      "es": "depende de cómo lo mires",
+      "en": "it depends how you look at it",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Es buena noticia? Depende de cómo lo mires.",
+        "en": "Is it good news? It depends how you look at it."
+      }
+    },
+    {
+      "slug": "yo-lo-veo-de-otra-manera",
+      "es": "yo lo veo de otra manera",
+      "en": "I see it differently",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Respeto tu opinión, pero yo lo veo de otra manera.",
+        "en": "I respect your opinion, but I see it differently."
+      }
+    },
+    {
+      "slug": "tampoco-te-pases",
+      "es": "tampoco te pases",
+      "en": "don't go overboard",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Vale, llegó tarde, pero tampoco te pases.",
+        "en": "OK, she was late, but don't go overboard."
+      }
+    }
+  ]
+}

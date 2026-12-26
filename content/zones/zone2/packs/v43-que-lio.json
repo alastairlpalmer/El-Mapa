@@ -1,0 +1,167 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v43-que-lio",
+  "title": {
+    "es": "¡Qué lío!",
+    "en": "What a mess!"
+  },
+  "place": "meseta",
+  "speaker": "iker",
+  "after": "z2.q2-flechas",
+  "words": [
+    {
+      "slug": "que-lio",
+      "es": "¡qué lío!",
+      "en": "what a mess!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Qué lío! No encuentro mis llaves.",
+        "en": "What a mess! I can’t find my keys."
+      },
+      "gap": "qué lío"
+    },
+    {
+      "slug": "que-tonteria",
+      "es": "¡qué tontería!",
+      "en": "what nonsense!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Miedo de un perro pequeño? ¡Qué tontería!",
+        "en": "Scared of a little dog? What nonsense!"
+      },
+      "gap": "qué tontería"
+    },
+    {
+      "slug": "que-alegria",
+      "es": "¡qué alegría!",
+      "en": "how wonderful!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Qué alegría verte otra vez!",
+        "en": "How wonderful to see you again!"
+      },
+      "gap": "qué alegría"
+    },
+    {
+      "slug": "que-hambre",
+      "es": "¡qué hambre!",
+      "en": "I’m so hungry!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Qué hambre! ¿Comemos ya?",
+        "en": "I’m so hungry! Shall we eat now?"
+      },
+      "gap": "qué hambre"
+    },
+    {
+      "slug": "que-calor",
+      "es": "¡qué calor!",
+      "en": "it’s so hot!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Qué calor! Necesito un poco de agua.",
+        "en": "It’s so hot! I need some water."
+      },
+      "gap": "qué calor"
+    },
+    {
+      "slug": "que-cansancio",
+      "es": "¡qué cansancio!",
+      "en": "I’m worn out!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Treinta kilómetros hoy. ¡Qué cansancio!",
+        "en": "Thirty kilometres today. I’m worn out!"
+      },
+      "gap": "qué cansancio"
+    },
+    {
+      "slug": "menudo-dia",
+      "es": "¡menudo día!",
+      "en": "what a day!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Menudo día! Primero la lluvia y luego esto.",
+        "en": "What a day! First the rain and then this."
+      },
+      "gap": "menudo día"
+    },
+    {
+      "slug": "que-pesado",
+      "es": "¡qué pesado!",
+      "en": "he’s so annoying!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Siempre habla de fútbol. ¡Qué pesado!",
+        "en": "He always talks about football. He’s so annoying!"
+      },
+      "gap": "qué pesado"
+    },
+    {
+      "slug": "que-cosas",
+      "es": "¡qué cosas!",
+      "en": "whatever next!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Un perro en el tren? ¡Qué cosas!",
+        "en": "A dog on the train? Whatever next!"
+      },
+      "gap": "qué cosas"
+    },
+    {
+      "slug": "que-sueno",
+      "es": "¡qué sueño!",
+      "en": "I’m so sleepy!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Qué sueño! Me voy a la cama.",
+        "en": "I’m so sleepy! I’m going to bed."
+      },
+      "gap": "qué sueño"
+    },
+    {
+      "slug": "que-sed",
+      "es": "¡qué sed!",
+      "en": "I’m so thirsty!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Qué sed! ¿Hay una fuente por aquí?",
+        "en": "I’m so thirsty! Is there a fountain around here?"
+      },
+      "gap": "qué sed"
+    },
+    {
+      "slug": "que-ruido",
+      "es": "¡qué ruido!",
+      "en": "what a racket!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Qué ruido hay en este bar!",
+        "en": "What a racket in this bar!"
+      },
+      "gap": "qué ruido"
+    },
+    {
+      "slug": "que-gracioso",
+      "es": "¡qué gracioso!",
+      "en": "how funny!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mira el perro con gafas. ¡Qué gracioso!",
+        "en": "Look at the dog with glasses. How funny!"
+      },
+      "gap": "qué gracioso"
+    },
+    {
+      "slug": "que-tiempo",
+      "es": "¡qué tiempo!",
+      "en": "what weather!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lluvia y viento otra vez. ¡Qué tiempo!",
+        "en": "Rain and wind again. What weather!"
+      },
+      "gap": "qué tiempo"
+    }
+  ]
+}

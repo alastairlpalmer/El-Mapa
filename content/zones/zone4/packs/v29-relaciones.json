@@ -1,0 +1,150 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v29-relaciones",
+  "title": {
+    "es": "Relaciones",
+    "en": "Relationships"
+  },
+  "place": "calzada",
+  "speaker": "citlali",
+  "after": "z4.q4-deseo",
+  "words": [
+    {
+      "slug": "la-expareja",
+      "es": "la expareja",
+      "en": "ex-partner",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "Colloquial: el ex, la ex.",
+      "example": {
+        "es": "Me llevo bien con mi expareja.",
+        "en": "I get on well with my ex."
+      }
+    },
+    {
+      "slug": "estar-colado-por",
+      "es": "estar colado por",
+      "en": "to have a crush on",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Está colada por un chico de su clase.",
+        "en": "She has a crush on a boy in her class."
+      },
+      "gap": "colada por"
+    },
+    {
+      "slug": "convivir",
+      "es": "convivir",
+      "en": "to live together",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Llevan dos años conviviendo.",
+        "en": "They’ve been living together for two years."
+      },
+      "gap": "conviviendo"
+    },
+    {
+      "slug": "la-relacion",
+      "es": "la relación",
+      "en": "relationship",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tenemos una relación muy sana.",
+        "en": "We have a very healthy relationship."
+      }
+    },
+    {
+      "slug": "la-relacion-a-distancia",
+      "es": "la relación a distancia",
+      "en": "long-distance relationship",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Una relación a distancia es muy dura.",
+        "en": "A long-distance relationship is very hard."
+      },
+      "gap": "relación a distancia"
+    },
+    {
+      "slug": "tener-pareja",
+      "es": "tener pareja",
+      "en": "to be seeing someone",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Tienes pareja?",
+        "en": "Are you seeing anyone?"
+      },
+      "gap": "Tienes pareja"
+    },
+    {
+      "slug": "la-pareja-de-hecho",
+      "es": "la pareja de hecho",
+      "en": "civil partnership",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Somos pareja de hecho desde 2018.",
+        "en": "We’ve been in a civil partnership since 2018."
+      },
+      "gap": "pareja de hecho"
+    },
+    {
+      "slug": "poner-los-cuernos",
+      "es": "poner los cuernos",
+      "en": "to cheat on (a partner)",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Le puso los cuernos con su mejor amiga.",
+        "en": "He cheated on her with her best friend."
+      },
+      "gap": "puso los cuernos"
+    },
+    {
+      "slug": "la-ruptura",
+      "es": "la ruptura",
+      "en": "break-up",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Después de la ruptura, se fue a vivir a Valencia.",
+        "en": "After the break-up, she went to live in Valencia."
+      }
+    },
+    {
+      "slug": "dejar",
+      "es": "dejar",
+      "en": "to dump (a partner)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Su novia le dejó por mensaje.",
+        "en": "His girlfriend dumped him by text."
+      },
+      "gap": "dejó"
+    },
+    {
+      "slug": "volver-con",
+      "es": "volver con",
+      "en": "to get back together with",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Ha vuelto con su ex.",
+        "en": "She’s got back together with her ex."
+      },
+      "gap": "vuelto con"
+    },
+    {
+      "slug": "rehacer-su-vida",
+      "es": "rehacer su vida",
+      "en": "to start a new life",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tras el divorcio, rehízo su vida en Málaga.",
+        "en": "After the divorce, she started a new life in Málaga."
+      },
+      "gap": "rehízo su vida"
+    }
+  ]
+}

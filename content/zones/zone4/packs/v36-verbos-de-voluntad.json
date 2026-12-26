@@ -1,0 +1,144 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v36-verbos-de-voluntad",
+  "title": {
+    "es": "Querer, decidir, luchar",
+    "en": "Will and decisions"
+  },
+  "place": "colegio",
+  "speaker": "diego",
+  "after": "z4.q6-voces",
+  "words": [
+    {
+      "slug": "renunciar-a",
+      "es": "renunciar a",
+      "en": "to give up (a right, a job)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Renunció a un buen sueldo para vivir en el pueblo.",
+        "en": "She gave up a good salary to live in the village."
+      },
+      "gap": "Renunció a"
+    },
+    {
+      "slug": "oponerse-a",
+      "es": "oponerse a",
+      "en": "to oppose",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Los vecinos se oponen a la nueva carretera.",
+        "en": "The residents oppose the new road."
+      },
+      "gap": "oponen a"
+    },
+    {
+      "slug": "comprometerse-a",
+      "es": "comprometerse a",
+      "en": "to commit to",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me comprometo a llegar puntual.",
+        "en": "I promise to be on time."
+      },
+      "gap": "comprometo a"
+    },
+    {
+      "slug": "arriesgarse-a",
+      "es": "arriesgarse a",
+      "en": "to risk",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No quiero arriesgarme a perder el vuelo.",
+        "en": "I don’t want to risk missing the flight."
+      },
+      "gap": "arriesgarme a"
+    },
+    {
+      "slug": "animarse-a",
+      "es": "animarse a",
+      "en": "to decide to (go for it)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Al final me animé a cantar.",
+        "en": "In the end I plucked up the courage to sing."
+      },
+      "gap": "animé a"
+    },
+    {
+      "slug": "obligar-a",
+      "es": "obligar a",
+      "en": "to force to",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Nadie te obliga a venir.",
+        "en": "Nobody’s forcing you to come."
+      },
+      "gap": "obliga a"
+    },
+    {
+      "slug": "convencer-de",
+      "es": "convencer de",
+      "en": "to persuade to",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me convenció de ir a la playa.",
+        "en": "She persuaded me to go to the beach."
+      },
+      "gap": "convenció de"
+    },
+    {
+      "slug": "enfrentarse-a",
+      "es": "enfrentarse a",
+      "en": "to confront",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Tienes que enfrentarte a tus miedos.",
+        "en": "You have to face your fears."
+      },
+      "gap": "enfrentarte a"
+    },
+    {
+      "slug": "cumplir-con",
+      "es": "cumplir con",
+      "en": "to keep (a promise, a duty)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Siempre cumple con su palabra.",
+        "en": "He always keeps his word."
+      },
+      "gap": "cumple con"
+    },
+    {
+      "slug": "centrarse-en",
+      "es": "centrarse en",
+      "en": "to focus on",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Ahora quiero centrarme en los estudios.",
+        "en": "Now I want to focus on my studies."
+      },
+      "gap": "centrarme en"
+    },
+    {
+      "slug": "basarse-en",
+      "es": "basarse en",
+      "en": "to be based on",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "La película se basa en una historia real.",
+        "en": "The film is based on a true story."
+      },
+      "gap": "basa en"
+    },
+    {
+      "slug": "luchar-por",
+      "es": "luchar por",
+      "en": "to fight for",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Hay que luchar por lo que quieres.",
+        "en": "You have to fight for what you want."
+      }
+    }
+  ]
+}

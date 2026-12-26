@@ -1,0 +1,159 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v61-favores",
+  "title": {
+    "es": "Favores y perdón",
+    "en": "Favours and apologies"
+  },
+  "place": "santiago",
+  "speaker": "maite",
+  "after": "z2.boss-santiago",
+  "words": [
+    {
+      "slug": "me-haces-un-favor",
+      "es": "¿me haces un favor?",
+      "en": "can you do me a favour?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Me haces un favor? Cierra la ventana.",
+        "en": "Can you do me a favour? Shut the window."
+      },
+      "gap": "me haces un favor"
+    },
+    {
+      "slug": "te-debo-una",
+      "es": "te debo una",
+      "en": "I owe you one",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Gracias por todo, te debo una.",
+        "en": "Thanks for everything, I owe you one."
+      }
+    },
+    {
+      "slug": "no-hay-de-que",
+      "es": "no hay de qué",
+      "en": "don’t mention it",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—Muchas gracias. —No hay de qué.",
+        "en": "—Thanks a lot. —Don’t mention it."
+      }
+    },
+    {
+      "slug": "ofrecerse",
+      "es": "ofrecerse",
+      "en": "to offer (to do something)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Iker se ofrece a llevar mi mochila.",
+        "en": "Iker offers to carry my backpack."
+      },
+      "gap": "ofrece"
+    },
+    {
+      "slug": "encargarse",
+      "es": "encargarse",
+      "en": "to take care of, to be in charge of",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Yo me encargo de la cena.",
+        "en": "I’ll take care of dinner."
+      },
+      "gap": "encargo"
+    },
+    {
+      "slug": "dejar-en-paz",
+      "es": "dejar en paz",
+      "en": "to leave alone",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¡Déjame en paz, estoy cansado!",
+        "en": "Leave me alone, I’m tired!"
+      },
+      "gap": "Déjame en paz"
+    },
+    {
+      "slug": "no-importa",
+      "es": "no importa",
+      "en": "never mind",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No importa, mañana lo hacemos.",
+        "en": "Never mind, we’ll do it tomorrow."
+      }
+    },
+    {
+      "slug": "es-culpa-mia",
+      "es": "es culpa mía",
+      "en": "it’s my fault",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo siento, es culpa mía.",
+        "en": "I’m sorry, it’s my fault."
+      }
+    },
+    {
+      "slug": "no-es-culpa-tuya",
+      "es": "no es culpa tuya",
+      "en": "it’s not your fault",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tranquilo, no es culpa tuya.",
+        "en": "Don’t worry, it’s not your fault."
+      }
+    },
+    {
+      "slug": "gracias-por-todo",
+      "es": "gracias por todo",
+      "en": "thanks for everything",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Maite, gracias por todo. Eres muy amable.",
+        "en": "Maite, thanks for everything. You’re very kind."
+      }
+    },
+    {
+      "slug": "perdona-la-molestia",
+      "es": "perdona la molestia",
+      "en": "sorry for the trouble",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Perdona la molestia, ¿tienes un bolígrafo?",
+        "en": "Sorry to bother you, have you got a pen?"
+      }
+    },
+    {
+      "slug": "me-ayudas",
+      "es": "¿me ayudas?",
+      "en": "can you help me?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Me ayudas con esta caja? Pesa mucho.",
+        "en": "Can you help me with this box? It’s very heavy."
+      },
+      "gap": "me ayudas"
+    },
+    {
+      "slug": "eres-un-sol",
+      "es": "eres un sol",
+      "en": "you’re an angel",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Me has hecho la cena? ¡Eres un sol!",
+        "en": "You’ve made me dinner? You’re an angel!"
+      }
+    },
+    {
+      "slug": "necesitas-algo",
+      "es": "¿necesitas algo?",
+      "en": "do you need anything?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Voy al súper. ¿Necesitas algo?",
+        "en": "I’m going to the supermarket. Do you need anything?"
+      },
+      "gap": "necesitas algo"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v24-modismos-c1",
+  "title": {
+    "es": "Modismos",
+    "en": "Idioms"
+  },
+  "place": "emisora",
+  "speaker": "yolanda",
+  "after": "z6.q3-noticias",
+  "words": [
+    {
+      "slug": "ser-un-cero-a-la-izquierda",
+      "es": "ser un cero a la izquierda",
+      "en": "to count for nothing",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En esa empresa me sentía un cero a la izquierda.",
+        "en": "In that company I felt I counted for nothing."
+      },
+      "gap": "un cero a la izquierda"
+    },
+    {
+      "slug": "ir-de-punta-en-blanco",
+      "es": "ir de punta en blanco",
+      "en": "to be dressed up to the nines",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Vino a la cena de punta en blanco.",
+        "en": "He came to the dinner dressed up to the nines."
+      },
+      "gap": "de punta en blanco"
+    },
+    {
+      "slug": "tener-la-sarten-por-el-mango",
+      "es": "tener la sartén por el mango",
+      "en": "to hold the reins",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Aquí quien tiene la sartén por el mango es ella.",
+        "en": "Here she's the one holding the reins."
+      },
+      "gap": "tiene la sartén por el mango"
+    },
+    {
+      "slug": "la-gota-que-colma-el-vaso",
+      "es": "la gota que colma el vaso",
+      "en": "the last straw",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Su comentario fue la gota que colmó el vaso.",
+        "en": "His comment was the last straw."
+      },
+      "gap": "la gota que colmó el vaso"
+    },
+    {
+      "slug": "tener-enchufe",
+      "es": "tener enchufe",
+      "en": "to have friends in high places",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Entró en la empresa porque tiene enchufe.",
+        "en": "He got into the company because he has connections."
+      },
+      "gap": "tiene enchufe"
+    },
+    {
+      "slug": "echar-balones-fuera",
+      "es": "echar balones fuera",
+      "en": "to pass the buck",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El ministro echó balones fuera y no respondió.",
+        "en": "The minister passed the buck and didn't answer."
+      },
+      "gap": "echó balones fuera"
+    },
+    {
+      "slug": "no-venir-a-cuento",
+      "es": "no venir a cuento",
+      "en": "to be beside the point",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ese comentario no viene a cuento.",
+        "en": "That comment is beside the point."
+      },
+      "gap": "no viene a cuento"
+    },
+    {
+      "slug": "dar-la-nota",
+      "es": "dar la nota",
+      "en": "to make a spectacle of oneself",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Siempre tiene que dar la nota en las fiestas.",
+        "en": "He always has to make a spectacle of himself at parties."
+      }
+    },
+    {
+      "slug": "quedarse-tan-ancho",
+      "es": "quedarse tan ancho",
+      "en": "to not bat an eyelid",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo dijo delante de todos y se quedó tan ancho.",
+        "en": "He said it in front of everyone and didn't bat an eyelid."
+      },
+      "gap": "quedó tan ancho"
+    },
+    {
+      "slug": "estar-hasta-el-gorro",
+      "es": "estar hasta el gorro",
+      "en": "to be fed up to the back teeth",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Estoy hasta el gorro de tanto ruido.",
+        "en": "I'm sick and tired of all this noise."
+      },
+      "gap": "Estoy hasta el gorro"
+    },
+    {
+      "slug": "hacer-el-tonto",
+      "es": "hacer el tonto",
+      "en": "to fool around",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Deja de hacer el tonto y estudia un poco.",
+        "en": "Stop fooling around and study a bit."
+      }
+    },
+    {
+      "slug": "llover-sobre-mojado",
+      "es": "llover sobre mojado",
+      "en": "to make a bad thing worse",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Otra subida de la luz: llueve sobre mojado.",
+        "en": "Another electricity price rise: it never rains but it pours."
+      },
+      "gap": "llueve sobre mojado"
+    },
+    {
+      "slug": "como-anillo-al-dedo",
+      "es": "como anillo al dedo",
+      "en": "just right (perfectly)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Este dinero me viene como anillo al dedo.",
+        "en": "This money is just what I needed."
+      }
+    },
+    {
+      "slug": "estar-en-el-quinto-pino",
+      "es": "estar en el quinto pino",
+      "en": "to be in the back of beyond",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Su casa está en el quinto pino.",
+        "en": "Her house is in the back of beyond."
+      },
+      "gap": "está en el quinto pino"
+    }
+  ]
+}

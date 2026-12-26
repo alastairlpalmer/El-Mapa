@@ -1,0 +1,171 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v39-sobre-mi",
+  "title": {
+    "es": "Sobre mí",
+    "en": "About me"
+  },
+  "place": "plaza",
+  "speaker": "javi",
+  "after": "z1.q1-plaza",
+  "words": [
+    {
+      "slug": "casado",
+      "es": "casado",
+      "en": "married",
+      "partOfSpeech": "adj",
+      "alternatives": ["casada"],
+      "example": {
+        "es": "Mi hermano está casado.",
+        "en": "My brother is married."
+      }
+    },
+    {
+      "slug": "soltero",
+      "es": "soltero",
+      "en": "single (not married)",
+      "partOfSpeech": "adj",
+      "alternatives": ["soltera"],
+      "example": {
+        "es": "Javi está soltero.",
+        "en": "Javi is single."
+      }
+    },
+    {
+      "slug": "divorciado",
+      "es": "divorciado",
+      "en": "divorced",
+      "partOfSpeech": "adj",
+      "alternatives": ["divorciada"],
+      "example": {
+        "es": "Mis padres están divorciados.",
+        "en": "My parents are divorced."
+      },
+      "gap": "divorciados"
+    },
+    {
+      "slug": "el-nombre",
+      "es": "el nombre",
+      "en": "first name",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Cuál es tu nombre?",
+        "en": "What is your name?"
+      }
+    },
+    {
+      "slug": "el-apellido",
+      "es": "el apellido",
+      "en": "surname",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi apellido es García.",
+        "en": "My surname is García."
+      }
+    },
+    {
+      "slug": "la-edad",
+      "es": "la edad",
+      "en": "age",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Qué edad tiene tu hija?",
+        "en": "How old is your daughter?"
+      }
+    },
+    {
+      "slug": "el-pais",
+      "es": "el país",
+      "en": "country",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "España es un país bonito.",
+        "en": "Spain is a beautiful country."
+      }
+    },
+    {
+      "slug": "el-idioma",
+      "es": "el idioma",
+      "en": "language",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Cuántos idiomas hablas?",
+        "en": "How many languages do you speak?"
+      },
+      "gap": "idiomas"
+    },
+    {
+      "slug": "el-ingles",
+      "es": "el inglés",
+      "en": "English (language)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hablo inglés y un poco de español.",
+        "en": "I speak English and a little Spanish."
+      },
+      "gap": "inglés"
+    },
+    {
+      "slug": "el-espanol",
+      "es": "el español",
+      "en": "Spanish (language)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Estudio español todos los días.",
+        "en": "I study Spanish every day."
+      },
+      "gap": "español"
+    },
+    {
+      "slug": "a-que-te-dedicas",
+      "es": "¿a qué te dedicas?",
+      "en": "what do you do (for a living)?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hola, Javi. ¿A qué te dedicas?",
+        "en": "Hi, Javi. What do you do?"
+      },
+      "gap": "A qué te dedicas"
+    },
+    {
+      "slug": "donde-vives",
+      "es": "¿dónde vives?",
+      "en": "where do you live?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Dónde vives? ¿Cerca de aquí?",
+        "en": "Where do you live? Near here?"
+      },
+      "gap": "Dónde vives"
+    },
+    {
+      "slug": "cuantos-anos-tienes",
+      "es": "¿cuántos años tienes?",
+      "en": "how old are you?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lucía, ¿cuántos años tienes?",
+        "en": "Lucía, how old are you?"
+      },
+      "gap": "cuántos años tienes"
+    },
+    {
+      "slug": "que-haces",
+      "es": "¿qué haces?",
+      "en": "what are you doing?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hola, Lucía. ¿Qué haces aquí?",
+        "en": "Hi, Lucía. What are you doing here?"
+      },
+      "gap": "Qué haces"
+    }
+  ]
+}

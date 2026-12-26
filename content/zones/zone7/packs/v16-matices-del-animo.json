@@ -1,0 +1,166 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v16-matices-del-animo",
+  "title": {
+    "es": "Matices del ánimo",
+    "en": "Shades of mood"
+  },
+  "place": "torre",
+  "speaker": "hale",
+  "after": "z7.q4-torre",
+  "words": [
+    {
+      "slug": "el-resquemor",
+      "es": "el resquemor",
+      "en": "lingering resentment",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Después de la discusión, le quedó cierto resquemor.",
+        "en": "After the row, he was left with some resentment."
+      }
+    },
+    {
+      "slug": "el-reparo",
+      "es": "el reparo",
+      "en": "qualm",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me da reparo pedirle dinero a mi madre.",
+        "en": "I have qualms about asking my mother for money."
+      }
+    },
+    {
+      "slug": "la-desazon",
+      "es": "la desazón",
+      "en": "unease",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Sentí una extraña desazón al entrar en la casa.",
+        "en": "I felt a strange unease on entering the house."
+      }
+    },
+    {
+      "slug": "el-regusto",
+      "es": "el regusto",
+      "en": "aftertaste (lingering feeling)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La película me dejó un regusto amargo.",
+        "en": "The film left me with a bitter aftertaste."
+      }
+    },
+    {
+      "slug": "el-pudor",
+      "es": "el pudor",
+      "en": "modesty (bashfulness)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Le da pudor hablar de sus sentimientos.",
+        "en": "She's bashful about discussing her feelings."
+      }
+    },
+    {
+      "slug": "el-apuro",
+      "es": "el apuro",
+      "en": "embarrassing spot",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¡Qué apuro! Le he llamado por otro nombre.",
+        "en": "How embarrassing! I called him by the wrong name."
+      }
+    },
+    {
+      "slug": "el-mal-trago",
+      "es": "el mal trago",
+      "en": "hard time (ordeal)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pasé un mal trago en la entrevista.",
+        "en": "I had a hard time in the interview."
+      },
+      "gap": "mal trago"
+    },
+    {
+      "slug": "el-subidon",
+      "es": "el subidón",
+      "en": "rush (high)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¡Qué subidón cuando marcaron el gol!",
+        "en": "What a rush when they scored the goal!"
+      }
+    },
+    {
+      "slug": "la-morrina",
+      "es": "la morriña",
+      "en": "homesickness",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Cuando estoy fuera, me entra morriña.",
+        "en": "When I'm away, I get homesick."
+      }
+    },
+    {
+      "slug": "quedarse-a-gusto",
+      "es": "quedarse a gusto",
+      "en": "to get it off one's chest",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Se lo dije todo y me quedé a gusto.",
+        "en": "I told him everything and got it off my chest."
+      },
+      "gap": "quedé a gusto"
+    },
+    {
+      "slug": "estar-a-la-que-salta",
+      "es": "estar a la que salta",
+      "en": "to be ready to pounce",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Desde la discusión, está a la que salta.",
+        "en": "Since the row, he's ready to pounce."
+      },
+      "gap": "está a la que salta"
+    },
+    {
+      "slug": "con-la-mosca-detras-de-la-oreja",
+      "es": "con la mosca detrás de la oreja",
+      "en": "with a nagging suspicion",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me quedé con la mosca detrás de la oreja.",
+        "en": "I was left with a nagging suspicion."
+      }
+    },
+    {
+      "slug": "en-vilo",
+      "es": "en vilo",
+      "en": "on tenterhooks",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El partido nos tuvo en vilo hasta el final.",
+        "en": "The match kept us on tenterhooks till the end."
+      }
+    },
+    {
+      "slug": "la-verguenza-ajena",
+      "es": "la vergüenza ajena",
+      "en": "second-hand embarrassment",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me dio vergüenza ajena verlo cantar.",
+        "en": "Watching him sing made me cringe for him."
+      }
+    }
+  ]
+}

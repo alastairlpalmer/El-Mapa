@@ -1,0 +1,145 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v49-verbos-con-se",
+  "title": {
+    "es": "Verbos con se",
+    "en": "Verbs with se"
+  },
+  "place": "casa",
+  "speaker": "javi",
+  "after": "z1.q6-reloj",
+  "words": [
+    {
+      "slug": "tumbarse",
+      "es": "tumbarse",
+      "en": "to lie down",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me tumbo un rato en el sofá.",
+        "en": "I’m lying down on the sofa for a bit."
+      },
+      "gap": "tumbo"
+    },
+    {
+      "slug": "acercarse",
+      "es": "acercarse",
+      "en": "to come closer",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Acércate, que no te oigo.",
+        "en": "Come closer, I can’t hear you."
+      },
+      "gap": "Acércate"
+    },
+    {
+      "slug": "ponerse-de-pie",
+      "es": "ponerse de pie",
+      "en": "to stand up",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Los niños se ponen de pie.",
+        "en": "The children stand up."
+      },
+      "gap": "ponen de pie"
+    },
+    {
+      "slug": "lavarse-las-manos",
+      "es": "lavarse las manos",
+      "en": "to wash your hands",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lávate las manos antes de comer.",
+        "en": "Wash your hands before eating."
+      },
+      "gap": "Lávate las manos"
+    },
+    {
+      "slug": "portarse-bien",
+      "es": "portarse bien",
+      "en": "to behave (well)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lucía se porta bien en clase.",
+        "en": "Lucía behaves well in class."
+      },
+      "gap": "porta bien"
+    },
+    {
+      "slug": "esconderse",
+      "es": "esconderse",
+      "en": "to hide",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El gato se esconde debajo de la cama.",
+        "en": "The cat hides under the bed."
+      },
+      "gap": "esconde"
+    },
+    {
+      "slug": "sentarse",
+      "es": "sentarse",
+      "en": "to sit down",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Nos sentamos aquí?",
+        "en": "Shall we sit here?"
+      },
+      "gap": "sentamos"
+    },
+    {
+      "slug": "callarse",
+      "es": "callarse",
+      "en": "to be quiet",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¡Cállate, por favor!",
+        "en": "Be quiet, please!"
+      },
+      "gap": "Cállate"
+    },
+    {
+      "slug": "divertirse",
+      "es": "divertirse",
+      "en": "to have fun",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Los niños se divierten mucho.",
+        "en": "The children have a lot of fun."
+      },
+      "gap": "divierten"
+    },
+    {
+      "slug": "moverse",
+      "es": "moverse",
+      "en": "to move (yourself)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¡No te muevas!",
+        "en": "Don’t move!"
+      },
+      "gap": "muevas"
+    },
+    {
+      "slug": "pararse",
+      "es": "pararse",
+      "en": "to stop (yourself)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El reloj se para a las doce.",
+        "en": "The clock stops at twelve."
+      },
+      "gap": "para"
+    },
+    {
+      "slug": "encontrarse",
+      "es": "encontrarse",
+      "en": "to feel (well, ill)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Te encuentras bien?",
+        "en": "Are you feeling OK?"
+      },
+      "gap": "encuentras"
+    }
+  ]
+}

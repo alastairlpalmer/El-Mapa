@@ -1,0 +1,145 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v29-cosas-rotas",
+  "title": {
+    "es": "Cosas que se rompen",
+    "en": "Things that break"
+  },
+  "place": "juderia",
+  "speaker": "pedro",
+  "after": "z3.q2-zocodover",
+  "words": [
+    {
+      "slug": "estropearse",
+      "es": "estropearse",
+      "en": "to break down",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se ha estropeado la lavadora otra vez.",
+        "en": "The washing machine has broken down again."
+      },
+      "gap": "estropeado"
+    },
+    {
+      "slug": "romperse",
+      "es": "romperse",
+      "en": "to break",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se me ha roto el móvil.",
+        "en": "My phone has broken."
+      },
+      "gap": "roto"
+    },
+    {
+      "slug": "la-gotera",
+      "es": "la gotera",
+      "en": "leak (in the roof)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay una gotera en el techo del baño.",
+        "en": "There’s a leak in the bathroom ceiling."
+      }
+    },
+    {
+      "slug": "atascarse",
+      "es": "atascarse",
+      "en": "to get blocked",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El fregadero se ha atascado.",
+        "en": "The sink has got blocked."
+      },
+      "gap": "atascado"
+    },
+    {
+      "slug": "la-fuga-de-agua",
+      "es": "la fuga de agua",
+      "en": "water leak",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay una fuga de agua en la cocina.",
+        "en": "There’s a water leak in the kitchen."
+      }
+    },
+    {
+      "slug": "gotear",
+      "es": "gotear",
+      "en": "to drip",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Algo gotea en el techo.",
+        "en": "Something is dripping in the ceiling."
+      },
+      "gap": "gotea"
+    },
+    {
+      "slug": "la-humedad",
+      "es": "la humedad",
+      "en": "damp",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay mucha humedad en este piso.",
+        "en": "There’s a lot of damp in this flat."
+      }
+    },
+    {
+      "slug": "el-timbre",
+      "es": "el timbre",
+      "en": "doorbell",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El timbre no funciona, llama fuerte.",
+        "en": "The doorbell doesn’t work, knock hard."
+      }
+    },
+    {
+      "slug": "el-rellano",
+      "es": "el rellano",
+      "en": "landing (of stairs)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Te espero en el rellano.",
+        "en": "I’ll wait for you on the landing."
+      }
+    },
+    {
+      "slug": "el-calentador",
+      "es": "el calentador",
+      "en": "water heater",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El calentador no enciende y no hay agua caliente.",
+        "en": "The water heater won’t light and there’s no hot water."
+      }
+    },
+    {
+      "slug": "el-tecnico",
+      "es": "el técnico",
+      "en": "repair person",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mañana viene el técnico a las diez.",
+        "en": "The repair man is coming tomorrow at ten."
+      }
+    },
+    {
+      "slug": "hacer-ruido",
+      "es": "hacer ruido",
+      "en": "to make noise",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Los vecinos hacen mucho ruido por la noche.",
+        "en": "The neighbours make a lot of noise at night."
+      },
+      "gap": "hacen mucho ruido"
+    }
+  ]
+}

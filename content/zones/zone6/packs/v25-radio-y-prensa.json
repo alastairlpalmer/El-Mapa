@@ -1,0 +1,134 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v25-radio-y-prensa",
+  "title": {
+    "es": "Radio y prensa",
+    "en": "Radio and press"
+  },
+  "place": "emisora",
+  "speaker": "sofia",
+  "after": "z6.q3-noticias",
+  "words": [
+    {
+      "slug": "la-desinformacion",
+      "es": "la desinformación",
+      "en": "disinformation",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En las redes hay mucha desinformación.",
+        "en": "There's a lot of disinformation on social media."
+      }
+    },
+    {
+      "slug": "filtrar",
+      "es": "filtrar",
+      "en": "to leak",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Alguien filtró el documento a la prensa.",
+        "en": "Someone leaked the document to the press."
+      },
+      "gap": "filtró"
+    },
+    {
+      "slug": "la-cifra",
+      "es": "la cifra",
+      "en": "figure (number)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La cifra de parados ha bajado este mes.",
+        "en": "The unemployment figure has fallen this month."
+      }
+    },
+    {
+      "slug": "el-balance",
+      "es": "el balance",
+      "en": "final toll (count)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El balance del temporal es de tres heridos.",
+        "en": "The storm's toll is three people injured."
+      }
+    },
+    {
+      "slug": "contrastar",
+      "es": "contrastar",
+      "en": "to cross-check",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Un buen periodista siempre contrasta la información.",
+        "en": "A good journalist always cross-checks information."
+      },
+      "gap": "contrasta"
+    },
+    {
+      "slug": "el-sensacionalismo",
+      "es": "el sensacionalismo",
+      "en": "sensationalism",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ese programa vive del sensacionalismo.",
+        "en": "That programme lives off sensationalism."
+      }
+    },
+    {
+      "slug": "la-parrilla",
+      "es": "la parrilla",
+      "en": "TV schedule",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El programa sale de la parrilla en septiembre.",
+        "en": "The programme comes off the schedule in September."
+      }
+    },
+    {
+      "slug": "la-cuota-de-pantalla",
+      "es": "la cuota de pantalla",
+      "en": "audience share",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El debate tuvo una cuota de pantalla del veinte por ciento.",
+        "en": "The debate had a twenty per cent audience share."
+      }
+    },
+    {
+      "slug": "la-cronica",
+      "es": "la crónica",
+      "en": "report (feature)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hoy publica una crónica sobre el pueblo.",
+        "en": "Today she's publishing a report on the village."
+      }
+    },
+    {
+      "slug": "la-primicia",
+      "es": "la primicia",
+      "en": "first report (news first)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Nuestra emisora dio la primicia esta mañana.",
+        "en": "Our station broke the news first this morning."
+      }
+    },
+    {
+      "slug": "la-nota-de-prensa",
+      "es": "la nota de prensa",
+      "en": "press release",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El club ha enviado una nota de prensa.",
+        "en": "The club has sent out a press release."
+      }
+    }
+  ]
+}

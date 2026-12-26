@@ -1,0 +1,152 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v43-barrio",
+  "title": {
+    "es": "Mi barrio",
+    "en": "My neighbourhood"
+  },
+  "place": "toledo",
+  "speaker": "leonor",
+  "after": "z3.q6-noche",
+  "words": [
+    {
+      "slug": "el-atico",
+      "es": "el ático",
+      "en": "penthouse",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Viven en un ático con terraza.",
+        "en": "They live in a penthouse with a terrace."
+      }
+    },
+    {
+      "slug": "el-bajo",
+      "es": "el bajo",
+      "en": "ground-floor flat",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El bajo tiene un patio pequeño.",
+        "en": "The ground-floor flat has a small patio."
+      }
+    },
+    {
+      "slug": "la-inmobiliaria",
+      "es": "la inmobiliaria",
+      "en": "estate agency",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hemos visto el piso en una inmobiliaria.",
+        "en": "We saw the flat at an estate agency."
+      }
+    },
+    {
+      "slug": "el-propietario",
+      "es": "el propietario",
+      "en": "owner",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El propietario vive en el tercero.",
+        "en": "The owner lives on the third floor."
+      }
+    },
+    {
+      "slug": "centrico",
+      "es": "céntrico",
+      "en": "central",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Buscamos un piso céntrico.",
+        "en": "We’re looking for a central flat."
+      }
+    },
+    {
+      "slug": "exterior",
+      "es": "exterior",
+      "en": "facing the street",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Busco un piso exterior, con ventanas a la calle.",
+        "en": "I’m looking for a flat with windows onto the street."
+      }
+    },
+    {
+      "slug": "el-metro-cuadrado",
+      "es": "el metro cuadrado",
+      "en": "square metre",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El piso tiene ochenta metros cuadrados.",
+        "en": "The flat is eighty square metres."
+      },
+      "gap": "metros cuadrados"
+    },
+    {
+      "slug": "el-garaje",
+      "es": "el garaje",
+      "en": "garage",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Dejo el coche en el garaje.",
+        "en": "I leave the car in the garage."
+      }
+    },
+    {
+      "slug": "las-afueras",
+      "es": "las afueras",
+      "en": "outskirts",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Viven en las afueras de Madrid.",
+        "en": "They live on the outskirts of Madrid."
+      }
+    },
+    {
+      "slug": "tranquilo",
+      "es": "tranquilo",
+      "en": "quiet (a place)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Es un barrio tranquilo, sin mucho tráfico.",
+        "en": "It’s a quiet neighbourhood, without much traffic."
+      }
+    },
+    {
+      "slug": "bien-comunicado",
+      "es": "bien comunicado",
+      "en": "with good transport links",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El barrio está bien comunicado con el centro.",
+        "en": "The area has good links to the centre."
+      }
+    },
+    {
+      "slug": "la-zona",
+      "es": "la zona",
+      "en": "area",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En esta zona hay muchos bares.",
+        "en": "There are lots of bars in this area."
+      }
+    },
+    {
+      "slug": "reformar",
+      "es": "reformar",
+      "en": "to renovate",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Vamos a reformar la cocina.",
+        "en": "We’re going to renovate the kitchen."
+      }
+    }
+  ]
+}

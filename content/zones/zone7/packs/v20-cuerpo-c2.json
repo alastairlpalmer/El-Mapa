@@ -1,0 +1,157 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v20-cuerpo-c2",
+  "title": {
+    "es": "El cuerpo, sin rodeos",
+    "en": "The body, plainly"
+  },
+  "place": "torre",
+  "speaker": "anselmo",
+  "after": "z7.q4-torre",
+  "words": [
+    {
+      "slug": "el-achaque",
+      "es": "el achaque",
+      "en": "ailment (of age)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi abuelo tiene los achaques típicos de la edad.",
+        "en": "My grandfather has the usual ailments of old age."
+      },
+      "gap": "achaques"
+    },
+    {
+      "slug": "la-convalecencia",
+      "es": "la convalecencia",
+      "en": "convalescence",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pasó la convalecencia en casa de su hija.",
+        "en": "He spent his convalescence at his daughter's house."
+      }
+    },
+    {
+      "slug": "la-migrana",
+      "es": "la migraña",
+      "en": "migraine",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Cuando tengo migraña, no soporto la luz.",
+        "en": "When I have a migraine, I can't stand light."
+      }
+    },
+    {
+      "slug": "el-desgaste",
+      "es": "el desgaste",
+      "en": "wear and tear",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El desgaste de este trabajo es enorme.",
+        "en": "The wear and tear of this job is enormous."
+      }
+    },
+    {
+      "slug": "estar-hecho-un-cromo",
+      "es": "estar hecho un cromo",
+      "en": "to be a sorry sight",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Volvió del partido hecho un cromo.",
+        "en": "He came back from the match a sorry sight."
+      },
+      "gap": "hecho un cromo"
+    },
+    {
+      "slug": "estar-en-los-huesos",
+      "es": "estar en los huesos",
+      "en": "to be skin and bone",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Desde la enfermedad, está en los huesos.",
+        "en": "Since the illness, he's skin and bone."
+      },
+      "gap": "está en los huesos"
+    },
+    {
+      "slug": "tener-una-salud-de-hierro",
+      "es": "tener una salud de hierro",
+      "en": "to have an iron constitution",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Con noventa años, tiene una salud de hierro.",
+        "en": "At ninety, she has an iron constitution."
+      },
+      "gap": "tiene una salud de hierro"
+    },
+    {
+      "slug": "estar-como-una-rosa",
+      "es": "estar como una rosa",
+      "en": "to be fresh as a daisy",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Durmió diez horas y hoy está como una rosa.",
+        "en": "He slept ten hours and today he's as fresh as a daisy."
+      },
+      "gap": "está como una rosa"
+    },
+    {
+      "slug": "dormir-como-un-tronco",
+      "es": "dormir como un tronco",
+      "en": "to sleep like a log",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Después de la excursión, dormí como un tronco.",
+        "en": "After the hike, I slept like a log."
+      },
+      "gap": "dormí como un tronco"
+    },
+    {
+      "slug": "tener-un-nudo-en-la-garganta",
+      "es": "tener un nudo en la garganta",
+      "en": "to have a lump in one's throat",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En la despedida, tenía un nudo en la garganta.",
+        "en": "At the farewell, I had a lump in my throat."
+      },
+      "gap": "tenía un nudo en la garganta"
+    },
+    {
+      "slug": "el-hipocondriaco",
+      "es": "el hipocondríaco",
+      "en": "hypochondriac",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi cuñado es un hipocondríaco: siempre cree que está enfermo.",
+        "en": "My brother-in-law is a hypochondriac: he always thinks he's ill."
+      }
+    },
+    {
+      "slug": "la-somnolencia",
+      "es": "la somnolencia",
+      "en": "drowsiness",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este jarabe puede producir somnolencia.",
+        "en": "This syrup may cause drowsiness."
+      }
+    },
+    {
+      "slug": "no-tener-el-cuerpo-para-fiestas",
+      "es": "no tener el cuerpo para fiestas",
+      "en": "to not be in the mood",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hoy no tengo el cuerpo para fiestas.",
+        "en": "Today I'm not in the mood for anything."
+      },
+      "gap": "no tengo el cuerpo para fiestas"
+    }
+  ]
+}

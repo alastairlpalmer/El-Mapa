@@ -1,0 +1,160 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v28-dinero-diario",
+  "title": {
+    "es": "El dinero de cada día",
+    "en": "Everyday money"
+  },
+  "place": "zocodover",
+  "speaker": "leonor",
+  "after": "z3.q2-zocodover",
+  "words": [
+    {
+      "slug": "ahorrar",
+      "es": "ahorrar",
+      "en": "to save (money)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Estoy ahorrando para un coche.",
+        "en": "I’m saving for a car."
+      },
+      "gap": "ahorrando"
+    },
+    {
+      "slug": "gastar",
+      "es": "gastar",
+      "en": "to spend (money)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Gasto demasiado en ropa.",
+        "en": "I spend too much on clothes."
+      },
+      "gap": "Gasto"
+    },
+    {
+      "slug": "la-factura",
+      "es": "la factura",
+      "en": "bill (to pay)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ha llegado la factura de la luz.",
+        "en": "The electricity bill has come."
+      }
+    },
+    {
+      "slug": "la-hipoteca",
+      "es": "la hipoteca",
+      "en": "mortgage",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pagamos la hipoteca todos los meses.",
+        "en": "We pay the mortgage every month."
+      }
+    },
+    {
+      "slug": "la-tarjeta-de-credito",
+      "es": "la tarjeta de crédito",
+      "en": "credit card",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Puedo pagar con tarjeta de crédito?",
+        "en": "Can I pay by credit card?"
+      },
+      "gap": "tarjeta de crédito"
+    },
+    {
+      "slug": "el-cajero",
+      "es": "el cajero",
+      "en": "cash machine",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Hay un cajero por aquí?",
+        "en": "Is there a cash machine around here?"
+      }
+    },
+    {
+      "slug": "el-presupuesto",
+      "es": "el presupuesto",
+      "en": "budget",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tenemos poco presupuesto para las vacaciones.",
+        "en": "We have a small budget for the holidays."
+      }
+    },
+    {
+      "slug": "la-pasta",
+      "es": "la pasta",
+      "en": "dosh (money)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "Colloquial for money.",
+      "example": {
+        "es": "Ese coche cuesta mucha pasta.",
+        "en": "That car costs a lot of dosh."
+      }
+    },
+    {
+      "slug": "ir-justo-de-dinero",
+      "es": "ir justo de dinero",
+      "en": "to be short of money",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Este mes voy justo de dinero.",
+        "en": "This month I’m short of money."
+      },
+      "gap": "voy justo de dinero"
+    },
+    {
+      "slug": "estar-forrado",
+      "es": "estar forrado",
+      "en": "to be loaded (rich)",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Su familia está forrada.",
+        "en": "Her family is loaded."
+      },
+      "gap": "está forrada"
+    },
+    {
+      "slug": "la-hucha",
+      "es": "la hucha",
+      "en": "piggy bank",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi hijo guarda las monedas en la hucha.",
+        "en": "My son keeps his coins in the piggy bank."
+      }
+    },
+    {
+      "slug": "el-monedero",
+      "es": "el monedero",
+      "en": "purse",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Llevo el monedero en el bolso.",
+        "en": "I carry my purse in my bag."
+      }
+    },
+    {
+      "slug": "el-tique",
+      "es": "el tique",
+      "en": "receipt",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["el ticket"],
+      "example": {
+        "es": "Guarda el tique por si quieres cambiarlo.",
+        "en": "Keep the receipt in case you want to change it."
+      }
+    }
+  ]
+}

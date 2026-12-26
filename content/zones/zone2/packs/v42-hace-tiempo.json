@@ -1,0 +1,157 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v42-hace-tiempo",
+  "title": {
+    "es": "Hace tiempo",
+    "en": "A while ago"
+  },
+  "place": "cebreiro",
+  "speaker": "martin",
+  "after": "z2.q6-ayer",
+  "words": [
+    {
+      "slug": "hace-poco",
+      "es": "hace poco",
+      "en": "not long ago",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hace poco conocí a una chica de Lugo.",
+        "en": "Not long ago I met a girl from Lugo."
+      }
+    },
+    {
+      "slug": "hace-tiempo",
+      "es": "hace tiempo",
+      "en": "for a long time; long ago",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hace tiempo que no veo a Iker.",
+        "en": "I haven’t seen Iker for a long time."
+      }
+    },
+    {
+      "slug": "hace-siglos",
+      "es": "hace siglos",
+      "en": "ages ago",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Estuve aquí hace siglos, con mi padre.",
+        "en": "I was here ages ago, with my father."
+      }
+    },
+    {
+      "slug": "ultimamente",
+      "es": "últimamente",
+      "en": "lately",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Últimamente duermo muy poco.",
+        "en": "Lately I sleep very little."
+      }
+    },
+    {
+      "slug": "esta-manana",
+      "es": "esta mañana",
+      "en": "this morning",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Esta mañana he visto a Elena.",
+        "en": "I saw Elena this morning."
+      }
+    },
+    {
+      "slug": "el-mes-pasado",
+      "es": "el mes pasado",
+      "en": "last month",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El mes pasado estuve en Madrid.",
+        "en": "Last month I was in Madrid."
+      },
+      "gap": "el mes pasado"
+    },
+    {
+      "slug": "de-joven",
+      "es": "de joven",
+      "en": "when I was young",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "De joven viajaba mucho en tren.",
+        "en": "When I was young I travelled a lot by train."
+      }
+    },
+    {
+      "slug": "de-pequeno",
+      "es": "de pequeño",
+      "en": "when I was little",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "De pequeño vivía en un pueblo.",
+        "en": "When I was little I lived in a village."
+      }
+    },
+    {
+      "slug": "en-aquella-epoca",
+      "es": "en aquella época",
+      "en": "back then",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En aquella época no había móviles.",
+        "en": "Back then there were no mobile phones."
+      }
+    },
+    {
+      "slug": "desde-entonces",
+      "es": "desde entonces",
+      "en": "since then",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Desde entonces somos muy amigos.",
+        "en": "Since then we’ve been good friends."
+      }
+    },
+    {
+      "slug": "hasta-ahora",
+      "es": "hasta ahora",
+      "en": "so far, until now",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hasta ahora todo va bien.",
+        "en": "So far everything is going well."
+      }
+    },
+    {
+      "slug": "desde-cuando",
+      "es": "¿desde cuándo?",
+      "en": "since when?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Desde cuándo vives en León?",
+        "en": "How long have you lived in León?"
+      },
+      "gap": "desde cuándo"
+    },
+    {
+      "slug": "hasta-cuando",
+      "es": "¿hasta cuándo?",
+      "en": "until when?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Hasta cuándo te quedas en Santiago?",
+        "en": "How long are you staying in Santiago?"
+      },
+      "gap": "hasta cuándo"
+    },
+    {
+      "slug": "cada-cuanto",
+      "es": "¿cada cuánto?",
+      "en": "how often?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Cada cuánto pasa el autobús?",
+        "en": "How often does the bus come?"
+      },
+      "gap": "cada cuánto"
+    }
+  ]
+}

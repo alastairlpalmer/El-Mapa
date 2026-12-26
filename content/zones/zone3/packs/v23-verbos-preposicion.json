@@ -1,0 +1,157 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v23-verbos-preposicion",
+  "title": {
+    "es": "Verbos con preposición",
+    "en": "Verbs with prepositions"
+  },
+  "place": "escuela",
+  "speaker": "yusuf",
+  "after": "z3.q1-ciudad",
+  "words": [
+    {
+      "slug": "depender-de",
+      "es": "depender de",
+      "en": "to depend on",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No sé si iré, depende de mi jefe.",
+        "en": "I don’t know if I’ll go, it depends on my boss."
+      },
+      "gap": "depende de"
+    },
+    {
+      "slug": "tratarse-de",
+      "es": "tratarse de",
+      "en": "to be about",
+      "partOfSpeech": "verb",
+      "note": "Often \"se trata de\": \"it’s about\".",
+      "example": {
+        "es": "La película se trata de una familia de Toledo.",
+        "en": "The film is about a family from Toledo."
+      },
+      "gap": "trata de"
+    },
+    {
+      "slug": "pensar-en",
+      "es": "pensar en",
+      "en": "to think about",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Siempre pienso en ti cuando oigo esta canción.",
+        "en": "I always think about you when I hear this song."
+      },
+      "gap": "pienso en"
+    },
+    {
+      "slug": "fijarse-en",
+      "es": "fijarse en",
+      "en": "to take notice of",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Te has fijado en la puerta? Es preciosa.",
+        "en": "Have you noticed the door? It’s beautiful."
+      },
+      "gap": "fijado en"
+    },
+    {
+      "slug": "confiar-en",
+      "es": "confiar en",
+      "en": "to trust",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Puedes confiar en Raquel, es muy seria.",
+        "en": "You can trust Raquel, she’s very reliable."
+      }
+    },
+    {
+      "slug": "insistir-en",
+      "es": "insistir en",
+      "en": "to insist on",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi madre insiste en pagar la cena.",
+        "en": "My mother insists on paying for dinner."
+      },
+      "gap": "insiste en"
+    },
+    {
+      "slug": "tardar-en",
+      "es": "tardar en",
+      "en": "to take time to",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El autobús tarda en llegar los domingos.",
+        "en": "The bus takes a while to come on Sundays."
+      },
+      "gap": "tarda en"
+    },
+    {
+      "slug": "ir-a-por",
+      "es": "ir a por",
+      "en": "to go and get",
+      "partOfSpeech": "chunk",
+      "note": "Castilian.",
+      "example": {
+        "es": "Voy a por pan, ¿quieres algo?",
+        "en": "I’m going to get bread, do you want anything?"
+      },
+      "gap": "Voy a por"
+    },
+    {
+      "slug": "consistir-en",
+      "es": "consistir en",
+      "en": "to consist of",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El trabajo consiste en traducir cartas antiguas.",
+        "en": "The job consists of translating old letters."
+      },
+      "gap": "consiste en"
+    },
+    {
+      "slug": "convertirse-en",
+      "es": "convertirse en",
+      "en": "to turn into",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "La fábrica se convirtió en un museo.",
+        "en": "The factory turned into a museum."
+      },
+      "gap": "convirtió en"
+    },
+    {
+      "slug": "casarse-con",
+      "es": "casarse con",
+      "en": "to marry (someone)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi hermana se casa con un chico de Cádiz.",
+        "en": "My sister is marrying a guy from Cádiz."
+      },
+      "gap": "casa con"
+    },
+    {
+      "slug": "atreverse-a",
+      "es": "atreverse a",
+      "en": "to dare to",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No me atrevo a decírselo a mi padre.",
+        "en": "I don’t dare tell my father."
+      },
+      "gap": "atrevo a"
+    },
+    {
+      "slug": "acostumbrarse-a",
+      "es": "acostumbrarse a",
+      "en": "to get used to",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Ya me he acostumbrado a cenar tarde.",
+        "en": "I’ve got used to having dinner late now."
+      },
+      "gap": "acostumbrado a"
+    }
+  ]
+}

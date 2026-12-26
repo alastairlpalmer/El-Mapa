@@ -1,0 +1,146 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v31-bano",
+  "title": {
+    "es": "En el baño",
+    "en": "In the bathroom"
+  },
+  "place": "casa",
+  "speaker": "lucia",
+  "after": "z1.q3-llave",
+  "words": [
+    {
+      "slug": "el-lavabo",
+      "es": "el lavabo",
+      "en": "washbasin",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El jabón está en el lavabo.",
+        "en": "The soap is on the washbasin."
+      }
+    },
+    {
+      "slug": "el-vater",
+      "es": "el váter",
+      "en": "toilet (bowl)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["el inodoro"],
+      "example": {
+        "es": "¿Dónde está el váter, por favor?",
+        "en": "Where is the toilet, please?"
+      }
+    },
+    {
+      "slug": "el-papel-higienico",
+      "es": "el papel higiénico",
+      "en": "toilet paper",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No queda papel higiénico.",
+        "en": "There’s no toilet paper left."
+      }
+    },
+    {
+      "slug": "el-champu",
+      "es": "el champú",
+      "en": "shampoo",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este champú huele a limón.",
+        "en": "This shampoo smells of lemon."
+      }
+    },
+    {
+      "slug": "el-gel",
+      "es": "el gel",
+      "en": "shower gel",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Me pasas el gel?",
+        "en": "Can you pass me the shower gel?"
+      }
+    },
+    {
+      "slug": "el-cepillo-de-dientes",
+      "es": "el cepillo de dientes",
+      "en": "toothbrush",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tu cepillo de dientes es el azul.",
+        "en": "Your toothbrush is the blue one."
+      }
+    },
+    {
+      "slug": "la-pasta-de-dientes",
+      "es": "la pasta de dientes",
+      "en": "toothpaste",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Compra pasta de dientes, por favor.",
+        "en": "Buy toothpaste, please."
+      }
+    },
+    {
+      "slug": "el-peine",
+      "es": "el peine",
+      "en": "comb",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No encuentro mi peine.",
+        "en": "I can’t find my comb."
+      }
+    },
+    {
+      "slug": "el-secador",
+      "es": "el secador",
+      "en": "hair dryer",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El secador no funciona.",
+        "en": "The hair dryer doesn’t work."
+      }
+    },
+    {
+      "slug": "el-desodorante",
+      "es": "el desodorante",
+      "en": "deodorant",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Siempre llevo desodorante en la mochila.",
+        "en": "I always carry deodorant in my backpack."
+      }
+    },
+    {
+      "slug": "la-maquinilla",
+      "es": "la maquinilla",
+      "en": "razor",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi hermano usa la maquinilla de papá.",
+        "en": "My brother uses Dad’s razor."
+      }
+    },
+    {
+      "slug": "tirar-de-la-cadena",
+      "es": "tirar de la cadena",
+      "en": "to flush (the toilet)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Tira de la cadena, Lucía!",
+        "en": "Flush the toilet, Lucía!"
+      },
+      "gap": "Tira de la cadena"
+    }
+  ]
+}

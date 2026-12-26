@@ -1,0 +1,142 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v33-planes",
+  "title": {
+    "es": "Planes y ocio",
+    "en": "Plans and free time"
+  },
+  "place": "sevilla",
+  "speaker": "poeta",
+  "after": "z5.q6-tinta",
+  "words": [
+    {
+      "slug": "pasarlo-fatal",
+      "es": "pasarlo fatal",
+      "en": "to have an awful time",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo pasé fatal en el avión.",
+        "en": "I had an awful time on the plane."
+      },
+      "gap": "Lo pasé fatal"
+    },
+    {
+      "slug": "hacer-planes",
+      "es": "hacer planes",
+      "en": "to make plans",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Todavía no hemos hecho planes para el verano.",
+        "en": "We haven't made plans for the summer yet."
+      },
+      "gap": "hecho planes"
+    },
+    {
+      "slug": "hacer-puente",
+      "es": "hacer puente",
+      "en": "to take a long weekend",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El jueves es fiesta y hacemos puente.",
+        "en": "Thursday is a holiday, so we're taking a long weekend."
+      },
+      "gap": "hacemos puente"
+    },
+    {
+      "slug": "la-escapada",
+      "es": "la escapada",
+      "en": "getaway (short trip)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este fin de semana hacemos una escapada a la sierra.",
+        "en": "This weekend we're having a getaway to the mountains."
+      }
+    },
+    {
+      "slug": "el-plan-b",
+      "es": "el plan B",
+      "en": "backup plan",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Si llueve, tenemos un plan B.",
+        "en": "If it rains, we've got a backup plan."
+      }
+    },
+    {
+      "slug": "tirarse-en-el-sofa",
+      "es": "tirarse en el sofá",
+      "en": "to flop on the sofa",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hoy solo quiero tirarme en el sofá.",
+        "en": "Today I just want to flop on the sofa."
+      },
+      "gap": "tirarme en el sofá"
+    },
+    {
+      "slug": "la-quedada",
+      "es": "la quedada",
+      "en": "meet-up (colloq)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El sábado hay una quedada de antiguos alumnos.",
+        "en": "On Saturday there's a former students' meet-up."
+      }
+    },
+    {
+      "slug": "aplazar",
+      "es": "aplazar",
+      "en": "to postpone",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Hemos tenido que aplazar la cena al viernes.",
+        "en": "We've had to postpone the dinner till Friday."
+      }
+    },
+    {
+      "slug": "el-imprevisto",
+      "es": "el imprevisto",
+      "en": "unexpected problem",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lo siento, he tenido un imprevisto y llego tarde.",
+        "en": "Sorry, something unexpected came up and I'll be late."
+      }
+    },
+    {
+      "slug": "me-ha-surgido-algo",
+      "es": "me ha surgido algo",
+      "en": "something's come up",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No puedo ir, me ha surgido algo en el trabajo.",
+        "en": "I can't go, something's come up at work."
+      }
+    },
+    {
+      "slug": "te-vienes",
+      "es": "¿te vienes?",
+      "en": "are you coming along?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Vamos a la playa. ¿Te vienes?",
+        "en": "We're going to the beach. Are you coming along?"
+      },
+      "gap": "Te vienes"
+    },
+    {
+      "slug": "a-ultima-hora",
+      "es": "a última hora",
+      "en": "at the last minute",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Canceló el viaje a última hora.",
+        "en": "He cancelled the trip at the last minute."
+      }
+    }
+  ]
+}

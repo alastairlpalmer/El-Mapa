@@ -1,0 +1,155 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v30-modismos",
+  "title": {
+    "es": "Frases hechas",
+    "en": "Idioms"
+  },
+  "place": "andes",
+  "speaker": "sayri",
+  "after": "z4.q5-andes",
+  "words": [
+    {
+      "slug": "echar-una-cabezada",
+      "es": "echar una cabezada",
+      "en": "to have a snooze",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Después de comer echo una cabezada.",
+        "en": "After lunch I have a snooze."
+      },
+      "gap": "echo una cabezada"
+    },
+    {
+      "slug": "hacer-la-pelota",
+      "es": "hacer la pelota",
+      "en": "to suck up (to someone)",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Siempre le hace la pelota al jefe.",
+        "en": "He’s always sucking up to the boss."
+      },
+      "gap": "hace la pelota"
+    },
+    {
+      "slug": "pan-comido",
+      "es": "pan comido",
+      "en": "a piece of cake",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "El examen fue pan comido.",
+        "en": "The exam was a piece of cake."
+      }
+    },
+    {
+      "slug": "estar-a-tope",
+      "es": "estar a tope",
+      "en": "to be packed (or flat out)",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "El bar está a tope los sábados.",
+        "en": "The bar is packed on Saturdays."
+      },
+      "gap": "está a tope"
+    },
+    {
+      "slug": "ponerse-morado",
+      "es": "ponerse morado",
+      "en": "to pig out",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Nos pusimos morados de paella.",
+        "en": "We pigged out on paella."
+      },
+      "gap": "pusimos morados"
+    },
+    {
+      "slug": "a-saco",
+      "es": "a saco",
+      "en": "flat out (all in)",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Estudié a saco toda la semana.",
+        "en": "I studied flat out all week."
+      }
+    },
+    {
+      "slug": "de-miedo",
+      "es": "de miedo",
+      "en": "brilliantly",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "La cena salió de miedo.",
+        "en": "Dinner turned out brilliantly."
+      }
+    },
+    {
+      "slug": "el-toston",
+      "es": "el tostón",
+      "en": "bore (boring thing)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "Colloquial.",
+      "example": {
+        "es": "La película fue un tostón.",
+        "en": "The film was a real bore."
+      }
+    },
+    {
+      "slug": "cortarse",
+      "es": "cortarse",
+      "en": "to be shy (hold back)",
+      "partOfSpeech": "verb",
+      "note": "Colloquial.",
+      "example": {
+        "es": "No te cortes, pide lo que quieras.",
+        "en": "Don’t be shy, order what you like."
+      },
+      "gap": "cortes"
+    },
+    {
+      "slug": "rajarse",
+      "es": "rajarse",
+      "en": "to chicken out",
+      "partOfSpeech": "verb",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Al final se rajó y no vino.",
+        "en": "In the end he chickened out and didn’t come."
+      },
+      "gap": "rajó"
+    },
+    {
+      "slug": "el-pique",
+      "es": "el pique",
+      "en": "rivalry",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Hay mucho pique entre los dos equipos.",
+        "en": "There’s a lot of rivalry between the two teams."
+      }
+    },
+    {
+      "slug": "el-crack",
+      "es": "el crack",
+      "en": "ace (star)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "Colloquial. Also \"una crack\".",
+      "example": {
+        "es": "Tu hermana es una crack del ajedrez.",
+        "en": "Your sister is an ace at chess."
+      },
+      "gap": "crack"
+    }
+  ]
+}

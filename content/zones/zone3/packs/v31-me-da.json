@@ -1,0 +1,148 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v31-me-da",
+  "title": {
+    "es": "Me da pena, me da igual",
+    "en": "What it makes me feel"
+  },
+  "place": "toledo",
+  "speaker": "raquel",
+  "after": "z3.q3-gente",
+  "words": [
+    {
+      "slug": "dar-palo",
+      "es": "dar palo",
+      "en": "to not be bothered",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Me da palo salir con este frío.",
+        "en": "I can’t be bothered to go out in this cold."
+      },
+      "gap": "da palo"
+    },
+    {
+      "slug": "dar-grima",
+      "es": "dar grima",
+      "en": "to give the creeps",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Me da grima ese ruido.",
+        "en": "That noise gives me the creeps."
+      },
+      "gap": "da grima"
+    },
+    {
+      "slug": "dar-asco",
+      "es": "dar asco",
+      "en": "to disgust",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me da asco la leche caliente.",
+        "en": "Hot milk disgusts me."
+      },
+      "gap": "da asco"
+    },
+    {
+      "slug": "dar-envidia",
+      "es": "dar envidia",
+      "en": "to make jealous",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me da envidia tu trabajo.",
+        "en": "Your job makes me jealous."
+      },
+      "gap": "da envidia"
+    },
+    {
+      "slug": "dar-la-gana",
+      "es": "dar la gana",
+      "en": "to feel like (stubbornly)",
+      "partOfSpeech": "chunk",
+      "note": "Strong, a bit rude.",
+      "example": {
+        "es": "No voy porque no me da la gana.",
+        "en": "I’m not going because I don’t want to."
+      },
+      "gap": "da la gana"
+    },
+    {
+      "slug": "me-da-que",
+      "es": "me da que",
+      "en": "I have a feeling that",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Me da que va a llover.",
+        "en": "I have a feeling it’s going to rain."
+      }
+    },
+    {
+      "slug": "poner-nervioso",
+      "es": "poner nervioso",
+      "en": "to make nervous",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me pone muy nervioso esperar.",
+        "en": "Waiting makes me really nervous."
+      },
+      "gap": "pone muy nervioso"
+    },
+    {
+      "slug": "caer-bien",
+      "es": "caer bien",
+      "en": "to like (a person)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tu primo me cae muy bien.",
+        "en": "I really like your cousin."
+      },
+      "gap": "cae muy bien"
+    },
+    {
+      "slug": "llevarse-mal",
+      "es": "llevarse mal",
+      "en": "to get on badly",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me llevo mal con mi cuñado.",
+        "en": "I don’t get on with my brother-in-law."
+      },
+      "gap": "llevo mal"
+    },
+    {
+      "slug": "sentar-mal",
+      "es": "sentar mal",
+      "en": "to upset (food or words)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me sentó mal lo que dijo.",
+        "en": "What he said upset me."
+      },
+      "gap": "sentó mal"
+    },
+    {
+      "slug": "dar-lo-mismo",
+      "es": "dar lo mismo",
+      "en": "to make no difference",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me da lo mismo el sitio.",
+        "en": "I don’t mind where."
+      },
+      "gap": "da lo mismo"
+    },
+    {
+      "slug": "sacar-de-quicio",
+      "es": "sacar de quicio",
+      "en": "to drive mad",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ese ruido me saca de quicio.",
+        "en": "That noise drives me mad."
+      },
+      "gap": "saca de quicio"
+    }
+  ]
+}

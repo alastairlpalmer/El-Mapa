@@ -1,0 +1,156 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v33-salud-hoy",
+  "title": {
+    "es": "Cuidar la salud",
+    "en": "Looking after your health"
+  },
+  "place": "andes",
+  "speaker": "kusi",
+  "after": "z4.q5-andes",
+  "words": [
+    {
+      "slug": "vacunarse",
+      "es": "vacunarse",
+      "en": "to get vaccinated",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Este año me he vacunado de la gripe.",
+        "en": "This year I’ve had the flu jab."
+      },
+      "gap": "vacunado"
+    },
+    {
+      "slug": "operarse",
+      "es": "operarse",
+      "en": "to have an operation",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi padre se opera de la rodilla en marzo.",
+        "en": "My father is having his knee operated on in March."
+      },
+      "gap": "opera"
+    },
+    {
+      "slug": "engordar",
+      "es": "engordar",
+      "en": "to put on weight",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "En Navidad siempre engordo un poco.",
+        "en": "At Christmas I always put on a bit of weight."
+      },
+      "gap": "engordo"
+    },
+    {
+      "slug": "adelgazar",
+      "es": "adelgazar",
+      "en": "to lose weight",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Quiere adelgazar antes del verano.",
+        "en": "She wants to lose weight before the summer."
+      }
+    },
+    {
+      "slug": "estar-a-dieta",
+      "es": "estar a dieta",
+      "en": "to be on a diet",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No quiero postre, estoy a dieta.",
+        "en": "I don’t want dessert, I’m on a diet."
+      },
+      "gap": "estoy a dieta"
+    },
+    {
+      "slug": "el-colesterol",
+      "es": "el colesterol",
+      "en": "cholesterol",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El médico dice que tengo el colesterol alto.",
+        "en": "The doctor says I have high cholesterol."
+      }
+    },
+    {
+      "slug": "tener-la-tension-alta",
+      "es": "tener la tensión alta",
+      "en": "to have high blood pressure",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi abuelo tiene la tensión alta.",
+        "en": "My grandfather has high blood pressure."
+      },
+      "gap": "tiene la tensión alta"
+    },
+    {
+      "slug": "la-lesion",
+      "es": "la lesión",
+      "en": "injury",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Por la lesión no puede jugar este mes.",
+        "en": "Because of the injury he can’t play this month."
+      }
+    },
+    {
+      "slug": "lesionarse",
+      "es": "lesionarse",
+      "en": "to get injured",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se lesionó jugando al fútbol.",
+        "en": "He got injured playing football."
+      },
+      "gap": "lesionó"
+    },
+    {
+      "slug": "el-fisio",
+      "es": "el fisio",
+      "en": "physio",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "Colloquial for el fisioterapeuta.",
+      "example": {
+        "es": "Voy al fisio por la espalda.",
+        "en": "I go to the physio for my back."
+      }
+    },
+    {
+      "slug": "tener-agujetas",
+      "es": "tener agujetas",
+      "en": "to be stiff (after exercise)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ayer corrí mucho y hoy tengo agujetas.",
+        "en": "I ran a lot yesterday and today I’m stiff."
+      },
+      "gap": "tengo agujetas"
+    },
+    {
+      "slug": "ponerse-en-forma",
+      "es": "ponerse en forma",
+      "en": "to get fit",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me he apuntado al gimnasio para ponerme en forma.",
+        "en": "I’ve joined the gym to get fit."
+      },
+      "gap": "ponerme en forma"
+    },
+    {
+      "slug": "el-quirofano",
+      "es": "el quirófano",
+      "en": "operating theatre",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lleva dos horas en el quirófano.",
+        "en": "He’s been in the operating theatre for two hours."
+      }
+    }
+  ]
+}

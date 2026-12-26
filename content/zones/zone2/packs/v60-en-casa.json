@@ -1,0 +1,166 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v60-en-casa",
+  "title": {
+    "es": "Cosas de casa",
+    "en": "Around the house"
+  },
+  "place": "roncesvalles",
+  "speaker": "maite",
+  "after": "z2.q1-etapa",
+  "words": [
+    {
+      "slug": "tirar",
+      "es": "tirar",
+      "en": "to throw away",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No tires el pan, todavía está bueno.",
+        "en": "Don’t throw away the bread, it’s still good."
+      },
+      "gap": "tires"
+    },
+    {
+      "slug": "sacar",
+      "es": "sacar",
+      "en": "to take out",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Saca la ropa de la mochila.",
+        "en": "Take the clothes out of the backpack."
+      },
+      "gap": "Saca"
+    },
+    {
+      "slug": "meter",
+      "es": "meter",
+      "en": "to put in",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mete la toalla en la bolsa.",
+        "en": "Put the towel in the bag."
+      },
+      "gap": "Mete"
+    },
+    {
+      "slug": "regar",
+      "es": "regar",
+      "en": "to water (plants)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Quién riega las plantas cuando no estás?",
+        "en": "Who waters the plants when you’re not here?"
+      },
+      "gap": "riega"
+    },
+    {
+      "slug": "llamar-a-la-puerta",
+      "es": "llamar a la puerta",
+      "en": "to knock at the door",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Alguien llama a la puerta.",
+        "en": "Someone is knocking at the door."
+      },
+      "gap": "llama a la puerta"
+    },
+    {
+      "slug": "cerrar-con-llave",
+      "es": "cerrar con llave",
+      "en": "to lock",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Cierra con llave cuando salgas.",
+        "en": "Lock the door when you go out."
+      },
+      "gap": "Cierra con llave"
+    },
+    {
+      "slug": "encender-la-luz",
+      "es": "encender la luz",
+      "en": "to turn on the light",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Puedes encender la luz? No veo nada.",
+        "en": "Can you turn on the light? I can’t see anything."
+      }
+    },
+    {
+      "slug": "el-agua-caliente",
+      "es": "el agua caliente",
+      "en": "hot water",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "Feminine, but it uses \"el\": el agua.",
+      "example": {
+        "es": "En el albergue no hay agua caliente.",
+        "en": "There’s no hot water in the hostel."
+      }
+    },
+    {
+      "slug": "el-gas",
+      "es": "el gas",
+      "en": "gas",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Huele a gas en la cocina.",
+        "en": "It smells of gas in the kitchen."
+      }
+    },
+    {
+      "slug": "pagar-las-facturas",
+      "es": "pagar las facturas",
+      "en": "to pay the bills",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Este mes no puedo pagar las facturas.",
+        "en": "This month I can’t pay the bills."
+      }
+    },
+    {
+      "slug": "el-portero",
+      "es": "el portero",
+      "en": "doorman, porter",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El portero tiene la llave del piso.",
+        "en": "The porter has the key to the flat."
+      }
+    },
+    {
+      "slug": "la-maceta",
+      "es": "la maceta",
+      "en": "flowerpot",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pon la maceta en el balcón, al sol.",
+        "en": "Put the flowerpot on the balcony, in the sun."
+      }
+    },
+    {
+      "slug": "el-jarron",
+      "es": "el jarrón",
+      "en": "vase",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Txuri ha roto el jarrón de Maite.",
+        "en": "Txuri has broken Maite’s vase."
+      }
+    },
+    {
+      "slug": "la-comoda",
+      "es": "la cómoda",
+      "en": "chest of drawers",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los calcetines están en la cómoda.",
+        "en": "The socks are in the chest of drawers."
+      }
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v26-espectaculos",
+  "title": {
+    "es": "Espectáculos",
+    "en": "Shows"
+  },
+  "place": "estudio",
+  "speaker": "valentina",
+  "after": "z6.q6-caribe",
+  "words": [
+    {
+      "slug": "el-espectaculo",
+      "es": "el espectáculo",
+      "en": "show (performance)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El espectáculo empieza a las nueve en punto.",
+        "en": "The show starts at nine sharp."
+      }
+    },
+    {
+      "slug": "el-cartel",
+      "es": "el cartel",
+      "en": "poster (line-up)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El cartel del festival de este año es increíble.",
+        "en": "This year's festival line-up is incredible."
+      }
+    },
+    {
+      "slug": "el-montaje",
+      "es": "el montaje",
+      "en": "staging (production)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El montaje de la obra es muy moderno.",
+        "en": "The staging of the play is very modern."
+      }
+    },
+    {
+      "slug": "agotarse",
+      "es": "agotarse",
+      "en": "to sell out",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Las entradas se agotaron en una hora.",
+        "en": "The tickets sold out in an hour."
+      },
+      "gap": "agotaron"
+    },
+    {
+      "slug": "el-cortometraje",
+      "es": "el cortometraje",
+      "en": "short film",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ha ganado un premio con su primer cortometraje.",
+        "en": "She's won a prize with her first short film."
+      }
+    },
+    {
+      "slug": "la-ovacion",
+      "es": "la ovación",
+      "en": "standing ovation",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Al final, el público le dedicó una ovación.",
+        "en": "At the end, the audience gave her an ovation."
+      }
+    },
+    {
+      "slug": "la-puesta-en-escena",
+      "es": "la puesta en escena",
+      "en": "mise-en-scène (staging)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La puesta en escena fue lo mejor de la obra.",
+        "en": "The staging was the best thing about the play."
+      }
+    },
+    {
+      "slug": "el-taquillazo",
+      "es": "el taquillazo",
+      "en": "box-office hit",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esa película fue el taquillazo del verano.",
+        "en": "That film was the box-office hit of the summer."
+      }
+    },
+    {
+      "slug": "el-aforo",
+      "es": "el aforo",
+      "en": "capacity (venue)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El teatro tiene un aforo de quinientas personas.",
+        "en": "The theatre holds five hundred people."
+      }
+    },
+    {
+      "slug": "el-palco",
+      "es": "el palco",
+      "en": "box (theatre)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Vimos la ópera desde un palco.",
+        "en": "We watched the opera from a box."
+      }
+    },
+    {
+      "slug": "el-bis",
+      "es": "el bis",
+      "en": "encore",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El público pidió un bis y volvieron a salir.",
+        "en": "The audience asked for an encore and they came back out."
+      }
+    },
+    {
+      "slug": "el-camerino",
+      "es": "el camerino",
+      "en": "dressing room",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Después del concierto, fuimos al camerino a saludarla.",
+        "en": "After the concert, we went to the dressing room to say hello."
+      }
+    },
+    {
+      "slug": "la-sesion",
+      "es": "la sesión",
+      "en": "showing (screening)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Vamos a la sesión de las diez?",
+        "en": "Shall we go to the ten o'clock showing?"
+      }
+    },
+    {
+      "slug": "hacer-de",
+      "es": "hacer de",
+      "en": "to play (a role)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En la película hace de profesor.",
+        "en": "In the film he plays a teacher."
+      },
+      "gap": "hace de"
+    }
+  ]
+}

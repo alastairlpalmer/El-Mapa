@@ -1,0 +1,143 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v27-con-cautela",
+  "title": {
+    "es": "Opinar con cautela",
+    "en": "Careful opinions"
+  },
+  "place": "sevilla",
+  "speaker": "poeta",
+  "after": "z5.q4-golondrinas",
+  "words": [
+    {
+      "slug": "a-primera-vista",
+      "es": "a primera vista",
+      "en": "at first sight",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A primera vista parece fácil, pero no lo es.",
+        "en": "At first sight it looks easy, but it isn't."
+      }
+    },
+    {
+      "slug": "si-no-me-equivoco",
+      "es": "si no me equivoco",
+      "en": "if I'm not mistaken",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Si no me equivoco, la tienda cierra a las nueve.",
+        "en": "If I'm not mistaken, the shop closes at nine."
+      }
+    },
+    {
+      "slug": "que-yo-recuerde",
+      "es": "que yo recuerde",
+      "en": "as far as I remember",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Que yo recuerde, nunca hemos estado allí.",
+        "en": "As far as I remember, we've never been there."
+      }
+    },
+    {
+      "slug": "segun-tengo-entendido",
+      "es": "según tengo entendido",
+      "en": "from what I understand",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Según tengo entendido, el tren llega a las cinco.",
+        "en": "From what I understand, the train arrives at five."
+      }
+    },
+    {
+      "slug": "me-da-la-sensacion-de-que",
+      "es": "me da la sensación de que",
+      "en": "I sense that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me da la sensación de que no le gusta la idea.",
+        "en": "I get the feeling he doesn't like the idea."
+      }
+    },
+    {
+      "slug": "tengo-la-impresion-de-que",
+      "es": "tengo la impresión de que",
+      "en": "I have the impression that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tengo la impresión de que está enfadado conmigo.",
+        "en": "I have the impression he's angry with me."
+      }
+    },
+    {
+      "slug": "no-me-extranaria",
+      "es": "no me extrañaría",
+      "en": "I wouldn't be surprised",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No me extrañaría que llegara tarde otra vez.",
+        "en": "I wouldn't be surprised if he was late again."
+      }
+    },
+    {
+      "slug": "a-mi-modo-de-ver",
+      "es": "a mi modo de ver",
+      "en": "the way I see it",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A mi modo de ver, el problema es otro.",
+        "en": "The way I see it, the problem is something else."
+      }
+    },
+    {
+      "slug": "en-el-peor-de-los-casos",
+      "es": "en el peor de los casos",
+      "en": "at worst",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En el peor de los casos, cogemos un taxi.",
+        "en": "At worst, we'll take a taxi."
+      }
+    },
+    {
+      "slug": "en-el-mejor-de-los-casos",
+      "es": "en el mejor de los casos",
+      "en": "at best",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En el mejor de los casos, terminamos en mayo.",
+        "en": "At best, we'll finish in May."
+      }
+    },
+    {
+      "slug": "por-lo-que-veo",
+      "es": "por lo que veo",
+      "en": "from what I can see",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Por lo que veo, aquí nadie sabe nada.",
+        "en": "From what I can see, nobody here knows anything."
+      }
+    },
+    {
+      "slug": "igual-me-equivoco",
+      "es": "igual me equivoco",
+      "en": "I may be wrong",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Igual me equivoco, pero creo que es por aquí.",
+        "en": "I may be wrong, but I think it's this way."
+      }
+    },
+    {
+      "slug": "diria-que",
+      "es": "diría que",
+      "en": "I'd say that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Diría que tiene unos cuarenta años.",
+        "en": "I'd say he's about forty."
+      }
+    }
+  ]
+}
