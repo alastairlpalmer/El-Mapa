@@ -44,4 +44,9 @@ describe('voice files of the real content', () => {
     );
     expect(lost).toEqual([]);
   });
+
+  it('leaves room on the live server for the other files of the game', () => {
+    // Cloudflare Workers Free holds 20,000 files in one version. See docs/voices.md.
+    expect(Object.keys(voiceFiles).length).toBeLessThan(18_000);
+  });
 });

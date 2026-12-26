@@ -199,15 +199,22 @@ def main():
         ["npx", "tsx", "scripts/voices/lines.ts"], cwd=ROOT, check=True, capture_output=True).stdout)
     OUT.mkdir(parents=True, exist_ok=True)
 
+    # The live server holds 20,000 files. So a word that a character says alone (in a word
+    # pack) gets no file of its own: the game plays the narrator's file.
+    words = {line["text"] for line in lines if line["audioOnly"] and not line["speaker"]}
     index, todo = {}, []
     for line in lines:
         voice = voices["characters"].get(line["speaker"], voices["narrator"])
         # A new voice gives a new name, so no browser plays an old copy.
         tag = hashlib.sha256(json.dumps([voices["engine"], voice]).encode()).hexdigest()[:4]
         name = f"{line['key']}-{tag}"
+        ready = (OUT / f"{name}.mp3").exists()
+        if line["speaker"] and line["text"] in words and not ready:
+            continue
         index[line["key"]] = name
-        if args.all or line["text"] in args.again or not (OUT / f"{name}.mp3").exists():
+        if args.all or line["text"] in args.again or not ready:
             todo.append((line, voice, name))
+    lines = [line for line in lines if line["key"] in index]
     if args.check:
         return check_all(lines, index)
     print(f"{len(lines)} lines, {len(todo)} to make")
