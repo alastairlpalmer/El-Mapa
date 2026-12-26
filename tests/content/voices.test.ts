@@ -1,6 +1,7 @@
 // @vitest-environment node
-import { existsSync } from 'node:fs';
+import { existsSync, readdirSync, statSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
+import { planBundles } from '../../scripts/voices/bundlePlan';
 import { loadContent } from '../../src/content/load';
 import voiceFilesJson from '../../src/content/voiceFiles.json';
 import { findVoiceFile, voiceKey, type VoiceFiles } from '../../src/content/voiceKey';
@@ -46,7 +47,21 @@ describe('voice files of the real content', () => {
   });
 
   it('leaves room on the live server for the other files of the game', () => {
-    // Cloudflare Workers Free holds 20,000 files in one version. See docs/voices.md.
-    expect(Object.keys(voiceFiles).length).toBeLessThan(18_000);
+    // Cloudflare Workers Free holds 20,000 files in one version. The build puts the
+    // voice files in bundles (scripts/voices/bundle.ts). See docs/voices.md, "Limits".
+    const groupOf = new Map<string, string>();
+    for (const line of lines) {
+      const file = findVoiceFile(voiceFiles, line.text, line.speaker)?.slice(12, -4);
+      if (file && !groupOf.has(file)) groupOf.set(file, line.group);
+    }
+    const sizes = readdirSync('assets/audio/voice').map((name) => ({
+      file: name.slice(0, -4),
+      bytes: statSync(`assets/audio/voice/${name}`).size,
+    }));
+    const others = readdirSync('assets', { recursive: true, withFileTypes: true }).filter(
+      (entry) => entry.isFile() && !entry.parentPath.includes('audio/voice'),
+    ).length;
+    // The code of the game, the index and the privacy page: about 50 files.
+    expect(planBundles(sizes, groupOf).length + others + 100).toBeLessThan(18_000);
   });
 });

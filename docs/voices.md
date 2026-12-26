@@ -76,9 +76,20 @@ A line with the player's name plays with no name. The name is not known when the
 
 ## Limits
 
-The live server (Cloudflare Workers Free) holds 20,000 files in one version. Each line is one
-file. So a word that a character says alone in a word pack uses the narrator's file. A test
-fails at 18,000 voice files.
+The live server (Cloudflare Workers Free) holds 20,000 files in one version. So the build puts
+the voice files in bundles:
+
+| Step         | What happens                                                                                                      |
+| ------------ | ----------------------------------------------------------------------------------------------------------------- |
+| Git          | One mp3 file for each line, in `assets/audio/voice/` (as before).                                                 |
+| `vite build` | `scripts/voices/bundle.ts` packs `dist/audio/voice/` into `dist/audio/vb/*.bin` and removes the single files.     |
+| Groups       | The files of one quest go together (a word goes with the quest that teaches it). At most 400 KB in one bundle.    |
+| Names        | Each bundle name has a hash of its content. The order is fixed, so a new pack changes only its own bundles.       |
+| Index        | `dist/audio/voice-index.json`: file name to bundle, first byte and length.                                        |
+| Game         | `src/services/voiceBundles.ts` reads the whole bundle (the server sends no parts of files) and cuts out the line. |
+| Development  | No index: the game reads the single files.                                                                        |
+
+The build fails if `dist/` has more than 18,000 files. A test checks the same limit.
 
 The tool measures the "z" at the start of a line. If it sounds like "s", the tool tries again.
 
