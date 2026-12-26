@@ -15,10 +15,7 @@
       "en": "ID card",
       "gender": "m",
       "partOfSpeech": "noun",
-      "alternatives": [
-        "el DNI",
-        "DNI"
-      ],
+      "alternatives": ["el DNI", "DNI"],
       "note": "In Spain people say el DNI.",
       "example": {
         "es": "Me he dejado el carné de identidad en el hotel.",
