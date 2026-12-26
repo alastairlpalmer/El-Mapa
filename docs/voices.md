@@ -76,5 +76,9 @@ A line with the player's name plays with no name. The name is not known when the
 
 ## Limits
 
+The live server (Cloudflare Workers Free) holds 20,000 files in one version. Each line is one
+file. So a word that a character says alone in a word pack uses the narrator's file. A test
+fails at 18,000 voice files.
+
 No native speaker has checked these files. The check finds wrong words. It does not measure
 how natural a voice sounds.
