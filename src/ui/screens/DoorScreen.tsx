@@ -3,6 +3,7 @@ import { HOME_AFTER, KITCHEN_QUEST, KITCHEN_ROOM } from '@/app/home';
 import { EchoButton } from '@/ui/components/EchoButton';
 import { LanternButton } from '@/lantern/LanternButton';
 import { MessagesButton } from '@/messages/MessagesButton';
+import { WorkshopButton } from '@/workshop/WorkshopButton';
 import { SceneHotspots } from '@/scenes/SceneHotspots';
 import { PLAYER_OBJECT } from '@/scenes/types';
 import { canOpenNextZone, openExtras } from '@/engine/unlocks';
@@ -241,6 +242,7 @@ export function DoorScreen() {
                       </button>
                     )}
                     <MessagesButton />
+                    <WorkshopButton />
                     <LanternButton />
                     {!canResume && <EchoButton />}
                   </div>

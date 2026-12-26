@@ -12,6 +12,7 @@ import type {
   EchoFile,
   LanternFile,
   MessagesFile,
+  WorkshopFile,
   PlayerFile,
   ProgressFile,
   Letter,
@@ -75,6 +76,7 @@ export interface ContentBundle {
   grammar?: Sourced<GrammarFile>;
   lantern?: Sourced<LanternFile>;
   messages?: Sourced<MessagesFile>;
+  workshop?: Sourced<WorkshopFile>;
   player?: Sourced<PlayerFile>;
   progress?: Sourced<ProgressFile>;
   echo?: Sourced<EchoFile>;
@@ -267,6 +269,43 @@ function messageIssues(bundle: ContentBundle): ContentIssue[] {
   return issues;
 }
 
+/** The word workshop: the words follow their rule, nothing is there twice, sentences grow. */
+function workshopIssues(bundle: ContentBundle): ContentIssue[] {
+  const workshop = bundle.workshop;
+  if (!workshop) return [];
+  const issues: ContentIssue[] = [];
+  const error = (path: string, rule: string, message: string) =>
+    issues.push({ severity: 'error', file: workshop.file, path, rule, message });
+  const { after, rules } = workshop.data;
+  const quests = new Set(bundle.zones.flatMap((z) => z.quests.map((q) => q.data.id)));
+  if (!quests.has(after)) error('after', 'unknown-quest', `no quest "${after}"`);
+  const endings = (text: string) => text.split(', ').map((e) => e.slice(1));
+  const ids = new Set<string>();
+  const slugs = new Set<string>();
+  for (const [i, rule] of rules.entries()) {
+    const at = `rules[${i}]`;
+    if (ids.has(rule.id)) error(`${at}.id`, 'duplicate-id', `"${rule.id}" is there twice`);
+    ids.add(rule.id);
+    if (rule.wrong.includes(rule.to))
+      error(`${at}.wrong`, 'right-answer', 'the right ending cannot be a wrong choice');
+    if (endings(rule.from).length !== endings(rule.to).length)
+      error(`${at}.to`, 'ending-count', '"from" and "to" need the same number of endings');
+    const pairs = endings(rule.from).map((from, k) => [from, endings(rule.to)[k] ?? ''] as const);
+    for (const word of [...rule.examples, ...rule.words]) {
+      if (slugs.has(word.slug)) error(at, 'duplicate-id', `"${word.slug}" is there twice`);
+      slugs.add(word.slug);
+      if (!pairs.some(([from, to]) => word.from.endsWith(from) && word.es.endsWith(to)))
+        error(at, 'not-the-rule', `"${word.from}" → "${word.es}" does not follow the rule`);
+    }
+    for (const [k, sentence] of rule.sentences.entries()) {
+      const before = rule.sentences[k - 1];
+      if (before && sentence.es.split(' ').length <= before.es.split(' ').length)
+        error(`${at}.sentences[${k}]`, 'sentence-order', 'must be longer than the one before it');
+    }
+  }
+  return issues;
+}
+
 /** The story page: every recap belongs to a quest that is ready. A quest can have no recap. */
 function recapIssues(bundle: ContentBundle): ContentIssue[] {
   const recaps = bundle.recaps;
@@ -295,6 +334,7 @@ export function validateContent(
   const issues: ContentIssue[] = [
     ...lanternIssues(bundle),
     ...messageIssues(bundle),
+    ...workshopIssues(bundle),
     ...recapIssues(bundle),
   ];
   const add = (severity: Severity, file: string, path: string, rule: string, message: string) => {
@@ -1223,6 +1263,7 @@ export function summarizeContent(bundle: ContentBundle): ContentSummary {
   if (bundle.grammar) countReview(bundle.grammar.data.review);
   if (bundle.lantern) countReview(bundle.lantern.data.review);
   if (bundle.messages) countReview(bundle.messages.data.review);
+  if (bundle.workshop) countReview(bundle.workshop.data.review);
   if (bundle.player) countReview(bundle.player.data.review);
   if (bundle.progress) countReview(bundle.progress.data.review);
   if (bundle.echo) countReview(bundle.echo.data.review);

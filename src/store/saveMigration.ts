@@ -107,6 +107,12 @@ export const PLAYER_CONTENT_SETTINGS = {
       storiesRead: count,
     })
     .optional(),
+  workshop: z
+    .object({
+      rounds: count,
+      stars: z.record(z.string().max(60), z.union([z.literal(1), z.literal(2), z.literal(3)])),
+    })
+    .optional(),
   challenges: z
     .record(
       contentId,

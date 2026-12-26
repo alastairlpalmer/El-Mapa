@@ -13,6 +13,7 @@ import {
   EchoFileSchema,
   LanternFileSchema,
   MessagesFileSchema,
+  WorkshopFileSchema,
   LetterSchema,
   PlayerFileSchema,
   ProgressFileSchema,
@@ -131,6 +132,12 @@ export function parseContentFiles(files: RawContentFiles, rootLabel = 'content')
     if (relPath === 'messages/messages.json') {
       const data = parse(file, MessagesFileSchema, raw);
       if (data) bundle.messages = { file, data };
+      continue;
+    }
+
+    if (relPath === 'workshop/workshop.json') {
+      const data = parse(file, WorkshopFileSchema, raw);
+      if (data) bundle.workshop = { file, data };
       continue;
     }
 

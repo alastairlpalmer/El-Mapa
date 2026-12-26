@@ -912,6 +912,62 @@ export const MessagesFileSchema = z.strictObject({
 });
 
 // ---------------------------------------------------------------------------
+// El taller de palabras (the word workshop)
+// ---------------------------------------------------------------------------
+
+/** A Spanish word that the player makes from an English word. */
+export const WorkshopWordSchema = z.strictObject({
+  slug: SlugSchema,
+  /** The English word that the rule changes, e.g. "tradition". */
+  from: EnglishTextSchema,
+  es: SpanishTextSchema,
+  /** The meaning, when it is not the word in `from`: "celebration" makes "to celebrate". */
+  en: EnglishTextSchema.optional(),
+  also: z.array(SpanishTextSchema).min(1).optional(),
+});
+
+export const WorkshopSentenceSchema = z.strictObject({
+  es: SpanishTextSchema,
+  en: EnglishTextSchema,
+  /** Other correct word orders or words. */
+  also: z.array(SpanishTextSchema).min(1).optional(),
+});
+
+const ending = z
+  .string()
+  .regex(/^-\p{L}+(, -\p{L}+)*$/u, 'must look like "-ción" or "-ente, -ante"');
+
+export const WorkshopRuleSchema = z.strictObject({
+  id: SlugSchema,
+  /** The English ending or endings, and the Spanish ones in the same order. */
+  from: ending,
+  to: ending,
+  /** Endings that are not right, for "Find the rule". */
+  wrong: z.array(ending).length(2),
+  tip: EnglishTextSchema,
+  /** Words that do not follow the rule fully. The player sees them at the end of the round. */
+  watch: z.strictObject({
+    text: EnglishTextSchema,
+    examples: z.array(WorkshopWordSchema).min(1).max(2),
+  }),
+  examples: z.array(WorkshopWordSchema).length(2),
+  words: z.array(WorkshopWordSchema).min(4).max(8),
+  /** Small words that the sentences need. The player sees them while they build. */
+  help: z.array(LocalizedSchema).min(1).max(5),
+  /** Each sentence is longer than the one before it. */
+  sentences: z.array(WorkshopSentenceSchema).min(2).max(4),
+});
+
+export const WorkshopFileSchema = z.strictObject({
+  review: ReviewStatusSchema,
+  title: LocalizedSchema,
+  /** The workshop opens when this quest is complete. */
+  after: QuestIdSchema,
+  /** In the order that the player learns them. */
+  rules: z.array(WorkshopRuleSchema).min(1),
+});
+
+// ---------------------------------------------------------------------------
 // The player's own character
 // ---------------------------------------------------------------------------
 
@@ -985,6 +1041,10 @@ export const ProgressFileSchema = z.strictObject({
 export type Message = z.infer<typeof MessageSchema>;
 export type Stamp = z.infer<typeof StampSchema>;
 export type MessagesFile = z.infer<typeof MessagesFileSchema>;
+export type WorkshopWord = z.infer<typeof WorkshopWordSchema>;
+export type WorkshopSentence = z.infer<typeof WorkshopSentenceSchema>;
+export type WorkshopRule = z.infer<typeof WorkshopRuleSchema>;
+export type WorkshopFile = z.infer<typeof WorkshopFileSchema>;
 export type LookOption = z.infer<typeof LookOptionSchema>;
 export type PlayerFile = z.infer<typeof PlayerFileSchema>;
 export type HomeItem = z.infer<typeof HomeItemSchema>;

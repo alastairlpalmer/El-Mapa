@@ -1,7 +1,7 @@
 import { create } from 'zustand';
 
-/** What is outside the story: Rosa's lantern, Los recados, and a visit to a finished place. */
-export type Mode = 'lantern' | 'messages' | 'visit';
+/** What is outside the story: Rosa's lantern, Los recados, the word workshop, and a visit to a finished place. */
+export type Mode = 'lantern' | 'messages' | 'workshop' | 'visit';
 
 interface ModeState {
   mode: Mode | null;
