@@ -89,6 +89,10 @@ the voice files in bundles:
 | Game         | `src/services/voiceBundles.ts` reads the whole bundle (the server sends no parts of files) and cuts out the line. |
 | Development  | No index: the game reads the single files.                                                                        |
 
+After an update, the old sound files are not on the server any more. So a page of the old version
+must change to the new version (`src/app/outdated.ts`). It loads again by itself, or shows a note
+with a button if the player has already started. If a line makes no sound, the game says so.
+
 The build fails if `dist/` has more than 18,000 files. A test checks the same limit.
 
 The tool measures the "z" at the start of a line. If it sounds like "s", the tool tries again.
