@@ -12,7 +12,9 @@ const zone1 = (
   ) as { quests: { id: string; kind: string }[] }
 ).quests;
 
-test('the map lists word packs, and the player finishes one', async ({ page }, testInfo) => {
+test('the map lists word packs, and the player finishes one, and one with a chat', async ({
+  page,
+}, testInfo) => {
   test.setTimeout(process.env.CI ? 600_000 : 240_000);
   const errors: string[] = [];
   page.on('pageerror', (error) => errors.push(error.message));
@@ -60,5 +62,12 @@ test('the map lists word packs, and the player finishes one', async ({ page }, t
   const done = page.locator('.map-packs [data-quest="z1.v1-desayuno"]');
   await expect(done).toHaveAttribute('data-status', 'done');
   await expect(done).toContainText('12 of 12 words');
+
+  // A pack with a chat at the end: the player answers the speaker.
+  const chat = page.locator('.map-packs [data-quest="z1.v51-esto-y-eso"]');
+  await chat.getByRole('button', { name: 'Play' }).click();
+  await playToDoor(page, 300);
+  await page.getByTestId('book-map').click();
+  await expect(chat).toHaveAttribute('data-status', 'done');
   expect(errors).toEqual([]);
 });
