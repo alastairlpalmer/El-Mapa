@@ -1,0 +1,217 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v79-que-haces-esta-tarde",
+  "title": {
+    "es": "¿Qué haces esta tarde?",
+    "en": "What are you doing this afternoon?"
+  },
+  "place": "plaza",
+  "speaker": "javi",
+  "after": "z1.q3-llave",
+  "words": [
+    {
+      "slug": "que-haces-esta-tarde",
+      "es": "¿qué haces esta tarde?",
+      "en": "what are you doing this afternoon?",
+      "partOfSpeech": "chunk",
+      "alternatives": ["qué haces esta tarde"],
+      "example": {
+        "es": "Hola, Lucía. ¿Qué haces esta tarde?",
+        "en": "Hi, Lucía. What are you doing this afternoon?"
+      },
+      "gap": "qué haces esta tarde"
+    },
+    {
+      "slug": "no-tengo-tiempo",
+      "es": "no tengo tiempo",
+      "en": "I haven’t got time",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo siento, hoy no tengo tiempo.",
+        "en": "Sorry, I haven’t got time today."
+      }
+    },
+    {
+      "slug": "estoy-libre",
+      "es": "estoy libre",
+      "en": "I’m free (not busy)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El sábado por la mañana estoy libre.",
+        "en": "I’m free on Saturday morning."
+      }
+    },
+    {
+      "slug": "no-me-viene-bien",
+      "es": "no me viene bien",
+      "en": "it’s not a good time for me",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El lunes no me viene bien.",
+        "en": "Monday isn’t a good time for me."
+      }
+    },
+    {
+      "slug": "me-apunto",
+      "es": "me apunto",
+      "en": "I’m up for it (I’m in)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Vais al cine? ¡Me apunto!",
+        "en": "Are you going to the cinema? Count me in!"
+      }
+    },
+    {
+      "slug": "vamos-al-cine",
+      "es": "¿vamos al cine?",
+      "en": "shall we go to the cinema?",
+      "partOfSpeech": "chunk",
+      "alternatives": ["vamos al cine"],
+      "example": {
+        "es": "¿Vamos al cine el viernes?",
+        "en": "Shall we go to the cinema on Friday?"
+      },
+      "gap": "vamos al cine"
+    },
+    {
+      "slug": "pasalo-bien",
+      "es": "¡pásalo bien!",
+      "en": "have fun!",
+      "partOfSpeech": "chunk",
+      "alternatives": ["pásalo bien"],
+      "example": {
+        "es": "Adiós, Lucía. ¡Pásalo bien en la fiesta!",
+        "en": "Bye, Lucía. Have fun at the party!"
+      },
+      "gap": "pásalo bien"
+    },
+    {
+      "slug": "luego-te-digo",
+      "es": "luego te digo",
+      "en": "I’ll let you know later",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No sé si puedo. Luego te digo.",
+        "en": "I don’t know if I can. I’ll let you know later."
+      }
+    },
+    {
+      "slug": "paso-a-buscarte",
+      "es": "paso a buscarte",
+      "en": "I’ll come and get you",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A las ocho paso a buscarte.",
+        "en": "I’ll come and get you at eight."
+      }
+    },
+    {
+      "slug": "en-cinco-minutos",
+      "es": "en cinco minutos",
+      "en": "in five minutes",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Salgo de casa en cinco minutos.",
+        "en": "I’m leaving home in five minutes."
+      }
+    },
+    {
+      "slug": "y-si",
+      "es": "¿y si...?",
+      "en": "what if...? (how about...?)",
+      "partOfSpeech": "chunk",
+      "alternatives": ["y si"],
+      "example": {
+        "es": "Hace sol. ¿Y si vamos a la playa?",
+        "en": "It’s sunny. How about going to the beach?"
+      },
+      "gap": "Y si"
+    },
+    {
+      "slug": "que-buen-plan",
+      "es": "¡qué buen plan!",
+      "en": "what a good plan!",
+      "partOfSpeech": "chunk",
+      "alternatives": ["qué buen plan"],
+      "example": {
+        "es": "¿Paella en la playa? ¡Qué buen plan!",
+        "en": "Paella on the beach? What a good plan!"
+      },
+      "gap": "qué buen plan"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Hola! ¿Qué haces esta tarde?",
+      "en": "Hi! What are you doing this afternoon?",
+      "reply": {
+        "es": "Nada, estoy libre. ¿Por qué?",
+        "en": "Nothing, I’m free. Why?"
+      },
+      "wrong": [
+        {
+          "es": "Mi madre es de Toledo. ¿Por qué?",
+          "en": "My mother is from Toledo. Why?"
+        },
+        {
+          "es": "El pan cuesta un euro. ¿Por qué?",
+          "en": "Bread costs a euro. Why?"
+        }
+      ]
+    },
+    {
+      "es": "¿Y si vamos al cine? Hay una peli nueva.",
+      "en": "How about going to the cinema? There’s a new film.",
+      "reply": {
+        "es": "¡Me apunto! ¿A qué hora?",
+        "en": "Count me in! What time?"
+      },
+      "wrong": [
+        {
+          "es": "¡Vale! Un kilo de tomates.",
+          "en": "OK! A kilo of tomatoes."
+        },
+        {
+          "es": "¡Hola! Me llamo Sam.",
+          "en": "Hi! My name is Sam."
+        }
+      ]
+    },
+    {
+      "es": "A las siete. ¿Te viene bien?",
+      "en": "At seven. Is that good for you?",
+      "reply": {
+        "es": "Sí, perfecto. Paso a buscarte a casa.",
+        "en": "Yes, perfect. I’ll come and get you at home."
+      },
+      "wrong": [
+        {
+          "es": "Sí, perfecto. Tengo dos hijos.",
+          "en": "Yes, perfect. I’ve got two children."
+        },
+        {
+          "es": "Sí, perfecto. El agua está fría.",
+          "en": "Yes, perfect. The water is cold."
+        }
+      ]
+    },
+    {
+      "es": "Son las siete menos cinco. ¿Dónde estás?",
+      "en": "It’s five to seven. Where are you?",
+      "reply": {
+        "es": "Llego en cinco minutos.",
+        "en": "I’ll be there in five minutes."
+      },
+      "wrong": [
+        {
+          "es": "Me llamo Sam, ¿y tú?",
+          "en": "My name is Sam, and you?"
+        },
+        {
+          "es": "Me gusta el queso fresco.",
+          "en": "I like fresh cheese."
+        }
+      ]
+    }
+  ]
+}

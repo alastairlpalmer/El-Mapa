@@ -1,0 +1,213 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v77-en-el-bar",
+  "title": {
+    "es": "En el bar",
+    "en": "At the bar"
+  },
+  "place": "zocodover",
+  "speaker": "leonor",
+  "after": "z3.q2-zocodover",
+  "words": [
+    {
+      "slug": "del-tiempo",
+      "es": "del tiempo",
+      "en": "at room temperature (drink)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Una botella de agua del tiempo, por favor.",
+        "en": "A bottle of room-temperature water, please."
+      }
+    },
+    {
+      "slug": "al-punto",
+      "es": "al punto",
+      "en": "medium (steak)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El filete lo quiero al punto.",
+        "en": "I’d like the steak medium."
+      }
+    },
+    {
+      "slug": "asado",
+      "es": "asado",
+      "en": "roast",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Los domingos comemos pollo asado.",
+        "en": "On Sundays we have roast chicken."
+      }
+    },
+    {
+      "slug": "al-horno",
+      "es": "al horno",
+      "en": "baked",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hoy tenemos dorada al horno.",
+        "en": "Today we have baked sea bream."
+      }
+    },
+    {
+      "slug": "el-alino",
+      "es": "el aliño",
+      "en": "dressing (salad)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El aliño lleva aceite, vinagre y sal.",
+        "en": "The dressing has oil, vinegar and salt."
+      }
+    },
+    {
+      "slug": "la-miga",
+      "es": "la miga",
+      "en": "soft part of bread",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "A mi hijo no le gusta la miga, solo la corteza.",
+        "en": "My son doesn’t like the soft part, only the crust."
+      }
+    },
+    {
+      "slug": "el-embutido",
+      "es": "el embutido",
+      "en": "cold meats",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pusimos una tabla de embutido y queso.",
+        "en": "We put out a board of cold meats and cheese."
+      }
+    },
+    {
+      "slug": "el-pacharan",
+      "es": "el pacharán",
+      "en": "pacharán (sloe liqueur)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Después de comer, un pacharán con hielo.",
+        "en": "After lunch, a pacharán on ice."
+      }
+    },
+    {
+      "slug": "la-tostada-con-tomate",
+      "es": "la tostada con tomate",
+      "en": "toast with tomato",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Para desayunar, una tostada con tomate y aceite.",
+        "en": "For breakfast, toast with tomato and oil."
+      }
+    },
+    {
+      "slug": "el-pincho-de-tortilla",
+      "es": "el pincho de tortilla",
+      "en": "slice of tortilla",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Un pincho de tortilla y un café con leche.",
+        "en": "A slice of tortilla and a white coffee."
+      }
+    },
+    {
+      "slug": "que-te-debo",
+      "es": "¿qué te debo?",
+      "en": "what’s the damage? (to a friend)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Bueno, me voy. ¿Qué te debo?",
+        "en": "Right, I’m off. What do I owe you?"
+      }
+    },
+    {
+      "slug": "invita-la-casa",
+      "es": "invita la casa",
+      "en": "it’s on the house",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Este chupito invita la casa.",
+        "en": "This shot is on the house."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Buenos días! ¿Qué te pongo?",
+      "en": "Good morning! What can I get you?",
+      "reply": {
+        "es": "Ponme una tostada con tomate y un café.",
+        "en": "Give me toast with tomato and a coffee."
+      },
+      "wrong": [
+        {
+          "es": "Déjame un paraguas y un abrigo.",
+          "en": "Lend me an umbrella and a coat."
+        },
+        {
+          "es": "Cuéntame un chiste y una historia.",
+          "en": "Tell me a joke and a story."
+        }
+      ]
+    },
+    {
+      "es": "Aquí tienes. ¿Algo más? Hoy hay pollo asado.",
+      "en": "Here you are. Anything else? There’s roast chicken today.",
+      "reply": {
+        "es": "Sí, medio pollo y un pincho de tortilla.",
+        "en": "Yes, half a chicken and a slice of tortilla."
+      },
+      "wrong": [
+        {
+          "es": "Sí, dos entradas para el cine, por favor.",
+          "en": "Yes, two cinema tickets, please."
+        },
+        {
+          "es": "Sí, un billete para Madrid, por favor.",
+          "en": "Yes, a ticket to Madrid, please."
+        }
+      ]
+    },
+    {
+      "es": "Muy bien. ¿Quieres probar el embutido de mi pueblo?",
+      "en": "Great. Do you want to try the cold meats from my village?",
+      "reply": {
+        "es": "Un poquito, gracias. ¡Qué rico!",
+        "en": "Just a little, thanks. Delicious!"
+      },
+      "wrong": [
+        {
+          "es": "Un poquito, gracias. ¡Qué frío!",
+          "en": "Just a little, thanks. It’s freezing!"
+        },
+        {
+          "es": "Un poquito, gracias. ¡Qué tarde!",
+          "en": "Just a little, thanks. It’s so late!"
+        }
+      ]
+    },
+    {
+      "es": "Pues ya está todo. El café invita la casa.",
+      "en": "Well, that’s everything. The coffee is on the house.",
+      "reply": {
+        "es": "¡Muchas gracias! Y del pollo, ¿qué te debo?",
+        "en": "Thanks a lot! And for the chicken, what do I owe you?"
+      },
+      "wrong": [
+        {
+          "es": "¡Muchas gracias! ¿Y a qué hora cierras?",
+          "en": "Thanks a lot! And what time do you close?"
+        },
+        {
+          "es": "¡Muchas gracias! ¿Y dónde está la estación?",
+          "en": "Thanks a lot! And where’s the station?"
+        }
+      ]
+    }
+  ]
+}

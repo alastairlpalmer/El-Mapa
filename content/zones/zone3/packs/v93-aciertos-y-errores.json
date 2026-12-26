@@ -1,0 +1,224 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v93-aciertos-y-errores",
+  "title": {
+    "es": "Aciertos y errores",
+    "en": "Getting it right and wrong"
+  },
+  "place": "escuela",
+  "speaker": "yusuf",
+  "after": "z3.boss-manuscrito",
+  "words": [
+    {
+      "slug": "el-acierto",
+      "es": "el acierto",
+      "en": "good call",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Venir en tren ha sido un acierto.",
+        "en": "Coming by train was a good call."
+      }
+    },
+    {
+      "slug": "la-metedura-de-pata",
+      "es": "la metedura de pata",
+      "en": "clanger (blunder)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¡Qué metedura de pata! Le pregunté por su ex.",
+        "en": "What a blunder! I asked him about his ex."
+      }
+    },
+    {
+      "slug": "la-equivocacion",
+      "es": "la equivocación",
+      "en": "mistake (wrong choice)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ha sido una equivocación; lo siento.",
+        "en": "It was a mistake; I’m sorry."
+      }
+    },
+    {
+      "slug": "el-desacuerdo",
+      "es": "el desacuerdo",
+      "en": "disagreement",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tenemos un pequeño desacuerdo sobre el precio.",
+        "en": "We have a small disagreement about the price."
+      }
+    },
+    {
+      "slug": "la-opinion",
+      "es": "la opinión",
+      "en": "opinion",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Respeto tu opinión, pero no la comparto.",
+        "en": "I respect your opinion, but I don’t share it."
+      }
+    },
+    {
+      "slug": "estar-equivocado",
+      "es": "estar equivocado",
+      "en": "to be wrong",
+      "partOfSpeech": "chunk",
+      "alternatives": ["estar equivocada"],
+      "example": {
+        "es": "Creo que estás equivocada.",
+        "en": "I think you’re wrong."
+      },
+      "gap": "estás equivocada"
+    },
+    {
+      "slug": "exagerado",
+      "es": "exagerado",
+      "en": "over the top",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "No seas exagerado, solo es un resfriado.",
+        "en": "Don’t be so over the top, it’s only a cold."
+      }
+    },
+    {
+      "slug": "no-lo-veo-claro",
+      "es": "no lo veo claro",
+      "en": "I can’t see it working",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo de cambiar de piso no lo veo claro.",
+        "en": "I’m not sure about moving flat."
+      }
+    },
+    {
+      "slug": "con-razon",
+      "es": "con razón",
+      "en": "no wonder",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Has dormido tres horas? Con razón estás cansado.",
+        "en": "You slept three hours? No wonder you’re tired."
+      }
+    },
+    {
+      "slug": "me-he-explicado-mal",
+      "es": "me he explicado mal",
+      "en": "I didn’t explain myself well",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Perdona, me he explicado mal.",
+        "en": "Sorry, I didn’t explain myself well."
+      }
+    },
+    {
+      "slug": "no-me-has-entendido",
+      "es": "no me has entendido",
+      "en": "you’ve misunderstood me",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No, no me has entendido: quiero decir otra cosa.",
+        "en": "No, you’ve misunderstood me: I mean something else."
+      }
+    },
+    {
+      "slug": "a-que-te-refieres",
+      "es": "¿a qué te refieres?",
+      "en": "what are you getting at?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No te entiendo. ¿A qué te refieres?",
+        "en": "I don’t follow you. What are you getting at?"
+      }
+    },
+    {
+      "slug": "convencido",
+      "es": "convencido",
+      "en": "convinced",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Estoy convencido de que tengo razón.",
+        "en": "I’m convinced I’m right."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Creo que Gonzalo tiene el manuscrito.",
+      "en": "I think Gonzalo has the manuscript.",
+      "reply": {
+        "es": "¿A qué te refieres? ¿Que lo ha robado?",
+        "en": "What do you mean? That he stole it?"
+      },
+      "wrong": [
+        {
+          "es": "¿A qué hora sales? ¿A las cinco?",
+          "en": "What time do you leave? At five?"
+        },
+        {
+          "es": "¿A qué sabe? ¿A limón?",
+          "en": "What does it taste of? Lemon?"
+        }
+      ]
+    },
+    {
+      "es": "No, no me has entendido. Creo que lo ha guardado él.",
+      "en": "No, you’ve misunderstood me. I think he put it away.",
+      "reply": {
+        "es": "Ah, perdona. Pero no lo veo claro.",
+        "en": "Oh, sorry. But I’m not sure about that."
+      },
+      "wrong": [
+        {
+          "es": "Ah, perdona. Pero no tengo hambre.",
+          "en": "Oh, sorry. But I’m not hungry."
+        },
+        {
+          "es": "Ah, perdona. Pero no sé nadar.",
+          "en": "Oh, sorry. But I can’t swim."
+        }
+      ]
+    },
+    {
+      "es": "Estoy convencido. Ayer estaba muy raro.",
+      "en": "I’m convinced. Yesterday he was acting very odd.",
+      "reply": {
+        "es": "Con razón no quería hablar conmigo.",
+        "en": "No wonder he didn’t want to talk to me."
+      },
+      "wrong": [
+        {
+          "es": "Con leche no quería el café.",
+          "en": "He didn’t want the coffee with milk."
+        },
+        {
+          "es": "Con frío no quería salir a correr.",
+          "en": "He didn’t want to go running in the cold."
+        }
+      ]
+    },
+    {
+      "es": "Entonces, ¿le preguntamos?",
+      "en": "So, shall we ask him?",
+      "reply": {
+        "es": "Sí, pero con cuidado. Una metedura de pata ahora sería terrible.",
+        "en": "Yes, but carefully. A blunder now would be terrible."
+      },
+      "wrong": [
+        {
+          "es": "Sí, pero con cuidado. Una tortilla de patatas ahora sería genial.",
+          "en": "Yes, but carefully. A potato omelette now would be great."
+        },
+        {
+          "es": "Sí, pero con cuidado. Un viaje a la playa ahora sería genial.",
+          "en": "Yes, but carefully. A trip to the beach now would be great."
+        }
+      ]
+    }
+  ]
+}

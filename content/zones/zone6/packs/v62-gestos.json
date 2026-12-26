@@ -1,0 +1,229 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v62-gestos",
+  "title": {
+    "es": "Lo que dice el cuerpo",
+    "en": "What the body says"
+  },
+  "place": "galeria",
+  "speaker": "ines",
+  "after": "z6.q5-debate",
+  "words": [
+    {
+      "slug": "asentir",
+      "es": "asentir",
+      "en": "to nod (in agreement)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Todos asintieron, pero nadie dijo nada.",
+        "en": "Everyone nodded, but nobody said anything."
+      },
+      "gap": "asintieron"
+    },
+    {
+      "slug": "negar-con-la-cabeza",
+      "es": "negar con la cabeza",
+      "en": "to shake your head",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi madre negó con la cabeza, muy seria.",
+        "en": "My mother shook her head, very serious."
+      },
+      "gap": "negó con la cabeza"
+    },
+    {
+      "slug": "sonrojarse",
+      "es": "sonrojarse",
+      "en": "to flush (with embarrassment)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se sonroja cada vez que le hablas.",
+        "en": "She blushes every time you talk to her."
+      },
+      "gap": "sonroja"
+    },
+    {
+      "slug": "poner-los-ojos-en-blanco",
+      "es": "poner los ojos en blanco",
+      "en": "to roll your eyes",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No me pongas los ojos en blanco cuando te hablo.",
+        "en": "Don't roll your eyes when I'm talking to you."
+      },
+      "gap": "pongas los ojos en blanco"
+    },
+    {
+      "slug": "morderse-las-unas",
+      "es": "morderse las uñas",
+      "en": "to bite your nails",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Cuando está nervioso, se muerde las uñas.",
+        "en": "When he is nervous, he bites his nails."
+      },
+      "gap": "muerde las uñas"
+    },
+    {
+      "slug": "cruzarse-de-brazos",
+      "es": "cruzarse de brazos",
+      "en": "to fold your arms",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se cruza de brazos cuando no está de acuerdo.",
+        "en": "He folds his arms when he disagrees."
+      },
+      "gap": "cruza de brazos"
+    },
+    {
+      "slug": "carraspear",
+      "es": "carraspear",
+      "en": "to clear your throat",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El profesor carraspeó antes de empezar.",
+        "en": "The teacher cleared his throat before starting."
+      },
+      "gap": "carraspeó"
+    },
+    {
+      "slug": "parpadear",
+      "es": "parpadear",
+      "en": "to blink",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Miraba la pantalla sin parpadear.",
+        "en": "He stared at the screen without blinking."
+      }
+    },
+    {
+      "slug": "suspirar",
+      "es": "suspirar",
+      "en": "to sigh",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi madre suspira cada vez que ve las noticias.",
+        "en": "My mother sighs every time she watches the news."
+      },
+      "gap": "suspira"
+    },
+    {
+      "slug": "resoplar",
+      "es": "resoplar",
+      "en": "to huff (blow out air)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Resopló de cansancio al subir la cuesta.",
+        "en": "He huffed with tiredness going up the hill."
+      },
+      "gap": "resopló"
+    },
+    {
+      "slug": "encogerse-de-hombros",
+      "es": "encogerse de hombros",
+      "en": "to shrug",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Le pregunté y se encogió de hombros.",
+        "en": "I asked him and he shrugged."
+      },
+      "gap": "encogió de hombros"
+    },
+    {
+      "slug": "fruncir-el-ceno",
+      "es": "fruncir el ceño",
+      "en": "to frown",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Por qué frunce el ceño tu padre? ¿Algo va mal?",
+        "en": "Why is your father frowning? Is something wrong?"
+      },
+      "gap": "frunce el ceño"
+    },
+    {
+      "slug": "guinar-un-ojo",
+      "es": "guiñar un ojo",
+      "en": "to wink",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Siempre me guiña un ojo cuando dice una mentira.",
+        "en": "He always winks at me when he tells a lie."
+      },
+      "gap": "guiña un ojo"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Mira este cuadro. ¿Qué te dice la cara de la mujer?",
+      "en": "Look at this painting. What does the woman's face tell you?",
+      "reply": {
+        "es": "Que está preocupada: frunce el ceño.",
+        "en": "That she's worried: she's frowning."
+      },
+      "wrong": [
+        {
+          "es": "Que está en la cocina: hace una tortilla.",
+          "en": "That she's in the kitchen: she's making an omelette."
+        },
+        {
+          "es": "Que está de vacaciones: va a la playa.",
+          "en": "That she's on holiday: she's going to the beach."
+        }
+      ]
+    },
+    {
+      "es": "Muy bien. ¿Y el hombre de la izquierda?",
+      "en": "Very good. And the man on the left?",
+      "reply": {
+        "es": "Parece enfadado. Se cruza de brazos.",
+        "en": "He seems angry. He's folding his arms."
+      },
+      "wrong": [
+        {
+          "es": "Parece cansado. Se va a la cama.",
+          "en": "He seems tired. He's going to bed."
+        },
+        {
+          "es": "Parece rico. Se compra un yate.",
+          "en": "He seems rich. He's buying a yacht."
+        }
+      ]
+    },
+    {
+      "es": "¿Y el niño? Fíjate en sus manos.",
+      "en": "And the boy? Look at his hands.",
+      "reply": {
+        "es": "Está nervioso. Se muerde las uñas y suspira.",
+        "en": "He's nervous. He bites his nails and sighs."
+      },
+      "wrong": [
+        {
+          "es": "Está contento. Se compra un helado de fresa.",
+          "en": "He's happy. He's buying a strawberry ice cream."
+        },
+        {
+          "es": "Está dormido. Se ducha por la noche siempre.",
+          "en": "He's asleep. He always showers at night."
+        }
+      ]
+    },
+    {
+      "es": "¡Qué buen ojo tienes! ¿Y la chica del fondo, que nos mira?",
+      "en": "What a good eye you have! And the girl at the back, looking at us?",
+      "reply": {
+        "es": "Parece que nos guiña un ojo. ¡Qué misterio!",
+        "en": "It looks like she's winking at us. How mysterious!"
+      },
+      "wrong": [
+        {
+          "es": "Parece que nos vende un piso. ¡Qué caro!",
+          "en": "It looks like she's selling us a flat. So expensive!"
+        },
+        {
+          "es": "Parece que nos cocina la cena. ¡Qué rico!",
+          "en": "It looks like she's cooking us dinner. Delicious!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v55-familia-y-fiestas",
+  "title": {
+    "es": "Familia y fiestas",
+    "en": "Family and parties"
+  },
+  "place": "sevilla",
+  "speaker": "poeta",
+  "after": "z5.q4-golondrinas",
+  "words": [
+    {
+      "slug": "ahijado",
+      "es": "el ahijado",
+      "en": "godson",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "A girl: la ahijada.",
+      "example": {
+        "es": "Mi ahijado cumple diez años el sábado.",
+        "en": "My godson turns ten on Saturday."
+      }
+    },
+    {
+      "slug": "gemelos",
+      "es": "los gemelos",
+      "en": "identical twins",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi hermana va a tener gemelos.",
+        "en": "My sister's having twins."
+      }
+    },
+    {
+      "slug": "criarse",
+      "es": "criarse",
+      "en": "to grow up (be raised)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me crié en un pueblo de Jaén.",
+        "en": "I grew up in a village in Jaén."
+      },
+      "gap": "crié"
+    },
+    {
+      "slug": "vispera",
+      "es": "la víspera",
+      "en": "the day before (eve)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La víspera de la boda no dormí nada.",
+        "en": "I didn't sleep a wink the day before the wedding."
+      }
+    },
+    {
+      "slug": "pasarlo-bomba",
+      "es": "pasarlo bomba",
+      "en": "to have a blast",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En la boda de mi prima lo pasamos bomba.",
+        "en": "We had a blast at my cousin's wedding."
+      },
+      "gap": "pasamos bomba"
+    },
+    {
+      "slug": "pasarlo-pipa",
+      "es": "pasarlo pipa",
+      "en": "to have a great old time",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Los niños lo pasaron pipa en la playa.",
+        "en": "The children had a whale of a time at the beach."
+      },
+      "gap": "pasaron pipa"
+    },
+    {
+      "slug": "de-lujo",
+      "es": "de lujo",
+      "en": "first-class (brilliant)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "La cena estuvo de lujo.",
+        "en": "The dinner was first-class."
+      }
+    },
+    {
+      "slug": "benjamin",
+      "es": "el benjamín",
+      "en": "the youngest (of the family)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "A girl: la benjamina.",
+      "example": {
+        "es": "Pablo es el benjamín de la familia.",
+        "en": "Pablo is the youngest in the family."
+      }
+    },
+    {
+      "slug": "consuegros",
+      "es": "los consuegros",
+      "en": "co-parents-in-law",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "The parents of your child's spouse.",
+      "example": {
+        "es": "Los consuegros vienen a comer el domingo.",
+        "en": "Our son's in-laws are coming for lunch on Sunday."
+      }
+    },
+    {
+      "slug": "recien-casados",
+      "es": "los recién casados",
+      "en": "newlyweds",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los recién casados se van a Japón de luna de miel.",
+        "en": "The newlyweds are going to Japan on honeymoon."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "El sábado se casa mi amiga en Sevilla. ¿Vienes?",
+      "en": "My friend is getting married in Seville on Saturday. Are you coming?",
+      "reply": {
+        "es": "¡Claro! Seguro que lo pasamos bomba.",
+        "en": "Of course! I'm sure we'll have a blast."
+      },
+      "wrong": [
+        {
+          "es": "¡Qué pena! ¿Y de qué ha muerto?",
+          "en": "What a shame! What did she die of?"
+        },
+        {
+          "es": "¡Qué caro! ¿Y cuánto cuesta?",
+          "en": "How expensive! How much is it?"
+        }
+      ]
+    },
+    {
+      "es": "La víspera hay una cena con la familia del novio.",
+      "en": "The day before there's a dinner with the groom's family.",
+      "reply": {
+        "es": "¿Y vienen sus hermanos, los gemelos?",
+        "en": "And are his brothers coming, the twins?"
+      },
+      "wrong": [
+        {
+          "es": "¿Y viene el fontanero a las nueve?",
+          "en": "And is the plumber coming at nine?"
+        },
+        {
+          "es": "¿Y sale el tren de Atocha?",
+          "en": "And does the train leave from Atocha?"
+        }
+      ]
+    },
+    {
+      "es": "Sí. Son de Triana, un barrio precioso.",
+      "en": "Yes. They're from Triana, a lovely neighbourhood.",
+      "reply": {
+        "es": "¡Qué bonito! Yo también me crié en un barrio así.",
+        "en": "How lovely! I grew up in a neighbourhood like that too."
+      },
+      "wrong": [
+        {
+          "es": "¡Qué bonito! Yo también tengo dolor de muelas.",
+          "en": "How lovely! I've got toothache too."
+        },
+        {
+          "es": "¡Qué bonito! Yo también me he comprado un coche.",
+          "en": "How lovely! I've bought a car too."
+        }
+      ]
+    },
+    {
+      "es": "Y el banquete es en el mejor hotel de la ciudad.",
+      "en": "And the reception is at the best hotel in the city.",
+      "reply": {
+        "es": "Entonces la comida va a estar de lujo.",
+        "en": "Then the food will be first-class."
+      },
+      "wrong": [
+        {
+          "es": "Entonces la comida va a estar en el coche.",
+          "en": "Then the food will be in the car."
+        },
+        {
+          "es": "Entonces la comida va a estar cerrada.",
+          "en": "Then the food will be closed."
+        }
+      ]
+    }
+  ]
+}

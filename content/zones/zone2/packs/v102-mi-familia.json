@@ -1,0 +1,213 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v102-mi-familia",
+  "title": {
+    "es": "Mi familia",
+    "en": "My family"
+  },
+  "place": "santiago",
+  "speaker": "maite",
+  "after": "z2.q6-ayer",
+  "words": [
+    {
+      "slug": "hermano-mayor",
+      "es": "el hermano mayor",
+      "en": "older brother",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "Also: la hermana mayor.",
+      "example": {
+        "es": "Mi hermano mayor vive en Londres.",
+        "en": "My older brother lives in London."
+      }
+    },
+    {
+      "slug": "hermano-pequeno",
+      "es": "el hermano pequeño",
+      "en": "younger brother",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "Also: la hermana pequeña.",
+      "example": {
+        "es": "Mi hermano pequeño todavía va al cole.",
+        "en": "My little brother still goes to school."
+      }
+    },
+    {
+      "slug": "mellizo",
+      "es": "el mellizo",
+      "en": "twin (non-identical)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mis primos son mellizos, pero no se parecen nada.",
+        "en": "My cousins are twins, but they don’t look alike at all."
+      },
+      "gap": "mellizos"
+    },
+    {
+      "slug": "padrastro",
+      "es": "el padrastro",
+      "en": "stepfather",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me llevo muy bien con mi padrastro.",
+        "en": "I get on really well with my stepfather."
+      }
+    },
+    {
+      "slug": "madrastra",
+      "es": "la madrastra",
+      "en": "stepmother",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En los cuentos, la madrastra siempre es mala.",
+        "en": "In fairy tales, the stepmother is always wicked."
+      }
+    },
+    {
+      "slug": "hermanastro",
+      "es": "el hermanastro",
+      "en": "stepbrother",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo dos hermanastros por parte de mi padre.",
+        "en": "I’ve got two stepbrothers on my father’s side."
+      },
+      "gap": "hermanastros"
+    },
+    {
+      "slug": "bisnieto",
+      "es": "el bisnieto",
+      "en": "great-grandson",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi abuela ya tiene tres bisnietos.",
+        "en": "My grandma already has three great-grandchildren."
+      },
+      "gap": "bisnietos"
+    },
+    {
+      "slug": "prometido",
+      "es": "el prometido",
+      "en": "fiancé",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "A woman: la prometida.",
+      "example": {
+        "es": "Te presento a Jorge, mi prometido.",
+        "en": "This is Jorge, my fiancé."
+      }
+    },
+    {
+      "slug": "familia-numerosa",
+      "es": "la familia numerosa",
+      "en": "large family",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Somos seis hermanos: una familia numerosa.",
+        "en": "There are six of us kids: a large family."
+      }
+    },
+    {
+      "slug": "familia-politica",
+      "es": "la familia política",
+      "en": "in-laws",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En Navidad comemos con la familia política.",
+        "en": "At Christmas we have lunch with the in-laws."
+      }
+    },
+    {
+      "slug": "mayor-de-edad",
+      "es": "mayor de edad",
+      "en": "of age (18 or over)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi hija ya es mayor de edad.",
+        "en": "My daughter is now over eighteen."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Mira, esta es una foto de mi boda. ¿Tienes una familia grande?",
+      "en": "Look, this is a photo from my wedding. Have you got a big family?",
+      "reply": {
+        "es": "No mucho. Solo tengo un hermano mayor.",
+        "en": "Not really. I’ve only got an older brother."
+      },
+      "wrong": [
+        {
+          "es": "No mucho. Solo tengo un billete de tren.",
+          "en": "Not really. I’ve only got a train ticket."
+        },
+        {
+          "es": "No mucho. Solo tengo un poco de fiebre.",
+          "en": "Not really. I’ve only got a bit of a temperature."
+        }
+      ]
+    },
+    {
+      "es": "Pues nosotros somos una familia numerosa: siete hermanos.",
+      "en": "Well, we’re a large family: seven kids.",
+      "reply": {
+        "es": "¡Siete! ¿Y esos dos son mellizos?",
+        "en": "Seven! And are those two twins?"
+      },
+      "wrong": [
+        {
+          "es": "¡Siete! ¿Y esa calle es peatonal?",
+          "en": "Seven! And is that street pedestrian?"
+        },
+        {
+          "es": "¡Siete! ¿Y ese plato es picante?",
+          "en": "Seven! And is that dish spicy?"
+        }
+      ]
+    },
+    {
+      "es": "Sí, los pequeños. Y este señor es mi padrastro. Mi madre se quedó viuda muy joven.",
+      "en": "Yes, the little ones. And that’s my stepfather. Mum was widowed young.",
+      "reply": {
+        "es": "Lo siento. Pero parece muy simpático.",
+        "en": "I’m sorry. But he looks really nice."
+      },
+      "wrong": [
+        {
+          "es": "Lo siento. Pero el tren sale ya.",
+          "en": "I’m sorry. But the train is leaving now."
+        },
+        {
+          "es": "Lo siento. Pero no tengo hambre.",
+          "en": "I’m sorry. But I’m not hungry."
+        }
+      ]
+    },
+    {
+      "es": "Lo es. ¿Y tú qué tal con la familia de tu pareja?",
+      "en": "He is. And how do you get on with your partner’s family?",
+      "reply": {
+        "es": "Muy bien. Me encanta mi familia política.",
+        "en": "Very well. I love my in-laws."
+      },
+      "wrong": [
+        {
+          "es": "Muy bien. Me encanta mi habitación nueva.",
+          "en": "Very well. I love my new room."
+        },
+        {
+          "es": "Muy bien. Me encanta el museo del Prado.",
+          "en": "Very well. I love the Prado museum."
+        }
+      ]
+    }
+  ]
+}

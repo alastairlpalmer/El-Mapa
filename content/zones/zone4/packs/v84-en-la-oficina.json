@@ -1,0 +1,219 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v84-en-la-oficina",
+  "title": {
+    "es": "En la oficina",
+    "en": "At the office"
+  },
+  "place": "galeria",
+  "speaker": "ines",
+  "after": "z4.q3-opinion",
+  "words": [
+    {
+      "slug": "entrar-a-trabajar",
+      "es": "entrar a trabajar",
+      "en": "to start work",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Entro a trabajar a las ocho.",
+        "en": "I start work at eight."
+      },
+      "gap": "Entro a trabajar"
+    },
+    {
+      "slug": "la-pausa-del-cafe",
+      "es": "la pausa del café",
+      "en": "coffee break",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Nos vemos en la pausa del café.",
+        "en": "See you at the coffee break."
+      }
+    },
+    {
+      "slug": "la-sala-de-reuniones",
+      "es": "la sala de reuniones",
+      "en": "meeting room",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La sala de reuniones está ocupada toda la mañana.",
+        "en": "The meeting room is booked all morning."
+      }
+    },
+    {
+      "slug": "contestar-un-correo",
+      "es": "contestar un correo",
+      "en": "to answer an email",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tengo que contestar un correo urgente.",
+        "en": "I have to answer an urgent email."
+      }
+    },
+    {
+      "slug": "responder-a-todos",
+      "es": "responder a todos",
+      "en": "to reply all",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No respondas a todos, solo a Marta.",
+        "en": "Don’t reply all, just to Marta."
+      },
+      "gap": "respondas a todos"
+    },
+    {
+      "slug": "poner-en-copia",
+      "es": "poner en copia",
+      "en": "to copy in (email)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ponme en copia, por favor.",
+        "en": "Copy me in, please."
+      },
+      "gap": "Ponme en copia"
+    },
+    {
+      "slug": "el-asunto-del-correo",
+      "es": "el asunto del correo",
+      "en": "email subject line",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Escribe algo claro en el asunto del correo.",
+        "en": "Write something clear in the email subject line."
+      }
+    },
+    {
+      "slug": "fotocopiar",
+      "es": "fotocopiar",
+      "en": "to photocopy",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Me fotocopias estas dos páginas?",
+        "en": "Can you photocopy these two pages for me?"
+      },
+      "gap": "fotocopias"
+    },
+    {
+      "slug": "el-archivador",
+      "es": "el archivador",
+      "en": "filing cabinet",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los contratos están en el archivador.",
+        "en": "The contracts are in the filing cabinet."
+      }
+    },
+    {
+      "slug": "el-posit",
+      "es": "el pósit",
+      "en": "sticky note",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["el post-it"],
+      "example": {
+        "es": "Te he dejado un pósit en la pantalla.",
+        "en": "I’ve left you a sticky note on the screen."
+      }
+    },
+    {
+      "slug": "el-periodo-de-prueba",
+      "es": "el periodo de prueba",
+      "en": "probation period",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Estoy en el periodo de prueba, tres meses.",
+        "en": "I’m on my probation period, three months."
+      }
+    },
+    {
+      "slug": "cobrar-el-paro",
+      "es": "cobrar el paro",
+      "en": "to get unemployment benefit",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mientras busca trabajo, cobra el paro.",
+        "en": "While he looks for work, he gets benefit."
+      },
+      "gap": "cobra el paro"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿A qué hora sueles entrar a trabajar en tu país?",
+      "en": "What time do you usually start work in your country?",
+      "reply": {
+        "es": "Normalmente entro a las nueve y salgo a las seis.",
+        "en": "Normally I start at nine and finish at six."
+      },
+      "wrong": [
+        {
+          "es": "Normalmente ceno a las nueve y me acuesto a las doce.",
+          "en": "Normally I have dinner at nine and go to bed at twelve."
+        },
+        {
+          "es": "Normalmente tengo nueve primos y seis tíos.",
+          "en": "Normally I have nine cousins and six uncles."
+        }
+      ]
+    },
+    {
+      "es": "¿Y tienes descanso a media mañana?",
+      "en": "And do you get a break mid-morning?",
+      "reply": {
+        "es": "Sí, la pausa del café, unos veinte minutos.",
+        "en": "Yes, the coffee break, about twenty minutes."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la parada del autobús, a veinte metros.",
+          "en": "Yes, the bus stop, twenty metres away."
+        },
+        {
+          "es": "Sí, la casa de mi abuela, a veinte kilómetros.",
+          "en": "Yes, my grandmother’s house, twenty kilometres away."
+        }
+      ]
+    },
+    {
+      "es": "Aquí en el museo pasamos el día con correos. ¡Muchísimos!",
+      "en": "Here at the museum we spend the day on emails. Loads!",
+      "reply": {
+        "es": "Lo peor es la gente que siempre quiere responder a todos.",
+        "en": "The worst is people who always want to reply all."
+      },
+      "wrong": [
+        {
+          "es": "Lo peor es la gente que siempre quiere comer en el metro.",
+          "en": "The worst is people who always want to eat on the underground."
+        },
+        {
+          "es": "Lo peor es la gente que siempre quiere hablar en el cine.",
+          "en": "The worst is people who always want to talk in the cinema."
+        }
+      ]
+    },
+    {
+      "es": "¡Uf, sí! ¿Y tú ya tienes trabajo fijo?",
+      "en": "Ugh, yes! And do you have a permanent job yet?",
+      "reply": {
+        "es": "Todavía no, estoy en el periodo de prueba.",
+        "en": "Not yet, I’m on my probation period."
+      },
+      "wrong": [
+        {
+          "es": "Todavía no, estoy en la cola del súper.",
+          "en": "Not yet, I’m in the supermarket queue."
+        },
+        {
+          "es": "Todavía no, estoy en la casa de mis padres.",
+          "en": "Not yet, I’m at my parents’ house."
+        }
+      ]
+    }
+  ]
+}

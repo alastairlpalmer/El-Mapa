@@ -1,0 +1,186 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v80-en-el-ordenador",
+  "title": {
+    "es": "En el ordenador",
+    "en": "On the computer"
+  },
+  "place": "molino",
+  "speaker": "gonzalo",
+  "after": "z3.q3-gente",
+  "words": [
+    {
+      "slug": "registrarse",
+      "es": "registrarse",
+      "en": "to register (online)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Tengo que registrarme para ver el vídeo.",
+        "en": "I have to register to watch the video."
+      },
+      "gap": "registrarme"
+    },
+    {
+      "slug": "hacer-clic",
+      "es": "hacer clic",
+      "en": "to click",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Haz clic aquí y se abre la página.",
+        "en": "Click here and the page opens."
+      },
+      "gap": "Haz clic"
+    },
+    {
+      "slug": "el-cable",
+      "es": "el cable",
+      "en": "cable",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Dónde está el cable del cargador?",
+        "en": "Where’s the charger cable?"
+      }
+    },
+    {
+      "slug": "el-disco-duro",
+      "es": "el disco duro",
+      "en": "hard drive",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Guardo las fotos en un disco duro.",
+        "en": "I keep the photos on a hard drive."
+      }
+    },
+    {
+      "slug": "el-antivirus",
+      "es": "el antivirus",
+      "en": "antivirus",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tienes que actualizar el antivirus.",
+        "en": "You need to update the antivirus."
+      }
+    },
+    {
+      "slug": "la-descarga",
+      "es": "la descarga",
+      "en": "download",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La descarga tarda veinte minutos.",
+        "en": "The download takes twenty minutes."
+      }
+    },
+    {
+      "slug": "reiniciar-el-router",
+      "es": "reiniciar el router",
+      "en": "to restart the router",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Si no va internet, reinicia el router.",
+        "en": "If the internet isn’t working, restart the router."
+      },
+      "gap": "reinicia el router"
+    },
+    {
+      "slug": "el-correo-no-deseado",
+      "es": "el correo no deseado",
+      "en": "junk mail folder",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mira en el correo no deseado, a lo mejor está ahí.",
+        "en": "Look in spam, maybe it’s there."
+      }
+    },
+    {
+      "slug": "la-contrasena-segura",
+      "es": "la contraseña segura",
+      "en": "strong password",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pon una contraseña segura, con números y letras.",
+        "en": "Use a strong password, with numbers and letters."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Oye, ¿me ayudas? No me va internet.",
+      "en": "Hey, will you help me? My internet isn’t working.",
+      "reply": {
+        "es": "¿Has probado a reiniciar el router?",
+        "en": "Have you tried restarting the router?"
+      },
+      "wrong": [
+        {
+          "es": "¿Has probado a cocinar con aceite?",
+          "en": "Have you tried cooking with oil?"
+        },
+        {
+          "es": "¿Has probado a llamar al timbre?",
+          "en": "Have you tried ringing the bell?"
+        }
+      ]
+    },
+    {
+      "es": "Ya va. Ahora quiero registrarme en esta web.",
+      "en": "It works now. Now I want to sign up on this website.",
+      "reply": {
+        "es": "Vale, haz clic en «crear cuenta».",
+        "en": "OK, click on “create account”."
+      },
+      "wrong": [
+        {
+          "es": "Vale, pon la mesa para cuatro.",
+          "en": "OK, set the table for four."
+        },
+        {
+          "es": "Vale, sube al tercer piso.",
+          "en": "OK, go up to the third floor."
+        }
+      ]
+    },
+    {
+      "es": "Me piden una contraseña. ¿Pongo mi nombre?",
+      "en": "They want a password. Shall I put my name?",
+      "reply": {
+        "es": "No, mejor una contraseña segura, con números.",
+        "en": "No, better a strong password, with numbers."
+      },
+      "wrong": [
+        {
+          "es": "No, mejor una tortilla de patatas, con cebolla.",
+          "en": "No, better a potato omelette, with onion."
+        },
+        {
+          "es": "No, mejor una camiseta de algodón, con mangas.",
+          "en": "No, better a cotton T-shirt, with sleeves."
+        }
+      ]
+    },
+    {
+      "es": "Listo. Pero no me llega el correo de confirmación.",
+      "en": "Done. But the confirmation email isn’t arriving.",
+      "reply": {
+        "es": "Mira en el correo no deseado.",
+        "en": "Look in the spam folder."
+      },
+      "wrong": [
+        {
+          "es": "Mira en el cajón de la cocina.",
+          "en": "Look in the kitchen drawer."
+        },
+        {
+          "es": "Mira en la parada del autobús.",
+          "en": "Look at the bus stop."
+        }
+      ]
+    }
+  ]
+}

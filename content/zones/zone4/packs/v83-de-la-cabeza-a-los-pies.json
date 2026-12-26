@@ -1,0 +1,214 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v83-de-la-cabeza-a-los-pies",
+  "title": {
+    "es": "De la cabeza a los pies",
+    "en": "From head to toe"
+  },
+  "place": "andes",
+  "speaker": "kusi",
+  "after": "z4.q5-andes",
+  "words": [
+    {
+      "slug": "la-sien",
+      "es": "la sien",
+      "en": "temple (of the head)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me duele la sien derecha.",
+        "en": "My right temple hurts."
+      }
+    },
+    {
+      "slug": "el-parpado",
+      "es": "el párpado",
+      "en": "eyelid",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me tiembla el párpado de cansancio.",
+        "en": "My eyelid twitches from tiredness."
+      }
+    },
+    {
+      "slug": "la-nuca",
+      "es": "la nuca",
+      "en": "back of the neck",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ponte crema en la nuca, que te quemas.",
+        "en": "Put sun cream on the back of your neck, you’ll burn."
+      }
+    },
+    {
+      "slug": "la-mandibula",
+      "es": "la mandíbula",
+      "en": "jaw",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Por la noche aprieto la mandíbula.",
+        "en": "At night I clench my jaw."
+      }
+    },
+    {
+      "slug": "la-encia",
+      "es": "la encía",
+      "en": "gum (in the mouth)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me sangran las encías al cepillarme.",
+        "en": "My gums bleed when I brush."
+      },
+      "gap": "encías"
+    },
+    {
+      "slug": "la-axila",
+      "es": "la axila",
+      "en": "armpit",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La camiseta me aprieta en la axila.",
+        "en": "The T-shirt is tight under my armpit."
+      }
+    },
+    {
+      "slug": "las-costillas",
+      "es": "las costillas",
+      "en": "ribs",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me caí y me rompí dos costillas.",
+        "en": "I fell and broke two ribs."
+      }
+    },
+    {
+      "slug": "la-palma-de-la-mano",
+      "es": "la palma de la mano",
+      "en": "palm (of the hand)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo una herida en la palma de la mano.",
+        "en": "I have a cut on the palm of my hand."
+      }
+    },
+    {
+      "slug": "los-nudillos",
+      "es": "los nudillos",
+      "en": "knuckles",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Llamó a la puerta con los nudillos.",
+        "en": "He knocked on the door with his knuckles."
+      }
+    },
+    {
+      "slug": "el-menique",
+      "es": "el meñique",
+      "en": "little finger",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me he pillado el meñique con la puerta.",
+        "en": "I’ve caught my little finger in the door."
+      }
+    },
+    {
+      "slug": "la-espinilla",
+      "es": "la espinilla",
+      "en": "shin",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me dio una patada en la espinilla.",
+        "en": "He kicked me in the shin."
+      }
+    },
+    {
+      "slug": "la-pantorrilla",
+      "es": "la pantorrilla",
+      "en": "calf (of the leg)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Después de correr me duelen las pantorrillas.",
+        "en": "After running my calves hurt."
+      },
+      "gap": "pantorrillas"
+    },
+    {
+      "slug": "el-dedo-gordo",
+      "es": "el dedo gordo",
+      "en": "big toe",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me he dado con la mesa en el dedo gordo.",
+        "en": "I’ve stubbed my big toe on the table."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Has caminado mucho. ¿Te duele algo?",
+      "en": "You’ve walked a lot. Does anything hurt?",
+      "reply": {
+        "es": "Sí, las pantorrillas y un poco los pies.",
+        "en": "Yes, my calves and my feet a bit."
+      },
+      "wrong": [
+        {
+          "es": "Sí, las patatas y un poco el pan.",
+          "en": "Yes, the potatoes and the bread a bit."
+        },
+        {
+          "es": "Sí, mis padres y un poco mi hermano.",
+          "en": "Yes, my parents and my brother a bit."
+        }
+      ]
+    },
+    {
+      "es": "Es por la altura. ¿Y la cabeza?",
+      "en": "It’s the altitude. And your head?",
+      "reply": {
+        "es": "Me duele aquí, en la sien, desde esta mañana.",
+        "en": "It hurts here, at my temple, since this morning."
+      },
+      "wrong": [
+        {
+          "es": "Me gusta aquí, en la plaza, desde esta mañana.",
+          "en": "I like it here, in the square, since this morning."
+        },
+        {
+          "es": "Me espera aquí, en la tienda, desde esta mañana.",
+          "en": "She’s been waiting for me here, in the shop, since this morning."
+        }
+      ]
+    },
+    {
+      "es": "Bebe este té de coca y descansa. ¿Algo más?",
+      "en": "Drink this coca tea and rest. Anything else?",
+      "reply": {
+        "es": "Sí, me di con una piedra en el dedo gordo.",
+        "en": "Yes, I stubbed my big toe on a stone."
+      },
+      "wrong": [
+        {
+          "es": "Sí, me compré una piedra en el mercado.",
+          "en": "Yes, I bought a stone at the market."
+        },
+        {
+          "es": "Sí, me llamó mi tía por teléfono.",
+          "en": "Yes, my aunt phoned me."
+        }
+      ]
+    }
+  ]
+}

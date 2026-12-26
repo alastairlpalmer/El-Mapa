@@ -1,0 +1,203 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v71-cosas-de-colegas",
+  "title": {
+    "es": "Cosas de colegas",
+    "en": "Talk between mates"
+  },
+  "place": "molino",
+  "speaker": "gonzalo",
+  "after": "z3.q6-noche",
+  "words": [
+    {
+      "slug": "ahora-que-lo-dices",
+      "es": "ahora que lo dices",
+      "en": "now that you mention it",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ahora que lo dices, tengo un poco de hambre.",
+        "en": "Now that you mention it, I’m a bit hungry."
+      }
+    },
+    {
+      "slug": "pasarse-tres-pueblos",
+      "es": "pasarse tres pueblos",
+      "en": "to go way too far",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Con ese comentario te has pasado tres pueblos.",
+        "en": "With that comment you went way too far."
+      },
+      "gap": "pasado tres pueblos"
+    },
+    {
+      "slug": "no-te-creo",
+      "es": "no te creo",
+      "en": "I don’t believe you",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Has aprobado todo? ¡No te creo!",
+        "en": "You’ve passed everything? I don’t believe you!"
+      }
+    },
+    {
+      "slug": "no-te-cortes",
+      "es": "no te cortes",
+      "en": "don’t be shy",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Si quieres más, no te cortes.",
+        "en": "If you want more, don’t be shy."
+      }
+    },
+    {
+      "slug": "comerse-el-marron",
+      "es": "comerse el marrón",
+      "en": "to get stuck with the mess",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me he comido el marrón de limpiar todo.",
+        "en": "I got stuck with cleaning everything."
+      },
+      "gap": "comido el marrón"
+    },
+    {
+      "slug": "dar-la-tabarra",
+      "es": "dar la tabarra",
+      "en": "to nag (go on and on)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi hermano me da la tabarra todo el día.",
+        "en": "My brother pesters me all day."
+      },
+      "gap": "da la tabarra"
+    },
+    {
+      "slug": "incordiar",
+      "es": "incordiar",
+      "en": "to bug (annoy)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Deja de incordiar, que estoy estudiando.",
+        "en": "Stop bugging me, I’m studying."
+      }
+    },
+    {
+      "slug": "fardar",
+      "es": "fardar",
+      "en": "to brag (show off)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Le encanta fardar de coche nuevo.",
+        "en": "He loves bragging about his new car."
+      }
+    },
+    {
+      "slug": "dar-pereza",
+      "es": "dar pereza",
+      "en": "to feel lazy about",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me da pereza salir con este frío.",
+        "en": "I can’t be bothered to go out in this cold."
+      },
+      "gap": "da pereza"
+    },
+    {
+      "slug": "dar-corte",
+      "es": "dar corte",
+      "en": "to feel embarrassed to",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me da corte hablar en público.",
+        "en": "I feel embarrassed speaking in public."
+      },
+      "gap": "da corte"
+    },
+    {
+      "slug": "ser-un-rata",
+      "es": "ser un rata",
+      "en": "to be a skinflint",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No seas rata y paga una ronda.",
+        "en": "Don’t be a skinflint, buy a round."
+      },
+      "gap": "seas rata"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Esta noche hay fiesta en el molino. ¿Vienes?",
+      "en": "There’s a party at the mill tonight. Are you coming?",
+      "reply": {
+        "es": "Uf, me da pereza, la verdad.",
+        "en": "Ugh, I can’t be bothered, to be honest."
+      },
+      "wrong": [
+        {
+          "es": "Uf, me queda grande, la verdad.",
+          "en": "Ugh, it’s too big for me, to be honest."
+        },
+        {
+          "es": "Uf, me gusta salado, la verdad.",
+          "en": "Ugh, I like it salty, to be honest."
+        }
+      ]
+    },
+    {
+      "es": "Venga, no seas así. ¡Habrá música y comida gratis!",
+      "en": "Come on, don’t be like that. There’ll be music and free food!",
+      "reply": {
+        "es": "Ahora que lo dices, tengo hambre.",
+        "en": "Now that you mention it, I’m hungry."
+      },
+      "wrong": [
+        {
+          "es": "Pues tengo que lavar el coche.",
+          "en": "Then I have to wash the car."
+        },
+        {
+          "es": "Pues mañana es mi cumpleaños.",
+          "en": "Well, tomorrow is my birthday."
+        }
+      ]
+    },
+    {
+      "es": "Y si quieres traer a alguien, no te cortes.",
+      "en": "And if you want to bring someone, don’t be shy.",
+      "reply": {
+        "es": "Vale, traigo a Raquel, que si no me da la tabarra.",
+        "en": "OK, I’ll bring Raquel, or she’ll nag me."
+      },
+      "wrong": [
+        {
+          "es": "Vale, me pongo el abrigo, que si no me congelo.",
+          "en": "OK, I’ll put my coat on, or I’ll freeze."
+        },
+        {
+          "es": "Vale, cojo el paraguas, que si no me mojo.",
+          "en": "OK, I’ll take my umbrella, or I’ll get wet."
+        }
+      ]
+    },
+    {
+      "es": "Raquel dice que yo bailo mejor que nadie.",
+      "en": "Raquel says I dance better than anyone.",
+      "reply": {
+        "es": "¡Venga ya! No te creo.",
+        "en": "Come off it! I don’t believe you."
+      },
+      "wrong": [
+        {
+          "es": "¡Venga ya! No tengo hambre.",
+          "en": "Come off it! I’m not hungry."
+        },
+        {
+          "es": "¡Venga ya! No hay pan.",
+          "en": "Come off it! There’s no bread."
+        }
+      ]
+    }
+  ]
+}

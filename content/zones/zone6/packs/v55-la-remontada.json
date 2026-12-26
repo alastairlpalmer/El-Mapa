@@ -1,0 +1,219 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v55-la-remontada",
+  "title": {
+    "es": "La remontada",
+    "en": "The comeback"
+  },
+  "place": "emisora",
+  "speaker": "leo",
+  "after": "z6.q3-noticias",
+  "words": [
+    {
+      "slug": "fuera-de-juego",
+      "es": "el fuera de juego",
+      "en": "offside",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El gol no subió porque era fuera de juego.",
+        "en": "The goal didn't count because it was offside."
+      }
+    },
+    {
+      "slug": "forofo",
+      "es": "el forofo",
+      "en": "die-hard fan",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi cuñado es un forofo del Atleti.",
+        "en": "My brother-in-law is a die-hard Atleti fan."
+      }
+    },
+    {
+      "slug": "derbi",
+      "es": "el derbi",
+      "en": "derby (local match)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este domingo se juega el derbi madrileño.",
+        "en": "The Madrid derby is played this Sunday."
+      }
+    },
+    {
+      "slug": "fichaje",
+      "es": "el fichaje",
+      "en": "signing (new player)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El nuevo fichaje ha costado cien millones.",
+        "en": "The new signing cost a hundred million."
+      }
+    },
+    {
+      "slug": "banquillo",
+      "es": "el banquillo",
+      "en": "bench (substitutes)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El mejor jugador empezó en el banquillo.",
+        "en": "The best player started on the bench."
+      }
+    },
+    {
+      "slug": "prorroga",
+      "es": "la prórroga",
+      "en": "extra time",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El partido se fue a la prórroga.",
+        "en": "The match went to extra time."
+      }
+    },
+    {
+      "slug": "golear",
+      "es": "golear",
+      "en": "to thrash (win by many goals)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El Betis goleó al Valencia cinco a cero.",
+        "en": "Betis thrashed Valencia five-nil."
+      },
+      "gap": "goleó"
+    },
+    {
+      "slug": "goleada",
+      "es": "la goleada",
+      "en": "rout (big win)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¡Menuda goleada! Siete a uno.",
+        "en": "What a rout! Seven-one."
+      }
+    },
+    {
+      "slug": "descenso",
+      "es": "el descenso",
+      "en": "relegation",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi equipo está luchando por evitar el descenso.",
+        "en": "My team is fighting to avoid relegation."
+      }
+    },
+    {
+      "slug": "tanda-de-penaltis",
+      "es": "la tanda de penaltis",
+      "en": "penalty shoot-out",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Perdimos en la tanda de penaltis, como siempre.",
+        "en": "We lost in the penalty shoot-out, as usual."
+      }
+    },
+    {
+      "slug": "remontada",
+      "es": "la remontada",
+      "en": "comeback",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Fue la remontada más increíble de la temporada.",
+        "en": "It was the most incredible comeback of the season."
+      }
+    },
+    {
+      "slug": "larguero",
+      "es": "el larguero",
+      "en": "crossbar",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El balón dio en el larguero en el último minuto.",
+        "en": "The ball hit the crossbar in the last minute."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Viste anoche el derbi? ¡Qué nervios!",
+      "en": "Did you watch the derby last night? So nerve-racking!",
+      "reply": {
+        "es": "Sí, pero el árbitro pitó un fuera de juego que no era.",
+        "en": "Yes, but the referee gave an offside that wasn't one."
+      },
+      "wrong": [
+        {
+          "es": "Sí, pero mi madre hizo una paella que no estaba rica.",
+          "en": "Yes, but my mother made a paella that wasn't nice."
+        },
+        {
+          "es": "Sí, pero el museo tenía una sala que estaba cerrada.",
+          "en": "Yes, but the museum had a room that was closed."
+        }
+      ]
+    },
+    {
+      "es": "¡Y el balón al larguero en el último minuto! Casi me muero.",
+      "en": "And the ball off the crossbar in the last minute! I nearly died.",
+      "reply": {
+        "es": "Por eso se fue a la prórroga, claro.",
+        "en": "That is why it went to extra time, of course."
+      },
+      "wrong": [
+        {
+          "es": "Por eso se fue a la playa, claro.",
+          "en": "That is why he went to the beach, of course."
+        },
+        {
+          "es": "Por eso se fue a dormir, claro.",
+          "en": "That is why he went to bed, of course."
+        }
+      ]
+    },
+    {
+      "es": "Yo pensaba que íbamos a perder, pero luego... ¡qué remontada!",
+      "en": "I thought we were going to lose, but then... what a comeback!",
+      "reply": {
+        "es": "Increíble. Y el nuevo fichaje salió del banquillo.",
+        "en": "Incredible. And the new signing came off the bench."
+      },
+      "wrong": [
+        {
+          "es": "Increíble. Y la nueva cocina tiene mucha luz.",
+          "en": "Incredible. And the new kitchen has lots of light."
+        },
+        {
+          "es": "Increíble. Y el nuevo vecino toca la guitarra.",
+          "en": "Incredible. And the new neighbour plays the guitar."
+        }
+      ]
+    },
+    {
+      "es": "Ahora solo falta que el equipo no baje a segunda.",
+      "en": "Now we just need the team not to go down to the second division.",
+      "reply": {
+        "es": "Tranquilo, este año nos libramos del descenso.",
+        "en": "Relax, this year we'll escape relegation."
+      },
+      "wrong": [
+        {
+          "es": "Tranquilo, este año nos vamos de vacaciones.",
+          "en": "Relax, this year we're going on holiday."
+        },
+        {
+          "es": "Tranquilo, este año pintamos la cocina.",
+          "en": "Relax, this year we're painting the kitchen."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v45-por-la-presente",
+  "title": {
+    "es": "Por la presente",
+    "en": "I hereby"
+  },
+  "place": "oficina",
+  "speaker": "hale",
+  "after": "z7.q5-despacho",
+  "words": [
+    {
+      "slug": "a-la-atencion-de",
+      "es": "a la atención de",
+      "en": "for the attention of",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Envíe la carta a la atención de la directora.",
+        "en": "Send the letter for the attention of the director."
+      }
+    },
+    {
+      "slug": "sin-otro-particular",
+      "es": "sin otro particular",
+      "en": "without further ado (letter closing)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Sin otro particular, le saluda atentamente, Juan Pérez.",
+        "en": "Without further ado, yours faithfully, Juan Pérez."
+      }
+    },
+    {
+      "slug": "por-la-presente",
+      "es": "por la presente",
+      "en": "hereby",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Por la presente le comunico mi dimisión.",
+        "en": "I hereby inform you of my resignation."
+      }
+    },
+    {
+      "slug": "le-agradeceria-que",
+      "es": "le agradecería que",
+      "en": "I would be grateful if you",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Le agradecería que me respondiera antes del viernes.",
+        "en": "I would be grateful if you could reply before Friday."
+      }
+    },
+    {
+      "slug": "acuse-de-recibo",
+      "es": "el acuse de recibo",
+      "en": "acknowledgement of receipt",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mándelo certificado con acuse de recibo.",
+        "en": "Send it recorded, with acknowledgement of receipt."
+      },
+      "gap": "acuse de recibo"
+    },
+    {
+      "slug": "quedo-a-su-disposicion",
+      "es": "quedo a su disposición",
+      "en": "I remain at your disposal",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Quedo a su disposición para cualquier duda.",
+        "en": "I remain at your disposal for any questions."
+      }
+    },
+    {
+      "slug": "reciba-un-cordial-saludo",
+      "es": "reciba un cordial saludo",
+      "en": "kind regards (formal)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Reciba un cordial saludo de parte de todo el equipo.",
+        "en": "Kind regards from the whole team."
+      }
+    },
+    {
+      "slug": "lamentamos-comunicarle",
+      "es": "lamentamos comunicarle",
+      "en": "we regret to inform you",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lamentamos comunicarle que su solicitud ha sido rechazada.",
+        "en": "We regret to inform you that your application has been rejected."
+      }
+    },
+    {
+      "slug": "remitente",
+      "es": "el remitente",
+      "en": "sender",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La carta no lleva remitente.",
+        "en": "The letter doesn't have a sender's address."
+      },
+      "gap": "remitente"
+    },
+    {
+      "slug": "destinatario",
+      "es": "el destinatario",
+      "en": "addressee",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El destinatario no vive en esta dirección.",
+        "en": "The addressee does not live at this address."
+      }
+    },
+    {
+      "slug": "a-quien-corresponda",
+      "es": "a quien corresponda",
+      "en": "to whom it may concern",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "La carta empezaba: «A quien corresponda».",
+        "en": "The letter began: \"To whom it may concern\"."
+      }
+    },
+    {
+      "slug": "en-respuesta-a-su-escrito",
+      "es": "en respuesta a su escrito",
+      "en": "in reply to your letter",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En respuesta a su escrito, le informamos de lo siguiente.",
+        "en": "In reply to your letter, we inform you of the following."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Debo escribir al gobernador. ¿Cómo empiezo la carta?",
+      "en": "I must write to the governor. How do I start the letter?",
+      "reply": {
+        "es": "Ponga arriba: «A la atención de su excelencia».",
+        "en": "Put at the top: \"For the attention of His Excellency.\""
+      },
+      "wrong": [
+        {
+          "es": "Ponga arriba: «Dos kilos de patatas y un melón».",
+          "en": "Put at the top: \"Two kilos of potatoes and a melon.\""
+        },
+        {
+          "es": "Ponga arriba: «Feliz cumpleaños, querida abuela».",
+          "en": "Put at the top: \"Happy birthday, dear grandmother.\""
+        }
+      ]
+    },
+    {
+      "es": "Bien. Quiero pedirle un permiso para el barco.",
+      "en": "Good. I want to ask him for a permit for the ship.",
+      "reply": {
+        "es": "Entonces escriba: «Le agradecería que me concediera el permiso».",
+        "en": "Then write: \"I would be grateful if you would grant me the permit.\""
+      },
+      "wrong": [
+        {
+          "es": "Entonces escriba: «Me gusta mucho la tortilla con cebolla».",
+          "en": "Then write: \"I really like omelette with onion.\""
+        },
+        {
+          "es": "Entonces escriba: «Mañana voy a la playa con mis primos».",
+          "en": "Then write: \"Tomorrow I'm going to the beach with my cousins.\""
+        }
+      ]
+    },
+    {
+      "es": "¿Y cómo termino? En inglés diría «Yours faithfully».",
+      "en": "And how do I end? In English I would say \"Yours faithfully\".",
+      "reply": {
+        "es": "Escriba «Sin otro particular» y después su nombre.",
+        "en": "Write \"Without further ado\" and then your name."
+      },
+      "wrong": [
+        {
+          "es": "Escriba «Qué rico» y después su número de teléfono.",
+          "en": "Write \"How tasty\" and then your phone number."
+        },
+        {
+          "es": "Escriba «Hasta luego» y después dibuje un gato.",
+          "en": "Write \"See you later\" and then draw a cat."
+        }
+      ]
+    },
+    {
+      "es": "¿Y si la carta no llega al destinatario? Es muy importante.",
+      "en": "And what if the letter does not reach the addressee? It is very important.",
+      "reply": {
+        "es": "Mándela con acuse de recibo, por si acaso.",
+        "en": "Send it with acknowledgement of receipt, just in case."
+      },
+      "wrong": [
+        {
+          "es": "Mándela con mucho azúcar, por si acaso.",
+          "en": "Send it with lots of sugar, just in case."
+        },
+        {
+          "es": "Mándela con su hermana, que es muy simpática.",
+          "en": "Send it with your sister, she is very nice."
+        }
+      ]
+    }
+  ]
+}

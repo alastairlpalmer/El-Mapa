@@ -1,0 +1,205 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v72-verbos-de-cada-dia",
+  "title": {
+    "es": "Verbos de cada día",
+    "en": "Everyday verbs"
+  },
+  "place": "escuela",
+  "speaker": "yusuf",
+  "after": "z3.q5-futuro",
+  "words": [
+    {
+      "slug": "apoyar",
+      "es": "apoyar",
+      "en": "to support",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mis padres siempre me han apoyado.",
+        "en": "My parents have always supported me."
+      },
+      "gap": "apoyado"
+    },
+    {
+      "slug": "asegurarse",
+      "es": "asegurarse",
+      "en": "to make sure of",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Asegúrate de cerrar la puerta con llave.",
+        "en": "Make sure you lock the door."
+      },
+      "gap": "Asegúrate"
+    },
+    {
+      "slug": "desarrollar",
+      "es": "desarrollar",
+      "en": "to develop",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Quieren desarrollar una app para aprender idiomas.",
+        "en": "They want to develop an app for learning languages."
+      }
+    },
+    {
+      "slug": "mostrar",
+      "es": "mostrar",
+      "en": "to show",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Te voy a mostrar la escuela por dentro.",
+        "en": "I’m going to show you the school inside."
+      }
+    },
+    {
+      "slug": "ofrecer",
+      "es": "ofrecer",
+      "en": "to offer",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me han ofrecido un trabajo en Madrid.",
+        "en": "They’ve offered me a job in Madrid."
+      },
+      "gap": "ofrecido"
+    },
+    {
+      "slug": "salvar",
+      "es": "salvar",
+      "en": "to save (a life)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El médico le salvó la vida.",
+        "en": "The doctor saved his life."
+      },
+      "gap": "salvó"
+    },
+    {
+      "slug": "suceder",
+      "es": "suceder",
+      "en": "to happen (formal)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Nadie sabe qué sucedió aquella noche.",
+        "en": "Nobody knows what happened that night."
+      },
+      "gap": "sucedió"
+    },
+    {
+      "slug": "utilizar",
+      "es": "utilizar",
+      "en": "to use (utilise)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Puedo utilizar tu ordenador un momento?",
+        "en": "Can I use your computer for a moment?"
+      }
+    },
+    {
+      "slug": "vigilar",
+      "es": "vigilar",
+      "en": "to keep an eye on",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Me vigilas la maleta un momento?",
+        "en": "Will you keep an eye on my suitcase for a moment?"
+      },
+      "gap": "vigilas"
+    },
+    {
+      "slug": "sustituir",
+      "es": "sustituir",
+      "en": "to replace (a person)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Hoy sustituyo a una compañera enferma.",
+        "en": "Today I’m covering for a colleague who is ill."
+      },
+      "gap": "sustituyo"
+    },
+    {
+      "slug": "incluir",
+      "es": "incluir",
+      "en": "to include",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿El precio incluye el desayuno?",
+        "en": "Does the price include breakfast?"
+      },
+      "gap": "incluye"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Mañana no estoy. ¿Me puedes sustituir en clase?",
+      "en": "I’m not here tomorrow. Can you cover for me in class?",
+      "reply": {
+        "es": "Claro. ¿Qué tengo que mostrar a los alumnos?",
+        "en": "Sure. What do I have to show the students?"
+      },
+      "wrong": [
+        {
+          "es": "Claro. ¿Qué tengo que cenar esta noche?",
+          "en": "Sure. What do I have to have for dinner tonight?"
+        },
+        {
+          "es": "Claro. ¿Qué tengo que ponerme en la boda?",
+          "en": "Sure. What do I have to wear to the wedding?"
+        }
+      ]
+    },
+    {
+      "es": "Este libro. Puedes utilizar el mío.",
+      "en": "This book. You can use mine.",
+      "reply": {
+        "es": "Vale. ¿Y tengo que vigilar el examen?",
+        "en": "OK. And do I have to supervise the exam?"
+      },
+      "wrong": [
+        {
+          "es": "Vale. ¿Y tengo que regar las plantas?",
+          "en": "OK. And do I have to water the plants?"
+        },
+        {
+          "es": "Vale. ¿Y tengo que lavar el coche?",
+          "en": "OK. And do I have to wash the car?"
+        }
+      ]
+    },
+    {
+      "es": "Sí, y asegúrate de que nadie copia.",
+      "en": "Yes, and make sure nobody copies.",
+      "reply": {
+        "es": "Tranquilo, no pasará nada. Te apoyo en todo.",
+        "en": "Don’t worry, nothing will happen. I support you in everything."
+      },
+      "wrong": [
+        {
+          "es": "Tranquilo, no pasará nada. Me gusta el queso.",
+          "en": "Don’t worry, nothing will happen. I like cheese."
+        },
+        {
+          "es": "Tranquilo, no pasará nada. Hoy es martes.",
+          "en": "Don’t worry, nothing will happen. Today is Tuesday."
+        }
+      ]
+    },
+    {
+      "es": "Gracias. Te invito a cenar el viernes, ¿vale?",
+      "en": "Thanks. I’ll take you out to dinner on Friday, OK?",
+      "reply": {
+        "es": "¡Vale! ¿Y la cena incluye postre?",
+        "en": "OK! And does dinner include dessert?"
+      },
+      "wrong": [
+        {
+          "es": "¡Vale! ¿Y la cena lleva gafas?",
+          "en": "OK! And does dinner wear glasses?"
+        },
+        {
+          "es": "¡Vale! ¿Y la cena tiene hermanos?",
+          "en": "OK! And does dinner have siblings?"
+        }
+      ]
+    }
+  ]
+}

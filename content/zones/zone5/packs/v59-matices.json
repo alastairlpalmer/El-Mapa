@@ -1,0 +1,189 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v59-matices",
+  "title": {
+    "es": "Matices de opinión",
+    "en": "Shades of opinion"
+  },
+  "place": "biblioteca",
+  "speaker": "aurora",
+  "after": "z5.q6-tinta",
+  "words": [
+    {
+      "slug": "estoy-convencido",
+      "es": "estoy convencido",
+      "en": "I'm convinced",
+      "partOfSpeech": "chunk",
+      "alternatives": ["estoy convencida"],
+      "note": "A woman says: estoy convencida.",
+      "example": {
+        "es": "Estoy convencido de que va a salir bien.",
+        "en": "I'm convinced it's going to go well."
+      }
+    },
+    {
+      "slug": "me-da-la-impresion",
+      "es": "me da la impresión",
+      "en": "I get the impression",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me da la impresión de que no le caigo bien.",
+        "en": "I get the impression he doesn't like me."
+      }
+    },
+    {
+      "slug": "tengo-la-sensacion",
+      "es": "tengo la sensación",
+      "en": "I have the feeling",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tengo la sensación de que nos están mintiendo.",
+        "en": "I have the feeling they're lying to us."
+      }
+    },
+    {
+      "slug": "me-consta",
+      "es": "me consta",
+      "en": "I know for a fact",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me consta que ha hablado con el jefe.",
+        "en": "I know for a fact she's spoken to the boss."
+      }
+    },
+    {
+      "slug": "es-una-pena-que",
+      "es": "es una pena que",
+      "en": "it's a shame that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Es una pena que no puedas venir.",
+        "en": "It's a shame you can't come."
+      }
+    },
+    {
+      "slug": "me-extrana-que",
+      "es": "me extraña que",
+      "en": "I'm surprised that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me extraña que no haya llamado.",
+        "en": "I'm surprised he hasn't called."
+      }
+    },
+    {
+      "slug": "no-cabe-duda",
+      "es": "no cabe duda",
+      "en": "there's no doubt",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No cabe duda de que es la mejor.",
+        "en": "There's no doubt she's the best."
+      }
+    },
+    {
+      "slug": "me-inclino-a-pensar",
+      "es": "me inclino a pensar",
+      "en": "I'm inclined to think",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me inclino a pensar que tiene razón.",
+        "en": "I'm inclined to think she's right."
+      }
+    },
+    {
+      "slug": "pongo-la-mano-en-el-fuego",
+      "es": "pongo la mano en el fuego",
+      "en": "I'd stake my life on it",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Es honrado, pongo la mano en el fuego por él.",
+        "en": "He's honest, I'd stake my life on him."
+      }
+    },
+    {
+      "slug": "te-lo-digo-yo",
+      "es": "te lo digo yo",
+      "en": "take it from me",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ese restaurante es el mejor, te lo digo yo.",
+        "en": "That restaurant is the best, take it from me."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Dicen que han encontrado un libro perdido de Cervantes.",
+      "en": "They say a lost book by Cervantes has been found.",
+      "reply": {
+        "es": "¿En serio? Me extraña que no salga en las noticias.",
+        "en": "Really? I'm surprised it isn't on the news."
+      },
+      "wrong": [
+        {
+          "es": "¿En serio? Me encanta que haga sol hoy.",
+          "en": "Really? I love that it's sunny today."
+        },
+        {
+          "es": "¿En serio? Me voy a duchar ahora.",
+          "en": "Really? I'm going to have a shower now."
+        }
+      ]
+    },
+    {
+      "es": "Es verdad. Me consta, porque lo tengo aquí.",
+      "en": "It's true. I know for a fact, because I have it here.",
+      "reply": {
+        "es": "¡Qué emoción! Es una pena que nadie lo sepa.",
+        "en": "How exciting! It's a shame nobody knows."
+      },
+      "wrong": [
+        {
+          "es": "¡Qué frío! Es una pena que no haya calefacción.",
+          "en": "How cold! It's a shame there's no heating."
+        },
+        {
+          "es": "¡Qué tarde! Es una pena que cierren a las ocho.",
+          "en": "How late! It's a shame they close at eight."
+        }
+      ]
+    },
+    {
+      "es": "Pero no sé si es auténtico. A veces me da la impresión de que es una copia.",
+      "en": "But I don't know if it's real. Sometimes I get the impression it's a copy.",
+      "reply": {
+        "es": "Pues hay que estudiarlo con calma.",
+        "en": "Then it needs studying calmly."
+      },
+      "wrong": [
+        {
+          "es": "Pues hay que pintarlo de verde.",
+          "en": "Then it needs painting green."
+        },
+        {
+          "es": "Pues hay que regarlo cada día.",
+          "en": "Then it needs watering every day."
+        }
+      ]
+    },
+    {
+      "es": "Yo tengo la sensación de que es de verdad.",
+      "en": "I have the feeling it's genuine.",
+      "reply": {
+        "es": "Si tú lo dices, no cabe duda.",
+        "en": "If you say so, there's no doubt."
+      },
+      "wrong": [
+        {
+          "es": "Si tú lo dices, voy a la farmacia.",
+          "en": "If you say so, I'll go to the chemist's."
+        },
+        {
+          "es": "Si tú lo dices, hoy hace frío.",
+          "en": "If you say so, it's cold today."
+        }
+      ]
+    }
+  ]
+}

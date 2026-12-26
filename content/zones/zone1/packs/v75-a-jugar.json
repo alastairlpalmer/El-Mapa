@@ -1,0 +1,224 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v75-a-jugar",
+  "title": {
+    "es": "¡A jugar!",
+    "en": "Let’s play!"
+  },
+  "place": "plaza",
+  "speaker": "lucia",
+  "after": "z1.q2-panaderia",
+  "words": [
+    {
+      "slug": "el-balancin",
+      "es": "el balancín",
+      "en": "seesaw",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lucía y su amiga suben al balancín.",
+        "en": "Lucía and her friend get on the seesaw."
+      }
+    },
+    {
+      "slug": "el-pillapilla",
+      "es": "el pillapilla",
+      "en": "tag (chasing game)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["el pilla-pilla", "pilla-pilla"],
+      "example": {
+        "es": "En el recreo jugamos al pillapilla.",
+        "en": "At break time we play tag."
+      }
+    },
+    {
+      "slug": "lo-pasamos-bien",
+      "es": "lo pasamos bien",
+      "en": "we have a good time",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En el parque siempre lo pasamos bien.",
+        "en": "We always have a good time in the park."
+      }
+    },
+    {
+      "slug": "la-consola",
+      "es": "la consola",
+      "en": "games console",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi primo tiene una consola nueva.",
+        "en": "My cousin has a new games console."
+      }
+    },
+    {
+      "slug": "los-videojuegos",
+      "es": "los videojuegos",
+      "en": "video games",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi hermano juega mucho a los videojuegos.",
+        "en": "My brother plays video games a lot."
+      }
+    },
+    {
+      "slug": "el-escondite",
+      "es": "el escondite",
+      "en": "hide-and-seek",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los niños juegan al escondite en el parque.",
+        "en": "The children play hide-and-seek in the park."
+      }
+    },
+    {
+      "slug": "la-comba",
+      "es": "la comba",
+      "en": "skipping rope",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lucía salta a la comba con sus amigas.",
+        "en": "Lucía skips with her friends."
+      }
+    },
+    {
+      "slug": "los-patines",
+      "es": "los patines",
+      "en": "roller skates",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Para mi cumpleaños quiero unos patines.",
+        "en": "For my birthday I want some roller skates."
+      }
+    },
+    {
+      "slug": "el-cromo",
+      "es": "el cromo",
+      "en": "sticker (to collect and swap)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Cambio cromos de fútbol en el recreo.",
+        "en": "I swap football stickers at break time."
+      },
+      "gap": "cromos"
+    },
+    {
+      "slug": "jugamos",
+      "es": "¿jugamos?",
+      "en": "shall we play?",
+      "partOfSpeech": "chunk",
+      "alternatives": ["jugamos"],
+      "example": {
+        "es": "Tengo una pelota. ¿Jugamos?",
+        "en": "I’ve got a ball. Shall we play?"
+      },
+      "gap": "jugamos"
+    },
+    {
+      "slug": "me-pido",
+      "es": "¡me pido...!",
+      "en": "bagsy...! (I call...)",
+      "partOfSpeech": "chunk",
+      "alternatives": ["me pido"],
+      "note": "Children say it to claim something first.",
+      "example": {
+        "es": "¡Me pido la pelota roja!",
+        "en": "Bagsy the red ball!"
+      },
+      "gap": "Me pido"
+    },
+    {
+      "slug": "te-pille",
+      "es": "¡te pillé!",
+      "en": "got you! (caught you)",
+      "partOfSpeech": "chunk",
+      "alternatives": ["te pillé"],
+      "example": {
+        "es": "¡Te pillé! Ahora cuentas tú.",
+        "en": "Got you! Now you count."
+      },
+      "gap": "te pillé"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Hola! Estoy aburrida. ¿Jugamos?",
+      "en": "Hi! I’m bored. Shall we play?",
+      "reply": {
+        "es": "¡Vale! ¿Al escondite o a la comba?",
+        "en": "OK! Hide-and-seek or skipping?"
+      },
+      "wrong": [
+        {
+          "es": "¡Vale! El pescado está fresco.",
+          "en": "OK! The fish is fresh."
+        },
+        {
+          "es": "¡Vale! Mi tío es cartero.",
+          "en": "OK! My uncle is a postman."
+        }
+      ]
+    },
+    {
+      "es": "¡Al escondite! Tú cuentas hasta veinte.",
+      "en": "Hide-and-seek! You count to twenty.",
+      "reply": {
+        "es": "Vale, cuento yo. ¡Uno, dos, tres...!",
+        "en": "OK, I’ll count. One, two, three...!"
+      },
+      "wrong": [
+        {
+          "es": "Vale, son las nueve y cuarto.",
+          "en": "OK, it’s quarter past nine."
+        },
+        {
+          "es": "Vale, me gusta la sopa de ajo.",
+          "en": "OK, I like garlic soup."
+        }
+      ]
+    },
+    {
+      "es": "¡Ay! ¡Estoy detrás del árbol!",
+      "en": "Oh! I’m behind the tree!",
+      "reply": {
+        "es": "¡Te pillé! Ahora cuentas tú.",
+        "en": "Got you! Now you count."
+      },
+      "wrong": [
+        {
+          "es": "¡Lo siento! No tengo cambio.",
+          "en": "Sorry! I haven’t got change."
+        },
+        {
+          "es": "¡Perdón! Hoy no hay pan.",
+          "en": "Sorry! There’s no bread today."
+        }
+      ]
+    },
+    {
+      "es": "Vale. ¿Y después vamos al parque?",
+      "en": "OK. And afterwards shall we go to the park?",
+      "reply": {
+        "es": "¡Sí! Me encanta el balancín.",
+        "en": "Yes! I love the seesaw."
+      },
+      "wrong": [
+        {
+          "es": "¡Sí! Me encanta el gazpacho.",
+          "en": "Yes! I love gazpacho."
+        },
+        {
+          "es": "¡Sí! Me encanta el invierno.",
+          "en": "Yes! I love winter."
+        }
+      ]
+    }
+  ]
+}

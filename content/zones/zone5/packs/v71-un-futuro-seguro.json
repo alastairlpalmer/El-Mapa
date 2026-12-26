@@ -1,0 +1,231 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v71-un-futuro-seguro",
+  "title": {
+    "es": "Un futuro seguro",
+    "en": "A secure future"
+  },
+  "place": "tormes",
+  "speaker": "lazaro",
+  "after": "z5.q5-princesa",
+  "words": [
+    {
+      "slug": "pedir-una-excedencia",
+      "es": "pedir una excedencia",
+      "en": "to take unpaid leave",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Voy a pedir una excedencia para cuidar a mi hijo.",
+        "en": "I'm going to take unpaid leave to look after my son."
+      }
+    },
+    {
+      "slug": "asuntos-propios",
+      "es": "los asuntos propios",
+      "en": "personal days (off work)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me quedan dos días de asuntos propios.",
+        "en": "I've got two personal days left."
+      }
+    },
+    {
+      "slug": "echar-el-cierre",
+      "es": "echar el cierre",
+      "en": "to close down (a shop)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "La tienda de mi barrio echó el cierre después de cuarenta años.",
+        "en": "The shop in my area closed down after forty years."
+      },
+      "gap": "echó el cierre"
+    },
+    {
+      "slug": "estar-de-guardia",
+      "es": "estar de guardia",
+      "en": "to be on call",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Esta noche no puedo salir, estoy de guardia.",
+        "en": "I can't go out tonight, I'm on call."
+      },
+      "gap": "estoy de guardia"
+    },
+    {
+      "slug": "currito",
+      "es": "el currito",
+      "en": "ordinary worker",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Yo soy un currito, no un jefe.",
+        "en": "I'm just an ordinary worker, not a boss."
+      }
+    },
+    {
+      "slug": "sacarse-una-plaza",
+      "es": "sacarse una plaza",
+      "en": "to land a permanent post (by exam)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi hermana se ha sacado una plaza de profesora.",
+        "en": "My sister has landed a permanent teaching post."
+      },
+      "gap": "sacado una plaza"
+    },
+    {
+      "slug": "plaza-fija",
+      "es": "la plaza fija",
+      "en": "permanent position",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi madre tiene plaza fija en el hospital.",
+        "en": "My mum has a permanent position at the hospital."
+      }
+    },
+    {
+      "slug": "interino",
+      "es": "el interino",
+      "en": "stand-in (temporary post holder)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "A woman: la interina.",
+      "example": {
+        "es": "Lleva diez años de interino en el instituto.",
+        "en": "He's been a stand-in teacher at the school for ten years."
+      }
+    },
+    {
+      "slug": "avalar",
+      "es": "avalar",
+      "en": "to guarantee (a loan)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mis padres me han avalado la hipoteca.",
+        "en": "My parents have guaranteed my mortgage."
+      },
+      "gap": "avalado"
+    },
+    {
+      "slug": "financiar",
+      "es": "financiar",
+      "en": "to finance",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Compré el coche y lo financié en cuatro años.",
+        "en": "I bought the car and financed it over four years."
+      },
+      "gap": "financié"
+    },
+    {
+      "slug": "entrada-del-piso",
+      "es": "la entrada del piso",
+      "en": "deposit (on a flat)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Estamos ahorrando para la entrada del piso.",
+        "en": "We're saving for the deposit on a flat."
+      }
+    },
+    {
+      "slug": "pisos-turisticos",
+      "es": "los pisos turísticos",
+      "en": "holiday flats",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En el centro casi todo son pisos turísticos.",
+        "en": "In the centre almost everything is holiday flats."
+      }
+    },
+    {
+      "slug": "burbuja",
+      "es": "la burbuja",
+      "en": "bubble (economic)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Dicen que viene otra burbuja inmobiliaria.",
+        "en": "They say another property bubble is coming."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Estoy harto de servir a amos. Quiero algo seguro.",
+      "en": "I'm sick of serving masters. I want something secure.",
+      "reply": {
+        "es": "Pues busca una plaza fija.",
+        "en": "Then look for a permanent position."
+      },
+      "wrong": [
+        {
+          "es": "Pues busca una camisa limpia.",
+          "en": "Then look for a clean shirt."
+        },
+        {
+          "es": "Pues busca una receta fácil.",
+          "en": "Then look for an easy recipe."
+        }
+      ]
+    },
+    {
+      "es": "¿Fija? Eso es muy difícil. Yo solo soy un currito.",
+      "en": "Permanent? That's very hard. I'm just an ordinary worker.",
+      "reply": {
+        "es": "Mucha gente empieza de interino.",
+        "en": "Lots of people start as a stand-in."
+      },
+      "wrong": [
+        {
+          "es": "Mucha gente come paella el domingo.",
+          "en": "Lots of people eat paella on Sunday."
+        },
+        {
+          "es": "Mucha gente nada en el río.",
+          "en": "Lots of people swim in the river."
+        }
+      ]
+    },
+    {
+      "es": "¿Y para vivir? En Salamanca todo son pisos turísticos.",
+      "en": "And somewhere to live? In Salamanca it's all holiday flats.",
+      "reply": {
+        "es": "Ya, y los alquileres están por las nubes.",
+        "en": "I know, and rents are sky-high."
+      },
+      "wrong": [
+        {
+          "es": "Ya, y los tomates están muy verdes.",
+          "en": "I know, and the tomatoes are very unripe."
+        },
+        {
+          "es": "Ya, y las clases empiezan en septiembre.",
+          "en": "I know, and classes start in September."
+        }
+      ]
+    },
+    {
+      "es": "Pues tendré que comprar. ¿Qué hace falta?",
+      "en": "Then I'll have to buy. What do you need?",
+      "reply": {
+        "es": "Primero, ahorrar para la entrada del piso.",
+        "en": "First, save for the deposit on a flat."
+      },
+      "wrong": [
+        {
+          "es": "Primero, aprender a tocar la guitarra.",
+          "en": "First, learn to play the guitar."
+        },
+        {
+          "es": "Primero, cortarte el pelo un poco.",
+          "en": "First, get your hair cut a bit."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v111-las-asignaturas",
+  "title": {
+    "es": "Las asignaturas",
+    "en": "School subjects"
+  },
+  "place": "galeria",
+  "speaker": "ines",
+  "after": "z2.q6-ayer",
+  "words": [
+    {
+      "slug": "matematicas",
+      "es": "las matemáticas",
+      "en": "maths",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "alternatives": ["las mates"],
+      "example": {
+        "es": "Las matemáticas nunca me gustaron.",
+        "en": "I never liked maths."
+      }
+    },
+    {
+      "slug": "fisica",
+      "es": "la física",
+      "en": "physics",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mañana tengo examen de física.",
+        "en": "I’ve got a physics exam tomorrow."
+      }
+    },
+    {
+      "slug": "quimica",
+      "es": "la química",
+      "en": "chemistry (subject)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En química saqué un diez.",
+        "en": "I got top marks in chemistry."
+      }
+    },
+    {
+      "slug": "geografia",
+      "es": "la geografía",
+      "en": "geography",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En geografía estudiamos los ríos de España.",
+        "en": "In geography we study the rivers of Spain."
+      }
+    },
+    {
+      "slug": "ciencias",
+      "es": "las ciencias",
+      "en": "science (subject)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi hija es muy buena en ciencias.",
+        "en": "My daughter is very good at science."
+      }
+    },
+    {
+      "slug": "dibujo",
+      "es": "el dibujo",
+      "en": "art (drawing class)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi clase favorita era dibujo.",
+        "en": "My favourite lesson was art."
+      }
+    },
+    {
+      "slug": "educacion-fisica",
+      "es": "la educación física",
+      "en": "PE (sport at school)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hoy hay educación física, lleva el chándal.",
+        "en": "There’s PE today, take your tracksuit."
+      }
+    },
+    {
+      "slug": "estudiar-una-carrera",
+      "es": "estudiar una carrera",
+      "en": "to do a degree",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi hermano quiere estudiar una carrera en Madrid.",
+        "en": "My brother wants to do a degree in Madrid."
+      }
+    },
+    {
+      "slug": "aprobar-el-examen",
+      "es": "aprobar el examen",
+      "en": "to pass the exam",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¡He aprobado el examen de conducir!",
+        "en": "I’ve passed my driving test!"
+      },
+      "gap": "aprobado el examen"
+    },
+    {
+      "slug": "sacar-un-cinco",
+      "es": "sacar un cinco",
+      "en": "to just pass (get 5 out of 10)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "En física saqué un cinco, ¡por los pelos!",
+        "en": "In physics I got a five, by the skin of my teeth!"
+      },
+      "gap": "saqué un cinco"
+    },
+    {
+      "slug": "copiar-en-el-examen",
+      "es": "copiar en el examen",
+      "en": "to cheat in the exam",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Lo han pillado copiando en el examen.",
+        "en": "He got caught cheating in the exam."
+      },
+      "gap": "copiando en el examen"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Esta sala es de pinturas de niños de un colegio. ¿Te gustaba el dibujo en el cole?",
+      "en": "This room has paintings by kids from a school. Did you like art at school?",
+      "reply": {
+        "es": "Sí, era mi asignatura favorita.",
+        "en": "Yes, it was my favourite subject."
+      },
+      "wrong": [
+        {
+          "es": "Sí, era muy cómodo.",
+          "en": "Yes, it was very comfortable."
+        },
+        {
+          "es": "Sí, estaba muy fresco.",
+          "en": "Yes, it was very fresh."
+        }
+      ]
+    },
+    {
+      "es": "A mí me encantaba. Pero las matemáticas… ¡qué horror!",
+      "en": "I loved it. But maths… how awful!",
+      "reply": {
+        "es": "A mí me gustaban. Lo malo era la física.",
+        "en": "I liked it. The bad thing was physics."
+      },
+      "wrong": [
+        {
+          "es": "A mí me duele. Lo malo es la rodilla.",
+          "en": "Mine hurts. The bad thing is my knee."
+        },
+        {
+          "es": "A mí me toca. Lo malo es que no tengo cartas.",
+          "en": "It’s my turn. The bad thing is I’ve got no cards."
+        }
+      ]
+    },
+    {
+      "es": "Yo estudié una carrera de Historia del Arte. ¿Y tú?",
+      "en": "I did a degree in Art History. And you?",
+      "reply": {
+        "es": "Yo estudié Química en la universidad.",
+        "en": "I studied Chemistry at university."
+      },
+      "wrong": [
+        {
+          "es": "Yo cené tortilla con mis padres.",
+          "en": "I had omelette for dinner with my parents."
+        },
+        {
+          "es": "Yo llegué tarde por el atasco.",
+          "en": "I was late because of the traffic jam."
+        }
+      ]
+    },
+    {
+      "es": "¡Qué interesante! ¿Y sacabas buenas notas en el cole?",
+      "en": "How interesting! And did you get good marks at school?",
+      "reply": {
+        "es": "Sí, pero en geografía saqué un cinco.",
+        "en": "Yes, but in geography I just scraped a pass."
+      },
+      "wrong": [
+        {
+          "es": "Sí, pero el tren sale de la vía dos.",
+          "en": "Yes, but the train leaves from platform two."
+        },
+        {
+          "es": "Sí, pero la farmacia cierra a las nueve.",
+          "en": "Yes, but the chemist’s closes at nine."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v60-el-postureo",
+  "title": {
+    "es": "El postureo",
+    "en": "Showing off"
+  },
+  "place": "estudio",
+  "speaker": "leo",
+  "after": "z6.q5-debate",
+  "words": [
+    {
+      "slug": "postureo",
+      "es": "el postureo",
+      "en": "posing (for show)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esas fotos en el gimnasio son puro postureo.",
+        "en": "Those gym photos are pure posing."
+      }
+    },
+    {
+      "slug": "darse-aires",
+      "es": "darse aires",
+      "en": "to put on airs",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Desde que vive en el centro, se da muchos aires.",
+        "en": "Since he moved to the centre, he puts on lots of airs."
+      },
+      "gap": "da muchos aires"
+    },
+    {
+      "slug": "chulearse",
+      "es": "chulearse",
+      "en": "to act cocky",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No te chulees, que todavía no has ganado.",
+        "en": "Don't act cocky, you haven't won yet."
+      },
+      "gap": "chulees"
+    },
+    {
+      "slug": "pavonearse",
+      "es": "pavonearse",
+      "en": "to strut about",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se pavoneaba por la fiesta con su traje nuevo.",
+        "en": "He was strutting about the party in his new suit."
+      },
+      "gap": "pavoneaba"
+    },
+    {
+      "slug": "darselas-de",
+      "es": "dárselas de",
+      "en": "to make out one is (something)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se las da de experto, pero no tiene ni idea.",
+        "en": "He makes out he's an expert, but he hasn't a clue."
+      },
+      "gap": "las da de"
+    },
+    {
+      "slug": "creerselo",
+      "es": "creérselo",
+      "en": "to be full of oneself",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Desde que sale en la tele, se lo cree muchísimo.",
+        "en": "Since he's been on TV, he's very full of himself."
+      },
+      "gap": "cree"
+    },
+    {
+      "slug": "ego",
+      "es": "el ego",
+      "en": "ego",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tiene el ego por las nubes.",
+        "en": "His ego is sky-high."
+      }
+    },
+    {
+      "slug": "egocentrico",
+      "es": "el egocéntrico",
+      "en": "self-centred person",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Es un egocéntrico: solo habla de sí mismo.",
+        "en": "He's so self-centred: he only talks about himself."
+      },
+      "gap": "egocéntrico"
+    },
+    {
+      "slug": "narcisista",
+      "es": "el narcisista",
+      "en": "narcissist",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Su ex era un narcisista de libro.",
+        "en": "Her ex was a textbook narcissist."
+      },
+      "gap": "narcisista"
+    },
+    {
+      "slug": "humildad",
+      "es": "la humildad",
+      "en": "humility",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lo que más admiro de ella es su humildad.",
+        "en": "What I admire most about her is her humility."
+      }
+    },
+    {
+      "slug": "modesto",
+      "es": "modesto",
+      "en": "modest",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Es muy modesto, nunca habla de sus premios.",
+        "en": "He is very modest, he never talks about his awards."
+      }
+    },
+    {
+      "slug": "soberbia",
+      "es": "la soberbia",
+      "en": "arrogance",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Su soberbia le ha costado muchos amigos.",
+        "en": "His arrogance has cost him a lot of friends."
+      }
+    },
+    {
+      "slug": "pijerio",
+      "es": "el pijerío",
+      "en": "posh crowd",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ese bar está lleno de pijerío los sábados.",
+        "en": "That bar is full of the posh crowd on Saturdays."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Has visto las fotos de Dani en Instagram? Ahora va de millonario.",
+      "en": "Have you seen Dani's photos on Instagram? Now he acts like a millionaire.",
+      "reply": {
+        "es": "Sí, todo es postureo. El coche es de su padre.",
+        "en": "Yes, it's all posing. The car is his father's."
+      },
+      "wrong": [
+        {
+          "es": "Sí, todo es verdura. La carne es para mañana.",
+          "en": "Yes, it's all vegetables. The meat is for tomorrow."
+        },
+        {
+          "es": "Sí, todo es nuevo. La casa tiene dos baños.",
+          "en": "Yes, it's all new. The house has two bathrooms."
+        }
+      ]
+    },
+    {
+      "es": "Ya, y se da muchos aires delante de las chicas.",
+      "en": "Yeah, and he puts on airs in front of the girls.",
+      "reply": {
+        "es": "Tiene el ego por las nubes, el pobre.",
+        "en": "His ego is sky-high, poor thing."
+      },
+      "wrong": [
+        {
+          "es": "Tiene el pelo muy largo, el pobre.",
+          "en": "His hair is very long, poor thing."
+        },
+        {
+          "es": "Tiene la gripe otra vez, el pobre.",
+          "en": "He has the flu again, poor thing."
+        }
+      ]
+    },
+    {
+      "es": "Y se las da de experto en todo. ¡Hasta de cocina!",
+      "en": "And he makes out he's an expert in everything. Even cooking!",
+      "reply": {
+        "es": "Es un egocéntrico. Solo habla de sí mismo.",
+        "en": "He's so self-centred. He only talks about himself."
+      },
+      "wrong": [
+        {
+          "es": "Es un restaurante. Solo abre por la noche.",
+          "en": "It's a restaurant. It only opens at night."
+        },
+        {
+          "es": "Es un pueblo. Solo tiene una calle.",
+          "en": "It's a village. It only has one street."
+        }
+      ]
+    },
+    {
+      "es": "Pues su hermana Lucía es al revés. Ganó un premio y no dijo nada.",
+      "en": "Well, his sister Lucía is the opposite. She won a prize and said nothing.",
+      "reply": {
+        "es": "Sí, ella es la humildad en persona.",
+        "en": "Yes, she is humility itself."
+      },
+      "wrong": [
+        {
+          "es": "Sí, ella es la dueña del restaurante.",
+          "en": "Yes, she is the owner of the restaurant."
+        },
+        {
+          "es": "Sí, ella es la prima de mi vecino.",
+          "en": "Yes, she is my neighbour's cousin."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v95-la-peluqueria",
+  "title": {
+    "es": "En la peluquería",
+    "en": "At the hairdresser’s"
+  },
+  "place": "zocodover",
+  "speaker": "leonor",
+  "after": "z3.q2-zocodover",
+  "words": [
+    {
+      "slug": "el-peluquero",
+      "es": "el peluquero",
+      "en": "hairdresser",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la peluquera"],
+      "example": {
+        "es": "Mi peluquero me conoce desde niña.",
+        "en": "My hairdresser has known me since I was a girl."
+      }
+    },
+    {
+      "slug": "la-melena",
+      "es": "la melena",
+      "en": "long hair (mane)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tiene una melena rizada preciosa.",
+        "en": "She has beautiful long curly hair."
+      }
+    },
+    {
+      "slug": "raparse",
+      "es": "raparse",
+      "en": "to shave your head",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi hermano se ha rapado para el verano.",
+        "en": "My brother has shaved his head for the summer."
+      },
+      "gap": "rapado"
+    },
+    {
+      "slug": "las-unas",
+      "es": "las uñas",
+      "en": "nails (fingernails)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tienes que cortarte las uñas.",
+        "en": "You need to cut your nails."
+      }
+    },
+    {
+      "slug": "la-crema-hidratante",
+      "es": "la crema hidratante",
+      "en": "moisturiser",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con el frío uso crema hidratante.",
+        "en": "In the cold I use moisturiser."
+      }
+    },
+    {
+      "slug": "el-esmalte-de-unas",
+      "es": "el esmalte de uñas",
+      "en": "nail polish",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Me prestas tu esmalte de uñas rojo?",
+        "en": "Will you lend me your red nail polish?"
+      }
+    },
+    {
+      "slug": "el-cepillo-del-pelo",
+      "es": "el cepillo del pelo",
+      "en": "hairbrush",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No encuentro el cepillo del pelo.",
+        "en": "I can’t find the hairbrush."
+      }
+    },
+    {
+      "slug": "hacerse-un-mono",
+      "es": "hacerse un moño",
+      "en": "to put your hair up in a bun",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Con este calor me hago un moño.",
+        "en": "In this heat I put my hair up in a bun."
+      },
+      "gap": "me hago un moño"
+    },
+    {
+      "slug": "los-rizos",
+      "es": "los rizos",
+      "en": "curls",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "De pequeña tenía muchos rizos.",
+        "en": "When I was little I had lots of curls."
+      }
+    },
+    {
+      "slug": "encresparse",
+      "es": "encresparse",
+      "en": "to go frizzy",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Con la humedad se me encrespa el pelo.",
+        "en": "In the humidity my hair goes frizzy."
+      },
+      "gap": "encrespa"
+    },
+    {
+      "slug": "el-pelo-graso",
+      "es": "el pelo graso",
+      "en": "greasy hair",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo el pelo graso, me lo lavo cada día.",
+        "en": "I have greasy hair, I wash it every day."
+      }
+    },
+    {
+      "slug": "la-caspa",
+      "es": "la caspa",
+      "en": "dandruff",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este champú es bueno para la caspa.",
+        "en": "This shampoo is good for dandruff."
+      }
+    },
+    {
+      "slug": "la-espuma-de-afeitar",
+      "es": "la espuma de afeitar",
+      "en": "shaving foam",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Se me ha acabado la espuma de afeitar.",
+        "en": "I’ve run out of shaving foam."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Qué guapa! ¿Has ido a la peluquería?",
+      "en": "You look great! Have you been to the hairdresser’s?",
+      "reply": {
+        "es": "Sí, mi peluquero me ha cortado un poco la melena.",
+        "en": "Yes, my hairdresser cut my long hair a bit."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi vecino me ha prestado un poco de sal.",
+          "en": "Yes, my neighbour lent me a bit of salt."
+        },
+        {
+          "es": "Sí, mi médico me ha mandado un poco de jarabe.",
+          "en": "Yes, my doctor prescribed me a bit of syrup."
+        }
+      ]
+    },
+    {
+      "es": "Te queda muy bien. Yo con esta humedad tengo el pelo fatal.",
+      "en": "It really suits you. With this humidity my hair is awful.",
+      "reply": {
+        "es": "Es normal, con la humedad el pelo se encrespa.",
+        "en": "It’s normal, in the humidity hair goes frizzy."
+      },
+      "wrong": [
+        {
+          "es": "Es normal, con la lluvia el tren se retrasa.",
+          "en": "It’s normal, with rain the train runs late."
+        },
+        {
+          "es": "Es normal, con el sol la ropa se seca.",
+          "en": "It’s normal, in the sun clothes dry."
+        }
+      ]
+    },
+    {
+      "es": "¡Exacto! Al final siempre me hago un moño.",
+      "en": "Exactly! In the end I always put it up in a bun.",
+      "reply": {
+        "es": "Pues los rizos te quedan muy bien sueltos.",
+        "en": "Well, your curls look lovely down."
+      },
+      "wrong": [
+        {
+          "es": "Pues los tomates te quedan muy bien fritos.",
+          "en": "Well, your tomatoes turn out lovely fried."
+        },
+        {
+          "es": "Pues los zapatos te quedan muy bien pequeños.",
+          "en": "Well, the shoes fit you well small."
+        }
+      ]
+    },
+    {
+      "es": "Gracias. ¿Y tú te has pintado las uñas?",
+      "en": "Thanks. And have you painted your nails?",
+      "reply": {
+        "es": "Sí, con un esmalte de uñas nuevo.",
+        "en": "Yes, with a new nail polish."
+      },
+      "wrong": [
+        {
+          "es": "Sí, con un billete de tren nuevo.",
+          "en": "Yes, with a new train ticket."
+        },
+        {
+          "es": "Sí, con un cepillo de dientes nuevo.",
+          "en": "Yes, with a new toothbrush."
+        }
+      ]
+    }
+  ]
+}

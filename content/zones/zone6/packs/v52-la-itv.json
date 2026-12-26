@@ -1,0 +1,218 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v52-la-itv",
+  "title": {
+    "es": "Al volante",
+    "en": "At the wheel"
+  },
+  "place": "emisora",
+  "speaker": "marta",
+  "after": "z6.q3-noticias",
+  "words": [
+    {
+      "slug": "itv",
+      "es": "la ITV",
+      "en": "MOT (vehicle test)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo que pasar la ITV antes de junio.",
+        "en": "I have to get the car through its MOT before June."
+      }
+    },
+    {
+      "slug": "aparcar-en-doble-fila",
+      "es": "aparcar en doble fila",
+      "en": "to double-park",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Siempre aparca en doble fila delante del colegio.",
+        "en": "He always double-parks outside the school."
+      },
+      "gap": "aparca en doble fila"
+    },
+    {
+      "slug": "zona-azul",
+      "es": "la zona azul",
+      "en": "pay-and-display zone",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En el centro todo es zona azul.",
+        "en": "In the centre it is all pay-and-display."
+      }
+    },
+    {
+      "slug": "parquimetro",
+      "es": "el parquímetro",
+      "en": "parking meter",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El parquímetro no acepta billetes.",
+        "en": "The parking meter doesn't take notes."
+      }
+    },
+    {
+      "slug": "abono-transporte",
+      "es": "el abono transporte",
+      "en": "monthly travel card",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con el abono transporte me ahorro mucho dinero.",
+        "en": "With the travel pass I save a lot of money."
+      }
+    },
+    {
+      "slug": "carril-bus",
+      "es": "el carril bus",
+      "en": "bus lane",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los taxis pueden ir por el carril bus.",
+        "en": "Taxis can use the bus lane."
+      }
+    },
+    {
+      "slug": "saltarse-un-semaforo",
+      "es": "saltarse un semáforo",
+      "en": "to jump a red light",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se saltó un semáforo y le pusieron una multa.",
+        "en": "He jumped a red light and got a fine."
+      },
+      "gap": "saltó un semáforo"
+    },
+    {
+      "slug": "control-de-alcoholemia",
+      "es": "el control de alcoholemia",
+      "en": "breath test checkpoint",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Anoche había un control de alcoholemia en la salida.",
+        "en": "Last night there was a breath test checkpoint at the exit."
+      }
+    },
+    {
+      "slug": "dar-positivo",
+      "es": "dar positivo",
+      "en": "to test positive",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Si bebes, puedes dar positivo al día siguiente.",
+        "en": "If you drink, you can test positive the next day."
+      }
+    },
+    {
+      "slug": "intermitente",
+      "es": "el intermitente",
+      "en": "indicator (car)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pon el intermitente antes de girar.",
+        "en": "Put your indicator on before you turn."
+      }
+    },
+    {
+      "slug": "atropello",
+      "es": "el atropello",
+      "en": "running over (accident)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hubo un atropello en el paso de cebra.",
+        "en": "Someone was run over at the zebra crossing."
+      }
+    },
+    {
+      "slug": "seguro-a-todo-riesgo",
+      "es": "el seguro a todo riesgo",
+      "en": "fully comprehensive insurance",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Para un coche nuevo, mejor el seguro a todo riesgo.",
+        "en": "For a new car, fully comprehensive insurance is better."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Llego tarde a la reunión: no encontraba aparcamiento.",
+      "en": "I'm late for the meeting: I couldn't find a parking space.",
+      "reply": {
+        "es": "¿Has dejado el coche en la zona azul?",
+        "en": "Did you leave the car in the pay-and-display zone?"
+      },
+      "wrong": [
+        {
+          "es": "¿Has dejado el perro con tu vecina?",
+          "en": "Did you leave the dog with your neighbour?"
+        },
+        {
+          "es": "¿Has dejado la tarta en el horno?",
+          "en": "Did you leave the cake in the oven?"
+        }
+      ]
+    },
+    {
+      "es": "Sí, pero el parquímetro no funcionaba. ¡Qué desastre!",
+      "en": "Yes, but the parking meter wasn't working. What a disaster!",
+      "reply": {
+        "es": "Yo que tú, cogería el metro con el abono transporte.",
+        "en": "If I were you, I'd take the metro with a travel pass."
+      },
+      "wrong": [
+        {
+          "es": "Yo que tú, me compraría un vestido más largo.",
+          "en": "If I were you, I'd buy a longer dress."
+        },
+        {
+          "es": "Yo que tú, pondría menos sal en la sopa.",
+          "en": "If I were you, I'd put less salt in the soup."
+        }
+      ]
+    },
+    {
+      "es": "Ya, pero además el viernes tengo que pasar la ITV.",
+      "en": "Yes, but on Friday I also have to get the car tested.",
+      "reply": {
+        "es": "Pues revisa antes las luces y el intermitente.",
+        "en": "Well, check the lights and the indicator first."
+      },
+      "wrong": [
+        {
+          "es": "Pues revisa antes la nevera y el congelador.",
+          "en": "Well, check the fridge and the freezer first."
+        },
+        {
+          "es": "Pues compra antes el pan y las galletas.",
+          "en": "Well, buy the bread and the biscuits first."
+        }
+      ]
+    },
+    {
+      "es": "Buena idea. ¿Y sabes qué seguro me conviene?",
+      "en": "Good idea. And do you know which insurance suits me?",
+      "reply": {
+        "es": "Para tu coche, el seguro a todo riesgo.",
+        "en": "For your car, fully comprehensive insurance."
+      },
+      "wrong": [
+        {
+          "es": "Para tu madre, un ramo de rosas rojas.",
+          "en": "For your mother, a bunch of red roses."
+        },
+        {
+          "es": "Para tu hermano, una camiseta del Betis.",
+          "en": "For your brother, a Betis T-shirt."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v81-como-es-la-gente",
+  "title": {
+    "es": "Cómo es la gente",
+    "en": "What people are like"
+  },
+  "place": "colegio",
+  "speaker": "diego",
+  "after": "z4.q6-voces",
+  "words": [
+    {
+      "slug": "prudente",
+      "es": "prudente",
+      "en": "careful (sensible)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Mi madre es muy prudente al volante.",
+        "en": "My mum is very careful at the wheel."
+      }
+    },
+    {
+      "slug": "imprudente",
+      "es": "imprudente",
+      "en": "reckless",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Cruzar sin mirar es muy imprudente.",
+        "en": "Crossing without looking is very reckless."
+      }
+    },
+    {
+      "slug": "sabio",
+      "es": "sabio",
+      "en": "wise",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Mi abuelo era un hombre muy sabio.",
+        "en": "My grandad was a very wise man."
+      }
+    },
+    {
+      "slug": "culto",
+      "es": "culto",
+      "en": "well-read",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Es una mujer muy culta, ha leído de todo.",
+        "en": "She’s a very well-read woman, she’s read everything."
+      },
+      "gap": "culta"
+    },
+    {
+      "slug": "ignorante",
+      "es": "ignorante",
+      "en": "ignorant",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "No seas ignorante, infórmate primero.",
+        "en": "Don’t be ignorant, inform yourself first."
+      }
+    },
+    {
+      "slug": "distraido",
+      "es": "distraído",
+      "en": "distracted",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Hoy estoy muy distraído, perdona.",
+        "en": "I’m very absent-minded today, sorry."
+      }
+    },
+    {
+      "slug": "calido",
+      "es": "cálido",
+      "en": "warm (person, welcome)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "La gente del pueblo es muy cálida.",
+        "en": "The people of the village are very warm."
+      },
+      "gap": "cálida"
+    },
+    {
+      "slug": "habil",
+      "es": "hábil",
+      "en": "skilful",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Es muy hábil con las manos.",
+        "en": "He’s very skilful with his hands."
+      }
+    },
+    {
+      "slug": "realista",
+      "es": "realista",
+      "en": "realistic",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Sé realista, no puedes hacerlo todo hoy.",
+        "en": "Be realistic, you can’t do it all today."
+      }
+    },
+    {
+      "slug": "rebelde",
+      "es": "rebelde",
+      "en": "rebellious",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "De joven era muy rebelde.",
+        "en": "When she was young she was very rebellious."
+      }
+    },
+    {
+      "slug": "ser-un-pelota",
+      "es": "ser un pelota",
+      "en": "to be a crawler",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No seas pelota, que el jefe no está.",
+        "en": "Don’t be a crawler, the boss isn’t here."
+      },
+      "gap": "seas pelota"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Hoy he conocido a un sabio de Texcoco. Sabe de todo.",
+      "en": "Today I met a wise man from Texcoco. He knows about everything.",
+      "reply": {
+        "es": "¿Ah, sí? Me encanta hablar con gente culta.",
+        "en": "Really? I love talking to well-read people."
+      },
+      "wrong": [
+        {
+          "es": "¿Ah, sí? Me encanta comer con gente joven.",
+          "en": "Really? I love eating with young people."
+        },
+        {
+          "es": "¿Ah, sí? Me encanta viajar en tren de noche.",
+          "en": "Really? I love travelling by train at night."
+        }
+      ]
+    },
+    {
+      "es": "Pero es muy despistado. Hoy ha venido sin zapatos.",
+      "en": "But he’s very scatterbrained. Today he came without shoes.",
+      "reply": {
+        "es": "Es normal: un sabio suele ser un poco distraído.",
+        "en": "That’s normal: a wise man is often a bit absent-minded."
+      },
+      "wrong": [
+        {
+          "es": "Es normal: un sabio suele ser un poco alto.",
+          "en": "That’s normal: a wise man is often a bit tall."
+        },
+        {
+          "es": "Es normal: un sabio suele ser un poco rico.",
+          "en": "That’s normal: a wise man is often a bit rich."
+        }
+      ]
+    },
+    {
+      "es": "Y tú, ¿cómo eres? Dímelo con una palabra.",
+      "en": "And you, what are you like? Tell me in one word.",
+      "reply": {
+        "es": "Pues... creo que soy bastante realista.",
+        "en": "Well... I think I’m quite realistic."
+      },
+      "wrong": [
+        {
+          "es": "Pues... creo que son bastante caros.",
+          "en": "Well... I think they’re quite expensive."
+        },
+        {
+          "es": "Pues... creo que está bastante lejos.",
+          "en": "Well... I think it’s quite far."
+        }
+      ]
+    }
+  ]
+}

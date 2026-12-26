@@ -1,0 +1,220 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v86-ponerse-al-dia",
+  "title": {
+    "es": "Ponerse al día",
+    "en": "Catching up"
+  },
+  "place": "tlatelolco",
+  "speaker": "yaotl",
+  "after": "z4.q1-lago",
+  "words": [
+    {
+      "slug": "dichosos-los-ojos",
+      "es": "dichosos los ojos",
+      "en": "long time no see",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Hombre, Luis! Dichosos los ojos.",
+        "en": "Hey, Luis! Long time no see."
+      }
+    },
+    {
+      "slug": "que-es-de-tu-vida",
+      "es": "qué es de tu vida",
+      "en": "what have you been up to",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Cuánto tiempo! ¿Qué es de tu vida?",
+        "en": "It’s been ages! What have you been up to?"
+      }
+    },
+    {
+      "slug": "el-mundo-es-un-panuelo",
+      "es": "el mundo es un pañuelo",
+      "en": "it’s a small world",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Tú también conoces a Pedro? El mundo es un pañuelo.",
+        "en": "You know Pedro too? It’s a small world."
+      }
+    },
+    {
+      "slug": "voy-tirando",
+      "es": "voy tirando",
+      "en": "I’m getting by",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Qué tal estás? —Bueno, voy tirando.",
+        "en": "How are you? —Well, I’m getting by."
+      }
+    },
+    {
+      "slug": "ando-liado",
+      "es": "ando liado",
+      "en": "I’ve been busy",
+      "partOfSpeech": "chunk",
+      "note": "A woman says: ando liada.",
+      "example": {
+        "es": "Perdona que no te llamé, ando liado.",
+        "en": "Sorry I didn’t call, I’ve been busy."
+      }
+    },
+    {
+      "slug": "estoy-reventado",
+      "es": "estoy reventado",
+      "en": "I’m shattered",
+      "partOfSpeech": "chunk",
+      "note": "A woman says: estoy reventada.",
+      "example": {
+        "es": "He trabajado doce horas, estoy reventado.",
+        "en": "I’ve worked twelve hours, I’m shattered."
+      }
+    },
+    {
+      "slug": "quedarse-frito",
+      "es": "quedarse frito",
+      "en": "to nod off",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me quedé frito en el sofá viendo la tele.",
+        "en": "I nodded off on the sofa watching TV."
+      },
+      "gap": "quedé frito"
+    },
+    {
+      "slug": "a-ver-si-quedamos",
+      "es": "a ver si quedamos",
+      "en": "let’s meet up sometime",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A ver si quedamos un día de estos.",
+        "en": "Let’s meet up one of these days."
+      }
+    },
+    {
+      "slug": "como-lo-llevas",
+      "es": "cómo lo llevas",
+      "en": "how are you coping",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me he enterado de lo del trabajo. ¿Cómo lo llevas?",
+        "en": "I heard about the job. How are you coping?"
+      }
+    },
+    {
+      "slug": "saludos-de-mi-parte",
+      "es": "saludos de mi parte",
+      "en": "say hello from me",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Saludos de mi parte a tus padres.",
+        "en": "Say hello to your parents from me."
+      }
+    },
+    {
+      "slug": "ya-hablamos",
+      "es": "ya hablamos",
+      "en": "we’ll talk soon",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ahora no puedo, ya hablamos.",
+        "en": "I can’t now, we’ll talk soon."
+      }
+    },
+    {
+      "slug": "no-has-cambiado-nada",
+      "es": "no has cambiado nada",
+      "en": "you haven’t changed a bit",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Diez años y no has cambiado nada!",
+        "en": "Ten years and you haven’t changed a bit!"
+      }
+    },
+    {
+      "slug": "te-veo-bien",
+      "es": "te veo bien",
+      "en": "you look well",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Te veo bien! ¿Has estado de vacaciones?",
+        "en": "You look well! Have you been on holiday?"
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Hombre! Dichosos los ojos. ¿Qué es de tu vida?",
+      "en": "Hey! Long time no see. What have you been up to?",
+      "reply": {
+        "es": "Pues nada, voy tirando. ¿Y tú?",
+        "en": "Oh, nothing much, getting by. And you?"
+      },
+      "wrong": [
+        {
+          "es": "Pues nada, son las tres. ¿Y tú?",
+          "en": "Oh, nothing, it’s three o’clock. And you?"
+        },
+        {
+          "es": "Pues nada, es mi primo. ¿Y tú?",
+          "en": "Oh, nothing, he’s my cousin. And you?"
+        }
+      ]
+    },
+    {
+      "es": "Muy bien. ¡Y no has cambiado nada!",
+      "en": "Very well. And you haven’t changed a bit!",
+      "reply": {
+        "es": "Tú tampoco. Te veo bien.",
+        "en": "Nor have you. You look well."
+      },
+      "wrong": [
+        {
+          "es": "Tú tampoco. Te debo dinero.",
+          "en": "Nor have you. I owe you money."
+        },
+        {
+          "es": "Tú tampoco. Te gusta el pan.",
+          "en": "Nor have you. You like bread."
+        }
+      ]
+    },
+    {
+      "es": "¿Sabes que Citlali es mi hermana?",
+      "en": "Did you know Citlali is my sister?",
+      "reply": {
+        "es": "¡No me digas! El mundo es un pañuelo.",
+        "en": "No way! It’s a small world."
+      },
+      "wrong": [
+        {
+          "es": "¡No me digas! La sopa está muy caliente.",
+          "en": "No way! The soup is very hot."
+        },
+        {
+          "es": "¡No me digas! El autobús llega tarde.",
+          "en": "No way! The bus is late."
+        }
+      ]
+    },
+    {
+      "es": "Bueno, me voy al mercado. ¡Ya hablamos!",
+      "en": "Well, I’m off to the market. We’ll talk soon!",
+      "reply": {
+        "es": "Vale. Saludos de mi parte a Citlali.",
+        "en": "OK. Say hello to Citlali from me."
+      },
+      "wrong": [
+        {
+          "es": "Vale. Dos kilos de tomates, por favor.",
+          "en": "OK. Two kilos of tomatoes, please."
+        },
+        {
+          "es": "Vale. Mi número de teléfono es este.",
+          "en": "OK. This is my phone number."
+        }
+      ]
+    }
+  ]
+}

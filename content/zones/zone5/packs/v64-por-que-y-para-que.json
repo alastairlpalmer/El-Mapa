@@ -1,0 +1,208 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v64-por-que-y-para-que",
+  "title": {
+    "es": "Por qué y para qué",
+    "en": "Causes and aims"
+  },
+  "place": "sevilla",
+  "speaker": "poeta",
+  "after": "z5.boss-capitulo",
+  "words": [
+    {
+      "slug": "pese-a",
+      "es": "pese a",
+      "en": "despite (formal)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Pese a la lluvia, salimos a pasear.",
+        "en": "Despite the rain, we went out for a walk."
+      }
+    },
+    {
+      "slug": "con-el-fin-de",
+      "es": "con el fin de",
+      "en": "in order to",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ahorro con el fin de comprarme un piso.",
+        "en": "I'm saving in order to buy a flat."
+      }
+    },
+    {
+      "slug": "tanto-es-asi-que",
+      "es": "tanto es así que",
+      "en": "so much so that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Le encanta Sevilla; tanto es así que se ha mudado allí.",
+        "en": "She loves Seville; so much so that she has moved there."
+      }
+    },
+    {
+      "slug": "cada-vez-que",
+      "es": "cada vez que",
+      "en": "every time (that)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Cada vez que voy a su casa, me hace comer muchísimo.",
+        "en": "Every time I go to her house, she makes me eat loads."
+      }
+    },
+    {
+      "slug": "con-vistas-a",
+      "es": "con vistas a",
+      "en": "with the aim of (later on)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Estudio inglés con vistas a trabajar fuera.",
+        "en": "I'm studying English with a view to working abroad."
+      }
+    },
+    {
+      "slug": "en-torno-a",
+      "es": "en torno a",
+      "en": "around (about)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Vinieron en torno a cien personas.",
+        "en": "Around a hundred people came."
+      }
+    },
+    {
+      "slug": "a-falta-de",
+      "es": "a falta de",
+      "en": "for lack of",
+      "partOfSpeech": "chunk",
+      "note": "A saying: make do with what you have.",
+      "example": {
+        "es": "A falta de pan, buenas son tortas.",
+        "en": "When there's no bread, flatcakes will do."
+      }
+    },
+    {
+      "slug": "a-base-de",
+      "es": "a base de",
+      "en": "based on (made from)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Es un plato a base de arroz y verduras.",
+        "en": "It's a dish based on rice and vegetables."
+      }
+    },
+    {
+      "slug": "a-fuerza-de",
+      "es": "a fuerza de",
+      "en": "through sheer (by dint of)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A fuerza de practicar, ya habla muy bien.",
+        "en": "Through sheer practice, she now speaks very well."
+      }
+    },
+    {
+      "slug": "por-si-fuera-poco",
+      "es": "por si fuera poco",
+      "en": "on top of all that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El tren llegó tarde y, por si fuera poco, empezó a llover.",
+        "en": "The train was late and, on top of all that, it started to rain."
+      }
+    },
+    {
+      "slug": "asi-las-cosas",
+      "es": "así las cosas",
+      "en": "things being as they are",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Así las cosas, lo mejor es esperar.",
+        "en": "Things being as they are, it's best to wait."
+      }
+    },
+    {
+      "slug": "de-ahora-en-adelante",
+      "es": "de ahora en adelante",
+      "en": "from this moment on",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "De ahora en adelante, llegaré puntual.",
+        "en": "From now on, I'll be on time."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Escribo cada noche, pese a estar enfermo.",
+      "en": "I write every night, despite being ill.",
+      "reply": {
+        "es": "Pues cuídate un poco, que es importante.",
+        "en": "Well, look after yourself a bit, it's important."
+      },
+      "wrong": [
+        {
+          "es": "Pues cómprate un coche, que es barato.",
+          "en": "Well, buy yourself a car, it's cheap."
+        },
+        {
+          "es": "Pues apúntate a inglés, que es útil.",
+          "en": "Well, sign up for English, it's useful."
+        }
+      ]
+    },
+    {
+      "es": "Cada vez que veo una golondrina, escribo un poema.",
+      "en": "Every time I see a swallow, I write a poem.",
+      "reply": {
+        "es": "Pues a falta de golondrinas, aquí hay palomas.",
+        "en": "Well, for lack of swallows, there are pigeons here."
+      },
+      "wrong": [
+        {
+          "es": "Pues a las ocho, aquí hay un concierto.",
+          "en": "Well, at eight, there's a concert here."
+        },
+        {
+          "es": "Pues en verano, aquí hace mucho calor.",
+          "en": "Well, in summer, it's very hot here."
+        }
+      ]
+    },
+    {
+      "es": "Muy gracioso. Hoy he escrito en torno a diez rimas.",
+      "en": "Very funny. Today I've written around ten rhymes.",
+      "reply": {
+        "es": "¡Diez! Eso es a fuerza de trabajar mucho.",
+        "en": "Ten! That's through sheer hard work."
+      },
+      "wrong": [
+        {
+          "es": "¡Diez! Eso es lo que cuesta el menú.",
+          "en": "Ten! That's what the set menu costs."
+        },
+        {
+          "es": "¡Diez! Eso es a las afueras de Sevilla.",
+          "en": "Ten! That's on the outskirts of Seville."
+        }
+      ]
+    },
+    {
+      "es": "Las escribo con el fin de no olvidar a mi amor.",
+      "en": "I write them so as not to forget my love.",
+      "reply": {
+        "es": "Son preciosas. Tanto es así que me sé alguna de memoria.",
+        "en": "They're beautiful. So much so that I know some by heart."
+      },
+      "wrong": [
+        {
+          "es": "Son preciosas. Tanto es así que me he comprado un perro.",
+          "en": "They're beautiful. So much so that I've bought a dog."
+        },
+        {
+          "es": "Son preciosas. Tanto es así que mañana llueve.",
+          "en": "They're beautiful. So much so that it'll rain tomorrow."
+        }
+      ]
+    }
+  ]
+}

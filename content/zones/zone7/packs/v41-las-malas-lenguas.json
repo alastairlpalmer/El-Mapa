@@ -1,0 +1,229 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v41-las-malas-lenguas",
+  "title": {
+    "es": "Las malas lenguas",
+    "en": "Wagging tongues"
+  },
+  "place": "imprenta",
+  "speaker": "pepa",
+  "after": "z7.q3-imprenta",
+  "words": [
+    {
+      "slug": "por-lo-bajini",
+      "es": "por lo bajini",
+      "en": "under your breath",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Se lo dijo por lo bajini para que nadie lo oyera.",
+        "en": "She told him on the quiet so nobody would hear."
+      }
+    },
+    {
+      "slug": "un-secreto-a-voces",
+      "es": "un secreto a voces",
+      "en": "an open secret",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Que se van a separar es un secreto a voces.",
+        "en": "That they're going to separate is an open secret."
+      }
+    },
+    {
+      "slug": "confidente",
+      "es": "el confidente",
+      "en": "confidant",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi abuelo era el confidente de todo el pueblo.",
+        "en": "My grandfather was the confidant of the whole village."
+      }
+    },
+    {
+      "slug": "malas-lenguas",
+      "es": "las malas lenguas",
+      "en": "gossips (wagging tongues)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Las malas lenguas dicen que no paga sus deudas.",
+        "en": "Wagging tongues say he doesn't pay his debts."
+      },
+      "gap": "malas lenguas"
+    },
+    {
+      "slug": "estar-al-tanto",
+      "es": "estar al tanto",
+      "en": "to be in the loop",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No estoy al tanto de lo que ha pasado en la oficina.",
+        "en": "I'm not in the loop about what happened at the office."
+      },
+      "gap": "estoy al tanto"
+    },
+    {
+      "slug": "salir-a-la-luz",
+      "es": "salir a la luz",
+      "en": "to come to light",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Al final, la verdad salió a la luz.",
+        "en": "In the end, the truth came to light."
+      },
+      "gap": "salió a la luz"
+    },
+    {
+      "slug": "ir-con-el-cuento",
+      "es": "ir con el cuento",
+      "en": "to go telling tales",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No vayas con el cuento a mamá.",
+        "en": "Don't go telling tales to Mum."
+      },
+      "gap": "vayas con el cuento"
+    },
+    {
+      "slug": "corrillo",
+      "es": "el corrillo",
+      "en": "huddle (of chatting people)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Se formó un corrillo en la puerta de la iglesia.",
+        "en": "A huddle of people formed at the church door."
+      }
+    },
+    {
+      "slug": "cuchicheo",
+      "es": "el cuchicheo",
+      "en": "whispering",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Se oía un cuchicheo al fondo de la sala.",
+        "en": "You could hear whispering at the back of the room."
+      }
+    },
+    {
+      "slug": "mentidero",
+      "es": "el mentidero",
+      "en": "gossip hub",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La peluquería es el mentidero del barrio.",
+        "en": "The hairdresser's is the local gossip hub."
+      }
+    },
+    {
+      "slug": "soltar-una-indirecta",
+      "es": "soltar una indirecta",
+      "en": "to make a pointed remark",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Soltó una indirecta sobre mi novio en la cena.",
+        "en": "She made a pointed remark about my boyfriend at dinner."
+      },
+      "gap": "soltó una indirecta"
+    },
+    {
+      "slug": "correr-como-la-polvora",
+      "es": "correr como la pólvora",
+      "en": "to spread like wildfire",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "La noticia corrió como la pólvora.",
+        "en": "The news spread like wildfire."
+      },
+      "gap": "corrió como la pólvora"
+    },
+    {
+      "slug": "chismorreo",
+      "es": "el chismorreo",
+      "en": "tittle-tattle",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Estoy harta del chismorreo de la oficina.",
+        "en": "I'm sick of the office tittle-tattle."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Te has enterado de lo de la viuda del panadero?",
+      "en": "Have you heard about the baker's widow?",
+      "reply": {
+        "es": "No, no estoy al tanto. Cuéntame.",
+        "en": "No, I'm not in the loop. Tell me."
+      },
+      "wrong": [
+        {
+          "es": "No, no estoy en casa. Llámame.",
+          "en": "No, I'm not at home. Call me."
+        },
+        {
+          "es": "No, no tengo hambre. Gracias.",
+          "en": "No, I'm not hungry. Thanks."
+        }
+      ]
+    },
+    {
+      "es": "Las malas lenguas dicen que se casa con el capitán inglés.",
+      "en": "Wagging tongues say she's marrying the English captain.",
+      "reply": {
+        "es": "¿Con Hale? ¡Si eso ya es un secreto a voces!",
+        "en": "With Hale? But that's already an open secret!"
+      },
+      "wrong": [
+        {
+          "es": "¿Con Hale? ¡Si eso ya es un barco muy viejo!",
+          "en": "With Hale? But that's already a very old boat!"
+        },
+        {
+          "es": "¿Con Hale? ¡Si eso ya es una sopa fría!",
+          "en": "With Hale? But that's already a cold soup!"
+        }
+      ]
+    },
+    {
+      "es": "Ayer había un corrillo en el mercado hablando de ellos.",
+      "en": "Yesterday there was a huddle at the market talking about them.",
+      "reply": {
+        "es": "Normal. El mercado es el mentidero de Cádiz.",
+        "en": "Of course. The market is the gossip hub of Cádiz."
+      },
+      "wrong": [
+        {
+          "es": "Normal. El mercado cierra a las dos los lunes.",
+          "en": "Of course. The market closes at two on Mondays."
+        },
+        {
+          "es": "Normal. El mercado tiene el mejor pescado.",
+          "en": "Of course. The market has the best fish."
+        }
+      ]
+    },
+    {
+      "es": "Pero no se lo cuentes a mi padre, ¿eh?",
+      "en": "But don't tell my father, eh?",
+      "reply": {
+        "es": "Tranquila, no voy a ir con el cuento.",
+        "en": "Don't worry, I'm not going to go telling tales."
+      },
+      "wrong": [
+        {
+          "es": "Tranquila, no voy a ir con el coche.",
+          "en": "Don't worry, I'm not going to go by car."
+        },
+        {
+          "es": "Tranquila, no voy a ir con el abrigo.",
+          "en": "Don't worry, I'm not going to go in my coat."
+        }
+      ]
+    }
+  ]
+}

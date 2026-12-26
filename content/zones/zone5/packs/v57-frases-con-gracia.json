@@ -1,0 +1,207 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v57-frases-con-gracia",
+  "title": {
+    "es": "Frases con gracia",
+    "en": "Colourful phrases"
+  },
+  "place": "sevilla",
+  "speaker": "sancho",
+  "after": "z5.q5-princesa",
+  "words": [
+    {
+      "slug": "liarla-parda",
+      "es": "liarla parda",
+      "en": "to cause a right mess",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Mi primo la lio parda en la boda.",
+        "en": "My cousin caused a right scene at the wedding."
+      },
+      "gap": "lio parda"
+    },
+    {
+      "slug": "quedarse-a-cuadros",
+      "es": "quedarse a cuadros",
+      "en": "to be gobsmacked",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Cuando me lo contó, me quedé a cuadros.",
+        "en": "When she told me, I was gobsmacked."
+      },
+      "gap": "quedé a cuadros"
+    },
+    {
+      "slug": "de-cine",
+      "es": "de cine",
+      "en": "fantastically (like in a film)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Comimos de cine en ese restaurante.",
+        "en": "We ate fantastically well at that restaurant."
+      }
+    },
+    {
+      "slug": "de-pena",
+      "es": "de pena",
+      "en": "dreadfully",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El grupo tocó de pena.",
+        "en": "The band played dreadfully."
+      }
+    },
+    {
+      "slug": "hacer-un-sinpa",
+      "es": "hacer un sinpa",
+      "en": "to dine and dash",
+      "partOfSpeech": "chunk",
+      "note": "From «sin pagar». Colloquial.",
+      "example": {
+        "es": "Unos chicos hicieron un sinpa en el bar.",
+        "en": "Some lads did a runner from the bar without paying."
+      },
+      "gap": "hicieron un sinpa"
+    },
+    {
+      "slug": "salir-por-patas",
+      "es": "salir por patas",
+      "en": "to leg it",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Empezó a llover y salimos por patas.",
+        "en": "It started raining and we legged it."
+      },
+      "gap": "salimos por patas"
+    },
+    {
+      "slug": "atracar",
+      "es": "atracar",
+      "en": "to hold up (rob)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Atracaron una joyería a plena luz del día.",
+        "en": "They held up a jeweller's in broad daylight."
+      },
+      "gap": "Atracaron"
+    },
+    {
+      "slug": "a-lo-bestia",
+      "es": "a lo bestia",
+      "en": "like a brute (over the top)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Conduce a lo bestia, me da miedo ir con él.",
+        "en": "He drives like a maniac; I'm scared to go with him."
+      }
+    },
+    {
+      "slug": "dar-el-cante",
+      "es": "dar el cante",
+      "en": "to stick out like a sore thumb",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Con ese sombrero vas a dar el cante.",
+        "en": "In that hat you'll stick out like a sore thumb."
+      }
+    },
+    {
+      "slug": "flipar-en-colores",
+      "es": "flipar en colores",
+      "en": "to be totally blown away",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Cuando veas su casa, vas a flipar en colores.",
+        "en": "When you see her house, you'll be totally blown away."
+      }
+    },
+    {
+      "slug": "irsele-la-pinza",
+      "es": "írsele la pinza",
+      "en": "to lose the plot",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "A mi jefe se le ha ido la pinza.",
+        "en": "My boss has lost the plot."
+      },
+      "gap": "ido la pinza"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Anoche mi amo la lio parda en la feria.",
+      "en": "Last night my master caused a right scene at the fair.",
+      "reply": {
+        "es": "¿Qué hizo? Cuéntamelo todo.",
+        "en": "What did he do? Tell me everything."
+      },
+      "wrong": [
+        {
+          "es": "¿Qué hora es? Me tengo que ir.",
+          "en": "What time is it? I have to go."
+        },
+        {
+          "es": "¿Qué tal tu madre? ¿Está mejor?",
+          "en": "How's your mum? Is she better?"
+        }
+      ]
+    },
+    {
+      "es": "Atacó un puesto de churros. ¡Pensaba que era un dragón!",
+      "en": "He attacked a churros stall. He thought it was a dragon!",
+      "reply": {
+        "es": "Yo lo vi y me quedé a cuadros.",
+        "en": "I saw it and I was gobsmacked."
+      },
+      "wrong": [
+        {
+          "es": "Yo lo vi y estaba muy rico.",
+          "en": "I saw it and it was very tasty."
+        },
+        {
+          "es": "Yo lo vi y es muy barato.",
+          "en": "I saw it and it's very cheap."
+        }
+      ]
+    },
+    {
+      "es": "Y luego no pagó los churros. ¡Salimos por patas!",
+      "en": "And then he didn't pay for the churros. We legged it!",
+      "reply": {
+        "es": "¡Eso es hacer un sinpa!",
+        "en": "That's doing a runner without paying!"
+      },
+      "wrong": [
+        {
+          "es": "¡Eso es hacer la cama!",
+          "en": "That's making the bed!"
+        },
+        {
+          "es": "¡Eso es hacer la compra!",
+          "en": "That's doing the shopping!"
+        }
+      ]
+    },
+    {
+      "es": "Ya... ¿Y tú qué tal lo pasaste en la feria?",
+      "en": "Yeah... And how did you get on at the fair?",
+      "reply": {
+        "es": "Genial. Bailé y comí de cine.",
+        "en": "Great. I danced and ate fantastically well."
+      },
+      "wrong": [
+        {
+          "es": "Genial. Mi hermano trabaja en un banco.",
+          "en": "Great. My brother works in a bank."
+        },
+        {
+          "es": "Genial. El tren sale a las ocho.",
+          "en": "Great. The train leaves at eight."
+        }
+      ]
+    }
+  ]
+}

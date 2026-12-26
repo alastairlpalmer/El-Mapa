@@ -1,0 +1,231 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v67-materiales",
+  "title": {
+    "es": "¿De qué está hecho?",
+    "en": "What is it made of?"
+  },
+  "place": "toledo",
+  "speaker": "pedro",
+  "after": "z3.q1-ciudad",
+  "words": [
+    {
+      "slug": "la-madera",
+      "es": "la madera",
+      "en": "wood",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esta mesa es de madera de pino.",
+        "en": "This table is made of pine wood."
+      }
+    },
+    {
+      "slug": "el-metal",
+      "es": "el metal",
+      "en": "metal",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No metas nada de metal en el microondas.",
+        "en": "Don’t put anything metal in the microwave."
+      }
+    },
+    {
+      "slug": "el-hierro",
+      "es": "el hierro",
+      "en": "iron (metal)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La reja de la ventana es de hierro.",
+        "en": "The window grille is made of iron."
+      }
+    },
+    {
+      "slug": "el-acero",
+      "es": "el acero",
+      "en": "steel",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Las espadas de Toledo son de acero.",
+        "en": "Toledo swords are made of steel."
+      }
+    },
+    {
+      "slug": "el-cristal",
+      "es": "el cristal",
+      "en": "glass (pane)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Cuidado, que el suelo está lleno de cristales.",
+        "en": "Careful, there’s broken glass all over the floor."
+      },
+      "gap": "cristales"
+    },
+    {
+      "slug": "el-oro",
+      "es": "el oro",
+      "en": "gold",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi abuela tiene un anillo de oro.",
+        "en": "My grandmother has a gold ring."
+      }
+    },
+    {
+      "slug": "la-plata",
+      "es": "la plata",
+      "en": "silver",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Le regalé unos pendientes de plata.",
+        "en": "I gave her some silver earrings."
+      }
+    },
+    {
+      "slug": "el-cobre",
+      "es": "el cobre",
+      "en": "copper",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Las ollas de cobre de mi abuela brillan mucho.",
+        "en": "My grandmother’s copper pots shine a lot."
+      }
+    },
+    {
+      "slug": "el-marmol",
+      "es": "el mármol",
+      "en": "marble",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El suelo del palacio es de mármol.",
+        "en": "The palace floor is made of marble."
+      }
+    },
+    {
+      "slug": "el-ladrillo",
+      "es": "el ladrillo",
+      "en": "brick",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Es una casa antigua de ladrillo.",
+        "en": "It’s an old brick house."
+      }
+    },
+    {
+      "slug": "oxidarse",
+      "es": "oxidarse",
+      "en": "to rust",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "La bici se ha oxidado con la lluvia.",
+        "en": "The bike has rusted in the rain."
+      },
+      "gap": "oxidado"
+    },
+    {
+      "slug": "fundirse",
+      "es": "fundirse",
+      "en": "to blow (a bulb)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se ha fundido la bombilla del baño.",
+        "en": "The bathroom bulb has blown."
+      },
+      "gap": "fundido"
+    },
+    {
+      "slug": "el-bronce",
+      "es": "el bronce",
+      "en": "bronze",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En la plaza hay una estatua de bronce.",
+        "en": "There’s a bronze statue in the square."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Mira esta espada nueva. ¿Sabes de qué es?",
+      "en": "Look at this new sword. Do you know what it’s made of?",
+      "reply": {
+        "es": "Creo que es de acero, ¿no?",
+        "en": "I think it’s steel, isn’t it?"
+      },
+      "wrong": [
+        {
+          "es": "Creo que es de Leonor, ¿no?",
+          "en": "I think it’s Leonor’s, isn’t it?"
+        },
+        {
+          "es": "Creo que es de ayer, ¿no?",
+          "en": "I think it’s from yesterday, isn’t it?"
+        }
+      ]
+    },
+    {
+      "es": "Eso es. Y el mango es de madera. Cógela: ¿cuánto pesa?",
+      "en": "That’s it. And the handle is wood. Hold it: how heavy is it?",
+      "reply": {
+        "es": "Pesa poco, menos de lo que parece.",
+        "en": "It’s light, lighter than it looks."
+      },
+      "wrong": [
+        {
+          "es": "Cuesta poco, menos de lo que pensaba.",
+          "en": "It’s cheap, cheaper than I thought."
+        },
+        {
+          "es": "Llueve poco, menos de lo normal.",
+          "en": "It rains little, less than usual."
+        }
+      ]
+    },
+    {
+      "es": "Si no la cuido, se oxida enseguida.",
+      "en": "If I don’t look after it, it rusts straight away.",
+      "reply": {
+        "es": "Pues ahora brilla como el oro.",
+        "en": "Well, now it shines like gold."
+      },
+      "wrong": [
+        {
+          "es": "Pues ahora duerme como un tronco.",
+          "en": "Well, now it sleeps like a log."
+        },
+        {
+          "es": "Pues ahora come como una lima.",
+          "en": "Well, now it eats like a horse."
+        }
+      ]
+    },
+    {
+      "es": "Te voy a hacer un anillo. ¿De qué metal lo quieres?",
+      "en": "I’m going to make you a ring. What metal do you want it in?",
+      "reply": {
+        "es": "De plata, por favor. ¡Qué ilusión!",
+        "en": "Silver, please. How exciting!"
+      },
+      "wrong": [
+        {
+          "es": "Un café, por favor. ¡Qué sueño!",
+          "en": "A coffee, please. I’m so sleepy!"
+        },
+        {
+          "es": "A las tres, por favor. ¡Qué prisa!",
+          "en": "At three, please. What a rush!"
+        }
+      ]
+    }
+  ]
+}

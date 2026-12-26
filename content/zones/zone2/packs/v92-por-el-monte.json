@@ -1,0 +1,230 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v92-por-el-monte",
+  "title": {
+    "es": "Por el monte",
+    "en": "Up in the hills"
+  },
+  "place": "cebreiro",
+  "speaker": "iker",
+  "after": "z2.q5-plan",
+  "words": [
+    {
+      "slug": "sendero",
+      "es": "el sendero",
+      "en": "footpath (trail)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este sendero sube hasta el pueblo.",
+        "en": "This path goes up to the village."
+      }
+    },
+    {
+      "slug": "cuesta-arriba",
+      "es": "cuesta arriba",
+      "en": "uphill",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Todo el camino de hoy es cuesta arriba.",
+        "en": "All of today’s route is uphill."
+      }
+    },
+    {
+      "slug": "cuesta-abajo",
+      "es": "cuesta abajo",
+      "en": "downhill",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Cuesta abajo me duelen las rodillas.",
+        "en": "Going downhill my knees hurt."
+      }
+    },
+    {
+      "slug": "rama",
+      "es": "la rama",
+      "en": "branch (of a tree)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ojo con esa rama, está rota.",
+        "en": "Watch that branch, it’s broken."
+      }
+    },
+    {
+      "slug": "roble",
+      "es": "el roble",
+      "en": "oak",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Descansamos debajo de un roble enorme.",
+        "en": "We rested under a huge oak."
+      }
+    },
+    {
+      "slug": "raiz",
+      "es": "la raíz",
+      "en": "root",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No tropieces con la raíz del árbol.",
+        "en": "Don’t trip over the tree root."
+      }
+    },
+    {
+      "slug": "ardilla",
+      "es": "la ardilla",
+      "en": "squirrel",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Una ardilla ha cruzado el camino.",
+        "en": "A squirrel has crossed the path."
+      }
+    },
+    {
+      "slug": "zorro",
+      "es": "el zorro",
+      "en": "fox",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Anoche vi un zorro cerca del albergue.",
+        "en": "Last night I saw a fox near the hostel."
+      }
+    },
+    {
+      "slug": "jabali",
+      "es": "el jabalí",
+      "en": "wild boar",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Por la noche bajan los jabalíes al pueblo.",
+        "en": "At night the wild boars come down to the village."
+      },
+      "gap": "jabalíes"
+    },
+    {
+      "slug": "ciervo",
+      "es": "el ciervo",
+      "en": "deer",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En el bosque hay ciervos.",
+        "en": "There are deer in the forest."
+      },
+      "gap": "ciervos"
+    },
+    {
+      "slug": "linterna",
+      "es": "la linterna",
+      "en": "torch",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Salimos de noche, así que lleva una linterna.",
+        "en": "We’re leaving in the dark, so bring a torch."
+      }
+    },
+    {
+      "slug": "cantimplora",
+      "es": "la cantimplora",
+      "en": "water bottle (flask)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Llena la cantimplora en la fuente.",
+        "en": "Fill the water bottle at the fountain."
+      }
+    },
+    {
+      "slug": "baston",
+      "es": "el bastón",
+      "en": "walking stick",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con el bastón subo mejor.",
+        "en": "I go uphill better with the walking stick."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Buf! Hoy todo es cuesta arriba. ¿Paramos un poco?",
+      "en": "Phew! Today it’s all uphill. Shall we stop for a bit?",
+      "reply": {
+        "es": "Sí, debajo de ese roble hay sombra.",
+        "en": "Yes, there’s shade under that oak."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el museo cierra a las dos.",
+          "en": "Yes, the museum closes at two."
+        },
+        {
+          "es": "Sí, prefiero la camiseta roja.",
+          "en": "Yes, I prefer the red T-shirt."
+        }
+      ]
+    },
+    {
+      "es": "Buena idea. ¿Te queda agua?",
+      "en": "Good idea. Have you got any water left?",
+      "reply": {
+        "es": "Poca. Tengo la cantimplora casi vacía.",
+        "en": "Not much. My water bottle is almost empty."
+      },
+      "wrong": [
+        {
+          "es": "Poca. Tengo el móvil sin batería.",
+          "en": "Not much. My phone has no battery."
+        },
+        {
+          "es": "Poca. Tengo un examen el lunes.",
+          "en": "Not much. I’ve got an exam on Monday."
+        }
+      ]
+    },
+    {
+      "es": "Hay una fuente más arriba. ¡Mira, una ardilla en esa rama!",
+      "en": "There’s a fountain further up. Look, a squirrel on that branch!",
+      "reply": {
+        "es": "¡Qué bonita! ¿Hay más animales por aquí?",
+        "en": "How cute! Are there more animals around here?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué caro! ¿Tienen algo más barato?",
+          "en": "How expensive! Have you got anything cheaper?"
+        },
+        {
+          "es": "¡Qué tarde! ¿Ya ha salido el tren?",
+          "en": "How late! Has the train left already?"
+        }
+      ]
+    },
+    {
+      "es": "Sí, ciervos y jabalíes. Mañana salimos de noche. ¿Qué llevas?",
+      "en": "Yes, deer and wild boar. Tomorrow we leave in the dark. What are you bringing?",
+      "reply": {
+        "es": "Llevo una linterna y el bastón.",
+        "en": "I’m bringing a torch and my walking stick."
+      },
+      "wrong": [
+        {
+          "es": "Llevo dos años en Madrid.",
+          "en": "I’ve been in Madrid for two years."
+        },
+        {
+          "es": "Llevo un vestido de rayas.",
+          "en": "I’m wearing a striped dress."
+        }
+      ]
+    }
+  ]
+}

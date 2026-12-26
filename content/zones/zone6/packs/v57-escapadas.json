@@ -1,0 +1,219 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v57-escapadas",
+  "title": {
+    "es": "Fiestas y escapadas",
+    "en": "Parties and getaways"
+  },
+  "place": "emisora",
+  "speaker": "rosa",
+  "after": "z6.q6-caribe",
+  "words": [
+    {
+      "slug": "despedida-de-soltero",
+      "es": "la despedida de soltero",
+      "en": "stag party",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi hermano celebra la despedida de soltero en Lisboa.",
+        "en": "My brother is having his stag party in Lisbon."
+      }
+    },
+    {
+      "slug": "cena-de-empresa",
+      "es": "la cena de empresa",
+      "en": "office Christmas dinner",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En la cena de empresa, el jefe cantó karaoke.",
+        "en": "At the office Christmas dinner, the boss sang karaoke."
+      }
+    },
+    {
+      "slug": "amigo-invisible",
+      "es": "el amigo invisible",
+      "en": "Secret Santa",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este año hacemos el amigo invisible en el trabajo.",
+        "en": "This year we're doing Secret Santa at work."
+      }
+    },
+    {
+      "slug": "cotillon",
+      "es": "el cotillón",
+      "en": "New Year's Eve party",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Fuimos a un cotillón con música de los ochenta.",
+        "en": "We went to a New Year's Eve party with eighties music."
+      }
+    },
+    {
+      "slug": "brindis",
+      "es": "el brindis",
+      "en": "toast (with drinks)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El padre de la novia hizo un brindis precioso.",
+        "en": "The bride's father made a lovely toast."
+      }
+    },
+    {
+      "slug": "temporada-baja",
+      "es": "la temporada baja",
+      "en": "off-season",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En temporada baja, los hoteles son mucho más baratos.",
+        "en": "In the off-season, hotels are much cheaper."
+      }
+    },
+    {
+      "slug": "todo-incluido",
+      "es": "el todo incluido",
+      "en": "all-inclusive deal",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Cogimos un todo incluido en Tenerife.",
+        "en": "We got an all-inclusive deal in Tenerife."
+      }
+    },
+    {
+      "slug": "crucero",
+      "es": "el crucero",
+      "en": "cruise",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mis padres se van de crucero por el Mediterráneo.",
+        "en": "My parents are going on a Mediterranean cruise."
+      }
+    },
+    {
+      "slug": "caravana",
+      "es": "la caravana",
+      "en": "camper van",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Recorrimos Asturias en caravana.",
+        "en": "We toured Asturias in a camper van."
+      }
+    },
+    {
+      "slug": "perder-el-vuelo",
+      "es": "perder el vuelo",
+      "en": "to miss the flight",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Por culpa del atasco, perdimos el vuelo.",
+        "en": "Because of the traffic jam, we missed the flight."
+      },
+      "gap": "perdimos el vuelo"
+    },
+    {
+      "slug": "equipaje-de-mano",
+      "es": "el equipaje de mano",
+      "en": "hand luggage",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Solo llevo equipaje de mano, así que no facturo.",
+        "en": "I've only got hand luggage, so I'm not checking in a bag."
+      }
+    },
+    {
+      "slug": "inocentada",
+      "es": "la inocentada",
+      "en": "prank (on 28 December)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La noticia era una inocentada del periódico.",
+        "en": "The news was the paper's 28 December prank."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Este año quiero hacer algo especial en Nochevieja.",
+      "en": "This year I want to do something special on New Year's Eve.",
+      "reply": {
+        "es": "¿Por qué no vamos a un cotillón en el centro?",
+        "en": "Why don't we go to a New Year's Eve party in the centre?"
+      },
+      "wrong": [
+        {
+          "es": "¿Por qué no pintamos el salón de verde?",
+          "en": "Why don't we paint the living room green?"
+        },
+        {
+          "es": "¿Por qué no llamamos al fontanero mañana?",
+          "en": "Why don't we call the plumber tomorrow?"
+        }
+      ]
+    },
+    {
+      "es": "Mmm, muy caro. Prefiero una escapada después, en temporada baja.",
+      "en": "Mmm, too expensive. I'd rather have a getaway afterwards, in the off-season.",
+      "reply": {
+        "es": "Buena idea. Podemos alquilar una caravana.",
+        "en": "Good idea. We can rent a camper van."
+      },
+      "wrong": [
+        {
+          "es": "Buena idea. Podemos comprar más leche.",
+          "en": "Good idea. We can buy more milk."
+        },
+        {
+          "es": "Buena idea. Podemos cambiar la bombilla.",
+          "en": "Good idea. We can change the light bulb."
+        }
+      ]
+    },
+    {
+      "es": "¿O un crucero? A tu tío le encantan.",
+      "en": "Or a cruise? Your uncle loves them.",
+      "reply": {
+        "es": "Uf, prefiero viajar con equipaje de mano y libre.",
+        "en": "Ugh, I'd rather travel free, with just hand luggage."
+      },
+      "wrong": [
+        {
+          "es": "Uf, prefiero la tortilla con mucha cebolla.",
+          "en": "Ugh, I'd rather have the omelette with lots of onion."
+        },
+        {
+          "es": "Uf, prefiero el jersey gris, es más calentito.",
+          "en": "Ugh, I'd rather have the grey jumper, it's warmer."
+        }
+      ]
+    },
+    {
+      "es": "Vale, pero esta vez salimos pronto hacia el aeropuerto.",
+      "en": "OK, but this time we leave early for the airport.",
+      "reply": {
+        "es": "Sí, por favor. No quiero perder el vuelo otra vez.",
+        "en": "Yes, please. I don't want to miss the flight again."
+      },
+      "wrong": [
+        {
+          "es": "Sí, por favor. No quiero comer más tarta hoy.",
+          "en": "Yes, please. I don't want to eat any more cake today."
+        },
+        {
+          "es": "Sí, por favor. No quiero ver esa película.",
+          "en": "Yes, please. I don't want to see that film."
+        }
+      ]
+    }
+  ]
+}

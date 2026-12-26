@@ -1,0 +1,228 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v51-el-testamento",
+  "title": {
+    "es": "El testamento",
+    "en": "The will"
+  },
+  "place": "oficina",
+  "speaker": "anselmo",
+  "after": "z7.q5-despacho",
+  "words": [
+    {
+      "slug": "demanda",
+      "es": "la demanda",
+      "en": "lawsuit",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Le han puesto una demanda por no pagar el alquiler.",
+        "en": "They have filed a lawsuit against him for not paying rent."
+      }
+    },
+    {
+      "slug": "demandar",
+      "es": "demandar",
+      "en": "to sue",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Si no me paga, le voy a demandar.",
+        "en": "If he doesn't pay me, I'm going to sue him."
+      }
+    },
+    {
+      "slug": "juzgado",
+      "es": "el juzgado",
+      "en": "court (building)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mañana tengo que ir al juzgado a declarar.",
+        "en": "Tomorrow I have to go to court to give evidence."
+      }
+    },
+    {
+      "slug": "notario",
+      "es": "el notario",
+      "en": "notary",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Firmamos la compra del piso en el notario.",
+        "en": "We signed the purchase of the flat at the notary's."
+      }
+    },
+    {
+      "slug": "testamento",
+      "es": "el testamento",
+      "en": "will (legal)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi abuelo hizo testamento a los noventa años.",
+        "en": "My grandfather made his will at ninety."
+      },
+      "gap": "testamento"
+    },
+    {
+      "slug": "heredero",
+      "es": "el heredero",
+      "en": "heir",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Su sobrino es el único heredero.",
+        "en": "His nephew is the only heir."
+      }
+    },
+    {
+      "slug": "escritura",
+      "es": "la escritura",
+      "en": "title deed",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Guarda la escritura de la casa en un lugar seguro.",
+        "en": "Keep the title deed of the house somewhere safe."
+      }
+    },
+    {
+      "slug": "bienes",
+      "es": "los bienes",
+      "en": "assets (property)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Repartieron los bienes entre los cuatro hermanos.",
+        "en": "They divided the assets among the four siblings."
+      }
+    },
+    {
+      "slug": "consuegro",
+      "es": "el consuegro",
+      "en": "co-father-in-law",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me llevo genial con mi consuegro.",
+        "en": "I get on really well with my son-in-law’s father."
+      }
+    },
+    {
+      "slug": "plusvalia",
+      "es": "la plusvalía",
+      "en": "capital gains tax (property)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Al vender la casa, tuvimos que pagar la plusvalía.",
+        "en": "When we sold the house, we had to pay the capital gains tax."
+      }
+    },
+    {
+      "slug": "usufructo",
+      "es": "el usufructo",
+      "en": "life interest (right of use)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La viuda tiene el usufructo de la casa.",
+        "en": "The widow has a life interest in the house."
+      }
+    },
+    {
+      "slug": "desheredar",
+      "es": "desheredar",
+      "en": "to disinherit",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Amenazó con desheredar a su hijo.",
+        "en": "He threatened to disinherit his son."
+      }
+    },
+    {
+      "slug": "repartirse-la-herencia",
+      "es": "repartirse la herencia",
+      "en": "to share out the inheritance",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Los hermanos no se ponen de acuerdo para repartirse la herencia.",
+        "en": "The siblings can't agree on how to share out the inheritance."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Soy viejo y quiero dejar mis cosas en orden. ¿Por dónde empiezo?",
+      "en": "I am old and I want to leave my affairs in order. Where do I start?",
+      "reply": {
+        "es": "Lo primero es hacer testamento ante notario.",
+        "en": "The first thing is to make a will before a notary."
+      },
+      "wrong": [
+        {
+          "es": "Lo primero es comprar pan en el mercado.",
+          "en": "The first thing is to buy bread at the market."
+        },
+        {
+          "es": "Lo primero es pintar la puerta de la calle.",
+          "en": "The first thing is to paint the front door."
+        }
+      ]
+    },
+    {
+      "es": "Mi hijo y mi sobrino ya discuten por mis bienes.",
+      "en": "My son and my nephew are already arguing over my assets.",
+      "reply": {
+        "es": "Pues deje claro quién es el heredero de cada cosa.",
+        "en": "Then make it clear who the heir to each thing is."
+      },
+      "wrong": [
+        {
+          "es": "Pues deje claro quién es el dueño del perro.",
+          "en": "Then make it clear who owns the dog."
+        },
+        {
+          "es": "Pues deje claro quién friega los platos hoy.",
+          "en": "Then make it clear who is washing the dishes today."
+        }
+      ]
+    },
+    {
+      "es": "A veces pienso en desheredar a mi sobrino. Es un holgazán.",
+      "en": "Sometimes I think about disinheriting my nephew. He is a layabout.",
+      "reply": {
+        "es": "Cuidado, que luego le pone una demanda a la familia.",
+        "en": "Careful, he could then file a lawsuit against the family."
+      },
+      "wrong": [
+        {
+          "es": "Cuidado, que luego se le quema la tortilla en la sartén.",
+          "en": "Careful, then the omelette will burn in the pan."
+        },
+        {
+          "es": "Cuidado, que luego se le olvida el paraguas en el café.",
+          "en": "Careful, then he will forget his umbrella at the café."
+        }
+      ]
+    },
+    {
+      "es": "Tiene razón. No quiero ver a mi familia en el juzgado.",
+      "en": "You are right. I do not want to see my family in court.",
+      "reply": {
+        "es": "Entonces hable con ellos antes de repartirse la herencia.",
+        "en": "Then talk to them before they share out the inheritance."
+      },
+      "wrong": [
+        {
+          "es": "Entonces hable con ellos antes de salir a cenar fuera.",
+          "en": "Then talk to them before going out to dinner."
+        },
+        {
+          "es": "Entonces hable con ellos antes de bañarse en el mar.",
+          "en": "Then talk to them before swimming in the sea."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v86-en-la-carniceria",
+  "title": {
+    "es": "En la carnicería",
+    "en": "At the butcher’s"
+  },
+  "place": "pamplona",
+  "speaker": "maite",
+  "after": "z2.q1-etapa",
+  "words": [
+    {
+      "slug": "le-atienden",
+      "es": "¿le atienden?",
+      "en": "are you being served?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Buenos días, señora. ¿Le atienden?",
+        "en": "Good morning, madam. Are you being served?"
+      },
+      "gap": "le atienden"
+    },
+    {
+      "slug": "carne-picada",
+      "es": "la carne picada",
+      "en": "mince (meat)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Quiero medio kilo de carne picada.",
+        "en": "I’d like half a kilo of mince."
+      }
+    },
+    {
+      "slug": "pechuga",
+      "es": "la pechuga",
+      "en": "chicken breast",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Póngame dos pechugas de pollo.",
+        "en": "Give me two chicken breasts."
+      },
+      "gap": "pechugas"
+    },
+    {
+      "slug": "chuletas",
+      "es": "las chuletas",
+      "en": "chops",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Estas chuletas de cordero son para la barbacoa.",
+        "en": "These lamb chops are for the barbecue."
+      }
+    },
+    {
+      "slug": "jamon-york",
+      "es": "el jamón york",
+      "en": "cooked ham",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["jamón de york"],
+      "example": {
+        "es": "Cien gramos de jamón york, por favor.",
+        "en": "A hundred grams of cooked ham, please."
+      }
+    },
+    {
+      "slug": "bacalao",
+      "es": "el bacalao",
+      "en": "cod",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En casa comemos bacalao los viernes.",
+        "en": "At home we eat cod on Fridays."
+      }
+    },
+    {
+      "slug": "un-cuarto-de-kilo",
+      "es": "un cuarto de kilo",
+      "en": "a quarter of a kilo",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Deme un cuarto de kilo de queso.",
+        "en": "Give me a quarter of a kilo of cheese."
+      }
+    },
+    {
+      "slug": "me-lo-corta",
+      "es": "¿me lo corta?",
+      "en": "could you cut it for me?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Es mucho. ¿Me lo corta en filetes?",
+        "en": "It’s a lot. Could you cut it into fillets for me?"
+      },
+      "gap": "me lo corta"
+    },
+    {
+      "slug": "cajera",
+      "es": "la cajera",
+      "en": "checkout assistant",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "A man is el cajero (also: cash machine).",
+      "example": {
+        "es": "La cajera me ha dado mal el cambio.",
+        "en": "The checkout assistant gave me the wrong change."
+      }
+    },
+    {
+      "slug": "carnicero",
+      "es": "el carnicero",
+      "en": "butcher (person)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El carnicero me guarda la mejor carne.",
+        "en": "The butcher keeps the best meat for me."
+      }
+    },
+    {
+      "slug": "en-lonchas",
+      "es": "en lonchas",
+      "en": "sliced (in thin slices)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El jamón, ¿se lo pongo en lonchas?",
+        "en": "The ham, shall I slice it for you?"
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Estoy haciendo la compra para la cena del albergue. ¿Me acompañas?",
+      "en": "I’m doing the shopping for the hostel dinner. Coming with me?",
+      "reply": {
+        "es": "Claro. ¿Vas a comprar chuletas?",
+        "en": "Sure. Are you going to buy chops?"
+      },
+      "wrong": [
+        {
+          "es": "No, gracias, no fumo.",
+          "en": "No, thanks, I don’t smoke."
+        },
+        {
+          "es": "Sí, ayer me corté el pelo.",
+          "en": "Yes, I had my hair cut yesterday."
+        }
+      ]
+    },
+    {
+      "es": "Albóndigas. Necesito carne picada. Mira, el carnicero pregunta: “¿Le atienden?”",
+      "en": "Meatballs. I need mince. Look, the butcher asks: “Are you being served?”",
+      "reply": {
+        "es": "No. Un kilo de carne picada, por favor.",
+        "en": "No. A kilo of mince, please."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el baño está al fondo.",
+          "en": "Yes, the toilet is at the back."
+        },
+        {
+          "es": "No, prefiero ir andando.",
+          "en": "No, I’d rather walk."
+        }
+      ]
+    },
+    {
+      "es": "Muy bien. Y para mañana, unas pechugas de pollo. ¿Algo más?",
+      "en": "Great. And for tomorrow, some chicken breasts. Anything else?",
+      "reply": {
+        "es": "Sí, cien gramos de jamón york.",
+        "en": "Yes, a hundred grams of cooked ham."
+      },
+      "wrong": [
+        {
+          "es": "Sí, llego el martes por la noche.",
+          "en": "Yes, I arrive on Tuesday night."
+        },
+        {
+          "es": "No, me queda un poco grande.",
+          "en": "No, it’s a bit big for me."
+        }
+      ]
+    },
+    {
+      "es": "Y para el domingo, este bacalao. Pero es muy grande…",
+      "en": "And for Sunday, this cod. But it’s really big…",
+      "reply": {
+        "es": "Pues dile: “¿Me lo corta, por favor?”",
+        "en": "Then tell him: “Could you cut it for me, please?”"
+      },
+      "wrong": [
+        {
+          "es": "Pues dile: “¿Me cobra el billete, por favor?”",
+          "en": "Then tell him: “Could you charge me for the ticket, please?”"
+        },
+        {
+          "es": "Pues dile: “¿Me abre la puerta, por favor?”",
+          "en": "Then tell him: “Could you open the door for me, please?”"
+        }
+      ]
+    }
+  ]
+}

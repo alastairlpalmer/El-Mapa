@@ -1,0 +1,218 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v56-en-un-periquete",
+  "title": {
+    "es": "En un periquete",
+    "en": "In a flash"
+  },
+  "place": "imprenta",
+  "speaker": "pepa",
+  "after": "z7.q2-como-si",
+  "words": [
+    {
+      "slug": "en-menos-que-canta-un-gallo",
+      "es": "en menos que canta un gallo",
+      "en": "before you can say Jack Robinson",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Se comió el bocadillo en menos que canta un gallo.",
+        "en": "He ate the sandwich before you could say Jack Robinson."
+      }
+    },
+    {
+      "slug": "a-todo-correr",
+      "es": "a todo correr",
+      "en": "at full speed",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Salimos a todo correr para no perder el tren.",
+        "en": "We left at full speed so as not to miss the train."
+      }
+    },
+    {
+      "slug": "a-las-tantas",
+      "es": "a las tantas",
+      "en": "at some ungodly hour",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Anoche llegó a casa a las tantas.",
+        "en": "Last night he got home at some ungodly hour."
+      }
+    },
+    {
+      "slug": "a-la-hora-de-la-verdad",
+      "es": "a la hora de la verdad",
+      "en": "when it comes to the crunch",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mucho hablar, pero a la hora de la verdad no ayuda nadie.",
+        "en": "Lots of talk, but when it comes to the crunch nobody helps."
+      }
+    },
+    {
+      "slug": "dia-de-manana",
+      "es": "el día de mañana",
+      "en": "in the future (some day)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El día de mañana me lo agradecerás.",
+        "en": "Some day you'll thank me for it."
+      },
+      "gap": "día de mañana"
+    },
+    {
+      "slug": "de-toda-la-vida",
+      "es": "de toda la vida",
+      "en": "traditional (as always)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Es un bar de toda la vida, de los de antes.",
+        "en": "It's a traditional bar, an old-style one."
+      }
+    },
+    {
+      "slug": "de-un-dia-para-otro",
+      "es": "de un día para otro",
+      "en": "overnight (suddenly)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Cerraron la tienda de un día para otro.",
+        "en": "They closed the shop overnight."
+      }
+    },
+    {
+      "slug": "por-momentos",
+      "es": "por momentos",
+      "en": "by the minute",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El tiempo empeora por momentos.",
+        "en": "The weather is getting worse by the minute."
+      }
+    },
+    {
+      "slug": "contra-reloj",
+      "es": "contra reloj",
+      "en": "against the clock",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Trabajamos contra reloj para terminar la obra.",
+        "en": "We worked against the clock to finish the job."
+      }
+    },
+    {
+      "slug": "de-cuando-en-cuando",
+      "es": "de cuando en cuando",
+      "en": "every now and again",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "De cuando en cuando, nos escribe una carta.",
+        "en": "Every now and again, she writes us a letter."
+      }
+    },
+    {
+      "slug": "ni-corto-ni-perezoso",
+      "es": "ni corto ni perezoso",
+      "en": "without a second thought",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ni corto ni perezoso, se levantó y se puso a bailar.",
+        "en": "Without a second thought, he stood up and started to dance."
+      }
+    },
+    {
+      "slug": "en-un-periquete",
+      "es": "en un periquete",
+      "en": "in a flash",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Espera, que me visto en un periquete.",
+        "en": "Wait, I'll get dressed in a flash."
+      }
+    },
+    {
+      "slug": "tarde-mal-y-nunca",
+      "es": "tarde, mal y nunca",
+      "en": "late and badly, if at all",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ese fontanero lo hace todo tarde, mal y nunca.",
+        "en": "That plumber does everything late and badly, if at all."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Socorro! El periódico tiene que salir mañana y faltan cuatro páginas.",
+      "en": "Help! The paper has to come out tomorrow and four pages are missing.",
+      "reply": {
+        "es": "Tranquila, Pepa. Las hacemos en un periquete.",
+        "en": "Relax, Pepa. We'll do them in a flash."
+      },
+      "wrong": [
+        {
+          "es": "Tranquila, Pepa. Las compramos en el mercado.",
+          "en": "Relax, Pepa. We'll buy them at the market."
+        },
+        {
+          "es": "Tranquila, Pepa. Las regamos por la mañana.",
+          "en": "Relax, Pepa. We'll water them in the morning."
+        }
+      ]
+    },
+    {
+      "es": "¿Tú crees? Mi padre dice que iremos contra reloj.",
+      "en": "Do you think so? My father says we will be working against the clock.",
+      "reply": {
+        "es": "Pues sí, terminaremos a las tantas.",
+        "en": "Yes, we'll finish at some ungodly hour."
+      },
+      "wrong": [
+        {
+          "es": "Pues sí, cenaremos sardinas asadas.",
+          "en": "Yes, we'll have grilled sardines for dinner."
+        },
+        {
+          "es": "Pues sí, iremos a la playa el domingo.",
+          "en": "Yes, we'll go to the beach on Sunday."
+        }
+      ]
+    },
+    {
+      "es": "Y el aprendiz nuevo... ese lo hace todo tarde, mal y nunca.",
+      "en": "And the new apprentice... he does everything late and badly, if at all.",
+      "reply": {
+        "es": "Bueno, a la hora de la verdad, seguro que ayuda.",
+        "en": "Well, when it comes to the crunch, I'm sure he'll help."
+      },
+      "wrong": [
+        {
+          "es": "Bueno, a la hora de comer, seguro que hay sopa.",
+          "en": "Well, at lunchtime, I'm sure there will be soup."
+        },
+        {
+          "es": "Bueno, a la hora de dormir, seguro que hace frío.",
+          "en": "Well, at bedtime, I'm sure it will be cold."
+        }
+      ]
+    },
+    {
+      "es": "¡Mira! Se está poniendo el delantal sin que nadie se lo pida.",
+      "en": "Look! He's putting his apron on without anyone asking him.",
+      "reply": {
+        "es": "¡Ni corto ni perezoso! Ya verás como acabamos pronto.",
+        "en": "Without a second thought! You'll see, we'll finish soon."
+      },
+      "wrong": [
+        {
+          "es": "¡Ni frío ni calor! Ya verás como llueve mañana.",
+          "en": "Neither hot nor cold! You'll see, it'll rain tomorrow."
+        },
+        {
+          "es": "¡Ni sal ni azúcar! Ya verás como está soso.",
+          "en": "Neither salt nor sugar! You'll see, it'll be bland."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v85-sumar-y-restar",
+  "title": {
+    "es": "Sumar y restar",
+    "en": "Adding and taking away"
+  },
+  "place": "plaza",
+  "speaker": "pilar",
+  "after": "z1.q6-reloj",
+  "words": [
+    {
+      "slug": "hacer-cuentas",
+      "es": "hacer cuentas",
+      "en": "to do sums",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi abuelo hace cuentas en un papel.",
+        "en": "My grandad does sums on a piece of paper."
+      },
+      "gap": "hace cuentas"
+    },
+    {
+      "slug": "restar",
+      "es": "restar",
+      "en": "to take away (subtract)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Ahora tienes que restar dos.",
+        "en": "Now you have to take away two."
+      }
+    },
+    {
+      "slug": "multiplicar",
+      "es": "multiplicar",
+      "en": "to multiply",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "En clase aprendemos a multiplicar.",
+        "en": "We learn to multiply in class."
+      }
+    },
+    {
+      "slug": "dividir",
+      "es": "dividir",
+      "en": "to divide",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Vamos a dividir la tarta en ocho.",
+        "en": "Let’s divide the cake into eight."
+      }
+    },
+    {
+      "slug": "la-suma",
+      "es": "la suma",
+      "en": "sum (adding up)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La suma de dos y dos es cuatro.",
+        "en": "The sum of two and two is four."
+      }
+    },
+    {
+      "slug": "la-resta",
+      "es": "la resta",
+      "en": "subtraction (sum)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esta resta es muy fácil.",
+        "en": "This subtraction is very easy."
+      }
+    },
+    {
+      "slug": "la-calculadora",
+      "es": "la calculadora",
+      "en": "calculator",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Uso la calculadora del móvil.",
+        "en": "I use the calculator on my phone."
+      }
+    },
+    {
+      "slug": "par",
+      "es": "par",
+      "en": "even (number)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Dos, cuatro y seis son números pares.",
+        "en": "Two, four and six are even numbers."
+      },
+      "gap": "pares"
+    },
+    {
+      "slug": "impar",
+      "es": "impar",
+      "en": "odd (number)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "El tres es un número impar.",
+        "en": "Three is an odd number."
+      }
+    },
+    {
+      "slug": "en-total",
+      "es": "en total",
+      "en": "in total",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Somos doce en total.",
+        "en": "There are twelve of us in total."
+      }
+    },
+    {
+      "slug": "un-par-de",
+      "es": "un par de",
+      "en": "a couple of",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Espera un par de minutos, por favor.",
+        "en": "Wait a couple of minutes, please."
+      }
+    },
+    {
+      "slug": "unos",
+      "es": "unos",
+      "en": "about (with numbers)",
+      "partOfSpeech": "other",
+      "alternatives": ["unas"],
+      "example": {
+        "es": "En el pueblo hay unas mil personas.",
+        "en": "There are about a thousand people in the village."
+      },
+      "gap": "unas"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Para la fiesta necesito sillas. ¿Me ayudas a hacer cuentas?",
+      "en": "I need chairs for the fiesta. Will you help me do the sums?",
+      "reply": {
+        "es": "Claro. ¿Cuántas sillas hay?",
+        "en": "Sure. How many chairs are there?"
+      },
+      "wrong": [
+        {
+          "es": "Claro. Mi tía vive en Toledo.",
+          "en": "Sure. My aunt lives in Toledo."
+        },
+        {
+          "es": "Claro. El pan está en la mesa.",
+          "en": "Sure. The bread is on the table."
+        }
+      ]
+    },
+    {
+      "es": "En la plaza hay cuarenta y en el ayuntamiento, veinte.",
+      "en": "There are forty in the plaza and twenty in the town hall.",
+      "reply": {
+        "es": "Entonces hay sesenta en total.",
+        "en": "So there are sixty in total."
+      },
+      "wrong": [
+        {
+          "es": "Entonces hace mucho frío hoy.",
+          "en": "So it’s very cold today."
+        },
+        {
+          "es": "Entonces mañana es domingo.",
+          "en": "So tomorrow is Sunday."
+        }
+      ]
+    },
+    {
+      "es": "Pero en la fiesta somos unas cien personas.",
+      "en": "But there are about a hundred of us at the fiesta.",
+      "reply": {
+        "es": "Entonces necesitamos cuarenta más.",
+        "en": "So we need forty more."
+      },
+      "wrong": [
+        {
+          "es": "Entonces necesitamos un paraguas.",
+          "en": "So we need an umbrella."
+        },
+        {
+          "es": "Entonces vamos a la playa.",
+          "en": "So let’s go to the beach."
+        }
+      ]
+    },
+    {
+      "es": "¿Y las mesas? Diez personas por mesa...",
+      "en": "And the tables? Ten people per table...",
+      "reply": {
+        "es": "Sí. Con la calculadora: diez mesas.",
+        "en": "Yes. With the calculator: ten tables."
+      },
+      "wrong": [
+        {
+          "es": "Sí. Con mi madre y mi abuela.",
+          "en": "Yes. With my mother and my grandma."
+        },
+        {
+          "es": "Sí. Con leche y sin azúcar.",
+          "en": "Yes. With milk and no sugar."
+        }
+      ]
+    }
+  ]
+}

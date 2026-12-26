@@ -1,0 +1,197 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v50-guisos",
+  "title": {
+    "es": "Guisos de toda la vida",
+    "en": "Good old home cooking"
+  },
+  "place": "mancha",
+  "speaker": "sancho",
+  "after": "z5.q2-mancha",
+  "words": [
+    {
+      "slug": "pimenton",
+      "es": "el pimentón",
+      "en": "paprika",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El pulpo a la gallega lleva pimentón y aceite.",
+        "en": "Galician-style octopus comes with paprika and oil."
+      }
+    },
+    {
+      "slug": "azafran",
+      "es": "el azafrán",
+      "en": "saffron",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La paella de verdad lleva azafrán.",
+        "en": "A real paella has saffron in it."
+      }
+    },
+    {
+      "slug": "comino",
+      "es": "el comino",
+      "en": "cumin",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Echa un poco de comino a los garbanzos.",
+        "en": "Add a bit of cumin to the chickpeas."
+      }
+    },
+    {
+      "slug": "canela",
+      "es": "la canela",
+      "en": "cinnamon",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El arroz con leche lleva canela por encima.",
+        "en": "Rice pudding has cinnamon on top."
+      }
+    },
+    {
+      "slug": "levadura",
+      "es": "la levadura",
+      "en": "yeast",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Sin levadura, el pan no sube.",
+        "en": "Without yeast, the bread won't rise."
+      }
+    },
+    {
+      "slug": "alubias",
+      "es": "las alubias",
+      "en": "dried beans",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En invierno comemos alubias con chorizo.",
+        "en": "In winter we eat beans with chorizo."
+      }
+    },
+    {
+      "slug": "solomillo",
+      "es": "el solomillo",
+      "en": "tenderloin",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pedimos un solomillo para compartir.",
+        "en": "We ordered a tenderloin to share."
+      }
+    },
+    {
+      "slug": "requeson",
+      "es": "el requesón",
+      "en": "cottage cheese",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Desayuno requesón con miel.",
+        "en": "I have cottage cheese with honey for breakfast."
+      }
+    },
+    {
+      "slug": "magdalenas",
+      "es": "las magdalenas",
+      "en": "magdalenas (little sponge cakes)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi abuela mojaba las magdalenas en el café con leche.",
+        "en": "My grandma used to dip magdalenas in her milky coffee."
+      }
+    },
+    {
+      "slug": "plato-combinado",
+      "es": "el plato combinado",
+      "en": "combo plate",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Un plato combinado de huevos, patatas y lomo, por favor.",
+        "en": "A combo plate with eggs, chips and pork loin, please."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Hoy cocino yo para mi amo. ¿Qué le hago?",
+      "en": "Today I'm cooking for my master. What shall I make him?",
+      "reply": {
+        "es": "Unas alubias con chorizo, que hace frío.",
+        "en": "Beans with chorizo, it's cold out."
+      },
+      "wrong": [
+        {
+          "es": "Una llamada al banco, que es tarde.",
+          "en": "A call to the bank, it's late."
+        },
+        {
+          "es": "Una foto en la playa, que es verano.",
+          "en": "A photo on the beach, it's summer."
+        }
+      ]
+    },
+    {
+      "es": "¿Y le echo azafrán, como a la paella?",
+      "en": "And shall I put saffron in, like in paella?",
+      "reply": {
+        "es": "No, mejor una cucharadita de pimentón.",
+        "en": "No, a teaspoon of paprika is better."
+      },
+      "wrong": [
+        {
+          "es": "No, mejor una película de miedo.",
+          "en": "No, a horror film is better."
+        },
+        {
+          "es": "No, mejor una camiseta de manga corta.",
+          "en": "No, a short-sleeved T-shirt is better."
+        }
+      ]
+    },
+    {
+      "es": "Vale. ¿Y de segundo, algo de carne?",
+      "en": "OK. And for the main course, some meat?",
+      "reply": {
+        "es": "Sí, un solomillo con patatas.",
+        "en": "Yes, a tenderloin with potatoes."
+      },
+      "wrong": [
+        {
+          "es": "Sí, un viaje en tren a Toledo.",
+          "en": "Yes, a train trip to Toledo."
+        },
+        {
+          "es": "Sí, una camiseta de manga larga.",
+          "en": "Yes, a long-sleeved T-shirt."
+        }
+      ]
+    },
+    {
+      "es": "¡Huele de maravilla! ¿Y de postre?",
+      "en": "It smells wonderful! And for dessert?",
+      "reply": {
+        "es": "Arroz con leche con mucha canela.",
+        "en": "Rice pudding with lots of cinnamon."
+      },
+      "wrong": [
+        {
+          "es": "Mañana por la tarde, a las cinco.",
+          "en": "Tomorrow afternoon, at five."
+        },
+        {
+          "es": "En el coche de mi hermana.",
+          "en": "In my sister's car."
+        }
+      ]
+    }
+  ]
+}

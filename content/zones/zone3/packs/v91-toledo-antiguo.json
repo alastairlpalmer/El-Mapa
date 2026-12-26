@@ -1,0 +1,207 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v91-toledo-antiguo",
+  "title": {
+    "es": "El Toledo antiguo",
+    "en": "Old Toledo"
+  },
+  "place": "juderia",
+  "speaker": "ines",
+  "after": "z3.q1-ciudad",
+  "words": [
+    {
+      "slug": "la-epoca",
+      "es": "la época",
+      "en": "era (period)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En aquella época no había coches.",
+        "en": "In those days there were no cars."
+      }
+    },
+    {
+      "slug": "medieval",
+      "es": "medieval",
+      "en": "medieval",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Toledo es una ciudad medieval.",
+        "en": "Toledo is a medieval city."
+      }
+    },
+    {
+      "slug": "la-mezquita",
+      "es": "la mezquita",
+      "en": "mosque",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esta iglesia antes era una mezquita.",
+        "en": "This church used to be a mosque."
+      }
+    },
+    {
+      "slug": "la-sinagoga",
+      "es": "la sinagoga",
+      "en": "synagogue",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En la judería hay dos sinagogas antiguas.",
+        "en": "There are two old synagogues in the Jewish quarter."
+      },
+      "gap": "sinagogas"
+    },
+    {
+      "slug": "el-monasterio",
+      "es": "el monasterio",
+      "en": "monastery",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Visitamos un monasterio en las afueras.",
+        "en": "We visited a monastery on the outskirts."
+      }
+    },
+    {
+      "slug": "las-ruinas",
+      "es": "las ruinas",
+      "en": "ruins",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Detrás del río quedan las ruinas de un castillo.",
+        "en": "Beyond the river are the ruins of a castle."
+      }
+    },
+    {
+      "slug": "el-callejon",
+      "es": "el callejón",
+      "en": "alley",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este callejón no tiene salida.",
+        "en": "This alley is a dead end."
+      }
+    },
+    {
+      "slug": "empinado",
+      "es": "empinado",
+      "en": "steep",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "¡Qué calle tan empinada!",
+        "en": "What a steep street!"
+      },
+      "gap": "empinada"
+    },
+    {
+      "slug": "la-leyenda",
+      "es": "la leyenda",
+      "en": "legend",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay una leyenda sobre este puente.",
+        "en": "There’s a legend about this bridge."
+      }
+    },
+    {
+      "slug": "historico",
+      "es": "histórico",
+      "en": "historic",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Vivo en el centro histórico.",
+        "en": "I live in the historic centre."
+      }
+    },
+    {
+      "slug": "el-mito",
+      "es": "el mito",
+      "en": "myth",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Eso de que aquí hay un tesoro es un mito.",
+        "en": "That thing about a treasure here is a myth."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Este callejón es de la época medieval.",
+      "en": "This alley dates from the medieval era.",
+      "reply": {
+        "es": "¡Qué estrecho! ¿Y adónde lleva?",
+        "en": "So narrow! And where does it lead?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué rico! ¿Y lleva cebolla?",
+          "en": "So tasty! And does it have onion?"
+        },
+        {
+          "es": "¡Qué caro! ¿Y lleva IVA?",
+          "en": "So expensive! And does it include VAT?"
+        }
+      ]
+    },
+    {
+      "es": "A una sinagoga. Pero la calle es muy empinada.",
+      "en": "To a synagogue. But the street is very steep.",
+      "reply": {
+        "es": "No pasa nada, subo despacio.",
+        "en": "No problem, I’ll go up slowly."
+      },
+      "wrong": [
+        {
+          "es": "No pasa nada, como despacio.",
+          "en": "No problem, I’ll eat slowly."
+        },
+        {
+          "es": "No pasa nada, conduzco despacio.",
+          "en": "No problem, I’ll drive slowly."
+        }
+      ]
+    },
+    {
+      "es": "Dicen que hay una leyenda sobre esta casa.",
+      "en": "They say there’s a legend about this house.",
+      "reply": {
+        "es": "¿En serio? ¡Cuéntamela!",
+        "en": "Really? Tell me it!"
+      },
+      "wrong": [
+        {
+          "es": "¿En serio? ¡Qué hambre tengo!",
+          "en": "Really? I’m so hungry!"
+        },
+        {
+          "es": "¿En serio? ¡Qué frío hace!",
+          "en": "Really? It’s so cold!"
+        }
+      ]
+    },
+    {
+      "es": "Dicen que aquí vivía una bruja. Pero es solo un mito.",
+      "en": "They say a witch lived here. But it’s just a myth.",
+      "reply": {
+        "es": "Pues el centro histórico está lleno de mitos.",
+        "en": "Well, the historic centre is full of myths."
+      },
+      "wrong": [
+        {
+          "es": "Pues el centro comercial está lleno de gente.",
+          "en": "Well, the shopping centre is full of people."
+        },
+        {
+          "es": "Pues el frigorífico está lleno de comida.",
+          "en": "Well, the fridge is full of food."
+        }
+      ]
+    }
+  ]
+}

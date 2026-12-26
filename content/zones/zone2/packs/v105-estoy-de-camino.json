@@ -1,0 +1,198 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v105-estoy-de-camino",
+  "title": {
+    "es": "Estoy de camino",
+    "en": "I’m on my way"
+  },
+  "place": "pamplona",
+  "speaker": "iker",
+  "after": "z2.q2-flechas",
+  "words": [
+    {
+      "slug": "me-tengo-que-ir",
+      "es": "me tengo que ir",
+      "en": "I’ve got to go",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo siento, me tengo que ir. Mañana hablamos.",
+        "en": "Sorry, I’ve got to go. Talk tomorrow."
+      }
+    },
+    {
+      "slug": "esperame",
+      "es": "espérame",
+      "en": "wait for me",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Espérame, que no puedo correr tanto!",
+        "en": "Wait for me, I can’t run that fast!"
+      }
+    },
+    {
+      "slug": "no-hay-prisa",
+      "es": "no hay prisa",
+      "en": "there’s no rush",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Termina el café. No hay prisa.",
+        "en": "Finish your coffee. There’s no rush."
+      }
+    },
+    {
+      "slug": "con-calma",
+      "es": "con calma",
+      "en": "calmly (take it easy)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hazlo con calma, tenemos tiempo.",
+        "en": "Do it calmly, we’ve got time."
+      }
+    },
+    {
+      "slug": "ya-mismo",
+      "es": "ya mismo",
+      "en": "any second now",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Estás listo? Ya mismo salgo.",
+        "en": "Are you ready? I’m leaving any second now."
+      }
+    },
+    {
+      "slug": "en-un-minuto",
+      "es": "en un minuto",
+      "en": "in a minute",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Bajo en un minuto, me estoy vistiendo.",
+        "en": "I’ll be down in a minute, I’m getting dressed."
+      }
+    },
+    {
+      "slug": "nos-vamos",
+      "es": "nos vamos",
+      "en": "let’s go (we’re off)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Estamos todos? Venga, nos vamos.",
+        "en": "Is everyone here? Come on, let’s go."
+      }
+    },
+    {
+      "slug": "me-esperas",
+      "es": "¿me esperas?",
+      "en": "will you wait for me?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Voy al baño. ¿Me esperas?",
+        "en": "I’m going to the loo. Will you wait for me?"
+      },
+      "gap": "me esperas"
+    },
+    {
+      "slug": "dame-cinco-minutos",
+      "es": "dame cinco minutos",
+      "en": "give me five minutes",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Casi estoy. Dame cinco minutos.",
+        "en": "I’m nearly ready. Give me five minutes."
+      }
+    },
+    {
+      "slug": "salgo-ya",
+      "es": "salgo ya",
+      "en": "I’m leaving now",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Vale, salgo ya de casa.",
+        "en": "OK, I’m leaving the house now."
+      }
+    },
+    {
+      "slug": "ya-estoy-aqui",
+      "es": "ya estoy aquí",
+      "en": "here I am",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Hola! Ya estoy aquí. ¿Llego tarde?",
+        "en": "Hi! Here I am. Am I late?"
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Dónde estás? Yo ya estoy en la plaza del Castillo.",
+      "en": "Where are you? I’m already in the Plaza del Castillo.",
+      "reply": {
+        "es": "Perdona, me estoy vistiendo. Dame cinco minutos.",
+        "en": "Sorry, I’m getting dressed. Give me five minutes."
+      },
+      "wrong": [
+        {
+          "es": "Perdona, no tengo hambre. Ya he comido.",
+          "en": "Sorry, I’m not hungry. I’ve already eaten."
+        },
+        {
+          "es": "Perdona, no hablo inglés. Soy de aquí.",
+          "en": "Sorry, I don’t speak English. I’m from here."
+        }
+      ]
+    },
+    {
+      "es": "No te preocupes, no hay prisa. ¿Cuánto tardas?",
+      "en": "Don’t worry, there’s no rush. How long will you be?",
+      "reply": {
+        "es": "Poco. Salgo ya de casa. ¿Me esperas?",
+        "en": "Not long. I’m leaving the house now. Will you wait for me?"
+      },
+      "wrong": [
+        {
+          "es": "Poco. Me gusta mucho el queso. ¿Y a ti?",
+          "en": "Not much. I really like cheese. And you?"
+        },
+        {
+          "es": "Poco. Tengo dos hermanas. ¿Y tú?",
+          "en": "Not much. I’ve got two sisters. And you?"
+        }
+      ]
+    },
+    {
+      "es": "Claro. Estoy en la terraza del café. Hazlo con calma.",
+      "en": "Of course. I’m on the café terrace. Take your time.",
+      "reply": {
+        "es": "Gracias. Pídeme un café, en un minuto estoy ahí.",
+        "en": "Thanks. Order me a coffee, I’ll be there in a minute."
+      },
+      "wrong": [
+        {
+          "es": "Gracias. Pídeme un taxi, que me duele la pierna.",
+          "en": "Thanks. Order me a taxi, my leg hurts."
+        },
+        {
+          "es": "Gracias. Pídeme la cuenta, que no tengo dinero.",
+          "en": "Thanks. Ask for the bill, I haven’t got any money."
+        }
+      ]
+    },
+    {
+      "es": "¡Hombre, por fin! ¿Te tomas el café o nos vamos?",
+      "en": "Hey, at last! Are you having the coffee or shall we go?",
+      "reply": {
+        "es": "¡Hola! Ya estoy aquí. Primero el café.",
+        "en": "Hi! Here I am. Coffee first."
+      },
+      "wrong": [
+        {
+          "es": "¡Hola! Ya tengo el billete. Es de ida.",
+          "en": "Hi! I’ve already got the ticket. It’s a single."
+        },
+        {
+          "es": "¡Hola! Ya me he duchado. Estaba fría.",
+          "en": "Hi! I’ve already showered. It was cold."
+        }
+      ]
+    }
+  ]
+}

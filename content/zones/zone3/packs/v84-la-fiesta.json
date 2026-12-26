@@ -1,0 +1,209 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v84-la-fiesta",
+  "title": {
+    "es": "¡Qué buena fiesta!",
+    "en": "What a great party!"
+  },
+  "place": "toledo",
+  "speaker": "raquel",
+  "after": "z3.q6-noche",
+  "words": [
+    {
+      "slug": "el-anfitrion",
+      "es": "el anfitrión",
+      "en": "host (of a party)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la anfitriona"],
+      "example": {
+        "es": "El anfitrión nos recibió en la puerta.",
+        "en": "The host welcomed us at the door."
+      }
+    },
+    {
+      "slug": "la-decoracion",
+      "es": "la decoración",
+      "en": "decorations",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La decoración de la fiesta era preciosa.",
+        "en": "The party decorations were lovely."
+      }
+    },
+    {
+      "slug": "presentarse",
+      "es": "presentarse",
+      "en": "to introduce yourself",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Perdona, no me he presentado: soy Raquel.",
+        "en": "Sorry, I haven’t introduced myself: I’m Raquel."
+      },
+      "gap": "presentado"
+    },
+    {
+      "slug": "nos-conocemos",
+      "es": "¿nos conocemos?",
+      "en": "have we met?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tu cara me suena. ¿Nos conocemos?",
+        "en": "Your face looks familiar. Have we met?"
+      }
+    },
+    {
+      "slug": "encantado-de-conocerte",
+      "es": "encantado de conocerte",
+      "en": "lovely to meet you",
+      "partOfSpeech": "chunk",
+      "alternatives": ["encantada de conocerte"],
+      "example": {
+        "es": "Encantada de conocerte, Pedro.",
+        "en": "Lovely to meet you, Pedro."
+      },
+      "gap": "Encantada de conocerte"
+    },
+    {
+      "slug": "aguar-la-fiesta",
+      "es": "aguar la fiesta",
+      "en": "to spoil the fun",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No quiero aguar la fiesta, pero ya es muy tarde.",
+        "en": "I don’t want to spoil the fun, but it’s very late."
+      }
+    },
+    {
+      "slug": "los-canapes",
+      "es": "los canapés",
+      "en": "canapés",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los canapés de salmón han volado.",
+        "en": "The salmon canapés have vanished."
+      }
+    },
+    {
+      "slug": "colarse-en-una-fiesta",
+      "es": "colarse en una fiesta",
+      "en": "to gatecrash a party",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Nos colamos en una fiesta sin invitación.",
+        "en": "We gatecrashed a party without an invitation."
+      },
+      "gap": "colamos en una fiesta"
+    },
+    {
+      "slug": "el-cumpleanero",
+      "es": "el cumpleañero",
+      "en": "birthday boy",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la cumpleañera"],
+      "example": {
+        "es": "¡Que hable el cumpleañero!",
+        "en": "Speech from the birthday boy!"
+      }
+    },
+    {
+      "slug": "la-lista-de-invitados",
+      "es": "la lista de invitados",
+      "en": "guest list",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No estás en la lista de invitados.",
+        "en": "You’re not on the guest list."
+      }
+    },
+    {
+      "slug": "la-barbacoa",
+      "es": "la barbacoa",
+      "en": "barbecue",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El sábado hacemos una barbacoa en el jardín.",
+        "en": "On Saturday we’re having a barbecue in the garden."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Hola! Tu cara me suena. ¿Nos conocemos?",
+      "en": "Hi! Your face looks familiar. Have we met?",
+      "reply": {
+        "es": "Creo que no. Soy amigo de Raquel, la anfitriona.",
+        "en": "I don’t think so. I’m a friend of Raquel, the host."
+      },
+      "wrong": [
+        {
+          "es": "Creo que no. Soy alérgico a los gatos.",
+          "en": "I don’t think so. I’m allergic to cats."
+        },
+        {
+          "es": "Creo que no. Tengo el coche en el taller.",
+          "en": "I don’t think so. My car is at the garage."
+        }
+      ]
+    },
+    {
+      "es": "¡Ah, vale! Pues yo soy su prima. Encantada de conocerte.",
+      "en": "Oh, right! I’m her cousin. Lovely to meet you.",
+      "reply": {
+        "es": "Igualmente. ¡Qué bonita está la decoración!",
+        "en": "Likewise. The decorations look so lovely!"
+      },
+      "wrong": [
+        {
+          "es": "Igualmente. ¡Qué cara está la gasolina!",
+          "en": "Likewise. Petrol is so expensive!"
+        },
+        {
+          "es": "Igualmente. ¡Qué lejos está la playa!",
+          "en": "Likewise. The beach is so far away!"
+        }
+      ]
+    },
+    {
+      "es": "Sí, y prueba los canapés, que vuelan.",
+      "en": "Yes, and try the canapés, they’re going fast.",
+      "reply": {
+        "es": "Gracias. ¿Y quién es el chico de la tarta?",
+        "en": "Thanks. And who’s the boy with the cake?"
+      },
+      "wrong": [
+        {
+          "es": "Gracias. ¿Y a qué hora sale el tren?",
+          "en": "Thanks. And what time does the train leave?"
+        },
+        {
+          "es": "Gracias. ¿Y cuánto cuesta el kilo?",
+          "en": "Thanks. And how much is a kilo?"
+        }
+      ]
+    },
+    {
+      "es": "Es el cumpleañero, mi hermano. ¿Te quedas a bailar?",
+      "en": "He’s the birthday boy, my brother. Are you staying to dance?",
+      "reply": {
+        "es": "Me encantaría, pero no quiero aguar la fiesta: bailo fatal.",
+        "en": "I’d love to, but I don’t want to spoil the fun: I dance terribly."
+      },
+      "wrong": [
+        {
+          "es": "Me encantaría, pero mañana tengo médico a las nueve.",
+          "en": "I’d love to, but I have the doctor at nine tomorrow."
+        },
+        {
+          "es": "Me encantaría, pero me he dejado las llaves en casa.",
+          "en": "I’d love to, but I’ve left my keys at home."
+        }
+      ]
+    }
+  ]
+}

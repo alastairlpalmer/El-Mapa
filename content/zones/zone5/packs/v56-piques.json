@@ -1,0 +1,199 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v56-piques",
+  "title": {
+    "es": "Piques y roces",
+    "en": "Tiffs and friction"
+  },
+  "place": "tormes",
+  "speaker": "ciego",
+  "after": "z5.q4-golondrinas",
+  "words": [
+    {
+      "slug": "quitar-importancia",
+      "es": "quitar importancia",
+      "en": "to play down",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Siempre le quita importancia a todo.",
+        "en": "He always plays everything down."
+      },
+      "gap": "quita importancia"
+    },
+    {
+      "slug": "darse-por-aludido",
+      "es": "darse por aludido",
+      "en": "to take it personally",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No lo decía por ti, no te des por aludido.",
+        "en": "I didn't mean you, don't take it personally."
+      },
+      "gap": "des por aludido"
+    },
+    {
+      "slug": "tomarselo-a-mal",
+      "es": "tomárselo a mal",
+      "en": "to take it the wrong way",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No te lo tomes a mal, pero no me gusta.",
+        "en": "Don't take it the wrong way, but I don't like it."
+      },
+      "gap": "lo tomes a mal"
+    },
+    {
+      "slug": "sentar-como-un-tiro",
+      "es": "sentar como un tiro",
+      "en": "to go down really badly",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Su comentario me sentó como un tiro.",
+        "en": "His comment went down really badly with me."
+      },
+      "gap": "sentó como un tiro"
+    },
+    {
+      "slug": "tener-mala-leche",
+      "es": "tener mala leche",
+      "en": "to have a nasty temper",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Mi jefe tiene muy mala leche por las mañanas.",
+        "en": "My boss has a really nasty temper in the mornings."
+      },
+      "gap": "tiene muy mala leche"
+    },
+    {
+      "slug": "fastidiar",
+      "es": "fastidiar",
+      "en": "to annoy",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me fastidia que siempre llegue tarde.",
+        "en": "It annoys me that he's always late."
+      },
+      "gap": "fastidia"
+    },
+    {
+      "slug": "resignarse",
+      "es": "resignarse",
+      "en": "to resign yourself",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No me resigno a perder.",
+        "en": "I won't resign myself to losing."
+      },
+      "gap": "resigno"
+    },
+    {
+      "slug": "vengarse",
+      "es": "vengarse",
+      "en": "to get revenge",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se vengó de su hermano escondiéndole el móvil.",
+        "en": "She got her revenge on her brother by hiding his phone."
+      },
+      "gap": "vengó"
+    },
+    {
+      "slug": "rajar",
+      "es": "rajar",
+      "en": "to slag off",
+      "partOfSpeech": "verb",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Siempre está rajando de sus compañeros.",
+        "en": "He's always slagging off his workmates."
+      },
+      "gap": "rajando"
+    },
+    {
+      "slug": "sentirse-fatal",
+      "es": "sentirse fatal",
+      "en": "to feel terrible (guilty)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Pídele perdón o te vas a sentir fatal.",
+        "en": "Say sorry to her or you'll feel awful."
+      },
+      "gap": "sentir fatal"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Lázaro me ha robado el vino otra vez. Me fastidia muchísimo.",
+      "en": "Lázaro has stolen my wine again. It really annoys me.",
+      "reply": {
+        "es": "Hombre, es un niño. Tiene hambre.",
+        "en": "Come on, he's a child. He's hungry."
+      },
+      "wrong": [
+        {
+          "es": "Hombre, es martes. Abren tarde.",
+          "en": "Come on, it's Tuesday. They open late."
+        },
+        {
+          "es": "Hombre, es azul. Te va a gustar.",
+          "en": "Come on, it's blue. You'll like it."
+        }
+      ]
+    },
+    {
+      "es": "¡No me digas eso! Ese niño tiene muy mala leche.",
+      "en": "Don't say that! That boy has a really nasty temper.",
+      "reply": {
+        "es": "No te lo tomes a mal, pero exageras.",
+        "en": "Don't take it the wrong way, but you're exaggerating."
+      },
+      "wrong": [
+        {
+          "es": "No te lo comas todo, que hay poco.",
+          "en": "Don't eat it all, there isn't much."
+        },
+        {
+          "es": "No te lo pongas, que hace calor.",
+          "en": "Don't put it on, it's hot."
+        }
+      ]
+    },
+    {
+      "es": "¿Que exagero? ¡Si está rajando de mí con todo el pueblo!",
+      "en": "Exaggerating? He's slagging me off to the whole village!",
+      "reply": {
+        "es": "Pues habla con él y no te enfades.",
+        "en": "Then talk to him and don't get angry."
+      },
+      "wrong": [
+        {
+          "es": "Pues ponte crema y no te quemes.",
+          "en": "Then put on sun cream and don't get burnt."
+        },
+        {
+          "es": "Pues ve en taxi y no llegues tarde.",
+          "en": "Then take a taxi and don't be late."
+        }
+      ]
+    },
+    {
+      "es": "Vale... pero ayer le grité y le dije cosas muy feas.",
+      "en": "OK... but yesterday I shouted at him and said horrible things.",
+      "reply": {
+        "es": "Pues pídele perdón, que si no, te vas a sentir fatal.",
+        "en": "Then say sorry, or you'll feel awful."
+      },
+      "wrong": [
+        {
+          "es": "Pues ponte el abrigo, que si no, vas a pasar frío.",
+          "en": "Then put your coat on, or you'll be cold."
+        },
+        {
+          "es": "Pues come algo, que si no, te vas a marear.",
+          "en": "Then eat something, or you'll feel faint."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v98-crujiente",
+  "title": {
+    "es": "¿Está fresco?",
+    "en": "Is it fresh?"
+  },
+  "place": "roncesvalles",
+  "speaker": "maite",
+  "after": "z2.q3-tiempo",
+  "words": [
+    {
+      "slug": "podrido",
+      "es": "podrido",
+      "en": "rotten",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Tira esa manzana, está podrida.",
+        "en": "Throw away that apple, it’s rotten."
+      },
+      "gap": "podrida"
+    },
+    {
+      "slug": "tierno",
+      "es": "tierno",
+      "en": "tender (soft)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "La carne está muy tierna.",
+        "en": "The meat is very tender."
+      },
+      "gap": "tierna"
+    },
+    {
+      "slug": "grasiento",
+      "es": "grasiento",
+      "en": "greasy",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "No me gusta la comida tan grasienta.",
+        "en": "I don’t like such greasy food."
+      },
+      "gap": "grasienta"
+    },
+    {
+      "slug": "espeso",
+      "es": "espeso",
+      "en": "thick (liquid)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "El chocolate con churros tiene que ser espeso.",
+        "en": "Hot chocolate with churros has to be thick."
+      }
+    },
+    {
+      "slug": "acido",
+      "es": "ácido",
+      "en": "sour",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Este yogur está un poco ácido.",
+        "en": "This yogurt is a bit sour."
+      }
+    },
+    {
+      "slug": "integral",
+      "es": "integral",
+      "en": "wholemeal",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Para mí, una tostada de pan integral, por favor.",
+        "en": "For me, a slice of wholemeal toast."
+      }
+    },
+    {
+      "slug": "desnatado",
+      "es": "desnatado",
+      "en": "skimmed",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "¿Tienes leche desnatada para el café?",
+        "en": "Have you got skimmed milk for the coffee?"
+      },
+      "gap": "desnatada"
+    },
+    {
+      "slug": "ecologico",
+      "es": "ecológico",
+      "en": "organic",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Los huevos ecológicos son más caros.",
+        "en": "Organic eggs are more expensive."
+      },
+      "gap": "ecológicos"
+    },
+    {
+      "slug": "sin-lactosa",
+      "es": "sin lactosa",
+      "en": "lactose-free",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi hermano solo toma queso sin lactosa.",
+        "en": "My brother only eats lactose-free cheese."
+      }
+    },
+    {
+      "slug": "vegano",
+      "es": "vegano",
+      "en": "vegan",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Mi hermana es vegana, no come huevos.",
+        "en": "My sister is vegan, she doesn’t eat eggs."
+      },
+      "gap": "vegana"
+    },
+    {
+      "slug": "entero",
+      "es": "entero",
+      "en": "whole (full-fat)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Prefiero la leche entera.",
+        "en": "I prefer whole milk."
+      },
+      "gap": "entera"
+    }
+  ],
+  "chat": [
+    {
+      "es": "He hecho tostadas con pan integral. ¿Quieres?",
+      "en": "I’ve made toast with wholemeal bread. Want some?",
+      "reply": {
+        "es": "Sí, gracias. ¡Qué rico!",
+        "en": "Yes, thanks. Yum!"
+      },
+      "wrong": [
+        {
+          "es": "Sí, gracias. ¡Qué tarde!",
+          "en": "Yes, thanks. How late!"
+        },
+        {
+          "es": "Sí, gracias. ¡Qué lejos!",
+          "en": "Yes, thanks. How far!"
+        }
+      ]
+    },
+    {
+      "es": "¿Y café? Tengo leche entera y desnatada.",
+      "en": "And coffee? I’ve got whole milk and skimmed.",
+      "reply": {
+        "es": "Con leche desnatada, por favor.",
+        "en": "With skimmed milk, please."
+      },
+      "wrong": [
+        {
+          "es": "Con mi hermana, por favor.",
+          "en": "With my sister, please."
+        },
+        {
+          "es": "En el tren, por favor.",
+          "en": "On the train, please."
+        }
+      ]
+    },
+    {
+      "es": "Aquí tienes. Ayer vino una peregrina vegana y no tenía nada para ella.",
+      "en": "Here you are. Yesterday a vegan pilgrim came and I had nothing for her.",
+      "reply": {
+        "es": "¡Vaya! Pero los tomates ecológicos de tu huerto le gustan a todos.",
+        "en": "Oh dear! But everyone likes the organic tomatoes from your garden."
+      },
+      "wrong": [
+        {
+          "es": "¡Vaya! Pero el tren de León sale a las tres.",
+          "en": "Oh dear! But the León train leaves at three."
+        },
+        {
+          "es": "¡Vaya! Pero mi hermano vive en Londres.",
+          "en": "Oh dear! But my brother lives in London."
+        }
+      ]
+    },
+    {
+      "es": "Es verdad. Uy, esta manzana no está bien…",
+      "en": "That’s true. Oops, this apple isn’t right…",
+      "reply": {
+        "es": "Tírala, está podrida.",
+        "en": "Throw it away, it’s rotten."
+      },
+      "wrong": [
+        {
+          "es": "Cógela, está abierta.",
+          "en": "Take it, it’s open."
+        },
+        {
+          "es": "Llámala, está en casa.",
+          "en": "Call her, she’s at home."
+        }
+      ]
+    }
+  ]
+}

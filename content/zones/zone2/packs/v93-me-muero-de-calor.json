@@ -1,0 +1,214 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v93-me-muero-de-calor",
+  "title": {
+    "es": "Me muero de calor",
+    "en": "I’m boiling"
+  },
+  "place": "meseta",
+  "speaker": "iker",
+  "after": "z2.q3-tiempo",
+  "words": [
+    {
+      "slug": "me-muero-de-calor",
+      "es": "me muero de calor",
+      "en": "I’m boiling (hot)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Abre la ventana, que me muero de calor.",
+        "en": "Open the window, I’m boiling."
+      }
+    },
+    {
+      "slug": "a-la-sombra",
+      "es": "a la sombra",
+      "en": "in the shade",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Vamos a sentarnos a la sombra.",
+        "en": "Let’s sit in the shade."
+      }
+    },
+    {
+      "slug": "al-sol",
+      "es": "al sol",
+      "en": "in the sun",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No dejes el agua al sol.",
+        "en": "Don’t leave the water in the sun."
+      }
+    },
+    {
+      "slug": "sudor",
+      "es": "el sudor",
+      "en": "sweat",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo la camiseta llena de sudor.",
+        "en": "My T-shirt is soaked with sweat."
+      }
+    },
+    {
+      "slug": "ponerse-crema",
+      "es": "ponerse crema",
+      "en": "to put on sun cream",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Ponte crema, que el sol quema mucho.",
+        "en": "Put some sun cream on, the sun is really strong."
+      },
+      "gap": "ponte crema"
+    },
+    {
+      "slug": "broncearse",
+      "es": "broncearse",
+      "en": "to tan (in the sun)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "En la playa me bronceo muy rápido.",
+        "en": "At the beach I tan really quickly."
+      },
+      "gap": "me bronceo"
+    },
+    {
+      "slug": "insolacion",
+      "es": "la insolación",
+      "en": "sunstroke",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Bebe agua o vas a coger una insolación.",
+        "en": "Drink water or you’ll get sunstroke."
+      }
+    },
+    {
+      "slug": "derretirse",
+      "es": "derretirse",
+      "en": "to melt (ice cream, snow)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¡Cómete el helado, que se derrite!",
+        "en": "Eat your ice cream, it’s melting!"
+      },
+      "gap": "se derrite"
+    },
+    {
+      "slug": "al-aire-libre",
+      "es": "al aire libre",
+      "en": "outdoors (in the open air)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En verano cenamos al aire libre.",
+        "en": "In summer we have dinner outdoors."
+      }
+    },
+    {
+      "slug": "sofocante",
+      "es": "sofocante",
+      "en": "stifling",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "En agosto, el calor en Sevilla es sofocante.",
+        "en": "In August, the heat in Seville is stifling."
+      }
+    },
+    {
+      "slug": "bronceado",
+      "es": "el bronceado",
+      "en": "suntan",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Qué bronceado tienes. ¿Has estado en la playa?",
+        "en": "What a tan you’ve got. Have you been to the beach?"
+      }
+    },
+    {
+      "slug": "golpe-de-calor",
+      "es": "el golpe de calor",
+      "en": "heatstroke",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con este sol puedes sufrir un golpe de calor.",
+        "en": "With this sun you can get heatstroke."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Qué calor! ¿A cuántos grados estamos?",
+      "en": "So hot! How many degrees is it?",
+      "reply": {
+        "es": "A treinta y ocho grados. ¡Me muero de calor!",
+        "en": "Thirty-eight degrees. I’m boiling!"
+      },
+      "wrong": [
+        {
+          "es": "A las ocho y media. ¡Llego tarde!",
+          "en": "Half past eight. I’m late!"
+        },
+        {
+          "es": "A dos kilómetros. ¡Estamos cerca!",
+          "en": "Two kilometres. We’re close!"
+        }
+      ]
+    },
+    {
+      "es": "Yo también. Este calor es sofocante. ¿Paramos un rato?",
+      "en": "Me too. This heat is stifling. Shall we stop for a bit?",
+      "reply": {
+        "es": "Sí, pero a la sombra, por favor.",
+        "en": "Yes, but in the shade, please."
+      },
+      "wrong": [
+        {
+          "es": "Sí, pero con leche, por favor.",
+          "en": "Yes, but with milk, please."
+        },
+        {
+          "es": "Sí, pero el lunes, por favor.",
+          "en": "Yes, but on Monday, please."
+        }
+      ]
+    },
+    {
+      "es": "Tienes la cara muy roja. Ponte crema.",
+      "en": "Your face is very red. Put some sun cream on.",
+      "reply": {
+        "es": "Vale… ¿Me dejas la tuya?",
+        "en": "OK… Can I borrow yours?"
+      },
+      "wrong": [
+        {
+          "es": "Vale… ¿Me dejas tu cargador?",
+          "en": "OK… Can I borrow your charger?"
+        },
+        {
+          "es": "Vale… ¿Me dejas tu bolígrafo?",
+          "en": "OK… Can I borrow your pen?"
+        }
+      ]
+    },
+    {
+      "es": "Toma. Y bebe agua, que con este sol es peligroso.",
+      "en": "Here. And drink water, this sun is dangerous.",
+      "reply": {
+        "es": "Tienes razón. No quiero una insolación.",
+        "en": "You’re right. I don’t want sunstroke."
+      },
+      "wrong": [
+        {
+          "es": "Tienes razón. No quiero más postre.",
+          "en": "You’re right. I don’t want more dessert."
+        },
+        {
+          "es": "Tienes razón. No quiero ir al cine.",
+          "en": "You’re right. I don’t want to go to the cinema."
+        }
+      ]
+    }
+  ]
+}

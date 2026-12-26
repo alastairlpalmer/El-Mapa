@@ -1,0 +1,198 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v87-la-carta-del-bar",
+  "title": {
+    "es": "La carta del bar",
+    "en": "The bar menu"
+  },
+  "place": "pamplona",
+  "speaker": "iker",
+  "after": "z2.q2-flechas",
+  "words": [
+    {
+      "slug": "plato-del-dia",
+      "es": "el plato del día",
+      "en": "dish of the day",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El plato del día es pollo asado.",
+        "en": "The dish of the day is roast chicken."
+      }
+    },
+    {
+      "slug": "sandwich-mixto",
+      "es": "el sándwich mixto",
+      "en": "ham and cheese toastie",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Para mí, un sándwich mixto y un café.",
+        "en": "For me, a ham and cheese toastie and a coffee."
+      }
+    },
+    {
+      "slug": "ensalada-mixta",
+      "es": "la ensalada mixta",
+      "en": "mixed salad",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "De primero, una ensalada mixta para compartir.",
+        "en": "For starters, a mixed salad to share."
+      }
+    },
+    {
+      "slug": "salmorejo",
+      "es": "el salmorejo",
+      "en": "salmorejo (cold tomato soup)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "Thicker than gazpacho, from Córdoba.",
+      "example": {
+        "es": "En verano siempre pido salmorejo.",
+        "en": "In summer I always order salmorejo."
+      }
+    },
+    {
+      "slug": "espaguetis",
+      "es": "los espaguetis",
+      "en": "spaghetti",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los niños quieren espaguetis con tomate.",
+        "en": "The kids want spaghetti with tomato."
+      }
+    },
+    {
+      "slug": "perrito-caliente",
+      "es": "el perrito caliente",
+      "en": "hot dog",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En el partido me comí un perrito caliente.",
+        "en": "At the match I had a hot dog."
+      }
+    },
+    {
+      "slug": "mostaza",
+      "es": "la mostaza",
+      "en": "mustard",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Le pones mostaza a la hamburguesa?",
+        "en": "Do you put mustard on your burger?"
+      }
+    },
+    {
+      "slug": "arroz-con-leche",
+      "es": "el arroz con leche",
+      "en": "rice pudding",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El arroz con leche de mi abuela es el mejor.",
+        "en": "My grandma’s rice pudding is the best."
+      }
+    },
+    {
+      "slug": "comida-casera",
+      "es": "la comida casera",
+      "en": "home cooking",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este bar tiene comida casera y barata.",
+        "en": "This bar has cheap home cooking."
+      }
+    },
+    {
+      "slug": "cucharilla",
+      "es": "la cucharilla",
+      "en": "teaspoon",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Me trae una cucharilla para el café?",
+        "en": "Could you bring me a teaspoon for the coffee?"
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Tengo un hambre… Mira la carta. ¿Qué es el plato del día?",
+      "en": "I’m starving… Look at the menu. What’s the dish of the day?",
+      "reply": {
+        "es": "Pone lentejas con chorizo. Es comida casera.",
+        "en": "It says lentils with chorizo. It’s home cooking."
+      },
+      "wrong": [
+        {
+          "es": "Pone que abren los lunes por la tarde.",
+          "en": "It says they open on Monday afternoons."
+        },
+        {
+          "es": "Pone que el tren sale con retraso.",
+          "en": "It says the train is running late."
+        }
+      ]
+    },
+    {
+      "es": "Uf, con este calor no. Yo quiero algo frío.",
+      "en": "Ugh, not in this heat. I want something cold.",
+      "reply": {
+        "es": "Pues pide un salmorejo.",
+        "en": "Then order a salmorejo."
+      },
+      "wrong": [
+        {
+          "es": "Pues ponte el abrigo.",
+          "en": "Then put your coat on."
+        },
+        {
+          "es": "Pues llama al médico.",
+          "en": "Then call the doctor."
+        }
+      ]
+    },
+    {
+      "es": "Buena idea. ¿Y algo para picar?",
+      "en": "Good idea. And something to nibble?",
+      "reply": {
+        "es": "Sí, una ensalada mixta para los dos.",
+        "en": "Yes, a mixed salad for the two of us."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mañana tengo una reunión.",
+          "en": "Yes, I’ve got a meeting tomorrow."
+        },
+        {
+          "es": "Sí, me lo dijo mi hermano.",
+          "en": "Yes, my brother told me."
+        }
+      ]
+    },
+    {
+      "es": "¿Y de postre? Yo no puedo más.",
+      "en": "And for dessert? I can’t eat any more.",
+      "reply": {
+        "es": "Yo sí. Quiero arroz con leche.",
+        "en": "I can. I want rice pudding."
+      },
+      "wrong": [
+        {
+          "es": "Yo sí. Quiero un billete de ida.",
+          "en": "I can. I want a single ticket."
+        },
+        {
+          "es": "Yo sí. Quiero una talla más.",
+          "en": "I can. I want a size up."
+        }
+      ]
+    }
+  ]
+}

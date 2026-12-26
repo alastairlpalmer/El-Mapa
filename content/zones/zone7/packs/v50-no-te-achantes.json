@@ -1,0 +1,227 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v50-no-te-achantes",
+  "title": {
+    "es": "No te achantes",
+    "en": "Do not back down"
+  },
+  "place": "torre",
+  "speaker": "anselmo",
+  "after": "z7.q4-torre",
+  "words": [
+    {
+      "slug": "amilanarse",
+      "es": "amilanarse",
+      "en": "to lose your nerve",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No se amilanó ante los gritos del público.",
+        "en": "He didn't lose his nerve when the crowd shouted."
+      },
+      "gap": "amilanó"
+    },
+    {
+      "slug": "achantarse",
+      "es": "achantarse",
+      "en": "to back down (cower)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No se achante, defienda lo que piensa.",
+        "en": "Don't back down, stand up for what you think."
+      },
+      "gap": "achante"
+    },
+    {
+      "slug": "crecerse",
+      "es": "crecerse",
+      "en": "to rise to the occasion",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Ante las dificultades, mi madre se crece.",
+        "en": "When things get hard, my mother rises to the occasion."
+      },
+      "gap": "crece"
+    },
+    {
+      "slug": "arrugarse",
+      "es": "arrugarse",
+      "en": "to lose your bottle",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Iba a decírselo al jefe, pero me arrugué.",
+        "en": "I was going to tell the boss, but I lost my bottle."
+      },
+      "gap": "arrugué"
+    },
+    {
+      "slug": "acobardarse",
+      "es": "acobardarse",
+      "en": "to lose courage",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se acobardó en el último momento.",
+        "en": "He lost courage at the last moment."
+      },
+      "gap": "acobardó"
+    },
+    {
+      "slug": "envalentonarse",
+      "es": "envalentonarse",
+      "en": "to get bold (cocky)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Con dos copas, se envalentona y canta.",
+        "en": "After two drinks he gets bold and sings."
+      },
+      "gap": "envalentona"
+    },
+    {
+      "slug": "sobreponerse",
+      "es": "sobreponerse",
+      "en": "to pull through (overcome)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se sobrepuso a la muerte de su mujer con mucha entereza.",
+        "en": "He pulled through his wife's death with great strength."
+      },
+      "gap": "sobrepuso"
+    },
+    {
+      "slug": "desmoronarse",
+      "es": "desmoronarse",
+      "en": "to fall apart",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Cuando perdió el trabajo, se desmoronó.",
+        "en": "When he lost his job, he fell apart."
+      },
+      "gap": "desmoronó"
+    },
+    {
+      "slug": "rehacerse",
+      "es": "rehacerse",
+      "en": "to recover (rebuild yourself)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Le costó años rehacerse después del divorcio.",
+        "en": "It took her years to recover after the divorce."
+      }
+    },
+    {
+      "slug": "echarse-atras",
+      "es": "echarse atrás",
+      "en": "to back out",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Firmamos el contrato y ahora quiere echarse atrás.",
+        "en": "We signed the contract and now he wants to back out."
+      }
+    },
+    {
+      "slug": "pusilanime",
+      "es": "pusilánime",
+      "en": "faint-hearted",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Es demasiado pusilánime para ser jefe.",
+        "en": "He is too faint-hearted to be a boss."
+      }
+    },
+    {
+      "slug": "echarle-valor",
+      "es": "echarle valor",
+      "en": "to pluck up courage",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Échale valor y pídele una cita.",
+        "en": "Pluck up courage and ask her out."
+      },
+      "gap": "échale valor"
+    },
+    {
+      "slug": "sacar-fuerzas-de-flaqueza",
+      "es": "sacar fuerzas de flaqueza",
+      "en": "to find strength from somewhere",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Sacó fuerzas de flaqueza y terminó la carrera.",
+        "en": "He found strength from somewhere and finished the race."
+      },
+      "gap": "sacó fuerzas de flaqueza"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Mañana me toca hablar contra la nueva ley. Y Argüelles habla muy bien.",
+      "en": "Tomorrow I have to speak against the new law. And Argüelles speaks very well.",
+      "reply": {
+        "es": "No se achante, don Anselmo. Usted también sabe hablar.",
+        "en": "Don't back down, Don Anselmo. You know how to speak too."
+      },
+      "wrong": [
+        {
+          "es": "No se duche, don Anselmo. El agua está muy fría.",
+          "en": "Don't shower, Don Anselmo. The water is very cold."
+        },
+        {
+          "es": "No se siente, don Anselmo. La silla está rota.",
+          "en": "Don't sit down, Don Anselmo. The chair is broken."
+        }
+      ]
+    },
+    {
+      "es": "Ya, pero la última vez me arrugué delante de todos.",
+      "en": "Yes, but last time I chickened out in front of everyone.",
+      "reply": {
+        "es": "Eso ya pasó. Usted siempre se crece en los debates.",
+        "en": "That is over. You always rise to the occasion in debates."
+      },
+      "wrong": [
+        {
+          "es": "Eso ya pasó. Usted siempre se cansa en las cuestas.",
+          "en": "That is over. You always get tired on hills."
+        },
+        {
+          "es": "Eso ya pasó. Usted siempre se duerme en el sofá.",
+          "en": "That is over. You always fall asleep on the sofa."
+        }
+      ]
+    },
+    {
+      "es": "¿Y si me abuchean? No soy tan joven como antes.",
+      "en": "And if they boo me? I'm not as young as I was.",
+      "reply": {
+        "es": "Usted no es pusilánime. No va a echarse atrás ahora.",
+        "en": "You're not faint-hearted. You won't back out now."
+      },
+      "wrong": [
+        {
+          "es": "Usted no es de Cádiz. No va a bañarse ahora.",
+          "en": "You're not from Cádiz. You won't go swimming now."
+        },
+        {
+          "es": "Usted no es médico. No va a operar ahora.",
+          "en": "You're not a doctor. You won't operate now."
+        }
+      ]
+    },
+    {
+      "es": "Tiene razón. Lo haré, aunque tiemble.",
+      "en": "You are right. I will do it, even if I tremble.",
+      "reply": {
+        "es": "Eso es. Y pase lo que pase, sabrá rehacerse.",
+        "en": "That's it. And whatever happens, you'll know how to recover."
+      },
+      "wrong": [
+        {
+          "es": "Eso es. Y pase lo que pase, sabrá cocinarlo.",
+          "en": "That's it. And whatever happens, you'll know how to cook it."
+        },
+        {
+          "es": "Eso es. Y pase lo que pase, sabrá pintarlo.",
+          "en": "That's it. And whatever happens, you'll know how to paint it."
+        }
+      ]
+    }
+  ]
+}

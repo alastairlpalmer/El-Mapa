@@ -1,0 +1,187 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v72-llevarse-bien-o-mal",
+  "title": {
+    "es": "Llevarse bien o mal",
+    "en": "Getting on (or not)"
+  },
+  "place": "palacio",
+  "speaker": "princesa",
+  "after": "z5.q6-tinta",
+  "words": [
+    {
+      "slug": "ponerse-pesado",
+      "es": "ponerse pesado",
+      "en": "to go on and on (be tiresome)",
+      "partOfSpeech": "chunk",
+      "note": "A woman: ponerse pesada.",
+      "example": {
+        "es": "No te pongas pesado, que ya te he dicho que no.",
+        "en": "Don't go on and on, I've already said no."
+      },
+      "gap": "pongas pesado"
+    },
+    {
+      "slug": "llevarse-como-el-perro-y-el-gato",
+      "es": "llevarse como el perro y el gato",
+      "en": "to fight like cat and dog",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi hermano y yo nos llevamos como el perro y el gato.",
+        "en": "My brother and I fight like cat and dog."
+      },
+      "gap": "llevamos como el perro y el gato"
+    },
+    {
+      "slug": "caer-simpatico",
+      "es": "caer simpático",
+      "en": "to strike someone as nice",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tu amiga me cae muy simpática.",
+        "en": "I think your friend is really nice."
+      },
+      "gap": "cae muy simpática"
+    },
+    {
+      "slug": "congeniar",
+      "es": "congeniar",
+      "en": "to click (get on well)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Congeniamos desde el primer día.",
+        "en": "We hit it off from day one."
+      },
+      "gap": "Congeniamos"
+    },
+    {
+      "slug": "retomar-el-contacto",
+      "es": "retomar el contacto",
+      "en": "to get back in touch",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Después de diez años, hemos retomado el contacto.",
+        "en": "After ten years, we've got back in touch."
+      },
+      "gap": "retomado el contacto"
+    },
+    {
+      "slug": "hacer-el-vacio",
+      "es": "hacer el vacío",
+      "en": "to give the cold shoulder",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En el trabajo le hacen el vacío.",
+        "en": "At work they give him the cold shoulder."
+      },
+      "gap": "hacen el vacío"
+    },
+    {
+      "slug": "echar-una-bronca",
+      "es": "echar una bronca",
+      "en": "to tell someone off",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi madre me echó una bronca por llegar tarde.",
+        "en": "My mum told me off for being late."
+      },
+      "gap": "echó una bronca"
+    },
+    {
+      "slug": "tragarse-el-orgullo",
+      "es": "tragarse el orgullo",
+      "en": "to swallow your pride",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Trágate el orgullo y pídele perdón.",
+        "en": "Swallow your pride and say sorry to her."
+      },
+      "gap": "Trágate el orgullo"
+    },
+    {
+      "slug": "meter-las-narices",
+      "es": "meter las narices",
+      "en": "to stick your nose in",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No metas las narices en mis cosas.",
+        "en": "Don't stick your nose into my business."
+      },
+      "gap": "metas las narices"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Mi hermana y yo nos llevamos como el perro y el gato.",
+      "en": "My sister and I fight like cat and dog.",
+      "reply": {
+        "es": "¿Por qué? A mí me cae muy simpática.",
+        "en": "Why? I think she's really nice."
+      },
+      "wrong": [
+        {
+          "es": "¿Por qué? A mí me queda muy grande.",
+          "en": "Why? It's too big for me."
+        },
+        {
+          "es": "¿Por qué? A mí me sabe muy dulce.",
+          "en": "Why? It tastes very sweet to me."
+        }
+      ]
+    },
+    {
+      "es": "Porque le encanta meter las narices en mis cartas.",
+      "en": "Because she loves sticking her nose into my letters.",
+      "reply": {
+        "es": "¡Qué pesada! ¿Y no le dices nada?",
+        "en": "How annoying! And don't you say anything to her?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué rico! ¿Y lleva mucha nata?",
+          "en": "How tasty! Has it got lots of cream?"
+        },
+        {
+          "es": "¡Qué lejos! ¿Y vas en tren?",
+          "en": "How far! Are you going by train?"
+        }
+      ]
+    },
+    {
+      "es": "Ayer le grité y ahora no me habla.",
+      "en": "Yesterday I shouted at her and now she won't speak to me.",
+      "reply": {
+        "es": "Pues trágate el orgullo y habla con ella.",
+        "en": "Then swallow your pride and talk to her."
+      },
+      "wrong": [
+        {
+          "es": "Pues cómprate un perro y sal a pasear.",
+          "en": "Then get yourself a dog and go for a walk."
+        },
+        {
+          "es": "Pues apúntate a yoga y relájate.",
+          "en": "Then sign up for yoga and relax."
+        }
+      ]
+    },
+    {
+      "es": "Tienes razón. De pequeñas nos llevábamos muy bien.",
+      "en": "You're right. As little girls we got on really well.",
+      "reply": {
+        "es": "Seguro que volvéis a congeniar.",
+        "en": "I'm sure you'll hit it off again."
+      },
+      "wrong": [
+        {
+          "es": "Seguro que volvéis a cenar.",
+          "en": "I'm sure you'll have dinner again."
+        },
+        {
+          "es": "Seguro que volvéis a nadar.",
+          "en": "I'm sure you'll go swimming again."
+        }
+      ]
+    }
+  ]
+}

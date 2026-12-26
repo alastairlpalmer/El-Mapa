@@ -1,0 +1,242 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v83-navidad",
+  "title": {
+    "es": "Navidades en Toledo",
+    "en": "Christmas in Toledo"
+  },
+  "place": "juderia",
+  "speaker": "sara",
+  "after": "z3.q4-recuerdo",
+  "words": [
+    {
+      "slug": "la-loteria",
+      "es": "la lotería",
+      "en": "lottery",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este año nos ha tocado la lotería… ¡veinte euros!",
+        "en": "This year we won the lottery… twenty euros!"
+      }
+    },
+    {
+      "slug": "las-campanadas",
+      "es": "las campanadas",
+      "en": "the midnight chimes (New Year)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Nos comemos las uvas con las campanadas.",
+        "en": "We eat the grapes with the midnight chimes."
+      }
+    },
+    {
+      "slug": "la-cabalgata",
+      "es": "la cabalgata",
+      "en": "Three Kings parade",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los niños esperan los caramelos de la cabalgata.",
+        "en": "The kids wait for sweets at the Three Kings parade."
+      }
+    },
+    {
+      "slug": "el-carbon",
+      "es": "el carbón",
+      "en": "coal (for naughty children)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Si te portas mal, los Reyes te traen carbón.",
+        "en": "If you’re naughty, the Three Kings bring you coal."
+      }
+    },
+    {
+      "slug": "felices-fiestas",
+      "es": "felices fiestas",
+      "en": "happy holidays",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Felices fiestas a todos!",
+        "en": "Happy holidays, everyone!"
+      }
+    },
+    {
+      "slug": "el-polvoron",
+      "es": "el polvorón",
+      "en": "polvorón (crumbly Christmas sweet)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No puedo hablar, tengo la boca llena de polvorón.",
+        "en": "I can’t talk, my mouth is full of polvorón."
+      }
+    },
+    {
+      "slug": "el-mazapan",
+      "es": "el mazapán",
+      "en": "marzipan",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El mazapán de Toledo es el más famoso.",
+        "en": "Toledo marzipan is the most famous."
+      }
+    },
+    {
+      "slug": "el-marisco",
+      "es": "el marisco",
+      "en": "seafood",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En Nochebuena cenamos marisco.",
+        "en": "On Christmas Eve we have seafood for dinner."
+      }
+    },
+    {
+      "slug": "el-proposito",
+      "es": "el propósito",
+      "en": "New Year’s resolution",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi propósito para este año es hacer deporte.",
+        "en": "My resolution for this year is to do sport."
+      }
+    },
+    {
+      "slug": "el-villancico",
+      "es": "el villancico",
+      "en": "Christmas carol",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los niños cantan villancicos por las calles.",
+        "en": "The kids sing carols in the streets."
+      },
+      "gap": "villancicos"
+    },
+    {
+      "slug": "el-cava",
+      "es": "el cava",
+      "en": "cava (sparkling wine)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Brindamos con cava a medianoche.",
+        "en": "We toast with cava at midnight."
+      }
+    },
+    {
+      "slug": "la-felicitacion",
+      "es": "la felicitación",
+      "en": "greetings card",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Todavía mando felicitaciones de Navidad por correo.",
+        "en": "I still send Christmas cards by post."
+      },
+      "gap": "felicitaciones"
+    },
+    {
+      "slug": "el-confeti",
+      "es": "el confeti",
+      "en": "confetti",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El suelo quedó lleno de confeti.",
+        "en": "The floor was covered in confetti."
+      }
+    },
+    {
+      "slug": "decorar",
+      "es": "decorar",
+      "en": "to decorate",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mañana decoramos el árbol todos juntos.",
+        "en": "Tomorrow we’re all decorating the tree together."
+      },
+      "gap": "decoramos"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Felices fiestas! ¿Has probado ya el mazapán de Toledo?",
+      "en": "Happy holidays! Have you tried Toledo marzipan yet?",
+      "reply": {
+        "es": "Todavía no. ¿Es muy dulce?",
+        "en": "Not yet. Is it very sweet?"
+      },
+      "wrong": [
+        {
+          "es": "Todavía no. ¿Es muy caro el tren?",
+          "en": "Not yet. Is the train very expensive?"
+        },
+        {
+          "es": "Todavía no. ¿Es muy lejos el río?",
+          "en": "Not yet. Is the river very far?"
+        }
+      ]
+    },
+    {
+      "es": "Muy dulce, pero riquísimo. En casa también hay polvorón.",
+      "en": "Very sweet, but delicious. At home there are polvorones too.",
+      "reply": {
+        "es": "¡Qué bien! ¿Y en Nochebuena qué cenáis?",
+        "en": "Great! And what do you have on Christmas Eve?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué bien! ¿Y en verano dónde vais?",
+          "en": "Great! And where do you go in summer?"
+        },
+        {
+          "es": "¡Qué bien! ¿Y el lunes a qué hora abrís?",
+          "en": "Great! And what time do you open on Monday?"
+        }
+      ]
+    },
+    {
+      "es": "Marisco y cordero. Y en Nochevieja, las uvas con las campanadas.",
+      "en": "Seafood and lamb. And on New Year’s Eve, the grapes with the chimes.",
+      "reply": {
+        "es": "¿Y después brindáis con cava?",
+        "en": "And afterwards do you toast with cava?"
+      },
+      "wrong": [
+        {
+          "es": "¿Y después vais a la playa?",
+          "en": "And afterwards do you go to the beach?"
+        },
+        {
+          "es": "¿Y después pagáis con tarjeta?",
+          "en": "And afterwards do you pay by card?"
+        }
+      ]
+    },
+    {
+      "es": "Claro. ¿Y tú, qué quieres hacer en el año nuevo?",
+      "en": "Of course. And you, what do you want to do in the new year?",
+      "reply": {
+        "es": "Mi propósito es hablar español sin miedo.",
+        "en": "My resolution is to speak Spanish without fear."
+      },
+      "wrong": [
+        {
+          "es": "Mi bici es de color rojo y azul.",
+          "en": "My bike is red and blue."
+        },
+        {
+          "es": "Mi hermano vive en un piso pequeño.",
+          "en": "My brother lives in a small flat."
+        }
+      ]
+    }
+  ]
+}

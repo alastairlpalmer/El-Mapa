@@ -1,0 +1,220 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v88-los-cacharros",
+  "title": {
+    "es": "Los cacharros",
+    "en": "Pots and pans"
+  },
+  "place": "roncesvalles",
+  "speaker": "maite",
+  "after": "z2.q2-flechas",
+  "words": [
+    {
+      "slug": "plato-hondo",
+      "es": "el plato hondo",
+      "en": "soup plate (deep)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Para la sopa, saca los platos hondos.",
+        "en": "For the soup, get out the deep plates."
+      },
+      "gap": "platos hondos"
+    },
+    {
+      "slug": "plato-llano",
+      "es": "el plato llano",
+      "en": "dinner plate (flat)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pon un plato llano para la carne.",
+        "en": "Put out a flat plate for the meat."
+      }
+    },
+    {
+      "slug": "bandeja",
+      "es": "la bandeja",
+      "en": "tray",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lleva los vasos en la bandeja.",
+        "en": "Carry the glasses on the tray."
+      }
+    },
+    {
+      "slug": "sacacorchos",
+      "es": "el sacacorchos",
+      "en": "corkscrew",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Dónde está el sacacorchos? No puedo abrir el vino.",
+        "en": "Where’s the corkscrew? I can’t open the wine."
+      }
+    },
+    {
+      "slug": "tostadora",
+      "es": "la tostadora",
+      "en": "toaster",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La tostadora quema el pan.",
+        "en": "The toaster burns the bread."
+      }
+    },
+    {
+      "slug": "papel-de-cocina",
+      "es": "el papel de cocina",
+      "en": "kitchen roll",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Se ha caído el aceite. Pásame el papel de cocina.",
+        "en": "The oil’s spilled. Pass me the kitchen roll."
+      }
+    },
+    {
+      "slug": "fiambrera",
+      "es": "la fiambrera",
+      "en": "lunch box",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "Also: el táper.",
+      "example": {
+        "es": "Me llevo la comida al trabajo en una fiambrera.",
+        "en": "I take my lunch to work in a lunch box."
+      }
+    },
+    {
+      "slug": "estropajo",
+      "es": "el estropajo",
+      "en": "scourer",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esta sartén solo se limpia con estropajo.",
+        "en": "This frying pan only gets clean with a scourer."
+      }
+    },
+    {
+      "slug": "enfriar",
+      "es": "enfriar",
+      "en": "to cool (down)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Deja enfriar la tarta antes de cortarla.",
+        "en": "Let the cake cool before you cut it."
+      }
+    },
+    {
+      "slug": "cuenco",
+      "es": "el cuenco",
+      "en": "bowl (earthenware)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pon los cereales en un cuenco.",
+        "en": "Put the cereal in a bowl."
+      }
+    },
+    {
+      "slug": "delantal",
+      "es": "el delantal",
+      "en": "apron",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ponte el delantal, que te manchas.",
+        "en": "Put your apron on, or you’ll get dirty."
+      }
+    },
+    {
+      "slug": "cuchara-de-palo",
+      "es": "la cuchara de palo",
+      "en": "wooden spoon",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Remueve la salsa con la cuchara de palo.",
+        "en": "Stir the sauce with the wooden spoon."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "La cena está casi lista. ¿Me ayudas a poner la mesa?",
+      "en": "Dinner’s nearly ready. Will you help me lay the table?",
+      "reply": {
+        "es": "Claro. ¿Platos hondos o llanos?",
+        "en": "Sure. Deep plates or flat ones?"
+      },
+      "wrong": [
+        {
+          "es": "Claro. ¿A qué hora sale el tren?",
+          "en": "Sure. What time does the train leave?"
+        },
+        {
+          "es": "Claro. ¿Dónde está la farmacia?",
+          "en": "Sure. Where’s the chemist’s?"
+        }
+      ]
+    },
+    {
+      "es": "Hondos, que hay sopa. Y lleva el pan en la bandeja.",
+      "en": "Deep ones, there’s soup. And take the bread on the tray.",
+      "reply": {
+        "es": "Vale. ¿Y abro el vino? ¿Dónde está el sacacorchos?",
+        "en": "OK. Shall I open the wine? Where’s the corkscrew?"
+      },
+      "wrong": [
+        {
+          "es": "Vale. ¿Y tú de dónde eres?",
+          "en": "OK. And where are you from?"
+        },
+        {
+          "es": "Vale. ¿Y cuándo es tu cumpleaños?",
+          "en": "OK. And when is your birthday?"
+        }
+      ]
+    },
+    {
+      "es": "En el cajón de la derecha. ¡Cuidado, la sopa quema!",
+      "en": "In the right-hand drawer. Careful, the soup is boiling hot!",
+      "reply": {
+        "es": "Tranquila, la dejamos enfriar un poco.",
+        "en": "Don’t worry, we’ll let it cool down a bit."
+      },
+      "wrong": [
+        {
+          "es": "Tranquila, mañana me corto el pelo.",
+          "en": "Don’t worry, I’m getting my hair cut tomorrow."
+        },
+        {
+          "es": "Tranquila, el museo abre a las diez.",
+          "en": "Don’t worry, the museum opens at ten."
+        }
+      ]
+    },
+    {
+      "es": "Después de cenar, ¿quién friega? La sartén está muy sucia.",
+      "en": "After dinner, who’s washing up? The frying pan is really dirty.",
+      "reply": {
+        "es": "Yo friego. Pásame el estropajo.",
+        "en": "I’ll wash up. Pass me the scourer."
+      },
+      "wrong": [
+        {
+          "es": "Yo me voy. Pásame la chaqueta.",
+          "en": "I’m off. Pass me my jacket."
+        },
+        {
+          "es": "Yo no. Pásame el mando.",
+          "en": "Not me. Pass me the remote."
+        }
+      ]
+    }
+  ]
+}

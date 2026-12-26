@@ -1,0 +1,217 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v48-tarde-o-temprano",
+  "title": {
+    "es": "Tarde o temprano",
+    "en": "Sooner or later"
+  },
+  "place": "emisora",
+  "speaker": "marta",
+  "after": "z6.q1-radio",
+  "words": [
+    {
+      "slug": "tarde-o-temprano",
+      "es": "tarde o temprano",
+      "en": "sooner or later",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tarde o temprano se va a enterar de todo.",
+        "en": "Sooner or later he is going to find out everything."
+      }
+    },
+    {
+      "slug": "hoy-por-hoy",
+      "es": "hoy por hoy",
+      "en": "at the present time",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hoy por hoy, no pienso cambiar de trabajo.",
+        "en": "At the present time, I'm not thinking of changing jobs."
+      }
+    },
+    {
+      "slug": "en-su-dia",
+      "es": "en su día",
+      "en": "back then (at the time)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En su día ya te dije que era mala idea.",
+        "en": "Back then I already told you it was a bad idea."
+      }
+    },
+    {
+      "slug": "por-aquel-entonces",
+      "es": "por aquel entonces",
+      "en": "in those days",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Por aquel entonces vivíamos en un piso diminuto.",
+        "en": "In those days we lived in a tiny flat."
+      }
+    },
+    {
+      "slug": "a-corto-plazo",
+      "es": "a corto plazo",
+      "en": "in the short term",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A corto plazo, no veo ninguna solución.",
+        "en": "In the short term, I don't see any solution."
+      }
+    },
+    {
+      "slug": "a-medio-plazo",
+      "es": "a medio plazo",
+      "en": "in the medium term",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Queremos comprar una casa a medio plazo.",
+        "en": "We want to buy a house in the medium term."
+      }
+    },
+    {
+      "slug": "a-largo-plazo",
+      "es": "a largo plazo",
+      "en": "in the long term",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Es una inversión pensada a largo plazo.",
+        "en": "It is an investment planned for the long term."
+      }
+    },
+    {
+      "slug": "de-un-tiempo-a-esta-parte",
+      "es": "de un tiempo a esta parte",
+      "en": "for some time now",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "De un tiempo a esta parte, duermo fatal.",
+        "en": "For some time now, I've been sleeping terribly."
+      }
+    },
+    {
+      "slug": "hace-nada",
+      "es": "hace nada",
+      "en": "just a moment ago",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hace nada estaba aquí, no puede estar lejos.",
+        "en": "He was here just a moment ago, he can't be far."
+      }
+    },
+    {
+      "slug": "en-un-plis",
+      "es": "en un plis",
+      "en": "in two shakes",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Espérame, me ducho en un plis.",
+        "en": "Wait for me, I'll have a shower in a jiffy."
+      }
+    },
+    {
+      "slug": "en-nada",
+      "es": "en nada",
+      "en": "in no time",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Con el AVE llegas a Sevilla en nada.",
+        "en": "On the high-speed train you get to Seville in no time."
+      }
+    },
+    {
+      "slug": "a-dia-de-hoy",
+      "es": "a día de hoy",
+      "en": "as of today",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A día de hoy, todavía no sabemos nada.",
+        "en": "As of today, we still know nothing."
+      }
+    },
+    {
+      "slug": "con-el-tiempo",
+      "es": "con el tiempo",
+      "en": "with time",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Con el tiempo, te acostumbrarás a vivir aquí.",
+        "en": "With time, you will get used to living here."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Llevo en esta emisora veinte años. ¡Cómo pasa el tiempo!",
+      "en": "I've been at this station for twenty years. How time flies!",
+      "reply": {
+        "es": "¿Y cómo era la radio por aquel entonces?",
+        "en": "And what was radio like in those days?"
+      },
+      "wrong": [
+        {
+          "es": "¿Y cuánto cuesta el billete de vuelta?",
+          "en": "And how much does the return ticket cost?"
+        },
+        {
+          "es": "¿Y dónde has comprado esos zapatos?",
+          "en": "And where did you buy those shoes?"
+        }
+      ]
+    },
+    {
+      "es": "Muy distinta. En su día no había ni internet en la redacción.",
+      "en": "Very different. Back then there wasn't even internet in the newsroom.",
+      "reply": {
+        "es": "¡Qué fuerte! Y hoy por hoy, todo va por el móvil.",
+        "en": "Wow! And at the present time, everything goes through the phone."
+      },
+      "wrong": [
+        {
+          "es": "¡Qué rico! Y además lleva mucho chocolate.",
+          "en": "Delicious! And it's got lots of chocolate too."
+        },
+        {
+          "es": "¡Qué pena! Y encima ha perdido el partido.",
+          "en": "What a shame! And on top of that he lost the match."
+        }
+      ]
+    },
+    {
+      "es": "¿Tú crees que la radio va a desaparecer?",
+      "en": "Do you think radio is going to disappear?",
+      "reply": {
+        "es": "A corto plazo no, pero a largo plazo, no sé.",
+        "en": "Not in the short term, but in the long term, I don't know."
+      },
+      "wrong": [
+        {
+          "es": "A las cinco no, pero a las seis, seguro.",
+          "en": "Not at five, but at six, for sure."
+        },
+        {
+          "es": "En verano no, pero en invierno llueve mucho.",
+          "en": "Not in summer, but in winter it rains a lot."
+        }
+      ]
+    },
+    {
+      "es": "Bueno, vamos a grabar. ¿Estás listo para empezar?",
+      "en": "Well, let's record. Are you ready to start?",
+      "reply": {
+        "es": "Sí, dame un minuto. Vuelvo en un plis.",
+        "en": "Yes, give me a minute. I'll be back in a jiffy."
+      },
+      "wrong": [
+        {
+          "es": "Sí, dame la sal. La sopa está sosa.",
+          "en": "Yes, pass me the salt. The soup is bland."
+        },
+        {
+          "es": "Sí, mi abuela tiene noventa años.",
+          "en": "Yes, my grandmother is ninety."
+        }
+      ]
+    }
+  ]
+}

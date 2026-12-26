@@ -1,0 +1,209 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v97-es-increible",
+  "title": {
+    "es": "¡Es increíble!",
+    "en": "It’s amazing!"
+  },
+  "place": "galeria",
+  "speaker": "ines",
+  "after": "z2.q4-pie",
+  "words": [
+    {
+      "slug": "impresionante",
+      "es": "impresionante",
+      "en": "impressive",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "La catedral por dentro es impresionante.",
+        "en": "The cathedral is impressive inside."
+      }
+    },
+    {
+      "slug": "terrible",
+      "es": "terrible",
+      "en": "terrible",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "El viaje en autobús fue terrible.",
+        "en": "The bus trip was terrible."
+      }
+    },
+    {
+      "slug": "agradable",
+      "es": "agradable",
+      "en": "pleasant",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Es una tarde muy agradable para pasear.",
+        "en": "It’s a very pleasant evening for a walk."
+      }
+    },
+    {
+      "slug": "desagradable",
+      "es": "desagradable",
+      "en": "unpleasant",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "El hombre de la taquilla fue muy desagradable.",
+        "en": "The man at the ticket office was very unpleasant."
+      }
+    },
+    {
+      "slug": "ideal",
+      "es": "ideal",
+      "en": "perfect (ideal)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Este sitio es ideal para un café.",
+        "en": "This place is ideal for a coffee."
+      }
+    },
+    {
+      "slug": "desconocido",
+      "es": "desconocido",
+      "en": "unknown (little-known)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Es un pintor desconocido, pero muy bueno.",
+        "en": "He’s an unknown painter, but very good."
+      }
+    },
+    {
+      "slug": "principal",
+      "es": "principal",
+      "en": "main",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "La entrada principal está en la plaza.",
+        "en": "The main entrance is on the square."
+      }
+    },
+    {
+      "slug": "complicado",
+      "es": "complicado",
+      "en": "complicated",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Este cuadro es muy complicado de entender.",
+        "en": "This painting is very hard to understand."
+      }
+    },
+    {
+      "slug": "sencillo",
+      "es": "sencillo",
+      "en": "simple (plain)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Me gustan los muebles sencillos.",
+        "en": "I like simple furniture."
+      },
+      "gap": "sencillos"
+    },
+    {
+      "slug": "real",
+      "es": "real",
+      "en": "real (true)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Esta historia es real, pasó en este pueblo.",
+        "en": "This story is real, it happened in this village."
+      }
+    },
+    {
+      "slug": "habitual",
+      "es": "habitual",
+      "en": "usual (regular)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Este es mi bar habitual.",
+        "en": "This is my usual bar."
+      }
+    },
+    {
+      "slug": "privado",
+      "es": "privado",
+      "en": "private",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Esta parte del museo es privada.",
+        "en": "This part of the museum is private."
+      },
+      "gap": "privada"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Ya estamos en la sala principal. ¿Qué te parece?",
+      "en": "Here we are in the main room. What do you think?",
+      "reply": {
+        "es": "¡Es impresionante! ¡Qué grande!",
+        "en": "It’s impressive! It’s so big!"
+      },
+      "wrong": [
+        {
+          "es": "¡Es carísimo! ¡Qué robo!",
+          "en": "It’s really expensive! What a rip-off!"
+        },
+        {
+          "es": "¡Está cerrado! ¡Qué pena!",
+          "en": "It’s closed! What a shame!"
+        }
+      ]
+    },
+    {
+      "es": "Mira este cuadro. Es de un pintor desconocido.",
+      "en": "Look at this painting. It’s by an unknown painter.",
+      "reply": {
+        "es": "Pues es maravilloso. Me encantan los colores.",
+        "en": "Well, it’s wonderful. I love the colours."
+      },
+      "wrong": [
+        {
+          "es": "Pues es mi primo. Vive en Bilbao.",
+          "en": "Well, he’s my cousin. He lives in Bilbao."
+        },
+        {
+          "es": "Pues es tarde. Me voy a casa.",
+          "en": "Well, it’s late. I’m going home."
+        }
+      ]
+    },
+    {
+      "es": "¿Y este otro, el moderno?",
+      "en": "And this other one, the modern one?",
+      "reply": {
+        "es": "Uf, es muy complicado. No lo entiendo.",
+        "en": "Ugh, it’s very complicated. I don’t get it."
+      },
+      "wrong": [
+        {
+          "es": "Uf, es muy salado. No me lo como.",
+          "en": "Ugh, it’s very salty. I won’t eat it."
+        },
+        {
+          "es": "Uf, es muy lejos. No voy andando.",
+          "en": "Ugh, it’s very far. I’m not walking."
+        }
+      ]
+    },
+    {
+      "es": "A mí me gusta. ¿Qué tipo de arte prefieres tú?",
+      "en": "I like it. What kind of art do you prefer?",
+      "reply": {
+        "es": "Prefiero los cuadros sencillos, como el primero.",
+        "en": "I prefer simple paintings, like the first one."
+      },
+      "wrong": [
+        {
+          "es": "Prefiero el tren, porque es más rápido.",
+          "en": "I prefer the train, because it’s quicker."
+        },
+        {
+          "es": "Prefiero el té, porque no duermo bien.",
+          "en": "I prefer tea, because I don’t sleep well."
+        }
+      ]
+    }
+  ]
+}

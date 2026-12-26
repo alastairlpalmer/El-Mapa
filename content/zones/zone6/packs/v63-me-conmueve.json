@@ -1,0 +1,219 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v63-me-conmueve",
+  "title": {
+    "es": "Me conmueve",
+    "en": "It moves me"
+  },
+  "place": "galeria",
+  "speaker": "ines",
+  "after": "z6.boss-directo",
+  "words": [
+    {
+      "slug": "encapricharse",
+      "es": "encapricharse",
+      "en": "to take a fancy to",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi hija se ha encaprichado de un perro enorme.",
+        "en": "My daughter has taken a fancy to a huge dog."
+      },
+      "gap": "encaprichado"
+    },
+    {
+      "slug": "impacientarse",
+      "es": "impacientarse",
+      "en": "to grow impatient",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No te impacientes, ya casi llegamos.",
+        "en": "Don't get impatient, we're nearly there."
+      },
+      "gap": "impacientes"
+    },
+    {
+      "slug": "conmoverse",
+      "es": "conmoverse",
+      "en": "to be deeply moved",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi abuela se conmueve con cualquier película.",
+        "en": "My grandmother is moved by any film."
+      },
+      "gap": "conmueve"
+    },
+    {
+      "slug": "sobrecoger",
+      "es": "sobrecoger",
+      "en": "to overwhelm (with awe)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me sobrecoge ver tanto dolor en un cuadro.",
+        "en": "It overwhelms me to see so much pain in a painting."
+      },
+      "gap": "sobrecoge"
+    },
+    {
+      "slug": "estremecerse",
+      "es": "estremecerse",
+      "en": "to shudder",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me estremezco solo de pensarlo.",
+        "en": "I shudder just thinking about it."
+      },
+      "gap": "estremezco"
+    },
+    {
+      "slug": "indignarse",
+      "es": "indignarse",
+      "en": "to be outraged",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se indigna con cualquier injusticia.",
+        "en": "She is outraged by any injustice."
+      },
+      "gap": "indigna"
+    },
+    {
+      "slug": "resentirse",
+      "es": "resentirse",
+      "en": "to suffer (be weakened)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Con tanto trabajo, mi salud se está resintiendo.",
+        "en": "With so much work, my health is suffering."
+      },
+      "gap": "resintiendo"
+    },
+    {
+      "slug": "desilusionarse",
+      "es": "desilusionarse",
+      "en": "to be disillusioned",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se desilusionó cuando conoció el trabajo por dentro.",
+        "en": "He was disillusioned when he saw the job from the inside."
+      },
+      "gap": "desilusionó"
+    },
+    {
+      "slug": "crispar",
+      "es": "crispar",
+      "en": "to get on (someone) nerves",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me crispa que mastique con la boca abierta.",
+        "en": "It gets on my nerves when he chews with his mouth open."
+      },
+      "gap": "crispa"
+    },
+    {
+      "slug": "exasperar",
+      "es": "exasperar",
+      "en": "to exasperate",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Su lentitud me exaspera.",
+        "en": "His slowness exasperates me."
+      },
+      "gap": "exaspera"
+    },
+    {
+      "slug": "entusiasmarse",
+      "es": "entusiasmarse",
+      "en": "to get excited",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se entusiasma con cualquier proyecto nuevo.",
+        "en": "He gets excited about any new project."
+      },
+      "gap": "entusiasma"
+    },
+    {
+      "slug": "ilusionar",
+      "es": "ilusionar",
+      "en": "to thrill (fill with hope)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me ilusiona mucho este viaje.",
+        "en": "This trip really thrills me."
+      },
+      "gap": "ilusiona"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Este es el último cuadro de la visita. ¿Qué sientes al verlo?",
+      "en": "This is the last painting on the tour. What do you feel when you see it?",
+      "reply": {
+        "es": "Me sobrecoge. Es tan grande y tan oscuro...",
+        "en": "It overwhelms me. It's so big and so dark..."
+      },
+      "wrong": [
+        {
+          "es": "Me apetece. Es tan dulce y tan barato...",
+          "en": "I fancy it. It's so sweet and so cheap..."
+        },
+        {
+          "es": "Me aburre. Es tan corto y tan fácil...",
+          "en": "It bores me. It's so short and so easy..."
+        }
+      ]
+    },
+    {
+      "es": "A mucha gente le pasa. Hay quien se conmueve hasta llorar.",
+      "en": "It happens to many people. Some are moved to tears.",
+      "reply": {
+        "es": "Lo entiendo. Yo me estremezco al ver esas caras.",
+        "en": "I understand. I shudder when I see those faces."
+      },
+      "wrong": [
+        {
+          "es": "Lo entiendo. Yo me ducho antes de desayunar.",
+          "en": "I understand. I shower before breakfast."
+        },
+        {
+          "es": "Lo entiendo. Yo me acuesto muy tarde los sábados.",
+          "en": "I understand. I go to bed very late on Saturdays."
+        }
+      ]
+    },
+    {
+      "es": "¿Y no te indigna que sigan pasando estas cosas hoy?",
+      "en": "And doesn't it outrage you that these things still happen today?",
+      "reply": {
+        "es": "Muchísimo. Me indigna y me crispa a la vez.",
+        "en": "Hugely. It outrages me and gets on my nerves at the same time."
+      },
+      "wrong": [
+        {
+          "es": "Muchísimo. Me gusta y me lo como a la vez.",
+          "en": "Hugely. I like it and I eat it at the same time."
+        },
+        {
+          "es": "Muchísimo. Me baño y me seco a la vez.",
+          "en": "Hugely. I swim and I dry off at the same time."
+        }
+      ]
+    },
+    {
+      "es": "Bueno, ¿te ha gustado la visita? ¿Vuelves otro día?",
+      "en": "Well, did you enjoy the tour? Will you come back another day?",
+      "reply": {
+        "es": "¡Claro! Me entusiasma aprender cosas nuevas.",
+        "en": "Of course! I get excited about learning new things."
+      },
+      "wrong": [
+        {
+          "es": "¡Claro! Me duele la cabeza desde ayer.",
+          "en": "Of course! I've had a headache since yesterday."
+        },
+        {
+          "es": "¡Claro! Me falta un botón en la camisa.",
+          "en": "Of course! My shirt is missing a button."
+        }
+      ]
+    }
+  ]
+}

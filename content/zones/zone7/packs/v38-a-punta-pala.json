@@ -1,0 +1,219 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v38-a-punta-pala",
+  "title": {
+    "es": "A punta pala",
+    "en": "Loads of it"
+  },
+  "place": "cafe",
+  "speaker": "candela",
+  "after": "z7.q2-como-si",
+  "words": [
+    {
+      "slug": "a-punta-pala",
+      "es": "a punta pala",
+      "en": "by the bucketload",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En carnaval hay gente a punta pala.",
+        "en": "At carnival there are people by the bucketload."
+      }
+    },
+    {
+      "slug": "a-patadas",
+      "es": "a patadas",
+      "en": "galore (loads)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hay bares a patadas en esta calle.",
+        "en": "There are bars galore on this street."
+      }
+    },
+    {
+      "slug": "una-barbaridad",
+      "es": "una barbaridad",
+      "en": "an awful lot",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Este reloj me costó una barbaridad.",
+        "en": "This watch cost me an awful lot."
+      }
+    },
+    {
+      "slug": "tira",
+      "es": "la tira",
+      "en": "heaps (loads)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hace la tira de tiempo que no te veo.",
+        "en": "It's been ages since I saw you."
+      },
+      "gap": "tira"
+    },
+    {
+      "slug": "a-manta",
+      "es": "a manta",
+      "en": "in heaps",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ese año llovió a manta.",
+        "en": "That year it rained in heaps."
+      }
+    },
+    {
+      "slug": "a-espuertas",
+      "es": "a espuertas",
+      "en": "by the basketful",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ganaba dinero a espuertas con su negocio.",
+        "en": "He was earning money by the basketful with his business."
+      }
+    },
+    {
+      "slug": "de-lo-lindo",
+      "es": "de lo lindo",
+      "en": "no end (a great deal)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Nos divertimos de lo lindo en la boda.",
+        "en": "We enjoyed ourselves no end at the wedding."
+      }
+    },
+    {
+      "slug": "de-ordago",
+      "es": "de órdago",
+      "en": "almighty (huge)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Pillé un resfriado de órdago.",
+        "en": "I caught an almighty cold."
+      }
+    },
+    {
+      "slug": "de-aupa",
+      "es": "de aúpa",
+      "en": "tremendous (hard to handle)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hizo un frío de aúpa toda la semana.",
+        "en": "It was tremendously cold all week."
+      }
+    },
+    {
+      "slug": "una-burrada",
+      "es": "una burrada",
+      "en": "a huge amount (colloquial)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Comimos una burrada de gambas.",
+        "en": "We ate a huge amount of prawns."
+      }
+    },
+    {
+      "slug": "mar-de",
+      "es": "la mar de",
+      "en": "really (ever so)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "La cena estuvo la mar de bien.",
+        "en": "Dinner was ever so nice."
+      }
+    },
+    {
+      "slug": "a-mas-no-poder",
+      "es": "a más no poder",
+      "en": "as much as can be",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Estaba contento a más no poder.",
+        "en": "He was as happy as can be."
+      }
+    },
+    {
+      "slug": "hasta-los-topes",
+      "es": "hasta los topes",
+      "en": "packed to the rafters",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El tren iba hasta los topes.",
+        "en": "The train was packed to the rafters."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Qué día! Hoy ha venido gente a punta pala.",
+      "en": "What a day! People have come by the bucketload today.",
+      "reply": {
+        "es": "Ya lo veo. El café está hasta los topes.",
+        "en": "I can see. The café is packed to the rafters."
+      },
+      "wrong": [
+        {
+          "es": "Ya lo veo. El barco está pintado de azul.",
+          "en": "I can see. The boat is painted blue."
+        },
+        {
+          "es": "Ya lo veo. El gato duerme en la silla.",
+          "en": "I can see. The cat is sleeping on the chair."
+        }
+      ]
+    },
+    {
+      "es": "Y encima con este calor de aúpa. Estoy reventada.",
+      "en": "And on top of that in this tremendous heat. I'm exhausted.",
+      "reply": {
+        "es": "Siéntate un rato. Has trabajado una barbaridad.",
+        "en": "Sit down for a bit. You've worked an awful lot."
+      },
+      "wrong": [
+        {
+          "es": "Siéntate un rato. Has comprado zapatos nuevos.",
+          "en": "Sit down for a bit. You've bought new shoes."
+        },
+        {
+          "es": "Siéntate un rato. Has llegado muy pronto hoy.",
+          "en": "Sit down for a bit. You arrived very early today."
+        }
+      ]
+    },
+    {
+      "es": "Gracias. Por lo menos hemos hecho caja de lo lindo.",
+      "en": "Thanks. At least we have taken money no end.",
+      "reply": {
+        "es": "¡Genial! Estarás contenta a más no poder.",
+        "en": "Great! You must be as happy as can be."
+      },
+      "wrong": [
+        {
+          "es": "¡Genial! Estarás en Sevilla a las tres.",
+          "en": "Great! You'll be in Seville at three."
+        },
+        {
+          "es": "¡Genial! Estarás de vacaciones en mayo.",
+          "en": "Great! You'll be on holiday in May."
+        }
+      ]
+    },
+    {
+      "es": "Sí, pero mañana tengo que fregar la tira de vasos.",
+      "en": "Yes, but tomorrow I have to wash heaps of glasses.",
+      "reply": {
+        "es": "Tranquila, te ayudo. Lo hacemos en un rato y queda la mar de bien.",
+        "en": "Don't worry, I'll help. We'll do it in no time and it'll look ever so nice."
+      },
+      "wrong": [
+        {
+          "es": "Tranquila, te llamo. Mi hermano vive en Málaga y trabaja en un banco.",
+          "en": "Don't worry, I'll call. My brother lives in Málaga and works in a bank."
+        },
+        {
+          "es": "Tranquila, te escribo. El autobús sale a las ocho y llega a las diez.",
+          "en": "Don't worry, I'll write. The bus leaves at eight and arrives at ten."
+        }
+      ]
+    }
+  ]
+}

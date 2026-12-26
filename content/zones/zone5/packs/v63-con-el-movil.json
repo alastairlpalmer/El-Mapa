@@ -1,0 +1,186 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v63-con-el-movil",
+  "title": {
+    "es": "Con el móvil",
+    "en": "On your phone"
+  },
+  "place": "palacio",
+  "speaker": "princesa",
+  "after": "z5.boss-capitulo",
+  "words": [
+    {
+      "slug": "pantallazo",
+      "es": "el pantallazo",
+      "en": "screenshot (colloquial)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hazle un pantallazo y mándamelo.",
+        "en": "Take a screenshot of it and send it to me."
+      }
+    },
+    {
+      "slug": "silenciar-el-grupo",
+      "es": "silenciar el grupo",
+      "en": "to mute the group chat",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Voy a silenciar el grupo de la familia.",
+        "en": "I'm going to mute the family group chat."
+      }
+    },
+    {
+      "slug": "cortarse-la-llamada",
+      "es": "cortarse la llamada",
+      "en": "to get cut off (a call)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Perdona, se ha cortado la llamada.",
+        "en": "Sorry, we got cut off."
+      },
+      "gap": "cortado la llamada"
+    },
+    {
+      "slug": "fijo",
+      "es": "el fijo",
+      "en": "landline",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Llámame al fijo, que aquí no hay cobertura.",
+        "en": "Call me on the landline, there's no signal here."
+      }
+    },
+    {
+      "slug": "quedarse-sin-cobertura",
+      "es": "quedarse sin cobertura",
+      "en": "to lose signal",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En el túnel me quedé sin cobertura.",
+        "en": "I lost signal in the tunnel."
+      },
+      "gap": "quedé sin cobertura"
+    },
+    {
+      "slug": "estar-en-linea",
+      "es": "estar en línea",
+      "en": "to be online",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Sale que está en línea, pero no me contesta.",
+        "en": "It says he's online, but he isn't answering."
+      },
+      "gap": "está en línea"
+    },
+    {
+      "slug": "ultima-conexion",
+      "es": "la última conexión",
+      "en": "last seen (online)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Su última conexión fue a las tres de la mañana.",
+        "en": "She was last seen online at three in the morning."
+      }
+    },
+    {
+      "slug": "poner-en-silencio",
+      "es": "poner en silencio",
+      "en": "to put on silent",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ponlo en silencio, que empieza la peli.",
+        "en": "Put it on silent, the film's starting."
+      },
+      "gap": "Ponlo en silencio"
+    },
+    {
+      "slug": "hacer-una-perdida",
+      "es": "hacer una perdida",
+      "en": "to give a missed call",
+      "partOfSpeech": "chunk",
+      "note": "You ring once and hang up, as a signal.",
+      "example": {
+        "es": "Si no tienes saldo, hazle una perdida.",
+        "en": "If you've no credit, give him a missed call."
+      },
+      "gap": "hazle una perdida"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Hablaba con mi príncipe y de repente se ha cortado la llamada.",
+      "en": "I was talking to my prince and suddenly we got cut off.",
+      "reply": {
+        "es": "Será la cobertura del palacio. Llámalo otra vez.",
+        "en": "It must be the signal in the palace. Call him again."
+      },
+      "wrong": [
+        {
+          "es": "Será el cumpleaños de tu madre. Cómprale algo.",
+          "en": "It must be your mum's birthday. Buy her something."
+        },
+        {
+          "es": "Será la hora de comer. Pon la mesa.",
+          "en": "It must be lunchtime. Lay the table."
+        }
+      ]
+    },
+    {
+      "es": "No me lo coge. ¿Le llamo al fijo?",
+      "en": "He's not answering. Shall I call his landline?",
+      "reply": {
+        "es": "Sí, o hazle una perdida y que te llame él.",
+        "en": "Yes, or give him a missed call and let him call you."
+      },
+      "wrong": [
+        {
+          "es": "Sí, o cómprale un regalo y que te lo dé.",
+          "en": "Yes, or buy him a present and let him give it to you."
+        },
+        {
+          "es": "Sí, o vete a la playa y que te dé el sol.",
+          "en": "Yes, or go to the beach and get some sun."
+        }
+      ]
+    },
+    {
+      "es": "¡Mira, me ha escrito! Dice algo muy raro.",
+      "en": "Look, he's written to me! He's saying something very strange.",
+      "reply": {
+        "es": "¿Qué dice? Hazle un pantallazo.",
+        "en": "What does it say? Take a screenshot."
+      },
+      "wrong": [
+        {
+          "es": "¿Qué dice? Ponle más sal.",
+          "en": "What does it say? Put more salt in."
+        },
+        {
+          "es": "¿Qué dice? Ciérrale la puerta.",
+          "en": "What does it say? Shut the door on him."
+        }
+      ]
+    },
+    {
+      "es": "Dice que el grupo de los príncipes no para de escribir y no me oía.",
+      "en": "He says the princes' group chat won't stop and he couldn't hear me.",
+      "reply": {
+        "es": "Pues que aprenda a silenciar el grupo.",
+        "en": "Then he should learn to mute the group chat."
+      },
+      "wrong": [
+        {
+          "es": "Pues que aprenda a cocinar paella.",
+          "en": "Then he should learn to cook paella."
+        },
+        {
+          "es": "Pues que aprenda a nadar en el mar.",
+          "en": "Then he should learn to swim in the sea."
+        }
+      ]
+    }
+  ]
+}

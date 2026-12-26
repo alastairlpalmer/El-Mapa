@@ -1,0 +1,186 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v51-a-ciegas",
+  "title": {
+    "es": "A ciegas",
+    "en": "Without seeing"
+  },
+  "place": "tormes",
+  "speaker": "ciego",
+  "after": "z5.q3-lazarillo",
+  "words": [
+    {
+      "slug": "olor",
+      "es": "el olor",
+      "en": "smell",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me encanta el olor del pan recién hecho.",
+        "en": "I love the smell of freshly baked bread."
+      }
+    },
+    {
+      "slug": "sabor",
+      "es": "el sabor",
+      "en": "flavour",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este tomate no tiene sabor.",
+        "en": "This tomato has no flavour."
+      }
+    },
+    {
+      "slug": "tacto",
+      "es": "el tacto",
+      "en": "sense of touch",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Por el tacto, sé que esta tela es buena.",
+        "en": "By the feel of it, I know this fabric is good."
+      }
+    },
+    {
+      "slug": "aspero",
+      "es": "áspero",
+      "en": "rough (to the touch)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Tienes las manos muy ásperas del frío.",
+        "en": "Your hands are very rough from the cold."
+      },
+      "gap": "ásperas"
+    },
+    {
+      "slug": "pegajoso",
+      "es": "pegajoso",
+      "en": "sticky",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "La mesa está pegajosa, alguien ha tirado zumo.",
+        "en": "The table is sticky, someone has spilt juice."
+      },
+      "gap": "pegajosa"
+    },
+    {
+      "slug": "crujir",
+      "es": "crujir",
+      "en": "to creak",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "La escalera cruje cuando subes por la noche.",
+        "en": "The stairs creak when you go up at night."
+      },
+      "gap": "cruje"
+    },
+    {
+      "slug": "zumbar",
+      "es": "zumbar",
+      "en": "to buzz",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me zumban los oídos después del concierto.",
+        "en": "My ears are buzzing after the concert."
+      },
+      "gap": "zumban"
+    },
+    {
+      "slug": "eco",
+      "es": "el eco",
+      "en": "echo",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En esta iglesia hay mucho eco.",
+        "en": "There's a lot of echo in this church."
+      }
+    },
+    {
+      "slug": "susurro",
+      "es": "el susurro",
+      "en": "whisper",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Habla en un susurro, que el niño duerme.",
+        "en": "Talk in a whisper, the baby's asleep."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Yo no veo, pero huelo muy bien. ¿Qué es ese olor?",
+      "en": "I can't see, but I can smell very well. What's that smell?",
+      "reply": {
+        "es": "Es pan. Acaban de abrir la panadería.",
+        "en": "It's bread. The bakery has just opened."
+      },
+      "wrong": [
+        {
+          "es": "Es martes. Mañana es miércoles.",
+          "en": "It's Tuesday. Tomorrow's Wednesday."
+        },
+        {
+          "es": "Es mi primo. Vive en Burgos.",
+          "en": "It's my cousin. He lives in Burgos."
+        }
+      ]
+    },
+    {
+      "es": "¿Y esa escalera que cruje? ¿Quién sube?",
+      "en": "And those creaking stairs? Who's coming up?",
+      "reply": {
+        "es": "Es Lázaro, que vuelve con el vino.",
+        "en": "It's Lázaro, coming back with the wine."
+      },
+      "wrong": [
+        {
+          "es": "Es azul, que es mi color favorito.",
+          "en": "It's blue, which is my favourite colour."
+        },
+        {
+          "es": "Es lunes, que empieza la semana.",
+          "en": "It's Monday, the week is starting."
+        }
+      ]
+    },
+    {
+      "es": "Ese granuja... Toca esta mesa: ¿por qué tiene un tacto tan pegajoso?",
+      "en": "That rascal... Touch this table: why does it feel so sticky?",
+      "reply": {
+        "es": "Porque alguien ha tirado vino encima.",
+        "en": "Because someone has spilt wine on it."
+      },
+      "wrong": [
+        {
+          "es": "Porque mañana tengo un examen.",
+          "en": "Because I've got an exam tomorrow."
+        },
+        {
+          "es": "Porque el autobús no ha venido.",
+          "en": "Because the bus hasn't come."
+        }
+      ]
+    },
+    {
+      "es": "Lo sabía. ¿Y qué se oye ahora en el patio?",
+      "en": "I knew it. And what can you hear in the courtyard now?",
+      "reply": {
+        "es": "Nada, solo zumban las abejas.",
+        "en": "Nothing, just the bees buzzing."
+      },
+      "wrong": [
+        {
+          "es": "Nada, solo cuesta tres euros.",
+          "en": "Nothing, it only costs three euros."
+        },
+        {
+          "es": "Nada, solo tengo un hermano.",
+          "en": "Nothing, I only have one brother."
+        }
+      ]
+    }
+  ]
+}

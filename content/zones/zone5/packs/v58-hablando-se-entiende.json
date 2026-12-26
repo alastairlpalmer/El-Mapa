@@ -1,0 +1,181 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v58-hablando-se-entiende",
+  "title": {
+    "es": "Hablando se entiende la gente",
+    "en": "Talking it through"
+  },
+  "place": "galeria",
+  "speaker": "ines",
+  "after": "z5.q6-tinta",
+  "words": [
+    {
+      "slug": "lo-tengo-en-la-punta-de-la-lengua",
+      "es": "lo tengo en la punta de la lengua",
+      "en": "it's on the tip of my tongue",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Espera, no me lo digas, lo tengo en la punta de la lengua.",
+        "en": "Wait, don't tell me, it's on the tip of my tongue."
+      }
+    },
+    {
+      "slug": "venir-a-cuento",
+      "es": "venir a cuento",
+      "en": "to be relevant",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Eso ahora no viene a cuento.",
+        "en": "That's not relevant now."
+      },
+      "gap": "viene a cuento"
+    },
+    {
+      "slug": "irse-por-las-ramas",
+      "es": "irse por las ramas",
+      "en": "to go off on a tangent",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No te vayas por las ramas y dime qué pasó.",
+        "en": "Don't go off on a tangent, just tell me what happened."
+      },
+      "gap": "vayas por las ramas"
+    },
+    {
+      "slug": "andarse-con-rodeos",
+      "es": "andarse con rodeos",
+      "en": "to not get to the point",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No te andes con rodeos: ¿te gusta o no?",
+        "en": "Don't beat about the bush: do you like it or not?"
+      },
+      "gap": "andes con rodeos"
+    },
+    {
+      "slug": "no-decir-ni-mu",
+      "es": "no decir ni mu",
+      "en": "to not say a word",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En las reuniones no digo ni mu.",
+        "en": "In meetings I don't say a word."
+      },
+      "gap": "no digo ni mu"
+    },
+    {
+      "slug": "me-pilla-lejos",
+      "es": "me pilla lejos",
+      "en": "it's out of my way",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ese bar me pilla lejos, mejor quedamos en el centro.",
+        "en": "That bar is out of my way; let's meet in the centre instead."
+      }
+    },
+    {
+      "slug": "cualquiera-sabe",
+      "es": "cualquiera sabe",
+      "en": "who knows",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Cuándo acaban las obras? Cualquiera sabe.",
+        "en": "When will the works finish? Who knows."
+      }
+    },
+    {
+      "slug": "vamos-al-grano",
+      "es": "vamos al grano",
+      "en": "let's get to the point",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Bueno, vamos al grano: ¿cuánto cuesta?",
+        "en": "Right, let's get to the point: how much is it?"
+      }
+    },
+    {
+      "slug": "hablando-del-rey-de-roma",
+      "es": "hablando del rey de Roma",
+      "en": "speak of the devil",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hablando del rey de Roma, por ahí viene Luis.",
+        "en": "Speak of the devil, here comes Luis."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Qué tal el curso de español? ¿Hablas mucho en clase?",
+      "en": "How's the Spanish course? Do you talk much in class?",
+      "reply": {
+        "es": "Bien, pero en clase no digo ni mu.",
+        "en": "Fine, but in class I don't say a word."
+      },
+      "wrong": [
+        {
+          "es": "Bien, pero mi coche no arranca.",
+          "en": "Fine, but my car won't start."
+        },
+        {
+          "es": "Bien, pero la sopa está fría.",
+          "en": "Fine, but the soup is cold."
+        }
+      ]
+    },
+    {
+      "es": "Ya hablarás. Oye, el pintor de este cuadro... Empieza por G.",
+      "en": "You'll talk eventually. Hey, the painter of this one... Begins with G.",
+      "reply": {
+        "es": "¡Ay! Lo tengo en la punta de la lengua.",
+        "en": "Oh! It's on the tip of my tongue."
+      },
+      "wrong": [
+        {
+          "es": "¡Ay! Lo tengo en el bolsillo del abrigo.",
+          "en": "Oh! I've got it in my coat pocket."
+        },
+        {
+          "es": "¡Ay! Lo tengo en la nevera desde ayer.",
+          "en": "Oh! I've had it in the fridge since yesterday."
+        }
+      ]
+    },
+    {
+      "es": "¡Goya! Te cuento su vida: su padre era dorador, su madre...",
+      "en": "Goya! Let me tell you his life: his father was a gilder, his mother...",
+      "reply": {
+        "es": "Inés, no te vayas por las ramas.",
+        "en": "Inés, don't go off on a tangent."
+      },
+      "wrong": [
+        {
+          "es": "Inés, no te olvides del paraguas.",
+          "en": "Inés, don't forget the umbrella."
+        },
+        {
+          "es": "Inés, no te pongas esa camisa.",
+          "en": "Inés, don't wear that shirt."
+        }
+      ]
+    },
+    {
+      "es": "Vale, eso no viene a cuento. ¿Vamos luego a ver su pueblo? Está en Zaragoza.",
+      "en": "OK, that's beside the point. Shall we go and see his village? It's in Zaragoza.",
+      "reply": {
+        "es": "Uy, no sé, me pilla lejos.",
+        "en": "Oh, I don't know, it's out of my way."
+      },
+      "wrong": [
+        {
+          "es": "Uy, no sé, me queda pequeño.",
+          "en": "Oh, I don't know, it's too small for me."
+        },
+        {
+          "es": "Uy, no sé, me sabe amargo.",
+          "en": "Oh, I don't know, it tastes bitter to me."
+        }
+      ]
+    }
+  ]
+}

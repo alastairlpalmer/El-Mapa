@@ -1,0 +1,218 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v67-hasta-la-coronilla",
+  "title": {
+    "es": "Hasta la coronilla",
+    "en": "Fed up to the back teeth"
+  },
+  "place": "estudio",
+  "speaker": "leo",
+  "after": "z6.q6-caribe",
+  "words": [
+    {
+      "slug": "pataleta",
+      "es": "la pataleta",
+      "en": "kicking-and-screaming fit",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El niño cogió una pataleta en el supermercado.",
+        "en": "The boy threw a tantrum in the supermarket."
+      }
+    },
+    {
+      "slug": "berrinche",
+      "es": "el berrinche",
+      "en": "sulk (fit of temper)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Se llevó un berrinche porque no le dejamos salir.",
+        "en": "He had a fit of temper because we didn't let him go out."
+      }
+    },
+    {
+      "slug": "subirse-por-las-paredes",
+      "es": "subirse por las paredes",
+      "en": "to go up the wall",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Cuando vio la factura, se subió por las paredes.",
+        "en": "When he saw the bill, he hit the roof."
+      },
+      "gap": "subió por las paredes"
+    },
+    {
+      "slug": "cabreo",
+      "es": "el cabreo",
+      "en": "anger (bad mood)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Llevo un cabreo que no veas.",
+        "en": "I'm in a terrible mood, you can't imagine."
+      }
+    },
+    {
+      "slug": "enfurrunarse",
+      "es": "enfurruñarse",
+      "en": "to go into a sulk",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Si pierde a las cartas, se enfurruña.",
+        "en": "If he loses at cards, he goes into a sulk."
+      },
+      "gap": "enfurruña"
+    },
+    {
+      "slug": "rebotarse",
+      "es": "rebotarse",
+      "en": "to get stroppy",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se rebotó cuando le pedí que bajara la música.",
+        "en": "He got stroppy when I asked him to turn the music down."
+      },
+      "gap": "rebotó"
+    },
+    {
+      "slug": "perder-los-estribos",
+      "es": "perder los estribos",
+      "en": "to fly off the handle",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No pierdas los estribos, que no es para tanto.",
+        "en": "Don't fly off the handle, it's not that bad."
+      },
+      "gap": "pierdas los estribos"
+    },
+    {
+      "slug": "estar-hasta-la-coronilla",
+      "es": "estar hasta la coronilla",
+      "en": "to be sick to death of it",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Estoy hasta la coronilla de tus excusas.",
+        "en": "I'm fed up to the back teeth with your excuses."
+      },
+      "gap": "hasta la coronilla"
+    },
+    {
+      "slug": "no-aguantar-mas",
+      "es": "no aguantar más",
+      "en": "to not be able to take any more",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No aguanto más este ruido, me voy.",
+        "en": "I can't take this noise any more, I'm leaving."
+      },
+      "gap": "no aguanto más"
+    },
+    {
+      "slug": "armarse-de-paciencia",
+      "es": "armarse de paciencia",
+      "en": "to summon up patience",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Con mi abuelo hay que armarse de paciencia.",
+        "en": "With my grandad you have to summon up patience."
+      }
+    },
+    {
+      "slug": "llevarse-los-demonios",
+      "es": "llevarse los demonios",
+      "en": "to be seething",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Cuando ve basura en la playa, se lo llevan los demonios.",
+        "en": "When he sees rubbish on the beach, he's fuming."
+      },
+      "gap": "llevan los demonios"
+    },
+    {
+      "slug": "estar-frito",
+      "es": "estar frito",
+      "en": "to be fed up (worn down)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me tiene frito con sus preguntas.",
+        "en": "He has worn me down with his questions."
+      },
+      "gap": "frito"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Otra vez se ha caído el sonido en directo! No aguanto más.",
+      "en": "The sound has gone down live again! I can't take any more.",
+      "reply": {
+        "es": "Tranquilo, Leo. No pierdas los estribos.",
+        "en": "Easy, Leo. Don't fly off the handle."
+      },
+      "wrong": [
+        {
+          "es": "Tranquilo, Leo. No compres más pan.",
+          "en": "Easy, Leo. Don't buy any more bread."
+        },
+        {
+          "es": "Tranquilo, Leo. No riegues las plantas.",
+          "en": "Easy, Leo. Don't water the plants."
+        }
+      ]
+    },
+    {
+      "es": "Es que estoy hasta la coronilla de este equipo viejo.",
+      "en": "It's just that I'm fed up to the back teeth with this old equipment.",
+      "reply": {
+        "es": "Te entiendo, pero subirse por las paredes no sirve de nada.",
+        "en": "I get it, but hitting the roof won't help."
+      },
+      "wrong": [
+        {
+          "es": "Te entiendo, pero ir a la playa no sirve de nada.",
+          "en": "I get it, but going to the beach won't help."
+        },
+        {
+          "es": "Te entiendo, pero pintar el salón no sirve de nada.",
+          "en": "I get it, but painting the living room won't help."
+        }
+      ]
+    },
+    {
+      "es": "Ya lo sé. Pero Marta no quiere comprar nada nuevo.",
+      "en": "I know. But Marta does not want to buy anything new.",
+      "reply": {
+        "es": "Pues habrá que armarse de paciencia y hablar con ella.",
+        "en": "Then we'll have to summon up patience and talk to her."
+      },
+      "wrong": [
+        {
+          "es": "Pues habrá que ponerse el bañador y salir ya.",
+          "en": "Then we'll have to put our swimsuits on and go now."
+        },
+        {
+          "es": "Pues habrá que comprar huevos y hacer una tortilla.",
+          "en": "Then we'll have to buy eggs and make an omelette."
+        }
+      ]
+    },
+    {
+      "es": "Vale, hablo con ella. ¿Y tú cómo llevas tanto lío?",
+      "en": "OK, I will talk to her. And how are you coping with all this mess?",
+      "reply": {
+        "es": "Bien, pero un poco hasta la coronilla también.",
+        "en": "Fine, but a bit fed up to the back teeth too."
+      },
+      "wrong": [
+        {
+          "es": "Bien, pero un poco de sal y aceite también.",
+          "en": "Fine, but a bit of salt and oil too."
+        },
+        {
+          "es": "Bien, pero un poco de pan con tomate también.",
+          "en": "Fine, but a bit of bread with tomato too."
+        }
+      ]
+    }
+  ]
+}

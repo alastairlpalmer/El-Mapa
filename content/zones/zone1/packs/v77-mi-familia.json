@@ -1,0 +1,223 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v77-mi-familia",
+  "title": {
+    "es": "Mi familia y yo",
+    "en": "My family and me"
+  },
+  "place": "casa-carmen",
+  "speaker": "lucia",
+  "after": "z1.q4-familia",
+  "words": [
+    {
+      "slug": "papa",
+      "es": "papá",
+      "en": "dad",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Papá, ¿vienes a la plaza?",
+        "en": "Dad, are you coming to the plaza?"
+      }
+    },
+    {
+      "slug": "mama",
+      "es": "mamá",
+      "en": "mum",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mamá, ¿qué hay de cena hoy?",
+        "en": "Mum, what’s for dinner today?"
+      }
+    },
+    {
+      "slug": "el-yayo",
+      "es": "el yayo",
+      "en": "grandad (yayo)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "Family word in much of Spain.",
+      "example": {
+        "es": "Mi yayo tiene un huerto en el pueblo.",
+        "en": "My grandad has a vegetable patch in the village."
+      }
+    },
+    {
+      "slug": "la-yaya",
+      "es": "la yaya",
+      "en": "grandma (yaya)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "Family word in much of Spain.",
+      "example": {
+        "es": "Los domingos comemos con la yaya.",
+        "en": "On Sundays we have lunch with grandma."
+      }
+    },
+    {
+      "slug": "te-quiero",
+      "es": "te quiero",
+      "en": "I love you",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Buenas noches, abuela. Te quiero.",
+        "en": "Good night, grandma. I love you."
+      }
+    },
+    {
+      "slug": "el-cumple",
+      "es": "el cumple",
+      "en": "birthday (short)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El sábado es el cumple de mi prima.",
+        "en": "Saturday is my cousin’s birthday."
+      }
+    },
+    {
+      "slug": "con-quien-vives",
+      "es": "¿con quién vives?",
+      "en": "who do you live with?",
+      "partOfSpeech": "chunk",
+      "alternatives": ["con quién vives"],
+      "example": {
+        "es": "¿Con quién vives en Madrid?",
+        "en": "Who do you live with in Madrid?"
+      },
+      "gap": "con quién vives"
+    },
+    {
+      "slug": "vivo-con",
+      "es": "vivo con",
+      "en": "I live with",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Vivo con mi madre y mi hermano.",
+        "en": "I live with my mother and my brother."
+      }
+    },
+    {
+      "slug": "el-peque",
+      "es": "el peque",
+      "en": "the little one (child)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la peque"],
+      "note": "Informal, very common in Spain.",
+      "example": {
+        "es": "El peque de la casa tiene tres años.",
+        "en": "The little one in the family is three."
+      }
+    },
+    {
+      "slug": "el-hijo-mayor",
+      "es": "el hijo mayor",
+      "en": "eldest son",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la hija mayor"],
+      "example": {
+        "es": "El hijo mayor de Paco vive en Madrid.",
+        "en": "Paco’s eldest son lives in Madrid."
+      }
+    },
+    {
+      "slug": "la-persona",
+      "es": "la persona",
+      "en": "person",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tu tía es una persona muy buena.",
+        "en": "Your aunt is a very good person."
+      }
+    },
+    {
+      "slug": "la-chica",
+      "es": "la chica",
+      "en": "young woman; girl",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La chica de la tienda es muy simpática.",
+        "en": "The girl in the shop is very nice."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Oye, ¿con quién vives?",
+      "en": "Hey, who do you live with?",
+      "reply": {
+        "es": "Ahora vivo {g:solo|sola} en la casa de Rosa.",
+        "en": "Now I live alone in Rosa’s house."
+      },
+      "wrong": [
+        {
+          "es": "Ahora tengo hambre, la verdad.",
+          "en": "I’m hungry now, to be honest."
+        },
+        {
+          "es": "Ahora son las cinco y diez.",
+          "en": "It’s ten past five now."
+        }
+      ]
+    },
+    {
+      "es": "Yo vivo con mamá. Papá vive en Madrid. Están separados.",
+      "en": "I live with Mum. Dad lives in Madrid. They’re separated.",
+      "reply": {
+        "es": "Ah, ¿y lo ves mucho?",
+        "en": "Oh, and do you see him a lot?"
+      },
+      "wrong": [
+        {
+          "es": "Ah, ¿y la tienda abre mañana?",
+          "en": "Oh, and is the shop open tomorrow?"
+        },
+        {
+          "es": "Ah, ¿y el melón está maduro?",
+          "en": "Oh, and is the melon ripe?"
+        }
+      ]
+    },
+    {
+      "es": "Sí, en verano. Y los domingos voy a casa de la yaya.",
+      "en": "Yes, in summer. And on Sundays I go to grandma’s.",
+      "reply": {
+        "es": "¡Qué bien! ¿Y el yayo?",
+        "en": "How nice! And grandad?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué bien! ¿Y el autobús?",
+          "en": "How nice! And the bus?"
+        },
+        {
+          "es": "¡Qué bien! ¿Y la cuenta?",
+          "en": "How nice! And the bill?"
+        }
+      ]
+    },
+    {
+      "es": "El yayo es muy gracioso. ¡Y el sábado es su cumple!",
+      "en": "Grandad is very funny. And Saturday is his birthday!",
+      "reply": {
+        "es": "¡Qué guay! ¿Vamos al cumple?",
+        "en": "Cool! Shall we go to the party?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué guay! ¿Vamos al banco?",
+          "en": "Cool! Shall we go to the bank?"
+        },
+        {
+          "es": "¡Qué pena! ¿Tienes fiebre?",
+          "en": "What a shame! Have you got a temperature?"
+        }
+      ]
+    }
+  ]
+}

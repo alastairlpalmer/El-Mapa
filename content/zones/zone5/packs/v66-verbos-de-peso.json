@@ -1,0 +1,196 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v66-verbos-de-peso",
+  "title": {
+    "es": "Verbos de peso",
+    "en": "Weighty verbs"
+  },
+  "place": "mancha",
+  "speaker": "quijote",
+  "after": "z5.boss-capitulo",
+  "words": [
+    {
+      "slug": "acudir",
+      "es": "acudir",
+      "en": "to turn up (go to)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Cientos de personas acudieron a la manifestación.",
+        "en": "Hundreds of people turned up to the demonstration."
+      },
+      "gap": "acudieron"
+    },
+    {
+      "slug": "contradecir",
+      "es": "contradecir",
+      "en": "to contradict",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No me contradigas delante de los niños.",
+        "en": "Don't contradict me in front of the children."
+      },
+      "gap": "contradigas"
+    },
+    {
+      "slug": "emprender",
+      "es": "emprender",
+      "en": "to embark on",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Emprendimos el viaje al amanecer.",
+        "en": "We set off on the journey at dawn."
+      },
+      "gap": "Emprendimos"
+    },
+    {
+      "slug": "gestionar",
+      "es": "gestionar",
+      "en": "to manage (sort out)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Ella gestiona todo el papeleo de la empresa.",
+        "en": "She handles all the company's paperwork."
+      },
+      "gap": "gestiona"
+    },
+    {
+      "slug": "ocultar",
+      "es": "ocultar",
+      "en": "to conceal",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No me ocultes nada, quiero saber la verdad.",
+        "en": "Don't hide anything from me, I want to know the truth."
+      },
+      "gap": "ocultes"
+    },
+    {
+      "slug": "perjudicar",
+      "es": "perjudicar",
+      "en": "to damage (harm)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Fumar perjudica seriamente la salud.",
+        "en": "Smoking seriously damages your health."
+      },
+      "gap": "perjudica"
+    },
+    {
+      "slug": "prever",
+      "es": "prever",
+      "en": "to foresee",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Nadie podía prever lo que iba a pasar.",
+        "en": "Nobody could have foreseen what was going to happen."
+      }
+    },
+    {
+      "slug": "recurrir-a",
+      "es": "recurrir a",
+      "en": "to turn to (resort to)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Si no puedo pagar, recurriré a mis padres.",
+        "en": "If I can't pay, I'll turn to my parents."
+      },
+      "gap": "recurriré a"
+    },
+    {
+      "slug": "sobrevivir",
+      "es": "sobrevivir",
+      "en": "to survive",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Sobrevivimos a la semana de exámenes.",
+        "en": "We survived exam week."
+      },
+      "gap": "Sobrevivimos"
+    },
+    {
+      "slug": "tender-a",
+      "es": "tender a",
+      "en": "to tend to",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tiendo a pensar lo peor.",
+        "en": "I tend to think the worst."
+      },
+      "gap": "Tiendo a"
+    }
+  ],
+  "chat": [
+    {
+      "es": "He decidido emprender una nueva aventura.",
+      "en": "I've decided to embark on a new adventure.",
+      "reply": {
+        "es": "¿Otra? Sancho no va a sobrevivir a otra.",
+        "en": "Another? Sancho won't survive another one."
+      },
+      "wrong": [
+        {
+          "es": "¿Otra? Sancho no va a ver la película.",
+          "en": "Another? Sancho isn't going to watch the film."
+        },
+        {
+          "es": "¿Otra? Sancho no va a pagar la luz.",
+          "en": "Another? Sancho isn't going to pay the electricity."
+        }
+      ]
+    },
+    {
+      "es": "Sancho siempre exagera. Además, yo no le voy a ocultar nada.",
+      "en": "Sancho always exaggerates. Besides, I'm not going to hide anything from him.",
+      "reply": {
+        "es": "Pues díselo ya, y sin rodeos.",
+        "en": "Then tell him now, and straight out."
+      },
+      "wrong": [
+        {
+          "es": "Pues cómpralo ya, y sin pagar.",
+          "en": "Then buy it now, and without paying."
+        },
+        {
+          "es": "Pues cocínalo ya, y sin sal.",
+          "en": "Then cook it now, and without salt."
+        }
+      ]
+    },
+    {
+      "es": "¿Y si no quiere venir conmigo?",
+      "en": "And what if he doesn't want to come with me?",
+      "reply": {
+        "es": "Entonces tendrás que recurrir a otro escudero.",
+        "en": "Then you'll have to turn to another squire."
+      },
+      "wrong": [
+        {
+          "es": "Entonces no le compres más libros.",
+          "en": "Then don't buy him any more books."
+        },
+        {
+          "es": "Entonces no le pongas tanta sal.",
+          "en": "Then don't put so much salt on it for him."
+        }
+      ]
+    },
+    {
+      "es": "Tienes razón. Pero nadie podía prever que yo sería tan famoso.",
+      "en": "You're right. But nobody could foresee I'd be so famous.",
+      "reply": {
+        "es": "Ya, y la fama a veces perjudica.",
+        "en": "Yes, and fame sometimes does harm."
+      },
+      "wrong": [
+        {
+          "es": "Ya, y la playa a veces está llena.",
+          "en": "Yes, and the beach is sometimes full."
+        },
+        {
+          "es": "Ya, y el tren a veces llega tarde.",
+          "en": "Yes, and the train is sometimes late."
+        }
+      ]
+    }
+  ]
+}

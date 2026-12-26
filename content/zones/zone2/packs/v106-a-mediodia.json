@@ -1,0 +1,222 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v106-a-mediodia",
+  "title": {
+    "es": "A mediodía",
+    "en": "At midday"
+  },
+  "place": "meseta",
+  "speaker": "andres",
+  "after": "z2.q3-tiempo",
+  "words": [
+    {
+      "slug": "a-mediodia",
+      "es": "a mediodía",
+      "en": "at midday",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A mediodía hace demasiado calor para trabajar.",
+        "en": "At midday it’s too hot to work."
+      }
+    },
+    {
+      "slug": "de-madrugada",
+      "es": "de madrugada",
+      "en": "in the early hours",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me levanto de madrugada para regar.",
+        "en": "I get up in the early hours to water."
+      }
+    },
+    {
+      "slug": "al-amanecer",
+      "es": "al amanecer",
+      "en": "at dawn",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Salimos al amanecer, antes del calor.",
+        "en": "We set off at dawn, before the heat."
+      }
+    },
+    {
+      "slug": "al-anochecer",
+      "es": "al anochecer",
+      "en": "at dusk",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Al anochecer vuelven las ovejas.",
+        "en": "At dusk the sheep come back."
+      }
+    },
+    {
+      "slug": "sobre-las",
+      "es": "sobre las",
+      "en": "at around (a time)",
+      "partOfSpeech": "chunk",
+      "note": "Before the hour: sobre las tres, sobre la una.",
+      "example": {
+        "es": "Comemos sobre las dos.",
+        "en": "We have lunch at around two."
+      },
+      "gap": "sobre las"
+    },
+    {
+      "slug": "media-hora",
+      "es": "la media hora",
+      "en": "half an hour",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El pueblo está a media hora andando.",
+        "en": "The village is half an hour on foot."
+      }
+    },
+    {
+      "slug": "cuarto-de-hora",
+      "es": "el cuarto de hora",
+      "en": "quarter of an hour",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El autobús pasa cada cuarto de hora.",
+        "en": "The bus comes every quarter of an hour."
+      }
+    },
+    {
+      "slug": "un-ratito",
+      "es": "un ratito",
+      "en": "a little while",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Siéntate un ratito, que estás cansado.",
+        "en": "Sit down for a little while, you’re tired."
+      }
+    },
+    {
+      "slug": "cada-vez",
+      "es": "cada vez",
+      "en": "each time (every time)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Cada vez que llueve, se inunda el camino.",
+        "en": "Every time it rains, the path floods."
+      }
+    },
+    {
+      "slug": "una-vez-a-la-semana",
+      "es": "una vez a la semana",
+      "en": "once a week",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Voy al pueblo una vez a la semana.",
+        "en": "I go to the village once a week."
+      }
+    },
+    {
+      "slug": "dia-laborable",
+      "es": "el día laborable",
+      "en": "working day (weekday)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El autobús solo pasa en día laborable.",
+        "en": "The bus only runs on weekdays."
+      }
+    },
+    {
+      "slug": "paso-a-paso",
+      "es": "paso a paso",
+      "en": "step by step",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Vamos a hacerlo paso a paso.",
+        "en": "Let’s do it step by step."
+      }
+    },
+    {
+      "slug": "de-uno-en-uno",
+      "es": "de uno en uno",
+      "en": "one at a time",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Entrad de uno en uno, por favor.",
+        "en": "Come in one at a time, please."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Buenos días. ¡Qué pronto te has levantado!",
+      "en": "Good morning. You’re up early!",
+      "reply": {
+        "es": "Sí, salgo al amanecer, antes del calor.",
+        "en": "Yes, I set off at dawn, before the heat."
+      },
+      "wrong": [
+        {
+          "es": "Sí, salgo con mi novia desde mayo.",
+          "en": "Yes, I’ve been going out with my girlfriend since May."
+        },
+        {
+          "es": "Sí, salgo en la foto de la derecha.",
+          "en": "Yes, I’m in the photo on the right."
+        }
+      ]
+    },
+    {
+      "es": "Haces bien. A mediodía aquí no se puede andar. ¿Hasta dónde vas hoy?",
+      "en": "Good idea. At midday you can’t walk here. How far are you going today?",
+      "reply": {
+        "es": "Hasta el próximo pueblo. ¿Está lejos?",
+        "en": "To the next village. Is it far?"
+      },
+      "wrong": [
+        {
+          "es": "Hasta el lunes. ¿Está abierto?",
+          "en": "Until Monday. Is it open?"
+        },
+        {
+          "es": "Hasta las cuatro. ¿Es picante?",
+          "en": "Until four. Is it spicy?"
+        }
+      ]
+    },
+    {
+      "es": "A unas cuatro horas. Hay una fuente a media hora de aquí.",
+      "en": "About four hours. There’s a fountain half an hour from here.",
+      "reply": {
+        "es": "Genial. Paro allí un ratito.",
+        "en": "Great. I’ll stop there for a little while."
+      },
+      "wrong": [
+        {
+          "es": "Genial. Me compro unos zapatos.",
+          "en": "Great. I’ll buy some shoes."
+        },
+        {
+          "es": "Genial. Llamo a mi jefe.",
+          "en": "Great. I’ll call my boss."
+        }
+      ]
+    },
+    {
+      "es": "Y no corras. El camino se hace paso a paso. ¿A qué hora piensas llegar?",
+      "en": "And don’t rush. The Way is done step by step. What time do you plan to arrive?",
+      "reply": {
+        "es": "Sobre las dos, para comer.",
+        "en": "At around two, for lunch."
+      },
+      "wrong": [
+        {
+          "es": "Con mi hermana, en coche.",
+          "en": "With my sister, by car."
+        },
+        {
+          "es": "En la farmacia, a la izquierda.",
+          "en": "At the chemist’s, on the left."
+        }
+      ]
+    }
+  ]
+}

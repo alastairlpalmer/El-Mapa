@@ -1,0 +1,218 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v44-darse-el-batacazo",
+  "title": {
+    "es": "Éxitos y batacazos",
+    "en": "Hits and flops"
+  },
+  "place": "torre",
+  "speaker": "hale",
+  "after": "z7.q4-torre",
+  "words": [
+    {
+      "slug": "tener-tiron",
+      "es": "tener tirón",
+      "en": "to be a crowd-puller",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Ese cantante ya no tiene tirón.",
+        "en": "That singer is no longer a crowd-puller."
+      },
+      "gap": "tiene tirón"
+    },
+    {
+      "slug": "pegar-fuerte",
+      "es": "pegar fuerte",
+      "en": "to be all the rage",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Este verano pega fuerte una canción pegadiza.",
+        "en": "This summer a catchy song is all the rage."
+      },
+      "gap": "pega fuerte"
+    },
+    {
+      "slug": "bombazo",
+      "es": "el bombazo",
+      "en": "bombshell (huge news)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La noticia de su boda fue un bombazo.",
+        "en": "The news of their wedding was a bombshell."
+      }
+    },
+    {
+      "slug": "darse-el-batacazo",
+      "es": "darse el batacazo",
+      "en": "to come a cropper",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se ha dado el batacazo en las elecciones.",
+        "en": "He has come a cropper in the elections."
+      },
+      "gap": "dado el batacazo"
+    },
+    {
+      "slug": "estrellarse",
+      "es": "estrellarse",
+      "en": "to crash (fail badly)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "La película se estrelló en taquilla.",
+        "en": "The film crashed at the box office."
+      },
+      "gap": "estrelló"
+    },
+    {
+      "slug": "fiasco",
+      "es": "el fiasco",
+      "en": "fiasco",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La fiesta fue un fiasco: no vino nadie.",
+        "en": "The party was a fiasco: nobody came."
+      }
+    },
+    {
+      "slug": "pelotazo",
+      "es": "el pelotazo",
+      "en": "quick killing (easy money)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Dio el pelotazo vendiendo terrenos.",
+        "en": "He made a quick killing selling land."
+      }
+    },
+    {
+      "slug": "arrasar",
+      "es": "arrasar",
+      "en": "to sweep the board",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Las series españolas arrasan en todo el mundo.",
+        "en": "Spanish series are sweeping the board all over the world."
+      },
+      "gap": "arrasan"
+    },
+    {
+      "slug": "exitazo",
+      "es": "el exitazo",
+      "en": "smash hit",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Su primer disco fue un exitazo.",
+        "en": "Her first record was a smash hit."
+      }
+    },
+    {
+      "slug": "triunfar",
+      "es": "triunfar",
+      "en": "to make it big",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se fue a Madrid para triunfar como actriz.",
+        "en": "She went to Madrid to make it big as an actress."
+      }
+    },
+    {
+      "slug": "consagrarse",
+      "es": "consagrarse",
+      "en": "to establish yourself",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Con esa novela se consagró como escritor.",
+        "en": "With that novel he established himself as a writer."
+      },
+      "gap": "consagró"
+    },
+    {
+      "slug": "estar-de-racha",
+      "es": "estar de racha",
+      "en": "to be on a roll",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Hoy estoy de racha: lo gano todo.",
+        "en": "I'm on a roll today: I'm winning everything."
+      },
+      "gap": "estoy de racha"
+    }
+  ],
+  "chat": [
+    {
+      "es": "El estreno de la obra de anoche fue, cómo dicen ustedes... ¿un desastre?",
+      "en": "Last night's opening of the play was, how do you say... a disaster?",
+      "reply": {
+        "es": "Sí, un fiasco total. El teatro estaba medio vacío.",
+        "en": "Yes, a total fiasco. The theatre was half empty."
+      },
+      "wrong": [
+        {
+          "es": "Sí, un pescado total. La cocina estaba muy limpia.",
+          "en": "Yes, a total fish. The kitchen was very clean."
+        },
+        {
+          "es": "Sí, un sombrero total. La tienda estaba abierta.",
+          "en": "Yes, a total hat. The shop was open."
+        }
+      ]
+    },
+    {
+      "es": "Qué pena. El autor era famoso en Londres.",
+      "en": "What a shame. The author was famous in London.",
+      "reply": {
+        "es": "Aquí no tiene tirón. Se ha dado el batacazo.",
+        "en": "He's no crowd-puller here. He has come a cropper."
+      },
+      "wrong": [
+        {
+          "es": "Aquí no tiene playa. Se ha ido al campo.",
+          "en": "There's no beach for him here. He's gone to the country."
+        },
+        {
+          "es": "Aquí no tiene coche. Se ha ido andando.",
+          "en": "He's got no car here. He has walked."
+        }
+      ]
+    },
+    {
+      "es": "¿Y qué tipo de obra triunfa en Cádiz?",
+      "en": "And what kind of play makes it big in Cádiz?",
+      "reply": {
+        "es": "Las comedias. Siempre arrasan en carnaval.",
+        "en": "Comedies. They always sweep the board at carnival."
+      },
+      "wrong": [
+        {
+          "es": "Las sardinas. Siempre se asan en verano.",
+          "en": "Sardines. They are always grilled in summer."
+        },
+        {
+          "es": "Las ventanas. Siempre se abren por la mañana.",
+          "en": "Windows. They are always opened in the morning."
+        }
+      ]
+    },
+    {
+      "es": "Entonces escribiré una comedia. ¿Cree que será un éxito?",
+      "en": "Then I will write a comedy. Do you think it will be a success?",
+      "reply": {
+        "es": "Seguro, capitán. Será un exitazo.",
+        "en": "Sure, captain. It'll be a smash hit."
+      },
+      "wrong": [
+        {
+          "es": "Seguro, capitán. Será un martes.",
+          "en": "Sure, captain. It'll be a Tuesday."
+        },
+        {
+          "es": "Seguro, capitán. Será de madera.",
+          "en": "Sure, captain. It'll be made of wood."
+        }
+      ]
+    }
+  ]
+}

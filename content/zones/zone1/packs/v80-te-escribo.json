@@ -1,0 +1,207 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v80-te-escribo",
+  "title": {
+    "es": "Te escribo luego",
+    "en": "I’ll text you later"
+  },
+  "place": "plaza",
+  "speaker": "javi",
+  "after": "z1.q7-carta",
+  "words": [
+    {
+      "slug": "no-se-oye",
+      "es": "no se oye",
+      "en": "it’s not coming through (sound)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Hola? No se oye nada.",
+        "en": "Hello? I can’t hear a thing."
+      }
+    },
+    {
+      "slug": "te-mando-la-ubicacion",
+      "es": "te mando la ubicación",
+      "en": "I’ll send you my location",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No encuentro la casa. Te mando la ubicación.",
+        "en": "I can’t find the house. I’ll send you my location."
+      }
+    },
+    {
+      "slug": "te-escribo",
+      "es": "te escribo",
+      "en": "I’ll text you; I’ll write to you",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Te escribo luego, ¿vale?",
+        "en": "I’ll text you later, OK?"
+      }
+    },
+    {
+      "slug": "mandame",
+      "es": "mándame",
+      "en": "send me",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mándame la foto de la fiesta.",
+        "en": "Send me the photo of the party."
+      }
+    },
+    {
+      "slug": "en-linea",
+      "es": "en línea",
+      "en": "online (on a chat app)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi hermana está en línea ahora.",
+        "en": "My sister is online now."
+      }
+    },
+    {
+      "slug": "un-besito",
+      "es": "un besito",
+      "en": "a little kiss (to end a message)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Buenas noches, mamá. Un besito.",
+        "en": "Good night, Mum. A little kiss."
+      }
+    },
+    {
+      "slug": "dame-tu-numero",
+      "es": "dame tu número",
+      "en": "give me your number",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Dame tu número y te llamo.",
+        "en": "Give me your number and I’ll call you."
+      }
+    },
+    {
+      "slug": "te-paso-mi-numero",
+      "es": "te paso mi número",
+      "en": "I’ll give you my number",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Toma, te paso mi número.",
+        "en": "Here, I’ll give you my number."
+      }
+    },
+    {
+      "slug": "luego-hablamos",
+      "es": "luego hablamos",
+      "en": "we’ll talk later",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ahora no puedo. Luego hablamos.",
+        "en": "I can’t right now. We’ll talk later."
+      }
+    },
+    {
+      "slug": "no-me-contesta",
+      "es": "no me contesta",
+      "en": "he/she isn’t answering me",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llamo a Javi, pero no me contesta.",
+        "en": "I’m calling Javi, but he isn’t answering."
+      }
+    },
+    {
+      "slug": "te-oigo-mal",
+      "es": "te oigo mal",
+      "en": "I can’t hear you well",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Te oigo mal. ¿Dónde estás?",
+        "en": "I can’t hear you well. Where are you?"
+      }
+    },
+    {
+      "slug": "apuntar",
+      "es": "apuntar",
+      "en": "to write down (note)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Espera, voy a apuntar tu número.",
+        "en": "Wait, I’m going to write down your number."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Hola? ¿Me oyes? Estoy en la torre del reloj.",
+      "en": "Hello? Can you hear me? I’m at the clock tower.",
+      "reply": {
+        "es": "Sí, pero te oigo mal.",
+        "en": "Yes, but I can’t hear you well."
+      },
+      "wrong": [
+        {
+          "es": "Sí, pero no tengo hambre.",
+          "en": "Yes, but I’m not hungry."
+        },
+        {
+          "es": "Sí, pero hoy es lunes.",
+          "en": "Yes, but today is Monday."
+        }
+      ]
+    },
+    {
+      "es": "¿Y ahora? ¿Mejor?",
+      "en": "And now? Better?",
+      "reply": {
+        "es": "No, ahora no se oye nada.",
+        "en": "No, now I can’t hear a thing."
+      },
+      "wrong": [
+        {
+          "es": "No, ahora no tengo hambre.",
+          "en": "No, I’m not hungry now."
+        },
+        {
+          "es": "No, ahora no hay pan.",
+          "en": "No, there’s no bread now."
+        }
+      ]
+    },
+    {
+      "es": "Tengo una carta para ti. Dame tu número.",
+      "en": "I’ve got a letter for you. Give me your number.",
+      "reply": {
+        "es": "Vale, te paso mi número.",
+        "en": "OK, I’ll give you my number."
+      },
+      "wrong": [
+        {
+          "es": "Vale, voy a la piscina.",
+          "en": "OK, I’m going to the pool."
+        },
+        {
+          "es": "Vale, me gusta el verde.",
+          "en": "OK, I like green."
+        }
+      ]
+    },
+    {
+      "es": "Lo apunto. Y si no estoy, mándame un mensaje.",
+      "en": "I’ll write it down. And if I’m not around, send me a message.",
+      "reply": {
+        "es": "Vale, te escribo mañana.",
+        "en": "OK, I’ll text you tomorrow."
+      },
+      "wrong": [
+        {
+          "es": "Vale, me pongo el abrigo.",
+          "en": "OK, I’ll put my coat on."
+        },
+        {
+          "es": "Vale, la tienda está cerrada.",
+          "en": "OK, the shop is closed."
+        }
+      ]
+    }
+  ]
+}

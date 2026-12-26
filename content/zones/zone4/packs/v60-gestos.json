@@ -1,0 +1,230 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v60-gestos",
+  "title": {
+    "es": "Gestos",
+    "en": "Body language"
+  },
+  "place": "tenochtitlan",
+  "speaker": "citlali",
+  "after": "z4.q1-lago",
+  "words": [
+    {
+      "slug": "agacharse",
+      "es": "agacharse",
+      "en": "to crouch down",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Agáchate, que no te vean desde la puerta.",
+        "en": "Crouch down so they don’t see you from the door."
+      },
+      "gap": "Agáchate"
+    },
+    {
+      "slug": "arrodillarse",
+      "es": "arrodillarse",
+      "en": "to kneel",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se arrodilló para atarle los zapatos al niño.",
+        "en": "She knelt down to tie the boy’s shoes."
+      },
+      "gap": "arrodilló"
+    },
+    {
+      "slug": "estirarse",
+      "es": "estirarse",
+      "en": "to stretch (your body)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Siempre me estiro un poco antes de correr.",
+        "en": "I always stretch a bit before running."
+      },
+      "gap": "estiro"
+    },
+    {
+      "slug": "apoyarse",
+      "es": "apoyarse",
+      "en": "to lean (on)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Apóyate en mí si te duele el pie.",
+        "en": "Lean on me if your foot hurts."
+      },
+      "gap": "Apóyate"
+    },
+    {
+      "slug": "el-gesto",
+      "es": "el gesto",
+      "en": "gesture",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hizo un gesto raro con la mano.",
+        "en": "He made a strange gesture with his hand."
+      }
+    },
+    {
+      "slug": "la-mirada",
+      "es": "la mirada",
+      "en": "look (with the eyes)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me echó una mirada muy seria.",
+        "en": "She gave me a very serious look."
+      }
+    },
+    {
+      "slug": "la-mueca",
+      "es": "la mueca",
+      "en": "grimace",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Puso una mueca de asco al probarlo.",
+        "en": "He pulled a face of disgust when he tasted it."
+      }
+    },
+    {
+      "slug": "senalar-con-el-dedo",
+      "es": "señalar con el dedo",
+      "en": "to point (at someone)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No señales con el dedo, que es de mala educación.",
+        "en": "Don’t point, it’s rude."
+      },
+      "gap": "señales con el dedo"
+    },
+    {
+      "slug": "saludar-con-la-mano",
+      "es": "saludar con la mano",
+      "en": "to wave (hello)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me saludó con la mano desde el tren.",
+        "en": "She waved to me from the train."
+      },
+      "gap": "saludó con la mano"
+    },
+    {
+      "slug": "darse-la-mano",
+      "es": "darse la mano",
+      "en": "to shake hands",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Se dieron la mano y firmaron el contrato.",
+        "en": "They shook hands and signed the contract."
+      },
+      "gap": "dieron la mano"
+    },
+    {
+      "slug": "abrazarse",
+      "es": "abrazarse",
+      "en": "to hug (each other)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se abrazaron en el aeropuerto.",
+        "en": "They hugged at the airport."
+      },
+      "gap": "abrazaron"
+    },
+    {
+      "slug": "rascarse-la-cabeza",
+      "es": "rascarse la cabeza",
+      "en": "to scratch your head",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Se rascó la cabeza sin saber qué decir.",
+        "en": "He scratched his head, not knowing what to say."
+      },
+      "gap": "rascó la cabeza"
+    },
+    {
+      "slug": "taparse-la-boca",
+      "es": "taparse la boca",
+      "en": "to cover your mouth",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tápate la boca al toser.",
+        "en": "Cover your mouth when you cough."
+      },
+      "gap": "Tápate la boca"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Cuando la gente se saluda en tu país, ¿qué gesto hace?",
+      "en": "When people greet each other in your country, what gesture do they make?",
+      "reply": {
+        "es": "Normalmente dos besos, o un apretón de manos.",
+        "en": "Normally two kisses, or a handshake."
+      },
+      "wrong": [
+        {
+          "es": "Normalmente dos cafés, o un zumo de naranja.",
+          "en": "Normally two coffees, or an orange juice."
+        },
+        {
+          "es": "Normalmente dos horas, o un poco más.",
+          "en": "Normally two hours, or a bit more."
+        }
+      ]
+    },
+    {
+      "es": "¿Y por qué me miras así? Tienes una mirada muy rara.",
+      "en": "And why are you looking at me like that? You have a very odd look.",
+      "reply": {
+        "es": "Perdona, es que me pica un ojo.",
+        "en": "Sorry, my eye is itchy."
+      },
+      "wrong": [
+        {
+          "es": "Perdona, es que me gusta la paella.",
+          "en": "Sorry, I just like paella."
+        },
+        {
+          "es": "Perdona, es que mañana es lunes.",
+          "en": "Sorry, it’s just that tomorrow is Monday."
+        }
+      ]
+    },
+    {
+      "es": "Ven, agáchate aquí conmigo. Desde aquí se ve el lago.",
+      "en": "Come, crouch down here with me. You can see the lake from here.",
+      "reply": {
+        "es": "Vale, pero déjame apoyarme en esta pared.",
+        "en": "OK, but let me lean on this wall."
+      },
+      "wrong": [
+        {
+          "es": "Vale, pero déjame pagar la cuenta del bar.",
+          "en": "OK, but let me pay the bill at the bar."
+        },
+        {
+          "es": "Vale, pero déjame poner la lavadora antes.",
+          "en": "OK, but let me put the washing on first."
+        }
+      ]
+    },
+    {
+      "es": "Mira a aquel niño. Ha probado el chile. ¿Qué le pasa?",
+      "en": "Look at that boy. He’s tried the chilli. What’s wrong with him?",
+      "reply": {
+        "es": "¡Pobre! ¡Qué mueca más graciosa!",
+        "en": "Poor thing! What a funny face!"
+      },
+      "wrong": [
+        {
+          "es": "¡Pobre! ¡Qué tienda más grande!",
+          "en": "Poor thing! What a big shop!"
+        },
+        {
+          "es": "¡Pobre! ¡Qué coche más rápido!",
+          "en": "Poor thing! What a fast car!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v63-grandes-dias",
+  "title": {
+    "es": "Los grandes días",
+    "en": "Weddings and farewells"
+  },
+  "place": "colegio",
+  "speaker": "diego",
+  "after": "z4.q6-voces",
+  "words": [
+    {
+      "slug": "prometerse",
+      "es": "prometerse",
+      "en": "to get engaged",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se prometieron en Navidad y se casan en mayo.",
+        "en": "They got engaged at Christmas and marry in May."
+      },
+      "gap": "prometieron"
+    },
+    {
+      "slug": "el-anillo-de-compromiso",
+      "es": "el anillo de compromiso",
+      "en": "engagement ring",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Le enseñó a todo el mundo el anillo de compromiso.",
+        "en": "She showed everyone her engagement ring."
+      }
+    },
+    {
+      "slug": "el-banquete",
+      "es": "el banquete",
+      "en": "wedding meal",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En el banquete había más de cien invitados.",
+        "en": "There were over a hundred guests at the wedding meal."
+      }
+    },
+    {
+      "slug": "el-ramo",
+      "es": "el ramo",
+      "en": "bouquet",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La novia tiró el ramo y lo cogió mi prima.",
+        "en": "The bride threw the bouquet and my cousin caught it."
+      }
+    },
+    {
+      "slug": "dar-la-enhorabuena",
+      "es": "dar la enhorabuena",
+      "en": "to congratulate",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Te llamo para darte la enhorabuena por el niño.",
+        "en": "I’m calling to congratulate you on the baby."
+      },
+      "gap": "darte la enhorabuena"
+    },
+    {
+      "slug": "las-bodas-de-oro",
+      "es": "las bodas de oro",
+      "en": "golden wedding",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mis abuelos celebran este año sus bodas de oro.",
+        "en": "My grandparents celebrate their golden wedding this year."
+      }
+    },
+    {
+      "slug": "el-tanatorio",
+      "es": "el tanatorio",
+      "en": "funeral home",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El tanatorio está a las afueras del pueblo.",
+        "en": "The funeral home is on the edge of the town."
+      }
+    },
+    {
+      "slug": "el-velatorio",
+      "es": "el velatorio",
+      "en": "wake",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Fuimos al velatorio para acompañar a la familia.",
+        "en": "We went to the wake to be with the family."
+      }
+    },
+    {
+      "slug": "estar-de-luto",
+      "es": "estar de luto",
+      "en": "to be in mourning",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Toda la familia está de luto.",
+        "en": "The whole family is in mourning."
+      },
+      "gap": "está de luto"
+    },
+    {
+      "slug": "la-viuda",
+      "es": "la viuda",
+      "en": "widow",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "A man: el viudo.",
+      "example": {
+        "es": "La viuda vive sola desde hace años.",
+        "en": "The widow has lived alone for years."
+      }
+    },
+    {
+      "slug": "la-herencia",
+      "es": "la herencia",
+      "en": "inheritance",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los hermanos se pelearon por la herencia.",
+        "en": "The brothers fell out over the inheritance."
+      }
+    },
+    {
+      "slug": "heredar",
+      "es": "heredar",
+      "en": "to inherit",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Heredó la casa de su tía.",
+        "en": "He inherited his aunt’s house."
+      },
+      "gap": "Heredó"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Hoy se casa la hija del gobernador. ¡Habrá un gran banquete!",
+      "en": "The governor’s daughter marries today. There’ll be a great feast!",
+      "reply": {
+        "es": "¡Qué bien! ¿Sabes cuándo se prometieron?",
+        "en": "How lovely! Do you know when they got engaged?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué bien! ¿Sabes cuándo abre el banco?",
+          "en": "How lovely! Do you know when the bank opens?"
+        },
+        {
+          "es": "¡Qué bien! ¿Sabes dónde está mi móvil?",
+          "en": "How lovely! Do you know where my phone is?"
+        }
+      ]
+    },
+    {
+      "es": "Hace un año. Él le regaló un anillo de oro.",
+      "en": "A year ago. He gave her a gold ring.",
+      "reply": {
+        "es": "Como un anillo de compromiso de hoy, entonces.",
+        "en": "Like an engagement ring today, then."
+      },
+      "wrong": [
+        {
+          "es": "Como un billete de tren de hoy, entonces.",
+          "en": "Like a train ticket today, then."
+        },
+        {
+          "es": "Como un parte del tiempo de hoy, entonces.",
+          "en": "Like a weather report today, then."
+        }
+      ]
+    },
+    {
+      "es": "Seguro. Yo tengo que escribir el discurso. ¿Qué digo?",
+      "en": "Surely. I have to write the speech. What do I say?",
+      "reply": {
+        "es": "Algo bonito, y al final tienes que dar la enhorabuena.",
+        "en": "Something nice, and at the end you have to congratulate them."
+      },
+      "wrong": [
+        {
+          "es": "Algo bonito, y al final tienes que pedir la cuenta.",
+          "en": "Something nice, and at the end you have to ask for the bill."
+        },
+        {
+          "es": "Algo bonito, y al final tienes que apagar la luz.",
+          "en": "Something nice, and at the end you have to turn off the light."
+        }
+      ]
+    }
+  ]
+}
