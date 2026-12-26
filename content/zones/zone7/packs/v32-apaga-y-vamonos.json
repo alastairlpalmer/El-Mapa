@@ -1,0 +1,218 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v32-apaga-y-vamonos",
+  "title": {
+    "es": "¡Apaga y vámonos!",
+    "en": "We might as well give up!"
+  },
+  "place": "imprenta",
+  "speaker": "pepa",
+  "after": "z7.q4-torre",
+  "words": [
+    {
+      "slug": "vaya-joya",
+      "es": "¡vaya joya!",
+      "en": "what a gem! (ironic)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ha vuelto a romper la máquina. ¡Vaya joya!",
+        "en": "He's broken the machine again. What a gem!"
+      },
+      "gap": "Vaya joya"
+    },
+    {
+      "slug": "apaga-y-vamonos",
+      "es": "¡apaga y vámonos!",
+      "en": "we might as well give up!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Si ni tú lo entiendes, ¡apaga y vámonos!",
+        "en": "If even you don't understand it, we might as well give up!"
+      },
+      "gap": "apaga y vámonos"
+    },
+    {
+      "slug": "que-bien-te-lo-montas",
+      "es": "¡qué bien te lo montas!",
+      "en": "you've got it made!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Trabajas tres días a la semana? ¡Qué bien te lo montas!",
+        "en": "You work three days a week? You've got it made!"
+      },
+      "gap": "Qué bien te lo montas"
+    },
+    {
+      "slug": "tener-delito",
+      "es": "tener delito",
+      "en": "to be outrageous",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Cobrar eso por un café tiene delito.",
+        "en": "Charging that for a coffee is outrageous."
+      },
+      "gap": "tiene delito"
+    },
+    {
+      "slug": "mandar-a-freir-esparragos",
+      "es": "mandar a freír espárragos",
+      "en": "to send (someone) packing",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Si vuelve a molestarte, mándalo a freír espárragos.",
+        "en": "If he bothers you again, send him packing."
+      },
+      "gap": "mándalo a freír espárragos"
+    },
+    {
+      "slug": "como-si-lo-viera",
+      "es": "¡como si lo viera!",
+      "en": "I can just picture it!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Que se durmió en la reunión? ¡Como si lo viera!",
+        "en": "He fell asleep in the meeting? I can just picture it!"
+      },
+      "gap": "Como si lo viera"
+    },
+    {
+      "slug": "ya-puestos",
+      "es": "ya puestos",
+      "en": "while we're at it",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ya puestos, ¿por qué no pintamos también la cocina?",
+        "en": "While we're at it, why don't we paint the kitchen too?"
+      }
+    },
+    {
+      "slug": "donde-va-a-parar",
+      "es": "¡dónde va a parar!",
+      "en": "there's no comparison!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Su paella o la mía? ¡Dónde va a parar!",
+        "en": "His paella or mine? There's no comparison!"
+      },
+      "gap": "Dónde va a parar"
+    },
+    {
+      "slug": "no-hay-quien-te-entienda",
+      "es": "¡no hay quien te entienda!",
+      "en": "there's no understanding you!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Primero sí, ahora no... ¡No hay quien te entienda!",
+        "en": "First yes, now no... There's no understanding you!"
+      },
+      "gap": "No hay quien te entienda"
+    },
+    {
+      "slug": "a-otro-perro-con-ese-hueso",
+      "es": "¡a otro perro con ese hueso!",
+      "en": "pull the other one!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Que te lo encontraste en la calle? ¡A otro perro con ese hueso!",
+        "en": "You found it in the street? Pull the other one!"
+      },
+      "gap": "A otro perro con ese hueso"
+    },
+    {
+      "slug": "vamos-apanados",
+      "es": "¡vamos apañados!",
+      "en": "we've had it!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Si el jefe no viene, ¡vamos apañados!",
+        "en": "If the boss doesn't come, we've had it!"
+      },
+      "gap": "vamos apañados"
+    },
+    {
+      "slug": "hacerse-el-gracioso",
+      "es": "hacerse el gracioso",
+      "en": "to try to be funny",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No te hagas el gracioso, que esto es serio.",
+        "en": "Don't try to be funny, this is serious."
+      },
+      "gap": "hagas el gracioso"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Mi padre ha vuelto a perder las gafas. ¡Y es el corrector!",
+      "en": "My father has lost his glasses again. And he's the proofreader!",
+      "reply": {
+        "es": "¿El corrector sin gafas? ¡Apaga y vámonos!",
+        "en": "The proofreader without glasses? We might as well give up!"
+      },
+      "wrong": [
+        {
+          "es": "¿El corrector sin gafas? Pues hoy hace calor.",
+          "en": "The proofreader without glasses? Well, it's hot today."
+        },
+        {
+          "es": "¿Tu padre? Vive en la calle Ancha.",
+          "en": "Your father? He lives on Calle Ancha."
+        }
+      ]
+    },
+    {
+      "es": "Y encima dice que la culpa es mía, por ordenar su mesa. ¡Vaya joya!",
+      "en": "And on top of that he says it's my fault for tidying his desk. What a gem!",
+      "reply": {
+        "es": "¡Tiene delito! Encima de que le ayudas.",
+        "en": "That's outrageous! When you're the one helping him."
+      },
+      "wrong": [
+        {
+          "es": "¡Qué rico! ¿Lo has hecho con nata?",
+          "en": "Delicious! Did you make it with cream?"
+        },
+        {
+          "es": "¡Qué bonito! ¿Dónde lo has comprado?",
+          "en": "How pretty! Where did you buy it?"
+        }
+      ]
+    },
+    {
+      "es": "Ahora quiere que le lea yo todo el periódico en voz alta.",
+      "en": "Now he wants me to read him the whole paper aloud.",
+      "reply": {
+        "es": "Y ya puestos, que le prepares el café.",
+        "en": "And while you're at it, make his coffee too."
+      },
+      "wrong": [
+        {
+          "es": "Y el barco sale mañana a las seis.",
+          "en": "And the ship leaves tomorrow at six."
+        },
+        {
+          "es": "Y mi primo se casa en verano.",
+          "en": "And my cousin is getting married in summer."
+        }
+      ]
+    },
+    {
+      "es": "¡Y lo peor es que sin gafas no ve ni las letras grandes!",
+      "en": "And the worst thing is, without glasses he can't even see big letters!",
+      "reply": {
+        "es": "Pues como no aparezcan, ¡vamos apañados!",
+        "en": "Well, if they don't turn up, we've had it!"
+      },
+      "wrong": [
+        {
+          "es": "Pues como no llueva, ¡vamos a la playa!",
+          "en": "Well, if it doesn't rain, we'll go to the beach!"
+        },
+        {
+          "es": "Pues como es domingo, ¡vamos a misa!",
+          "en": "Well, since it's Sunday, we're going to Mass!"
+        }
+      ]
+    }
+  ]
+}

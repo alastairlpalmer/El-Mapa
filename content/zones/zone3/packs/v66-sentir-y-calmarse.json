@@ -1,0 +1,207 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v66-sentir-y-calmarse",
+  "title": {
+    "es": "Sustos y calma",
+    "en": "Frights and calm"
+  },
+  "place": "molino",
+  "speaker": "gonzalo",
+  "after": "z3.boss-manuscrito",
+  "words": [
+    {
+      "slug": "la-tranquilidad",
+      "es": "la tranquilidad",
+      "en": "peace and quiet",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En el pueblo se vive con mucha tranquilidad.",
+        "en": "In the village life is very peaceful."
+      }
+    },
+    {
+      "slug": "la-angustia",
+      "es": "la angustia",
+      "en": "anguish",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Sentí mucha angustia cuando no la encontraba.",
+        "en": "I felt real anguish when I couldn’t find her."
+      }
+    },
+    {
+      "slug": "asustar",
+      "es": "asustar",
+      "en": "to scare",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me has asustado, no te había oído.",
+        "en": "You scared me, I hadn’t heard you."
+      },
+      "gap": "asustado"
+    },
+    {
+      "slug": "perder-la-paciencia",
+      "es": "perder la paciencia",
+      "en": "to lose your patience",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Al final perdí la paciencia y me fui.",
+        "en": "In the end I lost my patience and left."
+      },
+      "gap": "perdí la paciencia"
+    },
+    {
+      "slug": "mantener-la-calma",
+      "es": "mantener la calma",
+      "en": "to keep calm",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En un accidente hay que mantener la calma.",
+        "en": "In an accident you have to keep calm."
+      }
+    },
+    {
+      "slug": "calmarse",
+      "es": "calmarse",
+      "en": "to calm yourself",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Cálmate y cuéntame qué ha pasado.",
+        "en": "Calm down and tell me what happened."
+      },
+      "gap": "Cálmate"
+    },
+    {
+      "slug": "desahogarse",
+      "es": "desahogarse",
+      "en": "to let it all out",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Si quieres desahogarte, aquí estoy.",
+        "en": "If you want to get it off your chest, I’m here."
+      },
+      "gap": "desahogarte"
+    },
+    {
+      "slug": "las-lagrimas",
+      "es": "las lágrimas",
+      "en": "tears",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Se le saltaron las lágrimas al ver a su hijo.",
+        "en": "Tears came to her eyes when she saw her son."
+      }
+    },
+    {
+      "slug": "partirse-de-risa",
+      "es": "partirse de risa",
+      "en": "to crack up laughing",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Con ese vídeo me parto de risa.",
+        "en": "That video cracks me up."
+      },
+      "gap": "me parto de risa"
+    },
+    {
+      "slug": "morirse-de-ganas",
+      "es": "morirse de ganas",
+      "en": "to be dying to",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me muero de ganas de verte.",
+        "en": "I’m dying to see you."
+      },
+      "gap": "Me muero de ganas"
+    },
+    {
+      "slug": "dar-animos",
+      "es": "dar ánimos",
+      "en": "to cheer up (encourage)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Gracias por darme ánimos antes del examen.",
+        "en": "Thanks for cheering me on before the exam."
+      },
+      "gap": "darme ánimos"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Bu! ¿Te he asustado?",
+      "en": "Boo! Did I scare you?",
+      "reply": {
+        "es": "¡Sí! Casi se me cae el libro. ¡Qué susto!",
+        "en": "Yes! I nearly dropped the book. What a fright!"
+      },
+      "wrong": [
+        {
+          "es": "¡Sí! Casi me como el libro. ¡Qué rico!",
+          "en": "Yes! I nearly ate the book. Yum!"
+        },
+        {
+          "es": "¡Sí! Casi me compro el libro. ¡Qué caro!",
+          "en": "Yes! I nearly bought the book. So expensive!"
+        }
+      ]
+    },
+    {
+      "es": "Perdona, ja, ja. Oye, estás un poco {g:raro|rara} hoy. ¿Qué te pasa?",
+      "en": "Sorry, ha ha. Hey, you seem a bit odd today. What’s up?",
+      "reply": {
+        "es": "Nada, que siento mucha angustia por lo del manuscrito.",
+        "en": "Nothing, I feel really anxious about the manuscript."
+      },
+      "wrong": [
+        {
+          "es": "Nada, que tengo mucha hambre por lo del desayuno.",
+          "en": "Nothing, I’m really hungry because of breakfast."
+        },
+        {
+          "es": "Nada, que tengo mucho frío por lo de la nieve.",
+          "en": "Nothing, I’m really cold because of the snow."
+        }
+      ]
+    },
+    {
+      "es": "No pasa nada. Si quieres desahogarte, aquí estoy.",
+      "en": "It’s fine. If you want to get it off your chest, I’m here.",
+      "reply": {
+        "es": "Gracias. Solo necesito un poco de tranquilidad.",
+        "en": "Thanks. I just need a bit of peace and quiet."
+      },
+      "wrong": [
+        {
+          "es": "Gracias. Solo necesito un poco de sal.",
+          "en": "Thanks. I just need a bit of salt."
+        },
+        {
+          "es": "Gracias. Solo necesito un poco de gasolina.",
+          "en": "Thanks. I just need a bit of petrol."
+        }
+      ]
+    },
+    {
+      "es": "Vale. Y mañana lo intentamos otra vez, ¿eh?",
+      "en": "OK. And tomorrow we’ll try again, right?",
+      "reply": {
+        "es": "Sí. Gracias por darme ánimos, de verdad.",
+        "en": "Yes. Thanks for cheering me up, really."
+      },
+      "wrong": [
+        {
+          "es": "Sí. Gracias por darme la cena, de verdad.",
+          "en": "Yes. Thanks for giving me dinner, really."
+        },
+        {
+          "es": "Sí. Gracias por darme las llaves, de verdad.",
+          "en": "Yes. Thanks for giving me the keys, really."
+        }
+      ]
+    }
+  ]
+}

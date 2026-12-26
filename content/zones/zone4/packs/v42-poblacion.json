@@ -1,0 +1,232 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v42-poblacion",
+  "title": {
+    "es": "Pueblos y ciudades",
+    "en": "Towns and cities"
+  },
+  "place": "andes",
+  "speaker": "sayri",
+  "after": "z4.q5-andes",
+  "words": [
+    {
+      "slug": "el-inmigrante",
+      "es": "el inmigrante",
+      "en": "immigrant",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la inmigrante"],
+      "example": {
+        "es": "Mi abuelo fue inmigrante en Alemania.",
+        "en": "My grandad was an immigrant in Germany."
+      }
+    },
+    {
+      "slug": "emigrar",
+      "es": "emigrar",
+      "en": "to emigrate",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Muchos jóvenes emigran para buscar trabajo.",
+        "en": "Many young people emigrate to look for work."
+      },
+      "gap": "emigran"
+    },
+    {
+      "slug": "la-emigracion",
+      "es": "la emigración",
+      "en": "emigration",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La emigración dejó el pueblo casi vacío.",
+        "en": "Emigration left the village almost empty."
+      }
+    },
+    {
+      "slug": "la-poblacion",
+      "es": "la población",
+      "en": "population",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La población de Soria es muy pequeña.",
+        "en": "Soria’s population is very small."
+      }
+    },
+    {
+      "slug": "la-sociedad",
+      "es": "la sociedad",
+      "en": "society",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La sociedad española ha cambiado mucho.",
+        "en": "Spanish society has changed a lot."
+      }
+    },
+    {
+      "slug": "la-capital",
+      "es": "la capital",
+      "en": "capital (city)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Madrid es la capital de España.",
+        "en": "Madrid is the capital of Spain."
+      }
+    },
+    {
+      "slug": "la-provincia",
+      "es": "la provincia",
+      "en": "province",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Vivo en un pueblo de la provincia de Cuenca.",
+        "en": "I live in a village in the province of Cuenca."
+      }
+    },
+    {
+      "slug": "la-comunidad-autonoma",
+      "es": "la comunidad autónoma",
+      "en": "region (of Spain)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "Spain has 17 of them, like Andalucía or Galicia.",
+      "example": {
+        "es": "Cada comunidad autónoma tiene su propio gobierno.",
+        "en": "Each region has its own government."
+      }
+    },
+    {
+      "slug": "la-aldea",
+      "es": "la aldea",
+      "en": "hamlet",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi abuela nació en una aldea de Galicia.",
+        "en": "My gran was born in a hamlet in Galicia."
+      }
+    },
+    {
+      "slug": "la-urbanizacion",
+      "es": "la urbanización",
+      "en": "housing estate",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Viven en una urbanización con piscina.",
+        "en": "They live on a housing estate with a pool."
+      }
+    },
+    {
+      "slug": "el-poligono",
+      "es": "el polígono",
+      "en": "industrial estate",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi empresa está en el polígono, a las afueras.",
+        "en": "My company is on the industrial estate, on the outskirts."
+      }
+    },
+    {
+      "slug": "la-riqueza",
+      "es": "la riqueza",
+      "en": "wealth",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La riqueza de la zona viene del turismo.",
+        "en": "The area’s wealth comes from tourism."
+      }
+    },
+    {
+      "slug": "la-espana-vaciada",
+      "es": "la España vaciada",
+      "en": "depopulated rural Spain",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En la España vaciada cierran escuelas cada año.",
+        "en": "In depopulated rural Spain, schools close every year."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Yo nací en una aldea de montaña. Ya casi no queda nadie.",
+      "en": "I was born in a mountain hamlet. There’s almost nobody left.",
+      "reply": {
+        "es": "Es como en la España vaciada. Los jóvenes se van.",
+        "en": "It’s like depopulated rural Spain. Young people leave."
+      },
+      "wrong": [
+        {
+          "es": "Es como en la playa de verano. Los turistas llegan.",
+          "en": "It’s like the beach in summer. Tourists arrive."
+        },
+        {
+          "es": "Es como en la cocina de mi madre. Las ollas brillan.",
+          "en": "It’s like my mum’s kitchen. The pots shine."
+        }
+      ]
+    },
+    {
+      "es": "Sí. Mis hermanos tuvieron que emigrar a la ciudad.",
+      "en": "Yes. My brothers had to emigrate to the city.",
+      "reply": {
+        "es": "¿A la capital? Allí hay más trabajo.",
+        "en": "To the capital? There’s more work there."
+      },
+      "wrong": [
+        {
+          "es": "¿A la cama? Allí hay más mantas.",
+          "en": "To bed? There are more blankets there."
+        },
+        {
+          "es": "¿A la playa? Allí hay más arena.",
+          "en": "To the beach? There’s more sand there."
+        }
+      ]
+    },
+    {
+      "es": "Sí. Ahora viven en una urbanización a las afueras.",
+      "en": "Yes. Now they live on a housing estate on the outskirts.",
+      "reply": {
+        "es": "¿Y trabajan cerca, en algún polígono?",
+        "en": "And do they work nearby, on an industrial estate?"
+      },
+      "wrong": [
+        {
+          "es": "¿Y cenan cerca, en algún bar de tapas?",
+          "en": "And do they eat nearby, at a tapas bar?"
+        },
+        {
+          "es": "¿Y bailan cerca, en alguna discoteca?",
+          "en": "And do they dance nearby, at a club?"
+        }
+      ]
+    },
+    {
+      "es": "Sí, en una fábrica. Pero echan de menos el campo.",
+      "en": "Yes, in a factory. But they miss the countryside.",
+      "reply": {
+        "es": "Normal. En el pueblo hay otra riqueza: el aire, la calma.",
+        "en": "Of course. The village has another wealth: the air, the calm."
+      },
+      "wrong": [
+        {
+          "es": "Normal. En el pueblo hay otra farmacia: la nueva, la grande.",
+          "en": "Of course. The village has another chemist’s: the new, big one."
+        },
+        {
+          "es": "Normal. En el pueblo hay otra fiesta: la de agosto.",
+          "en": "Of course. The village has another fiesta: the August one."
+        }
+      ]
+    }
+  ]
+}

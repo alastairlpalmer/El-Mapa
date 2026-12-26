@@ -1,0 +1,221 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v42-hay-que-ver",
+  "title": {
+    "es": "¡Hay que ver!",
+    "en": "Would you believe it!"
+  },
+  "place": "mancha",
+  "speaker": "sancho",
+  "after": "z5.q2-mancha",
+  "words": [
+    {
+      "slug": "que-envidia",
+      "es": "¡qué envidia!",
+      "en": "I'm so jealous!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Te vas a Canarias? ¡Qué envidia!",
+        "en": "You're going to the Canaries? I'm so jealous!"
+      },
+      "gap": "Qué envidia"
+    },
+    {
+      "slug": "hay-que-ver",
+      "es": "¡hay que ver!",
+      "en": "would you believe it!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Hay que ver cómo ha crecido tu hijo!",
+        "en": "Would you believe how much your son has grown!"
+      },
+      "gap": "Hay que ver"
+    },
+    {
+      "slug": "quien-lo-diria",
+      "es": "¡quién lo diría!",
+      "en": "who'd have thought it!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tiene setenta años. ¡Quién lo diría!",
+        "en": "He's seventy. Who'd have thought it!"
+      },
+      "gap": "Quién lo diría"
+    },
+    {
+      "slug": "ni-loco",
+      "es": "¡ni loco!",
+      "en": "not on your life!",
+      "partOfSpeech": "chunk",
+      "alternatives": ["¡ni loca!", "ni loca"],
+      "note": "A woman says “¡ni loca!”.",
+      "example": {
+        "es": "¿Saltar en paracaídas? ¡Ni loco!",
+        "en": "Parachuting? Not on your life!"
+      },
+      "gap": "Ni loco"
+    },
+    {
+      "slug": "ya-lo-creo",
+      "es": "¡ya lo creo!",
+      "en": "I should say so!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Te gustó el concierto? ¡Ya lo creo!",
+        "en": "Did you like the concert? I should say so!"
+      },
+      "gap": "Ya lo creo"
+    },
+    {
+      "slug": "como-no",
+      "es": "¡cómo no!",
+      "en": "why, certainly!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Me dejas pasar? ¡Cómo no!",
+        "en": "May I get past? Why, certainly!"
+      },
+      "gap": "Cómo no"
+    },
+    {
+      "slug": "dejalo-estar",
+      "es": "¡déjalo estar!",
+      "en": "let it be!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No discutas más con él, ¡déjalo estar!",
+        "en": "Don't argue with him any more, let it be!"
+      },
+      "gap": "déjalo estar"
+    },
+    {
+      "slug": "vaya-lio",
+      "es": "¡vaya lío!",
+      "en": "what a muddle!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Dos reuniones a la misma hora. ¡Vaya lío!",
+        "en": "Two meetings at the same time. What a muddle!"
+      },
+      "gap": "Vaya lío"
+    },
+    {
+      "slug": "que-gozada",
+      "es": "¡qué gozada!",
+      "en": "what a joy!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Un baño en el mar en agosto. ¡Qué gozada!",
+        "en": "A swim in the sea in August. What a joy!"
+      },
+      "gap": "Qué gozada"
+    },
+    {
+      "slug": "que-despiste",
+      "es": "¡qué despiste!",
+      "en": "how absent-minded of me!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me he dejado las llaves dentro. ¡Qué despiste!",
+        "en": "I've left the keys inside. How absent-minded of me!"
+      },
+      "gap": "Qué despiste"
+    },
+    {
+      "slug": "manos-a-la-obra",
+      "es": "¡manos a la obra!",
+      "en": "let's get to work!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ya tenemos todo. ¡Manos a la obra!",
+        "en": "We've got everything. Let's get to work!"
+      },
+      "gap": "Manos a la obra"
+    },
+    {
+      "slug": "ahi-va",
+      "es": "¡ahí va!",
+      "en": "wow! (surprise)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Ahí va! ¡Cuánto tiempo sin verte!",
+        "en": "Wow! Long time no see!"
+      },
+      "gap": "Ahí va"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Mi señor y yo nos vamos a la playa una semana. ¡Quién lo diría!",
+      "en": "My master and I are off to the beach for a week. Who'd have thought it!",
+      "reply": {
+        "es": "¡Qué envidia! Yo no tengo vacaciones hasta agosto.",
+        "en": "I'm so jealous! I don't have holidays until August."
+      },
+      "wrong": [
+        {
+          "es": "¡Qué pena! Espero que te mejores pronto.",
+          "en": "What a shame! I hope you get better soon."
+        },
+        {
+          "es": "¡Qué frío! Ponte el abrigo, anda.",
+          "en": "It's so cold! Put your coat on, go on."
+        }
+      ]
+    },
+    {
+      "es": "Pero don Quijote quiere ir en burro. ¡Seiscientos kilómetros!",
+      "en": "But Don Quixote wants to go by donkey. Six hundred kilometres!",
+      "reply": {
+        "es": "¡Hay que ver! ¿Y el burro qué dice?",
+        "en": "Would you believe it! And what does the donkey say?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué rico! ¿Me das un poco más?",
+          "en": "Delicious! Can I have a bit more?"
+        },
+        {
+          "es": "¡Qué bien! ¿A qué hora es la boda?",
+          "en": "Great! What time is the wedding?"
+        }
+      ]
+    },
+    {
+      "es": "Salimos mañana a las seis. ¡Hay mucho que preparar!",
+      "en": "We set off at six tomorrow. There's a lot to get ready!",
+      "reply": {
+        "es": "Pues venga, ¡manos a la obra!",
+        "en": "Come on then, let's get to work!"
+      },
+      "wrong": [
+        {
+          "es": "Pues venga, ¡feliz cumpleaños!",
+          "en": "Come on then, happy birthday!"
+        },
+        {
+          "es": "Pues nada, ¡que aproveche!",
+          "en": "Well then, enjoy your meal!"
+        }
+      ]
+    },
+    {
+      "es": "Bueno, ¿nos vemos allí, entonces? Te guardo una tortilla.",
+      "en": "Well, see you there, then? I'll save you a tortilla.",
+      "reply": {
+        "es": "¡Ya lo creo! Allí estaré.",
+        "en": "I should say so! I'll be there."
+      },
+      "wrong": [
+        {
+          "es": "¡Qué pena! Se me ha olvidado.",
+          "en": "What a shame! I forgot."
+        },
+        {
+          "es": "¡Qué susto! No te había visto.",
+          "en": "What a fright! I didn't see you."
+        }
+      ]
+    }
+  ]
+}

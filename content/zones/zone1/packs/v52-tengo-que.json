@@ -1,0 +1,185 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v52-tengo-que",
+  "title": {
+    "es": "Tengo que...",
+    "en": "I have to..."
+  },
+  "place": "casa",
+  "speaker": "javi",
+  "after": "z1.p-llegada",
+  "words": [
+    {
+      "slug": "tener-que",
+      "es": "tener que",
+      "en": "to have to",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hoy tengo que llevar muchas cartas.",
+        "en": "Today I have to deliver lots of letters."
+      },
+      "gap": "tengo que"
+    },
+    {
+      "slug": "ir-a",
+      "es": "ir a",
+      "en": "to be going to",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mañana voy a comprar pan.",
+        "en": "Tomorrow I’m going to buy bread."
+      },
+      "gap": "voy a"
+    },
+    {
+      "slug": "empezar-a",
+      "es": "empezar a",
+      "en": "to start (doing)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Empiezo a trabajar a las ocho.",
+        "en": "I start work at eight."
+      },
+      "gap": "Empiezo a"
+    },
+    {
+      "slug": "acabar",
+      "es": "acabar",
+      "en": "to end",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "La película acaba a las diez.",
+        "en": "The film ends at ten."
+      },
+      "gap": "acaba"
+    },
+    {
+      "slug": "conocer",
+      "es": "conocer",
+      "en": "to know (a person, a place)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Conoces a Don Tomás?",
+        "en": "Do you know Don Tomás?"
+      },
+      "gap": "Conoces"
+    },
+    {
+      "slug": "pasar",
+      "es": "pasar",
+      "en": "to drop by; to pass",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Paso por tu casa a las cinco.",
+        "en": "I’ll drop by your house at five."
+      },
+      "gap": "Paso"
+    },
+    {
+      "slug": "oler",
+      "es": "oler",
+      "en": "to smell",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¡Qué bien huele el pan!",
+        "en": "The bread smells so good!"
+      },
+      "gap": "huele"
+    },
+    {
+      "slug": "acompanar",
+      "es": "acompañar",
+      "en": "to go with (someone)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Te acompaño a casa?",
+        "en": "Shall I walk you home?"
+      },
+      "gap": "acompaño"
+    },
+    {
+      "slug": "llover",
+      "es": "llover",
+      "en": "to rain",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mañana va a llover.",
+        "en": "It’s going to rain tomorrow."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Uf! Hoy tengo que trabajar mucho.",
+      "en": "Phew! I have to work a lot today.",
+      "reply": {
+        "es": "Vaya. ¿Y a qué hora acabas?",
+        "en": "Oh dear. And what time do you finish?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, son tres euros.",
+          "en": "Yes, it’s three euros."
+        },
+        {
+          "es": "No, mi casa es azul.",
+          "en": "No, my house is blue."
+        }
+      ]
+    },
+    {
+      "es": "A las tres. ¿Conoces ya el pueblo?",
+      "en": "At three. Do you know the village yet?",
+      "reply": {
+        "es": "No, solo conozco la plaza.",
+        "en": "No, I only know the plaza."
+      },
+      "wrong": [
+        {
+          "es": "No, no tengo hambre ahora.",
+          "en": "No, I’m not hungry now."
+        },
+        {
+          "es": "Sí, me gusta mucho el té.",
+          "en": "Yes, I really like tea."
+        }
+      ]
+    },
+    {
+      "es": "Si quieres, paso por tu casa y te acompaño.",
+      "en": "If you like, I’ll drop by your house and go with you.",
+      "reply": {
+        "es": "¡Genial! Pero creo que va a llover.",
+        "en": "Great! But I think it’s going to rain."
+      },
+      "wrong": [
+        {
+          "es": "No, mi hermano tiene diez años.",
+          "en": "No, my brother is ten."
+        },
+        {
+          "es": "Sí, la leche está en la nevera.",
+          "en": "Yes, the milk is in the fridge."
+        }
+      ]
+    },
+    {
+      "es": "Bueno, pues llevamos paraguas. ¿Y qué vas a hacer hoy?",
+      "en": "Well, we’ll take umbrellas. And what are you going to do today?",
+      "reply": {
+        "es": "Voy a limpiar la casa de Rosa.",
+        "en": "I’m going to clean Rosa’s house."
+      },
+      "wrong": [
+        {
+          "es": "No, gracias, prefiero el pescado.",
+          "en": "No thanks, I prefer the fish."
+        },
+        {
+          "es": "Sí, está debajo de la mesa.",
+          "en": "Yes, it’s under the table."
+        }
+      ]
+    }
+  ]
+}

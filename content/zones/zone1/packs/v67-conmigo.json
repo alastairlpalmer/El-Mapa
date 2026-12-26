@@ -1,0 +1,215 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v67-conmigo",
+  "title": {
+    "es": "Conmigo y contigo",
+    "en": "With me and with you"
+  },
+  "place": "plaza",
+  "speaker": "javi",
+  "after": "z1.q3-llave",
+  "words": [
+    {
+      "slug": "nosotras",
+      "es": "nosotras",
+      "en": "we (women)",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Nosotras vamos a la playa.",
+        "en": "We’re going to the beach. (women)"
+      }
+    },
+    {
+      "slug": "ellas",
+      "es": "ellas",
+      "en": "they (women)",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Ellas son mis primas.",
+        "en": "They are my cousins. (women)"
+      }
+    },
+    {
+      "slug": "conmigo",
+      "es": "conmigo",
+      "en": "with me",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "¿Vienes conmigo al mercado?",
+        "en": "Are you coming to the market with me?"
+      }
+    },
+    {
+      "slug": "contigo",
+      "es": "contigo",
+      "en": "with you (tú)",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Mañana voy contigo.",
+        "en": "Tomorrow I’ll go with you."
+      }
+    },
+    {
+      "slug": "por",
+      "es": "por",
+      "en": "for (thanks for); through",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Gracias por todo.",
+        "en": "Thanks for everything."
+      }
+    },
+    {
+      "slug": "o",
+      "es": "o",
+      "en": "or",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "¿Té o café?",
+        "en": "Tea or coffee?"
+      }
+    },
+    {
+      "slug": "muchos",
+      "es": "muchos",
+      "en": "many; a lot of",
+      "partOfSpeech": "other",
+      "alternatives": ["muchas"],
+      "example": {
+        "es": "En verano hay muchos turistas.",
+        "en": "In summer there are a lot of tourists."
+      }
+    },
+    {
+      "slug": "varios",
+      "es": "varios",
+      "en": "several",
+      "partOfSpeech": "other",
+      "alternatives": ["varias"],
+      "example": {
+        "es": "Tengo varios amigos en el pueblo.",
+        "en": "I have several friends in the village."
+      }
+    },
+    {
+      "slug": "cada",
+      "es": "cada",
+      "en": "each; every",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Voy al mercado cada sábado.",
+        "en": "I go to the market every Saturday."
+      }
+    },
+    {
+      "slug": "alguno",
+      "es": "alguno",
+      "en": "any; some (one)",
+      "partOfSpeech": "other",
+      "alternatives": ["alguna", "algún"],
+      "example": {
+        "es": "¿Tienes alguna pregunta?",
+        "en": "Have you got any questions?"
+      },
+      "gap": "alguna"
+    },
+    {
+      "slug": "ninguno",
+      "es": "ninguno",
+      "en": "not one; no (none)",
+      "partOfSpeech": "other",
+      "alternatives": ["ninguna", "ningún"],
+      "example": {
+        "es": "No tengo ningún problema.",
+        "en": "I don’t have any problem."
+      },
+      "gap": "ningún"
+    },
+    {
+      "slug": "quieres-algo",
+      "es": "¿quieres algo?",
+      "en": "do you want anything?",
+      "partOfSpeech": "chunk",
+      "alternatives": ["quieres algo"],
+      "example": {
+        "es": "Voy a la tienda. ¿Quieres algo?",
+        "en": "I’m going to the shop. Do you want anything?"
+      },
+      "gap": "Quieres algo"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Voy al mercado. ¿Quieres algo?",
+      "en": "I’m going to the market. Do you want anything?",
+      "reply": {
+        "es": "No, gracias. Tengo muchos tomates.",
+        "en": "No thanks. I’ve got lots of tomatoes."
+      },
+      "wrong": [
+        {
+          "es": "Sí, es la una y media.",
+          "en": "Yes, it’s half past one."
+        },
+        {
+          "es": "No, mi madre es profesora.",
+          "en": "No, my mother is a teacher."
+        }
+      ]
+    },
+    {
+      "es": "Vale. ¿Y después tomamos un café o un zumo?",
+      "en": "OK. And afterwards shall we have a coffee or a juice?",
+      "reply": {
+        "es": "Un café, que tengo sueño.",
+        "en": "A coffee, I’m sleepy."
+      },
+      "wrong": [
+        {
+          "es": "Sí, me gusta el queso.",
+          "en": "Yes, I like cheese."
+        },
+        {
+          "es": "No, tengo dos hermanas.",
+          "en": "No, I have two sisters."
+        }
+      ]
+    },
+    {
+      "es": "Mira, ellas son las hijas de Pilar. ¿Las conoces?",
+      "en": "Look, those are Pilar’s daughters. Do you know them?",
+      "reply": {
+        "es": "No, no conozco a ninguna.",
+        "en": "No, I don’t know either of them."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la carta es para ti.",
+          "en": "Yes, the letter is for you."
+        },
+        {
+          "es": "No, prefiero el pan blanco.",
+          "en": "No, I prefer white bread."
+        }
+      ]
+    },
+    {
+      "es": "Bueno, ¿vienes conmigo a la plaza?",
+      "en": "Well, are you coming to the plaza with me?",
+      "reply": {
+        "es": "¡Vale! Voy contigo.",
+        "en": "OK! I’ll go with you."
+      },
+      "wrong": [
+        {
+          "es": "¡Vale! Son cinco euros.",
+          "en": "OK! That’s five euros."
+        },
+        {
+          "es": "¡Vale! Mañana es lunes.",
+          "en": "OK! Tomorrow is Monday."
+        }
+      ]
+    }
+  ]
+}

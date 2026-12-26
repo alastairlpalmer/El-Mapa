@@ -1,0 +1,219 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v58-carretera",
+  "title": {
+    "es": "En la carretera",
+    "en": "On the road"
+  },
+  "place": "calzada",
+  "speaker": "sayri",
+  "after": "z4.q1-lago",
+  "words": [
+    {
+      "slug": "acelerar",
+      "es": "acelerar",
+      "en": "to accelerate",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No aceleres tanto, que vamos bien de tiempo.",
+        "en": "Don’t speed up so much, we’re fine for time."
+      },
+      "gap": "aceleres"
+    },
+    {
+      "slug": "el-deposito",
+      "es": "el depósito",
+      "en": "fuel tank",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo el depósito casi vacío.",
+        "en": "My tank is nearly empty."
+      }
+    },
+    {
+      "slug": "la-autovia",
+      "es": "la autovía",
+      "en": "dual carriageway",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Por la autovía se tarda una hora.",
+        "en": "It takes an hour on the dual carriageway."
+      }
+    },
+    {
+      "slug": "el-arcen",
+      "es": "el arcén",
+      "en": "hard shoulder",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Paramos en el arcén para cambiar la rueda.",
+        "en": "We stopped on the hard shoulder to change the tyre."
+      }
+    },
+    {
+      "slug": "la-senal",
+      "es": "la señal",
+      "en": "road sign",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No vi la señal de stop.",
+        "en": "I didn’t see the stop sign."
+      }
+    },
+    {
+      "slug": "el-limite-de-velocidad",
+      "es": "el límite de velocidad",
+      "en": "speed limit",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El límite de velocidad aquí es noventa.",
+        "en": "The speed limit here is ninety."
+      }
+    },
+    {
+      "slug": "el-radar",
+      "es": "el radar",
+      "en": "speed camera",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ojo, que hay un radar después de la curva.",
+        "en": "Watch out, there’s a speed camera after the bend."
+      }
+    },
+    {
+      "slug": "atropellar",
+      "es": "atropellar",
+      "en": "to run over",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Casi atropella a un perro.",
+        "en": "He nearly ran over a dog."
+      },
+      "gap": "atropella"
+    },
+    {
+      "slug": "la-grua",
+      "es": "la grúa",
+      "en": "tow truck",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Llamamos a la grúa porque el coche no arrancaba.",
+        "en": "We called the tow truck because the car wouldn’t start."
+      }
+    },
+    {
+      "slug": "averiarse",
+      "es": "averiarse",
+      "en": "to break down (car)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se nos averió el coche en mitad del viaje.",
+        "en": "Our car broke down in the middle of the trip."
+      },
+      "gap": "averió"
+    },
+    {
+      "slug": "el-accidente",
+      "es": "el accidente",
+      "en": "accident",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hubo un accidente en la autopista.",
+        "en": "There was an accident on the motorway."
+      }
+    },
+    {
+      "slug": "el-choque",
+      "es": "el choque",
+      "en": "collision",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El choque fue fuerte, pero nadie se hizo daño.",
+        "en": "The collision was bad, but nobody got hurt."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Dicen que hay obras en la calzada. ¿Cómo vas a ir?",
+      "en": "They say there’s work on the causeway. How are you going?",
+      "reply": {
+        "es": "En coche, por la autovía. Es más rápido.",
+        "en": "By car, on the dual carriageway. It’s quicker."
+      },
+      "wrong": [
+        {
+          "es": "En pijama, por la mañana. Es más cómodo.",
+          "en": "In pyjamas, in the morning. It’s more comfy."
+        },
+        {
+          "es": "En verano, por la tarde. Es más bonito.",
+          "en": "In summer, in the afternoon. It’s prettier."
+        }
+      ]
+    },
+    {
+      "es": "Ten cuidado. Ayer hubo un accidente cerca del puente.",
+      "en": "Be careful. There was an accident near the bridge yesterday.",
+      "reply": {
+        "es": "Lo sé. Iré despacio, sin pasar el límite de velocidad.",
+        "en": "I know. I’ll go slowly, without going over the speed limit."
+      },
+      "wrong": [
+        {
+          "es": "Lo sé. Iré a cenar, sin pasar por la panadería.",
+          "en": "I know. I’ll go to dinner, without stopping at the bakery."
+        },
+        {
+          "es": "Lo sé. Iré al cine, sin pasar por casa de mi tía.",
+          "en": "I know. I’ll go to the cinema, without stopping at my aunt’s."
+        }
+      ]
+    },
+    {
+      "es": "Muy bien. ¿Y tienes el depósito lleno?",
+      "en": "Good. And is your tank full?",
+      "reply": {
+        "es": "No, voy a parar en la primera gasolinera.",
+        "en": "No, I’ll stop at the first petrol station."
+      },
+      "wrong": [
+        {
+          "es": "No, voy a echar sal en la primera sopa.",
+          "en": "No, I’ll add salt to the first soup."
+        },
+        {
+          "es": "No, voy a echar la carta en el primer buzón.",
+          "en": "No, I’ll post the letter in the first postbox."
+        }
+      ]
+    },
+    {
+      "es": "Y si el coche se avería, para en el arcén y llama a la grúa.",
+      "en": "And if the car breaks down, stop on the hard shoulder and call the tow truck.",
+      "reply": {
+        "es": "Tranquilo, Sayri. Si pasa algo, paro en el arcén.",
+        "en": "Don’t worry, Sayri. If anything happens, I’ll stop on the hard shoulder."
+      },
+      "wrong": [
+        {
+          "es": "Tranquilo, Sayri. Si pasa algo, como en el bar.",
+          "en": "Don’t worry, Sayri. If anything happens, I’ll eat at the bar."
+        },
+        {
+          "es": "Tranquilo, Sayri. Si pasa algo, duermo en el sofá.",
+          "en": "Don’t worry, Sayri. If anything happens, I’ll sleep on the sofa."
+        }
+      ]
+    }
+  ]
+}

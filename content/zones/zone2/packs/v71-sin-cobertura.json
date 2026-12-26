@@ -1,0 +1,235 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v71-sin-cobertura",
+  "title": {
+    "es": "Sin cobertura",
+    "en": "No signal"
+  },
+  "place": "meseta",
+  "speaker": "iker",
+  "after": "z2.q3-tiempo",
+  "words": [
+    {
+      "slug": "cargar-el-movil",
+      "es": "cargar el móvil",
+      "en": "to charge your phone",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "En el bar puedes cargar el móvil.",
+        "en": "You can charge your phone in the bar."
+      }
+    },
+    {
+      "slug": "mandar-un-mensaje",
+      "es": "mandar un mensaje",
+      "en": "to send a text",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Voy a mandar un mensaje a mi madre.",
+        "en": "I’m going to send my mum a text."
+      }
+    },
+    {
+      "slug": "la-videollamada",
+      "es": "la videollamada",
+      "en": "video call",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hacemos una videollamada con mis abuelos los domingos.",
+        "en": "We do a video call with my grandparents on Sundays."
+      }
+    },
+    {
+      "slug": "coger-el-telefono",
+      "es": "coger el teléfono",
+      "en": "to answer the phone",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Te llamé tres veces. ¿Por qué no coges el teléfono?",
+        "en": "I rang you three times. Why don’t you answer the phone?"
+      },
+      "gap": "coges el teléfono"
+    },
+    {
+      "slug": "el-numero-de-telefono",
+      "es": "el número de teléfono",
+      "en": "phone number",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Me das tu número de teléfono?",
+        "en": "Can you give me your phone number?"
+      }
+    },
+    {
+      "slug": "dejar-un-mensaje",
+      "es": "dejar un mensaje",
+      "en": "to leave a message",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No está en casa. ¿Quieres dejar un mensaje?",
+        "en": "She isn’t home. Do you want to leave a message?"
+      }
+    },
+    {
+      "slug": "apagado",
+      "es": "apagado",
+      "en": "switched off",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Tengo el móvil apagado en el museo.",
+        "en": "My phone is switched off in the museum."
+      }
+    },
+    {
+      "slug": "encendido",
+      "es": "encendido",
+      "en": "switched on",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "¿Por qué está la tele encendida?",
+        "en": "Why is the TV on?"
+      },
+      "gap": "encendida"
+    },
+    {
+      "slug": "enviar",
+      "es": "enviar",
+      "en": "to send (post, email)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Te envío la foto ahora mismo.",
+        "en": "I’m sending you the photo right now."
+      },
+      "gap": "envío"
+    },
+    {
+      "slug": "recibir",
+      "es": "recibir",
+      "en": "to receive",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Has recibido mi correo?",
+        "en": "Have you got my email?"
+      },
+      "gap": "recibido"
+    },
+    {
+      "slug": "buscar-en-internet",
+      "es": "buscar en internet",
+      "en": "to look up online",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No sé la dirección. Voy a buscar en internet.",
+        "en": "I don’t know the address. I’ll look it up online."
+      }
+    },
+    {
+      "slug": "la-foto-de-perfil",
+      "es": "la foto de perfil",
+      "en": "profile picture",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me encanta tu nueva foto de perfil.",
+        "en": "I love your new profile picture."
+      }
+    },
+    {
+      "slug": "el-video",
+      "es": "el vídeo",
+      "en": "video",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mira este vídeo de mi perro.",
+        "en": "Look at this video of my dog."
+      }
+    },
+    {
+      "slug": "no-tengo-cobertura",
+      "es": "no tengo cobertura",
+      "en": "I’ve got no signal",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Aquí en el campo no tengo cobertura.",
+        "en": "Out here in the country I’ve got no signal."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Te llegó mi mensaje? Te lo envié hace una hora.",
+      "en": "Did my message get through? I sent it an hour ago.",
+      "reply": {
+        "es": "No, aquí no tengo cobertura.",
+        "en": "No, I’ve got no signal here."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el pueblo está a diez minutos.",
+          "en": "Yes, the village is ten minutes away."
+        },
+        {
+          "es": "No, prefiero el bocadillo de queso.",
+          "en": "No, I’d rather have the cheese sandwich."
+        }
+      ]
+    },
+    {
+      "es": "Y además tengo poca batería. ¿Dónde puedo cargar el móvil?",
+      "en": "And my battery’s low. Where can I charge my phone?",
+      "reply": {
+        "es": "En el bar del pueblo, hay un enchufe.",
+        "en": "In the village bar, there’s a socket."
+      },
+      "wrong": [
+        {
+          "es": "Mañana, si no llueve mucho.",
+          "en": "Tomorrow, if it doesn’t rain much."
+        },
+        {
+          "es": "Con mi primo, que vive en León.",
+          "en": "With my cousin, who lives in León."
+        }
+      ]
+    },
+    {
+      "es": "Mi madre llama y no puedo coger el teléfono.",
+      "en": "My mum is ringing and I can’t answer the phone.",
+      "reply": {
+        "es": "Mándale un mensaje cuando tengas cobertura.",
+        "en": "Send her a text when you’ve got signal."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la catedral es muy bonita.",
+          "en": "Yes, the cathedral is very pretty."
+        },
+        {
+          "es": "No, ya he comido, gracias.",
+          "en": "No, I’ve already eaten, thanks."
+        }
+      ]
+    },
+    {
+      "es": "¡Mira, ya hay cobertura! ¿Hacemos una foto para ella?",
+      "en": "Look, there’s signal now! Shall we take a photo for her?",
+      "reply": {
+        "es": "¡Vale! Y luego le hacemos una videollamada.",
+        "en": "OK! And then we’ll give her a video call."
+      },
+      "wrong": [
+        {
+          "es": "No, el albergue está completo.",
+          "en": "No, the hostel is full."
+        },
+        {
+          "es": "Sí, me duele un poco la rodilla.",
+          "en": "Yes, my knee hurts a bit."
+        }
+      ]
+    }
+  ]
+}

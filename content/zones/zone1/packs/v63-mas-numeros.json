@@ -1,0 +1,230 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v63-mas-numeros",
+  "title": {
+    "es": "Más números",
+    "en": "More numbers"
+  },
+  "place": "mercado",
+  "speaker": "paco",
+  "after": "z1.q5-mercado",
+  "words": [
+    {
+      "slug": "veintiuno",
+      "es": "veintiuno",
+      "en": "twenty-one",
+      "partOfSpeech": "number",
+      "example": {
+        "es": "Mi casa es el número veintiuno.",
+        "en": "My house is number twenty-one."
+      }
+    },
+    {
+      "slug": "veintidos",
+      "es": "veintidós",
+      "en": "twenty-two",
+      "partOfSpeech": "number",
+      "example": {
+        "es": "En la clase hay veintidós niños.",
+        "en": "There are twenty-two children in the class."
+      }
+    },
+    {
+      "slug": "veintitres",
+      "es": "veintitrés",
+      "en": "twenty-three",
+      "partOfSpeech": "number",
+      "example": {
+        "es": "Son veintitrés euros, por favor.",
+        "en": "That’s twenty-three euros, please."
+      }
+    },
+    {
+      "slug": "veinticinco",
+      "es": "veinticinco",
+      "en": "twenty-five",
+      "partOfSpeech": "number",
+      "example": {
+        "es": "Mi hermano tiene veinticinco años.",
+        "en": "My brother is twenty-five."
+      }
+    },
+    {
+      "slug": "treinta-y-uno",
+      "es": "treinta y uno",
+      "en": "thirty-one",
+      "partOfSpeech": "number",
+      "example": {
+        "es": "Enero tiene treinta y un días.",
+        "en": "January has thirty-one days."
+      },
+      "gap": "treinta y un"
+    },
+    {
+      "slug": "ciento",
+      "es": "ciento",
+      "en": "a hundred and... (101–199)",
+      "partOfSpeech": "number",
+      "note": "“cien” alone; “ciento” before more numbers.",
+      "example": {
+        "es": "Son ciento veinte euros.",
+        "en": "That’s a hundred and twenty euros."
+      }
+    },
+    {
+      "slug": "trescientos",
+      "es": "trescientos",
+      "en": "three hundred",
+      "partOfSpeech": "number",
+      "example": {
+        "es": "Trescientos gramos de jamón, por favor.",
+        "en": "Three hundred grams of ham, please."
+      }
+    },
+    {
+      "slug": "cuatrocientos",
+      "es": "cuatrocientos",
+      "en": "four hundred",
+      "partOfSpeech": "number",
+      "example": {
+        "es": "El castillo tiene cuatrocientos años.",
+        "en": "The castle is four hundred years old."
+      }
+    },
+    {
+      "slug": "seiscientos",
+      "es": "seiscientos",
+      "en": "six hundred",
+      "partOfSpeech": "number",
+      "example": {
+        "es": "Vivimos a seiscientos metros del mar.",
+        "en": "We live six hundred metres from the sea."
+      }
+    },
+    {
+      "slug": "setecientos",
+      "es": "setecientos",
+      "en": "seven hundred",
+      "partOfSpeech": "number",
+      "example": {
+        "es": "El ordenador cuesta setecientos euros.",
+        "en": "The computer costs seven hundred euros."
+      }
+    },
+    {
+      "slug": "ochocientos",
+      "es": "ochocientos",
+      "en": "eight hundred",
+      "partOfSpeech": "number",
+      "example": {
+        "es": "En el pueblo viven ochocientas personas.",
+        "en": "Eight hundred people live in the village."
+      },
+      "gap": "ochocientas"
+    },
+    {
+      "slug": "novecientos",
+      "es": "novecientos",
+      "en": "nine hundred",
+      "partOfSpeech": "number",
+      "example": {
+        "es": "Este móvil cuesta novecientos euros.",
+        "en": "This phone costs nine hundred euros."
+      }
+    },
+    {
+      "slug": "dos-mil",
+      "es": "dos mil",
+      "en": "two thousand",
+      "partOfSpeech": "number",
+      "example": {
+        "es": "El viaje cuesta dos mil euros.",
+        "en": "The trip costs two thousand euros."
+      }
+    },
+    {
+      "slug": "un-millon",
+      "es": "un millón",
+      "en": "a million",
+      "partOfSpeech": "number",
+      "example": {
+        "es": "Hay un millón de estrellas esta noche.",
+        "en": "There are a million stars tonight."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Buenos días! ¿Qué te pongo hoy?",
+      "en": "Good morning! What can I get you today?",
+      "reply": {
+        "es": "Ochocientos gramos de fresas, por favor.",
+        "en": "Eight hundred grams of strawberries, please."
+      },
+      "wrong": [
+        {
+          "es": "Muy bien, gracias, ¿y tú?",
+          "en": "Very well, thanks, and you?"
+        },
+        {
+          "es": "Sí, vivo en la casa azul.",
+          "en": "Yes, I live in the blue house."
+        }
+      ]
+    },
+    {
+      "es": "Aquí tienes: novecientos gramos. ¿Algo más?",
+      "en": "Here you are: nine hundred grams. Anything else?",
+      "reply": {
+        "es": "No, nada más. ¿Cuánto es?",
+        "en": "No, that’s all. How much is it?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi hermana tiene diez años.",
+          "en": "Yes, my sister is ten."
+        },
+        {
+          "es": "No, mi casa está en la plaza.",
+          "en": "No, my house is in the plaza."
+        }
+      ]
+    },
+    {
+      "es": "Son tres euros con veintitrés.",
+      "en": "That’s three euros twenty-three.",
+      "reply": {
+        "es": "Vale, aquí tienes.",
+        "en": "OK, here you are."
+      },
+      "wrong": [
+        {
+          "es": "Sí, a las nueve.",
+          "en": "Yes, at nine."
+        },
+        {
+          "es": "No, no me gusta.",
+          "en": "No, I don’t like it."
+        }
+      ]
+    },
+    {
+      "es": "Gracias. Oye, la casa de Rosa tiene cuatrocientos años. ¿Qué número es?",
+      "en": "Thanks. Hey, Rosa’s house is four hundred years old. What number is it?",
+      "reply": {
+        "es": "Es el veintiuno, al lado de la plaza.",
+        "en": "It’s twenty-one, next to the plaza."
+      },
+      "wrong": [
+        {
+          "es": "Es azul, con una puerta grande.",
+          "en": "It’s blue, with a big door."
+        },
+        {
+          "es": "Es mi tía, la hermana de mi abuela.",
+          "en": "She’s my aunt, my grandmother’s sister."
+        }
+      ]
+    }
+  ]
+}

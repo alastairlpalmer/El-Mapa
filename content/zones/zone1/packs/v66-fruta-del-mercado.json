@@ -1,0 +1,213 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v66-fruta-del-mercado",
+  "title": {
+    "es": "Fruta del mercado",
+    "en": "Fruit from the market"
+  },
+  "place": "mercado",
+  "speaker": "paco",
+  "after": "z1.q5-mercado",
+  "words": [
+    {
+      "slug": "el-kiwi",
+      "es": "el kiwi",
+      "en": "kiwi",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Desayuno un kiwi todos los días.",
+        "en": "I have a kiwi for breakfast every day."
+      }
+    },
+    {
+      "slug": "la-cereza",
+      "es": "la cereza",
+      "en": "cherry",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Las cerezas de Paco son muy dulces.",
+        "en": "Paco’s cherries are very sweet."
+      },
+      "gap": "cerezas"
+    },
+    {
+      "slug": "el-coco",
+      "es": "el coco",
+      "en": "coconut",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me encanta el helado de coco.",
+        "en": "I love coconut ice cream."
+      }
+    },
+    {
+      "slug": "la-ciruela",
+      "es": "la ciruela",
+      "en": "plum",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Estas ciruelas están muy ricas.",
+        "en": "These plums are delicious."
+      },
+      "gap": "ciruelas"
+    },
+    {
+      "slug": "el-higo",
+      "es": "el higo",
+      "en": "fig",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En septiembre hay higos en el pueblo.",
+        "en": "In September there are figs in the village."
+      },
+      "gap": "higos"
+    },
+    {
+      "slug": "la-mandarina",
+      "es": "la mandarina",
+      "en": "mandarin (fruit)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lucía come una mandarina en el recreo.",
+        "en": "Lucía eats a mandarin at break time."
+      }
+    },
+    {
+      "slug": "el-albaricoque",
+      "es": "el albaricoque",
+      "en": "apricot",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Un kilo de albaricoques, por favor.",
+        "en": "A kilo of apricots, please."
+      },
+      "gap": "albaricoques"
+    },
+    {
+      "slug": "la-frambuesa",
+      "es": "la frambuesa",
+      "en": "raspberry",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La tarta de frambuesa es mi favorita.",
+        "en": "Raspberry cake is my favourite."
+      }
+    },
+    {
+      "slug": "el-mango",
+      "es": "el mango",
+      "en": "mango",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Tienes mangos hoy?",
+        "en": "Have you got mangoes today?"
+      },
+      "gap": "mangos"
+    },
+    {
+      "slug": "la-granada",
+      "es": "la granada",
+      "en": "pomegranate",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La granada es una fruta de otoño.",
+        "en": "The pomegranate is an autumn fruit."
+      }
+    },
+    {
+      "slug": "maduro",
+      "es": "maduro",
+      "en": "ripe",
+      "partOfSpeech": "adj",
+      "alternatives": ["madura"],
+      "example": {
+        "es": "Este plátano no está maduro.",
+        "en": "This banana isn’t ripe."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Buenos días! Hoy tengo cerezas muy buenas.",
+      "en": "Good morning! Today I’ve got very good cherries.",
+      "reply": {
+        "es": "¡Qué bien! Medio kilo, por favor.",
+        "en": "Great! Half a kilo, please."
+      },
+      "wrong": [
+        {
+          "es": "No, mi tía no está en casa.",
+          "en": "No, my aunt isn’t at home."
+        },
+        {
+          "es": "Sí, mi hermano tiene un perro.",
+          "en": "Yes, my brother has a dog."
+        }
+      ]
+    },
+    {
+      "es": "Aquí tienes. ¿Quieres probar un higo?",
+      "en": "Here you go. Do you want to try a fig?",
+      "reply": {
+        "es": "Sí, gracias. ¡Está muy dulce!",
+        "en": "Yes, thanks. It’s very sweet!"
+      },
+      "wrong": [
+        {
+          "es": "No, la estación está lejos.",
+          "en": "No, the station is far."
+        },
+        {
+          "es": "Sí, a las cinco y media.",
+          "en": "Yes, at half past five."
+        }
+      ]
+    },
+    {
+      "es": "Y estos albaricoques, ¿te gustan?",
+      "en": "And these apricots, do you like them?",
+      "reply": {
+        "es": "Sí, pero este no está maduro.",
+        "en": "Yes, but this one isn’t ripe."
+      },
+      "wrong": [
+        {
+          "es": "Sí, me llamo como mi abuela.",
+          "en": "Yes, I’m named after my grandmother."
+        },
+        {
+          "es": "No, prefiero ir en autobús.",
+          "en": "No, I prefer to go by bus."
+        }
+      ]
+    },
+    {
+      "es": "Tienes razón. Mañana están perfectos. ¿Algo más?",
+      "en": "You’re right. Tomorrow they’ll be perfect. Anything else?",
+      "reply": {
+        "es": "Sí, una mandarina para Lucía.",
+        "en": "Yes, a mandarin for Lucía."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi casa está en la plaza.",
+          "en": "Yes, my house is in the plaza."
+        },
+        {
+          "es": "No, hoy no trabajo, gracias.",
+          "en": "No, I’m not working today, thanks."
+        }
+      ]
+    }
+  ]
+}

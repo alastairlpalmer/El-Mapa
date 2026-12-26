@@ -1,0 +1,240 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v55-el-movil",
+  "title": {
+    "es": "El móvil al día",
+    "en": "Phone life"
+  },
+  "place": "escuela",
+  "speaker": "gonzalo",
+  "after": "z3.q3-gente",
+  "words": [
+    {
+      "slug": "iniciar-sesion",
+      "es": "iniciar sesión",
+      "en": "to log in",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No puedo iniciar sesión, se me ha olvidado la contraseña.",
+        "en": "I can’t log in, I’ve forgotten my password."
+      }
+    },
+    {
+      "slug": "instalar",
+      "es": "instalar",
+      "en": "to install",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Tienes que instalar esta aplicación para pagar.",
+        "en": "You have to install this app to pay."
+      }
+    },
+    {
+      "slug": "desinstalar",
+      "es": "desinstalar",
+      "en": "to uninstall",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "He desinstalado el juego, me quitaba mucho tiempo.",
+        "en": "I’ve uninstalled the game, it took up too much time."
+      },
+      "gap": "desinstalado"
+    },
+    {
+      "slug": "mandar-un-audio",
+      "es": "mandar un audio",
+      "en": "to send a voice message",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Te mando un audio, que escribir me cansa.",
+        "en": "I’ll send you a voice message, typing tires me."
+      },
+      "gap": "mando un audio"
+    },
+    {
+      "slug": "el-altavoz",
+      "es": "el altavoz",
+      "en": "speaker (for sound)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pon el altavoz, que queremos oírlo todos.",
+        "en": "Put it on speaker, we all want to hear."
+      }
+    },
+    {
+      "slug": "colgarse",
+      "es": "colgarse",
+      "en": "to freeze (computer)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El portátil se ha colgado otra vez.",
+        "en": "The laptop has frozen again."
+      },
+      "gap": "colgado"
+    },
+    {
+      "slug": "googlear",
+      "es": "googlear",
+      "en": "to google",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No sé qué significa, lo googleo.",
+        "en": "I don’t know what it means, I’ll google it."
+      },
+      "gap": "googleo"
+    },
+    {
+      "slug": "el-router",
+      "es": "el router",
+      "en": "router (wifi)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Apaga el router y vuelve a encenderlo.",
+        "en": "Turn the router off and on again."
+      }
+    },
+    {
+      "slug": "la-clave-del-wifi",
+      "es": "la clave del wifi",
+      "en": "wifi password",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Me dices la clave del wifi?",
+        "en": "Can you tell me the wifi password?"
+      }
+    },
+    {
+      "slug": "silenciar",
+      "es": "silenciar",
+      "en": "to mute",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "He silenciado el grupo de la familia.",
+        "en": "I’ve muted the family group."
+      },
+      "gap": "silenciado"
+    },
+    {
+      "slug": "el-grupo-de-whatsapp",
+      "es": "el grupo de WhatsApp",
+      "en": "WhatsApp group",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["el grupo de whatsapp", "el grupo"],
+      "example": {
+        "es": "Lo he puesto en el grupo de WhatsApp de clase.",
+        "en": "I’ve put it in the class WhatsApp group."
+      }
+    },
+    {
+      "slug": "hacer-una-captura",
+      "es": "hacer una captura",
+      "en": "to take a screenshot",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Haz una captura y me la mandas.",
+        "en": "Take a screenshot and send it to me."
+      },
+      "gap": "Haz una captura"
+    },
+    {
+      "slug": "el-modo-avion",
+      "es": "el modo avión",
+      "en": "airplane mode",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Por la noche pongo el móvil en modo avión.",
+        "en": "At night I put my phone on airplane mode."
+      }
+    },
+    {
+      "slug": "quedarse-sin-datos",
+      "es": "quedarse sin datos",
+      "en": "to run out of data",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me he quedado sin datos y no puedo ver el mapa.",
+        "en": "I’ve run out of data and can’t see the map."
+      },
+      "gap": "Me he quedado sin datos"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Te he mandado diez mensajes! ¿No los has visto?",
+      "en": "I sent you ten messages! Haven’t you seen them?",
+      "reply": {
+        "es": "Perdona, me he quedado sin datos esta mañana.",
+        "en": "Sorry, I ran out of data this morning."
+      },
+      "wrong": [
+        {
+          "es": "Perdona, me he quedado sin pan esta mañana.",
+          "en": "Sorry, I ran out of bread this morning."
+        },
+        {
+          "es": "Perdona, me he quedado en casa esta mañana.",
+          "en": "Sorry, I stayed home this morning."
+        }
+      ]
+    },
+    {
+      "es": "Bueno, aquí hay wifi. Conéctate.",
+      "en": "Well, there’s wifi here. Get connected.",
+      "reply": {
+        "es": "Vale. ¿Me dices la clave del wifi?",
+        "en": "OK. Can you tell me the wifi password?"
+      },
+      "wrong": [
+        {
+          "es": "Vale. ¿Me dices la hora del tren?",
+          "en": "OK. Can you tell me the train time?"
+        },
+        {
+          "es": "Vale. ¿Me dices el nombre del perro?",
+          "en": "OK. Can you tell me the dog’s name?"
+        }
+      ]
+    },
+    {
+      "es": "Es la de la pegatina, debajo del router.",
+      "en": "It’s the one on the sticker, under the router.",
+      "reply": {
+        "es": "Ya está. ¡Uf! Tengo cien mensajes en el grupo de WhatsApp.",
+        "en": "Done. Phew! I’ve got a hundred messages in the WhatsApp group."
+      },
+      "wrong": [
+        {
+          "es": "Ya está. ¡Uf! Tengo cien euros en la cuenta del banco.",
+          "en": "Done. Phew! I’ve got a hundred euros in the bank account."
+        },
+        {
+          "es": "Ya está. ¡Uf! Tengo cien años en el carné de identidad.",
+          "en": "Done. Phew! I’m a hundred on my ID card."
+        }
+      ]
+    },
+    {
+      "es": "Ja, ja. Por eso yo lo tengo apagado.",
+      "en": "Ha ha. That’s why I have it switched off.",
+      "reply": {
+        "es": "Buena idea. Voy a silenciar el grupo ahora mismo.",
+        "en": "Good idea. I’m going to mute the group right now."
+      },
+      "wrong": [
+        {
+          "es": "Buena idea. Voy a pintar la cocina ahora mismo.",
+          "en": "Good idea. I’m going to paint the kitchen right now."
+        },
+        {
+          "es": "Buena idea. Voy a cenar pescado ahora mismo.",
+          "en": "Good idea. I’m going to have fish for dinner right now."
+        }
+      ]
+    }
+  ]
+}

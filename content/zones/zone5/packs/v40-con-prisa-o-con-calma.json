@@ -1,0 +1,209 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v40-con-prisa-o-con-calma",
+  "title": {
+    "es": "Con prisa o con calma",
+    "en": "In a hurry or taking it easy"
+  },
+  "place": "biblioteca",
+  "speaker": "aurora",
+  "after": "z5.q4-golondrinas",
+  "words": [
+    {
+      "slug": "sacar-tiempo",
+      "es": "sacar tiempo",
+      "en": "to find time",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tengo que sacar tiempo para ir al gimnasio.",
+        "en": "I have to find time to go to the gym."
+      }
+    },
+    {
+      "slug": "llegar-con-el-tiempo-justo",
+      "es": "llegar con el tiempo justo",
+      "en": "to arrive just in time",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llegamos con el tiempo justo a la estación.",
+        "en": "We got to the station just in time."
+      },
+      "gap": "Llegamos con el tiempo justo"
+    },
+    {
+      "slug": "sobre-la-marcha",
+      "es": "sobre la marcha",
+      "en": "as you go along",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No tenemos plan, lo decidimos sobre la marcha.",
+        "en": "We don't have a plan; we'll decide as we go along."
+      }
+    },
+    {
+      "slug": "improvisar",
+      "es": "improvisar",
+      "en": "to improvise",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se me olvidaron los papeles y tuve que improvisar.",
+        "en": "I forgot my notes and had to improvise."
+      }
+    },
+    {
+      "slug": "cada-dos-por-tres",
+      "es": "cada dos por tres",
+      "en": "every five minutes (all the time)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi jefe me llama cada dos por tres.",
+        "en": "My boss calls me every five minutes."
+      }
+    },
+    {
+      "slug": "a-todas-horas",
+      "es": "a todas horas",
+      "en": "at all hours",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi vecino pone la música a todas horas.",
+        "en": "My neighbour plays music at all hours."
+      }
+    },
+    {
+      "slug": "a-diario",
+      "es": "a diario",
+      "en": "on a daily basis",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Uso el coche a diario para ir al trabajo.",
+        "en": "I use the car on a daily basis to get to work."
+      }
+    },
+    {
+      "slug": "a-ratos",
+      "es": "a ratos",
+      "en": "on and off",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hoy ha llovido a ratos.",
+        "en": "It's rained on and off today."
+      }
+    },
+    {
+      "slug": "de-un-momento-a-otro",
+      "es": "de un momento a otro",
+      "en": "any minute now",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El tren llegará de un momento a otro.",
+        "en": "The train will arrive any minute now."
+      }
+    },
+    {
+      "slug": "en-un-santiamen",
+      "es": "en un santiamén",
+      "en": "in a jiffy",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tranquila, te lo arreglo en un santiamén.",
+        "en": "Don't worry, I'll fix it for you in a jiffy."
+      }
+    },
+    {
+      "slug": "de-antemano",
+      "es": "de antemano",
+      "en": "in advance (beforehand)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Gracias de antemano por tu ayuda.",
+        "en": "Thanks in advance for your help."
+      }
+    },
+    {
+      "slug": "tomarse-un-respiro",
+      "es": "tomarse un respiro",
+      "en": "to take a breather",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llevamos tres horas; vamos a tomarnos un respiro.",
+        "en": "We've been at it three hours; let's take a breather."
+      },
+      "gap": "tomarnos un respiro"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Tengo tanto trabajo... No sé cuándo voy a ordenar estos libros.",
+      "en": "I have so much work... I don't know when I'll sort out these books.",
+      "reply": {
+        "es": "Yo te ayudo. Puedo sacar tiempo esta tarde.",
+        "en": "I'll help you. I can find time this afternoon."
+      },
+      "wrong": [
+        {
+          "es": "Yo también. Me encanta el café con leche.",
+          "en": "Me too. I love white coffee."
+        },
+        {
+          "es": "Yo no. Prefiero la playa a la montaña.",
+          "en": "Not me. I prefer the beach to the mountains."
+        }
+      ]
+    },
+    {
+      "es": "¿Tienes un plan, o empezamos sin más?",
+      "en": "Do you have a plan, or shall we just start?",
+      "reply": {
+        "es": "Empezamos y lo organizamos sobre la marcha.",
+        "en": "We'll start and organise it as we go along."
+      },
+      "wrong": [
+        {
+          "es": "Me gustan más las películas de miedo.",
+          "en": "I prefer horror films."
+        },
+        {
+          "es": "Mi primo trabaja en un banco de Bilbao.",
+          "en": "My cousin works in a bank in Bilbao."
+        }
+      ]
+    },
+    {
+      "es": "Es que los lectores vienen a preguntar cada dos por tres.",
+      "en": "The thing is, readers come and ask questions every five minutes.",
+      "reply": {
+        "es": "No te preocupes, lo hacemos en un santiamén.",
+        "en": "Don't worry, we'll do it in a jiffy."
+      },
+      "wrong": [
+        {
+          "es": "No te preocupes, el museo abre a las diez.",
+          "en": "Don't worry, the museum opens at ten."
+        },
+        {
+          "es": "No te preocupes, ya he comprado las entradas.",
+          "en": "Don't worry, I've already bought the tickets."
+        }
+      ]
+    },
+    {
+      "es": "Uf, son las doce. Llevamos tres horas sin parar.",
+      "en": "Phew, it's twelve. We've been going for three hours non-stop.",
+      "reply": {
+        "es": "Pues vamos a tomarnos un respiro.",
+        "en": "Then let's take a breather."
+      },
+      "wrong": [
+        {
+          "es": "Pues vamos a comprar un coche nuevo.",
+          "en": "Then let's buy a new car."
+        },
+        {
+          "es": "Pues vamos a pintar la cocina.",
+          "en": "Then let's paint the kitchen."
+        }
+      ]
+    }
+  ]
+}

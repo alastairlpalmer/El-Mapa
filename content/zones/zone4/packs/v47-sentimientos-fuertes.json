@@ -1,0 +1,221 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v47-sentimientos-fuertes",
+  "title": {
+    "es": "Sentimientos fuertes",
+    "en": "Strong feelings"
+  },
+  "place": "calzada",
+  "speaker": "citlali",
+  "after": "z4.q4-deseo",
+  "words": [
+    {
+      "slug": "la-desesperacion",
+      "es": "la desesperación",
+      "en": "despair",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lloraba de desesperación.",
+        "en": "She was crying with despair."
+      }
+    },
+    {
+      "slug": "desesperarse",
+      "es": "desesperarse",
+      "en": "to lose hope",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No te desesperes, encontraremos una solución.",
+        "en": "Don’t despair, we’ll find a solution."
+      },
+      "gap": "desesperes"
+    },
+    {
+      "slug": "morirse-de-verguenza",
+      "es": "morirse de vergüenza",
+      "en": "to die of embarrassment",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Cuando me caí delante de todos, me morí de vergüenza.",
+        "en": "When I fell in front of everyone, I died of embarrassment."
+      },
+      "gap": "me morí de vergüenza"
+    },
+    {
+      "slug": "estar-muerto-de-miedo",
+      "es": "estar muerto de miedo",
+      "en": "to be scared to death",
+      "partOfSpeech": "chunk",
+      "alternatives": ["estar muerta de miedo"],
+      "example": {
+        "es": "En el avión estaba muerto de miedo.",
+        "en": "On the plane I was scared to death."
+      },
+      "gap": "estaba muerto de miedo"
+    },
+    {
+      "slug": "estar-depre",
+      "es": "estar depre",
+      "en": "to feel down (slang)",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Estoy depre desde que se fue mi novio.",
+        "en": "I’ve been feeling down since my boyfriend left."
+      },
+      "gap": "Estoy depre"
+    },
+    {
+      "slug": "sentirse-a-gusto",
+      "es": "sentirse a gusto",
+      "en": "to feel at ease",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Con vosotros me siento a gusto.",
+        "en": "I feel at ease with you all."
+      },
+      "gap": "me siento a gusto"
+    },
+    {
+      "slug": "sentirse-orgulloso",
+      "es": "sentirse orgulloso",
+      "en": "to feel proud",
+      "partOfSpeech": "chunk",
+      "alternatives": ["sentirse orgullosa"],
+      "example": {
+        "es": "Me siento orgulloso de ti.",
+        "en": "I feel proud of you."
+      },
+      "gap": "Me siento orgulloso"
+    },
+    {
+      "slug": "superarlo",
+      "es": "superarlo",
+      "en": "to get over it",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Fue muy duro, pero ya lo he superado.",
+        "en": "It was very hard, but I’ve got over it now."
+      },
+      "gap": "he superado"
+    },
+    {
+      "slug": "pasar-pagina",
+      "es": "pasar página",
+      "en": "to move on (turn the page)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ya está, hay que pasar página.",
+        "en": "That’s it, you have to move on."
+      }
+    },
+    {
+      "slug": "hundirse",
+      "es": "hundirse",
+      "en": "to go to pieces",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Cuando murió su madre, se hundió.",
+        "en": "When his mother died, he fell apart."
+      },
+      "gap": "hundió"
+    },
+    {
+      "slug": "estar-ahi",
+      "es": "estar ahí",
+      "en": "to be there (for someone)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mis amigos siempre están ahí cuando los necesito.",
+        "en": "My friends are always there when I need them."
+      },
+      "gap": "están ahí"
+    },
+    {
+      "slug": "acariciar",
+      "es": "acariciar",
+      "en": "to stroke",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Al gato le encanta que le acaricien.",
+        "en": "The cat loves being stroked."
+      },
+      "gap": "acaricien"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Pareces triste. ¿Qué te pasa?",
+      "en": "You look sad. What’s wrong?",
+      "reply": {
+        "es": "Nada, estoy depre. Lo he dejado con mi pareja.",
+        "en": "Nothing, I’m feeling down. I’ve split up with my partner."
+      },
+      "wrong": [
+        {
+          "es": "Nada, estoy bien. He comprado pan y leche.",
+          "en": "Nothing, I’m fine. I’ve bought bread and milk."
+        },
+        {
+          "es": "Nada, estoy aquí. He llegado en autobús.",
+          "en": "Nothing, I’m here. I came by bus."
+        }
+      ]
+    },
+    {
+      "es": "Lo siento mucho. No te hundas, ¿eh?",
+      "en": "I’m so sorry. Don’t fall apart, OK?",
+      "reply": {
+        "es": "Gracias. Es duro, pero tengo que pasar página.",
+        "en": "Thanks. It’s hard, but I have to move on."
+      },
+      "wrong": [
+        {
+          "es": "Gracias. Es caro, pero tengo que pagar la luz.",
+          "en": "Thanks. It’s expensive, but I have to pay the electricity."
+        },
+        {
+          "es": "Gracias. Es tarde, pero tengo que lavar la ropa.",
+          "en": "Thanks. It’s late, but I have to do the washing."
+        }
+      ]
+    },
+    {
+      "es": "Ya sabes que yo siempre voy a estar ahí.",
+      "en": "You know I’ll always be there for you.",
+      "reply": {
+        "es": "Lo sé. Contigo siempre me siento a gusto.",
+        "en": "I know. I always feel at ease with you."
+      },
+      "wrong": [
+        {
+          "es": "Lo sé. Contigo siempre me pongo el abrigo.",
+          "en": "I know. I always put my coat on with you."
+        },
+        {
+          "es": "Lo sé. Contigo siempre me bebo un café.",
+          "en": "I know. I always drink a coffee with you."
+        }
+      ]
+    },
+    {
+      "es": "Venga, vamos al mercado. Mi hermano te hará reír.",
+      "en": "Come on, let’s go to the market. My brother will make you laugh.",
+      "reply": {
+        "es": "Vale. Y de paso voy a acariciar a su perro, que me encanta.",
+        "en": "OK. And while I’m there I’ll stroke his dog, I love it."
+      },
+      "wrong": [
+        {
+          "es": "Vale. Y de paso voy a pintar su puerta, que está fea.",
+          "en": "OK. And while I’m there I’ll paint his door, it’s ugly."
+        },
+        {
+          "es": "Vale. Y de paso voy a pagar su luz, que es cara.",
+          "en": "OK. And while I’m there I’ll pay his electricity, it’s dear."
+        }
+      ]
+    }
+  ]
+}

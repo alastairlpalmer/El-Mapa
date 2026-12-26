@@ -1,0 +1,232 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v42-amores",
+  "title": {
+    "es": "Amores y desamores",
+    "en": "Love and heartbreak"
+  },
+  "place": "emisora",
+  "speaker": "yolanda",
+  "after": "z6.q6-caribe",
+  "words": [
+    {
+      "slug": "tontear",
+      "es": "tontear",
+      "en": "to flirt",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Llevan semanas tonteando, pero no se atreven.",
+        "en": "They've been flirting for weeks, but they don't dare."
+      },
+      "gap": "tonteando"
+    },
+    {
+      "slug": "rollete",
+      "es": "el rollete",
+      "en": "fling",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Fue solo un rollete de verano.",
+        "en": "It was just a summer fling."
+      }
+    },
+    {
+      "slug": "tirar-los-tejos",
+      "es": "tirar los tejos",
+      "en": "to make a pass (at someone)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Le está tirando los tejos a tu amiga.",
+        "en": "He's making a pass at your friend."
+      },
+      "gap": "tirando los tejos"
+    },
+    {
+      "slug": "media-naranja",
+      "es": "la media naranja",
+      "en": "other half (soulmate)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Por fin ha encontrado a su media naranja.",
+        "en": "At last she's found her other half."
+      }
+    },
+    {
+      "slug": "ligue",
+      "es": "el ligue",
+      "en": "casual date",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "Colloquial.",
+      "example": {
+        "es": "¿Quién es ese? ¿Tu nuevo ligue?",
+        "en": "Who's that? Your new date?"
+      }
+    },
+    {
+      "slug": "ir-en-serio",
+      "es": "ir en serio",
+      "en": "to be serious (a relationship)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo nuestro va en serio.",
+        "en": "Our relationship is serious."
+      },
+      "gap": "va en serio"
+    },
+    {
+      "slug": "sentar-la-cabeza",
+      "es": "sentar la cabeza",
+      "en": "to settle down",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A los cuarenta, por fin sentó la cabeza.",
+        "en": "At forty, he finally settled down."
+      },
+      "gap": "sentó la cabeza"
+    },
+    {
+      "slug": "desamor",
+      "es": "el desamor",
+      "en": "heartbreak (lost love)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Todas sus canciones hablan de desamor.",
+        "en": "All her songs are about heartbreak."
+      }
+    },
+    {
+      "slug": "noviazgo",
+      "es": "el noviazgo",
+      "en": "courtship (time as a couple)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tuvieron un noviazgo de diez años.",
+        "en": "They went out together for ten years before marrying."
+      }
+    },
+    {
+      "slug": "pedir-la-mano",
+      "es": "pedir la mano",
+      "en": "to propose (ask for someone's hand)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Le pidió la mano en París.",
+        "en": "He proposed to her in Paris."
+      },
+      "gap": "pidió la mano"
+    },
+    {
+      "slug": "darse-una-oportunidad",
+      "es": "darse una oportunidad",
+      "en": "to give it a go (as a couple)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Por qué no os dais una oportunidad?",
+        "en": "Why don't you two give it a go?"
+      },
+      "gap": "dais una oportunidad"
+    },
+    {
+      "slug": "tener-quimica",
+      "es": "tener química",
+      "en": "to have chemistry",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Se nota que tienen química.",
+        "en": "You can tell they have chemistry."
+      },
+      "gap": "tienen química"
+    },
+    {
+      "slug": "ser-correspondido",
+      "es": "ser correspondido",
+      "en": "to be returned (love)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Su amor no fue correspondido.",
+        "en": "His love wasn't returned."
+      },
+      "gap": "fue correspondido"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Hoy en el programa hablamos de amor. ¿Tú crees en la media naranja?",
+      "en": "Today on the show we're talking about love. Do you believe in soulmates?",
+      "reply": {
+        "es": "Un poco. Pero lo importante es tener química.",
+        "en": "A bit. But the important thing is to have chemistry."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mañana tengo que ir al banco.",
+          "en": "Yes, I have to go to the bank tomorrow."
+        },
+        {
+          "es": "No, prefiero el zumo de manzana.",
+          "en": "No, I prefer apple juice."
+        }
+      ]
+    },
+    {
+      "es": "Una oyente dice que un compañero de trabajo le está tirando los tejos.",
+      "en": "A listener says a colleague is making a pass at her.",
+      "reply": {
+        "es": "¿Y ella? ¿Quiere algo serio o solo tontear?",
+        "en": "And her? Does she want something serious or just to flirt?"
+      },
+      "wrong": [
+        {
+          "es": "¿Y ella? ¿Prefiere el té o el café?",
+          "en": "And her? Does she prefer tea or coffee?"
+        },
+        {
+          "es": "¿Y ella? ¿Tiene coche o va en bus?",
+          "en": "And her? Does she have a car or take the bus?"
+        }
+      ]
+    },
+    {
+      "es": "Dice que quiere algo serio. Ya tiene cuarenta años.",
+      "en": "She says she wants something serious. She's forty already.",
+      "reply": {
+        "es": "Entonces quiere sentar la cabeza.",
+        "en": "Then she wants to settle down."
+      },
+      "wrong": [
+        {
+          "es": "Entonces quiere cambiar de coche.",
+          "en": "Then she wants to change her car."
+        },
+        {
+          "es": "Entonces quiere pintar el salón.",
+          "en": "Then she wants to paint the living room."
+        }
+      ]
+    },
+    {
+      "es": "¿Y qué le aconsejarías tú?",
+      "en": "And what would you advise her?",
+      "reply": {
+        "es": "Que hable con él. A lo mejor la cosa va en serio.",
+        "en": "To talk to him. Maybe it's serious."
+      },
+      "wrong": [
+        {
+          "es": "Que compre pan. A lo mejor mañana cierran.",
+          "en": "To buy bread. Maybe they're closed tomorrow."
+        },
+        {
+          "es": "Que se abrigue. A lo mejor nieva esta noche.",
+          "en": "To wrap up warm. Maybe it'll snow tonight."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v30-arrimar-el-hombro",
+  "title": {
+    "es": "Arrimar el hombro",
+    "en": "Pulling your weight"
+  },
+  "place": "imprenta",
+  "speaker": "fermin",
+  "after": "z7.q5-despacho",
+  "words": [
+    {
+      "slug": "escurrir-el-bulto",
+      "es": "escurrir el bulto",
+      "en": "to dodge the work",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Siempre escurre el bulto cuando hay que limpiar.",
+        "en": "He always dodges the work when there's cleaning to do."
+      },
+      "gap": "escurre el bulto"
+    },
+    {
+      "slug": "hacer-horas",
+      "es": "hacer horas",
+      "en": "to put in extra hours",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Para terminar el pedido, tuvimos que hacer horas.",
+        "en": "To finish the order, we had to put in extra hours."
+      }
+    },
+    {
+      "slug": "arrimar-el-hombro",
+      "es": "arrimar el hombro",
+      "en": "to pull one's weight",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Aquí todos tenemos que arrimar el hombro.",
+        "en": "Here we all have to pull our weight."
+      }
+    },
+    {
+      "slug": "sudar-la-gota-gorda",
+      "es": "sudar la gota gorda",
+      "en": "to sweat blood",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Sudé la gota gorda para acabar a tiempo.",
+        "en": "I sweated blood to finish on time."
+      },
+      "gap": "Sudé la gota gorda"
+    },
+    {
+      "slug": "dejarse-la-piel",
+      "es": "dejarse la piel",
+      "en": "to give one's all",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Se dejó la piel en ese proyecto.",
+        "en": "He gave his all to that project."
+      },
+      "gap": "dejó la piel"
+    },
+    {
+      "slug": "a-destajo",
+      "es": "a destajo",
+      "en": "(working) all out",
+      "partOfSpeech": "chunk",
+      "note": "Literally “by piecework”.",
+      "example": {
+        "es": "Trabajamos a destajo toda la semana.",
+        "en": "We worked flat out all week."
+      }
+    },
+    {
+      "slug": "chupatintas",
+      "es": "el chupatintas",
+      "en": "pen-pusher",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No quiero ser un chupatintas toda la vida.",
+        "en": "I don't want to be a pen-pusher all my life."
+      }
+    },
+    {
+      "slug": "estar-en-la-cuerda-floja",
+      "es": "estar en la cuerda floja",
+      "en": "to be on thin ice",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Con la crisis, mi puesto está en la cuerda floja.",
+        "en": "With the crisis, my job is on thin ice."
+      },
+      "gap": "está en la cuerda floja"
+    },
+    {
+      "slug": "poner-de-patitas-en-la-calle",
+      "es": "poner de patitas en la calle",
+      "en": "to kick out (fire)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo pusieron de patitas en la calle.",
+        "en": "They kicked him out."
+      },
+      "gap": "pusieron de patitas en la calle"
+    },
+    {
+      "slug": "dar-el-callo",
+      "es": "dar el callo",
+      "en": "to graft (work hard)",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Lleva años dando el callo en la fábrica.",
+        "en": "He's been grafting at the factory for years."
+      },
+      "gap": "dando el callo"
+    },
+    {
+      "slug": "rascarse-la-barriga",
+      "es": "rascarse la barriga",
+      "en": "to twiddle one's thumbs",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mientras yo trabajo, él se rasca la barriga.",
+        "en": "While I work, he twiddles his thumbs."
+      },
+      "gap": "rasca la barriga"
+    },
+    {
+      "slug": "pluriempleo",
+      "es": "el pluriempleo",
+      "en": "holding several jobs",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con el pluriempleo, no tiene ni un día libre.",
+        "en": "Holding several jobs, she doesn't have a single day off."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Esta noche trabajamos a destajo: mil pliegos. Nadie se va a casa.",
+      "en": "Tonight we work flat out: a thousand sheets. Nobody goes home.",
+      "reply": {
+        "es": "Entendido. Todos vamos a arrimar el hombro.",
+        "en": "Understood. We'll all pull our weight."
+      },
+      "wrong": [
+        {
+          "es": "Entendido. El café lo quiero solo.",
+          "en": "Understood. I'll have my coffee black."
+        },
+        {
+          "es": "Entendido. Mañana le traigo el paraguas.",
+          "en": "Understood. I'll bring you the umbrella tomorrow."
+        }
+      ]
+    },
+    {
+      "es": "¿Todos? ¿Y dónde está Martín? Siempre escurre el bulto.",
+      "en": "Everyone? And where's Martín? He always dodges the work.",
+      "reply": {
+        "es": "Ha dicho que estaba enfermo...",
+        "en": "He said he was ill..."
+      },
+      "wrong": [
+        {
+          "es": "Ha dicho que le gusta el pescado...",
+          "en": "He said he likes fish..."
+        },
+        {
+          "es": "Ha dicho que mañana hace sol...",
+          "en": "He said it'll be sunny tomorrow..."
+        }
+      ]
+    },
+    {
+      "es": "¿Enfermo? Si sigue así, lo voy a poner de patitas en la calle.",
+      "en": "Ill? If he carries on like this, I'm going to kick him out.",
+      "reply": {
+        "es": "Hombre, tampoco hay que ser tan duro.",
+        "en": "Come on, there's no need to be so harsh."
+      },
+      "wrong": [
+        {
+          "es": "Hombre, el barco ya ha salido del puerto.",
+          "en": "Well, the ship has already left port."
+        },
+        {
+          "es": "Hombre, la sopa está muy caliente.",
+          "en": "Well, the soup is very hot."
+        }
+      ]
+    },
+    {
+      "es": "Bueno. Tú, por lo menos, siempre trabajas duro.",
+      "en": "Well. You, at least, always work hard.",
+      "reply": {
+        "es": "Gracias. Aquí todos sabemos dar el callo.",
+        "en": "Thanks. Everyone here knows how to graft."
+      },
+      "wrong": [
+        {
+          "es": "Gracias. Aquí todos sabemos nadar bien.",
+          "en": "Thanks. Everyone here can swim well."
+        },
+        {
+          "es": "Gracias. Aquí todos comemos a las dos.",
+          "en": "Thanks. Everyone here eats at two."
+        }
+      ]
+    }
+  ]
+}

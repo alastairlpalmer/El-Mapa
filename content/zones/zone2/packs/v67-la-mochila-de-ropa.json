@@ -1,0 +1,241 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v67-la-mochila-de-ropa",
+  "title": {
+    "es": "La ropa de la mochila",
+    "en": "Clothes in the rucksack"
+  },
+  "place": "roncesvalles",
+  "speaker": "maite",
+  "after": "z2.q1-etapa",
+  "words": [
+    {
+      "slug": "el-chandal",
+      "es": "el chándal",
+      "en": "tracksuit",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los domingos voy a todas partes en chándal.",
+        "en": "On Sundays I go everywhere in a tracksuit."
+      }
+    },
+    {
+      "slug": "la-sudadera",
+      "es": "la sudadera",
+      "en": "sweatshirt, hoodie",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ponte la sudadera, que hace fresco.",
+        "en": "Put your sweatshirt on, it’s chilly."
+      }
+    },
+    {
+      "slug": "el-gorro",
+      "es": "el gorro",
+      "en": "woolly hat",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En invierno necesitas un gorro de lana.",
+        "en": "In winter you need a woolly hat."
+      }
+    },
+    {
+      "slug": "la-gorra",
+      "es": "la gorra",
+      "en": "cap (with a peak)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Llevo una gorra porque hace mucho sol.",
+        "en": "I’m wearing a cap because it’s very sunny."
+      }
+    },
+    {
+      "slug": "el-cinturon",
+      "es": "el cinturón",
+      "en": "belt",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Sin cinturón, estos pantalones me quedan grandes.",
+        "en": "Without a belt, these trousers are too big for me."
+      }
+    },
+    {
+      "slug": "el-banador",
+      "es": "el bañador",
+      "en": "swimsuit, trunks",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No olvides el bañador para la piscina.",
+        "en": "Don’t forget your swimsuit for the pool."
+      }
+    },
+    {
+      "slug": "las-chanclas",
+      "es": "las chanclas",
+      "en": "flip-flops",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En la ducha del albergue uso chanclas.",
+        "en": "In the hostel shower I wear flip-flops."
+      }
+    },
+    {
+      "slug": "las-gafas-de-sol",
+      "es": "las gafas de sol",
+      "en": "sunglasses",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Has visto mis gafas de sol?",
+        "en": "Have you seen my sunglasses?"
+      }
+    },
+    {
+      "slug": "la-corbata",
+      "es": "la corbata",
+      "en": "tie (clothing)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi padre nunca lleva corbata al trabajo.",
+        "en": "My father never wears a tie to work."
+      }
+    },
+    {
+      "slug": "el-traje",
+      "es": "el traje",
+      "en": "suit (clothing)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Para la boda necesito un traje nuevo.",
+        "en": "I need a new suit for the wedding."
+      }
+    },
+    {
+      "slug": "la-blusa",
+      "es": "la blusa",
+      "en": "blouse",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esta blusa blanca es muy bonita.",
+        "en": "This white blouse is very pretty."
+      }
+    },
+    {
+      "slug": "los-calzoncillos",
+      "es": "los calzoncillos",
+      "en": "underpants (men’s)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mete calzoncillos y calcetines en la mochila.",
+        "en": "Put underpants and socks in the rucksack."
+      }
+    },
+    {
+      "slug": "el-anillo",
+      "es": "el anillo",
+      "en": "ring (jewellery)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi abuela me regaló este anillo.",
+        "en": "My grandmother gave me this ring."
+      }
+    },
+    {
+      "slug": "los-pendientes",
+      "es": "los pendientes",
+      "en": "earrings",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¡Qué pendientes tan bonitos llevas!",
+        "en": "What lovely earrings you’re wearing!"
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Mañana va a hacer mucho sol. ¿Llevas gorra?",
+      "en": "It’s going to be very sunny tomorrow. Got a cap?",
+      "reply": {
+        "es": "No, pero tengo unas gafas de sol.",
+        "en": "No, but I’ve got some sunglasses."
+      },
+      "wrong": [
+        {
+          "es": "No, el albergue está cerrado hoy.",
+          "en": "No, the hostel is closed today."
+        },
+        {
+          "es": "Sí, mi hermano vive en Bilbao.",
+          "en": "Yes, my brother lives in Bilbao."
+        }
+      ]
+    },
+    {
+      "es": "Para la ducha, mejor con chanclas. El suelo está frío.",
+      "en": "For the shower, best wear flip-flops. The floor is cold.",
+      "reply": {
+        "es": "Vale, las tengo en la mochila.",
+        "en": "OK, I’ve got them in my rucksack."
+      },
+      "wrong": [
+        {
+          "es": "No, gracias, ya he desayunado.",
+          "en": "No thanks, I’ve already had breakfast."
+        },
+        {
+          "es": "Sí, el tren sale a las tres.",
+          "en": "Yes, the train leaves at three."
+        }
+      ]
+    },
+    {
+      "es": "Por la noche hace frío aquí. ¿Tienes algo de abrigo?",
+      "en": "It gets cold here at night. Have you got something warm?",
+      "reply": {
+        "es": "Sí, una sudadera y un gorro de lana.",
+        "en": "Yes, a sweatshirt and a woolly hat."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la farmacia está muy cerca.",
+          "en": "Yes, the chemist’s is very close."
+        },
+        {
+          "es": "No, prefiero la habitación de arriba.",
+          "en": "No, I’d rather have the room upstairs."
+        }
+      ]
+    },
+    {
+      "es": "En Pamplona hay piscinas. ¿Llevas algo para nadar?",
+      "en": "There are pools in Pamplona. Have you got something to swim in?",
+      "reply": {
+        "es": "Sí, llevo el bañador en la mochila.",
+        "en": "Yes, I’ve got my swimsuit in my rucksack."
+      },
+      "wrong": [
+        {
+          "es": "No, prefiero ir en autobús mañana.",
+          "en": "No, I’d rather go by bus tomorrow."
+        },
+        {
+          "es": "Sí, la cena es a las nueve.",
+          "en": "Yes, dinner is at nine."
+        }
+      ]
+    }
+  ]
+}

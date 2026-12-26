@@ -1,0 +1,219 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v62-muletillas",
+  "title": {
+    "es": "Para charlar",
+    "en": "Chat fillers"
+  },
+  "place": "zocodover",
+  "speaker": "gonzalo",
+  "after": "z3.q4-recuerdo",
+  "words": [
+    {
+      "slug": "para-nada",
+      "es": "para nada",
+      "en": "not at all",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Te molesta? —Para nada, tranquilo.",
+        "en": "Does it bother you? —Not at all, don’t worry."
+      }
+    },
+    {
+      "slug": "tu-mismo",
+      "es": "tú mismo",
+      "en": "up to you",
+      "partOfSpeech": "chunk",
+      "alternatives": ["tú misma"],
+      "example": {
+        "es": "Si quieres ir andando, tú mismo.",
+        "en": "If you want to walk, up to you."
+      }
+    },
+    {
+      "slug": "puede-que",
+      "es": "puede que",
+      "en": "maybe (it may be that)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Puede que llueva esta tarde.",
+        "en": "It may rain this afternoon."
+      }
+    },
+    {
+      "slug": "cada-vez-mas",
+      "es": "cada vez más",
+      "en": "more and more",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hay cada vez más turistas en Toledo.",
+        "en": "There are more and more tourists in Toledo."
+      }
+    },
+    {
+      "slug": "ni-fu-ni-fa",
+      "es": "ni fu ni fa",
+      "en": "so-so (neither here nor there)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "La película me pareció ni fu ni fa.",
+        "en": "The film was so-so for me."
+      }
+    },
+    {
+      "slug": "un-pelin",
+      "es": "un pelín",
+      "en": "a tiny bit",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "La sopa está un pelín salada.",
+        "en": "The soup is a tiny bit salty."
+      }
+    },
+    {
+      "slug": "asi-asi",
+      "es": "así así",
+      "en": "so so",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Qué tal el examen? —Así así.",
+        "en": "How was the exam? —So so."
+      }
+    },
+    {
+      "slug": "fenomenal",
+      "es": "fenomenal",
+      "en": "brilliant",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "El viaje fue fenomenal, de verdad.",
+        "en": "The trip was brilliant, honestly."
+      }
+    },
+    {
+      "slug": "de-maravilla",
+      "es": "de maravilla",
+      "en": "wonderfully",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Con mis suegros me llevo de maravilla.",
+        "en": "I get on wonderfully with my in-laws."
+      }
+    },
+    {
+      "slug": "lo-mejor-es-que",
+      "es": "lo mejor es que",
+      "en": "the best thing is that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo mejor es que no tienes que pagar nada.",
+        "en": "The best thing is you don’t have to pay anything."
+      }
+    },
+    {
+      "slug": "de-todos-modos",
+      "es": "de todos modos",
+      "en": "anyway (in any case)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No sé si iré, pero de todos modos te llamo.",
+        "en": "I don’t know if I’ll go, but I’ll call you anyway."
+      }
+    },
+    {
+      "slug": "menos-mal-que",
+      "es": "menos mal que",
+      "en": "it’s a good thing that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Menos mal que has venido, te necesitaba.",
+        "en": "It’s a good thing you came, I needed you."
+      }
+    },
+    {
+      "slug": "que-cara",
+      "es": "qué cara",
+      "en": "what a nerve",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Qué cara! Se ha ido sin pagar.",
+        "en": "What a nerve! He’s left without paying."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Qué tal el concierto de anoche?",
+      "en": "How was the concert last night?",
+      "reply": {
+        "es": "Ni fu ni fa. El grupo bien, pero el sonido era malo.",
+        "en": "So-so. The band was fine, but the sound was bad."
+      },
+      "wrong": [
+        {
+          "es": "Muy rico. La tortilla bien, pero el pan era duro.",
+          "en": "Very tasty. The tortilla was fine, but the bread was hard."
+        },
+        {
+          "es": "Muy lejos. El metro bien, pero el bus era lento.",
+          "en": "Very far. The metro was fine, but the bus was slow."
+        }
+      ]
+    },
+    {
+      "es": "¡Vaya! Pues un amigo mío se coló sin entrada.",
+      "en": "Oh! Well, a friend of mine snuck in without a ticket.",
+      "reply": {
+        "es": "¡Qué cara! Yo pagué cuarenta euros.",
+        "en": "What a nerve! I paid forty euros."
+      },
+      "wrong": [
+        {
+          "es": "¡Qué pena! Yo comí cuarenta gambas.",
+          "en": "What a shame! I ate forty prawns."
+        },
+        {
+          "es": "¡Qué frío! Yo dormí cuarenta horas.",
+          "en": "So cold! I slept forty hours."
+        }
+      ]
+    },
+    {
+      "es": "¿Te molesta si pongo un poco de música ahora?",
+      "en": "Do you mind if I put some music on now?",
+      "reply": {
+        "es": "Para nada. Pero bájala un pelín, por favor.",
+        "en": "Not at all. But turn it down a tiny bit, please."
+      },
+      "wrong": [
+        {
+          "es": "Para nada. Pero cómprala un martes, por favor.",
+          "en": "Not at all. But buy it on a Tuesday, please."
+        },
+        {
+          "es": "Para nada. Pero llámala mañana, por favor.",
+          "en": "Not at all. But call her tomorrow, please."
+        }
+      ]
+    },
+    {
+      "es": "Vale. Oye, el viernes hay otro concierto. ¿Vienes?",
+      "en": "OK. Hey, there’s another concert on Friday. Coming?",
+      "reply": {
+        "es": "No sé, pero de todos modos te digo algo mañana.",
+        "en": "I don’t know, but I’ll let you know tomorrow anyway."
+      },
+      "wrong": [
+        {
+          "es": "No sé, pero de todos modos el pan está en la mesa.",
+          "en": "I don’t know, but the bread is on the table anyway."
+        },
+        {
+          "es": "No sé, pero de todos modos mi coche es azul.",
+          "en": "I don’t know, but my car is blue anyway."
+        }
+      ]
+    }
+  ]
+}

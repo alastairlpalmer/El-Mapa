@@ -1,0 +1,221 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v65-asi-me-siento",
+  "title": {
+    "es": "Así me siento",
+    "en": "How it makes me feel"
+  },
+  "place": "molino",
+  "speaker": "raquel",
+  "after": "z3.q5-futuro",
+  "words": [
+    {
+      "slug": "agobiarse",
+      "es": "agobiarse",
+      "en": "to get stressed out",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No te agobies, que hay tiempo.",
+        "en": "Don’t get stressed out, there’s time."
+      },
+      "gap": "agobies"
+    },
+    {
+      "slug": "desanimarse",
+      "es": "desanimarse",
+      "en": "to lose heart",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No te desanimes, la próxima vez saldrá mejor.",
+        "en": "Don’t lose heart, next time it’ll go better."
+      },
+      "gap": "desanimes"
+    },
+    {
+      "slug": "reunirse",
+      "es": "reunirse",
+      "en": "to get together",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Nos reunimos todos en casa de mi abuela.",
+        "en": "We all get together at my gran’s house."
+      },
+      "gap": "reunimos"
+    },
+    {
+      "slug": "ilusionarse",
+      "es": "ilusionarse",
+      "en": "to get your hopes up",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No te ilusiones todavía, no es seguro.",
+        "en": "Don’t get your hopes up yet, it’s not certain."
+      },
+      "gap": "ilusiones"
+    },
+    {
+      "slug": "hacer-ilusion",
+      "es": "hacer ilusión",
+      "en": "to be excited about",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me hace ilusión ir a tu boda.",
+        "en": "I’m excited to go to your wedding."
+      },
+      "gap": "hace ilusión"
+    },
+    {
+      "slug": "echar-de-menos",
+      "es": "echar de menos",
+      "en": "to miss (someone)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Echo de menos a mis amigos de Madrid.",
+        "en": "I miss my friends from Madrid."
+      },
+      "gap": "Echo de menos"
+    },
+    {
+      "slug": "mosquearse",
+      "es": "mosquearse",
+      "en": "to get annoyed",
+      "partOfSpeech": "verb",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Se mosqueó porque no le llamé.",
+        "en": "He got annoyed because I didn’t call him."
+      },
+      "gap": "mosqueó"
+    },
+    {
+      "slug": "hartarse",
+      "es": "hartarse",
+      "en": "to get fed up",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me harté de esperar y me fui.",
+        "en": "I got fed up of waiting and left."
+      },
+      "gap": "harté"
+    },
+    {
+      "slug": "sorprenderse",
+      "es": "sorprenderse",
+      "en": "to be surprised",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me sorprendí mucho al verte allí.",
+        "en": "I was really surprised to see you there."
+      },
+      "gap": "sorprendí"
+    },
+    {
+      "slug": "el-disgusto",
+      "es": "el disgusto",
+      "en": "upset (bad news)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Se llevó un disgusto enorme con la noticia.",
+        "en": "The news really upset her."
+      }
+    },
+    {
+      "slug": "estar-flipando",
+      "es": "estar flipando",
+      "en": "to be amazed (slang)",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial, young people.",
+      "example": {
+        "es": "Estoy flipando con lo bien que hablas español.",
+        "en": "I’m amazed at how well you speak Spanish."
+      },
+      "gap": "Estoy flipando"
+    },
+    {
+      "slug": "estar-de-moda",
+      "es": "estar de moda",
+      "en": "to be in fashion",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Este bar está de moda entre los jóvenes.",
+        "en": "This bar is trendy with young people."
+      },
+      "gap": "está de moda"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Qué buena cara tienes hoy! ¿Qué te pasa?",
+      "en": "You look great today! What’s up?",
+      "reply": {
+        "es": "Que este fin de semana nos reunimos todos los amigos.",
+        "en": "All my friends are getting together this weekend."
+      },
+      "wrong": [
+        {
+          "es": "Que este fin de semana me han puesto una multa.",
+          "en": "I got a fine this weekend."
+        },
+        {
+          "es": "Que este fin de semana llueve en toda España.",
+          "en": "It’s raining all over Spain this weekend."
+        }
+      ]
+    },
+    {
+      "es": "¡Qué bien! ¿Y no te agobia tanto cambio aquí?",
+      "en": "Great! And doesn’t all this change here stress you?",
+      "reply": {
+        "es": "Un poco, pero me hace ilusión empezar de cero.",
+        "en": "A bit, but I’m excited to start from scratch."
+      },
+      "wrong": [
+        {
+          "es": "Un poco, pero me hace falta una toalla nueva.",
+          "en": "A bit, but I need a new towel."
+        },
+        {
+          "es": "Un poco, pero me hace daño este zapato.",
+          "en": "A bit, but this shoe hurts."
+        }
+      ]
+    },
+    {
+      "es": "Pues yo estoy flipando con lo rápido que aprendes.",
+      "en": "Well, I’m amazed at how fast you learn.",
+      "reply": {
+        "es": "Gracias. Pero no te ilusiones, todavía me equivoco mucho.",
+        "en": "Thanks. But don’t get your hopes up, I still make lots of mistakes."
+      },
+      "wrong": [
+        {
+          "es": "Gracias. Pero no te preocupes, todavía hay pan en casa.",
+          "en": "Thanks. But don’t worry, there’s still bread at home."
+        },
+        {
+          "es": "Gracias. Pero no te vayas, todavía es pronto para cenar.",
+          "en": "Thanks. But don’t go, it’s still early for dinner."
+        }
+      ]
+    },
+    {
+      "es": "¿Y tu familia? ¿Viene a verte?",
+      "en": "And your family? Are they coming to see you?",
+      "reply": {
+        "es": "No, están lejos, y la verdad es que los echo de menos.",
+        "en": "No, they’re far away, and to be honest I miss them."
+      },
+      "wrong": [
+        {
+          "es": "No, están cerrados, y la verdad es que abren a las diez.",
+          "en": "No, they’re closed, and to be honest they open at ten."
+        },
+        {
+          "es": "No, están rotos, y la verdad es que no sé arreglarlos.",
+          "en": "No, they’re broken, and to be honest I can’t fix them."
+        }
+      ]
+    }
+  ]
+}

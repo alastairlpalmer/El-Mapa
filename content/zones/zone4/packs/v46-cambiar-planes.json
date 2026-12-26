@@ -1,0 +1,213 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v46-cambiar-planes",
+  "title": {
+    "es": "Planes que cambian",
+    "en": "Changing plans"
+  },
+  "place": "tenochtitlan",
+  "speaker": "citlali",
+  "after": "z4.q3-opinion",
+  "words": [
+    {
+      "slug": "retrasar",
+      "es": "retrasar",
+      "en": "to delay",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Han retrasado el vuelo dos horas.",
+        "en": "They’ve delayed the flight two hours."
+      },
+      "gap": "retrasado"
+    },
+    {
+      "slug": "posponer",
+      "es": "posponer",
+      "en": "to put off",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Pospusimos la boda por la pandemia.",
+        "en": "We postponed the wedding because of the pandemic."
+      },
+      "gap": "Pospusimos"
+    },
+    {
+      "slug": "anular",
+      "es": "anular",
+      "en": "to cancel (a booking)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Tuve que anular la reserva del hotel.",
+        "en": "I had to cancel the hotel booking."
+      }
+    },
+    {
+      "slug": "confirmar",
+      "es": "confirmar",
+      "en": "to confirm",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Me confirmas la hora de la cena?",
+        "en": "Can you confirm the dinner time?"
+      },
+      "gap": "confirmas"
+    },
+    {
+      "slug": "planificar",
+      "es": "planificar",
+      "en": "to plan (carefully)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me gusta planificar bien los viajes.",
+        "en": "I like to plan trips carefully."
+      }
+    },
+    {
+      "slug": "escoger",
+      "es": "escoger",
+      "en": "to choose (pick)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Escoge el que más te guste.",
+        "en": "Pick the one you like best."
+      },
+      "gap": "Escoge"
+    },
+    {
+      "slug": "dudar-entre",
+      "es": "dudar entre",
+      "en": "to be torn between",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Dudo entre el azul y el verde.",
+        "en": "I’m torn between the blue and the green."
+      },
+      "gap": "Dudo entre"
+    },
+    {
+      "slug": "como-maximo",
+      "es": "como máximo",
+      "en": "at the very most",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tardo media hora como máximo.",
+        "en": "It takes me half an hour at most."
+      }
+    },
+    {
+      "slug": "como-minimo",
+      "es": "como mínimo",
+      "en": "at least (minimum)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Necesitas dos horas como mínimo.",
+        "en": "You need two hours at least."
+      }
+    },
+    {
+      "slug": "ir-con-prisa",
+      "es": "ir con prisa",
+      "en": "to be in a rush",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Perdona, voy con prisa, te llamo luego.",
+        "en": "Sorry, I’m in a rush, I’ll call you later."
+      },
+      "gap": "voy con prisa"
+    },
+    {
+      "slug": "perder-el-tiempo",
+      "es": "perder el tiempo",
+      "en": "to waste time",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No quiero perder el tiempo en la cola.",
+        "en": "I don’t want to waste time in the queue."
+      }
+    },
+    {
+      "slug": "de-sobra",
+      "es": "de sobra",
+      "en": "more than enough",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tenemos tiempo de sobra, tranquilo.",
+        "en": "We’ve got more than enough time, relax."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Hola, ¿qué tal? Te veo muy rápido.",
+      "en": "Hi, how are you? You look in a hurry.",
+      "reply": {
+        "es": "Perdona, voy con prisa. Me han cambiado los planes.",
+        "en": "Sorry, I’m in a rush. My plans have changed."
+      },
+      "wrong": [
+        {
+          "es": "Perdona, voy con mi tía. Me ha comprado un libro.",
+          "en": "Sorry, I’m with my aunt. She’s bought me a book."
+        },
+        {
+          "es": "Perdona, voy con el perro. Le gusta mucho el parque.",
+          "en": "Sorry, I’m with the dog. He really likes the park."
+        }
+      ]
+    },
+    {
+      "es": "¿Y eso? ¿No te ibas de viaje mañana?",
+      "en": "How come? Weren’t you going away tomorrow?",
+      "reply": {
+        "es": "Sí, pero han retrasado el vuelo hasta el lunes.",
+        "en": "Yes, but they’ve delayed the flight until Monday."
+      },
+      "wrong": [
+        {
+          "es": "Sí, pero han pintado la casa hasta el techo.",
+          "en": "Yes, but they’ve painted the house up to the ceiling."
+        },
+        {
+          "es": "Sí, pero han cocinado la cena hasta tarde.",
+          "en": "Yes, but they’ve cooked dinner until late."
+        }
+      ]
+    },
+    {
+      "es": "¡Qué rollo! ¿Vas a anular el hotel?",
+      "en": "What a pain! Are you going to cancel the hotel?",
+      "reply": {
+        "es": "No, solo voy a posponer la reserva unos días.",
+        "en": "No, I’m just going to put the booking back a few days."
+      },
+      "wrong": [
+        {
+          "es": "No, solo voy a lavar la camisa unos minutos.",
+          "en": "No, I’m just going to wash the shirt for a few minutes."
+        },
+        {
+          "es": "No, solo voy a pasear al perro un rato.",
+          "en": "No, I’m just going to walk the dog for a while."
+        }
+      ]
+    },
+    {
+      "es": "Bueno, así tienes tiempo para planificar mejor.",
+      "en": "Well, that way you’ve got time to plan better.",
+      "reply": {
+        "es": "Es verdad. Ahora tengo tiempo de sobra.",
+        "en": "True. Now I’ve got more than enough time."
+      },
+      "wrong": [
+        {
+          "es": "Es verdad. Ahora tengo hambre de lobo.",
+          "en": "True. Now I’m starving."
+        },
+        {
+          "es": "Es verdad. Ahora tengo frío en los pies.",
+          "en": "True. Now my feet are cold."
+        }
+      ]
+    }
+  ]
+}

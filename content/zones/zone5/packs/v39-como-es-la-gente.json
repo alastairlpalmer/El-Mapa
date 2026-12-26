@@ -1,0 +1,210 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v39-como-es-la-gente",
+  "title": {
+    "es": "Cómo es la gente",
+    "en": "What people are like"
+  },
+  "place": "palacio",
+  "speaker": "princesa",
+  "after": "z5.q5-princesa",
+  "words": [
+    {
+      "slug": "inmaduro",
+      "es": "inmaduro",
+      "en": "immature",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Mi ex era muy inmaduro.",
+        "en": "My ex was very immature."
+      }
+    },
+    {
+      "slug": "introvertido",
+      "es": "introvertido",
+      "en": "introverted",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Mi hermano es introvertido y le cuesta hablar en público.",
+        "en": "My brother is introverted and finds it hard to speak in public."
+      }
+    },
+    {
+      "slug": "reservado",
+      "es": "reservado",
+      "en": "reserved",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Es una persona reservada, no habla de su vida.",
+        "en": "She's a reserved person; she doesn't talk about her life."
+      },
+      "gap": "reservada"
+    },
+    {
+      "slug": "sociable",
+      "es": "sociable",
+      "en": "sociable",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Mi hija es muy sociable, tiene amigos en todas partes.",
+        "en": "My daughter is very sociable; she has friends everywhere."
+      }
+    },
+    {
+      "slug": "pijo",
+      "es": "pijo",
+      "en": "posh (snobbish)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Ese barrio es muy pijo.",
+        "en": "That neighbourhood is very posh."
+      }
+    },
+    {
+      "slug": "cursi",
+      "es": "cursi",
+      "en": "cheesy (twee)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "La carta era tan cursi que me dio vergüenza.",
+        "en": "The letter was so cheesy that I felt embarrassed."
+      }
+    },
+    {
+      "slug": "quejica",
+      "es": "quejica",
+      "en": "whiny (always complaining)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "No seas quejica, que solo es un poco de frío.",
+        "en": "Don't be such a moaner, it's only a bit cold."
+      }
+    },
+    {
+      "slug": "pedante",
+      "es": "pedante",
+      "en": "pedantic",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "No seas pedante y habla normal.",
+        "en": "Don't be pedantic, just talk normally."
+      }
+    },
+    {
+      "slug": "campechano",
+      "es": "campechano",
+      "en": "down-to-earth",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Mi jefe es muy campechano, come con nosotros.",
+        "en": "My boss is very down-to-earth; he eats with us."
+      }
+    },
+    {
+      "slug": "plasta",
+      "es": "plasta",
+      "en": "tiresome (a drag)",
+      "partOfSpeech": "adj",
+      "note": "Colloquial. Also a noun: “es un plasta”.",
+      "example": {
+        "es": "No seas plasta, que ya te he dicho que no.",
+        "en": "Don't be a pain, I've already told you no."
+      }
+    },
+    {
+      "slug": "patoso",
+      "es": "patoso",
+      "en": "clumsy on one's feet",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Soy tan patoso que me tropiezo con todo.",
+        "en": "I'm so clumsy that I trip over everything."
+      }
+    },
+    {
+      "slug": "encantador",
+      "es": "encantador",
+      "en": "charming",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Tu abuela es encantadora.",
+        "en": "Your grandmother is charming."
+      },
+      "gap": "encantadora"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Hoy viene otro príncipe a verme. Dicen que es muy pijo.",
+      "en": "Another prince is coming to see me today. They say he's very posh.",
+      "reply": {
+        "es": "¿Y qué más? ¿Es por lo menos encantador?",
+        "en": "What else? Is he at least charming?"
+      },
+      "wrong": [
+        {
+          "es": "¿Y a qué hora sale el próximo tren?",
+          "en": "And what time does the next train leave?"
+        },
+        {
+          "es": "¿Y cuánto cuesta el kilo de fresas?",
+          "en": "And how much is a kilo of strawberries?"
+        }
+      ]
+    },
+    {
+      "es": "Me ha escrito un poema de amor. ¡Escucha!",
+      "en": "He's written me a love poem. Listen!",
+      "reply": {
+        "es": "Mmm... Es un poco cursi, ¿no?",
+        "en": "Hmm... It's a bit cheesy, isn't it?"
+      },
+      "wrong": [
+        {
+          "es": "Mmm... Hoy no abren las tiendas, ¿no?",
+          "en": "Hmm... The shops aren't open today, are they?"
+        },
+        {
+          "es": "Mmm... Mañana llueve en Sevilla, ¿no?",
+          "en": "Hmm... It's raining in Seville tomorrow, isn't it?"
+        }
+      ]
+    },
+    {
+      "es": "Pero no para de quejarse: del frío, del viaje, de la comida...",
+      "en": "But he never stops complaining: the cold, the trip, the food...",
+      "reply": {
+        "es": "¡Qué quejica! Así no hay quien lo aguante.",
+        "en": "What a moaner! Nobody can stand that."
+      },
+      "wrong": [
+        {
+          "es": "¡Qué rico! ¿Me das la receta?",
+          "en": "Delicious! Will you give me the recipe?"
+        },
+        {
+          "es": "¡Qué bien! Mañana es fiesta en Madrid.",
+          "en": "Great! Tomorrow is a holiday in Madrid."
+        }
+      ]
+    },
+    {
+      "es": "Yo quiero a alguien que hable con todo el mundo, que sea alegre.",
+      "en": "I want someone who talks to everyone, someone cheerful.",
+      "reply": {
+        "es": "Entonces buscas a alguien sociable.",
+        "en": "Then you're looking for someone sociable."
+      },
+      "wrong": [
+        {
+          "es": "Entonces tienes que ir al dentista.",
+          "en": "Then you need to go to the dentist."
+        },
+        {
+          "es": "Entonces mañana compramos el pan.",
+          "en": "Then we'll buy the bread tomorrow."
+        }
+      ]
+    }
+  ]
+}

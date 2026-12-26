@@ -1,0 +1,220 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v49-ir-de-compras",
+  "title": {
+    "es": "Tiendas del barrio",
+    "en": "Local shops"
+  },
+  "place": "zocodover",
+  "speaker": "leonor",
+  "after": "z3.q2-zocodover",
+  "words": [
+    {
+      "slug": "el-carro",
+      "es": "el carro",
+      "en": "trolley (shopping)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Coge un carro, que vamos a comprar mucho.",
+        "en": "Grab a trolley, we’re going to buy a lot."
+      }
+    },
+    {
+      "slug": "quedarse-con-el-cambio",
+      "es": "quedarse con el cambio",
+      "en": "to keep the change",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Quédese con el cambio, gracias.",
+        "en": "Keep the change, thank you."
+      },
+      "gap": "Quédese con el cambio"
+    },
+    {
+      "slug": "valer-la-pena",
+      "es": "valer la pena",
+      "en": "to be worthwhile",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Es caro, pero vale la pena.",
+        "en": "It’s expensive, but it’s worth it."
+      },
+      "gap": "vale la pena"
+    },
+    {
+      "slug": "salir-caro",
+      "es": "salir caro",
+      "en": "to turn out expensive",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Al final, lo barato sale caro.",
+        "en": "In the end, cheap things turn out expensive."
+      },
+      "gap": "sale caro"
+    },
+    {
+      "slug": "el-chollo",
+      "es": "el chollo",
+      "en": "steal (great bargain)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¡Diez euros por estas botas! Es un chollo.",
+        "en": "Ten euros for these boots! It’s a bargain."
+      }
+    },
+    {
+      "slug": "la-papeleria",
+      "es": "la papelería",
+      "en": "stationery shop",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Compra un cuaderno en la papelería.",
+        "en": "Buy a notebook at the stationery shop."
+      }
+    },
+    {
+      "slug": "la-tienda-de-chinos",
+      "es": "la tienda de chinos",
+      "en": "discount shop (colloquial)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "Very common in Spain: a small cheap shop that sells everything.",
+      "example": {
+        "es": "En la tienda de chinos tienen de todo.",
+        "en": "The discount shop has everything."
+      }
+    },
+    {
+      "slug": "la-optica",
+      "es": "la óptica",
+      "en": "optician’s",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me he hecho unas gafas nuevas en la óptica.",
+        "en": "I got some new glasses at the optician’s."
+      }
+    },
+    {
+      "slug": "el-quiosco",
+      "es": "el quiosco",
+      "en": "kiosk (newspapers)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi abuelo compra el periódico en el quiosco.",
+        "en": "My grandad buys the paper at the newsstand."
+      }
+    },
+    {
+      "slug": "la-merceria",
+      "es": "la mercería",
+      "en": "haberdasher’s",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En la mercería venden hilo y botones.",
+        "en": "The haberdasher’s sells thread and buttons."
+      }
+    },
+    {
+      "slug": "la-lavanderia",
+      "es": "la lavandería",
+      "en": "launderette",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Llevo el edredón a la lavandería.",
+        "en": "I take the duvet to the launderette."
+      }
+    },
+    {
+      "slug": "el-bazar",
+      "es": "el bazar",
+      "en": "bazaar (cheap shop)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En el bazar de la esquina compré una lámpara.",
+        "en": "I bought a lamp at the bazaar on the corner."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Hola! ¡Qué abrigo más bonito! ¿Es nuevo?",
+      "en": "Hi! What a lovely coat! Is it new?",
+      "reply": {
+        "es": "Sí, ha sido un chollo: lo compré a mitad de precio.",
+        "en": "Yes, it was a bargain: I bought it at half price."
+      },
+      "wrong": [
+        {
+          "es": "Sí, ha sido un susto: me caí en la escalera.",
+          "en": "Yes, it was a fright: I fell on the stairs."
+        },
+        {
+          "es": "Sí, ha sido un examen: me salió bastante mal.",
+          "en": "Yes, it was an exam: it went pretty badly."
+        }
+      ]
+    },
+    {
+      "es": "¡Qué suerte! ¿Dónde lo encontraste?",
+      "en": "Lucky you! Where did you find it?",
+      "reply": {
+        "es": "En una tienda de chinos, aunque parezca mentira.",
+        "en": "In a discount shop, believe it or not."
+      },
+      "wrong": [
+        {
+          "es": "En una hora y media, aunque parezca mucho.",
+          "en": "In an hour and a half, though it seems a lot."
+        },
+        {
+          "es": "En mil novecientos, aunque parezca raro.",
+          "en": "In nineteen hundred, though it seems strange."
+        }
+      ]
+    },
+    {
+      "es": "Yo prefiero las tiendas del barrio, como la mercería de la esquina.",
+      "en": "I prefer the local shops, like the haberdasher’s on the corner.",
+      "reply": {
+        "es": "Yo también. Lo barato a veces sale caro.",
+        "en": "Me too. Cheap things sometimes turn out expensive."
+      },
+      "wrong": [
+        {
+          "es": "Yo también. El tren a veces llega tarde.",
+          "en": "Me too. The train sometimes arrives late."
+        },
+        {
+          "es": "Yo también. Mi gato a veces duerme fuera.",
+          "en": "Me too. My cat sometimes sleeps outside."
+        }
+      ]
+    },
+    {
+      "es": "Bueno, son dos euros con cincuenta.",
+      "en": "Right, that’s two euros fifty.",
+      "reply": {
+        "es": "Tome tres, y quédese con el cambio.",
+        "en": "Here’s three, and keep the change."
+      },
+      "wrong": [
+        {
+          "es": "Tome tres, y dígale a su hija que la llamo.",
+          "en": "Here’s three, and tell your daughter I’ll call her."
+        },
+        {
+          "es": "Tome tres, y cierre la puerta al salir.",
+          "en": "Here’s three, and close the door on your way out."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v73-el-partido",
+  "title": {
+    "es": "El partido",
+    "en": "The match"
+  },
+  "place": "astorga",
+  "speaker": "iker",
+  "after": "z2.q5-plan",
+  "words": [
+    {
+      "slug": "el-partido-de-futbol",
+      "es": "el partido de fútbol",
+      "en": "football match",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esta noche hay partido de fútbol en la tele.",
+        "en": "There’s a football match on TV tonight."
+      }
+    },
+    {
+      "slug": "marcar-un-gol",
+      "es": "marcar un gol",
+      "en": "to score a goal",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "En el último minuto marcó un gol.",
+        "en": "In the last minute he scored a goal."
+      },
+      "gap": "marcó un gol"
+    },
+    {
+      "slug": "el-aficionado",
+      "es": "el aficionado",
+      "en": "fan (of a team)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi padre es un gran aficionado del Athletic.",
+        "en": "My dad is a big Athletic fan."
+      }
+    },
+    {
+      "slug": "el-campo-de-futbol",
+      "es": "el campo de fútbol",
+      "en": "football pitch",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Detrás del colegio hay un campo de fútbol.",
+        "en": "There’s a football pitch behind the school."
+      }
+    },
+    {
+      "slug": "el-balon",
+      "es": "el balón",
+      "en": "ball (big, for sport)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los niños juegan con el balón en la plaza.",
+        "en": "The kids play with the ball in the square."
+      }
+    },
+    {
+      "slug": "ir-al-gimnasio",
+      "es": "ir al gimnasio",
+      "en": "to go to the gym",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Intento ir al gimnasio tres veces por semana.",
+        "en": "I try to go to the gym three times a week."
+      }
+    },
+    {
+      "slug": "correr",
+      "es": "correr",
+      "en": "to run",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me gusta correr por el parque.",
+        "en": "I like running in the park."
+      }
+    },
+    {
+      "slug": "salir-a-correr",
+      "es": "salir a correr",
+      "en": "to go for a run",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mañana salgo a correr a las siete.",
+        "en": "Tomorrow I’m going for a run at seven."
+      },
+      "gap": "salgo a correr"
+    },
+    {
+      "slug": "la-natacion",
+      "es": "la natación",
+      "en": "swimming",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La natación es muy buena para la espalda.",
+        "en": "Swimming is very good for your back."
+      }
+    },
+    {
+      "slug": "patinar",
+      "es": "patinar",
+      "en": "to skate",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "De pequeña me encantaba patinar.",
+        "en": "When I was little I loved skating."
+      }
+    },
+    {
+      "slug": "el-entrenamiento",
+      "es": "el entrenamiento",
+      "en": "training (session)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hoy tengo entrenamiento a las seis.",
+        "en": "I’ve got training at six today."
+      }
+    },
+    {
+      "slug": "montar-a-caballo",
+      "es": "montar a caballo",
+      "en": "to ride a horse",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "En el pueblo aprendí a montar a caballo.",
+        "en": "I learned to ride a horse in the village."
+      }
+    },
+    {
+      "slug": "de-que-equipo-eres",
+      "es": "¿de qué equipo eres?",
+      "en": "which team do you support?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Oye, ¿de qué equipo eres?",
+        "en": "Hey, which team do you support?"
+      }
+    },
+    {
+      "slug": "el-resultado",
+      "es": "el resultado",
+      "en": "score (result)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Sabes el resultado del partido?",
+        "en": "Do you know the score of the match?"
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Esta noche juega el Athletic! Oye, ¿de qué equipo eres?",
+      "en": "Athletic play tonight! Hey, which team do you support?",
+      "reply": {
+        "es": "No soy muy {g:aficionado|aficionada} al fútbol, la verdad.",
+        "en": "I’m not really into football, to be honest."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el albergue está detrás de la catedral.",
+          "en": "Yes, the hostel is behind the cathedral."
+        },
+        {
+          "es": "No, gracias, ya he cenado.",
+          "en": "No thanks, I’ve already had dinner."
+        }
+      ]
+    },
+    {
+      "es": "¿Y qué deporte te gusta? ¿Haces algo?",
+      "en": "And what sport do you like? Do you do anything?",
+      "reply": {
+        "es": "Me gusta la natación, y a veces salgo a correr.",
+        "en": "I like swimming, and sometimes I go for a run."
+      },
+      "wrong": [
+        {
+          "es": "Mañana, si no estoy muy {g:cansado|cansada}.",
+          "en": "Tomorrow, if I’m not too tired."
+        },
+        {
+          "es": "En la farmacia de la plaza mayor.",
+          "en": "At the chemist’s in the main square."
+        }
+      ]
+    },
+    {
+      "es": "Ven a ver el partido de fútbol conmigo al bar.",
+      "en": "Come and watch the football match with me at the bar.",
+      "reply": {
+        "es": "Vale, pero solo la primera parte. Estoy muy {g:cansado|cansada}.",
+        "en": "OK, but only the first half. I’m really tired."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mis padres viven en Sevilla.",
+          "en": "Yes, my parents live in Seville."
+        },
+        {
+          "es": "No, el museo cierra los lunes.",
+          "en": "No, the museum is closed on Mondays."
+        }
+      ]
+    },
+    {
+      "es": "¡Gol! ¡Gol de Williams! ¿Lo has visto?",
+      "en": "Goal! Goal by Williams! Did you see it?",
+      "reply": {
+        "es": "¡Sí! ¿Cuál es el resultado ahora?",
+        "en": "Yes! What’s the score now?"
+      },
+      "wrong": [
+        {
+          "es": "No, prefiero la habitación pequeña.",
+          "en": "No, I’d rather have the small room."
+        },
+        {
+          "es": "Sí, me he comprado un gorro nuevo.",
+          "en": "Yes, I’ve bought a new hat."
+        }
+      ]
+    }
+  ]
+}

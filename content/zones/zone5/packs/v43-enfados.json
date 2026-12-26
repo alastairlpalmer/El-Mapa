@@ -1,0 +1,229 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v43-enfados",
+  "title": {
+    "es": "Enfados",
+    "en": "Losing your temper"
+  },
+  "place": "tormes",
+  "speaker": "ciego",
+  "after": "z5.q3-lazarillo",
+  "words": [
+    {
+      "slug": "estar-hasta-el-mono",
+      "es": "estar hasta el moño",
+      "en": "to have had it up to here",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Estoy hasta el moño de tanto ruido.",
+        "en": "I've had it up to here with all this noise."
+      },
+      "gap": "Estoy hasta el moño"
+    },
+    {
+      "slug": "perder-los-nervios",
+      "es": "perder los nervios",
+      "en": "to lose one's temper",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Perdona, perdí los nervios.",
+        "en": "Sorry, I lost my temper."
+      },
+      "gap": "perdí los nervios"
+    },
+    {
+      "slug": "estallar",
+      "es": "estallar",
+      "en": "to blow up (lose it)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Aguanté mucho, pero al final estallé.",
+        "en": "I put up with a lot, but in the end I blew up."
+      },
+      "gap": "estallé"
+    },
+    {
+      "slug": "echar-la-bronca",
+      "es": "echar la bronca",
+      "en": "to give someone a telling-off",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi madre me echó la bronca por llegar tarde.",
+        "en": "My mother gave me a telling-off for coming home late."
+      },
+      "gap": "echó la bronca"
+    },
+    {
+      "slug": "reprochar",
+      "es": "reprochar",
+      "en": "to reproach",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No te reprocho nada.",
+        "en": "I'm not reproaching you for anything."
+      },
+      "gap": "reprocho"
+    },
+    {
+      "slug": "me-saca-de-quicio",
+      "es": "me saca de quicio",
+      "en": "it drives me up the wall",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me saca de quicio que me interrumpan.",
+        "en": "It drives me up the wall when people interrupt me."
+      }
+    },
+    {
+      "slug": "rabieta",
+      "es": "la rabieta",
+      "en": "tantrum",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El niño cogió una rabieta en el supermercado.",
+        "en": "The child threw a tantrum in the supermarket."
+      }
+    },
+    {
+      "slug": "pillarse-un-rebote",
+      "es": "pillarse un rebote",
+      "en": "to get in a huff",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Se pilló un rebote porque no le invitamos.",
+        "en": "He got in a huff because we didn't invite him."
+      },
+      "gap": "pilló un rebote"
+    },
+    {
+      "slug": "ponerse-hecho-una-fiera",
+      "es": "ponerse hecho una fiera",
+      "en": "to go berserk",
+      "partOfSpeech": "chunk",
+      "note": "A woman: “hecha una fiera”.",
+      "example": {
+        "es": "Cuando vio el coche, se puso hecho una fiera.",
+        "en": "When he saw the car, he went berserk."
+      },
+      "gap": "puso hecho una fiera"
+    },
+    {
+      "slug": "respirar-hondo",
+      "es": "respirar hondo",
+      "en": "to take a deep breath",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Antes de contestar, respira hondo.",
+        "en": "Before you answer, take a deep breath."
+      },
+      "gap": "respira hondo"
+    },
+    {
+      "slug": "contar-hasta-diez",
+      "es": "contar hasta diez",
+      "en": "to count to ten",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Cuando te enfades, cuenta hasta diez.",
+        "en": "When you get angry, count to ten."
+      },
+      "gap": "cuenta hasta diez"
+    },
+    {
+      "slug": "levantar-la-voz",
+      "es": "levantar la voz",
+      "en": "to raise one's voice",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No hace falta levantar la voz.",
+        "en": "There's no need to raise your voice."
+      }
+    },
+    {
+      "slug": "a-gritos",
+      "es": "a gritos",
+      "en": "at the top of one's voice",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Los vecinos hablaban a gritos en la calle.",
+        "en": "The neighbours were talking at the top of their voices in the street."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Lázaro me ha vuelto a robar el vino! Estoy hasta el moño de ese chico.",
+      "en": "Lázaro has stolen my wine again! I've had it up to here with that boy.",
+      "reply": {
+        "es": "Tranquilo, respira hondo y cuenta hasta diez.",
+        "en": "Easy, take a deep breath and count to ten."
+      },
+      "wrong": [
+        {
+          "es": "Tranquilo, el tren sale a las once y media.",
+          "en": "Easy, the train leaves at half past eleven."
+        },
+        {
+          "es": "Tranquilo, la farmacia está abierta hasta las diez.",
+          "en": "Easy, the chemist's is open until ten."
+        }
+      ]
+    },
+    {
+      "es": "¿Calma? ¡Cuando lo pille, se va a enterar!",
+      "en": "Calm? When I catch him, he's in for it!",
+      "reply": {
+        "es": "Lo entiendo, pero perder los nervios no sirve de nada.",
+        "en": "I understand, but losing your temper is no use."
+      },
+      "wrong": [
+        {
+          "es": "Lo entiendo, pero el museo está cerrado hoy.",
+          "en": "I understand, but the museum is closed today."
+        },
+        {
+          "es": "Lo entiendo, pero yo prefiero el pescado.",
+          "en": "I understand, but I prefer fish."
+        }
+      ]
+    },
+    {
+      "es": "Es que me saca de quicio. ¡Siempre igual!",
+      "en": "It just drives me up the wall. Always the same!",
+      "reply": {
+        "es": "Ya, pero hablando a gritos no se arregla nada.",
+        "en": "I know, but shouting won't fix anything."
+      },
+      "wrong": [
+        {
+          "es": "Ya, pero compra pan, que no queda en casa.",
+          "en": "I know, but buy bread, there's none left at home."
+        },
+        {
+          "es": "Ya, pero hoy hace muy buen día para pasear.",
+          "en": "I know, but today is a lovely day for a walk."
+        }
+      ]
+    },
+    {
+      "es": "Bueno... ¿y si el chico me pide perdón?",
+      "en": "Well... and what if the boy says sorry?",
+      "reply": {
+        "es": "Entonces no hace falta levantar la voz.",
+        "en": "Then there's no need to raise your voice."
+      },
+      "wrong": [
+        {
+          "es": "Entonces no hace falta ir en metro.",
+          "en": "Then there's no need to go by metro."
+        },
+        {
+          "es": "Entonces no hace falta pintar la casa.",
+          "en": "Then there's no need to paint the house."
+        }
+      ]
+    }
+  ]
+}

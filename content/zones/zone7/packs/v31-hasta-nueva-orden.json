@@ -1,0 +1,218 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v31-hasta-nueva-orden",
+  "title": {
+    "es": "Hasta nueva orden",
+    "en": "Until further notice"
+  },
+  "place": "muelle",
+  "speaker": "hale",
+  "after": "z7.q1-reverso",
+  "words": [
+    {
+      "slug": "a-deshoras",
+      "es": "a deshoras",
+      "en": "at odd hours",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Come a deshoras y luego no tiene hambre.",
+        "en": "He eats at odd hours and then isn't hungry."
+      }
+    },
+    {
+      "slug": "desde-que-el-mundo-es-mundo",
+      "es": "desde que el mundo es mundo",
+      "en": "since time began",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Desde que el mundo es mundo, los jóvenes protestan.",
+        "en": "Since time began, young people have protested."
+      }
+    },
+    {
+      "slug": "a-la-de-tres",
+      "es": "a la de tres",
+      "en": "on the count of three",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A la de tres, empujamos. ¡Una, dos y tres!",
+        "en": "On the count of three, we push. One, two, three!"
+      }
+    },
+    {
+      "slug": "de-la-noche-a-la-manana",
+      "es": "de la noche a la mañana",
+      "en": "overnight",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Se hizo famoso de la noche a la mañana.",
+        "en": "He became famous overnight."
+      }
+    },
+    {
+      "slug": "dentro-de-nada",
+      "es": "dentro de nada",
+      "en": "before you know it",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Dentro de nada es Navidad.",
+        "en": "It'll be Christmas before you know it."
+      }
+    },
+    {
+      "slug": "al-filo-de",
+      "es": "al filo de",
+      "en": "on the stroke of",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llegó al filo de la medianoche.",
+        "en": "He arrived on the stroke of midnight."
+      }
+    },
+    {
+      "slug": "tener-las-horas-contadas",
+      "es": "tener las horas contadas",
+      "en": "to have one's days numbered",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ese negocio tiene las horas contadas.",
+        "en": "That business has its days numbered."
+      },
+      "gap": "tiene las horas contadas"
+    },
+    {
+      "slug": "a-estas-horas",
+      "es": "a estas horas",
+      "en": "at this hour",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Quién llama a estas horas?",
+        "en": "Who's calling at this hour?"
+      }
+    },
+    {
+      "slug": "a-primera-hora",
+      "es": "a primera hora",
+      "en": "first thing",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Te llamo mañana a primera hora.",
+        "en": "I'll call you first thing tomorrow."
+      }
+    },
+    {
+      "slug": "hasta-nueva-orden",
+      "es": "hasta nueva orden",
+      "en": "until further notice",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El puerto está cerrado hasta nueva orden.",
+        "en": "The port is closed until further notice."
+      }
+    },
+    {
+      "slug": "a-la-mayor-brevedad",
+      "es": "a la mayor brevedad",
+      "en": "as soon as possible (formal)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Le ruego que me conteste a la mayor brevedad.",
+        "en": "I'd ask you to reply as soon as possible."
+      }
+    },
+    {
+      "slug": "en-breve",
+      "es": "en breve",
+      "en": "shortly",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El tren saldrá en breve.",
+        "en": "The train will leave shortly."
+      }
+    },
+    {
+      "slug": "con-antelacion",
+      "es": "con antelación",
+      "en": "with advance notice",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Si no puedes venir, avisa con antelación.",
+        "en": "If you can't come, give advance notice."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Me han dicho que el puerto está cerrado hasta nueva orden.",
+      "en": "I've been told the port is closed until further notice.",
+      "reply": {
+        "es": "Sí, por el asedio. Pero lo abrirán dentro de nada, ya verá.",
+        "en": "Yes, because of the siege. But they'll open it before you know it."
+      },
+      "wrong": [
+        {
+          "es": "Sí, por favor. Con leche y sin azúcar.",
+          "en": "Yes, please. With milk and no sugar."
+        },
+        {
+          "es": "Sí, por la mañana. Pero hoy no tengo hambre.",
+          "en": "Yes, in the morning. But I'm not hungry today."
+        }
+      ]
+    },
+    {
+      "es": "¿Dentro de nada? ¿Eso es mucho o poco tiempo? No comprendo.",
+      "en": "\"Before you know it\"? Is that a long or a short time? I don't understand.",
+      "reply": {
+        "es": "Quiere decir que será pronto, pero no sabemos cuándo.",
+        "en": "It means it'll be soon, but we don't know when."
+      },
+      "wrong": [
+        {
+          "es": "Quiere decir que el pescado está muy fresco.",
+          "en": "It means the fish is very fresh."
+        },
+        {
+          "es": "Quiere decir que mañana es domingo.",
+          "en": "It means tomorrow is Sunday."
+        }
+      ]
+    },
+    {
+      "es": "Ah. Mi barco debe partir mañana a primera hora.",
+      "en": "Ah. My ship must leave first thing tomorrow.",
+      "reply": {
+        "es": "Le avisaré a la mayor brevedad, capitán.",
+        "en": "I'll let you know as soon as possible, captain."
+      },
+      "wrong": [
+        {
+          "es": "La iglesia está a la izquierda, capitán.",
+          "en": "The church is on the left, captain."
+        },
+        {
+          "es": "A mí me gusta mucho el vino, capitán.",
+          "en": "I really like wine, captain."
+        }
+      ]
+    },
+    {
+      "es": "Entonces, ¿tendré que esperar mucho?",
+      "en": "So, will I have to wait long?",
+      "reply": {
+        "es": "Puede cambiar todo de la noche a la mañana.",
+        "en": "Everything could change overnight."
+      },
+      "wrong": [
+        {
+          "es": "Puede comprar pescado en el mercado.",
+          "en": "You can buy fish at the market."
+        },
+        {
+          "es": "Puede pagar con monedas o con billetes.",
+          "en": "You can pay with coins or notes."
+        }
+      ]
+    }
+  ]
+}

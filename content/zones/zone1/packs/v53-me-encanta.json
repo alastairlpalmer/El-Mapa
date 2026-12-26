@@ -1,0 +1,216 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v53-me-encanta",
+  "title": {
+    "es": "Me encanta",
+    "en": "I love it"
+  },
+  "place": "panaderia",
+  "speaker": "carmen",
+  "after": "z1.q2-panaderia",
+  "words": [
+    {
+      "slug": "encantar",
+      "es": "encantar",
+      "en": "to love (a thing)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me encanta este pueblo.",
+        "en": "I love this village."
+      },
+      "gap": "encanta"
+    },
+    {
+      "slug": "apetecer",
+      "es": "apetecer",
+      "en": "to feel like",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Hoy no me apetece salir.",
+        "en": "I don’t feel like going out today."
+      },
+      "gap": "apetece"
+    },
+    {
+      "slug": "te-gusta",
+      "es": "¿te gusta?",
+      "en": "do you like it?",
+      "partOfSpeech": "chunk",
+      "alternatives": ["te gusta"],
+      "example": {
+        "es": "¿Te gusta el chocolate?",
+        "en": "Do you like chocolate?"
+      },
+      "gap": "Te gusta"
+    },
+    {
+      "slug": "y-a-ti",
+      "es": "¿y a ti?",
+      "en": "and you? (do you like it?)",
+      "partOfSpeech": "chunk",
+      "alternatives": ["y a ti"],
+      "example": {
+        "es": "Me gusta el fútbol. ¿Y a ti?",
+        "en": "I like football. What about you?"
+      },
+      "gap": "Y a ti"
+    },
+    {
+      "slug": "yo-tambien",
+      "es": "yo también",
+      "en": "so do I",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—Tengo hambre. —Yo también.",
+        "en": "—I’m hungry. —Me too."
+      }
+    },
+    {
+      "slug": "yo-tampoco",
+      "es": "yo tampoco",
+      "en": "neither do I",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—No me gusta el frío. —Yo tampoco.",
+        "en": "—I don’t like the cold. —Me neither."
+      }
+    },
+    {
+      "slug": "yo-si",
+      "es": "yo sí",
+      "en": "I do",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—No tengo hermanos. —Yo sí.",
+        "en": "—I don’t have any brothers or sisters. —I do."
+      }
+    },
+    {
+      "slug": "yo-no",
+      "es": "yo no",
+      "en": "I don’t",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—Yo bebo café. —Pues yo no.",
+        "en": "—I drink coffee. —Well, I don’t."
+      }
+    },
+    {
+      "slug": "ver-la-tele",
+      "es": "ver la tele",
+      "en": "to watch TV",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Por la noche veo la tele.",
+        "en": "In the evening I watch TV."
+      },
+      "gap": "veo la tele"
+    },
+    {
+      "slug": "escuchar-musica",
+      "es": "escuchar música",
+      "en": "to listen to music",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me gusta escuchar música en el coche.",
+        "en": "I like listening to music in the car."
+      }
+    },
+    {
+      "slug": "ir-de-tapas",
+      "es": "ir de tapas",
+      "en": "to go out for tapas",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Vamos de tapas esta noche?",
+        "en": "Shall we go out for tapas tonight?"
+      },
+      "gap": "Vamos de tapas"
+    },
+    {
+      "slug": "quedar-con-amigos",
+      "es": "quedar con amigos",
+      "en": "to meet up with friends",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Los viernes quedo con amigos.",
+        "en": "On Fridays I meet up with friends."
+      },
+      "gap": "quedo con amigos"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Y qué haces los fines de semana?",
+      "en": "And what do you do at weekends?",
+      "reply": {
+        "es": "Pues quedo con amigos y veo la tele.",
+        "en": "Well, I meet up with friends and watch TV."
+      },
+      "wrong": [
+        {
+          "es": "Dos barras de pan y un café, por favor.",
+          "en": "Two baguettes and a coffee, please."
+        },
+        {
+          "es": "Vivo cerca de la plaza, en la casa azul.",
+          "en": "I live near the plaza, in the blue house."
+        }
+      ]
+    },
+    {
+      "es": "¡Qué bien! A mí me encanta el cine. ¿Y a ti?",
+      "en": "Great! I love the cinema. What about you?",
+      "reply": {
+        "es": "A mí también. Y escuchar música.",
+        "en": "Me too. And listening to music."
+      },
+      "wrong": [
+        {
+          "es": "No, la panadería abre a las ocho.",
+          "en": "No, the bakery opens at eight."
+        },
+        {
+          "es": "Sí, mi madre es de Madrid.",
+          "en": "Yes, my mother is from Madrid."
+        }
+      ]
+    },
+    {
+      "es": "Yo no tengo tiempo para nada. ¡Siempre trabajo!",
+      "en": "I have no time for anything. I’m always working!",
+      "reply": {
+        "es": "¿Te apetece ir de tapas el sábado?",
+        "en": "Do you fancy going out for tapas on Saturday?"
+      },
+      "wrong": [
+        {
+          "es": "¿Me pones una barra de pan?",
+          "en": "Can I have a baguette?"
+        },
+        {
+          "es": "¿Sabes dónde está el ayuntamiento?",
+          "en": "Do you know where the town hall is?"
+        }
+      ]
+    },
+    {
+      "es": "¡Qué buena idea! ¿Te gusta el vino tinto?",
+      "en": "What a good idea! Do you like red wine?",
+      "reply": {
+        "es": "Sí, me encanta.",
+        "en": "Yes, I love it."
+      },
+      "wrong": [
+        {
+          "es": "No, vivo con mis padres.",
+          "en": "No, I live with my parents."
+        },
+        {
+          "es": "Sí, a las nueve y media.",
+          "en": "Yes, at half past nine."
+        }
+      ]
+    }
+  ]
+}
