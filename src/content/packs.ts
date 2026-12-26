@@ -59,8 +59,6 @@ export function withoutArticle(es: string): string {
   return first && rest.length > 0 && ARTICLES.has(first.toLowerCase()) ? rest.join(' ') : es;
 }
 
-const escape = (text: string): string => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-
 /**
  * Where the word is in its example: the text before and after it, and the form as written.
  * null = the form is not in the example exactly once.
@@ -69,21 +67,31 @@ export function findGap(word: PackWord): { before: string; form: string; after: 
   return findIn(word.gap ?? withoutArticle(word.es), word.example.es);
 }
 
-/** Where a form is in a sentence (whole words, once only), or null. */
+const LETTER = /\p{L}/u;
+const isLetter = (char: string | undefined): boolean => char !== undefined && LETTER.test(char);
+
+/**
+ * Where a form is in a sentence (whole words, once only, any case), or null.
+ * A plain search: a new Unicode RegExp for each word made the content load slow.
+ */
 function findIn(
   form: string,
   sentence: string,
 ): { before: string; form: string; after: string } | null {
-  const pattern = new RegExp(`(^|[^\\p{L}])(${escape(form)})(?=$|[^\\p{L}])`, 'giu');
-  const hits = [...sentence.matchAll(pattern)];
-  if (hits.length !== 1) return null;
-  const hit = hits[0]!;
-  const start = (hit.index ?? 0) + (hit[1] ?? '').length;
-  const written = hit[2] ?? form;
+  const needle = form.toLowerCase();
+  const hay = sentence.toLowerCase();
+  if (needle === '' || hay.length !== sentence.length) return null;
+  let found = -1;
+  for (let at = hay.indexOf(needle); at !== -1; at = hay.indexOf(needle, at + 1)) {
+    if (isLetter(hay[at - 1]) || isLetter(hay[at + needle.length])) continue;
+    if (found !== -1) return null;
+    found = at;
+  }
+  if (found === -1) return null;
   return {
-    before: sentence.slice(0, start),
-    form: written,
-    after: sentence.slice(start + written.length),
+    before: sentence.slice(0, found),
+    form: sentence.slice(found, found + needle.length),
+    after: sentence.slice(found + needle.length),
   };
 }
 
