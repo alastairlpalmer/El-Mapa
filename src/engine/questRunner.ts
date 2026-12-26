@@ -1446,6 +1446,8 @@ export interface FeedbackView {
   model: string | null;
   /** The player's full line for the voice (the answer, or the sentence with the gap filled). */
   speak: string | null;
+  /** Who says it. A dictation has only the voice of the person who said the line. */
+  speaker: string | null;
   /** The option that the player chose. */
   optionId: string | null;
   /** true when the answer was shown before (the banner text is calmer). */
@@ -1939,6 +1941,7 @@ function feedbackView(
     answer,
     model: differs && model !== answer && !acceptsAnyText(task) ? model : null,
     speak,
+    speaker: speak !== null && task.type === 'listen_type' ? task.prompt.speaker : null,
     optionId: feedback.optionId,
     afterAnswerShown: done && beat.support.includes('answer_shown'),
   };

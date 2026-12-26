@@ -191,6 +191,13 @@ describe('listen_type', () => {
     expect(run.view().prompt?.es).toBe('Uno.');
     expect(reviewed(run.events)[0]?.rating).toBe('good');
   });
+
+  it('repeats the answer in the voice of the person who said it', () => {
+    const run = play([listenType]);
+    run.act({ type: 'submit', text: 'Uno' });
+    expect(run.view().feedback?.speak).toBeTruthy();
+    expect(run.view().feedback?.speaker).toBe(run.view().prompt?.speaker);
+  });
 });
 
 describe('pay_coins', () => {
