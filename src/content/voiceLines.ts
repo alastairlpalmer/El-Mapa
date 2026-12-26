@@ -16,12 +16,18 @@ export interface VoiceLine {
   text: string;
   /** The player only hears this line, so it must have a voice file. */
   audioOnly: boolean;
+  /**
+   * Where the player first hears the line: a quest id, or a part of the game.
+   * The build puts the voice files of one group in the same bundle (scripts/voices/bundle.ts).
+   */
+  group: string;
 }
 
 const FORMS: readonly AddressForm[] = ['m', 'f'];
 
 export function collectVoiceLines(bundle: ContentBundle): VoiceLine[] {
   const lines = new Map<string, VoiceLine>();
+  let group = 'misc';
 
   function add(speaker: string, es: string | undefined, audioOnly = false): void {
     if (es === undefined) return;
@@ -31,7 +37,13 @@ export function collectVoiceLines(bundle: ContentBundle): VoiceLine[] {
       if (!/\p{L}/u.test(text)) continue;
       const key = voiceKey(speaker, text);
       const old = lines.get(key);
-      lines.set(key, { key, speaker, text, audioOnly: audioOnly || old?.audioOnly === true });
+      lines.set(key, {
+        key,
+        speaker,
+        text,
+        audioOnly: audioOnly || old?.audioOnly === true,
+        group: old?.group ?? group,
+      });
     }
   }
   const addLine = (line: Line | undefined) =>
@@ -56,20 +68,39 @@ export function collectVoiceLines(bundle: ContentBundle): VoiceLine[] {
       }
     }
   }
-  const addQuest = (quest: Quest) => quest.steps.forEach(addStep);
+  const addQuest = (quest: Quest) => {
+    group = quest.id;
+    quest.steps.forEach(addStep);
+  };
 
   for (const zone of bundle.zones) {
+    // A word goes with the quest that teaches it: the player hears both together.
     const words = zone.words?.data.words ?? [];
-    for (const word of words) add('', word.es, true);
-    for (const source of wordSources(words)) add('', source.phrase);
+    const teaches = new Map<string, string>();
+    for (const quest of zone.quests) {
+      for (const id of quest.data.newWords ?? [])
+        if (!teaches.has(id)) teaches.set(id, quest.data.id);
+    }
+    const zoneGroup = `zone${zone.dirZone}`;
+    for (const word of words) {
+      group = teaches.get(word.id) ?? `${zoneGroup}.words`;
+      add('', word.es, true);
+    }
+    for (const source of wordSources(words)) {
+      group = (source.wordId && teaches.get(source.wordId)) ?? `${zoneGroup}.words`;
+      add('', source.phrase);
+    }
     for (const quest of zone.quests) addQuest(quest.data);
+    group = `${zoneGroup}.letters`;
     for (const { data: letter } of zone.letters) {
       for (const line of letter.lines) add(letter.from, line.es);
       for (const source of glossSources(letter.glosses)) add('', source.phrase);
     }
   }
+  group = 'lantern';
   for (const clue of bundle.lantern?.data.clues ?? []) add('', clue.es, true);
   for (const secret of bundle.lantern?.data.secrets ?? []) add('rosa', secret.rosa.es);
+  group = 'messages';
   const messages = bundle.messages?.data;
   // The player hears a message first and can read it only as help.
   for (const message of messages?.messages ?? []) {
@@ -77,6 +108,7 @@ export function collectVoiceLines(bundle: ContentBundle): VoiceLine[] {
     add(message.to, messages?.thanks.es);
   }
   for (const stamp of messages?.stamps ?? []) add('rosa', stamp.rosa.es);
+  group = 'player';
   for (const option of [
     ...(bundle.player?.data.address ?? []),
     ...(bundle.player?.data.parts ?? []).flatMap((part) => part.options),

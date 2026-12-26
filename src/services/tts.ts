@@ -2,6 +2,7 @@
  * Spanish audio. A voice file is used when the content has one.
  * Browser speech (SpeechSynthesis, es-ES) is the fallback for lines with no file.
  */
+import { voiceBlob } from '@/services/voiceBundles';
 
 export const SLOW_RATE = 0.75;
 /** No sound after this time = the browser cannot speak. */
@@ -97,19 +98,14 @@ export function stopSpeaking(): void {
 }
 
 /**
- * Plays one voice file. The file is read in full first: the offline copy of the
- * game cannot answer the part requests that some browsers send for audio.
+ * Plays one voice file. The file is read in full first (from its bundle on the live
+ * server): the offline copy of the game cannot answer the part requests that some
+ * browsers send for audio.
  */
 async function playFile(path: string, rate: number, mine: number): Promise<boolean> {
-  let url: string;
-  try {
-    const response = await fetch(`${import.meta.env.BASE_URL}${path}`);
-    // A server can answer a missing file with the start page.
-    if (!response.ok || response.headers.get('content-type')?.includes('text/html')) return false;
-    url = URL.createObjectURL(await response.blob());
-  } catch {
-    return false;
-  }
+  const blob = await voiceBlob(path);
+  if (!blob) return false;
+  const url = URL.createObjectURL(blob);
   if (mine !== turn) {
     URL.revokeObjectURL(url);
     return false;

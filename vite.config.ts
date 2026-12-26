@@ -4,6 +4,7 @@ import react from '@vitejs/plugin-react';
 import { defineConfig } from 'vite';
 import { VitePWA } from 'vite-plugin-pwa';
 import { offlineFiles } from './scripts/vite/offlineFiles';
+import { voiceBundles } from './scripts/vite/voiceBundles';
 
 const path = (file: string) => fileURLToPath(new URL(file, import.meta.url));
 
@@ -22,6 +23,8 @@ export default defineConfig(({ mode }) => ({
   plugins: [
     react(),
     offlineFiles(path('./assets'), ['art', 'audio']),
+    // The free Cloudflare plan serves at most 20,000 files: the voices go in bundles.
+    voiceBundles(path('.')),
     // PWA (Phase 3): the game works offline and installs on a phone.
     // The end-to-end tests build without it, so a cached old build never answers a test.
     VitePWA({
@@ -64,11 +67,23 @@ export default defineConfig(({ mode }) => ({
         cleanupOutdatedCaches: true,
         runtimeCaching: [
           {
-            // The name of a voice file changes when the sound changes: a saved file stays correct.
+            // The name of a voice bundle (or a voice file in development) changes when the
+            // sound changes: a saved file stays correct.
             urlPattern: ({ sameOrigin, url }) =>
-              sameOrigin && url.pathname.startsWith('/audio/voice/'),
+              sameOrigin && /^\/audio\/(vb|voice)\//.test(url.pathname),
             handler: 'CacheFirst',
             options: { cacheName: 'el-mapa-voices', plugins: [realFilesOnly] },
+          },
+          {
+            // The index of the bundles changes with each new version of the game.
+            urlPattern: ({ sameOrigin, url }) =>
+              sameOrigin && url.pathname === '/audio/voice-index.json',
+            handler: 'NetworkFirst',
+            options: {
+              cacheName: 'el-mapa-voices',
+              networkTimeoutSeconds: 4,
+              plugins: [realFilesOnly],
+            },
           },
           {
             // The name of a picture stays the same: show the saved one, and get the new one.

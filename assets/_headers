@@ -18,3 +18,7 @@
 
 /art/*
   Cache-Control: public, max-age=3600
+
+# The index of the voice bundles changes with each version: always ask the server first.
+/audio/voice-index.json
+  Cache-Control: no-cache

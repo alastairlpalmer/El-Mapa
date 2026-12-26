@@ -116,7 +116,9 @@ async function reviewStep(page: Page, type: string): Promise<Step | undefined> {
  */
 export async function installVoice(page: Page): Promise<void> {
   // No voice files here: the game then uses the silent voice, and the test can read the text.
-  await page.route('**/audio/voice/*.mp3', (route) => route.fulfill({ status: 404 }));
+  await page.route(/\/audio\/(voice\/.*\.mp3|vb\/.*|voice-index\.json)$/, (route) =>
+    route.fulfill({ status: 404 }),
+  );
   await page.addInitScript(() => {
     const w = window as unknown as Record<string, unknown>;
     class Utterance extends EventTarget {
