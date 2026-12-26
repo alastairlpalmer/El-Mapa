@@ -1,0 +1,147 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v15-planes",
+  "title": {
+    "es": "Hacer planes",
+    "en": "Making plans"
+  },
+  "place": "astorga",
+  "speaker": "iker",
+  "after": "z2.q5-plan",
+  "words": [
+    {
+      "slug": "tengo-que",
+      "es": "tengo que",
+      "en": "I have to",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mañana tengo que salir muy temprano.",
+        "en": "Tomorrow I have to leave very early."
+      }
+    },
+    {
+      "slug": "hay-que",
+      "es": "hay que",
+      "en": "you have to, one must",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hay que llevar mucha agua.",
+        "en": "You have to carry lots of water."
+      }
+    },
+    {
+      "slug": "me-apetece",
+      "es": "me apetece",
+      "en": "I feel like",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hoy no me apetece caminar mucho.",
+        "en": "Today I don’t feel like walking much."
+      }
+    },
+    {
+      "slug": "pasado-manana",
+      "es": "pasado mañana",
+      "en": "the day after tomorrow",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Pasado mañana llegamos a León.",
+        "en": "We get to León the day after tomorrow."
+      }
+    },
+    {
+      "slug": "la-semana-que-viene",
+      "es": "la semana que viene",
+      "en": "next week",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "La semana que viene vuelvo a casa.",
+        "en": "Next week I’m going back home."
+      },
+      "gap": "la semana que viene"
+    },
+    {
+      "slug": "esta-tarde",
+      "es": "esta tarde",
+      "en": "this afternoon",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Qué hacemos esta tarde?",
+        "en": "What shall we do this afternoon?"
+      }
+    },
+    {
+      "slug": "manana-por-la-manana",
+      "es": "mañana por la mañana",
+      "en": "tomorrow morning",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Salimos mañana por la mañana.",
+        "en": "We leave tomorrow morning."
+      }
+    },
+    {
+      "slug": "quizas",
+      "es": "quizás",
+      "en": "perhaps, maybe",
+      "partOfSpeech": "other",
+      "alternatives": ["quizá"],
+      "example": {
+        "es": "Quizás nos vemos en Santiago.",
+        "en": "Perhaps we’ll see each other in Santiago."
+      }
+    },
+    {
+      "slug": "el-plan",
+      "es": "el plan",
+      "en": "plan",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Cuál es el plan para hoy?",
+        "en": "What’s the plan for today?"
+      }
+    },
+    {
+      "slug": "de-acuerdo",
+      "es": "de acuerdo",
+      "en": "all right, agreed",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "De acuerdo, salimos a las siete.",
+        "en": "All right, we leave at seven."
+      }
+    },
+    {
+      "slug": "si-quieres",
+      "es": "si quieres",
+      "en": "if you like",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Si quieres, te ayudo con la mochila.",
+        "en": "If you like, I’ll help you with your backpack."
+      }
+    },
+    {
+      "slug": "no-puedo",
+      "es": "no puedo",
+      "en": "I can’t",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo siento, esta noche no puedo.",
+        "en": "Sorry, I can’t tonight."
+      }
+    },
+    {
+      "slug": "que-hacemos",
+      "es": "¿qué hacemos?",
+      "en": "what shall we do?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llueve mucho. ¿Qué hacemos ahora?",
+        "en": "It’s raining a lot. What shall we do now?"
+      },
+      "gap": "qué hacemos"
+    }
+  ]
+}

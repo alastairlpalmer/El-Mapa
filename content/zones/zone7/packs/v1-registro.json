@@ -1,0 +1,156 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v1-registro",
+  "title": {
+    "es": "Cambiar de registro",
+    "en": "Shifting register"
+  },
+  "place": "cafe",
+  "speaker": "candela",
+  "words": [
+    {
+      "slug": "fallecer",
+      "es": "fallecer",
+      "en": "to pass away",
+      "partOfSpeech": "verb",
+      "note": "Formal word for “morir”.",
+      "example": {
+        "es": "Su abuelo falleció la semana pasada.",
+        "en": "Her grandfather passed away last week."
+      },
+      "gap": "falleció"
+    },
+    {
+      "slug": "residir",
+      "es": "residir",
+      "en": "to reside",
+      "partOfSpeech": "verb",
+      "note": "Formal word for “vivir”.",
+      "example": {
+        "es": "Reside en Cádiz desde hace veinte años.",
+        "en": "She has lived in Cádiz for twenty years."
+      },
+      "gap": "Reside"
+    },
+    {
+      "slug": "adquirir",
+      "es": "adquirir",
+      "en": "to acquire",
+      "partOfSpeech": "verb",
+      "note": "Formal word for “comprar”.",
+      "example": {
+        "es": "Acaba de adquirir una casa en el centro.",
+        "en": "He has just acquired a house in the centre."
+      }
+    },
+    {
+      "slug": "solicitar",
+      "es": "solicitar",
+      "en": "to apply for",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Hay que solicitar el permiso en el ayuntamiento.",
+        "en": "You have to apply for the permit at the town hall."
+      }
+    },
+    {
+      "slug": "efectuar",
+      "es": "efectuar",
+      "en": "to effect (formal)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El pago se efectuará en dos plazos.",
+        "en": "Payment will be made in two instalments."
+      },
+      "gap": "efectuará"
+    },
+    {
+      "slug": "proceder-a",
+      "es": "proceder a",
+      "en": "to proceed to",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Procedemos a leer el acta de la reunión.",
+        "en": "We now proceed to read the minutes of the meeting."
+      },
+      "gap": "Procedemos a"
+    },
+    {
+      "slug": "cerciorarse",
+      "es": "cerciorarse",
+      "en": "to make sure",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Cerciórese de que la puerta queda cerrada.",
+        "en": "Make sure the door is left closed."
+      },
+      "gap": "Cerciórese"
+    },
+    {
+      "slug": "percatarse",
+      "es": "percatarse",
+      "en": "to notice (formal)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Nadie se percató del error.",
+        "en": "Nobody noticed the mistake."
+      },
+      "gap": "percató"
+    },
+    {
+      "slug": "abonar",
+      "es": "abonar",
+      "en": "to pay (formal)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Debe abonar la cantidad antes del día cinco.",
+        "en": "You must pay the amount before the fifth."
+      }
+    },
+    {
+      "slug": "el-domicilio",
+      "es": "el domicilio",
+      "en": "place of residence",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Le enviaremos la carta a su domicilio.",
+        "en": "We will send the letter to your home address."
+      }
+    },
+    {
+      "slug": "estirar-la-pata",
+      "es": "estirar la pata",
+      "en": "to kick the bucket",
+      "partOfSpeech": "chunk",
+      "note": "Humorous and informal.",
+      "example": {
+        "es": "El loro de mi tía estiró la pata ayer.",
+        "en": "My aunt’s parrot kicked the bucket yesterday."
+      },
+      "gap": "estiró la pata"
+    },
+    {
+      "slug": "obsequiar",
+      "es": "obsequiar",
+      "en": "to present (a gift)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Nos obsequiaron con una botella de vino.",
+        "en": "They presented us with a bottle of wine."
+      },
+      "gap": "obsequiaron"
+    },
+    {
+      "slug": "dirigirse-a",
+      "es": "dirigirse a",
+      "en": "to address (someone)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me dirijo a usted para pedirle un favor.",
+        "en": "I am writing to you to ask a favour."
+      },
+      "gap": "dirijo a"
+    }
+  ]
+}

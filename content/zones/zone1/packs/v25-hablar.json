@@ -1,0 +1,109 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v25-hablar",
+  "title": {
+    "es": "Para entender",
+    "en": "To understand"
+  },
+  "place": "casa-carmen",
+  "speaker": "lucia",
+  "after": "z1.q1-plaza",
+  "words": [
+    {
+      "slug": "como-se-dice",
+      "es": "¿cómo se dice...?",
+      "en": "how do you say...?",
+      "partOfSpeech": "chunk",
+      "gap": "Cómo se dice",
+      "example": {
+        "es": "¿Cómo se dice «fridge» en español?",
+        "en": "How do you say “fridge” in Spanish?"
+      }
+    },
+    {
+      "slug": "que-significa",
+      "es": "¿qué significa...?",
+      "en": "what does... mean?",
+      "partOfSpeech": "chunk",
+      "gap": "Qué significa",
+      "example": {
+        "es": "¿Qué significa «sobremesa»?",
+        "en": "What does “sobremesa” mean?"
+      }
+    },
+    {
+      "slug": "puedes-repetir",
+      "es": "¿puedes repetir?",
+      "en": "can you repeat that?",
+      "partOfSpeech": "chunk",
+      "gap": "puedes repetir",
+      "example": {
+        "es": "Perdona, ¿puedes repetir, por favor?",
+        "en": "Sorry, can you say that again, please?"
+      }
+    },
+    {
+      "slug": "mas-despacio",
+      "es": "más despacio",
+      "en": "more slowly",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Puedes hablar más despacio?",
+        "en": "Can you speak more slowly?"
+      }
+    },
+    {
+      "slug": "como-se-escribe",
+      "es": "¿cómo se escribe?",
+      "en": "how do you spell it?",
+      "partOfSpeech": "chunk",
+      "gap": "Cómo se escribe",
+      "example": {
+        "es": "¿Cómo se escribe tu apellido?",
+        "en": "How do you spell your surname?"
+      }
+    },
+    {
+      "slug": "la-palabra",
+      "es": "la palabra",
+      "en": "word",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No recuerdo la palabra en español.",
+        "en": "I can’t remember the word in Spanish."
+      }
+    },
+    {
+      "slug": "no-te-he-entendido",
+      "es": "no te he entendido",
+      "en": "I didn’t understand you",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Perdona, no te he entendido bien.",
+        "en": "Sorry, I didn’t quite understand you."
+      }
+    },
+    {
+      "slug": "tengo-prisa",
+      "es": "tengo prisa",
+      "en": "I’m in a hurry",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Perdona, tengo prisa.",
+        "en": "Sorry, I’m in a hurry."
+      }
+    },
+    {
+      "slug": "que-pasa",
+      "es": "¿qué pasa?",
+      "en": "what’s up?",
+      "partOfSpeech": "chunk",
+      "gap": "qué pasa",
+      "example": {
+        "es": "Hola, tío, ¿qué pasa?",
+        "en": "Hi, mate, what’s up?"
+      }
+    }
+  ]
+}

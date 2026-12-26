@@ -1,0 +1,153 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v22-preguntas",
+  "title": {
+    "es": "Preguntas",
+    "en": "Questions"
+  },
+  "place": "casa-carmen",
+  "speaker": "lucia",
+  "after": "z1.q1-plaza",
+  "words": [
+    {
+      "slug": "que",
+      "es": "¿qué?",
+      "en": "what?",
+      "partOfSpeech": "other",
+      "alternatives": ["qué"],
+      "example": {
+        "es": "¿Qué quieres comer hoy?",
+        "en": "What do you want to eat today?"
+      },
+      "gap": "qué"
+    },
+    {
+      "slug": "quien",
+      "es": "¿quién?",
+      "en": "who?",
+      "partOfSpeech": "other",
+      "alternatives": ["quién"],
+      "example": {
+        "es": "¿Quién es ese señor del sombrero?",
+        "en": "Who is that man with the hat?"
+      },
+      "gap": "quién"
+    },
+    {
+      "slug": "donde",
+      "es": "¿dónde?",
+      "en": "where?",
+      "partOfSpeech": "other",
+      "alternatives": ["dónde"],
+      "example": {
+        "es": "¿Dónde vives ahora, en Londres?",
+        "en": "Where do you live now, in London?"
+      },
+      "gap": "dónde"
+    },
+    {
+      "slug": "adonde",
+      "es": "¿adónde?",
+      "en": "where to?",
+      "partOfSpeech": "other",
+      "alternatives": ["adónde"],
+      "example": {
+        "es": "¿Adónde vas con tanta prisa?",
+        "en": "Where are you going in such a hurry?"
+      },
+      "gap": "adónde"
+    },
+    {
+      "slug": "por-que",
+      "es": "¿por qué?",
+      "en": "why?",
+      "partOfSpeech": "other",
+      "alternatives": ["por qué"],
+      "example": {
+        "es": "¿Por qué no vienes a la fiesta?",
+        "en": "Why aren’t you coming to the party?"
+      },
+      "gap": "por qué"
+    },
+    {
+      "slug": "cual",
+      "es": "¿cuál?",
+      "en": "which? which one?",
+      "partOfSpeech": "other",
+      "alternatives": ["cuál"],
+      "example": {
+        "es": "¿Cuál es tu casa, la azul?",
+        "en": "Which is your house, the blue one?"
+      },
+      "gap": "cuál"
+    },
+    {
+      "slug": "cuanto",
+      "es": "¿cuánto?",
+      "en": "how much?",
+      "partOfSpeech": "other",
+      "alternatives": ["cuánto"],
+      "example": {
+        "es": "¿Cuánto es todo, Paco?",
+        "en": "How much is it all, Paco?"
+      },
+      "gap": "cuánto"
+    },
+    {
+      "slug": "cuantos",
+      "es": "¿cuántos?",
+      "en": "how many?",
+      "partOfSpeech": "other",
+      "alternatives": ["cuántos"],
+      "example": {
+        "es": "¿Cuántos años tienes, Lucía?",
+        "en": "How old are you, Lucía?"
+      },
+      "gap": "cuántos"
+    },
+    {
+      "slug": "como-es",
+      "es": "¿cómo es?",
+      "en": "what is it like?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Cómo es tu casa en Londres?",
+        "en": "What is your house in London like?"
+      },
+      "gap": "cómo es"
+    },
+    {
+      "slug": "a-que-hora",
+      "es": "¿a qué hora?",
+      "en": "at what time?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿A qué hora abre la panadería?",
+        "en": "What time does the bakery open?"
+      },
+      "gap": "a qué hora"
+    },
+    {
+      "slug": "de-quien",
+      "es": "¿de quién?",
+      "en": "whose?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿De quién es esta bolsa?",
+        "en": "Whose bag is this?"
+      },
+      "gap": "de quién"
+    },
+    {
+      "slug": "como-se-llama",
+      "es": "¿cómo se llama?",
+      "en": "what is he (she, it) called?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Cómo se llama tu perro?",
+        "en": "What is your dog called?"
+      },
+      "gap": "cómo se llama"
+    }
+  ]
+}

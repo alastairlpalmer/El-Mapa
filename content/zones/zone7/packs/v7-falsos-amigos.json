@@ -1,0 +1,178 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v7-falsos-amigos",
+  "title": {
+    "es": "Falsos amigos",
+    "en": "False friends"
+  },
+  "place": "muelle",
+  "speaker": "hale",
+  "after": "z7.q1-reverso",
+  "words": [
+    {
+      "slug": "actual",
+      "es": "actual",
+      "en": "current",
+      "partOfSpeech": "adj",
+      "note": "Not “actual”: that is “real”.",
+      "example": {
+        "es": "El precio actual es más bajo.",
+        "en": "The current price is lower."
+      }
+    },
+    {
+      "slug": "embarazada",
+      "es": "embarazada",
+      "en": "pregnant",
+      "partOfSpeech": "adj",
+      "note": "Not “embarrassed”: that is “avergonzado”.",
+      "example": {
+        "es": "Mi hermana está embarazada de cinco meses.",
+        "en": "My sister is five months pregnant."
+      }
+    },
+    {
+      "slug": "constipado",
+      "es": "constipado",
+      "en": "having a cold",
+      "partOfSpeech": "adj",
+      "note": "Not “constipated”.",
+      "example": {
+        "es": "Estoy constipado y no huelo nada.",
+        "en": "I’ve got a cold and I can’t smell anything."
+      }
+    },
+    {
+      "slug": "sensible",
+      "es": "sensible",
+      "en": "sensitive",
+      "partOfSpeech": "adj",
+      "note": "Not “sensible”: that is “sensato”.",
+      "example": {
+        "es": "Es muy sensible y llora con las películas.",
+        "en": "He’s very sensitive and cries at films."
+      }
+    },
+    {
+      "slug": "realizar",
+      "es": "realizar",
+      "en": "to perform (a task)",
+      "partOfSpeech": "verb",
+      "note": "Not “to realise”: that is “darse cuenta”.",
+      "example": {
+        "es": "Realizamos la encuesta en marzo.",
+        "en": "We carried out the survey in March."
+      },
+      "gap": "Realizamos"
+    },
+    {
+      "slug": "asistir",
+      "es": "asistir",
+      "en": "to attend",
+      "partOfSpeech": "verb",
+      "note": "Not “to assist”: that is “ayudar”.",
+      "example": {
+        "es": "Asistieron más de mil personas al acto.",
+        "en": "More than a thousand people attended the event."
+      },
+      "gap": "Asistieron"
+    },
+    {
+      "slug": "el-pariente",
+      "es": "el pariente",
+      "en": "relative (family)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "Not “parent”: that is “el padre” or “la madre”.",
+      "example": {
+        "es": "Tengo parientes en Argentina.",
+        "en": "I have relatives in Argentina."
+      },
+      "gap": "parientes"
+    },
+    {
+      "slug": "la-fabrica",
+      "es": "la fábrica",
+      "en": "factory",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "Not “fabric”: that is “la tela”.",
+      "example": {
+        "es": "Mi abuelo trabajó en una fábrica de tabaco.",
+        "en": "My grandfather worked in a tobacco factory."
+      }
+    },
+    {
+      "slug": "pretender",
+      "es": "pretender",
+      "en": "to intend",
+      "partOfSpeech": "verb",
+      "note": "Not “to pretend”: that is “fingir”.",
+      "example": {
+        "es": "¿Qué pretendes hacer con tanto dinero?",
+        "en": "What do you intend to do with so much money?"
+      },
+      "gap": "pretendes"
+    },
+    {
+      "slug": "la-desgracia",
+      "es": "la desgracia",
+      "en": "misfortune",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "Not “disgrace”: that is “la vergüenza”.",
+      "example": {
+        "es": "Fue una desgracia perder la casa.",
+        "en": "Losing the house was a misfortune."
+      }
+    },
+    {
+      "slug": "introducir",
+      "es": "introducir",
+      "en": "to insert",
+      "partOfSpeech": "verb",
+      "note": "To introduce a person is “presentar”.",
+      "example": {
+        "es": "Introduzca la tarjeta en el cajero.",
+        "en": "Insert your card into the cashpoint."
+      },
+      "gap": "Introduzca"
+    },
+    {
+      "slug": "la-discusion",
+      "es": "la discusión",
+      "en": "argument (row)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "Often not a calm “discussion”.",
+      "example": {
+        "es": "Tuvieron una discusión fuerte por la herencia.",
+        "en": "They had a big row over the inheritance."
+      }
+    },
+    {
+      "slug": "la-lectura",
+      "es": "la lectura",
+      "en": "reading",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "Not “lecture”: that is “la conferencia”.",
+      "example": {
+        "es": "La lectura es mi mayor placer.",
+        "en": "Reading is my greatest pleasure."
+      }
+    },
+    {
+      "slug": "la-decepcion",
+      "es": "la decepción",
+      "en": "disappointment",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "Not “deception”: that is “el engaño”.",
+      "example": {
+        "es": "La película fue una decepción.",
+        "en": "The film was a disappointment."
+      }
+    }
+  ]
+}

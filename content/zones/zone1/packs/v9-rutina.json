@@ -1,0 +1,123 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v9-rutina",
+  "title": {
+    "es": "Mi día",
+    "en": "My day"
+  },
+  "place": "casa-carmen",
+  "speaker": "carmen",
+  "after": "z1.q6-reloj",
+  "words": [
+    {
+      "slug": "lavarse",
+      "es": "lavarse",
+      "en": "to wash (yourself)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me lavo las manos antes de comer.",
+        "en": "I wash my hands before eating."
+      },
+      "gap": "lavo"
+    },
+    {
+      "slug": "cenar",
+      "es": "cenar",
+      "en": "to have dinner",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "En España cenamos a las diez.",
+        "en": "In Spain we have dinner at ten."
+      },
+      "gap": "cenamos"
+    },
+    {
+      "slug": "salir",
+      "es": "salir",
+      "en": "to go out, to leave",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Salgo de casa a las ocho.",
+        "en": "I leave home at eight."
+      },
+      "gap": "salgo"
+    },
+    {
+      "slug": "volver",
+      "es": "volver",
+      "en": "to come back",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Vuelvo a casa a las seis.",
+        "en": "I come back home at six."
+      },
+      "gap": "vuelvo"
+    },
+    {
+      "slug": "empezar",
+      "es": "empezar",
+      "en": "to start",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El mercado empieza a las nueve.",
+        "en": "The market starts at nine."
+      },
+      "gap": "empieza"
+    },
+    {
+      "slug": "terminar",
+      "es": "terminar",
+      "en": "to finish",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Termino de trabajar a las cinco.",
+        "en": "I finish work at five."
+      },
+      "gap": "termino"
+    },
+    {
+      "slug": "merendar",
+      "es": "merendar",
+      "en": "to have an afternoon snack",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Lucía merienda pan con chocolate.",
+        "en": "Lucía has bread and chocolate as a snack."
+      },
+      "gap": "merienda"
+    },
+    {
+      "slug": "irse",
+      "es": "irse",
+      "en": "to leave, to go away",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Es tarde, me voy a casa.",
+        "en": "It’s late, I’m going home."
+      },
+      "gap": "voy"
+    },
+    {
+      "slug": "descansar",
+      "es": "descansar",
+      "en": "to rest",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Los domingos descanso en casa.",
+        "en": "On Sundays I rest at home."
+      },
+      "gap": "descanso"
+    },
+    {
+      "slug": "hacer-la-compra",
+      "es": "hacer la compra",
+      "en": "to do the shopping",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Los sábados hago la compra en el mercado.",
+        "en": "On Saturdays I do the shopping at the market."
+      },
+      "gap": "hago la compra"
+    }
+  ]
+}

@@ -102,6 +102,15 @@ export function questMinutes(id: string): number | null {
   return null;
 }
 
+/** The new words of a quest (a word pack lists its words here). */
+export function questNewWords(id: string): readonly string[] {
+  for (const zone of getContent().bundle.zones) {
+    const quest = zone.quests.find((q) => q.data.id === id);
+    if (quest) return quest.data.newWords;
+  }
+  return [];
+}
+
 /** The Spanish text of a word, from the content. */
 export function wordText(id: string): string | null {
   return lookup().wordTexts.get(id) ?? null;

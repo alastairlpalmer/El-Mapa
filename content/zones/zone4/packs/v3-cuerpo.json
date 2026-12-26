@@ -1,0 +1,158 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v3-cuerpo",
+  "title": {
+    "es": "El cuerpo y la salud",
+    "en": "Body and health"
+  },
+  "place": "tenochtitlan",
+  "speaker": "citlali",
+  "after": "z4.q1-lago",
+  "words": [
+    {
+      "slug": "el-pecho",
+      "es": "el pecho",
+      "en": "chest",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Siento un dolor en el pecho.",
+        "en": "I feel a pain in my chest."
+      }
+    },
+    {
+      "slug": "la-muneca",
+      "es": "la muñeca",
+      "en": "wrist",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lleva el reloj en la muñeca izquierda.",
+        "en": "She wears her watch on her left wrist."
+      }
+    },
+    {
+      "slug": "el-tobillo",
+      "es": "el tobillo",
+      "en": "ankle",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo el tobillo hinchado.",
+        "en": "My ankle is swollen."
+      }
+    },
+    {
+      "slug": "la-muela",
+      "es": "la muela",
+      "en": "back tooth (molar)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me duele una muela.",
+        "en": "I’ve got toothache."
+      }
+    },
+    {
+      "slug": "el-hueso",
+      "es": "el hueso",
+      "en": "bone",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Se ha roto un hueso del pie.",
+        "en": "He’s broken a bone in his foot."
+      }
+    },
+    {
+      "slug": "el-pulmon",
+      "es": "el pulmón",
+      "en": "lung",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "gap": "pulmones",
+      "example": {
+        "es": "Fumar es malo para los pulmones.",
+        "en": "Smoking is bad for your lungs."
+      }
+    },
+    {
+      "slug": "el-musculo",
+      "es": "el músculo",
+      "en": "muscle",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "gap": "músculos",
+      "example": {
+        "es": "Me duelen los músculos después del gimnasio.",
+        "en": "My muscles ache after the gym."
+      }
+    },
+    {
+      "slug": "torcerse",
+      "es": "torcerse",
+      "en": "to twist (a joint)",
+      "partOfSpeech": "verb",
+      "gap": "torcí",
+      "example": {
+        "es": "Me torcí la muñeca jugando al tenis.",
+        "en": "I twisted my wrist playing tennis."
+      }
+    },
+    {
+      "slug": "el-jarabe",
+      "es": "el jarabe",
+      "en": "cough syrup",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este jarabe sabe fatal.",
+        "en": "This syrup tastes awful."
+      }
+    },
+    {
+      "slug": "la-tirita",
+      "es": "la tirita",
+      "en": "sticking plaster",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Tienes una tirita?",
+        "en": "Have you got a plaster?"
+      }
+    },
+    {
+      "slug": "la-ambulancia",
+      "es": "la ambulancia",
+      "en": "ambulance",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¡Llama a una ambulancia, rápido!",
+        "en": "Call an ambulance, quick!"
+      }
+    },
+    {
+      "slug": "vomitar",
+      "es": "vomitar",
+      "en": "to be sick (vomit)",
+      "partOfSpeech": "verb",
+      "gap": "vomitado",
+      "example": {
+        "es": "El niño ha vomitado dos veces.",
+        "en": "The child has been sick twice."
+      }
+    },
+    {
+      "slug": "el-termometro",
+      "es": "el termómetro",
+      "en": "thermometer",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Dónde está el termómetro?",
+        "en": "Where’s the thermometer?"
+      }
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v12-verbos-lograr",
+  "title": {
+    "es": "Verbos para avanzar",
+    "en": "Verbs for getting on"
+  },
+  "place": "mancha",
+  "speaker": "quijote",
+  "after": "z5.q4-golondrinas",
+  "words": [
+    {
+      "slug": "valorar",
+      "es": "valorar",
+      "en": "to value",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Valoro mucho tu sinceridad.",
+        "en": "I really value your honesty."
+      },
+      "gap": "Valoro"
+    },
+    {
+      "slug": "soportar",
+      "es": "soportar",
+      "en": "to stand (put up with)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No soporto el ruido de las motos.",
+        "en": "I can’t stand the noise of motorbikes."
+      },
+      "gap": "soporto"
+    },
+    {
+      "slug": "plantear",
+      "es": "plantear",
+      "en": "to raise (an issue)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Quiero plantear un problema en la reunión.",
+        "en": "I want to raise a problem at the meeting."
+      }
+    },
+    {
+      "slug": "renunciar",
+      "es": "renunciar",
+      "en": "to give up (a right, a plan)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Renunció a su puesto por la familia.",
+        "en": "She gave up her job for her family."
+      },
+      "gap": "Renunció"
+    },
+    {
+      "slug": "lograr",
+      "es": "lograr",
+      "en": "to achieve",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Al final logré aprobar el examen.",
+        "en": "In the end I managed to pass the exam."
+      },
+      "gap": "logré"
+    },
+    {
+      "slug": "proponer",
+      "es": "proponer",
+      "en": "to propose",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Te propongo una cosa: cenamos fuera.",
+        "en": "Here’s my proposal: we eat out tonight."
+      },
+      "gap": "propongo"
+    },
+    {
+      "slug": "suponer",
+      "es": "suponer",
+      "en": "to suppose",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Supongo que vendrá más tarde.",
+        "en": "I suppose he’ll come later."
+      },
+      "gap": "Supongo"
+    },
+    {
+      "slug": "mantener",
+      "es": "mantener",
+      "en": "to keep up",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Es difícil mantener el ritmo.",
+        "en": "It’s hard to keep up the pace."
+      }
+    },
+    {
+      "slug": "aguantar",
+      "es": "aguantar",
+      "en": "to bear (endure)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No aguanto más este calor.",
+        "en": "I can’t bear this heat any longer."
+      },
+      "gap": "aguanto"
+    },
+    {
+      "slug": "fingir",
+      "es": "fingir",
+      "en": "to pretend",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Fingió estar enfermo para no ir.",
+        "en": "He pretended to be ill so he didn’t have to go."
+      },
+      "gap": "Fingió"
+    },
+    {
+      "slug": "atreverse",
+      "es": "atreverse",
+      "en": "to dare",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No me atrevo a decírselo.",
+        "en": "I don’t dare tell him."
+      },
+      "gap": "atrevo"
+    },
+    {
+      "slug": "superar",
+      "es": "superar",
+      "en": "to get over",
+      "partOfSpeech": "verb",
+      "note": "Also: to overcome, to pass.",
+      "example": {
+        "es": "Le costó mucho superar la ruptura.",
+        "en": "It took her a long time to get over the break-up."
+      }
+    },
+    {
+      "slug": "alcanzar",
+      "es": "alcanzar",
+      "en": "to reach",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Hemos alcanzado nuestro objetivo.",
+        "en": "We’ve reached our goal."
+      },
+      "gap": "alcanzado"
+    }
+  ]
+}

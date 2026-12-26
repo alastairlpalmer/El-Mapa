@@ -1,0 +1,154 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v22-estaciones",
+  "title": {
+    "es": "Las estaciones",
+    "en": "The seasons"
+  },
+  "place": "santiago",
+  "speaker": "ines",
+  "after": "z2.q5-plan",
+  "words": [
+    {
+      "slug": "la-primavera",
+      "es": "la primavera",
+      "en": "spring (season)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En primavera el campo está muy verde.",
+        "en": "In spring the countryside is very green."
+      }
+    },
+    {
+      "slug": "el-verano",
+      "es": "el verano",
+      "en": "summer",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este verano hago el Camino.",
+        "en": "This summer I’m doing the Camino."
+      }
+    },
+    {
+      "slug": "el-invierno",
+      "es": "el invierno",
+      "en": "winter",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En invierno el albergue está cerrado.",
+        "en": "In winter the hostel is closed."
+      }
+    },
+    {
+      "slug": "el-otono",
+      "es": "el otoño",
+      "en": "autumn",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El otoño en Galicia es precioso.",
+        "en": "Autumn in Galicia is beautiful."
+      }
+    },
+    {
+      "slug": "la-fecha",
+      "es": "la fecha",
+      "en": "date (on the calendar)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Cuál es la fecha de hoy?",
+        "en": "What’s today’s date?"
+      }
+    },
+    {
+      "slug": "las-vacaciones",
+      "es": "las vacaciones",
+      "en": "holidays",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Adónde vas de vacaciones?",
+        "en": "Where are you going on holiday?"
+      }
+    },
+    {
+      "slug": "la-navidad",
+      "es": "la Navidad",
+      "en": "Christmas",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En Navidad vuelvo a casa.",
+        "en": "At Christmas I go back home."
+      }
+    },
+    {
+      "slug": "el-calendario",
+      "es": "el calendario",
+      "en": "calendar",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mira el calendario: ¿qué día es la fiesta?",
+        "en": "Look at the calendar: what day is the festival?"
+      }
+    },
+    {
+      "slug": "que-dia-es-hoy",
+      "es": "¿qué día es hoy?",
+      "en": "what day is it today?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Perdona, ¿qué día es hoy?",
+        "en": "Excuse me, what day is it today?"
+      },
+      "gap": "qué día es hoy"
+    },
+    {
+      "slug": "a-principios-de",
+      "es": "a principios de",
+      "en": "at the start of",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Salgo a principios de junio.",
+        "en": "I’m leaving at the start of June."
+      }
+    },
+    {
+      "slug": "a-finales-de",
+      "es": "a finales de",
+      "en": "at the end of",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llegamos a finales de mayo.",
+        "en": "We arrive at the end of May."
+      }
+    },
+    {
+      "slug": "el-festivo",
+      "es": "el festivo",
+      "en": "public holiday",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El lunes es festivo, no hay colegio.",
+        "en": "Monday is a public holiday, there’s no school."
+      }
+    },
+    {
+      "slug": "el-siglo",
+      "es": "el siglo",
+      "en": "century",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La iglesia es del siglo doce.",
+        "en": "The church is from the twelfth century."
+      }
+    }
+  ]
+}

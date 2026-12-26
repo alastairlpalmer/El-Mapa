@@ -1,0 +1,169 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v2-de-viaje",
+  "title": {
+    "es": "De viaje",
+    "en": "On a trip"
+  },
+  "place": "pamplona",
+  "speaker": "iker",
+  "after": "z2.q1-etapa",
+  "words": [
+    {
+      "slug": "viajar",
+      "es": "viajar",
+      "en": "to travel",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me encanta viajar con mi mochila.",
+        "en": "I love travelling with my backpack."
+      }
+    },
+    {
+      "slug": "la-salida",
+      "es": "la salida",
+      "en": "exit; departure",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La salida está a la derecha.",
+        "en": "The exit is on the right."
+      }
+    },
+    {
+      "slug": "el-asiento",
+      "es": "el asiento",
+      "en": "seat",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Perdone, ¿está libre este asiento?",
+        "en": "Excuse me, is this seat free?"
+      }
+    },
+    {
+      "slug": "el-horario",
+      "es": "el horario",
+      "en": "timetable",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Tienes el horario de los autobuses?",
+        "en": "Do you have the bus timetable?"
+      }
+    },
+    {
+      "slug": "buen-viaje",
+      "es": "¡buen viaje!",
+      "en": "have a good trip!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Adiós, Maite, ¡buen viaje!",
+        "en": "Bye, Maite, have a good trip!"
+      },
+      "gap": "buen viaje"
+    },
+    {
+      "slug": "la-frontera",
+      "es": "la frontera",
+      "en": "border",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Roncesvalles está cerca de la frontera con Francia.",
+        "en": "Roncesvalles is near the border with France."
+      }
+    },
+    {
+      "slug": "el-turista",
+      "es": "el turista",
+      "en": "tourist",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En verano hay muchos turistas en Pamplona.",
+        "en": "In summer there are lots of tourists in Pamplona."
+      },
+      "gap": "turistas"
+    },
+    {
+      "slug": "la-guia",
+      "es": "la guía",
+      "en": "guidebook",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Según la guía, el albergue está cerca.",
+        "en": "According to the guidebook, the hostel is close."
+      }
+    },
+    {
+      "slug": "visitar",
+      "es": "visitar",
+      "en": "to visit",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mañana visitamos la catedral.",
+        "en": "Tomorrow we’re visiting the cathedral."
+      },
+      "gap": "visitamos"
+    },
+    {
+      "slug": "el-monumento",
+      "es": "el monumento",
+      "en": "monument",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pamplona tiene muchos monumentos.",
+        "en": "Pamplona has lots of monuments."
+      },
+      "gap": "monumentos"
+    },
+    {
+      "slug": "la-foto",
+      "es": "la foto",
+      "en": "photo",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Nos haces una foto, por favor?",
+        "en": "Can you take a photo of us, please?"
+      }
+    },
+    {
+      "slug": "el-grupo",
+      "es": "el grupo",
+      "en": "group",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Caminamos en un grupo de cinco.",
+        "en": "We walk in a group of five."
+      }
+    },
+    {
+      "slug": "la-visita",
+      "es": "la visita",
+      "en": "visit, tour",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La visita al museo es gratis.",
+        "en": "The visit to the museum is free."
+      }
+    },
+    {
+      "slug": "el-kilometro",
+      "es": "el kilómetro",
+      "en": "kilometre",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hoy caminamos veinte kilómetros.",
+        "en": "Today we are walking twenty kilometres."
+      },
+      "gap": "kilómetros"
+    }
+  ]
+}

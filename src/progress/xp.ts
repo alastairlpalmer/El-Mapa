@@ -24,7 +24,7 @@ export const XP = {
   /** At the end of a session with 90% or more correct on the first try. */
   accurate: 5,
   /** The first time that a quest is complete. */
-  quest: { prologue: 100, main: 100, boss: 250, culture: 80, side: 60 },
+  quest: { prologue: 100, main: 100, boss: 250, culture: 80, side: 60, pack: 60 },
   /** The first time that a quest has 90% or more. It is a reason to play a quest again. */
   star: 25,
 } as const satisfies Record<string, number | Record<QuestKind, number>>;

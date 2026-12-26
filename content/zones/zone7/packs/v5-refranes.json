@@ -1,0 +1,144 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v5-refranes",
+  "title": {
+    "es": "Refranes",
+    "en": "Proverbs"
+  },
+  "place": "imprenta",
+  "speaker": "fermin",
+  "after": "z7.q3-imprenta",
+  "words": [
+    {
+      "slug": "en-boca-cerrada-no-entran-moscas",
+      "es": "en boca cerrada no entran moscas",
+      "en": "silence is golden",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Yo no digo nada: en boca cerrada no entran moscas.",
+        "en": "I’m saying nothing: silence is golden."
+      }
+    },
+    {
+      "slug": "a-quien-madruga-dios-le-ayuda",
+      "es": "a quien madruga, Dios le ayuda",
+      "en": "the early bird catches the worm",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me levanto a las seis: a quien madruga, Dios le ayuda.",
+        "en": "I get up at six: the early bird catches the worm."
+      }
+    },
+    {
+      "slug": "mas-vale-pajaro-en-mano-que-ciento-volando",
+      "es": "más vale pájaro en mano que ciento volando",
+      "en": "a bird in the hand is worth two in the bush",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Acepta la oferta: más vale pájaro en mano que ciento volando.",
+        "en": "Take the offer: a bird in the hand is worth two in the bush."
+      }
+    },
+    {
+      "slug": "cada-loco-con-su-tema",
+      "es": "cada loco con su tema",
+      "en": "each to their own",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Él con sus trenes, yo con mis libros: cada loco con su tema.",
+        "en": "He has his trains, I have my books: each to their own."
+      }
+    },
+    {
+      "slug": "ojos-que-no-ven-corazon-que-no-siente",
+      "es": "ojos que no ven, corazón que no siente",
+      "en": "what you don’t know can’t hurt you",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No se lo cuentes; ojos que no ven, corazón que no siente.",
+        "en": "Don’t tell her; what you don’t know can’t hurt you."
+      }
+    },
+    {
+      "slug": "quien-calla-otorga",
+      "es": "quien calla otorga",
+      "en": "silence means consent",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No ha dicho que no, y quien calla otorga.",
+        "en": "He hasn’t said no, and silence means consent."
+      }
+    },
+    {
+      "slug": "no-vender-la-piel-del-oso-antes-de-cazarlo",
+      "es": "no vender la piel del oso antes de cazarlo",
+      "en": "don’t count your chickens before they hatch",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No vendas la piel del oso antes de cazarlo.",
+        "en": "Don’t count your chickens before they hatch."
+      },
+      "gap": "vendas la piel del oso antes de cazarlo"
+    },
+    {
+      "slug": "el-que-avisa-no-es-traidor",
+      "es": "el que avisa no es traidor",
+      "en": "don’t say I didn’t warn you",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Si llegas tarde, me voy. El que avisa no es traidor.",
+        "en": "If you’re late, I’m leaving. Don’t say I didn’t warn you."
+      }
+    },
+    {
+      "slug": "agua-pasada-no-mueve-molino",
+      "es": "agua pasada no mueve molino",
+      "en": "let bygones be bygones",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Olvídalo ya; agua pasada no mueve molino.",
+        "en": "Forget it now; let bygones be bygones."
+      }
+    },
+    {
+      "slug": "al-pan-pan-y-al-vino-vino",
+      "es": "al pan, pan y al vino, vino",
+      "en": "to call a spade a spade",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Yo soy así: al pan, pan y al vino, vino.",
+        "en": "That’s how I am: I call a spade a spade."
+      }
+    },
+    {
+      "slug": "donde-las-dan-las-toman",
+      "es": "donde las dan, las toman",
+      "en": "what goes around comes around",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Te ha hecho lo mismo; donde las dan, las toman.",
+        "en": "He did the same to you; what goes around comes around."
+      }
+    },
+    {
+      "slug": "a-falta-de-pan-buenas-son-tortas",
+      "es": "a falta de pan, buenas son tortas",
+      "en": "beggars can’t be choosers",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No hay taxi, pero hay autobús: a falta de pan, buenas son tortas.",
+        "en": "No taxi, but there’s a bus: beggars can’t be choosers."
+      }
+    },
+    {
+      "slug": "del-dicho-al-hecho-hay-mucho-trecho",
+      "es": "del dicho al hecho hay mucho trecho",
+      "en": "easier said than done",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Dice que dejará de fumar, pero del dicho al hecho hay mucho trecho.",
+        "en": "He says he’ll stop smoking, but that’s easier said than done."
+      }
+    }
+  ]
+}

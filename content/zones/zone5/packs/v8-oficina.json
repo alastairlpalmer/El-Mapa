@@ -1,0 +1,159 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v8-oficina",
+  "title": {
+    "es": "En la oficina",
+    "en": "At the office"
+  },
+  "place": "biblioteca",
+  "speaker": "aurora",
+  "after": "z5.q4-golondrinas",
+  "words": [
+    {
+      "slug": "ascender",
+      "es": "ascender",
+      "en": "to promote (at work)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "La ascendieron a jefa de equipo.",
+        "en": "They promoted her to team leader."
+      },
+      "gap": "ascendieron"
+    },
+    {
+      "slug": "el-autonomo",
+      "es": "el autónomo",
+      "en": "self-employed person",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la autónoma", "autónoma"],
+      "note": "A woman: “la autónoma”.",
+      "example": {
+        "es": "Soy autónomo y trabajo desde casa.",
+        "en": "I’m self-employed and work from home."
+      }
+    },
+    {
+      "slug": "las-horas-extra",
+      "es": "las horas extra",
+      "en": "overtime",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esta semana he hecho muchas horas extra.",
+        "en": "I’ve done a lot of overtime this week."
+      },
+      "gap": "horas extra"
+    },
+    {
+      "slug": "la-baja",
+      "es": "la baja",
+      "en": "sick leave",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "“Estar de baja” = to be off sick.",
+      "example": {
+        "es": "Está de baja porque se rompió el brazo.",
+        "en": "She’s on sick leave because she broke her arm."
+      }
+    },
+    {
+      "slug": "la-nomina",
+      "es": "la nómina",
+      "en": "payslip",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Revisa la nómina, creo que hay un error.",
+        "en": "Check the payslip, I think there’s a mistake."
+      }
+    },
+    {
+      "slug": "teletrabajar",
+      "es": "teletrabajar",
+      "en": "to work from home",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Los viernes teletrabajo.",
+        "en": "On Fridays I work from home."
+      },
+      "gap": "teletrabajo"
+    },
+    {
+      "slug": "el-plazo",
+      "es": "el plazo",
+      "en": "time limit",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El plazo termina el jueves a las doce.",
+        "en": "The time limit ends on Thursday at twelve."
+      }
+    },
+    {
+      "slug": "encargarse-de",
+      "es": "encargarse de",
+      "en": "to take care of",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Yo me encargo de las bebidas.",
+        "en": "I’ll take care of the drinks."
+      },
+      "gap": "encargo de"
+    },
+    {
+      "slug": "sacar-adelante",
+      "es": "sacar adelante",
+      "en": "to get (something) done",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Entre todos vamos a sacar adelante el proyecto.",
+        "en": "Together we’ll get the project done."
+      }
+    },
+    {
+      "slug": "a-tope",
+      "es": "a tope",
+      "en": "flat out",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Esta semana estoy a tope de trabajo.",
+        "en": "This week I’m flat out with work."
+      }
+    },
+    {
+      "slug": "quemado",
+      "es": "quemado",
+      "en": "burnt out",
+      "partOfSpeech": "adj",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Estoy quemado de este trabajo.",
+        "en": "I’m burnt out from this job."
+      }
+    },
+    {
+      "slug": "dimitir",
+      "es": "dimitir",
+      "en": "to resign",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El director dimitió ayer.",
+        "en": "The director resigned yesterday."
+      },
+      "gap": "dimitió"
+    },
+    {
+      "slug": "la-competencia",
+      "es": "la competencia",
+      "en": "competition (business)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La competencia ha bajado los precios.",
+        "en": "The competition has lowered its prices."
+      }
+    }
+  ]
+}

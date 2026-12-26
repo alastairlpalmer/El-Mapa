@@ -1,0 +1,152 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v2-medios",
+  "title": {
+    "es": "El lenguaje de los medios",
+    "en": "Media language"
+  },
+  "place": "emisora",
+  "speaker": "marta",
+  "after": "z6.q3-noticias",
+  "words": [
+    {
+      "slug": "presuntamente",
+      "es": "presuntamente",
+      "en": "allegedly",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "El hombre presuntamente robó tres coches.",
+        "en": "The man allegedly stole three cars."
+      }
+    },
+    {
+      "slug": "al-parecer",
+      "es": "al parecer",
+      "en": "it seems (apparently)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Al parecer, el concierto se ha cancelado.",
+        "en": "It seems the concert has been cancelled."
+      }
+    },
+    {
+      "slug": "la-audiencia",
+      "es": "la audiencia",
+      "en": "ratings (audience)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El programa ha batido récords de audiencia.",
+        "en": "The show has broken ratings records."
+      }
+    },
+    {
+      "slug": "el-informativo",
+      "es": "el informativo",
+      "en": "news programme",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El informativo de las nueve empieza ahora.",
+        "en": "The nine o’clock news programme starts now."
+      }
+    },
+    {
+      "slug": "la-columna",
+      "es": "la columna",
+      "en": "column (in a newspaper)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Leo su columna todos los domingos.",
+        "en": "I read her column every Sunday."
+      }
+    },
+    {
+      "slug": "sensacionalista",
+      "es": "sensacionalista",
+      "en": "sensationalist",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Ese periódico es muy sensacionalista.",
+        "en": "That newspaper is very sensationalist."
+      }
+    },
+    {
+      "slug": "la-redaccion",
+      "es": "la redacción",
+      "en": "newsroom",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En la redacción hay mucho ruido hoy.",
+        "en": "It’s very noisy in the newsroom today."
+      }
+    },
+    {
+      "slug": "el-boletin",
+      "es": "el boletín",
+      "en": "news bulletin",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Les dejamos con el boletín de las ocho.",
+        "en": "We leave you with the eight o’clock bulletin."
+      }
+    },
+    {
+      "slug": "el-enviado-especial",
+      "es": "el enviado especial",
+      "en": "special reporter (sent abroad)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Nuestro enviado especial está en Valencia.",
+        "en": "Our special reporter is in Valencia."
+      }
+    },
+    {
+      "slug": "las-declaraciones",
+      "es": "las declaraciones",
+      "en": "statements (to the press)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En unas declaraciones a esta emisora, lo negó todo.",
+        "en": "In statements to this station, she denied everything."
+      }
+    },
+    {
+      "slug": "hacerse-eco-de",
+      "es": "hacerse eco de",
+      "en": "to report on",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Toda la prensa se hace eco de la noticia.",
+        "en": "The whole press is reporting the story."
+      },
+      "gap": "hace eco de"
+    },
+    {
+      "slug": "fuentes-oficiales",
+      "es": "fuentes oficiales",
+      "en": "official sources",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Según fuentes oficiales, no hay heridos.",
+        "en": "According to official sources, nobody was hurt."
+      }
+    },
+    {
+      "slug": "el-periodismo",
+      "es": "el periodismo",
+      "en": "journalism",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Estudió periodismo en Madrid.",
+        "en": "She studied journalism in Madrid."
+      }
+    }
+  ]
+}

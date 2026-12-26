@@ -1,0 +1,165 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v2-quejas",
+  "title": {
+    "es": "Quejarse",
+    "en": "Complaints"
+  },
+  "place": "tlatelolco",
+  "speaker": "yaotl",
+  "after": "z4.q1-lago",
+  "words": [
+    {
+      "slug": "la-reclamacion",
+      "es": "la reclamación",
+      "en": "formal complaint",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Quiero poner una reclamación.",
+        "en": "I want to make a formal complaint."
+      }
+    },
+    {
+      "slug": "el-reembolso",
+      "es": "el reembolso",
+      "en": "refund",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Me pueden hacer un reembolso?",
+        "en": "Can you give me a refund?"
+      }
+    },
+    {
+      "slug": "estropeado",
+      "es": "estropeado",
+      "en": "broken (not working)",
+      "partOfSpeech": "adj",
+      "gap": "estropeada",
+      "example": {
+        "es": "La ducha está estropeada.",
+        "en": "The shower is broken."
+      }
+    },
+    {
+      "slug": "el-aire-acondicionado",
+      "es": "el aire acondicionado",
+      "en": "air conditioning",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No funciona el aire acondicionado de la habitación.",
+        "en": "The air conditioning in the room doesn’t work."
+      }
+    },
+    {
+      "slug": "no-es-justo",
+      "es": "no es justo",
+      "en": "it’s not fair",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No es justo, yo llegué primero.",
+        "en": "It’s not fair, I got here first."
+      }
+    },
+    {
+      "slug": "inaceptable",
+      "es": "inaceptable",
+      "en": "unacceptable",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Lo siento, pero esto es inaceptable.",
+        "en": "I’m sorry, but this is unacceptable."
+      }
+    },
+    {
+      "slug": "exigir",
+      "es": "exigir",
+      "en": "to demand",
+      "partOfSpeech": "verb",
+      "gap": "Exijo",
+      "example": {
+        "es": "Exijo una solución hoy mismo.",
+        "en": "I demand a solution today."
+      }
+    },
+    {
+      "slug": "el-encargado",
+      "es": "el encargado",
+      "en": "manager (person in charge)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Puedo hablar con el encargado?",
+        "en": "Can I speak to the manager?"
+      }
+    },
+    {
+      "slug": "la-culpa",
+      "es": "la culpa",
+      "en": "fault (blame)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No es culpa mía.",
+        "en": "It’s not my fault."
+      }
+    },
+    {
+      "slug": "cobrar-de-mas",
+      "es": "cobrar de más",
+      "en": "to overcharge",
+      "partOfSpeech": "chunk",
+      "gap": "cobrado de más",
+      "example": {
+        "es": "Creo que me han cobrado de más.",
+        "en": "I think I’ve been overcharged."
+      }
+    },
+    {
+      "slug": "ruidoso",
+      "es": "ruidoso",
+      "en": "noisy",
+      "partOfSpeech": "adj",
+      "gap": "ruidosa",
+      "example": {
+        "es": "La habitación es muy ruidosa.",
+        "en": "The room is very noisy."
+      }
+    },
+    {
+      "slug": "tener-derecho-a",
+      "es": "tener derecho a",
+      "en": "to be entitled to",
+      "partOfSpeech": "chunk",
+      "gap": "derecho a",
+      "example": {
+        "es": "Tiene derecho a un reembolso.",
+        "en": "You’re entitled to a refund."
+      }
+    },
+    {
+      "slug": "el-servicio",
+      "es": "el servicio",
+      "en": "service",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El servicio fue muy lento.",
+        "en": "The service was very slow."
+      }
+    },
+    {
+      "slug": "la-solucion",
+      "es": "la solución",
+      "en": "solution",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Necesitamos una solución, por favor.",
+        "en": "We need a solution, please."
+      }
+    }
+  ]
+}

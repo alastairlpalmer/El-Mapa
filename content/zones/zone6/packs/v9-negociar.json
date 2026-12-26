@@ -1,0 +1,161 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v9-negociar",
+  "title": {
+    "es": "Negociar",
+    "en": "Negotiating"
+  },
+  "place": "estudio",
+  "speaker": "mateo",
+  "after": "z6.q5-debate",
+  "words": [
+    {
+      "slug": "negociar",
+      "es": "negociar",
+      "en": "to negotiate",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Vamos a negociar el precio con el dueño.",
+        "en": "We’re going to negotiate the price with the owner."
+      }
+    },
+    {
+      "slug": "llegar-a-un-acuerdo",
+      "es": "llegar a un acuerdo",
+      "en": "to strike a deal",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Al final llegamos a un acuerdo.",
+        "en": "In the end we struck a deal."
+      },
+      "gap": "llegamos a un acuerdo"
+    },
+    {
+      "slug": "ceder",
+      "es": "ceder",
+      "en": "to give in",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Ninguna de las dos partes quiere ceder.",
+        "en": "Neither side wants to give in."
+      }
+    },
+    {
+      "slug": "la-propuesta",
+      "es": "la propuesta",
+      "en": "proposal",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Nos parece una propuesta razonable.",
+        "en": "It seems a reasonable proposal to us."
+      }
+    },
+    {
+      "slug": "la-condicion",
+      "es": "la condición",
+      "en": "condition",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Acepto con una condición: pagas tú la cena.",
+        "en": "I accept on one condition: you pay for dinner."
+      }
+    },
+    {
+      "slug": "el-compromiso",
+      "es": "el compromiso",
+      "en": "commitment",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Necesitamos un compromiso por escrito.",
+        "en": "We need a commitment in writing."
+      }
+    },
+    {
+      "slug": "regatear",
+      "es": "regatear",
+      "en": "to haggle",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "En el Rastro puedes regatear.",
+        "en": "You can haggle at the Rastro market."
+      }
+    },
+    {
+      "slug": "a-cambio-de",
+      "es": "a cambio de",
+      "en": "in exchange for",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Te ayudo a cambio de una cerveza.",
+        "en": "I’ll help you in exchange for a beer."
+      }
+    },
+    {
+      "slug": "estar-dispuesto-a",
+      "es": "estar dispuesto a",
+      "en": "to be willing to",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Estás dispuesto a bajar el precio?",
+        "en": "Are you willing to lower the price?"
+      },
+      "gap": "Estás dispuesto a"
+    },
+    {
+      "slug": "salir-ganando",
+      "es": "salir ganando",
+      "en": "to come out on top",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Con este acuerdo, salimos ganando todos.",
+        "en": "With this deal, we all come out on top."
+      },
+      "gap": "salimos ganando"
+    },
+    {
+      "slug": "trato-hecho",
+      "es": "¡trato hecho!",
+      "en": "it’s a deal!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—Cien euros y te lo llevas. —¡Trato hecho!",
+        "en": "“A hundred euros and it’s yours.” “It’s a deal!”"
+      }
+    },
+    {
+      "slug": "la-clausula",
+      "es": "la cláusula",
+      "en": "clause",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lee bien esa cláusula antes de firmar.",
+        "en": "Read that clause carefully before signing."
+      }
+    },
+    {
+      "slug": "la-contraoferta",
+      "es": "la contraoferta",
+      "en": "counter-offer",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ellos han hecho una contraoferta.",
+        "en": "They have made a counter-offer."
+      }
+    },
+    {
+      "slug": "no-es-negociable",
+      "es": "no es negociable",
+      "en": "it’s not negotiable",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El precio no es negociable.",
+        "en": "The price is not negotiable."
+      }
+    }
+  ]
+}

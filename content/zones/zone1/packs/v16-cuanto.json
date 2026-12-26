@@ -1,0 +1,158 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v16-cuanto",
+  "title": {
+    "es": "¿Cuánto?",
+    "en": "How many?"
+  },
+  "place": "mercado",
+  "speaker": "paco",
+  "after": "z1.q7-carta",
+  "words": [
+    {
+      "slug": "cero",
+      "es": "cero",
+      "en": "zero",
+      "partOfSpeech": "number",
+      "example": {
+        "es": "Hoy estamos a cero grados.",
+        "en": "It’s zero degrees today."
+      }
+    },
+    {
+      "slug": "doscientos",
+      "es": "doscientos",
+      "en": "two hundred",
+      "partOfSpeech": "number",
+      "example": {
+        "es": "El abrigo cuesta doscientos euros.",
+        "en": "The coat costs two hundred euros."
+      }
+    },
+    {
+      "slug": "quinientos",
+      "es": "quinientos",
+      "en": "five hundred",
+      "partOfSpeech": "number",
+      "example": {
+        "es": "En el pueblo viven quinientas personas.",
+        "en": "Five hundred people live in the village."
+      },
+      "gap": "quinientas"
+    },
+    {
+      "slug": "mil",
+      "es": "mil",
+      "en": "a thousand",
+      "partOfSpeech": "number",
+      "example": {
+        "es": "La torre del reloj tiene mil años.",
+        "en": "The clock tower is a thousand years old."
+      }
+    },
+    {
+      "slug": "primero",
+      "es": "primero",
+      "en": "first",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Es la primera casa de la calle.",
+        "en": "It’s the first house on the street."
+      },
+      "gap": "primera"
+    },
+    {
+      "slug": "segundo",
+      "es": "segundo",
+      "en": "second",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Vivo en el segundo piso.",
+        "en": "I live on the second floor."
+      }
+    },
+    {
+      "slug": "poco",
+      "es": "poco",
+      "en": "not much, a little",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Hablo un poco de español.",
+        "en": "I speak a little Spanish."
+      }
+    },
+    {
+      "slug": "bastante",
+      "es": "bastante",
+      "en": "quite; enough",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "El pueblo es bastante grande.",
+        "en": "The village is quite big."
+      }
+    },
+    {
+      "slug": "demasiado",
+      "es": "demasiado",
+      "en": "too, too much",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Este jersey es demasiado caro.",
+        "en": "This jumper is too expensive."
+      }
+    },
+    {
+      "slug": "mas",
+      "es": "más",
+      "en": "more",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "¿Quieres más pan con el queso?",
+        "en": "Do you want more bread with the cheese?"
+      }
+    },
+    {
+      "slug": "medio-kilo",
+      "es": "medio kilo",
+      "en": "half a kilo",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Medio kilo de queso, por favor.",
+        "en": "Half a kilo of cheese, please."
+      }
+    },
+    {
+      "slug": "una-docena-de",
+      "es": "una docena de",
+      "en": "a dozen",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Una docena de huevos, por favor.",
+        "en": "A dozen eggs, please."
+      },
+      "gap": "una docena de"
+    },
+    {
+      "slug": "un-trozo-de",
+      "es": "un trozo de",
+      "en": "a piece of",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Quieres un trozo de tarta?",
+        "en": "Do you want a piece of cake?"
+      },
+      "gap": "un trozo de"
+    },
+    {
+      "slug": "tercero",
+      "es": "tercero",
+      "en": "third",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Vivo en el tercer piso.",
+        "en": "I live on the third floor."
+      },
+      "gap": "tercer"
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v15-conectores",
+  "title": {
+    "es": "Unir ideas",
+    "en": "Linking ideas"
+  },
+  "place": "biblioteca",
+  "speaker": "aurora",
+  "after": "z5.q5-princesa",
+  "words": [
+    {
+      "slug": "en-cualquier-caso",
+      "es": "en cualquier caso",
+      "en": "in any case",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En cualquier caso, te llamo mañana.",
+        "en": "In any case, I’ll call you tomorrow."
+      }
+    },
+    {
+      "slug": "de-modo-que",
+      "es": "de modo que",
+      "en": "so (that)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No contestaba, de modo que me fui.",
+        "en": "He didn’t answer, so I left."
+      }
+    },
+    {
+      "slug": "con-lo-cual",
+      "es": "con lo cual",
+      "en": "which means",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Perdí el bus, con lo cual llegué tarde.",
+        "en": "I missed the bus, which means I was late."
+      }
+    },
+    {
+      "slug": "al-menos",
+      "es": "al menos",
+      "en": "at least",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Al menos ha dejado de llover.",
+        "en": "At least it has stopped raining."
+      }
+    },
+    {
+      "slug": "en-primer-lugar",
+      "es": "en primer lugar",
+      "en": "firstly",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En primer lugar, gracias por venir.",
+        "en": "Firstly, thank you for coming."
+      }
+    },
+    {
+      "slug": "por-ultimo",
+      "es": "por último",
+      "en": "lastly",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Por último, quiero dar las gracias a mi familia.",
+        "en": "Lastly, I’d like to thank my family."
+      }
+    },
+    {
+      "slug": "por-si-acaso",
+      "es": "por si acaso",
+      "en": "just in case",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llévate el abrigo por si acaso.",
+        "en": "Take your coat just in case."
+      }
+    },
+    {
+      "slug": "de-lo-contrario",
+      "es": "de lo contrario",
+      "en": "otherwise",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Date prisa; de lo contrario, perdemos el tren.",
+        "en": "Hurry up; otherwise, we’ll miss the train."
+      }
+    },
+    {
+      "slug": "puesto-que",
+      "es": "puesto que",
+      "en": "since (because)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Puesto que no contestas, me voy sola.",
+        "en": "Since you don’t answer, I’m going alone."
+      }
+    },
+    {
+      "slug": "en-lugar-de",
+      "es": "en lugar de",
+      "en": "instead of",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Por qué no caminas en lugar de coger el coche?",
+        "en": "Why don’t you walk instead of taking the car?"
+      }
+    },
+    {
+      "slug": "debido-a",
+      "es": "debido a",
+      "en": "due to",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El tren llega tarde debido a la nieve.",
+        "en": "The train is late due to the snow."
+      }
+    },
+    {
+      "slug": "por-culpa-de",
+      "es": "por culpa de",
+      "en": "because of (blame)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No dormí por culpa del ruido.",
+        "en": "I didn’t sleep because of the noise."
+      },
+      "gap": "por culpa del"
+    },
+    {
+      "slug": "por-lo-general",
+      "es": "por lo general",
+      "en": "generally",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Por lo general, cenamos a las diez.",
+        "en": "We generally have dinner at ten."
+      }
+    },
+    {
+      "slug": "a-la-vez",
+      "es": "a la vez",
+      "en": "at the same time",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No puedo hacer dos cosas a la vez.",
+        "en": "I can’t do two things at the same time."
+      }
+    }
+  ]
+}

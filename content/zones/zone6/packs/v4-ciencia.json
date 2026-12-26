@@ -1,0 +1,158 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v4-ciencia",
+  "title": {
+    "es": "La ciencia",
+    "en": "Science"
+  },
+  "place": "estudio",
+  "speaker": "valentina",
+  "after": "z6.q2-registro",
+  "words": [
+    {
+      "slug": "la-investigacion",
+      "es": "la investigación",
+      "en": "research",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Trabaja en investigación contra el cáncer.",
+        "en": "She works in cancer research."
+      }
+    },
+    {
+      "slug": "investigar",
+      "es": "investigar",
+      "en": "to research",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Están investigando un tratamiento nuevo.",
+        "en": "They’re researching a new treatment."
+      },
+      "gap": "investigando"
+    },
+    {
+      "slug": "el-experimento",
+      "es": "el experimento",
+      "en": "experiment",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El experimento salió mal la primera vez.",
+        "en": "The experiment went wrong the first time."
+      }
+    },
+    {
+      "slug": "el-descubrimiento",
+      "es": "el descubrimiento",
+      "en": "discovery",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Es el descubrimiento más importante del siglo.",
+        "en": "It’s the most important discovery of the century."
+      }
+    },
+    {
+      "slug": "la-hipotesis",
+      "es": "la hipótesis",
+      "en": "hypothesis",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los datos confirman nuestra hipótesis.",
+        "en": "The data confirm our hypothesis."
+      }
+    },
+    {
+      "slug": "el-laboratorio",
+      "es": "el laboratorio",
+      "en": "laboratory",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pasa doce horas al día en el laboratorio.",
+        "en": "She spends twelve hours a day in the lab."
+      }
+    },
+    {
+      "slug": "la-vacuna",
+      "es": "la vacuna",
+      "en": "vaccine",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Ya te has puesto la vacuna de la gripe?",
+        "en": "Have you had the flu jab yet?"
+      }
+    },
+    {
+      "slug": "demostrar",
+      "es": "demostrar",
+      "en": "to prove",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El estudio demuestra que dormir poco es malo.",
+        "en": "The study proves that too little sleep is bad."
+      },
+      "gap": "demuestra"
+    },
+    {
+      "slug": "la-teoria",
+      "es": "la teoría",
+      "en": "theory",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En teoría funciona, pero en la práctica no.",
+        "en": "In theory it works, but not in practice."
+      }
+    },
+    {
+      "slug": "el-avance",
+      "es": "el avance",
+      "en": "breakthrough",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Es un gran avance para la medicina.",
+        "en": "It’s a great breakthrough for medicine."
+      }
+    },
+    {
+      "slug": "comprobar",
+      "es": "comprobar",
+      "en": "to check",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Hay que comprobar los datos dos veces.",
+        "en": "You have to check the data twice."
+      }
+    },
+    {
+      "slug": "la-muestra",
+      "es": "la muestra",
+      "en": "sample",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Analizamos una muestra de agua del río.",
+        "en": "We analyse a water sample from the river."
+      }
+    },
+    {
+      "slug": "el-cientifico",
+      "es": "el científico",
+      "en": "scientist",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la científica", "científica"],
+      "note": "A woman: “la científica”.",
+      "example": {
+        "es": "Los científicos piden más dinero para investigar.",
+        "en": "Scientists are asking for more money for research."
+      },
+      "gap": "científicos"
+    }
+  ]
+}

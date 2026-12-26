@@ -1,0 +1,73 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v22-conectores",
+  "title": {
+    "es": "Palabras para unir ideas",
+    "en": "Linking words"
+  },
+  "place": "escuela",
+  "speaker": "yusuf",
+  "after": "z3.q6-noche",
+  "words": [
+    {
+      "slug": "en-cuanto",
+      "es": "en cuanto",
+      "en": "as soon as",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Te llamo en cuanto llegue.",
+        "en": "I’ll call you as soon as I arrive."
+      }
+    },
+    {
+      "slug": "a-pesar-de",
+      "es": "a pesar de",
+      "en": "despite",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A pesar de la lluvia, salimos.",
+        "en": "Despite the rain, we went out."
+      }
+    },
+    {
+      "slug": "asi",
+      "es": "así",
+      "en": "like this (this way)",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Se hace así, mira.",
+        "en": "You do it like this, look."
+      }
+    },
+    {
+      "slug": "sino",
+      "es": "sino",
+      "en": "but rather",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "No es rojo, sino naranja.",
+        "en": "It isn’t red, but orange."
+      }
+    },
+    {
+      "slug": "cuanto-antes",
+      "es": "cuanto antes",
+      "en": "as soon as possible",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llámame cuanto antes.",
+        "en": "Call me as soon as possible."
+      }
+    },
+    {
+      "slug": "al-contrario",
+      "es": "al contrario",
+      "en": "on the contrary",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No me molesta, al contrario.",
+        "en": "It doesn’t bother me, on the contrary."
+      }
+    }
+  ]
+}

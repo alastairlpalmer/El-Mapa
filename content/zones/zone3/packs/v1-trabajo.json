@@ -1,0 +1,155 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v1-trabajo",
+  "title": {
+    "es": "Trabajo y estudios",
+    "en": "Work and study"
+  },
+  "place": "toledo",
+  "speaker": "pedro",
+  "words": [
+    {
+      "slug": "a-tiempo-parcial",
+      "es": "a tiempo parcial",
+      "en": "part-time",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ahora trabajo a tiempo parcial.",
+        "en": "Now I work part-time."
+      }
+    },
+    {
+      "slug": "el-bombero",
+      "es": "el bombero",
+      "en": "firefighter",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi tío es bombero en Toledo.",
+        "en": "My uncle is a firefighter in Toledo."
+      }
+    },
+    {
+      "slug": "el-ingeniero",
+      "es": "el ingeniero",
+      "en": "engineer",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "gap": "ingeniera",
+      "example": {
+        "es": "Mi hija es ingeniera.",
+        "en": "My daughter is an engineer."
+      }
+    },
+    {
+      "slug": "el-electricista",
+      "es": "el electricista",
+      "en": "electrician",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Llama al electricista, no hay luz.",
+        "en": "Call the electrician, there’s no power."
+      }
+    },
+    {
+      "slug": "el-mecanico",
+      "es": "el mecánico",
+      "en": "mechanic",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El mecánico dice que el coche está bien.",
+        "en": "The mechanic says the car is fine."
+      }
+    },
+    {
+      "slug": "el-uniforme",
+      "es": "el uniforme",
+      "en": "uniform",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En el trabajo llevo uniforme.",
+        "en": "At work I wear a uniform."
+      }
+    },
+    {
+      "slug": "trabajar-de",
+      "es": "trabajar de",
+      "en": "to work as",
+      "partOfSpeech": "chunk",
+      "gap": "trabajo de",
+      "example": {
+        "es": "En verano trabajo de camarero.",
+        "en": "In summer I work as a waiter."
+      }
+    },
+    {
+      "slug": "la-carrera",
+      "es": "la carrera",
+      "en": "degree (course)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Estoy en el último año de carrera.",
+        "en": "I’m in the last year of my degree."
+      }
+    },
+    {
+      "slug": "el-curso",
+      "es": "el curso",
+      "en": "course",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hago un curso de cocina los martes.",
+        "en": "I do a cooking course on Tuesdays."
+      }
+    },
+    {
+      "slug": "repasar",
+      "es": "repasar",
+      "en": "to revise (study again)",
+      "partOfSpeech": "verb",
+      "gap": "Repaso",
+      "example": {
+        "es": "Repaso los verbos cada día.",
+        "en": "I revise the verbs every day."
+      }
+    },
+    {
+      "slug": "la-beca",
+      "es": "la beca",
+      "en": "grant (scholarship)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo una beca para estudiar en Francia.",
+        "en": "I have a grant to study in France."
+      }
+    },
+    {
+      "slug": "matricularse",
+      "es": "matricularse",
+      "en": "to enrol",
+      "partOfSpeech": "verb",
+      "gap": "matriculado",
+      "example": {
+        "es": "Me he matriculado en un curso de alemán.",
+        "en": "I’ve enrolled on a German course."
+      }
+    },
+    {
+      "slug": "sacar-buenas-notas",
+      "es": "sacar buenas notas",
+      "en": "to get good marks",
+      "partOfSpeech": "chunk",
+      "gap": "saca buenas notas",
+      "example": {
+        "es": "Mi hija siempre saca buenas notas.",
+        "en": "My daughter always gets good marks."
+      }
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v11-estrategias",
+  "title": {
+    "es": "¿Cómo se dice...?",
+    "en": "Keeping the conversation going"
+  },
+  "place": "colegio",
+  "speaker": "diego",
+  "after": "z4.q1-lago",
+  "words": [
+    {
+      "slug": "me-explico",
+      "es": "¿me explico?",
+      "en": "do you see what I mean?",
+      "partOfSpeech": "chunk",
+      "gap": "me explico",
+      "example": {
+        "es": "Quiero algo sencillo, ¿me explico?",
+        "en": "I want something simple, do you see what I mean?"
+      }
+    },
+    {
+      "slug": "quiero-decir",
+      "es": "quiero decir",
+      "en": "I mean (to explain)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Quiero decir que no es fácil.",
+        "en": "I mean that it isn’t easy."
+      }
+    },
+    {
+      "slug": "una-cosa-que-sirve-para",
+      "es": "una cosa que sirve para",
+      "en": "a thing you use for...",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Es una cosa que sirve para abrir botellas.",
+        "en": "It’s a thing you use to open bottles."
+      }
+    },
+    {
+      "slug": "o-algo-asi",
+      "es": "o algo así",
+      "en": "or something like that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Se llama Marta o algo así.",
+        "en": "She’s called Marta or something like that."
+      }
+    },
+    {
+      "slug": "en-otras-palabras",
+      "es": "en otras palabras",
+      "en": "in other words",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En otras palabras, no hay dinero.",
+        "en": "In other words, there’s no money."
+      }
+    },
+    {
+      "slug": "me-lo-puedes-explicar",
+      "es": "¿me lo puedes explicar?",
+      "en": "can you explain it to me?",
+      "partOfSpeech": "chunk",
+      "gap": "me lo puedes explicar",
+      "example": {
+        "es": "No lo entiendo, ¿me lo puedes explicar?",
+        "en": "I don’t get it, can you explain it to me?"
+      }
+    }
+  ]
+}

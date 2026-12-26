@@ -1,0 +1,145 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v13-opinar",
+  "title": {
+    "es": "Dar tu opinión",
+    "en": "Giving your opinion"
+  },
+  "place": "astorga",
+  "speaker": "iker",
+  "after": "z2.q5-plan",
+  "words": [
+    {
+      "slug": "me-parece-bien",
+      "es": "me parece bien",
+      "en": "sounds good to me",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Cenamos a las nueve? Me parece bien.",
+        "en": "Shall we have dinner at nine? Sounds good to me."
+      }
+    },
+    {
+      "slug": "prefiero",
+      "es": "prefiero",
+      "en": "I prefer",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Prefiero caminar por la mañana.",
+        "en": "I prefer walking in the morning."
+      }
+    },
+    {
+      "slug": "odio",
+      "es": "odio",
+      "en": "I hate",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Odio levantarme tan temprano.",
+        "en": "I hate getting up so early."
+      }
+    },
+    {
+      "slug": "me-interesa",
+      "es": "me interesa",
+      "en": "I am interested in",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me interesa mucho la historia del Camino.",
+        "en": "I’m very interested in the history of the Camino."
+      }
+    },
+    {
+      "slug": "tu-crees",
+      "es": "¿tú crees?",
+      "en": "do you think so?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—Llegamos en dos horas. —¿Tú crees?",
+        "en": "—We’ll get there in two hours. —Do you think so?"
+      },
+      "gap": "tú crees"
+    },
+    {
+      "slug": "a-mi-tambien",
+      "es": "a mí también",
+      "en": "me too",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—Me encanta Galicia. —¡A mí también!",
+        "en": "—I love Galicia. —Me too!"
+      }
+    },
+    {
+      "slug": "a-mi-tampoco",
+      "es": "a mí tampoco",
+      "en": "me neither",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—No me gusta el calor. —A mí tampoco.",
+        "en": "—I don’t like the heat. —Me neither."
+      }
+    },
+    {
+      "slug": "yo-creo-que-si",
+      "es": "yo creo que sí",
+      "en": "I think so",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—¿Hay sitio en el albergue? —Yo creo que sí.",
+        "en": "—Is there room in the hostel? —I think so."
+      }
+    },
+    {
+      "slug": "yo-creo-que-no",
+      "es": "yo creo que no",
+      "en": "I don’t think so",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—¿Llueve mañana? —Yo creo que no.",
+        "en": "—Will it rain tomorrow? —I don’t think so."
+      }
+    },
+    {
+      "slug": "depende",
+      "es": "depende",
+      "en": "it depends",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—¿Caminamos mañana? —Depende del tiempo.",
+        "en": "—Shall we walk tomorrow? —It depends on the weather."
+      }
+    },
+    {
+      "slug": "genial",
+      "es": "genial",
+      "en": "great",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "La etapa de hoy fue genial.",
+        "en": "Today’s stage was great."
+      }
+    },
+    {
+      "slug": "que-bonito",
+      "es": "¡qué bonito!",
+      "en": "how lovely!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Mira el atardecer! ¡Qué bonito!",
+        "en": "Look at the sunset! How lovely!"
+      },
+      "gap": "qué bonito"
+    },
+    {
+      "slug": "no-me-importa",
+      "es": "no me importa",
+      "en": "I don’t mind",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No me importa dormir en el suelo.",
+        "en": "I don’t mind sleeping on the floor."
+      }
+    }
+  ]
+}

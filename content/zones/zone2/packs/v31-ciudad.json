@@ -1,0 +1,122 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v31-ciudad",
+  "title": {
+    "es": "Por la ciudad",
+    "en": "Around the city"
+  },
+  "place": "leon",
+  "speaker": "iker",
+  "after": "z2.q4-pie",
+  "words": [
+    {
+      "slug": "el-trafico",
+      "es": "el tráfico",
+      "en": "traffic",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay mucho tráfico a esta hora.",
+        "en": "There’s a lot of traffic at this time."
+      }
+    },
+    {
+      "slug": "el-semaforo",
+      "es": "el semáforo",
+      "en": "traffic lights",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Gira a la derecha en el semáforo.",
+        "en": "Turn right at the traffic lights."
+      }
+    },
+    {
+      "slug": "el-ascensor",
+      "es": "el ascensor",
+      "en": "lift",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El ascensor no funciona otra vez.",
+        "en": "The lift isn’t working again."
+      }
+    },
+    {
+      "slug": "el-ruido",
+      "es": "el ruido",
+      "en": "noise",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay mucho ruido en esta calle.",
+        "en": "There’s a lot of noise in this street."
+      }
+    },
+    {
+      "slug": "aparcar",
+      "es": "aparcar",
+      "en": "to park",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Es imposible aparcar aquí.",
+        "en": "It’s impossible to park here."
+      }
+    },
+    {
+      "slug": "perderse",
+      "es": "perderse",
+      "en": "to get lost",
+      "partOfSpeech": "verb",
+      "gap": "perdimos",
+      "example": {
+        "es": "Nos perdimos en el centro de Lisboa.",
+        "en": "We got lost in the centre of Lisbon."
+      }
+    },
+    {
+      "slug": "la-cola",
+      "es": "la cola",
+      "en": "queue",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Odio hacer cola en el aeropuerto.",
+        "en": "I hate queuing at the airport."
+      }
+    },
+    {
+      "slug": "el-equipaje",
+      "es": "el equipaje",
+      "en": "luggage",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Han perdido mi equipaje en Madrid.",
+        "en": "They’ve lost my luggage in Madrid."
+      }
+    },
+    {
+      "slug": "la-excursion",
+      "es": "la excursión",
+      "en": "day trip",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mañana hacemos una excursión a Segovia.",
+        "en": "Tomorrow we’re doing a day trip to Segovia."
+      }
+    },
+    {
+      "slug": "disfrutar",
+      "es": "disfrutar",
+      "en": "to enjoy",
+      "partOfSpeech": "verb",
+      "gap": "Disfrutad",
+      "example": {
+        "es": "¡Disfrutad mucho del viaje!",
+        "en": "Enjoy the trip!"
+      }
+    }
+  ]
+}

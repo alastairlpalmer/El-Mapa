@@ -1,0 +1,166 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v9-deporte",
+  "title": {
+    "es": "El deporte",
+    "en": "Sport"
+  },
+  "place": "pamplona",
+  "speaker": "iker",
+  "after": "z2.q2-flechas",
+  "words": [
+    {
+      "slug": "el-deporte",
+      "es": "el deporte",
+      "en": "sport",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Qué deporte te gusta más?",
+        "en": "Which sport do you like best?"
+      }
+    },
+    {
+      "slug": "el-futbol",
+      "es": "el fútbol",
+      "en": "football",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los domingos veo el fútbol en el bar.",
+        "en": "On Sundays I watch football in the bar."
+      }
+    },
+    {
+      "slug": "el-baloncesto",
+      "es": "el baloncesto",
+      "en": "basketball",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi hermana juega al baloncesto.",
+        "en": "My sister plays basketball."
+      }
+    },
+    {
+      "slug": "el-tenis",
+      "es": "el tenis",
+      "en": "tennis",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Jugamos al tenis el sábado?",
+        "en": "Shall we play tennis on Saturday?"
+      }
+    },
+    {
+      "slug": "el-ciclismo",
+      "es": "el ciclismo",
+      "en": "cycling",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En julio veo el ciclismo en la tele.",
+        "en": "In July I watch the cycling on TV."
+      }
+    },
+    {
+      "slug": "nadar",
+      "es": "nadar",
+      "en": "to swim",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "En verano nado en el río.",
+        "en": "In summer I swim in the river."
+      },
+      "gap": "nado"
+    },
+    {
+      "slug": "empatar",
+      "es": "empatar",
+      "en": "to draw (a match)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Ayer los dos equipos empataron.",
+        "en": "Yesterday the two teams drew."
+      },
+      "gap": "empataron"
+    },
+    {
+      "slug": "entrenar",
+      "es": "entrenar",
+      "en": "to train",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Entreno todos los días para el Camino.",
+        "en": "I train every day for the Camino."
+      },
+      "gap": "entreno"
+    },
+    {
+      "slug": "el-jugador",
+      "es": "el jugador",
+      "en": "player",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Es el mejor jugador del Athletic.",
+        "en": "He’s the best player at Athletic."
+      }
+    },
+    {
+      "slug": "el-entrenador",
+      "es": "el entrenador",
+      "en": "coach",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El entrenador está muy contento con el equipo.",
+        "en": "The coach is very happy with the team."
+      }
+    },
+    {
+      "slug": "el-arbitro",
+      "es": "el árbitro",
+      "en": "referee",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¡El árbitro no ve nada!",
+        "en": "The referee can’t see a thing!"
+      }
+    },
+    {
+      "slug": "la-pelota",
+      "es": "la pelota",
+      "en": "ball",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Txuri corre detrás de la pelota.",
+        "en": "Txuri runs after the ball."
+      }
+    },
+    {
+      "slug": "el-gol",
+      "es": "el gol",
+      "en": "goal (in sport)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¡Qué gol tan bonito!",
+        "en": "What a beautiful goal!"
+      }
+    },
+    {
+      "slug": "esquiar",
+      "es": "esquiar",
+      "en": "to ski",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "En invierno vamos a esquiar a los Pirineos.",
+        "en": "In winter we go skiing in the Pyrenees."
+      }
+    }
+  ]
+}

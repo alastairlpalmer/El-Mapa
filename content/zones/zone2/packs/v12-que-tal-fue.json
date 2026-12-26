@@ -1,0 +1,136 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v12-que-tal-fue",
+  "title": {
+    "es": "¿Qué tal fue?",
+    "en": "How did it go?"
+  },
+  "place": "santiago",
+  "speaker": "iker",
+  "after": "z2.q6-ayer",
+  "words": [
+    {
+      "slug": "que-hiciste",
+      "es": "¿qué hiciste?",
+      "en": "what did you do?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Qué hiciste el sábado?",
+        "en": "What did you do on Saturday?"
+      },
+      "gap": "qué hiciste"
+    },
+    {
+      "slug": "lo-pase-bien",
+      "es": "lo pasé bien",
+      "en": "I had a good time",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo pasé bien en la fiesta de Pamplona.",
+        "en": "I had a good time at the festival in Pamplona."
+      }
+    },
+    {
+      "slug": "lo-pase-fatal",
+      "es": "lo pasé fatal",
+      "en": "I had an awful time",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Con la lluvia lo pasé fatal.",
+        "en": "With the rain I had an awful time."
+      }
+    },
+    {
+      "slug": "me-encanto",
+      "es": "me encantó",
+      "en": "I loved it",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me encantó la catedral de León.",
+        "en": "I loved León cathedral."
+      }
+    },
+    {
+      "slug": "que-paso",
+      "es": "¿qué pasó?",
+      "en": "what happened?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Qué pasó ayer en el albergue?",
+        "en": "What happened at the hostel yesterday?"
+      },
+      "gap": "qué pasó"
+    },
+    {
+      "slug": "empezo",
+      "es": "empezó",
+      "en": "it started",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "La fiesta empezó a las diez.",
+        "en": "The party started at ten."
+      }
+    },
+    {
+      "slug": "termino",
+      "es": "terminó",
+      "en": "it ended",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "La etapa terminó en un pueblo bonito.",
+        "en": "The stage ended in a pretty village."
+      }
+    },
+    {
+      "slug": "se-me-olvido",
+      "es": "se me olvidó",
+      "en": "I forgot (it)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo siento, se me olvidó tu cumpleaños.",
+        "en": "Sorry, I forgot your birthday."
+      }
+    },
+    {
+      "slug": "fuimos",
+      "es": "fuimos",
+      "en": "we went",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Fuimos a la playa el domingo.",
+        "en": "We went to the beach on Sunday."
+      }
+    },
+    {
+      "slug": "estuvimos",
+      "es": "estuvimos",
+      "en": "we were (somewhere)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Estuvimos tres días en Santiago.",
+        "en": "We were in Santiago for three days."
+      }
+    },
+    {
+      "slug": "que-tal-el-fin-de-semana",
+      "es": "¿qué tal el fin de semana?",
+      "en": "how was your weekend?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hola, Maite, ¿qué tal el fin de semana?",
+        "en": "Hi, Maite, how was your weekend?"
+      },
+      "gap": "qué tal el fin de semana"
+    },
+    {
+      "slug": "nos-vimos",
+      "es": "nos vimos",
+      "en": "we met up",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Nos vimos en la plaza del Obradoiro.",
+        "en": "We met up in the Obradoiro square."
+      }
+    }
+  ]
+}

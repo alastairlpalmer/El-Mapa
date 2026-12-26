@@ -1,0 +1,145 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v18-tecnologia",
+  "title": {
+    "es": "La tecnología",
+    "en": "Technology"
+  },
+  "place": "escuela",
+  "speaker": "gonzalo",
+  "after": "z3.q5-futuro",
+  "words": [
+    {
+      "slug": "la-contrasena",
+      "es": "la contraseña",
+      "en": "password",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "He olvidado la contraseña otra vez.",
+        "en": "I’ve forgotten the password again."
+      }
+    },
+    {
+      "slug": "la-pantalla",
+      "es": "la pantalla",
+      "en": "screen",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La pantalla está rota.",
+        "en": "The screen is broken."
+      }
+    },
+    {
+      "slug": "el-cargador",
+      "es": "el cargador",
+      "en": "charger",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Tienes un cargador para el móvil?",
+        "en": "Have you got a phone charger?"
+      }
+    },
+    {
+      "slug": "la-bateria",
+      "es": "la batería",
+      "en": "battery",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me queda poca batería.",
+        "en": "My battery is low."
+      }
+    },
+    {
+      "slug": "descargar",
+      "es": "descargar",
+      "en": "to download",
+      "partOfSpeech": "verb",
+      "gap": "Descarga",
+      "example": {
+        "es": "Descarga la aplicación, es gratis.",
+        "en": "Download the app, it’s free."
+      }
+    },
+    {
+      "slug": "la-aplicacion",
+      "es": "la aplicación",
+      "en": "app",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esta aplicación es muy útil.",
+        "en": "This app is very useful."
+      }
+    },
+    {
+      "slug": "el-wifi",
+      "es": "el wifi",
+      "en": "wifi",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Cuál es la clave del wifi?",
+        "en": "What’s the wifi password?"
+      }
+    },
+    {
+      "slug": "conectarse",
+      "es": "conectarse",
+      "en": "to connect (online)",
+      "partOfSpeech": "verb",
+      "gap": "conectarme",
+      "example": {
+        "es": "No puedo conectarme a internet.",
+        "en": "I can’t connect to the internet."
+      }
+    },
+    {
+      "slug": "la-pagina-web",
+      "es": "la página web",
+      "en": "website",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mira la página web del museo.",
+        "en": "Look at the museum’s website."
+      }
+    },
+    {
+      "slug": "el-portatil",
+      "es": "el portátil",
+      "en": "laptop",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Trabajo con el portátil en el tren.",
+        "en": "I work on my laptop on the train."
+      }
+    },
+    {
+      "slug": "las-redes-sociales",
+      "es": "las redes sociales",
+      "en": "social media",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Paso demasiado tiempo en las redes sociales.",
+        "en": "I spend too much time on social media."
+      }
+    },
+    {
+      "slug": "el-enlace",
+      "es": "el enlace",
+      "en": "link (web)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Te mando el enlace por mensaje.",
+        "en": "I’ll send you the link by message."
+      }
+    }
+  ]
+}

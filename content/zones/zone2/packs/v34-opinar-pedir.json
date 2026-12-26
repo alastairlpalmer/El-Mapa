@@ -1,0 +1,160 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v34-opinar-pedir",
+  "title": {
+    "es": "Opinar y pedir",
+    "en": "Giving views and asking"
+  },
+  "place": "astorga",
+  "speaker": "ines",
+  "after": "z2.q5-plan",
+  "words": [
+    {
+      "slug": "para-mi",
+      "es": "para mí",
+      "en": "for me (in my view)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Para mí, es la mejor película del año.",
+        "en": "For me, it’s the best film of the year."
+      }
+    },
+    {
+      "slug": "no-estoy-seguro",
+      "es": "no estoy seguro",
+      "en": "I’m not sure",
+      "partOfSpeech": "chunk",
+      "gap": "No estoy segura",
+      "example": {
+        "es": "No estoy segura de eso.",
+        "en": "I’m not sure about that."
+      }
+    },
+    {
+      "slug": "por-supuesto",
+      "es": "por supuesto",
+      "en": "of course (por supuesto)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Por supuesto que te ayudo.",
+        "en": "Of course I’ll help you."
+      }
+    },
+    {
+      "slug": "puede-ser",
+      "es": "puede ser",
+      "en": "could be",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Puede ser, no lo sé.",
+        "en": "Could be, I don’t know."
+      }
+    },
+    {
+      "slug": "la-verdad-es-que",
+      "es": "la verdad es que",
+      "en": "the truth is that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "La verdad es que no me gusta.",
+        "en": "The truth is I don’t like it."
+      }
+    },
+    {
+      "slug": "me-encantaria",
+      "es": "me encantaría",
+      "en": "I’d love to",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me encantaría ir contigo.",
+        "en": "I’d love to go with you."
+      }
+    },
+    {
+      "slug": "que-lo-pases-bien",
+      "es": "¡que lo pases bien!",
+      "en": "have a good time!",
+      "partOfSpeech": "chunk",
+      "gap": "Que lo pases bien",
+      "example": {
+        "es": "¡Que lo pases bien en la fiesta!",
+        "en": "Have a good time at the party!"
+      }
+    },
+    {
+      "slug": "algun-dia",
+      "es": "algún día",
+      "en": "some day",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Algún día viviré en el campo.",
+        "en": "Some day I’ll live in the country."
+      }
+    },
+    {
+      "slug": "me-pasas",
+      "es": "¿me pasas...?",
+      "en": "can you pass me...?",
+      "partOfSpeech": "chunk",
+      "gap": "Me pasas",
+      "example": {
+        "es": "¿Me pasas la sal?",
+        "en": "Can you pass me the salt?"
+      }
+    },
+    {
+      "slug": "me-dejas",
+      "es": "¿me dejas...?",
+      "en": "can I borrow...?",
+      "partOfSpeech": "chunk",
+      "gap": "Me dejas",
+      "example": {
+        "es": "¿Me dejas tu boli un momento?",
+        "en": "Can I borrow your pen for a moment?"
+      }
+    },
+    {
+      "slug": "podrias",
+      "es": "¿podrías...?",
+      "en": "could you...?",
+      "partOfSpeech": "chunk",
+      "gap": "Podrías",
+      "example": {
+        "es": "¿Podrías ayudarme con esto?",
+        "en": "Could you help me with this?"
+      }
+    },
+    {
+      "slug": "sin-problema",
+      "es": "sin problema",
+      "en": "no problem (sin problema)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Me ayudas? —Claro, sin problema.",
+        "en": "Can you help me? —Sure, no problem."
+      }
+    },
+    {
+      "slug": "dar-igual",
+      "es": "dar igual",
+      "en": "to not mind (be all the same)",
+      "partOfSpeech": "chunk",
+      "gap": "da igual",
+      "example": {
+        "es": "Me da igual el color.",
+        "en": "I don’t mind what colour."
+      }
+    },
+    {
+      "slug": "tener-ganas-de",
+      "es": "tener ganas de",
+      "en": "to feel like (look forward to)",
+      "partOfSpeech": "chunk",
+      "gap": "Tengo ganas de",
+      "example": {
+        "es": "Tengo ganas de verte.",
+        "en": "I’m looking forward to seeing you."
+      }
+    }
+  ]
+}

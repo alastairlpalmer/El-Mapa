@@ -1,0 +1,153 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v25-como-y-cuando",
+  "title": {
+    "es": "Cómo y cuándo",
+    "en": "How and how often"
+  },
+  "place": "astorga",
+  "speaker": "iker",
+  "after": "z2.q4-pie",
+  "words": [
+    {
+      "slug": "casi",
+      "es": "casi",
+      "en": "almost",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "¡Ánimo, casi estamos en León!",
+        "en": "Keep going, we’re almost in León!"
+      }
+    },
+    {
+      "slug": "despacio",
+      "es": "despacio",
+      "en": "slowly",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "¿Puedes hablar más despacio, por favor?",
+        "en": "Can you speak more slowly, please?"
+      }
+    },
+    {
+      "slug": "deprisa",
+      "es": "deprisa",
+      "en": "quickly, in a hurry",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Comemos deprisa y salimos.",
+        "en": "We eat quickly and leave."
+      }
+    },
+    {
+      "slug": "de-momento",
+      "es": "de momento",
+      "en": "for now",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "De momento estoy bien, gracias.",
+        "en": "I’m fine for now, thanks."
+      }
+    },
+    {
+      "slug": "enseguida",
+      "es": "enseguida",
+      "en": "right away",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Espera, vuelvo enseguida.",
+        "en": "Wait, I’ll be right back."
+      }
+    },
+    {
+      "slug": "a-menudo",
+      "es": "a menudo",
+      "en": "often",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llueve a menudo en Galicia.",
+        "en": "It often rains in Galicia."
+      }
+    },
+    {
+      "slug": "normalmente",
+      "es": "normalmente",
+      "en": "usually",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Normalmente desayuno a las siete.",
+        "en": "I usually have breakfast at seven."
+      }
+    },
+    {
+      "slug": "incluso",
+      "es": "incluso",
+      "en": "even",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Hace frío, incluso en julio.",
+        "en": "It’s cold, even in July."
+      }
+    },
+    {
+      "slug": "sin-prisa",
+      "es": "sin prisa",
+      "en": "without rushing",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Caminamos sin prisa, disfrutando del paisaje.",
+        "en": "We walk without rushing, enjoying the landscape."
+      }
+    },
+    {
+      "slug": "a-tiempo",
+      "es": "a tiempo",
+      "en": "on time",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Corre, que no llegamos a tiempo!",
+        "en": "Run, or we won’t get there on time!"
+      }
+    },
+    {
+      "slug": "mas-o-menos",
+      "es": "más o menos",
+      "en": "more or less",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Faltan más o menos diez kilómetros.",
+        "en": "There are more or less ten kilometres left."
+      }
+    },
+    {
+      "slug": "poco-a-poco",
+      "es": "poco a poco",
+      "en": "little by little",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Poco a poco, hablo mejor español.",
+        "en": "Little by little, I speak better Spanish."
+      }
+    },
+    {
+      "slug": "en-punto",
+      "es": "en punto",
+      "en": "on the dot",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El autobús sale a las ocho en punto.",
+        "en": "The bus leaves at eight on the dot."
+      }
+    },
+    {
+      "slug": "tan",
+      "es": "tan",
+      "en": "so (with an adjective)",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "¡El albergue está tan lejos!",
+        "en": "The hostel is so far away!"
+      }
+    }
+  ]
+}

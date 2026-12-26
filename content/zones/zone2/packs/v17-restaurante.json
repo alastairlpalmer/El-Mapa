@@ -1,0 +1,165 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v17-restaurante",
+  "title": {
+    "es": "En el restaurante",
+    "en": "At the restaurant"
+  },
+  "place": "pamplona",
+  "speaker": "maite",
+  "after": "z2.q2-flechas",
+  "words": [
+    {
+      "slug": "el-restaurante",
+      "es": "el restaurante",
+      "en": "restaurant",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay un restaurante muy bueno en la plaza.",
+        "en": "There’s a very good restaurant in the square."
+      }
+    },
+    {
+      "slug": "el-menu",
+      "es": "el menú",
+      "en": "menu",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Nos trae el menú, por favor?",
+        "en": "Could you bring us the menu, please?"
+      }
+    },
+    {
+      "slug": "el-primer-plato",
+      "es": "el primer plato",
+      "en": "first course",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "De primer plato, quiero sopa.",
+        "en": "For the first course, I want soup."
+      }
+    },
+    {
+      "slug": "el-segundo-plato",
+      "es": "el segundo plato",
+      "en": "main course",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "De segundo plato, pescado con patatas.",
+        "en": "For the main course, fish with potatoes."
+      }
+    },
+    {
+      "slug": "el-postre",
+      "es": "el postre",
+      "en": "dessert",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Qué hay de postre hoy?",
+        "en": "What’s for dessert today?"
+      }
+    },
+    {
+      "slug": "la-bebida",
+      "es": "la bebida",
+      "en": "drink",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Y de bebida? ¿Agua o vino?",
+        "en": "And to drink? Water or wine?"
+      }
+    },
+    {
+      "slug": "me-trae",
+      "es": "¿me trae...?",
+      "en": "could you bring me...?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Me trae un poco más de pan?",
+        "en": "Could you bring me a bit more bread?"
+      },
+      "gap": "me trae"
+    },
+    {
+      "slug": "que-me-recomienda",
+      "es": "¿qué me recomienda?",
+      "en": "what do you recommend?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No sé qué pedir. ¿Qué me recomienda?",
+        "en": "I don’t know what to order. What do you recommend?"
+      },
+      "gap": "qué me recomienda"
+    },
+    {
+      "slug": "algo-de-beber",
+      "es": "¿algo de beber?",
+      "en": "anything to drink?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Buenas noches. ¿Algo de beber?",
+        "en": "Good evening. Anything to drink?"
+      },
+      "gap": "algo de beber"
+    },
+    {
+      "slug": "vegetariano",
+      "es": "vegetariano",
+      "en": "vegetarian",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "¿Tienen algún plato vegetariano?",
+        "en": "Do you have a vegetarian dish?"
+      }
+    },
+    {
+      "slug": "la-servilleta",
+      "es": "la servilleta",
+      "en": "napkin",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Perdone, ¿me trae una servilleta?",
+        "en": "Excuse me, could you bring me a napkin?"
+      }
+    },
+    {
+      "slug": "a-la-plancha",
+      "es": "a la plancha",
+      "en": "grilled",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Quiero el pescado a la plancha.",
+        "en": "I want the grilled fish."
+      }
+    },
+    {
+      "slug": "frito",
+      "es": "frito",
+      "en": "fried",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "No me gusta la comida frita.",
+        "en": "I don’t like fried food."
+      },
+      "gap": "frita"
+    },
+    {
+      "slug": "esta-buenisimo",
+      "es": "¡está buenísimo!",
+      "en": "it’s really good!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Prueba el pulpo, ¡está buenísimo!",
+        "en": "Try the octopus, it’s really good!"
+      },
+      "gap": "está buenísimo"
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v1-libros",
+  "title": {
+    "es": "Los libros",
+    "en": "Books"
+  },
+  "place": "biblioteca",
+  "speaker": "aurora",
+  "words": [
+    {
+      "slug": "la-libreria",
+      "es": "la librería",
+      "en": "bookshop",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "Not a library: that is “la biblioteca”.",
+      "example": {
+        "es": "Hay una librería pequeña al lado de mi casa.",
+        "en": "There is a small bookshop next to my house."
+      }
+    },
+    {
+      "slug": "el-ensayo",
+      "es": "el ensayo",
+      "en": "essay",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Estoy leyendo un ensayo sobre la historia de España.",
+        "en": "I am reading an essay on the history of Spain."
+      }
+    },
+    {
+      "slug": "la-biografia",
+      "es": "la biografía",
+      "en": "biography",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Su biografía cuenta una vida muy dura.",
+        "en": "Her biography tells of a very hard life."
+      }
+    },
+    {
+      "slug": "la-contraportada",
+      "es": "la contraportada",
+      "en": "back cover",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lee la contraportada antes de comprar el libro.",
+        "en": "Read the back cover before you buy the book."
+      }
+    },
+    {
+      "slug": "el-indice",
+      "es": "el índice",
+      "en": "table of contents",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mira el índice para buscar el capítulo cinco.",
+        "en": "Look at the table of contents to find chapter five."
+      }
+    },
+    {
+      "slug": "la-editorial",
+      "es": "la editorial",
+      "en": "publisher",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Una editorial de Barcelona ha publicado su novela.",
+        "en": "A publisher in Barcelona has published her novel."
+      }
+    },
+    {
+      "slug": "la-resena",
+      "es": "la reseña",
+      "en": "review (of a book or film)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Escribí una reseña de la novela en mi blog.",
+        "en": "I wrote a review of the novel on my blog."
+      }
+    },
+    {
+      "slug": "la-trama",
+      "es": "la trama",
+      "en": "plot (of a story)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La trama es complicada, pero engancha mucho.",
+        "en": "The plot is complicated, but it really hooks you."
+      }
+    },
+    {
+      "slug": "el-protagonista",
+      "es": "el protagonista",
+      "en": "main character",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la protagonista", "protagonista"],
+      "note": "A woman: “la protagonista”.",
+      "example": {
+        "es": "El protagonista es un detective de Madrid.",
+        "en": "The main character is a detective from Madrid."
+      }
+    },
+    {
+      "slug": "el-desenlace",
+      "es": "el desenlace",
+      "en": "ending (of a story)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No me cuentes el desenlace, que no lo he terminado.",
+        "en": "Don’t tell me the ending, I haven’t finished it."
+      }
+    },
+    {
+      "slug": "el-parrafo",
+      "es": "el párrafo",
+      "en": "paragraph",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lee el primer párrafo en voz alta.",
+        "en": "Read the first paragraph aloud."
+      }
+    },
+    {
+      "slug": "hojear",
+      "es": "hojear",
+      "en": "to leaf through",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Estuve hojeando el periódico en el bar.",
+        "en": "I was leafing through the newspaper in the bar."
+      },
+      "gap": "hojeando"
+    },
+    {
+      "slug": "engancharse",
+      "es": "engancharse",
+      "en": "to get hooked",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me enganché a la serie desde el primer capítulo.",
+        "en": "I got hooked on the series from the first episode."
+      },
+      "gap": "enganché"
+    },
+    {
+      "slug": "de-un-tiron",
+      "es": "de un tirón",
+      "en": "in one go",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me leí el libro de un tirón.",
+        "en": "I read the book in one go."
+      }
+    }
+  ]
+}

@@ -61,6 +61,7 @@ export function nextQuest(
       (q) =>
         q.kind !== 'culture' &&
         q.kind !== 'side' &&
+        q.kind !== 'pack' &&
         !isQuestComplete(q.id, questProgress) &&
         isQuestAvailable(q.id, zoneFile, questProgress),
     ) ?? null
@@ -146,9 +147,10 @@ export interface SideQuestView {
 export function sideQuests(
   zoneFile: ZoneFile,
   questProgress: readonly QuestProgress[],
+  kind: 'side' | 'pack' = 'side',
 ): SideQuestView[] {
   return zoneFile.quests
-    .filter((q) => q.kind === 'side' && q.status === 'ready')
+    .filter((q) => q.kind === kind && q.status === 'ready')
     .map((q) => {
       let status: SideQuestView['status'] = 'locked';
       if (isQuestComplete(q.id, questProgress)) status = 'done';

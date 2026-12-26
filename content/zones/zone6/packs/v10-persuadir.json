@@ -1,0 +1,147 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v10-persuadir",
+  "title": {
+    "es": "Convencer a alguien",
+    "en": "Persuading"
+  },
+  "place": "estudio",
+  "speaker": "sofia",
+  "after": "z6.q5-debate",
+  "words": [
+    {
+      "slug": "persuadir",
+      "es": "persuadir",
+      "en": "to persuade",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Es muy difícil persuadir a mi padre.",
+        "en": "It’s very hard to persuade my father."
+      }
+    },
+    {
+      "slug": "te-lo-aseguro",
+      "es": "te lo aseguro",
+      "en": "I assure you",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Esto funciona, te lo aseguro.",
+        "en": "This works, I assure you."
+      }
+    },
+    {
+      "slug": "no-me-negaras-que",
+      "es": "no me negarás que",
+      "en": "you can’t deny that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No me negarás que es una idea genial.",
+        "en": "You can’t deny that it’s a great idea."
+      }
+    },
+    {
+      "slug": "lo-mires-como-lo-mires",
+      "es": "lo mires como lo mires",
+      "en": "whichever way you look at it",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo mires como lo mires, es un error.",
+        "en": "Whichever way you look at it, it’s a mistake."
+      }
+    },
+    {
+      "slug": "esta-claro-que",
+      "es": "está claro que",
+      "en": "it’s clear that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Está claro que necesitamos ayuda.",
+        "en": "It’s clear that we need help."
+      }
+    },
+    {
+      "slug": "la-clave",
+      "es": "la clave",
+      "en": "key (to a problem)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La clave está en la comunicación.",
+        "en": "The key is communication."
+      }
+    },
+    {
+      "slug": "de-ninguna-manera",
+      "es": "de ninguna manera",
+      "en": "under no circumstances",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "De ninguna manera vamos a aceptar eso.",
+        "en": "Under no circumstances will we accept that."
+      }
+    },
+    {
+      "slug": "insinuar",
+      "es": "insinuar",
+      "en": "to hint",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Qué estás insinuando?",
+        "en": "What are you hinting at?"
+      },
+      "gap": "insinuando"
+    },
+    {
+      "slug": "matizar",
+      "es": "matizar",
+      "en": "to qualify (a statement)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me gustaría matizar lo que he dicho antes.",
+        "en": "I’d like to qualify what I said before."
+      }
+    },
+    {
+      "slug": "miralo-asi",
+      "es": "míralo así",
+      "en": "look at it this way",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Míralo así: ahorras dos horas al día.",
+        "en": "Look at it this way: you save two hours a day."
+      },
+      "gap": "Míralo así"
+    },
+    {
+      "slug": "piensalo-bien",
+      "es": "piénsalo bien",
+      "en": "think it over",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Piénsalo bien antes de decir que no.",
+        "en": "Think it over before you say no."
+      }
+    },
+    {
+      "slug": "no-te-arrepentiras",
+      "es": "no te arrepentirás",
+      "en": "you won’t regret it",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ven a la fiesta, no te arrepentirás.",
+        "en": "Come to the party, you won’t regret it."
+      }
+    },
+    {
+      "slug": "el-razonamiento",
+      "es": "el razonamiento",
+      "en": "reasoning",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tu razonamiento tiene un fallo.",
+        "en": "Your reasoning has a flaw."
+      }
+    }
+  ]
+}

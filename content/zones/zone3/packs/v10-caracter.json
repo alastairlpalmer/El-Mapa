@@ -1,0 +1,74 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v10-caracter",
+  "title": {
+    "es": "El carácter",
+    "en": "Personality"
+  },
+  "place": "toledo",
+  "speaker": "raquel",
+  "after": "z3.q3-gente",
+  "words": [
+    {
+      "slug": "vago",
+      "es": "vago",
+      "en": "lazy",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "No seas vago y ayúdame.",
+        "en": "Don’t be lazy, help me."
+      }
+    },
+    {
+      "slug": "maleducado",
+      "es": "maleducado",
+      "en": "rude",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "El camarero fue muy maleducado.",
+        "en": "The waiter was very rude."
+      }
+    },
+    {
+      "slug": "cabezota",
+      "es": "cabezota",
+      "en": "stubborn",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Mi hermano es muy cabezota.",
+        "en": "My brother is very stubborn."
+      }
+    },
+    {
+      "slug": "egoista",
+      "es": "egoísta",
+      "en": "selfish",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "No seas egoísta, compártelo.",
+        "en": "Don’t be selfish, share it."
+      }
+    },
+    {
+      "slug": "el-caracter",
+      "es": "el carácter",
+      "en": "personality",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tiene muy buen carácter.",
+        "en": "She has a really nice personality."
+      }
+    },
+    {
+      "slug": "sincero",
+      "es": "sincero",
+      "en": "honest (sincere)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Te voy a ser sincero.",
+        "en": "I’m going to be honest with you."
+      }
+    }
+  ]
+}

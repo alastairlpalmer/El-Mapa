@@ -1,0 +1,99 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v15-peticiones",
+  "title": {
+    "es": "Pedir con educación",
+    "en": "Asking politely"
+  },
+  "place": "tlatelolco",
+  "speaker": "yaotl",
+  "after": "z4.q4-deseo",
+  "words": [
+    {
+      "slug": "te-importaria",
+      "es": "¿te importaría...?",
+      "en": "would you mind...?",
+      "partOfSpeech": "chunk",
+      "gap": "Te importaría",
+      "example": {
+        "es": "¿Te importaría cerrar la ventana?",
+        "en": "Would you mind closing the window?"
+      }
+    },
+    {
+      "slug": "me-harias-un-favor",
+      "es": "¿me harías un favor?",
+      "en": "would you do me a favour?",
+      "partOfSpeech": "chunk",
+      "gap": "me harías un favor",
+      "example": {
+        "es": "Oye, ¿me harías un favor?",
+        "en": "Hey, would you do me a favour?"
+      }
+    },
+    {
+      "slug": "seria-posible",
+      "es": "¿sería posible...?",
+      "en": "would it be possible...?",
+      "partOfSpeech": "chunk",
+      "gap": "Sería posible",
+      "example": {
+        "es": "¿Sería posible cambiar la fecha?",
+        "en": "Would it be possible to change the date?"
+      }
+    },
+    {
+      "slug": "le-importa-si",
+      "es": "¿le importa si...?",
+      "en": "do you mind if...? (formal)",
+      "partOfSpeech": "chunk",
+      "gap": "Le importa si",
+      "example": {
+        "es": "¿Le importa si abro la ventana?",
+        "en": "Do you mind if I open the window?"
+      }
+    },
+    {
+      "slug": "perdone-que-le-moleste",
+      "es": "perdone que le moleste",
+      "en": "sorry to bother you",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Perdone que le moleste, ¿tiene hora?",
+        "en": "Sorry to bother you, have you got the time?"
+      }
+    },
+    {
+      "slug": "si-no-es-mucha-molestia",
+      "es": "si no es mucha molestia",
+      "en": "if it’s no trouble",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Si no es mucha molestia, ¿me ayuda con la maleta?",
+        "en": "If it’s no trouble, could you help me with the case?"
+      }
+    },
+    {
+      "slug": "me-cobras",
+      "es": "¿me cobras?",
+      "en": "can I pay? (to a waiter)",
+      "partOfSpeech": "chunk",
+      "gap": "Me cobras",
+      "example": {
+        "es": "¿Me cobras, por favor?",
+        "en": "Can I pay, please?"
+      }
+    },
+    {
+      "slug": "nos-pones",
+      "es": "¿nos pones...?",
+      "en": "could we have...? (at a bar)",
+      "partOfSpeech": "chunk",
+      "gap": "Nos pones",
+      "example": {
+        "es": "¿Nos pones dos cafés con leche?",
+        "en": "Could we have two white coffees?"
+      }
+    }
+  ]
+}

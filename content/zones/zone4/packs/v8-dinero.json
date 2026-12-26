@@ -1,0 +1,123 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v8-dinero",
+  "title": {
+    "es": "El dinero y los precios",
+    "en": "Money and prices"
+  },
+  "place": "tlatelolco",
+  "speaker": "yaotl",
+  "after": "z4.q3-opinion",
+  "words": [
+    {
+      "slug": "los-ahorros",
+      "es": "los ahorros",
+      "en": "savings",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Gasté todos mis ahorros en el viaje.",
+        "en": "I spent all my savings on the trip."
+      }
+    },
+    {
+      "slug": "pedir-prestado",
+      "es": "pedir prestado",
+      "en": "to borrow",
+      "partOfSpeech": "chunk",
+      "gap": "pedí prestado",
+      "example": {
+        "es": "Le pedí prestado dinero a mi hermano.",
+        "en": "I borrowed money from my brother."
+      }
+    },
+    {
+      "slug": "valer",
+      "es": "valer",
+      "en": "to cost (be worth)",
+      "partOfSpeech": "verb",
+      "gap": "vale",
+      "example": {
+        "es": "¿Cuánto vale esta chaqueta?",
+        "en": "How much is this jacket?"
+      }
+    },
+    {
+      "slug": "ser-un-robo",
+      "es": "ser un robo",
+      "en": "to be a rip-off",
+      "partOfSpeech": "chunk",
+      "gap": "Es un robo",
+      "example": {
+        "es": "¿Seis euros un café? ¡Es un robo!",
+        "en": "Six euros for a coffee? It’s a rip-off!"
+      }
+    },
+    {
+      "slug": "tirado-de-precio",
+      "es": "tirado de precio",
+      "en": "dirt cheap",
+      "partOfSpeech": "chunk",
+      "gap": "tirados de precio",
+      "example": {
+        "es": "Estos zapatos están tirados de precio.",
+        "en": "These shoes are dirt cheap."
+      }
+    },
+    {
+      "slug": "la-subida",
+      "es": "la subida",
+      "en": "rise (in price)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La subida de los precios es increíble.",
+        "en": "The rise in prices is incredible."
+      }
+    },
+    {
+      "slug": "llegar-a-fin-de-mes",
+      "es": "llegar a fin de mes",
+      "en": "to make ends meet",
+      "partOfSpeech": "chunk",
+      "gap": "llego a fin de mes",
+      "example": {
+        "es": "Con este sueldo no llego a fin de mes.",
+        "en": "On this salary I can’t make ends meet."
+      }
+    },
+    {
+      "slug": "la-paga",
+      "es": "la paga",
+      "en": "pocket money",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi hijo recibe una paga cada semana.",
+        "en": "My son gets pocket money every week."
+      }
+    },
+    {
+      "slug": "pagar-a-medias",
+      "es": "pagar a medias",
+      "en": "to split the bill",
+      "partOfSpeech": "chunk",
+      "gap": "Pagamos a medias",
+      "example": {
+        "es": "¿Pagamos a medias?",
+        "en": "Shall we split the bill?"
+      }
+    },
+    {
+      "slug": "la-ganga",
+      "es": "la ganga",
+      "en": "bargain",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¡Este piso es una ganga!",
+        "en": "This flat is a bargain!"
+      }
+    }
+  ]
+}

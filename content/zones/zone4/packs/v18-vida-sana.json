@@ -1,0 +1,89 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v18-vida-sana",
+  "title": {
+    "es": "Una vida sana",
+    "en": "A healthy life"
+  },
+  "place": "andes",
+  "speaker": "kusi",
+  "after": "z4.q5-andes",
+  "words": [
+    {
+      "slug": "ponerse-a-dieta",
+      "es": "ponerse a dieta",
+      "en": "to go on a diet",
+      "partOfSpeech": "chunk",
+      "gap": "puesto a dieta",
+      "example": {
+        "es": "Me he puesto a dieta.",
+        "en": "I’ve gone on a diet."
+      }
+    },
+    {
+      "slug": "dejar-de",
+      "es": "dejar de",
+      "en": "to stop (doing)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tienes que dejar de trabajar tanto.",
+        "en": "You have to stop working so much."
+      }
+    },
+    {
+      "slug": "cansarse",
+      "es": "cansarse",
+      "en": "to get tired",
+      "partOfSpeech": "verb",
+      "gap": "canso",
+      "example": {
+        "es": "Me canso mucho cuando subo escaleras.",
+        "en": "I get very tired when I climb stairs."
+      }
+    },
+    {
+      "slug": "estirar",
+      "es": "estirar",
+      "en": "to stretch",
+      "partOfSpeech": "verb",
+      "gap": "Estira",
+      "example": {
+        "es": "Estira bien antes de correr.",
+        "en": "Stretch well before running."
+      }
+    },
+    {
+      "slug": "la-rutina",
+      "es": "la rutina",
+      "en": "routine",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi rutina empieza a las siete.",
+        "en": "My routine starts at seven."
+      }
+    },
+    {
+      "slug": "el-peso",
+      "es": "el peso",
+      "en": "weight",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "He perdido peso este mes.",
+        "en": "I’ve lost weight this month."
+      }
+    },
+    {
+      "slug": "la-grasa",
+      "es": "la grasa",
+      "en": "fat (in food)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esta comida tiene mucha grasa.",
+        "en": "This food has a lot of fat."
+      }
+    }
+  ]
+}

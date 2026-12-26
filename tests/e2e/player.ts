@@ -1,6 +1,6 @@
-import { readdirSync, readFileSync } from 'node:fs';
 import { test } from '@playwright/test';
 import { expect, type Page } from '@playwright/test';
+import { loadContent } from '../../src/content/load';
 
 /**
  * Plays quests like a player, one action at a time. The answers come from the
@@ -26,18 +26,15 @@ interface Step {
   prompt?: { es: string };
 }
 
-const zonesRoot = new URL('../../content/zones/', import.meta.url);
-const read = <T>(file: string): T =>
-  JSON.parse(readFileSync(new URL(file, zonesRoot), 'utf8')) as T;
+// The real loader: word packs become quests only when the content is loaded.
+const content = loadContent();
 const steps = new Map<string, Step>();
 const words: { id: string; es: string; en: string; image?: string; core?: boolean }[] = [];
-for (const zone of readdirSync(zonesRoot)) {
-  for (const file of readdirSync(new URL(`${zone}/quests/`, zonesRoot))) {
-    for (const step of read<{ steps: Step[] }>(`${zone}/quests/${file}`).steps) {
-      steps.set(step.id, step);
-    }
+for (const zone of content.bundle.zones) {
+  for (const quest of zone.quests) {
+    for (const step of quest.data.steps as unknown as Step[]) steps.set(step.id, step);
   }
-  words.push(...read<{ words: typeof words }>(`${zone}/words.json`).words);
+  words.push(...(zone.words?.data.words ?? []));
 }
 
 /** Word ids of one zone's core words (for test saves). */

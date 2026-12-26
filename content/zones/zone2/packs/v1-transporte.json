@@ -1,0 +1,167 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v1-transporte",
+  "title": {
+    "es": "Cómo viajar",
+    "en": "Getting around"
+  },
+  "place": "roncesvalles",
+  "speaker": "iker",
+  "words": [
+    {
+      "slug": "el-tren",
+      "es": "el tren",
+      "en": "train",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El tren a Pamplona sale a las diez.",
+        "en": "The train to Pamplona leaves at ten."
+      }
+    },
+    {
+      "slug": "el-autobus",
+      "es": "el autobús",
+      "en": "bus",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El autobús llega tarde otra vez.",
+        "en": "The bus is late again."
+      }
+    },
+    {
+      "slug": "el-coche",
+      "es": "el coche",
+      "en": "car",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mis padres vienen a Santiago en coche.",
+        "en": "My parents are coming to Santiago by car."
+      }
+    },
+    {
+      "slug": "el-avion",
+      "es": "el avión",
+      "en": "plane",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Llegué a Bilbao en avión.",
+        "en": "I arrived in Bilbao by plane."
+      }
+    },
+    {
+      "slug": "la-bicicleta",
+      "es": "la bicicleta",
+      "en": "bicycle",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "alternatives": ["la bici", "bici"],
+      "example": {
+        "es": "Muchos peregrinos hacen el Camino en bicicleta.",
+        "en": "Many pilgrims do the Camino by bike."
+      }
+    },
+    {
+      "slug": "la-estacion",
+      "es": "la estación",
+      "en": "station",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Dónde está la estación de tren?",
+        "en": "Where is the train station?"
+      }
+    },
+    {
+      "slug": "a-pie",
+      "es": "a pie",
+      "en": "on foot",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Voy a Santiago a pie.",
+        "en": "I’m going to Santiago on foot."
+      }
+    },
+    {
+      "slug": "coger",
+      "es": "coger",
+      "en": "to catch, to take (a bus, a train)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mañana cogemos el tren a las ocho.",
+        "en": "Tomorrow we take the train at eight."
+      },
+      "gap": "cogemos"
+    },
+    {
+      "slug": "el-taxi",
+      "es": "el taxi",
+      "en": "taxi",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Estoy muy cansado, ¿cogemos un taxi?",
+        "en": "I’m very tired, shall we get a taxi?"
+      }
+    },
+    {
+      "slug": "la-moto",
+      "es": "la moto",
+      "en": "motorbike",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi hermano viaja en moto por España.",
+        "en": "My brother travels round Spain by motorbike."
+      }
+    },
+    {
+      "slug": "la-carretera",
+      "es": "la carretera",
+      "en": "road",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No camines por la carretera, es peligroso.",
+        "en": "Don’t walk on the road, it’s dangerous."
+      }
+    },
+    {
+      "slug": "conducir",
+      "es": "conducir",
+      "en": "to drive",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi padre conduce muy despacio.",
+        "en": "My dad drives very slowly."
+      },
+      "gap": "conduce"
+    },
+    {
+      "slug": "el-conductor",
+      "es": "el conductor",
+      "en": "driver",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El conductor del autobús es muy amable.",
+        "en": "The bus driver is very kind."
+      }
+    },
+    {
+      "slug": "el-pasajero",
+      "es": "el pasajero",
+      "en": "passenger",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En el autobús hay pocos pasajeros.",
+        "en": "There are few passengers on the bus."
+      },
+      "gap": "pasajeros"
+    }
+  ]
+}

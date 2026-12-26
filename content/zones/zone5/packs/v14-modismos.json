@@ -1,0 +1,155 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v14-modismos",
+  "title": {
+    "es": "Frases de la calle",
+    "en": "Everyday idioms"
+  },
+  "place": "mancha",
+  "speaker": "sancho",
+  "after": "z5.q4-golondrinas",
+  "words": [
+    {
+      "slug": "ser-pan-comido",
+      "es": "ser pan comido",
+      "en": "to be a piece of cake",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tranquilo, el examen es pan comido.",
+        "en": "Relax, the exam is a piece of cake."
+      },
+      "gap": "es pan comido"
+    },
+    {
+      "slug": "costar-un-ojo-de-la-cara",
+      "es": "costar un ojo de la cara",
+      "en": "to cost an arm and a leg",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ese piso cuesta un ojo de la cara.",
+        "en": "That flat costs an arm and a leg."
+      },
+      "gap": "cuesta un ojo de la cara"
+    },
+    {
+      "slug": "estar-de-mala-uva",
+      "es": "estar de mala uva",
+      "en": "to be in a foul mood",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Hoy el jefe está de mala uva.",
+        "en": "The boss is in a foul mood today."
+      },
+      "gap": "está de mala uva"
+    },
+    {
+      "slug": "estar-como-una-cabra",
+      "es": "estar como una cabra",
+      "en": "to be nuts",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial, friendly.",
+      "example": {
+        "es": "Mi vecino está como una cabra.",
+        "en": "My neighbour is nuts."
+      },
+      "gap": "está como una cabra"
+    },
+    {
+      "slug": "dar-la-lata",
+      "es": "dar la lata",
+      "en": "to pester",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Los niños no paran de dar la lata.",
+        "en": "The kids won’t stop pestering."
+      }
+    },
+    {
+      "slug": "no-tener-ni-pies-ni-cabeza",
+      "es": "no tener ni pies ni cabeza",
+      "en": "to make no sense at all",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Esa película no tiene ni pies ni cabeza.",
+        "en": "That film makes no sense at all."
+      },
+      "gap": "no tiene ni pies ni cabeza"
+    },
+    {
+      "slug": "quedarse-de-piedra",
+      "es": "quedarse de piedra",
+      "en": "to be stunned",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me quedé de piedra cuando lo vi.",
+        "en": "I was stunned when I saw him."
+      },
+      "gap": "quedé de piedra"
+    },
+    {
+      "slug": "hablar-por-los-codos",
+      "es": "hablar por los codos",
+      "en": "to talk nonstop",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi hermana habla por los codos.",
+        "en": "My sister never stops talking."
+      },
+      "gap": "habla por los codos"
+    },
+    {
+      "slug": "llover-a-cantaros",
+      "es": "llover a cántaros",
+      "en": "to pour with rain",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llévate el paraguas, que llueve a cántaros.",
+        "en": "Take the umbrella, it’s pouring."
+      },
+      "gap": "llueve a cántaros"
+    },
+    {
+      "slug": "ser-una-y-carne",
+      "es": "ser uña y carne",
+      "en": "to be inseparable",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Esas dos amigas son uña y carne.",
+        "en": "Those two friends are inseparable."
+      },
+      "gap": "son uña y carne"
+    },
+    {
+      "slug": "consultarlo-con-la-almohada",
+      "es": "consultarlo con la almohada",
+      "en": "to sleep on it",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No sé, lo consultaré con la almohada.",
+        "en": "I don’t know, I’ll sleep on it."
+      },
+      "gap": "consultaré con la almohada"
+    },
+    {
+      "slug": "a-la-vuelta-de-la-esquina",
+      "es": "a la vuelta de la esquina",
+      "en": "just around the corner",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El verano está a la vuelta de la esquina.",
+        "en": "Summer is just around the corner."
+      }
+    },
+    {
+      "slug": "mas-vale-tarde-que-nunca",
+      "es": "más vale tarde que nunca",
+      "en": "better late than never",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Has llegado tarde, pero más vale tarde que nunca.",
+        "en": "You’re late, but better late than never."
+      }
+    }
+  ]
+}

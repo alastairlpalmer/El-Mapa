@@ -1,0 +1,163 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v28-reacciones",
+  "title": {
+    "es": "Reaccionar",
+    "en": "Reacting"
+  },
+  "place": "pamplona",
+  "speaker": "iker",
+  "after": "z2.q2-flechas",
+  "words": [
+    {
+      "slug": "que-pena",
+      "es": "¡qué pena!",
+      "en": "what a shame!",
+      "partOfSpeech": "chunk",
+      "gap": "Qué pena",
+      "example": {
+        "es": "¿No puedes venir? ¡Qué pena!",
+        "en": "You can’t come? What a shame!"
+      }
+    },
+    {
+      "slug": "me-alegro",
+      "es": "me alegro",
+      "en": "I’m glad",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Ya estás bien? Me alegro mucho.",
+        "en": "You’re better now? I’m so glad."
+      }
+    },
+    {
+      "slug": "que-suerte",
+      "es": "¡qué suerte!",
+      "en": "how lucky!",
+      "partOfSpeech": "chunk",
+      "gap": "Qué suerte",
+      "example": {
+        "es": "¿Te vas a Italia? ¡Qué suerte!",
+        "en": "You’re going to Italy? How lucky!"
+      }
+    },
+    {
+      "slug": "vaya",
+      "es": "¡vaya!",
+      "en": "oh no! (vaya)",
+      "partOfSpeech": "chunk",
+      "gap": "Vaya",
+      "example": {
+        "es": "¡Vaya! Me he dejado el móvil en casa.",
+        "en": "Oh no! I’ve left my phone at home."
+      }
+    },
+    {
+      "slug": "lo-siento-mucho",
+      "es": "lo siento mucho",
+      "en": "I’m so sorry",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo siento mucho, no puedo ir.",
+        "en": "I’m so sorry, I can’t go."
+      }
+    },
+    {
+      "slug": "enhorabuena",
+      "es": "¡enhorabuena!",
+      "en": "congratulations!",
+      "partOfSpeech": "chunk",
+      "gap": "Enhorabuena",
+      "example": {
+        "es": "¿Has aprobado? ¡Enhorabuena!",
+        "en": "You passed? Congratulations!"
+      }
+    },
+    {
+      "slug": "no-me-digas",
+      "es": "¡no me digas!",
+      "en": "you don’t say!",
+      "partOfSpeech": "chunk",
+      "gap": "No me digas",
+      "example": {
+        "es": "¿Se casa tu hermano? ¡No me digas!",
+        "en": "Your brother’s getting married? You don’t say!"
+      }
+    },
+    {
+      "slug": "que-raro",
+      "es": "¡qué raro!",
+      "en": "how strange!",
+      "partOfSpeech": "chunk",
+      "gap": "Qué raro",
+      "example": {
+        "es": "¿No ha llamado? ¡Qué raro!",
+        "en": "He hasn’t called? How strange!"
+      }
+    },
+    {
+      "slug": "no-pasa-nada",
+      "es": "no pasa nada",
+      "en": "it’s no problem",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No pasa nada, otro día será.",
+        "en": "No problem, another time."
+      }
+    },
+    {
+      "slug": "ni-idea",
+      "es": "ni idea",
+      "en": "no idea",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Dónde está? Ni idea.",
+        "en": "Where is it? No idea."
+      }
+    },
+    {
+      "slug": "madre-mia",
+      "es": "¡madre mía!",
+      "en": "oh my goodness!",
+      "partOfSpeech": "chunk",
+      "gap": "Madre mía",
+      "example": {
+        "es": "¡Madre mía, qué calor!",
+        "en": "Oh my goodness, it’s so hot!"
+      }
+    },
+    {
+      "slug": "cuanto-tiempo",
+      "es": "¡cuánto tiempo!",
+      "en": "long time no see!",
+      "partOfSpeech": "chunk",
+      "gap": "Cuánto tiempo",
+      "example": {
+        "es": "¡Hola, Ana! ¡Cuánto tiempo!",
+        "en": "Hi, Ana! Long time no see!"
+      }
+    },
+    {
+      "slug": "que-te-parece",
+      "es": "¿qué te parece?",
+      "en": "what do you think?",
+      "partOfSpeech": "chunk",
+      "gap": "Qué te parece",
+      "example": {
+        "es": "¿Qué te parece el plan?",
+        "en": "What do you think of the plan?"
+      }
+    },
+    {
+      "slug": "te-apetece",
+      "es": "¿te apetece...?",
+      "en": "do you fancy...?",
+      "partOfSpeech": "chunk",
+      "gap": "Te apetece",
+      "example": {
+        "es": "¿Te apetece un café?",
+        "en": "Do you fancy a coffee?"
+      }
+    }
+  ]
+}

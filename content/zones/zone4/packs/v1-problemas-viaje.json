@@ -1,0 +1,88 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v1-problemas-viaje",
+  "title": {
+    "es": "Problemas de viaje",
+    "en": "Travel problems"
+  },
+  "place": "calzada",
+  "speaker": "sayri",
+  "words": [
+    {
+      "slug": "el-retraso",
+      "es": "el retraso",
+      "en": "delay",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El vuelo lleva dos horas de retraso.",
+        "en": "The flight is two hours late."
+      }
+    },
+    {
+      "slug": "cancelar",
+      "es": "cancelar",
+      "en": "to cancel",
+      "partOfSpeech": "verb",
+      "gap": "cancelado",
+      "example": {
+        "es": "Han cancelado el tren por la nieve.",
+        "en": "They’ve cancelled the train because of the snow."
+      }
+    },
+    {
+      "slug": "la-reserva",
+      "es": "la reserva",
+      "en": "booking",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo una reserva a nombre de García.",
+        "en": "I have a booking under the name García."
+      }
+    },
+    {
+      "slug": "el-anden",
+      "es": "el andén",
+      "en": "platform",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El tren sale del andén cuatro.",
+        "en": "The train leaves from platform four."
+      }
+    },
+    {
+      "slug": "la-tarjeta-de-embarque",
+      "es": "la tarjeta de embarque",
+      "en": "boarding pass",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Enséñeme la tarjeta de embarque, por favor.",
+        "en": "Show me your boarding pass, please."
+      }
+    },
+    {
+      "slug": "hacer-transbordo",
+      "es": "hacer transbordo",
+      "en": "to change (trains)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hay que hacer transbordo en Atocha.",
+        "en": "You have to change at Atocha."
+      }
+    },
+    {
+      "slug": "el-control-de-seguridad",
+      "es": "el control de seguridad",
+      "en": "security check",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pasamos el control de seguridad muy rápido.",
+        "en": "We got through security very quickly."
+      }
+    }
+  ]
+}

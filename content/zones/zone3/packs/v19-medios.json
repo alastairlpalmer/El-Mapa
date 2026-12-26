@@ -1,0 +1,80 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v19-medios",
+  "title": {
+    "es": "Prensa, cine y tele",
+    "en": "Media"
+  },
+  "place": "escuela",
+  "speaker": "yusuf",
+  "after": "z3.q5-futuro",
+  "words": [
+    {
+      "slug": "el-anuncio",
+      "es": "el anuncio",
+      "en": "advert",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "gap": "anuncios",
+      "example": {
+        "es": "Hay demasiados anuncios en la tele.",
+        "en": "There are too many adverts on TV."
+      }
+    },
+    {
+      "slug": "el-presentador",
+      "es": "el presentador",
+      "en": "TV presenter",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El presentador habla muy rápido.",
+        "en": "The presenter talks very fast."
+      }
+    },
+    {
+      "slug": "el-actor",
+      "es": "el actor",
+      "en": "actor",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ese actor sale en muchas series.",
+        "en": "That actor is in lots of series."
+      }
+    },
+    {
+      "slug": "la-publicidad",
+      "es": "la publicidad",
+      "en": "advertising",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi hermana trabaja en publicidad.",
+        "en": "My sister works in advertising."
+      }
+    },
+    {
+      "slug": "la-prensa",
+      "es": "la prensa",
+      "en": "the press",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La prensa habla mucho del tema.",
+        "en": "The press is talking a lot about it."
+      }
+    },
+    {
+      "slug": "salir-en-la-tele",
+      "es": "salir en la tele",
+      "en": "to be on TV",
+      "partOfSpeech": "chunk",
+      "gap": "salió en la tele",
+      "example": {
+        "es": "Mi primo salió en la tele.",
+        "en": "My cousin was on TV."
+      }
+    }
+  ]
+}

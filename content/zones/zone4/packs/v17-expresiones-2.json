@@ -1,0 +1,165 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v17-expresiones-2",
+  "title": {
+    "es": "Más expresiones",
+    "en": "More expressions"
+  },
+  "place": "andes",
+  "speaker": "sayri",
+  "after": "z4.q5-andes",
+  "words": [
+    {
+      "slug": "ponerse-las-pilas",
+      "es": "ponerse las pilas",
+      "en": "to get your act together",
+      "partOfSpeech": "chunk",
+      "gap": "ponerme las pilas",
+      "example": {
+        "es": "Tengo que ponerme las pilas con el español.",
+        "en": "I have to get my act together with Spanish."
+      }
+    },
+    {
+      "slug": "estar-hecho-polvo",
+      "es": "estar hecho polvo",
+      "en": "to be shattered (tired)",
+      "partOfSpeech": "chunk",
+      "gap": "Estoy hecho polvo",
+      "example": {
+        "es": "Estoy hecho polvo después del viaje.",
+        "en": "I’m shattered after the trip."
+      }
+    },
+    {
+      "slug": "costar-trabajo",
+      "es": "costar trabajo",
+      "en": "to find it hard",
+      "partOfSpeech": "chunk",
+      "gap": "cuesta trabajo",
+      "example": {
+        "es": "Me cuesta trabajo levantarme temprano.",
+        "en": "I find it hard to get up early."
+      }
+    },
+    {
+      "slug": "hacerse-tarde",
+      "es": "hacerse tarde",
+      "en": "to get late",
+      "partOfSpeech": "chunk",
+      "gap": "haciendo tarde",
+      "example": {
+        "es": "Se está haciendo tarde, me voy.",
+        "en": "It’s getting late, I’m off."
+      }
+    },
+    {
+      "slug": "dar-la-razon",
+      "es": "dar la razón",
+      "en": "to admit someone is right",
+      "partOfSpeech": "chunk",
+      "gap": "dio la razón",
+      "example": {
+        "es": "Al final me dio la razón.",
+        "en": "In the end she admitted I was right."
+      }
+    },
+    {
+      "slug": "cambiar-de-opinion",
+      "es": "cambiar de opinión",
+      "en": "to change your mind",
+      "partOfSpeech": "chunk",
+      "gap": "cambiado de opinión",
+      "example": {
+        "es": "He cambiado de opinión.",
+        "en": "I’ve changed my mind."
+      }
+    },
+    {
+      "slug": "quedarse-en-blanco",
+      "es": "quedarse en blanco",
+      "en": "to go blank",
+      "partOfSpeech": "chunk",
+      "gap": "quedé en blanco",
+      "example": {
+        "es": "En el examen me quedé en blanco.",
+        "en": "In the exam my mind went blank."
+      }
+    },
+    {
+      "slug": "tomar-una-decision",
+      "es": "tomar una decisión",
+      "en": "to make a decision",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tienes que tomar una decisión ya.",
+        "en": "You have to make a decision now."
+      }
+    },
+    {
+      "slug": "poner-pegas",
+      "es": "poner pegas",
+      "en": "to find fault",
+      "partOfSpeech": "chunk",
+      "gap": "pone pegas",
+      "example": {
+        "es": "Siempre pone pegas a todo.",
+        "en": "He always finds fault with everything."
+      }
+    },
+    {
+      "slug": "echar-una-siesta",
+      "es": "echar una siesta",
+      "en": "to have a nap",
+      "partOfSpeech": "chunk",
+      "gap": "echo una siesta",
+      "example": {
+        "es": "Después de comer echo una siesta.",
+        "en": "After lunch I have a nap."
+      }
+    },
+    {
+      "slug": "salir-bien",
+      "es": "salir bien",
+      "en": "to turn out well",
+      "partOfSpeech": "chunk",
+      "gap": "salió bien",
+      "example": {
+        "es": "Al final todo salió bien.",
+        "en": "In the end everything turned out well."
+      }
+    },
+    {
+      "slug": "tener-mala-suerte",
+      "es": "tener mala suerte",
+      "en": "to be unlucky",
+      "partOfSpeech": "chunk",
+      "gap": "Tuvimos mala suerte",
+      "example": {
+        "es": "Tuvimos mala suerte con el tiempo.",
+        "en": "We were unlucky with the weather."
+      }
+    },
+    {
+      "slug": "de-vez-en-cuando",
+      "es": "de vez en cuando",
+      "en": "from time to time",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Voy al cine de vez en cuando.",
+        "en": "I go to the cinema from time to time."
+      }
+    },
+    {
+      "slug": "estar-de-broma",
+      "es": "estar de broma",
+      "en": "to be joking",
+      "partOfSpeech": "chunk",
+      "gap": "Estás de broma",
+      "example": {
+        "es": "¿Estás de broma?",
+        "en": "Are you joking?"
+      }
+    }
+  ]
+}

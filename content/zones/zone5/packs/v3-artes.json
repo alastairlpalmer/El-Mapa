@@ -1,0 +1,168 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v3-artes",
+  "title": {
+    "es": "El teatro y las artes",
+    "en": "Theatre and the arts"
+  },
+  "place": "galeria",
+  "speaker": "ines",
+  "after": "z5.q1-biblioteca",
+  "words": [
+    {
+      "slug": "la-exposicion",
+      "es": "la exposición",
+      "en": "exhibition",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay una exposición de Sorolla en el museo.",
+        "en": "There is a Sorolla exhibition at the museum."
+      }
+    },
+    {
+      "slug": "la-obra-de-teatro",
+      "es": "la obra de teatro",
+      "en": "play (in a theatre)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Anoche vimos una obra de teatro muy divertida.",
+        "en": "Last night we saw a very funny play."
+      }
+    },
+    {
+      "slug": "el-escenario",
+      "es": "el escenario",
+      "en": "stage",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La actriz salió al escenario y todos callaron.",
+        "en": "The actress came on stage and everyone went quiet."
+      }
+    },
+    {
+      "slug": "el-ensayo-general",
+      "es": "el ensayo general",
+      "en": "dress rehearsal",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mañana es el ensayo general de la obra.",
+        "en": "Tomorrow is the play’s dress rehearsal."
+      }
+    },
+    {
+      "slug": "la-butaca",
+      "es": "la butaca",
+      "en": "seat (in a theatre)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tenemos dos butacas en la fila diez.",
+        "en": "We have two seats in row ten."
+      },
+      "gap": "butacas"
+    },
+    {
+      "slug": "la-escultura",
+      "es": "la escultura",
+      "en": "sculpture",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esta escultura es de mármol.",
+        "en": "This sculpture is made of marble."
+      }
+    },
+    {
+      "slug": "la-obra-maestra",
+      "es": "la obra maestra",
+      "en": "masterpiece",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Para mí, Las Meninas es una obra maestra.",
+        "en": "For me, Las Meninas is a masterpiece."
+      }
+    },
+    {
+      "slug": "el-lienzo",
+      "es": "el lienzo",
+      "en": "canvas",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El pintor dejó el lienzo sin terminar.",
+        "en": "The painter left the canvas unfinished."
+      }
+    },
+    {
+      "slug": "el-boceto",
+      "es": "el boceto",
+      "en": "sketch",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Primero hace un boceto a lápiz.",
+        "en": "First she makes a pencil sketch."
+      }
+    },
+    {
+      "slug": "la-taquilla",
+      "es": "la taquilla",
+      "en": "box office",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Las entradas se compran en la taquilla.",
+        "en": "Tickets are bought at the box office."
+      }
+    },
+    {
+      "slug": "aplaudir",
+      "es": "aplaudir",
+      "en": "to clap",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El público no paraba de aplaudir.",
+        "en": "The audience wouldn’t stop clapping."
+      }
+    },
+    {
+      "slug": "el-telon",
+      "es": "el telón",
+      "en": "curtain (in a theatre)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Se abre el telón y empieza la función.",
+        "en": "The curtain rises and the show begins."
+      }
+    },
+    {
+      "slug": "la-critica",
+      "es": "la crítica",
+      "en": "the critics",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "Also: a review, criticism.",
+      "example": {
+        "es": "La crítica habla muy bien de la obra.",
+        "en": "The critics speak very well of the play."
+      }
+    },
+    {
+      "slug": "merecer-la-pena",
+      "es": "merecer la pena",
+      "en": "to be worth it",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "La exposición merece la pena, de verdad.",
+        "en": "The exhibition is really worth it."
+      },
+      "gap": "merece la pena"
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v20-verbos",
+  "title": {
+    "es": "Verbos muy útiles",
+    "en": "Very useful verbs"
+  },
+  "place": "molino",
+  "speaker": "yusuf",
+  "after": "z3.q6-noche",
+  "words": [
+    {
+      "slug": "conseguir",
+      "es": "conseguir",
+      "en": "to manage (to get)",
+      "partOfSpeech": "verb",
+      "gap": "conseguí",
+      "example": {
+        "es": "Al final conseguí las entradas.",
+        "en": "In the end I managed to get the tickets."
+      }
+    },
+    {
+      "slug": "soler",
+      "es": "soler",
+      "en": "to usually (do)",
+      "partOfSpeech": "verb",
+      "gap": "Suelo",
+      "example": {
+        "es": "Suelo cenar a las diez.",
+        "en": "I usually have dinner at ten."
+      }
+    },
+    {
+      "slug": "faltar",
+      "es": "faltar",
+      "en": "to be missing",
+      "partOfSpeech": "verb",
+      "gap": "Falta",
+      "example": {
+        "es": "Falta un tenedor en la mesa.",
+        "en": "There’s a fork missing on the table."
+      }
+    },
+    {
+      "slug": "cuidar",
+      "es": "cuidar",
+      "en": "to look after",
+      "partOfSpeech": "verb",
+      "gap": "cuida",
+      "example": {
+        "es": "Mi madre cuida a mis hijos por la tarde.",
+        "en": "My mother looks after my children in the afternoon."
+      }
+    },
+    {
+      "slug": "contar-con",
+      "es": "contar con",
+      "en": "to count on",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Puedes contar con nosotros.",
+        "en": "You can count on us."
+      }
+    },
+    {
+      "slug": "echar",
+      "es": "echar",
+      "en": "to pour in (echar)",
+      "partOfSpeech": "verb",
+      "gap": "Echa",
+      "example": {
+        "es": "Echa más agua a la sopa.",
+        "en": "Put more water in the soup."
+      }
+    },
+    {
+      "slug": "quitarse",
+      "es": "quitarse",
+      "en": "to take off (clothes)",
+      "partOfSpeech": "verb",
+      "gap": "Quítate",
+      "example": {
+        "es": "Quítate los zapatos en casa.",
+        "en": "Take your shoes off at home."
+      }
+    },
+    {
+      "slug": "prestar",
+      "es": "prestar",
+      "en": "to lend",
+      "partOfSpeech": "verb",
+      "gap": "prestas",
+      "example": {
+        "es": "¿Me prestas tu bici?",
+        "en": "Will you lend me your bike?"
+      }
+    },
+    {
+      "slug": "mudarse",
+      "es": "mudarse",
+      "en": "to move house",
+      "partOfSpeech": "verb",
+      "gap": "mudamos",
+      "example": {
+        "es": "Nos mudamos a Madrid en verano.",
+        "en": "We’re moving to Madrid in the summer."
+      }
+    },
+    {
+      "slug": "maquillarse",
+      "es": "maquillarse",
+      "en": "to put on make-up",
+      "partOfSpeech": "verb",
+      "gap": "maquillo",
+      "example": {
+        "es": "Me maquillo un poco para la boda.",
+        "en": "I put on a little make-up for the wedding."
+      }
+    },
+    {
+      "slug": "secarse",
+      "es": "secarse",
+      "en": "to dry yourself",
+      "partOfSpeech": "verb",
+      "gap": "Sécate",
+      "example": {
+        "es": "Sécate el pelo, que hace frío.",
+        "en": "Dry your hair, it’s cold."
+      }
+    },
+    {
+      "slug": "caerse",
+      "es": "caerse",
+      "en": "to fall over",
+      "partOfSpeech": "verb",
+      "gap": "caí",
+      "example": {
+        "es": "Ayer me caí en la calle.",
+        "en": "Yesterday I fell over in the street."
+      }
+    }
+  ]
+}

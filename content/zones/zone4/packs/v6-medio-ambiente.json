@@ -1,0 +1,164 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v6-medio-ambiente",
+  "title": {
+    "es": "Cuidar el planeta",
+    "en": "Looking after the planet"
+  },
+  "place": "andes",
+  "speaker": "kusi",
+  "after": "z4.q2-tlatelolco",
+  "words": [
+    {
+      "slug": "la-contaminacion",
+      "es": "la contaminación",
+      "en": "pollution",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La contaminación es un problema serio en las ciudades.",
+        "en": "Pollution is a serious problem in cities."
+      }
+    },
+    {
+      "slug": "reciclar",
+      "es": "reciclar",
+      "en": "to recycle",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Hay que reciclar más en casa.",
+        "en": "We need to recycle more at home."
+      }
+    },
+    {
+      "slug": "el-plastico",
+      "es": "el plástico",
+      "en": "plastic",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay demasiado plástico en el mar.",
+        "en": "There’s too much plastic in the sea."
+      }
+    },
+    {
+      "slug": "el-vidrio",
+      "es": "el vidrio",
+      "en": "glass (material)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Las botellas de vidrio van aquí.",
+        "en": "Glass bottles go here."
+      }
+    },
+    {
+      "slug": "el-contenedor",
+      "es": "el contenedor",
+      "en": "recycling bin",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El contenedor amarillo está en la esquina.",
+        "en": "The yellow bin is on the corner."
+      }
+    },
+    {
+      "slug": "los-residuos",
+      "es": "los residuos",
+      "en": "waste",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Cada vez generamos más residuos.",
+        "en": "We produce more and more waste."
+      }
+    },
+    {
+      "slug": "reducir",
+      "es": "reducir",
+      "en": "to reduce",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Tenemos que reducir el consumo de agua.",
+        "en": "We have to reduce water use."
+      }
+    },
+    {
+      "slug": "el-calentamiento-global",
+      "es": "el calentamiento global",
+      "en": "global warming",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El calentamiento global es cada vez más grave.",
+        "en": "Global warming is getting more and more serious."
+      }
+    },
+    {
+      "slug": "la-energia",
+      "es": "la energía",
+      "en": "energy",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La energía solar es muy barata ahora.",
+        "en": "Solar energy is very cheap now."
+      }
+    },
+    {
+      "slug": "el-incendio",
+      "es": "el incendio",
+      "en": "(wild)fire",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hubo un incendio enorme en el monte.",
+        "en": "There was a huge fire in the hills."
+      }
+    },
+    {
+      "slug": "la-especie",
+      "es": "la especie",
+      "en": "species",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "gap": "especies",
+      "example": {
+        "es": "Hay muchas especies de aves en Doñana.",
+        "en": "There are many species of birds in Doñana."
+      }
+    },
+    {
+      "slug": "en-peligro-de-extincion",
+      "es": "en peligro de extinción",
+      "en": "endangered",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El lince ibérico está en peligro de extinción.",
+        "en": "The Iberian lynx is endangered."
+      }
+    },
+    {
+      "slug": "proteger",
+      "es": "proteger",
+      "en": "to protect",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Tenemos que proteger los bosques.",
+        "en": "We have to protect the forests."
+      }
+    },
+    {
+      "slug": "el-clima",
+      "es": "el clima",
+      "en": "climate",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El clima de Galicia es muy húmedo.",
+        "en": "The climate in Galicia is very damp."
+      }
+    }
+  ]
+}

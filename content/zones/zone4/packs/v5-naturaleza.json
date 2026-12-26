@@ -1,0 +1,125 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v5-naturaleza",
+  "title": {
+    "es": "La naturaleza",
+    "en": "Nature"
+  },
+  "place": "andes",
+  "speaker": "sayri",
+  "after": "z4.q2-tlatelolco",
+  "words": [
+    {
+      "slug": "la-cueva",
+      "es": "la cueva",
+      "en": "cave",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Dentro de la cueva hace mucho frío.",
+        "en": "It’s very cold inside the cave."
+      }
+    },
+    {
+      "slug": "la-orilla",
+      "es": "la orilla",
+      "en": "bank (of a river)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Nos sentamos en la orilla del río.",
+        "en": "We sat on the riverbank."
+      }
+    },
+    {
+      "slug": "la-colina",
+      "es": "la colina",
+      "en": "hill",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Desde la colina se ve todo el pueblo.",
+        "en": "From the hill you can see the whole village."
+      }
+    },
+    {
+      "slug": "el-desierto",
+      "es": "el desierto",
+      "en": "desert",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En Almería hay un pequeño desierto.",
+        "en": "There’s a small desert in Almería."
+      }
+    },
+    {
+      "slug": "la-piedra",
+      "es": "la piedra",
+      "en": "stone",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo una piedra en el zapato.",
+        "en": "I’ve got a stone in my shoe."
+      }
+    },
+    {
+      "slug": "la-ola",
+      "es": "la ola",
+      "en": "wave (sea)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "gap": "olas",
+      "example": {
+        "es": "Hoy las olas están muy altas.",
+        "en": "The waves are very high today."
+      }
+    },
+    {
+      "slug": "el-lobo",
+      "es": "el lobo",
+      "en": "wolf",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "gap": "lobos",
+      "example": {
+        "es": "Todavía hay lobos en el norte de España.",
+        "en": "There are still wolves in the north of Spain."
+      }
+    },
+    {
+      "slug": "el-aguila",
+      "es": "el águila",
+      "en": "eagle",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Un águila volaba sobre la montaña.",
+        "en": "An eagle was flying over the mountain."
+      }
+    },
+    {
+      "slug": "el-amanecer",
+      "es": "el amanecer",
+      "en": "dawn",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Nos levantamos para ver el amanecer.",
+        "en": "We got up to watch the dawn."
+      }
+    },
+    {
+      "slug": "la-puesta-de-sol",
+      "es": "la puesta de sol",
+      "en": "sunset",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La puesta de sol en la playa es preciosa.",
+        "en": "The sunset on the beach is beautiful."
+      }
+    }
+  ]
+}

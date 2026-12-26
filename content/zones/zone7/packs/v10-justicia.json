@@ -1,0 +1,173 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v10-justicia",
+  "title": {
+    "es": "La justicia",
+    "en": "The justice system"
+  },
+  "place": "oficina",
+  "speaker": "arguelles",
+  "after": "z7.q5-despacho",
+  "words": [
+    {
+      "slug": "el-tribunal",
+      "es": "el tribunal",
+      "en": "court (of law)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El caso llegó al Tribunal Supremo.",
+        "en": "The case went to the Supreme Court."
+      }
+    },
+    {
+      "slug": "el-fiscal",
+      "es": "el fiscal",
+      "en": "public prosecutor",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la fiscal"],
+      "note": "Also “la fiscal”.",
+      "example": {
+        "es": "El fiscal pide cinco años de cárcel.",
+        "en": "The prosecutor is asking for five years in prison."
+      }
+    },
+    {
+      "slug": "la-sentencia",
+      "es": "la sentencia",
+      "en": "ruling",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La sentencia se conocerá el lunes.",
+        "en": "The ruling will be made public on Monday."
+      }
+    },
+    {
+      "slug": "el-recurso",
+      "es": "el recurso",
+      "en": "appeal (legal)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Su abogado ha presentado un recurso.",
+        "en": "His lawyer has lodged an appeal."
+      }
+    },
+    {
+      "slug": "la-jurisprudencia",
+      "es": "la jurisprudencia",
+      "en": "case law",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay jurisprudencia sobre este tema.",
+        "en": "There is case law on this matter."
+      }
+    },
+    {
+      "slug": "el-acusado",
+      "es": "el acusado",
+      "en": "defendant",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la acusada"],
+      "note": "A woman: “la acusada”.",
+      "example": {
+        "es": "El acusado se declaró inocente.",
+        "en": "The defendant pleaded not guilty."
+      }
+    },
+    {
+      "slug": "absolver",
+      "es": "absolver",
+      "en": "to acquit",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El tribunal lo absolvió por falta de pruebas.",
+        "en": "The court acquitted him for lack of evidence."
+      },
+      "gap": "absolvió"
+    },
+    {
+      "slug": "condenar",
+      "es": "condenar",
+      "en": "to sentence",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "La condenaron a dos años.",
+        "en": "She was sentenced to two years."
+      },
+      "gap": "condenaron"
+    },
+    {
+      "slug": "la-indemnizacion",
+      "es": "la indemnización",
+      "en": "compensation",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Le pagaron una indemnización por el accidente.",
+        "en": "They paid him compensation for the accident."
+      }
+    },
+    {
+      "slug": "prescribir",
+      "es": "prescribir",
+      "en": "to expire (legally)",
+      "partOfSpeech": "verb",
+      "note": "Also: to prescribe.",
+      "example": {
+        "es": "El delito ya ha prescrito.",
+        "en": "The crime is now time-barred."
+      },
+      "gap": "prescrito"
+    },
+    {
+      "slug": "la-prueba",
+      "es": "la prueba",
+      "en": "piece of evidence",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "Also: test, proof.",
+      "example": {
+        "es": "No hay ninguna prueba contra él.",
+        "en": "There is no evidence against him."
+      }
+    },
+    {
+      "slug": "la-presuncion-de-inocencia",
+      "es": "la presunción de inocencia",
+      "en": "presumption of innocence",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Todos tenemos derecho a la presunción de inocencia.",
+        "en": "We all have the right to the presumption of innocence."
+      }
+    },
+    {
+      "slug": "el-veredicto",
+      "es": "el veredicto",
+      "en": "verdict",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El veredicto fue unánime.",
+        "en": "The verdict was unanimous."
+      }
+    },
+    {
+      "slug": "el-testimonio",
+      "es": "el testimonio",
+      "en": "testimony",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Su testimonio fue clave en el juicio.",
+        "en": "Her testimony was key in the trial."
+      }
+    }
+  ]
+}

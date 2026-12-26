@@ -1,0 +1,178 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v4-casa",
+  "title": {
+    "es": "La casa y las tareas",
+    "en": "The house and chores"
+  },
+  "place": "juderia",
+  "speaker": "sara",
+  "after": "z3.q1-ciudad",
+  "words": [
+    {
+      "slug": "el-enchufe",
+      "es": "el enchufe",
+      "en": "plug socket",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No hay ningún enchufe cerca de la cama.",
+        "en": "There’s no socket near the bed."
+      }
+    },
+    {
+      "slug": "la-persiana",
+      "es": "la persiana",
+      "en": "blind (window)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Sube la persiana, que entre el sol.",
+        "en": "Raise the blind and let the sun in."
+      }
+    },
+    {
+      "slug": "las-sabanas",
+      "es": "las sábanas",
+      "en": "bed sheets",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hoy cambio las sábanas de la cama.",
+        "en": "Today I’m changing the sheets on the bed."
+      }
+    },
+    {
+      "slug": "la-bombilla",
+      "es": "la bombilla",
+      "en": "light bulb",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Se ha fundido la bombilla del baño.",
+        "en": "The bathroom light bulb has gone."
+      }
+    },
+    {
+      "slug": "estar-a-gusto",
+      "es": "estar a gusto",
+      "en": "to feel comfortable (at ease)",
+      "partOfSpeech": "chunk",
+      "gap": "a gusto",
+      "example": {
+        "es": "En esta casa estoy muy a gusto.",
+        "en": "I feel really at home in this house."
+      }
+    },
+    {
+      "slug": "el-trastero",
+      "es": "el trastero",
+      "en": "storage room",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Las bicis están en el trastero.",
+        "en": "The bikes are in the storage room."
+      }
+    },
+    {
+      "slug": "el-radiador",
+      "es": "el radiador",
+      "en": "radiator",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El radiador no calienta nada.",
+        "en": "The radiator isn’t heating at all."
+      }
+    },
+    {
+      "slug": "el-tendedero",
+      "es": "el tendedero",
+      "en": "clothes airer",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pon la ropa en el tendedero.",
+        "en": "Put the clothes on the airer."
+      }
+    },
+    {
+      "slug": "estar-hecho-un-desastre",
+      "es": "estar hecho un desastre",
+      "en": "to be a mess",
+      "partOfSpeech": "chunk",
+      "gap": "hecho un desastre",
+      "example": {
+        "es": "Tu cuarto está hecho un desastre.",
+        "en": "Your room is a mess."
+      }
+    },
+    {
+      "slug": "las-tareas-domesticas",
+      "es": "las tareas domésticas",
+      "en": "household chores",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En casa compartimos las tareas domésticas.",
+        "en": "At home we share the household chores."
+      }
+    },
+    {
+      "slug": "tender-la-ropa",
+      "es": "tender la ropa",
+      "en": "to hang out the washing",
+      "partOfSpeech": "chunk",
+      "gap": "Tiendo la ropa",
+      "example": {
+        "es": "Tiendo la ropa en el balcón.",
+        "en": "I hang out the washing on the balcony."
+      }
+    },
+    {
+      "slug": "el-polvo",
+      "es": "el polvo",
+      "en": "dust",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay mucho polvo en las estanterías.",
+        "en": "There’s a lot of dust on the shelves."
+      }
+    },
+    {
+      "slug": "la-aspiradora",
+      "es": "la aspiradora",
+      "en": "vacuum cleaner",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La aspiradora está en el armario.",
+        "en": "The vacuum cleaner is in the wardrobe."
+      }
+    },
+    {
+      "slug": "la-escoba",
+      "es": "la escoba",
+      "en": "broom",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La escoba está detrás de la puerta.",
+        "en": "The broom is behind the door."
+      }
+    },
+    {
+      "slug": "la-fregona",
+      "es": "la fregona",
+      "en": "mop",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pásame la fregona, se ha caído el agua.",
+        "en": "Pass me the mop, the water has spilt."
+      }
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v20-conversar",
+  "title": {
+    "es": "Conversar con soltura",
+    "en": "Talking with ease"
+  },
+  "place": "colegio",
+  "speaker": "diego",
+  "after": "z4.boss-relatos",
+  "words": [
+    {
+      "slug": "en-cuanto-a",
+      "es": "en cuanto a",
+      "en": "as for (regarding)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En cuanto a la comida, todo perfecto.",
+        "en": "As for the food, all perfect."
+      }
+    },
+    {
+      "slug": "por-lo-visto",
+      "es": "por lo visto",
+      "en": "apparently (por lo visto)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Por lo visto, mañana llueve.",
+        "en": "Apparently it’s going to rain tomorrow."
+      }
+    },
+    {
+      "slug": "en-plan",
+      "es": "en plan",
+      "en": "like (colloquial)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Fue en plan sorpresa, ¿sabes?",
+        "en": "It was like a surprise thing, you know?"
+      }
+    },
+    {
+      "slug": "y-eso",
+      "es": "¿y eso?",
+      "en": "how come?",
+      "partOfSpeech": "chunk",
+      "gap": "Y eso",
+      "example": {
+        "es": "No voy a la fiesta. —¿Y eso?",
+        "en": "I’m not going to the party. —How come?"
+      }
+    },
+    {
+      "slug": "a-que-si",
+      "es": "¿a que sí?",
+      "en": "isn’t it? (seeking agreement)",
+      "partOfSpeech": "chunk",
+      "gap": "a que sí",
+      "example": {
+        "es": "Es precioso, ¿a que sí?",
+        "en": "It’s beautiful, isn’t it?"
+      }
+    },
+    {
+      "slug": "que-yo-sepa",
+      "es": "que yo sepa",
+      "en": "as far as I know",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Que yo sepa, mañana no hay clase.",
+        "en": "As far as I know, there’s no class tomorrow."
+      }
+    },
+    {
+      "slug": "me-suena",
+      "es": "me suena",
+      "en": "it rings a bell",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ese nombre me suena.",
+        "en": "That name rings a bell."
+      }
+    },
+    {
+      "slug": "no-me-extrana",
+      "es": "¡no me extraña!",
+      "en": "no wonder!",
+      "partOfSpeech": "chunk",
+      "gap": "No me extraña",
+      "example": {
+        "es": "¿Está cansado? ¡No me extraña!",
+        "en": "He’s tired? No wonder!"
+      }
+    },
+    {
+      "slug": "cambiando-de-tema",
+      "es": "cambiando de tema",
+      "en": "changing the subject",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Cambiando de tema, ¿qué tal el trabajo?",
+        "en": "Changing the subject, how’s work?"
+      }
+    },
+    {
+      "slug": "ya-te-digo",
+      "es": "ya te digo",
+      "en": "you can say that again",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Hace calor? ¡Ya te digo!",
+        "en": "Is it hot? You can say that again!"
+      }
+    },
+    {
+      "slug": "tal-vez",
+      "es": "tal vez",
+      "en": "perhaps",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tal vez vaya a la playa este fin de semana.",
+        "en": "Perhaps I’ll go to the beach this weekend."
+      }
+    },
+    {
+      "slug": "como-lo-diria",
+      "es": "¿cómo lo diría?",
+      "en": "how shall I put it?",
+      "partOfSpeech": "chunk",
+      "gap": "cómo lo diría",
+      "example": {
+        "es": "Es, ¿cómo lo diría?, un poco raro.",
+        "en": "He’s, how shall I put it, a bit odd."
+      }
+    },
+    {
+      "slug": "no-se-que",
+      "es": "no sé qué",
+      "en": "something or other",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me dijo no sé qué del trabajo.",
+        "en": "He told me something or other about work."
+      }
+    },
+    {
+      "slug": "a-todo-esto",
+      "es": "a todo esto",
+      "en": "by the way (a todo esto)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A todo esto, ¿dónde está Pedro?",
+        "en": "By the way, where’s Pedro?"
+      }
+    }
+  ]
+}

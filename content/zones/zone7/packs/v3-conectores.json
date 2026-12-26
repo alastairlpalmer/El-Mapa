@@ -1,0 +1,153 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v3-conectores",
+  "title": {
+    "es": "Conectores escritos",
+    "en": "Formal connectors"
+  },
+  "place": "san-felipe",
+  "speaker": "arguelles",
+  "after": "z7.q3-imprenta",
+  "words": [
+    {
+      "slug": "ahora-bien",
+      "es": "ahora bien",
+      "en": "that said",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Es un buen plan; ahora bien, cuesta mucho dinero.",
+        "en": "It’s a good plan; that said, it costs a lot of money."
+      }
+    },
+    {
+      "slug": "por-ende",
+      "es": "por ende",
+      "en": "hence",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Es más barato y, por ende, más popular.",
+        "en": "It’s cheaper and hence more popular."
+      }
+    },
+    {
+      "slug": "en-consecuencia",
+      "es": "en consecuencia",
+      "en": "as a consequence",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No ha pagado; en consecuencia, perderá la plaza.",
+        "en": "He hasn’t paid; as a consequence, he will lose his place."
+      }
+    },
+    {
+      "slug": "asi-pues",
+      "es": "así pues",
+      "en": "thus",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Así pues, la propuesta queda aprobada.",
+        "en": "Thus, the proposal is approved."
+      }
+    },
+    {
+      "slug": "con-todo",
+      "es": "con todo",
+      "en": "despite it all",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hubo problemas; con todo, el resultado fue bueno.",
+        "en": "There were problems; despite it all, the result was good."
+      }
+    },
+    {
+      "slug": "sea-como-fuere",
+      "es": "sea como fuere",
+      "en": "be that as it may",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Sea como fuere, hay que tomar una decisión.",
+        "en": "Be that as it may, a decision must be made."
+      }
+    },
+    {
+      "slug": "en-efecto",
+      "es": "en efecto",
+      "en": "indeed",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En efecto, el informe tenía errores.",
+        "en": "Indeed, the report had mistakes."
+      }
+    },
+    {
+      "slug": "a-su-vez",
+      "es": "a su vez",
+      "en": "in turn",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El director, a su vez, informó al ministro.",
+        "en": "The director, in turn, informed the minister."
+      }
+    },
+    {
+      "slug": "de-ahi-que",
+      "es": "de ahí que",
+      "en": "which is why",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llovió mucho; de ahí que se cancelara el partido.",
+        "en": "It rained a lot, which is why the match was cancelled."
+      }
+    },
+    {
+      "slug": "habida-cuenta-de",
+      "es": "habida cuenta de",
+      "en": "in view of",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Habida cuenta de los datos, cambiamos el plan.",
+        "en": "In view of the data, we are changing the plan."
+      }
+    },
+    {
+      "slug": "en-aras-de",
+      "es": "en aras de",
+      "en": "for the sake of",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo acepto en aras de la paz.",
+        "en": "I accept it for the sake of peace."
+      }
+    },
+    {
+      "slug": "siempre-y-cuando",
+      "es": "siempre y cuando",
+      "en": "as long as",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Puedes venir, siempre y cuando avises antes.",
+        "en": "You can come, as long as you let me know first."
+      }
+    },
+    {
+      "slug": "por-el-contrario",
+      "es": "por el contrario",
+      "en": "quite the opposite",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No es tímido; por el contrario, habla con todos.",
+        "en": "He isn’t shy; quite the opposite, he talks to everyone."
+      }
+    },
+    {
+      "slug": "en-lo-sucesivo",
+      "es": "en lo sucesivo",
+      "en": "from now on (formal)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En lo sucesivo, las reuniones serán los martes.",
+        "en": "From now on, meetings will be on Tuesdays."
+      }
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v17-ciudad",
+  "title": {
+    "es": "La vida en la ciudad",
+    "en": "City life"
+  },
+  "place": "toledo",
+  "speaker": "raquel",
+  "after": "z3.q5-futuro",
+  "words": [
+    {
+      "slug": "el-atasco",
+      "es": "el atasco",
+      "en": "traffic jam",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay un atasco enorme en la autovía.",
+        "en": "There’s a huge traffic jam on the motorway."
+      }
+    },
+    {
+      "slug": "la-acera",
+      "es": "la acera",
+      "en": "pavement",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ve por la acera, por favor.",
+        "en": "Walk on the pavement, please."
+      }
+    },
+    {
+      "slug": "el-aparcamiento",
+      "es": "el aparcamiento",
+      "en": "car park",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No hay aparcamiento en el centro.",
+        "en": "There’s no parking in the centre."
+      }
+    },
+    {
+      "slug": "el-ambiente",
+      "es": "el ambiente",
+      "en": "atmosphere (vibe)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me encanta el ambiente de este barrio.",
+        "en": "I love the atmosphere in this neighbourhood."
+      }
+    },
+    {
+      "slug": "el-polideportivo",
+      "es": "el polideportivo",
+      "en": "sports centre",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Voy al polideportivo a nadar.",
+        "en": "I go to the sports centre to swim."
+      }
+    },
+    {
+      "slug": "la-zona-peatonal",
+      "es": "la zona peatonal",
+      "en": "pedestrian area",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El centro es zona peatonal.",
+        "en": "The centre is a pedestrian area."
+      }
+    },
+    {
+      "slug": "la-comisaria",
+      "es": "la comisaría",
+      "en": "police station",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La comisaría está en esta calle.",
+        "en": "The police station is on this street."
+      }
+    }
+  ]
+}

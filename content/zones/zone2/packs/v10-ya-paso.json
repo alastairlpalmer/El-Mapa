@@ -1,0 +1,138 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v10-ya-paso",
+  "title": {
+    "es": "Ya pasó",
+    "en": "It already happened"
+  },
+  "place": "cebreiro",
+  "speaker": "iker",
+  "after": "z2.q6-ayer",
+  "words": [
+    {
+      "slug": "anoche",
+      "es": "anoche",
+      "en": "last night",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Anoche dormí muy bien en el albergue.",
+        "en": "Last night I slept really well in the hostel."
+      }
+    },
+    {
+      "slug": "anteayer",
+      "es": "anteayer",
+      "en": "the day before yesterday",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Anteayer llegamos a León.",
+        "en": "We arrived in León the day before yesterday."
+      }
+    },
+    {
+      "slug": "la-semana-pasada",
+      "es": "la semana pasada",
+      "en": "last week",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "La semana pasada estuve en Pamplona.",
+        "en": "Last week I was in Pamplona."
+      },
+      "gap": "la semana pasada"
+    },
+    {
+      "slug": "el-ano-pasado",
+      "es": "el año pasado",
+      "en": "last year",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El año pasado hice el Camino con mi padre.",
+        "en": "Last year I did the Camino with my dad."
+      },
+      "gap": "el año pasado"
+    },
+    {
+      "slug": "hace-dos-dias",
+      "es": "hace dos días",
+      "en": "two days ago",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Conocí a Maite hace dos días.",
+        "en": "I met Maite two days ago."
+      }
+    },
+    {
+      "slug": "el-otro-dia",
+      "es": "el otro día",
+      "en": "the other day",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El otro día vi a Elena en León.",
+        "en": "The other day I saw Elena in León."
+      },
+      "gap": "el otro día"
+    },
+    {
+      "slug": "una-vez",
+      "es": "una vez",
+      "en": "once",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Una vez dormí en una iglesia.",
+        "en": "Once I slept in a church."
+      },
+      "gap": "una vez"
+    },
+    {
+      "slug": "durante",
+      "es": "durante",
+      "en": "during; for (time)",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Caminamos durante seis horas.",
+        "en": "We walked for six hours."
+      }
+    },
+    {
+      "slug": "hace-mucho",
+      "es": "hace mucho",
+      "en": "a long time ago",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Estuve aquí hace mucho, de niño.",
+        "en": "I was here a long time ago, as a child."
+      }
+    },
+    {
+      "slug": "la-ultima-vez",
+      "es": "la última vez",
+      "en": "the last time",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "La última vez fue en verano.",
+        "en": "The last time was in summer."
+      },
+      "gap": "la última vez"
+    },
+    {
+      "slug": "aquel-dia",
+      "es": "aquel día",
+      "en": "that day (in the past)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Aquel día llegamos a Santiago.",
+        "en": "That day we arrived in Santiago."
+      }
+    },
+    {
+      "slug": "hace-un-rato",
+      "es": "hace un rato",
+      "en": "a little while ago",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Maite llamó hace un rato.",
+        "en": "Maite called a little while ago."
+      }
+    }
+  ]
+}

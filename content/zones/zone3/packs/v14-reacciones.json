@@ -1,0 +1,133 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v14-reacciones",
+  "title": {
+    "es": "¡Qué pena! ¡Menos mal!",
+    "en": "Reactions"
+  },
+  "place": "toledo",
+  "speaker": "raquel",
+  "after": "z3.q4-recuerdo",
+  "words": [
+    {
+      "slug": "menos-mal",
+      "es": "¡menos mal!",
+      "en": "thank goodness!",
+      "partOfSpeech": "chunk",
+      "gap": "Menos mal",
+      "example": {
+        "es": "¡Menos mal que has llegado!",
+        "en": "Thank goodness you’ve arrived!"
+      }
+    },
+    {
+      "slug": "que-rollo",
+      "es": "¡qué rollo!",
+      "en": "what a drag!",
+      "partOfSpeech": "chunk",
+      "gap": "Qué rollo",
+      "example": {
+        "es": "Tengo que trabajar el sábado. ¡Qué rollo!",
+        "en": "I have to work on Saturday. What a drag!"
+      }
+    },
+    {
+      "slug": "que-verguenza",
+      "es": "¡qué vergüenza!",
+      "en": "how embarrassing! (vergüenza)",
+      "partOfSpeech": "chunk",
+      "gap": "Qué vergüenza",
+      "example": {
+        "es": "Me caí delante de todos. ¡Qué vergüenza!",
+        "en": "I fell over in front of everyone. How embarrassing!"
+      }
+    },
+    {
+      "slug": "que-asco",
+      "es": "¡qué asco!",
+      "en": "how disgusting!",
+      "partOfSpeech": "chunk",
+      "gap": "Qué asco",
+      "example": {
+        "es": "¡Qué asco! La leche está mala.",
+        "en": "How disgusting! The milk has gone off."
+      }
+    },
+    {
+      "slug": "ni-hablar",
+      "es": "¡ni hablar!",
+      "en": "no way! (refusal)",
+      "partOfSpeech": "chunk",
+      "gap": "Ni hablar",
+      "example": {
+        "es": "¿Dejarte mi coche? ¡Ni hablar!",
+        "en": "Lend you my car? No way!"
+      }
+    },
+    {
+      "slug": "a-lo-mejor",
+      "es": "a lo mejor",
+      "en": "maybe (a lo mejor)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A lo mejor voy mañana.",
+        "en": "Maybe I’ll go tomorrow."
+      }
+    },
+    {
+      "slug": "que-tal-si",
+      "es": "¿qué tal si...?",
+      "en": "how about...?",
+      "partOfSpeech": "chunk",
+      "gap": "Qué tal si",
+      "example": {
+        "es": "¿Qué tal si vamos al cine?",
+        "en": "How about going to the cinema?"
+      }
+    },
+    {
+      "slug": "que-susto",
+      "es": "¡qué susto!",
+      "en": "what a fright!",
+      "partOfSpeech": "chunk",
+      "gap": "Qué susto",
+      "example": {
+        "es": "¡Qué susto! No te había visto.",
+        "en": "What a fright! I hadn’t seen you."
+      }
+    },
+    {
+      "slug": "que-ilusion",
+      "es": "¡qué ilusión!",
+      "en": "how exciting!",
+      "partOfSpeech": "chunk",
+      "gap": "Qué ilusión",
+      "example": {
+        "es": "¿Vienes a verme? ¡Qué ilusión!",
+        "en": "You’re coming to see me? How exciting!"
+      }
+    },
+    {
+      "slug": "que-casualidad",
+      "es": "¡qué casualidad!",
+      "en": "what a coincidence!",
+      "partOfSpeech": "chunk",
+      "gap": "Qué casualidad",
+      "example": {
+        "es": "¿Tú también vives aquí? ¡Qué casualidad!",
+        "en": "You live here too? What a coincidence!"
+      }
+    },
+    {
+      "slug": "no-me-lo-puedo-creer",
+      "es": "¡no me lo puedo creer!",
+      "en": "I can’t believe it!",
+      "partOfSpeech": "chunk",
+      "gap": "No me lo puedo creer",
+      "example": {
+        "es": "¿Has ganado? ¡No me lo puedo creer!",
+        "en": "You won? I can’t believe it!"
+      }
+    }
+  ]
+}

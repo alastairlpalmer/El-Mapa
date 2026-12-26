@@ -1,0 +1,123 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v8-casa",
+  "title": {
+    "es": "La casa por dentro",
+    "en": "Inside the house"
+  },
+  "place": "casa",
+  "speaker": "javi",
+  "after": "z1.q3-llave",
+  "words": [
+    {
+      "slug": "el-bano",
+      "es": "el baño",
+      "en": "toilet (the room)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Perdona, ¿dónde está el baño?",
+        "en": "Excuse me, where is the toilet?"
+      }
+    },
+    {
+      "slug": "la-ducha",
+      "es": "la ducha",
+      "en": "shower",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La ducha no tiene agua caliente.",
+        "en": "The shower has no hot water."
+      }
+    },
+    {
+      "slug": "la-banera",
+      "es": "la bañera",
+      "en": "bath (the tub)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La casa de Rosa tiene una bañera vieja.",
+        "en": "Rosa’s house has an old bath."
+      }
+    },
+    {
+      "slug": "el-comedor",
+      "es": "el comedor",
+      "en": "dining room",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Comemos en el comedor los domingos.",
+        "en": "We eat in the dining room on Sundays."
+      }
+    },
+    {
+      "slug": "el-tejado",
+      "es": "el tejado",
+      "en": "roof",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay un gato en el tejado.",
+        "en": "There’s a cat on the roof."
+      }
+    },
+    {
+      "slug": "el-sillon",
+      "es": "el sillón",
+      "en": "armchair",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Don Tomás duerme en su sillón.",
+        "en": "Don Tomás sleeps in his armchair."
+      }
+    },
+    {
+      "slug": "el-cuarto",
+      "es": "el cuarto",
+      "en": "room (also: quarter)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi cuarto está arriba.",
+        "en": "My room is upstairs."
+      }
+    },
+    {
+      "slug": "el-edificio",
+      "es": "el edificio",
+      "en": "building",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El ayuntamiento es un edificio muy viejo.",
+        "en": "The town hall is a very old building."
+      }
+    },
+    {
+      "slug": "la-chimenea",
+      "es": "la chimenea",
+      "en": "fireplace",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En invierno comemos al lado de la chimenea.",
+        "en": "In winter we eat next to the fireplace."
+      }
+    },
+    {
+      "slug": "la-mesilla",
+      "es": "la mesilla",
+      "en": "bedside table",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El libro está en la mesilla.",
+        "en": "The book is on the bedside table."
+      }
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v19-tradiciones",
+  "title": {
+    "es": "Fiestas y tradiciones",
+    "en": "Festivals and traditions"
+  },
+  "place": "sevilla",
+  "speaker": "poeta",
+  "after": "z5.q4-golondrinas",
+  "words": [
+    {
+      "slug": "la-tradicion",
+      "es": "la tradición",
+      "en": "tradition",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Comer doce uvas a medianoche es una tradición.",
+        "en": "Eating twelve grapes at midnight is a tradition."
+      }
+    },
+    {
+      "slug": "la-costumbre",
+      "es": "la costumbre",
+      "en": "custom",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Aquí es costumbre cenar muy tarde.",
+        "en": "Here it’s the custom to have dinner very late."
+      }
+    },
+    {
+      "slug": "el-patrimonio",
+      "es": "el patrimonio",
+      "en": "heritage",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La Alhambra es patrimonio de la humanidad.",
+        "en": "The Alhambra is a World Heritage Site."
+      }
+    },
+    {
+      "slug": "la-feria",
+      "es": "la feria",
+      "en": "fair (festival)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En abril vamos a la feria de Sevilla.",
+        "en": "In April we go to the Seville fair."
+      }
+    },
+    {
+      "slug": "la-verbena",
+      "es": "la verbena",
+      "en": "street party",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esta noche hay verbena en el barrio.",
+        "en": "There’s a street party in the neighbourhood tonight."
+      }
+    },
+    {
+      "slug": "la-romeria",
+      "es": "la romería",
+      "en": "country pilgrimage",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "A festive trip to a country shrine.",
+      "example": {
+        "es": "La romería sale de la iglesia al amanecer.",
+        "en": "The pilgrimage leaves the church at dawn."
+      }
+    },
+    {
+      "slug": "la-procesion",
+      "es": "la procesión",
+      "en": "procession",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La procesión pasa por esta calle a las ocho.",
+        "en": "The procession comes down this street at eight."
+      }
+    },
+    {
+      "slug": "la-semana-santa",
+      "es": "la Semana Santa",
+      "en": "Holy Week",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En Semana Santa siempre vamos al pueblo.",
+        "en": "At Easter we always go to the village."
+      }
+    },
+    {
+      "slug": "el-disfraz",
+      "es": "el disfraz",
+      "en": "costume",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este año mi disfraz es de pirata.",
+        "en": "This year my costume is a pirate."
+      }
+    },
+    {
+      "slug": "celebrar",
+      "es": "celebrar",
+      "en": "to celebrate",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Cómo celebráis la Navidad en vuestra casa?",
+        "en": "How do you all celebrate Christmas at home?"
+      },
+      "gap": "celebráis"
+    },
+    {
+      "slug": "el-santo",
+      "es": "el santo",
+      "en": "name day",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hoy es mi santo, ¡invito yo!",
+        "en": "It’s my name day today, it’s on me!"
+      }
+    },
+    {
+      "slug": "la-nochevieja",
+      "es": "la Nochevieja",
+      "en": "New Year’s Eve",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Dónde vas a pasar la Nochevieja?",
+        "en": "Where are you spending New Year’s Eve?"
+      }
+    },
+    {
+      "slug": "los-fuegos-artificiales",
+      "es": "los fuegos artificiales",
+      "en": "fireworks",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los fuegos artificiales empiezan a medianoche.",
+        "en": "The fireworks start at midnight."
+      }
+    }
+  ]
+}

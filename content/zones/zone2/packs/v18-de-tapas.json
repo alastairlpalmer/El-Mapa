@@ -1,0 +1,162 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v18-de-tapas",
+  "title": {
+    "es": "De tapas",
+    "en": "Out for tapas"
+  },
+  "place": "leon",
+  "speaker": "iker",
+  "after": "z2.q4-pie",
+  "words": [
+    {
+      "slug": "el-agua-con-gas",
+      "es": "el agua con gas",
+      "en": "sparkling water",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Para mí, un agua con gas, por favor.",
+        "en": "For me, a sparkling water, please."
+      }
+    },
+    {
+      "slug": "con",
+      "es": "con",
+      "en": "with",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Un café con leche, por favor.",
+        "en": "A white coffee, please."
+      }
+    },
+    {
+      "slug": "sin",
+      "es": "sin",
+      "en": "without",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Quiero la ensalada sin cebolla.",
+        "en": "I want the salad without onion."
+      }
+    },
+    {
+      "slug": "las-patatas-bravas",
+      "es": "las patatas bravas",
+      "en": "spicy fried potatoes",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Las patatas bravas pican un poco.",
+        "en": "The patatas bravas are a bit spicy."
+      }
+    },
+    {
+      "slug": "los-calamares",
+      "es": "los calamares",
+      "en": "squid",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Un bocadillo de calamares, por favor.",
+        "en": "A squid sandwich, please."
+      }
+    },
+    {
+      "slug": "las-gambas",
+      "es": "las gambas",
+      "en": "prawns",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Las gambas de este bar son famosas.",
+        "en": "The prawns in this bar are famous."
+      }
+    },
+    {
+      "slug": "el-pulpo",
+      "es": "el pulpo",
+      "en": "octopus",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En Galicia hay que probar el pulpo.",
+        "en": "In Galicia you have to try the octopus."
+      }
+    },
+    {
+      "slug": "la-empanada",
+      "es": "la empanada",
+      "en": "pie (from Galicia)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Compramos una empanada para la etapa.",
+        "en": "We bought a pie for the stage."
+      }
+    },
+    {
+      "slug": "las-croquetas",
+      "es": "las croquetas",
+      "en": "croquettes",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Las croquetas de mi abuela son las mejores.",
+        "en": "My grandmother’s croquettes are the best."
+      }
+    },
+    {
+      "slug": "el-chorizo",
+      "es": "el chorizo",
+      "en": "chorizo (spicy sausage)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Un bocadillo de chorizo para el camino.",
+        "en": "A chorizo sandwich for the road."
+      }
+    },
+    {
+      "slug": "invito-yo",
+      "es": "invito yo",
+      "en": "it’s on me",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No, no, hoy invito yo.",
+        "en": "No, no, today it’s on me."
+      }
+    },
+    {
+      "slug": "a-medias",
+      "es": "a medias",
+      "en": "half each",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Pagamos la cuenta a medias?",
+        "en": "Shall we split the bill?"
+      }
+    },
+    {
+      "slug": "otra-ronda",
+      "es": "otra ronda",
+      "en": "another round",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Camarero, otra ronda, por favor!",
+        "en": "Waiter, another round, please!"
+      }
+    },
+    {
+      "slug": "que-os-pongo",
+      "es": "¿qué os pongo?",
+      "en": "what can I get you? (to a group)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hola, chicos, ¿qué os pongo?",
+        "en": "Hi, guys, what can I get you?"
+      },
+      "gap": "qué os pongo"
+    }
+  ]
+}

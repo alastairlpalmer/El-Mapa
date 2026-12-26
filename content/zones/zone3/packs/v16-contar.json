@@ -1,0 +1,95 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v16-contar",
+  "title": {
+    "es": "Contar una historia",
+    "en": "Telling a story"
+  },
+  "place": "juderia",
+  "speaker": "sara",
+  "after": "z3.q4-recuerdo",
+  "words": [
+    {
+      "slug": "erase-una-vez",
+      "es": "érase una vez",
+      "en": "once upon a time",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Érase una vez un rey muy pobre.",
+        "en": "Once upon a time there was a very poor king."
+      }
+    },
+    {
+      "slug": "en-ese-momento",
+      "es": "en ese momento",
+      "en": "at that moment",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En ese momento sonó el teléfono.",
+        "en": "At that moment the phone rang."
+      }
+    },
+    {
+      "slug": "resulta-que",
+      "es": "resulta que",
+      "en": "it turns out that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Resulta que era su hermano.",
+        "en": "It turns out he was her brother."
+      }
+    },
+    {
+      "slug": "ocurrir",
+      "es": "ocurrir",
+      "en": "to occur",
+      "partOfSpeech": "verb",
+      "gap": "Ocurrió",
+      "example": {
+        "es": "Ocurrió hace muchos años.",
+        "en": "It happened many years ago."
+      }
+    },
+    {
+      "slug": "por-desgracia",
+      "es": "por desgracia",
+      "en": "unfortunately",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Por desgracia, perdimos el tren.",
+        "en": "Unfortunately, we missed the train."
+      }
+    },
+    {
+      "slug": "a-los-pocos-minutos",
+      "es": "a los pocos minutos",
+      "en": "a few minutes later",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A los pocos minutos llegó la policía.",
+        "en": "A few minutes later the police arrived."
+      }
+    },
+    {
+      "slug": "la-anecdota",
+      "es": "la anécdota",
+      "en": "anecdote",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Te voy a contar una anécdota.",
+        "en": "I’m going to tell you a funny story."
+      }
+    },
+    {
+      "slug": "total-que",
+      "es": "total, que",
+      "en": "so anyway (to cut a long story short)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Total, que no fuimos al cine.",
+        "en": "So anyway, we didn’t go to the cinema."
+      }
+    }
+  ]
+}

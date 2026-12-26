@@ -1,0 +1,105 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v26-enlaces",
+  "title": {
+    "es": "Antes, después, también",
+    "en": "Before, after, also"
+  },
+  "place": "plaza",
+  "speaker": "tomas",
+  "after": "z1.q6-reloj",
+  "words": [
+    {
+      "slug": "tambien",
+      "es": "también",
+      "en": "also (too)",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Yo también quiero ir.",
+        "en": "I want to go too."
+      }
+    },
+    {
+      "slug": "tampoco",
+      "es": "tampoco",
+      "en": "neither (not either)",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Yo tampoco lo sé.",
+        "en": "I don’t know either."
+      }
+    },
+    {
+      "slug": "despues-de",
+      "es": "después de",
+      "en": "after (doing)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Después de cenar, damos un paseo.",
+        "en": "After dinner, we go for a walk."
+      }
+    },
+    {
+      "slug": "antes-de",
+      "es": "antes de",
+      "en": "before (doing)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lávate las manos antes de comer.",
+        "en": "Wash your hands before eating."
+      }
+    },
+    {
+      "slug": "por-ejemplo",
+      "es": "por ejemplo",
+      "en": "for example",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me gustan los deportes, por ejemplo, el tenis.",
+        "en": "I like sports, for example, tennis."
+      }
+    },
+    {
+      "slug": "mas-tarde",
+      "es": "más tarde",
+      "en": "later on",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Más tarde volvimos a casa.",
+        "en": "Later on we went back home."
+      }
+    },
+    {
+      "slug": "preferir",
+      "es": "preferir",
+      "en": "to prefer",
+      "partOfSpeech": "verb",
+      "gap": "Prefieres",
+      "example": {
+        "es": "¿Prefieres playa o montaña?",
+        "en": "Do you prefer the beach or the mountains?"
+      }
+    },
+    {
+      "slug": "pedir",
+      "es": "pedir",
+      "en": "to ask for (order)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Voy a pedir una pizza.",
+        "en": "I’m going to order a pizza."
+      }
+    },
+    {
+      "slug": "perder",
+      "es": "perder",
+      "en": "to lose",
+      "partOfSpeech": "verb",
+      "gap": "perdido",
+      "example": {
+        "es": "He perdido las llaves.",
+        "en": "I’ve lost my keys."
+      }
+    }
+  ]
+}

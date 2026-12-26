@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { Quest, Step, Word } from '@/content/schema';
-import { StepSchema } from '@/content/schema';
+import { isPackQuestId, StepSchema } from '@/content/schema';
 import {
   baseQuestId,
   buildChallengeQuest,
@@ -257,10 +257,12 @@ describe('with the real content', () => {
   });
 
   it('makes the player type more than the first play', () => {
+    // Word packs are mostly typed already: count the story quests.
+    const story = quests.filter((q) => !isPackQuestId(q.id));
     const typed = (steps: Step[]) =>
       steps.filter((s) => s.kind === 'task' && ['fill_gap', 'listen_type'].includes(s.type)).length;
-    const before = quests.reduce((n, q) => n + typed(q.steps), 0);
-    const after = quests.reduce((n, q) => n + typed(buildChallengeQuest(q, text!).steps), 0);
+    const before = story.reduce((n, q) => n + typed(q.steps), 0);
+    const after = story.reduce((n, q) => n + typed(buildChallengeQuest(q, text!).steps), 0);
     expect(after).toBeGreaterThan(before * 1.3);
   });
 });

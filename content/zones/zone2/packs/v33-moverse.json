@@ -1,0 +1,121 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v33-moverse",
+  "title": {
+    "es": "Salir y moverse",
+    "en": "Getting out and moving"
+  },
+  "place": "meseta",
+  "speaker": "iker",
+  "after": "z2.q3-tiempo",
+  "words": [
+    {
+      "slug": "hacer-ejercicio",
+      "es": "hacer ejercicio",
+      "en": "to exercise",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Intento hacer ejercicio tres veces por semana.",
+        "en": "I try to exercise three times a week."
+      }
+    },
+    {
+      "slug": "el-gimnasio",
+      "es": "el gimnasio",
+      "en": "gym",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Voy al gimnasio después del trabajo.",
+        "en": "I go to the gym after work."
+      }
+    },
+    {
+      "slug": "hacer-deporte",
+      "es": "hacer deporte",
+      "en": "to do sport",
+      "partOfSpeech": "chunk",
+      "gap": "Hago deporte",
+      "example": {
+        "es": "Hago deporte los fines de semana.",
+        "en": "I do sport at the weekend."
+      }
+    },
+    {
+      "slug": "fumar",
+      "es": "fumar",
+      "en": "to smoke",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Aquí no se puede fumar.",
+        "en": "You can’t smoke here."
+      }
+    },
+    {
+      "slug": "sano",
+      "es": "sano",
+      "en": "healthy",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "En casa comemos muy sano.",
+        "en": "At home we eat very healthily."
+      }
+    },
+    {
+      "slug": "andar",
+      "es": "andar",
+      "en": "to walk (andar)",
+      "partOfSpeech": "verb",
+      "gap": "Ando",
+      "example": {
+        "es": "Ando una hora cada día.",
+        "en": "I walk for an hour every day."
+      }
+    },
+    {
+      "slug": "dar-un-paseo",
+      "es": "dar un paseo",
+      "en": "to go for a walk",
+      "partOfSpeech": "chunk",
+      "gap": "Damos un paseo",
+      "example": {
+        "es": "¿Damos un paseo por el parque?",
+        "en": "Shall we go for a walk in the park?"
+      }
+    },
+    {
+      "slug": "el-bosque",
+      "es": "el bosque",
+      "en": "forest",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Fuimos a pasear por el bosque.",
+        "en": "We went for a walk in the forest."
+      }
+    },
+    {
+      "slug": "la-costa",
+      "es": "la costa",
+      "en": "coast",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pasamos el verano en la costa gallega.",
+        "en": "We spent the summer on the Galician coast."
+      }
+    },
+    {
+      "slug": "la-hoja",
+      "es": "la hoja",
+      "en": "leaf",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "gap": "hojas",
+      "example": {
+        "es": "En otoño caen las hojas de los árboles.",
+        "en": "In autumn the leaves fall from the trees."
+      }
+    }
+  ]
+}

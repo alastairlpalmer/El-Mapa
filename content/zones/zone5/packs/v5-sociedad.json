@@ -1,0 +1,162 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v5-sociedad",
+  "title": {
+    "es": "La sociedad",
+    "en": "Society"
+  },
+  "place": "mancha",
+  "speaker": "quijote",
+  "after": "z5.q2-mancha",
+  "words": [
+    {
+      "slug": "la-politica",
+      "es": "la política",
+      "en": "politics",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No me gusta hablar de política en las comidas.",
+        "en": "I don’t like talking about politics at meals."
+      }
+    },
+    {
+      "slug": "el-partido",
+      "es": "el partido",
+      "en": "party (political)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "Also: a match (sport).",
+      "example": {
+        "es": "¿A qué partido vas a votar?",
+        "en": "Which party are you going to vote for?"
+      }
+    },
+    {
+      "slug": "las-elecciones",
+      "es": "las elecciones",
+      "en": "elections",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Las elecciones son en mayo.",
+        "en": "The elections are in May."
+      }
+    },
+    {
+      "slug": "votar",
+      "es": "votar",
+      "en": "to vote",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi abuela siempre va a votar temprano.",
+        "en": "My grandmother always goes to vote early."
+      }
+    },
+    {
+      "slug": "el-concejal",
+      "es": "el concejal",
+      "en": "councillor",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la concejala", "concejala"],
+      "note": "A woman: “la concejala”.",
+      "example": {
+        "es": "El concejal de cultura ha cancelado el festival.",
+        "en": "The culture councillor has cancelled the festival."
+      }
+    },
+    {
+      "slug": "el-alcalde",
+      "es": "el alcalde",
+      "en": "mayor",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la alcaldesa", "alcaldesa"],
+      "note": "A woman: “la alcaldesa”.",
+      "example": {
+        "es": "El alcalde ha prometido más parques.",
+        "en": "The mayor has promised more parks."
+      }
+    },
+    {
+      "slug": "la-manifestacion",
+      "es": "la manifestación",
+      "en": "demonstration (protest)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El domingo hay una manifestación en el centro.",
+        "en": "There’s a demonstration in the centre on Sunday."
+      }
+    },
+    {
+      "slug": "el-ministro",
+      "es": "el ministro",
+      "en": "minister",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la ministra", "ministra"],
+      "note": "A woman: “la ministra”.",
+      "example": {
+        "es": "El ministro ha dimitido esta mañana.",
+        "en": "The minister resigned this morning."
+      }
+    },
+    {
+      "slug": "la-desigualdad",
+      "es": "la desigualdad",
+      "en": "inequality",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La desigualdad ha crecido en los últimos años.",
+        "en": "Inequality has grown in recent years."
+      }
+    },
+    {
+      "slug": "la-pobreza",
+      "es": "la pobreza",
+      "en": "poverty",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Muchas familias viven en la pobreza.",
+        "en": "Many families live in poverty."
+      }
+    },
+    {
+      "slug": "la-mayoria",
+      "es": "la mayoría",
+      "en": "majority",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La mayoría de la gente está de acuerdo.",
+        "en": "Most people agree."
+      }
+    },
+    {
+      "slug": "la-minoria",
+      "es": "la minoría",
+      "en": "minority",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Solo una minoría votó en contra.",
+        "en": "Only a minority voted against."
+      }
+    },
+    {
+      "slug": "los-impuestos",
+      "es": "los impuestos",
+      "en": "taxes",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los impuestos han subido otra vez.",
+        "en": "Taxes have gone up again."
+      }
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v11-lo-que-hice",
+  "title": {
+    "es": "Lo que hice",
+    "en": "What I did"
+  },
+  "place": "cebreiro",
+  "speaker": "iker",
+  "after": "z2.q6-ayer",
+  "words": [
+    {
+      "slug": "fui",
+      "es": "fui",
+      "en": "I went; I was (ser)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Ayer fui a la catedral.",
+        "en": "Yesterday I went to the cathedral."
+      }
+    },
+    {
+      "slug": "hice",
+      "es": "hice",
+      "en": "I did, I made",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Ayer hice veinte kilómetros.",
+        "en": "Yesterday I did twenty kilometres."
+      }
+    },
+    {
+      "slug": "tuve",
+      "es": "tuve",
+      "en": "I had",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Anoche tuve mucho frío.",
+        "en": "Last night I was very cold."
+      }
+    },
+    {
+      "slug": "estuve",
+      "es": "estuve",
+      "en": "I was (somewhere)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Estuve dos días en León.",
+        "en": "I was in León for two days."
+      }
+    },
+    {
+      "slug": "dije",
+      "es": "dije",
+      "en": "I said",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Le dije a Maite que estaba cansado.",
+        "en": "I told Maite that I was tired."
+      }
+    },
+    {
+      "slug": "pude",
+      "es": "pude",
+      "en": "I could, I managed to",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No pude dormir por el ruido.",
+        "en": "I couldn’t sleep because of the noise."
+      }
+    },
+    {
+      "slug": "hable",
+      "es": "hablé",
+      "en": "I spoke",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Hablé con mi madre por teléfono.",
+        "en": "I spoke to my mum on the phone."
+      }
+    },
+    {
+      "slug": "bebi",
+      "es": "bebí",
+      "en": "I drank",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Bebí mucha agua en la etapa.",
+        "en": "I drank lots of water on the stage."
+      }
+    },
+    {
+      "slug": "dormi",
+      "es": "dormí",
+      "en": "I slept",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Dormí nueve horas en el albergue.",
+        "en": "I slept for nine hours at the hostel."
+      }
+    },
+    {
+      "slug": "sali",
+      "es": "salí",
+      "en": "I went out, I left",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Salí del albergue a las seis.",
+        "en": "I left the hostel at six."
+      }
+    },
+    {
+      "slug": "volvi",
+      "es": "volví",
+      "en": "I came back",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Volví a casa en tren.",
+        "en": "I came back home by train."
+      }
+    },
+    {
+      "slug": "conoci",
+      "es": "conocí",
+      "en": "I met (for the first time)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "En el Camino conocí a mucha gente.",
+        "en": "On the Camino I met lots of people."
+      }
+    },
+    {
+      "slug": "me-levante",
+      "es": "me levanté",
+      "en": "I got up",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hoy me levanté a las cinco.",
+        "en": "Today I got up at five."
+      }
+    }
+  ]
+}

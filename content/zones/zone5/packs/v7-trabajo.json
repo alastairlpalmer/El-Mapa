@@ -1,0 +1,163 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v7-trabajo",
+  "title": {
+    "es": "El trabajo",
+    "en": "Work"
+  },
+  "place": "mancha",
+  "speaker": "sancho",
+  "after": "z5.q2-mancha",
+  "words": [
+    {
+      "slug": "la-plantilla",
+      "es": "la plantilla",
+      "en": "staff (of a company)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La empresa tiene una plantilla de cien personas.",
+        "en": "The company has a staff of a hundred people."
+      }
+    },
+    {
+      "slug": "el-becario",
+      "es": "el becario",
+      "en": "intern",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la becaria", "becaria"],
+      "note": "A woman: “la becaria”.",
+      "example": {
+        "es": "El becario trae el café a todo el mundo.",
+        "en": "The intern brings coffee for everyone."
+      }
+    },
+    {
+      "slug": "la-formacion",
+      "es": "la formación",
+      "en": "training",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La empresa paga la formación de los nuevos.",
+        "en": "The company pays for the new people’s training."
+      }
+    },
+    {
+      "slug": "el-turno",
+      "es": "el turno",
+      "en": "shift (at work)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esta semana tengo turno de noche.",
+        "en": "This week I’m on the night shift."
+      }
+    },
+    {
+      "slug": "fichar",
+      "es": "fichar",
+      "en": "to clock in",
+      "partOfSpeech": "verb",
+      "note": "Also: to sign (a player).",
+      "example": {
+        "es": "Ficho a las ocho y salgo a las cuatro.",
+        "en": "I clock in at eight and leave at four."
+      },
+      "gap": "Ficho"
+    },
+    {
+      "slug": "la-jornada",
+      "es": "la jornada",
+      "en": "working day",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo jornada completa de lunes a viernes.",
+        "en": "I work full days from Monday to Friday."
+      }
+    },
+    {
+      "slug": "contratar",
+      "es": "contratar",
+      "en": "to hire",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "La empresa va a contratar a diez personas.",
+        "en": "The company is going to hire ten people."
+      }
+    },
+    {
+      "slug": "despedir",
+      "es": "despedir",
+      "en": "to fire (from a job)",
+      "partOfSpeech": "verb",
+      "note": "Also: to say goodbye to.",
+      "example": {
+        "es": "Lo despidieron por llegar tarde.",
+        "en": "They fired him for being late."
+      },
+      "gap": "despidieron"
+    },
+    {
+      "slug": "el-curriculum",
+      "es": "el currículum",
+      "en": "CV",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mándame tu currículum por correo.",
+        "en": "Send me your CV by email."
+      }
+    },
+    {
+      "slug": "la-vacante",
+      "es": "la vacante",
+      "en": "vacancy",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay una vacante en el departamento de ventas.",
+        "en": "There’s a vacancy in the sales department."
+      }
+    },
+    {
+      "slug": "cobrar",
+      "es": "cobrar",
+      "en": "to get paid",
+      "partOfSpeech": "verb",
+      "note": "Also: to charge.",
+      "example": {
+        "es": "¿Cuándo cobras este mes?",
+        "en": "When do you get paid this month?"
+      },
+      "gap": "cobras"
+    },
+    {
+      "slug": "el-aumento-de-sueldo",
+      "es": "el aumento de sueldo",
+      "en": "pay rise",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Voy a pedir un aumento de sueldo.",
+        "en": "I’m going to ask for a pay rise."
+      }
+    },
+    {
+      "slug": "el-emprendedor",
+      "es": "el emprendedor",
+      "en": "entrepreneur",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la emprendedora", "emprendedora"],
+      "note": "A woman: “la emprendedora”.",
+      "example": {
+        "es": "Es una emprendedora con tres empresas.",
+        "en": "She’s an entrepreneur with three companies."
+      },
+      "gap": "emprendedora"
+    }
+  ]
+}

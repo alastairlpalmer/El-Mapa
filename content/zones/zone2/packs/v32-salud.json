@@ -1,0 +1,134 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v32-salud",
+  "title": {
+    "es": "Estoy malo",
+    "en": "I feel ill"
+  },
+  "place": "leon",
+  "speaker": "elena",
+  "after": "z2.q4-pie",
+  "words": [
+    {
+      "slug": "la-fiebre",
+      "es": "la fiebre",
+      "en": "fever",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El niño tiene fiebre.",
+        "en": "The child has a temperature."
+      }
+    },
+    {
+      "slug": "la-tos",
+      "es": "la tos",
+      "en": "cough",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo mucha tos por la noche.",
+        "en": "I cough a lot at night."
+      }
+    },
+    {
+      "slug": "el-resfriado",
+      "es": "el resfriado",
+      "en": "cold (illness)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo un resfriado horrible.",
+        "en": "I’ve got a horrible cold."
+      }
+    },
+    {
+      "slug": "la-gripe",
+      "es": "la gripe",
+      "en": "flu",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Estuve una semana en cama con gripe.",
+        "en": "I was in bed with flu for a week."
+      }
+    },
+    {
+      "slug": "el-dolor-de-cabeza",
+      "es": "el dolor de cabeza",
+      "en": "headache",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo un dolor de cabeza terrible.",
+        "en": "I’ve got a terrible headache."
+      }
+    },
+    {
+      "slug": "las-urgencias",
+      "es": "las urgencias",
+      "en": "A&E (emergency)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lo llevaron a urgencias anoche.",
+        "en": "They took him to A&E last night."
+      }
+    },
+    {
+      "slug": "la-garganta",
+      "es": "la garganta",
+      "en": "throat",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo dolor de garganta desde ayer.",
+        "en": "I’ve had a sore throat since yesterday."
+      }
+    },
+    {
+      "slug": "el-estomago",
+      "es": "el estómago",
+      "en": "stomach",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me duele un poco el estómago.",
+        "en": "My stomach hurts a bit."
+      }
+    },
+    {
+      "slug": "la-sangre",
+      "es": "la sangre",
+      "en": "blood",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No me gusta ver sangre.",
+        "en": "I don’t like seeing blood."
+      }
+    },
+    {
+      "slug": "ponerse-enfermo",
+      "es": "ponerse enfermo",
+      "en": "to fall ill",
+      "partOfSpeech": "chunk",
+      "gap": "puse enfermo",
+      "example": {
+        "es": "Me puse enfermo el día del viaje.",
+        "en": "I fell ill on the day of the trip."
+      }
+    },
+    {
+      "slug": "que-te-mejores",
+      "es": "¡que te mejores!",
+      "en": "get well soon!",
+      "partOfSpeech": "chunk",
+      "gap": "Que te mejores",
+      "example": {
+        "es": "¿Estás malo? ¡Que te mejores!",
+        "en": "Are you ill? Get well soon!"
+      }
+    }
+  ]
+}

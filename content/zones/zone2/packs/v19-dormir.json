@@ -1,0 +1,165 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v19-dormir",
+  "title": {
+    "es": "Dónde dormir",
+    "en": "Where to sleep"
+  },
+  "place": "roncesvalles",
+  "speaker": "maite",
+  "after": "z2.q1-etapa",
+  "words": [
+    {
+      "slug": "el-hotel",
+      "es": "el hotel",
+      "en": "hotel",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El hotel está al lado de la estación.",
+        "en": "The hotel is next to the station."
+      }
+    },
+    {
+      "slug": "el-hostal",
+      "es": "el hostal",
+      "en": "small hotel (hostal)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El hostal es barato y muy limpio.",
+        "en": "The hostal is cheap and very clean."
+      }
+    },
+    {
+      "slug": "la-habitacion-doble",
+      "es": "la habitación doble",
+      "en": "double room",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Quiero una habitación doble para dos noches.",
+        "en": "I want a double room for two nights."
+      }
+    },
+    {
+      "slug": "la-habitacion-individual",
+      "es": "la habitación individual",
+      "en": "single room",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Cuánto cuesta la habitación individual?",
+        "en": "How much is the single room?"
+      }
+    },
+    {
+      "slug": "la-cama-de-matrimonio",
+      "es": "la cama de matrimonio",
+      "en": "double bed",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La habitación tiene una cama de matrimonio.",
+        "en": "The room has a double bed."
+      }
+    },
+    {
+      "slug": "reservar",
+      "es": "reservar",
+      "en": "to book",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Puedo reservar una cama para mañana?",
+        "en": "Can I book a bed for tomorrow?"
+      }
+    },
+    {
+      "slug": "la-toalla",
+      "es": "la toalla",
+      "en": "towel",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Me puede dar otra toalla?",
+        "en": "Can you give me another towel?"
+      }
+    },
+    {
+      "slug": "la-sabana",
+      "es": "la sábana",
+      "en": "sheet (on a bed)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Las sábanas están limpias.",
+        "en": "The sheets are clean."
+      },
+      "gap": "sábanas"
+    },
+    {
+      "slug": "el-jabon",
+      "es": "el jabón",
+      "en": "soap",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No hay jabón en el baño.",
+        "en": "There’s no soap in the bathroom."
+      }
+    },
+    {
+      "slug": "la-litera",
+      "es": "la litera",
+      "en": "bunk bed",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Duermo en la litera de arriba.",
+        "en": "I sleep in the top bunk."
+      }
+    },
+    {
+      "slug": "el-saco-de-dormir",
+      "es": "el saco de dormir",
+      "en": "sleeping bag",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En el albergue necesitas un saco de dormir.",
+        "en": "At the hostel you need a sleeping bag."
+      }
+    },
+    {
+      "slug": "incluido",
+      "es": "incluido",
+      "en": "included",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "¿El desayuno está incluido?",
+        "en": "Is breakfast included?"
+      }
+    },
+    {
+      "slug": "completo",
+      "es": "completo",
+      "en": "full (no rooms left)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Lo siento, el albergue está completo.",
+        "en": "Sorry, the hostel is full."
+      }
+    },
+    {
+      "slug": "hay-sitio",
+      "es": "¿hay sitio?",
+      "en": "is there room?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Buenas tardes, ¿hay sitio para dos?",
+        "en": "Good afternoon, is there room for two?"
+      },
+      "gap": "hay sitio"
+    }
+  ]
+}

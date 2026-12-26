@@ -8,6 +8,7 @@
 import type {
   GrammarFile,
   ChallengeFile,
+  PacksText,
   EchoFile,
   LanternFile,
   MessagesFile,
@@ -22,7 +23,13 @@ import type {
   WordsFile,
   ZoneFile,
 } from './schema';
-import { isCultureQuestId, isSideQuestId, stepPrefixForQuest, zoneOfId } from './schema';
+import {
+  isCultureQuestId,
+  isPackQuestId,
+  isSideQuestId,
+  stepPrefixForQuest,
+  zoneOfId,
+} from './schema';
 import { renderSpanish } from './template';
 
 // ---------------------------------------------------------------------------
@@ -73,6 +80,8 @@ export interface ContentBundle {
   echo?: Sourced<EchoFile>;
   recaps?: Sourced<RecapsFile>;
   challenge?: Sourced<ChallengeFile>;
+  /** content/packs/packs.json: the shared words of the pack rounds. */
+  packText?: Sourced<PacksText>;
   /** true = powers.json exists but did not pass its schema. */
   grammarBroken?: boolean;
 }
@@ -609,6 +618,14 @@ export function validateContent(
           `${path}.kind`,
           'side',
           'kind "side" and an "f<number>-" quest id must go together',
+        );
+      }
+      if ((entry.kind === 'pack') !== isPackQuestId(entry.id)) {
+        error(
+          file,
+          `${path}.kind`,
+          'pack',
+          'kind "pack" and a "v<number>-" quest id must go together',
         );
       }
       if ((entry.kind === 'culture') !== isCultureQuestId(entry.id)) {
@@ -1211,6 +1228,7 @@ export function summarizeContent(bundle: ContentBundle): ContentSummary {
   if (bundle.echo) countReview(bundle.echo.data.review);
   if (bundle.recaps) countReview(bundle.recaps.data.review);
   if (bundle.challenge) countReview(bundle.challenge.data.review);
+  if (bundle.packText) countReview(bundle.packText.data.review);
   for (const zone of bundle.zones) {
     if (zone.zone) {
       countReview(zone.zone.data.review);

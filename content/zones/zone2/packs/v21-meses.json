@@ -1,0 +1,146 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v21-meses",
+  "title": {
+    "es": "Los meses",
+    "en": "The months"
+  },
+  "place": "santiago",
+  "speaker": "ines",
+  "after": "z2.q3-tiempo",
+  "words": [
+    {
+      "slug": "enero",
+      "es": "enero",
+      "en": "January",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En enero hace mucho frío en León.",
+        "en": "In January it’s very cold in León."
+      }
+    },
+    {
+      "slug": "febrero",
+      "es": "febrero",
+      "en": "February",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi cumpleaños es en febrero.",
+        "en": "My birthday is in February."
+      }
+    },
+    {
+      "slug": "marzo",
+      "es": "marzo",
+      "en": "March",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En marzo empieza la primavera.",
+        "en": "Spring starts in March."
+      }
+    },
+    {
+      "slug": "abril",
+      "es": "abril",
+      "en": "April",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En abril llueve mucho en Galicia.",
+        "en": "It rains a lot in Galicia in April."
+      }
+    },
+    {
+      "slug": "mayo",
+      "es": "mayo",
+      "en": "May",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En mayo hay muchas flores en el campo.",
+        "en": "In May there are lots of flowers in the countryside."
+      }
+    },
+    {
+      "slug": "junio",
+      "es": "junio",
+      "en": "June",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El colegio termina en junio.",
+        "en": "School finishes in June."
+      }
+    },
+    {
+      "slug": "julio",
+      "es": "julio",
+      "en": "July",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Las fiestas de Pamplona son en julio.",
+        "en": "The Pamplona festival is in July."
+      }
+    },
+    {
+      "slug": "agosto",
+      "es": "agosto",
+      "en": "August",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En agosto mucha gente está de vacaciones.",
+        "en": "In August lots of people are on holiday."
+      }
+    },
+    {
+      "slug": "septiembre",
+      "es": "septiembre",
+      "en": "September",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["setiembre"],
+      "example": {
+        "es": "En septiembre vuelvo al trabajo.",
+        "en": "In September I go back to work."
+      }
+    },
+    {
+      "slug": "octubre",
+      "es": "octubre",
+      "en": "October",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Llegamos a Santiago el doce de octubre.",
+        "en": "We arrived in Santiago on the twelfth of October."
+      }
+    },
+    {
+      "slug": "noviembre",
+      "es": "noviembre",
+      "en": "November",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Noviembre es un mes muy gris.",
+        "en": "November is a very grey month."
+      }
+    },
+    {
+      "slug": "diciembre",
+      "es": "diciembre",
+      "en": "December",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En diciembre comemos con toda la familia.",
+        "en": "In December we eat with the whole family."
+      }
+    }
+  ]
+}

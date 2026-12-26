@@ -1,0 +1,179 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v6-familias",
+  "title": {
+    "es": "Familias de palabras",
+    "en": "Word families"
+  },
+  "place": "imprenta",
+  "speaker": "pepa",
+  "after": "z7.q3-imprenta",
+  "words": [
+    {
+      "slug": "enriquecer",
+      "es": "enriquecer",
+      "en": "to enrich",
+      "partOfSpeech": "verb",
+      "note": "From “rico”.",
+      "example": {
+        "es": "Viajar enriquece mucho.",
+        "en": "Travelling is very enriching."
+      },
+      "gap": "enriquece"
+    },
+    {
+      "slug": "empobrecer",
+      "es": "empobrecer",
+      "en": "to impoverish",
+      "partOfSpeech": "verb",
+      "note": "From “pobre”.",
+      "example": {
+        "es": "La crisis empobreció a muchas familias.",
+        "en": "The crisis impoverished many families."
+      },
+      "gap": "empobreció"
+    },
+    {
+      "slug": "envejecer",
+      "es": "envejecer",
+      "en": "to grow old",
+      "partOfSpeech": "verb",
+      "note": "From “viejo”.",
+      "example": {
+        "es": "Mi perro ha envejecido mucho este año.",
+        "en": "My dog has aged a lot this year."
+      },
+      "gap": "envejecido"
+    },
+    {
+      "slug": "rejuvenecer",
+      "es": "rejuvenecer",
+      "en": "to look younger",
+      "partOfSpeech": "verb",
+      "note": "From “joven”.",
+      "example": {
+        "es": "Las vacaciones te han rejuvenecido.",
+        "en": "The holidays have made you look younger."
+      },
+      "gap": "rejuvenecido"
+    },
+    {
+      "slug": "entristecer",
+      "es": "entristecer",
+      "en": "to sadden",
+      "partOfSpeech": "verb",
+      "note": "From “triste”.",
+      "example": {
+        "es": "Me entristece ver el barrio tan vacío.",
+        "en": "It saddens me to see the neighbourhood so empty."
+      },
+      "gap": "entristece"
+    },
+    {
+      "slug": "enrojecer",
+      "es": "enrojecer",
+      "en": "to go red",
+      "partOfSpeech": "verb",
+      "note": "From “rojo”.",
+      "example": {
+        "es": "Enrojeció cuando le dijeron que era guapa.",
+        "en": "She went red when they told her she was pretty."
+      },
+      "gap": "Enrojeció"
+    },
+    {
+      "slug": "oscurecer",
+      "es": "oscurecer",
+      "en": "to get dark",
+      "partOfSpeech": "verb",
+      "note": "From “oscuro”.",
+      "example": {
+        "es": "En invierno oscurece a las seis.",
+        "en": "In winter it gets dark at six."
+      },
+      "gap": "oscurece"
+    },
+    {
+      "slug": "agrandar",
+      "es": "agrandar",
+      "en": "to enlarge",
+      "partOfSpeech": "verb",
+      "note": "From “grande”.",
+      "example": {
+        "es": "¿Puedes agrandar la foto?",
+        "en": "Can you enlarge the photo?"
+      }
+    },
+    {
+      "slug": "acortar",
+      "es": "acortar",
+      "en": "to shorten",
+      "partOfSpeech": "verb",
+      "note": "From “corto”.",
+      "example": {
+        "es": "Tengo que acortar el texto a una página.",
+        "en": "I have to shorten the text to one page."
+      }
+    },
+    {
+      "slug": "alargar",
+      "es": "alargar",
+      "en": "to lengthen",
+      "partOfSpeech": "verb",
+      "note": "From “largo”.",
+      "example": {
+        "es": "Han alargado la reunión una hora más.",
+        "en": "They’ve made the meeting an hour longer."
+      },
+      "gap": "alargado"
+    },
+    {
+      "slug": "fortalecer",
+      "es": "fortalecer",
+      "en": "to strengthen",
+      "partOfSpeech": "verb",
+      "note": "From “fuerte”.",
+      "example": {
+        "es": "El deporte fortalece los huesos.",
+        "en": "Sport strengthens your bones."
+      },
+      "gap": "fortalece"
+    },
+    {
+      "slug": "debilitar",
+      "es": "debilitar",
+      "en": "to weaken",
+      "partOfSpeech": "verb",
+      "note": "From “débil”.",
+      "example": {
+        "es": "La crisis ha debilitado al gobierno.",
+        "en": "The crisis has weakened the government."
+      },
+      "gap": "debilitado"
+    },
+    {
+      "slug": "embellecer",
+      "es": "embellecer",
+      "en": "to make beautiful",
+      "partOfSpeech": "verb",
+      "note": "From “bello”.",
+      "example": {
+        "es": "Las flores embellecen la plaza.",
+        "en": "The flowers make the square beautiful."
+      },
+      "gap": "embellecen"
+    },
+    {
+      "slug": "ensuciar",
+      "es": "ensuciar",
+      "en": "to make dirty",
+      "partOfSpeech": "verb",
+      "note": "From “sucio”.",
+      "example": {
+        "es": "No ensucies el suelo, que acabo de fregar.",
+        "en": "Don’t dirty the floor, I’ve just mopped it."
+      },
+      "gap": "ensucies"
+    }
+  ]
+}

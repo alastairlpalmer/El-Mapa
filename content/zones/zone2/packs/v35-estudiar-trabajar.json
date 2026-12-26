@@ -1,0 +1,101 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v35-estudiar-trabajar",
+  "title": {
+    "es": "Estudiar y trabajar",
+    "en": "Studying and working"
+  },
+  "place": "astorga",
+  "speaker": "iker",
+  "after": "z2.q5-plan",
+  "words": [
+    {
+      "slug": "aprobar",
+      "es": "aprobar",
+      "en": "to pass (an exam)",
+      "partOfSpeech": "verb",
+      "gap": "aprobado",
+      "example": {
+        "es": "¡He aprobado el examen!",
+        "en": "I’ve passed the exam!"
+      }
+    },
+    {
+      "slug": "suspender",
+      "es": "suspender",
+      "en": "to fail (an exam)",
+      "partOfSpeech": "verb",
+      "gap": "Suspendí",
+      "example": {
+        "es": "Suspendí matemáticas en junio.",
+        "en": "I failed maths in June."
+      }
+    },
+    {
+      "slug": "la-asignatura",
+      "es": "la asignatura",
+      "en": "school subject",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi asignatura favorita es la historia.",
+        "en": "My favourite subject is history."
+      }
+    },
+    {
+      "slug": "buscar-trabajo",
+      "es": "buscar trabajo",
+      "en": "to look for work",
+      "partOfSpeech": "chunk",
+      "gap": "buscando trabajo",
+      "example": {
+        "es": "Mi hermano está buscando trabajo.",
+        "en": "My brother is looking for work."
+      }
+    },
+    {
+      "slug": "la-profesion",
+      "es": "la profesión",
+      "en": "profession",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Cuál es tu profesión?",
+        "en": "What’s your profession?"
+      }
+    },
+    {
+      "slug": "ganar",
+      "es": "ganar",
+      "en": "to earn",
+      "partOfSpeech": "verb",
+      "gap": "ganas",
+      "example": {
+        "es": "¿Cuánto ganas al mes?",
+        "en": "How much do you earn a month?"
+      }
+    },
+    {
+      "slug": "estar-de-vacaciones",
+      "es": "estar de vacaciones",
+      "en": "to be on holiday",
+      "partOfSpeech": "chunk",
+      "gap": "está de vacaciones",
+      "example": {
+        "es": "Mi jefe está de vacaciones hasta el lunes.",
+        "en": "My boss is on holiday until Monday."
+      }
+    },
+    {
+      "slug": "llegar-tarde",
+      "es": "llegar tarde",
+      "en": "to be late",
+      "partOfSpeech": "chunk",
+      "gap": "llegado tarde",
+      "example": {
+        "es": "Perdón, he llegado tarde otra vez.",
+        "en": "Sorry, I’m late again."
+      }
+    }
+  ]
+}

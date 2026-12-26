@@ -1,0 +1,166 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v18-como-es",
+  "title": {
+    "es": "¿Cómo es?",
+    "en": "What is it like?"
+  },
+  "place": "casa",
+  "speaker": "javi",
+  "after": "z1.q7-carta",
+  "words": [
+    {
+      "slug": "divertido",
+      "es": "divertido",
+      "en": "fun, funny",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "La fiesta del pueblo es muy divertida.",
+        "en": "The village festival is great fun."
+      },
+      "gap": "divertida"
+    },
+    {
+      "slug": "antipatico",
+      "es": "antipático",
+      "en": "unfriendly",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "El chico del bar es un poco antipático.",
+        "en": "The boy in the bar is a bit unfriendly."
+      }
+    },
+    {
+      "slug": "inteligente",
+      "es": "inteligente",
+      "en": "intelligent",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Lucía es una niña muy inteligente.",
+        "en": "Lucía is a very clever girl."
+      }
+    },
+    {
+      "slug": "tonto",
+      "es": "tonto",
+      "en": "silly",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "¡Qué tonto soy, no tengo la llave!",
+        "en": "How silly of me, I don’t have the key!"
+      }
+    },
+    {
+      "slug": "pesado",
+      "es": "pesado",
+      "en": "heavy; annoying",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Esta bolsa es muy pesada.",
+        "en": "This bag is very heavy."
+      },
+      "gap": "pesada"
+    },
+    {
+      "slug": "ligero",
+      "es": "ligero",
+      "en": "light (not heavy)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "La caja es pequeña y ligera.",
+        "en": "The box is small and light."
+      },
+      "gap": "ligera"
+    },
+    {
+      "slug": "duro",
+      "es": "duro",
+      "en": "hard",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "El pan de ayer está duro.",
+        "en": "Yesterday’s bread is hard."
+      }
+    },
+    {
+      "slug": "debil",
+      "es": "débil",
+      "en": "weak",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Después de la gripe estoy muy débil.",
+        "en": "After the flu I’m very weak."
+      }
+    },
+    {
+      "slug": "comodo",
+      "es": "cómodo",
+      "en": "comfortable",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Este sillón es muy cómodo.",
+        "en": "This armchair is very comfortable."
+      }
+    },
+    {
+      "slug": "peor",
+      "es": "peor",
+      "en": "worse",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Hoy el tiempo es peor que ayer.",
+        "en": "Today the weather is worse than yesterday."
+      }
+    },
+    {
+      "slug": "dormido",
+      "es": "dormido",
+      "en": "asleep",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "El perro está dormido en la puerta.",
+        "en": "The dog is asleep by the door."
+      }
+    },
+    {
+      "slug": "despierto",
+      "es": "despierto",
+      "en": "awake",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "¿Estás despierto? Son las siete.",
+        "en": "Are you awake? It’s seven o’clock."
+      }
+    },
+    {
+      "slug": "posible",
+      "es": "posible",
+      "en": "possible",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "¿Es posible hablar con Doña Pilar?",
+        "en": "Is it possible to speak to Doña Pilar?"
+      }
+    },
+    {
+      "slug": "amable",
+      "es": "amable",
+      "en": "kind",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Tu madre es muy amable.",
+        "en": "Your mother is very kind."
+      }
+    },
+    {
+      "slug": "fuerte",
+      "es": "fuerte",
+      "en": "strong",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Es un chico alto y fuerte.",
+        "en": "He’s a tall, strong boy."
+      }
+    }
+  ]
+}

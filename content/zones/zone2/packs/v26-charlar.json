@@ -1,0 +1,118 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v26-charlar",
+  "title": {
+    "es": "Para charlar",
+    "en": "Small talk"
+  },
+  "place": "roncesvalles",
+  "speaker": "iker",
+  "after": "z2.q1-etapa",
+  "words": [
+    {
+      "slug": "como-te-va",
+      "es": "¿cómo te va?",
+      "en": "how’s it going?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hola, Maite, ¿cómo te va?",
+        "en": "Hi, Maite, how’s it going?"
+      },
+      "gap": "cómo te va"
+    },
+    {
+      "slug": "que-tal-todo",
+      "es": "¿qué tal todo?",
+      "en": "how’s everything?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Hola, Elena! ¿Qué tal todo por León?",
+        "en": "Hi, Elena! How’s everything in León?"
+      },
+      "gap": "qué tal todo"
+    },
+    {
+      "slug": "que-me-cuentas",
+      "es": "¿qué me cuentas?",
+      "en": "what’s new with you?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Cuánto tiempo! ¿Qué me cuentas?",
+        "en": "Long time no see! What’s new with you?"
+      },
+      "gap": "qué me cuentas"
+    },
+    {
+      "slug": "no-entiendo",
+      "es": "no entiendo",
+      "en": "I don’t understand",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Perdona, no entiendo. ¿Puedes repetir?",
+        "en": "Sorry, I don’t understand. Can you repeat that?"
+      }
+    },
+    {
+      "slug": "por-cierto",
+      "es": "por cierto",
+      "en": "by the way",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Por cierto, ¿dónde está Txuri?",
+        "en": "By the way, where is Txuri?"
+      }
+    },
+    {
+      "slug": "en-realidad",
+      "es": "en realidad",
+      "en": "actually",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En realidad, no soy de Madrid.",
+        "en": "Actually, I’m not from Madrid."
+      }
+    },
+    {
+      "slug": "cuidado",
+      "es": "¡cuidado!",
+      "en": "careful! watch out!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Cuidado con el perro!",
+        "en": "Watch out for the dog!"
+      },
+      "gap": "cuidado"
+    },
+    {
+      "slug": "te-ayudo",
+      "es": "¿te ayudo?",
+      "en": "can I help you?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Esa mochila pesa mucho, ¿te ayudo?",
+        "en": "That backpack is heavy, can I help you?"
+      },
+      "gap": "te ayudo"
+    },
+    {
+      "slug": "perdone",
+      "es": "perdone",
+      "en": "excuse me (polite)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Perdone, ¿es este el camino a Santiago?",
+        "en": "Excuse me, is this the way to Santiago?"
+      }
+    },
+    {
+      "slug": "no-es-nada",
+      "es": "no es nada",
+      "en": "it’s nothing",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—¿Estás bien? —Sí, no es nada.",
+        "en": "—Are you OK? —Yes, it’s nothing."
+      }
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v12-amigos",
+  "title": {
+    "es": "Amigos y emociones",
+    "en": "Friends and feelings"
+  },
+  "place": "toledo",
+  "speaker": "gonzalo",
+  "after": "z3.q3-gente",
+  "words": [
+    {
+      "slug": "el-conocido",
+      "es": "el conocido",
+      "en": "acquaintance",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No es un amigo, es un conocido.",
+        "en": "He’s not a friend, he’s an acquaintance."
+      }
+    },
+    {
+      "slug": "divorciarse",
+      "es": "divorciarse",
+      "en": "to get divorced",
+      "partOfSpeech": "verb",
+      "gap": "divorciaron",
+      "example": {
+        "es": "Mis padres se divorciaron hace años.",
+        "en": "My parents got divorced years ago."
+      }
+    },
+    {
+      "slug": "presentar",
+      "es": "presentar",
+      "en": "to introduce (someone)",
+      "partOfSpeech": "verb",
+      "gap": "presento",
+      "example": {
+        "es": "Te presento a mi amiga Lucía.",
+        "en": "Let me introduce my friend Lucía."
+      }
+    },
+    {
+      "slug": "el-colega",
+      "es": "el colega",
+      "en": "mate (colega)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "gap": "colegas",
+      "example": {
+        "es": "Voy a salir con unos colegas.",
+        "en": "I’m going out with some mates."
+      }
+    },
+    {
+      "slug": "la-pandilla",
+      "es": "la pandilla",
+      "en": "group of friends",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi pandilla del pueblo es genial.",
+        "en": "My group of friends from the village is great."
+      }
+    },
+    {
+      "slug": "abrazar",
+      "es": "abrazar",
+      "en": "to hug",
+      "partOfSpeech": "verb",
+      "gap": "Abrázame",
+      "example": {
+        "es": "Abrázame fuerte.",
+        "en": "Hug me tight."
+      }
+    },
+    {
+      "slug": "confundido",
+      "es": "confundido",
+      "en": "confused",
+      "partOfSpeech": "adj",
+      "gap": "confundida",
+      "example": {
+        "es": "Estoy un poco confundida con el horario del tren.",
+        "en": "I’m a bit confused by the train timetable."
+      }
+    },
+    {
+      "slug": "cabreado",
+      "es": "cabreado",
+      "en": "cross (annoyed)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Está cabreado con su jefe.",
+        "en": "He’s cross with his boss."
+      }
+    },
+    {
+      "slug": "tranquilizarse",
+      "es": "tranquilizarse",
+      "en": "to calm down",
+      "partOfSpeech": "verb",
+      "gap": "Tranquilízate",
+      "example": {
+        "es": "Tranquilízate, no pasa nada.",
+        "en": "Calm down, it’s all right."
+      }
+    },
+    {
+      "slug": "molestar",
+      "es": "molestar",
+      "en": "to bother",
+      "partOfSpeech": "verb",
+      "gap": "molesta",
+      "example": {
+        "es": "¿Te molesta la música?",
+        "en": "Does the music bother you?"
+      }
+    },
+    {
+      "slug": "llevarse-un-susto",
+      "es": "llevarse un susto",
+      "en": "to get a fright",
+      "partOfSpeech": "chunk",
+      "gap": "llevé un susto",
+      "example": {
+        "es": "Me llevé un susto enorme.",
+        "en": "I got a huge fright."
+      }
+    },
+    {
+      "slug": "la-emocion",
+      "es": "la emoción",
+      "en": "emotion",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lloré de emoción.",
+        "en": "I cried with emotion."
+      }
+    }
+  ]
+}

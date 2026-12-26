@@ -1,0 +1,78 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v7-comer-en-espana",
+  "title": {
+    "es": "Comer en España",
+    "en": "Eating out in Spain"
+  },
+  "place": "tlatelolco",
+  "speaker": "yaotl",
+  "after": "z4.q2-tlatelolco",
+  "words": [
+    {
+      "slug": "tapear",
+      "es": "tapear",
+      "en": "to go for tapas",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Los viernes salimos a tapear.",
+        "en": "On Fridays we go out for tapas."
+      }
+    },
+    {
+      "slug": "el-menu-del-dia",
+      "es": "el menú del día",
+      "en": "set lunch menu",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El menú del día cuesta doce euros.",
+        "en": "The set lunch costs twelve euros."
+      }
+    },
+    {
+      "slug": "la-sobremesa",
+      "es": "la sobremesa",
+      "en": "chatting after a meal",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En España la sobremesa puede durar horas.",
+        "en": "In Spain, chatting after lunch can last for hours."
+      }
+    },
+    {
+      "slug": "el-aperitivo",
+      "es": "el aperitivo",
+      "en": "pre-lunch drink and snack",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Vamos a tomar el aperitivo?",
+        "en": "Shall we go for a pre-lunch drink?"
+      }
+    },
+    {
+      "slug": "el-cocido",
+      "es": "el cocido",
+      "en": "chickpea stew",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los domingos comemos cocido en casa de mi abuela.",
+        "en": "On Sundays we eat stew at my grandmother’s."
+      }
+    },
+    {
+      "slug": "la-merienda",
+      "es": "la merienda",
+      "en": "afternoon snack",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La merienda es a las seis.",
+        "en": "The afternoon snack is at six."
+      }
+    }
+  ]
+}

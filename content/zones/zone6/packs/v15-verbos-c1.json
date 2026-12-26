@@ -1,0 +1,149 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v15-verbos-c1",
+  "title": {
+    "es": "Verbos de nivel alto",
+    "en": "Advanced verbs"
+  },
+  "place": "emisora",
+  "speaker": "marta",
+  "after": "z6.q6-caribe",
+  "words": [
+    {
+      "slug": "abordar",
+      "es": "abordar",
+      "en": "to tackle",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Hoy vamos a abordar un tema delicado.",
+        "en": "Today we’re going to tackle a delicate subject."
+      }
+    },
+    {
+      "slug": "afrontar",
+      "es": "afrontar",
+      "en": "to face (up to)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Tenemos que afrontar la realidad.",
+        "en": "We have to face reality."
+      }
+    },
+    {
+      "slug": "fomentar",
+      "es": "fomentar",
+      "en": "to encourage",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Queremos fomentar la lectura entre los jóvenes.",
+        "en": "We want to encourage reading among young people."
+      }
+    },
+    {
+      "slug": "impulsar",
+      "es": "impulsar",
+      "en": "to boost",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "La medida busca impulsar el empleo.",
+        "en": "The measure aims to boost employment."
+      }
+    },
+    {
+      "slug": "cuestionar",
+      "es": "cuestionar",
+      "en": "to question",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Nadie cuestiona su talento.",
+        "en": "Nobody questions her talent."
+      },
+      "gap": "cuestiona"
+    },
+    {
+      "slug": "implicar",
+      "es": "implicar",
+      "en": "to involve",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Este trabajo implica viajar mucho.",
+        "en": "This job involves a lot of travel."
+      },
+      "gap": "implica"
+    },
+    {
+      "slug": "conllevar",
+      "es": "conllevar",
+      "en": "to entail",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El cambio conlleva algunos riesgos.",
+        "en": "The change entails some risks."
+      },
+      "gap": "conlleva"
+    },
+    {
+      "slug": "recurrir",
+      "es": "recurrir",
+      "en": "to turn to",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Recurrió a su familia para pagar el alquiler.",
+        "en": "She turned to her family to pay the rent."
+      },
+      "gap": "Recurrió"
+    },
+    {
+      "slug": "carecer",
+      "es": "carecer",
+      "en": "to lack",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El informe carece de datos fiables.",
+        "en": "The report lacks reliable data."
+      },
+      "gap": "carece"
+    },
+    {
+      "slug": "prescindir",
+      "es": "prescindir",
+      "en": "to do without",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No podemos prescindir de él.",
+        "en": "We can’t do without him."
+      }
+    },
+    {
+      "slug": "agilizar",
+      "es": "agilizar",
+      "en": "to speed up",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Hay que agilizar los trámites.",
+        "en": "We need to speed up the paperwork."
+      }
+    },
+    {
+      "slug": "desempenar",
+      "es": "desempeñar",
+      "en": "to perform (a role)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Desempeña un papel clave en la empresa.",
+        "en": "She plays a key role in the company."
+      },
+      "gap": "Desempeña"
+    },
+    {
+      "slug": "garantizar",
+      "es": "garantizar",
+      "en": "to guarantee",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No te puedo garantizar nada.",
+        "en": "I can’t guarantee you anything."
+      }
+    }
+  ]
+}

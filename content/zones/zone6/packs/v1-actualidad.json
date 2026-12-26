@@ -1,0 +1,159 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v1-actualidad",
+  "title": {
+    "es": "La actualidad",
+    "en": "Current affairs"
+  },
+  "place": "emisora",
+  "speaker": "marta",
+  "words": [
+    {
+      "slug": "la-actualidad",
+      "es": "la actualidad",
+      "en": "current affairs",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En este programa hablamos de la actualidad política.",
+        "en": "In this programme we talk about political current affairs."
+      }
+    },
+    {
+      "slug": "el-suceso",
+      "es": "el suceso",
+      "en": "incident (in the news)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "Not “success”: that is “el éxito”.",
+      "example": {
+        "es": "El suceso ocurrió anoche en una calle del centro.",
+        "en": "The incident happened last night on a street in the centre."
+      }
+    },
+    {
+      "slug": "la-rueda-de-prensa",
+      "es": "la rueda de prensa",
+      "en": "press conference",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La ministra dará una rueda de prensa a las doce.",
+        "en": "The minister will give a press conference at twelve."
+      }
+    },
+    {
+      "slug": "el-comunicado",
+      "es": "el comunicado",
+      "en": "official statement",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El club ha publicado un comunicado esta mañana.",
+        "en": "The club published a statement this morning."
+      }
+    },
+    {
+      "slug": "el-corresponsal",
+      "es": "el corresponsal",
+      "en": "correspondent",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la corresponsal"],
+      "note": "Also “la corresponsal”.",
+      "example": {
+        "es": "Nuestra corresponsal en Bruselas nos cuenta los detalles.",
+        "en": "Our correspondent in Brussels gives us the details."
+      }
+    },
+    {
+      "slug": "difundir",
+      "es": "difundir",
+      "en": "to spread (news)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No difundas ese vídeo sin comprobarlo antes.",
+        "en": "Don’t share that video without checking it first."
+      },
+      "gap": "difundas"
+    },
+    {
+      "slug": "desmentir",
+      "es": "desmentir",
+      "en": "to deny (a report)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El ministerio ha desmentido la noticia.",
+        "en": "The ministry has denied the report."
+      },
+      "gap": "desmentido"
+    },
+    {
+      "slug": "el-bulo",
+      "es": "el bulo",
+      "en": "hoax",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "Common word in Spain for fake news.",
+      "example": {
+        "es": "Ese mensaje de WhatsApp es un bulo.",
+        "en": "That WhatsApp message is a hoax."
+      }
+    },
+    {
+      "slug": "la-polemica",
+      "es": "la polémica",
+      "en": "controversy",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Sus palabras han creado mucha polémica.",
+        "en": "His words have caused a lot of controversy."
+      }
+    },
+    {
+      "slug": "el-escandalo",
+      "es": "el escándalo",
+      "en": "scandal",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El escándalo sale hoy en todos los periódicos.",
+        "en": "The scandal is in every paper today."
+      }
+    },
+    {
+      "slug": "de-ultima-hora",
+      "es": "de última hora",
+      "en": "breaking (news)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Nos llega una noticia de última hora.",
+        "en": "We have some breaking news."
+      }
+    },
+    {
+      "slug": "la-cadena",
+      "es": "la cadena",
+      "en": "TV channel",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "Also: chain.",
+      "example": {
+        "es": "¿En qué cadena ponen el partido?",
+        "en": "Which channel is the match on?"
+      }
+    },
+    {
+      "slug": "la-fuente-fiable",
+      "es": "la fuente fiable",
+      "en": "reliable source",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Necesito una fuente fiable antes de publicarlo.",
+        "en": "I need a reliable source before I publish it."
+      }
+    }
+  ]
+}

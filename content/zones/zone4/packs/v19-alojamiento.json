@@ -1,0 +1,111 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v19-alojamiento",
+  "title": {
+    "es": "Dónde dormir",
+    "en": "Where to stay"
+  },
+  "place": "calzada",
+  "speaker": "sayri",
+  "after": "z4.q6-voces",
+  "words": [
+    {
+      "slug": "el-alojamiento",
+      "es": "el alojamiento",
+      "en": "accommodation",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El alojamiento está incluido en el precio.",
+        "en": "Accommodation is included in the price."
+      }
+    },
+    {
+      "slug": "la-pension",
+      "es": "la pensión",
+      "en": "guesthouse",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Dormimos en una pensión barata.",
+        "en": "We slept in a cheap guesthouse."
+      }
+    },
+    {
+      "slug": "con-vistas-al-mar",
+      "es": "con vistas al mar",
+      "en": "with a sea view",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Queremos una habitación con vistas al mar.",
+        "en": "We’d like a room with a sea view."
+      }
+    },
+    {
+      "slug": "la-recepcion",
+      "es": "la recepción",
+      "en": "reception (hotel)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Deja la llave en recepción.",
+        "en": "Leave the key at reception."
+      }
+    },
+    {
+      "slug": "la-temporada-alta",
+      "es": "la temporada alta",
+      "en": "high season",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En temporada alta todo es más caro.",
+        "en": "In high season everything is more expensive."
+      }
+    },
+    {
+      "slug": "la-oficina-de-turismo",
+      "es": "la oficina de turismo",
+      "en": "tourist office",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pregunta en la oficina de turismo.",
+        "en": "Ask at the tourist office."
+      }
+    },
+    {
+      "slug": "el-destino",
+      "es": "el destino",
+      "en": "destination",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Cuál es tu destino favorito?",
+        "en": "What’s your favourite destination?"
+      }
+    },
+    {
+      "slug": "la-estancia",
+      "es": "la estancia",
+      "en": "stay (visit)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La estancia mínima es de dos noches.",
+        "en": "The minimum stay is two nights."
+      }
+    },
+    {
+      "slug": "la-llegada",
+      "es": "la llegada",
+      "en": "arrival",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La llegada está prevista a las diez.",
+        "en": "Arrival is expected at ten."
+      }
+    }
+  ]
+}

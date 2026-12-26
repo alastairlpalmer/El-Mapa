@@ -3171,7 +3171,7 @@ button.chip {
 }
 
 /* ---- Favours (side quests) on the map page -------------------------------- */
-.map-favours {
+.map-extras {
   margin-top: var(--space-5);
 }
 

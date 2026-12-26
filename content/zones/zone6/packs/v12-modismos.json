@@ -1,0 +1,156 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v12-modismos",
+  "title": {
+    "es": "Modismos para todo",
+    "en": "Idioms for every day"
+  },
+  "place": "emisora",
+  "speaker": "leo",
+  "after": "z6.q4-si",
+  "words": [
+    {
+      "slug": "no-pegar-ojo",
+      "es": "no pegar ojo",
+      "en": "not to sleep a wink",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Con el calor no he pegado ojo.",
+        "en": "With the heat I didn’t sleep a wink."
+      },
+      "gap": "no he pegado ojo"
+    },
+    {
+      "slug": "tirar-la-toalla",
+      "es": "tirar la toalla",
+      "en": "to throw in the towel",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No tires la toalla ahora, que casi lo tienes.",
+        "en": "Don’t throw in the towel now, you’ve nearly got it."
+      },
+      "gap": "tires la toalla"
+    },
+    {
+      "slug": "meterse-en-un-lio",
+      "es": "meterse en un lío",
+      "en": "to get into a mess",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Como sigas así, te vas a meter en un lío.",
+        "en": "If you carry on like this, you’ll get into a mess."
+      },
+      "gap": "meter en un lío"
+    },
+    {
+      "slug": "ir-sobre-ruedas",
+      "es": "ir sobre ruedas",
+      "en": "to go smoothly",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El proyecto va sobre ruedas.",
+        "en": "The project is going smoothly."
+      },
+      "gap": "va sobre ruedas"
+    },
+    {
+      "slug": "no-dar-pie-con-bola",
+      "es": "no dar pie con bola",
+      "en": "to get everything wrong",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hoy no doy pie con bola.",
+        "en": "Today I can’t get anything right."
+      },
+      "gap": "no doy pie con bola"
+    },
+    {
+      "slug": "coger-el-toro-por-los-cuernos",
+      "es": "coger el toro por los cuernos",
+      "en": "to take the bull by the horns",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hay que coger el toro por los cuernos.",
+        "en": "You have to take the bull by the horns."
+      }
+    },
+    {
+      "slug": "estar-al-loro",
+      "es": "estar al loro",
+      "en": "to keep your eyes peeled",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Estate al loro, que ahora sale tu canción.",
+        "en": "Keep your ears open, your song is coming on now."
+      },
+      "gap": "Estate al loro"
+    },
+    {
+      "slug": "hacer-la-vista-gorda",
+      "es": "hacer la vista gorda",
+      "en": "to turn a blind eye",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El portero hizo la vista gorda y nos dejó entrar.",
+        "en": "The doorman turned a blind eye and let us in."
+      },
+      "gap": "hizo la vista gorda"
+    },
+    {
+      "slug": "estar-con-el-agua-al-cuello",
+      "es": "estar con el agua al cuello",
+      "en": "to be in deep trouble",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Con la hipoteca estamos con el agua al cuello.",
+        "en": "With the mortgage we’re up to our necks."
+      },
+      "gap": "estamos con el agua al cuello"
+    },
+    {
+      "slug": "ser-la-gota-que-colma-el-vaso",
+      "es": "ser la gota que colma el vaso",
+      "en": "to be the last straw",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Eso fue la gota que colma el vaso.",
+        "en": "That was the last straw."
+      },
+      "gap": "fue la gota que colma el vaso"
+    },
+    {
+      "slug": "salirse-por-la-tangente",
+      "es": "salirse por la tangente",
+      "en": "to dodge the question",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No te salgas por la tangente y contesta.",
+        "en": "Don’t dodge the question, just answer."
+      },
+      "gap": "salgas por la tangente"
+    },
+    {
+      "slug": "darle-vueltas",
+      "es": "darle vueltas",
+      "en": "to keep going over it",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Deja de darle vueltas, ya está hecho.",
+        "en": "Stop going over it, it’s done now."
+      }
+    },
+    {
+      "slug": "estar-en-el-ajo",
+      "es": "estar en el ajo",
+      "en": "to be in on it",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Todos estaban en el ajo menos yo.",
+        "en": "Everyone was in on it except me."
+      },
+      "gap": "estaban en el ajo"
+    }
+  ]
+}

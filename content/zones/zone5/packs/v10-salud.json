@@ -1,0 +1,158 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v10-salud",
+  "title": {
+    "es": "La salud",
+    "en": "Health"
+  },
+  "place": "tormes",
+  "speaker": "ciego",
+  "after": "z5.q3-lazarillo",
+  "words": [
+    {
+      "slug": "la-enfermedad",
+      "es": "la enfermedad",
+      "en": "illness",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Es una enfermedad rara, pero se puede curar.",
+        "en": "It’s a rare illness, but it can be cured."
+      }
+    },
+    {
+      "slug": "el-sintoma",
+      "es": "el síntoma",
+      "en": "symptom",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Qué síntomas tienes?",
+        "en": "What symptoms do you have?"
+      },
+      "gap": "síntomas"
+    },
+    {
+      "slug": "el-medico-de-cabecera",
+      "es": "el médico de cabecera",
+      "en": "GP (family doctor)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pide cita con tu médico de cabecera.",
+        "en": "Make an appointment with your GP."
+      }
+    },
+    {
+      "slug": "el-tratamiento",
+      "es": "el tratamiento",
+      "en": "treatment",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El tratamiento dura tres semanas.",
+        "en": "The treatment lasts three weeks."
+      }
+    },
+    {
+      "slug": "la-consulta",
+      "es": "la consulta",
+      "en": "doctor’s surgery",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La consulta está en la segunda planta.",
+        "en": "The surgery is on the second floor."
+      }
+    },
+    {
+      "slug": "curarse",
+      "es": "curarse",
+      "en": "to heal",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "La herida se curó en una semana.",
+        "en": "The wound healed in a week."
+      },
+      "gap": "curó"
+    },
+    {
+      "slug": "contagiar",
+      "es": "contagiar",
+      "en": "to pass on (an illness)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No me des un beso, que te contagio.",
+        "en": "Don’t kiss me, I’ll give it to you."
+      },
+      "gap": "contagio"
+    },
+    {
+      "slug": "la-cicatriz",
+      "es": "la cicatriz",
+      "en": "scar",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo una cicatriz en la rodilla.",
+        "en": "I have a scar on my knee."
+      }
+    },
+    {
+      "slug": "la-tension",
+      "es": "la tensión",
+      "en": "blood pressure",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "Also: tension.",
+      "example": {
+        "es": "La enfermera me tomó la tensión.",
+        "en": "The nurse took my blood pressure."
+      }
+    },
+    {
+      "slug": "la-venda",
+      "es": "la venda",
+      "en": "bandage",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ponte una venda en el tobillo.",
+        "en": "Put a bandage on your ankle."
+      }
+    },
+    {
+      "slug": "operar",
+      "es": "operar",
+      "en": "to operate (on someone)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mañana operan a mi abuelo de la cadera.",
+        "en": "My grandfather has a hip operation tomorrow."
+      },
+      "gap": "operan"
+    },
+    {
+      "slug": "el-antibiotico",
+      "es": "el antibiótico",
+      "en": "antibiotic",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No tomes el antibiótico sin receta.",
+        "en": "Don’t take the antibiotic without a prescription."
+      }
+    },
+    {
+      "slug": "el-analisis-de-sangre",
+      "es": "el análisis de sangre",
+      "en": "blood test",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mañana me hacen un análisis de sangre.",
+        "en": "I’m having a blood test tomorrow."
+      }
+    }
+  ]
+}

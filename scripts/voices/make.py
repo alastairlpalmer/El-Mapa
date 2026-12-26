@@ -12,6 +12,7 @@ import difflib
 import hashlib
 import json
 import pathlib
+import os
 import re
 import subprocess
 import sys
@@ -31,8 +32,13 @@ CACHE = pathlib.Path.home() / ".cache/el-mapa-voices"
 RELEASES = "https://github.com/k2-fsa/sherpa-onnx/releases/download"
 CHECKER = "asr-models/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8"
 CHECKER_SHA = "a2bc508667e1016024d4a335627c1f3d866a0b9e70a2279fed299b18e756e3d1"
+LINUX = sys.platform == "linux"
+MAX_MEMORY = 10e9  # bytes. The model library does not give all memory back
 MIN_PACE = 0.75  # compared with the usual pace of the set. A lower number is faster
 BATCH = 16
+# The Castilian "z" and "s" stay different.
+SOUNDS = [("ch", "#"), ("qu(?=[ei])", "k"), ("c(?=[ei])", "z"), ("[cq]", "k"), ("kk", "k"), ("g(?=[ei])", "j"),
+          ("gu(?=[ei])", "g"), ("h", ""), ("v", "b"), ("ll", "y"), ("y(?![aeiou])", "i")]
 TAKES = 5
 GOOD = 0.8  # how close the text that the checker hears must be to the line
 
@@ -68,11 +74,19 @@ def spoken(text):
     return text if text[-1] in ".!?…" else text + "."
 
 
+CYRILLIC = dict(zip("абвгдежзийклмнопрстуфхцчшыэюяіь", "a b b g d e y s i i k l m n o p r s t u f j z ch s i e iu ia i".split() + [""]))
+
+
 def plain(text):
+    """The letters for the comparison. Two spellings of the same sound become equal ("vaca", "baka")."""
     text = re.sub(r"\d+", lambda m: " " + num2words(int(m[0]), lang="es") + " ", text)
-    text = unicodedata.normalize("NFD", text.lower())
+    text = "".join(CYRILLIC.get(c, c) for c in text.lower())  # the checker sometimes writes so
+    text = unicodedata.normalize("NFD", text)
     text = "".join(c for c in text if not unicodedata.combining(c))
-    return re.sub(r"[^a-z]", "", text)
+    text = re.sub(r"[^a-z]", "", text)
+    for spelling, sound in SOUNDS:
+        text = re.sub(spelling, sound, text)
+    return text
 
 
 def tidy(samples, rate):
@@ -132,6 +146,17 @@ def check_all(lines, index):
             bad += 1
             print(f"  {score:.2f}  {line['speaker'] or 'narrator'}: {line['text']!r}  heard: {heard!r}  {path.name}")
     print(f"{bad} of {len(lines)} files to check by ear")
+
+
+def save_index(index):
+    """Writes the list of the files that exist, so a stopped run is also useful."""
+    ready = {key: name for key, name in sorted(index.items()) if (OUT / f"{name}.mp3").exists()}
+    INDEX.write_text(json.dumps(ready, indent=2) + "\n")
+    return len(index) - len(ready)
+
+
+def memory():
+    return int(pathlib.Path("/proc/self/statm").read_text().split()[1]) * os.sysconf("SC_PAGE_SIZE")
 
 
 def make_group(tts, asr, voice, group, takes=range(TAKES)):
@@ -194,10 +219,11 @@ def main():
         tts, asr = Chatterbox(), make_asr()
         groups = {}
         for line, voice, name in sorted(todo, key=lambda row: len(row[0]["text"])):
-            groups.setdefault(json.dumps(voice), []).append((line, name))
+            groups.setdefault((line["speaker"] != "", json.dumps(voice)), []).append((line, name))
         # Groups of similar length: one batch is as slow as its longest line.
-        jobs = [(json.loads(key), rows[i:i + 4 * BATCH])
-                for key, rows in groups.items() for i in range(0, len(rows), 4 * BATCH)]
+        # The narrator goes first: a line of a character that has no file uses the narrator.
+        jobs = [(json.loads(key[1]), rows[i:i + 4 * BATCH])
+                for key, rows in sorted(groups.items(), key=lambda g: g[0][0]) for i in range(0, len(rows), 4 * BATCH)]
         done = 0
         for voice, rows in jobs:
             for (score, heard), line in make_group(tts, asr, voice, rows, takes):
@@ -205,15 +231,18 @@ def main():
                 print(f"  {score:.2f}  {weak[-1][1]}: {line['text']!r}  heard: {heard!r}", flush=True)
             done += len(rows)
             print(f"{done} of {len(todo)}", flush=True)
+            save_index(index)
+            if LINUX and not (args.all or args.again) and memory() > MAX_MEMORY:
+                print("Start again, to free the memory", flush=True)
+                os.execv(sys.executable, [sys.executable, *sys.argv])
 
-    lost = [n for n in index.values() if not (OUT / f"{n}.mp3").exists()]
+    lost = save_index(index)
     if lost:
-        raise SystemExit(f"{len(lost)} lines have no sound. Run the command again.")
+        raise SystemExit(f"{lost} lines have no sound. Run the command again.")
     keep = {f"{name}.mp3" for name in index.values()}
     for old in OUT.glob("*.mp3"):
         if old.name not in keep:
             old.unlink()
-    INDEX.write_text(json.dumps(dict(sorted(index.items())), indent=2) + "\n")
     print(f"Done. {len(weak)} files to check by ear (see the lines above).")
 
 

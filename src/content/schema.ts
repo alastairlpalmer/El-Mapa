@@ -18,7 +18,7 @@ const ZONE = 'z[1-9]\\d*';
  * Quest code: p = prologue, q1..qN = main quest, boss = final event, c1..cN = culture lesson,
  * f1..fN = favour (a side quest).
  */
-const QUEST_CODE = '(?:p|q[1-9]\\d*|boss|c[1-9]\\d*|f[1-9]\\d*)';
+const QUEST_CODE = '(?:p|q[1-9]\\d*|boss|c[1-9]\\d*|f[1-9]\\d*|v[1-9]\\d*)';
 
 export const ID_PATTERNS = {
   /** `z1` */
@@ -61,6 +61,11 @@ export function isCultureQuestId(questId: string): boolean {
 /** `z1.f1-recado` -> true. Favours (side quests) use the quest code f1, f2, ... */
 export function isSideQuestId(questId: string): boolean {
   return new RegExp(`^${ZONE}\\.f[1-9]\\d*-`).test(questId);
+}
+
+/** A word pack: `z2.v1-comida`. */
+export function isPackQuestId(questId: string): boolean {
+  return new RegExp(`^${ZONE}\\.v[1-9]\\d*-`).test(questId);
 }
 
 const id = (pattern: RegExp, example: string) =>
@@ -550,8 +555,11 @@ export const CharacterSchema = z.strictObject({
 
 export const ZoneQuestEntrySchema = z.strictObject({
   id: QuestIdSchema,
-  /** "side" = a favour: optional, free play, not needed for the boss or the next zone. */
-  kind: z.enum(['prologue', 'main', 'boss', 'culture', 'side']),
+  /**
+   * "side" = a favour: optional, free play, not needed for the boss or the next zone.
+   * "pack" = a word pack (content/zones/zoneN/packs/). The loader adds the entry.
+   */
+  kind: z.enum(['prologue', 'main', 'boss', 'culture', 'side', 'pack']),
   title: LocalizedSchema,
   place: SlugSchema,
   requires: z.array(QuestIdSchema),
@@ -723,6 +731,67 @@ export const RecapsFileSchema = z.strictObject({
     QuestIdSchema,
     EnglishTextSchema.max(240).refine((s) => !/[{}]/.test(s), 'a recap cannot hold placeholders'),
   ),
+});
+
+// ---------------------------------------------------------------------------
+// Word packs
+// ---------------------------------------------------------------------------
+
+/** One word of a pack, with a sentence that uses it. */
+export const PackWordSchema = z
+  .strictObject({
+    /** The end of the word id: "el-pan" gives "z1.el-pan". */
+    slug: SlugSchema,
+    /** With the article for nouns: "el pan". */
+    es: SpanishTextSchema,
+    /** Short, and unique among all words of the game. */
+    en: EnglishTextSchema,
+    gender: z.enum(['m', 'f']).optional(),
+    partOfSpeech: PartOfSpeechSchema,
+    alternatives: z.array(SpanishTextSchema).optional(),
+    note: EnglishTextSchema.optional(),
+    /** A short, natural sentence. It holds `gap` exactly once. */
+    example: z.strictObject({ es: SpanishTextSchema, en: EnglishTextSchema.max(85) }),
+    /** The form of the word in the example, if it is not `es` without its article. */
+    gap: SpanishTextSchema.optional(),
+  })
+  .refine((w) => w.partOfSpeech !== 'noun' || w.gender !== undefined, {
+    message: 'a noun needs a gender ("m" or "f")',
+    path: ['gender'],
+  });
+
+/**
+ * A word pack: a themed list of everyday words at the level of its zone. The loader
+ * turns it into a quest (src/content/packs.ts) and adds its words to the zone.
+ */
+export const PackFileSchema = z.strictObject({
+  review: ReviewStatusSchema,
+  /** Quest id with the code v: "z1.v1-comida". */
+  id: QuestIdSchema.refine(isPackQuestId, { message: 'a pack id has the code v: "z1.v1-comida"' }),
+  title: LocalizedSchema,
+  /** A place of the zone, for the picture on the map page. */
+  place: SlugSchema,
+  /** A character of the zone who says the words. */
+  speaker: SlugSchema,
+  /** The pack opens when this quest is complete. Missing = when the zone opens. */
+  after: QuestIdSchema.optional(),
+  words: z.array(PackWordSchema).min(6).max(16),
+});
+
+/** The words of the pack rounds that are the same for every pack. */
+export const PacksTextSchema = z.strictObject({
+  review: ReviewStatusSchema,
+  instructions: z.strictObject({
+    meaning: z.strictObject({ en: EnglishTextSchema.max(120), es: SpanishTextSchema.max(120) }),
+    gap: z.strictObject({ en: EnglishTextSchema.max(30), es: SpanishTextSchema.max(120) }),
+    recall: z.strictObject({ en: EnglishTextSchema.max(30), es: SpanishTextSchema.max(120) }),
+    build: z.strictObject({ en: EnglishTextSchema.max(30), es: SpanishTextSchema.max(120) }),
+    say: z.strictObject({ en: EnglishTextSchema.max(120), es: SpanishTextSchema.max(120) }),
+  }),
+  /** The first screen of a pack, in English. */
+  intro: EnglishTextSchema.max(200),
+  /** The last screen of a pack, in English. */
+  summary: EnglishTextSchema.max(200),
 });
 
 // ---------------------------------------------------------------------------
@@ -927,6 +996,9 @@ export type LanternFile = z.infer<typeof LanternFileSchema>;
 export type EchoFile = z.infer<typeof EchoFileSchema>;
 export type RecapsFile = z.infer<typeof RecapsFileSchema>;
 export type ChallengeFile = z.infer<typeof ChallengeFileSchema>;
+export type PackFile = z.infer<typeof PackFileSchema>;
+export type PackWord = z.infer<typeof PackWordSchema>;
+export type PacksText = z.infer<typeof PacksTextSchema>;
 
 export type WordId = z.infer<typeof WordIdSchema>;
 export type QuestId = z.infer<typeof QuestIdSchema>;

@@ -1,0 +1,157 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v5-tecnologia",
+  "title": {
+    "es": "La tecnología",
+    "en": "Technology"
+  },
+  "place": "estudio",
+  "speaker": "leo",
+  "after": "z6.q2-registro",
+  "words": [
+    {
+      "slug": "la-inteligencia-artificial",
+      "es": "la inteligencia artificial",
+      "en": "artificial intelligence",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La inteligencia artificial ya escribe noticias sencillas.",
+        "en": "Artificial intelligence already writes simple news stories."
+      }
+    },
+    {
+      "slug": "el-algoritmo",
+      "es": "el algoritmo",
+      "en": "algorithm",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El algoritmo decide qué vídeos ves.",
+        "en": "The algorithm decides which videos you see."
+      }
+    },
+    {
+      "slug": "el-usuario",
+      "es": "el usuario",
+      "en": "user",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El usuario tiene que aceptar las condiciones.",
+        "en": "The user has to accept the terms."
+      }
+    },
+    {
+      "slug": "el-servidor",
+      "es": "el servidor",
+      "en": "server",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El servidor se ha caído esta mañana.",
+        "en": "The server went down this morning."
+      }
+    },
+    {
+      "slug": "actualizar",
+      "es": "actualizar",
+      "en": "to update",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El móvil se está actualizando.",
+        "en": "The phone is updating."
+      },
+      "gap": "actualizando"
+    },
+    {
+      "slug": "el-dispositivo",
+      "es": "el dispositivo",
+      "en": "device",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Puedes usarlo en cualquier dispositivo.",
+        "en": "You can use it on any device."
+      }
+    },
+    {
+      "slug": "colgar",
+      "es": "colgar",
+      "en": "to post (online)",
+      "partOfSpeech": "verb",
+      "note": "Also: to hang, to hang up.",
+      "example": {
+        "es": "Colgó las fotos de la boda en Instagram.",
+        "en": "He posted the wedding photos on Instagram."
+      },
+      "gap": "Colgó"
+    },
+    {
+      "slug": "la-privacidad",
+      "es": "la privacidad",
+      "en": "privacy",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me preocupa la privacidad de mis datos.",
+        "en": "I’m worried about the privacy of my data."
+      }
+    },
+    {
+      "slug": "el-ciberataque",
+      "es": "el ciberataque",
+      "en": "cyberattack",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El hospital sufrió un ciberataque el lunes.",
+        "en": "The hospital suffered a cyberattack on Monday."
+      }
+    },
+    {
+      "slug": "el-archivo-adjunto",
+      "es": "el archivo adjunto",
+      "en": "attachment",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Te mando el informe como archivo adjunto.",
+        "en": "I’m sending you the report as an attachment."
+      }
+    },
+    {
+      "slug": "la-copia-de-seguridad",
+      "es": "la copia de seguridad",
+      "en": "backup",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Haz una copia de seguridad antes de actualizar.",
+        "en": "Make a backup before you update."
+      }
+    },
+    {
+      "slug": "el-navegador",
+      "es": "el navegador",
+      "en": "browser",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Cambia de navegador, este va muy lento.",
+        "en": "Change browser, this one is very slow."
+      }
+    },
+    {
+      "slug": "la-realidad-virtual",
+      "es": "la realidad virtual",
+      "en": "virtual reality",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Probé unas gafas de realidad virtual en la feria.",
+        "en": "I tried a virtual reality headset at the fair."
+      }
+    }
+  ]
+}

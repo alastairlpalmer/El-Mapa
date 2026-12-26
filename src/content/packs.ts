@@ -1,0 +1,236 @@
+/**
+ * Word packs: themed lists of everyday words. The loader turns each pack file into a
+ * normal quest, its words and its entry in the zone file. Pure functions.
+ *
+ * Packs give the game its volume: the quests tell the story and teach about 120 words a
+ * zone; packs add hundreds more at the same level, with no new scenes.
+ *
+ * All Spanish comes from the pack file and content/packs/packs.json. This file holds only
+ * the shape of the round.
+ *
+ * The round, for each group of `GROUP` words:
+ *
+ * | Step          | Task                                                       |
+ * | ------------- | ---------------------------------------------------------- |
+ * | meet          | the word card, then choose its meaning (3 options)         |
+ * | gap           | write the word in its example sentence                     |
+ * | build         | one example sentence from word tiles                       |
+ * | say           | say (or type) two example sentences aloud: for conversation  |
+ * | recall        | write each word from its English meaning                   |
+ *
+ * - A word is met (card) before any task tests it.
+ * - The wrong meanings come from other words of the same pack.
+ * - A word whose gap form is not in its example exactly once has no gap task. The content
+ *   check reports it (`packIssues`).
+ * - The pack words are not core words: the zone rule (80% Known) does not count them.
+ */
+import type { PackFile, PackWord, PacksText, Quest, Step, Word, ZoneQuestEntry } from './schema';
+
+/** Words in one group of the round. */
+export const GROUP = 4;
+/** Longest example (in words) that becomes word tiles. */
+export const MAX_TILES = 9;
+/** The tag of every pack word. */
+export const PACK_TAG = 'pack';
+const SCENE = 'casa.hall';
+const ARTICLES = new Set(['el', 'la', 'los', 'las', 'un', 'una', 'unos', 'unas']);
+
+export interface ExpandedPack {
+  quest: Quest;
+  words: Word[];
+  entry: ZoneQuestEntry;
+}
+
+/** "el pan" -> "pan". A word with no article comes back as it is. */
+export function withoutArticle(es: string): string {
+  const [first, ...rest] = es.trim().split(/\s+/);
+  return first && rest.length > 0 && ARTICLES.has(first.toLowerCase()) ? rest.join(' ') : es;
+}
+
+const escape = (text: string): string => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+/**
+ * Where the word is in its example: the text before and after it, and the form as written.
+ * null = the form is not in the example exactly once.
+ */
+export function findGap(word: PackWord): { before: string; form: string; after: string } | null {
+  const form = word.gap ?? withoutArticle(word.es);
+  const pattern = new RegExp(`(^|[^\\p{L}])(${escape(form)})(?=$|[^\\p{L}])`, 'giu');
+  const hits = [...word.example.es.matchAll(pattern)];
+  if (hits.length !== 1) return null;
+  const hit = hits[0]!;
+  const start = (hit.index ?? 0) + (hit[1] ?? '').length;
+  const written = hit[2] ?? form;
+  return {
+    before: word.example.es.slice(0, start),
+    form: written,
+    after: word.example.es.slice(start + written.length),
+  };
+}
+
+export const packWordId = (zone: number, slug: string): string => `z${zone}.${slug}`;
+
+/** The zone of a pack id: "z3.v1-casa" -> 3. */
+export const packZone = (id: string): number => Number(/^z(\d+)\./.exec(id)?.[1] ?? 0);
+
+/** The accepted written answers for a word: with and without its article. */
+function answersOf(word: PackWord): string[] {
+  const plain = withoutArticle(word.es);
+  return [
+    ...new Set([word.es, ...(plain === word.es ? [] : [plain]), ...(word.alternatives ?? [])]),
+  ];
+}
+
+/** Problems that the content check reports for one pack. */
+export function packIssues(pack: PackFile): { path: string; message: string }[] {
+  const issues: { path: string; message: string }[] = [];
+  pack.words.forEach((word, i) => {
+    if (!findGap(word)) {
+      issues.push({
+        path: `words[${i}].example.es`,
+        message: `"${word.gap ?? withoutArticle(word.es)}" must be in the example exactly once (or set "gap" to the form in the example)`,
+      });
+    }
+  });
+  const slugs = pack.words.map((w) => w.slug);
+  const twice = slugs.filter((s, i) => slugs.indexOf(s) !== i);
+  if (twice.length > 0) {
+    issues.push({ path: 'words', message: `the slug "${twice[0]}" is in the pack twice` });
+  }
+  return issues;
+}
+
+/** The pack as a quest, its words and its zone entry. */
+export function expandPack(pack: PackFile, text: PacksText): ExpandedPack {
+  const zone = packZone(pack.id);
+  const prefix = `${pack.id.split('-')[0]}.`;
+  let n = 0;
+  const stepId = () => `${prefix}s${(n += 1)}`;
+  const ids = pack.words.map((w) => packWordId(zone, w.slug));
+  const { instructions } = text;
+
+  const steps: Step[] = [{ kind: 'narration', id: stepId(), scene: SCENE, en: text.intro }];
+
+  for (let g = 0; g < pack.words.length; g += GROUP) {
+    const group = pack.words.slice(g, g + GROUP);
+
+    for (const [i, word] of group.entries()) {
+      const at = g + i;
+      const others = [1, 2].map((k) => pack.words[(at + k) % pack.words.length]!);
+      steps.push({
+        kind: 'task',
+        type: 'listen_choose',
+        id: stepId(),
+        introduces: [ids[at]!],
+        words: [ids[at]!],
+        instruction: instructions.meaning.en,
+        instructionEs: instructions.meaning.es,
+        prompt: { speaker: pack.speaker, es: word.es, en: word.en },
+        options: [
+          { en: word.en, correct: true },
+          ...others.map((o) => ({ en: o.en, correct: false })),
+        ],
+      });
+    }
+
+    for (const [i, word] of group.entries()) {
+      const gap = findGap(word);
+      if (!gap) continue;
+      steps.push({
+        kind: 'task',
+        type: 'fill_gap',
+        id: stepId(),
+        words: [ids[g + i]!],
+        instruction: `${instructions.gap.en} “${word.example.en}”`,
+        instructionEs: instructions.gap.es,
+        text: `${gap.before}___${gap.after}`,
+        en: word.example.en,
+        answer: [gap.form],
+      });
+    }
+
+    const tiles = group
+      .map((word, i) => ({ word, i }))
+      .find(({ word }) => word.example.es.split(/\s+/).length <= MAX_TILES);
+    if (tiles) {
+      steps.push({
+        kind: 'task',
+        type: 'build_sentence',
+        id: stepId(),
+        words: [ids[g + tiles.i]!],
+        instruction: `${instructions.build.en} “${tiles.word.example.en}”`,
+        instructionEs: instructions.build.es,
+        tiles: tiles.word.example.es.split(/\s+/),
+        answer: [tiles.word.example.es],
+        en: tiles.word.example.en,
+      });
+    }
+
+    // Speaking: the goal of the game is conversation. A typed answer also works.
+    for (const [i, word] of group.entries()) {
+      if (i % 2 !== 1) continue;
+      steps.push({
+        kind: 'task',
+        type: 'say_repeat',
+        id: stepId(),
+        words: [ids[g + i]!],
+        instruction: instructions.say.en,
+        instructionEs: instructions.say.es,
+        say: { es: word.example.es, en: word.example.en },
+        answer: [word.example.es],
+      });
+    }
+
+    // Recall in the other order: the last word met is the first one asked.
+    for (const [i, word] of [...group.entries()].reverse()) {
+      steps.push({
+        kind: 'task',
+        type: 'fill_gap',
+        id: stepId(),
+        words: [ids[g + i]!],
+        instruction: `${instructions.recall.en} “${word.en}”`,
+        instructionEs: instructions.recall.es,
+        text: '___',
+        en: word.en,
+        answer: answersOf(word),
+      });
+    }
+  }
+  steps.push({ kind: 'summary', id: stepId(), en: text.summary });
+
+  const requires = pack.after ? [pack.after] : [];
+  const quest: Quest = {
+    review: pack.review,
+    id: pack.id,
+    zone,
+    title: pack.title,
+    place: pack.place,
+    minutes: Math.max(3, Math.round(pack.words.length * 0.7)),
+    requires,
+    newWords: ids,
+    steps,
+    passAccuracy: 0.7,
+    rewards: [],
+  };
+  const words: Word[] = pack.words.map((w, i) => ({
+    id: ids[i]!,
+    es: w.es,
+    en: w.en,
+    ...(w.gender ? { gender: w.gender } : {}),
+    partOfSpeech: w.partOfSpeech,
+    ...(w.alternatives ? { alternatives: w.alternatives } : {}),
+    ...(w.note ? { note: w.note } : {}),
+    zone,
+    tags: [PACK_TAG],
+    core: false,
+  }));
+  const entry: ZoneQuestEntry = {
+    id: pack.id,
+    kind: 'pack',
+    title: pack.title,
+    place: pack.place,
+    requires,
+    status: 'ready',
+  };
+  return { quest, words, entry };
+}
