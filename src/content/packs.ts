@@ -18,13 +18,25 @@
  * | say           | say (or type) two example sentences aloud: for conversation  |
  * | recall        | write each word from its English meaning                   |
  *
+ * Then, if the pack has a `chat`: a short talk with the speaker. The player chooses each
+ * answer (tap or say it), and for the last line writes a pack word of the answer.
+ *
  * - A word is met (card) before any task tests it.
  * - The wrong meanings come from other words of the same pack.
  * - A word whose gap form is not in its example exactly once has no gap task. The content
  *   check reports it (`packIssues`).
  * - The pack words are not core words: the zone rule (80% Known) does not count them.
  */
-import type { PackFile, PackWord, PacksText, Quest, Step, Word, ZoneQuestEntry } from './schema';
+import type {
+  PackChatTurn,
+  PackFile,
+  PackWord,
+  PacksText,
+  Quest,
+  Step,
+  Word,
+  ZoneQuestEntry,
+} from './schema';
 
 /** Words in one group of the round. */
 export const GROUP = 4;
@@ -47,25 +59,66 @@ export function withoutArticle(es: string): string {
   return first && rest.length > 0 && ARTICLES.has(first.toLowerCase()) ? rest.join(' ') : es;
 }
 
-const escape = (text: string): string => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-
 /**
  * Where the word is in its example: the text before and after it, and the form as written.
  * null = the form is not in the example exactly once.
  */
 export function findGap(word: PackWord): { before: string; form: string; after: string } | null {
-  const form = word.gap ?? withoutArticle(word.es);
-  const pattern = new RegExp(`(^|[^\\p{L}])(${escape(form)})(?=$|[^\\p{L}])`, 'giu');
-  const hits = [...word.example.es.matchAll(pattern)];
-  if (hits.length !== 1) return null;
-  const hit = hits[0]!;
-  const start = (hit.index ?? 0) + (hit[1] ?? '').length;
-  const written = hit[2] ?? form;
+  return findIn(word.gap ?? withoutArticle(word.es), word.example.es);
+}
+
+const LETTER = /\p{L}/u;
+const isLetter = (char: string | undefined): boolean => char !== undefined && LETTER.test(char);
+
+/**
+ * Where a form is in a sentence (whole words, once only, any case), or null.
+ * A plain search: a new Unicode RegExp for each word made the content load slow.
+ */
+function findIn(
+  form: string,
+  sentence: string,
+): { before: string; form: string; after: string } | null {
+  const needle = form.toLowerCase();
+  const hay = sentence.toLowerCase();
+  if (needle === '' || hay.length !== sentence.length) return null;
+  let found = -1;
+  for (let at = hay.indexOf(needle); at !== -1; at = hay.indexOf(needle, at + 1)) {
+    if (isLetter(hay[at - 1]) || isLetter(hay[at + needle.length])) continue;
+    if (found !== -1) return null;
+    found = at;
+  }
+  if (found === -1) return null;
   return {
-    before: word.example.es.slice(0, start),
-    form: written,
-    after: word.example.es.slice(start + written.length),
+    before: sentence.slice(0, found),
+    form: sentence.slice(found, found + needle.length),
+    after: sentence.slice(found + needle.length),
   };
+}
+
+/** The forms of a word to look for in a chat: the example form, then the word itself. */
+const formsOf = (word: PackWord): string[] => [
+  ...new Set([word.gap ?? withoutArticle(word.es), withoutArticle(word.es)]),
+];
+
+/** The pack words in a sentence, by their number in the pack. */
+function wordsIn(pack: PackFile, sentence: string): number[] {
+  return pack.words.flatMap((word, i) =>
+    formsOf(word).some((form) => findIn(form, sentence)) ? [i] : [],
+  );
+}
+
+/** The gap of the last chat answer: the first pack word in it. */
+function chatGap(
+  pack: PackFile,
+  turn: PackChatTurn,
+): { at: number; before: string; form: string; after: string } | null {
+  for (const [at, word] of pack.words.entries()) {
+    for (const form of formsOf(word)) {
+      const gap = findIn(form, turn.reply.es);
+      if (gap) return { at, ...gap };
+    }
+  }
+  return null;
 }
 
 export const packWordId = (zone: number, slug: string): string => `z${zone}.${slug}`;
@@ -90,6 +143,18 @@ export function packIssues(pack: PackFile): { path: string; message: string }[] 
         path: `words[${i}].example.es`,
         message: `"${word.gap ?? withoutArticle(word.es)}" must be in the example exactly once (or set "gap" to the form in the example)`,
       });
+    }
+  });
+  const last = pack.chat?.at(-1);
+  if (last && !chatGap(pack, last)) {
+    issues.push({
+      path: `chat[${(pack.chat?.length ?? 1) - 1}].reply.es`,
+      message: 'the last answer of the chat must use a word of the pack (the player writes it)',
+    });
+  }
+  pack.chat?.forEach((turn, i) => {
+    if (wordsIn(pack, `${turn.es} ${turn.reply.es}`).length === 0) {
+      issues.push({ path: `chat[${i}]`, message: 'a chat turn must use a word of the pack' });
     }
   });
   const slugs = pack.words.map((w) => w.slug);
@@ -196,6 +261,48 @@ export function expandPack(pack: PackFile, text: PacksText): ExpandedPack {
       });
     }
   }
+
+  // The chat: the new words in a real exchange. Conversation is the goal of the game.
+  if (pack.chat) {
+    steps.push({ kind: 'narration', id: stepId(), scene: SCENE, en: text.chatIntro });
+    const turns = pack.chat;
+    for (const [t, turn] of turns.entries()) {
+      const prompt = { speaker: pack.speaker, es: turn.es, en: turn.en };
+      const gap = t === turns.length - 1 ? chatGap(pack, turn) : null;
+      if (gap) {
+        steps.push({
+          kind: 'task',
+          type: 'fill_gap',
+          id: stepId(),
+          words: [ids[gap.at]!],
+          instruction: `${instructions.chatGap.en} “${turn.reply.en}”`,
+          instructionEs: instructions.chatGap.es,
+          prompt,
+          text: `${gap.before}___${gap.after}`,
+          en: turn.reply.en,
+          answer: [gap.form],
+        });
+        continue;
+      }
+      // The right answer moves, so its place gives nothing away.
+      const options = turn.wrong.map((o) => ({ es: o.es, en: o.en, correct: false }));
+      options.splice(t % (options.length + 1), 0, {
+        es: turn.reply.es,
+        en: turn.reply.en,
+        correct: true,
+      });
+      steps.push({
+        kind: 'task',
+        type: 'dialogue_choice',
+        id: stepId(),
+        words: wordsIn(pack, `${turn.es} ${turn.reply.es}`).map((i) => ids[i]!),
+        instruction: instructions.chat.en,
+        instructionEs: instructions.chat.es,
+        prompt,
+        options,
+      });
+    }
+  }
   steps.push({ kind: 'summary', id: stepId(), en: text.summary });
 
   const requires = pack.after ? [pack.after] : [];
@@ -205,7 +312,7 @@ export function expandPack(pack: PackFile, text: PacksText): ExpandedPack {
     zone,
     title: pack.title,
     place: pack.place,
-    minutes: Math.max(3, Math.round(pack.words.length * 0.7)),
+    minutes: Math.max(3, Math.round(pack.words.length * 0.7 + (pack.chat?.length ?? 0) * 0.5)),
     requires,
     newWords: ids,
     steps,

@@ -1,0 +1,193 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v44-averiguar",
+  "title": {
+    "es": "Averiguar la verdad",
+    "en": "Finding out the truth"
+  },
+  "place": "andes",
+  "speaker": "kusi",
+  "after": "z4.q2-tlatelolco",
+  "words": [
+    {
+      "slug": "averiguar",
+      "es": "averiguar",
+      "en": "to work out (find out)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Tengo que averiguar quién se llevó las llaves.",
+        "en": "I have to find out who took the keys."
+      }
+    },
+    {
+      "slug": "descubrir",
+      "es": "descubrir",
+      "en": "to discover",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Cómo descubriste este sitio tan bonito?",
+        "en": "How did you discover such a lovely place?"
+      },
+      "gap": "descubriste"
+    },
+    {
+      "slug": "adivinar",
+      "es": "adivinar",
+      "en": "to guess",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Adivina a quién he visto hoy.",
+        "en": "Guess who I saw today."
+      },
+      "gap": "Adivina"
+    },
+    {
+      "slug": "resolver",
+      "es": "resolver",
+      "en": "to solve",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Por fin hemos resuelto el problema.",
+        "en": "We’ve finally solved the problem."
+      },
+      "gap": "resuelto"
+    },
+    {
+      "slug": "la-duda",
+      "es": "la duda",
+      "en": "doubt",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Si tienes alguna duda, pregúntame.",
+        "en": "If you have any questions, ask me."
+      }
+    },
+    {
+      "slug": "imaginarse",
+      "es": "imaginarse",
+      "en": "to imagine (picture)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me imagino que estarás muy cansado.",
+        "en": "I imagine you must be very tired."
+      },
+      "gap": "Me imagino"
+    },
+    {
+      "slug": "a-simple-vista",
+      "es": "a simple vista",
+      "en": "at first glance",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A simple vista parece fácil, pero no lo es.",
+        "en": "At first glance it looks easy, but it isn’t."
+      }
+    },
+    {
+      "slug": "de-casualidad",
+      "es": "de casualidad",
+      "en": "by sheer chance",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Nos encontramos de casualidad en el tren.",
+        "en": "We met by chance on the train."
+      }
+    },
+    {
+      "slug": "adrede",
+      "es": "adrede",
+      "en": "deliberately",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "No lo hice adrede, te lo prometo.",
+        "en": "I didn’t do it on purpose, I promise."
+      }
+    },
+    {
+      "slug": "el-enigma",
+      "es": "el enigma",
+      "en": "riddle (puzzle)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este quipu es un enigma para mí.",
+        "en": "This quipu is a riddle to me."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Mira este quipu. ¿Adivinas qué dice?",
+      "en": "Look at this quipu. Can you guess what it says?",
+      "reply": {
+        "es": "Ni idea. Para mí es un enigma.",
+        "en": "No idea. To me it’s a riddle."
+      },
+      "wrong": [
+        {
+          "es": "Ni idea. Para mí es un bocadillo.",
+          "en": "No idea. To me it’s a sandwich."
+        },
+        {
+          "es": "Ni idea. Para mí es un domingo.",
+          "en": "No idea. To me it’s a Sunday."
+        }
+      ]
+    },
+    {
+      "es": "A simple vista son solo nudos. Pero cada nudo es un número.",
+      "en": "At first glance they’re just knots. But each knot is a number.",
+      "reply": {
+        "es": "¡Qué interesante! ¿Y cómo averiguas de qué es cada número?",
+        "en": "How interesting! And how do you find out what each number is?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué interesante! ¿Y cómo cocinas de qué es cada plato?",
+          "en": "How interesting! And how do you cook what each dish is?"
+        },
+        {
+          "es": "¡Qué interesante! ¿Y cómo bailas de qué es cada canción?",
+          "en": "How interesting! And how do you dance what each song is?"
+        }
+      ]
+    },
+    {
+      "es": "Por el color. Cada color es una pista.",
+      "en": "By the colour. Each colour is a clue.",
+      "reply": {
+        "es": "¡Ah! Entonces puedo adivinar: el rojo es el maíz.",
+        "en": "Ah! Then I can guess: red is maize."
+      },
+      "wrong": [
+        {
+          "es": "¡Ah! Entonces puedo cenar: el pollo está listo.",
+          "en": "Ah! Then I can have dinner: the chicken is ready."
+        },
+        {
+          "es": "¡Ah! Entonces puedo salir: el sol ya brilla.",
+          "en": "Ah! Then I can go out: the sun is shining."
+        }
+      ]
+    },
+    {
+      "es": "¡Muy bien! ¿Tienes alguna duda más?",
+      "en": "Very good! Have you got any more questions?",
+      "reply": {
+        "es": "Solo una: ¿cómo descubriste este método?",
+        "en": "Just one: how did you discover this method?"
+      },
+      "wrong": [
+        {
+          "es": "Solo una: ¿cómo pintaste esta pared?",
+          "en": "Just one: how did you paint this wall?"
+        },
+        {
+          "es": "Solo una: ¿cómo cortaste este pan?",
+          "en": "Just one: how did you cut this bread?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v63-decir-y-contar",
+  "title": {
+    "es": "Formas de decir",
+    "en": "Ways of saying"
+  },
+  "place": "escuela",
+  "speaker": "yusuf",
+  "after": "z3.q4-recuerdo",
+  "words": [
+    {
+      "slug": "comentar",
+      "es": "comentar",
+      "en": "to mention (in passing)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me comentó que se va a vivir a Sevilla.",
+        "en": "She mentioned she’s moving to Seville."
+      },
+      "gap": "comentó"
+    },
+    {
+      "slug": "sugerir",
+      "es": "sugerir",
+      "en": "to suggest",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Te sugiero que lo pienses un poco más.",
+        "en": "I suggest you think about it a bit more."
+      },
+      "gap": "sugiero"
+    },
+    {
+      "slug": "negar",
+      "es": "negar",
+      "en": "to deny",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Él lo niega todo, pero yo lo vi.",
+        "en": "He denies everything, but I saw him."
+      },
+      "gap": "niega"
+    },
+    {
+      "slug": "admitir",
+      "es": "admitir",
+      "en": "to admit",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Admito que me equivoqué.",
+        "en": "I admit I was wrong."
+      },
+      "gap": "Admito"
+    },
+    {
+      "slug": "susurrar",
+      "es": "susurrar",
+      "en": "to whisper",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me susurró algo al oído y se fue.",
+        "en": "She whispered something in my ear and left."
+      },
+      "gap": "susurró"
+    },
+    {
+      "slug": "chillar",
+      "es": "chillar",
+      "en": "to scream",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No chilles, que el bebé está dormido.",
+        "en": "Don’t scream, the baby is asleep."
+      },
+      "gap": "chilles"
+    },
+    {
+      "slug": "interrumpir",
+      "es": "interrumpir",
+      "en": "to interrupt",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Perdona que te interrumpa, pero es urgente.",
+        "en": "Sorry to interrupt, but it’s urgent."
+      },
+      "gap": "interrumpa"
+    },
+    {
+      "slug": "dejar-claro",
+      "es": "dejar claro",
+      "en": "to make clear",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Quiero dejar claro que no estoy enfadado.",
+        "en": "I want to make it clear that I’m not angry."
+      }
+    },
+    {
+      "slug": "convencer",
+      "es": "convencer",
+      "en": "to convince",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Al final me convenciste: voy a la fiesta.",
+        "en": "In the end you convinced me: I’m coming to the party."
+      },
+      "gap": "convenciste"
+    },
+    {
+      "slug": "reganar",
+      "es": "regañar",
+      "en": "to tell off",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi madre me regañó por llegar tarde.",
+        "en": "My mum told me off for coming home late."
+      },
+      "gap": "regañó"
+    },
+    {
+      "slug": "bromear",
+      "es": "bromear",
+      "en": "to joke",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No te enfades, solo estaba bromeando.",
+        "en": "Don’t get angry, I was only joking."
+      },
+      "gap": "bromeando"
+    },
+    {
+      "slug": "ir-al-grano",
+      "es": "ir al grano",
+      "en": "to get to the point",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No tengo mucho tiempo, así que voy al grano.",
+        "en": "I don’t have much time, so I’ll get to the point."
+      },
+      "gap": "voy al grano"
+    },
+    {
+      "slug": "cambiar-de-tema",
+      "es": "cambiar de tema",
+      "en": "to change the subject",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Cuando le pregunté por el dinero, cambió de tema.",
+        "en": "When I asked him about the money, he changed the subject."
+      },
+      "gap": "cambió de tema"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Te han dicho lo de Gonzalo?",
+      "en": "Have they told you about Gonzalo?",
+      "reply": {
+        "es": "Algo me comentó Raquel, pero no mucho.",
+        "en": "Raquel mentioned something, but not much."
+      },
+      "wrong": [
+        {
+          "es": "Algo me compró Raquel, pero no mucho.",
+          "en": "Raquel bought me something, but not much."
+        },
+        {
+          "es": "Algo me cocinó Raquel, pero no mucho.",
+          "en": "Raquel cooked me something, but not much."
+        }
+      ]
+    },
+    {
+      "es": "Dicen que rompió el reloj del maestro. Él lo niega, claro.",
+      "en": "They say he broke the master’s clock. He denies it, of course.",
+      "reply": {
+        "es": "A lo mejor no fue él. ¿Por qué no le preguntas?",
+        "en": "Maybe it wasn’t him. Why don’t you ask him?"
+      },
+      "wrong": [
+        {
+          "es": "A lo mejor no fue lunes. ¿Por qué no lo compras?",
+          "en": "Maybe it wasn’t Monday. Why don’t you buy it?"
+        },
+        {
+          "es": "A lo mejor no hay pan. ¿Por qué no lo pintas?",
+          "en": "Maybe there’s no bread. Why don’t you paint it?"
+        }
+      ]
+    },
+    {
+      "es": "Ya lo hice, pero cambió de tema enseguida.",
+      "en": "I already did, but he changed the subject right away.",
+      "reply": {
+        "es": "Pues vuelve a hablar con él e intenta ir al grano.",
+        "en": "Then talk to him again and try to get to the point."
+      },
+      "wrong": [
+        {
+          "es": "Pues vuelve a cenar con él e intenta ir al cine.",
+          "en": "Then have dinner with him again and try to go to the cinema."
+        },
+        {
+          "es": "Pues vuelve a bailar con él e intenta ir a casa.",
+          "en": "Then dance with him again and try to go home."
+        }
+      ]
+    },
+    {
+      "es": "Tienes razón. ¿Y si se enfada?",
+      "en": "You’re right. And what if he gets angry?",
+      "reply": {
+        "es": "Tranquilo, no se trata de regañar, sino de hablar.",
+        "en": "Don’t worry, it’s not about telling him off, it’s about talking."
+      },
+      "wrong": [
+        {
+          "es": "Tranquilo, no se trata de pagar, sino de pedir.",
+          "en": "Don’t worry, it’s not about paying, it’s about ordering."
+        },
+        {
+          "es": "Tranquilo, no se trata de lavar, sino de secar.",
+          "en": "Don’t worry, it’s not about washing, it’s about drying."
+        }
+      ]
+    }
+  ]
+}

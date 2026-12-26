@@ -1,0 +1,218 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v30-suponer-y-apostar",
+  "title": {
+    "es": "Suponer y apostar",
+    "en": "Guessing and betting"
+  },
+  "place": "emisora",
+  "speaker": "marta",
+  "after": "z6.q1-radio",
+  "words": [
+    {
+      "slug": "me-temo-que",
+      "es": "me temo que",
+      "en": "I'm afraid that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me temo que hoy no hay programa.",
+        "en": "I'm afraid there's no show today."
+      }
+    },
+    {
+      "slug": "cabe-la-posibilidad",
+      "es": "cabe la posibilidad",
+      "en": "there's a chance",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Cabe la posibilidad de que llueva durante el concierto.",
+        "en": "There's a chance it'll rain during the concert."
+      }
+    },
+    {
+      "slug": "lo-suyo-seria",
+      "es": "lo suyo sería",
+      "en": "the ideal thing would be",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo suyo sería llamarles antes de ir.",
+        "en": "The ideal thing would be to call them before going."
+      }
+    },
+    {
+      "slug": "a-lo-sumo",
+      "es": "a lo sumo",
+      "en": "at the outside (at most)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tardaremos una hora, a lo sumo.",
+        "en": "We'll take an hour, at the very most."
+      }
+    },
+    {
+      "slug": "como-poco",
+      "es": "como poco",
+      "en": "at the very least",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Esa reforma cuesta diez mil euros, como poco.",
+        "en": "That renovation costs ten thousand euros, at the very least."
+      }
+    },
+    {
+      "slug": "ni-mas-ni-menos",
+      "es": "ni más ni menos",
+      "en": "no more, no less",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Pagó tres millones por el piso, ni más ni menos.",
+        "en": "He paid three million for the flat, no more, no less."
+      }
+    },
+    {
+      "slug": "me-consta-que",
+      "es": "me consta que",
+      "en": "I know for a fact that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me consta que ha hecho todo lo posible.",
+        "en": "I know for a fact that she's done everything she can."
+      }
+    },
+    {
+      "slug": "no-me-consta",
+      "es": "no me consta",
+      "en": "not to my knowledge",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Ha llamado alguien? No me consta.",
+        "en": "Has anyone called? Not to my knowledge."
+      }
+    },
+    {
+      "slug": "apuesto-a-que",
+      "es": "apuesto a que",
+      "en": "I bet (that)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Apuesto a que llega tarde otra vez.",
+        "en": "I bet he arrives late again."
+      }
+    },
+    {
+      "slug": "poner-la-mano-en-el-fuego",
+      "es": "poner la mano en el fuego",
+      "en": "to vouch for (someone)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Es honrado; pongo la mano en el fuego por él.",
+        "en": "He's honest; I'd vouch for him with my life."
+      },
+      "gap": "pongo la mano en el fuego"
+    },
+    {
+      "slug": "lo-tengo-claro",
+      "es": "lo tengo claro",
+      "en": "I'm quite sure",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo tengo claro: me voy a vivir a Madrid.",
+        "en": "I'm quite sure: I'm moving to Madrid."
+      }
+    },
+    {
+      "slug": "todo-apunta-a-que",
+      "es": "todo apunta a que",
+      "en": "everything suggests that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Todo apunta a que habrá elecciones en otoño.",
+        "en": "Everything suggests there'll be elections in autumn."
+      }
+    },
+    {
+      "slug": "a-juzgar-por",
+      "es": "a juzgar por",
+      "en": "judging by",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A juzgar por su cara, no ha ido bien.",
+        "en": "Judging by his face, it didn't go well."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "El invitado de esta noche no contesta al teléfono.",
+      "en": "Tonight's guest isn't answering the phone.",
+      "reply": {
+        "es": "Me temo que no va a venir.",
+        "en": "I'm afraid he isn't going to come."
+      },
+      "wrong": [
+        {
+          "es": "Me encanta ese programa de cocina.",
+          "en": "I love that cooking show."
+        },
+        {
+          "es": "Mi hermano vive en Barcelona.",
+          "en": "My brother lives in Barcelona."
+        }
+      ]
+    },
+    {
+      "es": "¿Tú crees? Ayer me dijo que sí, que venía.",
+      "en": "You think so? Yesterday he told me yes, he was coming.",
+      "reply": {
+        "es": "Pues cabe la posibilidad de que esté en un atasco.",
+        "en": "Well, there's a chance he's stuck in traffic."
+      },
+      "wrong": [
+        {
+          "es": "Pues la reunión es el martes a las diez.",
+          "en": "Well, the meeting is on Tuesday at ten."
+        },
+        {
+          "es": "Pues mi madre hace la mejor tortilla.",
+          "en": "Well, my mother makes the best tortilla."
+        }
+      ]
+    },
+    {
+      "es": "Es que empezamos en veinte minutos, a lo sumo.",
+      "en": "The thing is, we start in twenty minutes at the very most.",
+      "reply": {
+        "es": "Lo suyo sería tener un plan B, ¿no?",
+        "en": "The ideal thing would be to have a plan B, wouldn't it?"
+      },
+      "wrong": [
+        {
+          "es": "Lo mejor sería pintar la pared de azul.",
+          "en": "The best thing would be to paint the wall blue."
+        },
+        {
+          "es": "Lo bueno es que el bar tiene terraza.",
+          "en": "The good thing is the bar has a terrace."
+        }
+      ]
+    },
+    {
+      "es": "¿Y si no aparece? ¿Hago yo sola la entrevista?",
+      "en": "And if he doesn't turn up? Do I do the interview alone?",
+      "reply": {
+        "es": "Claro. Apuesto a que lo haces genial.",
+        "en": "Of course. I bet you'll do it brilliantly."
+      },
+      "wrong": [
+        {
+          "es": "Claro. El supermercado abre a las nueve.",
+          "en": "Of course. The supermarket opens at nine."
+        },
+        {
+          "es": "Claro. Tengo dos entradas para el cine.",
+          "en": "Of course. I have two cinema tickets."
+        }
+      ]
+    }
+  ]
+}

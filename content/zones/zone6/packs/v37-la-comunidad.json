@@ -1,0 +1,222 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v37-la-comunidad",
+  "title": {
+    "es": "La comunidad de vecinos",
+    "en": "Living in a block of flats"
+  },
+  "place": "archivo",
+  "speaker": "rosa",
+  "after": "z6.q4-si",
+  "words": [
+    {
+      "slug": "junta-de-vecinos",
+      "es": "la junta de vecinos",
+      "en": "residents' meeting",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El jueves hay junta de vecinos.",
+        "en": "There's a residents' meeting on Thursday."
+      }
+    },
+    {
+      "slug": "derrama",
+      "es": "la derrama",
+      "en": "special levy (for repairs)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Para arreglar el tejado hay que pagar una derrama.",
+        "en": "To fix the roof we have to pay a special levy."
+      }
+    },
+    {
+      "slug": "patio-de-luces",
+      "es": "el patio de luces",
+      "en": "light well",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi cocina da al patio de luces.",
+        "en": "My kitchen looks onto the light well."
+      }
+    },
+    {
+      "slug": "obras",
+      "es": "las obras",
+      "en": "building work",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los vecinos de arriba están de obras.",
+        "en": "The neighbours upstairs are having building work done."
+      }
+    },
+    {
+      "slug": "fachada",
+      "es": "la fachada",
+      "en": "façade (front of a building)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Están pintando la fachada del edificio.",
+        "en": "They're painting the front of the building."
+      }
+    },
+    {
+      "slug": "presidente-de-la-comunidad",
+      "es": "el presidente de la comunidad",
+      "en": "chair of the residents' association",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "A woman: “la presidenta”.",
+      "example": {
+        "es": "Habla con el presidente de la comunidad.",
+        "en": "Talk to the chair of the residents' association."
+      }
+    },
+    {
+      "slug": "administrador-de-fincas",
+      "es": "el administrador de fincas",
+      "en": "property manager",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El administrador de fincas no contesta los correos.",
+        "en": "The property manager doesn't answer emails."
+      }
+    },
+    {
+      "slug": "contador",
+      "es": "el contador",
+      "en": "meter (gas, water)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Viene un técnico a mirar el contador del agua.",
+        "en": "A technician is coming to check the water meter."
+      }
+    },
+    {
+      "slug": "azotea",
+      "es": "la azotea",
+      "en": "flat roof (rooftop)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En verano cenamos en la azotea.",
+        "en": "In summer we have dinner on the rooftop."
+      }
+    },
+    {
+      "slug": "portazo",
+      "es": "el portazo",
+      "en": "slam (of a door)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi vecino da portazos a todas horas.",
+        "en": "My neighbour slams doors at all hours."
+      },
+      "gap": "portazos"
+    },
+    {
+      "slug": "tabique",
+      "es": "el tabique",
+      "en": "partition wall",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los tabiques son tan finos que lo oigo todo.",
+        "en": "The walls are so thin that I hear everything."
+      },
+      "gap": "tabiques"
+    },
+    {
+      "slug": "felpudo",
+      "es": "el felpudo",
+      "en": "doormat",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Dejo la llave debajo del felpudo.",
+        "en": "I leave the key under the doormat."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Esta tarde tengo junta de vecinos. ¡Qué pereza!",
+      "en": "I've got a residents' meeting this afternoon. What a drag!",
+      "reply": {
+        "es": "¿Y de qué vais a hablar?",
+        "en": "And what are you going to talk about?"
+      },
+      "wrong": [
+        {
+          "es": "¿Y cuánto cuesta el billete de tren?",
+          "en": "And how much is the train ticket?"
+        },
+        {
+          "es": "¿Y dónde has comprado esos zapatos?",
+          "en": "And where did you buy those shoes?"
+        }
+      ]
+    },
+    {
+      "es": "De la fachada. Está fatal y hay que arreglarla.",
+      "en": "The front of the building. It's in a terrible state and needs fixing.",
+      "reply": {
+        "es": "Uf, eso suena a derrama.",
+        "en": "Ugh, that sounds like a special levy."
+      },
+      "wrong": [
+        {
+          "es": "Uf, eso suena a rock antiguo.",
+          "en": "Ugh, that sounds like old rock music."
+        },
+        {
+          "es": "Uf, eso suena a resfriado.",
+          "en": "Ugh, that sounds like a cold."
+        }
+      ]
+    },
+    {
+      "es": "Sí, y además los del tercero están de obras. ¡Qué ruido!",
+      "en": "Yes, and the third-floor people are having building work done. The noise!",
+      "reply": {
+        "es": "Y con estos tabiques tan finos, se oye todo.",
+        "en": "And with these thin walls, you hear everything."
+      },
+      "wrong": [
+        {
+          "es": "Y con este sol, mejor vamos a la playa.",
+          "en": "And with this sun, we'd better go to the beach."
+        },
+        {
+          "es": "Y con este pan, hacemos unas tostadas.",
+          "en": "And with this bread, we'll make some toast."
+        }
+      ]
+    },
+    {
+      "es": "Esta noche vienes a cenar, ¿no? Si no estoy, te dejo la llave escondida.",
+      "en": "You're coming to dinner tonight, right? If I'm out, I'll leave the key hidden.",
+      "reply": {
+        "es": "¿Debajo del felpudo? Es lo primero que miran los ladrones.",
+        "en": "Under the doormat? That's the first place burglars look."
+      },
+      "wrong": [
+        {
+          "es": "¿En el metro? Sí, siempre va muy lleno.",
+          "en": "On the metro? Yes, it's always very full."
+        },
+        {
+          "es": "¿Con leche? No, gracias, lo tomo solo.",
+          "en": "With milk? No thanks, I take it black."
+        }
+      ]
+    }
+  ]
+}

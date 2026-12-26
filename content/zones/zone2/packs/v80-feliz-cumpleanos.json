@@ -1,0 +1,219 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v80-feliz-cumpleanos",
+  "title": {
+    "es": "¡Feliz cumpleaños!",
+    "en": "Happy birthday!"
+  },
+  "place": "cebreiro",
+  "speaker": "iker",
+  "after": "z2.q6-ayer",
+  "words": [
+    {
+      "slug": "cuando-es-tu-cumpleanos",
+      "es": "¿cuándo es tu cumpleaños?",
+      "en": "when is your birthday?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Oye, ¿cuándo es tu cumpleaños?",
+        "en": "Hey, when is your birthday?"
+      },
+      "gap": "cuándo es tu cumpleaños"
+    },
+    {
+      "slug": "felicitar",
+      "es": "felicitar",
+      "en": "to wish (someone) happy birthday",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Llama a la abuela para felicitarla.",
+        "en": "Ring Grandma to wish her happy birthday."
+      },
+      "gap": "felicitarla"
+    },
+    {
+      "slug": "hacerse-mayor",
+      "es": "hacerse mayor",
+      "en": "to get older",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi perro se está haciendo mayor.",
+        "en": "My dog is getting old."
+      },
+      "gap": "haciendo mayor"
+    },
+    {
+      "slug": "la-fiesta-sorpresa",
+      "es": "la fiesta sorpresa",
+      "en": "surprise party",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Le hemos preparado una fiesta sorpresa a Ana.",
+        "en": "We’ve organised a surprise party for Ana."
+      }
+    },
+    {
+      "slug": "envolver",
+      "es": "envolver",
+      "en": "to wrap (a present)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Me lo puede envolver para regalo?",
+        "en": "Could you gift-wrap it for me?"
+      }
+    },
+    {
+      "slug": "que-cumplas-muchos-mas",
+      "es": "¡que cumplas muchos más!",
+      "en": "many happy returns!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Felicidades, Ana! ¡Que cumplas muchos más!",
+        "en": "Happy birthday, Ana! Many happy returns!"
+      },
+      "gap": "Que cumplas muchos más"
+    },
+    {
+      "slug": "el-papel-de-regalo",
+      "es": "el papel de regalo",
+      "en": "wrapping paper",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Necesito papel de regalo y celo.",
+        "en": "I need wrapping paper and sticky tape."
+      }
+    },
+    {
+      "slug": "el-yerno",
+      "es": "el yerno",
+      "en": "son-in-law",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi yerno cocina mejor que mi hija.",
+        "en": "My son-in-law cooks better than my daughter."
+      }
+    },
+    {
+      "slug": "la-nuera",
+      "es": "la nuera",
+      "en": "daughter-in-law",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La nuera de Carmen es muy maja.",
+        "en": "Carmen’s daughter-in-law is really nice."
+      }
+    },
+    {
+      "slug": "el-hijo-unico",
+      "es": "el hijo único",
+      "en": "only child",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "A woman says: hija única.",
+      "example": {
+        "es": "Soy hijo único, no tengo hermanos.",
+        "en": "I’m an only child, I haven’t got any brothers or sisters."
+      }
+    },
+    {
+      "slug": "hacer-las-paces",
+      "es": "hacer las paces",
+      "en": "to make up (after a row)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mis hermanos discutieron, pero ya han hecho las paces.",
+        "en": "My brothers argued, but they’ve made up now."
+      },
+      "gap": "hecho las paces"
+    },
+    {
+      "slug": "pasarlo-en-grande",
+      "es": "pasarlo en grande",
+      "en": "to have a whale of a time",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "En la boda lo pasamos en grande.",
+        "en": "We had a whale of a time at the wedding."
+      },
+      "gap": "lo pasamos en grande"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Hoy es mi cumpleaños! Cumplo veinticinco años.",
+      "en": "It’s my birthday today! I’m twenty-five.",
+      "reply": {
+        "es": "¡Muchas felicidades! Ven, te quiero felicitar con un abrazo.",
+        "en": "Happy birthday! Come here, let me give you a birthday hug."
+      },
+      "wrong": [
+        {
+          "es": "No, gracias, ya tengo chubasquero.",
+          "en": "No thanks, I’ve already got a rain jacket."
+        },
+        {
+          "es": "Sí, el albergue está detrás de la iglesia.",
+          "en": "Yes, the hostel is behind the church."
+        }
+      ]
+    },
+    {
+      "es": "¡Gracias! Me estoy haciendo mayor, ¿eh? ¿Y cuándo es tu cumpleaños?",
+      "en": "Thanks! I’m getting old, eh? And when is your birthday?",
+      "reply": {
+        "es": "En marzo. Aún falta mucho.",
+        "en": "In March. It’s still a long way off."
+      },
+      "wrong": [
+        {
+          "es": "A eso de las diez, en la plaza.",
+          "en": "At about ten, in the square."
+        },
+        {
+          "es": "Con mi primo, que es hijo único.",
+          "en": "With my cousin, who’s an only child."
+        }
+      ]
+    },
+    {
+      "es": "Mis padres me han llamado. ¡Y hasta mi hermana, y eso que estamos enfadados!",
+      "en": "My parents rang me. And even my sister, though we’re angry with each other!",
+      "reply": {
+        "es": "¡Qué bien! Así podéis hacer las paces.",
+        "en": "Great! That way you can make up."
+      },
+      "wrong": [
+        {
+          "es": "Sí, me pasé de parada en el autobús.",
+          "en": "Yes, I missed my stop on the bus."
+        },
+        {
+          "es": "No, prefiero el billete sencillo.",
+          "en": "No, I’d rather have the single ticket."
+        }
+      ]
+    },
+    {
+      "es": "Esta noche cenamos con los peregrinos. ¡Hay tarta!",
+      "en": "Tonight we’re having dinner with the pilgrims. There’s cake!",
+      "reply": {
+        "es": "¡Genial! Esta noche hay que pasarlo en grande.",
+        "en": "Great! Tonight we have to have a whale of a time."
+      },
+      "wrong": [
+        {
+          "es": "No, el museo cierra a las ocho.",
+          "en": "No, the museum closes at eight."
+        },
+        {
+          "es": "Sí, hace un frío que pela aquí.",
+          "en": "Yes, it’s freezing cold here."
+        }
+      ]
+    }
+  ]
+}

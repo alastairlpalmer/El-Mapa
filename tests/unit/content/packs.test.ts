@@ -13,7 +13,10 @@ const TEXT: PacksText = {
     recall: { en: 'Write it:', es: 'Escríbelo.' },
     build: { en: 'Build:', es: 'Ordena.' },
     say: { en: 'Say it.', es: 'Dilo.' },
+    chat: { en: 'Answer.', es: 'Contesta.' },
+    chatGap: { en: 'Finish:', es: 'Termina.' },
   },
+  chatIntro: 'A chat.',
   intro: 'A new page.',
   summary: 'Page done.',
 };
@@ -104,6 +107,73 @@ describe('expandPack', () => {
         s.kind === 'task' && s.type === 'fill_gap' && s.text === '___' && s.words[0] === 'z1.el-a',
     );
     expect(recall).toMatchObject({ answer: ['el pan', 'pan'] });
+  });
+});
+
+describe('the chat at the end of a pack', () => {
+  const CHAT: PackFile = {
+    ...PACK,
+    chat: [
+      {
+        es: '¿Quieres pan?',
+        en: 'Do you want bread?',
+        reply: { es: 'Sí, y un zumo.', en: 'Yes, and a juice.' },
+        wrong: [{ es: 'Me llamo Ana.', en: 'My name is Ana.' }],
+      },
+      {
+        es: '¿Algo más?',
+        en: 'Anything else?',
+        reply: { es: 'Un té, por favor.', en: 'A tea, please.' },
+        wrong: [{ es: 'Hasta mañana.', en: 'See you tomorrow.' }],
+      },
+    ],
+  };
+
+  it('makes a valid quest: choose each answer, then write a word of the last one', () => {
+    const { quest } = expandPack(CHAT, TEXT);
+    expect(QuestSchema.safeParse(quest).success).toBe(true);
+    const tail = quest.steps.slice(-4);
+    expect(tail.map((s) => (s.kind === 'task' ? s.type : s.kind))).toEqual([
+      'narration',
+      'dialogue_choice',
+      'fill_gap',
+      'summary',
+    ]);
+    const choice = tail[1];
+    if (choice?.kind !== 'task' || choice.type !== 'dialogue_choice') throw new Error('no choice');
+    expect(choice.prompt.speaker).toBe('carmen');
+    expect(choice.options.filter((o) => o.correct).map((o) => o.es)).toEqual(['Sí, y un zumo.']);
+    expect(choice.words).toEqual(['z1.el-a', 'z1.el-e']);
+    const gap = tail[2];
+    if (gap?.kind !== 'task' || gap.type !== 'fill_gap') throw new Error('no gap');
+    expect(gap.text).toBe('Un ___, por favor.');
+    expect(gap.answer).toEqual(['té']);
+    expect(gap.prompt?.es).toBe('¿Algo más?');
+  });
+
+  it('moves the right answer, so its place gives nothing away', () => {
+    const turn = CHAT.chat![0]!;
+    const { quest } = expandPack({ ...CHAT, chat: [turn, turn, CHAT.chat![1]!] }, TEXT);
+    const places = quest.steps
+      .filter((s) => s.kind === 'task' && s.type === 'dialogue_choice')
+      .map((s) =>
+        s.kind === 'task' && s.type === 'dialogue_choice'
+          ? s.options.findIndex((o) => o.correct)
+          : -1,
+      );
+    expect(places).toEqual([0, 1]);
+  });
+
+  it('reports a chat with no pack word in the last answer, or in a turn', () => {
+    const bad: PackFile = {
+      ...CHAT,
+      chat: [
+        { ...CHAT.chat![0]!, es: 'Hola.', reply: { es: 'Hola.', en: 'Hi.' } },
+        { ...CHAT.chat![1]!, reply: { es: 'Nada más.', en: 'Nothing else.' } },
+      ],
+    };
+    expect(packIssues(bad).map((i) => i.path)).toEqual(['chat[1].reply.es', 'chat[0]', 'chat[1]']);
+    expect(packIssues(CHAT)).toEqual([]);
   });
 });
 

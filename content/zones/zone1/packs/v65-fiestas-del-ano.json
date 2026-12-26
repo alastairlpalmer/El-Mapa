@@ -1,0 +1,242 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v65-fiestas-del-ano",
+  "title": {
+    "es": "Fiestas del año",
+    "en": "Holidays of the year"
+  },
+  "place": "plaza",
+  "speaker": "lucia",
+  "after": "z1.q7-carta",
+  "words": [
+    {
+      "slug": "feliz-cumpleanos",
+      "es": "¡feliz cumpleaños!",
+      "en": "happy birthday!",
+      "partOfSpeech": "chunk",
+      "alternatives": ["feliz cumpleaños"],
+      "example": {
+        "es": "¡Feliz cumpleaños, Lucía!",
+        "en": "Happy birthday, Lucía!"
+      },
+      "gap": "Feliz cumpleaños"
+    },
+    {
+      "slug": "feliz-navidad",
+      "es": "¡feliz Navidad!",
+      "en": "happy Christmas!",
+      "partOfSpeech": "chunk",
+      "alternatives": ["feliz Navidad", "feliz navidad"],
+      "example": {
+        "es": "¡Feliz Navidad a todos!",
+        "en": "Happy Christmas, everyone!"
+      },
+      "gap": "Feliz Navidad"
+    },
+    {
+      "slug": "la-nochebuena",
+      "es": "la Nochebuena",
+      "en": "Christmas Eve",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En Nochebuena cenamos con los abuelos.",
+        "en": "On Christmas Eve we have dinner with our grandparents."
+      }
+    },
+    {
+      "slug": "el-turron",
+      "es": "el turrón",
+      "en": "turrón (Christmas nougat)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En Navidad comemos turrón.",
+        "en": "At Christmas we eat turrón."
+      }
+    },
+    {
+      "slug": "el-arbol-de-navidad",
+      "es": "el árbol de Navidad",
+      "en": "Christmas tree",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ponemos el árbol de Navidad en el salón.",
+        "en": "We put the Christmas tree in the living room."
+      }
+    },
+    {
+      "slug": "el-belen",
+      "es": "el belén",
+      "en": "nativity scene",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi abuela tiene un belén muy bonito.",
+        "en": "My grandmother has a very pretty nativity scene."
+      }
+    },
+    {
+      "slug": "los-reyes",
+      "es": "los Reyes",
+      "en": "the Three Kings (6 January)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los Reyes traen regalos a los niños.",
+        "en": "The Three Kings bring presents to the children."
+      }
+    },
+    {
+      "slug": "las-uvas",
+      "es": "las uvas",
+      "en": "grapes",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En Nochevieja comemos doce uvas.",
+        "en": "On New Year’s Eve we eat twelve grapes."
+      }
+    },
+    {
+      "slug": "el-carnaval",
+      "es": "el Carnaval",
+      "en": "carnival",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En Carnaval hay música en la calle.",
+        "en": "At carnival there’s music in the street."
+      }
+    },
+    {
+      "slug": "disfrazarse",
+      "es": "disfrazarse",
+      "en": "to dress up (in a costume)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Este año me disfrazo de pirata.",
+        "en": "This year I’m dressing up as a pirate."
+      },
+      "gap": "disfrazo"
+    },
+    {
+      "slug": "soplar-las-velas",
+      "es": "soplar las velas",
+      "en": "to blow out the candles",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Ahora, sopla las velas!",
+        "en": "Now, blow out the candles!"
+      },
+      "gap": "sopla las velas"
+    },
+    {
+      "slug": "el-globo",
+      "es": "el globo",
+      "en": "balloon",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El niño tiene un globo rojo.",
+        "en": "The boy has a red balloon."
+      }
+    },
+    {
+      "slug": "brindar",
+      "es": "brindar",
+      "en": "to make a toast",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¡Vamos a brindar por Rosa!",
+        "en": "Let’s make a toast to Rosa!"
+      }
+    },
+    {
+      "slug": "la-invitacion",
+      "es": "la invitación",
+      "en": "invitation",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Gracias por la invitación.",
+        "en": "Thanks for the invitation."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Mañana es mi cumpleaños! ¿Vienes a mi fiesta?",
+      "en": "Tomorrow is my birthday! Are you coming to my party?",
+      "reply": {
+        "es": "¡Claro! Gracias por la invitación.",
+        "en": "Of course! Thanks for the invitation."
+      },
+      "wrong": [
+        {
+          "es": "No, gracias, no bebo café.",
+          "en": "No thanks, I don’t drink coffee."
+        },
+        {
+          "es": "Sí, el banco está cerrado.",
+          "en": "Yes, the bank is closed."
+        }
+      ]
+    },
+    {
+      "es": "¡Genial! Hay tarta con once velas y un globo para cada niño.",
+      "en": "Great! There’s a cake with eleven candles and a balloon for each child.",
+      "reply": {
+        "es": "¿Y vas a soplar las velas?",
+        "en": "And are you going to blow out the candles?"
+      },
+      "wrong": [
+        {
+          "es": "¿Y tu padre es policía?",
+          "en": "And is your dad a police officer?"
+        },
+        {
+          "es": "¿Y dónde está el supermercado?",
+          "en": "And where is the supermarket?"
+        }
+      ]
+    },
+    {
+      "es": "¡Sí! Y me disfrazo de princesa. ¿Y tú?",
+      "en": "Yes! And I’m dressing up as a princess. What about you?",
+      "reply": {
+        "es": "¿Yo? ¡De gato!",
+        "en": "Me? As a cat!"
+      },
+      "wrong": [
+        {
+          "es": "¿Yo? ¡A las cinco!",
+          "en": "Me? At five!"
+        },
+        {
+          "es": "¿Yo? ¡En el coche!",
+          "en": "Me? In the car!"
+        }
+      ]
+    },
+    {
+      "es": "¡Ja, ja! Mañana ya soy mayor, ¿verdad?",
+      "en": "Ha ha! Tomorrow I’m all grown up, right?",
+      "reply": {
+        "es": "¡Claro que sí! ¡Feliz cumpleaños!",
+        "en": "Of course! Happy birthday!"
+      },
+      "wrong": [
+        {
+          "es": "¡Claro que sí! ¡Buen viaje!",
+          "en": "Of course! Have a good trip!"
+        },
+        {
+          "es": "¡Claro que sí! ¡Que aproveche!",
+          "en": "Of course! Enjoy your meal!"
+        }
+      ]
+    }
+  ]
+}

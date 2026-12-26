@@ -1,0 +1,228 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v44-papeles",
+  "title": {
+    "es": "Papeles y trámites",
+    "en": "Paperwork and red tape"
+  },
+  "place": "archivo",
+  "speaker": "marta",
+  "after": "z6.q4-si",
+  "words": [
+    {
+      "slug": "gestoria",
+      "es": "la gestoría",
+      "en": "agency (for paperwork)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Llevo los papeles de la renta a la gestoría.",
+        "en": "I take my tax papers to the agency."
+      }
+    },
+    {
+      "slug": "hacienda",
+      "es": "Hacienda",
+      "en": "the tax office",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me ha llegado una carta de Hacienda.",
+        "en": "I've had a letter from the tax office."
+      }
+    },
+    {
+      "slug": "certificado",
+      "es": "el certificado",
+      "en": "certificate",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Necesito un certificado de empadronamiento.",
+        "en": "I need a certificate of residence."
+      }
+    },
+    {
+      "slug": "justificante",
+      "es": "el justificante",
+      "en": "proof (of payment or attendance)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Guarda el justificante del pago.",
+        "en": "Keep the proof of payment."
+      }
+    },
+    {
+      "slug": "compulsar",
+      "es": "compulsar",
+      "en": "to certify (a copy)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Tienes que compulsar la fotocopia del título.",
+        "en": "You have to get the copy of your degree certified."
+      }
+    },
+    {
+      "slug": "sede-electronica",
+      "es": "la sede electrónica",
+      "en": "online government office",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Puedes pedir la cita en la sede electrónica.",
+        "en": "You can book the appointment at the online government office."
+      }
+    },
+    {
+      "slug": "tasa",
+      "es": "la tasa",
+      "en": "official fee",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay que pagar una tasa de treinta euros.",
+        "en": "You have to pay an official fee of thirty euros."
+      }
+    },
+    {
+      "slug": "tramitar",
+      "es": "tramitar",
+      "en": "to process",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Están tramitando mi solicitud.",
+        "en": "They're processing my application."
+      },
+      "gap": "tramitando"
+    },
+    {
+      "slug": "burocracia",
+      "es": "la burocracia",
+      "en": "red tape",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La burocracia de este país es horrible.",
+        "en": "The red tape in this country is awful."
+      }
+    },
+    {
+      "slug": "registro",
+      "es": "el registro",
+      "en": "registry office",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Entrega la solicitud en el registro.",
+        "en": "Hand in the application at the registry office."
+      }
+    },
+    {
+      "slug": "instancia",
+      "es": "la instancia",
+      "en": "formal application",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay que presentar una instancia en el ayuntamiento.",
+        "en": "You have to submit a formal application at the town hall."
+      }
+    },
+    {
+      "slug": "fuera-de-plazo",
+      "es": "fuera de plazo",
+      "en": "after the deadline",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Entregué los papeles fuera de plazo.",
+        "en": "I handed in the papers after the deadline."
+      }
+    },
+    {
+      "slug": "expediente",
+      "es": "el expediente",
+      "en": "file (case record)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Su expediente está incompleto.",
+        "en": "His file is incomplete."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Tengo que renovar la licencia de la emisora. ¡Qué pereza de burocracia!",
+      "en": "I have to renew the station's licence. All that red tape, what a drag!",
+      "reply": {
+        "es": "¿Por qué no lo llevas a una gestoría?",
+        "en": "Why don't you take it to an agency?"
+      },
+      "wrong": [
+        {
+          "es": "¿Por qué no lo pintas de azul?",
+          "en": "Why don't you paint it blue?"
+        },
+        {
+          "es": "¿Por qué no te compras un perro?",
+          "en": "Why don't you buy yourself a dog?"
+        }
+      ]
+    },
+    {
+      "es": "Ya lo he pensado, pero piden un certificado que no tengo.",
+      "en": "I've thought about it, but they want a certificate I don't have.",
+      "reply": {
+        "es": "Se puede pedir en la sede electrónica en cinco minutos.",
+        "en": "You can request it at the online office in five minutes."
+      },
+      "wrong": [
+        {
+          "es": "Se puede comprar en el mercado los domingos.",
+          "en": "You can buy it at the market on Sundays."
+        },
+        {
+          "es": "Se puede ir andando desde la estación.",
+          "en": "You can walk there from the station."
+        }
+      ]
+    },
+    {
+      "es": "¿Y hay que pagar algo?",
+      "en": "And do you have to pay anything?",
+      "reply": {
+        "es": "Sí, una tasa pequeña. Guarda el justificante.",
+        "en": "Yes, a small fee. Keep the proof of payment."
+      },
+      "wrong": [
+        {
+          "es": "Sí, una tarta grande. Es su cumpleaños.",
+          "en": "Yes, a big cake. It's his birthday."
+        },
+        {
+          "es": "Sí, un perro pequeño. Se llama Lola.",
+          "en": "Yes, a little dog. She's called Lola."
+        }
+      ]
+    },
+    {
+      "es": "¿Y si lo entrego tarde? El plazo acaba el viernes.",
+      "en": "And what if I hand it in late? The deadline ends on Friday.",
+      "reply": {
+        "es": "Si lo entregas fuera de plazo, no te lo aceptan.",
+        "en": "If you hand it in after the deadline, they won't accept it."
+      },
+      "wrong": [
+        {
+          "es": "Si lo entregas por la tarde, te invito a cenar.",
+          "en": "If you hand it in in the afternoon, I'll buy you dinner."
+        },
+        {
+          "es": "Si llueve el viernes, no vamos a la playa.",
+          "en": "If it rains on Friday, we won't go to the beach."
+        }
+      ]
+    }
+  ]
+}

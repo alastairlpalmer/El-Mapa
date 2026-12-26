@@ -1,0 +1,229 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v44-reir-y-llorar",
+  "title": {
+    "es": "Reír y llorar",
+    "en": "Laughing and crying"
+  },
+  "place": "galeria",
+  "speaker": "ines",
+  "after": "z5.q5-princesa",
+  "words": [
+    {
+      "slug": "reirse-a-carcajadas",
+      "es": "reírse a carcajadas",
+      "en": "to roar with laughter",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Nos reímos a carcajadas con la película.",
+        "en": "We roared with laughter at the film."
+      },
+      "gap": "reímos a carcajadas"
+    },
+    {
+      "slug": "troncharse",
+      "es": "troncharse",
+      "en": "to split one's sides",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Con sus chistes, nos tronchamos.",
+        "en": "His jokes had us splitting our sides."
+      },
+      "gap": "tronchamos"
+    },
+    {
+      "slug": "risa-floja",
+      "es": "la risa floja",
+      "en": "the giggles",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En clase me entró la risa floja.",
+        "en": "In class I got the giggles."
+      }
+    },
+    {
+      "slug": "llorar-a-moco-tendido",
+      "es": "llorar a moco tendido",
+      "en": "to cry one's eyes out",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Al final de la película lloré a moco tendido.",
+        "en": "At the end of the film I cried my eyes out."
+      },
+      "gap": "lloré a moco tendido"
+    },
+    {
+      "slug": "quedarse-cortado",
+      "es": "quedarse cortado",
+      "en": "to be lost for words (embarrassed)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Le preguntaron su nombre y se quedó cortado.",
+        "en": "They asked his name and he was lost for words."
+      },
+      "gap": "quedó cortado"
+    },
+    {
+      "slug": "pillar-el-chiste",
+      "es": "pillar el chiste",
+      "en": "to get the joke",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi padre no pilló el chiste hasta el día siguiente.",
+        "en": "My father didn't get the joke until the next day."
+      },
+      "gap": "pilló el chiste"
+    },
+    {
+      "slug": "tomarse-a-broma",
+      "es": "tomarse a broma",
+      "en": "to take as a joke",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Se lo tomó a broma y no hizo nada.",
+        "en": "He took it as a joke and did nothing."
+      },
+      "gap": "tomó a broma"
+    },
+    {
+      "slug": "broma-pesada",
+      "es": "la broma pesada",
+      "en": "prank in bad taste",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esconderle el móvil fue una broma pesada.",
+        "en": "Hiding his phone was a prank in bad taste."
+      }
+    },
+    {
+      "slug": "humor-negro",
+      "es": "el humor negro",
+      "en": "black humour",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "A mi hermano le encanta el humor negro.",
+        "en": "My brother loves black humour."
+      }
+    },
+    {
+      "slug": "sentido-del-humor",
+      "es": "el sentido del humor",
+      "en": "sense of humour",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi abuela tiene un gran sentido del humor.",
+        "en": "My grandmother has a great sense of humour."
+      }
+    },
+    {
+      "slug": "tener-chispa",
+      "es": "tener chispa",
+      "en": "to be witty",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tu hermana tiene chispa, me encanta.",
+        "en": "Your sister is witty, I love her."
+      },
+      "gap": "tiene chispa"
+    },
+    {
+      "slug": "se-me-saltan-las-lagrimas",
+      "es": "se me saltan las lágrimas",
+      "en": "it brings tears to my eyes",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Cuando oigo esta canción, se me saltan las lágrimas.",
+        "en": "When I hear this song, it brings tears to my eyes."
+      }
+    },
+    {
+      "slug": "contagioso",
+      "es": "contagioso",
+      "en": "contagious",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Su risa es muy contagiosa.",
+        "en": "Her laugh is very contagious."
+      },
+      "gap": "contagiosa"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Has visto ese cuadro? La gente se ríe al verlo.",
+      "en": "Have you seen that painting? People laugh when they see it.",
+      "reply": {
+        "es": "Sí, es para troncharse de risa.",
+        "en": "Yes, it's enough to make you split your sides."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mañana voy a la peluquería.",
+          "en": "Yes, I'm going to the hairdresser's tomorrow."
+        },
+        {
+          "es": "Sí, el lunes empiezo a trabajar.",
+          "en": "Yes, I start work on Monday."
+        }
+      ]
+    },
+    {
+      "es": "Pues al guía de antes no le hizo ninguna gracia.",
+      "en": "Well, the guide before didn't find it funny at all.",
+      "reply": {
+        "es": "Será que no pilló el chiste.",
+        "en": "Maybe he didn't get the joke."
+      },
+      "wrong": [
+        {
+          "es": "Será que vive lejos del centro.",
+          "en": "Maybe he lives far from the centre."
+        },
+        {
+          "es": "Será que mañana hace frío.",
+          "en": "Maybe it'll be cold tomorrow."
+        }
+      ]
+    },
+    {
+      "es": "Y aquel otro, el de la madre con el niño, es muy triste.",
+      "en": "And that other one, the mother with the child, is very sad.",
+      "reply": {
+        "es": "Es verdad. Se me saltan las lágrimas.",
+        "en": "True. It brings tears to my eyes."
+      },
+      "wrong": [
+        {
+          "es": "Es verdad. Se me ha olvidado la cartera.",
+          "en": "True. I've forgotten my wallet."
+        },
+        {
+          "es": "Es verdad. Se me ha roto el móvil.",
+          "en": "True. My phone has broken."
+        }
+      ]
+    },
+    {
+      "es": "Perdona, ¿te molestó mi broma pesada de antes?",
+      "en": "Sorry, did my bad joke earlier bother you?",
+      "reply": {
+        "es": "¡Qué va! Tengo mucho sentido del humor.",
+        "en": "Not at all! I have a great sense of humour."
+      },
+      "wrong": [
+        {
+          "es": "No, gracias. Ya he comido bastante.",
+          "en": "No thanks. I've already eaten plenty."
+        },
+        {
+          "es": "Sí, el autobús pasa cada diez minutos.",
+          "en": "Yes, the bus comes every ten minutes."
+        }
+      ]
+    }
+  ]
+}

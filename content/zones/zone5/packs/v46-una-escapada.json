@@ -1,0 +1,217 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v46-una-escapada",
+  "title": {
+    "es": "Una escapada",
+    "en": "A getaway"
+  },
+  "place": "mancha",
+  "speaker": "quijote",
+  "after": "z5.q2-mancha",
+  "words": [
+    {
+      "slug": "casa-rural",
+      "es": "la casa rural",
+      "en": "country cottage",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hemos alquilado una casa rural en la sierra.",
+        "en": "We've rented a country cottage in the hills."
+      }
+    },
+    {
+      "slug": "ruta",
+      "es": "la ruta",
+      "en": "trail (walking route)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hicimos una ruta de diez kilómetros por el monte.",
+        "en": "We did a ten-kilometre trail through the hills."
+      }
+    },
+    {
+      "slug": "mirador",
+      "es": "el mirador",
+      "en": "viewpoint",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Desde el mirador se ve todo el pueblo.",
+        "en": "From the viewpoint you can see the whole village."
+      }
+    },
+    {
+      "slug": "caminata",
+      "es": "la caminata",
+      "en": "long walk (hike)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Después de la caminata, me dolían los pies.",
+        "en": "After the long walk, my feet hurt."
+      }
+    },
+    {
+      "slug": "cuesta",
+      "es": "la cuesta",
+      "en": "slope",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esta cuesta es muy dura en bici.",
+        "en": "This slope is really hard on a bike."
+      }
+    },
+    {
+      "slug": "agotador",
+      "es": "agotador",
+      "en": "exhausting",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "El viaje fue agotador, pero mereció la pena.",
+        "en": "The trip was exhausting, but it was worth it."
+      }
+    },
+    {
+      "slug": "merecido",
+      "es": "merecido",
+      "en": "well-earned",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Por fin, unas vacaciones merecidas.",
+        "en": "At last, a well-earned holiday."
+      },
+      "gap": "merecidas"
+    },
+    {
+      "slug": "ritmo-de-vida",
+      "es": "el ritmo de vida",
+      "en": "pace of life",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En el pueblo el ritmo de vida es más tranquilo.",
+        "en": "In the village the pace of life is calmer."
+      }
+    },
+    {
+      "slug": "calidad-de-vida",
+      "es": "la calidad de vida",
+      "en": "quality of life",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Aquí tenemos más calidad de vida que en la ciudad.",
+        "en": "Here we have a better quality of life than in the city."
+      }
+    },
+    {
+      "slug": "dia-a-dia",
+      "es": "el día a día",
+      "en": "day-to-day life",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En el día a día no tengo tiempo para leer.",
+        "en": "In day-to-day life I have no time to read."
+      }
+    },
+    {
+      "slug": "hacer-noche",
+      "es": "hacer noche",
+      "en": "to stop overnight",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "De camino a Granada, hicimos noche en Jaén.",
+        "en": "On the way to Granada, we stopped overnight in Jaén."
+      },
+      "gap": "hicimos noche"
+    },
+    {
+      "slug": "estirar-las-piernas",
+      "es": "estirar las piernas",
+      "en": "to stretch one's legs",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Paramos en la gasolinera para estirar las piernas.",
+        "en": "We stopped at the petrol station to stretch our legs."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Amigo! Mañana subimos a la sierra para estirar las piernas. ¿Vienes?",
+      "en": "Friend! Tomorrow we're going up into the hills to stretch our legs. Coming?",
+      "reply": {
+        "es": "¡Claro! Me vendrá bien salir del día a día.",
+        "en": "Of course! It'll do me good to get away from day-to-day life."
+      },
+      "wrong": [
+        {
+          "es": "No, gracias, ya he visto esa película.",
+          "en": "No thanks, I've already seen that film."
+        },
+        {
+          "es": "Sí, tengo dos gatos y un perro pequeño.",
+          "en": "Yes, I have two cats and a small dog."
+        }
+      ]
+    },
+    {
+      "es": "Haremos una caminata de veinte kilómetros. ¡Con cuestas!",
+      "en": "We'll do a twenty-kilometre hike. With hills!",
+      "reply": {
+        "es": "Uf, eso suena agotador.",
+        "en": "Phew, that sounds exhausting."
+      },
+      "wrong": [
+        {
+          "es": "Uf, eso suena a lluvia.",
+          "en": "Ugh, that sounds like rain."
+        },
+        {
+          "es": "Vale, te llamo mañana.",
+          "en": "OK, I'll call you tomorrow."
+        }
+      ]
+    },
+    {
+      "es": "Pero arriba hay un mirador con unas vistas magníficas.",
+      "en": "But at the top there's a viewpoint with magnificent views.",
+      "reply": {
+        "es": "Bueno, si hay buenas vistas, merece la pena.",
+        "en": "Well, if there are good views, it's worth it."
+      },
+      "wrong": [
+        {
+          "es": "Bueno, si hay huevos, hago una tortilla.",
+          "en": "Well, if there are eggs, I'll make a tortilla."
+        },
+        {
+          "es": "Bueno, si llueve, no saco al perro.",
+          "en": "Well, if it rains, I won't take the dog out."
+        }
+      ]
+    },
+    {
+      "es": "¿Y dónde dormimos? ¿Al raso, como los caballeros?",
+      "en": "And where do we sleep? Out in the open, like knights?",
+      "reply": {
+        "es": "Mejor en una casa rural, con una cama de verdad.",
+        "en": "Better in a country cottage, with a real bed."
+      },
+      "wrong": [
+        {
+          "es": "Mejor el martes, que tengo más tiempo libre.",
+          "en": "Better on Tuesday, I have more free time."
+        },
+        {
+          "es": "Mejor con leche, que solo está muy amargo.",
+          "en": "Better with milk, black it's very bitter."
+        }
+      ]
+    }
+  ]
+}

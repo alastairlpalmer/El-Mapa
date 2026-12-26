@@ -1,0 +1,244 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v56-playa-y-deporte",
+  "title": {
+    "es": "Playa y deporte",
+    "en": "Beach and sport"
+  },
+  "place": "zocodover",
+  "speaker": "gonzalo",
+  "after": "z3.q3-gente",
+  "words": [
+    {
+      "slug": "el-empate",
+      "es": "el empate",
+      "en": "draw (in sport)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El partido acabó en empate, uno a uno.",
+        "en": "The match ended in a draw, one all."
+      }
+    },
+    {
+      "slug": "el-penalti",
+      "es": "el penalti",
+      "en": "penalty (football)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El árbitro pitó penalti en el último minuto.",
+        "en": "The referee gave a penalty in the last minute."
+      }
+    },
+    {
+      "slug": "la-porteria",
+      "es": "la portería",
+      "en": "goal (frame)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El balón dio en el palo de la portería.",
+        "en": "The ball hit the goalpost."
+      }
+    },
+    {
+      "slug": "el-estadio",
+      "es": "el estadio",
+      "en": "stadium",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El estadio estaba lleno hasta arriba.",
+        "en": "The stadium was packed."
+      }
+    },
+    {
+      "slug": "la-liga",
+      "es": "la liga",
+      "en": "league",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este año la liga está muy interesante.",
+        "en": "This year the league is really interesting."
+      }
+    },
+    {
+      "slug": "el-padel",
+      "es": "el pádel",
+      "en": "padel (sport)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "A racket sport, very popular in Spain.",
+      "example": {
+        "es": "Los martes juego al pádel con mis compañeros.",
+        "en": "On Tuesdays I play padel with my colleagues."
+      }
+    },
+    {
+      "slug": "bucear",
+      "es": "bucear",
+      "en": "to snorkel",
+      "partOfSpeech": "verb",
+      "note": "Also to dive.",
+      "example": {
+        "es": "En Cabo de Gata se puede bucear entre peces.",
+        "en": "At Cabo de Gata you can snorkel among fish."
+      }
+    },
+    {
+      "slug": "el-socorrista",
+      "es": "el socorrista",
+      "en": "lifeguard",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la socorrista"],
+      "example": {
+        "es": "El socorrista sacó al niño del agua.",
+        "en": "The lifeguard pulled the boy out of the water."
+      }
+    },
+    {
+      "slug": "la-tumbona",
+      "es": "la tumbona",
+      "en": "sunlounger",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Alquilamos dos tumbonas para toda la tarde.",
+        "en": "We rented two sunloungers for the afternoon."
+      },
+      "gap": "tumbonas"
+    },
+    {
+      "slug": "la-sombrilla",
+      "es": "la sombrilla",
+      "en": "beach umbrella",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pon la sombrilla, que el sol pega fuerte.",
+        "en": "Put the beach umbrella up, the sun is strong."
+      }
+    },
+    {
+      "slug": "la-toalla-de-playa",
+      "es": "la toalla de playa",
+      "en": "beach towel",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Se me ha olvidado la toalla de playa en el coche.",
+        "en": "I’ve left the beach towel in the car."
+      }
+    },
+    {
+      "slug": "la-crema-solar",
+      "es": "la crema solar",
+      "en": "sunscreen",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No te olvides de la crema solar.",
+        "en": "Don’t forget the sun cream."
+      }
+    },
+    {
+      "slug": "ponerse-moreno",
+      "es": "ponerse moreno",
+      "en": "to get a tan",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En una semana de playa me he puesto moreno.",
+        "en": "In a week at the beach I’ve got a tan."
+      },
+      "gap": "me he puesto moreno"
+    },
+    {
+      "slug": "la-arena",
+      "es": "la arena",
+      "en": "sand",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo arena hasta en los zapatos.",
+        "en": "I’ve got sand even in my shoes."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Viste anoche el partido?",
+      "en": "Did you see the match last night?",
+      "reply": {
+        "es": "Sí, ¡qué rabia! Acabó en empate por un penalti.",
+        "en": "Yes, so annoying! It ended in a draw because of a penalty."
+      },
+      "wrong": [
+        {
+          "es": "Sí, ¡qué rico! Acabó en la nevera de mi madre.",
+          "en": "Yes, delicious! It ended up in my mum’s fridge."
+        },
+        {
+          "es": "Sí, ¡qué frío! Acabó nevando en la sierra.",
+          "en": "Yes, so cold! It ended up snowing in the hills."
+        }
+      ]
+    },
+    {
+      "es": "Yo estaba en el estadio. ¡Qué ambiente! Oye, ¿tú haces algo de deporte?",
+      "en": "I was at the stadium. What an atmosphere! Do you do any sport?",
+      "reply": {
+        "es": "Sí, juego al pádel dos veces por semana.",
+        "en": "Yes, I play padel twice a week."
+      },
+      "wrong": [
+        {
+          "es": "Sí, ceno en casa dos veces por semana.",
+          "en": "Yes, I have dinner at home twice a week."
+        },
+        {
+          "es": "Sí, llamo a mi madre dos veces por semana.",
+          "en": "Yes, I call my mum twice a week."
+        }
+      ]
+    },
+    {
+      "es": "¡Qué bien! Yo en verano prefiero la playa: sombrilla, tumbona y a dormir.",
+      "en": "Great! In summer I prefer the beach: umbrella, sunlounger and sleep.",
+      "reply": {
+        "es": "Yo no paro {g:quieto|quieta} en la playa. Me encanta bucear.",
+        "en": "I can’t keep still at the beach. I love snorkelling."
+      },
+      "wrong": [
+        {
+          "es": "Yo no paro {g:quieto|quieta} en el trabajo. Me encanta el café.",
+          "en": "I can’t keep still at work. I love coffee."
+        },
+        {
+          "es": "Yo no paro {g:quieto|quieta} en el cine. Me encantan las palomitas.",
+          "en": "I can’t keep still at the cinema. I love popcorn."
+        }
+      ]
+    },
+    {
+      "es": "Pues ponte crema, que aquí el sol quema mucho.",
+      "en": "Then put cream on, the sun burns a lot here.",
+      "reply": {
+        "es": "Tranquilo, siempre llevo la crema solar en la mochila.",
+        "en": "Don’t worry, I always carry sun cream in my backpack."
+      },
+      "wrong": [
+        {
+          "es": "Tranquilo, siempre llevo el carné de identidad en la cartera.",
+          "en": "Don’t worry, I always carry my ID card in my wallet."
+        },
+        {
+          "es": "Tranquilo, siempre llevo las llaves de casa en el bolsillo.",
+          "en": "Don’t worry, I always carry my house keys in my pocket."
+        }
+      ]
+    }
+  ]
+}

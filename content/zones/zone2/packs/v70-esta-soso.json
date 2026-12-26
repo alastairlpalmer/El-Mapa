@@ -1,0 +1,233 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v70-esta-soso",
+  "title": {
+    "es": "Está soso",
+    "en": "It needs salt"
+  },
+  "place": "meseta",
+  "speaker": "andres",
+  "after": "z2.q3-tiempo",
+  "words": [
+    {
+      "slug": "salado",
+      "es": "salado",
+      "en": "salty",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Este jamón está muy salado.",
+        "en": "This ham is very salty."
+      }
+    },
+    {
+      "slug": "soso",
+      "es": "soso",
+      "en": "bland (needs salt)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "La sopa está un poco sosa.",
+        "en": "The soup is a bit bland."
+      },
+      "gap": "sosa"
+    },
+    {
+      "slug": "asqueroso",
+      "es": "asqueroso",
+      "en": "disgusting",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "¡Puaj! Este café frío está asqueroso.",
+        "en": "Yuck! This cold coffee is disgusting."
+      }
+    },
+    {
+      "slug": "congelado",
+      "es": "congelado",
+      "en": "frozen",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Las gambas son congeladas, pero están buenas.",
+        "en": "The prawns are frozen, but they’re good."
+      },
+      "gap": "congeladas"
+    },
+    {
+      "slug": "poco-hecho",
+      "es": "poco hecho",
+      "en": "rare (meat)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Quiero el filete poco hecho, por favor.",
+        "en": "I’d like my steak rare, please."
+      }
+    },
+    {
+      "slug": "muy-hecho",
+      "es": "muy hecho",
+      "en": "well done (meat)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A mi hija le gusta la carne muy hecha.",
+        "en": "My daughter likes her meat well done."
+      },
+      "gap": "muy hecha"
+    },
+    {
+      "slug": "para-picar",
+      "es": "para picar",
+      "en": "to nibble on",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Pedimos algo para picar con la cerveza?",
+        "en": "Shall we order something to nibble with the beer?"
+      }
+    },
+    {
+      "slug": "de-primero",
+      "es": "de primero",
+      "en": "as a first course",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "De primero voy a tomar una ensalada.",
+        "en": "As a first course I’ll have a salad."
+      }
+    },
+    {
+      "slug": "que-lleva",
+      "es": "¿qué lleva?",
+      "en": "what’s in it?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Esta salsa está rica. ¿Qué lleva?",
+        "en": "This sauce is tasty. What’s in it?"
+      }
+    },
+    {
+      "slug": "sin-gluten",
+      "es": "sin gluten",
+      "en": "gluten-free",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Tenéis pan sin gluten?",
+        "en": "Have you got gluten-free bread?"
+      }
+    },
+    {
+      "slug": "el-mantel",
+      "es": "el mantel",
+      "en": "tablecloth",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pon el mantel, que vamos a comer.",
+        "en": "Put the tablecloth on, we’re about to eat."
+      }
+    },
+    {
+      "slug": "la-media-racion",
+      "es": "la media ración",
+      "en": "half portion",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Una media ración de queso, por favor.",
+        "en": "A half portion of cheese, please."
+      }
+    },
+    {
+      "slug": "me-pasas-la-sal",
+      "es": "¿me pasas la sal?",
+      "en": "can you pass the salt?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Perdona, ¿me pasas la sal?",
+        "en": "Sorry, can you pass me the salt?"
+      }
+    },
+    {
+      "slug": "no-puedo-mas",
+      "es": "no puedo más",
+      "en": "I’m stuffed",
+      "partOfSpeech": "chunk",
+      "note": "Also: I can’t take any more.",
+      "example": {
+        "es": "Gracias, pero no puedo más.",
+        "en": "Thanks, but I’m stuffed."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Siéntate, que ya está la comida. ¿Me ayudas con el mantel?",
+      "en": "Sit down, lunch is ready. Will you help me with the tablecloth?",
+      "reply": {
+        "es": "Claro. ¿Qué hay de primero?",
+        "en": "Of course. What’s the first course?"
+      },
+      "wrong": [
+        {
+          "es": "No, el pueblo está muy lejos.",
+          "en": "No, the village is very far."
+        },
+        {
+          "es": "Sí, el albergue abre a las dos.",
+          "en": "Yes, the hostel opens at two."
+        }
+      ]
+    },
+    {
+      "es": "Hay sopa de ajo. ¿Qué tal está?",
+      "en": "There’s garlic soup. How is it?",
+      "reply": {
+        "es": "Está rica, pero un poco sosa. ¿Me pasas la sal?",
+        "en": "It’s tasty but a bit bland. Can you pass the salt?"
+      },
+      "wrong": [
+        {
+          "es": "Muy bien, mañana voy a León.",
+          "en": "Very good, I’m going to León tomorrow."
+        },
+        {
+          "es": "No, gracias, ya tengo un mapa.",
+          "en": "No thanks, I’ve already got a map."
+        }
+      ]
+    },
+    {
+      "es": "Y ahora, el cordero. ¿Te gusta la carne poco hecha?",
+      "en": "And now the lamb. Do you like your meat rare?",
+      "reply": {
+        "es": "No, la prefiero muy hecha, gracias.",
+        "en": "No, I prefer it well done, thanks."
+      },
+      "wrong": [
+        {
+          "es": "Sí, hace mucho calor en la meseta.",
+          "en": "Yes, it’s very hot on the meseta."
+        },
+        {
+          "es": "No, mi mochila pesa poco.",
+          "en": "No, my rucksack is light."
+        }
+      ]
+    },
+    {
+      "es": "¿Un poco más de cordero? ¡Hay mucho!",
+      "en": "A bit more lamb? There’s loads!",
+      "reply": {
+        "es": "Muchas gracias, Andrés, pero no puedo más.",
+        "en": "Thank you, Andrés, but I’m stuffed."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el camino sigue por la izquierda.",
+          "en": "Yes, the path goes on to the left."
+        },
+        {
+          "es": "No, la farmacia cierra a las dos.",
+          "en": "No, the chemist’s closes at two."
+        }
+      ]
+    }
+  ]
+}

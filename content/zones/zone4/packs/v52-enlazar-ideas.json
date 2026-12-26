@@ -1,0 +1,188 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v52-enlazar-ideas",
+  "title": {
+    "es": "Enlazar ideas",
+    "en": "Linking ideas"
+  },
+  "place": "colegio",
+  "speaker": "diego",
+  "after": "z4.boss-relatos",
+  "words": [
+    {
+      "slug": "a-medida-que",
+      "es": "a medida que",
+      "en": "as (gradually)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A medida que pasan los años, entiendo más a mis padres.",
+        "en": "As the years go by, I understand my parents more."
+      }
+    },
+    {
+      "slug": "ya-que",
+      "es": "ya que",
+      "en": "seeing as",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ya que estás aquí, ayúdame con esto.",
+        "en": "Since you’re here, help me with this."
+      }
+    },
+    {
+      "slug": "como-consecuencia",
+      "es": "como consecuencia",
+      "en": "as a result",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llovió mucho y, como consecuencia, se cortó la carretera.",
+        "en": "It rained a lot and, as a result, the road was closed."
+      }
+    },
+    {
+      "slug": "mientras-que",
+      "es": "mientras que",
+      "en": "whereas",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Yo madrugo, mientras que mi hermano duerme hasta tarde.",
+        "en": "I get up early, whereas my brother sleeps late."
+      }
+    },
+    {
+      "slug": "en-vez-de",
+      "es": "en vez de",
+      "en": "rather than",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Por qué no vienes en tren en vez de en coche?",
+        "en": "Why don’t you come by train instead of by car?"
+      }
+    },
+    {
+      "slug": "gracias-a",
+      "es": "gracias a",
+      "en": "thanks to",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Aprobé gracias a tu ayuda.",
+        "en": "I passed thanks to your help."
+      }
+    },
+    {
+      "slug": "a-lo-largo-de",
+      "es": "a lo largo de",
+      "en": "throughout",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A lo largo de su vida viajó por todo el mundo.",
+        "en": "Throughout her life she travelled all over the world."
+      }
+    },
+    {
+      "slug": "a-mediados-de",
+      "es": "a mediados de",
+      "en": "in the middle of (time)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Nos mudamos a mediados de mayo.",
+        "en": "We’re moving in mid-May."
+      }
+    },
+    {
+      "slug": "actualmente",
+      "es": "actualmente",
+      "en": "currently",
+      "partOfSpeech": "other",
+      "note": "A false friend: it does not mean ‘actually’.",
+      "example": {
+        "es": "Actualmente vivo en Toledo.",
+        "en": "I currently live in Toledo."
+      }
+    },
+    {
+      "slug": "antiguamente",
+      "es": "antiguamente",
+      "en": "in the old days",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Antiguamente la gente se casaba muy joven.",
+        "en": "In the old days people got married very young."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Antiguamente aquí todo era agua, ¿lo sabías?",
+      "en": "In the old days this was all water, did you know?",
+      "reply": {
+        "es": "Sí, y a lo largo de los siglos la ciudad fue creciendo.",
+        "en": "Yes, and over the centuries the city kept growing."
+      },
+      "wrong": [
+        {
+          "es": "Sí, y a lo largo de la noche el perro fue ladrando.",
+          "en": "Yes, and through the night the dog kept barking."
+        },
+        {
+          "es": "Sí, y a lo largo del pasillo la luz fue bajando.",
+          "en": "Yes, and along the corridor the light kept dimming."
+        }
+      ]
+    },
+    {
+      "es": "Exacto. Y actualmente es una de las ciudades más grandes del mundo.",
+      "en": "Exactly. And today it’s one of the biggest cities in the world.",
+      "reply": {
+        "es": "Gracias a los lagos, ¿no? Había agua y comida.",
+        "en": "Thanks to the lakes, right? There was water and food."
+      },
+      "wrong": [
+        {
+          "es": "Gracias a mi tía, ¿no? Había tarta y helado.",
+          "en": "Thanks to my aunt, right? There was cake and ice cream."
+        },
+        {
+          "es": "Gracias a la radio, ¿no? Había música y noticias.",
+          "en": "Thanks to the radio, right? There was music and news."
+        }
+      ]
+    },
+    {
+      "es": "Sí. Ya que te interesa, ¿quieres ver los códices?",
+      "en": "Yes. Since you’re interested, would you like to see the codices?",
+      "reply": {
+        "es": "¡Claro! En vez de ir al mercado, me quedo contigo.",
+        "en": "Of course! Instead of going to the market, I’ll stay with you."
+      },
+      "wrong": [
+        {
+          "es": "¡Claro! En vez de agua, bebo zumo de naranja.",
+          "en": "Of course! Instead of water, I drink orange juice."
+        },
+        {
+          "es": "¡Claro! En vez de sal, le echo azúcar al café.",
+          "en": "Of course! Instead of salt, I put sugar in my coffee."
+        }
+      ]
+    },
+    {
+      "es": "Perfecto. Los pintaron a mediados del siglo dieciséis.",
+      "en": "Perfect. They were painted in the mid-sixteenth century.",
+      "reply": {
+        "es": "¡Qué antiguos! Y a medida que los miro, entiendo más.",
+        "en": "How old! And the more I look at them, the more I understand."
+      },
+      "wrong": [
+        {
+          "es": "¡Qué antiguos! Y a medida que los como, tengo más sed.",
+          "en": "How old! And the more I eat them, the thirstier I get."
+        },
+        {
+          "es": "¡Qué antiguos! Y a medida que los lavo, salen más sucios.",
+          "en": "How old! And the more I wash them, the dirtier they get."
+        }
+      ]
+    }
+  ]
+}

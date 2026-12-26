@@ -1,0 +1,217 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v34-refranes-de-siempre",
+  "title": {
+    "es": "Refranes de siempre",
+    "en": "Everyday proverbs"
+  },
+  "place": "san-felipe",
+  "speaker": "anselmo",
+  "after": "z7.boss-pepa",
+  "words": [
+    {
+      "slug": "a-caballo-regalado-no-le-mires-el-diente",
+      "es": "a caballo regalado no le mires el diente",
+      "en": "don't look a gift horse in the mouth",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No es nuevo, pero a caballo regalado no le mires el diente.",
+        "en": "It isn't new, but don't look a gift horse in the mouth."
+      }
+    },
+    {
+      "slug": "dime-con-quien-andas-y-te-dire-quien-eres",
+      "es": "dime con quién andas y te diré quién eres",
+      "en": "you are known by the company you keep",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Cuidado con esos amigos: dime con quién andas y te diré quién eres.",
+        "en": "Careful with those friends: you are known by the company you keep."
+      }
+    },
+    {
+      "slug": "mas-vale-prevenir-que-curar",
+      "es": "más vale prevenir que curar",
+      "en": "prevention is better than cure",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llévate el paraguas; más vale prevenir que curar.",
+        "en": "Take your umbrella; prevention is better than cure."
+      }
+    },
+    {
+      "slug": "no-hay-dos-sin-tres",
+      "es": "no hay dos sin tres",
+      "en": "bad things come in threes",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Se me ha roto otro vaso. No hay dos sin tres.",
+        "en": "Another glass has broken. Bad things come in threes."
+      }
+    },
+    {
+      "slug": "a-lo-hecho-pecho",
+      "es": "a lo hecho, pecho",
+      "en": "you have to face the music",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Te equivocaste, pues a lo hecho, pecho.",
+        "en": "You made a mistake, so you have to face the music."
+      }
+    },
+    {
+      "slug": "el-que-la-sigue-la-consigue",
+      "es": "el que la sigue la consigue",
+      "en": "persistence pays off",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Aprobó a la quinta vez: el que la sigue la consigue.",
+        "en": "She passed at the fifth attempt: persistence pays off."
+      }
+    },
+    {
+      "slug": "zapatero-a-tus-zapatos",
+      "es": "zapatero, a tus zapatos",
+      "en": "stick to what you know",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tú eres médico, no arquitecto. Zapatero, a tus zapatos.",
+        "en": "You're a doctor, not an architect. Stick to what you know."
+      }
+    },
+    {
+      "slug": "en-casa-del-herrero-cuchillo-de-palo",
+      "es": "en casa del herrero, cuchillo de palo",
+      "en": "the cobbler's children go barefoot",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Es dentista y tiene los dientes fatal: en casa del herrero, cuchillo de palo.",
+        "en": "He's a dentist with awful teeth: the cobbler's children go barefoot."
+      }
+    },
+    {
+      "slug": "perro-ladrador-poco-mordedor",
+      "es": "perro ladrador, poco mordedor",
+      "en": "his bark is worse than his bite",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Grita mucho, pero perro ladrador, poco mordedor.",
+        "en": "He shouts a lot, but his bark is worse than his bite."
+      }
+    },
+    {
+      "slug": "cuando-el-rio-suena-agua-lleva",
+      "es": "cuando el río suena, agua lleva",
+      "en": "there's no smoke without fire",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Todos hablan de su dimisión. Cuando el río suena, agua lleva.",
+        "en": "Everyone's talking about his resignation. There's no smoke without fire."
+      }
+    },
+    {
+      "slug": "quien-mucho-abarca-poco-aprieta",
+      "es": "quien mucho abarca poco aprieta",
+      "en": "don't bite off more than you can chew",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tienes tres trabajos; quien mucho abarca poco aprieta.",
+        "en": "You've got three jobs; don't bite off more than you can chew."
+      }
+    },
+    {
+      "slug": "de-tal-palo-tal-astilla",
+      "es": "de tal palo, tal astilla",
+      "en": "like father, like son",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Canta igual que su madre: de tal palo, tal astilla.",
+        "en": "She sings just like her mother: like father, like son."
+      }
+    },
+    {
+      "slug": "dios-los-cria-y-ellos-se-juntan",
+      "es": "Dios los cría y ellos se juntan",
+      "en": "birds of a feather flock together",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Los dos son igual de vagos. Dios los cría y ellos se juntan.",
+        "en": "They're both equally lazy. Birds of a feather flock together."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Mi sobrino anda con liberales. Dime con quién andas y te diré quién eres.",
+      "en": "My nephew goes around with liberals. You are known by the company you keep.",
+      "reply": {
+        "es": "Bueno, ya sabe: Dios los cría y ellos se juntan.",
+        "en": "Well, you know: birds of a feather flock together."
+      },
+      "wrong": [
+        {
+          "es": "Bueno, ya sabe: el barco sale el lunes.",
+          "en": "Well, you know: the ship leaves on Monday."
+        },
+        {
+          "es": "Bueno, ya sabe: el café se toma caliente.",
+          "en": "Well, you know: coffee is drunk hot."
+        }
+      ]
+    },
+    {
+      "es": "¡Y es igual de cabezota que su padre!",
+      "en": "And he's just as stubborn as his father!",
+      "reply": {
+        "es": "Normal. De tal palo, tal astilla.",
+        "en": "Naturally. Like father, like son."
+      },
+      "wrong": [
+        {
+          "es": "Normal. Hoy es día de mercado.",
+          "en": "Naturally. Today is market day."
+        },
+        {
+          "es": "Normal. En Cádiz hace mucho viento.",
+          "en": "Naturally. It's very windy in Cádiz."
+        }
+      ]
+    },
+    {
+      "es": "Dicen por ahí que quiere ser diputado.",
+      "en": "People are saying he wants to be a deputy.",
+      "reply": {
+        "es": "Pues cuando el río suena, agua lleva.",
+        "en": "Well, there's no smoke without fire."
+      },
+      "wrong": [
+        {
+          "es": "Pues cuando llueve, me quedo en casa.",
+          "en": "Well, when it rains, I stay at home."
+        },
+        {
+          "es": "Pues cuando quiera, le invito a comer.",
+          "en": "Well, whenever you like, I'll buy you lunch."
+        }
+      ]
+    },
+    {
+      "es": "¡Pero si no sabe nada de leyes! Él es pintor.",
+      "en": "But he knows nothing about law! He's a painter.",
+      "reply": {
+        "es": "Entonces, zapatero, a tus zapatos.",
+        "en": "Then he should stick to what he knows."
+      },
+      "wrong": [
+        {
+          "es": "Entonces, mañana iremos al teatro.",
+          "en": "Then we'll go to the theatre tomorrow."
+        },
+        {
+          "es": "Entonces, ponme otro café, por favor.",
+          "en": "Then pour me another coffee, please."
+        }
+      ]
+    }
+  ]
+}

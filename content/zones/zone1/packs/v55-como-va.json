@@ -1,0 +1,217 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v55-como-va",
+  "title": {
+    "es": "¿Cómo va?",
+    "en": "How’s it going?"
+  },
+  "place": "plaza",
+  "speaker": "pilar",
+  "after": "z1.q1-plaza",
+  "words": [
+    {
+      "slug": "que-tal-estas",
+      "es": "¿qué tal estás?",
+      "en": "how are you doing?",
+      "partOfSpeech": "chunk",
+      "alternatives": ["qué tal estás"],
+      "example": {
+        "es": "Hola, Javi, ¿qué tal estás?",
+        "en": "Hi, Javi, how are you doing?"
+      },
+      "gap": "qué tal estás"
+    },
+    {
+      "slug": "que-tal-el-dia",
+      "es": "¿qué tal el día?",
+      "en": "how was your day?",
+      "partOfSpeech": "chunk",
+      "alternatives": ["qué tal el día"],
+      "example": {
+        "es": "¿Qué tal el día en el trabajo?",
+        "en": "How was your day at work?"
+      },
+      "gap": "Qué tal el día"
+    },
+    {
+      "slug": "todo-bien",
+      "es": "¿todo bien?",
+      "en": "all good?",
+      "partOfSpeech": "chunk",
+      "alternatives": ["todo bien"],
+      "example": {
+        "es": "Hola, Lucía. ¿Todo bien en casa?",
+        "en": "Hi, Lucía. All good at home?"
+      },
+      "gap": "Todo bien"
+    },
+    {
+      "slug": "me-alegro-de-verte",
+      "es": "me alegro de verte",
+      "en": "good to see you",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Pilar! Me alegro de verte.",
+        "en": "Pilar! Good to see you."
+      }
+    },
+    {
+      "slug": "dale-recuerdos",
+      "es": "dale recuerdos",
+      "en": "say hello (from me)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Dale recuerdos a tu madre.",
+        "en": "Say hello to your mother from me."
+      }
+    },
+    {
+      "slug": "aqui-estamos",
+      "es": "aquí estamos",
+      "en": "getting on (here we are)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—¿Qué tal, Tomás? —Pues aquí estamos.",
+        "en": "—How are you, Tomás? —Oh, getting on."
+      }
+    },
+    {
+      "slug": "te-presento-a",
+      "es": "te presento a",
+      "en": "this is... (to introduce)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mira, te presento a mi hija Lucía.",
+        "en": "Look, this is my daughter Lucía."
+      }
+    },
+    {
+      "slug": "despedirse",
+      "es": "despedirse",
+      "en": "to say goodbye",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Lucía se despide de sus amigos.",
+        "en": "Lucía says goodbye to her friends."
+      },
+      "gap": "despide"
+    },
+    {
+      "slug": "gracias-a-ti",
+      "es": "gracias a ti",
+      "en": "thank YOU (in reply)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—Gracias por el café. —¡Gracias a ti!",
+        "en": "—Thanks for the coffee. —Thank YOU!"
+      }
+    },
+    {
+      "slug": "buen-fin-de-semana",
+      "es": "¡buen fin de semana!",
+      "en": "have a good weekend!",
+      "partOfSpeech": "chunk",
+      "alternatives": ["buen fin de semana"],
+      "example": {
+        "es": "¡Adiós, Carmen! ¡Buen fin de semana!",
+        "en": "Bye, Carmen! Have a good weekend!"
+      },
+      "gap": "Buen fin de semana"
+    },
+    {
+      "slug": "hasta-el-lunes",
+      "es": "hasta el lunes",
+      "en": "see you on Monday",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Bueno, me voy. ¡Hasta el lunes!",
+        "en": "Right, I’m off. See you on Monday!"
+      }
+    },
+    {
+      "slug": "besos",
+      "es": "besos",
+      "en": "love (to end a message)",
+      "partOfSpeech": "chunk",
+      "note": "Friends and family say it at the end of a call or a message.",
+      "example": {
+        "es": "Hablamos mañana. ¡Besos!",
+        "en": "Talk tomorrow. Love!"
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Buenos días! ¿Qué tal estás?",
+      "en": "Good morning! How are you doing?",
+      "reply": {
+        "es": "Muy bien, gracias. Me alegro de verte.",
+        "en": "Very well, thanks. Good to see you."
+      },
+      "wrong": [
+        {
+          "es": "Un café con leche, por favor.",
+          "en": "A white coffee, please."
+        },
+        {
+          "es": "Vivo en la casa de mi tía.",
+          "en": "I live in my aunt’s house."
+        }
+      ]
+    },
+    {
+      "es": "Mira, te presento a Paco, el de la fruta.",
+      "en": "Look, this is Paco, the fruit man.",
+      "reply": {
+        "es": "{g:Encantado|Encantada}, Paco. ¿Qué tal?",
+        "en": "Nice to meet you, Paco. How are you?"
+      },
+      "wrong": [
+        {
+          "es": "No, gracias, ya tengo fruta.",
+          "en": "No thanks, I already have fruit."
+        },
+        {
+          "es": "Sí, son las diez y media.",
+          "en": "Yes, it’s half past ten."
+        }
+      ]
+    },
+    {
+      "es": "¿Y qué tal el día? ¿Todo bien en la casa?",
+      "en": "And how’s your day? All good at the house?",
+      "reply": {
+        "es": "Bueno, aquí estamos. Hay mucho que hacer.",
+        "en": "Well, getting on. There’s a lot to do."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi color favorito es el verde.",
+          "en": "Yes, my favourite colour is green."
+        },
+        {
+          "es": "No, el museo cierra los lunes.",
+          "en": "No, the museum is closed on Mondays."
+        }
+      ]
+    },
+    {
+      "es": "Bueno, me voy al ayuntamiento. ¡Buen fin de semana!",
+      "en": "Well, I’m off to the town hall. Have a good weekend!",
+      "reply": {
+        "es": "Gracias, igualmente. ¡Hasta el lunes!",
+        "en": "Thanks, you too. See you on Monday!"
+      },
+      "wrong": [
+        {
+          "es": "Sí, quiero dos kilos de naranjas.",
+          "en": "Yes, I’d like two kilos of oranges."
+        },
+        {
+          "es": "No, mi hermano vive en Londres.",
+          "en": "No, my brother lives in London."
+        }
+      ]
+    }
+  ]
+}

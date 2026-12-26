@@ -1,0 +1,231 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v49-en-el-gimnasio",
+  "title": {
+    "es": "En el gimnasio",
+    "en": "At the gym"
+  },
+  "place": "mancha",
+  "speaker": "sancho",
+  "after": "z5.q6-tinta",
+  "words": [
+    {
+      "slug": "darse-de-baja",
+      "es": "darse de baja",
+      "en": "to cancel (a membership)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Si no vas nunca, date de baja del gimnasio.",
+        "en": "If you never go, cancel your gym membership."
+      },
+      "gap": "date de baja"
+    },
+    {
+      "slug": "vestuario",
+      "es": "el vestuario",
+      "en": "changing room",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Te espero en la puerta del vestuario.",
+        "en": "I'll wait for you at the changing room door."
+      }
+    },
+    {
+      "slug": "agujetas",
+      "es": "las agujetas",
+      "en": "aching muscles (after exercise)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ayer corrí mucho y hoy tengo agujetas.",
+        "en": "I ran a lot yesterday and today my muscles ache."
+      }
+    },
+    {
+      "slug": "entrenador-personal",
+      "es": "el entrenador personal",
+      "en": "personal trainer",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi entrenador personal me hace sudar muchísimo.",
+        "en": "My personal trainer makes me sweat buckets."
+      }
+    },
+    {
+      "slug": "monitor",
+      "es": "el monitor",
+      "en": "instructor (of a class)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "A woman: “la monitora”.",
+      "example": {
+        "es": "El monitor de yoga es muy majo.",
+        "en": "The yoga instructor is really nice."
+      }
+    },
+    {
+      "slug": "pista",
+      "es": "la pista",
+      "en": "court (for sport)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hemos reservado la pista de tenis para las siete.",
+        "en": "We've booked the tennis court for seven."
+      }
+    },
+    {
+      "slug": "darlo-todo",
+      "es": "darlo todo",
+      "en": "to give it everything",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En el partido lo di todo.",
+        "en": "I gave it everything in the match."
+      },
+      "gap": "lo di todo"
+    },
+    {
+      "slug": "pegarse-una-paliza",
+      "es": "pegarse una paliza",
+      "en": "to wear oneself out",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me pegué una paliza en la bici.",
+        "en": "I wore myself out on the bike."
+      },
+      "gap": "pegué una paliza"
+    },
+    {
+      "slug": "pesas",
+      "es": "las pesas",
+      "en": "weights",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Levanta pesas tres veces por semana.",
+        "en": "He lifts weights three times a week."
+      }
+    },
+    {
+      "slug": "hacer-abdominales",
+      "es": "hacer abdominales",
+      "en": "to do sit-ups",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hago abdominales todas las mañanas.",
+        "en": "I do sit-ups every morning."
+      },
+      "gap": "Hago abdominales"
+    },
+    {
+      "slug": "quemar-calorias",
+      "es": "quemar calorías",
+      "en": "to burn calories",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Bailar es una forma divertida de quemar calorías.",
+        "en": "Dancing is a fun way to burn calories."
+      }
+    },
+    {
+      "slug": "estar-cachas",
+      "es": "estar cachas",
+      "en": "to be ripped (muscly)",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Desde que va al gimnasio, está cachas.",
+        "en": "Since he started going to the gym, he's ripped."
+      },
+      "gap": "está cachas"
+    },
+    {
+      "slug": "cinta-de-correr",
+      "es": "la cinta de correr",
+      "en": "treadmill",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Corro media hora en la cinta de correr.",
+        "en": "I run for half an hour on the treadmill."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Mi amo dice que estoy gordo y me ha apuntado al gimnasio.",
+      "en": "My master says I'm fat and has signed me up at the gym.",
+      "reply": {
+        "es": "¡Qué bien! ¿Vas a levantar pesas?",
+        "en": "Great! Are you going to lift weights?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué bien! ¿Vas a pintar la cocina?",
+          "en": "Great! Are you going to paint the kitchen?"
+        },
+        {
+          "es": "¡Qué pena! ¿Se ha muerto el gato?",
+          "en": "What a shame! Has the cat died?"
+        }
+      ]
+    },
+    {
+      "es": "Ayer fui por primera vez y hoy no me puedo mover.",
+      "en": "I went for the first time yesterday and today I can't move.",
+      "reply": {
+        "es": "Normal, eso son agujetas. Se pasan en dos días.",
+        "en": "Normal, those are aching muscles. They go in two days."
+      },
+      "wrong": [
+        {
+          "es": "Normal, eso es el tráfico de los lunes.",
+          "en": "Normal, that's Monday traffic."
+        },
+        {
+          "es": "Normal, ese restaurante cierra en agosto.",
+          "en": "Normal, that restaurant closes in August."
+        }
+      ]
+    },
+    {
+      "es": "El monitor me grita todo el rato: «¡Más rápido, Sancho!».",
+      "en": "The instructor shouts at me all the time: “Faster, Sancho!”",
+      "reply": {
+        "es": "Ya verás, en un mes vas a estar cachas.",
+        "en": "You'll see, in a month you'll be ripped."
+      },
+      "wrong": [
+        {
+          "es": "Ya verás, en un mes vuelve tu hermano.",
+          "en": "You'll see, your brother is back in a month."
+        },
+        {
+          "es": "Ya verás, en un mes cambian el horario.",
+          "en": "You'll see, they'll change the timetable in a month."
+        }
+      ]
+    },
+    {
+      "es": "¡Un mes! No sé si aguanto tanto...",
+      "en": "A month! I don't know if I can last that long...",
+      "reply": {
+        "es": "Pues si no te gusta, date de baja y ya está.",
+        "en": "Well, if you don't like it, cancel and that's that."
+      },
+      "wrong": [
+        {
+          "es": "Pues si tienes frío, cierra la ventana.",
+          "en": "Well, if you're cold, close the window."
+        },
+        {
+          "es": "Pues si tienes sed, bebe más agua.",
+          "en": "Well, if you're thirsty, drink more water."
+        }
+      ]
+    }
+  ]
+}

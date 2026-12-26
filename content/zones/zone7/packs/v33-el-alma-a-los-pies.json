@@ -1,0 +1,229 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v33-el-alma-a-los-pies",
+  "title": {
+    "es": "Se me cayó el alma a los pies",
+    "en": "My heart sank"
+  },
+  "place": "torre",
+  "speaker": "rosa",
+  "after": "z7.q4-torre",
+  "words": [
+    {
+      "slug": "se-me-cayo-el-alma-a-los-pies",
+      "es": "se me cayó el alma a los pies",
+      "en": "my heart sank",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Cuando vi la nota, se me cayó el alma a los pies.",
+        "en": "When I saw the mark, my heart sank."
+      }
+    },
+    {
+      "slug": "no-levantar-cabeza",
+      "es": "no levantar cabeza",
+      "en": "to be unable to get back on one's feet",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Desde que perdió el trabajo, no levanta cabeza.",
+        "en": "Since he lost his job, he hasn't been able to get back on his feet."
+      },
+      "gap": "no levanta cabeza"
+    },
+    {
+      "slug": "llevarse-un-sofocon",
+      "es": "llevarse un sofocón",
+      "en": "to get really upset",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Se llevó un sofocón al ver la factura.",
+        "en": "She got really upset when she saw the bill."
+      },
+      "gap": "llevó un sofocón"
+    },
+    {
+      "slug": "estar-en-ascuas",
+      "es": "estar en ascuas",
+      "en": "to be on tenterhooks",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Dime ya el resultado, que estoy en ascuas.",
+        "en": "Tell me the result now, I'm on tenterhooks."
+      },
+      "gap": "estoy en ascuas"
+    },
+    {
+      "slug": "poner-los-dientes-largos",
+      "es": "poner los dientes largos",
+      "en": "to make (someone) green with envy",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me puso los dientes largos con su viaje.",
+        "en": "He made me green with envy with his trip."
+      },
+      "gap": "puso los dientes largos"
+    },
+    {
+      "slug": "caersele-la-cara-de-verguenza",
+      "es": "caérsele la cara de vergüenza",
+      "en": "to die of shame",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Se me cayó la cara de vergüenza.",
+        "en": "I could have died of shame."
+      },
+      "gap": "cayó la cara de vergüenza"
+    },
+    {
+      "slug": "hacerse-cuesta-arriba",
+      "es": "hacerse cuesta arriba",
+      "en": "to become an uphill struggle",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Los lunes se me hacen cuesta arriba.",
+        "en": "Mondays are an uphill struggle for me."
+      },
+      "gap": "hacen cuesta arriba"
+    },
+    {
+      "slug": "no-estar-para-bromas",
+      "es": "no estar para bromas",
+      "en": "to be in no mood for jokes",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Déjalo, hoy no está para bromas.",
+        "en": "Leave him alone, he's in no mood for jokes today."
+      },
+      "gap": "no está para bromas"
+    },
+    {
+      "slug": "estar-de-unas",
+      "es": "estar de uñas",
+      "en": "to be up in arms (touchy)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Está de uñas con todo el mundo.",
+        "en": "She's up in arms with everyone."
+      },
+      "gap": "Está de uñas"
+    },
+    {
+      "slug": "tener-la-negra",
+      "es": "tener la negra",
+      "en": "to have a run of bad luck",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Esta semana tengo la negra.",
+        "en": "I'm having a run of bad luck this week."
+      },
+      "gap": "tengo la negra"
+    },
+    {
+      "slug": "llevar-la-procesion-por-dentro",
+      "es": "llevar la procesión por dentro",
+      "en": "to suffer in silence",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Sonríes, pero sé que llevas la procesión por dentro.",
+        "en": "You're smiling, but I know you're suffering in silence."
+      },
+      "gap": "llevas la procesión por dentro"
+    },
+    {
+      "slug": "sacar-de-sus-casillas",
+      "es": "sacar de sus casillas",
+      "en": "to make (someone) lose it",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Su actitud me saca de mis casillas.",
+        "en": "His attitude makes me lose it."
+      },
+      "gap": "saca de mis casillas"
+    },
+    {
+      "slug": "darle-un-vuelco-el-corazon",
+      "es": "darle un vuelco el corazón",
+      "en": "to make one's heart skip a beat",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Cuando sonó el teléfono, me dio un vuelco el corazón.",
+        "en": "When the phone rang, my heart skipped a beat."
+      },
+      "gap": "dio un vuelco el corazón"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Ves algún barco? Llevo toda la mañana mirando el mar.",
+      "en": "Can you see any ship? I've been watching the sea all morning.",
+      "reply": {
+        "es": "Todavía no. Tranquila, no hay que llevarse un sofocón antes de tiempo.",
+        "en": "Not yet. Easy, there's no need to get upset before it's time."
+      },
+      "wrong": [
+        {
+          "es": "Todavía no. Tranquila, mañana compramos la harina.",
+          "en": "Not yet. Easy, we'll buy the flour tomorrow."
+        },
+        {
+          "es": "Sí, a la derecha. Tranquila, la iglesia abre a las diez.",
+          "en": "Yes, on the right. Easy, the church opens at ten."
+        }
+      ]
+    },
+    {
+      "es": "Es el barco de mi amigo. Cuando oí lo de la tormenta, se me cayó el alma a los pies.",
+      "en": "It's my friend's ship. When I heard about the storm, my heart sank.",
+      "reply": {
+        "es": "Te entiendo. Esperar sin noticias es lo peor.",
+        "en": "I understand. Waiting without news is the worst."
+      },
+      "wrong": [
+        {
+          "es": "Te entiendo. El pescado frito es lo mejor.",
+          "en": "I understand. Fried fish is the best."
+        },
+        {
+          "es": "Te entiendo. Cádiz es preciosa en verano.",
+          "en": "I understand. Cádiz is beautiful in summer."
+        }
+      ]
+    },
+    {
+      "es": "Y tú, ¿estás bien? Creo que llevas la procesión por dentro.",
+      "en": "And you, are you OK? I think you're suffering in silence.",
+      "reply": {
+        "es": "Es que tengo la negra: todo me sale mal.",
+        "en": "It's just that I'm having a run of bad luck: everything goes wrong."
+      },
+      "wrong": [
+        {
+          "es": "Es que tengo dos gatos y un perro.",
+          "en": "It's just that I have two cats and a dog."
+        },
+        {
+          "es": "Es que tengo una casa cerca del mar.",
+          "en": "It's just that I have a house near the sea."
+        }
+      ]
+    },
+    {
+      "es": "¡Mira! ¡Una vela en el horizonte! ¡Es él!",
+      "en": "Look! A sail on the horizon! It's him!",
+      "reply": {
+        "es": "¡Por fin! Ya puedes dejar de estar en ascuas.",
+        "en": "At last! You can stop being on tenterhooks now."
+      },
+      "wrong": [
+        {
+          "es": "¡Por fin! Ya puedes comprar el pan.",
+          "en": "At last! You can buy the bread now."
+        },
+        {
+          "es": "¡Por fin! Ya puedes pintar la torre.",
+          "en": "At last! You can paint the tower now."
+        }
+      ]
+    }
+  ]
+}

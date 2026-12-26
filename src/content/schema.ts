@@ -760,6 +760,20 @@ export const PackWordSchema = z
     path: ['gender'],
   });
 
+/** A Spanish sentence with its English meaning. */
+const SentencePairSchema = z.strictObject({ es: SpanishTextSchema, en: EnglishTextSchema.max(85) });
+
+/** One turn of the chat at the end of a pack: the speaker says a line, the player answers. */
+export const PackChatTurnSchema = z.strictObject({
+  /** What the speaker says. */
+  es: SpanishTextSchema,
+  en: EnglishTextSchema.max(85),
+  /** The answer that fits. It uses words of the pack. */
+  reply: SentencePairSchema,
+  /** Answers that do not fit. Natural Spanish, but wrong for this line. */
+  wrong: z.array(SentencePairSchema).min(1).max(2),
+});
+
 /**
  * A word pack: a themed list of everyday words at the level of its zone. The loader
  * turns it into a quest (src/content/packs.ts) and adds its words to the zone.
@@ -776,6 +790,11 @@ export const PackFileSchema = z.strictObject({
   /** The pack opens when this quest is complete. Missing = when the zone opens. */
   after: QuestIdSchema.optional(),
   words: z.array(PackWordSchema).min(6).max(16),
+  /**
+   * A short chat with the speaker that uses the new words. The player chooses each answer
+   * (tap or say it), and writes a word of the last answer.
+   */
+  chat: z.array(PackChatTurnSchema).min(2).max(5).optional(),
 });
 
 /** The words of the pack rounds that are the same for every pack. */
@@ -787,7 +806,13 @@ export const PacksTextSchema = z.strictObject({
     recall: z.strictObject({ en: EnglishTextSchema.max(30), es: SpanishTextSchema.max(120) }),
     build: z.strictObject({ en: EnglishTextSchema.max(30), es: SpanishTextSchema.max(120) }),
     say: z.strictObject({ en: EnglishTextSchema.max(120), es: SpanishTextSchema.max(120) }),
+    /** A chat turn: choose the answer. */
+    chat: z.strictObject({ en: EnglishTextSchema.max(120), es: SpanishTextSchema.max(120) }),
+    /** The last chat turn: write the missing word of your answer. */
+    chatGap: z.strictObject({ en: EnglishTextSchema.max(30), es: SpanishTextSchema.max(120) }),
   }),
+  /** The screen before the chat, in English. */
+  chatIntro: EnglishTextSchema.max(200),
   /** The first screen of a pack, in English. */
   intro: EnglishTextSchema.max(200),
   /** The last screen of a pack, in English. */
@@ -998,6 +1023,7 @@ export type RecapsFile = z.infer<typeof RecapsFileSchema>;
 export type ChallengeFile = z.infer<typeof ChallengeFileSchema>;
 export type PackFile = z.infer<typeof PackFileSchema>;
 export type PackWord = z.infer<typeof PackWordSchema>;
+export type PackChatTurn = z.infer<typeof PackChatTurnSchema>;
 export type PacksText = z.infer<typeof PacksTextSchema>;
 
 export type WordId = z.infer<typeof WordIdSchema>;

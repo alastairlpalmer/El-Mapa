@@ -1,0 +1,239 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v76-tormenta",
+  "title": {
+    "es": "Viene tormenta",
+    "en": "A storm is coming"
+  },
+  "place": "meseta",
+  "speaker": "andres",
+  "after": "z2.q3-tiempo",
+  "words": [
+    {
+      "slug": "el-trueno",
+      "es": "el trueno",
+      "en": "thunder",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Has oído ese trueno? Viene tormenta.",
+        "en": "Did you hear that thunder? A storm’s coming."
+      }
+    },
+    {
+      "slug": "el-relampago",
+      "es": "el relámpago",
+      "en": "flash of lightning",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con cada relámpago, el perro se esconde.",
+        "en": "With every flash of lightning, the dog hides."
+      }
+    },
+    {
+      "slug": "el-rayo",
+      "es": "el rayo",
+      "en": "lightning bolt",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Un rayo cayó sobre el árbol de la plaza.",
+        "en": "A bolt of lightning hit the tree in the square."
+      }
+    },
+    {
+      "slug": "bajo-cero",
+      "es": "bajo cero",
+      "en": "below zero",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Esta noche vamos a estar a cinco bajo cero.",
+        "en": "Tonight it’s going to be five below zero."
+      }
+    },
+    {
+      "slug": "el-pronostico",
+      "es": "el pronóstico",
+      "en": "forecast",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Según el pronóstico, mañana llueve.",
+        "en": "According to the forecast, it’s raining tomorrow."
+      }
+    },
+    {
+      "slug": "el-granizo",
+      "es": "el granizo",
+      "en": "hail",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El granizo ha roto los cristales del coche.",
+        "en": "The hail has broken the car windows."
+      }
+    },
+    {
+      "slug": "la-helada",
+      "es": "la helada",
+      "en": "frost",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Anoche hubo una helada y el campo está blanco.",
+        "en": "There was a frost last night and the fields are white."
+      }
+    },
+    {
+      "slug": "chispear",
+      "es": "chispear",
+      "en": "to drizzle",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No te preocupes, solo está chispeando.",
+        "en": "Don’t worry, it’s only drizzling."
+      },
+      "gap": "chispeando"
+    },
+    {
+      "slug": "despejado",
+      "es": "despejado",
+      "en": "clear (sky)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Hoy el cielo está despejado.",
+        "en": "Today the sky is clear."
+      }
+    },
+    {
+      "slug": "el-charco",
+      "es": "el charco",
+      "en": "puddle",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¡Cuidado con el charco!",
+        "en": "Watch out for the puddle!"
+      }
+    },
+    {
+      "slug": "empapado",
+      "es": "empapado",
+      "en": "soaked",
+      "partOfSpeech": "adj",
+      "note": "A woman says: empapada.",
+      "example": {
+        "es": "Llegué al albergue empapado.",
+        "en": "I got to the hostel soaked."
+      }
+    },
+    {
+      "slug": "refrescar",
+      "es": "refrescar",
+      "en": "to get cooler (weather)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Por la noche refresca bastante en la meseta.",
+        "en": "At night it gets quite cool on the meseta."
+      },
+      "gap": "refresca"
+    },
+    {
+      "slug": "hace-un-frio-que-pela",
+      "es": "hace un frío que pela",
+      "en": "it’s freezing cold",
+      "partOfSpeech": "chunk",
+      "note": "Informal.",
+      "example": {
+        "es": "Ponte el gorro, que hace un frío que pela.",
+        "en": "Put your hat on, it’s freezing cold."
+      }
+    },
+    {
+      "slug": "el-chubasquero",
+      "es": "el chubasquero",
+      "en": "rain jacket",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Siempre llevo el chubasquero en la mochila.",
+        "en": "I always carry my rain jacket in my rucksack."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Mira esas nubes negras. ¿Has oído el trueno?",
+      "en": "Look at those black clouds. Did you hear the thunder?",
+      "reply": {
+        "es": "Sí. ¿Qué dice el pronóstico para hoy?",
+        "en": "Yes. What does the forecast say for today?"
+      },
+      "wrong": [
+        {
+          "es": "No, gracias, ya he comido.",
+          "en": "No thanks, I’ve already eaten."
+        },
+        {
+          "es": "Sí, mi madre es de Bilbao.",
+          "en": "Yes, my mother’s from Bilbao."
+        }
+      ]
+    },
+    {
+      "es": "Tormenta por la tarde. Y a lo mejor granizo.",
+      "en": "A storm in the afternoon. And maybe hail.",
+      "reply": {
+        "es": "Vaya. Menos mal que llevo el chubasquero.",
+        "en": "Oh dear. Good thing I’ve got my rain jacket."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el museo abre los domingos.",
+          "en": "Yes, the museum opens on Sundays."
+        },
+        {
+          "es": "Con mi primo, que vive en León.",
+          "en": "With my cousin, who lives in León."
+        }
+      ]
+    },
+    {
+      "es": "Si te pilla la tormenta, vas a llegar {g:empapado|empapada} al pueblo.",
+      "en": "If the storm catches you, you’ll get to the village soaked.",
+      "reply": {
+        "es": "Entonces espero aquí un rato. ¿Te importa?",
+        "en": "Then I’ll wait here a while. Do you mind?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, la talla mediana, por favor.",
+          "en": "Yes, a medium size, please."
+        },
+        {
+          "es": "No, mañana trabajo a las ocho.",
+          "en": "No, I work at eight tomorrow."
+        }
+      ]
+    },
+    {
+      "es": "¡Mira, ya ha parado de llover! ¿Y las nubes?",
+      "en": "Look, it’s stopped raining! And the clouds?",
+      "reply": {
+        "es": "¡Ya no hay! El cielo está despejado.",
+        "en": "They’re gone! The sky is clear."
+      },
+      "wrong": [
+        {
+          "es": "No, el pan está en la cocina.",
+          "en": "No, the bread is in the kitchen."
+        },
+        {
+          "es": "Sí, he perdido mi número de teléfono.",
+          "en": "Yes, I’ve lost my phone number."
+        }
+      ]
+    }
+  ]
+}

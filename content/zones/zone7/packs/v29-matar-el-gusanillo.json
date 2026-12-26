@@ -1,0 +1,218 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v29-matar-el-gusanillo",
+  "title": {
+    "es": "Matar el gusanillo",
+    "en": "Taking the edge off"
+  },
+  "place": "cafe",
+  "speaker": "rosa",
+  "after": "z7.q2-como-si",
+  "words": [
+    {
+      "slug": "pegarse-un-atracon",
+      "es": "pegarse un atracón",
+      "en": "to binge (on food)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ayer me pegué un atracón de dulces.",
+        "en": "Yesterday I binged on sweets."
+      },
+      "gap": "pegué un atracón"
+    },
+    {
+      "slug": "comer-como-una-lima",
+      "es": "comer como una lima",
+      "en": "to eat like a horse",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi hijo come como una lima.",
+        "en": "My son eats like a horse."
+      },
+      "gap": "come como una lima"
+    },
+    {
+      "slug": "tener-buen-saque",
+      "es": "tener buen saque",
+      "en": "to have a hearty appetite",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tu primo tiene buen saque.",
+        "en": "Your cousin has a hearty appetite."
+      },
+      "gap": "tiene buen saque"
+    },
+    {
+      "slug": "matar-el-gusanillo",
+      "es": "matar el gusanillo",
+      "en": "to take the edge off one's hunger",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tómate una tapa para matar el gusanillo.",
+        "en": "Have a tapa to take the edge off your hunger."
+      }
+    },
+    {
+      "slug": "hacerse-la-boca-agua",
+      "es": "hacerse la boca agua",
+      "en": "to make one's mouth water",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Se me hace la boca agua con este olor.",
+        "en": "This smell makes my mouth water."
+      },
+      "gap": "hace la boca agua"
+    },
+    {
+      "slug": "empacho",
+      "es": "el empacho",
+      "en": "indigestion (from overeating)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Comí tanto turrón que tengo un empacho.",
+        "en": "I ate so much turrón that I've got indigestion."
+      }
+    },
+    {
+      "slug": "chato-de-vino",
+      "es": "el chato de vino",
+      "en": "small glass of wine",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Póngame un chato de vino, por favor.",
+        "en": "Pour me a small glass of wine, please."
+      }
+    },
+    {
+      "slug": "no-probar-bocado",
+      "es": "no probar bocado",
+      "en": "to not eat a thing",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Estaba tan nerviosa que no probé bocado.",
+        "en": "I was so nervous I didn't eat a thing."
+      },
+      "gap": "no probé bocado"
+    },
+    {
+      "slug": "mendrugo",
+      "es": "el mendrugo",
+      "en": "crust of stale bread",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Solo queda un mendrugo de pan duro.",
+        "en": "There's only a crust of stale bread left."
+      }
+    },
+    {
+      "slug": "rebanar",
+      "es": "rebañar",
+      "en": "to wipe (the plate) clean",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Rebaña la salsa con el pan, que está buenísima.",
+        "en": "Mop up the sauce with the bread, it's delicious."
+      },
+      "gap": "Rebaña"
+    },
+    {
+      "slug": "gula",
+      "es": "la gula",
+      "en": "gluttony",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La gula es mi pecado favorito.",
+        "en": "Gluttony is my favourite sin."
+      }
+    },
+    {
+      "slug": "picar-entre-horas",
+      "es": "picar entre horas",
+      "en": "to snack between meals",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El médico me ha dicho que no pique entre horas.",
+        "en": "The doctor told me not to snack between meals."
+      },
+      "gap": "pique entre horas"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Qué olor a pescaíto frito! Se me hace la boca agua.",
+      "en": "What a smell of fried fish! It makes my mouth water.",
+      "reply": {
+        "es": "A mí también. ¿Pedimos algo para matar el gusanillo?",
+        "en": "Me too. Shall we order something to take the edge off?"
+      },
+      "wrong": [
+        {
+          "es": "A mí también. ¿Me prestas tu pañuelo?",
+          "en": "Me too. Will you lend me your handkerchief?"
+        },
+        {
+          "es": "A mí también. ¿Vamos a ver la torre?",
+          "en": "Me too. Shall we go and see the tower?"
+        }
+      ]
+    },
+    {
+      "es": "Sí, pero poco. Anoche me pegué un atracón en la cena.",
+      "en": "Yes, but not much. Last night I binged at dinner.",
+      "reply": {
+        "es": "Ya, y luego tuviste empacho toda la noche, ¿no?",
+        "en": "Yes, and then you had indigestion all night, right?"
+      },
+      "wrong": [
+        {
+          "es": "Ya, y luego te compraste un vestido, ¿no?",
+          "en": "Yes, and then you bought yourself a dress, right?"
+        },
+        {
+          "es": "Ya, y luego te cortaste el pelo, ¿no?",
+          "en": "Yes, and then you had your hair cut, right?"
+        }
+      ]
+    },
+    {
+      "es": "Hoy, solo un chato de vino y unas aceitunas.",
+      "en": "Today, just a small glass of wine and some olives.",
+      "reply": {
+        "es": "¿Solo eso? Yo me voy a pedir una ración de chocos.",
+        "en": "Just that? I'm going to order a portion of cuttlefish."
+      },
+      "wrong": [
+        {
+          "es": "¿Solo eso? Pues el barco sale a las ocho.",
+          "en": "Just that? Well, the ship leaves at eight."
+        },
+        {
+          "es": "¿Solo eso? Yo tengo tres hermanos.",
+          "en": "Just that? I have three brothers."
+        }
+      ]
+    },
+    {
+      "es": "¡Mira qué salsa tan rica traen!",
+      "en": "Look what a delicious sauce they're bringing!",
+      "reply": {
+        "es": "Pues habrá que rebañar el plato con pan.",
+        "en": "Then we'll have to wipe the plate clean with bread."
+      },
+      "wrong": [
+        {
+          "es": "Pues habrá que cerrar la ventana del todo.",
+          "en": "Then we'll have to close the window completely."
+        },
+        {
+          "es": "Pues habrá que escribir una carta al rey.",
+          "en": "Then we'll have to write a letter to the king."
+        }
+      ]
+    }
+  ]
+}

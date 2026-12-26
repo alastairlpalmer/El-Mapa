@@ -1,0 +1,198 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v57-enganchados",
+  "title": {
+    "es": "Enganchados a la pantalla",
+    "en": "Hooked on screens"
+  },
+  "place": "colegio",
+  "speaker": "diego",
+  "after": "z4.q5-andes",
+  "words": [
+    {
+      "slug": "estar-enganchado",
+      "es": "estar enganchado",
+      "en": "to be hooked",
+      "partOfSpeech": "chunk",
+      "alternatives": ["estar enganchada"],
+      "example": {
+        "es": "Estoy enganchado a esta serie.",
+        "en": "I’m hooked on this series."
+      },
+      "gap": "Estoy enganchado"
+    },
+    {
+      "slug": "el-streaming",
+      "es": "el streaming",
+      "en": "streaming",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ya casi no veo la tele, todo es por streaming.",
+        "en": "I hardly watch TV now, it’s all streaming."
+      }
+    },
+    {
+      "slug": "seguir-a-alguien",
+      "es": "seguir a alguien",
+      "en": "to follow someone (online)",
+      "partOfSpeech": "chunk",
+      "alternatives": ["seguir"],
+      "example": {
+        "es": "¿Me sigues en Instagram?",
+        "en": "Do you follow me on Instagram?"
+      },
+      "gap": "sigues"
+    },
+    {
+      "slug": "dar-like",
+      "es": "dar like",
+      "en": "to like (a post)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi madre le da like a todas mis fotos.",
+        "en": "My mum likes all my photos."
+      },
+      "gap": "da like"
+    },
+    {
+      "slug": "pinchar-en-el-enlace",
+      "es": "pinchar en el enlace",
+      "en": "to click on the link",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Pincha en el enlace y rellena el formulario.",
+        "en": "Click on the link and fill in the form."
+      },
+      "gap": "Pincha en el enlace"
+    },
+    {
+      "slug": "desbloquear",
+      "es": "desbloquear",
+      "en": "to unlock (a phone)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No puedo desbloquear el móvil, me he olvidado el código.",
+        "en": "I can’t unlock my phone, I’ve forgotten the code."
+      }
+    },
+    {
+      "slug": "la-captura-de-pantalla",
+      "es": "la captura de pantalla",
+      "en": "screenshot",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mándame una captura de pantalla del error.",
+        "en": "Send me a screenshot of the error."
+      }
+    },
+    {
+      "slug": "salirse-del-grupo",
+      "es": "salirse del grupo",
+      "en": "to leave the group (chat)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me voy a salir del grupo, hay demasiados mensajes.",
+        "en": "I’m going to leave the group, there are too many messages."
+      },
+      "gap": "salir del grupo"
+    },
+    {
+      "slug": "los-datos-moviles",
+      "es": "los datos móviles",
+      "en": "mobile data",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Apaga los datos móviles en el extranjero.",
+        "en": "Turn off mobile data abroad."
+      }
+    },
+    {
+      "slug": "el-maraton-de-series",
+      "es": "el maratón de series",
+      "en": "binge-watch",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El domingo hicimos un maratón de series.",
+        "en": "On Sunday we binge-watched series."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Te veo con ojeras. ¿No has dormido?",
+      "en": "You’ve got bags under your eyes. Haven’t you slept?",
+      "reply": {
+        "es": "Poco. Anoche hice un maratón de series.",
+        "en": "Not much. Last night I binge-watched series."
+      },
+      "wrong": [
+        {
+          "es": "Poco. Anoche hice un viaje en tren.",
+          "en": "Not much. Last night I took a train trip."
+        },
+        {
+          "es": "Poco. Anoche hice una tarta de queso.",
+          "en": "Not much. Last night I made a cheesecake."
+        }
+      ]
+    },
+    {
+      "es": "¿Qué serie? ¿Esa de la que habla todo el mundo?",
+      "en": "What series? The one everyone’s talking about?",
+      "reply": {
+        "es": "Sí. La veo por streaming en el portátil.",
+        "en": "Yes. I watch it streaming on my laptop."
+      },
+      "wrong": [
+        {
+          "es": "Sí. La veo por la ventana de la cocina.",
+          "en": "Yes. I see her through the kitchen window."
+        },
+        {
+          "es": "Sí. La veo los martes en el mercado.",
+          "en": "Yes. I see her on Tuesdays at the market."
+        }
+      ]
+    },
+    {
+      "es": "Ja, ja. Yo no tengo tiempo para pantallas. Me paso el día leyendo.",
+      "en": "Ha ha. I have no time for screens. I spend all day reading.",
+      "reply": {
+        "es": "Pues haces bien. Yo debería apagar los datos móviles.",
+        "en": "You’re right to. I should turn off my mobile data."
+      },
+      "wrong": [
+        {
+          "es": "Pues haces bien. Yo debería comer más fruta fresca.",
+          "en": "You’re right to. I should eat more fresh fruit."
+        },
+        {
+          "es": "Pues haces bien. Yo debería llamar más a mi madre.",
+          "en": "You’re right to. I should call my mum more."
+        }
+      ]
+    },
+    {
+      "es": "¿Y por qué no empiezas hoy? ¡Deja de dar like a todo!",
+      "en": "So why not start today? Stop liking everything!",
+      "reply": {
+        "es": "Vale. Para empezar, me voy a salir del grupo de clase.",
+        "en": "OK. To start with, I’m going to leave the class group."
+      },
+      "wrong": [
+        {
+          "es": "Vale. Para empezar, me voy a poner el abrigo de lana.",
+          "en": "OK. To start with, I’m going to put on my wool coat."
+        },
+        {
+          "es": "Vale. Para empezar, me voy a comer una manzana roja.",
+          "en": "OK. To start with, I’m going to eat a red apple."
+        }
+      ]
+    }
+  ]
+}

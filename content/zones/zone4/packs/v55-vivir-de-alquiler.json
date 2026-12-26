@@ -1,0 +1,229 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v55-vivir-de-alquiler",
+  "title": {
+    "es": "Vivir de alquiler",
+    "en": "Renting a home"
+  },
+  "place": "tenochtitlan",
+  "speaker": "citlali",
+  "after": "z4.q3-opinion",
+  "words": [
+    {
+      "slug": "el-piso-compartido",
+      "es": "el piso compartido",
+      "en": "shared flat",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Vivo en un piso compartido con tres estudiantes.",
+        "en": "I live in a shared flat with three students."
+      }
+    },
+    {
+      "slug": "el-contrato-de-alquiler",
+      "es": "el contrato de alquiler",
+      "en": "tenancy agreement",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lee bien el contrato de alquiler antes de firmar.",
+        "en": "Read the tenancy agreement carefully before signing."
+      }
+    },
+    {
+      "slug": "el-precio-del-alquiler",
+      "es": "el precio del alquiler",
+      "en": "rent price",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El precio del alquiler no para de subir.",
+        "en": "The price of rent keeps going up."
+      }
+    },
+    {
+      "slug": "subir-el-alquiler",
+      "es": "subir el alquiler",
+      "en": "to put the rent up",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El casero nos quiere subir el alquiler.",
+        "en": "The landlord wants to put our rent up."
+      }
+    },
+    {
+      "slug": "la-mensualidad",
+      "es": "la mensualidad",
+      "en": "monthly payment",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pago la mensualidad el día uno.",
+        "en": "I pay the monthly instalment on the first."
+      }
+    },
+    {
+      "slug": "compartir-gastos",
+      "es": "compartir gastos",
+      "en": "to share costs",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En el piso compartimos gastos de luz y agua.",
+        "en": "In the flat we share the electricity and water costs."
+      },
+      "gap": "compartimos gastos"
+    },
+    {
+      "slug": "los-gastos-de-comunidad",
+      "es": "los gastos de comunidad",
+      "en": "service charges (building)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los gastos de comunidad están incluidos en el precio.",
+        "en": "The service charges are included in the price."
+      }
+    },
+    {
+      "slug": "el-aval",
+      "es": "el aval",
+      "en": "guarantee (for a loan or rent)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me piden un aval para alquilar el piso.",
+        "en": "They’re asking me for a guarantor to rent the flat."
+      }
+    },
+    {
+      "slug": "cambiar-la-cerradura",
+      "es": "cambiar la cerradura",
+      "en": "to change the lock",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Perdí las llaves y tuve que cambiar la cerradura.",
+        "en": "I lost my keys and had to change the lock."
+      }
+    },
+    {
+      "slug": "la-domiciliacion",
+      "es": "la domiciliación",
+      "en": "direct debit",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pago la luz por domiciliación bancaria.",
+        "en": "I pay the electricity by direct debit."
+      }
+    },
+    {
+      "slug": "dejar-dinero",
+      "es": "dejar dinero",
+      "en": "to lend money (colloquial)",
+      "partOfSpeech": "chunk",
+      "alternatives": ["dejar"],
+      "example": {
+        "es": "¿Me dejas veinte euros hasta el lunes?",
+        "en": "Can you lend me twenty euros until Monday?"
+      },
+      "gap": "dejas"
+    },
+    {
+      "slug": "independizarse",
+      "es": "independizarse",
+      "en": "to leave home (become independent)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Quiero independizarme, pero los alquileres son carísimos.",
+        "en": "I want to leave home, but rents are really expensive."
+      },
+      "gap": "independizarme"
+    },
+    {
+      "slug": "quedarse-en-la-calle",
+      "es": "quedarse en la calle",
+      "en": "to end up homeless",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Si no pago, me quedo en la calle.",
+        "en": "If I don’t pay, I’ll be out on the street."
+      },
+      "gap": "me quedo en la calle"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Por fin he encontrado habitación en un piso compartido.",
+      "en": "I’ve finally found a room in a shared flat.",
+      "reply": {
+        "es": "¡Enhorabuena! ¿Y qué tal el precio del alquiler?",
+        "en": "Congratulations! And how’s the rent?"
+      },
+      "wrong": [
+        {
+          "es": "¡Enhorabuena! ¿Y qué tal el examen de conducir?",
+          "en": "Congratulations! And how was the driving test?"
+        },
+        {
+          "es": "¡Enhorabuena! ¿Y qué tal la boda de tu prima?",
+          "en": "Congratulations! And how was your cousin’s wedding?"
+        }
+      ]
+    },
+    {
+      "es": "Caro, pero no tengo más remedio. Quiero independizarme ya.",
+      "en": "Pricey, but I have no choice. I want to leave home now.",
+      "reply": {
+        "es": "Te entiendo. ¿Y los gastos de comunidad están incluidos?",
+        "en": "I understand. And are the service charges included?"
+      },
+      "wrong": [
+        {
+          "es": "Te entiendo. ¿Y los tomates de la huerta están maduros?",
+          "en": "I understand. And are the garden tomatoes ripe?"
+        },
+        {
+          "es": "Te entiendo. ¿Y los niños del vecino están dormidos?",
+          "en": "I understand. And are the neighbour’s kids asleep?"
+        }
+      ]
+    },
+    {
+      "es": "Sí. Y la luz y el agua las pagamos entre todos.",
+      "en": "Yes. And we all pay the electricity and water between us.",
+      "reply": {
+        "es": "Bien. Compartir gastos siempre ayuda mucho.",
+        "en": "Good. Sharing costs always helps a lot."
+      },
+      "wrong": [
+        {
+          "es": "Bien. Cocinar pasta siempre ayuda mucho.",
+          "en": "Good. Cooking pasta always helps a lot."
+        },
+        {
+          "es": "Bien. Pasear al perro siempre ayuda mucho.",
+          "en": "Good. Walking the dog always helps a lot."
+        }
+      ]
+    },
+    {
+      "es": "Lo malo es que el casero quiere un aval.",
+      "en": "The bad thing is the landlord wants a guarantor.",
+      "reply": {
+        "es": "Si quieres, mis padres pueden firmar el contrato de alquiler contigo.",
+        "en": "If you like, my parents can sign the tenancy agreement with you."
+      },
+      "wrong": [
+        {
+          "es": "Si quieres, mis padres pueden pintar la puerta del garaje contigo.",
+          "en": "If you like, my parents can paint the garage door with you."
+        },
+        {
+          "es": "Si quieres, mis padres pueden ver el partido de fútbol contigo.",
+          "en": "If you like, my parents can watch the football match with you."
+        }
+      ]
+    }
+  ]
+}

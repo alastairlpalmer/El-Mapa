@@ -1,0 +1,217 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v45-chollos-y-timos",
+  "title": {
+    "es": "Precios y timos",
+    "en": "Prices and rip-offs"
+  },
+  "place": "tormes",
+  "speaker": "lazaro",
+  "after": "z5.q3-lazarillo",
+  "words": [
+    {
+      "slug": "asequible",
+      "es": "asequible",
+      "en": "affordable",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Buscamos un piso asequible en el centro.",
+        "en": "We're looking for an affordable flat in the centre."
+      }
+    },
+    {
+      "slug": "tarifa",
+      "es": "la tarifa",
+      "en": "price plan (rate)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "He cambiado de tarifa de móvil y pago menos.",
+        "en": "I've changed my phone plan and pay less."
+      }
+    },
+    {
+      "slug": "factura-de-la-luz",
+      "es": "la factura de la luz",
+      "en": "power bill",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este mes la factura de la luz ha subido muchísimo.",
+        "en": "This month the power bill has gone up loads."
+      }
+    },
+    {
+      "slug": "desorbitado",
+      "es": "desorbitado",
+      "en": "sky-high (price)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Los precios de los pisos están desorbitados.",
+        "en": "Flat prices are sky-high."
+      },
+      "gap": "desorbitados"
+    },
+    {
+      "slug": "abusivo",
+      "es": "abusivo",
+      "en": "outrageous (unfair)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Cobran un precio abusivo por un café.",
+        "en": "They charge an outrageous price for a coffee."
+      }
+    },
+    {
+      "slug": "timo",
+      "es": "el timo",
+      "en": "con (scam)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ese anuncio es un timo, no piques.",
+        "en": "That ad is a con, don't fall for it."
+      }
+    },
+    {
+      "slug": "estafar",
+      "es": "estafar",
+      "en": "to swindle",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Le estafaron mil euros por internet.",
+        "en": "They swindled him out of a thousand euros online."
+      },
+      "gap": "estafaron"
+    },
+    {
+      "slug": "fiarse",
+      "es": "fiarse",
+      "en": "to rely on (trust)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No me fío de ese vendedor.",
+        "en": "I don't trust that salesman."
+      },
+      "gap": "fío"
+    },
+    {
+      "slug": "de-fiar",
+      "es": "de fiar",
+      "en": "trustworthy",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tranquila, mi mecánico es de fiar.",
+        "en": "Don't worry, my mechanic is trustworthy."
+      }
+    },
+    {
+      "slug": "caer-en-la-trampa",
+      "es": "caer en la trampa",
+      "en": "to fall into the trap",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Le prometieron un premio y cayó en la trampa.",
+        "en": "They promised him a prize and he fell into the trap."
+      },
+      "gap": "cayó en la trampa"
+    },
+    {
+      "slug": "tramposo",
+      "es": "el tramposo",
+      "en": "cheat",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "A woman: “la tramposa”.",
+      "example": {
+        "es": "No juego más contigo, eres un tramposo.",
+        "en": "I'm not playing with you any more, you're a cheat."
+      }
+    },
+    {
+      "slug": "salirse-de-madre",
+      "es": "salirse de madre",
+      "en": "to get out of hand",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Los gastos de la boda se salieron de madre.",
+        "en": "The wedding costs got out of hand."
+      },
+      "gap": "salieron de madre"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Mira qué reloj! Te lo dejo en diez euros. ¡Una ganga!",
+      "en": "Look at this watch! It's yours for ten euros. A bargain!",
+      "reply": {
+        "es": "¿Diez euros? Eso me huele a timo.",
+        "en": "Ten euros? That smells like a con to me."
+      },
+      "wrong": [
+        {
+          "es": "¿Diez minutos? Te espero en la puerta.",
+          "en": "Ten minutes? I'll wait for you at the door."
+        },
+        {
+          "es": "¿Diez años? Pues parece más pequeño.",
+          "en": "Ten years old? He looks younger."
+        }
+      ]
+    },
+    {
+      "es": "¿Timo? ¡Qué va! Yo soy de fiar, pregunta a quien quieras.",
+      "en": "A con? No way! I'm trustworthy, ask anyone you like.",
+      "reply": {
+        "es": "No sé... Yo no me fío de los relojes tan baratos.",
+        "en": "I don't know... I don't trust such cheap watches."
+      },
+      "wrong": [
+        {
+          "es": "No sé... Yo no he estado nunca en Valencia.",
+          "en": "I don't know... I've never been to Valencia."
+        },
+        {
+          "es": "No sé... Yo creo que mañana va a llover.",
+          "en": "I don't know... I think it's going to rain tomorrow."
+        }
+      ]
+    },
+    {
+      "es": "Vale, vale. Pues mira este móvil: con una tarifa de cinco euros al mes.",
+      "en": "OK, OK. Look at this phone then: with a five-euro monthly plan.",
+      "reply": {
+        "es": "¿Cinco euros? Es muy asequible... demasiado.",
+        "en": "Five euros? That's very affordable... too affordable."
+      },
+      "wrong": [
+        {
+          "es": "¿Cinco hijos? Es una familia muy grande.",
+          "en": "Five children? That's a very big family."
+        },
+        {
+          "es": "¿Cinco pisos? Es un edificio muy bajo.",
+          "en": "Five floors? That's a very low building."
+        }
+      ]
+    },
+    {
+      "es": "¿No te fías de mí? ¡Me ofendes!",
+      "en": "You don't trust me? I'm offended!",
+      "reply": {
+        "es": "Lo siento, pero no quiero caer en la trampa.",
+        "en": "Sorry, but I don't want to fall into the trap."
+      },
+      "wrong": [
+        {
+          "es": "Lo siento, pero mi abuela vive en Lugo.",
+          "en": "Sorry, but my grandmother lives in Lugo."
+        },
+        {
+          "es": "Lo siento, pero el bar abre a las siete.",
+          "en": "Sorry, but the bar opens at seven."
+        }
+      ]
+    }
+  ]
+}

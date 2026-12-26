@@ -1,0 +1,231 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v28-ser-un-trozo-de-pan",
+  "title": {
+    "es": "Ser un trozo de pan",
+    "en": "Being a sweetheart"
+  },
+  "place": "cafe",
+  "speaker": "candela",
+  "after": "z7.q5-despacho",
+  "words": [
+    {
+      "slug": "ser-un-trozo-de-pan",
+      "es": "ser un trozo de pan",
+      "en": "to be a real sweetheart",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tu abuela es un trozo de pan.",
+        "en": "Your grandmother is a real sweetheart."
+      },
+      "gap": "es un trozo de pan"
+    },
+    {
+      "slug": "tener-mal-cafe",
+      "es": "tener mal café",
+      "en": "to be bad-tempered",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Mi jefe tiene mal café por las mañanas.",
+        "en": "My boss is bad-tempered in the mornings."
+      },
+      "gap": "tiene mal café"
+    },
+    {
+      "slug": "ser-un-cielo",
+      "es": "ser un cielo",
+      "en": "to be an angel",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Gracias por la ayuda, eres un cielo.",
+        "en": "Thanks for the help, you're an angel."
+      },
+      "gap": "eres un cielo"
+    },
+    {
+      "slug": "ser-la-monda",
+      "es": "ser la monda",
+      "en": "to be a scream",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tu primo es la monda.",
+        "en": "Your cousin is a scream."
+      },
+      "gap": "es la monda"
+    },
+    {
+      "slug": "ser-un-muermo",
+      "es": "ser un muermo",
+      "en": "to be a drag (boring)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "La fiesta fue un muermo.",
+        "en": "The party was a drag."
+      },
+      "gap": "fue un muermo"
+    },
+    {
+      "slug": "ser-un-pez-gordo",
+      "es": "ser un pez gordo",
+      "en": "to be a big shot",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Su padre es un pez gordo en el banco.",
+        "en": "His father is a big shot at the bank."
+      },
+      "gap": "es un pez gordo"
+    },
+    {
+      "slug": "ser-un-hueso",
+      "es": "ser un hueso",
+      "en": "to be a tough nut (strict)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "La profesora de Historia es un hueso.",
+        "en": "The History teacher is a tough nut."
+      },
+      "gap": "es un hueso"
+    },
+    {
+      "slug": "ser-un-lince",
+      "es": "ser un lince",
+      "en": "to be as sharp as a tack",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Es un lince para los negocios.",
+        "en": "He's as sharp as a tack in business."
+      },
+      "gap": "Es un lince"
+    },
+    {
+      "slug": "tener-don-de-gentes",
+      "es": "tener don de gentes",
+      "en": "to have a way with people",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "La alcaldesa tiene don de gentes.",
+        "en": "The mayor has a way with people."
+      },
+      "gap": "tiene don de gentes"
+    },
+    {
+      "slug": "ser-de-armas-tomar",
+      "es": "ser de armas tomar",
+      "en": "to be a force to be reckoned with",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Su suegra es de armas tomar.",
+        "en": "Her mother-in-law is a force to be reckoned with."
+      },
+      "gap": "es de armas tomar"
+    },
+    {
+      "slug": "tener-la-cabeza-bien-amueblada",
+      "es": "tener la cabeza bien amueblada",
+      "en": "to have a good head on one's shoulders",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tu hija tiene la cabeza bien amueblada.",
+        "en": "Your daughter has a good head on her shoulders."
+      },
+      "gap": "tiene la cabeza bien amueblada"
+    },
+    {
+      "slug": "tener-un-pronto",
+      "es": "tener un pronto",
+      "en": "to have a quick temper",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tiene un pronto, pero se le pasa enseguida.",
+        "en": "He has a quick temper, but it soon passes."
+      },
+      "gap": "Tiene un pronto"
+    },
+    {
+      "slug": "ser-un-bala-perdida",
+      "es": "ser un bala perdida",
+      "en": "to be a good-for-nothing",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "De joven era un bala perdida.",
+        "en": "As a young man he was a good-for-nothing."
+      },
+      "gap": "era un bala perdida"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Mi sobrino trabaja conmigo en el café. Es un trozo de pan.",
+      "en": "My nephew works with me at the café. He's a real sweetheart.",
+      "reply": {
+        "es": "Se nota. Siempre me sonríe al servirme.",
+        "en": "You can tell. He always smiles when he serves me."
+      },
+      "wrong": [
+        {
+          "es": "Se nota. El barco ha llegado tarde.",
+          "en": "You can tell. The ship has arrived late."
+        },
+        {
+          "es": "Se nota. Hoy hace mucho viento.",
+          "en": "You can tell. It's very windy today."
+        }
+      ]
+    },
+    {
+      "es": "Su padre, en cambio, tiene un pronto... ¡Cuidado con él!",
+      "en": "His father, on the other hand, has a quick temper... Careful with him!",
+      "reply": {
+        "es": "¿Ah, sí? Pues a mí me parece muy tranquilo.",
+        "en": "Really? He seems very calm to me."
+      },
+      "wrong": [
+        {
+          "es": "¿Ah, sí? Pues a mí me gusta más el té.",
+          "en": "Really? Well, I prefer tea."
+        },
+        {
+          "es": "¿Ah, sí? Pues yo nací en invierno.",
+          "en": "Really? Well, I was born in winter."
+        }
+      ]
+    },
+    {
+      "es": "Tranquilo, sí... hasta que se enfada. Pero es un lince para los números.",
+      "en": "Calm, yes... until he gets angry. But he's as sharp as a tack with numbers.",
+      "reply": {
+        "es": "Por eso le pido consejo. Tiene la cabeza bien amueblada.",
+        "en": "That's why I ask his advice. He has a good head on his shoulders."
+      },
+      "wrong": [
+        {
+          "es": "Por eso vengo los martes. Hay música en directo.",
+          "en": "That's why I come on Tuesdays. There's live music."
+        },
+        {
+          "es": "Por eso llevo paraguas. Va a llover mucho.",
+          "en": "That's why I carry an umbrella. It's going to pour."
+        }
+      ]
+    },
+    {
+      "es": "Exacto. ¿Y tú cómo eres? Dime la verdad.",
+      "en": "Exactly. And what are you like? Tell me the truth.",
+      "reply": {
+        "es": "Pues... suelo tener mal café por las mañanas.",
+        "en": "Well... I tend to be bad-tempered in the mornings."
+      },
+      "wrong": [
+        {
+          "es": "Pues... el barco sale a las nueve.",
+          "en": "Well... the ship leaves at nine."
+        },
+        {
+          "es": "Pues... mi casa está cerca del puerto.",
+          "en": "Well... my house is near the port."
+        }
+      ]
+    }
+  ]
+}

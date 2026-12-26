@@ -1,0 +1,196 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v52-casa-y-mudanza",
+  "title": {
+    "es": "Casa y mudanza",
+    "en": "Home and moving"
+  },
+  "place": "juderia",
+  "speaker": "sara",
+  "after": "z3.q1-ciudad",
+  "words": [
+    {
+      "slug": "la-bayeta",
+      "es": "la bayeta",
+      "en": "cloth (for wiping)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pasa la bayeta por la mesa, que está pegajosa.",
+        "en": "Wipe the table with the cloth, it’s sticky."
+      }
+    },
+    {
+      "slug": "el-edredon",
+      "es": "el edredón",
+      "en": "duvet",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En invierno duermo con un edredón muy gordo.",
+        "en": "In winter I sleep with a really thick duvet."
+      }
+    },
+    {
+      "slug": "lavarse-los-dientes",
+      "es": "lavarse los dientes",
+      "en": "to clean your teeth",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lávate los dientes antes de acostarte.",
+        "en": "Brush your teeth before going to bed."
+      },
+      "gap": "Lávate los dientes"
+    },
+    {
+      "slug": "el-telefonillo",
+      "es": "el telefonillo",
+      "en": "intercom",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Llama al telefonillo, que te abro.",
+        "en": "Ring the intercom and I’ll let you in."
+      }
+    },
+    {
+      "slug": "el-moho",
+      "es": "el moho",
+      "en": "mould",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay moho en la pared del baño.",
+        "en": "There’s mould on the bathroom wall."
+      }
+    },
+    {
+      "slug": "hacer-obras",
+      "es": "hacer obras",
+      "en": "to have building work done",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Los vecinos están haciendo obras y no paran de hacer ruido.",
+        "en": "The neighbours are having work done and won’t stop making noise."
+      },
+      "gap": "haciendo obras"
+    },
+    {
+      "slug": "la-caja-de-carton",
+      "es": "la caja de cartón",
+      "en": "cardboard box",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Guarda los libros en una caja de cartón.",
+        "en": "Put the books away in a cardboard box."
+      }
+    },
+    {
+      "slug": "empaquetar",
+      "es": "empaquetar",
+      "en": "to pack up",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Ya hemos empaquetado casi toda la cocina.",
+        "en": "We’ve already packed up almost the whole kitchen."
+      },
+      "gap": "empaquetado"
+    },
+    {
+      "slug": "sin-amueblar",
+      "es": "sin amueblar",
+      "en": "unfurnished",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El piso está sin amueblar, solo tiene la cocina.",
+        "en": "The flat is unfurnished, it only has the kitchen."
+      }
+    },
+    {
+      "slug": "el-suavizante",
+      "es": "el suavizante",
+      "en": "fabric softener",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esta ropa huele muy bien, ¿qué suavizante usas?",
+        "en": "These clothes smell lovely, what softener do you use?"
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Ya tienes fecha para la mudanza?",
+      "en": "Have you got a date for the move yet?",
+      "reply": {
+        "es": "Sí, el sábado. Ya hemos empaquetado casi todo.",
+        "en": "Yes, Saturday. We’ve already packed up almost everything."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el sábado. Ya hemos ganado casi todo.",
+          "en": "Yes, Saturday. We’ve already won almost everything."
+        },
+        {
+          "es": "Sí, el sábado. Ya hemos cenado casi todos.",
+          "en": "Yes, Saturday. Almost all of us have had dinner."
+        }
+      ]
+    },
+    {
+      "es": "¿Y el piso nuevo cómo es?",
+      "en": "And what’s the new flat like?",
+      "reply": {
+        "es": "Bonito, pero está sin amueblar y tiene moho en el baño.",
+        "en": "Nice, but it’s unfurnished and the bathroom has mould."
+      },
+      "wrong": [
+        {
+          "es": "Bonito, pero es muy tarde y tengo hambre ya.",
+          "en": "Nice, but it’s very late and I’m hungry now."
+        },
+        {
+          "es": "Bonito, pero mi hermano no sabe nadar bien.",
+          "en": "Nice, but my brother can’t swim well."
+        }
+      ]
+    },
+    {
+      "es": "Entonces tendréis que hacer obras.",
+      "en": "Then you’ll have to have work done.",
+      "reply": {
+        "es": "Sí, pero poco. Lo primero es quitar el moho del baño.",
+        "en": "Yes, but not much. The first thing is to get rid of the bathroom mould."
+      },
+      "wrong": [
+        {
+          "es": "Sí, pero poco. Lo primero es aprender a nadar.",
+          "en": "Yes, but not much. The first thing is to learn to swim."
+        },
+        {
+          "es": "Sí, pero poco. Lo primero es llamar a mi abuela.",
+          "en": "Yes, but not much. The first thing is to call my gran."
+        }
+      ]
+    },
+    {
+      "es": "Si necesitas cajas, yo tengo muchas en el trastero.",
+      "en": "If you need boxes, I’ve got lots in the storeroom.",
+      "reply": {
+        "es": "¡Genial! Me hace falta otra caja de cartón para los platos.",
+        "en": "Great! I need another cardboard box for the plates."
+      },
+      "wrong": [
+        {
+          "es": "¡Genial! Me hace falta otra hora de sueño los lunes.",
+          "en": "Great! I need another hour of sleep on Mondays."
+        },
+        {
+          "es": "¡Genial! Me hace falta otra entrada para el concierto.",
+          "en": "Great! I need another ticket for the concert."
+        }
+      ]
+    }
+  ]
+}

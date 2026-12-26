@@ -1,0 +1,211 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v36-favores",
+  "title": {
+    "es": "Pedir favores",
+    "en": "Asking for favours"
+  },
+  "place": "biblioteca",
+  "speaker": "aurora",
+  "after": "z5.q1-biblioteca",
+  "words": [
+    {
+      "slug": "pedir-un-favor",
+      "es": "pedir un favor",
+      "en": "to ask a favour",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Te puedo pedir un favor?",
+        "en": "Can I ask you a favour?"
+      }
+    },
+    {
+      "slug": "no-es-molestia",
+      "es": "no es molestia",
+      "en": "it's no bother",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Te llevo a casa en coche, no es molestia.",
+        "en": "I'll drive you home, it's no bother."
+      }
+    },
+    {
+      "slug": "abusar",
+      "es": "abusar",
+      "en": "to impose (on someone)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No quiero abusar, pero ¿me dejas el coche otra vez?",
+        "en": "I don't want to impose, but can I borrow the car again?"
+      }
+    },
+    {
+      "slug": "que-detalle",
+      "es": "¡qué detalle!",
+      "en": "how thoughtful!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Me has traído flores? ¡Qué detalle!",
+        "en": "You brought me flowers? How thoughtful!"
+      },
+      "gap": "Qué detalle"
+    },
+    {
+      "slug": "de-mil-amores",
+      "es": "de mil amores",
+      "en": "with great pleasure",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Que si te ayudo? De mil amores.",
+        "en": "Will I help you? With great pleasure."
+      }
+    },
+    {
+      "slug": "hacer-un-recado",
+      "es": "hacer un recado",
+      "en": "to run an errand",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tengo que hacer un recado; vuelvo en diez minutos.",
+        "en": "I have to run an errand; I'll be back in ten minutes."
+      }
+    },
+    {
+      "slug": "devolver-el-favor",
+      "es": "devolver el favor",
+      "en": "to return the favour",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Algún día te devolveré el favor.",
+        "en": "One day I'll return the favour."
+      },
+      "gap": "devolveré el favor"
+    },
+    {
+      "slug": "en-lo-que-pueda",
+      "es": "en lo que pueda",
+      "en": "in any way I can",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Si necesitas algo, te ayudo en lo que pueda.",
+        "en": "If you need anything, I'll help in any way I can."
+      }
+    },
+    {
+      "slug": "estar-en-deuda",
+      "es": "estar en deuda",
+      "en": "to be in someone's debt",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Gracias por todo; estoy en deuda contigo.",
+        "en": "Thanks for everything; I'm in your debt."
+      },
+      "gap": "estoy en deuda"
+    },
+    {
+      "slug": "hacer-el-favor-de",
+      "es": "hacer el favor de",
+      "en": "to be so kind as to",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Haz el favor de bajar la música.",
+        "en": "Kindly turn the music down."
+      },
+      "gap": "Haz el favor de"
+    },
+    {
+      "slug": "sin-compromiso",
+      "es": "sin compromiso",
+      "en": "with no obligation",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El presupuesto es gratis y sin compromiso.",
+        "en": "The quote is free and with no obligation."
+      }
+    },
+    {
+      "slug": "por-favor-te-lo-pido",
+      "es": "por favor te lo pido",
+      "en": "I'm begging you",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Por favor te lo pido, no llegues tarde.",
+        "en": "I'm begging you, don't be late."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Perdona, ¿te puedo pedir un favor?",
+      "en": "Sorry, can I ask you a favour?",
+      "reply": {
+        "es": "Claro, dime. Te ayudo en lo que pueda.",
+        "en": "Of course, tell me. I'll help in any way I can."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el museo abre los domingos.",
+          "en": "Yes, the museum opens on Sundays."
+        },
+        {
+          "es": "No, prefiero el té sin azúcar.",
+          "en": "No, I prefer my tea without sugar."
+        }
+      ]
+    },
+    {
+      "es": "¿Podrías llevar estos libros a correos? Yo no puedo salir.",
+      "en": "Could you take these books to the post office? I can't go out.",
+      "reply": {
+        "es": "No es molestia, voy ahora mismo.",
+        "en": "It's no bother, I'll go right now."
+      },
+      "wrong": [
+        {
+          "es": "No sé nadar, lo siento mucho.",
+          "en": "I can't swim, I'm very sorry."
+        },
+        {
+          "es": "Es azul, con rayas blancas.",
+          "en": "It's blue, with white stripes."
+        }
+      ]
+    },
+    {
+      "es": "Muchas gracias. Te he guardado un trozo de tarta de chocolate.",
+      "en": "Thank you so much. I've saved you a piece of chocolate cake.",
+      "reply": {
+        "es": "¡Qué detalle! No hacía falta.",
+        "en": "How thoughtful! You shouldn't have."
+      },
+      "wrong": [
+        {
+          "es": "¡Qué susto! No te había oído.",
+          "en": "What a fright! I didn't hear you."
+        },
+        {
+          "es": "¡Qué pena! Ha empezado a llover.",
+          "en": "What a pity! It's started raining."
+        }
+      ]
+    },
+    {
+      "es": "De verdad, estoy en deuda contigo.",
+      "en": "Really, I'm in your debt.",
+      "reply": {
+        "es": "Nada de eso. Lo he hecho de mil amores.",
+        "en": "Not at all. It was a real pleasure."
+      },
+      "wrong": [
+        {
+          "es": "Nada de eso. El examen es el lunes.",
+          "en": "Not at all. The exam is on Monday."
+        },
+        {
+          "es": "Nada de eso. Mi coche es rojo.",
+          "en": "Not at all. My car is red."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v41-delitos",
+  "title": {
+    "es": "Ladrones y abogados",
+    "en": "Thieves and lawyers"
+  },
+  "place": "tlatelolco",
+  "speaker": "yaotl",
+  "after": "z4.q2-tlatelolco",
+  "words": [
+    {
+      "slug": "el-abogado",
+      "es": "el abogado",
+      "en": "lawyer",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la abogada"],
+      "example": {
+        "es": "Voy a hablar con un abogado.",
+        "en": "I’m going to talk to a lawyer."
+      }
+    },
+    {
+      "slug": "el-ladron",
+      "es": "el ladrón",
+      "en": "thief",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la ladrona"],
+      "example": {
+        "es": "El ladrón se llevó mi bici.",
+        "en": "The thief took my bike."
+      }
+    },
+    {
+      "slug": "el-atraco",
+      "es": "el atraco",
+      "en": "hold-up (robbery)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hubo un atraco en el banco de la esquina.",
+        "en": "There was a hold-up at the bank on the corner."
+      }
+    },
+    {
+      "slug": "detener",
+      "es": "detener",
+      "en": "to arrest",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "La policía detuvo al ladrón en el metro.",
+        "en": "The police arrested the thief on the underground."
+      },
+      "gap": "detuvo"
+    },
+    {
+      "slug": "el-crimen",
+      "es": "el crimen",
+      "en": "crime (serious)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El crimen ocurrió de madrugada.",
+        "en": "The crime happened in the early hours."
+      }
+    },
+    {
+      "slug": "la-violencia",
+      "es": "la violencia",
+      "en": "violence",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No hay que responder con violencia.",
+        "en": "You mustn’t respond with violence."
+      }
+    },
+    {
+      "slug": "la-seguridad",
+      "es": "la seguridad",
+      "en": "safety",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La seguridad de los niños es lo primero.",
+        "en": "The children’s safety comes first."
+      }
+    },
+    {
+      "slug": "el-peligro",
+      "es": "el peligro",
+      "en": "danger",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Cuidado, que aquí hay peligro de incendio.",
+        "en": "Careful, there’s a risk of fire here."
+      }
+    },
+    {
+      "slug": "corrupto",
+      "es": "corrupto",
+      "en": "corrupt",
+      "partOfSpeech": "adj",
+      "alternatives": ["corrupta"],
+      "example": {
+        "es": "El concejal era un político corrupto.",
+        "en": "The councillor was a corrupt politician."
+      }
+    },
+    {
+      "slug": "amenazar",
+      "es": "amenazar",
+      "en": "to threaten",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El hombre la amenazó con un cuchillo.",
+        "en": "The man threatened her with a knife."
+      },
+      "gap": "amenazó"
+    },
+    {
+      "slug": "la-amenaza",
+      "es": "la amenaza",
+      "en": "threat",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La sequía es una amenaza para el campo.",
+        "en": "Drought is a threat to farming."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Te has enterado? Anoche hubo un atraco en la tienda de mi primo.",
+      "en": "Have you heard? There was a hold-up at my cousin’s shop last night.",
+      "reply": {
+        "es": "¡Qué horror! ¿Y detuvieron al ladrón?",
+        "en": "How awful! And did they arrest the thief?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué horror! ¿Y cocinaron el arroz?",
+          "en": "How awful! And did they cook the rice?"
+        },
+        {
+          "es": "¡Qué horror! ¿Y pintaron la casa?",
+          "en": "How awful! And did they paint the house?"
+        }
+      ]
+    },
+    {
+      "es": "Sí, esta mañana. Lo detuvo la policía en el metro.",
+      "en": "Yes, this morning. The police arrested him on the underground.",
+      "reply": {
+        "es": "Menos mal. ¿Tu primo ha puesto la denuncia?",
+        "en": "Thank goodness. Has your cousin reported it?"
+      },
+      "wrong": [
+        {
+          "es": "Menos mal. ¿Tu primo ha puesto la lavadora?",
+          "en": "Thank goodness. Has your cousin put the washing on?"
+        },
+        {
+          "es": "Menos mal. ¿Tu primo ha puesto la mesa?",
+          "en": "Thank goodness. Has your cousin laid the table?"
+        }
+      ]
+    },
+    {
+      "es": "Sí, y ha llamado a un abogado. El hombre lo amenazó con un cuchillo.",
+      "en": "Yes, and he’s called a lawyer. The man threatened him with a knife.",
+      "reply": {
+        "es": "Lo importante es que no hubo violencia.",
+        "en": "The main thing is there was no violence."
+      },
+      "wrong": [
+        {
+          "es": "Lo importante es que no hubo tortilla.",
+          "en": "The main thing is there was no tortilla."
+        },
+        {
+          "es": "Lo importante es que no hubo examen.",
+          "en": "The main thing is there was no exam."
+        }
+      ]
+    },
+    {
+      "es": "Ya. Pero ahora no quiere abrir de noche.",
+      "en": "Yes. But now he doesn’t want to open at night.",
+      "reply": {
+        "es": "Lo entiendo. Por la noche hay más peligro.",
+        "en": "I understand. There’s more danger at night."
+      },
+      "wrong": [
+        {
+          "es": "Lo entiendo. Por la noche hay más estrellas.",
+          "en": "I understand. There are more stars at night."
+        },
+        {
+          "es": "Lo entiendo. Por la noche hay más luna.",
+          "en": "I understand. There’s more moon at night."
+        }
+      ]
+    }
+  ]
+}

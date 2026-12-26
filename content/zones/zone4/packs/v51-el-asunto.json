@@ -1,0 +1,221 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v51-el-asunto",
+  "title": {
+    "es": "Vamos al asunto",
+    "en": "Getting to the matter"
+  },
+  "place": "colegio",
+  "speaker": "diego",
+  "after": "z4.q6-voces",
+  "words": [
+    {
+      "slug": "el-asunto",
+      "es": "el asunto",
+      "en": "matter (issue)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ese asunto no es cosa tuya.",
+        "en": "That matter is none of your business."
+      }
+    },
+    {
+      "slug": "la-cuestion",
+      "es": "la cuestión",
+      "en": "question (issue)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La cuestión es si tenemos dinero o no.",
+        "en": "The question is whether we have money or not."
+      }
+    },
+    {
+      "slug": "el-aspecto",
+      "es": "el aspecto",
+      "en": "aspect",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay un aspecto del plan que no me gusta.",
+        "en": "There’s one aspect of the plan I don’t like."
+      }
+    },
+    {
+      "slug": "el-motivo",
+      "es": "el motivo",
+      "en": "reason (motive)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Cuál es el motivo de tu visita?",
+        "en": "What’s the reason for your visit?"
+      }
+    },
+    {
+      "slug": "la-causa",
+      "es": "la causa",
+      "en": "cause",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Todavía no se sabe la causa del incendio.",
+        "en": "The cause of the fire isn’t known yet."
+      }
+    },
+    {
+      "slug": "la-situacion",
+      "es": "la situación",
+      "en": "situation",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La situación es complicada, pero tiene arreglo.",
+        "en": "The situation is complicated, but it can be fixed."
+      }
+    },
+    {
+      "slug": "la-circunstancia",
+      "es": "la circunstancia",
+      "en": "circumstance",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "alternatives": ["las circunstancias"],
+      "example": {
+        "es": "En estas circunstancias, es mejor esperar.",
+        "en": "In these circumstances, it’s better to wait."
+      },
+      "gap": "circunstancias"
+    },
+    {
+      "slug": "el-contexto",
+      "es": "el contexto",
+      "en": "context",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Sin contexto, la frase no se entiende.",
+        "en": "Without context, the sentence doesn’t make sense."
+      }
+    },
+    {
+      "slug": "el-caso",
+      "es": "el caso",
+      "en": "case (instance)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En ese caso, te llamo mañana.",
+        "en": "In that case, I’ll call you tomorrow."
+      }
+    },
+    {
+      "slug": "el-hecho",
+      "es": "el hecho",
+      "en": "fact",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El hecho es que no ha venido.",
+        "en": "The fact is he hasn’t come."
+      }
+    },
+    {
+      "slug": "la-posibilidad",
+      "es": "la posibilidad",
+      "en": "possibility",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Existe la posibilidad de que llueva.",
+        "en": "There’s a possibility it might rain."
+      }
+    },
+    {
+      "slug": "la-necesidad",
+      "es": "la necesidad",
+      "en": "need",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No hay necesidad de gritar.",
+        "en": "There’s no need to shout."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Siéntate. Quiero hablar contigo de un asunto importante.",
+      "en": "Sit down. I want to talk to you about an important matter.",
+      "reply": {
+        "es": "Claro. ¿Cuál es el motivo? ¿He hecho algo mal?",
+        "en": "Sure. What’s the reason? Have I done something wrong?"
+      },
+      "wrong": [
+        {
+          "es": "Claro. ¿Cuál es el color? ¿Es rojo o verde?",
+          "en": "Sure. What’s the colour? Is it red or green?"
+        },
+        {
+          "es": "Claro. ¿Cuál es el plato? ¿Lleva carne?",
+          "en": "Sure. What’s the dish? Does it have meat?"
+        }
+      ]
+    },
+    {
+      "es": "No, no. La cuestión es que necesito ayuda con los textos.",
+      "en": "No, no. The thing is I need help with the texts.",
+      "reply": {
+        "es": "Ah, vale. ¿Y cuál es la situación ahora?",
+        "en": "Oh, OK. And what’s the situation now?"
+      },
+      "wrong": [
+        {
+          "es": "Ah, vale. ¿Y cuál es la talla ahora?",
+          "en": "Oh, OK. And what’s the size now?"
+        },
+        {
+          "es": "Ah, vale. ¿Y cuál es la temperatura ahora?",
+          "en": "Oh, OK. And what’s the temperature now?"
+        }
+      ]
+    },
+    {
+      "es": "Hay palabras que no entiendo sin el contexto.",
+      "en": "There are words I don’t understand without the context.",
+      "reply": {
+        "es": "Si quieres, las leemos juntos. Dos cabezas piensan más que una.",
+        "en": "If you like, we can read them together. Two heads are better than one."
+      },
+      "wrong": [
+        {
+          "es": "Si quieres, las freímos juntos. Dos huevos saben más que uno.",
+          "en": "If you like, we can fry them together. Two eggs taste better than one."
+        },
+        {
+          "es": "Si quieres, las pintamos juntos. Dos colores brillan más que uno.",
+          "en": "If you like, we can paint them together. Two colours shine more than one."
+        }
+      ]
+    },
+    {
+      "es": "Gracias. ¿Mañana puedes venir?",
+      "en": "Thanks. Can you come tomorrow?",
+      "reply": {
+        "es": "Mañana no sé. En ese caso, vengo el jueves.",
+        "en": "Tomorrow I’m not sure. In that case, I’ll come on Thursday."
+      },
+      "wrong": [
+        {
+          "es": "Mañana no sé. En ese coche, voy a la playa.",
+          "en": "Tomorrow I’m not sure. In that car, I’ll go to the beach."
+        },
+        {
+          "es": "Mañana no sé. En esa casa, vive mi tía.",
+          "en": "Tomorrow I’m not sure. In that house, my aunt lives."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v48-como-queda",
+  "title": {
+    "es": "¿Cómo me queda?",
+    "en": "How does it look on me?"
+  },
+  "place": "zocodover",
+  "speaker": "leonor",
+  "after": "z3.q2-zocodover",
+  "words": [
+    {
+      "slug": "quedar-bien",
+      "es": "quedar bien",
+      "en": "to suit (clothes)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ese color te queda bien, de verdad.",
+        "en": "That colour really suits you."
+      },
+      "gap": "queda bien"
+    },
+    {
+      "slug": "quedar-grande",
+      "es": "quedar grande",
+      "en": "to be too big (clothes)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Esta chaqueta me queda grande.",
+        "en": "This jacket is too big for me."
+      },
+      "gap": "queda grande"
+    },
+    {
+      "slug": "quedar-pequeno",
+      "es": "quedar pequeño",
+      "en": "to be too small (clothes)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Este jersey ya te queda pequeño.",
+        "en": "This jumper is too small for you now."
+      },
+      "gap": "queda pequeño"
+    },
+    {
+      "slug": "apretar",
+      "es": "apretar",
+      "en": "to be too tight",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Estos zapatos me aprietan un poco.",
+        "en": "These shoes are a bit tight on me."
+      },
+      "gap": "aprietan"
+    },
+    {
+      "slug": "hacer-juego",
+      "es": "hacer juego",
+      "en": "to match (clothes)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El bolso hace juego con los zapatos.",
+        "en": "The bag matches the shoes."
+      },
+      "gap": "hace juego"
+    },
+    {
+      "slug": "ir-a-la-moda",
+      "es": "ir a la moda",
+      "en": "to be fashionable",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi abuela siempre va a la moda.",
+        "en": "My gran is always fashionable."
+      },
+      "gap": "va a la moda"
+    },
+    {
+      "slug": "la-lana",
+      "es": "la lana",
+      "en": "wool",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este jersey es de lana y abriga mucho.",
+        "en": "This jumper is wool and it’s really warm."
+      }
+    },
+    {
+      "slug": "el-cuero",
+      "es": "el cuero",
+      "en": "leather",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi padre lleva una chaqueta de cuero.",
+        "en": "My dad wears a leather jacket."
+      }
+    },
+    {
+      "slug": "la-seda",
+      "es": "la seda",
+      "en": "silk",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este pañuelo es de seda natural.",
+        "en": "This scarf is real silk."
+      }
+    },
+    {
+      "slug": "el-bikini",
+      "es": "el bikini",
+      "en": "bikini",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me he comprado un bikini para el verano.",
+        "en": "I’ve bought a bikini for the summer."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Te gusta esta chaqueta? Es de cuero del bueno.",
+      "en": "Do you like this jacket? It’s good leather.",
+      "reply": {
+        "es": "Es preciosa. ¿Me la pruebo a ver si me queda bien?",
+        "en": "It’s lovely. Shall I try it on to see if it suits me?"
+      },
+      "wrong": [
+        {
+          "es": "Es preciosa. ¿Me la llevo al médico mañana por la tarde?",
+          "en": "It’s lovely. Shall I take it to the doctor tomorrow afternoon?"
+        },
+        {
+          "es": "Es preciosa. ¿Me la como ahora o la dejo para luego?",
+          "en": "It’s lovely. Shall I eat it now or save it for later?"
+        }
+      ]
+    },
+    {
+      "es": "Claro, ahí tienes el espejo. ¿Qué tal?",
+      "en": "Sure, there’s the mirror. How is it?",
+      "reply": {
+        "es": "Me queda grande, y la manga es muy larga.",
+        "en": "It’s too big, and the sleeves are very long."
+      },
+      "wrong": [
+        {
+          "es": "Me queda lejos, y el autobús es muy lento.",
+          "en": "It’s far for me, and the bus is very slow."
+        },
+        {
+          "es": "Me sale caro, y la luz es muy cara.",
+          "en": "It costs me a lot, and electricity is very expensive."
+        }
+      ]
+    },
+    {
+      "es": "Pues tengo esta otra, más pequeña y con más bolsillos.",
+      "en": "Then I’ve got this one, smaller and with more pockets.",
+      "reply": {
+        "es": "Esta sí. Y hace juego con mis botas.",
+        "en": "This one, yes. And it matches my boots."
+      },
+      "wrong": [
+        {
+          "es": "Esta sí. Y hace frío en mi pueblo.",
+          "en": "This one, yes. And it’s cold in my village."
+        },
+        {
+          "es": "Esta sí. Y hace años que no voy.",
+          "en": "This one, yes. And I haven’t been for years."
+        }
+      ]
+    },
+    {
+      "es": "¡Te queda de maravilla! Así vas a ir a la moda.",
+      "en": "It looks wonderful on you! That way you’ll be in fashion.",
+      "reply": {
+        "es": "Gracias, Leonor. Pero estos zapatos me aprietan un poco.",
+        "en": "Thanks, Leonor. But these shoes are a bit tight."
+      },
+      "wrong": [
+        {
+          "es": "Gracias, Leonor. Pero estos tomates me parecen un poco caros.",
+          "en": "Thanks, Leonor. But these tomatoes seem a bit dear."
+        },
+        {
+          "es": "Gracias, Leonor. Pero estos niños me cansan un poco.",
+          "en": "Thanks, Leonor. But these kids tire me out a bit."
+        }
+      ]
+    }
+  ]
+}

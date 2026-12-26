@@ -1,0 +1,208 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v58-cosas-pequenas",
+  "title": {
+    "es": "Cosas pequeñas",
+    "en": "Little things"
+  },
+  "place": "casa-carmen",
+  "speaker": "lucia",
+  "after": "z1.q4-familia",
+  "words": [
+    {
+      "slug": "las-gafas",
+      "es": "las gafas",
+      "en": "glasses (for your eyes)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No veo nada sin gafas.",
+        "en": "I can’t see a thing without glasses."
+      }
+    },
+    {
+      "slug": "el-collar",
+      "es": "el collar",
+      "en": "necklace",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este collar es de mi madre.",
+        "en": "This necklace is my mother’s."
+      }
+    },
+    {
+      "slug": "la-pulsera",
+      "es": "la pulsera",
+      "en": "bracelet",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lucía lleva una pulsera roja.",
+        "en": "Lucía is wearing a red bracelet."
+      }
+    },
+    {
+      "slug": "el-bolsillo",
+      "es": "el bolsillo",
+      "en": "pocket",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Las llaves están en mi bolsillo.",
+        "en": "The keys are in my pocket."
+      }
+    },
+    {
+      "slug": "el-perfume",
+      "es": "el perfume",
+      "en": "perfume",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¡Qué bien huele tu perfume!",
+        "en": "Your perfume smells lovely!"
+      }
+    },
+    {
+      "slug": "el-maquillaje",
+      "es": "el maquillaje",
+      "en": "make-up",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi madre no lleva maquillaje.",
+        "en": "My mum doesn’t wear make-up."
+      }
+    },
+    {
+      "slug": "el-pintalabios",
+      "es": "el pintalabios",
+      "en": "lipstick",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mamá, ¿me dejas tu pintalabios?",
+        "en": "Mum, can I borrow your lipstick?"
+      }
+    },
+    {
+      "slug": "las-tijeras",
+      "es": "las tijeras",
+      "en": "scissors",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Dónde están las tijeras?",
+        "en": "Where are the scissors?"
+      }
+    },
+    {
+      "slug": "el-panuelo-de-papel",
+      "es": "el pañuelo de papel",
+      "en": "tissue (paper hanky)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Tienes un pañuelo de papel?",
+        "en": "Have you got a tissue?"
+      }
+    },
+    {
+      "slug": "la-goma-del-pelo",
+      "es": "la goma del pelo",
+      "en": "hair tie",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Necesito una goma del pelo.",
+        "en": "I need a hair tie."
+      }
+    },
+    {
+      "slug": "la-manga",
+      "es": "la manga",
+      "en": "sleeve",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esta camisa es de manga corta.",
+        "en": "This shirt is short-sleeved."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Mira! Son las gafas de mi madre. ¿Me quedan bien?",
+      "en": "Look! They’re my mum’s glasses. Do they suit me?",
+      "reply": {
+        "es": "¡Ja, ja! Sí, pero son muy grandes.",
+        "en": "Ha ha! Yes, but they’re very big."
+      },
+      "wrong": [
+        {
+          "es": "No, gracias, no tengo hambre.",
+          "en": "No thanks, I’m not hungry."
+        },
+        {
+          "es": "Sí, el museo abre a las diez.",
+          "en": "Yes, the museum opens at ten."
+        }
+      ]
+    },
+    {
+      "es": "Y este es su perfume. ¿Te gusta?",
+      "en": "And this is her perfume. Do you like it?",
+      "reply": {
+        "es": "Sí, huele muy bien.",
+        "en": "Yes, it smells really nice."
+      },
+      "wrong": [
+        {
+          "es": "Sí, vivo en la plaza.",
+          "en": "Yes, I live in the plaza."
+        },
+        {
+          "es": "No, es el martes.",
+          "en": "No, it’s on Tuesday."
+        }
+      ]
+    },
+    {
+      "es": "¿Y me pongo su pintalabios también?",
+      "en": "And shall I put her lipstick on too?",
+      "reply": {
+        "es": "¡No, no! Tu madre se va a enfadar.",
+        "en": "No, no! Your mum is going to get cross."
+      },
+      "wrong": [
+        {
+          "es": "Sí, a la derecha de la plaza.",
+          "en": "Yes, to the right of the plaza."
+        },
+        {
+          "es": "No, mi hermano vive en Londres.",
+          "en": "No, my brother lives in London."
+        }
+      ]
+    },
+    {
+      "es": "Vale... ¡Achís! ¿Tienes un pañuelo de papel?",
+      "en": "OK... Atchoo! Have you got a tissue?",
+      "reply": {
+        "es": "Sí, toma. Tengo uno en el bolsillo.",
+        "en": "Yes, here. I’ve got one in my pocket."
+      },
+      "wrong": [
+        {
+          "es": "Sí, tengo dos gatos y un perro en casa.",
+          "en": "Yes, I have two cats and a dog at home."
+        },
+        {
+          "es": "No, hoy no hace frío en el pueblo.",
+          "en": "No, it isn’t cold in the village today."
+        }
+      ]
+    }
+  ]
+}

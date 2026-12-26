@@ -1,0 +1,236 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v84-me-da-risa",
+  "title": {
+    "es": "Me da risa",
+    "en": "It makes me laugh"
+  },
+  "place": "galeria",
+  "speaker": "ines",
+  "after": "z2.q6-ayer",
+  "words": [
+    {
+      "slug": "me-da-risa",
+      "es": "me da risa",
+      "en": "it makes me laugh",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ese perro tan pequeño me da risa.",
+        "en": "That tiny dog makes me laugh."
+      }
+    },
+    {
+      "slug": "llorar-de-risa",
+      "es": "llorar de risa",
+      "en": "to cry with laughter",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Con esa película lloramos de risa.",
+        "en": "We cried with laughter at that film."
+      },
+      "gap": "lloramos de risa"
+    },
+    {
+      "slug": "hacer-reir",
+      "es": "hacer reír",
+      "en": "to make (someone) laugh",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi abuelo siempre me hace reír.",
+        "en": "My grandad always makes me laugh."
+      },
+      "gap": "hace reír"
+    },
+    {
+      "slug": "avergonzado",
+      "es": "avergonzado",
+      "en": "embarrassed",
+      "partOfSpeech": "adj",
+      "note": "A woman says: avergonzada.",
+      "example": {
+        "es": "Me equivoqué de nombre y estoy muy avergonzado.",
+        "en": "I got the name wrong and I’m really embarrassed."
+      }
+    },
+    {
+      "slug": "ponerse-rojo",
+      "es": "ponerse rojo",
+      "en": "to go red (in the face)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Cuando habla en público, se pone rojo.",
+        "en": "When he speaks in public, he goes red."
+      },
+      "gap": "se pone rojo"
+    },
+    {
+      "slug": "me-emociona",
+      "es": "me emociona",
+      "en": "it moves me",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Esta canción siempre me emociona.",
+        "en": "This song always moves me."
+      }
+    },
+    {
+      "slug": "me-pone-contento",
+      "es": "me pone contento",
+      "en": "it makes me happy",
+      "partOfSpeech": "chunk",
+      "note": "A woman says: me pone contenta.",
+      "example": {
+        "es": "Ver a mis amigos me pone contento.",
+        "en": "Seeing my friends makes me happy."
+      }
+    },
+    {
+      "slug": "me-sienta-mal",
+      "es": "me sienta mal",
+      "en": "it upsets me",
+      "partOfSpeech": "chunk",
+      "note": "Also of food: it disagrees with me.",
+      "example": {
+        "es": "Me sienta mal que no me llames.",
+        "en": "It upsets me that you don’t call me."
+      }
+    },
+    {
+      "slug": "no-lo-soporto",
+      "es": "no lo soporto",
+      "en": "I can’t stand it",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hay mucho ruido aquí. No lo soporto.",
+        "en": "It’s really noisy here. I can’t stand it."
+      }
+    },
+    {
+      "slug": "me-alegro-por-ti",
+      "es": "me alegro por ti",
+      "en": "I’m happy for you",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Tienes trabajo nuevo? ¡Me alegro por ti!",
+        "en": "You’ve got a new job? I’m happy for you!"
+      }
+    },
+    {
+      "slug": "animar",
+      "es": "animar",
+      "en": "to cheer (someone) up",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Estás triste. ¿Te animo con un helado?",
+        "en": "You’re sad. Shall I cheer you up with an ice cream?"
+      },
+      "gap": "animo"
+    },
+    {
+      "slug": "consolar",
+      "es": "consolar",
+      "en": "to comfort",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi hermana lloraba y yo la consolé.",
+        "en": "My sister was crying and I comforted her."
+      },
+      "gap": "consolé"
+    },
+    {
+      "slug": "sentirse-mejor",
+      "es": "sentirse mejor",
+      "en": "to feel better",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Después de dormir, me siento mejor.",
+        "en": "After sleeping, I feel better."
+      },
+      "gap": "siento mejor"
+    },
+    {
+      "slug": "confia-en-mi",
+      "es": "confía en mí",
+      "en": "trust me",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Este camino es más corto, confía en mí.",
+        "en": "This path is shorter, trust me."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Mira este cuadro de Picasso. ¿Qué te parece?",
+      "en": "Look at this Picasso painting. What do you think?",
+      "reply": {
+        "es": "No sé por qué, pero me da risa.",
+        "en": "I don’t know why, but it makes me laugh."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la farmacia de guardia está cerca.",
+          "en": "Yes, the duty chemist’s is nearby."
+        },
+        {
+          "es": "No, prefiero los macarrones.",
+          "en": "No, I’d rather have the macaroni."
+        }
+      ]
+    },
+    {
+      "es": "¡A mí también! Y este otro, el triste, me emociona mucho.",
+      "en": "Me too! And this other one, the sad one, really moves me.",
+      "reply": {
+        "es": "Sí, es muy bonito. Pero tanta gente… no lo soporto.",
+        "en": "Yes, it’s beautiful. But so many people… I can’t stand it."
+      },
+      "wrong": [
+        {
+          "es": "Sí, salgo de casa a las siete.",
+          "en": "Yes, I leave the house at seven."
+        },
+        {
+          "es": "No, mi vecino de arriba es mayor.",
+          "en": "No, my upstairs neighbour is old."
+        }
+      ]
+    },
+    {
+      "es": "Ven, por aquí hay menos gente. Confía en mí.",
+      "en": "Come on, there are fewer people this way. Trust me.",
+      "reply": {
+        "es": "Gracias. Ahora me siento mejor.",
+        "en": "Thanks. I feel better now."
+      },
+      "wrong": [
+        {
+          "es": "No, el billete sencillo, por favor.",
+          "en": "No, a single ticket, please."
+        },
+        {
+          "es": "Sí, me pasé de parada ayer.",
+          "en": "Yes, I missed my stop yesterday."
+        }
+      ]
+    },
+    {
+      "es": "Mañana empiezo un trabajo nuevo en Madrid. ¡Qué nervios!",
+      "en": "Tomorrow I start a new job in Madrid. So nervous!",
+      "reply": {
+        "es": "¡Qué bien, Inés! Me alegro por ti.",
+        "en": "That’s great, Inés! I’m happy for you."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la helada es muy fuerte.",
+          "en": "Yes, the frost is very hard."
+        },
+        {
+          "es": "No, el cordero está muy salado.",
+          "en": "No, the lamb is very salty."
+        }
+      ]
+    }
+  ]
+}

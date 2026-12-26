@@ -1,0 +1,220 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v34-hacerse-el-tonto",
+  "title": {
+    "es": "Hacerse el tonto",
+    "en": "Playing dumb"
+  },
+  "place": "estudio",
+  "speaker": "sofia",
+  "after": "z6.q5-debate",
+  "words": [
+    {
+      "slug": "hacerse-el-tonto",
+      "es": "hacerse el tonto",
+      "en": "to play dumb",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No te hagas el tonto, sabes de qué hablo.",
+        "en": "Don't play dumb, you know what I'm talking about."
+      },
+      "gap": "hagas el tonto"
+    },
+    {
+      "slug": "hacerse-la-victima",
+      "es": "hacerse la víctima",
+      "en": "to play the victim",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Siempre se hace la víctima cuando pierde.",
+        "en": "He always plays the victim when he loses."
+      },
+      "gap": "hace la víctima"
+    },
+    {
+      "slug": "ir-de-listo",
+      "es": "ir de listo",
+      "en": "to act the know-it-all",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Va de listo, pero no sabe nada.",
+        "en": "He acts the know-it-all, but he knows nothing."
+      },
+      "gap": "Va de listo"
+    },
+    {
+      "slug": "salirse-con-la-suya",
+      "es": "salirse con la suya",
+      "en": "to get one's own way",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Al final siempre se sale con la suya.",
+        "en": "In the end he always gets his own way."
+      },
+      "gap": "sale con la suya"
+    },
+    {
+      "slug": "pedir-explicaciones",
+      "es": "pedir explicaciones",
+      "en": "to demand an explanation",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llegó tarde y su jefe le pidió explicaciones.",
+        "en": "He arrived late and his boss demanded an explanation."
+      },
+      "gap": "pidió explicaciones"
+    },
+    {
+      "slug": "no-cortarse-un-pelo",
+      "es": "no cortarse un pelo",
+      "en": "to not hold back at all",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No se corta un pelo: dice lo que piensa.",
+        "en": "She doesn't hold back at all: she says what she thinks."
+      },
+      "gap": "No se corta un pelo"
+    },
+    {
+      "slug": "dar-la-espalda",
+      "es": "dar la espalda",
+      "en": "to turn one's back on",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Cuando lo necesité, me dio la espalda.",
+        "en": "When I needed him, he turned his back on me."
+      },
+      "gap": "dio la espalda"
+    },
+    {
+      "slug": "desaparecer-del-mapa",
+      "es": "desaparecer del mapa",
+      "en": "to drop off the radar",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Desde que tiene novia, ha desaparecido del mapa.",
+        "en": "Since he got a girlfriend, he's dropped off the radar."
+      },
+      "gap": "desaparecido del mapa"
+    },
+    {
+      "slug": "caer-en-gracia",
+      "es": "caer en gracia",
+      "en": "to win (someone) over",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Le caíste en gracia a mi abuela.",
+        "en": "You won my grandmother over."
+      },
+      "gap": "caíste en gracia"
+    },
+    {
+      "slug": "ir-de-buen-rollo",
+      "es": "ir de buen rollo",
+      "en": "to mean well (be friendly)",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Tranquilo, va de buen rollo, no quiere problemas.",
+        "en": "Relax, he means well; he doesn't want trouble."
+      },
+      "gap": "va de buen rollo"
+    },
+    {
+      "slug": "dar-la-razon-como-a-los-locos",
+      "es": "dar la razón como a los locos",
+      "en": "to humour (someone)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No discutí; le di la razón como a los locos.",
+        "en": "I didn't argue; I just humoured him."
+      },
+      "gap": "di la razón como a los locos"
+    },
+    {
+      "slug": "hacerse-de-rogar",
+      "es": "hacerse de rogar",
+      "en": "to play hard to get",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No te hagas de rogar y ven a la fiesta.",
+        "en": "Don't play hard to get, come to the party."
+      },
+      "gap": "hagas de rogar"
+    }
+  ],
+  "chat": [
+    {
+      "es": "El ministro va de listo, pero en la entrevista no contestó a nada.",
+      "en": "The minister acts the know-it-all, but in the interview he answered nothing.",
+      "reply": {
+        "es": "Ya. Y luego se hace la víctima.",
+        "en": "Right. And then he plays the victim."
+      },
+      "wrong": [
+        {
+          "es": "Ya. Y luego vamos al cine.",
+          "en": "Right. And then we're going to the cinema."
+        },
+        {
+          "es": "Ya. Y luego me compro un abrigo.",
+          "en": "Right. And then I'll buy myself a coat."
+        }
+      ]
+    },
+    {
+      "es": "¿Y nadie le pidió explicaciones por lo del dinero?",
+      "en": "And nobody demanded an explanation about the money?",
+      "reply": {
+        "es": "Sí, una periodista. No se corta un pelo.",
+        "en": "Yes, a journalist. She doesn't hold back at all."
+      },
+      "wrong": [
+        {
+          "es": "Sí, una tortilla. Está buenísima.",
+          "en": "Yes, a tortilla. It's delicious."
+        },
+        {
+          "es": "Sí, un perro. Se llama Max.",
+          "en": "Yes, a dog. He's called Max."
+        }
+      ]
+    },
+    {
+      "es": "Pero él no contestó. Solo sonreía.",
+      "en": "But he didn't answer. He just smiled.",
+      "reply": {
+        "es": "Como siempre. Al final se sale con la suya.",
+        "en": "As usual. In the end he gets his own way."
+      },
+      "wrong": [
+        {
+          "es": "Como siempre. Al final llueve en agosto.",
+          "en": "As usual. In the end it rains in August."
+        },
+        {
+          "es": "Como siempre. Al final pido pescado.",
+          "en": "As usual. In the end I order fish."
+        }
+      ]
+    },
+    {
+      "es": "Y desde entonces no da entrevistas. Nadie sabe dónde está.",
+      "en": "And since then he gives no interviews. Nobody knows where he is.",
+      "reply": {
+        "es": "Normal, ha desaparecido del mapa.",
+        "en": "Naturally, he's dropped off the radar."
+      },
+      "wrong": [
+        {
+          "es": "Normal, ha comprado un sofá nuevo.",
+          "en": "Naturally, he's bought a new sofa."
+        },
+        {
+          "es": "Normal, ha llovido toda la semana.",
+          "en": "Naturally, it's rained all week."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v47-contar-las-cosas",
+  "title": {
+    "es": "Contar las cosas",
+    "en": "Telling a story"
+  },
+  "place": "biblioteca",
+  "speaker": "aurora",
+  "after": "z5.q1-biblioteca",
+  "words": [
+    {
+      "slug": "se-ve-que",
+      "es": "se ve que",
+      "en": "it looks like",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Se ve que no ha dormido nada.",
+        "en": "It looks like he hasn't slept at all."
+      }
+    },
+    {
+      "slug": "se-nota-que",
+      "es": "se nota que",
+      "en": "you can tell that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Se nota que te gusta tu trabajo.",
+        "en": "You can tell that you like your job."
+      }
+    },
+    {
+      "slug": "vete-tu-a-saber",
+      "es": "vete tú a saber",
+      "en": "goodness knows",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Dónde estará Juan? Vete tú a saber.",
+        "en": "Where can Juan be? Goodness knows."
+      }
+    },
+    {
+      "slug": "por-lo-que-sea",
+      "es": "por lo que sea",
+      "en": "for whatever reason",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Por lo que sea, no me cae bien.",
+        "en": "For whatever reason, I don't like him."
+      }
+    },
+    {
+      "slug": "y-todo-eso",
+      "es": "y todo eso",
+      "en": "and all that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hablamos de trabajo, de dinero y todo eso.",
+        "en": "We talked about work, money and all that."
+      }
+    },
+    {
+      "slug": "aparte-de-eso",
+      "es": "aparte de eso",
+      "en": "apart from that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Aparte de eso, todo va bien.",
+        "en": "Apart from that, everything's fine."
+      }
+    },
+    {
+      "slug": "como-te-lo-cuento",
+      "es": "como te lo cuento",
+      "en": "just as I'm telling you",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me lo encontré en el metro, como te lo cuento.",
+        "en": "I ran into him on the metro, just as I'm telling you."
+      }
+    },
+    {
+      "slug": "a-lo-que-iba",
+      "es": "a lo que iba",
+      "en": "back to my point",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A lo que iba: el viernes no puedo.",
+        "en": "Back to my point: I can't on Friday."
+      }
+    },
+    {
+      "slug": "sin-mas",
+      "es": "sin más",
+      "en": "just like that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Se fue sin más, sin decir adiós.",
+        "en": "He left just like that, without saying goodbye."
+      }
+    },
+    {
+      "slug": "para-que-te-hagas-una-idea",
+      "es": "para que te hagas una idea",
+      "en": "to give you an idea",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Para que te hagas una idea, el piso tiene diez habitaciones.",
+        "en": "To give you an idea, the flat has ten rooms."
+      }
+    },
+    {
+      "slug": "lo-peor-de-todo",
+      "es": "lo peor de todo",
+      "en": "worst of all",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Y lo peor de todo: nadie me avisó.",
+        "en": "And worst of all: nobody told me."
+      }
+    },
+    {
+      "slug": "ni-te-cuento",
+      "es": "ni te cuento",
+      "en": "don't even ask",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿El viaje? Ni te cuento, fue un desastre.",
+        "en": "The trip? Don't even ask, it was a disaster."
+      }
+    },
+    {
+      "slug": "lo-que-oyes",
+      "es": "lo que oyes",
+      "en": "you heard right",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Que se casa? Sí, lo que oyes.",
+        "en": "He's getting married? Yes, you heard right."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Por qué no viniste ayer a la presentación del libro?",
+      "en": "Why didn't you come to the book launch yesterday?",
+      "reply": {
+        "es": "¡Uf, ni te cuento! Perdí el autobús.",
+        "en": "Ugh, don't even ask! I missed the bus."
+      },
+      "wrong": [
+        {
+          "es": "En la segunda estantería, al fondo.",
+          "en": "On the second shelf, at the back."
+        },
+        {
+          "es": "Con leche y sin azúcar, gracias.",
+          "en": "With milk and no sugar, thanks."
+        }
+      ]
+    },
+    {
+      "es": "¡Vaya! ¿Y llegaste bien a casa?",
+      "en": "Oh dear! And did you get home OK?",
+      "reply": {
+        "es": "Sí, pero lo peor de todo es que empezó a llover.",
+        "en": "Yes, but worst of all, it started raining."
+      },
+      "wrong": [
+        {
+          "es": "Sí, me gustan mucho las novelas de misterio.",
+          "en": "Yes, I really like mystery novels."
+        },
+        {
+          "es": "Sí, el museo abre todos los días del año.",
+          "en": "Yes, the museum opens every day of the year."
+        }
+      ]
+    },
+    {
+      "es": "El autor estuvo genial. Se nota que le encanta escribir.",
+      "en": "The author was great. You can tell he loves writing.",
+      "reply": {
+        "es": "¡Qué pena! ¿Y vino mucha gente?",
+        "en": "What a shame! And did many people come?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué bien! Yo prefiero la carne.",
+          "en": "Great! I prefer meat."
+        },
+        {
+          "es": "¡Qué frío! Cierra la puerta.",
+          "en": "It's so cold! Close the door."
+        }
+      ]
+    },
+    {
+      "es": "Muchísima. Para que te hagas una idea, no quedaba ni una silla.",
+      "en": "Loads. To give you an idea, there wasn't a single chair left.",
+      "reply": {
+        "es": "¿En serio? Se ve que es muy famoso.",
+        "en": "Really? It looks like he's very famous."
+      },
+      "wrong": [
+        {
+          "es": "¿En serio? Pues mañana llueve otra vez.",
+          "en": "Really? Well, it's raining again tomorrow."
+        },
+        {
+          "es": "¿En serio? Yo tengo dos hermanas.",
+          "en": "Really? I have two sisters."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v53-horario-laboral",
+  "title": {
+    "es": "Horarios y permisos",
+    "en": "Hours and time off"
+  },
+  "place": "toledo",
+  "speaker": "pedro",
+  "after": "z3.q2-zocodover",
+  "words": [
+    {
+      "slug": "la-jornada-laboral",
+      "es": "la jornada laboral",
+      "en": "working hours (per day)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi jornada laboral empieza a las ocho.",
+        "en": "My working day starts at eight."
+      }
+    },
+    {
+      "slug": "pedir-el-dia",
+      "es": "pedir el día",
+      "en": "to ask for the day off",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "He pedido el día para ir al médico.",
+        "en": "I’ve asked for the day off to go to the doctor."
+      },
+      "gap": "pedido el día"
+    },
+    {
+      "slug": "librar",
+      "es": "librar",
+      "en": "to have the day off",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Los camareros libran los lunes.",
+        "en": "The waiters have Mondays off."
+      },
+      "gap": "libran"
+    },
+    {
+      "slug": "el-permiso",
+      "es": "el permiso",
+      "en": "leave (from work)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo dos semanas de permiso por la boda.",
+        "en": "I’ve got two weeks’ leave for the wedding."
+      }
+    },
+    {
+      "slug": "entregar",
+      "es": "entregar",
+      "en": "to hand in",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Tengo que entregar el informe el viernes.",
+        "en": "I have to hand in the report on Friday."
+      }
+    },
+    {
+      "slug": "la-tarea",
+      "es": "la tarea",
+      "en": "task",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi primera tarea del día es leer el correo.",
+        "en": "My first task of the day is reading my email."
+      }
+    },
+    {
+      "slug": "el-madrugon",
+      "es": "el madrugón",
+      "en": "very early start",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¡Qué madrugón! Me he levantado a las cinco.",
+        "en": "What an early start! I got up at five."
+      }
+    },
+    {
+      "slug": "la-hora-de-comer",
+      "es": "la hora de comer",
+      "en": "lunchtime",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "A la hora de comer la oficina se queda vacía.",
+        "en": "At lunchtime the office is empty."
+      }
+    },
+    {
+      "slug": "hacer-practicas",
+      "es": "hacer prácticas",
+      "en": "to do an internship",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi hijo hace prácticas en una empresa de Toledo.",
+        "en": "My son is doing an internship at a company in Toledo."
+      },
+      "gap": "hace prácticas"
+    },
+    {
+      "slug": "la-solicitud",
+      "es": "la solicitud",
+      "en": "application (form)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "He enviado la solicitud para el puesto.",
+        "en": "I’ve sent the application for the job."
+      }
+    },
+    {
+      "slug": "el-trabajo-en-equipo",
+      "es": "el trabajo en equipo",
+      "en": "teamwork",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Aquí el trabajo en equipo es muy importante.",
+        "en": "Here teamwork is very important."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Buenos días! ¿Tan temprano por aquí?",
+      "en": "Morning! Here so early?",
+      "reply": {
+        "es": "Sí, hoy ha sido un madrugón: entro a las siete.",
+        "en": "Yes, today was an early start: I start at seven."
+      },
+      "wrong": [
+        {
+          "es": "Sí, hoy ha sido un cumpleaños: cumple cuarenta.",
+          "en": "Yes, today was a birthday: he’s turning forty."
+        },
+        {
+          "es": "Sí, hoy ha sido un examen: he aprobado.",
+          "en": "Yes, today was an exam: I passed."
+        }
+      ]
+    },
+    {
+      "es": "¿Y hasta qué hora es tu jornada laboral?",
+      "en": "And until what time is your working day?",
+      "reply": {
+        "es": "Hasta las tres. A la hora de comer ya estoy libre.",
+        "en": "Until three. By lunchtime I’m already free."
+      },
+      "wrong": [
+        {
+          "es": "Hasta el lunes. El fin de semana ya estoy en casa.",
+          "en": "Until Monday. At the weekend I’m already home."
+        },
+        {
+          "es": "Hasta la playa. En el coche ya estoy mareado.",
+          "en": "As far as the beach. In the car I’m already dizzy."
+        }
+      ]
+    },
+    {
+      "es": "Yo llevo meses sin parar. Este verano necesito coger vacaciones.",
+      "en": "I’ve been going for months. This summer I need to take holiday.",
+      "reply": {
+        "es": "Pues pide el permiso ya, que en agosto lo quiere todo el mundo.",
+        "en": "Then ask for leave now, everyone wants August."
+      },
+      "wrong": [
+        {
+          "es": "Pues pide la cuenta ya, que el camarero se quiere ir.",
+          "en": "Then ask for the bill now, the waiter wants to go."
+        },
+        {
+          "es": "Pues pide un taxi ya, que el tren sale pronto.",
+          "en": "Then get a taxi now, the train leaves soon."
+        }
+      ]
+    },
+    {
+      "es": "Tienes razón. ¿Y tú, cuándo descansas?",
+      "en": "You’re right. And you, when do you rest?",
+      "reply": {
+        "es": "Los domingos. Y el lunes que viene voy a pedir el día.",
+        "en": "On Sundays. And next Monday I’m going to ask for the day off."
+      },
+      "wrong": [
+        {
+          "es": "Los domingos. Y el lunes que viene voy a pintar la cocina.",
+          "en": "On Sundays. And next Monday I’m going to paint the kitchen."
+        },
+        {
+          "es": "Los domingos. Y el lunes que viene voy a cortarme el pelo.",
+          "en": "On Sundays. And next Monday I’m going to get my hair cut."
+        }
+      ]
+    }
+  ]
+}
