@@ -36,6 +36,8 @@ LINUX = sys.platform == "linux"
 MAX_MEMORY = 10e9  # bytes. The model library does not give all memory back
 MIN_PACE = 0.75  # compared with the usual pace of the set. A lower number is faster
 BATCH = 16
+FIRST_Z = re.compile("z|c[eéií]", re.I)
+MAX_HISS = -20
 # The Castilian "z" and "s" stay different.
 SOUNDS = [("ch", "#"), ("qu(?=[ei])", "k"), ("c(?=[ei])", "z"), ("[cq]", "k"), ("kk", "k"), ("g(?=[ei])", "j"),
           ("gu(?=[ei])", "g"), ("h", ""), ("v", "b"), ("ll", "y"), ("y(?![aeiou])", "i")]
@@ -129,6 +131,18 @@ def pace_of(line, seconds):
     return seconds / (0.49 + 0.074 * letters)
 
 
+def hiss_of(samples, rate):
+    """How strong the first consonant is, in dB below the vowel. "s" is near -16, "z" near -26."""
+    size, step = rate * 23 // 1000, rate * 6 // 1000
+    parts = [samples[i:i + size] * np.hanning(size) for i in range(0, len(samples) - size, step)]
+    power = np.abs(np.fft.rfft(np.stack(parts), axis=1)) ** 2
+    pitch = np.fft.rfftfreq(size, 1 / rate)
+    high = power[:, (pitch > 3500) & (pitch < 10000)].sum(1)
+    low = power[:, (pitch > 150) & (pitch < 2500)].sum(1)
+    vowel = int(np.argmax(low > 0.15 * low.max()))
+    return 10 * np.log10(high[max(0, vowel - 40):vowel + 1].max() / low.max())
+
+
 def read_mp3(path, rate=16000):
     raw = subprocess.run(
         ["ffmpeg", "-loglevel", "error", "-i", str(path), "-f", "s16le", "-ar", str(rate), "-ac", "1", "-"],
@@ -179,6 +193,8 @@ def make_group(tts, asr, voice, group, takes=range(TAKES)):
                 samples, rate = read_mp3(trial)  # the finished file, as the player hears it
                 heard = hear(asr, samples, rate)
                 score = score_of(line, heard)
+                if FIRST_Z.match(line["text"]) and hiss_of(*read_mp3(trial, 22050)) > MAX_HISS:
+                    score *= 0.75  # the "z" sounds like an "s", as in Latin America: try again
                 if name not in best or score > best[name][0]:
                     best[name] = (score, heard)
                     trial.replace(file)

@@ -80,5 +80,7 @@ The live server (Cloudflare Workers Free) holds 20,000 files in one version. Eac
 file. So a word that a character says alone in a word pack uses the narrator's file. A test
 fails at 18,000 voice files.
 
+The tool measures the "z" at the start of a line. If it sounds like "s", the tool tries again.
+
 No native speaker has checked these files. The check finds wrong words. It does not measure
 how natural a voice sounds.
