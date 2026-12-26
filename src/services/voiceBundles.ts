@@ -63,19 +63,25 @@ async function singleFile(path: string): Promise<Blob | null> {
   return isReal(response) ? response.blob() : null;
 }
 
+async function readVoice(path: string): Promise<Blob | null> {
+  const name = FILE.exec(path)?.[1];
+  const found = name === undefined ? null : await loadIndex();
+  const place = name === undefined ? undefined : found?.files[name];
+  const bundle = place && found?.bundles[place[0]];
+  if (!place || !bundle) return found ? null : await singleFile(path);
+  const [, start, length] = place;
+  const data = await loadBundle(bundle);
+  return new Blob([data.slice(start, start + length)], { type: 'audio/mpeg' });
+}
+
 /** The sound of a voice file ("audio/voice/<name>.mp3"), or null when it cannot load. */
 export async function voiceBlob(path: string): Promise<Blob | null> {
   try {
-    const name = FILE.exec(path)?.[1];
-    const found = name === undefined ? null : await loadIndex();
-    const place = name === undefined ? undefined : found?.files[name];
-    const bundle = place && found?.bundles[place[0]];
-    if (!place || !bundle) return found ? null : await singleFile(path);
-    const [, start, length] = place;
-    const data = await loadBundle(bundle);
-    return new Blob([data.slice(start, start + length)], { type: 'audio/mpeg' });
+    return await readVoice(path);
   } catch {
-    return null;
+    // The game was updated while this page was open: the index names old bundles.
+    index = undefined;
+    return readVoice(path).catch(() => null);
   }
 }
 

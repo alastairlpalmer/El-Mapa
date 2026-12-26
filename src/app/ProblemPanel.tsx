@@ -1,5 +1,7 @@
 import { useEffect, useState } from 'react';
+import { useNewVersion } from '@/app/outdated';
 import { useSceneStore } from '@/scenes/sceneStore';
+import { useVoice } from '@/ui/audio';
 import { COPY } from '@/ui/copy';
 import { Icon } from '@/ui/icons';
 
@@ -40,16 +42,34 @@ function useOnline(): boolean {
   return online;
 }
 
-/** Small notes in the top left corner: no internet, or no pictures. The game goes on. */
+/** Small notes in the top left corner: what does not work now. The game goes on. */
 export function StatusChips() {
   const online = useOnline();
   const noPictures = useSceneStore((s) => s.status === 'error');
+  const newVersion = useNewVersion((s) => s.ready);
+  const noVoice = useVoice((s) => s.silent);
   return (
     <div className="status-chips" role="status">
       {!online && (
         <p className="status-chip">
           <Icon name="offline" />
           {C.offline}
+        </p>
+      )}
+      {newVersion && (
+        <p className="status-chip" data-testid="new-version">
+          {C.newVersion}
+          <button type="button" className="link-button" onClick={reload}>
+            {C.reload}
+          </button>
+        </p>
+      )}
+      {noVoice && online && !newVersion && (
+        <p className="status-chip" data-testid="voice-silent">
+          {C.noVoice}
+          <button type="button" className="link-button" onClick={reload}>
+            {C.reload}
+          </button>
         </p>
       )}
       {noPictures && (

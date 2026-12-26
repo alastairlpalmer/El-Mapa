@@ -33,8 +33,14 @@ async function say(sound: SpanishSound, rate: number, isCurrent: () => boolean):
   return played;
 }
 
-/** True while a voice plays. The speaker moves their mouth. */
-export const useVoice = create<{ playing: boolean }>()(() => ({ playing: false }));
+/**
+ * playing: a voice plays now, and the speaker moves their mouth.
+ * silent: the last line made no sound (no file and no browser voice). The game tells the player.
+ */
+export const useVoice = create<{ playing: boolean; silent: boolean }>()(() => ({
+  playing: false,
+  silent: false,
+}));
 let voiceId = 0;
 
 /** The normal and slow rates for the "Voice speed" setting (task-components 7.2). */
@@ -50,10 +56,16 @@ export function playSpanish(
   const rate = rates()[speed];
   const id = (voiceId += 1);
   useVoice.setState({ playing: true });
-  return say(sound, rate, () => id === voiceId).finally(() => {
-    // A newer sound can be on already.
-    if (id === voiceId) useVoice.setState({ playing: false });
-  });
+  return say(sound, rate, () => id === voiceId)
+    .then((played) => {
+      // A sound that a newer sound stopped is not a problem.
+      if (id === voiceId) useVoice.setState({ silent: !played });
+      return played;
+    })
+    .finally(() => {
+      // A newer sound can be on already.
+      if (id === voiceId) useVoice.setState({ playing: false });
+    });
 }
 
 export function stopSpanish(): void {

@@ -127,7 +127,12 @@ export function FeedbackBanner({ view }: { view: TaskView }) {
         </div>
         {/* The player says the right answer. */}
         {feedback.speak && tone === 'correct' && <PlayerFaceIcon talks mood="happy" />}
-        {feedback.speak && <AudioButtons sound={{ speak: feedback.speak }} size="small" />}
+        {feedback.speak && (
+          <AudioButtons
+            sound={{ speak: feedback.speak, speaker: feedback.speaker ?? undefined }}
+            size="small"
+          />
+        )}
       </div>
     </div>
   );

@@ -38,6 +38,19 @@ describe('voiceBlob', () => {
     expect(fetcher).toHaveBeenCalledTimes(2);
   });
 
+  it('reads the index again when an update of the game removed the old bundle', async () => {
+    let indexes = 0;
+    server({
+      'audio/voice-index.json': () => {
+        indexes += 1;
+        return json(indexes === 1 ? { ...INDEX, bundles: ['audio/vb/q-0-old.bin'] } : INDEX);
+      },
+      'audio/vb/q-0-abc.bin': () => bin(BUNDLE),
+    });
+    expect(await bytes(await voiceBlob('audio/voice/a.mp3'))).toEqual([1, 2, 3]);
+    expect(indexes).toBe(2);
+  });
+
   it('gives null for a file that is not in the index', async () => {
     server({ 'audio/voice-index.json': () => json(INDEX) });
     expect(await voiceBlob('audio/voice/zzz.mp3')).toBeNull();

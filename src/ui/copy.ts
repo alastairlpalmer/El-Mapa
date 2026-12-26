@@ -15,6 +15,8 @@ export const COPY = {
     pictures: 'The pictures did not load.',
     reload: 'Load again',
     offline: 'No internet. You can still play.',
+    newVersion: 'A new version of the game is ready.',
+    noVoice: 'The voice did not play.',
   },
   door: {
     welcome: 'Welcome',
