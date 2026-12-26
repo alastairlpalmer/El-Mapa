@@ -94,6 +94,8 @@ export interface PlayerSettings {
   lantern?: LanternSave;
   /** Los recados, the messenger game. */
   messages?: MessagesSave;
+  /** El taller de palabras, the word workshop. */
+  workshop?: WorkshopSave;
   /** Best results of the challenge replays (Desafío), by the id of the written quest. */
   challenges?: Record<string, ChallengeSave>;
   /** Levels: what the player saw, and what they put away. The XP itself is not saved. */
@@ -120,6 +122,13 @@ export interface MessagesSave {
   clean: string[];
   /** Stories in the album that the player opened. */
   storiesRead: number;
+}
+
+export interface WorkshopSave {
+  /** Rounds that the player finished. */
+  rounds: number;
+  /** Best stars for each finished rule, by rule id. */
+  stars: Record<string, 1 | 2 | 3>;
 }
 
 /** One choice id for each part. The choices are in src/player/look.ts. */

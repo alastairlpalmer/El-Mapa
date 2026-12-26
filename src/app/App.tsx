@@ -9,6 +9,7 @@ import { useSceneDirector } from '@/app/useSceneDirector';
 import { WordReward } from '@/app/WordReward';
 import { LanternGame } from '@/lantern/LanternGame';
 import { MessagesGame } from '@/messages/MessagesGame';
+import { WorkshopGame } from '@/workshop/WorkshopGame';
 import { useModeStore } from '@/modes/modeStore';
 import { VisitScreen } from '@/visit/VisitScreen';
 import { GameCanvas } from '@/scenes/GameCanvas';
@@ -69,6 +70,7 @@ export function App() {
       {phase === 'door' && mode === null && <DoorScreen />}
       {phase === 'door' && mode === 'lantern' && <LanternGame />}
       {phase === 'door' && mode === 'messages' && <MessagesGame />}
+      {phase === 'door' && mode === 'workshop' && <WorkshopGame />}
       {phase === 'door' && mode === 'visit' && <VisitScreen />}
       {phase === 'quest' && (arriving ? <Arrival /> : <QuestScreen key={questId} />)}
       <WordReward />

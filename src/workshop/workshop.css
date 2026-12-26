@@ -1,0 +1,209 @@
+/* El taller de palabras: the word workshop. All values come from tokens.css. */
+.workshop {
+  position: absolute;
+  inset: 0;
+  z-index: var(--z-panel);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  pointer-events: none;
+}
+
+.workshop .icon-button,
+.workshop .dock {
+  pointer-events: auto;
+}
+
+.workshop .dock {
+  margin-bottom: 0;
+}
+
+.workshop__bar {
+  padding: max(var(--space-3), env(safe-area-inset-top)) var(--space-3) 0;
+}
+
+.workshop__task,
+.workshop__work,
+.workshop__done {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-3);
+}
+
+.workshop__title {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-3);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-bold);
+}
+
+.workshop__title .muted {
+  font-weight: var(--weight-regular);
+}
+
+.workshop__pairs,
+.workshop__help,
+.workshop-watch {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.workshop-watch {
+  margin-bottom: var(--space-4);
+  font-size: var(--text-es);
+}
+
+.workshop__pairs li,
+.workshop-watch li,
+.workshop__answer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-3);
+}
+
+.workshop__pair {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 var(--space-3);
+  font-size: var(--text-lg);
+}
+
+.workshop__pair mark {
+  color: var(--color-gold-deep);
+  background: var(--color-gold-bg);
+  border-radius: var(--radius-sm);
+}
+
+.workshop__endings,
+.workshop__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.workshop__endings .tile:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.workshop__row .dock__primary {
+  margin-left: auto;
+}
+
+.workshop__row .dock__primary,
+.workshop__next {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+}
+
+.workshop__prompt {
+  padding-left: var(--space-3);
+  font-size: var(--text-xl);
+  font-weight: var(--weight-bold);
+  border-left: var(--space-1) solid var(--color-gold);
+}
+
+.workshop__help {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.workshop__help li {
+  padding: var(--space-1) var(--space-3);
+  background: var(--color-surface-sunken);
+  border-radius: var(--radius-pill);
+}
+
+.workshop__help strong,
+.workshop__sentence strong {
+  font-size: var(--text-es);
+}
+
+.workshop__sentence small {
+  display: block;
+  color: var(--color-text-muted);
+}
+
+.workshop__input {
+  width: 100%;
+  margin-bottom: var(--space-2);
+}
+
+.workshop__note:empty {
+  display: none;
+}
+
+.workshop__note {
+  color: var(--color-wrong);
+}
+
+.workshop__good {
+  font-weight: var(--weight-bold);
+  color: var(--color-correct);
+}
+
+.workshop__hint {
+  padding: var(--space-2) var(--space-3);
+  background: var(--color-gold-bg);
+  border-radius: var(--radius-md);
+}
+
+.workshop-rule {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  font-family: var(--font-title);
+  font-size: var(--text-xl);
+  color: var(--color-gold-deep);
+}
+
+/* ---- The list of rules ---- */
+.workshop-choice {
+  justify-content: space-between;
+}
+
+.workshop-choice:disabled {
+  color: var(--color-text-muted);
+  background: var(--color-surface-sunken);
+  box-shadow: none;
+  cursor: default;
+}
+
+.workshop-choice:disabled:hover {
+  border-color: var(--color-border-soft);
+}
+
+.workshop-choice__rule {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 var(--space-2);
+}
+
+.workshop-choice__lock {
+  flex: none;
+}
+
+.workshop-stars {
+  display: inline-flex;
+  color: var(--color-text-muted);
+}
+
+.workshop-stars [data-on] {
+  color: var(--color-gold-deep);
+}
+
+.workshop-stars [data-on] .icon {
+  fill: var(--color-gold);
+}
