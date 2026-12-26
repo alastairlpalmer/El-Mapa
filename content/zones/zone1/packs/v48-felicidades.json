@@ -1,0 +1,149 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v48-felicidades",
+  "title": {
+    "es": "¡Felicidades!",
+    "en": "Congratulations!"
+  },
+  "place": "plaza",
+  "speaker": "carmen",
+  "after": "z1.q7-carta",
+  "words": [
+    {
+      "slug": "felicidades",
+      "es": "¡felicidades!",
+      "en": "happy birthday! congratulations!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Felicidades, Lucía! ¿Cuántos años tienes?",
+        "en": "Happy birthday, Lucía! How old are you?"
+      },
+      "gap": "Felicidades"
+    },
+    {
+      "slug": "suerte",
+      "es": "¡suerte!",
+      "en": "good luck!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mañana tienes el examen, ¿no? ¡Suerte!",
+        "en": "You have the exam tomorrow, right? Good luck!"
+      },
+      "gap": "Suerte"
+    },
+    {
+      "slug": "cuidate",
+      "es": "cuídate",
+      "en": "take care",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Adiós, Tomás. Cuídate mucho.",
+        "en": "Bye, Tomás. Take good care."
+      }
+    },
+    {
+      "slug": "jesus",
+      "es": "¡jesús!",
+      "en": "bless you!",
+      "partOfSpeech": "chunk",
+      "alternatives": ["salud"],
+      "example": {
+        "es": "—¡Achís! —¡Jesús!",
+        "en": "“Atchoo!” “Bless you!”"
+      },
+      "gap": "Jesús"
+    },
+    {
+      "slug": "disculpa",
+      "es": "disculpa",
+      "en": "excuse me (informal)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Disculpa, ¿tienes hora?",
+        "en": "Excuse me, do you have the time?"
+      }
+    },
+    {
+      "slug": "oiga",
+      "es": "oiga",
+      "en": "excuse me (to get attention, formal)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Oiga! ¿Dónde está la plaza?",
+        "en": "Excuse me! Where is the square?"
+      }
+    },
+    {
+      "slug": "con-permiso",
+      "es": "con permiso",
+      "en": "excuse me (to pass)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Con permiso, ¿puedo pasar?",
+        "en": "Excuse me, can I get past?"
+      }
+    },
+    {
+      "slug": "ahora-mismo",
+      "es": "ahora mismo",
+      "en": "right now",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Voy ahora mismo.",
+        "en": "I’m going right now."
+      }
+    },
+    {
+      "slug": "exacto",
+      "es": "exacto",
+      "en": "exactly",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—¿A las ocho? —Exacto.",
+        "en": "“At eight?” “Exactly.”"
+      }
+    },
+    {
+      "slug": "es-verdad",
+      "es": "es verdad",
+      "en": "that’s true",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Es verdad, hoy es lunes.",
+        "en": "That’s true, today is Monday."
+      }
+    },
+    {
+      "slug": "quedamos",
+      "es": "¿quedamos?",
+      "en": "shall we meet up?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Quedamos mañana en la plaza?",
+        "en": "Shall we meet in the square tomorrow?"
+      },
+      "gap": "Quedamos"
+    },
+    {
+      "slug": "que-rico",
+      "es": "¡qué rico!",
+      "en": "how tasty!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Qué rico está este pan!",
+        "en": "This bread is so tasty!"
+      },
+      "gap": "Qué rico"
+    },
+    {
+      "slug": "por-ahora",
+      "es": "por ahora",
+      "en": "for the time being",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Por ahora vivo con mi tía.",
+        "en": "For now I live with my aunt."
+      }
+    }
+  ]
+}

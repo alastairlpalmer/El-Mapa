@@ -1,0 +1,132 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v34-como-te-sientes",
+  "title": {
+    "es": "¿Cómo te sientes?",
+    "en": "How do you feel?"
+  },
+  "place": "casa-carmen",
+  "speaker": "carmen",
+  "after": "z1.q1-plaza",
+  "words": [
+    {
+      "slug": "cansado",
+      "es": "cansado",
+      "en": "tired",
+      "partOfSpeech": "adj",
+      "alternatives": ["cansada"],
+      "example": {
+        "es": "Hoy estoy muy cansado.",
+        "en": "Today I’m very tired."
+      }
+    },
+    {
+      "slug": "nervioso",
+      "es": "nervioso",
+      "en": "nervous",
+      "partOfSpeech": "adj",
+      "alternatives": ["nerviosa"],
+      "example": {
+        "es": "Lucía está nerviosa por el examen.",
+        "en": "Lucía is nervous about the exam."
+      },
+      "gap": "nerviosa"
+    },
+    {
+      "slug": "enfadado",
+      "es": "enfadado",
+      "en": "angry",
+      "partOfSpeech": "adj",
+      "alternatives": ["enfadada"],
+      "example": {
+        "es": "¿Estás enfadado conmigo?",
+        "en": "Are you angry with me?"
+      }
+    },
+    {
+      "slug": "preocupado",
+      "es": "preocupado",
+      "en": "worried",
+      "partOfSpeech": "adj",
+      "alternatives": ["preocupada"],
+      "example": {
+        "es": "Carmen está preocupada por Rosa.",
+        "en": "Carmen is worried about Rosa."
+      },
+      "gap": "preocupada"
+    },
+    {
+      "slug": "asustado",
+      "es": "asustado",
+      "en": "scared",
+      "partOfSpeech": "adj",
+      "alternatives": ["asustada"],
+      "example": {
+        "es": "El perro está asustado.",
+        "en": "The dog is scared."
+      }
+    },
+    {
+      "slug": "feliz",
+      "es": "feliz",
+      "en": "happy (deeply)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Mi abuela es muy feliz aquí.",
+        "en": "My grandmother is very happy here."
+      }
+    },
+    {
+      "slug": "ocupado",
+      "es": "ocupado",
+      "en": "busy",
+      "partOfSpeech": "adj",
+      "alternatives": ["ocupada"],
+      "example": {
+        "es": "Ahora no puedo, estoy ocupado.",
+        "en": "I can’t now, I’m busy."
+      }
+    },
+    {
+      "slug": "fatal",
+      "es": "fatal",
+      "en": "awful",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Hoy me siento fatal.",
+        "en": "Today I feel awful."
+      }
+    },
+    {
+      "slug": "regular",
+      "es": "regular",
+      "en": "so-so",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "—¿Qué tal estás? —Regular.",
+        "en": "“How are you?” “So-so.”"
+      }
+    },
+    {
+      "slug": "tirando",
+      "es": "tirando",
+      "en": "getting by",
+      "partOfSpeech": "chunk",
+      "alternatives": ["vamos tirando"],
+      "example": {
+        "es": "—¿Cómo estás? —Bueno, tirando.",
+        "en": "“How are you?” “Well, getting by.”"
+      }
+    },
+    {
+      "slug": "no-esta-mal",
+      "es": "no está mal",
+      "en": "it’s not bad",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Este café no está mal.",
+        "en": "This coffee isn’t bad."
+      }
+    }
+  ]
+}

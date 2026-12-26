@@ -1,0 +1,135 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v34-contar-historias",
+  "title": {
+    "es": "Contar una historia",
+    "en": "Telling a story"
+  },
+  "place": "juderia",
+  "speaker": "sara",
+  "after": "z3.q4-recuerdo",
+  "words": [
+    {
+      "slug": "de-golpe",
+      "es": "de golpe",
+      "en": "all at once",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "De golpe se fue la luz.",
+        "en": "All at once the lights went out."
+      }
+    },
+    {
+      "slug": "por-casualidad",
+      "es": "por casualidad",
+      "en": "by chance",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Nos conocimos por casualidad en un tren.",
+        "en": "We met by chance on a train."
+      }
+    },
+    {
+      "slug": "para-colmo",
+      "es": "para colmo",
+      "en": "to top it all",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llovía y, para colmo, perdí el paraguas.",
+        "en": "It was raining and, to top it all, I lost my umbrella."
+      }
+    },
+    {
+      "slug": "la-cosa-es-que",
+      "es": "la cosa es que",
+      "en": "the thing is",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "La cosa es que no tengo tiempo.",
+        "en": "The thing is, I don’t have time."
+      }
+    },
+    {
+      "slug": "fijate",
+      "es": "fíjate",
+      "en": "just imagine (look)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Fíjate, se casó a los veinte años.",
+        "en": "Just think, she got married at twenty."
+      }
+    },
+    {
+      "slug": "imaginate",
+      "es": "imagínate",
+      "en": "imagine",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Imagínate mi cara cuando lo vi.",
+        "en": "Imagine my face when I saw him."
+      }
+    },
+    {
+      "slug": "no-veas",
+      "es": "no veas",
+      "en": "you can’t imagine",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "No veas qué frío hacía.",
+        "en": "You can’t imagine how cold it was."
+      }
+    },
+    {
+      "slug": "al-rato",
+      "es": "al rato",
+      "en": "a while later",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Al rato volvió con un regalo.",
+        "en": "A while later he came back with a present."
+      }
+    },
+    {
+      "slug": "nada-mas",
+      "es": "nada más",
+      "en": "as soon as (on doing)",
+      "partOfSpeech": "chunk",
+      "note": "\"Nada más\" + infinitive.",
+      "example": {
+        "es": "Nada más llegar, me llamó.",
+        "en": "As soon as I arrived, she called me."
+      }
+    },
+    {
+      "slug": "y-entonces",
+      "es": "y entonces",
+      "en": "and then",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Y entonces apareció mi madre.",
+        "en": "And then my mother appeared."
+      }
+    },
+    {
+      "slug": "al-cabo-de",
+      "es": "al cabo de",
+      "en": "after (a length of time)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Al cabo de una hora, volvió.",
+        "en": "After an hour, he came back."
+      }
+    },
+    {
+      "slug": "sin-querer",
+      "es": "sin querer",
+      "en": "by accident",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo rompí sin querer.",
+        "en": "I broke it by accident."
+      }
+    }
+  ]
+}

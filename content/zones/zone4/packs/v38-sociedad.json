@@ -1,0 +1,161 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v38-sociedad",
+  "title": {
+    "es": "La sociedad",
+    "en": "Society"
+  },
+  "place": "andes",
+  "speaker": "kusi",
+  "after": "z4.boss-relatos",
+  "words": [
+    {
+      "slug": "el-voluntario",
+      "es": "el voluntario",
+      "en": "volunteer",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Busco voluntarios para el comedor social.",
+        "en": "I’m looking for volunteers for the soup kitchen."
+      },
+      "gap": "voluntarios"
+    },
+    {
+      "slug": "el-voluntariado",
+      "es": "el voluntariado",
+      "en": "volunteering",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hago voluntariado con personas mayores.",
+        "en": "I volunteer with old people."
+      },
+      "gap": "voluntariado"
+    },
+    {
+      "slug": "la-ong",
+      "es": "la ONG",
+      "en": "NGO (charity)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Trabaja en una ONG de ayuda a refugiados.",
+        "en": "She works for an NGO that helps refugees."
+      },
+      "gap": "ONG"
+    },
+    {
+      "slug": "manifestarse",
+      "es": "manifestarse",
+      "en": "to demonstrate (protest)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Miles de personas se manifestaron en Madrid.",
+        "en": "Thousands of people demonstrated in Madrid."
+      },
+      "gap": "manifestaron"
+    },
+    {
+      "slug": "protestar",
+      "es": "protestar",
+      "en": "to protest",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Los vecinos protestan por el ruido.",
+        "en": "The residents are protesting about the noise."
+      },
+      "gap": "protestan"
+    },
+    {
+      "slug": "la-recogida-de-firmas",
+      "es": "la recogida de firmas",
+      "en": "petition",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hemos hecho una recogida de firmas para salvar el parque.",
+        "en": "We’ve started a petition to save the park."
+      }
+    },
+    {
+      "slug": "el-refugiado",
+      "es": "el refugiado",
+      "en": "refugee",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El pueblo acogió a cien refugiados.",
+        "en": "The town took in a hundred refugees."
+      },
+      "gap": "refugiados"
+    },
+    {
+      "slug": "el-racismo",
+      "es": "el racismo",
+      "en": "racism",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay que luchar contra el racismo.",
+        "en": "We have to fight racism."
+      }
+    },
+    {
+      "slug": "la-igualdad",
+      "es": "la igualdad",
+      "en": "equality",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Luchamos por la igualdad entre hombres y mujeres.",
+        "en": "We fight for equality between men and women."
+      }
+    },
+    {
+      "slug": "la-solidaridad",
+      "es": "la solidaridad",
+      "en": "solidarity",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La gente mostró mucha solidaridad tras la riada.",
+        "en": "People showed great solidarity after the flood."
+      }
+    },
+    {
+      "slug": "donar",
+      "es": "donar",
+      "en": "to donate",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Dono sangre dos veces al año.",
+        "en": "I give blood twice a year."
+      },
+      "gap": "Dono"
+    },
+    {
+      "slug": "los-derechos",
+      "es": "los derechos",
+      "en": "rights",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Todos tenemos los mismos derechos.",
+        "en": "We all have the same rights."
+      },
+      "gap": "derechos"
+    },
+    {
+      "slug": "la-discriminacion",
+      "es": "la discriminación",
+      "en": "discrimination",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Eso es discriminación por edad.",
+        "en": "That’s age discrimination."
+      }
+    }
+  ]
+}

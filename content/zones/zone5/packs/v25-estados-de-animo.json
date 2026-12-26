@@ -1,0 +1,168 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v25-estados-de-animo",
+  "title": {
+    "es": "Estados de ánimo",
+    "en": "Moods"
+  },
+  "place": "tormes",
+  "speaker": "lazaro",
+  "after": "z5.q3-lazarillo",
+  "words": [
+    {
+      "slug": "estar-de-los-nervios",
+      "es": "estar de los nervios",
+      "en": "to be a bundle of nerves",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mañana tengo el examen y estoy de los nervios.",
+        "en": "I have the exam tomorrow and I'm a bundle of nerves."
+      },
+      "gap": "estoy de los nervios"
+    },
+    {
+      "slug": "estar-hasta-arriba",
+      "es": "estar hasta arriba",
+      "en": "to be snowed under",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Esta semana estoy hasta arriba de trabajo.",
+        "en": "This week I'm snowed under with work."
+      },
+      "gap": "estoy hasta arriba"
+    },
+    {
+      "slug": "tener-el-dia-tonto",
+      "es": "tener el día tonto",
+      "en": "to have an off day",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Perdona, hoy tengo el día tonto.",
+        "en": "Sorry, I'm having an off day today."
+      },
+      "gap": "tengo el día tonto"
+    },
+    {
+      "slug": "sentirse-culpable",
+      "es": "sentirse culpable",
+      "en": "to feel guilty",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me siento culpable por no haberte llamado.",
+        "en": "I feel guilty for not calling you."
+      },
+      "gap": "siento culpable"
+    },
+    {
+      "slug": "que-tal-lo-llevas",
+      "es": "¿qué tal lo llevas?",
+      "en": "how are you coping?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ya sé que tienes exámenes. ¿Qué tal lo llevas?",
+        "en": "I know you've got exams. How are you coping?"
+      },
+      "gap": "Qué tal lo llevas"
+    },
+    {
+      "slug": "el-mal-rollo",
+      "es": "el mal rollo",
+      "en": "bad vibes",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay muy mal rollo entre los dos desde la discusión.",
+        "en": "There have been bad vibes between them since the row."
+      },
+      "gap": "mal rollo"
+    },
+    {
+      "slug": "estar-de-capa-caida",
+      "es": "estar de capa caída",
+      "en": "to be in low spirits",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Desde el invierno, mi abuela está de capa caída.",
+        "en": "Since the winter, my grandmother has been in low spirits."
+      },
+      "gap": "está de capa caída"
+    },
+    {
+      "slug": "estar-que-trina",
+      "es": "estar que trina",
+      "en": "to be livid",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No toques el tema, que está que trina.",
+        "en": "Don't bring it up, she's livid."
+      },
+      "gap": "está que trina"
+    },
+    {
+      "slug": "estar-fuera-de-si",
+      "es": "estar fuera de sí",
+      "en": "to be beside oneself",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Cuando vio el coche rayado, estaba fuera de sí.",
+        "en": "When he saw the scratched car, he was beside himself."
+      },
+      "gap": "estaba fuera de sí"
+    },
+    {
+      "slug": "estar-de-morros",
+      "es": "estar de morros",
+      "en": "to be sulking",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi hijo está de morros porque no le dejo salir.",
+        "en": "My son is sulking because I won't let him go out."
+      },
+      "gap": "está de morros"
+    },
+    {
+      "slug": "estar-como-unas-castanuelas",
+      "es": "estar como unas castañuelas",
+      "en": "to be on top of the world",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Desde que se casó, está como unas castañuelas.",
+        "en": "Since she got married, she's been on top of the world."
+      },
+      "gap": "está como unas castañuelas"
+    },
+    {
+      "slug": "estar-hecho-un-lio",
+      "es": "estar hecho un lío",
+      "en": "to be all mixed up",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Con tantos papeles, estoy hecho un lío.",
+        "en": "With so many papers, I'm all mixed up."
+      },
+      "gap": "estoy hecho un lío"
+    },
+    {
+      "slug": "sentirse-como-en-casa",
+      "es": "sentirse como en casa",
+      "en": "to feel at home",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Gracias por todo; me he sentido como en casa.",
+        "en": "Thanks for everything; I felt at home."
+      },
+      "gap": "sentido como en casa"
+    },
+    {
+      "slug": "estar-de-un-humor-de-perros",
+      "es": "estar de un humor de perros",
+      "en": "to be in a filthy mood",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ha dormido fatal y está de un humor de perros.",
+        "en": "He slept badly and he's in a filthy mood."
+      },
+      "gap": "está de un humor de perros"
+    }
+  ]
+}

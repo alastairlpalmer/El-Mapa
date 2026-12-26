@@ -1,0 +1,128 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v44-si-y-no",
+  "title": {
+    "es": "Sí y no",
+    "en": "Agreeing and disagreeing"
+  },
+  "place": "astorga",
+  "speaker": "ines",
+  "after": "z2.q3-tiempo",
+  "words": [
+    {
+      "slug": "ya-lo-se",
+      "es": "¡ya lo sé!",
+      "en": "I know!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—Llegas tarde. —¡Ya lo sé! Lo siento.",
+        "en": "—You’re late. —I know! Sorry."
+      },
+      "gap": "ya lo sé"
+    },
+    {
+      "slug": "que-si",
+      "es": "¡que sí!",
+      "en": "yes, really!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—¿De verdad vienes? —¡Que sí, hombre!",
+        "en": "—Are you really coming? —Yes, really!"
+      },
+      "gap": "que sí"
+    },
+    {
+      "slug": "que-no",
+      "es": "¡que no!",
+      "en": "I said no!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—¿Quieres más pan? —¡Que no, gracias!",
+        "en": "—Do you want more bread? —I said no, thanks!"
+      },
+      "gap": "que no"
+    },
+    {
+      "slug": "me-parece-mal",
+      "es": "me parece mal",
+      "en": "I don’t think it’s right",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me parece mal llegar tan tarde.",
+        "en": "I don’t think it’s right to arrive so late."
+      }
+    },
+    {
+      "slug": "te-parece",
+      "es": "¿te parece?",
+      "en": "is that OK with you?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Quedamos a las ocho, ¿te parece?",
+        "en": "Let’s meet at eight, is that OK with you?"
+      },
+      "gap": "te parece"
+    },
+    {
+      "slug": "de-hecho",
+      "es": "de hecho",
+      "en": "in fact",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No estoy cansado. De hecho, quiero caminar más.",
+        "en": "I’m not tired. In fact, I want to walk more."
+      }
+    },
+    {
+      "slug": "no-tengo-ni-idea",
+      "es": "no tengo ni idea",
+      "en": "I haven’t got a clue",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—¿Dónde está el albergue? —No tengo ni idea.",
+        "en": "—Where’s the hostel? —I haven’t got a clue."
+      }
+    },
+    {
+      "slug": "ya-vale",
+      "es": "ya vale",
+      "en": "that’s enough now",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ya vale, niños, a la cama.",
+        "en": "That’s enough now, kids, off to bed."
+      }
+    },
+    {
+      "slug": "basta",
+      "es": "¡basta!",
+      "en": "stop it!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Basta! No quiero oír nada más.",
+        "en": "Stop it! I don’t want to hear any more."
+      },
+      "gap": "basta"
+    },
+    {
+      "slug": "no-hace-falta",
+      "es": "no hace falta",
+      "en": "there’s no need",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Gracias, pero no hace falta.",
+        "en": "Thanks, but there’s no need."
+      }
+    },
+    {
+      "slug": "asi-es-la-vida",
+      "es": "así es la vida",
+      "en": "that’s life",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hoy llueve otra vez. Así es la vida.",
+        "en": "It’s raining again today. That’s life."
+      }
+    }
+  ]
+}

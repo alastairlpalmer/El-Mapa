@@ -1,0 +1,161 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v27-estudios",
+  "title": {
+    "es": "Estudiar",
+    "en": "Studying"
+  },
+  "place": "escuela",
+  "speaker": "yusuf",
+  "after": "z3.q2-zocodover",
+  "words": [
+    {
+      "slug": "la-matricula",
+      "es": "la matrícula",
+      "en": "enrolment fee",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La matrícula de la universidad es cara.",
+        "en": "The university enrolment fee is expensive."
+      }
+    },
+    {
+      "slug": "el-master",
+      "es": "el máster",
+      "en": "master’s degree",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Estoy haciendo un máster en Salamanca.",
+        "en": "I’m doing a master’s in Salamanca."
+      }
+    },
+    {
+      "slug": "los-apuntes",
+      "es": "los apuntes",
+      "en": "lecture notes",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Me dejas tus apuntes de historia?",
+        "en": "Will you lend me your history notes?"
+      }
+    },
+    {
+      "slug": "sacar-buena-nota",
+      "es": "sacar buena nota",
+      "en": "to get a good mark",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Saqué muy buena nota en inglés.",
+        "en": "I got a very good mark in English."
+      },
+      "gap": "Saqué muy buena nota"
+    },
+    {
+      "slug": "graduarse",
+      "es": "graduarse",
+      "en": "to graduate",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me gradué en 2019 en Granada.",
+        "en": "I graduated in 2019 in Granada."
+      },
+      "gap": "gradué"
+    },
+    {
+      "slug": "las-oposiciones",
+      "es": "las oposiciones",
+      "en": "public service exams",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "Exams for a state job in Spain.",
+      "example": {
+        "es": "Mi hermano estudia oposiciones para profesor.",
+        "en": "My brother is studying for the teacher exams."
+      },
+      "gap": "oposiciones"
+    },
+    {
+      "slug": "la-nota-media",
+      "es": "la nota media",
+      "en": "grade average",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Necesito un siete de nota media para la beca.",
+        "en": "I need a grade average of seven for the grant."
+      },
+      "gap": "nota media"
+    },
+    {
+      "slug": "la-carrera-universitaria",
+      "es": "la carrera universitaria",
+      "en": "degree course",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hizo la carrera universitaria en cuatro años.",
+        "en": "He did his degree in four years."
+      }
+    },
+    {
+      "slug": "el-trimestre",
+      "es": "el trimestre",
+      "en": "term (three months)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este trimestre tengo mucho trabajo.",
+        "en": "This term I have a lot of work."
+      }
+    },
+    {
+      "slug": "hincar-los-codos",
+      "es": "hincar los codos",
+      "en": "to study hard",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial idiom.",
+      "example": {
+        "es": "Esta semana toca hincar los codos.",
+        "en": "This week I have to hit the books."
+      }
+    },
+    {
+      "slug": "el-temario",
+      "es": "el temario",
+      "en": "syllabus",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El temario del examen es enorme.",
+        "en": "The syllabus for the exam is huge."
+      }
+    },
+    {
+      "slug": "copiar",
+      "es": "copiar",
+      "en": "to cheat (in an exam)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Le pillaron copiando en el examen.",
+        "en": "They caught him cheating in the exam."
+      },
+      "gap": "copiando"
+    },
+    {
+      "slug": "el-profe",
+      "es": "el profe",
+      "en": "teacher (informal)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "Colloquial for el profesor.",
+      "example": {
+        "es": "El profe de mates es muy majo.",
+        "en": "The maths teacher is really nice."
+      },
+      "gap": "profe"
+    }
+  ]
+}

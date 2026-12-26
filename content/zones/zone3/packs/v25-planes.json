@@ -1,0 +1,135 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v25-planes",
+  "title": {
+    "es": "Hacer planes",
+    "en": "Making plans"
+  },
+  "place": "zocodover",
+  "speaker": "gonzalo",
+  "after": "z3.q1-ciudad",
+  "words": [
+    {
+      "slug": "quedar",
+      "es": "quedar",
+      "en": "to meet up",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Quedamos mañana para tomar algo?",
+        "en": "Shall we meet up tomorrow for a drink?"
+      },
+      "gap": "Quedamos"
+    },
+    {
+      "slug": "salir-de-marcha",
+      "es": "salir de marcha",
+      "en": "to go out on the town",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Este sábado salimos de marcha.",
+        "en": "This Saturday we’re going out on the town."
+      },
+      "gap": "salimos de marcha"
+    },
+    {
+      "slug": "dar-una-vuelta",
+      "es": "dar una vuelta",
+      "en": "to go for a stroll",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Damos una vuelta por el río?",
+        "en": "Shall we go for a stroll by the river?"
+      },
+      "gap": "Damos una vuelta"
+    },
+    {
+      "slug": "el-garito",
+      "es": "el garito",
+      "en": "bar (slang)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Conozco un garito con música en directo.",
+        "en": "I know a bar with live music."
+      }
+    },
+    {
+      "slug": "me-toca",
+      "es": "me toca",
+      "en": "it’s my turn",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Esta ronda me toca a mí.",
+        "en": "This round is my turn."
+      }
+    },
+    {
+      "slug": "pasarlo-mal",
+      "es": "pasarlo mal",
+      "en": "to have a bad time",
+      "partOfSpeech": "chunk",
+      "note": "\"Pasarlo fatal\" is stronger.",
+      "example": {
+        "es": "Lo pasé fatal en el examen.",
+        "en": "I had an awful time in the exam."
+      },
+      "gap": "pasé fatal"
+    },
+    {
+      "slug": "ir-de-copas",
+      "es": "ir de copas",
+      "en": "to go out for drinks",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Después de cenar fuimos de copas.",
+        "en": "After dinner we went out for drinks."
+      },
+      "gap": "fuimos de copas"
+    },
+    {
+      "slug": "como-quieras",
+      "es": "como quieras",
+      "en": "as you like",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Cine o teatro? Como quieras.",
+        "en": "Cinema or theatre? As you like."
+      }
+    },
+    {
+      "slug": "dejar-plantado",
+      "es": "dejar plantado",
+      "en": "to stand (someone) up",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me dejó plantado en la puerta del cine.",
+        "en": "He stood me up at the cinema door."
+      },
+      "gap": "dejó plantado"
+    },
+    {
+      "slug": "llegar-a-tiempo",
+      "es": "llegar a tiempo",
+      "en": "to arrive on time",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Si salimos ya, llegamos a tiempo.",
+        "en": "If we leave now, we’ll get there on time."
+      },
+      "gap": "llegamos a tiempo"
+    },
+    {
+      "slug": "cuando-quieras",
+      "es": "cuando quieras",
+      "en": "whenever you like",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ven a casa cuando quieras.",
+        "en": "Come round whenever you like."
+      }
+    }
+  ]
+}

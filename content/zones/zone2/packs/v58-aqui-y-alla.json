@@ -1,0 +1,133 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v58-aqui-y-alla",
+  "title": {
+    "es": "Aquí y allá",
+    "en": "Where and which"
+  },
+  "place": "cebreiro",
+  "speaker": "iker",
+  "after": "z2.q5-plan",
+  "words": [
+    {
+      "slug": "proximo",
+      "es": "próximo",
+      "en": "next",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "El próximo tren sale a las seis.",
+        "en": "The next train leaves at six."
+      }
+    },
+    {
+      "slug": "ultimo",
+      "es": "último",
+      "en": "last",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Hoy es el último día del Camino.",
+        "en": "Today is the last day of the Camino."
+      }
+    },
+    {
+      "slug": "siguiente",
+      "es": "siguiente",
+      "en": "following",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Al día siguiente salimos muy temprano.",
+        "en": "The following day we left very early."
+      }
+    },
+    {
+      "slug": "anterior",
+      "es": "anterior",
+      "en": "previous",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "La semana anterior llovió mucho.",
+        "en": "The previous week it rained a lot."
+      }
+    },
+    {
+      "slug": "cercano",
+      "es": "cercano",
+      "en": "nearby",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Vamos al pueblo más cercano.",
+        "en": "Let’s go to the nearest village."
+      }
+    },
+    {
+      "slug": "lejano",
+      "es": "lejano",
+      "en": "distant, far-off",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Mi abuelo vive en un pueblo lejano.",
+        "en": "My grandfather lives in a distant village."
+      }
+    },
+    {
+      "slug": "en-todas-partes",
+      "es": "en todas partes",
+      "en": "everywhere",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hay peregrinos en todas partes.",
+        "en": "There are pilgrims everywhere."
+      }
+    },
+    {
+      "slug": "en-ningun-sitio",
+      "es": "en ningún sitio",
+      "en": "nowhere",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No encuentro mi móvil en ningún sitio.",
+        "en": "I can’t find my phone anywhere."
+      }
+    },
+    {
+      "slug": "en-algun-sitio",
+      "es": "en algún sitio",
+      "en": "somewhere",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mis gafas están en algún sitio de la casa.",
+        "en": "My glasses are somewhere in the house."
+      }
+    },
+    {
+      "slug": "todo-el-mundo",
+      "es": "todo el mundo",
+      "en": "everybody",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Todo el mundo conoce a Maite.",
+        "en": "Everybody knows Maite."
+      }
+    },
+    {
+      "slug": "casi-siempre",
+      "es": "casi siempre",
+      "en": "nearly always",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Casi siempre desayuno en casa.",
+        "en": "I nearly always have breakfast at home."
+      }
+    },
+    {
+      "slug": "jamas",
+      "es": "jamás",
+      "en": "never ever",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Jamás he visto tanta lluvia.",
+        "en": "I’ve never ever seen so much rain."
+      }
+    }
+  ]
+}

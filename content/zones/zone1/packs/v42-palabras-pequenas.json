@@ -1,0 +1,157 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v42-palabras-pequenas",
+  "title": {
+    "es": "Palabras pequeñas",
+    "en": "Little words"
+  },
+  "place": "plaza",
+  "speaker": "tomas",
+  "after": "z1.q4-familia",
+  "words": [
+    {
+      "slug": "otro",
+      "es": "otro",
+      "en": "another, other",
+      "partOfSpeech": "adj",
+      "alternatives": ["otra"],
+      "example": {
+        "es": "¿Quieres otro café?",
+        "en": "Do you want another coffee?"
+      }
+    },
+    {
+      "slug": "todo",
+      "es": "todo",
+      "en": "everything, all",
+      "partOfSpeech": "other",
+      "alternatives": ["toda", "todos", "todas"],
+      "example": {
+        "es": "Todo está bien.",
+        "en": "Everything is fine."
+      }
+    },
+    {
+      "slug": "nada",
+      "es": "nada",
+      "en": "nothing",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "No quiero nada, gracias.",
+        "en": "I don’t want anything, thanks."
+      }
+    },
+    {
+      "slug": "algo",
+      "es": "algo",
+      "en": "something",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "¿Quieres algo de beber?",
+        "en": "Do you want something to drink?"
+      }
+    },
+    {
+      "slug": "cualquier",
+      "es": "cualquier",
+      "en": "any (at all)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Ven cualquier día.",
+        "en": "Come any day."
+      }
+    },
+    {
+      "slug": "solo",
+      "es": "solo",
+      "en": "only, just",
+      "partOfSpeech": "other",
+      "alternatives": ["solamente"],
+      "example": {
+        "es": "Solo quiero un café.",
+        "en": "I only want a coffee."
+      }
+    },
+    {
+      "slug": "pero",
+      "es": "pero",
+      "en": "but",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Es caro, pero es muy bueno.",
+        "en": "It’s expensive, but it’s very good."
+      }
+    },
+    {
+      "slug": "menos",
+      "es": "menos",
+      "en": "less",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Ahora trabajo menos.",
+        "en": "Now I work less."
+      }
+    },
+    {
+      "slug": "tanto",
+      "es": "tanto",
+      "en": "so much",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "¡No comas tanto!",
+        "en": "Don’t eat so much!"
+      }
+    },
+    {
+      "slug": "ni",
+      "es": "ni",
+      "en": "not even, nor",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "No tengo ni un euro.",
+        "en": "I don’t have a single euro."
+      }
+    },
+    {
+      "slug": "ya-no",
+      "es": "ya no",
+      "en": "not any more",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ya no vivo en Madrid.",
+        "en": "I don’t live in Madrid any more."
+      }
+    },
+    {
+      "slug": "todavia-no",
+      "es": "todavía no",
+      "en": "not yet",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—¿Has comido? —Todavía no.",
+        "en": "“Have you eaten?” “Not yet.”"
+      }
+    },
+    {
+      "slug": "de-nuevo",
+      "es": "de nuevo",
+      "en": "again (once more)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo intento de nuevo.",
+        "en": "I’ll try again."
+      }
+    },
+    {
+      "slug": "el-doble",
+      "es": "el doble",
+      "en": "double, twice as much",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ahora cuesta el doble.",
+        "en": "Now it costs twice as much."
+      }
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v32-por-la-manana",
+  "title": {
+    "es": "Por la mañana",
+    "en": "In the morning"
+  },
+  "place": "casa-carmen",
+  "speaker": "lucia",
+  "after": "z1.q2-panaderia",
+  "words": [
+    {
+      "slug": "despertarse",
+      "es": "despertarse",
+      "en": "to wake up",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me despierto a las siete.",
+        "en": "I wake up at seven."
+      },
+      "gap": "despierto"
+    },
+    {
+      "slug": "levantarse",
+      "es": "levantarse",
+      "en": "to get up",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi madre se levanta muy temprano.",
+        "en": "My mother gets up very early."
+      },
+      "gap": "levanta"
+    },
+    {
+      "slug": "madrugar",
+      "es": "madrugar",
+      "en": "to get up early",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No me gusta madrugar.",
+        "en": "I don’t like getting up early."
+      }
+    },
+    {
+      "slug": "ducharse",
+      "es": "ducharse",
+      "en": "to have a shower",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me ducho por la mañana.",
+        "en": "I have a shower in the morning."
+      },
+      "gap": "ducho"
+    },
+    {
+      "slug": "vestirse",
+      "es": "vestirse",
+      "en": "to get dressed",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Lucía se viste en cinco minutos.",
+        "en": "Lucía gets dressed in five minutes."
+      },
+      "gap": "viste"
+    },
+    {
+      "slug": "peinarse",
+      "es": "peinarse",
+      "en": "to comb your hair",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me peino delante del espejo.",
+        "en": "I comb my hair in front of the mirror."
+      },
+      "gap": "peino"
+    },
+    {
+      "slug": "afeitarse",
+      "es": "afeitarse",
+      "en": "to shave",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Papá se afeita todos los días.",
+        "en": "Dad shaves every day."
+      },
+      "gap": "afeita"
+    },
+    {
+      "slug": "cepillarse-los-dientes",
+      "es": "cepillarse los dientes",
+      "en": "to brush your teeth",
+      "partOfSpeech": "chunk",
+      "alternatives": ["lavarse los dientes"],
+      "example": {
+        "es": "Me cepillo los dientes después de desayunar.",
+        "en": "I brush my teeth after breakfast."
+      },
+      "gap": "cepillo los dientes"
+    },
+    {
+      "slug": "el-despertador",
+      "es": "el despertador",
+      "en": "alarm clock",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi despertador es muy viejo.",
+        "en": "My alarm clock is very old."
+      }
+    },
+    {
+      "slug": "tener-tiempo",
+      "es": "tener tiempo",
+      "en": "to have time",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No tengo tiempo para desayunar.",
+        "en": "I don’t have time for breakfast."
+      },
+      "gap": "tengo tiempo"
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v15-verbos-finos",
+  "title": {
+    "es": "Verbos finos",
+    "en": "Fine verbs"
+  },
+  "place": "imprenta",
+  "speaker": "fermin",
+  "after": "z7.q3-imprenta",
+  "words": [
+    {
+      "slug": "escatimar",
+      "es": "escatimar",
+      "en": "to skimp on",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No escatimaron en gastos para la boda.",
+        "en": "They spared no expense on the wedding."
+      },
+      "gap": "escatimaron"
+    },
+    {
+      "slug": "desentenderse",
+      "es": "desentenderse",
+      "en": "to wash one's hands of",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se desentendió del problema y nos lo dejó a nosotros.",
+        "en": "He washed his hands of the problem and left it to us."
+      },
+      "gap": "desentendió"
+    },
+    {
+      "slug": "ningunear",
+      "es": "ningunear",
+      "en": "to belittle (ignore)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "En la reunión me ningunearon por completo.",
+        "en": "In the meeting they completely ignored me."
+      },
+      "gap": "ningunearon"
+    },
+    {
+      "slug": "achacar",
+      "es": "achacar",
+      "en": "to put down to (blame)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Achaca su mal humor al cansancio.",
+        "en": "He puts his bad mood down to tiredness."
+      },
+      "gap": "Achaca"
+    },
+    {
+      "slug": "escudarse",
+      "es": "escudarse",
+      "en": "to hide behind (excuse)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se escuda en que no tiene tiempo.",
+        "en": "She hides behind having no time."
+      },
+      "gap": "escuda"
+    },
+    {
+      "slug": "sobrellevar",
+      "es": "sobrellevar",
+      "en": "to cope with (illness, loss)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Sobrelleva la enfermedad con mucho humor.",
+        "en": "He bears the illness with great humour."
+      },
+      "gap": "Sobrelleva"
+    },
+    {
+      "slug": "empecinarse",
+      "es": "empecinarse",
+      "en": "to dig one's heels in",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se empecinó en hacerlo a su manera.",
+        "en": "He dug his heels in and did it his way."
+      },
+      "gap": "empecinó"
+    },
+    {
+      "slug": "regodearse",
+      "es": "regodearse",
+      "en": "to gloat",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se regodea con los errores de los demás.",
+        "en": "He gloats over other people's mistakes."
+      },
+      "gap": "regodea"
+    },
+    {
+      "slug": "encajar",
+      "es": "encajar",
+      "en": "to take (a blow, criticism)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Encajó muy bien la crítica.",
+        "en": "She took the criticism very well."
+      },
+      "gap": "Encajó"
+    },
+    {
+      "slug": "trastocar",
+      "es": "trastocar",
+      "en": "to upset (plans)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "La huelga trastocó todos mis planes.",
+        "en": "The strike upset all my plans."
+      },
+      "gap": "trastocó"
+    },
+    {
+      "slug": "apechugar",
+      "es": "apechugar",
+      "en": "to grin and bear it",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No me gusta, pero tendré que apechugar.",
+        "en": "I don't like it, but I'll have to grin and bear it."
+      }
+    },
+    {
+      "slug": "inclinarse-por",
+      "es": "inclinarse por",
+      "en": "to lean towards",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me inclino por la segunda opción.",
+        "en": "I'm leaning towards the second option."
+      },
+      "gap": "inclino por"
+    },
+    {
+      "slug": "desmarcarse",
+      "es": "desmarcarse",
+      "en": "to distance oneself",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El partido se ha desmarcado de esas palabras.",
+        "en": "The party has distanced itself from those words."
+      },
+      "gap": "desmarcado"
+    },
+    {
+      "slug": "rehuir",
+      "es": "rehuir",
+      "en": "to shy away from",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Siempre rehúye los conflictos.",
+        "en": "She always shies away from conflict."
+      },
+      "gap": "rehúye"
+    }
+  ]
+}

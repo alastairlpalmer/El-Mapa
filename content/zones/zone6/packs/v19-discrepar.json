@@ -1,0 +1,154 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v19-discrepar",
+  "title": {
+    "es": "Discrepar con educación",
+    "en": "Disagreeing politely"
+  },
+  "place": "estudio",
+  "speaker": "valentina",
+  "after": "z6.q5-debate",
+  "words": [
+    {
+      "slug": "con-todos-mis-respetos",
+      "es": "con todos mis respetos",
+      "en": "with all due respect",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Con todos mis respetos, creo que se equivoca.",
+        "en": "With all due respect, I think you're wrong."
+      }
+    },
+    {
+      "slug": "no-lo-veo-asi",
+      "es": "no lo veo así",
+      "en": "I don't see it that way",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Entiendo tu idea, pero no lo veo así.",
+        "en": "I understand your idea, but I don't see it that way."
+      }
+    },
+    {
+      "slug": "ahi-te-doy-la-razon",
+      "es": "ahí te doy la razón",
+      "en": "I'll grant you that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ahí te doy la razón: es demasiado caro.",
+        "en": "I'll grant you that: it's too expensive."
+      }
+    },
+    {
+      "slug": "hasta-cierto-punto",
+      "es": "hasta cierto punto",
+      "en": "up to a point",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Estoy de acuerdo contigo hasta cierto punto.",
+        "en": "I agree with you up to a point."
+      }
+    },
+    {
+      "slug": "perdona-que-insista",
+      "es": "perdona que insista",
+      "en": "sorry to insist",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Perdona que insista, pero ¿lo has pensado bien?",
+        "en": "Sorry to insist, but have you thought it through?"
+      }
+    },
+    {
+      "slug": "a-eso-iba",
+      "es": "a eso iba",
+      "en": "I was getting to that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—¿Y cuánto cuesta? —A eso iba.",
+        "en": "“And how much does it cost?” “I was getting to that.”"
+      }
+    },
+    {
+      "slug": "yo-no-diria-tanto",
+      "es": "yo no diría tanto",
+      "en": "I wouldn't go that far",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Un desastre? Yo no diría tanto.",
+        "en": "A disaster? I wouldn't go that far."
+      }
+    },
+    {
+      "slug": "discrepar",
+      "es": "discrepar",
+      "en": "to disagree (formal)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Discrepo totalmente de esa opinión.",
+        "en": "I totally disagree with that opinion."
+      },
+      "gap": "Discrepo"
+    },
+    {
+      "slug": "no-es-por-nada-pero",
+      "es": "no es por nada, pero",
+      "en": "not being funny, but",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No es por nada, pero ya te lo había dicho.",
+        "en": "Not being funny, but I'd already told you."
+      }
+    },
+    {
+      "slug": "ponte-en-mi-lugar",
+      "es": "ponte en mi lugar",
+      "en": "put yourself in my shoes",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ponte en mi lugar: ¿tú qué harías?",
+        "en": "Put yourself in my shoes: what would you do?"
+      }
+    },
+    {
+      "slug": "salvando-las-distancias",
+      "es": "salvando las distancias",
+      "en": "allowing for the differences",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Salvando las distancias, es como Madrid en pequeño.",
+        "en": "Allowing for the differences, it's like a small Madrid."
+      }
+    },
+    {
+      "slug": "no-te-pongas-asi",
+      "es": "no te pongas así",
+      "en": "don't be like that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No te pongas así, que solo era una pregunta.",
+        "en": "Don't be like that, it was only a question."
+      }
+    },
+    {
+      "slug": "con-esto-no-quiero-decir-que",
+      "es": "con esto no quiero decir que",
+      "en": "I don't mean by this that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Con esto no quiero decir que sea mala idea.",
+        "en": "I don't mean by this that it's a bad idea."
+      }
+    },
+    {
+      "slug": "eso-es-discutible",
+      "es": "eso es discutible",
+      "en": "that's debatable",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Que es el mejor libro del año? Eso es discutible.",
+        "en": "The best book of the year? That's debatable."
+      }
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v50-en-clase",
+  "title": {
+    "es": "En clase",
+    "en": "In class"
+  },
+  "place": "plaza",
+  "speaker": "pilar",
+  "after": "z1.q3-llave",
+  "words": [
+    {
+      "slug": "el-colegio",
+      "es": "el colegio",
+      "en": "school",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["el cole"],
+      "example": {
+        "es": "Lucía va al colegio a pie.",
+        "en": "Lucía walks to school."
+      }
+    },
+    {
+      "slug": "el-profesor",
+      "es": "el profesor",
+      "en": "teacher",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la profesora"],
+      "example": {
+        "es": "Mi profesor es de Sevilla.",
+        "en": "My teacher is from Seville."
+      }
+    },
+    {
+      "slug": "la-clase",
+      "es": "la clase",
+      "en": "class, lesson",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La clase empieza a las nueve.",
+        "en": "The class starts at nine."
+      }
+    },
+    {
+      "slug": "el-companero",
+      "es": "el compañero",
+      "en": "classmate, colleague",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la compañera"],
+      "example": {
+        "es": "Mi compañero se llama Pablo.",
+        "en": "My classmate is called Pablo."
+      }
+    },
+    {
+      "slug": "el-cuaderno",
+      "es": "el cuaderno",
+      "en": "notebook",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Escribo las palabras en el cuaderno.",
+        "en": "I write the words in my notebook."
+      }
+    },
+    {
+      "slug": "el-boligrafo",
+      "es": "el bolígrafo",
+      "en": "pen",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["el boli"],
+      "example": {
+        "es": "¿Me dejas un bolígrafo?",
+        "en": "Can I borrow a pen?"
+      }
+    },
+    {
+      "slug": "el-lapiz",
+      "es": "el lápiz",
+      "en": "pencil",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lucía dibuja con un lápiz.",
+        "en": "Lucía draws with a pencil."
+      }
+    },
+    {
+      "slug": "la-pregunta",
+      "es": "la pregunta",
+      "en": "question",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo una pregunta, por favor.",
+        "en": "I have a question, please."
+      }
+    },
+    {
+      "slug": "el-ejemplo",
+      "es": "el ejemplo",
+      "en": "example",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Me das un ejemplo?",
+        "en": "Can you give me an example?"
+      }
+    },
+    {
+      "slug": "la-frase",
+      "es": "la frase",
+      "en": "sentence",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esta frase es muy difícil.",
+        "en": "This sentence is very difficult."
+      }
+    },
+    {
+      "slug": "la-idea",
+      "es": "la idea",
+      "en": "idea",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¡Qué buena idea!",
+        "en": "What a good idea!"
+      }
+    },
+    {
+      "slug": "el-problema",
+      "es": "el problema",
+      "en": "problem",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No hay ningún problema.",
+        "en": "There’s no problem at all."
+      }
+    },
+    {
+      "slug": "el-juguete",
+      "es": "el juguete",
+      "en": "toy",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Recoge tus juguetes, Lucía.",
+        "en": "Pick up your toys, Lucía."
+      },
+      "gap": "juguetes"
+    },
+    {
+      "slug": "el-recreo",
+      "es": "el recreo",
+      "en": "break (at school)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En el recreo jugamos al fútbol.",
+        "en": "At break we play football."
+      }
+    }
+  ]
+}

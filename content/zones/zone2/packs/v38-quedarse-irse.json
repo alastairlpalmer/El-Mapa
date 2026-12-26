@@ -1,0 +1,155 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v38-quedarse-irse",
+  "title": {
+    "es": "Me pasa algo",
+    "en": "Little things that happen"
+  },
+  "place": "roncesvalles",
+  "speaker": "iker",
+  "words": [
+    {
+      "slug": "acordarse",
+      "es": "acordarse",
+      "en": "to remember (acordarse de)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Te acuerdas de mi hermano Jon?",
+        "en": "Do you remember my brother Jon?"
+      },
+      "gap": "acuerdas"
+    },
+    {
+      "slug": "olvidarse",
+      "es": "olvidarse",
+      "en": "to forget (olvidarse de)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me olvidé de la toalla en el albergue.",
+        "en": "I forgot my towel at the hostel."
+      },
+      "gap": "olvidé"
+    },
+    {
+      "slug": "alejarse",
+      "es": "alejarse",
+      "en": "to move away, to go far",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No te alejes mucho del grupo.",
+        "en": "Don’t go too far from the group."
+      },
+      "gap": "alejes"
+    },
+    {
+      "slug": "mojarse",
+      "es": "mojarse",
+      "en": "to get wet",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Llueve mucho, nos vamos a mojar.",
+        "en": "It’s raining a lot, we’re going to get wet."
+      },
+      "gap": "mojar"
+    },
+    {
+      "slug": "ensuciarse",
+      "es": "ensuciarse",
+      "en": "to get dirty",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Txuri siempre se ensucia en el campo.",
+        "en": "Txuri always gets dirty in the countryside."
+      },
+      "gap": "ensucia"
+    },
+    {
+      "slug": "resbalarse",
+      "es": "resbalarse",
+      "en": "to slip",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Cuidado, el suelo está mojado, te vas a resbalar.",
+        "en": "Careful, the floor is wet, you’re going to slip."
+      },
+      "gap": "resbalar"
+    },
+    {
+      "slug": "tropezar",
+      "es": "tropezar",
+      "en": "to trip",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Tropecé con una piedra y me caí.",
+        "en": "I tripped on a stone and fell."
+      },
+      "gap": "Tropecé"
+    },
+    {
+      "slug": "meterse",
+      "es": "meterse",
+      "en": "to go into, to get into",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Nos metimos en un bar por la lluvia.",
+        "en": "We went into a bar because of the rain."
+      },
+      "gap": "metimos"
+    },
+    {
+      "slug": "escaparse",
+      "es": "escaparse",
+      "en": "to escape, to get out",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El perro se escapó por la puerta.",
+        "en": "The dog got out through the door."
+      },
+      "gap": "escapó"
+    },
+    {
+      "slug": "quedarse-quieto",
+      "es": "quedarse quieto",
+      "en": "to keep still",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Quédate quieto, que te hago una foto.",
+        "en": "Keep still, I’m taking your photo."
+      },
+      "gap": "Quédate quieto"
+    },
+    {
+      "slug": "quedarse-callado",
+      "es": "quedarse callado",
+      "en": "to go quiet, to say nothing",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Cuando le pregunté, se quedó callado.",
+        "en": "When I asked him, he said nothing."
+      },
+      "gap": "quedó callado"
+    },
+    {
+      "slug": "burlarse",
+      "es": "burlarse",
+      "en": "to tease, to mock",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No te burles de tu hermano.",
+        "en": "Don’t make fun of your brother."
+      },
+      "gap": "burles"
+    },
+    {
+      "slug": "socorro",
+      "es": "¡socorro!",
+      "en": "help! (emergency)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Socorro! ¡Mi amigo se ha caído!",
+        "en": "Help! My friend has fallen!"
+      },
+      "gap": "socorro"
+    }
+  ]
+}

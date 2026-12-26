@@ -1,0 +1,152 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v34-explicarse",
+  "title": {
+    "es": "Explicarse bien",
+    "en": "Making yourself clear"
+  },
+  "place": "colegio",
+  "speaker": "diego",
+  "after": "z4.q6-voces",
+  "words": [
+    {
+      "slug": "no-se-si-me-explico",
+      "es": "no sé si me explico",
+      "en": "if you see what I mean",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Es simpático, pero raro, no sé si me explico.",
+        "en": "He’s nice, but odd, if you see what I mean."
+      }
+    },
+    {
+      "slug": "dejame-pensar",
+      "es": "déjame pensar",
+      "en": "let me think",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Cuándo fue? Déjame pensar.",
+        "en": "When was it? Let me think."
+      }
+    },
+    {
+      "slug": "dicho-de-otra-forma",
+      "es": "dicho de otra forma",
+      "en": "to put it another way",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Dicho de otra forma, no hay dinero.",
+        "en": "To put it another way, there’s no money."
+      }
+    },
+    {
+      "slug": "ya-ya",
+      "es": "ya ya",
+      "en": "yeah, right",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial, ironic.",
+      "example": {
+        "es": "¿Que vas a dejar el chocolate? Ya, ya.",
+        "en": "You’re going to give up chocolate? Yeah, right."
+      },
+      "gap": "Ya, ya"
+    },
+    {
+      "slug": "tipo",
+      "es": "tipo",
+      "en": "like (filler)",
+      "partOfSpeech": "other",
+      "note": "Very colloquial, young people.",
+      "example": {
+        "es": "Era tipo enorme, ¿sabes?",
+        "en": "It was like huge, you know?"
+      }
+    },
+    {
+      "slug": "como-quien-dice",
+      "es": "como quien dice",
+      "en": "as it were",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Es, como quien dice, el jefe de la familia.",
+        "en": "He is, so to speak, the head of the family."
+      }
+    },
+    {
+      "slug": "a-lo-que-voy",
+      "es": "a lo que voy",
+      "en": "my point is",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A lo que voy es que hay que decidir ya.",
+        "en": "My point is that we have to decide now."
+      }
+    },
+    {
+      "slug": "ponerse-en-el-lugar-de",
+      "es": "ponerse en el lugar de",
+      "en": "to put yourself in someone’s shoes",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ponte en mi lugar, por favor.",
+        "en": "Put yourself in my shoes, please."
+      },
+      "gap": "Ponte en mi lugar"
+    },
+    {
+      "slug": "explicarse",
+      "es": "explicarse",
+      "en": "to make oneself clear",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Perdona, no me he explicado bien.",
+        "en": "Sorry, I didn’t explain myself well."
+      },
+      "gap": "explicado"
+    },
+    {
+      "slug": "me-sigues",
+      "es": "¿me sigues?",
+      "en": "are you with me?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Primero a la izquierda y luego recto, ¿me sigues?",
+        "en": "First left and then straight on, are you with me?"
+      },
+      "gap": "me sigues"
+    },
+    {
+      "slug": "me-refiero-a",
+      "es": "me refiero a",
+      "en": "I mean (I’m referring to)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No me refiero a ti, sino a tu jefe.",
+        "en": "I don’t mean you, I mean your boss."
+      },
+      "gap": "refiero a"
+    },
+    {
+      "slug": "como-te-lo-explico",
+      "es": "¿cómo te lo explico?",
+      "en": "how can I put it?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Es que… ¿cómo te lo explico? Es complicado.",
+        "en": "It’s just… how can I put it? It’s complicated."
+      },
+      "gap": "cómo te lo explico"
+    },
+    {
+      "slug": "es-como",
+      "es": "es como",
+      "en": "it’s like",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Es como un bocadillo, pero más pequeño.",
+        "en": "It’s like a sandwich, but smaller."
+      },
+      "gap": "Es como"
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v35-disculpas",
+  "title": {
+    "es": "Pedir perdón",
+    "en": "Saying sorry"
+  },
+  "place": "tlatelolco",
+  "speaker": "yaotl",
+  "after": "z4.q6-voces",
+  "words": [
+    {
+      "slug": "tener-la-culpa",
+      "es": "tener la culpa",
+      "en": "to be to blame",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Yo no tengo la culpa de nada.",
+        "en": "I’m not to blame for anything."
+      },
+      "gap": "tengo la culpa"
+    },
+    {
+      "slug": "pedir-perdon",
+      "es": "pedir perdón",
+      "en": "to say sorry",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Te pido perdón por lo de ayer.",
+        "en": "I’m sorry about yesterday."
+      },
+      "gap": "pido perdón"
+    },
+    {
+      "slug": "perdonar",
+      "es": "perdonar",
+      "en": "to forgive",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Me perdonas?",
+        "en": "Will you forgive me?"
+      },
+      "gap": "perdonas"
+    },
+    {
+      "slug": "el-malentendido",
+      "es": "el malentendido",
+      "en": "misunderstanding",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ha sido un malentendido, nada más.",
+        "en": "It was just a misunderstanding."
+      }
+    },
+    {
+      "slug": "poner-excusas",
+      "es": "poner excusas",
+      "en": "to make excuses",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Deja de poner excusas y ven.",
+        "en": "Stop making excuses and come."
+      }
+    },
+    {
+      "slug": "pedir-disculpas",
+      "es": "pedir disculpas",
+      "en": "to offer an apology",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "La empresa nos pidió disculpas por el retraso.",
+        "en": "The company apologised to us for the delay."
+      },
+      "gap": "pidió disculpas"
+    },
+    {
+      "slug": "no-era-mi-intencion",
+      "es": "no era mi intención",
+      "en": "I didn’t mean to",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo siento, no era mi intención molestarte.",
+        "en": "Sorry, I didn’t mean to bother you."
+      }
+    },
+    {
+      "slug": "culpa-mia",
+      "es": "culpa mía",
+      "en": "my fault",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Perdona, ha sido culpa mía.",
+        "en": "Sorry, it was my fault."
+      }
+    },
+    {
+      "slug": "no-volvera-a-pasar",
+      "es": "no volverá a pasar",
+      "en": "it won’t happen again",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo siento, no volverá a pasar.",
+        "en": "I’m sorry, it won’t happen again."
+      }
+    },
+    {
+      "slug": "olvidalo",
+      "es": "olvídalo",
+      "en": "forget it",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Olvídalo, no tiene importancia.",
+        "en": "Forget it, it doesn’t matter."
+      }
+    },
+    {
+      "slug": "no-tiene-importancia",
+      "es": "no tiene importancia",
+      "en": "it doesn’t matter",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llegué tarde, pero no tiene importancia.",
+        "en": "I arrived late, but it doesn’t matter."
+      }
+    },
+    {
+      "slug": "dar-explicaciones",
+      "es": "dar explicaciones",
+      "en": "to explain oneself",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No tengo que darte explicaciones.",
+        "en": "I don’t have to explain myself to you."
+      },
+      "gap": "darte explicaciones"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v36-donde",
+  "title": {
+    "es": "¿Dónde está?",
+    "en": "Where is it?"
+  },
+  "place": "casa",
+  "speaker": "lucia",
+  "after": "z1.p-llegada",
+  "words": [
+    {
+      "slug": "debajo",
+      "es": "debajo",
+      "en": "underneath",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "El gato está debajo.",
+        "en": "The cat is underneath."
+      }
+    },
+    {
+      "slug": "delante",
+      "es": "delante",
+      "en": "in front",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Siéntate delante, por favor.",
+        "en": "Sit at the front, please."
+      }
+    },
+    {
+      "slug": "detras",
+      "es": "detrás",
+      "en": "behind (it)",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "El jardín está detrás.",
+        "en": "The garden is at the back."
+      }
+    },
+    {
+      "slug": "dentro",
+      "es": "dentro",
+      "en": "inside (indoors)",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Hace frío, vamos dentro.",
+        "en": "It’s cold, let’s go inside."
+      }
+    },
+    {
+      "slug": "enfrente",
+      "es": "enfrente",
+      "en": "opposite (across)",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "La panadería está justo enfrente.",
+        "en": "The bakery is just opposite."
+      }
+    },
+    {
+      "slug": "al-fondo",
+      "es": "al fondo",
+      "en": "at the back, at the end",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El baño está al fondo.",
+        "en": "The bathroom is at the end."
+      }
+    },
+    {
+      "slug": "en-medio",
+      "es": "en medio",
+      "en": "in the middle",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "La mesa está en medio del salón.",
+        "en": "The table is in the middle of the living room."
+      }
+    },
+    {
+      "slug": "alrededor",
+      "es": "alrededor",
+      "en": "around",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Hay árboles alrededor de la casa.",
+        "en": "There are trees around the house."
+      }
+    },
+    {
+      "slug": "junto-a",
+      "es": "junto a",
+      "en": "next to (beside)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Siéntate junto a mí.",
+        "en": "Sit next to me."
+      }
+    },
+    {
+      "slug": "al-otro-lado",
+      "es": "al otro lado",
+      "en": "on the other side",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El mercado está al otro lado de la plaza.",
+        "en": "The market is on the other side of the square."
+      }
+    },
+    {
+      "slug": "por-aqui",
+      "es": "por aquí",
+      "en": "around here",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Hay un bar por aquí?",
+        "en": "Is there a bar around here?"
+      }
+    },
+    {
+      "slug": "por-alli",
+      "es": "por allí",
+      "en": "over there (that way)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El museo está por allí.",
+        "en": "The museum is over that way."
+      }
+    },
+    {
+      "slug": "hacia",
+      "es": "hacia",
+      "en": "towards",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Vamos hacia la plaza.",
+        "en": "Let’s go towards the square."
+      }
+    },
+    {
+      "slug": "al-final-de",
+      "es": "al final de",
+      "en": "at the end of (a place)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Vivo al final de la calle.",
+        "en": "I live at the end of the street."
+      }
+    }
+  ]
+}

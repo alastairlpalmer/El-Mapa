@@ -1,0 +1,137 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v35-tengo-frio",
+  "title": {
+    "es": "Tengo frío",
+    "en": "I’m cold"
+  },
+  "place": "plaza",
+  "speaker": "tomas",
+  "after": "z1.q3-llave",
+  "words": [
+    {
+      "slug": "tener-frio",
+      "es": "tener frío",
+      "en": "to be cold (a person)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Tienes frío? Toma mi abrigo.",
+        "en": "Are you cold? Take my coat."
+      },
+      "gap": "Tienes frío"
+    },
+    {
+      "slug": "tener-calor",
+      "es": "tener calor",
+      "en": "to be hot (a person)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tengo calor, ¿abro la ventana?",
+        "en": "I’m hot, shall I open the window?"
+      },
+      "gap": "Tengo calor"
+    },
+    {
+      "slug": "tener-miedo",
+      "es": "tener miedo",
+      "en": "to be afraid",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi hermano tiene miedo de los perros.",
+        "en": "My brother is afraid of dogs."
+      },
+      "gap": "tiene miedo"
+    },
+    {
+      "slug": "tener-prisa",
+      "es": "tener prisa",
+      "en": "to be in a hurry",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo siento, tengo prisa.",
+        "en": "Sorry, I’m in a hurry."
+      },
+      "gap": "tengo prisa"
+    },
+    {
+      "slug": "tener-razon",
+      "es": "tener razón",
+      "en": "to be right",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Vale, tienes razón.",
+        "en": "OK, you’re right."
+      },
+      "gap": "tienes razón"
+    },
+    {
+      "slug": "tener-suerte",
+      "es": "tener suerte",
+      "en": "to be lucky",
+      "partOfSpeech": "chunk",
+      "note": "Word order can change: ¡qué suerte tienes!",
+      "example": {
+        "es": "¡Qué suerte tienes!",
+        "en": "You’re so lucky!"
+      },
+      "gap": "suerte tienes"
+    },
+    {
+      "slug": "tener-fiebre",
+      "es": "tener fiebre",
+      "en": "to have a temperature",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El niño tiene fiebre.",
+        "en": "The child has a temperature."
+      },
+      "gap": "tiene fiebre"
+    },
+    {
+      "slug": "estar-resfriado",
+      "es": "estar resfriado",
+      "en": "to have a cold",
+      "partOfSpeech": "chunk",
+      "alternatives": ["estar resfriada"],
+      "example": {
+        "es": "No voy, estoy resfriado.",
+        "en": "I’m not going, I have a cold."
+      },
+      "gap": "estoy resfriado"
+    },
+    {
+      "slug": "estar-malo",
+      "es": "estar malo",
+      "en": "to be ill (informal)",
+      "partOfSpeech": "chunk",
+      "alternatives": ["estar mala"],
+      "example": {
+        "es": "Javi está malo hoy.",
+        "en": "Javi is ill today."
+      },
+      "gap": "está malo"
+    },
+    {
+      "slug": "estar-de-acuerdo",
+      "es": "estar de acuerdo",
+      "en": "to agree",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Estoy de acuerdo contigo.",
+        "en": "I agree with you."
+      },
+      "gap": "Estoy de acuerdo"
+    },
+    {
+      "slug": "que-frio",
+      "es": "¡qué frío!",
+      "en": "it’s so cold!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Qué frío hace hoy!",
+        "en": "It’s so cold today!"
+      },
+      "gap": "Qué frío"
+    }
+  ]
+}

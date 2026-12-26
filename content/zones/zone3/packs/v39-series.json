@@ -1,0 +1,124 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v39-series",
+  "title": {
+    "es": "Series y pelis",
+    "en": "Series and films"
+  },
+  "place": "galeria",
+  "speaker": "ines",
+  "after": "z3.q5-futuro",
+  "words": [
+    {
+      "slug": "la-temporada",
+      "es": "la temporada",
+      "en": "season (of a show)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ya ha salido la tercera temporada.",
+        "en": "The third season is already out."
+      }
+    },
+    {
+      "slug": "el-estreno",
+      "es": "el estreno",
+      "en": "premiere",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El estreno es el viernes en todos los cines.",
+        "en": "The premiere is on Friday in all cinemas."
+      }
+    },
+    {
+      "slug": "estrenar",
+      "es": "estrenar",
+      "en": "to release (a film)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Estrenan la película en mayo.",
+        "en": "They’re releasing the film in May."
+      },
+      "gap": "Estrenan"
+    },
+    {
+      "slug": "destripar",
+      "es": "destripar",
+      "en": "to spoil (the ending)",
+      "partOfSpeech": "verb",
+      "note": "Colloquial.",
+      "example": {
+        "es": "¡No me destripes el final!",
+        "en": "Don’t spoil the ending for me!"
+      },
+      "gap": "destripes"
+    },
+    {
+      "slug": "el-mando-a-distancia",
+      "es": "el mando a distancia",
+      "en": "remote control",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Dónde está el mando a distancia?",
+        "en": "Where’s the remote control?"
+      }
+    },
+    {
+      "slug": "recomendar",
+      "es": "recomendar",
+      "en": "to recommend",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Me recomiendas alguna serie?",
+        "en": "Can you recommend a series?"
+      },
+      "gap": "recomiendas"
+    },
+    {
+      "slug": "engancharse-a",
+      "es": "engancharse a",
+      "en": "to get hooked on",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me he enganchado a una serie coreana.",
+        "en": "I’ve got hooked on a Korean series."
+      },
+      "gap": "enganchado a"
+    },
+    {
+      "slug": "en-version-original",
+      "es": "en versión original",
+      "en": "in the original language",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Prefiero ver las series en versión original.",
+        "en": "I prefer watching shows in the original language."
+      }
+    },
+    {
+      "slug": "los-subtitulos",
+      "es": "los subtítulos",
+      "en": "subtitles",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ponla con subtítulos, por favor.",
+        "en": "Put it on with subtitles, please."
+      },
+      "gap": "subtítulos"
+    },
+    {
+      "slug": "la-actriz",
+      "es": "la actriz",
+      "en": "actress",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esa actriz es de Málaga.",
+        "en": "That actress is from Málaga."
+      }
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v31-en-el-medico",
+  "title": {
+    "es": "En el médico",
+    "en": "At the doctor's"
+  },
+  "place": "palacio",
+  "speaker": "aurora",
+  "after": "z5.q5-princesa",
+  "words": [
+    {
+      "slug": "estar-pachucho",
+      "es": "estar pachucho",
+      "en": "to be under the weather",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El niño está pachucho y hoy no va al cole.",
+        "en": "The boy's under the weather and isn't going to school."
+      },
+      "gap": "está pachucho"
+    },
+    {
+      "slug": "dar-de-alta",
+      "es": "dar de alta",
+      "en": "to discharge (from hospital)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me dieron de alta después de tres días.",
+        "en": "They discharged me after three days."
+      },
+      "gap": "dieron de alta"
+    },
+    {
+      "slug": "pedir-hora",
+      "es": "pedir hora",
+      "en": "to book a slot (doctor)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "He pedido hora para el dentista.",
+        "en": "I've made an appointment with the dentist."
+      },
+      "gap": "pedido hora"
+    },
+    {
+      "slug": "el-especialista",
+      "es": "el especialista",
+      "en": "specialist",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me han mandado al especialista de la rodilla.",
+        "en": "They've sent me to the knee specialist."
+      }
+    },
+    {
+      "slug": "la-revision",
+      "es": "la revisión",
+      "en": "check-up",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo la revisión anual el mes que viene.",
+        "en": "I have my annual check-up next month."
+      }
+    },
+    {
+      "slug": "el-esguince",
+      "es": "el esguince",
+      "en": "sprain",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me hice un esguince jugando al fútbol.",
+        "en": "I got a sprain playing football."
+      }
+    },
+    {
+      "slug": "la-contractura",
+      "es": "la contractura",
+      "en": "knotted muscle",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo una contractura en la espalda.",
+        "en": "I've got a knot in my back."
+      }
+    },
+    {
+      "slug": "los-efectos-secundarios",
+      "es": "los efectos secundarios",
+      "en": "side effects",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esta pastilla no tiene efectos secundarios.",
+        "en": "This pill has no side effects."
+      }
+    },
+    {
+      "slug": "el-ambulatorio",
+      "es": "el ambulatorio",
+      "en": "outpatient clinic",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo que ir al ambulatorio a recoger los resultados.",
+        "en": "I have to go to the clinic to pick up the results."
+      }
+    },
+    {
+      "slug": "las-pruebas",
+      "es": "las pruebas",
+      "en": "tests (medical)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me han hecho pruebas y todo está bien.",
+        "en": "They've done tests on me and everything is fine."
+      },
+      "gap": "pruebas"
+    },
+    {
+      "slug": "los-puntos",
+      "es": "los puntos",
+      "en": "stitches",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me cortaron el dedo y me dieron tres puntos.",
+        "en": "I cut my finger and they gave me three stitches."
+      },
+      "gap": "puntos"
+    },
+    {
+      "slug": "el-diagnostico",
+      "es": "el diagnóstico",
+      "en": "diagnosis",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Todavía no tenemos un diagnóstico claro.",
+        "en": "We still don't have a clear diagnosis."
+      }
+    },
+    {
+      "slug": "el-seguro-medico",
+      "es": "el seguro médico",
+      "en": "health insurance",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi empresa me paga el seguro médico.",
+        "en": "My company pays for my health insurance."
+      }
+    }
+  ]
+}

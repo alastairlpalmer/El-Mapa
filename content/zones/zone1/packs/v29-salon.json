@@ -1,0 +1,168 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v29-salon",
+  "title": {
+    "es": "El salón",
+    "en": "The living room"
+  },
+  "place": "casa",
+  "speaker": "lucia",
+  "after": "z1.q3-llave",
+  "words": [
+    {
+      "slug": "el-salon",
+      "es": "el salón",
+      "en": "living room",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La tele está en el salón.",
+        "en": "The TV is in the living room."
+      }
+    },
+    {
+      "slug": "el-sofa",
+      "es": "el sofá",
+      "en": "sofa",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me siento en el sofá a leer.",
+        "en": "I sit on the sofa to read."
+      }
+    },
+    {
+      "slug": "la-pared",
+      "es": "la pared",
+      "en": "wall (inside a room)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay una foto en la pared.",
+        "en": "There is a photo on the wall."
+      }
+    },
+    {
+      "slug": "el-suelo",
+      "es": "el suelo",
+      "en": "floor (ground)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El gato duerme en el suelo.",
+        "en": "The cat sleeps on the floor."
+      }
+    },
+    {
+      "slug": "el-techo",
+      "es": "el techo",
+      "en": "ceiling",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La lámpara está en el techo.",
+        "en": "The lamp is on the ceiling."
+      }
+    },
+    {
+      "slug": "la-escalera",
+      "es": "la escalera",
+      "en": "stairs",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La escalera es muy estrecha.",
+        "en": "The stairs are very narrow."
+      }
+    },
+    {
+      "slug": "la-cortina",
+      "es": "la cortina",
+      "en": "curtain",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Abres la cortina, por favor?",
+        "en": "Can you open the curtain, please?"
+      }
+    },
+    {
+      "slug": "el-cajon",
+      "es": "el cajón",
+      "en": "drawer",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Las llaves están en el cajón.",
+        "en": "The keys are in the drawer."
+      }
+    },
+    {
+      "slug": "el-piso",
+      "es": "el piso",
+      "en": "flat (home)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Vivo en un piso pequeño.",
+        "en": "I live in a small flat."
+      }
+    },
+    {
+      "slug": "la-habitacion",
+      "es": "la habitación",
+      "en": "room",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi habitación tiene una ventana grande.",
+        "en": "My room has a big window."
+      }
+    },
+    {
+      "slug": "el-ventilador",
+      "es": "el ventilador",
+      "en": "fan (electric)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hace calor, ¿enciendo el ventilador?",
+        "en": "It’s hot, shall I turn on the fan?"
+      }
+    },
+    {
+      "slug": "la-estufa",
+      "es": "la estufa",
+      "en": "heater",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pon la estufa, que hace frío.",
+        "en": "Put the heater on, it’s cold."
+      }
+    },
+    {
+      "slug": "el-escalon",
+      "es": "el escalón",
+      "en": "step (stair)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¡Cuidado con el escalón!",
+        "en": "Mind the step!"
+      }
+    },
+    {
+      "slug": "el-mando",
+      "es": "el mando",
+      "en": "remote (TV)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["el mando a distancia"],
+      "example": {
+        "es": "¿Dónde está el mando de la tele?",
+        "en": "Where is the TV remote?"
+      }
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v37-mas-cuerpo",
+  "title": {
+    "es": "Más cuerpo",
+    "en": "More body parts"
+  },
+  "place": "casa-carmen",
+  "speaker": "carmen",
+  "after": "z1.q4-familia",
+  "words": [
+    {
+      "slug": "la-rodilla",
+      "es": "la rodilla",
+      "en": "knee",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me duele la rodilla.",
+        "en": "My knee hurts."
+      }
+    },
+    {
+      "slug": "el-codo",
+      "es": "el codo",
+      "en": "elbow",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Quita el codo de la mesa.",
+        "en": "Take your elbow off the table."
+      }
+    },
+    {
+      "slug": "el-hombro",
+      "es": "el hombro",
+      "en": "shoulder",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo un dolor en el hombro.",
+        "en": "I have a pain in my shoulder."
+      }
+    },
+    {
+      "slug": "el-cuello",
+      "es": "el cuello",
+      "en": "neck",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hace frío, tápate el cuello.",
+        "en": "It’s cold, cover your neck."
+      }
+    },
+    {
+      "slug": "el-dedo",
+      "es": "el dedo",
+      "en": "finger",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me he cortado el dedo.",
+        "en": "I’ve cut my finger."
+      }
+    },
+    {
+      "slug": "la-oreja",
+      "es": "la oreja",
+      "en": "ear (outer)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lucía tiene un pendiente en la oreja.",
+        "en": "Lucía has an earring in her ear."
+      }
+    },
+    {
+      "slug": "el-oido",
+      "es": "el oído",
+      "en": "ear (inner), hearing",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me duele el oído.",
+        "en": "My ear hurts."
+      }
+    },
+    {
+      "slug": "la-piel",
+      "es": "la piel",
+      "en": "skin",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo la piel muy seca.",
+        "en": "My skin is very dry."
+      }
+    },
+    {
+      "slug": "la-frente",
+      "es": "la frente",
+      "en": "forehead",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tienes la frente caliente.",
+        "en": "Your forehead is hot."
+      }
+    },
+    {
+      "slug": "la-mejilla",
+      "es": "la mejilla",
+      "en": "cheek",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tienes chocolate en la mejilla.",
+        "en": "You have chocolate on your cheek."
+      }
+    },
+    {
+      "slug": "la-pestana",
+      "es": "la pestaña",
+      "en": "eyelash",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tienes una pestaña en la cara.",
+        "en": "You have an eyelash on your face."
+      }
+    },
+    {
+      "slug": "la-tripa",
+      "es": "la tripa",
+      "en": "tummy",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me duele la tripa.",
+        "en": "My tummy hurts."
+      }
+    },
+    {
+      "slug": "la-cadera",
+      "es": "la cadera",
+      "en": "hip",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "A mi abuela le duele la cadera.",
+        "en": "My grandmother’s hip hurts."
+      }
+    }
+  ]
+}

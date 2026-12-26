@@ -1,0 +1,144 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v41-mas-verbos",
+  "title": {
+    "es": "Más verbos con preposición",
+    "en": "More verbs with prepositions"
+  },
+  "place": "molino",
+  "speaker": "yusuf",
+  "after": "z3.q6-noche",
+  "words": [
+    {
+      "slug": "negarse-a",
+      "es": "negarse a",
+      "en": "to refuse to",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se niega a comer verdura.",
+        "en": "He refuses to eat vegetables."
+      },
+      "gap": "niega a"
+    },
+    {
+      "slug": "aprovecharse-de",
+      "es": "aprovecharse de",
+      "en": "to take advantage of",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se aprovecha de su buena fe.",
+        "en": "He takes advantage of her good faith."
+      },
+      "gap": "aprovecha de"
+    },
+    {
+      "slug": "ocuparse-de",
+      "es": "ocuparse de",
+      "en": "to deal with (handle)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Yo me ocupo de la comida.",
+        "en": "I’ll deal with the food."
+      },
+      "gap": "ocupo de"
+    },
+    {
+      "slug": "interesarse-por",
+      "es": "interesarse por",
+      "en": "to take an interest in",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se interesa mucho por la historia.",
+        "en": "She takes a great interest in history."
+      },
+      "gap": "interesa mucho por"
+    },
+    {
+      "slug": "pasar-por",
+      "es": "pasar por",
+      "en": "to drop by",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Paso por tu casa a las cinco.",
+        "en": "I’ll drop by your place at five."
+      },
+      "gap": "Paso por"
+    },
+    {
+      "slug": "servir-para",
+      "es": "servir para",
+      "en": "to be good for",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Para qué sirve esto?",
+        "en": "What’s this for?"
+      },
+      "gap": "sirve"
+    },
+    {
+      "slug": "acabar-con",
+      "es": "acabar con",
+      "en": "to put an end to",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Hay que acabar con este problema.",
+        "en": "We have to put an end to this problem."
+      }
+    },
+    {
+      "slug": "chocar-con",
+      "es": "chocar con",
+      "en": "to crash into",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El coche chocó con una farola.",
+        "en": "The car crashed into a lamppost."
+      },
+      "gap": "chocó con"
+    },
+    {
+      "slug": "tener-que-ver-con",
+      "es": "tener que ver con",
+      "en": "to be related to",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Eso no tiene nada que ver con nosotros.",
+        "en": "That has nothing to do with us."
+      },
+      "gap": "tiene nada que ver con"
+    },
+    {
+      "slug": "preguntar-por",
+      "es": "preguntar por",
+      "en": "to ask after",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Tu abuela pregunta por ti.",
+        "en": "Your grandmother is asking after you."
+      },
+      "gap": "pregunta por"
+    },
+    {
+      "slug": "aprender-a",
+      "es": "aprender a",
+      "en": "to learn to",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Estoy aprendiendo a conducir.",
+        "en": "I’m learning to drive."
+      },
+      "gap": "aprendiendo a"
+    },
+    {
+      "slug": "oler-a",
+      "es": "oler a",
+      "en": "to smell of",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "La cocina huele a pan.",
+        "en": "The kitchen smells of bread."
+      },
+      "gap": "huele a"
+    }
+  ]
+}

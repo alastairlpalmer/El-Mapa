@@ -1,0 +1,156 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v23-cuidar-el-planeta",
+  "title": {
+    "es": "Cuidar el planeta",
+    "en": "Caring for the planet"
+  },
+  "place": "andes",
+  "speaker": "kusi",
+  "after": "z4.q2-tlatelolco",
+  "words": [
+    {
+      "slug": "malgastar",
+      "es": "malgastar",
+      "en": "to waste (money, energy)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No hay que malgastar la energía.",
+        "en": "We shouldn’t waste energy."
+      }
+    },
+    {
+      "slug": "desperdiciar",
+      "es": "desperdiciar",
+      "en": "to waste (food, chances)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "En casa no desperdiciamos comida.",
+        "en": "At home we don’t waste food."
+      },
+      "gap": "desperdiciamos"
+    },
+    {
+      "slug": "reutilizar",
+      "es": "reutilizar",
+      "en": "to reuse",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Reutilizo las bolsas del súper.",
+        "en": "I reuse the supermarket bags."
+      },
+      "gap": "Reutilizo"
+    },
+    {
+      "slug": "el-envase",
+      "es": "el envase",
+      "en": "container (packaging)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los envases van al contenedor amarillo.",
+        "en": "Packaging goes in the yellow bin."
+      },
+      "gap": "envases"
+    },
+    {
+      "slug": "el-carton",
+      "es": "el cartón",
+      "en": "cardboard",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Dobla las cajas de cartón antes de tirarlas.",
+        "en": "Fold the cardboard boxes before you throw them out."
+      }
+    },
+    {
+      "slug": "el-punto-limpio",
+      "es": "el punto limpio",
+      "en": "recycling centre",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Llevamos el sofá viejo al punto limpio.",
+        "en": "We took the old sofa to the recycling centre."
+      }
+    },
+    {
+      "slug": "ahorrar-agua",
+      "es": "ahorrar agua",
+      "en": "to save water",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Cierra el grifo para ahorrar agua.",
+        "en": "Turn off the tap to save water."
+      }
+    },
+    {
+      "slug": "consumir",
+      "es": "consumir",
+      "en": "to consume",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Este coche consume muy poco.",
+        "en": "This car uses very little fuel."
+      },
+      "gap": "consume"
+    },
+    {
+      "slug": "el-transporte-publico",
+      "es": "el transporte público",
+      "en": "public transport",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En Madrid uso mucho el transporte público.",
+        "en": "In Madrid I use public transport a lot."
+      }
+    },
+    {
+      "slug": "el-carril-bici",
+      "es": "el carril bici",
+      "en": "cycle lane",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Han hecho un carril bici nuevo en mi calle.",
+        "en": "They’ve built a new cycle lane in my street."
+      }
+    },
+    {
+      "slug": "las-energias-renovables",
+      "es": "las energías renovables",
+      "en": "renewables",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "España apuesta por las energías renovables.",
+        "en": "Spain is betting on renewable energy."
+      },
+      "gap": "energías renovables"
+    },
+    {
+      "slug": "el-vertido",
+      "es": "el vertido",
+      "en": "spill (dumping)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Un vertido de petróleo ha manchado la playa.",
+        "en": "An oil spill has stained the beach."
+      }
+    },
+    {
+      "slug": "el-calentamiento",
+      "es": "el calentamiento",
+      "en": "warming",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El calentamiento del planeta nos afecta a todos.",
+        "en": "The warming of the planet affects us all."
+      }
+    }
+  ]
+}

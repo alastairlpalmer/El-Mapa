@@ -1,0 +1,157 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v43-comida-diaria",
+  "title": {
+    "es": "Comida de cada día",
+    "en": "Everyday food"
+  },
+  "place": "mercado",
+  "speaker": "paco",
+  "after": "z1.q5-mercado",
+  "words": [
+    {
+      "slug": "el-huevo",
+      "es": "el huevo",
+      "en": "egg",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Quiero un huevo frito.",
+        "en": "I want a fried egg."
+      }
+    },
+    {
+      "slug": "la-verdura",
+      "es": "la verdura",
+      "en": "vegetables",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay que comer más verdura.",
+        "en": "We need to eat more vegetables."
+      }
+    },
+    {
+      "slug": "el-melon",
+      "es": "el melón",
+      "en": "melon",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este melón está muy dulce.",
+        "en": "This melon is very sweet."
+      }
+    },
+    {
+      "slug": "la-sandia",
+      "es": "la sandía",
+      "en": "watermelon",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En verano siempre comemos sandía.",
+        "en": "In summer we always eat watermelon."
+      }
+    },
+    {
+      "slug": "el-melocoton",
+      "es": "el melocotón",
+      "en": "peach",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Un kilo de melocotones, por favor.",
+        "en": "A kilo of peaches, please."
+      },
+      "gap": "melocotones"
+    },
+    {
+      "slug": "la-pimienta",
+      "es": "la pimienta",
+      "en": "pepper (spice)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Le pones pimienta a la sopa?",
+        "en": "Do you put pepper in the soup?"
+      }
+    },
+    {
+      "slug": "el-jamon",
+      "es": "el jamón",
+      "en": "ham",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Un bocadillo de jamón, por favor.",
+        "en": "A ham sandwich, please."
+      }
+    },
+    {
+      "slug": "la-ternera",
+      "es": "la ternera",
+      "en": "beef",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hoy hay ternera con patatas.",
+        "en": "Today there’s beef with potatoes."
+      }
+    },
+    {
+      "slug": "el-atun",
+      "es": "el atún",
+      "en": "tuna",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me gusta la ensalada con atún.",
+        "en": "I like salad with tuna."
+      }
+    },
+    {
+      "slug": "los-garbanzos",
+      "es": "los garbanzos",
+      "en": "chickpeas",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi abuela hace garbanzos los jueves.",
+        "en": "My grandmother makes chickpeas on Thursdays."
+      }
+    },
+    {
+      "slug": "las-lentejas",
+      "es": "las lentejas",
+      "en": "lentils",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No me gustan las lentejas.",
+        "en": "I don’t like lentils."
+      }
+    },
+    {
+      "slug": "las-judias",
+      "es": "las judías",
+      "en": "beans",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Las judías verdes están muy ricas.",
+        "en": "The green beans are really tasty."
+      }
+    },
+    {
+      "slug": "el-pepino",
+      "es": "el pepino",
+      "en": "cucumber",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El gazpacho lleva pepino.",
+        "en": "Gazpacho has cucumber in it."
+      }
+    }
+  ]
+}

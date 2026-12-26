@@ -1,0 +1,156 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v22-papeles-y-robos",
+  "title": {
+    "es": "Papeles y robos",
+    "en": "Papers and thefts"
+  },
+  "place": "tlatelolco",
+  "speaker": "yaotl",
+  "after": "z4.q1-lago",
+  "words": [
+    {
+      "slug": "el-carne-de-identidad",
+      "es": "el carné de identidad",
+      "en": "ID card",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["el DNI", "DNI"],
+      "note": "In Spain people say el DNI.",
+      "example": {
+        "es": "Me he dejado el carné de identidad en el hotel.",
+        "en": "I’ve left my ID card at the hotel."
+      }
+    },
+    {
+      "slug": "caducar",
+      "es": "caducar",
+      "en": "to expire",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi pasaporte caduca el mes que viene.",
+        "en": "My passport expires next month."
+      },
+      "gap": "caduca"
+    },
+    {
+      "slug": "el-visado",
+      "es": "el visado",
+      "en": "visa",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Para ir allí necesitas un visado.",
+        "en": "You need a visa to go there."
+      }
+    },
+    {
+      "slug": "la-tarjeta-sanitaria",
+      "es": "la tarjeta sanitaria",
+      "en": "health card",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lleva siempre la tarjeta sanitaria europea.",
+        "en": "Always carry your European health card."
+      }
+    },
+    {
+      "slug": "la-embajada",
+      "es": "la embajada",
+      "en": "embassy",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Fuimos a la embajada para pedir un pasaporte nuevo.",
+        "en": "We went to the embassy to ask for a new passport."
+      }
+    },
+    {
+      "slug": "el-consulado",
+      "es": "el consulado",
+      "en": "consulate",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El consulado abre solo por las mañanas.",
+        "en": "The consulate only opens in the mornings."
+      }
+    },
+    {
+      "slug": "robar",
+      "es": "robar",
+      "en": "to steal",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me han robado la cartera en el metro.",
+        "en": "My wallet was stolen on the metro."
+      },
+      "gap": "robado"
+    },
+    {
+      "slug": "poner-una-denuncia",
+      "es": "poner una denuncia",
+      "en": "to file a police report",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tienes que poner una denuncia en comisaría.",
+        "en": "You have to report it at the police station."
+      }
+    },
+    {
+      "slug": "el-carterista",
+      "es": "el carterista",
+      "en": "pickpocket",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Cuidado con los carteristas en esta calle.",
+        "en": "Watch out for pickpockets on this street."
+      },
+      "gap": "carteristas"
+    },
+    {
+      "slug": "perder-la-maleta",
+      "es": "perder la maleta",
+      "en": "to lose one’s luggage",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "La compañía me ha perdido la maleta.",
+        "en": "The airline has lost my suitcase."
+      },
+      "gap": "perdido la maleta"
+    },
+    {
+      "slug": "reclamar",
+      "es": "reclamar",
+      "en": "to make a claim",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Puedes reclamar en esa ventanilla.",
+        "en": "You can make a claim at that window."
+      }
+    },
+    {
+      "slug": "la-aduana",
+      "es": "la aduana",
+      "en": "customs",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En la aduana nos abrieron las maletas.",
+        "en": "At customs they opened our suitcases."
+      }
+    },
+    {
+      "slug": "objetos-perdidos",
+      "es": "objetos perdidos",
+      "en": "lost property",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Pregunta en objetos perdidos, a lo mejor está allí.",
+        "en": "Ask at lost property, maybe it’s there."
+      }
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v19-politica",
+  "title": {
+    "es": "La política por dentro",
+    "en": "Politics from the inside"
+  },
+  "place": "san-felipe",
+  "speaker": "hale",
+  "after": "z7.q6-venia",
+  "words": [
+    {
+      "slug": "el-cargo",
+      "es": "el cargo",
+      "en": "post (public office)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lleva diez años en el cargo y no quiere dejarlo.",
+        "en": "He's been in the post for ten years and won't leave it."
+      }
+    },
+    {
+      "slug": "el-chanchullo",
+      "es": "el chanchullo",
+      "en": "shady deal (fiddle)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Detrás de esa obra hay algún chanchullo.",
+        "en": "There's some kind of fiddle behind that building project."
+      }
+    },
+    {
+      "slug": "el-enchufado",
+      "es": "el enchufado",
+      "en": "person with connections",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Es un enchufado del director.",
+        "en": "He got in through the director's connections."
+      }
+    },
+    {
+      "slug": "la-cortina-de-humo",
+      "es": "la cortina de humo",
+      "en": "smokescreen",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esa polémica es una cortina de humo.",
+        "en": "That controversy is a smokescreen."
+      }
+    },
+    {
+      "slug": "el-electoralismo",
+      "es": "el electoralismo",
+      "en": "electioneering",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La oposición acusa al gobierno de electoralismo.",
+        "en": "The opposition accuses the government of electioneering."
+      }
+    },
+    {
+      "slug": "la-mayoria-absoluta",
+      "es": "la mayoría absoluta",
+      "en": "absolute majority",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ningún partido tiene mayoría absoluta.",
+        "en": "No party has an absolute majority."
+      }
+    },
+    {
+      "slug": "la-campana-electoral",
+      "es": "la campaña electoral",
+      "en": "election campaign",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La campaña electoral empieza el viernes.",
+        "en": "The election campaign starts on Friday."
+      }
+    },
+    {
+      "slug": "el-transfuga",
+      "es": "el tránsfuga",
+      "en": "defector (turncoat)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El tránsfuga cambió de partido antes de la votación.",
+        "en": "The defector switched parties before the vote."
+      }
+    },
+    {
+      "slug": "la-coalicion",
+      "es": "la coalición",
+      "en": "coalition",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Han formado un gobierno de coalición.",
+        "en": "They've formed a coalition government."
+      }
+    },
+    {
+      "slug": "la-abstencion",
+      "es": "la abstención",
+      "en": "abstention (not voting)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La abstención fue muy alta en estas elecciones.",
+        "en": "Turnout was very low in these elections."
+      }
+    },
+    {
+      "slug": "el-voto-en-blanco",
+      "es": "el voto en blanco",
+      "en": "blank vote",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El voto en blanco subió en las últimas elecciones.",
+        "en": "Blank votes went up in the last elections."
+      }
+    },
+    {
+      "slug": "el-mitin",
+      "es": "el mitin",
+      "en": "rally (political)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El mitin terminó con el himno del partido.",
+        "en": "The rally ended with the party anthem."
+      }
+    },
+    {
+      "slug": "la-promesa-electoral",
+      "es": "la promesa electoral",
+      "en": "campaign promise",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Nadie cumple las promesas electorales.",
+        "en": "Nobody keeps their campaign promises."
+      },
+      "gap": "promesas electorales"
+    },
+    {
+      "slug": "la-puerta-giratoria",
+      "es": "la puerta giratoria",
+      "en": "revolving door (politics to business)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los exministros en grandes empresas: la puerta giratoria.",
+        "en": "Ex-ministers in big companies: the revolving door."
+      }
+    }
+  ]
+}

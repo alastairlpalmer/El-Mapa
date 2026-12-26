@@ -1,0 +1,156 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v22-echar",
+  "title": {
+    "es": "Con el verbo echar",
+    "en": "Phrases with echar"
+  },
+  "place": "mancha",
+  "speaker": "sancho",
+  "after": "z5.q1-biblioteca",
+  "words": [
+    {
+      "slug": "echar-un-cable",
+      "es": "echar un cable",
+      "en": "to help out (colloq)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Si necesitas algo, llámame y te echo un cable.",
+        "en": "If you need anything, call me and I'll help you out."
+      },
+      "gap": "echo un cable"
+    },
+    {
+      "slug": "echar-en-cara",
+      "es": "echar en cara",
+      "en": "to throw in someone's face",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Siempre me echa en cara aquel error.",
+        "en": "He always throws that mistake in my face."
+      },
+      "gap": "echa en cara"
+    },
+    {
+      "slug": "echar-a-perder",
+      "es": "echar a perder",
+      "en": "to ruin",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "La lluvia echó a perder la excursión.",
+        "en": "The rain ruined the trip."
+      },
+      "gap": "echó a perder"
+    },
+    {
+      "slug": "echar-cuentas",
+      "es": "echar cuentas",
+      "en": "to do the sums",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Echa cuentas y verás que no nos llega.",
+        "en": "Do the sums and you'll see we don't have enough."
+      },
+      "gap": "Echa cuentas"
+    },
+    {
+      "slug": "echar-humo",
+      "es": "echar humo",
+      "en": "to be fuming",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Después de la reunión, el jefe echaba humo.",
+        "en": "After the meeting, the boss was fuming."
+      },
+      "gap": "echaba humo"
+    },
+    {
+      "slug": "echar-raices",
+      "es": "echar raíces",
+      "en": "to put down roots",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llevamos diez años aquí y hemos echado raíces.",
+        "en": "We've been here ten years and have put down roots."
+      },
+      "gap": "echado raíces"
+    },
+    {
+      "slug": "echar-por-tierra",
+      "es": "echar por tierra",
+      "en": "to wreck (plans)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Esa noticia echa por tierra todos nuestros planes.",
+        "en": "That news wrecks all our plans."
+      },
+      "gap": "echa por tierra"
+    },
+    {
+      "slug": "echar-el-ojo",
+      "es": "echar el ojo",
+      "en": "to have one's eye on",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Le he echado el ojo a un piso cerca del centro.",
+        "en": "I've got my eye on a flat near the centre."
+      },
+      "gap": "echado el ojo"
+    },
+    {
+      "slug": "echar-lena-al-fuego",
+      "es": "echar leña al fuego",
+      "en": "to add fuel to the fire",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No digas nada más, que solo echas leña al fuego.",
+        "en": "Don't say any more, you're only adding fuel to the fire."
+      },
+      "gap": "echas leña al fuego"
+    },
+    {
+      "slug": "echarse-a-llorar",
+      "es": "echarse a llorar",
+      "en": "to burst into tears",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Cuando leyó la carta, se echó a llorar.",
+        "en": "When she read the letter, she burst into tears."
+      },
+      "gap": "echó a llorar"
+    },
+    {
+      "slug": "echar-pestes",
+      "es": "echar pestes",
+      "en": "to grumble about (rant)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Siempre está echando pestes de su trabajo.",
+        "en": "He's always ranting about his job."
+      },
+      "gap": "echando pestes"
+    },
+    {
+      "slug": "echarse-novio",
+      "es": "echarse novio",
+      "en": "to get a boyfriend",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi prima se ha echado novio.",
+        "en": "My cousin has got herself a boyfriend."
+      },
+      "gap": "echado novio"
+    },
+    {
+      "slug": "echar-chispas",
+      "es": "echar chispas",
+      "en": "to be spitting fire",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Cuando vio la factura, echaba chispas.",
+        "en": "When she saw the bill, she was spitting fire."
+      },
+      "gap": "echaba chispas"
+    }
+  ]
+}

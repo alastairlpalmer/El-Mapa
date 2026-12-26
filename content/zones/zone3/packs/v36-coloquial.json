@@ -1,0 +1,162 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v36-coloquial",
+  "title": {
+    "es": "Hablar en la calle",
+    "en": "Street talk"
+  },
+  "place": "zocodover",
+  "speaker": "gonzalo",
+  "after": "z3.q4-recuerdo",
+  "words": [
+    {
+      "slug": "molar",
+      "es": "molar",
+      "en": "to be cool (slang)",
+      "partOfSpeech": "verb",
+      "note": "Colloquial. Works like gustar.",
+      "example": {
+        "es": "Me molan tus zapatillas.",
+        "en": "I love your trainers."
+      },
+      "gap": "molan"
+    },
+    {
+      "slug": "flipante",
+      "es": "flipante",
+      "en": "amazing (slang)",
+      "partOfSpeech": "adj",
+      "note": "Colloquial.",
+      "example": {
+        "es": "El concierto fue flipante.",
+        "en": "The concert was amazing."
+      }
+    },
+    {
+      "slug": "un-monton",
+      "es": "un montón",
+      "en": "a ton (lots)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hay un montón de gente en la plaza.",
+        "en": "There are loads of people in the square."
+      }
+    },
+    {
+      "slug": "el-rollo",
+      "es": "el rollo",
+      "en": "drag (boring thing)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "Colloquial.",
+      "example": {
+        "es": "La reunión fue un rollo.",
+        "en": "The meeting was a drag."
+      }
+    },
+    {
+      "slug": "buen-rollo",
+      "es": "buen rollo",
+      "en": "good vibes",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "En este bar hay muy buen rollo.",
+        "en": "There are really good vibes in this bar."
+      }
+    },
+    {
+      "slug": "enrollarse",
+      "es": "enrollarse",
+      "en": "to go on and on",
+      "partOfSpeech": "verb",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Perdona, me estoy enrollando.",
+        "en": "Sorry, I’m rambling."
+      },
+      "gap": "enrollando"
+    },
+    {
+      "slug": "chungo",
+      "es": "chungo",
+      "en": "dodgy",
+      "partOfSpeech": "adj",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Ese barrio es un poco chungo de noche.",
+        "en": "That area is a bit dodgy at night."
+      }
+    },
+    {
+      "slug": "el-lio",
+      "es": "el lío",
+      "en": "mess",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¡Qué lío de papeles!",
+        "en": "What a mess of papers!"
+      }
+    },
+    {
+      "slug": "cotillear",
+      "es": "cotillear",
+      "en": "to gossip",
+      "partOfSpeech": "verb",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Mi vecina se pasa el día cotilleando.",
+        "en": "My neighbour spends all day gossiping."
+      },
+      "gap": "cotilleando"
+    },
+    {
+      "slug": "el-chaval",
+      "es": "el chaval",
+      "en": "lad",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Es un chaval muy majo.",
+        "en": "He’s a really nice lad."
+      }
+    },
+    {
+      "slug": "alucinar",
+      "es": "alucinar",
+      "en": "to be blown away",
+      "partOfSpeech": "verb",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Aluciné con la vista desde la torre.",
+        "en": "I was blown away by the view from the tower."
+      },
+      "gap": "Aluciné"
+    },
+    {
+      "slug": "pasar-de",
+      "es": "pasar de",
+      "en": "to not care about",
+      "partOfSpeech": "verb",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Paso de ir a la fiesta.",
+        "en": "I can’t be bothered to go to the party."
+      },
+      "gap": "Paso de"
+    },
+    {
+      "slug": "que-morro",
+      "es": "qué morro",
+      "en": "what a cheek",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "¡Qué morro tiene! Siempre llega tarde.",
+        "en": "What a cheek he has! He’s always late."
+      }
+    }
+  ]
+}

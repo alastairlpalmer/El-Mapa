@@ -1,0 +1,148 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v29-caracteres",
+  "title": {
+    "es": "Cómo es la gente",
+    "en": "What people are like"
+  },
+  "place": "tormes",
+  "speaker": "lazaro",
+  "after": "z5.q3-lazarillo",
+  "words": [
+    {
+      "slug": "borde",
+      "es": "borde",
+      "en": "rude (unfriendly)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "El camarero fue muy borde con nosotros.",
+        "en": "The waiter was really rude to us."
+      }
+    },
+    {
+      "slug": "hortera",
+      "es": "hortera",
+      "en": "tasteless (naff)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Esa camisa es un poco hortera, ¿no?",
+        "en": "That shirt's a bit tacky, isn't it?"
+      }
+    },
+    {
+      "slug": "despistado",
+      "es": "despistado",
+      "en": "absent-minded",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Soy tan despistado que siempre pierdo las llaves.",
+        "en": "I'm so absent-minded I always lose my keys."
+      }
+    },
+    {
+      "slug": "quisquilloso",
+      "es": "quisquilloso",
+      "en": "touchy (easily offended)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "No seas quisquilloso, solo era una broma.",
+        "en": "Don't be so touchy, it was only a joke."
+      }
+    },
+    {
+      "slug": "tiquismiquis",
+      "es": "tiquismiquis",
+      "en": "fussy (finicky)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Mi hijo es muy tiquismiquis con la comida.",
+        "en": "My son is very fussy about food."
+      }
+    },
+    {
+      "slug": "presumido",
+      "es": "presumido",
+      "en": "vain",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Es muy presumida: se mira en todos los espejos.",
+        "en": "She's very vain: she looks in every mirror."
+      },
+      "gap": "presumida"
+    },
+    {
+      "slug": "racano",
+      "es": "rácano",
+      "en": "tight-fisted",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Es tan rácano que nunca invita a nada.",
+        "en": "He's so tight-fisted he never pays for anything."
+      }
+    },
+    {
+      "slug": "testarudo",
+      "es": "testarudo",
+      "en": "headstrong",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Es tan testarudo que nunca cambia de opinión.",
+        "en": "He's so headstrong he never changes his mind."
+      }
+    },
+    {
+      "slug": "mimado",
+      "es": "mimado",
+      "en": "spoilt",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Ese niño está muy mimado.",
+        "en": "That child is very spoilt."
+      }
+    },
+    {
+      "slug": "el-caradura",
+      "es": "el caradura",
+      "en": "cheeky so-and-so",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ese tío es un caradura: nunca paga.",
+        "en": "That guy has a nerve: he never pays."
+      }
+    },
+    {
+      "slug": "el-aguafiestas",
+      "es": "el aguafiestas",
+      "en": "party pooper",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No seas aguafiestas y quédate un rato más.",
+        "en": "Don't be a party pooper, stay a bit longer."
+      }
+    },
+    {
+      "slug": "el-listillo",
+      "es": "el listillo",
+      "en": "smart alec",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Siempre hay un listillo que lo sabe todo.",
+        "en": "There's always a smart alec who knows it all."
+      }
+    },
+    {
+      "slug": "el-gafe",
+      "es": "el gafe",
+      "en": "jinx",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No vengas al partido, que eres un gafe.",
+        "en": "Don't come to the match, you're a jinx."
+      }
+    }
+  ]
+}

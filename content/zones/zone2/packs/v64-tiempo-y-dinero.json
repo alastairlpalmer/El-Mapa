@@ -1,0 +1,150 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v64-tiempo-y-dinero",
+  "title": {
+    "es": "Tiempo y dinero",
+    "en": "Time and money"
+  },
+  "place": "leon",
+  "speaker": "elena",
+  "after": "z2.q5-plan",
+  "words": [
+    {
+      "slug": "durar",
+      "es": "durar",
+      "en": "to last",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "La película dura dos horas.",
+        "en": "The film lasts two hours."
+      },
+      "gap": "dura"
+    },
+    {
+      "slug": "aprovechar",
+      "es": "aprovechar",
+      "en": "to make good use of",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Hace sol, vamos a aprovechar el día.",
+        "en": "It’s sunny, let’s make the most of the day."
+      }
+    },
+    {
+      "slug": "sobrar",
+      "es": "sobrar",
+      "en": "to be left over",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Sobra mucha comida, ¿la quieres?",
+        "en": "There’s a lot of food left over, do you want it?"
+      },
+      "gap": "Sobra"
+    },
+    {
+      "slug": "esta-vez-pago-yo",
+      "es": "esta vez pago yo",
+      "en": "this time I’m paying",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Guarda tu tarjeta, esta vez pago yo.",
+        "en": "Put your card away, this time I’m paying."
+      }
+    },
+    {
+      "slug": "pedir-dinero-prestado",
+      "es": "pedir dinero prestado",
+      "en": "to borrow money",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No me gusta pedir dinero prestado.",
+        "en": "I don’t like borrowing money."
+      }
+    },
+    {
+      "slug": "el-dinero-suelto",
+      "es": "el dinero suelto",
+      "en": "small change, coins",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Tienes dinero suelto para el café?",
+        "en": "Have you got any change for the coffee?"
+      }
+    },
+    {
+      "slug": "cuanto-vale",
+      "es": "¿cuánto vale?",
+      "en": "how much is this one?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Perdone, ¿cuánto vale esta camiseta?",
+        "en": "Excuse me, how much is this T-shirt?"
+      },
+      "gap": "cuánto vale"
+    },
+    {
+      "slug": "me-prestas",
+      "es": "¿me prestas?",
+      "en": "can I borrow?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Me prestas diez euros hasta mañana?",
+        "en": "Can I borrow ten euros till tomorrow?"
+      },
+      "gap": "me prestas"
+    },
+    {
+      "slug": "que-barato",
+      "es": "¡qué barato!",
+      "en": "how cheap!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Solo tres euros? ¡Qué barato!",
+        "en": "Only three euros? How cheap!"
+      },
+      "gap": "qué barato"
+    },
+    {
+      "slug": "esta-tirado",
+      "es": "está tirado",
+      "en": "it’s dirt cheap",
+      "partOfSpeech": "chunk",
+      "note": "Informal.",
+      "example": {
+        "es": "El menú del día está tirado aquí.",
+        "en": "The set menu is dirt cheap here."
+      }
+    },
+    {
+      "slug": "a-buen-precio",
+      "es": "a buen precio",
+      "en": "at a good price",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En el mercado compras fruta a buen precio.",
+        "en": "At the market you buy fruit at a good price."
+      }
+    },
+    {
+      "slug": "lo-antes-posible",
+      "es": "lo antes posible",
+      "en": "as soon as you can",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llámame lo antes posible, por favor.",
+        "en": "Call me as soon as possible, please."
+      }
+    },
+    {
+      "slug": "sin-falta",
+      "es": "sin falta",
+      "en": "without fail",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mañana te devuelvo el dinero sin falta.",
+        "en": "I’ll pay you back tomorrow without fail."
+      }
+    }
+  ]
+}

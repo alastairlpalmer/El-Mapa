@@ -1,0 +1,143 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v17-hilo-de-la-charla",
+  "title": {
+    "es": "El hilo de la charla",
+    "en": "The thread of the talk"
+  },
+  "place": "cafe",
+  "speaker": "rosa",
+  "after": "z7.q4-torre",
+  "words": [
+    {
+      "slug": "sin-ir-mas-lejos",
+      "es": "sin ir más lejos",
+      "en": "without going any further",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Sin ir más lejos, ayer me pasó lo mismo.",
+        "en": "Without going any further, the same thing happened to me yesterday."
+      }
+    },
+    {
+      "slug": "por-no-hablar-de",
+      "es": "por no hablar de",
+      "en": "not to mention",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El hotel era caro, por no hablar de la comida.",
+        "en": "The hotel was expensive, not to mention the food."
+      }
+    },
+    {
+      "slug": "hablando-de",
+      "es": "hablando de",
+      "en": "speaking of",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hablando de viajes, ¿qué tal fue Roma?",
+        "en": "Speaking of trips, how was Rome?"
+      }
+    },
+    {
+      "slug": "viene-a-ser-lo-mismo",
+      "es": "viene a ser lo mismo",
+      "en": "it amounts to the same thing",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Decirlo así o de otra forma viene a ser lo mismo.",
+        "en": "Saying it this way or another amounts to the same thing."
+      }
+    },
+    {
+      "slug": "que-quede-claro",
+      "es": "que quede claro",
+      "en": "let's be clear",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Que quede claro: yo no he dicho eso.",
+        "en": "Let's be clear: I didn't say that."
+      }
+    },
+    {
+      "slug": "volviendo-a-lo-de-antes",
+      "es": "volviendo a lo de antes",
+      "en": "getting back to what we were saying",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Volviendo a lo de antes, ¿vienes o no?",
+        "en": "Getting back to what we were saying, are you coming or not?"
+      }
+    },
+    {
+      "slug": "no-es-que",
+      "es": "no es que",
+      "en": "it's not that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No es que no quiera, es que no puedo.",
+        "en": "It's not that I don't want to, it's that I can't."
+      }
+    },
+    {
+      "slug": "dicho-y-hecho",
+      "es": "dicho y hecho",
+      "en": "no sooner said than done",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Le pedí que llamara y, dicho y hecho, llamó.",
+        "en": "I asked him to call and, no sooner said than done, he called."
+      }
+    },
+    {
+      "slug": "no-me-vengas-con",
+      "es": "no me vengas con",
+      "en": "don't give me",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No me vengas con excusas, que te conozco.",
+        "en": "Don't give me excuses, I know you."
+      }
+    },
+    {
+      "slug": "pongamos-que",
+      "es": "pongamos que",
+      "en": "let's suppose",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Pongamos que llegamos a las diez; ¿qué hacemos?",
+        "en": "Let's suppose we arrive at ten; what do we do?"
+      }
+    },
+    {
+      "slug": "en-honor-a-la-verdad",
+      "es": "en honor a la verdad",
+      "en": "in all fairness",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En honor a la verdad, él no tuvo la culpa.",
+        "en": "In all fairness, it wasn't his fault."
+      }
+    },
+    {
+      "slug": "a-decir-verdad",
+      "es": "a decir verdad",
+      "en": "to tell the truth",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A decir verdad, no me apetece nada salir.",
+        "en": "To tell the truth, I don't feel like going out at all."
+      }
+    },
+    {
+      "slug": "dicho-sea-de-paso",
+      "es": "dicho sea de paso",
+      "en": "incidentally",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Su novio, dicho sea de paso, es encantador.",
+        "en": "Her boyfriend, incidentally, is charming."
+      }
+    }
+  ]
+}

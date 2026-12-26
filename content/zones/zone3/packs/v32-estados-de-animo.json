@@ -1,0 +1,149 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v32-estados-de-animo",
+  "title": {
+    "es": "Estados de ánimo",
+    "en": "Moods"
+  },
+  "place": "toledo",
+  "speaker": "gonzalo",
+  "after": "z3.q3-gente",
+  "words": [
+    {
+      "slug": "estar-rayado",
+      "es": "estar rayado",
+      "en": "to be worried (slang)",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Estoy rayado con lo del examen.",
+        "en": "I’m stressing about the exam."
+      },
+      "gap": "Estoy rayado"
+    },
+    {
+      "slug": "comerse-la-cabeza",
+      "es": "comerse la cabeza",
+      "en": "to overthink",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "No te comas la cabeza, no es nada.",
+        "en": "Don’t overthink it, it’s nothing."
+      },
+      "gap": "comas la cabeza"
+    },
+    {
+      "slug": "flipado",
+      "es": "flipado",
+      "en": "amazed (slang)",
+      "partOfSpeech": "adj",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Me quedé flipado con su casa.",
+        "en": "I was amazed by his house."
+      }
+    },
+    {
+      "slug": "estar-mosca",
+      "es": "estar mosca",
+      "en": "to be suspicious",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Estoy mosca, no me contesta.",
+        "en": "I’m suspicious, he isn’t answering me."
+      },
+      "gap": "Estoy mosca"
+    },
+    {
+      "slug": "ponerse-colorado",
+      "es": "ponerse colorado",
+      "en": "to turn red (blush)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Se puso colorada cuando la miró.",
+        "en": "She went red when he looked at her."
+      },
+      "gap": "puso colorada"
+    },
+    {
+      "slug": "emocionarse",
+      "es": "emocionarse",
+      "en": "to be moved",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me emocioné al ver a mi abuela.",
+        "en": "I got emotional when I saw my grandmother."
+      },
+      "gap": "emocioné"
+    },
+    {
+      "slug": "sorprendido",
+      "es": "sorprendido",
+      "en": "surprised",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Me quedé sorprendida con la noticia.",
+        "en": "I was surprised by the news."
+      },
+      "gap": "sorprendida"
+    },
+    {
+      "slug": "asustarse",
+      "es": "asustarse",
+      "en": "to get scared",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El perro se asustó con los petardos.",
+        "en": "The dog got scared by the fireworks."
+      },
+      "gap": "asustó"
+    },
+    {
+      "slug": "cabrearse",
+      "es": "cabrearse",
+      "en": "to get angry (slang)",
+      "partOfSpeech": "verb",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Mi padre se cabrea si llego tarde.",
+        "en": "My dad gets angry if I come home late."
+      },
+      "gap": "cabrea"
+    },
+    {
+      "slug": "enrollado",
+      "es": "enrollado",
+      "en": "easy-going (cool)",
+      "partOfSpeech": "adj",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Tu padre es muy enrollado.",
+        "en": "Your dad is really easy-going."
+      }
+    },
+    {
+      "slug": "de-bajon",
+      "es": "de bajón",
+      "en": "down (low mood)",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Ando un poco de bajón estos días.",
+        "en": "I’m feeling a bit down these days."
+      }
+    },
+    {
+      "slug": "hecho-polvo",
+      "es": "hecho polvo",
+      "en": "shattered (exhausted)",
+      "partOfSpeech": "adj",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Después del viaje estoy hecho polvo.",
+        "en": "After the trip I’m shattered."
+      }
+    }
+  ]
+}

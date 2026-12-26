@@ -1,0 +1,166 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v18-verbos-de-matiz",
+  "title": {
+    "es": "Verbos con matiz",
+    "en": "Verbs with nuance"
+  },
+  "place": "emisora",
+  "speaker": "marta",
+  "after": "z6.q1-radio",
+  "words": [
+    {
+      "slug": "replantearse",
+      "es": "replantearse",
+      "en": "to rethink",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Después de lo que pasó, me replanteé muchas cosas.",
+        "en": "After what happened, I rethought a lot of things."
+      },
+      "gap": "replanteé"
+    },
+    {
+      "slug": "sopesar",
+      "es": "sopesar",
+      "en": "to weigh up",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Antes de aceptar, hay que sopesar los pros y los contras.",
+        "en": "Before accepting, you have to weigh up the pros and cons."
+      }
+    },
+    {
+      "slug": "desenvolverse",
+      "es": "desenvolverse",
+      "en": "to get along (cope well)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se desenvuelve muy bien en cualquier situación.",
+        "en": "She copes very well in any situation."
+      },
+      "gap": "desenvuelve"
+    },
+    {
+      "slug": "intuir",
+      "es": "intuir",
+      "en": "to sense",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Intuyo que algo no va bien entre ellos.",
+        "en": "I sense that something isn't right between them."
+      },
+      "gap": "Intuyo"
+    },
+    {
+      "slug": "volcarse",
+      "es": "volcarse",
+      "en": "to throw oneself into",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Desde que se jubiló, se ha volcado en el huerto.",
+        "en": "Since he retired, he's thrown himself into the vegetable garden."
+      },
+      "gap": "volcado"
+    },
+    {
+      "slug": "desvivirse",
+      "es": "desvivirse",
+      "en": "to bend over backwards",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi abuela se desvive por sus nietos.",
+        "en": "My grandmother bends over backwards for her grandchildren."
+      },
+      "gap": "desvive"
+    },
+    {
+      "slug": "recapacitar",
+      "es": "recapacitar",
+      "en": "to think again",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Recapacita antes de decir algo de lo que te arrepientas.",
+        "en": "Think again before you say something you'll regret."
+      },
+      "gap": "Recapacita"
+    },
+    {
+      "slug": "cenirse",
+      "es": "ceñirse",
+      "en": "to stick to (keep to)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Por favor, cíñete a la pregunta.",
+        "en": "Please stick to the question."
+      },
+      "gap": "cíñete"
+    },
+    {
+      "slug": "atenerse",
+      "es": "atenerse",
+      "en": "to accept (the consequences)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Si no me haces caso, atente a las consecuencias.",
+        "en": "If you don't listen to me, face the consequences."
+      },
+      "gap": "atente"
+    },
+    {
+      "slug": "decantarse",
+      "es": "decantarse",
+      "en": "to opt for",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Al final me decanté por el piso más pequeño.",
+        "en": "In the end I opted for the smaller flat."
+      },
+      "gap": "decanté"
+    },
+    {
+      "slug": "barajar",
+      "es": "barajar",
+      "en": "to consider (options)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Estamos barajando varias fechas para la boda.",
+        "en": "We're considering several dates for the wedding."
+      },
+      "gap": "barajando"
+    },
+    {
+      "slug": "descartar",
+      "es": "descartar",
+      "en": "to rule out",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "La policía no descarta ninguna hipótesis.",
+        "en": "The police aren't ruling anything out."
+      },
+      "gap": "descarta"
+    },
+    {
+      "slug": "aferrarse",
+      "es": "aferrarse",
+      "en": "to cling to",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se aferra a la idea de que todo saldrá bien.",
+        "en": "She clings to the idea that everything will be fine."
+      },
+      "gap": "aferra"
+    },
+    {
+      "slug": "toparse-con",
+      "es": "toparse con",
+      "en": "to run into (by chance)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Ayer me topé con mi exjefe en el metro.",
+        "en": "Yesterday I bumped into my ex-boss on the underground."
+      },
+      "gap": "topé con"
+    }
+  ]
+}

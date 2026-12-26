@@ -1,0 +1,159 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v26-trabajo-hoy",
+  "title": {
+    "es": "El trabajo hoy",
+    "en": "Work today"
+  },
+  "place": "tlatelolco",
+  "speaker": "yaotl",
+  "after": "z4.q3-opinion",
+  "words": [
+    {
+      "slug": "el-teletrabajo",
+      "es": "el teletrabajo",
+      "en": "remote work",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con el teletrabajo ya no pierdo tiempo en el metro.",
+        "en": "With remote work I don’t waste time on the metro now."
+      }
+    },
+    {
+      "slug": "trabajar-en-remoto",
+      "es": "trabajar en remoto",
+      "en": "to work remotely",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Dos días a la semana trabajo en remoto.",
+        "en": "Two days a week I work remotely."
+      },
+      "gap": "trabajo en remoto"
+    },
+    {
+      "slug": "la-conciliacion",
+      "es": "la conciliación",
+      "en": "work-life balance",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "Short for conciliación laboral y familiar.",
+      "example": {
+        "es": "Aquí la conciliación familiar es muy difícil.",
+        "en": "Work-life balance is very hard here."
+      }
+    },
+    {
+      "slug": "el-horario-flexible",
+      "es": "el horario flexible",
+      "en": "flexible hours",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo horario flexible, entro entre las ocho y las diez.",
+        "en": "I have flexible hours, I start between eight and ten."
+      },
+      "gap": "horario flexible"
+    },
+    {
+      "slug": "la-videoconferencia",
+      "es": "la videoconferencia",
+      "en": "video conference",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La reunión será por videoconferencia.",
+        "en": "The meeting will be by video conference."
+      }
+    },
+    {
+      "slug": "las-practicas",
+      "es": "las prácticas",
+      "en": "internship",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Estoy haciendo las prácticas en un hospital.",
+        "en": "I’m doing my internship at a hospital."
+      }
+    },
+    {
+      "slug": "el-despido",
+      "es": "el despido",
+      "en": "dismissal",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El despido fue una sorpresa para todos.",
+        "en": "The dismissal was a surprise to everyone."
+      }
+    },
+    {
+      "slug": "el-convenio",
+      "es": "el convenio",
+      "en": "collective agreement",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Según el convenio, tenemos veintidós días de vacaciones.",
+        "en": "Under the agreement, we have twenty-two days’ holiday."
+      }
+    },
+    {
+      "slug": "estar-quemado",
+      "es": "estar quemado",
+      "en": "to be burnt out",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Llevo diez años aquí y estoy quemado.",
+        "en": "I’ve been here ten years and I’m burnt out."
+      },
+      "gap": "estoy quemado"
+    },
+    {
+      "slug": "el-turno-de-noche",
+      "es": "el turno de noche",
+      "en": "night shift",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esta semana me toca el turno de noche.",
+        "en": "This week I’m on the night shift."
+      }
+    },
+    {
+      "slug": "cogerse-vacaciones",
+      "es": "cogerse vacaciones",
+      "en": "to take holiday",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me voy a coger vacaciones en octubre.",
+        "en": "I’m going to take some holiday in October."
+      },
+      "gap": "coger vacaciones"
+    },
+    {
+      "slug": "la-productividad",
+      "es": "la productividad",
+      "en": "productivity",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Dicen que la productividad ha subido.",
+        "en": "They say productivity has gone up."
+      }
+    },
+    {
+      "slug": "el-finiquito",
+      "es": "el finiquito",
+      "en": "final settlement (pay)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Al irme de la empresa me dieron el finiquito.",
+        "en": "When I left the company they gave me my final pay."
+      }
+    }
+  ]
+}

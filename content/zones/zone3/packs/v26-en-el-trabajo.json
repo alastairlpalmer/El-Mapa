@@ -1,0 +1,159 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v26-en-el-trabajo",
+  "title": {
+    "es": "En el trabajo",
+    "en": "At work"
+  },
+  "place": "toledo",
+  "speaker": "pedro",
+  "after": "z3.q2-zocodover",
+  "words": [
+    {
+      "slug": "la-paga-extra",
+      "es": "la paga extra",
+      "en": "bonus month’s pay",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "Many jobs in Spain pay 14 times a year.",
+      "example": {
+        "es": "En diciembre cobramos la paga extra.",
+        "en": "In December we get our extra month’s pay."
+      }
+    },
+    {
+      "slug": "el-contrato",
+      "es": "el contrato",
+      "en": "contract",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me han hecho un contrato de un año.",
+        "en": "They’ve given me a one-year contract."
+      }
+    },
+    {
+      "slug": "la-empresa",
+      "es": "la empresa",
+      "en": "company",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Trabajo en una empresa pequeña de Madrid.",
+        "en": "I work for a small company in Madrid."
+      }
+    },
+    {
+      "slug": "el-companero-de-trabajo",
+      "es": "el compañero de trabajo",
+      "en": "co-worker",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi compañero de trabajo me lleva en coche.",
+        "en": "My co-worker gives me a lift."
+      }
+    },
+    {
+      "slug": "la-entrevista-de-trabajo",
+      "es": "la entrevista de trabajo",
+      "en": "job interview",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mañana tengo una entrevista de trabajo y estoy nerviosa.",
+        "en": "Tomorrow I have a job interview and I’m nervous."
+      }
+    },
+    {
+      "slug": "estar-en-paro",
+      "es": "estar en paro",
+      "en": "to be unemployed",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi primo está en paro desde marzo.",
+        "en": "My cousin has been unemployed since March."
+      },
+      "gap": "está en paro"
+    },
+    {
+      "slug": "el-puesto-de-trabajo",
+      "es": "el puesto de trabajo",
+      "en": "job (position)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay un puesto de trabajo libre en mi oficina.",
+        "en": "There’s a job going in my office."
+      }
+    },
+    {
+      "slug": "el-ascenso",
+      "es": "el ascenso",
+      "en": "promotion",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Le han dado un ascenso a mi hermana.",
+        "en": "My sister has been given a promotion."
+      }
+    },
+    {
+      "slug": "la-jornada-intensiva",
+      "es": "la jornada intensiva",
+      "en": "summer working hours",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "A short day with no lunch break.",
+      "example": {
+        "es": "En verano hacemos jornada intensiva, de ocho a tres.",
+        "en": "In summer we work straight through, from eight to three."
+      },
+      "gap": "jornada intensiva"
+    },
+    {
+      "slug": "la-fecha-limite",
+      "es": "la fecha límite",
+      "en": "deadline",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La fecha límite es el viernes.",
+        "en": "The deadline is Friday."
+      }
+    },
+    {
+      "slug": "echar-horas",
+      "es": "echar horas",
+      "en": "to put in the hours",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Este mes he echado muchas horas.",
+        "en": "This month I’ve put in a lot of hours."
+      },
+      "gap": "echado muchas horas"
+    },
+    {
+      "slug": "el-dia-libre",
+      "es": "el día libre",
+      "en": "day off",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El lunes es mi día libre.",
+        "en": "Monday is my day off."
+      }
+    },
+    {
+      "slug": "pedir-un-aumento",
+      "es": "pedir un aumento",
+      "en": "to ask for a raise",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Voy a pedir un aumento a mi jefa.",
+        "en": "I’m going to ask my boss for a raise."
+      }
+    }
+  ]
+}

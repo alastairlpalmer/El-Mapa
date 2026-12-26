@@ -1,0 +1,146 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v28-cuentas-de-casa",
+  "title": {
+    "es": "Las cuentas de casa",
+    "en": "Household money"
+  },
+  "place": "archivo",
+  "speaker": "rosa",
+  "after": "z6.boss-directo",
+  "words": [
+    {
+      "slug": "apretarse-el-cinturon",
+      "es": "apretarse el cinturón",
+      "en": "to tighten one's belt",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Este año nos toca apretarnos el cinturón.",
+        "en": "This year we'll have to tighten our belts."
+      },
+      "gap": "apretarnos el cinturón"
+    },
+    {
+      "slug": "la-comunidad",
+      "es": "la comunidad",
+      "en": "service charge (flats)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "also: the residents' association",
+      "example": {
+        "es": "Pagamos ochenta euros de comunidad al mes.",
+        "en": "We pay eighty euros a month in service charges."
+      }
+    },
+    {
+      "slug": "estar-por-las-nubes",
+      "es": "estar por las nubes",
+      "en": "to be sky-high (prices)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Los pisos en el centro están por las nubes.",
+        "en": "Flats in the centre are sky-high."
+      },
+      "gap": "están por las nubes"
+    },
+    {
+      "slug": "costar-un-rinon",
+      "es": "costar un riñón",
+      "en": "to cost a kidney (a fortune)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Arreglar el coche me ha costado un riñón.",
+        "en": "Fixing the car cost me an arm and a leg."
+      },
+      "gap": "costado un riñón"
+    },
+    {
+      "slug": "los-gastos-fijos",
+      "es": "los gastos fijos",
+      "en": "fixed costs",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Entre alquiler y luz, los gastos fijos son altos.",
+        "en": "Between rent and electricity, the fixed costs are high."
+      }
+    },
+    {
+      "slug": "pagar-en-efectivo",
+      "es": "pagar en efectivo",
+      "en": "to pay cash",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Puedo pagar en efectivo?",
+        "en": "Can I pay cash?"
+      }
+    },
+    {
+      "slug": "permitirse",
+      "es": "permitirse",
+      "en": "to afford",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Este año no podemos permitirnos unas vacaciones.",
+        "en": "This year we can't afford a holiday."
+      },
+      "gap": "permitirnos"
+    },
+    {
+      "slug": "salir-a-cuenta",
+      "es": "salir a cuenta",
+      "en": "to be worth it (financially)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Con tantos viajes, sale a cuenta comprar el abono.",
+        "en": "With so many trips, it's worth buying the pass."
+      },
+      "gap": "sale a cuenta"
+    },
+    {
+      "slug": "vivir-al-dia",
+      "es": "vivir al día",
+      "en": "to live from day to day",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Con este sueldo, vivimos al día.",
+        "en": "On this salary, we live from day to day."
+      },
+      "gap": "vivimos al día"
+    },
+    {
+      "slug": "estar-en-numeros-rojos",
+      "es": "estar en números rojos",
+      "en": "to be in the red",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A final de mes, la cuenta está en números rojos.",
+        "en": "At the end of the month, the account is in the red."
+      },
+      "gap": "está en números rojos"
+    },
+    {
+      "slug": "pedir-un-prestamo",
+      "es": "pedir un préstamo",
+      "en": "to take out a loan",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Pidieron un préstamo para abrir el bar.",
+        "en": "They took out a loan to open the bar."
+      },
+      "gap": "Pidieron un préstamo"
+    },
+    {
+      "slug": "el-moroso",
+      "es": "el moroso",
+      "en": "defaulter (bad payer)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La comunidad tiene dos vecinos morosos.",
+        "en": "The residents' association has two neighbours who don't pay."
+      },
+      "gap": "morosos"
+    }
+  ]
+}

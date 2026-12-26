@@ -1,0 +1,167 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v21-verbos-pronominales",
+  "title": {
+    "es": "Verbos con «se»",
+    "en": "Verbs with «se»"
+  },
+  "place": "biblioteca",
+  "speaker": "aurora",
+  "after": "z5.q1-biblioteca",
+  "words": [
+    {
+      "slug": "plantearse",
+      "es": "plantearse",
+      "en": "to consider (doing)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me estoy planteando cambiar de trabajo este año.",
+        "en": "I'm considering changing jobs this year."
+      },
+      "gap": "planteando"
+    },
+    {
+      "slug": "rendirse",
+      "es": "rendirse",
+      "en": "to give up",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No te rindas ahora, que ya casi lo tienes.",
+        "en": "Don't give up now, you've almost got it."
+      },
+      "gap": "rindas"
+    },
+    {
+      "slug": "arreglarselas",
+      "es": "arreglárselas",
+      "en": "to manage (somehow)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No sé cómo, pero siempre se las arregla.",
+        "en": "I don't know how, but she always manages."
+      },
+      "gap": "se las arregla"
+    },
+    {
+      "slug": "apanarse",
+      "es": "apañarse",
+      "en": "to get by",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Con poco dinero, nos apañamos bastante bien.",
+        "en": "We get by quite well on little money."
+      },
+      "gap": "apañamos"
+    },
+    {
+      "slug": "implicarse",
+      "es": "implicarse",
+      "en": "to get involved",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Ella se implica mucho en todo lo que hace.",
+        "en": "She gets very involved in everything she does."
+      },
+      "gap": "implica"
+    },
+    {
+      "slug": "picarse",
+      "es": "picarse",
+      "en": "to take offence",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Es una broma, hombre, no te piques.",
+        "en": "It's a joke, come on, don't take offence."
+      },
+      "gap": "piques"
+    },
+    {
+      "slug": "rayarse",
+      "es": "rayarse",
+      "en": "to overthink (colloq)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No te rayes, seguro que no lo ha dicho por ti.",
+        "en": "Don't overthink it, I'm sure he didn't mean you."
+      },
+      "gap": "rayes"
+    },
+    {
+      "slug": "empenarse",
+      "es": "empeñarse",
+      "en": "to be set on (insist)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se empeñó en pagar la cena y no pude hacer nada.",
+        "en": "He insisted on paying for dinner and I couldn't stop him."
+      },
+      "gap": "empeñó"
+    },
+    {
+      "slug": "conformarse",
+      "es": "conformarse",
+      "en": "to settle for",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No me conformo con un aprobado; quiero un notable.",
+        "en": "I won't settle for a pass; I want a good mark."
+      },
+      "gap": "conformo"
+    },
+    {
+      "slug": "amargarse",
+      "es": "amargarse",
+      "en": "to get bitter",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No te amargues por eso, no vale la pena.",
+        "en": "Don't get bitter about that, it's not worth it."
+      },
+      "gap": "amargues"
+    },
+    {
+      "slug": "sincerarse",
+      "es": "sincerarse",
+      "en": "to open up (be honest)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Por fin se sinceró conmigo y me lo contó todo.",
+        "en": "She finally opened up to me and told me everything."
+      },
+      "gap": "sinceró"
+    },
+    {
+      "slug": "venirse-arriba",
+      "es": "venirse arriba",
+      "en": "to get carried away",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Con los aplausos, el cantante se vino arriba.",
+        "en": "With the applause, the singer got carried away."
+      },
+      "gap": "vino arriba"
+    },
+    {
+      "slug": "obsesionarse",
+      "es": "obsesionarse",
+      "en": "to become obsessed",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No te obsesiones con los detalles.",
+        "en": "Don't get obsessed with the details."
+      },
+      "gap": "obsesiones"
+    },
+    {
+      "slug": "despistarse",
+      "es": "despistarse",
+      "en": "to get distracted",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me despisté un momento y me pasé la parada.",
+        "en": "I got distracted for a moment and missed my stop."
+      },
+      "gap": "despisté"
+    }
+  ]
+}
