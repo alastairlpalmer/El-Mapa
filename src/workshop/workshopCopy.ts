@@ -1,7 +1,7 @@
 /** English interface text of the word workshop. All Spanish comes from content/. */
 export const WORKSHOP_COPY = {
-  button: 'Word workshop',
-  buttonHelp: 'Turn English into Spanish',
+  button: 'Word rules',
+  buttonHelp: 'English to Spanish',
   intro: 'You know many Spanish words already. Learn a rule, change English words, and use them.',
   choose: 'Choose a rule',
   rules: (n: number, total: number) => `${n} of ${total} rules learned`,
@@ -12,7 +12,7 @@ export const WORKSHOP_COPY = {
   stars: (n: number) => `${n} of 3 stars`,
   home: 'Back to La Casa',
   // The round
-  task: 'Word workshop',
+  task: 'Word rules',
   leave: 'Stop this round',
   of: (n: number, total: number) => `${n} of ${total}`,
   findTitle: 'Find the rule',
