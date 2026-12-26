@@ -1,0 +1,227 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v51-en-la-cocina",
+  "title": {
+    "es": "Manos a la masa",
+    "en": "Cooking step by step"
+  },
+  "place": "zocodover",
+  "speaker": "leonor",
+  "after": "z3.q2-zocodover",
+  "words": [
+    {
+      "slug": "trocear",
+      "es": "trocear",
+      "en": "to chop up",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Trocea el pollo en trozos pequeños.",
+        "en": "Chop the chicken into small pieces."
+      },
+      "gap": "Trocea"
+    },
+    {
+      "slug": "rallar",
+      "es": "rallar",
+      "en": "to grate",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Me rallas un poco de queso?",
+        "en": "Will you grate me a bit of cheese?"
+      },
+      "gap": "rallas"
+    },
+    {
+      "slug": "batir",
+      "es": "batir",
+      "en": "to beat (eggs)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Bate los huevos con una pizca de sal.",
+        "en": "Beat the eggs with a pinch of salt."
+      },
+      "gap": "Bate"
+    },
+    {
+      "slug": "remover",
+      "es": "remover",
+      "en": "to stir",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No dejes de remover el arroz.",
+        "en": "Don’t stop stirring the rice."
+      }
+    },
+    {
+      "slug": "cocer",
+      "es": "cocer",
+      "en": "to boil (food)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Cuece la pasta diez minutos.",
+        "en": "Boil the pasta for ten minutes."
+      },
+      "gap": "Cuece"
+    },
+    {
+      "slug": "hornear",
+      "es": "hornear",
+      "en": "to bake",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Ahora hay que hornear el bizcocho media hora.",
+        "en": "Now you have to bake the sponge for half an hour."
+      }
+    },
+    {
+      "slug": "descongelar",
+      "es": "descongelar",
+      "en": "to defrost",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Saca la carne para que se descongele.",
+        "en": "Take the meat out so it defrosts."
+      },
+      "gap": "descongele"
+    },
+    {
+      "slug": "alinar",
+      "es": "aliñar",
+      "en": "to dress (a salad)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Yo aliño la ensalada con aceite y vinagre.",
+        "en": "I dress the salad with oil and vinegar."
+      },
+      "gap": "aliño"
+    },
+    {
+      "slug": "en-su-punto",
+      "es": "en su punto",
+      "en": "just right (cooked)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "La carne está en su punto, ni cruda ni seca.",
+        "en": "The meat is just right, neither raw nor dry."
+      }
+    },
+    {
+      "slug": "las-sobras",
+      "es": "las sobras",
+      "en": "leftovers",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con las sobras de ayer hacemos croquetas.",
+        "en": "With yesterday’s leftovers we’ll make croquettes."
+      }
+    },
+    {
+      "slug": "el-taper",
+      "es": "el táper",
+      "en": "food container (plastic)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["el tupper"],
+      "example": {
+        "es": "Me llevo la comida al trabajo en un táper.",
+        "en": "I take my lunch to work in a plastic container."
+      }
+    },
+    {
+      "slug": "una-pizca",
+      "es": "una pizca",
+      "en": "a pinch (of salt)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Échale una pizca de sal y ya está.",
+        "en": "Add a pinch of salt and that’s it."
+      }
+    },
+    {
+      "slug": "saber-a",
+      "es": "saber a",
+      "en": "to taste of",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Esta sopa sabe a ajo.",
+        "en": "This soup tastes of garlic."
+      },
+      "gap": "sabe a"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Esta noche hago tortilla. ¿Me ayudas?",
+      "en": "I’m making tortilla tonight. Will you help me?",
+      "reply": {
+        "es": "Claro. ¿Tengo que batir los huevos?",
+        "en": "Sure. Do I need to beat the eggs?"
+      },
+      "wrong": [
+        {
+          "es": "Claro. ¿Tengo que llamar al fontanero?",
+          "en": "Sure. Do I need to call the plumber?"
+        },
+        {
+          "es": "Claro. ¿Tengo que cerrar la tienda?",
+          "en": "Sure. Do I need to close the shop?"
+        }
+      ]
+    },
+    {
+      "es": "Sí. Y yo voy troceando la patata y la cebolla.",
+      "en": "Yes. And I’ll chop up the potato and the onion.",
+      "reply": {
+        "es": "Vale. ¿Le echo una pizca de sal?",
+        "en": "OK. Shall I add a pinch of salt?"
+      },
+      "wrong": [
+        {
+          "es": "Vale. ¿Le pongo un sello a la carta?",
+          "en": "OK. Shall I put a stamp on the letter?"
+        },
+        {
+          "es": "Vale. ¿Le doy de comer al perro?",
+          "en": "OK. Shall I feed the dog?"
+        }
+      ]
+    },
+    {
+      "es": "Bien. Y que no se queme: hay que remover la sartén.",
+      "en": "Good. And don’t let it burn: you have to shake the pan.",
+      "reply": {
+        "es": "Ya está. Creo que está en su punto.",
+        "en": "Done. I think it’s just right."
+      },
+      "wrong": [
+        {
+          "es": "Ya está. Creo que está en el armario.",
+          "en": "Done. I think it’s in the wardrobe."
+        },
+        {
+          "es": "Ya está. Creo que es de mi vecino.",
+          "en": "Done. I think it’s my neighbour’s."
+        }
+      ]
+    },
+    {
+      "es": "¡Qué buena pinta! ¿Qué hacemos con lo que sobre?",
+      "en": "Looks great! What do we do with what’s left?",
+      "reply": {
+        "es": "Las sobras me las llevo mañana en un táper.",
+        "en": "I’ll take the leftovers tomorrow in a container."
+      },
+      "wrong": [
+        {
+          "es": "Los libros me los llevo mañana a clase.",
+          "en": "I’ll take the books to class tomorrow."
+        },
+        {
+          "es": "Las flores me las llevo mañana al cementerio.",
+          "en": "I’ll take the flowers to the cemetery tomorrow."
+        }
+      ]
+    }
+  ]
+}

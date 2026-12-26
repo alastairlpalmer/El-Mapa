@@ -1,0 +1,227 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v35-cotilleos",
+  "title": {
+    "es": "Cotilleos",
+    "en": "Gossip"
+  },
+  "place": "mancha",
+  "speaker": "sancho",
+  "after": "z5.q2-mancha",
+  "words": [
+    {
+      "slug": "cotilleo",
+      "es": "el cotilleo",
+      "en": "bit of gossip (chat)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me encanta un buen cotilleo con el café.",
+        "en": "I love a good bit of gossip with my coffee."
+      }
+    },
+    {
+      "slug": "rumor",
+      "es": "el rumor",
+      "en": "rumour",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay un rumor de que van a cerrar la fábrica.",
+        "en": "There's a rumour that they're going to close the factory."
+      }
+    },
+    {
+      "slug": "chismoso",
+      "es": "chismoso",
+      "en": "gossipy",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Mi vecina es muy chismosa, se entera de todo.",
+        "en": "My neighbour is very gossipy; she finds out everything."
+      },
+      "gap": "chismosa"
+    },
+    {
+      "slug": "irse-de-la-lengua",
+      "es": "irse de la lengua",
+      "en": "to let it slip",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No quería decirlo, pero me fui de la lengua.",
+        "en": "I didn't want to say it, but I let it slip."
+      },
+      "gap": "fui de la lengua"
+    },
+    {
+      "slug": "guardar-un-secreto",
+      "es": "guardar un secreto",
+      "en": "to keep a secret",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Sabes guardar un secreto?",
+        "en": "Can you keep a secret?"
+      }
+    },
+    {
+      "slug": "entre-tu-y-yo",
+      "es": "entre tú y yo",
+      "en": "between you and me",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Entre tú y yo, ese chico no me cae nada bien.",
+        "en": "Between you and me, I don't like that guy at all."
+      }
+    },
+    {
+      "slug": "no-se-lo-digas-a-nadie",
+      "es": "no se lo digas a nadie",
+      "en": "don't tell anyone",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me caso en mayo, pero no se lo digas a nadie.",
+        "en": "I'm getting married in May, but don't tell anyone."
+      }
+    },
+    {
+      "slug": "me-han-dicho-que",
+      "es": "me han dicho que",
+      "en": "I've heard that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me han dicho que Laura se va a vivir a Londres.",
+        "en": "I've heard that Laura is moving to London."
+      }
+    },
+    {
+      "slug": "correr-la-voz",
+      "es": "correr la voz",
+      "en": "to spread the word",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Si ves a alguien, corre la voz: la reunión es mañana.",
+        "en": "If you see anyone, spread the word: the meeting is tomorrow."
+      },
+      "gap": "corre la voz"
+    },
+    {
+      "slug": "de-buena-tinta",
+      "es": "de buena tinta",
+      "en": "on good authority",
+      "partOfSpeech": "chunk",
+      "note": "Used with “saber”: “lo sé de buena tinta”.",
+      "example": {
+        "es": "Lo sé de buena tinta: el jefe se jubila.",
+        "en": "I have it on good authority: the boss is retiring."
+      }
+    },
+    {
+      "slug": "que-me-estas-contando",
+      "es": "¡qué me estás contando!",
+      "en": "you don't say!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Que se han separado? ¡Qué me estás contando!",
+        "en": "They've split up? You don't say!"
+      },
+      "gap": "Qué me estás contando"
+    },
+    {
+      "slug": "sacar-los-trapos-sucios",
+      "es": "sacar los trapos sucios",
+      "en": "to air one's dirty laundry",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En la cena de Navidad sacaron los trapos sucios.",
+        "en": "At Christmas dinner they aired their dirty laundry."
+      },
+      "gap": "sacaron los trapos sucios"
+    },
+    {
+      "slug": "chivato",
+      "es": "el chivato",
+      "en": "telltale",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "A woman: “la chivata”.",
+      "example": {
+        "es": "No seas chivato y no se lo cuentes a mamá.",
+        "en": "Don't be a telltale, and don't tell Mum."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Sabes guardar un secreto? Lo que te voy a contar es muy fuerte.",
+      "en": "Can you keep a secret? What I'm going to tell you is big.",
+      "reply": {
+        "es": "Claro, entre tú y yo. No diré nada.",
+        "en": "Of course, between you and me. I won't say anything."
+      },
+      "wrong": [
+        {
+          "es": "Sí, ayer llovió mucho en el pueblo.",
+          "en": "Yes, it rained a lot in the village yesterday."
+        },
+        {
+          "es": "No, prefiero el vino tinto.",
+          "en": "No, I prefer red wine."
+        }
+      ]
+    },
+    {
+      "es": "Me han dicho que el cura del pueblo se ha echado novia.",
+      "en": "I've heard that the village priest has got himself a girlfriend.",
+      "reply": {
+        "es": "¡Qué me estás contando! ¿Quién te lo ha dicho?",
+        "en": "You don't say! Who told you?"
+      },
+      "wrong": [
+        {
+          "es": "Pues yo prefiero ir en tren a Toledo.",
+          "en": "Well, I'd rather go to Toledo by train."
+        },
+        {
+          "es": "Sí, mañana tengo médico a las diez.",
+          "en": "Yes, I've got the doctor at ten tomorrow."
+        }
+      ]
+    },
+    {
+      "es": "Lo sé de buena tinta. Pero no se lo digas a nadie, ¿eh?",
+      "en": "I have it on good authority. But don't tell anyone, OK?",
+      "reply": {
+        "es": "Tranquilo, no voy a abrir la boca.",
+        "en": "Don't worry, I won't open my mouth."
+      },
+      "wrong": [
+        {
+          "es": "Vale, te llamo cuando llegue.",
+          "en": "OK, I'll call you when I get there."
+        },
+        {
+          "es": "No, gracias, ya he comido bastante.",
+          "en": "No thanks, I've already eaten plenty."
+        }
+      ]
+    },
+    {
+      "es": "Si se entera alguien, ¡ya sé quién ha sido!",
+      "en": "If anyone finds out, I'll know who it was!",
+      "reply": {
+        "es": "Pues no seré yo. Yo sé guardar un secreto.",
+        "en": "Well, it won't be me. I know how to keep a secret."
+      },
+      "wrong": [
+        {
+          "es": "Pues vamos, que el autobús sale ya.",
+          "en": "Come on then, the bus is leaving now."
+        },
+        {
+          "es": "Pues sí, hoy hace muchísimo calor.",
+          "en": "Yes, it's really hot today."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v59-familia-que-crece",
+  "title": {
+    "es": "La familia crece",
+    "en": "The family grows"
+  },
+  "place": "juderia",
+  "speaker": "sara",
+  "after": "z3.q4-recuerdo",
+  "words": [
+    {
+      "slug": "los-suegros",
+      "es": "los suegros",
+      "en": "parents-in-law",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Comemos con mis suegros todos los domingos.",
+        "en": "We have lunch with my in-laws every Sunday."
+      }
+    },
+    {
+      "slug": "los-mellizos",
+      "es": "los mellizos",
+      "en": "twins (not identical)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi hermana ha tenido mellizos, niño y niña.",
+        "en": "My sister has had twins, a boy and a girl."
+      }
+    },
+    {
+      "slug": "adoptar",
+      "es": "adoptar",
+      "en": "to adopt",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mis vecinos han adoptado a una niña.",
+        "en": "My neighbours have adopted a little girl."
+      },
+      "gap": "adoptado"
+    },
+    {
+      "slug": "quedarse-embarazada",
+      "es": "quedarse embarazada",
+      "en": "to get pregnant",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi prima se ha quedado embarazada.",
+        "en": "My cousin has got pregnant."
+      },
+      "gap": "se ha quedado embarazada"
+    },
+    {
+      "slug": "el-embarazo",
+      "es": "el embarazo",
+      "en": "pregnancy",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lleva muy bien el embarazo.",
+        "en": "She’s doing very well with the pregnancy."
+      }
+    },
+    {
+      "slug": "dar-a-luz",
+      "es": "dar a luz",
+      "en": "to give birth",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Dio a luz a las tres de la mañana.",
+        "en": "She gave birth at three in the morning."
+      },
+      "gap": "Dio a luz"
+    },
+    {
+      "slug": "el-parto",
+      "es": "el parto",
+      "en": "birth (labour)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El parto duró diez horas.",
+        "en": "The labour lasted ten hours."
+      }
+    },
+    {
+      "slug": "criar",
+      "es": "criar",
+      "en": "to bring up",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi abuela crio a seis hijos ella sola.",
+        "en": "My grandmother brought up six children on her own."
+      },
+      "gap": "crio"
+    },
+    {
+      "slug": "la-crianza",
+      "es": "la crianza",
+      "en": "upbringing",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La crianza de un hijo cuesta mucho dinero.",
+        "en": "Bringing up a child costs a lot of money."
+      }
+    },
+    {
+      "slug": "el-crio",
+      "es": "el crío",
+      "en": "kid",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la cría"],
+      "note": "Colloquial.",
+      "example": {
+        "es": "Los críos están jugando en la plaza.",
+        "en": "The kids are playing in the square."
+      },
+      "gap": "críos"
+    },
+    {
+      "slug": "el-adolescente",
+      "es": "el adolescente",
+      "en": "teenager",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la adolescente"],
+      "example": {
+        "es": "Mi hijo es adolescente y no habla conmigo.",
+        "en": "My son is a teenager and doesn’t talk to me."
+      }
+    },
+    {
+      "slug": "la-vejez",
+      "es": "la vejez",
+      "en": "old age",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Quiero pasar la vejez en un pueblo tranquilo.",
+        "en": "I want to spend my old age in a quiet village."
+      }
+    },
+    {
+      "slug": "la-tercera-edad",
+      "es": "la tercera edad",
+      "en": "the elderly",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay un centro para la tercera edad en el barrio.",
+        "en": "There’s a centre for older people in the neighbourhood."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Sabes la noticia? Mi nieta se ha quedado embarazada.",
+      "en": "Have you heard? My granddaughter has got pregnant.",
+      "reply": {
+        "es": "¡Enhorabuena! Entonces vas a ser bisabuela.",
+        "en": "Congratulations! Then you’re going to be a great-grandmother."
+      },
+      "wrong": [
+        {
+          "es": "¡Enhorabuena! Entonces vas a ser profesora.",
+          "en": "Congratulations! Then you’re going to be a teacher."
+        },
+        {
+          "es": "¡Enhorabuena! Entonces vas a ser rica.",
+          "en": "Congratulations! Then you’re going to be rich."
+        }
+      ]
+    },
+    {
+      "es": "Sí, y dicen que son mellizos. ¡Dos de golpe!",
+      "en": "Yes, and they say it’s twins. Two at once!",
+      "reply": {
+        "es": "¡Qué ilusión! Pero criar a dos a la vez es muy duro.",
+        "en": "How exciting! But bringing up two at once is very hard."
+      },
+      "wrong": [
+        {
+          "es": "¡Qué ilusión! Pero cocinar a dos a la vez es muy rico.",
+          "en": "How exciting! But cooking two at once is very tasty."
+        },
+        {
+          "es": "¡Qué ilusión! Pero viajar a dos a la vez es muy barato.",
+          "en": "How exciting! But travelling two at once is very cheap."
+        }
+      ]
+    },
+    {
+      "es": "Sus suegros la van a ayudar mucho.",
+      "en": "Her in-laws are going to help her a lot.",
+      "reply": {
+        "es": "Menos mal. ¿Y qué tal lleva el embarazo?",
+        "en": "Thank goodness. And how is the pregnancy going?"
+      },
+      "wrong": [
+        {
+          "es": "Menos mal. ¿Y qué tal lleva el examen?",
+          "en": "Thank goodness. And how is the exam going?"
+        },
+        {
+          "es": "Menos mal. ¿Y qué tal lleva el coche?",
+          "en": "Thank goodness. And how is the car going?"
+        }
+      ]
+    },
+    {
+      "es": "Muy bien. Dará a luz en marzo, si todo va bien.",
+      "en": "Very well. She’ll give birth in March, if all goes well.",
+      "reply": {
+        "es": "¡Qué bien! Ya verás qué bonito es tener críos en casa otra vez.",
+        "en": "Great! You’ll see how lovely it is to have kids at home again."
+      },
+      "wrong": [
+        {
+          "es": "¡Qué bien! Ya verás qué bonito es tener coche en casa otra vez.",
+          "en": "Great! You’ll see how lovely it is to have a car at home again."
+        },
+        {
+          "es": "¡Qué bien! Ya verás qué bonito es tener sol en casa otra vez.",
+          "en": "Great! You’ll see how lovely it is to have sun at home again."
+        }
+      ]
+    }
+  ]
+}

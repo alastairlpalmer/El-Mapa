@@ -1,0 +1,218 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v33-ir-de-cabeza",
+  "title": {
+    "es": "Ir de cabeza",
+    "en": "Rushed off your feet"
+  },
+  "place": "emisora",
+  "speaker": "leo",
+  "after": "z6.q3-noticias",
+  "words": [
+    {
+      "slug": "ir-a-contrarreloj",
+      "es": "ir a contrarreloj",
+      "en": "to work against the clock",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Vamos a contrarreloj para terminar el programa.",
+        "en": "We're working against the clock to finish the show."
+      },
+      "gap": "Vamos a contrarreloj"
+    },
+    {
+      "slug": "saturado",
+      "es": "saturado",
+      "en": "swamped",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Esta semana estoy saturado de trabajo.",
+        "en": "This week I'm swamped with work."
+      }
+    },
+    {
+      "slug": "reventado",
+      "es": "reventado",
+      "en": "dead on one's feet",
+      "partOfSpeech": "adj",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Después de la mudanza estaba reventada.",
+        "en": "After the move she was dead on her feet."
+      },
+      "gap": "reventada"
+    },
+    {
+      "slug": "molido",
+      "es": "molido",
+      "en": "aching all over",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Tengo el cuerpo molido del viaje.",
+        "en": "My whole body aches from the journey."
+      }
+    },
+    {
+      "slug": "espabilar",
+      "es": "espabilar",
+      "en": "to get a move on",
+      "partOfSpeech": "verb",
+      "note": "Also “to wise up”.",
+      "example": {
+        "es": "¡Espabila, que llegamos tarde!",
+        "en": "Get a move on, we're going to be late!"
+      },
+      "gap": "Espabila"
+    },
+    {
+      "slug": "salir-pitando",
+      "es": "salir pitando",
+      "en": "to dash off",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Cuando sonó el teléfono, salió pitando.",
+        "en": "When the phone rang, he dashed off."
+      },
+      "gap": "salió pitando"
+    },
+    {
+      "slug": "pirarse",
+      "es": "pirarse",
+      "en": "to split (leave)",
+      "partOfSpeech": "verb",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Me piro, que tengo prisa.",
+        "en": "I'm splitting, I'm in a hurry."
+      },
+      "gap": "piro"
+    },
+    {
+      "slug": "hacer-un-hueco",
+      "es": "hacer un hueco",
+      "en": "to squeeze (someone) in",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Me puedes hacer un hueco mañana?",
+        "en": "Can you squeeze me in tomorrow?"
+      }
+    },
+    {
+      "slug": "no-dar-abasto",
+      "es": "no dar abasto",
+      "en": "to be unable to keep up",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En verano no damos abasto en el bar.",
+        "en": "In summer we can't keep up at the bar."
+      },
+      "gap": "no damos abasto"
+    },
+    {
+      "slug": "a-marchas-forzadas",
+      "es": "a marchas forzadas",
+      "en": "at a forced pace",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Trabajamos a marchas forzadas para acabar a tiempo.",
+        "en": "We worked at a forced pace to finish on time."
+      }
+    },
+    {
+      "slug": "tener-mil-cosas",
+      "es": "tener mil cosas",
+      "en": "to have a million things to do",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hoy tengo mil cosas, no puedo quedar.",
+        "en": "Today I have a million things to do; I can't meet up."
+      },
+      "gap": "tengo mil cosas"
+    },
+    {
+      "slug": "ir-de-cabeza",
+      "es": "ir de cabeza",
+      "en": "to be rushed off one's feet",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Esta semana voy de cabeza.",
+        "en": "This week I'm rushed off my feet."
+      },
+      "gap": "voy de cabeza"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Uf! Llevo aquí desde las seis y no paro.",
+      "en": "Phew! I've been here since six and haven't stopped.",
+      "reply": {
+        "es": "Yo también. Hoy tengo mil cosas.",
+        "en": "Me too. I have a million things to do today."
+      },
+      "wrong": [
+        {
+          "es": "Yo también. Me encanta la playa.",
+          "en": "Me too. I love the beach."
+        },
+        {
+          "es": "Yo también. Mi gato se llama Tom.",
+          "en": "Me too. My cat is called Tom."
+        }
+      ]
+    },
+    {
+      "es": "La entrevista es a las doce y aún no tenemos el guion.",
+      "en": "The interview is at twelve and we still don't have the script.",
+      "reply": {
+        "es": "Pues habrá que ir a contrarreloj.",
+        "en": "Then we'll have to work against the clock."
+      },
+      "wrong": [
+        {
+          "es": "Pues habrá que comprar más leche.",
+          "en": "Then we'll have to buy more milk."
+        },
+        {
+          "es": "Pues habrá que regar las plantas.",
+          "en": "Then we'll have to water the plants."
+        }
+      ]
+    },
+    {
+      "es": "Y Marta quiere verte. ¿Le puedes hacer un hueco antes?",
+      "en": "And Marta wants to see you. Can you squeeze her in before?",
+      "reply": {
+        "es": "Sí, a las once. Pero solo diez minutos.",
+        "en": "Yes, at eleven. But only ten minutes."
+      },
+      "wrong": [
+        {
+          "es": "Sí, de pequeño tenía un perro.",
+          "en": "Yes, I had a dog as a child."
+        },
+        {
+          "es": "No, mi hermana no come carne.",
+          "en": "No, my sister doesn't eat meat."
+        }
+      ]
+    },
+    {
+      "es": "Madre mía, no damos abasto. ¿Cómo lo llevas tú?",
+      "en": "Good grief, we can't keep up. How are you holding up?",
+      "reply": {
+        "es": "Tengo el cuerpo molido, pero sigo.",
+        "en": "My whole body aches, but I'm carrying on."
+      },
+      "wrong": [
+        {
+          "es": "Tengo dos hermanos y una hermana.",
+          "en": "I have two brothers and a sister."
+        },
+        {
+          "es": "Tengo que comprar pan para la cena.",
+          "en": "I have to buy bread for dinner."
+        }
+      ]
+    }
+  ]
+}

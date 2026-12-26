@@ -1,0 +1,217 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v25-pegar-la-hebra",
+  "title": {
+    "es": "Pegar la hebra",
+    "en": "Striking up a chat"
+  },
+  "place": "imprenta",
+  "speaker": "fermin",
+  "after": "z7.q3-imprenta",
+  "words": [
+    {
+      "slug": "farfullar",
+      "es": "farfullar",
+      "en": "to mumble (unclearly)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Farfulló algo y se fue.",
+        "en": "He mumbled something and left."
+      },
+      "gap": "Farfulló"
+    },
+    {
+      "slug": "balbucear",
+      "es": "balbucear",
+      "en": "to babble (first words)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El niño ya balbucea sus primeras palabras.",
+        "en": "The baby is already babbling his first words."
+      },
+      "gap": "balbucea"
+    },
+    {
+      "slug": "tartamudear",
+      "es": "tartamudear",
+      "en": "to stutter",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Cuando se pone nervioso, tartamudea.",
+        "en": "When he gets nervous, he stutters."
+      },
+      "gap": "tartamudea"
+    },
+    {
+      "slug": "refunfunar",
+      "es": "refunfuñar",
+      "en": "to grumble",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Deja de refunfuñar y ayúdame.",
+        "en": "Stop grumbling and help me."
+      }
+    },
+    {
+      "slug": "cuchichear",
+      "es": "cuchichear",
+      "en": "to whisper (secretly)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Qué estáis cuchicheando ahí?",
+        "en": "What are you whispering about over there?"
+      },
+      "gap": "cuchicheando"
+    },
+    {
+      "slug": "despotricar",
+      "es": "despotricar",
+      "en": "to rant",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se pasó la cena despotricando contra el Gobierno.",
+        "en": "He spent the whole dinner ranting about the Government."
+      },
+      "gap": "despotricando"
+    },
+    {
+      "slug": "sermonear",
+      "es": "sermonear",
+      "en": "to lecture (preach at)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No me sermonees, que ya soy mayor.",
+        "en": "Don't lecture me, I'm a grown-up now."
+      },
+      "gap": "sermonees"
+    },
+    {
+      "slug": "soltar-una-fresca",
+      "es": "soltar una fresca",
+      "en": "to tell (someone) where to go",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Le soltó una fresca y se quedó tan ancha.",
+        "en": "She told him where to go and didn't bat an eyelid."
+      },
+      "gap": "soltó una fresca"
+    },
+    {
+      "slug": "cantar-las-cuarenta",
+      "es": "cantar las cuarenta",
+      "en": "to read the riot act",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Si vuelve a llegar tarde, le canto las cuarenta.",
+        "en": "If he's late again, I'll read him the riot act."
+      },
+      "gap": "canto las cuarenta"
+    },
+    {
+      "slug": "pegar-la-hebra",
+      "es": "pegar la hebra",
+      "en": "to strike up a chat",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Le encanta pegar la hebra con los clientes.",
+        "en": "She loves striking up a chat with the customers."
+      }
+    },
+    {
+      "slug": "chapurrear",
+      "es": "chapurrear",
+      "en": "to speak (a language) badly",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Chapurreo un poco de inglés.",
+        "en": "I speak a bit of broken English."
+      },
+      "gap": "Chapurreo"
+    },
+    {
+      "slug": "tener-labia",
+      "es": "tener labia",
+      "en": "to have the gift of the gab",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ese vendedor tiene mucha labia.",
+        "en": "That salesman really has the gift of the gab."
+      },
+      "gap": "tiene mucha labia"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Deja de farfullar y habla claro, que no te oigo!",
+      "en": "Stop mumbling and speak clearly, I can't hear you!",
+      "reply": {
+        "es": "Perdone. Le decía que el papel no ha llegado.",
+        "en": "Sorry. I was saying the paper hasn't arrived."
+      },
+      "wrong": [
+        {
+          "es": "Perdone. Mi madre es de Sevilla.",
+          "en": "Sorry. My mother is from Seville."
+        },
+        {
+          "es": "Perdone. ¿Dónde está la catedral?",
+          "en": "Sorry. Where's the cathedral?"
+        }
+      ]
+    },
+    {
+      "es": "¿Que no ha llegado? ¡Esto es intolerable! ¡Ese proveedor me va a oír!",
+      "en": "It hasn't arrived? This is intolerable! That supplier will hear from me!",
+      "reply": {
+        "es": "Tranquilo, don Fermín. Despotricar no sirve de nada.",
+        "en": "Easy, Don Fermín. Ranting won't help."
+      },
+      "wrong": [
+        {
+          "es": "Tranquilo, don Fermín. Hoy hace buen tiempo.",
+          "en": "Easy, Don Fermín. The weather's fine today."
+        },
+        {
+          "es": "Tranquilo, don Fermín. El barco es inglés.",
+          "en": "Easy, Don Fermín. The ship is English."
+        }
+      ]
+    },
+    {
+      "es": "¿Y qué es eso de cuchichear en un rincón?",
+      "en": "And what's all this whispering in a corner?",
+      "reply": {
+        "es": "Nada. Les gusta pegar la hebra mientras trabajan.",
+        "en": "Nothing. They like to chat while they work."
+      },
+      "wrong": [
+        {
+          "es": "Nada. La sopa lleva demasiada sal.",
+          "en": "Nothing. The soup has too much salt."
+        },
+        {
+          "es": "Nada. Mi primo vive en Jerez.",
+          "en": "Nothing. My cousin lives in Jerez."
+        }
+      ]
+    },
+    {
+      "es": "¡Pues que trabajen más y hablen menos!",
+      "en": "Well, they should work more and talk less!",
+      "reply": {
+        "es": "Vale, pero tampoco hay que sermonear a nadie.",
+        "en": "OK, but there's no need to lecture anyone either."
+      },
+      "wrong": [
+        {
+          "es": "Vale, pero tampoco hay que comprar más pan.",
+          "en": "OK, but there's no need to buy more bread either."
+        },
+        {
+          "es": "Vale, pero tampoco hay que regar las plantas.",
+          "en": "OK, but there's no need to water the plants either."
+        }
+      ]
+    }
+  ]
+}

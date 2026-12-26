@@ -1,0 +1,220 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v43-follones",
+  "title": {
+    "es": "Follones y jaleos",
+    "en": "Rows and rackets"
+  },
+  "place": "estudio",
+  "speaker": "leo",
+  "after": "z6.q5-debate",
+  "words": [
+    {
+      "slug": "follon",
+      "es": "el follón",
+      "en": "commotion (mess)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Se montó un follón tremendo en la reunión.",
+        "en": "There was a huge commotion at the meeting."
+      }
+    },
+    {
+      "slug": "jaleo",
+      "es": "el jaleo",
+      "en": "racket (fuss)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Qué es este jaleo? No puedo trabajar.",
+        "en": "What's this racket? I can't work."
+      }
+    },
+    {
+      "slug": "berenjenal",
+      "es": "el berenjenal",
+      "en": "tight spot (mess)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿En qué berenjenal te has metido ahora?",
+        "en": "What mess have you got yourself into now?"
+      }
+    },
+    {
+      "slug": "embolado",
+      "es": "el embolado",
+      "en": "thankless task",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me han pasado el embolado de organizar la cena.",
+        "en": "I've been landed with the thankless task of organising the dinner."
+      }
+    },
+    {
+      "slug": "sarao",
+      "es": "el sarao",
+      "en": "do (party)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El sábado hay un sarao en casa de Pablo.",
+        "en": "On Saturday there's a do at Pablo's place."
+      }
+    },
+    {
+      "slug": "juerga",
+      "es": "la juerga",
+      "en": "night out (partying)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Nos fuimos de juerga hasta las seis.",
+        "en": "We went out partying until six."
+      }
+    },
+    {
+      "slug": "rifirrafe",
+      "es": "el rifirrafe",
+      "en": "squabble",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tuvieron un rifirrafe en pleno directo.",
+        "en": "They had a squabble right in the middle of the live show."
+      }
+    },
+    {
+      "slug": "cachondeo",
+      "es": "el cachondeo",
+      "en": "joking around",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Esto es un cachondeo, aquí nadie trabaja.",
+        "en": "This is a joke; nobody works here."
+      }
+    },
+    {
+      "slug": "tinglado",
+      "es": "el tinglado",
+      "en": "set-up (racket)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Han montado un buen tinglado para ganar dinero.",
+        "en": "They've set up quite a racket to make money."
+      }
+    },
+    {
+      "slug": "chapuza",
+      "es": "la chapuza",
+      "en": "botched job",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este arreglo es una chapuza.",
+        "en": "This repair is a botched job."
+      }
+    },
+    {
+      "slug": "desbarajuste",
+      "es": "el desbarajuste",
+      "en": "shambles",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La mudanza fue un desbarajuste.",
+        "en": "The move was a shambles."
+      }
+    },
+    {
+      "slug": "armarse-la-gorda",
+      "es": "armarse la gorda",
+      "en": "all hell to break loose",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Cuando se enteró, se armó la gorda.",
+        "en": "When she found out, all hell broke loose."
+      },
+      "gap": "armó la gorda"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Viste el debate de ayer? ¡Menudo follón!",
+      "en": "Did you see yesterday's debate? What a commotion!",
+      "reply": {
+        "es": "Sí, fue un rifirrafe continuo.",
+        "en": "Yes, it was one long squabble."
+      },
+      "wrong": [
+        {
+          "es": "Sí, fue una boda preciosa.",
+          "en": "Yes, it was a lovely wedding."
+        },
+        {
+          "es": "Sí, fue un viaje muy largo.",
+          "en": "Yes, it was a very long trip."
+        }
+      ]
+    },
+    {
+      "es": "Y luego el micrófono no funcionaba. El técnico nuevo hizo una chapuza.",
+      "en": "And then the mic didn't work. The new technician did a botched job.",
+      "reply": {
+        "es": "Pobre. Le tocó el embolado de arreglarlo en directo.",
+        "en": "Poor guy. He got the thankless task of fixing it live."
+      },
+      "wrong": [
+        {
+          "es": "Pobre. Le tocó la lotería en Navidad.",
+          "en": "Poor guy. He won the lottery at Christmas."
+        },
+        {
+          "es": "Pobre. Su hermana vive en Australia.",
+          "en": "Poor guy. His sister lives in Australia."
+        }
+      ]
+    },
+    {
+      "es": "Esta noche hay sarao en casa de Marta para celebrarlo. ¿Te vienes?",
+      "en": "Tonight there's a do at Marta's to celebrate. Are you coming?",
+      "reply": {
+        "es": "Vale, pero sin mucho jaleo, que mañana trabajo.",
+        "en": "OK, but without too much racket, I'm working tomorrow."
+      },
+      "wrong": [
+        {
+          "es": "Vale, pero el pescado no me gusta frito.",
+          "en": "OK, but I don't like fried fish."
+        },
+        {
+          "es": "Vale, pero el libro te lo devuelvo luego.",
+          "en": "OK, but I'll give you the book back later."
+        }
+      ]
+    },
+    {
+      "es": "Ya, ya... Siempre dices eso y acabamos a las cinco.",
+      "en": "Yeah, yeah... You always say that and we end up at five.",
+      "reply": {
+        "es": "Bueno, una juerga de vez en cuando no está mal.",
+        "en": "Well, a night out now and then isn't bad."
+      },
+      "wrong": [
+        {
+          "es": "Bueno, una sopa caliente con este frío...",
+          "en": "Well, a hot soup in this cold..."
+        },
+        {
+          "es": "Bueno, un paraguas no viene mal hoy.",
+          "en": "Well, an umbrella wouldn't hurt today."
+        }
+      ]
+    }
+  ]
+}

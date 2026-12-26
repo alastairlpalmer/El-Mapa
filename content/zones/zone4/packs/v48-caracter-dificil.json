@@ -1,0 +1,196 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v48-caracter-dificil",
+  "title": {
+    "es": "Gente de todo tipo",
+    "en": "All sorts of people"
+  },
+  "place": "tlatelolco",
+  "speaker": "yaotl",
+  "after": "z4.q3-opinion",
+  "words": [
+    {
+      "slug": "consentido",
+      "es": "consentido",
+      "en": "spoiled rotten",
+      "partOfSpeech": "adj",
+      "alternatives": ["consentida"],
+      "example": {
+        "es": "Ese niño está muy consentido, tiene de todo.",
+        "en": "That boy is very spoilt, he has everything."
+      }
+    },
+    {
+      "slug": "infantil",
+      "es": "infantil",
+      "en": "childish",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "No seas infantil, pídele perdón.",
+        "en": "Don’t be childish, say sorry to him."
+      }
+    },
+    {
+      "slug": "independiente",
+      "es": "independiente",
+      "en": "independent",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Mi hija es muy independiente, vive sola desde los dieciocho.",
+        "en": "My daughter is very independent, she’s lived alone since eighteen."
+      }
+    },
+    {
+      "slug": "seguro-de-si-mismo",
+      "es": "seguro de sí mismo",
+      "en": "self-confident",
+      "partOfSpeech": "adj",
+      "alternatives": ["segura de sí misma"],
+      "example": {
+        "es": "Es una persona muy segura de sí misma.",
+        "en": "She’s a very self-confident person."
+      },
+      "gap": "segura de sí misma"
+    },
+    {
+      "slug": "inseguro",
+      "es": "inseguro",
+      "en": "insecure",
+      "partOfSpeech": "adj",
+      "alternatives": ["insegura"],
+      "example": {
+        "es": "De joven era muy insegura.",
+        "en": "When I was young I was very insecure."
+      },
+      "gap": "insegura"
+    },
+    {
+      "slug": "friki",
+      "es": "friki",
+      "en": "geek",
+      "partOfSpeech": "adj",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Mi hermano es un friki de los videojuegos.",
+        "en": "My brother is a video game geek."
+      }
+    },
+    {
+      "slug": "irresponsable",
+      "es": "irresponsable",
+      "en": "irresponsible",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Es un irresponsable, siempre llega tarde al trabajo.",
+        "en": "He’s irresponsible, he’s always late for work."
+      }
+    },
+    {
+      "slug": "impuntual",
+      "es": "impuntual",
+      "en": "unpunctual",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "No soporto a la gente impuntual.",
+        "en": "I can’t stand unpunctual people."
+      }
+    },
+    {
+      "slug": "agarrado",
+      "es": "agarrado",
+      "en": "stingy (colloquial)",
+      "partOfSpeech": "adj",
+      "alternatives": ["agarrada"],
+      "note": "Colloquial.",
+      "example": {
+        "es": "Mi tío es muy agarrado, nunca invita.",
+        "en": "My uncle is very stingy, he never pays for anyone."
+      }
+    },
+    {
+      "slug": "la-personalidad",
+      "es": "la personalidad",
+      "en": "personality (traits)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tiene mucha personalidad, no se parece a nadie.",
+        "en": "She has a strong personality, she’s like no one else."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Conoces a mi socio, el de la tienda de al lado?",
+      "en": "Do you know my business partner, from the shop next door?",
+      "reply": {
+        "es": "Sí, pero me parece un poco consentido, ¿no?",
+        "en": "Yes, but he seems a bit spoilt to me, doesn’t he?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, pero me parece un poco tarde, ¿no?",
+          "en": "Yes, but it seems a bit late to me, doesn’t it?"
+        },
+        {
+          "es": "Sí, pero me parece un poco salado, ¿no?",
+          "en": "Yes, but it seems a bit salty to me, doesn’t it?"
+        }
+      ]
+    },
+    {
+      "es": "Ja, ja. Es buena gente, pero muy agarrado. Nunca invita a nada.",
+      "en": "Ha ha. He’s a good guy, but very stingy. He never pays for anything.",
+      "reply": {
+        "es": "¿Y además es impuntual? Ayer llegó una hora tarde.",
+        "en": "And he’s unpunctual too? Yesterday he was an hour late."
+      },
+      "wrong": [
+        {
+          "es": "¿Y además es de Madrid? Ayer compró un coche.",
+          "en": "And he’s from Madrid too? Yesterday he bought a car."
+        },
+        {
+          "es": "¿Y además es alto? Ayer se cortó el pelo.",
+          "en": "And he’s tall too? Yesterday he got a haircut."
+        }
+      ]
+    },
+    {
+      "es": "Sí, es un desastre. Pero es muy independiente y trabaja bien.",
+      "en": "Yes, he’s a disaster. But he’s very independent and works well.",
+      "reply": {
+        "es": "Bueno, nadie es perfecto, ¿no?",
+        "en": "Well, nobody’s perfect, right?"
+      },
+      "wrong": [
+        {
+          "es": "Bueno, nadie es de aquí, ¿no?",
+          "en": "Well, nobody’s from here, right?"
+        },
+        {
+          "es": "Bueno, nadie es tan alto, ¿no?",
+          "en": "Well, nobody’s that tall, right?"
+        }
+      ]
+    },
+    {
+      "es": "¿Y tú? ¿Eres de los que hablan con todo el mundo?",
+      "en": "And you? Are you the type who talks to everyone?",
+      "reply": {
+        "es": "No mucho. Con gente nueva me cuesta; es mi personalidad.",
+        "en": "Not much. I find it hard with new people; it’s my personality."
+      },
+      "wrong": [
+        {
+          "es": "No mucho. Con agua fría me cuesta; es mi ducha.",
+          "en": "Not much. I find cold water hard; it’s my shower."
+        },
+        {
+          "es": "No mucho. Con zapatos nuevos me cuesta; es mi pie.",
+          "en": "Not much. I find new shoes hard; it’s my foot."
+        }
+      ]
+    }
+  ]
+}

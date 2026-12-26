@@ -1,0 +1,231 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v41-ni-se-te-ocurra",
+  "title": {
+    "es": "¡Ni se te ocurra!",
+    "en": "Don't you dare!"
+  },
+  "place": "emisora",
+  "speaker": "leo",
+  "after": "z6.q3-noticias",
+  "words": [
+    {
+      "slug": "ahi-le-has-dado",
+      "es": "¡ahí le has dado!",
+      "en": "spot on!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿El problema es el precio? ¡Ahí le has dado!",
+        "en": "The problem is the price? Spot on!"
+      },
+      "gap": "Ahí le has dado"
+    },
+    {
+      "slug": "no-caera-esa-breva",
+      "es": "¡no caerá esa breva!",
+      "en": "no such luck!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Que el jefe nos sube el sueldo? ¡No caerá esa breva!",
+        "en": "The boss giving us a raise? No such luck!"
+      },
+      "gap": "No caerá esa breva"
+    },
+    {
+      "slug": "tela-marinera",
+      "es": "¡tela marinera!",
+      "en": "that's really something!",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Seis horas de reunión. ¡Tela marinera!",
+        "en": "Six hours of meetings. That's really something!"
+      },
+      "gap": "Tela marinera"
+    },
+    {
+      "slug": "ojo-al-dato",
+      "es": "¡ojo al dato!",
+      "en": "take note!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Ojo al dato! Mañana no hay metro.",
+        "en": "Take note! There's no metro tomorrow."
+      },
+      "gap": "Ojo al dato"
+    },
+    {
+      "slug": "me-lo-temia",
+      "es": "¡me lo temía!",
+      "en": "I was afraid of that!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Se ha cancelado el vuelo? ¡Me lo temía!",
+        "en": "The flight's been cancelled? I was afraid of that!"
+      },
+      "gap": "Me lo temía"
+    },
+    {
+      "slug": "tu-sabras",
+      "es": "¡tú sabrás!",
+      "en": "it's your call!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Si quieres salir con esta lluvia, ¡tú sabrás!",
+        "en": "If you want to go out in this rain, it's your call!"
+      },
+      "gap": "tú sabrás"
+    },
+    {
+      "slug": "ni-por-asomo",
+      "es": "¡ni por asomo!",
+      "en": "not by a long shot!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Que si he terminado? ¡Ni por asomo!",
+        "en": "Have I finished? Not by a long shot!"
+      },
+      "gap": "Ni por asomo"
+    },
+    {
+      "slug": "ni-se-te-ocurra",
+      "es": "¡ni se te ocurra!",
+      "en": "don't you dare!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Ni se te ocurra tocar eso!",
+        "en": "Don't you dare touch that!"
+      },
+      "gap": "Ni se te ocurra"
+    },
+    {
+      "slug": "lo-que-hay-que-aguantar",
+      "es": "¡lo que hay que aguantar!",
+      "en": "the things you have to put up with!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Otra vez obras a las ocho. ¡Lo que hay que aguantar!",
+        "en": "Building work at eight again. The things you have to put up with!"
+      },
+      "gap": "Lo que hay que aguantar"
+    },
+    {
+      "slug": "vamos-hombre",
+      "es": "¡vamos, hombre!",
+      "en": "oh, come on!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Diez euros por esto? ¡Vamos, hombre!",
+        "en": "Ten euros for this? Oh, come on!"
+      },
+      "gap": "Vamos, hombre"
+    },
+    {
+      "slug": "anda-que-tu",
+      "es": "¡anda que tú!",
+      "en": "you're one to talk!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Que yo llego tarde? ¡Anda que tú!",
+        "en": "Me, late? You're one to talk!"
+      },
+      "gap": "Anda que tú"
+    },
+    {
+      "slug": "y-yo-me-lo-creo",
+      "es": "¡y yo me lo creo!",
+      "en": "yeah, right!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Dice que ha dejado el chocolate. ¡Y yo me lo creo!",
+        "en": "He says he's given up chocolate. Yeah, right!"
+      },
+      "gap": "Y yo me lo creo"
+    },
+    {
+      "slug": "ya-sera-menos",
+      "es": "¡ya será menos!",
+      "en": "it can't be that much!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Que has estudiado diez horas? ¡Ya será menos!",
+        "en": "You studied for ten hours? It can't be that much!"
+      },
+      "gap": "Ya será menos"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Sabes qué? Dicen que este año nos dan una paga extra.",
+      "en": "You know what? They say we're getting a bonus this year.",
+      "reply": {
+        "es": "¿A nosotros? ¡No caerá esa breva!",
+        "en": "Us? No such luck!"
+      },
+      "wrong": [
+        {
+          "es": "¿A las ocho? Vale, te espero allí.",
+          "en": "At eight? OK, I'll wait for you there."
+        },
+        {
+          "es": "¿Una paella? Sí, con mucho gusto.",
+          "en": "A paella? Yes, I'd love some."
+        }
+      ]
+    },
+    {
+      "es": "Lo ha dicho Marta, así que ojo al dato.",
+      "en": "Marta said so, so take note.",
+      "reply": {
+        "es": "¡Vamos, hombre! Eso no se lo cree nadie.",
+        "en": "Oh, come on! Nobody believes that."
+      },
+      "wrong": [
+        {
+          "es": "¡Qué rico! ¿Lo has hecho tú?",
+          "en": "Delicious! Did you make it?"
+        },
+        {
+          "es": "¡Felicidades! ¿Cuántos años cumples?",
+          "en": "Happy birthday! How old are you?"
+        }
+      ]
+    },
+    {
+      "es": "Pues yo ya me he comprado una tele enorme con ese dinero.",
+      "en": "Well, I've already bought a huge TV with that money.",
+      "reply": {
+        "es": "¿Ya? ¡Tú sabrás! A mí me parece arriesgado.",
+        "en": "Already? It's your call! It seems risky to me."
+      },
+      "wrong": [
+        {
+          "es": "¿Ya? Pues yo todavía no he desayunado.",
+          "en": "Already? Well, I haven't had breakfast yet."
+        },
+        {
+          "es": "¿Ya? Mi hermano vive en Alemania.",
+          "en": "Already? My brother lives in Germany."
+        }
+      ]
+    },
+    {
+      "es": "¿Y si al final no nos la dan? ¿Me prestarías dinero?",
+      "en": "And if they don't give it to us in the end? Would you lend me money?",
+      "reply": {
+        "es": "¿Yo? ¡Ni por asomo! Estoy peor que tú.",
+        "en": "Me? Not by a long shot! I'm worse off than you."
+      },
+      "wrong": [
+        {
+          "es": "¿Yo? ¡Qué bien! Me encanta la playa.",
+          "en": "Me? Great! I love the beach."
+        },
+        {
+          "es": "¿Yo? Sí, mañana tengo un examen.",
+          "en": "Me? Yes, I've got an exam tomorrow."
+        }
+      ]
+    }
+  ]
+}

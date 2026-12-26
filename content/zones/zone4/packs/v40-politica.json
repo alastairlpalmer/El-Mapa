@@ -1,0 +1,221 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v40-politica",
+  "title": {
+    "es": "Política y votos",
+    "en": "Politics and votes"
+  },
+  "place": "colegio",
+  "speaker": "diego",
+  "after": "z4.q3-opinion",
+  "words": [
+    {
+      "slug": "el-voto",
+      "es": "el voto",
+      "en": "vote",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi voto es secreto.",
+        "en": "My vote is secret."
+      }
+    },
+    {
+      "slug": "el-partido-politico",
+      "es": "el partido político",
+      "en": "political party",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No soy de ningún partido político.",
+        "en": "I don’t belong to any political party."
+      }
+    },
+    {
+      "slug": "la-izquierda",
+      "es": "la izquierda",
+      "en": "the left (politics)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi padre siempre ha votado a la izquierda.",
+        "en": "My dad has always voted for the left."
+      }
+    },
+    {
+      "slug": "la-derecha",
+      "es": "la derecha",
+      "en": "the right (politics)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En ese pueblo casi todos votan a la derecha.",
+        "en": "In that village almost everyone votes for the right."
+      }
+    },
+    {
+      "slug": "la-libertad",
+      "es": "la libertad",
+      "en": "freedom",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La libertad de expresión es muy importante.",
+        "en": "Freedom of speech is very important."
+      }
+    },
+    {
+      "slug": "la-democracia",
+      "es": "la democracia",
+      "en": "democracy",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "España es una democracia desde 1978.",
+        "en": "Spain has been a democracy since 1978."
+      }
+    },
+    {
+      "slug": "la-dictadura",
+      "es": "la dictadura",
+      "en": "dictatorship",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mis abuelos vivieron la dictadura.",
+        "en": "My grandparents lived through the dictatorship."
+      }
+    },
+    {
+      "slug": "el-discurso",
+      "es": "el discurso",
+      "en": "speech (formal)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El discurso del alcalde fue muy aburrido.",
+        "en": "The mayor’s speech was very boring."
+      }
+    },
+    {
+      "slug": "la-promesa",
+      "es": "la promesa",
+      "en": "promise",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "alternatives": ["las promesas"],
+      "example": {
+        "es": "Siempre cumplo mis promesas.",
+        "en": "I always keep my promises."
+      },
+      "gap": "promesas"
+    },
+    {
+      "slug": "debatir",
+      "es": "debatir",
+      "en": "to debate",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "En clase debatimos sobre la inmigración.",
+        "en": "In class we debated immigration."
+      },
+      "gap": "debatimos"
+    },
+    {
+      "slug": "polemico",
+      "es": "polémico",
+      "en": "controversial",
+      "partOfSpeech": "adj",
+      "alternatives": ["polémica"],
+      "example": {
+        "es": "Es un tema muy polémico, mejor no hablar de eso.",
+        "en": "It’s a very controversial topic, better not to talk about it."
+      }
+    },
+    {
+      "slug": "reivindicar",
+      "es": "reivindicar",
+      "en": "to demand (a right)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Los jóvenes reivindican una vivienda digna.",
+        "en": "Young people are demanding decent housing."
+      },
+      "gap": "reivindican"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Vas a votar en las elecciones del domingo?",
+      "en": "Are you going to vote in Sunday’s elections?",
+      "reply": {
+        "es": "Sí, claro. Mi voto es importante.",
+        "en": "Yes, of course. My vote matters."
+      },
+      "wrong": [
+        {
+          "es": "Sí, claro. Mi perro es muy grande.",
+          "en": "Yes, of course. My dog is very big."
+        },
+        {
+          "es": "Sí, claro. Mi pelo es muy largo.",
+          "en": "Yes, of course. My hair is very long."
+        }
+      ]
+    },
+    {
+      "es": "¿Y ya sabes a qué partido político?",
+      "en": "And do you know which political party yet?",
+      "reply": {
+        "es": "Todavía no. Quiero escuchar algún discurso más.",
+        "en": "Not yet. I want to listen to a few more speeches."
+      },
+      "wrong": [
+        {
+          "es": "Todavía no. Quiero comprar alguna camisa más.",
+          "en": "Not yet. I want to buy a few more shirts."
+        },
+        {
+          "es": "Todavía no. Quiero comer alguna gamba más.",
+          "en": "Not yet. I want to eat a few more prawns."
+        }
+      ]
+    },
+    {
+      "es": "Pues en campaña todos dicen lo mismo.",
+      "en": "Well, in a campaign they all say the same thing.",
+      "reply": {
+        "es": "Es verdad. Hacen muchas promesas y luego nada.",
+        "en": "True. They make lots of promises and then nothing."
+      },
+      "wrong": [
+        {
+          "es": "Es verdad. Hacen muchas tortillas y luego nada.",
+          "en": "True. They make lots of tortillas and then nothing."
+        },
+        {
+          "es": "Es verdad. Hacen muchas fotos y luego nada.",
+          "en": "True. They take lots of photos and then nothing."
+        }
+      ]
+    },
+    {
+      "es": "Aun así, votar es un derecho que costó mucho conseguir.",
+      "en": "Even so, voting is a right that was hard to win.",
+      "reply": {
+        "es": "Lo sé. Mis abuelos lucharon por la democracia.",
+        "en": "I know. My grandparents fought for democracy."
+      },
+      "wrong": [
+        {
+          "es": "Lo sé. Mis abuelos vivían en la costa.",
+          "en": "I know. My grandparents lived on the coast."
+        },
+        {
+          "es": "Lo sé. Mis abuelos cenaban muy pronto.",
+          "en": "I know. My grandparents had dinner very early."
+        }
+      ]
+    }
+  ]
+}

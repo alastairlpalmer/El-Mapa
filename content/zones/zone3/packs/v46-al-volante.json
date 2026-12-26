@@ -1,0 +1,197 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v46-al-volante",
+  "title": {
+    "es": "Al volante",
+    "en": "At the wheel"
+  },
+  "place": "toledo",
+  "speaker": "pedro",
+  "after": "z3.q1-ciudad",
+  "words": [
+    {
+      "slug": "la-autoescuela",
+      "es": "la autoescuela",
+      "en": "driving school",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me he apuntado a la autoescuela por fin.",
+        "en": "I’ve finally signed up at a driving school."
+      }
+    },
+    {
+      "slug": "adelantar",
+      "es": "adelantar",
+      "en": "to overtake",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No adelantes en esta zona, que es peligroso.",
+        "en": "Don’t overtake here, it’s dangerous."
+      },
+      "gap": "adelantes"
+    },
+    {
+      "slug": "frenar",
+      "es": "frenar",
+      "en": "to brake",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¡Frena, que el semáforo está en rojo!",
+        "en": "Brake, the light is red!"
+      },
+      "gap": "Frena"
+    },
+    {
+      "slug": "el-volante",
+      "es": "el volante",
+      "en": "steering wheel",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi padre no suelta el volante en todo el viaje.",
+        "en": "My dad doesn’t let go of the wheel the whole trip."
+      }
+    },
+    {
+      "slug": "el-freno",
+      "es": "el freno",
+      "en": "brake (of a car)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pisa el freno poco a poco, sin miedo.",
+        "en": "Press the brake bit by bit, don’t be scared."
+      }
+    },
+    {
+      "slug": "pinchar",
+      "es": "pinchar",
+      "en": "to get a flat tyre",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Pinchamos una rueda a mitad de camino.",
+        "en": "We got a flat tyre halfway there."
+      },
+      "gap": "Pinchamos"
+    },
+    {
+      "slug": "el-peaje",
+      "es": "el peaje",
+      "en": "toll",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Por la autopista hay que pagar el peaje.",
+        "en": "On the motorway you have to pay the toll."
+      }
+    },
+    {
+      "slug": "la-curva",
+      "es": "la curva",
+      "en": "bend (in a road)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ve despacio, que viene una curva muy cerrada.",
+        "en": "Go slowly, there’s a very sharp bend coming."
+      }
+    },
+    {
+      "slug": "el-carril",
+      "es": "el carril",
+      "en": "lane",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ponte en el carril de la izquierda.",
+        "en": "Get into the left lane."
+      }
+    },
+    {
+      "slug": "el-cinturon-de-seguridad",
+      "es": "el cinturón de seguridad",
+      "en": "seat belt",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ponte el cinturón de seguridad, por favor.",
+        "en": "Put your seat belt on, please."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Qué tal la autoescuela? ¿Ya sales a la carretera?",
+      "en": "How’s driving school? Are you out on the road yet?",
+      "reply": {
+        "es": "Sí, pero todavía me cuesta frenar a tiempo.",
+        "en": "Yes, but I still find it hard to brake in time."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la paella me sale cada vez más rica.",
+          "en": "Yes, my paella is getting tastier and tastier."
+        },
+        {
+          "es": "No, el tren de las ocho ya ha salido.",
+          "en": "No, the eight o’clock train has already left."
+        }
+      ]
+    },
+    {
+      "es": "¿Y por la ciudad? En hora punta hay muchísimo tráfico.",
+      "en": "And in town? At rush hour there’s loads of traffic.",
+      "reply": {
+        "es": "Lo que más miedo me da es cambiar de carril.",
+        "en": "What scares me most is changing lanes."
+      },
+      "wrong": [
+        {
+          "es": "Lo que más me gusta es pasear por el río.",
+          "en": "What I like most is walking by the river."
+        },
+        {
+          "es": "Lo que más echo de menos es el mar.",
+          "en": "What I miss most is the sea."
+        }
+      ]
+    },
+    {
+      "es": "Yo una vez tuve una rueda pinchada justo antes del peaje, de noche.",
+      "en": "Once I had a flat tyre just before the toll, at night.",
+      "reply": {
+        "es": "¡Qué susto! ¿Y qué hiciste?",
+        "en": "What a fright! And what did you do?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué bien! ¿Y cuánto te costó?",
+          "en": "Great! And how much did it cost you?"
+        },
+        {
+          "es": "¡Qué rico! ¿Me das la receta?",
+          "en": "Yum! Will you give me the recipe?"
+        }
+      ]
+    },
+    {
+      "es": "Llamé a la grúa. Y tú, ponte siempre el cinturón de seguridad.",
+      "en": "I called the tow truck. And you, always wear your seat belt.",
+      "reply": {
+        "es": "Claro, y siempre llevo las dos manos en el volante.",
+        "en": "Of course, and I always keep both hands on the wheel."
+      },
+      "wrong": [
+        {
+          "es": "Claro, y mañana te traigo el libro de mi tío.",
+          "en": "Sure, and tomorrow I’ll bring you my uncle’s book."
+        },
+        {
+          "es": "Claro, y el sábado vamos juntos al mercado.",
+          "en": "Sure, and on Saturday we’ll go to the market together."
+        }
+      ]
+    }
+  ]
+}

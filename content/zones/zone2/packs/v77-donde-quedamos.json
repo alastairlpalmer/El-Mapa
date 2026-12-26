@@ -1,0 +1,229 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v77-donde-quedamos",
+  "title": {
+    "es": "¿Dónde quedamos?",
+    "en": "Where shall we meet?"
+  },
+  "place": "astorga",
+  "speaker": "iker",
+  "after": "z2.q5-plan",
+  "words": [
+    {
+      "slug": "donde-quedamos",
+      "es": "¿dónde quedamos?",
+      "en": "where shall we meet?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Vale, mañana cenamos juntos. ¿Dónde quedamos?",
+        "en": "OK, we’ll have dinner together tomorrow. Where shall we meet?"
+      },
+      "gap": "Dónde quedamos"
+    },
+    {
+      "slug": "dentro-de-un-rato",
+      "es": "dentro de un rato",
+      "en": "in a little while",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ahora no puedo, te llamo dentro de un rato.",
+        "en": "I can’t now, I’ll call you in a little while."
+      }
+    },
+    {
+      "slug": "aun",
+      "es": "aún",
+      "en": "still (= todavía)",
+      "partOfSpeech": "other",
+      "note": "Aún no = not yet.",
+      "example": {
+        "es": "¿Aún estás en la cama? ¡Son las diez!",
+        "en": "Are you still in bed? It’s ten o’clock!"
+      }
+    },
+    {
+      "slug": "entre-semana",
+      "es": "entre semana",
+      "en": "on weekdays",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Entre semana me acuesto pronto.",
+        "en": "On weekdays I go to bed early."
+      }
+    },
+    {
+      "slug": "el-lunes-que-viene",
+      "es": "el lunes que viene",
+      "en": "next Monday",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Empiezo el trabajo nuevo el lunes que viene.",
+        "en": "I start the new job next Monday."
+      }
+    },
+    {
+      "slug": "todo-el-dia",
+      "es": "todo el día",
+      "en": "all day long",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ayer estuve todo el día en la playa.",
+        "en": "Yesterday I spent all day at the beach."
+      }
+    },
+    {
+      "slug": "a-eso-de",
+      "es": "a eso de",
+      "en": "at about (a time)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llegamos a eso de las siete.",
+        "en": "We’ll arrive at about seven."
+      }
+    },
+    {
+      "slug": "alrededor-de",
+      "es": "alrededor de",
+      "en": "around (roughly)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El hotel cuesta alrededor de cien euros.",
+        "en": "The hotel costs around a hundred euros."
+      }
+    },
+    {
+      "slug": "apenas",
+      "es": "apenas",
+      "en": "hardly",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Estoy tan cansado que apenas puedo andar.",
+        "en": "I’m so tired I can hardly walk."
+      }
+    },
+    {
+      "slug": "hasta-que",
+      "es": "hasta que",
+      "en": "until (+ verb)",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Espérame aquí hasta que vuelva.",
+        "en": "Wait for me here until I come back."
+      }
+    },
+    {
+      "slug": "desde-que",
+      "es": "desde que",
+      "en": "since (+ verb)",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Desde que vivo en León, estoy más tranquilo.",
+        "en": "Since I’ve lived in León, I’ve been calmer."
+      }
+    },
+    {
+      "slug": "con-tiempo",
+      "es": "con tiempo",
+      "en": "with time to spare",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Prefiero salir con tiempo para no correr.",
+        "en": "I’d rather leave with time to spare so I don’t rush."
+      }
+    },
+    {
+      "slug": "hoy-mismo",
+      "es": "hoy mismo",
+      "en": "this very day",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Te mando las fotos hoy mismo.",
+        "en": "I’ll send you the photos today."
+      }
+    },
+    {
+      "slug": "a-partir-de",
+      "es": "a partir de",
+      "en": "from (a time on)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A partir de mañana, no como dulces.",
+        "en": "From tomorrow on, I’m not eating sweets."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Esta noche hay fiesta en Astorga. ¿Dónde quedamos?",
+      "en": "There’s a party in Astorga tonight. Where shall we meet?",
+      "reply": {
+        "es": "En la plaza mayor, a eso de las nueve.",
+        "en": "In the main square, at about nine."
+      },
+      "wrong": [
+        {
+          "es": "Sí, hace un frío que pela hoy.",
+          "en": "Yes, it’s freezing cold today."
+        },
+        {
+          "es": "No, mi mochila es la azul.",
+          "en": "No, my rucksack is the blue one."
+        }
+      ]
+    },
+    {
+      "es": "Perfecto. ¿Aún estás en el albergue?",
+      "en": "Perfect. Are you still at the hostel?",
+      "reply": {
+        "es": "Sí, pero salgo dentro de un rato.",
+        "en": "Yes, but I’m leaving in a little while."
+      },
+      "wrong": [
+        {
+          "es": "Sí, me encanta el chocolate.",
+          "en": "Yes, I love chocolate."
+        },
+        {
+          "es": "No, el museo cierra los lunes.",
+          "en": "No, the museum is closed on Mondays."
+        }
+      ]
+    },
+    {
+      "es": "Ven con tiempo, que la plaza se llena mucho.",
+      "en": "Come in good time, the square gets really full.",
+      "reply": {
+        "es": "Vale. Me ducho y salgo.",
+        "en": "OK. I’ll have a shower and go out."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi padre está jubilado.",
+          "en": "Yes, my father is retired."
+        },
+        {
+          "es": "No, el arroz está muy soso.",
+          "en": "No, the rice is very bland."
+        }
+      ]
+    },
+    {
+      "es": "¡Oye! ¿Dónde estás? ¡Ya son las nueve!",
+      "en": "Hey! Where are you? It’s nine already!",
+      "reply": {
+        "es": "¡Perdona! Llevo todo el día corriendo.",
+        "en": "Sorry! I’ve been rushing around all day."
+      },
+      "wrong": [
+        {
+          "es": "En el cine, con mi hermana.",
+          "en": "At the cinema, with my sister."
+        },
+        {
+          "es": "Dos veces, pero en verano.",
+          "en": "Twice, but in summer."
+        }
+      ]
+    }
+  ]
+}

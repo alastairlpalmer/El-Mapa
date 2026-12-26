@@ -1,0 +1,207 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v43-lograr-y-evitar",
+  "title": {
+    "es": "Lograr y evitar",
+    "en": "Achieving and avoiding"
+  },
+  "place": "colegio",
+  "speaker": "diego",
+  "after": "z4.q4-deseo",
+  "words": [
+    {
+      "slug": "evitar",
+      "es": "evitar",
+      "en": "to avoid",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Intento evitar el centro en hora punta.",
+        "en": "I try to avoid the centre at rush hour."
+      }
+    },
+    {
+      "slug": "impedir",
+      "es": "impedir",
+      "en": "to prevent",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "La lluvia nos impide salir hoy.",
+        "en": "The rain is stopping us from going out today."
+      },
+      "gap": "impide"
+    },
+    {
+      "slug": "permitir",
+      "es": "permitir",
+      "en": "to allow",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Aquí no permiten perros.",
+        "en": "Dogs aren’t allowed here."
+      },
+      "gap": "permiten"
+    },
+    {
+      "slug": "prohibir",
+      "es": "prohibir",
+      "en": "to forbid",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Está prohibido fumar en el bar.",
+        "en": "Smoking is forbidden in the bar."
+      },
+      "gap": "prohibido"
+    },
+    {
+      "slug": "bastar",
+      "es": "bastar",
+      "en": "to be enough",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Con una disculpa basta.",
+        "en": "An apology is enough."
+      },
+      "gap": "basta"
+    },
+    {
+      "slug": "tratar-de",
+      "es": "tratar de",
+      "en": "to try to",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Trato de llegar pronto, pero hay mucho tráfico.",
+        "en": "I try to get there early, but there’s a lot of traffic."
+      },
+      "gap": "Trato de"
+    },
+    {
+      "slug": "probar-a",
+      "es": "probar a",
+      "en": "to try (doing)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Prueba a reiniciar el ordenador.",
+        "en": "Try restarting the computer."
+      },
+      "gap": "Prueba a"
+    },
+    {
+      "slug": "esforzarse",
+      "es": "esforzarse",
+      "en": "to make an effort",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Si te esfuerzas, aprobarás.",
+        "en": "If you make an effort, you’ll pass."
+      },
+      "gap": "esfuerzas"
+    },
+    {
+      "slug": "el-esfuerzo",
+      "es": "el esfuerzo",
+      "en": "effort",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ha sido un gran esfuerzo, pero vale la pena.",
+        "en": "It’s been a big effort, but it’s worth it."
+      }
+    },
+    {
+      "slug": "fracasar",
+      "es": "fracasar",
+      "en": "to fail (not succeed)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El proyecto fracasó por falta de dinero.",
+        "en": "The project failed for lack of money."
+      },
+      "gap": "fracasó"
+    },
+    {
+      "slug": "tener-exito",
+      "es": "tener éxito",
+      "en": "to succeed",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Si trabajas duro, tendrás éxito.",
+        "en": "If you work hard, you’ll succeed."
+      },
+      "gap": "tendrás éxito"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Fray Diego, quiero hablar con fluidez, pero me cuesta mucho.",
+      "en": "I want to speak fluently, but it’s really hard.",
+      "reply": {
+        "es": "Si te esfuerzas un poco cada día, lo conseguirás.",
+        "en": "If you make a little effort every day, you’ll get there."
+      },
+      "wrong": [
+        {
+          "es": "Si te duchas un poco cada día, olerás mejor.",
+          "en": "If you shower a bit every day, you’ll smell better."
+        },
+        {
+          "es": "Si te peinas un poco cada día, irás {g:guapo|guapa}.",
+          "en": "If you comb your hair a bit every day, you’ll look nice."
+        }
+      ]
+    },
+    {
+      "es": "Pero el miedo a equivocarme me impide hablar.",
+      "en": "But the fear of making mistakes stops me from speaking.",
+      "reply": {
+        "es": "Equivocarse es normal. Lo malo es evitar hablar.",
+        "en": "Mistakes are normal. The bad thing is avoiding speaking."
+      },
+      "wrong": [
+        {
+          "es": "Equivocarse es normal. Lo malo es cocinar sin sal.",
+          "en": "Mistakes are normal. The bad thing is cooking without salt."
+        },
+        {
+          "es": "Equivocarse es normal. Lo malo es llover en agosto.",
+          "en": "Mistakes are normal. The bad thing is rain in August."
+        }
+      ]
+    },
+    {
+      "es": "Ya. ¿Y qué me aconsejas?",
+      "en": "Right. And what do you advise me?",
+      "reply": {
+        "es": "Prueba a hablar con los vendedores del mercado.",
+        "en": "Try talking to the stallholders at the market."
+      },
+      "wrong": [
+        {
+          "es": "Prueba a dormir con la ventana abierta.",
+          "en": "Try sleeping with the window open."
+        },
+        {
+          "es": "Prueba a pintar la puerta de verde.",
+          "en": "Try painting the door green."
+        }
+      ]
+    },
+    {
+      "es": "Buena idea. Así nadie me obliga a hablar, lo hago yo.",
+      "en": "Good idea. That way nobody forces me to talk, I do it myself.",
+      "reply": {
+        "es": "Exacto. Con un poco de práctica basta.",
+        "en": "Exactly. A bit of practice is enough."
+      },
+      "wrong": [
+        {
+          "es": "Exacto. Con un poco de pimienta sobra.",
+          "en": "Exactly. A bit of pepper is plenty."
+        },
+        {
+          "es": "Exacto. Con un poco de suerte llueve.",
+          "en": "Exactly. With a bit of luck it’ll rain."
+        }
+      ]
+    }
+  ]
+}

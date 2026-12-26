@@ -1,0 +1,241 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v39-confianza",
+  "title": {
+    "es": "Confianza y secretos",
+    "en": "Trust and secrets"
+  },
+  "place": "calzada",
+  "speaker": "citlali",
+  "after": "z4.q1-lago",
+  "words": [
+    {
+      "slug": "desconfiar",
+      "es": "desconfiar",
+      "en": "to distrust",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi abuela desconfía de los bancos.",
+        "en": "My gran doesn’t trust banks."
+      },
+      "gap": "desconfía"
+    },
+    {
+      "slug": "ser-de-fiar",
+      "es": "ser de fiar",
+      "en": "to be trustworthy",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tranquila, mi hermano es de fiar.",
+        "en": "Don’t worry, my brother is trustworthy."
+      },
+      "gap": "es de fiar"
+    },
+    {
+      "slug": "leal",
+      "es": "leal",
+      "en": "loyal",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Es una amiga muy leal, nunca me ha fallado.",
+        "en": "She’s a very loyal friend, she’s never let me down."
+      }
+    },
+    {
+      "slug": "la-traicion",
+      "es": "la traición",
+      "en": "betrayal",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Para él, aquello fue una traición.",
+        "en": "For him, that was a betrayal."
+      }
+    },
+    {
+      "slug": "decepcionar",
+      "es": "decepcionar",
+      "en": "to let down",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me has decepcionado, de verdad.",
+        "en": "You’ve really let me down."
+      },
+      "gap": "decepcionado"
+    },
+    {
+      "slug": "romper-una-promesa",
+      "es": "romper una promesa",
+      "en": "to break a promise",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Nunca rompo una promesa.",
+        "en": "I never break a promise."
+      },
+      "gap": "rompo una promesa"
+    },
+    {
+      "slug": "contar-un-secreto",
+      "es": "contar un secreto",
+      "en": "to tell a secret",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Te voy a contar un secreto, pero no se lo digas a nadie.",
+        "en": "I’m going to tell you a secret, but don’t tell anyone."
+      }
+    },
+    {
+      "slug": "la-mentira",
+      "es": "la mentira",
+      "en": "lie (untruth)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Eso es mentira, yo no dije nada.",
+        "en": "That’s a lie, I didn’t say anything."
+      }
+    },
+    {
+      "slug": "el-chisme",
+      "es": "el chisme",
+      "en": "titbit of gossip",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No me cuentes chismes, que luego se enteran.",
+        "en": "Don’t tell me gossip, they’ll find out later."
+      },
+      "gap": "chismes"
+    },
+    {
+      "slug": "chismorrear",
+      "es": "chismorrear",
+      "en": "to tittle-tattle",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Las vecinas se pasan la tarde chismorreando.",
+        "en": "The neighbours spend the afternoon gossiping."
+      },
+      "gap": "chismorreando"
+    },
+    {
+      "slug": "hipocrita",
+      "es": "hipócrita",
+      "en": "hypocritical",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Es muy hipócrita: critica lo que él mismo hace.",
+        "en": "He’s very hypocritical: he criticises what he does himself."
+      }
+    },
+    {
+      "slug": "envidioso",
+      "es": "envidioso",
+      "en": "envious",
+      "partOfSpeech": "adj",
+      "alternatives": ["envidiosa"],
+      "example": {
+        "es": "No seas envidiosa, ya te tocará a ti.",
+        "en": "Don’t be envious, your turn will come."
+      },
+      "gap": "envidiosa"
+    },
+    {
+      "slug": "meterse-con",
+      "es": "meterse con",
+      "en": "to pick on",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "En el cole se metían con él por sus gafas.",
+        "en": "At school they picked on him because of his glasses."
+      },
+      "gap": "metían con"
+    },
+    {
+      "slug": "liarse",
+      "es": "liarse",
+      "en": "to get muddled",
+      "partOfSpeech": "verb",
+      "note": "Colloquial; also to get together with someone.",
+      "example": {
+        "es": "Me lío con tantos nombres.",
+        "en": "I get muddled with so many names."
+      },
+      "gap": "lío"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Oye, te voy a contar un secreto. ¿Vale?",
+      "en": "Hey, I’m going to tell you a secret. OK?",
+      "reply": {
+        "es": "Claro. Ya sabes que soy de fiar.",
+        "en": "Of course. You know I’m trustworthy."
+      },
+      "wrong": [
+        {
+          "es": "Claro. Ya sabes que soy de Madrid.",
+          "en": "Sure. You know I’m from Madrid."
+        },
+        {
+          "es": "Claro. Ya sabes que como mucho.",
+          "en": "Sure. You know I eat a lot."
+        }
+      ]
+    },
+    {
+      "es": "Mi hermano se va a casar. Pero no se lo digas a nadie.",
+      "en": "My brother is getting married. But don’t tell anyone.",
+      "reply": {
+        "es": "Tranquila, no voy a romper una promesa.",
+        "en": "Don’t worry, I won’t break a promise."
+      },
+      "wrong": [
+        {
+          "es": "Tranquila, no voy a comer pescado hoy.",
+          "en": "Don’t worry, I’m not eating fish today."
+        },
+        {
+          "es": "Tranquila, no voy a coger el autobús.",
+          "en": "Don’t worry, I’m not taking the bus."
+        }
+      ]
+    },
+    {
+      "es": "Es que en el mercado todo el mundo se pasa el día chismorreando.",
+      "en": "Everyone at the market spends all day gossiping.",
+      "reply": {
+        "es": "Ya. Y luego los chismes llegan a todas partes.",
+        "en": "I know. And then the gossip gets everywhere."
+      },
+      "wrong": [
+        {
+          "es": "Ya. Y luego los tomates llegan a todas partes.",
+          "en": "I know. And then the tomatoes get everywhere."
+        },
+        {
+          "es": "Ya. Y luego los trenes llegan a todas partes.",
+          "en": "I know. And then the trains get everywhere."
+        }
+      ]
+    },
+    {
+      "es": "Si se entera alguien, mi hermano me mata.",
+      "en": "If anyone finds out, my brother will kill me.",
+      "reply": {
+        "es": "No te preocupes. Nunca te voy a decepcionar.",
+        "en": "Don’t worry. I’ll never let you down."
+      },
+      "wrong": [
+        {
+          "es": "No te preocupes. Nunca te voy a planchar.",
+          "en": "Don’t worry. I’ll never iron you."
+        },
+        {
+          "es": "No te preocupes. Nunca te voy a cocinar.",
+          "en": "Don’t worry. I’ll never cook you."
+        }
+      ]
+    }
+  ]
+}

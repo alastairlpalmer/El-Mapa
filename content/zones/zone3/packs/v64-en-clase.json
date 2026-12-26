@@ -1,0 +1,210 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v64-en-clase",
+  "title": {
+    "es": "Notas y clases",
+    "en": "Marks and classes"
+  },
+  "place": "escuela",
+  "speaker": "yusuf",
+  "after": "z3.q3-gente",
+  "words": [
+    {
+      "slug": "el-aprobado",
+      "es": "el aprobado",
+      "en": "pass (mark)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con un aprobado tengo bastante.",
+        "en": "A pass is enough for me."
+      }
+    },
+    {
+      "slug": "el-suspenso",
+      "es": "el suspenso",
+      "en": "fail (mark)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi hijo ha traído dos suspensos.",
+        "en": "My son has brought home two fails."
+      },
+      "gap": "suspensos"
+    },
+    {
+      "slug": "memorizar",
+      "es": "memorizar",
+      "en": "to memorise",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Tengo que memorizar todas estas fechas.",
+        "en": "I have to memorise all these dates."
+      }
+    },
+    {
+      "slug": "la-chuleta",
+      "es": "la chuleta",
+      "en": "crib sheet",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "Also a meat chop.",
+      "example": {
+        "es": "Lo pillaron con una chuleta en el examen.",
+        "en": "They caught him with a crib sheet in the exam."
+      }
+    },
+    {
+      "slug": "faltar-a-clase",
+      "es": "faltar a clase",
+      "en": "to miss class",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ayer falté a clase porque estaba malo.",
+        "en": "Yesterday I missed class because I was ill."
+      },
+      "gap": "falté a clase"
+    },
+    {
+      "slug": "tomar-apuntes",
+      "es": "tomar apuntes",
+      "en": "to take notes",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Me dejas los tuyos? Yo no tomé apuntes.",
+        "en": "Will you lend me yours? I didn’t take notes."
+      },
+      "gap": "tomé apuntes"
+    },
+    {
+      "slug": "la-facultad",
+      "es": "la facultad",
+      "en": "faculty (university)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La facultad de Medicina está en las afueras.",
+        "en": "The medical faculty is on the outskirts."
+      }
+    },
+    {
+      "slug": "el-semestre",
+      "es": "el semestre",
+      "en": "semester",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este semestre tengo cinco asignaturas.",
+        "en": "This semester I have five subjects."
+      }
+    },
+    {
+      "slug": "el-tutor",
+      "es": "el tutor",
+      "en": "form tutor",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la tutora"],
+      "example": {
+        "es": "El tutor quiere hablar con tus padres.",
+        "en": "The tutor wants to speak to your parents."
+      }
+    },
+    {
+      "slug": "el-cole",
+      "es": "el cole",
+      "en": "school (colloquial)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Voy a recoger a los niños al cole.",
+        "en": "I’m going to pick the kids up from school."
+      }
+    },
+    {
+      "slug": "la-guarderia",
+      "es": "la guardería",
+      "en": "nursery (for children)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La pequeña empieza la guardería en septiembre.",
+        "en": "The little one starts nursery in September."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Qué tal te han ido los exámenes?",
+      "en": "How did your exams go?",
+      "reply": {
+        "es": "Bien, he sacado un aprobado en todo.",
+        "en": "Fine, I got a pass in everything."
+      },
+      "wrong": [
+        {
+          "es": "Bien, he sacado la basura de casa.",
+          "en": "Fine, I took the rubbish out of the house."
+        },
+        {
+          "es": "Bien, he sacado al perro a pasear.",
+          "en": "Fine, I took the dog for a walk."
+        }
+      ]
+    },
+    {
+      "es": "¿Y no tienes ningún suspenso?",
+      "en": "And you haven’t got any fails?",
+      "reply": {
+        "es": "No, aunque en Historia tuve que memorizar muchísimo.",
+        "en": "No, though in History I had to memorise loads."
+      },
+      "wrong": [
+        {
+          "es": "No, aunque en verano tuve que trabajar en un bar.",
+          "en": "No, though in summer I had to work in a bar."
+        },
+        {
+          "es": "No, aunque en casa tuve que pintar la cocina.",
+          "en": "No, though at home I had to paint the kitchen."
+        }
+      ]
+    },
+    {
+      "es": "Muy bien. ¿Y el semestre que viene, qué tienes?",
+      "en": "Very good. And next semester, what have you got?",
+      "reply": {
+        "es": "Cinco asignaturas, y las clases son en otra facultad.",
+        "en": "Five subjects, and the classes are in another faculty."
+      },
+      "wrong": [
+        {
+          "es": "Cinco hermanos, y los perros son de otra familia.",
+          "en": "Five brothers, and the dogs belong to another family."
+        },
+        {
+          "es": "Cinco euros, y la cena es en otro restaurante.",
+          "en": "Five euros, and dinner is at another restaurant."
+        }
+      ]
+    },
+    {
+      "es": "Entonces no puedes faltar a clase ni un día.",
+      "en": "Then you can’t miss class a single day.",
+      "reply": {
+        "es": "Lo sé. Y voy a tomar apuntes de todo.",
+        "en": "I know. And I’m going to take notes on everything."
+      },
+      "wrong": [
+        {
+          "es": "Lo sé. Y voy a tomar café con todos.",
+          "en": "I know. And I’m going to have coffee with everyone."
+        },
+        {
+          "es": "Lo sé. Y voy a tomar el sol en el parque.",
+          "en": "I know. And I’m going to sunbathe in the park."
+        }
+      ]
+    }
+  ]
+}

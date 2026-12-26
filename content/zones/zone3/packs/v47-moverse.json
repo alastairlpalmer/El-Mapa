@@ -1,0 +1,197 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v47-moverse",
+  "title": {
+    "es": "Moverse por la ciudad",
+    "en": "Getting around town"
+  },
+  "place": "toledo",
+  "speaker": "raquel",
+  "after": "z3.q1-ciudad",
+  "words": [
+    {
+      "slug": "el-bonobus",
+      "es": "el bonobús",
+      "en": "bus pass (ten trips)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me he quedado sin viajes en el bonobús.",
+        "en": "I’ve run out of trips on my bus pass."
+      }
+    },
+    {
+      "slug": "la-via",
+      "es": "la vía",
+      "en": "track (railway)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El tren de Madrid sale por la vía dos.",
+        "en": "The Madrid train leaves from track two."
+      }
+    },
+    {
+      "slug": "despegar",
+      "es": "despegar",
+      "en": "to take off (plane)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El avión despegó con una hora de retraso.",
+        "en": "The plane took off an hour late."
+      },
+      "gap": "despegó"
+    },
+    {
+      "slug": "aterrizar",
+      "es": "aterrizar",
+      "en": "to land (plane)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Aterrizamos en Barajas a las once de la noche.",
+        "en": "We landed at Barajas at eleven at night."
+      },
+      "gap": "Aterrizamos"
+    },
+    {
+      "slug": "el-mareo",
+      "es": "el mareo",
+      "en": "motion sickness",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En el barco siempre me da mareo.",
+        "en": "On boats I always get seasick."
+      }
+    },
+    {
+      "slug": "el-casco",
+      "es": "el casco",
+      "en": "helmet",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Sin casco no te subes a la moto.",
+        "en": "You don’t get on the motorbike without a helmet."
+      }
+    },
+    {
+      "slug": "la-bici",
+      "es": "la bici",
+      "en": "bike",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Vamos en bici hasta el río?",
+        "en": "Shall we go to the river by bike?"
+      }
+    },
+    {
+      "slug": "dar-un-rodeo",
+      "es": "dar un rodeo",
+      "en": "to go the long way round",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hay obras, así que tenemos que dar un rodeo.",
+        "en": "There are roadworks, so we have to go the long way round."
+      }
+    },
+    {
+      "slug": "orientarse",
+      "es": "orientarse",
+      "en": "to find your way",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "En el casco antiguo me cuesta orientarme.",
+        "en": "In the old town I find it hard to find my way."
+      },
+      "gap": "orientarme"
+    },
+    {
+      "slug": "el-gps",
+      "es": "el GPS",
+      "en": "satnav",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["el gps"],
+      "example": {
+        "es": "El GPS nos ha mandado por un camino de tierra.",
+        "en": "The satnav sent us down a dirt track."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Cómo has venido hasta aquí, en autobús?",
+      "en": "How did you get here, by bus?",
+      "reply": {
+        "es": "No, he venido en bici por el río.",
+        "en": "No, I came by bike along the river."
+      },
+      "wrong": [
+        {
+          "es": "No, he venido a las cinco de la tarde.",
+          "en": "No, I came at five in the afternoon."
+        },
+        {
+          "es": "No, he venido con mi hermana mayor.",
+          "en": "No, I came with my older sister."
+        }
+      ]
+    },
+    {
+      "es": "Toledo es un laberinto. ¿No te pierdes?",
+      "en": "Toledo is a maze. Don’t you get lost?",
+      "reply": {
+        "es": "Un poco. Sin el GPS no sé orientarme.",
+        "en": "A bit. Without the satnav I can’t find my way."
+      },
+      "wrong": [
+        {
+          "es": "Un poco. Sin sal la sopa no sabe a nada.",
+          "en": "A bit. Without salt the soup tastes of nothing."
+        },
+        {
+          "es": "Un poco. Sin gafas no veo la tele.",
+          "en": "A bit. Without glasses I can’t see the TV."
+        }
+      ]
+    },
+    {
+      "es": "Mejor, pide un plano en la oficina de turismo.",
+      "en": "Better ask for a street map at the tourist office.",
+      "reply": {
+        "es": "Vale, y así no tengo que dar un rodeo.",
+        "en": "OK, and that way I don’t have to go the long way round."
+      },
+      "wrong": [
+        {
+          "es": "Vale, y así no tengo que hacer la cena.",
+          "en": "OK, and that way I don’t have to make dinner."
+        },
+        {
+          "es": "Vale, y así no tengo que llamar a mi madre.",
+          "en": "OK, and that way I don’t have to call my mum."
+        }
+      ]
+    },
+    {
+      "es": "Y si vas lejos, hay un bus con transbordo en la estación.",
+      "en": "And if you go far, there’s a bus with a change at the station.",
+      "reply": {
+        "es": "Perfecto, mañana me compro un bonobús.",
+        "en": "Perfect, tomorrow I’ll buy a bus pass."
+      },
+      "wrong": [
+        {
+          "es": "Perfecto, mañana me compro unas botas.",
+          "en": "Perfect, tomorrow I’ll buy some boots."
+        },
+        {
+          "es": "Perfecto, mañana me corto el pelo.",
+          "en": "Perfect, tomorrow I’ll get my hair cut."
+        }
+      ]
+    }
+  ]
+}

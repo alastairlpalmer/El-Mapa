@@ -1,0 +1,197 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v57-en-internet",
+  "title": {
+    "es": "En internet",
+    "en": "Online"
+  },
+  "place": "casa-carmen",
+  "speaker": "lucia",
+  "after": "z1.q4-familia",
+  "words": [
+    {
+      "slug": "internet",
+      "es": "internet",
+      "en": "the internet",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En casa no tenemos internet.",
+        "en": "We don’t have the internet at home."
+      }
+    },
+    {
+      "slug": "el-chat",
+      "es": "el chat",
+      "en": "group chat",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lo pongo en el chat de la familia.",
+        "en": "I’ll put it in the family chat."
+      }
+    },
+    {
+      "slug": "el-emoji",
+      "es": "el emoji",
+      "en": "emoji",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi madre siempre pone un emoji.",
+        "en": "My mum always adds an emoji."
+      }
+    },
+    {
+      "slug": "la-red-social",
+      "es": "la red social",
+      "en": "social network",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi abuelo no usa ninguna red social.",
+        "en": "My grandad doesn’t use any social network."
+      }
+    },
+    {
+      "slug": "reenviar",
+      "es": "reenviar",
+      "en": "to forward (a message)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Me reenvías el mensaje?",
+        "en": "Can you forward me the message?"
+      },
+      "gap": "reenvías"
+    },
+    {
+      "slug": "los-auriculares",
+      "es": "los auriculares",
+      "en": "headphones",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Dónde están mis auriculares?",
+        "en": "Where are my headphones?"
+      }
+    },
+    {
+      "slug": "la-tecla",
+      "es": "la tecla",
+      "en": "key (on a keyboard)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esta tecla no funciona.",
+        "en": "This key doesn’t work."
+      }
+    },
+    {
+      "slug": "hacer-una-foto",
+      "es": "hacer una foto",
+      "en": "to take a photo",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Nos haces una foto, por favor?",
+        "en": "Can you take a photo of us, please?"
+      },
+      "gap": "haces una foto"
+    },
+    {
+      "slug": "cerrar-sesion",
+      "es": "cerrar sesión",
+      "en": "to log out",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Cierra sesión antes de salir.",
+        "en": "Log out before you leave."
+      },
+      "gap": "Cierra sesión"
+    },
+    {
+      "slug": "el-juego",
+      "es": "el juego",
+      "en": "game",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este juego es muy divertido.",
+        "en": "This game is great fun."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Mira este vídeo! ¡Es un perro que baila!",
+      "en": "Look at this video! It’s a dog that dances!",
+      "reply": {
+        "es": "¡Qué gracioso! ¿Me lo reenvías?",
+        "en": "How funny! Will you forward it to me?"
+      },
+      "wrong": [
+        {
+          "es": "No, gracias, no tengo sed.",
+          "en": "No thanks, I’m not thirsty."
+        },
+        {
+          "es": "Sí, el lunes y el martes.",
+          "en": "Yes, on Monday and Tuesday."
+        }
+      ]
+    },
+    {
+      "es": "Vale. ¿Estás en el chat de la familia?",
+      "en": "OK. Are you in the family chat?",
+      "reply": {
+        "es": "Todavía no. No tengo internet en casa.",
+        "en": "Not yet. I don’t have the internet at home."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi abuelo es muy alto.",
+          "en": "Yes, my grandad is very tall."
+        },
+        {
+          "es": "No, la tienda cierra a las dos.",
+          "en": "No, the shop closes at two."
+        }
+      ]
+    },
+    {
+      "es": "¡Vaya! Bueno, ¿me haces una foto?",
+      "en": "Oh no! Well, will you take a photo of me?",
+      "reply": {
+        "es": "Claro. ¡Sonríe!",
+        "en": "Sure. Smile!"
+      },
+      "wrong": [
+        {
+          "es": "No, soy de Inglaterra.",
+          "en": "No, I’m from England."
+        },
+        {
+          "es": "Sí, son dos euros.",
+          "en": "Yes, it’s two euros."
+        }
+      ]
+    },
+    {
+      "es": "¡Qué bonita! La pongo de foto de perfil.",
+      "en": "So pretty! I’m making it my profile picture.",
+      "reply": {
+        "es": "¡Muy bien! Y ponle un emoji.",
+        "en": "Great! And add an emoji."
+      },
+      "wrong": [
+        {
+          "es": "No, la cocina está al fondo.",
+          "en": "No, the kitchen is at the back."
+        },
+        {
+          "es": "Sí, tengo frío en los pies.",
+          "en": "Yes, my feet are cold."
+        }
+      ]
+    }
+  ]
+}

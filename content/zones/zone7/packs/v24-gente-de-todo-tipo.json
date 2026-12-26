@@ -1,0 +1,232 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v24-gente-de-todo-tipo",
+  "title": {
+    "es": "Gente de todo tipo",
+    "en": "All sorts of people"
+  },
+  "place": "cafe",
+  "speaker": "candela",
+  "after": "z7.q2-como-si",
+  "words": [
+    {
+      "slug": "cascarrabias",
+      "es": "el cascarrabias",
+      "en": "grouch",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi abuelo es un cascarrabias, pero lo quiero mucho.",
+        "en": "My grandfather is a grouch, but I love him dearly."
+      }
+    },
+    {
+      "slug": "manazas",
+      "es": "el manazas",
+      "en": "butterfingers (clumsy person)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Soy un manazas, siempre rompo algo.",
+        "en": "I'm such a butterfingers, I always break something."
+      }
+    },
+    {
+      "slug": "bonachon",
+      "es": "el bonachón",
+      "en": "good-natured soul",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "A woman: “la bonachona”.",
+      "example": {
+        "es": "El panadero es un bonachón.",
+        "en": "The baker is a good-natured soul."
+      }
+    },
+    {
+      "slug": "mojigato",
+      "es": "el mojigato",
+      "en": "prude",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No seas mojigato, solo es una película.",
+        "en": "Don't be a prude, it's only a film."
+      },
+      "gap": "mojigato"
+    },
+    {
+      "slug": "sieso",
+      "es": "el sieso",
+      "en": "sourpuss",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "Colloquial.",
+      "example": {
+        "es": "El camarero nuevo es un sieso, nunca sonríe.",
+        "en": "The new waiter is a sourpuss; he never smiles."
+      }
+    },
+    {
+      "slug": "carca",
+      "es": "el carca",
+      "en": "old fogey",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Mi padre es un carca con la ropa.",
+        "en": "My father is an old fogey about clothes."
+      }
+    },
+    {
+      "slug": "fantasma",
+      "es": "el fantasma",
+      "en": "show-off (braggart)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "Also “ghost”.",
+      "example": {
+        "es": "No le creas, es un fantasma.",
+        "en": "Don't believe him, he's a show-off."
+      }
+    },
+    {
+      "slug": "hacerse-el-remolon",
+      "es": "hacerse el remolón",
+      "en": "to drag one's feet",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Por las mañanas se hace el remolón.",
+        "en": "In the mornings he drags his feet."
+      },
+      "gap": "hace el remolón"
+    },
+    {
+      "slug": "puntilloso",
+      "es": "puntilloso",
+      "en": "punctilious",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Mi jefa es muy puntillosa con los horarios.",
+        "en": "My boss is very punctilious about timekeeping."
+      },
+      "gap": "puntillosa"
+    },
+    {
+      "slug": "repipi",
+      "es": "repipi",
+      "en": "prissy (precocious)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Esa niña es un poco repipi.",
+        "en": "That girl is a bit prissy."
+      }
+    },
+    {
+      "slug": "empalagoso",
+      "es": "empalagoso",
+      "en": "cloying (sickly sweet)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Su novio es tan empalagoso que da vergüenza.",
+        "en": "Her boyfriend is so cloying it's embarrassing."
+      }
+    },
+    {
+      "slug": "zalamero",
+      "es": "zalamero",
+      "en": "smarmy (flattering)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Se pone muy zalamero cuando quiere algo.",
+        "en": "He gets very smarmy when he wants something."
+      }
+    },
+    {
+      "slug": "pelagatos",
+      "es": "el pelagatos",
+      "en": "nobody (nonentity)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Se cree importante, pero es un pelagatos.",
+        "en": "He thinks he's important, but he's a nobody."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Ves al señor de la ventana? Se queja de todo: del café, del ruido...",
+      "en": "See the man by the window? He complains about everything: the coffee, the noise...",
+      "reply": {
+        "es": "Vaya, un cascarrabias de los de siempre.",
+        "en": "Oh dear, a grouch of the old school."
+      },
+      "wrong": [
+        {
+          "es": "Vaya, un pastel de chocolate y nata.",
+          "en": "Oh, a chocolate and cream cake."
+        },
+        {
+          "es": "Vaya, un libro de historia de Cádiz.",
+          "en": "Oh, a history book about Cádiz."
+        }
+      ]
+    },
+    {
+      "es": "Y el de la barra cuenta que tiene tres barcos y un palacio.",
+      "en": "And the one at the bar says he has three ships and a palace.",
+      "reply": {
+        "es": "Seguro que es un fantasma. No tiene ni un duro.",
+        "en": "I bet he's a show-off. He hasn't got a penny."
+      },
+      "wrong": [
+        {
+          "es": "Seguro que llueve. Llévate el paraguas.",
+          "en": "I bet it'll rain. Take your umbrella."
+        },
+        {
+          "es": "Seguro que es martes. Hoy hay mercado.",
+          "en": "I'm sure it's Tuesday. There's a market today."
+        }
+      ]
+    },
+    {
+      "es": "Y ese chico tan amable me trae flores... cuando quiere un café gratis.",
+      "en": "And that nice boy brings me flowers... when he wants a free coffee.",
+      "reply": {
+        "es": "¡Qué zalamero! Sabe muy bien lo que hace.",
+        "en": "How smarmy! He knows exactly what he's doing."
+      },
+      "wrong": [
+        {
+          "es": "¡Qué bonito! El mar está precioso hoy.",
+          "en": "How lovely! The sea is beautiful today."
+        },
+        {
+          "es": "¡Qué tarde! Ya han cerrado el mercado.",
+          "en": "How late! They've already closed the market."
+        }
+      ]
+    },
+    {
+      "es": "Y mi camarero, que es un bonachón, rompe dos tazas al día. ¿Cómo lo llamarías?",
+      "en": "And my waiter, a good-natured soul, breaks two cups a day. What would you call him?",
+      "reply": {
+        "es": "Un manazas, aunque muy simpático.",
+        "en": "A butterfingers, though a very nice one."
+      },
+      "wrong": [
+        {
+          "es": "Un viernes, después de comer.",
+          "en": "On a Friday, after lunch."
+        },
+        {
+          "es": "Un taxi, que llegamos tarde.",
+          "en": "A taxi, we're running late."
+        }
+      ]
+    }
+  ]
+}

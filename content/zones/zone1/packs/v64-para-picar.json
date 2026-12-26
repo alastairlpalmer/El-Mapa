@@ -1,0 +1,243 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v64-para-picar",
+  "title": {
+    "es": "Para picar",
+    "en": "Something to eat"
+  },
+  "place": "plaza",
+  "speaker": "tomas",
+  "after": "z1.q2-panaderia",
+  "words": [
+    {
+      "slug": "la-croqueta",
+      "es": "la croqueta",
+      "en": "croquette",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Una ración de croquetas, por favor.",
+        "en": "A portion of croquettes, please."
+      },
+      "gap": "croquetas"
+    },
+    {
+      "slug": "el-pan-con-tomate",
+      "es": "el pan con tomate",
+      "en": "bread with tomato",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Desayuno pan con tomate y café.",
+        "en": "For breakfast I have bread with tomato and coffee."
+      }
+    },
+    {
+      "slug": "la-tortilla-francesa",
+      "es": "la tortilla francesa",
+      "en": "plain omelette",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Para cenar, una tortilla francesa.",
+        "en": "For dinner, a plain omelette."
+      }
+    },
+    {
+      "slug": "la-salchicha",
+      "es": "la salchicha",
+      "en": "sausage",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "A Lucía le encantan las salchichas.",
+        "en": "Lucía loves sausages."
+      },
+      "gap": "salchichas"
+    },
+    {
+      "slug": "las-sardinas",
+      "es": "las sardinas",
+      "en": "sardines",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En verano comemos sardinas en la playa.",
+        "en": "In summer we eat sardines on the beach."
+      }
+    },
+    {
+      "slug": "la-mayonesa",
+      "es": "la mayonesa",
+      "en": "mayonnaise",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me gustan las patatas con mayonesa.",
+        "en": "I like chips with mayonnaise."
+      }
+    },
+    {
+      "slug": "las-pipas",
+      "es": "las pipas",
+      "en": "sunflower seeds",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En el parque comemos pipas.",
+        "en": "In the park we eat sunflower seeds."
+      }
+    },
+    {
+      "slug": "los-boquerones",
+      "es": "los boquerones",
+      "en": "fresh anchovies",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Una ración de boquerones, por favor.",
+        "en": "A portion of fresh anchovies, please."
+      }
+    },
+    {
+      "slug": "las-albondigas",
+      "es": "las albóndigas",
+      "en": "meatballs",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi abuela hace unas albóndigas muy ricas.",
+        "en": "My grandmother makes really tasty meatballs."
+      }
+    },
+    {
+      "slug": "el-salchichon",
+      "es": "el salchichón",
+      "en": "salchichón (cured sausage)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Un bocadillo de salchichón, por favor.",
+        "en": "A salchichón sandwich, please."
+      }
+    },
+    {
+      "slug": "el-lomo",
+      "es": "el lomo",
+      "en": "pork loin",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hoy hay lomo con patatas.",
+        "en": "Today there’s pork loin with potatoes."
+      }
+    },
+    {
+      "slug": "el-pure",
+      "es": "el puré",
+      "en": "mash; purée",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El puré de patatas está muy caliente.",
+        "en": "The mashed potato is very hot."
+      }
+    },
+    {
+      "slug": "la-paella",
+      "es": "la paella",
+      "en": "paella",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los domingos comemos paella.",
+        "en": "On Sundays we have paella."
+      }
+    },
+    {
+      "slug": "el-gazpacho",
+      "es": "el gazpacho",
+      "en": "gazpacho (cold soup)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En verano tomo gazpacho frío.",
+        "en": "In summer I have cold gazpacho."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Tomamos algo? Aquí las croquetas son muy buenas.",
+      "en": "Shall we have something? The croquettes here are very good.",
+      "reply": {
+        "es": "¡Vale! Pedimos una ración, ¿no?",
+        "en": "OK! Shall we order a portion?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, mañana tengo clase de inglés.",
+          "en": "Yes, I have an English class tomorrow."
+        },
+        {
+          "es": "No, mi tía vive en esta casa.",
+          "en": "No, my aunt lives in this house."
+        }
+      ]
+    },
+    {
+      "es": "¿Y algo más? ¿Un poco de pan con tomate?",
+      "en": "And anything else? A bit of bread with tomato?",
+      "reply": {
+        "es": "Sí, y un gazpacho, que hace calor.",
+        "en": "Yes, and a gazpacho, it’s hot."
+      },
+      "wrong": [
+        {
+          "es": "No, son las dos y media.",
+          "en": "No, it’s half past two."
+        },
+        {
+          "es": "Sí, el museo está cerrado.",
+          "en": "Yes, the museum is closed."
+        }
+      ]
+    },
+    {
+      "es": "Muy bien. Los domingos aquí hacen paella.",
+      "en": "Very good. On Sundays they make paella here.",
+      "reply": {
+        "es": "¿De verdad? ¡Me encanta!",
+        "en": "Really? I love it!"
+      },
+      "wrong": [
+        {
+          "es": "¿De verdad? ¡Qué frío!",
+          "en": "Really? How cold!"
+        },
+        {
+          "es": "¿De verdad? No tengo móvil.",
+          "en": "Really? I don’t have a phone."
+        }
+      ]
+    },
+    {
+      "es": "Pues el domingo comemos aquí. ¿Te gusta el pescado?",
+      "en": "Then we’ll eat here on Sunday. Do you like fish?",
+      "reply": {
+        "es": "Sí, sobre todo las sardinas.",
+        "en": "Yes, especially sardines."
+      },
+      "wrong": [
+        {
+          "es": "Sí, sobre todo los lunes.",
+          "en": "Yes, especially on Mondays."
+        },
+        {
+          "es": "No, prefiero el autobús.",
+          "en": "No, I prefer the bus."
+        }
+      ]
+    }
+  ]
+}

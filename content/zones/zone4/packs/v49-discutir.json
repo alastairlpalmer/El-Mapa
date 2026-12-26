@@ -1,0 +1,215 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v49-discutir",
+  "title": {
+    "es": "Decir las cosas",
+    "en": "Saying things"
+  },
+  "place": "colegio",
+  "speaker": "diego",
+  "after": "z4.q6-voces",
+  "words": [
+    {
+      "slug": "renir",
+      "es": "reñir",
+      "en": "to scold",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "La profesora nos riñó por hablar en clase.",
+        "en": "The teacher scolded us for talking in class."
+      },
+      "gap": "riñó"
+    },
+    {
+      "slug": "pelear",
+      "es": "pelear",
+      "en": "to squabble",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Los niños no paran de pelear por el mando.",
+        "en": "The kids won’t stop fighting over the remote."
+      }
+    },
+    {
+      "slug": "criticar",
+      "es": "criticar",
+      "en": "to criticise",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Siempre critica a todo el mundo.",
+        "en": "He always criticises everyone."
+      },
+      "gap": "critica"
+    },
+    {
+      "slug": "alabar",
+      "es": "alabar",
+      "en": "to praise",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Todos alabaron su trabajo.",
+        "en": "Everyone praised her work."
+      },
+      "gap": "alabaron"
+    },
+    {
+      "slug": "expresar",
+      "es": "expresar",
+      "en": "to express",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me cuesta expresar lo que siento.",
+        "en": "I find it hard to express what I feel."
+      }
+    },
+    {
+      "slug": "comunicar",
+      "es": "comunicar",
+      "en": "to communicate",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "En una pareja hay que comunicar bien.",
+        "en": "In a couple you have to communicate well."
+      }
+    },
+    {
+      "slug": "sacar-el-tema",
+      "es": "sacar el tema",
+      "en": "to bring up the subject",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No saques el tema delante de mi madre.",
+        "en": "Don’t bring the subject up in front of my mum."
+      },
+      "gap": "saques el tema"
+    },
+    {
+      "slug": "cortar-a-alguien",
+      "es": "cortar a alguien",
+      "en": "to cut someone off (talking)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No me cortes, déjame terminar.",
+        "en": "Don’t cut me off, let me finish."
+      },
+      "gap": "cortes"
+    },
+    {
+      "slug": "mencionar",
+      "es": "mencionar",
+      "en": "to mention",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No mencionó nada de la fiesta.",
+        "en": "He didn’t mention anything about the party."
+      },
+      "gap": "mencionó"
+    },
+    {
+      "slug": "advertir",
+      "es": "advertir",
+      "en": "to warn",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Te lo advertí: ese hombre no es de fiar.",
+        "en": "I warned you: that man isn’t trustworthy."
+      },
+      "gap": "advertí"
+    },
+    {
+      "slug": "confesar",
+      "es": "confesar",
+      "en": "to confess",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Tengo que confesar que me comí tu chocolate.",
+        "en": "I have to confess that I ate your chocolate."
+      }
+    },
+    {
+      "slug": "murmurar",
+      "es": "murmurar",
+      "en": "to murmur",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se fue murmurando algo que no entendí.",
+        "en": "He left muttering something I didn’t understand."
+      },
+      "gap": "murmurando"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Te veo {g:pensativo|pensativa}. ¿Pasa algo?",
+      "en": "You look thoughtful. Is something wrong?",
+      "reply": {
+        "es": "Ayer el maestro me riñó delante de todos.",
+        "en": "Yesterday the master scolded me in front of everyone."
+      },
+      "wrong": [
+        {
+          "es": "Ayer el panadero me vendió una barra muy buena.",
+          "en": "Yesterday the baker sold me a very good loaf."
+        },
+        {
+          "es": "Ayer el autobús me dejó justo en la puerta.",
+          "en": "Yesterday the bus left me right at the door."
+        }
+      ]
+    },
+    {
+      "es": "Vaya. ¿Y qué le dijiste?",
+      "en": "Oh dear. And what did you say to him?",
+      "reply": {
+        "es": "Nada. Me cuesta expresar lo que siento.",
+        "en": "Nothing. I find it hard to express what I feel."
+      },
+      "wrong": [
+        {
+          "es": "Nada. Me cuesta comer tan pronto.",
+          "en": "Nothing. I find it hard to eat so early."
+        },
+        {
+          "es": "Nada. Me cuesta encontrar aparcamiento.",
+          "en": "Nothing. I find it hard to find parking."
+        }
+      ]
+    },
+    {
+      "es": "Es normal. Pero si no hablas con él, no podéis comunicar bien.",
+      "en": "That’s normal. But if you don’t talk to him, you can’t communicate well.",
+      "reply": {
+        "es": "Tienes razón. Mañana voy a sacar el tema con calma.",
+        "en": "You’re right. Tomorrow I’ll bring up the subject calmly."
+      },
+      "wrong": [
+        {
+          "es": "Tienes razón. Mañana voy a sacar al perro con calma.",
+          "en": "You’re right. Tomorrow I’ll take the dog out calmly."
+        },
+        {
+          "es": "Tienes razón. Mañana voy a sacar dinero con calma.",
+          "en": "You’re right. Tomorrow I’ll take money out calmly."
+        }
+      ]
+    },
+    {
+      "es": "Bien. Y escúchale sin cortarle, aunque no estés de acuerdo.",
+      "en": "Good. And listen without cutting him off, even if you disagree.",
+      "reply": {
+        "es": "Lo haré. No quiero pelear con nadie.",
+        "en": "I will. I don’t want to fight with anyone."
+      },
+      "wrong": [
+        {
+          "es": "Lo haré. No quiero cenar con nadie.",
+          "en": "I will. I don’t want to have dinner with anyone."
+        },
+        {
+          "es": "Lo haré. No quiero bailar con nadie.",
+          "en": "I will. I don’t want to dance with anyone."
+        }
+      ]
+    }
+  ]
+}

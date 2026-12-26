@@ -1,0 +1,214 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v31-me-trae-sin-cuidado",
+  "title": {
+    "es": "Me trae sin cuidado",
+    "en": "I couldn't care less"
+  },
+  "place": "estudio",
+  "speaker": "leo",
+  "after": "z6.q2-registro",
+  "words": [
+    {
+      "slug": "ni-me-va-ni-me-viene",
+      "es": "ni me va ni me viene",
+      "en": "it's neither here nor there to me",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El fútbol ni me va ni me viene.",
+        "en": "Football is neither here nor there to me."
+      }
+    },
+    {
+      "slug": "me-trae-sin-cuidado",
+      "es": "me trae sin cuidado",
+      "en": "I couldn't care less",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo que diga la gente me trae sin cuidado.",
+        "en": "I couldn't care less what people say."
+      }
+    },
+    {
+      "slug": "me-es-indiferente",
+      "es": "me es indiferente",
+      "en": "it makes no difference to me",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Mañana o pasado? Me es indiferente.",
+        "en": "Tomorrow or the day after? It makes no difference to me."
+      }
+    },
+    {
+      "slug": "tanto-da",
+      "es": "tanto da",
+      "en": "it makes no odds",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Rojo o negro? Tanto da, los dos son bonitos.",
+        "en": "Red or black? It makes no odds, they're both nice."
+      }
+    },
+    {
+      "slug": "me-deja-frio",
+      "es": "me deja frío",
+      "en": "it leaves me cold",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El arte moderno me deja frío.",
+        "en": "Modern art leaves me cold."
+      }
+    },
+    {
+      "slug": "a-mi-plin",
+      "es": "a mí, plin",
+      "en": "it's no skin off my nose",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Que digan lo que quieran; a mí, plin.",
+        "en": "Let them say what they like; it's no skin off my nose."
+      }
+    },
+    {
+      "slug": "pasota",
+      "es": "el pasota",
+      "en": "couldn't-care-less type",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "A woman: “la pasota”.",
+      "example": {
+        "es": "Mi hermano es un pasota, todo le da igual.",
+        "en": "My brother is a couldn't-care-less type; nothing matters to him."
+      }
+    },
+    {
+      "slug": "importar-un-pimiento",
+      "es": "importar un pimiento",
+      "en": "to not matter one bit",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me importa un pimiento lo que piense.",
+        "en": "What he thinks doesn't matter to me one bit."
+      },
+      "gap": "importa un pimiento"
+    },
+    {
+      "slug": "resbalar",
+      "es": "resbalar",
+      "en": "to be water off a duck's back",
+      "partOfSpeech": "verb",
+      "note": "Literally “to slip”.",
+      "example": {
+        "es": "Las críticas me resbalan.",
+        "en": "Criticism is water off a duck's back to me."
+      },
+      "gap": "resbalan"
+    },
+    {
+      "slug": "sin-pena-ni-gloria",
+      "es": "sin pena ni gloria",
+      "en": "without making a mark",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "La serie pasó sin pena ni gloria.",
+        "en": "The series came and went without making a mark."
+      }
+    },
+    {
+      "slug": "alla-cada-cual",
+      "es": "allá cada cual",
+      "en": "that's their lookout",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Si quieres trabajar el domingo, allá cada cual.",
+        "en": "If you want to work on Sunday, that's your lookout."
+      }
+    },
+    {
+      "slug": "pasar-olimpicamente",
+      "es": "pasar olímpicamente",
+      "en": "to completely ignore",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Le dije que viniera, pero pasó olímpicamente.",
+        "en": "I told him to come, but he completely ignored me."
+      },
+      "gap": "pasó olímpicamente"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Oye, ¿qué te ha parecido la sintonía nueva del programa?",
+      "en": "Hey, what did you think of the show's new theme tune?",
+      "reply": {
+        "es": "Pues me deja frío. No está mal, pero nada especial.",
+        "en": "It leaves me cold. Not bad, but nothing special."
+      },
+      "wrong": [
+        {
+          "es": "Pues a las ocho, cuando salga de clase.",
+          "en": "At eight, when I finish class."
+        },
+        {
+          "es": "Pues en el segundo cajón de la mesa.",
+          "en": "In the second drawer of the desk."
+        }
+      ]
+    },
+    {
+      "es": "A la jefa le encanta. Dice que es la mejor del mundo.",
+      "en": "The boss loves it. She says it's the best in the world.",
+      "reply": {
+        "es": "Bueno, allá cada cual con sus gustos.",
+        "en": "Well, that's her lookout."
+      },
+      "wrong": [
+        {
+          "es": "Bueno, mañana te devuelvo el cargador.",
+          "en": "Well, I'll give you your charger back tomorrow."
+        },
+        {
+          "es": "Bueno, yo me pido una tortilla.",
+          "en": "Well, I'll have a tortilla."
+        }
+      ]
+    },
+    {
+      "es": "¿Y no te molesta que la ponga cada media hora?",
+      "en": "And doesn't it bother you that she plays it every half hour?",
+      "reply": {
+        "es": "Qué va, a mí eso ni me va ni me viene.",
+        "en": "Not at all, that's neither here nor there to me."
+      },
+      "wrong": [
+        {
+          "es": "Qué va, yo nunca he estado en Roma.",
+          "en": "Not at all, I've never been to Rome."
+        },
+        {
+          "es": "Qué va, el gato duerme en el sofá.",
+          "en": "Not at all, the cat sleeps on the sofa."
+        }
+      ]
+    },
+    {
+      "es": "Eres un pasota, tío. A ti todo te da igual.",
+      "en": "You're such a couldn't-care-less type, mate. Nothing matters to you.",
+      "reply": {
+        "es": "No es eso. Pero las críticas me resbalan.",
+        "en": "It's not that. But criticism is water off a duck's back to me."
+      },
+      "wrong": [
+        {
+          "es": "No es eso. Pero el metro va muy lleno.",
+          "en": "It's not that. But the metro is very full."
+        },
+        {
+          "es": "No es eso. Pero hoy cierro yo la tienda.",
+          "en": "It's not that. But I'm closing the shop today."
+        }
+      ]
+    }
+  ]
+}

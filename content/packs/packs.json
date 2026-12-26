@@ -5,11 +5,32 @@
       "en": "A new word. What does it mean?",
       "es": "Una palabra nueva. ¿Qué significa?"
     },
-    "gap": { "en": "Fill the gap:", "es": "Escribe la palabra que falta." },
-    "recall": { "en": "Write it in Spanish:", "es": "Escríbelo en español." },
-    "build": { "en": "Build the sentence:", "es": "Ordena la frase." },
-    "say": { "en": "Say it aloud, or type it.", "es": "Dilo en voz alta o escríbelo." }
+    "gap": {
+      "en": "Fill the gap:",
+      "es": "Escribe la palabra que falta."
+    },
+    "recall": {
+      "en": "Write it in Spanish:",
+      "es": "Escríbelo en español."
+    },
+    "build": {
+      "en": "Build the sentence:",
+      "es": "Ordena la frase."
+    },
+    "say": {
+      "en": "Say it aloud, or type it.",
+      "es": "Dilo en voz alta o escríbelo."
+    },
+    "chat": {
+      "en": "Answer. Tap it or say it.",
+      "es": "Contesta. Tócalo o dilo."
+    },
+    "chatGap": {
+      "en": "Finish your answer:",
+      "es": "Termina tu respuesta."
+    }
   },
   "intro": "A new page of Rosa’s dictionary: everyday words, each in a real sentence.",
-  "summary": "Page done. These words come back in your daily review."
+  "summary": "Page done. These words come back in your daily review.",
+  "chatIntro": "Now use the new words in a short chat."
 }

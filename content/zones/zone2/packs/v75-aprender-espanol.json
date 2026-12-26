@@ -1,0 +1,235 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v75-aprender-espanol",
+  "title": {
+    "es": "Aprender español",
+    "en": "Learning Spanish"
+  },
+  "place": "galeria",
+  "speaker": "ines",
+  "after": "z2.q5-plan",
+  "words": [
+    {
+      "slug": "mas-despacio-por-favor",
+      "es": "más despacio, por favor",
+      "en": "slower, please",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Perdona, no te entiendo. Más despacio, por favor.",
+        "en": "Sorry, I don’t understand you. Slower, please."
+      }
+    },
+    {
+      "slug": "que-quiere-decir",
+      "es": "¿qué quiere decir?",
+      "en": "what does it mean?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿«Majo»? ¿Qué quiere decir?",
+        "en": "“Majo”? What does it mean?"
+      },
+      "gap": "Qué quiere decir"
+    },
+    {
+      "slug": "practicar",
+      "es": "practicar",
+      "en": "to practise",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Hablo con mis vecinos para practicar.",
+        "en": "I talk to my neighbours to practise."
+      }
+    },
+    {
+      "slug": "traducir",
+      "es": "traducir",
+      "en": "to translate",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Me ayudas a traducir esta carta?",
+        "en": "Will you help me translate this letter?"
+      }
+    },
+    {
+      "slug": "pronunciar",
+      "es": "pronunciar",
+      "en": "to pronounce",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me cuesta pronunciar la jota.",
+        "en": "I find it hard to pronounce the “j”."
+      }
+    },
+    {
+      "slug": "el-acento",
+      "es": "el acento",
+      "en": "accent",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tienes un acento muy bonito.",
+        "en": "You’ve got a very nice accent."
+      }
+    },
+    {
+      "slug": "me-cuesta",
+      "es": "me cuesta",
+      "en": "I find it hard",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me cuesta mucho entender a los andaluces.",
+        "en": "I find it really hard to understand people from Andalusia."
+      }
+    },
+    {
+      "slug": "se-me-da-bien",
+      "es": "se me da bien",
+      "en": "I’m good at it",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Cocinar se me da bien.",
+        "en": "I’m good at cooking."
+      }
+    },
+    {
+      "slug": "se-me-da-mal",
+      "es": "se me da mal",
+      "en": "I’m bad at it",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Las matemáticas siempre se me han dado mal.",
+        "en": "I’ve always been bad at maths."
+      },
+      "gap": "se me han dado mal"
+    },
+    {
+      "slug": "hacer-los-deberes",
+      "es": "hacer los deberes",
+      "en": "to do homework",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Después de clase hago los deberes.",
+        "en": "After class I do my homework."
+      },
+      "gap": "hago los deberes"
+    },
+    {
+      "slug": "apuntarse",
+      "es": "apuntarse",
+      "en": "to sign up",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me he apuntado a clases de español.",
+        "en": "I’ve signed up for Spanish classes."
+      },
+      "gap": "apuntado"
+    },
+    {
+      "slug": "el-diccionario",
+      "es": "el diccionario",
+      "en": "dictionary",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Busca la palabra en el diccionario.",
+        "en": "Look the word up in the dictionary."
+      }
+    },
+    {
+      "slug": "el-nivel",
+      "es": "el nivel",
+      "en": "level",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi nivel de español es todavía bajo.",
+        "en": "My level of Spanish is still low."
+      }
+    },
+    {
+      "slug": "mejorar",
+      "es": "mejorar",
+      "en": "to improve",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Tu español ha mejorado mucho.",
+        "en": "Your Spanish has improved a lot."
+      },
+      "gap": "mejorado"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Hablas muy bien! ¿Dónde has aprendido español?",
+      "en": "You speak really well! Where did you learn Spanish?",
+      "reply": {
+        "es": "En casa. Me he apuntado a un curso por internet.",
+        "en": "At home. I’ve signed up for an online course."
+      },
+      "wrong": [
+        {
+          "es": "Sí, me duele un poco la rodilla.",
+          "en": "Yes, my knee hurts a bit."
+        },
+        {
+          "es": "En el bar de la plaza, a las diez.",
+          "en": "In the bar on the square, at ten."
+        }
+      ]
+    },
+    {
+      "es": "¿Y qué te cuesta más?",
+      "en": "And what do you find hardest?",
+      "reply": {
+        "es": "Pronunciar la erre. ¡Es muy difícil!",
+        "en": "Pronouncing the “rr”. It’s really hard!"
+      },
+      "wrong": [
+        {
+          "es": "Un café con leche, por favor.",
+          "en": "A white coffee, please."
+        },
+        {
+          "es": "No, mi hermano trabaja en Bilbao.",
+          "en": "No, my brother works in Bilbao."
+        }
+      ]
+    },
+    {
+      "es": "Pues tienes buen acento. ¿Practicas con alguien?",
+      "en": "Well, you’ve got a good accent. Do you practise with anyone?",
+      "reply": {
+        "es": "Sí, con los peregrinos. Y mi nivel ya es mejor.",
+        "en": "Yes, with the pilgrims. And my level is better now."
+      },
+      "wrong": [
+        {
+          "es": "No, prefiero la habitación de abajo.",
+          "en": "No, I’d rather have the room downstairs."
+        },
+        {
+          "es": "Sí, la exposición termina en mayo.",
+          "en": "Yes, the exhibition ends in May."
+        }
+      ]
+    },
+    {
+      "es": "Si quieres, hablamos más despacio. ¿Te ayuda?",
+      "en": "If you like, we’ll talk more slowly. Does that help?",
+      "reply": {
+        "es": "Sí, gracias. Así puedo mejorar mucho.",
+        "en": "Yes, thanks. That way I can improve a lot."
+      },
+      "wrong": [
+        {
+          "es": "No, el autobús no para aquí.",
+          "en": "No, the bus doesn’t stop here."
+        },
+        {
+          "es": "Sí, el museo cierra a las ocho.",
+          "en": "Yes, the museum closes at eight."
+        }
+      ]
+    }
+  ]
+}

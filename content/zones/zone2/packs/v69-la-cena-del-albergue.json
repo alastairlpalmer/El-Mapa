@@ -1,0 +1,242 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v69-la-cena-del-albergue",
+  "title": {
+    "es": "La cena del albergue",
+    "en": "Dinner at the hostel"
+  },
+  "place": "roncesvalles",
+  "speaker": "maite",
+  "after": "z2.q2-flechas",
+  "words": [
+    {
+      "slug": "el-vinagre",
+      "es": "el vinagre",
+      "en": "vinegar",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Le pones aceite y vinagre a la ensalada?",
+        "en": "Do you put oil and vinegar on the salad?"
+      }
+    },
+    {
+      "slug": "los-macarrones",
+      "es": "los macarrones",
+      "en": "macaroni",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hoy de cena hay macarrones con tomate.",
+        "en": "Tonight for dinner there’s macaroni with tomato."
+      }
+    },
+    {
+      "slug": "el-caldo",
+      "es": "el caldo",
+      "en": "broth",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Un caldo caliente es perfecto cuando hace frío.",
+        "en": "A hot broth is perfect when it’s cold."
+      }
+    },
+    {
+      "slug": "el-cordero",
+      "es": "el cordero",
+      "en": "lamb",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En esta zona el cordero asado es muy típico.",
+        "en": "Roast lamb is very typical in this area."
+      }
+    },
+    {
+      "slug": "la-pina",
+      "es": "la piña",
+      "en": "pineapple",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "De postre tenemos piña o yogur.",
+        "en": "For dessert we’ve got pineapple or yoghurt."
+      }
+    },
+    {
+      "slug": "las-cerezas",
+      "es": "las cerezas",
+      "en": "cherries",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En junio las cerezas están riquísimas.",
+        "en": "In June the cherries are delicious."
+      }
+    },
+    {
+      "slug": "el-sandwich",
+      "es": "el sándwich",
+      "en": "toasted sandwich",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "Made with sliced bread; a bocadillo uses a baguette.",
+      "example": {
+        "es": "Para merendar me hago un sándwich de jamón y queso.",
+        "en": "For a snack I make myself a ham and cheese toastie."
+      }
+    },
+    {
+      "slug": "la-pizza",
+      "es": "la pizza",
+      "en": "pizza",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los viernes pedimos una pizza en casa.",
+        "en": "On Fridays we order a pizza at home."
+      }
+    },
+    {
+      "slug": "el-salmon",
+      "es": "el salmón",
+      "en": "salmon",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El salmón a la plancha está muy bueno.",
+        "en": "Grilled salmon is very good."
+      }
+    },
+    {
+      "slug": "los-mejillones",
+      "es": "los mejillones",
+      "en": "mussels",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi madre hace unos mejillones buenísimos.",
+        "en": "My mum makes amazing mussels."
+      }
+    },
+    {
+      "slug": "la-merluza",
+      "es": "la merluza",
+      "en": "hake",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La merluza es el pescado favorito de mi padre.",
+        "en": "Hake is my father’s favourite fish."
+      }
+    },
+    {
+      "slug": "el-pan-de-molde",
+      "es": "el pan de molde",
+      "en": "sliced bread",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Compra pan de molde para las tostadas.",
+        "en": "Buy sliced bread for the toast."
+      }
+    },
+    {
+      "slug": "el-cafe-con-leche",
+      "es": "el café con leche",
+      "en": "white coffee",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Por las mañanas tomo un café con leche.",
+        "en": "In the mornings I have a white coffee."
+      }
+    },
+    {
+      "slug": "el-zumo-de-naranja",
+      "es": "el zumo de naranja",
+      "en": "orange juice",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Quieres un zumo de naranja natural?",
+        "en": "Would you like a fresh orange juice?"
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Esta noche hay caldo y macarrones. ¿Tienes hambre?",
+      "en": "Tonight there’s broth and macaroni. Are you hungry?",
+      "reply": {
+        "es": "¡Mucha! Un caldo caliente me viene genial.",
+        "en": "Very! A hot broth is just what I need."
+      },
+      "wrong": [
+        {
+          "es": "No, mi mochila es la roja.",
+          "en": "No, my rucksack is the red one."
+        },
+        {
+          "es": "Sí, mañana salgo a las siete.",
+          "en": "Yes, I’m leaving at seven tomorrow."
+        }
+      ]
+    },
+    {
+      "es": "De segundo hay merluza o cordero. ¿Qué prefieres?",
+      "en": "For the main course there’s hake or lamb. What would you like?",
+      "reply": {
+        "es": "Merluza, por favor. No como mucha carne.",
+        "en": "Hake, please. I don’t eat much meat."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el baño está al fondo.",
+          "en": "Yes, the bathroom is at the end."
+        },
+        {
+          "es": "Con mi amiga, que llega mañana.",
+          "en": "With my friend, who arrives tomorrow."
+        }
+      ]
+    },
+    {
+      "es": "¿Le pongo aceite y vinagre a tu ensalada?",
+      "en": "Shall I put oil and vinegar on your salad?",
+      "reply": {
+        "es": "Solo aceite, gracias. Así está perfecta.",
+        "en": "Just oil, thanks. It’s perfect like that."
+      },
+      "wrong": [
+        {
+          "es": "Sí, me duelen mucho los pies.",
+          "en": "Yes, my feet really hurt."
+        },
+        {
+          "es": "No, el pueblo está a dos kilómetros.",
+          "en": "No, the village is two kilometres away."
+        }
+      ]
+    },
+    {
+      "es": "Y mañana, para desayunar, ¿qué te pongo?",
+      "en": "And tomorrow, for breakfast, what can I get you?",
+      "reply": {
+        "es": "Un café con leche y unas tostadas, por favor.",
+        "en": "A white coffee and some toast, please."
+      },
+      "wrong": [
+        {
+          "es": "A las diez, después de la misa.",
+          "en": "At ten, after mass."
+        },
+        {
+          "es": "Sí, he dormido en la litera de arriba.",
+          "en": "Yes, I slept in the top bunk."
+        }
+      ]
+    }
+  ]
+}

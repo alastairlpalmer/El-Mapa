@@ -1,0 +1,208 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v48-despedirse",
+  "title": {
+    "es": "Despedirse",
+    "en": "Saying goodbye"
+  },
+  "place": "galeria",
+  "speaker": "ines",
+  "after": "z5.q6-tinta",
+  "words": [
+    {
+      "slug": "no-te-entretengo-mas",
+      "es": "no te entretengo más",
+      "en": "I won't keep you",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Bueno, no te entretengo más, que tienes prisa.",
+        "en": "Well, I won't keep you, you're in a hurry."
+      }
+    },
+    {
+      "slug": "a-ver-si-nos-vemos",
+      "es": "a ver si nos vemos",
+      "en": "let's meet up sometime",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A ver si nos vemos un día de estos.",
+        "en": "Let's meet up one of these days."
+      }
+    },
+    {
+      "slug": "ya-hablaremos",
+      "es": "ya hablaremos",
+      "en": "we'll talk",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ahora no puedo; ya hablaremos mañana.",
+        "en": "I can't now; we'll talk tomorrow."
+      }
+    },
+    {
+      "slug": "quedamos-en-eso",
+      "es": "quedamos en eso",
+      "en": "that's settled, then",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El sábado a las nueve. Quedamos en eso.",
+        "en": "Saturday at nine. That's settled, then."
+      }
+    },
+    {
+      "slug": "lo-dejamos-aqui",
+      "es": "lo dejamos aquí",
+      "en": "let's leave it there",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Es tarde; lo dejamos aquí por hoy.",
+        "en": "It's late; let's leave it there for today."
+      }
+    },
+    {
+      "slug": "hasta-otra",
+      "es": "hasta otra",
+      "en": "see you another time",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Gracias por todo. ¡Hasta otra!",
+        "en": "Thanks for everything. See you another time!"
+      }
+    },
+    {
+      "slug": "dale-recuerdos-a",
+      "es": "dale recuerdos a",
+      "en": "give my regards to",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Dale recuerdos a tu madre de mi parte.",
+        "en": "Give my regards to your mother."
+      }
+    },
+    {
+      "slug": "no-te-pierdas",
+      "es": "no te pierdas",
+      "en": "don't be a stranger",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Escríbeme de vez en cuando, no te pierdas.",
+        "en": "Write to me now and then; don't be a stranger."
+      }
+    },
+    {
+      "slug": "ya-me-contaras",
+      "es": "ya me contarás",
+      "en": "let me know how it goes",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mañana tienes la entrevista, ¿no? Ya me contarás.",
+        "en": "You've got the interview tomorrow, right? Let me know how it goes."
+      }
+    },
+    {
+      "slug": "se-me-hace-tarde",
+      "es": "se me hace tarde",
+      "en": "it's getting late (for me)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me voy, que se me hace tarde.",
+        "en": "I'm off, it's getting late."
+      }
+    },
+    {
+      "slug": "tengo-que-dejarte",
+      "es": "tengo que dejarte",
+      "en": "I have to go now",
+      "partOfSpeech": "chunk",
+      "note": "On the phone.",
+      "example": {
+        "es": "Tengo que dejarte, que entro en el metro.",
+        "en": "I have to go now, I'm going into the metro."
+      }
+    },
+    {
+      "slug": "en-otra-ocasion",
+      "es": "en otra ocasión",
+      "en": "some other time",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hoy no puedo, en otra ocasión.",
+        "en": "I can't today; some other time."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Bueno, la visita ha terminado. ¿Te ha gustado?",
+      "en": "Well, the tour is over. Did you like it?",
+      "reply": {
+        "es": "Muchísimo. Pero se me hace tarde y tengo que irme.",
+        "en": "Very much. But it's getting late and I have to go."
+      },
+      "wrong": [
+        {
+          "es": "No, gracias. Ya he tomado dos cafés hoy.",
+          "en": "No thanks. I've already had two coffees today."
+        },
+        {
+          "es": "En el tercer piso, al lado del baño.",
+          "en": "On the third floor, next to the toilet."
+        }
+      ]
+    },
+    {
+      "es": "Claro, no te entretengo más. ¿Vuelves la semana que viene?",
+      "en": "Of course, I won't keep you. Are you coming back next week?",
+      "reply": {
+        "es": "Sí, el jueves por la tarde. ¿Quedamos en eso?",
+        "en": "Yes, Thursday afternoon. Is that settled, then?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, la camisa azul me queda mejor.",
+          "en": "Yes, the blue shirt suits me better."
+        },
+        {
+          "es": "Sí, el gato duerme en el sofá.",
+          "en": "Yes, the cat sleeps on the sofa."
+        }
+      ]
+    },
+    {
+      "es": "Perfecto. Y dale recuerdos a tu tía Rosa.",
+      "en": "Perfect. And give my regards to your Aunt Rosa.",
+      "reply": {
+        "es": "De tu parte. Seguro que le hace ilusión.",
+        "en": "I will. I'm sure she'll be pleased."
+      },
+      "wrong": [
+        {
+          "es": "De nada. El baño está al fondo.",
+          "en": "You're welcome. The toilet is at the back."
+        },
+        {
+          "es": "Lo siento. No tengo cambio.",
+          "en": "Sorry. I don't have any change."
+        }
+      ]
+    },
+    {
+      "es": "¡Hasta el jueves, entonces! Y no te pierdas, ¿eh?",
+      "en": "See you Thursday, then! And don't be a stranger, OK?",
+      "reply": {
+        "es": "Tranquila, que no me pierdo. ¡Hasta otra!",
+        "en": "Don't worry, I won't. See you another time!"
+      },
+      "wrong": [
+        {
+          "es": "Tranquila, el agua está caliente.",
+          "en": "Don't worry, the water's hot."
+        },
+        {
+          "es": "Tranquila, ya he pagado la cuenta.",
+          "en": "Don't worry, I've already paid the bill."
+        }
+      ]
+    }
+  ]
+}

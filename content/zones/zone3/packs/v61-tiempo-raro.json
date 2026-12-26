@@ -1,0 +1,207 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v61-tiempo-raro",
+  "title": {
+    "es": "Un tiempo de locos",
+    "en": "Crazy weather"
+  },
+  "place": "toledo",
+  "speaker": "pedro",
+  "after": "z3.q5-futuro",
+  "words": [
+    {
+      "slug": "diluviar",
+      "es": "diluviar",
+      "en": "to pour down",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Está diluviando, no salgas sin paraguas.",
+        "en": "It’s pouring down, don’t go out without an umbrella."
+      },
+      "gap": "diluviando"
+    },
+    {
+      "slug": "nevar",
+      "es": "nevar",
+      "en": "to snow",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "En Toledo casi nunca nieva.",
+        "en": "In Toledo it almost never snows."
+      },
+      "gap": "nieva"
+    },
+    {
+      "slug": "helar",
+      "es": "helar",
+      "en": "to freeze (weather)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Esta noche va a helar en el campo.",
+        "en": "It’s going to freeze in the countryside tonight."
+      }
+    },
+    {
+      "slug": "la-escarcha",
+      "es": "la escarcha",
+      "en": "frost (on the ground)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Por la mañana los coches tienen escarcha.",
+        "en": "In the morning the cars are covered in frost."
+      }
+    },
+    {
+      "slug": "el-hielo",
+      "es": "el hielo",
+      "en": "ice",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Cuidado con el hielo en la carretera.",
+        "en": "Watch out for ice on the road."
+      }
+    },
+    {
+      "slug": "la-ola-de-frio",
+      "es": "la ola de frío",
+      "en": "cold snap",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Llega una ola de frío desde el norte.",
+        "en": "A cold snap is coming from the north."
+      }
+    },
+    {
+      "slug": "el-bochorno",
+      "es": "el bochorno",
+      "en": "muggy heat",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Qué bochorno, no corre nada de aire.",
+        "en": "It’s so muggy, there’s no air at all."
+      }
+    },
+    {
+      "slug": "humedo",
+      "es": "húmedo",
+      "en": "humid",
+      "partOfSpeech": "adj",
+      "alternatives": ["húmeda"],
+      "example": {
+        "es": "En la costa el aire es muy húmedo.",
+        "en": "On the coast the air is very damp."
+      }
+    },
+    {
+      "slug": "el-chubasco",
+      "es": "el chubasco",
+      "en": "shower (of rain)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Por la tarde puede caer algún chubasco.",
+        "en": "In the afternoon there may be a shower."
+      }
+    },
+    {
+      "slug": "el-huracan",
+      "es": "el huracán",
+      "en": "hurricane",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El huracán destrozó la costa de Cuba.",
+        "en": "The hurricane wrecked the coast of Cuba."
+      }
+    },
+    {
+      "slug": "el-terremoto",
+      "es": "el terremoto",
+      "en": "earthquake",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Anoche hubo un terremoto pequeño en Granada.",
+        "en": "Last night there was a small earthquake in Granada."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Qué tiempo! Esta mañana había escarcha en los coches.",
+      "en": "What weather! This morning there was frost on the cars.",
+      "reply": {
+        "es": "Sí, en mi calle había hielo en la acera.",
+        "en": "Yes, in my street there was ice on the pavement."
+      },
+      "wrong": [
+        {
+          "es": "Sí, en mi calle había un bar nuevo.",
+          "en": "Yes, in my street there was a new bar."
+        },
+        {
+          "es": "Sí, en mi calle había una boda.",
+          "en": "Yes, in my street there was a wedding."
+        }
+      ]
+    },
+    {
+      "es": "Dicen en la tele que viene una ola de frío.",
+      "en": "They say on TV a cold snap is coming.",
+      "reply": {
+        "es": "¿En serio? A lo mejor hasta nieva en Toledo.",
+        "en": "Really? It might even snow in Toledo."
+      },
+      "wrong": [
+        {
+          "es": "¿En serio? A lo mejor hasta cocina en Toledo.",
+          "en": "Really? He might even cook in Toledo."
+        },
+        {
+          "es": "¿En serio? A lo mejor hasta cierra en Toledo.",
+          "en": "Really? It might even close in Toledo."
+        }
+      ]
+    },
+    {
+      "es": "Bah, el tiempo aquí es así. En verano, bochorno; en invierno, a helar.",
+      "en": "Bah, that’s the weather here. Muggy in summer, freezing in winter.",
+      "reply": {
+        "es": "Pues yo prefiero el frío seco al aire húmedo.",
+        "en": "Well, I prefer dry cold to damp air."
+      },
+      "wrong": [
+        {
+          "es": "Pues yo prefiero el pollo asado al pescado.",
+          "en": "Well, I prefer roast chicken to fish."
+        },
+        {
+          "es": "Pues yo prefiero el tren al autobús.",
+          "en": "Well, I prefer the train to the bus."
+        }
+      ]
+    },
+    {
+      "es": "Lleva paraguas, que por la tarde va a llover.",
+      "en": "Take an umbrella, it’s going to rain this afternoon.",
+      "reply": {
+        "es": "Gracias, Pedro. Ayer me pilló un chubasco y llegué {g:empapado|empapada}.",
+        "en": "Thanks, Pedro. Yesterday a shower caught me and I got soaked."
+      },
+      "wrong": [
+        {
+          "es": "Gracias, Pedro. Ayer me compré un coche y llegué tarde.",
+          "en": "Thanks, Pedro. Yesterday I bought a car and arrived late."
+        },
+        {
+          "es": "Gracias, Pedro. Ayer me corté el pelo y llegué tarde.",
+          "en": "Thanks, Pedro. Yesterday I got a haircut and arrived late."
+        }
+      ]
+    }
+  ]
+}

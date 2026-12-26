@@ -1,0 +1,233 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v68-de-rayas",
+  "title": {
+    "es": "¿De rayas o de cuadros?",
+    "en": "Striped or checked?"
+  },
+  "place": "leon",
+  "speaker": "elena",
+  "after": "z2.q4-pie",
+  "words": [
+    {
+      "slug": "la-talla",
+      "es": "la talla",
+      "en": "size (of clothes)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Qué talla tienes de pantalón?",
+        "en": "What size trousers are you?"
+      }
+    },
+    {
+      "slug": "de-rayas",
+      "es": "de rayas",
+      "en": "striped",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me encanta tu camiseta de rayas.",
+        "en": "I love your striped T-shirt."
+      }
+    },
+    {
+      "slug": "de-cuadros",
+      "es": "de cuadros",
+      "en": "checked (pattern)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi abuelo siempre lleva camisas de cuadros.",
+        "en": "My grandad always wears checked shirts."
+      }
+    },
+    {
+      "slug": "estampado",
+      "es": "estampado",
+      "en": "patterned",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Prefiero una falda estampada para el verano.",
+        "en": "I’d rather have a patterned skirt for the summer."
+      },
+      "gap": "estampada"
+    },
+    {
+      "slug": "de-manga-corta",
+      "es": "de manga corta",
+      "en": "short-sleeved",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hace calor, ponte una camisa de manga corta.",
+        "en": "It’s hot, put on a short-sleeved shirt."
+      }
+    },
+    {
+      "slug": "de-manga-larga",
+      "es": "de manga larga",
+      "en": "long-sleeved",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Por la noche llevo una camiseta de manga larga.",
+        "en": "At night I wear a long-sleeved T-shirt."
+      }
+    },
+    {
+      "slug": "ajustado",
+      "es": "ajustado",
+      "en": "tight-fitting",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Estos vaqueros son muy ajustados.",
+        "en": "These jeans are very tight."
+      },
+      "gap": "ajustados"
+    },
+    {
+      "slug": "elegante",
+      "es": "elegante",
+      "en": "smart, elegant",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Para la cena, ponte algo elegante.",
+        "en": "For the dinner, put on something smart."
+      }
+    },
+    {
+      "slug": "pasado-de-moda",
+      "es": "pasado de moda",
+      "en": "old-fashioned (clothes)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Este abrigo está un poco pasado de moda.",
+        "en": "This coat is a bit old-fashioned."
+      }
+    },
+    {
+      "slug": "de-moda",
+      "es": "de moda",
+      "en": "in fashion",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Este verano están de moda los colores claros.",
+        "en": "Light colours are in fashion this summer."
+      }
+    },
+    {
+      "slug": "los-tacones",
+      "es": "los tacones",
+      "en": "high heels",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con tacones no puedo caminar mucho.",
+        "en": "I can’t walk far in high heels."
+      }
+    },
+    {
+      "slug": "de-piel",
+      "es": "de piel",
+      "en": "leather (made of)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me he comprado un bolso de piel.",
+        "en": "I’ve bought myself a leather bag."
+      }
+    },
+    {
+      "slug": "la-cremallera",
+      "es": "la cremallera",
+      "en": "zip",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La cremallera de mi chaqueta está rota.",
+        "en": "The zip on my jacket is broken."
+      }
+    },
+    {
+      "slug": "el-boton",
+      "es": "el botón",
+      "en": "button",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Se me ha caído un botón de la camisa.",
+        "en": "A button has come off my shirt."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Qué camiseta tan bonita! ¿Es nueva?",
+      "en": "What a nice T-shirt! Is it new?",
+      "reply": {
+        "es": "Sí, me gustan mucho las cosas de rayas.",
+        "en": "Yes, I really like striped things."
+      },
+      "wrong": [
+        {
+          "es": "No, la farmacia abre a las nueve.",
+          "en": "No, the chemist’s opens at nine."
+        },
+        {
+          "es": "Sí, mi hermano tiene dos hijos.",
+          "en": "Yes, my brother has two kids."
+        }
+      ]
+    },
+    {
+      "es": "Esta noche hay una cena en el parador. Ponte algo elegante.",
+      "en": "There’s a dinner at the parador tonight. Wear something smart.",
+      "reply": {
+        "es": "Solo tengo ropa del Camino, ¡y está pasada de moda!",
+        "en": "I’ve only got Camino clothes, and they’re old-fashioned!"
+      },
+      "wrong": [
+        {
+          "es": "No, gracias, no tomo azúcar.",
+          "en": "No thanks, I don’t take sugar."
+        },
+        {
+          "es": "Vale, el autobús llega a las diez.",
+          "en": "OK, the bus gets in at ten."
+        }
+      ]
+    },
+    {
+      "es": "Hay rebajas en la calle Ancha. ¿Vamos a mirar?",
+      "en": "There are sales on Calle Ancha. Shall we go and look?",
+      "reply": {
+        "es": "Vale, necesito una camisa de manga larga.",
+        "en": "OK, I need a long-sleeved shirt."
+      },
+      "wrong": [
+        {
+          "es": "No, me duele la cabeza desde ayer.",
+          "en": "No, I’ve had a headache since yesterday."
+        },
+        {
+          "es": "Sí, la catedral es del siglo trece.",
+          "en": "Yes, the cathedral is from the 13th century."
+        }
+      ]
+    },
+    {
+      "es": "Pruébatela, a ver qué tal te queda.",
+      "en": "Try it on, let’s see how it fits.",
+      "reply": {
+        "es": "Me queda pequeña. ¿Hay una talla más?",
+        "en": "It’s too small. Is there a size up?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, me la tomo cada ocho horas.",
+          "en": "Yes, I take it every eight hours."
+        },
+        {
+          "es": "No, prefiero caminar por la mañana.",
+          "en": "No, I prefer to walk in the morning."
+        }
+      ]
+    }
+  ]
+}

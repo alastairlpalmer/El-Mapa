@@ -1,0 +1,233 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v54-el-banco",
+  "title": {
+    "es": "En el banco",
+    "en": "At the bank"
+  },
+  "place": "zocodover",
+  "speaker": "leonor",
+  "after": "z3.q3-gente",
+  "words": [
+    {
+      "slug": "la-sucursal",
+      "es": "la sucursal",
+      "en": "branch (of a bank)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Han cerrado la sucursal de mi barrio.",
+        "en": "They’ve closed the branch in my area."
+      }
+    },
+    {
+      "slug": "la-tarjeta-de-debito",
+      "es": "la tarjeta de débito",
+      "en": "debit card",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pago casi todo con la tarjeta de débito.",
+        "en": "I pay for almost everything with my debit card."
+      }
+    },
+    {
+      "slug": "el-pin",
+      "es": "el PIN",
+      "en": "PIN number",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["el pin", "el número secreto"],
+      "example": {
+        "es": "No me acuerdo del PIN de la tarjeta.",
+        "en": "I can’t remember the PIN for my card."
+      }
+    },
+    {
+      "slug": "pasar-la-tarjeta",
+      "es": "pasar la tarjeta",
+      "en": "to swipe your card",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Pase la tarjeta por aquí, por favor.",
+        "en": "Put your card through here, please."
+      },
+      "gap": "Pase la tarjeta"
+    },
+    {
+      "slug": "el-datafono",
+      "es": "el datáfono",
+      "en": "card machine",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El datáfono no funciona, ¿tiene efectivo?",
+        "en": "The card machine isn’t working, have you got cash?"
+      }
+    },
+    {
+      "slug": "el-bizum",
+      "es": "el bizum",
+      "en": "instant phone payment (Spain)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "A very common Spanish app to send money by phone.",
+      "example": {
+        "es": "Te mando un bizum con lo de la cena.",
+        "en": "I’ll send you a Bizum for the dinner."
+      }
+    },
+    {
+      "slug": "cobrar-el-sueldo",
+      "es": "cobrar el sueldo",
+      "en": "to get paid (wages)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Cobro el sueldo a final de mes.",
+        "en": "I get paid at the end of the month."
+      },
+      "gap": "Cobro el sueldo"
+    },
+    {
+      "slug": "cambiar-dinero",
+      "es": "cambiar dinero",
+      "en": "to change money",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tengo que cambiar dinero antes del viaje.",
+        "en": "I have to change money before the trip."
+      }
+    },
+    {
+      "slug": "deber-dinero",
+      "es": "deber dinero",
+      "en": "to owe money",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi hermano me debe dinero desde el verano.",
+        "en": "My brother has owed me money since the summer."
+      },
+      "gap": "debe dinero"
+    },
+    {
+      "slug": "estar-pelado",
+      "es": "estar pelado",
+      "en": "to be skint",
+      "partOfSpeech": "chunk",
+      "alternatives": ["estar pelada"],
+      "note": "Colloquial.",
+      "example": {
+        "es": "No puedo salir, estoy pelado hasta el día uno.",
+        "en": "I can’t go out, I’m broke until the first."
+      },
+      "gap": "estoy pelado"
+    },
+    {
+      "slug": "dar-propina",
+      "es": "dar propina",
+      "en": "to tip",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En España no siempre se da propina.",
+        "en": "In Spain people don’t always tip."
+      },
+      "gap": "da propina"
+    },
+    {
+      "slug": "pagar-a-escote",
+      "es": "pagar a escote",
+      "en": "to go Dutch",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Pagamos a escote y así es más fácil?",
+        "en": "Shall we split the bill, it’s easier?"
+      },
+      "gap": "Pagamos a escote"
+    },
+    {
+      "slug": "el-impuesto",
+      "es": "el impuesto",
+      "en": "tax",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este año han subido el impuesto de la basura.",
+        "en": "This year they’ve raised the rubbish tax."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Hola! Vas con prisa. ¿Adónde vas?",
+      "en": "Hi! You’re in a hurry. Where are you going?",
+      "reply": {
+        "es": "Al banco, que tengo que cambiar dinero para el viaje.",
+        "en": "To the bank, I have to change money for the trip."
+      },
+      "wrong": [
+        {
+          "es": "Al cine, que ponen una película de miedo muy buena.",
+          "en": "To the cinema, they’re showing a really good horror film."
+        },
+        {
+          "es": "Al dentista, que me duele mucho una muela de abajo.",
+          "en": "To the dentist, a bottom tooth is really hurting."
+        }
+      ]
+    },
+    {
+      "es": "Date prisa, que la sucursal cierra a las dos.",
+      "en": "Hurry, the branch closes at two.",
+      "reply": {
+        "es": "Ya. Y luego quiero pagarte, pero tu datáfono no funciona.",
+        "en": "I know. And then I want to pay you, but your card machine is broken."
+      },
+      "wrong": [
+        {
+          "es": "Ya. Y luego quiero bañarme, pero tu piscina está cerrada.",
+          "en": "I know. And then I want to swim, but your pool is closed."
+        },
+        {
+          "es": "Ya. Y luego quiero dormir, pero tu perro no se calla.",
+          "en": "I know. And then I want to sleep, but your dog won’t be quiet."
+        }
+      ]
+    },
+    {
+      "es": "No pasa nada, me lo pagas con el móvil.",
+      "en": "No problem, you can pay me by phone.",
+      "reply": {
+        "es": "¡Perfecto! Te hago un bizum ahora mismo.",
+        "en": "Perfect! I’ll send you a Bizum right now."
+      },
+      "wrong": [
+        {
+          "es": "¡Perfecto! Te hago una tortilla ahora mismo.",
+          "en": "Perfect! I’ll make you a tortilla right now."
+        },
+        {
+          "es": "¡Perfecto! Te hago una foto ahora mismo.",
+          "en": "Perfect! I’ll take a photo of you right now."
+        }
+      ]
+    },
+    {
+      "es": "No hay prisa. Ya sé que este mes vas justo.",
+      "en": "No rush. I know you’re short this month.",
+      "reply": {
+        "es": "Gracias. No me gusta nada deber dinero.",
+        "en": "Thanks. I really don’t like owing money."
+      },
+      "wrong": [
+        {
+          "es": "Gracias. No me gusta nada el pescado.",
+          "en": "Thanks. I really don’t like fish."
+        },
+        {
+          "es": "Gracias. No me gusta nada madrugar.",
+          "en": "Thanks. I really don’t like getting up early."
+        }
+      ]
+    }
+  ]
+}

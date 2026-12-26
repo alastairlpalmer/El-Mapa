@@ -1,0 +1,230 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v37-de-canas",
+  "title": {
+    "es": "De cañas",
+    "en": "Out for a drink"
+  },
+  "place": "mancha",
+  "speaker": "sancho",
+  "after": "z5.q2-mancha",
+  "words": [
+    {
+      "slug": "te-hace",
+      "es": "¿te hace?",
+      "en": "fancy it?",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial: “¿te hace un café?”.",
+      "example": {
+        "es": "¿Te hace una caña después del trabajo?",
+        "en": "Fancy a beer after work?"
+      },
+      "gap": "Te hace"
+    },
+    {
+      "slug": "tercio",
+      "es": "el tercio",
+      "en": "bottle of beer (33 cl)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ponme un tercio bien frío, por favor.",
+        "en": "Give me a nice cold bottle of beer, please."
+      }
+    },
+    {
+      "slug": "clara",
+      "es": "la clara",
+      "en": "shandy",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Para mí, una clara con limón.",
+        "en": "A lemon shandy for me."
+      }
+    },
+    {
+      "slug": "mosto",
+      "es": "el mosto",
+      "en": "grape juice",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No bebo alcohol; tomaré un mosto.",
+        "en": "I don't drink alcohol; I'll have a grape juice."
+      }
+    },
+    {
+      "slug": "picotear",
+      "es": "picotear",
+      "en": "to nibble",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No tengo mucha hambre, solo quiero picotear algo.",
+        "en": "I'm not very hungry, I just want to nibble something."
+      }
+    },
+    {
+      "slug": "te-invito",
+      "es": "te invito",
+      "en": "it's on me",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Guarda la cartera, hoy te invito yo.",
+        "en": "Put your wallet away, today it's on me."
+      }
+    },
+    {
+      "slug": "me-toca-a-mi",
+      "es": "me toca a mí",
+      "en": "it's my turn",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No, no, esta vez me toca a mí.",
+        "en": "No, no, this time it's my turn."
+      }
+    },
+    {
+      "slug": "ronda",
+      "es": "la ronda",
+      "en": "round (of drinks)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Quién paga la siguiente ronda?",
+        "en": "Who's paying for the next round?"
+      }
+    },
+    {
+      "slug": "a-pachas",
+      "es": "a pachas",
+      "en": "fifty-fifty",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "La cena la pagamos a pachas, ¿vale?",
+        "en": "We'll pay for dinner fifty-fifty, OK?"
+      }
+    },
+    {
+      "slug": "estar-piripi",
+      "es": "estar piripi",
+      "en": "to be tipsy",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Con dos copas de vino ya estoy piripi.",
+        "en": "After two glasses of wine I'm already tipsy."
+      },
+      "gap": "estoy piripi"
+    },
+    {
+      "slug": "barra-libre",
+      "es": "la barra libre",
+      "en": "open bar",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En la boda había barra libre hasta las cuatro.",
+        "en": "At the wedding there was an open bar until four."
+      }
+    },
+    {
+      "slug": "consumicion",
+      "es": "la consumición",
+      "en": "drink (included with entry)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La entrada cuesta diez euros con consumición.",
+        "en": "Entry costs ten euros with a drink."
+      }
+    },
+    {
+      "slug": "abstemio",
+      "es": "el abstemio",
+      "en": "teetotaller",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "A woman: “la abstemia”.",
+      "example": {
+        "es": "Mi padre es abstemio: nunca ha probado el vino.",
+        "en": "My father is a teetotaller: he's never tried wine."
+      },
+      "gap": "abstemio"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Te hace una caña? Conozco un bar aquí al lado.",
+      "en": "Fancy a beer? I know a bar just round the corner.",
+      "reply": {
+        "es": "¡Venga! Pero para mí, una clara, que conduzco.",
+        "en": "Come on! But a shandy for me, I'm driving."
+      },
+      "wrong": [
+        {
+          "es": "No, gracias, ya he leído ese libro.",
+          "en": "No thanks, I've already read that book."
+        },
+        {
+          "es": "Sí, el tren sale a las ocho y media.",
+          "en": "Yes, the train leaves at half past eight."
+        }
+      ]
+    },
+    {
+      "es": "¿Y pedimos algo de comer?",
+      "en": "And shall we order something to eat?",
+      "reply": {
+        "es": "Sí, algo para picotear, que no tengo mucha hambre.",
+        "en": "Yes, something to nibble, I'm not very hungry."
+      },
+      "wrong": [
+        {
+          "es": "Mejor en metro, que es más rápido y barato.",
+          "en": "Better by metro, it's quicker and cheaper."
+        },
+        {
+          "es": "A las nueve, cuando salga del trabajo.",
+          "en": "At nine, when I finish work."
+        }
+      ]
+    },
+    {
+      "es": "Esta ronda la pago yo, ¿eh?",
+      "en": "This round's on me, OK?",
+      "reply": {
+        "es": "No, no, esta vez me toca a mí.",
+        "en": "No, no, this time it's my turn."
+      },
+      "wrong": [
+        {
+          "es": "Sí, sí, mi hermana vive en Toledo.",
+          "en": "Yes, yes, my sister lives in Toledo."
+        },
+        {
+          "es": "No, no, yo nunca veo la tele.",
+          "en": "No, no, I never watch TV."
+        }
+      ]
+    },
+    {
+      "es": "Bueno, ¿y cómo pagamos la cena al final?",
+      "en": "Well, how do we pay for dinner in the end?",
+      "reply": {
+        "es": "Lo más justo es pagarla a pachas.",
+        "en": "The fairest thing is to go fifty-fifty."
+      },
+      "wrong": [
+        {
+          "es": "Lo mejor es llegar pronto al cine.",
+          "en": "The best thing is to get to the cinema early."
+        },
+        {
+          "es": "Lo más fácil es llamar al fontanero.",
+          "en": "The easiest thing is to call the plumber."
+        }
+      ]
+    }
+  ]
+}

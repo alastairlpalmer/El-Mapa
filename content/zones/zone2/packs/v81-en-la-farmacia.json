@@ -1,0 +1,216 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v81-en-la-farmacia",
+  "title": {
+    "es": "En la farmacia",
+    "en": "At the chemist’s"
+  },
+  "place": "leon",
+  "speaker": "elena",
+  "after": "z2.q5-plan",
+  "words": [
+    {
+      "slug": "marearse",
+      "es": "marearse",
+      "en": "to feel dizzy",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "En el coche siempre me mareo.",
+        "en": "I always feel sick in the car."
+      },
+      "gap": "mareo"
+    },
+    {
+      "slug": "herido",
+      "es": "herido",
+      "en": "injured",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Hubo un accidente, pero nadie está herido.",
+        "en": "There was an accident, but nobody is hurt."
+      }
+    },
+    {
+      "slug": "sonarse-la-nariz",
+      "es": "sonarse la nariz",
+      "en": "to blow your nose",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Toma un pañuelo y suénate la nariz.",
+        "en": "Take a tissue and blow your nose."
+      },
+      "gap": "suénate la nariz"
+    },
+    {
+      "slug": "ponerse-bien",
+      "es": "ponerse bien",
+      "en": "to get better",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Descansa y pronto te vas a poner bien.",
+        "en": "Rest, and you’ll soon get better."
+      },
+      "gap": "poner bien"
+    },
+    {
+      "slug": "sin-receta",
+      "es": "sin receta",
+      "en": "without a prescription",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Este jarabe se vende sin receta.",
+        "en": "This syrup is sold without a prescription."
+      }
+    },
+    {
+      "slug": "las-gotas",
+      "es": "las gotas",
+      "en": "drops (medicine)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Échate estas gotas en los ojos.",
+        "en": "Put these drops in your eyes."
+      }
+    },
+    {
+      "slug": "el-picor",
+      "es": "el picor",
+      "en": "itch",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esta crema es buena para el picor.",
+        "en": "This cream is good for the itch."
+      }
+    },
+    {
+      "slug": "el-grano",
+      "es": "el grano",
+      "en": "spot (on the skin)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me ha salido un grano en la nariz.",
+        "en": "I’ve got a spot on my nose."
+      }
+    },
+    {
+      "slug": "la-pomada",
+      "es": "la pomada",
+      "en": "ointment",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ponte esta pomada en la rodilla.",
+        "en": "Put this ointment on your knee."
+      }
+    },
+    {
+      "slug": "cada-ocho-horas",
+      "es": "cada ocho horas",
+      "en": "every eight hours",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tómate una pastilla cada ocho horas.",
+        "en": "Take one tablet every eight hours."
+      }
+    },
+    {
+      "slug": "la-farmacia-de-guardia",
+      "es": "la farmacia de guardia",
+      "en": "duty chemist’s",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "Open at night and on holidays.",
+      "example": {
+        "es": "Es domingo. ¿Dónde está la farmacia de guardia?",
+        "en": "It’s Sunday. Where is the duty chemist’s?"
+      }
+    },
+    {
+      "slug": "en-ayunas",
+      "es": "en ayunas",
+      "en": "on an empty stomach",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tómate la pastilla en ayunas, antes del desayuno.",
+        "en": "Take the tablet on an empty stomach, before breakfast."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Hola! ¿Qué te pasa? No tienes buena cara.",
+      "en": "Hi! What’s wrong? You don’t look well.",
+      "reply": {
+        "es": "Me mareo un poco. Creo que es el sol.",
+        "en": "I feel a bit dizzy. I think it’s the sun."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi padre trabaja en un banco.",
+          "en": "Yes, my father works in a bank."
+        },
+        {
+          "es": "No, gracias, ya he comprado pan.",
+          "en": "No thanks, I’ve already bought bread."
+        }
+      ]
+    },
+    {
+      "es": "Bebe mucha agua. ¿Algo más?",
+      "en": "Drink lots of water. Anything else?",
+      "reply": {
+        "es": "No, y tengo un picor horrible en los brazos.",
+        "en": "No, and I’ve got an awful itch on my arms."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el cine está a la derecha.",
+          "en": "Yes, the cinema is on the right."
+        },
+        {
+          "es": "Con mi hermana, que vive en Lugo.",
+          "en": "With my sister, who lives in Lugo."
+        }
+      ]
+    },
+    {
+      "es": "Toma, esta pomada es muy buena. Y estas pastillas, cada ocho horas.",
+      "en": "Here, this ointment is very good. And these tablets, every eight hours.",
+      "reply": {
+        "es": "¿Las puedo comprar sin receta?",
+        "en": "Can I buy them without a prescription?"
+      },
+      "wrong": [
+        {
+          "es": "No, estoy {g:liado|liada} hasta las ocho.",
+          "en": "No, I’m busy until eight."
+        },
+        {
+          "es": "Sí, me encanta la natación.",
+          "en": "Yes, I love swimming."
+        }
+      ]
+    },
+    {
+      "es": "Sí, claro. Descansa hoy y no camines con este calor.",
+      "en": "Yes, of course. Rest today and don’t walk in this heat.",
+      "reply": {
+        "es": "Gracias. Seguro que mañana me voy a poner bien.",
+        "en": "Thanks. I’m sure I’ll be better tomorrow."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el partido empieza a las nueve.",
+          "en": "Yes, the match starts at nine."
+        },
+        {
+          "es": "No, el albergue no tiene wifi.",
+          "en": "No, the hostel hasn’t got wifi."
+        }
+      ]
+    }
+  ]
+}

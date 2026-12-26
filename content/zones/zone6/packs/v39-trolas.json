@@ -1,0 +1,228 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v39-trolas",
+  "title": {
+    "es": "Trolas y faroles",
+    "en": "Fibs and bluffs"
+  },
+  "place": "estudio",
+  "speaker": "sofia",
+  "after": "z6.q6-caribe",
+  "words": [
+    {
+      "slug": "trola",
+      "es": "la trola",
+      "en": "fib",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Eso es una trola, no me lo creo.",
+        "en": "That's a fib, I don't believe it."
+      }
+    },
+    {
+      "slug": "mentira-piadosa",
+      "es": "la mentira piadosa",
+      "en": "white lie",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Le dije que me encantaba el regalo: una mentira piadosa.",
+        "en": "I told her I loved the present: a white lie."
+      }
+    },
+    {
+      "slug": "colar",
+      "es": "colar",
+      "en": "to wash (be believed)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Esa excusa no cuela.",
+        "en": "That excuse won't wash."
+      },
+      "gap": "cuela"
+    },
+    {
+      "slug": "farol",
+      "es": "el farol",
+      "en": "bluff",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Eso es un farol: no tiene esas cartas.",
+        "en": "That's a bluff: he doesn't have those cards."
+      }
+    },
+    {
+      "slug": "tapadera",
+      "es": "la tapadera",
+      "en": "front (cover)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La tienda era una tapadera.",
+        "en": "The shop was a front."
+      }
+    },
+    {
+      "slug": "desenmascarar",
+      "es": "desenmascarar",
+      "en": "to unmask",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "La periodista desenmascaró al estafador.",
+        "en": "The journalist unmasked the swindler."
+      },
+      "gap": "desenmascaró"
+    },
+    {
+      "slug": "camelar",
+      "es": "camelar",
+      "en": "to sweet-talk",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Sabe camelar a todo el mundo.",
+        "en": "He knows how to sweet-talk everyone."
+      }
+    },
+    {
+      "slug": "embaucar",
+      "es": "embaucar",
+      "en": "to hoodwink",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Lo embaucaron con falsas promesas.",
+        "en": "They hoodwinked him with false promises."
+      },
+      "gap": "embaucaron"
+    },
+    {
+      "slug": "con-las-manos-en-la-masa",
+      "es": "con las manos en la masa",
+      "en": "red-handed",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo pillaron con las manos en la masa.",
+        "en": "They caught him red-handed."
+      }
+    },
+    {
+      "slug": "engano",
+      "es": "el engaño",
+      "en": "deception",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Todo fue un engaño.",
+        "en": "It was all a deception."
+      }
+    },
+    {
+      "slug": "hacer-creer",
+      "es": "hacer creer",
+      "en": "to make (someone) believe",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Nos hizo creer que era médico.",
+        "en": "He made us believe he was a doctor."
+      },
+      "gap": "hizo creer"
+    },
+    {
+      "slug": "contar-milongas",
+      "es": "contar milongas",
+      "en": "to spin a yarn",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No me cuentes milongas y dime la verdad.",
+        "en": "Don't spin me a yarn; tell me the truth."
+      },
+      "gap": "cuentes milongas"
+    },
+    {
+      "slug": "a-sabiendas",
+      "es": "a sabiendas",
+      "en": "knowingly",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo hizo a sabiendas de que estaba mal.",
+        "en": "He did it knowing full well it was wrong."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Estoy investigando a un empresario. Dice que ayuda a los pobres.",
+      "en": "I'm investigating a businessman. He says he helps the poor.",
+      "reply": {
+        "es": "¿Y tú te lo crees? Suena a trola.",
+        "en": "And you believe it? Sounds like a fib."
+      },
+      "wrong": [
+        {
+          "es": "¿Y tú cuántos años tienes?",
+          "en": "And how old are you?"
+        },
+        {
+          "es": "¿Y a qué hora abre la farmacia?",
+          "en": "And what time does the chemist's open?"
+        }
+      ]
+    },
+    {
+      "es": "Su fundación es una tapadera. Lo sé de buena tinta.",
+      "en": "His foundation is a front. I have it on good authority.",
+      "reply": {
+        "es": "Entonces tienes que publicarlo cuanto antes.",
+        "en": "Then you have to publish it as soon as possible."
+      },
+      "wrong": [
+        {
+          "es": "Entonces me pido un café con leche.",
+          "en": "Then I'll order a white coffee."
+        },
+        {
+          "es": "Entonces mañana vamos a la playa.",
+          "en": "Then tomorrow we're going to the beach."
+        }
+      ]
+    },
+    {
+      "es": "El problema es que sabe camelar a la gente. Todos le adoran.",
+      "en": "The problem is he knows how to sweet-talk people. Everyone adores him.",
+      "reply": {
+        "es": "Ya, pero con pruebas, su historia no cuela.",
+        "en": "Yes, but with evidence, his story won't wash."
+      },
+      "wrong": [
+        {
+          "es": "Ya, pero con este frío, no salgo de casa.",
+          "en": "Yes, but in this cold, I'm not leaving the house."
+        },
+        {
+          "es": "Ya, pero con azúcar, el café está mejor.",
+          "en": "Yes, but coffee is better with sugar."
+        }
+      ]
+    },
+    {
+      "es": "Mañana voy a su oficina con una cámara oculta.",
+      "en": "Tomorrow I'm going to his office with a hidden camera.",
+      "reply": {
+        "es": "Genial. Así lo pillas con las manos en la masa.",
+        "en": "Great. That way you'll catch him red-handed."
+      },
+      "wrong": [
+        {
+          "es": "Genial. Así te compras un vestido nuevo.",
+          "en": "Great. That way you can buy a new dress."
+        },
+        {
+          "es": "Genial. Así llegas a tiempo a la boda.",
+          "en": "Great. That way you'll get to the wedding on time."
+        }
+      ]
+    }
+  ]
+}

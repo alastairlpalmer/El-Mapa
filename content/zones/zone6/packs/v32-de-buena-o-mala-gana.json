@@ -1,0 +1,217 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v32-de-buena-o-mala-gana",
+  "title": {
+    "es": "De buena o de mala gana",
+    "en": "Willingly or not"
+  },
+  "place": "archivo",
+  "speaker": "rosa",
+  "after": "z6.q4-si",
+  "words": [
+    {
+      "slug": "a-reganadientes",
+      "es": "a regañadientes",
+      "en": "reluctantly",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Al final aceptó, pero a regañadientes.",
+        "en": "In the end he accepted, but reluctantly."
+      }
+    },
+    {
+      "slug": "de-mala-gana",
+      "es": "de mala gana",
+      "en": "grudgingly",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Fregó los platos de mala gana.",
+        "en": "He washed the dishes grudgingly."
+      }
+    },
+    {
+      "slug": "de-buena-gana",
+      "es": "de buena gana",
+      "en": "willingly (gladly)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me comería un helado de buena gana.",
+        "en": "I'd gladly eat an ice cream."
+      }
+    },
+    {
+      "slug": "a-ciegas",
+      "es": "a ciegas",
+      "en": "blindly",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No firmes nada a ciegas.",
+        "en": "Don't sign anything blindly."
+      }
+    },
+    {
+      "slug": "al-tuntun",
+      "es": "al tuntún",
+      "en": "at random (without thinking)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Contestó el examen al tuntún.",
+        "en": "He answered the exam at random."
+      }
+    },
+    {
+      "slug": "a-lo-loco",
+      "es": "a lo loco",
+      "en": "any old how (recklessly)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No gastes el dinero a lo loco.",
+        "en": "Don't spend money recklessly."
+      }
+    },
+    {
+      "slug": "a-lo-grande",
+      "es": "a lo grande",
+      "en": "in style",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Celebraron la boda a lo grande.",
+        "en": "They celebrated the wedding in style."
+      }
+    },
+    {
+      "slug": "por-las-malas",
+      "es": "por las malas",
+      "en": "the hard way",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo aprendí por las malas.",
+        "en": "I learnt it the hard way."
+      }
+    },
+    {
+      "slug": "por-las-buenas",
+      "es": "por las buenas",
+      "en": "nicely (the easy way)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Te lo pido por las buenas: baja la música.",
+        "en": "I'm asking you nicely: turn the music down."
+      }
+    },
+    {
+      "slug": "a-trompicones",
+      "es": "a trompicones",
+      "en": "in fits and starts",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El proyecto avanza a trompicones.",
+        "en": "The project is moving forward in fits and starts."
+      }
+    },
+    {
+      "slug": "sin-prisa-pero-sin-pausa",
+      "es": "sin prisa pero sin pausa",
+      "en": "slowly but surely",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Trabaja sin prisa pero sin pausa.",
+        "en": "She works slowly but surely."
+      }
+    },
+    {
+      "slug": "con-disimulo",
+      "es": "con disimulo",
+      "en": "discreetly (on the sly)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Miró el móvil con disimulo.",
+        "en": "He looked at his phone on the sly."
+      }
+    },
+    {
+      "slug": "a-conciencia",
+      "es": "a conciencia",
+      "en": "thoroughly",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Limpió la casa a conciencia.",
+        "en": "She cleaned the house thoroughly."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Hay que ordenar todas estas cintas. ¿Me ayudas?",
+      "en": "All these tapes need sorting. Will you help me?",
+      "reply": {
+        "es": "De buena gana. ¿Por dónde empezamos?",
+        "en": "Gladly. Where do we start?"
+      },
+      "wrong": [
+        {
+          "es": "De nada. Ha sido un placer.",
+          "en": "You're welcome. It was a pleasure."
+        },
+        {
+          "es": "Muy bien, gracias. ¿Y tu madre?",
+          "en": "Very well, thanks. And your mother?"
+        }
+      ]
+    },
+    {
+      "es": "No las metas en las cajas a lo loco, ¿eh? Por fechas.",
+      "en": "Don't throw them in the boxes any old how, OK? By date.",
+      "reply": {
+        "es": "Tranquila, lo hago a conciencia.",
+        "en": "Don't worry, I'll do it thoroughly."
+      },
+      "wrong": [
+        {
+          "es": "Tranquila, el agua está fría.",
+          "en": "Don't worry, the water's cold."
+        },
+        {
+          "es": "Tranquila, ya he comprado pan.",
+          "en": "Don't worry, I've already bought bread."
+        }
+      ]
+    },
+    {
+      "es": "Tu primo vino ayer, pero ayudó de mala gana.",
+      "en": "Your cousin came yesterday, but he helped grudgingly.",
+      "reply": {
+        "es": "Ya lo sé. Él siempre lo hace todo a regañadientes.",
+        "en": "I know. He always does everything reluctantly."
+      },
+      "wrong": [
+        {
+          "es": "Ya lo sé. Él siempre se pide la tortilla.",
+          "en": "I know. He always orders the tortilla."
+        },
+        {
+          "es": "Ya lo sé. Él vive en el tercer piso.",
+          "en": "I know. He lives on the third floor."
+        }
+      ]
+    },
+    {
+      "es": "Esto nos va a llevar semanas...",
+      "en": "This is going to take us weeks...",
+      "reply": {
+        "es": "No pasa nada. Sin prisa pero sin pausa.",
+        "en": "Never mind. Slowly but surely."
+      },
+      "wrong": [
+        {
+          "es": "No pasa nada. El autobús es gratis.",
+          "en": "Never mind. The bus is free."
+        },
+        {
+          "es": "No pasa nada. Mañana vuelve mi hermana.",
+          "en": "Never mind. My sister's back tomorrow."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v35-hablar-claro",
+  "title": {
+    "es": "Hablar claro",
+    "en": "Speaking plainly"
+  },
+  "place": "emisora",
+  "speaker": "marta",
+  "after": "z6.q2-registro",
+  "words": [
+    {
+      "slug": "hablar-en-plata",
+      "es": "hablar en plata",
+      "en": "to speak plainly",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hablando en plata: no hay dinero.",
+        "en": "To put it plainly: there's no money."
+      },
+      "gap": "Hablando en plata"
+    },
+    {
+      "slug": "dejar-caer",
+      "es": "dejar caer",
+      "en": "to hint (let drop)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Dejó caer que se iba a jubilar.",
+        "en": "He hinted that he was going to retire."
+      },
+      "gap": "Dejó caer"
+    },
+    {
+      "slug": "sacar-a-relucir",
+      "es": "sacar a relucir",
+      "en": "to bring up (an old issue)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Siempre saca a relucir lo del verano pasado.",
+        "en": "He always brings up what happened last summer."
+      },
+      "gap": "saca a relucir"
+    },
+    {
+      "slug": "soltar",
+      "es": "soltar",
+      "en": "to blurt out",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Lo soltó así, sin pensar.",
+        "en": "He blurted it out, just like that, without thinking."
+      },
+      "gap": "soltó"
+    },
+    {
+      "slug": "echar-el-rollo",
+      "es": "echar el rollo",
+      "en": "to go on and on (lecture)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El profesor nos echó el rollo durante una hora.",
+        "en": "The teacher went on and on at us for an hour."
+      },
+      "gap": "echó el rollo"
+    },
+    {
+      "slug": "cortar-el-rollo",
+      "es": "cortar el rollo",
+      "en": "to cut it short",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Corta el rollo y dime qué pasó.",
+        "en": "Cut it short and tell me what happened."
+      },
+      "gap": "Corta el rollo"
+    },
+    {
+      "slug": "no-andarse-con-chiquitas",
+      "es": "no andarse con chiquitas",
+      "en": "to not mess about",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Marta no se anda con chiquitas.",
+        "en": "Marta doesn't mess about."
+      },
+      "gap": "no se anda con chiquitas"
+    },
+    {
+      "slug": "dar-rodeos",
+      "es": "dar rodeos",
+      "en": "to talk round the houses",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Deja de dar rodeos y dímelo ya.",
+        "en": "Stop talking round the houses and just tell me."
+      }
+    },
+    {
+      "slug": "con-pelos-y-senales",
+      "es": "con pelos y señales",
+      "en": "in great detail",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me lo contó con pelos y señales.",
+        "en": "She told me in great detail."
+      }
+    },
+    {
+      "slug": "decir-las-cosas-a-la-cara",
+      "es": "decir las cosas a la cara",
+      "en": "to say things to someone's face",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Prefiero que me digan las cosas a la cara.",
+        "en": "I prefer people to say things to my face."
+      },
+      "gap": "digan las cosas a la cara"
+    },
+    {
+      "slug": "morderse-la-lengua",
+      "es": "morderse la lengua",
+      "en": "to bite one's tongue",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tuve que morderme la lengua para no contestar.",
+        "en": "I had to bite my tongue so as not to answer back."
+      },
+      "gap": "morderme la lengua"
+    },
+    {
+      "slug": "dejar-las-cosas-claras",
+      "es": "dejar las cosas claras",
+      "en": "to make things clear",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Quiero dejar las cosas claras desde el principio.",
+        "en": "I want to make things clear from the start."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Mañana hablo con el consejo. ¿Cómo empiezo?",
+      "en": "Tomorrow I'm talking to the board. How do I start?",
+      "reply": {
+        "es": "Lo mejor es hablar claro, sin dar rodeos.",
+        "en": "The best thing is to speak clearly, without talking round the houses."
+      },
+      "wrong": [
+        {
+          "es": "Lo mejor es la tortilla con cebolla.",
+          "en": "The best is the tortilla with onion."
+        },
+        {
+          "es": "Lo mejor es el verano, sin duda.",
+          "en": "The best is summer, no doubt."
+        }
+      ]
+    },
+    {
+      "es": "¿Tú crees? No quiero que se enfaden.",
+      "en": "Do you think so? I don't want them to get angry.",
+      "reply": {
+        "es": "Mejor hablar en plata. Les gusta la gente sincera.",
+        "en": "Better to speak plainly. They like honest people."
+      },
+      "wrong": [
+        {
+          "es": "Mejor mañana. Hoy cierra la farmacia.",
+          "en": "Better tomorrow. The chemist's is closed today."
+        },
+        {
+          "es": "Mejor la verde. La azul es muy cara.",
+          "en": "Better the green one. The blue one is very expensive."
+        }
+      ]
+    },
+    {
+      "es": "¿Y si alguien saca a relucir los problemas del año pasado?",
+      "en": "And what if someone brings up last year's problems?",
+      "reply": {
+        "es": "Pues lo reconoces y sigues adelante.",
+        "en": "Then you admit it and move on."
+      },
+      "wrong": [
+        {
+          "es": "Pues nos vemos a las ocho en el bar.",
+          "en": "Then see you at eight in the bar."
+        },
+        {
+          "es": "Pues ponte el abrigo, que hace frío.",
+          "en": "Then put your coat on, it's cold."
+        }
+      ]
+    },
+    {
+      "es": "Gracias. Quiero dejar las cosas claras. ¿Algún último consejo?",
+      "en": "Thanks. I want to make things clear. Any last advice?",
+      "reply": {
+        "es": "Sí: si alguien habla demasiado, hay que cortar el rollo.",
+        "en": "Yes: if someone talks too much, you have to cut it short."
+      },
+      "wrong": [
+        {
+          "es": "Sí: el pan de esa panadería es buenísimo.",
+          "en": "Yes: the bread from that bakery is great."
+        },
+        {
+          "es": "Sí: mi hermana se casa en junio.",
+          "en": "Yes: my sister is getting married in June."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v66-tengo-ganas",
+  "title": {
+    "es": "Tengo ganas",
+    "en": "I’m looking forward to it"
+  },
+  "place": "pamplona",
+  "speaker": "iker",
+  "after": "z2.q2-flechas",
+  "words": [
+    {
+      "slug": "claro-que-si",
+      "es": "claro que sí",
+      "en": "yes, of course",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Me ayudas con la mochila? ¡Claro que sí!",
+        "en": "Will you help me with my rucksack? Yes, of course!"
+      }
+    },
+    {
+      "slug": "claro-que-no",
+      "es": "claro que no",
+      "en": "of course not",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Estás enfadado conmigo? Claro que no, hombre.",
+        "en": "Are you angry with me? Of course not, mate."
+      }
+    },
+    {
+      "slug": "desde-luego",
+      "es": "desde luego",
+      "en": "certainly",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Desde luego, este pueblo es precioso.",
+        "en": "This village is certainly beautiful."
+      }
+    },
+    {
+      "slug": "me-da-lo-mismo",
+      "es": "me da lo mismo",
+      "en": "I don’t mind which",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Pizza o pasta? Me da lo mismo.",
+        "en": "Pizza or pasta? It’s all the same to me."
+      }
+    },
+    {
+      "slug": "no-me-apetece",
+      "es": "no me apetece",
+      "en": "I don’t feel like it",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hoy no me apetece salir de casa.",
+        "en": "I don’t feel like going out today."
+      }
+    },
+    {
+      "slug": "tengo-ganas-de",
+      "es": "tengo ganas de",
+      "en": "I’m looking forward to",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tengo ganas de ver el mar.",
+        "en": "I’m looking forward to seeing the sea."
+      }
+    },
+    {
+      "slug": "no-tengo-ganas",
+      "es": "no tengo ganas",
+      "en": "I can’t be bothered",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No tengo ganas de cocinar esta noche.",
+        "en": "I can’t be bothered to cook tonight."
+      }
+    },
+    {
+      "slug": "me-muero-de-ganas",
+      "es": "me muero de ganas",
+      "en": "I’m dying to",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me muero de ganas de probar el vino.",
+        "en": "I’m dying to try the wine."
+      }
+    },
+    {
+      "slug": "estoy-harto",
+      "es": "estoy harto",
+      "en": "I’m fed up",
+      "partOfSpeech": "chunk",
+      "note": "A woman says: estoy harta.",
+      "example": {
+        "es": "Estoy harto de tanta lluvia.",
+        "en": "I’m fed up with all this rain."
+      }
+    },
+    {
+      "slug": "me-aburro",
+      "es": "me aburro",
+      "en": "I get bored",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Los domingos en casa me aburro mucho.",
+        "en": "On Sundays at home I get really bored."
+      }
+    },
+    {
+      "slug": "pasarlo-bien",
+      "es": "pasarlo bien",
+      "en": "to have a good time",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Lo importante es pasarlo bien.",
+        "en": "The important thing is to have a good time."
+      }
+    },
+    {
+      "slug": "lo-pase-genial",
+      "es": "lo pasé genial",
+      "en": "I had a great time",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Fui a las fiestas y lo pasé genial.",
+        "en": "I went to the festival and had a great time."
+      }
+    },
+    {
+      "slug": "que-divertido",
+      "es": "¡qué divertido!",
+      "en": "what fun!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Un concierto en la plaza? ¡Qué divertido!",
+        "en": "A concert in the square? What fun!"
+      }
+    },
+    {
+      "slug": "que-miedo",
+      "es": "¡qué miedo!",
+      "en": "how scary!",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Un toro en la calle! ¡Qué miedo!",
+        "en": "A bull in the street! How scary!"
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Esta noche hay música en la plaza. ¿Vienes? ¡Qué divertido!",
+      "en": "There’s music in the square tonight. Coming? What fun!",
+      "reply": {
+        "es": "¡Claro que sí! Tengo muchas ganas.",
+        "en": "Of course! I really want to."
+      },
+      "wrong": [
+        {
+          "es": "No, el tren sale mañana temprano.",
+          "en": "No, the train leaves early tomorrow."
+        },
+        {
+          "es": "Sí, la farmacia cierra a las ocho.",
+          "en": "Yes, the chemist’s closes at eight."
+        }
+      ]
+    },
+    {
+      "es": "Mañana por la mañana corren los toros. ¡Qué miedo!",
+      "en": "The bulls run tomorrow morning. How scary!",
+      "reply": {
+        "es": "Desde luego. Yo prefiero mirar desde lejos.",
+        "en": "Certainly. I’d rather watch from far away."
+      },
+      "wrong": [
+        {
+          "es": "Vale, te espero en la puerta del albergue.",
+          "en": "OK, I’ll wait for you at the hostel door."
+        },
+        {
+          "es": "No, gracias, ya tengo una mochila nueva.",
+          "en": "No thanks, I’ve already got a new rucksack."
+        }
+      ]
+    },
+    {
+      "es": "¿Cenamos antes? ¿Pizza o bocadillo?",
+      "en": "Shall we eat first? Pizza or a sandwich?",
+      "reply": {
+        "es": "Me da lo mismo, tengo mucha hambre.",
+        "en": "I don’t mind, I’m really hungry."
+      },
+      "wrong": [
+        {
+          "es": "Claro, mañana te llamo sin falta.",
+          "en": "Sure, I’ll call you tomorrow without fail."
+        },
+        {
+          "es": "No, ayer estuvo nublado todo el día.",
+          "en": "No, yesterday it was cloudy all day."
+        }
+      ]
+    },
+    {
+      "es": "¿Y las fiestas de tu pueblo el año pasado?",
+      "en": "And your village festival last year?",
+      "reply": {
+        "es": "Muy bien, lo pasé genial con mis amigos.",
+        "en": "Really good, I had a great time with my friends."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la plaza está a la derecha.",
+          "en": "Yes, the square is on the right."
+        },
+        {
+          "es": "No, mi hermano no tiene coche.",
+          "en": "No, my brother hasn’t got a car."
+        }
+      ]
+    }
+  ]
+}

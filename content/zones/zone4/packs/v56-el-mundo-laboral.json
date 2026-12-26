@@ -1,0 +1,209 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v56-el-mundo-laboral",
+  "title": {
+    "es": "El mundo laboral",
+    "en": "The world of work"
+  },
+  "place": "tlatelolco",
+  "speaker": "yaotl",
+  "after": "z4.q3-opinion",
+  "words": [
+    {
+      "slug": "el-salario",
+      "es": "el salario",
+      "en": "salary",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El salario medio en España no es muy alto.",
+        "en": "The average salary in Spain isn’t very high."
+      }
+    },
+    {
+      "slug": "el-desempleo",
+      "es": "el desempleo",
+      "en": "unemployment (rate)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El desempleo juvenil es un gran problema.",
+        "en": "Youth unemployment is a big problem."
+      }
+    },
+    {
+      "slug": "la-oferta-de-trabajo",
+      "es": "la oferta de trabajo",
+      "en": "job offer",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "He recibido una oferta de trabajo en Barcelona.",
+        "en": "I’ve had a job offer in Barcelona."
+      }
+    },
+    {
+      "slug": "el-proveedor",
+      "es": "el proveedor",
+      "en": "supplier",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El proveedor no nos ha traído la fruta.",
+        "en": "The supplier hasn’t brought us the fruit."
+      }
+    },
+    {
+      "slug": "hacerse-autonomo",
+      "es": "hacerse autónomo",
+      "en": "to go freelance",
+      "partOfSpeech": "chunk",
+      "alternatives": ["hacerse autónoma"],
+      "example": {
+        "es": "Quiero hacerme autónomo el año que viene.",
+        "en": "I want to go freelance next year."
+      },
+      "gap": "hacerme autónomo"
+    },
+    {
+      "slug": "estar-a-cargo",
+      "es": "estar a cargo",
+      "en": "to be in charge",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Yo estoy a cargo de la tienda los sábados.",
+        "en": "I’m in charge of the shop on Saturdays."
+      },
+      "gap": "estoy a cargo"
+    },
+    {
+      "slug": "opositar",
+      "es": "opositar",
+      "en": "to study for state exams",
+      "partOfSpeech": "verb",
+      "note": "In Spain, to get a public job you pass exams called oposiciones.",
+      "example": {
+        "es": "Mi hermana está opositando para profesora.",
+        "en": "My sister is studying for the teaching exams."
+      },
+      "gap": "opositando"
+    },
+    {
+      "slug": "la-huelga",
+      "es": "la huelga",
+      "en": "strike (work)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mañana hay huelga de metro.",
+        "en": "There’s an underground strike tomorrow."
+      }
+    },
+    {
+      "slug": "el-estres-laboral",
+      "es": "el estrés laboral",
+      "en": "work stress",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El estrés laboral le provocó insomnio.",
+        "en": "Work stress gave him insomnia."
+      }
+    },
+    {
+      "slug": "la-baja-por-maternidad",
+      "es": "la baja por maternidad",
+      "en": "maternity leave",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi compañera está de baja por maternidad.",
+        "en": "My colleague is on maternity leave."
+      }
+    },
+    {
+      "slug": "conciliar",
+      "es": "conciliar",
+      "en": "to balance (work and family)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Es muy difícil conciliar trabajo y familia.",
+        "en": "It’s very hard to balance work and family."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Qué cara de cansado tienes, Yaotl!",
+      "en": "You look so tired, Yaotl!",
+      "reply": {
+        "es": "Es el estrés laboral. Este mes no paro.",
+        "en": "It’s work stress. This month I don’t stop."
+      },
+      "wrong": [
+        {
+          "es": "Es el estreno de la película. Este mes sale.",
+          "en": "It’s the film premiere. It comes out this month."
+        },
+        {
+          "es": "Es el estadio de fútbol. Este mes cierra.",
+          "en": "It’s the football stadium. It closes this month."
+        }
+      ]
+    },
+    {
+      "es": "Sí, y además el proveedor de cacao no ha venido.",
+      "en": "Yes, and on top of that the cocoa supplier hasn’t come.",
+      "reply": {
+        "es": "Vaya. ¿Y quién está a cargo del puesto mientras?",
+        "en": "Oh dear. And who’s in charge of the stall meanwhile?"
+      },
+      "wrong": [
+        {
+          "es": "Vaya. ¿Y quién está a dieta en tu casa?",
+          "en": "Oh dear. And who’s on a diet at your house?"
+        },
+        {
+          "es": "Vaya. ¿Y quién está de cumpleaños hoy?",
+          "en": "Oh dear. And whose birthday is it today?"
+        }
+      ]
+    },
+    {
+      "es": "Mi hermana, pero ella prefiere un trabajo fijo. Quiere opositar.",
+      "en": "My sister, but she prefers a steady job. She wants to take state exams.",
+      "reply": {
+        "es": "Normal. Así puede conciliar mejor su vida y el trabajo.",
+        "en": "Of course. That way she can balance her life and work better."
+      },
+      "wrong": [
+        {
+          "es": "Normal. Así puede cocinar mejor su arroz y el pollo.",
+          "en": "Of course. That way she can cook her rice and chicken better."
+        },
+        {
+          "es": "Normal. Así puede pintar mejor su casa y el balcón.",
+          "en": "Of course. That way she can paint her house and balcony better."
+        }
+      ]
+    },
+    {
+      "es": "¿Y tú? ¿Trabajas por tu cuenta o para una empresa?",
+      "en": "And you? Do you work for yourself or for a company?",
+      "reply": {
+        "es": "Para una empresa, pero el año que viene quiero hacerme autónomo.",
+        "en": "For a company, but next year I want to go freelance."
+      },
+      "wrong": [
+        {
+          "es": "Para una empresa, pero el año que viene quiero comprarme un perro.",
+          "en": "For a company, but next year I want to get a dog."
+        },
+        {
+          "es": "Para una empresa, pero el año que viene quiero aprender a nadar.",
+          "en": "For a company, but next year I want to learn to swim."
+        }
+      ]
+    }
+  ]
+}

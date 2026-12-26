@@ -1,0 +1,215 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v74-mucho-trabajo",
+  "title": {
+    "es": "Mucho trabajo",
+    "en": "Lots of work"
+  },
+  "place": "leon",
+  "speaker": "elena",
+  "after": "z2.q4-pie",
+  "words": [
+    {
+      "slug": "trabajar",
+      "es": "trabajar",
+      "en": "to work",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi hermana trabaja en un hospital.",
+        "en": "My sister works in a hospital."
+      },
+      "gap": "trabaja"
+    },
+    {
+      "slug": "el-sueldo",
+      "es": "el sueldo",
+      "en": "wages, salary",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El sueldo no es muy alto, pero me gusta.",
+        "en": "The pay isn’t very high, but I like it."
+      }
+    },
+    {
+      "slug": "jubilado",
+      "es": "jubilado",
+      "en": "retired",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Mi padre está jubilado y viaja mucho.",
+        "en": "My father is retired and travels a lot."
+      }
+    },
+    {
+      "slug": "trabajar-desde-casa",
+      "es": "trabajar desde casa",
+      "en": "to work at home",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Los viernes puedo trabajar desde casa.",
+        "en": "On Fridays I can work from home."
+      }
+    },
+    {
+      "slug": "pedir-un-dia-libre",
+      "es": "pedir un día libre",
+      "en": "to ask for a day off",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Voy a pedir un día libre para la boda.",
+        "en": "I’m going to ask for a day off for the wedding."
+      }
+    },
+    {
+      "slug": "estar-de-baja",
+      "es": "estar de baja",
+      "en": "to be on sick leave",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi compañero está de baja esta semana.",
+        "en": "My colleague is on sick leave this week."
+      },
+      "gap": "está de baja"
+    },
+    {
+      "slug": "hacer-una-pausa",
+      "es": "hacer una pausa",
+      "en": "to take a break",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Llevo tres horas aquí. Voy a hacer una pausa.",
+        "en": "I’ve been here three hours. I’m going to take a break."
+      }
+    },
+    {
+      "slug": "salir-del-trabajo",
+      "es": "salir del trabajo",
+      "en": "to finish work",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Salgo del trabajo a las ocho.",
+        "en": "I finish work at eight."
+      },
+      "gap": "Salgo del trabajo"
+    },
+    {
+      "slug": "estar-liado",
+      "es": "estar liado",
+      "en": "to be busy (colloq)",
+      "partOfSpeech": "verb",
+      "note": "A woman says: liada.",
+      "example": {
+        "es": "Hoy estoy liado, te llamo mañana.",
+        "en": "I’m busy today, I’ll call you tomorrow."
+      },
+      "gap": "estoy liado"
+    },
+    {
+      "slug": "a-jornada-completa",
+      "es": "a jornada completa",
+      "en": "full-time",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ahora trabajo a jornada completa.",
+        "en": "I work full-time now."
+      }
+    },
+    {
+      "slug": "cambiar-de-trabajo",
+      "es": "cambiar de trabajo",
+      "en": "to change jobs",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Quiero cambiar de trabajo el año que viene.",
+        "en": "I want to change jobs next year."
+      }
+    },
+    {
+      "slug": "el-estudiante",
+      "es": "el estudiante",
+      "en": "student",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En León hay muchos estudiantes en verano.",
+        "en": "In León there are lots of students in summer."
+      },
+      "gap": "estudiantes"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Uf, qué día! Hoy estoy muy liada en la farmacia.",
+      "en": "Phew, what a day! I’m really busy at the chemist’s today.",
+      "reply": {
+        "es": "¿No puedes hacer una pausa para un café?",
+        "en": "Can’t you take a break for a coffee?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi hermano vive en Bilbao.",
+          "en": "Yes, my brother lives in Bilbao."
+        },
+        {
+          "es": "No, el camino sigue a la izquierda.",
+          "en": "No, the path goes on to the left."
+        }
+      ]
+    },
+    {
+      "es": "Ahora no. Mi compañera está de baja y estoy sola.",
+      "en": "Not now. My colleague is on sick leave and I’m alone.",
+      "reply": {
+        "es": "Vaya. ¿A qué hora sales del trabajo?",
+        "en": "Oh dear. What time do you finish work?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, la cena está muy rica.",
+          "en": "Yes, dinner is very tasty."
+        },
+        {
+          "es": "No, prefiero las chanclas negras.",
+          "en": "No, I prefer the black flip-flops."
+        }
+      ]
+    },
+    {
+      "es": "A las ocho. ¿Y tú? ¿Trabajas o estudias?",
+      "en": "At eight. And you? Do you work or study?",
+      "reply": {
+        "es": "Soy estudiante, pero los sábados trabajo en un bar.",
+        "en": "I’m a student, but on Saturdays I work in a bar."
+      },
+      "wrong": [
+        {
+          "es": "Con mi amiga, que llega mañana.",
+          "en": "With my friend, who arrives tomorrow."
+        },
+        {
+          "es": "Tres veces, pero nunca en verano.",
+          "en": "Three times, but never in summer."
+        }
+      ]
+    },
+    {
+      "es": "Yo también quiero hacer el Camino, pero nunca tengo tiempo.",
+      "en": "I want to do the Camino too, but I never have time.",
+      "reply": {
+        "es": "Pues tienes que trabajar menos, ¡y venir en otoño!",
+        "en": "Well, you need to work less, and come in autumn!"
+      },
+      "wrong": [
+        {
+          "es": "Sí, me he comprado un gorro de lana.",
+          "en": "Yes, I’ve bought a woolly hat."
+        },
+        {
+          "es": "No, el museo está cerrado hoy.",
+          "en": "No, the museum is closed today."
+        }
+      ]
+    }
+  ]
+}

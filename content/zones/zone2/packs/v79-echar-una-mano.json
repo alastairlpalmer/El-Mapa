@@ -1,0 +1,215 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v79-echar-una-mano",
+  "title": {
+    "es": "¿Me echas una mano?",
+    "en": "Can you lend me a hand?"
+  },
+  "place": "meseta",
+  "speaker": "andres",
+  "after": "z2.q4-pie",
+  "words": [
+    {
+      "slug": "echar-una-mano",
+      "es": "echar una mano",
+      "en": "to lend a hand",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Me echas una mano con estas cajas?",
+        "en": "Can you give me a hand with these boxes?"
+      },
+      "gap": "echas una mano"
+    },
+    {
+      "slug": "pedir-ayuda",
+      "es": "pedir ayuda",
+      "en": "to ask for help",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Si no puedes, tienes que pedir ayuda.",
+        "en": "If you can’t, you need to ask for help."
+      }
+    },
+    {
+      "slug": "servir",
+      "es": "servir",
+      "en": "to serve (food)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Te sirvo un poco más de sopa?",
+        "en": "Shall I give you a bit more soup?"
+      },
+      "gap": "sirvo"
+    },
+    {
+      "slug": "secar",
+      "es": "secar",
+      "en": "to dry",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Yo lavo y tú secas, ¿vale?",
+        "en": "I’ll wash and you dry, OK?"
+      },
+      "gap": "secas"
+    },
+    {
+      "slug": "llenar",
+      "es": "llenar",
+      "en": "to fill",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Llena la botella de agua en la fuente.",
+        "en": "Fill the bottle with water at the fountain."
+      },
+      "gap": "Llena"
+    },
+    {
+      "slug": "vaciar",
+      "es": "vaciar",
+      "en": "to empty",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Puedes vaciar el cubo de la basura?",
+        "en": "Can you empty the rubbish bin?"
+      }
+    },
+    {
+      "slug": "doblar",
+      "es": "doblar",
+      "en": "to fold",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Dobla la ropa y guárdala en el armario.",
+        "en": "Fold the clothes and put them in the wardrobe."
+      },
+      "gap": "Dobla"
+    },
+    {
+      "slug": "enchufar",
+      "es": "enchufar",
+      "en": "to plug in",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Enchufa el móvil, que tiene poca batería.",
+        "en": "Plug your phone in, its battery is low."
+      },
+      "gap": "Enchufa"
+    },
+    {
+      "slug": "arrancar",
+      "es": "arrancar",
+      "en": "to start (an engine)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Hace tanto frío que el coche no arranca.",
+        "en": "It’s so cold the car won’t start."
+      },
+      "gap": "arranca"
+    },
+    {
+      "slug": "empujar",
+      "es": "empujar",
+      "en": "to push",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "La puerta está atascada. ¡Ayúdame a empujar!",
+        "en": "The door is stuck. Help me push!"
+      }
+    },
+    {
+      "slug": "hacer-una-pregunta",
+      "es": "hacer una pregunta",
+      "en": "to ask a question",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Te puedo hacer una pregunta?",
+        "en": "Can I ask you a question?"
+      }
+    },
+    {
+      "slug": "responder",
+      "es": "responder",
+      "en": "to answer, to reply",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Te escribí ayer, pero no me has respondido.",
+        "en": "I wrote to you yesterday, but you haven’t replied."
+      },
+      "gap": "respondido"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Hola! Voy a cargar el tractor. ¿Me echas una mano?",
+      "en": "Hi! I’m going to load the tractor. Can you lend me a hand?",
+      "reply": {
+        "es": "Claro. ¿Qué tengo que hacer?",
+        "en": "Sure. What do I have to do?"
+      },
+      "wrong": [
+        {
+          "es": "No, gracias, ya tengo gorra.",
+          "en": "No thanks, I’ve already got a cap."
+        },
+        {
+          "es": "En la fila cinco, al lado.",
+          "en": "In row five, next to it."
+        }
+      ]
+    },
+    {
+      "es": "Llena estas cajas de patatas. Y luego, a empujar el carro.",
+      "en": "Fill these boxes with potatoes. Then we push the cart.",
+      "reply": {
+        "es": "Vale. ¡Uf, pesan mucho! Mejor pedimos ayuda.",
+        "en": "OK. Phew, they’re heavy! We’d better ask for help."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mañana es el lunes que viene.",
+          "en": "Yes, tomorrow is next Monday."
+        },
+        {
+          "es": "Sí, me he apuntado a un curso.",
+          "en": "Yes, I’ve signed up for a course."
+        }
+      ]
+    },
+    {
+      "es": "¡Ya está! Ahora a comer. ¿Me ayudas a servir la sopa?",
+      "en": "Done! Now let’s eat. Will you help me serve the soup?",
+      "reply": {
+        "es": "Sí. ¿Dónde están los platos hondos?",
+        "en": "Yes. Where are the soup plates?"
+      },
+      "wrong": [
+        {
+          "es": "No, estoy {g:empapado|empapada} de la lluvia.",
+          "en": "No, I’m soaked from the rain."
+        },
+        {
+          "es": "Sí, la talla mediana me queda bien.",
+          "en": "Yes, the medium size fits me well."
+        }
+      ]
+    },
+    {
+      "es": "Después de comer te llevo al camino. ¿Te parece?",
+      "en": "After lunch I’ll take you to the path. All right?",
+      "reply": {
+        "es": "Muy bien. Pero antes, te ayudo a secar los platos.",
+        "en": "Great. But first, I’ll help you dry the dishes."
+      },
+      "wrong": [
+        {
+          "es": "No, el cine es los martes.",
+          "en": "No, the cinema is on Tuesdays."
+        },
+        {
+          "es": "Sí, el partido empieza a las nueve.",
+          "en": "Yes, the match starts at nine."
+        }
+      ]
+    }
+  ]
+}

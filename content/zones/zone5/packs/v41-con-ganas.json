@@ -1,0 +1,213 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v41-con-ganas",
+  "title": {
+    "es": "Con ganas o sin ganas",
+    "en": "Feeling like it (or not)"
+  },
+  "place": "galeria",
+  "speaker": "ines",
+  "after": "z5.q4-golondrinas",
+  "words": [
+    {
+      "slug": "tener-plan",
+      "es": "tener plan",
+      "en": "to have plans",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Tienes plan para el sábado?",
+        "en": "Do you have plans for Saturday?"
+      },
+      "gap": "Tienes plan"
+    },
+    {
+      "slug": "quitar-las-ganas",
+      "es": "quitar las ganas",
+      "en": "to put (someone) off",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Con este frío se me quitan las ganas de salir.",
+        "en": "This cold puts me off going out."
+      },
+      "gap": "quitan las ganas"
+    },
+    {
+      "slug": "me-viene-bien",
+      "es": "me viene bien",
+      "en": "it suits me",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El jueves me viene bien, ¿y a ti?",
+        "en": "Thursday suits me, and you?"
+      }
+    },
+    {
+      "slug": "me-viene-fatal",
+      "es": "me viene fatal",
+      "en": "it's really bad timing for me",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mañana me viene fatal, tengo médico.",
+        "en": "Tomorrow is really bad timing for me; I've got the doctor."
+      }
+    },
+    {
+      "slug": "cuadrar",
+      "es": "cuadrar",
+      "en": "to work out (fit together)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Si me cuadra el horario, voy contigo.",
+        "en": "If my timetable works out, I'll go with you."
+      },
+      "gap": "cuadra"
+    },
+    {
+      "slug": "como-prefieras",
+      "es": "como prefieras",
+      "en": "whatever you prefer",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Cine o teatro? Como prefieras.",
+        "en": "Cinema or theatre? Whatever you prefer."
+      }
+    },
+    {
+      "slug": "por-mi-vale",
+      "es": "por mí, vale",
+      "en": "fine by me",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Cenamos en casa? Por mí, vale.",
+        "en": "Shall we have dinner at home? Fine by me."
+      }
+    },
+    {
+      "slug": "lo-que-tu-quieras",
+      "es": "lo que tú quieras",
+      "en": "whatever you want",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Qué hacemos hoy? Lo que tú quieras.",
+        "en": "What shall we do today? Whatever you want."
+      }
+    },
+    {
+      "slug": "planazo",
+      "es": "el planazo",
+      "en": "great plan",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Una paella en la playa? ¡Qué planazo!",
+        "en": "A paella on the beach? What a great plan!"
+      }
+    },
+    {
+      "slug": "estar-por-la-labor",
+      "es": "estar por la labor",
+      "en": "to be willing (up for it)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Le propuse ir al cine, pero no estaba por la labor.",
+        "en": "I suggested the cinema, but he wasn't up for it."
+      },
+      "gap": "estaba por la labor"
+    },
+    {
+      "slug": "dejarlo-para-otro-dia",
+      "es": "dejarlo para otro día",
+      "en": "to leave it for another day",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Estoy cansada; lo dejamos para otro día.",
+        "en": "I'm tired; let's leave it for another day."
+      },
+      "gap": "dejamos para otro día"
+    },
+    {
+      "slug": "me-lo-pensare",
+      "es": "me lo pensaré",
+      "en": "I'll think about it",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Es buena oferta; me lo pensaré.",
+        "en": "It's a good offer; I'll think about it."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "El sábado hay una visita guiada al Prado. ¿Tienes plan?",
+      "en": "On Saturday there's a guided tour of the Prado. Do you have plans?",
+      "reply": {
+        "es": "No tengo nada. Si me cuadra la hora, voy.",
+        "en": "I've got nothing on. If the time works out, I'll come."
+      },
+      "wrong": [
+        {
+          "es": "¡Claro! Me encanta el fútbol americano.",
+          "en": "Of course! I love American football."
+        },
+        {
+          "es": "¡Vaya! Se me ha roto el paraguas.",
+          "en": "Oh no! My umbrella has broken."
+        }
+      ]
+    },
+    {
+      "es": "Empieza a las diez de la mañana. ¿Te va bien esa hora?",
+      "en": "It starts at ten in the morning. Does that time work for you?",
+      "reply": {
+        "es": "Sí, me viene bien. Los sábados no trabajo.",
+        "en": "Yes, it suits me. I don't work on Saturdays."
+      },
+      "wrong": [
+        {
+          "es": "Sí, me duele la cabeza desde ayer.",
+          "en": "Yes, my head has hurt since yesterday."
+        },
+        {
+          "es": "Sí, mi hermano tiene dos hijos pequeños.",
+          "en": "Yes, my brother has two small children."
+        }
+      ]
+    },
+    {
+      "es": "Después, ¿comemos juntos? ¿Prefieres un italiano o un japonés?",
+      "en": "Afterwards, shall we have lunch? Do you prefer Italian or Japanese?",
+      "reply": {
+        "es": "Como prefieras, elige tú.",
+        "en": "Whatever you prefer, you choose."
+      },
+      "wrong": [
+        {
+          "es": "Me da miedo, no lo abras.",
+          "en": "It scares me, don't open it."
+        },
+        {
+          "es": "Lo siento, no tengo reloj.",
+          "en": "Sorry, I don't have a watch."
+        }
+      ]
+    },
+    {
+      "es": "Y por la tarde, un paseo por el Retiro. ¿Qué te parece?",
+      "en": "And in the afternoon, a walk in the Retiro. What do you think?",
+      "reply": {
+        "es": "¡Qué planazo! Así da gusto.",
+        "en": "What a great plan! That's more like it."
+      },
+      "wrong": [
+        {
+          "es": "¡Qué pena! Se ha muerto el gato.",
+          "en": "What a shame! The cat has died."
+        },
+        {
+          "es": "¡Qué frío! Cierra la ventana.",
+          "en": "It's so cold! Close the window."
+        }
+      ]
+    }
+  ]
+}

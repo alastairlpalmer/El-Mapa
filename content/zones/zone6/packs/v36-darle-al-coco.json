@@ -1,0 +1,228 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v36-darle-al-coco",
+  "title": {
+    "es": "Darle al coco",
+    "en": "Using your head"
+  },
+  "place": "estudio",
+  "speaker": "mateo",
+  "after": "z6.q4-si",
+  "words": [
+    {
+      "slug": "caer-en-la-cuenta",
+      "es": "caer en la cuenta",
+      "en": "to suddenly realise",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Al salir, caí en la cuenta de que no tenía llaves.",
+        "en": "On the way out, I suddenly realised I had no keys."
+      },
+      "gap": "caí en la cuenta"
+    },
+    {
+      "slug": "atar-cabos",
+      "es": "atar cabos",
+      "en": "to put two and two together",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Até cabos y lo entendí todo.",
+        "en": "I put two and two together and understood everything."
+      },
+      "gap": "Até cabos"
+    },
+    {
+      "slug": "darle-al-coco",
+      "es": "darle al coco",
+      "en": "to think hard",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Venga, dale al coco, que tú sabes la respuesta.",
+        "en": "Come on, think hard, you know the answer."
+      },
+      "gap": "dale al coco"
+    },
+    {
+      "slug": "devanarse-los-sesos",
+      "es": "devanarse los sesos",
+      "en": "to rack one's brains",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me devané los sesos buscando una solución.",
+        "en": "I racked my brains looking for a solution."
+      },
+      "gap": "devané los sesos"
+    },
+    {
+      "slug": "olerse-algo",
+      "es": "olerse algo",
+      "en": "to smell a rat",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me huelo algo raro en este negocio.",
+        "en": "I smell a rat in this business."
+      },
+      "gap": "huelo algo"
+    },
+    {
+      "slug": "corazonada",
+      "es": "la corazonada",
+      "en": "hunch",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo la corazonada de que vamos a ganar.",
+        "en": "I have a hunch we're going to win."
+      }
+    },
+    {
+      "slug": "pensandolo-bien",
+      "es": "pensándolo bien",
+      "en": "on second thoughts",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Pensándolo bien, prefiero quedarme en casa.",
+        "en": "On second thoughts, I'd rather stay at home."
+      }
+    },
+    {
+      "slug": "ahora-que-lo-pienso",
+      "es": "ahora que lo pienso",
+      "en": "now that I think about it",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ahora que lo pienso, tienes razón.",
+        "en": "Now that I think about it, you're right."
+      }
+    },
+    {
+      "slug": "no-caigo",
+      "es": "no caigo",
+      "en": "it doesn't ring a bell",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Laura? No caigo, ¿quién es?",
+        "en": "Laura? It doesn't ring a bell; who is she?"
+      }
+    },
+    {
+      "slug": "dar-con",
+      "es": "dar con",
+      "en": "to come up with (find)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Por fin he dado con la solución.",
+        "en": "At last I've come up with the solution."
+      },
+      "gap": "dado con"
+    },
+    {
+      "slug": "tener-presente",
+      "es": "tener presente",
+      "en": "to keep in mind",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ten presente que el lunes es festivo.",
+        "en": "Keep in mind that Monday is a holiday."
+      },
+      "gap": "Ten presente"
+    },
+    {
+      "slug": "hacerse-una-idea",
+      "es": "hacerse una idea",
+      "en": "to get a picture (of something)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mira las fotos para hacerte una idea.",
+        "en": "Look at the photos to get a picture."
+      },
+      "gap": "hacerte una idea"
+    },
+    {
+      "slug": "sacar-conclusiones",
+      "es": "sacar conclusiones",
+      "en": "to draw conclusions",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No saques conclusiones tan rápido.",
+        "en": "Don't draw conclusions so fast."
+      },
+      "gap": "saques conclusiones"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Los datos no cuadran. Llevo toda la mañana con esto.",
+      "en": "The figures don't add up. I've been at this all morning.",
+      "reply": {
+        "es": "Déjame ver. A lo mejor puedo atar cabos.",
+        "en": "Let me see. Maybe I can put two and two together."
+      },
+      "wrong": [
+        {
+          "es": "Déjame ver. El tren sale del andén dos.",
+          "en": "Let me see. The train leaves from platform two."
+        },
+        {
+          "es": "Hoy no me apetece cocinar nada.",
+          "en": "I don't feel like cooking anything today."
+        }
+      ]
+    },
+    {
+      "es": "Mira: los ingresos suben, pero los beneficios bajan.",
+      "en": "Look: income is going up, but profits are going down.",
+      "reply": {
+        "es": "Ahora que lo pienso, ¿y los gastos fijos?",
+        "en": "Now that I think about it, what about fixed costs?"
+      },
+      "wrong": [
+        {
+          "es": "Me encanta el queso con membrillo.",
+          "en": "I love cheese with quince jelly."
+        },
+        {
+          "es": "Mi hermano trabaja en un hospital.",
+          "en": "My brother works in a hospital."
+        }
+      ]
+    },
+    {
+      "es": "¡Claro! Tengo la corazonada de que es eso.",
+      "en": "Of course! I have a hunch that's it.",
+      "reply": {
+        "es": "Pues revísalo antes de sacar conclusiones.",
+        "en": "Then check it before drawing conclusions."
+      },
+      "wrong": [
+        {
+          "es": "Pues pon la lavadora antes de salir.",
+          "en": "Then put the washing machine on before you go out."
+        },
+        {
+          "es": "Pues llama a tu madre antes de cenar.",
+          "en": "Then call your mother before dinner."
+        }
+      ]
+    },
+    {
+      "es": "Vale, lo miro mañana con calma. ¿Por dónde empiezo?",
+      "en": "OK, I'll look at it calmly tomorrow. Where do I start?",
+      "reply": {
+        "es": "Primero, mira los datos del año para hacerte una idea.",
+        "en": "First, look at the year's figures to get a picture."
+      },
+      "wrong": [
+        {
+          "es": "Primero, compra pan y luego vuelve a casa.",
+          "en": "First, buy bread and then come back home."
+        },
+        {
+          "es": "Primero, ponte la chaqueta, que hace frío.",
+          "en": "First, put your jacket on, it's cold."
+        }
+      ]
+    }
+  ]
+}

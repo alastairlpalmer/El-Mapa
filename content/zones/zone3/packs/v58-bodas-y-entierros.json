@@ -1,0 +1,207 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v58-bodas-y-entierros",
+  "title": {
+    "es": "Bodas, bautizos y entierros",
+    "en": "Weddings, christenings and funerals"
+  },
+  "place": "juderia",
+  "speaker": "sara",
+  "after": "z3.q4-recuerdo",
+  "words": [
+    {
+      "slug": "los-novios",
+      "es": "los novios",
+      "en": "bride and groom",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los novios llegaron tarde a su propia boda.",
+        "en": "The bride and groom arrived late to their own wedding."
+      }
+    },
+    {
+      "slug": "la-luna-de-miel",
+      "es": "la luna de miel",
+      "en": "honeymoon",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Se fueron de luna de miel a Grecia.",
+        "en": "They went to Greece on their honeymoon."
+      }
+    },
+    {
+      "slug": "el-aniversario",
+      "es": "el aniversario",
+      "en": "anniversary",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mañana es nuestro aniversario de boda.",
+        "en": "Tomorrow is our wedding anniversary."
+      }
+    },
+    {
+      "slug": "el-bautizo",
+      "es": "el bautizo",
+      "en": "christening",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El domingo es el bautizo de mi sobrina.",
+        "en": "On Sunday it’s my niece’s christening."
+      }
+    },
+    {
+      "slug": "la-comunion",
+      "es": "la comunión",
+      "en": "first communion",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi sobrino hace la comunión en mayo.",
+        "en": "My nephew has his first communion in May."
+      }
+    },
+    {
+      "slug": "el-padrino",
+      "es": "el padrino",
+      "en": "godfather",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi tío Juan es mi padrino.",
+        "en": "My uncle Juan is my godfather."
+      }
+    },
+    {
+      "slug": "la-madrina",
+      "es": "la madrina",
+      "en": "godmother",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi madrina siempre me regalaba libros.",
+        "en": "My godmother always gave me books."
+      }
+    },
+    {
+      "slug": "el-funeral",
+      "es": "el funeral",
+      "en": "funeral",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El funeral es mañana a las doce.",
+        "en": "The funeral is tomorrow at twelve."
+      }
+    },
+    {
+      "slug": "el-entierro",
+      "es": "el entierro",
+      "en": "burial",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Fuimos todos al entierro del abuelo de Luis.",
+        "en": "We all went to Luis’s grandad’s burial."
+      }
+    },
+    {
+      "slug": "dar-el-pesame",
+      "es": "dar el pésame",
+      "en": "to offer condolences",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Fui a su casa a dar el pésame a la familia.",
+        "en": "I went to their house to offer the family my condolences."
+      }
+    },
+    {
+      "slug": "el-roscon",
+      "es": "el roscón",
+      "en": "King’s cake (6 January)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El seis de enero desayunamos roscón.",
+        "en": "On the sixth of January we have King’s cake for breakfast."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Sabes que mañana es mi aniversario de boda?",
+      "en": "Did you know tomorrow’s my wedding anniversary?",
+      "reply": {
+        "es": "¡No me digas! ¿Cuántos años hace que os casasteis?",
+        "en": "No way! How many years since you got married?"
+      },
+      "wrong": [
+        {
+          "es": "¡No me digas! ¿Cuántos kilos pesa tu maleta?",
+          "en": "No way! How many kilos does your case weigh?"
+        },
+        {
+          "es": "¡No me digas! ¿Cuántos euros cuesta la entrada?",
+          "en": "No way! How many euros is the ticket?"
+        }
+      ]
+    },
+    {
+      "es": "Sesenta. Nos fuimos de luna de miel a Sevilla, en tren.",
+      "en": "Sixty. We went to Seville on honeymoon, by train.",
+      "reply": {
+        "es": "¡Qué bonito! ¿Y había muchos invitados en la boda de los novios?",
+        "en": "How lovely! And were there many guests at the wedding?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué bonito! ¿Y había mucha cola en la farmacia?",
+          "en": "How lovely! And was there a long queue at the chemist’s?"
+        },
+        {
+          "es": "¡Qué bonito! ¿Y había mucho tráfico en la autopista?",
+          "en": "How lovely! And was there a lot of traffic on the motorway?"
+        }
+      ]
+    },
+    {
+      "es": "Todo el pueblo. Mi hermano fue el padrino. Ahora ya no está...",
+      "en": "The whole village. My brother was best man. He’s gone now...",
+      "reply": {
+        "es": "Lo siento mucho, Sara. ¿Fue hace poco el entierro?",
+        "en": "I’m so sorry, Sara. Was the burial recently?"
+      },
+      "wrong": [
+        {
+          "es": "Lo siento mucho, Sara. ¿Fue hace poco la paella?",
+          "en": "I’m so sorry, Sara. Was the paella recently?"
+        },
+        {
+          "es": "Lo siento mucho, Sara. ¿Fue hace poco el partido?",
+          "en": "I’m so sorry, Sara. Was the match recently?"
+        }
+      ]
+    },
+    {
+      "es": "El año pasado. Vino todo el barrio.",
+      "en": "Last year. The whole neighbourhood came.",
+      "reply": {
+        "es": "Seguro que todos fueron a dar el pésame. Era muy querido.",
+        "en": "I’m sure they all came to offer condolences. He was much loved."
+      },
+      "wrong": [
+        {
+          "es": "Seguro que todos fueron a dar un paseo. Era muy bonito.",
+          "en": "I’m sure they all went for a walk. It was very pretty."
+        },
+        {
+          "es": "Seguro que todos fueron a dar una vuelta. Era muy tarde.",
+          "en": "I’m sure they all went for a stroll. It was very late."
+        }
+      ]
+    }
+  ]
+}

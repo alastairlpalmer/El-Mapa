@@ -1,0 +1,220 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v54-numeros-y-datos",
+  "title": {
+    "es": "Números y datos",
+    "en": "Numbers and data"
+  },
+  "place": "andes",
+  "speaker": "kusi",
+  "after": "z4.q5-andes",
+  "words": [
+    {
+      "slug": "la-calidad",
+      "es": "la calidad",
+      "en": "quality",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este aceite es de muy buena calidad.",
+        "en": "This oil is very good quality."
+      }
+    },
+    {
+      "slug": "la-cantidad",
+      "es": "la cantidad",
+      "en": "amount",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¡Qué cantidad de gente hay hoy!",
+        "en": "What a lot of people there are today!"
+      }
+    },
+    {
+      "slug": "el-porcentaje",
+      "es": "el porcentaje",
+      "en": "percentage",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Un porcentaje alto de jóvenes vive con sus padres.",
+        "en": "A high percentage of young people live with their parents."
+      }
+    },
+    {
+      "slug": "los-datos",
+      "es": "los datos",
+      "en": "data",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Según los datos, el paro ha bajado.",
+        "en": "According to the data, unemployment has fallen."
+      }
+    },
+    {
+      "slug": "la-estadistica",
+      "es": "la estadística",
+      "en": "statistics",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La estadística dice que vivimos más años.",
+        "en": "Statistics say we live longer."
+      }
+    },
+    {
+      "slug": "el-triple",
+      "es": "el triple",
+      "en": "three times as much",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este piso cuesta el triple que el mío.",
+        "en": "This flat costs three times as much as mine."
+      }
+    },
+    {
+      "slug": "la-mayoria-de",
+      "es": "la mayoría de",
+      "en": "most (of)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "La mayoría de mis amigos vive en Madrid.",
+        "en": "Most of my friends live in Madrid."
+      }
+    },
+    {
+      "slug": "el-promedio",
+      "es": "el promedio",
+      "en": "average (number)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En promedio, trabajo nueve horas al día.",
+        "en": "On average I work nine hours a day."
+      }
+    },
+    {
+      "slug": "contar-con-los-dedos",
+      "es": "contar con los dedos",
+      "en": "to count on your fingers",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi hijo todavía cuenta con los dedos.",
+        "en": "My son still counts on his fingers."
+      },
+      "gap": "cuenta con los dedos"
+    },
+    {
+      "slug": "calcular",
+      "es": "calcular",
+      "en": "to calculate",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Calcula cuánto nos toca a cada uno.",
+        "en": "Work out how much each of us has to pay."
+      },
+      "gap": "Calcula"
+    },
+    {
+      "slug": "el-calculo",
+      "es": "el cálculo",
+      "en": "calculation",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["los cálculos"],
+      "example": {
+        "es": "Según mis cálculos, llegamos a las seis.",
+        "en": "By my calculations, we’ll arrive at six."
+      },
+      "gap": "cálculos"
+    },
+    {
+      "slug": "redondear",
+      "es": "redondear",
+      "en": "to round (a number)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Son nueve con ochenta; redondeamos a diez.",
+        "en": "It’s nine eighty; let’s round it to ten."
+      },
+      "gap": "redondeamos"
+    }
+  ],
+  "chat": [
+    {
+      "es": "En este quipu están todos los datos del valle.",
+      "en": "All the valley’s data is in this quipu.",
+      "reply": {
+        "es": "¡Qué cantidad de nudos! ¿Cómo lo lees?",
+        "en": "What a lot of knots! How do you read it?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué cantidad de nieve! ¿Cómo lo limpias?",
+          "en": "What a lot of snow! How do you clear it?"
+        },
+        {
+          "es": "¡Qué cantidad de gente! ¿Cómo lo aparcas?",
+          "en": "What a lot of people! How do you park it?"
+        }
+      ]
+    },
+    {
+      "es": "Cada nudo es un número. Aquí ves las llamas de cada familia.",
+      "en": "Each knot is a number. Here you see each family’s llamas.",
+      "reply": {
+        "es": "Entonces puedes calcular el promedio por familia.",
+        "en": "Then you can calculate the average per family."
+      },
+      "wrong": [
+        {
+          "es": "Entonces puedes cocinar el pollo por la tarde.",
+          "en": "Then you can cook the chicken in the afternoon."
+        },
+        {
+          "es": "Entonces puedes pintar la puerta por fuera.",
+          "en": "Then you can paint the door on the outside."
+        }
+      ]
+    },
+    {
+      "es": "Exacto. Y la mayoría de las familias tienen más de diez.",
+      "en": "Exactly. And most families have more than ten.",
+      "reply": {
+        "es": "¿Y alguna tiene el triple que las demás?",
+        "en": "And does any have three times as many as the rest?"
+      },
+      "wrong": [
+        {
+          "es": "¿Y alguna canta mejor que las demás?",
+          "en": "And does any sing better than the rest?"
+        },
+        {
+          "es": "¿Y alguna cocina mejor que las demás?",
+          "en": "And does any cook better than the rest?"
+        }
+      ]
+    },
+    {
+      "es": "Sí, la familia del jefe. Y la calidad de su lana es la mejor.",
+      "en": "Yes, the chief’s family. And their wool is the best quality.",
+      "reply": {
+        "es": "Ya veo. Con el quipu no hace falta contar con los dedos.",
+        "en": "I see. With the quipu there’s no need to count on your fingers."
+      },
+      "wrong": [
+        {
+          "es": "Ya veo. Con el abrigo no hace falta salir con los guantes.",
+          "en": "I see. With the coat there’s no need to go out with gloves."
+        },
+        {
+          "es": "Ya veo. Con el tren no hace falta viajar con los niños.",
+          "en": "I see. With the train there’s no need to travel with the kids."
+        }
+      ]
+    }
+  ]
+}

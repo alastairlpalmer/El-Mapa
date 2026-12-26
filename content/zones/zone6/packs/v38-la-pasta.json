@@ -1,0 +1,219 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v38-la-pasta",
+  "title": {
+    "es": "Hablar de dinero",
+    "en": "Money talk"
+  },
+  "place": "estudio",
+  "speaker": "mateo",
+  "after": "z6.q6-caribe",
+  "words": [
+    {
+      "slug": "pastizal",
+      "es": "el pastizal",
+      "en": "a mint (of money)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Ese coche le costó un pastizal.",
+        "en": "That car cost him a mint."
+      }
+    },
+    {
+      "slug": "clavada",
+      "es": "la clavada",
+      "en": "rip-off (overcharging)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Veinte euros por dos cafés? ¡Menuda clavada!",
+        "en": "Twenty euros for two coffees? What a rip-off!"
+      }
+    },
+    {
+      "slug": "estar-tieso",
+      "es": "estar tieso",
+      "en": "to be strapped for cash",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial. A woman: “tiesa”.",
+      "example": {
+        "es": "No puedo salir, estoy tieso hasta el lunes.",
+        "en": "I can't go out, I'm strapped for cash until Monday."
+      },
+      "gap": "estoy tieso"
+    },
+    {
+      "slug": "rascarse-el-bolsillo",
+      "es": "rascarse el bolsillo",
+      "en": "to dig deep (pay up)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Para la boda vamos a tener que rascarnos el bolsillo.",
+        "en": "For the wedding we're going to have to dig deep."
+      },
+      "gap": "rascarnos el bolsillo"
+    },
+    {
+      "slug": "calderilla",
+      "es": "la calderilla",
+      "en": "small change (coins)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Llevo la cartera llena de calderilla.",
+        "en": "My wallet is full of small change."
+      }
+    },
+    {
+      "slug": "en-negro",
+      "es": "en negro",
+      "en": "cash in hand (off the books)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Le pagan en negro, sin contrato.",
+        "en": "They pay him cash in hand, with no contract."
+      }
+    },
+    {
+      "slug": "economia-sumergida",
+      "es": "la economía sumergida",
+      "en": "black economy",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La economía sumergida es un gran problema.",
+        "en": "The black economy is a big problem."
+      }
+    },
+    {
+      "slug": "a-precio-de-oro",
+      "es": "a precio de oro",
+      "en": "at a premium (very dear)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En verano, la fruta se vende a precio de oro.",
+        "en": "In summer, fruit sells at a premium."
+      }
+    },
+    {
+      "slug": "dar-un-sablazo",
+      "es": "dar un sablazo",
+      "en": "to scrounge money off",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi primo siempre me da un sablazo.",
+        "en": "My cousin is always scrounging money off me."
+      },
+      "gap": "da un sablazo"
+    },
+    {
+      "slug": "pellizco",
+      "es": "el pellizco",
+      "en": "tidy sum",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "Also “pinch”.",
+      "example": {
+        "es": "Le tocó un buen pellizco en la lotería.",
+        "en": "He won a tidy sum on the lottery."
+      }
+    },
+    {
+      "slug": "a-tocateja",
+      "es": "a tocateja",
+      "en": "cash on the nail",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Pagó el coche a tocateja.",
+        "en": "He paid for the car cash on the nail."
+      }
+    },
+    {
+      "slug": "sueldazo",
+      "es": "el sueldazo",
+      "en": "huge salary",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con ese sueldazo, puede permitirse de todo.",
+        "en": "With that huge salary, he can afford anything."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Sabes cuánto me costó el alquiler en Madrid? ¡Un pastizal!",
+      "en": "Do you know what the rent cost me in Madrid? A mint!",
+      "reply": {
+        "es": "Normal. Los pisos se pagan a precio de oro.",
+        "en": "Naturally. Flats go at a premium."
+      },
+      "wrong": [
+        {
+          "es": "Normal. Los lunes cierran los museos.",
+          "en": "Naturally. Museums close on Mondays."
+        },
+        {
+          "es": "Normal. Mi gato duerme todo el día.",
+          "en": "Naturally. My cat sleeps all day."
+        }
+      ]
+    },
+    {
+      "es": "Y ayer, en una terraza, ¡quince euros por dos cañas!",
+      "en": "And yesterday, at a terrace bar, fifteen euros for two beers!",
+      "reply": {
+        "es": "¡Menuda clavada! ¿Y lo pagaste?",
+        "en": "What a rip-off! And did you pay?"
+      },
+      "wrong": [
+        {
+          "es": "¡Menuda suerte! ¿Y te tocó mucho?",
+          "en": "What luck! And did you win much?"
+        },
+        {
+          "es": "¡Qué bonito! ¿Y es de seda?",
+          "en": "How pretty! And is it silk?"
+        }
+      ]
+    },
+    {
+      "es": "Claro, con calderilla, que no llevaba tarjeta.",
+      "en": "Of course, in small change, I didn't have my card.",
+      "reply": {
+        "es": "¡Vaya! Pues menudo pellizco te ha costado.",
+        "en": "Wow! That cost you a tidy sum."
+      },
+      "wrong": [
+        {
+          "es": "¡Vaya! Pues mañana vamos a la playa.",
+          "en": "Wow! Then tomorrow we're going to the beach."
+        },
+        {
+          "es": "¡Vaya! Pues mi hermana es enfermera.",
+          "en": "Wow! Well, my sister is a nurse."
+        }
+      ]
+    },
+    {
+      "es": "¿Y tú qué tal? ¿Te sobra algo para invitarme a comer?",
+      "en": "And how about you? Got anything spare to buy me lunch?",
+      "reply": {
+        "es": "Vale, pero la próxima la pagas tú, y a tocateja.",
+        "en": "OK, but you pay next time, cash on the nail."
+      },
+      "wrong": [
+        {
+          "es": "Vale, el tren sale a las ocho en punto.",
+          "en": "OK, the train leaves at eight on the dot."
+        },
+        {
+          "es": "No, gracias. Ya me he tomado un café.",
+          "en": "No thanks. I've already had a coffee."
+        }
+      ]
+    }
+  ]
+}

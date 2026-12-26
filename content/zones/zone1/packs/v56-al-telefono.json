@@ -1,0 +1,225 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v56-al-telefono",
+  "title": {
+    "es": "Al teléfono",
+    "en": "On the phone"
+  },
+  "place": "casa",
+  "speaker": "javi",
+  "after": "z1.q3-llave",
+  "words": [
+    {
+      "slug": "volver-a-llamar",
+      "es": "volver a llamar",
+      "en": "to call back",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Vuelvo a llamar más tarde.",
+        "en": "I’ll call back later."
+      },
+      "gap": "Vuelvo a llamar"
+    },
+    {
+      "slug": "te-llamo",
+      "es": "te llamo",
+      "en": "I’ll call you",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Te llamo mañana, ¿vale?",
+        "en": "I’ll call you tomorrow, OK?"
+      }
+    },
+    {
+      "slug": "hablamos",
+      "es": "hablamos",
+      "en": "talk soon",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Bueno, hablamos mañana.",
+        "en": "Right, talk tomorrow."
+      }
+    },
+    {
+      "slug": "me-oyes",
+      "es": "¿me oyes?",
+      "en": "can you hear me?",
+      "partOfSpeech": "chunk",
+      "alternatives": ["me oyes"],
+      "example": {
+        "es": "¿Hola? ¿Me oyes ahora?",
+        "en": "Hello? Can you hear me now?"
+      },
+      "gap": "Me oyes"
+    },
+    {
+      "slug": "no-te-oigo",
+      "es": "no te oigo",
+      "en": "I can’t hear you",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo siento, no te oigo bien.",
+        "en": "Sorry, I can’t hear you well."
+      }
+    },
+    {
+      "slug": "se-oye-mal",
+      "es": "se oye mal",
+      "en": "it’s a bad line",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Se oye mal. Estoy en el tren.",
+        "en": "It’s a bad line. I’m on the train."
+      }
+    },
+    {
+      "slug": "se-ha-equivocado",
+      "es": "se ha equivocado",
+      "en": "wrong number (polite)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo siento, se ha equivocado de número.",
+        "en": "Sorry, you’ve got the wrong number."
+      }
+    },
+    {
+      "slug": "ahora-se-pone",
+      "es": "ahora se pone",
+      "en": "she’s just coming (to the phone)",
+      "partOfSpeech": "chunk",
+      "note": "Also “he’s just coming”.",
+      "example": {
+        "es": "Un momento, ahora se pone.",
+        "en": "One moment, she’s just coming."
+      }
+    },
+    {
+      "slug": "el-contestador",
+      "es": "el contestador",
+      "en": "answering machine",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Te dejo un mensaje en el contestador.",
+        "en": "I’ll leave you a message on the answering machine."
+      }
+    },
+    {
+      "slug": "quien-es",
+      "es": "¿quién es?",
+      "en": "who is it?",
+      "partOfSpeech": "chunk",
+      "alternatives": ["quién es"],
+      "example": {
+        "es": "Llaman a la puerta. ¿Quién es?",
+        "en": "Someone’s at the door. Who is it?"
+      },
+      "gap": "Quién es"
+    },
+    {
+      "slug": "soy-yo",
+      "es": "soy yo",
+      "en": "it’s me",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—¿Diga? —¡Hola, soy yo, Javi!",
+        "en": "—Hello? —Hi, it’s me, Javi!"
+      }
+    },
+    {
+      "slug": "no-esta",
+      "es": "no está",
+      "en": "she’s not in",
+      "partOfSpeech": "chunk",
+      "note": "Also “he’s not in”.",
+      "example": {
+        "es": "Lo siento, Carmen no está.",
+        "en": "Sorry, Carmen isn’t in."
+      }
+    },
+    {
+      "slug": "esta-comunicando",
+      "es": "está comunicando",
+      "en": "the line is busy",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llamo a la panadería, pero está comunicando.",
+        "en": "I’m calling the bakery, but the line is busy."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Hola? ¿Me oyes?",
+      "en": "Hello? Can you hear me?",
+      "reply": {
+        "es": "Sí, pero se oye mal.",
+        "en": "Yes, but it’s a bad line."
+      },
+      "wrong": [
+        {
+          "es": "No, hoy no trabajo.",
+          "en": "No, I’m not working today."
+        },
+        {
+          "es": "Sí, quiero un zumo.",
+          "en": "Yes, I’d like a juice."
+        }
+      ]
+    },
+    {
+      "es": "Soy yo, Javi. Tengo una carta para Carmen. ¿Está contigo?",
+      "en": "It’s me, Javi. I have a letter for Carmen. Is she with you?",
+      "reply": {
+        "es": "No, no está. Está en la panadería.",
+        "en": "No, she’s not in. She’s at the bakery."
+      },
+      "wrong": [
+        {
+          "es": "No, mi abuela tiene ochenta años.",
+          "en": "No, my grandmother is eighty."
+        },
+        {
+          "es": "Sí, el pan está en la mesa.",
+          "en": "Yes, the bread is on the table."
+        }
+      ]
+    },
+    {
+      "es": "Vale. La llamo a la panadería, pero siempre está comunicando.",
+      "en": "OK. I’ll call her at the bakery, but the line is always busy.",
+      "reply": {
+        "es": "Pues deja un mensaje en el contestador.",
+        "en": "Then leave a message on the answering machine."
+      },
+      "wrong": [
+        {
+          "es": "Pues mi color favorito es el azul.",
+          "en": "Well, my favourite colour is blue."
+        },
+        {
+          "es": "Pues la playa está muy lejos.",
+          "en": "Well, the beach is very far."
+        }
+      ]
+    },
+    {
+      "es": "Buena idea. Bueno, hablamos luego, ¿vale?",
+      "en": "Good idea. Well, talk later, OK?",
+      "reply": {
+        "es": "Vale, Javi. Te llamo mañana.",
+        "en": "OK, Javi. I’ll call you tomorrow."
+      },
+      "wrong": [
+        {
+          "es": "No, prefiero la camisa azul.",
+          "en": "No, I prefer the blue shirt."
+        },
+        {
+          "es": "Sí, hace mucho frío hoy.",
+          "en": "Yes, it’s very cold today."
+        }
+      ]
+    }
+  ]
+}

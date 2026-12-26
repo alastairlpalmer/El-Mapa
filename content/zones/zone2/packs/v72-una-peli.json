@@ -1,0 +1,216 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v72-una-peli",
+  "title": {
+    "es": "¿Vamos al cine?",
+    "en": "Shall we go to the cinema?"
+  },
+  "place": "galeria",
+  "speaker": "ines",
+  "after": "z2.q4-pie",
+  "words": [
+    {
+      "slug": "el-cine",
+      "es": "el cine",
+      "en": "cinema",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los martes el cine es más barato.",
+        "en": "On Tuesdays the cinema is cheaper."
+      }
+    },
+    {
+      "slug": "ver-una-serie",
+      "es": "ver una serie",
+      "en": "to watch a series",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Por la noche me gusta ver una serie.",
+        "en": "At night I like to watch a series."
+      }
+    },
+    {
+      "slug": "bailar",
+      "es": "bailar",
+      "en": "to dance",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Te gusta bailar?",
+        "en": "Do you like dancing?"
+      }
+    },
+    {
+      "slug": "el-comic",
+      "es": "el cómic",
+      "en": "comic (book)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi hijo lee un cómic antes de dormir.",
+        "en": "My son reads a comic before bed."
+      }
+    },
+    {
+      "slug": "sacar-entradas",
+      "es": "sacar entradas",
+      "en": "to get tickets",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Tenemos que sacar entradas para el concierto.",
+        "en": "We need to get tickets for the concert."
+      }
+    },
+    {
+      "slug": "el-musical",
+      "es": "el musical",
+      "en": "musical (show)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En Madrid vimos un musical muy bueno.",
+        "en": "In Madrid we saw a very good musical."
+      }
+    },
+    {
+      "slug": "las-palomitas",
+      "es": "las palomitas",
+      "en": "popcorn",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No puedo ver una película sin palomitas.",
+        "en": "I can’t watch a film without popcorn."
+      }
+    },
+    {
+      "slug": "la-fila",
+      "es": "la fila",
+      "en": "row (of seats)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tenemos asientos en la fila cinco.",
+        "en": "We’ve got seats in row five."
+      }
+    },
+    {
+      "slug": "el-director",
+      "es": "el director",
+      "en": "director (of a film)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El director de esta película es español.",
+        "en": "The director of this film is Spanish."
+      }
+    },
+    {
+      "slug": "que-echan",
+      "es": "¿qué echan?",
+      "en": "what’s on? (film, TV)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Qué echan hoy en el cine?",
+        "en": "What’s on at the cinema today?"
+      },
+      "gap": "Qué echan"
+    },
+    {
+      "slug": "la-comedia",
+      "es": "la comedia",
+      "en": "comedy",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esta noche quiero ver una comedia.",
+        "en": "Tonight I want to watch a comedy."
+      }
+    },
+    {
+      "slug": "los-dibujos-animados",
+      "es": "los dibujos animados",
+      "en": "cartoons",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los niños ven dibujos animados por la mañana.",
+        "en": "The kids watch cartoons in the morning."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Hoy cerramos pronto. ¿Vas a hacer algo esta tarde?",
+      "en": "We close early today. Are you doing anything this afternoon?",
+      "reply": {
+        "es": "Quizás vaya al cine. ¿Qué echan hoy?",
+        "en": "Maybe I’ll go to the cinema. What’s on today?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, el museo abre a las diez.",
+          "en": "Yes, the museum opens at ten."
+        },
+        {
+          "es": "No, la cena es a las nueve.",
+          "en": "No, dinner is at nine."
+        }
+      ]
+    },
+    {
+      "es": "Una película de Almodóvar. El director es de La Mancha.",
+      "en": "An Almodóvar film. The director is from La Mancha.",
+      "reply": {
+        "es": "¡Qué bien! ¿Tengo que sacar entradas antes?",
+        "en": "Great! Do I need to get tickets beforehand?"
+      },
+      "wrong": [
+        {
+          "es": "No, gracias, no me gusta el café.",
+          "en": "No thanks, I don’t like coffee."
+        },
+        {
+          "es": "Sí, me he comprado unas botas.",
+          "en": "Yes, I’ve bought some boots."
+        }
+      ]
+    },
+    {
+      "es": "Sí, mejor por internet. ¿Dónde te gusta sentarte?",
+      "en": "Yes, better online. Where do you like to sit?",
+      "reply": {
+        "es": "En la fila del medio, con palomitas.",
+        "en": "In a middle row, with popcorn."
+      },
+      "wrong": [
+        {
+          "es": "En el autobús de las cinco.",
+          "en": "On the five o’clock bus."
+        },
+        {
+          "es": "Con mi hermano y su mujer.",
+          "en": "With my brother and his wife."
+        }
+      ]
+    },
+    {
+      "es": "Y después, ¿salimos? Hay música en la plaza.",
+      "en": "And afterwards, shall we go out? There’s music in the square.",
+      "reply": {
+        "es": "¡Genial! Me encanta bailar.",
+        "en": "Great! I love dancing."
+      },
+      "wrong": [
+        {
+          "es": "No, el albergue cierra pronto.",
+          "en": "No, the hostel closes early."
+        },
+        {
+          "es": "Sí, me duele mucho la espalda.",
+          "en": "Yes, my back really hurts."
+        }
+      ]
+    }
+  ]
+}

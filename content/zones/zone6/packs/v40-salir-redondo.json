@@ -1,0 +1,240 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v40-salir-redondo",
+  "title": {
+    "es": "Salir redondo",
+    "en": "Turning out perfectly"
+  },
+  "place": "estudio",
+  "speaker": "valentina",
+  "after": "z6.boss-directo",
+  "words": [
+    {
+      "slug": "salir-redondo",
+      "es": "salir redondo",
+      "en": "to go perfectly",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Todo salió redondo.",
+        "en": "Everything went perfectly."
+      },
+      "gap": "salió redondo"
+    },
+    {
+      "slug": "salir-rana",
+      "es": "salir rana",
+      "en": "to turn out a let-down",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El nuevo fichaje nos salió rana.",
+        "en": "The new signing turned out a let-down."
+      },
+      "gap": "salió rana"
+    },
+    {
+      "slug": "irse-al-traste",
+      "es": "irse al traste",
+      "en": "to fall through",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Con la lluvia, el plan se fue al traste.",
+        "en": "With the rain, the plan fell through."
+      },
+      "gap": "fue al traste"
+    },
+    {
+      "slug": "quedarse-en-nada",
+      "es": "quedarse en nada",
+      "en": "to come to nothing",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tanto ruido y al final se quedó en nada.",
+        "en": "So much fuss, and in the end it came to nothing."
+      },
+      "gap": "quedó en nada"
+    },
+    {
+      "slug": "dar-en-el-clavo",
+      "es": "dar en el clavo",
+      "en": "to hit the nail on the head",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Con ese comentario, has dado en el clavo.",
+        "en": "With that comment, you've hit the nail on the head."
+      },
+      "gap": "dado en el clavo"
+    },
+    {
+      "slug": "patinazo",
+      "es": "el patinazo",
+      "en": "blunder",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Fue un patinazo decir eso en la entrevista.",
+        "en": "Saying that in the interview was a blunder."
+      }
+    },
+    {
+      "slug": "atinar",
+      "es": "atinar",
+      "en": "to get it right",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No atiné con la respuesta.",
+        "en": "I didn't get the answer right."
+      },
+      "gap": "atiné"
+    },
+    {
+      "slug": "salir-airoso",
+      "es": "salir airoso",
+      "en": "to come out with flying colours",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Salió airosa de la entrevista.",
+        "en": "She came out of the interview with flying colours."
+      },
+      "gap": "Salió airosa"
+    },
+    {
+      "slug": "a-la-primera",
+      "es": "a la primera",
+      "en": "first time",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Aprobé el carné de conducir a la primera.",
+        "en": "I passed my driving test first time."
+      }
+    },
+    {
+      "slug": "tocar-techo",
+      "es": "tocar techo",
+      "en": "to peak",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El precio de la vivienda ha tocado techo.",
+        "en": "House prices have peaked."
+      },
+      "gap": "tocado techo"
+    },
+    {
+      "slug": "ir-viento-en-popa",
+      "es": "ir viento en popa",
+      "en": "to be going great guns",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El negocio va viento en popa.",
+        "en": "The business is going great guns."
+      },
+      "gap": "va viento en popa"
+    },
+    {
+      "slug": "remontar",
+      "es": "remontar",
+      "en": "to turn it round (come back)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El equipo iba perdiendo, pero remontó.",
+        "en": "The team was losing, but they turned it round."
+      },
+      "gap": "remontó"
+    },
+    {
+      "slug": "quedarse-a-las-puertas",
+      "es": "quedarse a las puertas",
+      "en": "to just miss out",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Se quedó a las puertas de la final.",
+        "en": "He just missed out on the final."
+      },
+      "gap": "quedó a las puertas"
+    },
+    {
+      "slug": "tirar-por-la-borda",
+      "es": "tirar por la borda",
+      "en": "to throw away (waste)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No tires por la borda todo tu trabajo.",
+        "en": "Don't throw away all your work."
+      },
+      "gap": "tires por la borda"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Por fin! El experimento ha salido a la primera.",
+      "en": "At last! The experiment worked first time.",
+      "reply": {
+        "es": "¡Enhorabuena! ¿Y los resultados?",
+        "en": "Congratulations! And the results?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué pena! ¿Y ahora qué hacemos?",
+          "en": "What a shame! And what do we do now?"
+        },
+        {
+          "es": "¡Qué frío! ¿Cierras la ventana?",
+          "en": "It's so cold! Will you close the window?"
+        }
+      ]
+    },
+    {
+      "es": "Todo salió redondo, mejor de lo que esperábamos.",
+      "en": "Everything went perfectly, better than we expected.",
+      "reply": {
+        "es": "Entonces tu hipótesis ha dado en el clavo.",
+        "en": "Then your hypothesis has hit the nail on the head."
+      },
+      "wrong": [
+        {
+          "es": "Entonces mañana vamos al cine juntos.",
+          "en": "Then tomorrow we'll go to the cinema together."
+        },
+        {
+          "es": "Entonces me pongo el abrigo rojo.",
+          "en": "Then I'll wear the red coat."
+        }
+      ]
+    },
+    {
+      "es": "Sí, aunque el año pasado todo se fue al traste por falta de dinero.",
+      "en": "Yes, though last year everything fell through for lack of money.",
+      "reply": {
+        "es": "Lo importante es que habéis sabido remontar.",
+        "en": "The important thing is you managed to turn it round."
+      },
+      "wrong": [
+        {
+          "es": "Lo importante es que el pan esté caliente.",
+          "en": "The important thing is that the bread is warm."
+        },
+        {
+          "es": "Lo importante es llevar siempre paraguas.",
+          "en": "The important thing is to always carry an umbrella."
+        }
+      ]
+    },
+    {
+      "es": "¿Cómo dirías que va el proyecto ahora?",
+      "en": "How would you say the project is going now?",
+      "reply": {
+        "es": "Yo diría que va viento en popa.",
+        "en": "I'd say it's going great guns."
+      },
+      "wrong": [
+        {
+          "es": "Yo diría que el lunes llueve.",
+          "en": "I'd say it'll rain on Monday."
+        },
+        {
+          "es": "Yo diría que es de color verde.",
+          "en": "I'd say it's green."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v59-me-cobra",
+  "title": {
+    "es": "¿Me cobra?",
+    "en": "Can I pay?"
+  },
+  "place": "panaderia",
+  "speaker": "carmen",
+  "after": "z1.q5-mercado",
+  "words": [
+    {
+      "slug": "el-precio",
+      "es": "el precio",
+      "en": "price",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Aquí el precio es muy bueno.",
+        "en": "The price here is very good."
+      }
+    },
+    {
+      "slug": "abierto",
+      "es": "abierto",
+      "en": "open",
+      "partOfSpeech": "adj",
+      "alternatives": ["abierta"],
+      "example": {
+        "es": "¿Está abierto el supermercado?",
+        "en": "Is the supermarket open?"
+      }
+    },
+    {
+      "slug": "puedo-pagar-con-tarjeta",
+      "es": "¿puedo pagar con tarjeta?",
+      "en": "can I pay by card?",
+      "partOfSpeech": "chunk",
+      "alternatives": ["puedo pagar con tarjeta"],
+      "example": {
+        "es": "Perdone, ¿puedo pagar con tarjeta?",
+        "en": "Excuse me, can I pay by card?"
+      },
+      "gap": "puedo pagar con tarjeta"
+    },
+    {
+      "slug": "tienes-cambio",
+      "es": "¿tienes cambio?",
+      "en": "have you got change?",
+      "partOfSpeech": "chunk",
+      "alternatives": ["tienes cambio"],
+      "example": {
+        "es": "¿Tienes cambio de veinte euros?",
+        "en": "Have you got change for twenty euros?"
+      },
+      "gap": "Tienes cambio"
+    },
+    {
+      "slug": "es-para-regalo",
+      "es": "es para regalo",
+      "en": "it’s a present (please wrap it)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Este libro es para regalo.",
+        "en": "This book is a present."
+      }
+    },
+    {
+      "slug": "lo-tiene-en-otro-color",
+      "es": "¿lo tiene en otro color?",
+      "en": "do you have it in another colour?",
+      "partOfSpeech": "chunk",
+      "alternatives": ["lo tiene en otro color"],
+      "example": {
+        "es": "Me gusta. ¿Lo tiene en otro color?",
+        "en": "I like it. Do you have it in another colour?"
+      },
+      "gap": "Lo tiene en otro color"
+    },
+    {
+      "slug": "me-cobra",
+      "es": "¿me cobra?",
+      "en": "can I pay? (to the staff)",
+      "partOfSpeech": "chunk",
+      "alternatives": ["me cobra"],
+      "note": "Polite. With friends: “¿me cobras?”",
+      "example": {
+        "es": "Perdone, ¿me cobra, por favor?",
+        "en": "Excuse me, can I pay, please?"
+      },
+      "gap": "me cobra"
+    },
+    {
+      "slug": "hacer-cola",
+      "es": "hacer cola",
+      "en": "to queue",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hay que hacer cola en la panadería.",
+        "en": "You have to queue at the bakery."
+      }
+    },
+    {
+      "slug": "la-dependienta",
+      "es": "la dependienta",
+      "en": "shop assistant (woman)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La dependienta es muy amable.",
+        "en": "The shop assistant is very kind."
+      }
+    },
+    {
+      "slug": "la-pasteleria",
+      "es": "la pastelería",
+      "en": "cake shop",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La pastelería abre los domingos.",
+        "en": "The cake shop opens on Sundays."
+      }
+    },
+    {
+      "slug": "la-peluqueria",
+      "es": "la peluquería",
+      "en": "hairdresser’s",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mañana voy a la peluquería.",
+        "en": "Tomorrow I’m going to the hairdresser’s."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Hola! Hoy todo está abierto y hay mucha gente, ¿eh?",
+      "en": "Hi! Everything’s open today and there are lots of people, eh?",
+      "reply": {
+        "es": "Sí, hay que hacer cola.",
+        "en": "Yes, you have to queue."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi perro es negro.",
+          "en": "Yes, my dog is black."
+        },
+        {
+          "es": "No, vivo en el centro.",
+          "en": "No, I live in the centre."
+        }
+      ]
+    },
+    {
+      "es": "Lo siento. ¿Qué te pongo?",
+      "en": "Sorry. What can I get you?",
+      "reply": {
+        "es": "Una tarta. Es para regalo.",
+        "en": "A cake. It’s a present."
+      },
+      "wrong": [
+        {
+          "es": "Muy bien, ¿y tú?",
+          "en": "Very well, and you?"
+        },
+        {
+          "es": "Mañana por la tarde.",
+          "en": "Tomorrow afternoon."
+        }
+      ]
+    },
+    {
+      "es": "¡Qué bien! ¿De chocolate o de limón?",
+      "en": "Lovely! Chocolate or lemon?",
+      "reply": {
+        "es": "De chocolate. ¿Cuál es el precio?",
+        "en": "Chocolate. What’s the price?"
+      },
+      "wrong": [
+        {
+          "es": "Soy de Inglaterra, de Londres.",
+          "en": "I’m from England, from London."
+        },
+        {
+          "es": "Está debajo de la cama.",
+          "en": "It’s under the bed."
+        }
+      ]
+    },
+    {
+      "es": "Son quince euros.",
+      "en": "That’s fifteen euros.",
+      "reply": {
+        "es": "Vale. ¿Puedo pagar con tarjeta?",
+        "en": "OK. Can I pay by card?"
+      },
+      "wrong": [
+        {
+          "es": "Vale. ¿A qué hora abre el museo?",
+          "en": "OK. What time does the museum open?"
+        },
+        {
+          "es": "Vale. ¿Dónde está la estación?",
+          "en": "OK. Where is the station?"
+        }
+      ]
+    }
+  ]
+}

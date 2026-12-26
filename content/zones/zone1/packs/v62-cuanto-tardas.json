@@ -1,0 +1,211 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v62-cuanto-tardas",
+  "title": {
+    "es": "¿Cuánto tardas?",
+    "en": "How long will you be?"
+  },
+  "place": "torre-reloj",
+  "speaker": "javi",
+  "after": "z1.q6-reloj",
+  "words": [
+    {
+      "slug": "la-proxima-semana",
+      "es": "la próxima semana",
+      "en": "next week (próxima)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Vuelvo la próxima semana.",
+        "en": "I’m coming back next week."
+      }
+    },
+    {
+      "slug": "este-ano",
+      "es": "este año",
+      "en": "this year",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Este año voy a la playa.",
+        "en": "This year I’m going to the beach."
+      }
+    },
+    {
+      "slug": "todas-las-semanas",
+      "es": "todas las semanas",
+      "en": "every week",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llamo a mi madre todas las semanas.",
+        "en": "I call my mother every week."
+      }
+    },
+    {
+      "slug": "dos-veces",
+      "es": "dos veces",
+      "en": "twice",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Voy al mercado dos veces por semana.",
+        "en": "I go to the market twice a week."
+      }
+    },
+    {
+      "slug": "dentro-de-una-hora",
+      "es": "dentro de una hora",
+      "en": "in an hour",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El tren sale dentro de una hora.",
+        "en": "The train leaves in an hour."
+      }
+    },
+    {
+      "slug": "ayer-por-la-noche",
+      "es": "ayer por la noche",
+      "en": "yesterday evening",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ayer por la noche llovió mucho.",
+        "en": "It rained a lot yesterday evening."
+      }
+    },
+    {
+      "slug": "el-fin-de-semana-que-viene",
+      "es": "el fin de semana que viene",
+      "en": "next weekend",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El fin de semana que viene hay fiesta.",
+        "en": "Next weekend there’s a party."
+      }
+    },
+    {
+      "slug": "llegar-pronto",
+      "es": "llegar pronto",
+      "en": "to arrive early",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mañana tengo que llegar pronto.",
+        "en": "Tomorrow I have to arrive early."
+      }
+    },
+    {
+      "slug": "cuanto-tardas",
+      "es": "¿cuánto tardas?",
+      "en": "how long will you be?",
+      "partOfSpeech": "chunk",
+      "alternatives": ["cuánto tardas"],
+      "example": {
+        "es": "¿Cuánto tardas en llegar?",
+        "en": "How long will it take you to get here?"
+      },
+      "gap": "Cuánto tardas"
+    },
+    {
+      "slug": "date-prisa",
+      "es": "date prisa",
+      "en": "hurry up",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Date prisa, que es tarde!",
+        "en": "Hurry up, it’s late!"
+      }
+    },
+    {
+      "slug": "tranquilamente",
+      "es": "tranquilamente",
+      "en": "calmly",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Comemos tranquilamente en la terraza.",
+        "en": "We have lunch calmly on the terrace."
+      }
+    },
+    {
+      "slug": "ya-voy",
+      "es": "¡ya voy!",
+      "en": "coming! (on my way)",
+      "partOfSpeech": "chunk",
+      "alternatives": ["ya voy"],
+      "example": {
+        "es": "¡Ya voy, un momento!",
+        "en": "Coming, one moment!"
+      },
+      "gap": "Ya voy"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Hola! Te espero en la torre del reloj. ¿Cuánto tardas?",
+      "en": "Hi! I’m waiting for you at the clock tower. How long will you be?",
+      "reply": {
+        "es": "Diez minutos. ¡Ya voy!",
+        "en": "Ten minutes. Coming!"
+      },
+      "wrong": [
+        {
+          "es": "Dos kilos de tomates.",
+          "en": "Two kilos of tomatoes."
+        },
+        {
+          "es": "Mi madre es de Madrid.",
+          "en": "My mother is from Madrid."
+        }
+      ]
+    },
+    {
+      "es": "¡Date prisa! El reloj suena dentro de una hora.",
+      "en": "Hurry up! The clock chimes in an hour.",
+      "reply": {
+        "es": "Tranquilo, llego pronto, como siempre.",
+        "en": "Relax, I’ll be early, as always."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el pan está en la cocina.",
+          "en": "Yes, the bread is in the kitchen."
+        },
+        {
+          "es": "No, mi abuelo vive en Londres.",
+          "en": "No, my grandad lives in London."
+        }
+      ]
+    },
+    {
+      "es": "Ja, ja. ¿Y vienes el fin de semana que viene?",
+      "en": "Ha ha. And are you coming next weekend?",
+      "reply": {
+        "es": "No, pero vengo la próxima semana.",
+        "en": "No, but I’m coming next week."
+      },
+      "wrong": [
+        {
+          "es": "No, pero tengo un gato negro.",
+          "en": "No, but I have a black cat."
+        },
+        {
+          "es": "Sí, y quiero una barra de pan.",
+          "en": "Yes, and I’d like a baguette."
+        }
+      ]
+    },
+    {
+      "es": "¡Qué bien! ¿Vas a venir mucho este año?",
+      "en": "Great! Are you going to come a lot this year?",
+      "reply": {
+        "es": "Sí, todas las semanas.",
+        "en": "Yes, every week."
+      },
+      "wrong": [
+        {
+          "es": "Sí, a la derecha.",
+          "en": "Yes, on the right."
+        },
+        {
+          "es": "No, con leche.",
+          "en": "No, with milk."
+        }
+      ]
+    }
+  ]
+}

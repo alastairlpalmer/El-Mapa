@@ -1,0 +1,227 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v27-limar-asperezas",
+  "title": {
+    "es": "Limar asperezas",
+    "en": "Smoothing things over"
+  },
+  "place": "san-felipe",
+  "speaker": "arguelles",
+  "after": "z7.q6-venia",
+  "words": [
+    {
+      "slug": "andar-a-la-grena",
+      "es": "andar a la greña",
+      "en": "to be at loggerheads",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Los dos partidos andan a la greña.",
+        "en": "The two parties are at loggerheads."
+      },
+      "gap": "andan a la greña"
+    },
+    {
+      "slug": "tirarse-los-trastos-a-la-cabeza",
+      "es": "tirarse los trastos a la cabeza",
+      "en": "to have a blazing row",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Se tiraron los trastos a la cabeza en la cena.",
+        "en": "They had a blazing row at dinner."
+      },
+      "gap": "tiraron los trastos a la cabeza"
+    },
+    {
+      "slug": "estar-a-matar",
+      "es": "estar a matar",
+      "en": "to be at daggers drawn",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Los dos hermanos están a matar.",
+        "en": "The two brothers are at daggers drawn."
+      },
+      "gap": "están a matar"
+    },
+    {
+      "slug": "no-poder-ver-ni-en-pintura",
+      "es": "no poder ver ni en pintura",
+      "en": "to be unable to stand the sight of",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A su cuñado no lo puede ver ni en pintura.",
+        "en": "He can't stand the sight of his brother-in-law."
+      },
+      "gap": "puede ver ni en pintura"
+    },
+    {
+      "slug": "tener-mania",
+      "es": "tener manía",
+      "en": "to have it in for (someone)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El profesor me tiene manía.",
+        "en": "The teacher has it in for me."
+      },
+      "gap": "tiene manía"
+    },
+    {
+      "slug": "hacer-buenas-migas",
+      "es": "hacer buenas migas",
+      "en": "to hit it off",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hicimos buenas migas desde el primer día.",
+        "en": "We hit it off from the first day."
+      },
+      "gap": "Hicimos buenas migas"
+    },
+    {
+      "slug": "limar-asperezas",
+      "es": "limar asperezas",
+      "en": "to smooth things over",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Quedaron a cenar para limar asperezas.",
+        "en": "They met for dinner to smooth things over."
+      }
+    },
+    {
+      "slug": "echar-pelillos-a-la-mar",
+      "es": "echar pelillos a la mar",
+      "en": "to let bygones be bygones",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Venga, echemos pelillos a la mar.",
+        "en": "Come on, let's let bygones be bygones."
+      },
+      "gap": "echemos pelillos a la mar"
+    },
+    {
+      "slug": "tender-la-mano",
+      "es": "tender la mano",
+      "en": "to hold out an olive branch",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El Gobierno ha tendido la mano a la oposición.",
+        "en": "The Government has held out an olive branch to the opposition."
+      },
+      "gap": "tendido la mano"
+    },
+    {
+      "slug": "enterrar-el-hacha-de-guerra",
+      "es": "enterrar el hacha de guerra",
+      "en": "to bury the hatchet",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ya es hora de enterrar el hacha de guerra.",
+        "en": "It's time to bury the hatchet."
+      }
+    },
+    {
+      "slug": "hacer-borron-y-cuenta-nueva",
+      "es": "hacer borrón y cuenta nueva",
+      "en": "to wipe the slate clean",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hagamos borrón y cuenta nueva.",
+        "en": "Let's wipe the slate clean."
+      },
+      "gap": "Hagamos borrón y cuenta nueva"
+    },
+    {
+      "slug": "romper-el-hielo",
+      "es": "romper el hielo",
+      "en": "to break the ice",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Contó un chiste para romper el hielo.",
+        "en": "He told a joke to break the ice."
+      }
+    },
+    {
+      "slug": "guardar-las-formas",
+      "es": "guardar las formas",
+      "en": "to keep things civil",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Aunque se odian, guardan las formas.",
+        "en": "Although they hate each other, they keep things civil."
+      },
+      "gap": "guardan las formas"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Don Anselmo y yo no paramos de andar a la greña en las Cortes.",
+      "en": "Don Anselmo and I are forever at loggerheads in the Cortes.",
+      "reply": {
+        "es": "Lo sé. Todo Cádiz habla de vuestras discusiones.",
+        "en": "I know. All of Cádiz is talking about your arguments."
+      },
+      "wrong": [
+        {
+          "es": "Lo sé. El pescado de Cádiz es el mejor.",
+          "en": "I know. The fish in Cádiz is the best."
+        },
+        {
+          "es": "Lo sé. Mañana sale un barco para América.",
+          "en": "I know. A ship leaves for America tomorrow."
+        }
+      ]
+    },
+    {
+      "es": "Pero en el fondo le respeto. Es un hombre sincero.",
+      "en": "But deep down I respect him. He's a sincere man.",
+      "reply": {
+        "es": "Entonces quizás es hora de limar asperezas.",
+        "en": "Then perhaps it's time to smooth things over."
+      },
+      "wrong": [
+        {
+          "es": "Entonces quizás es hora de comer algo.",
+          "en": "Then perhaps it's time to eat something."
+        },
+        {
+          "es": "Entonces quizás va a llover esta tarde.",
+          "en": "Then perhaps it'll rain this afternoon."
+        }
+      ]
+    },
+    {
+      "es": "¿Y cómo? ¿Le invito a un café para romper el hielo?",
+      "en": "And how? Shall I invite him for a coffee to break the ice?",
+      "reply": {
+        "es": "Buena idea. Y luego, a echar pelillos a la mar.",
+        "en": "Good idea. And then, let bygones be bygones."
+      },
+      "wrong": [
+        {
+          "es": "Buena idea. Mi hermana se casa en mayo.",
+          "en": "Good idea. My sister is getting married in May."
+        },
+        {
+          "es": "Buena idea. Hoy el mar está muy tranquilo.",
+          "en": "Good idea. The sea is very calm today."
+        }
+      ]
+    },
+    {
+      "es": "¿Y qué le digo cuando lo vea?",
+      "en": "And what do I say to him when I see him?",
+      "reply": {
+        "es": "Que lo mejor es hacer borrón y cuenta nueva.",
+        "en": "That the best thing is to wipe the slate clean."
+      },
+      "wrong": [
+        {
+          "es": "Que lo mejor es salir antes de las ocho.",
+          "en": "That the best thing is to leave before eight."
+        },
+        {
+          "es": "Que lo mejor es la tortilla con cebolla.",
+          "en": "That the best thing is tortilla with onion."
+        }
+      ]
+    }
+  ]
+}

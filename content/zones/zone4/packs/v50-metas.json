@@ -1,0 +1,196 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v50-metas",
+  "title": {
+    "es": "Metas y retos",
+    "en": "Goals and challenges"
+  },
+  "place": "calzada",
+  "speaker": "sayri",
+  "after": "z4.q4-deseo",
+  "words": [
+    {
+      "slug": "el-reto",
+      "es": "el reto",
+      "en": "challenge",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Aprender chino es un reto enorme.",
+        "en": "Learning Chinese is a huge challenge."
+      }
+    },
+    {
+      "slug": "el-desafio",
+      "es": "el desafío",
+      "en": "daunting task",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Correr un maratón es un desafío para mí.",
+        "en": "Running a marathon is a real test for me."
+      }
+    },
+    {
+      "slug": "la-meta",
+      "es": "la meta",
+      "en": "finishing line (goal)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Llegó a la meta en primer lugar.",
+        "en": "He crossed the finishing line first."
+      }
+    },
+    {
+      "slug": "el-objetivo",
+      "es": "el objetivo",
+      "en": "aim",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi objetivo es hablar español con fluidez.",
+        "en": "My aim is to speak Spanish fluently."
+      }
+    },
+    {
+      "slug": "el-logro",
+      "es": "el logro",
+      "en": "achievement",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Terminar la carrera fue un gran logro.",
+        "en": "Finishing my degree was a big achievement."
+      }
+    },
+    {
+      "slug": "el-sacrificio",
+      "es": "el sacrificio",
+      "en": "sacrifice",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["los sacrificios"],
+      "example": {
+        "es": "Mis padres hicieron muchos sacrificios por nosotros.",
+        "en": "My parents made many sacrifices for us."
+      },
+      "gap": "sacrificios"
+    },
+    {
+      "slug": "la-oportunidad",
+      "es": "la oportunidad",
+      "en": "opportunity",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No pierdas esta oportunidad.",
+        "en": "Don’t miss this opportunity."
+      }
+    },
+    {
+      "slug": "cueste-lo-que-cueste",
+      "es": "cueste lo que cueste",
+      "en": "whatever it takes",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Voy a aprobar, cueste lo que cueste.",
+        "en": "I’m going to pass, whatever it takes."
+      }
+    },
+    {
+      "slug": "pase-lo-que-pase",
+      "es": "pase lo que pase",
+      "en": "whatever happens",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Pase lo que pase, te llamo esta noche.",
+        "en": "Whatever happens, I’ll call you tonight."
+      }
+    },
+    {
+      "slug": "de-una-vez-por-todas",
+      "es": "de una vez por todas",
+      "en": "once and for all",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Dímelo de una vez por todas.",
+        "en": "Tell me once and for all."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Mañana corro hasta Cusco sin parar. ¡Doscientos kilómetros!",
+      "en": "Tomorrow I run to Cusco without stopping. Two hundred kilometres!",
+      "reply": {
+        "es": "¡Madre mía! Eso es un reto enorme.",
+        "en": "Good grief! That’s a huge challenge."
+      },
+      "wrong": [
+        {
+          "es": "¡Madre mía! Eso es un plato enorme.",
+          "en": "Good grief! That’s a huge plate."
+        },
+        {
+          "es": "¡Madre mía! Eso es un perro enorme.",
+          "en": "Good grief! That’s a huge dog."
+        }
+      ]
+    },
+    {
+      "es": "Sí, pero es mi trabajo. Y llegar a la meta es lo más bonito.",
+      "en": "Yes, but it’s my job. And reaching the finish is the best part.",
+      "reply": {
+        "es": "Te entiendo. Para mí, hablar español es mi objetivo.",
+        "en": "I understand. For me, speaking Spanish is my aim."
+      },
+      "wrong": [
+        {
+          "es": "Te entiendo. Para mí, el pescado es mi favorito.",
+          "en": "I understand. For me, fish is my favourite."
+        },
+        {
+          "es": "Te entiendo. Para mí, el martes es mi día libre.",
+          "en": "I understand. For me, Tuesday is my day off."
+        }
+      ]
+    },
+    {
+      "es": "¿Y lo vas a conseguir?",
+      "en": "And are you going to manage it?",
+      "reply": {
+        "es": "Sí, cueste lo que cueste. No pienso rendirme.",
+        "en": "Yes, whatever it takes. I’m not going to give up."
+      },
+      "wrong": [
+        {
+          "es": "Sí, cuesta tres euros. No pienso pagar más.",
+          "en": "Yes, it costs three euros. I’m not paying more."
+        },
+        {
+          "es": "Sí, cuesta subir. No pienso coger el ascensor.",
+          "en": "Yes, it’s hard to climb. I’m not taking the lift."
+        }
+      ]
+    },
+    {
+      "es": "Así me gusta. Es un camino largo, pero merece la pena.",
+      "en": "That’s the spirit. It’s a long road, but it’s worth it.",
+      "reply": {
+        "es": "Lo sé. Pase lo que pase, voy a llegar a la meta.",
+        "en": "I know. Whatever happens, I’ll reach the finish."
+      },
+      "wrong": [
+        {
+          "es": "Lo sé. Pase lo que pase, voy a cenar a las nueve.",
+          "en": "I know. Whatever happens, I’ll have dinner at nine."
+        },
+        {
+          "es": "Lo sé. Pase lo que pase, voy a lavar el coche hoy.",
+          "en": "I know. Whatever happens, I’ll wash the car today."
+        }
+      ]
+    }
+  ]
+}

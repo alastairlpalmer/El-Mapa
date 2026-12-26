@@ -1,0 +1,182 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v54-creo-que-si",
+  "title": {
+    "es": "Creo que sí",
+    "en": "I think so"
+  },
+  "place": "plaza",
+  "speaker": "tomas",
+  "after": "z1.q1-plaza",
+  "words": [
+    {
+      "slug": "parecer",
+      "es": "parecer",
+      "en": "to seem",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Parece un buen chico.",
+        "en": "He seems like a nice lad."
+      },
+      "gap": "Parece"
+    },
+    {
+      "slug": "tu-que-crees",
+      "es": "¿tú qué crees?",
+      "en": "what do you reckon?",
+      "partOfSpeech": "chunk",
+      "alternatives": ["tú qué crees"],
+      "example": {
+        "es": "Yo creo que llueve. ¿Tú qué crees?",
+        "en": "I think it’ll rain. What do you reckon?"
+      },
+      "gap": "Tú qué crees"
+    },
+    {
+      "slug": "espero-que-si",
+      "es": "espero que sí",
+      "en": "I hope so",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—¿Viene Rosa a la fiesta? —Espero que sí.",
+        "en": "—Is Rosa coming to the party? —I hope so."
+      }
+    },
+    {
+      "slug": "no-me-acuerdo",
+      "es": "no me acuerdo",
+      "en": "I don’t remember",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No me acuerdo de su nombre.",
+        "en": "I don’t remember his name."
+      }
+    },
+    {
+      "slug": "se-me-olvida",
+      "es": "se me olvida",
+      "en": "I keep forgetting",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Siempre se me olvida la llave.",
+        "en": "I always forget the key."
+      }
+    },
+    {
+      "slug": "lo-mismo",
+      "es": "lo mismo",
+      "en": "the same thing",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Para mí, lo mismo, por favor.",
+        "en": "The same for me, please."
+      }
+    },
+    {
+      "slug": "no-creo",
+      "es": "no creo",
+      "en": "I don’t reckon so",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—¿Abre el banco hoy? —No creo, es domingo.",
+        "en": "—Is the bank open today? —I doubt it, it’s Sunday."
+      }
+    },
+    {
+      "slug": "estoy-seguro",
+      "es": "estoy seguro",
+      "en": "I’m sure",
+      "partOfSpeech": "chunk",
+      "alternatives": ["estoy segura"],
+      "note": "A woman says “estoy segura”.",
+      "example": {
+        "es": "Estoy seguro de que es aquí.",
+        "en": "I’m sure it’s here."
+      }
+    },
+    {
+      "slug": "no-se-que-decir",
+      "es": "no sé qué decir",
+      "en": "I don’t know what to say",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Muchas gracias! No sé qué decir.",
+        "en": "Thank you so much! I don’t know what to say."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Sabes algo de tu tía Rosa?",
+      "en": "Do you know anything about your aunt Rosa?",
+      "reply": {
+        "es": "No mucho. ¿Tú qué crees? ¿Dónde está?",
+        "en": "Not much. What do you reckon? Where is she?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, la tortilla está muy rica.",
+          "en": "Yes, the tortilla is very good."
+        },
+        {
+          "es": "No, el autobús sale a las seis.",
+          "en": "No, the bus leaves at six."
+        }
+      ]
+    },
+    {
+      "es": "Es una mujer muy especial. ¿Crees que vuelve pronto?",
+      "en": "She’s a very special woman. Do you think she’ll be back soon?",
+      "reply": {
+        "es": "Espero que sí.",
+        "en": "I hope so."
+      },
+      "wrong": [
+        {
+          "es": "Son las tres y cuarto.",
+          "en": "It’s quarter past three."
+        },
+        {
+          "es": "Me gusta el pan blanco.",
+          "en": "I like white bread."
+        }
+      ]
+    },
+    {
+      "es": "Yo estoy seguro. Rosa siempre vuelve.",
+      "en": "I’m sure. Rosa always comes back.",
+      "reply": {
+        "es": "Me parece que la conoces bien.",
+        "en": "It seems to me you know her well."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi perro se llama Toby.",
+          "en": "Yes, my dog is called Toby."
+        },
+        {
+          "es": "No, prefiero el té con leche.",
+          "en": "No, I prefer tea with milk."
+        }
+      ]
+    },
+    {
+      "es": "¿Y tú? ¿Te acuerdas de su casa?",
+      "en": "And you? Do you remember her house?",
+      "reply": {
+        "es": "No me acuerdo bien, lo siento.",
+        "en": "I don’t remember it well, sorry."
+      },
+      "wrong": [
+        {
+          "es": "Sí, tengo dos hermanas mayores.",
+          "en": "Yes, I have two older sisters."
+        },
+        {
+          "es": "No, gracias, ya he comido.",
+          "en": "No thanks, I’ve already eaten."
+        }
+      ]
+    }
+  ]
+}

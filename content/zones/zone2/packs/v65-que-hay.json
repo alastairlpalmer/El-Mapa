@@ -1,0 +1,234 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v65-que-hay",
+  "title": {
+    "es": "¿Qué hay?",
+    "en": "What’s new?"
+  },
+  "place": "roncesvalles",
+  "speaker": "iker",
+  "after": "z2.q1-etapa",
+  "words": [
+    {
+      "slug": "que-hay",
+      "es": "¿qué hay?",
+      "en": "what’s new? (greeting)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Buenas, chicos, ¿qué hay? ¿Todo bien?",
+        "en": "Hi, guys, what’s new? All good?"
+      }
+    },
+    {
+      "slug": "como-va",
+      "es": "¿cómo va?",
+      "en": "how’s it going? (short)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Cómo va la mañana? ¿Mucho trabajo?",
+        "en": "How’s the morning going? Lots of work?"
+      },
+      "gap": "Cómo va"
+    },
+    {
+      "slug": "estas-bien",
+      "es": "¿estás bien?",
+      "en": "are you OK?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tienes mala cara. ¿Estás bien?",
+        "en": "You look unwell. Are you OK?"
+      }
+    },
+    {
+      "slug": "nada-especial",
+      "es": "nada especial",
+      "en": "nothing special",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Qué hiciste ayer? Nada especial, la verdad.",
+        "en": "What did you do yesterday? Nothing special, really."
+      }
+    },
+    {
+      "slug": "lo-de-siempre",
+      "es": "lo de siempre",
+      "en": "the usual (order)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Para mí, lo de siempre, por favor.",
+        "en": "For me, the usual, please."
+      }
+    },
+    {
+      "slug": "como-siempre",
+      "es": "como siempre",
+      "en": "as always",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llegas tarde, como siempre.",
+        "en": "You’re late, as always."
+      }
+    },
+    {
+      "slug": "hace-mucho-que-no-te-veo",
+      "es": "hace mucho que no te veo",
+      "en": "I haven’t seen you for ages",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Marta! Hace mucho que no te veo.",
+        "en": "Marta! I haven’t seen you for ages."
+      }
+    },
+    {
+      "slug": "que-vas-a-hacer",
+      "es": "¿qué vas a hacer?",
+      "en": "what are you going to do?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Qué vas a hacer este fin de semana?",
+        "en": "What are you going to do this weekend?"
+      },
+      "gap": "Qué vas a hacer"
+    },
+    {
+      "slug": "tienes-planes",
+      "es": "¿tienes planes?",
+      "en": "have you got plans?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Tienes planes para esta noche?",
+        "en": "Have you got plans for tonight?"
+      },
+      "gap": "Tienes planes"
+    },
+    {
+      "slug": "con-quien",
+      "es": "¿con quién?",
+      "en": "with whom?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Con quién vas al cine mañana?",
+        "en": "Who are you going to the cinema with tomorrow?"
+      },
+      "gap": "Con quién"
+    },
+    {
+      "slug": "de-quien-es",
+      "es": "¿de quién es?",
+      "en": "whose is it?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿De quién es esta mochila azul?",
+        "en": "Whose is this blue rucksack?"
+      },
+      "gap": "De quién es"
+    },
+    {
+      "slug": "cuantas-veces",
+      "es": "¿cuántas veces?",
+      "en": "how many times?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Cuántas veces has estado en Pamplona?",
+        "en": "How many times have you been to Pamplona?"
+      },
+      "gap": "Cuántas veces"
+    },
+    {
+      "slug": "que-tal-te-ha-ido",
+      "es": "¿qué tal te ha ido?",
+      "en": "how did it go (for you)?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Qué tal te ha ido el examen?",
+        "en": "How did your exam go?"
+      },
+      "gap": "Qué tal te ha ido"
+    },
+    {
+      "slug": "me-ha-ido-bien",
+      "es": "me ha ido bien",
+      "en": "it went well (for me)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "La entrevista me ha ido bien, gracias.",
+        "en": "The interview went well, thanks."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Hola! ¿Qué hay? Hace mucho que no te veo.",
+      "en": "Hi! What’s new? I haven’t seen you for ages.",
+      "reply": {
+        "es": "Nada especial. Aquí estoy, como siempre.",
+        "en": "Nothing special. Here I am, as always."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la mochila es mía, gracias.",
+          "en": "Yes, the rucksack is mine, thanks."
+        },
+        {
+          "es": "No, prefiero el café solo, gracias.",
+          "en": "No, I prefer black coffee, thanks."
+        }
+      ]
+    },
+    {
+      "es": "¿Y qué tal te ha ido el viaje hasta aquí?",
+      "en": "And how did the trip here go?",
+      "reply": {
+        "es": "Me ha ido bien, pero estoy {g:cansado|cansada}.",
+        "en": "It went well, but I’m tired."
+      },
+      "wrong": [
+        {
+          "es": "Voy con mi hermana y su novio.",
+          "en": "I’m going with my sister and her boyfriend."
+        },
+        {
+          "es": "Tres veces, pero nunca en invierno.",
+          "en": "Three times, but never in winter."
+        }
+      ]
+    },
+    {
+      "es": "¿Qué vas a hacer mañana? ¿Tienes planes?",
+      "en": "What are you going to do tomorrow? Got plans?",
+      "reply": {
+        "es": "Sí, quiero caminar hasta Pamplona.",
+        "en": "Yes, I want to walk to Pamplona."
+      },
+      "wrong": [
+        {
+          "es": "Es de Iker, la dejó en la silla.",
+          "en": "It’s Iker’s, he left it on the chair."
+        },
+        {
+          "es": "Nada, he dormido muy bien, gracias.",
+          "en": "Nothing, I slept very well, thanks."
+        }
+      ]
+    },
+    {
+      "es": "¡Yo también! ¿Tomamos un café antes de salir?",
+      "en": "Me too! Shall we have a coffee before we set off?",
+      "reply": {
+        "es": "Vale. Para mí, lo de siempre.",
+        "en": "OK. The usual for me."
+      },
+      "wrong": [
+        {
+          "es": "No, el autobús sale a las ocho.",
+          "en": "No, the bus leaves at eight."
+        },
+        {
+          "es": "Sí, la habitación está al fondo.",
+          "en": "Yes, the room is at the end."
+        }
+      ]
+    }
+  ]
+}

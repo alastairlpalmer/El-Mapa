@@ -1,0 +1,196 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v60-como-es",
+  "title": {
+    "es": "¿Cómo es?",
+    "en": "What’s he like?"
+  },
+  "place": "toledo",
+  "speaker": "raquel",
+  "after": "z3.q3-gente",
+  "words": [
+    {
+      "slug": "terco",
+      "es": "terco",
+      "en": "pig-headed",
+      "partOfSpeech": "adj",
+      "alternatives": ["terca"],
+      "example": {
+        "es": "Mi padre es muy terco, nunca cambia de idea.",
+        "en": "My dad is very stubborn, he never changes his mind."
+      }
+    },
+    {
+      "slug": "extrovertido",
+      "es": "extrovertido",
+      "en": "outgoing",
+      "partOfSpeech": "adj",
+      "alternatives": ["extrovertida"],
+      "example": {
+        "es": "Mi hermana es muy extrovertida, habla con todo el mundo.",
+        "en": "My sister is very outgoing, she talks to everyone."
+      },
+      "gap": "extrovertida"
+    },
+    {
+      "slug": "honesto",
+      "es": "honesto",
+      "en": "honest (truthful)",
+      "partOfSpeech": "adj",
+      "alternatives": ["honesta"],
+      "example": {
+        "es": "Es una persona honesta, puedes confiar en ella.",
+        "en": "She’s an honest person, you can trust her."
+      },
+      "gap": "honesta"
+    },
+    {
+      "slug": "grosero",
+      "es": "grosero",
+      "en": "rude (coarse)",
+      "partOfSpeech": "adj",
+      "alternatives": ["grosera"],
+      "example": {
+        "es": "No seas grosero y saluda a tu tía.",
+        "en": "Don’t be rude and say hello to your aunt."
+      }
+    },
+    {
+      "slug": "detallista",
+      "es": "detallista",
+      "en": "thoughtful (with gifts)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Mi novio es muy detallista, siempre me trae flores.",
+        "en": "My boyfriend is very thoughtful, he always brings me flowers."
+      }
+    },
+    {
+      "slug": "espabilado",
+      "es": "espabilado",
+      "en": "sharp (quick-witted)",
+      "partOfSpeech": "adj",
+      "alternatives": ["espabilada"],
+      "example": {
+        "es": "Tu hijo es muy espabilado para su edad.",
+        "en": "Your son is very sharp for his age."
+      }
+    },
+    {
+      "slug": "torpe",
+      "es": "torpe",
+      "en": "clumsy",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Soy tan torpe que siempre se me cae algo.",
+        "en": "I’m so clumsy I’m always dropping things."
+      }
+    },
+    {
+      "slug": "miedica",
+      "es": "miedica",
+      "en": "scaredy-cat",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "No seas miedica, que el perro no muerde.",
+        "en": "Don’t be a scaredy-cat, the dog doesn’t bite."
+      }
+    },
+    {
+      "slug": "mandon",
+      "es": "mandón",
+      "en": "bossy",
+      "partOfSpeech": "adj",
+      "alternatives": ["mandona"],
+      "example": {
+        "es": "Mi hermano mayor era muy mandón de pequeño.",
+        "en": "My older brother was very bossy as a kid."
+      }
+    },
+    {
+      "slug": "tener-mal-genio",
+      "es": "tener mal genio",
+      "en": "to have a bad temper",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi jefe tiene mal genio por las mañanas.",
+        "en": "My boss is bad-tempered in the mornings."
+      },
+      "gap": "tiene mal genio"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Has conocido ya a mi primo Álvaro?",
+      "en": "Have you met my cousin Álvaro yet?",
+      "reply": {
+        "es": "Sí, ayer. Parece muy extrovertido, habla con todos.",
+        "en": "Yes, yesterday. He seems very outgoing, he talks to everyone."
+      },
+      "wrong": [
+        {
+          "es": "Sí, ayer. Parece muy caro, cuesta cien euros.",
+          "en": "Yes, yesterday. It seems very expensive, it costs a hundred euros."
+        },
+        {
+          "es": "Sí, ayer. Parece muy lejos, a dos horas.",
+          "en": "Yes, yesterday. It seems very far, two hours away."
+        }
+      ]
+    },
+    {
+      "es": "Sí, pero es un poco cabezota. Cuando dice que no, es que no.",
+      "en": "Yes, but he’s a bit stubborn. When he says no, it’s no.",
+      "reply": {
+        "es": "Bueno, mejor terco que soso, ¿no?",
+        "en": "Well, better stubborn than dull, right?"
+      },
+      "wrong": [
+        {
+          "es": "Bueno, mejor tarde que nunca, ¿no?",
+          "en": "Well, better late than never, right?"
+        },
+        {
+          "es": "Bueno, mejor aquí que en casa, ¿no?",
+          "en": "Well, better here than at home, right?"
+        }
+      ]
+    },
+    {
+      "es": "Ja, ja. Eso sí, es muy detallista: me trae algo de cada viaje.",
+      "en": "Ha ha. But he’s very thoughtful: he brings me something from every trip.",
+      "reply": {
+        "es": "¡Qué majo! Y conmigo fue muy atento.",
+        "en": "How nice! And he was very attentive with me."
+      },
+      "wrong": [
+        {
+          "es": "¡Qué raro! Y conmigo fue al cine.",
+          "en": "How strange! And he went to the cinema with me."
+        },
+        {
+          "es": "¡Qué frío! Y conmigo fue en tren.",
+          "en": "How cold! And he went by train with me."
+        }
+      ]
+    },
+    {
+      "es": "Lo malo es que a veces tiene mal genio. ¿Tú eres así?",
+      "en": "The bad thing is he’s sometimes bad-tempered. Are you like that?",
+      "reply": {
+        "es": "No, yo soy {g:tranquilo|tranquila}, pero un poco torpe.",
+        "en": "No, I’m calm, but a bit clumsy."
+      },
+      "wrong": [
+        {
+          "es": "No, yo soy muy de mi casa, pero salgo los viernes.",
+          "en": "No, I’m a real homebody, but I go out on Fridays."
+        },
+        {
+          "es": "No, yo soy de un pueblo pequeño, pero vivo en Madrid.",
+          "en": "No, I’m from a small village, but I live in Madrid."
+        }
+      ]
+    }
+  ]
+}

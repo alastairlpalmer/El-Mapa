@@ -1,0 +1,199 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v82-el-caso-es-que",
+  "title": {
+    "es": "El caso es que…",
+    "en": "The thing is…"
+  },
+  "place": "santiago",
+  "speaker": "iker",
+  "after": "z2.boss-santiago",
+  "words": [
+    {
+      "slug": "el-caso-es-que",
+      "es": "el caso es que",
+      "en": "the fact is",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Quiero ir, pero el caso es que no tengo dinero.",
+        "en": "I want to go, but the thing is I haven’t got any money."
+      }
+    },
+    {
+      "slug": "por-lo-menos",
+      "es": "por lo menos",
+      "en": "at least (= al menos)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llueve, pero por lo menos no hace frío.",
+        "en": "It’s raining, but at least it isn’t cold."
+      }
+    },
+    {
+      "slug": "ni-siquiera",
+      "es": "ni siquiera",
+      "en": "not even",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Estaba tan cansado que ni siquiera cené.",
+        "en": "I was so tired I didn’t even have dinner."
+      }
+    },
+    {
+      "slug": "pues-eso",
+      "es": "pues eso",
+      "en": "so there you go",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Pues eso, que mañana nos vemos.",
+        "en": "So there you go, see you tomorrow."
+      }
+    },
+    {
+      "slug": "te-lo-juro",
+      "es": "te lo juro",
+      "en": "I swear",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Te lo juro! Vi a un famoso en el bar.",
+        "en": "I swear! I saw someone famous in the bar."
+      }
+    },
+    {
+      "slug": "digo-yo",
+      "es": "digo yo",
+      "en": "I reckon",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mañana hará buen tiempo, digo yo.",
+        "en": "The weather will be nice tomorrow, I reckon."
+      }
+    },
+    {
+      "slug": "aparte-de",
+      "es": "aparte de",
+      "en": "apart from",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Aparte de Iker, no conozco a nadie aquí.",
+        "en": "Apart from Iker, I don’t know anyone here."
+      }
+    },
+    {
+      "slug": "y-eso-que",
+      "es": "y eso que",
+      "en": "even though",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tengo frío, y eso que llevo dos jerséis.",
+        "en": "I’m cold, even though I’m wearing two jumpers."
+      }
+    },
+    {
+      "slug": "a-ver-si",
+      "es": "a ver si",
+      "en": "let’s hope (that)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A ver si mañana hace sol.",
+        "en": "Let’s hope it’s sunny tomorrow."
+      }
+    },
+    {
+      "slug": "el-dueno",
+      "es": "el dueño",
+      "en": "owner (of a bar, a dog)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El dueño del bar es amigo de mi padre.",
+        "en": "The bar owner is a friend of my dad’s."
+      }
+    },
+    {
+      "slug": "ir-de-viaje",
+      "es": "ir de viaje",
+      "en": "to go on a trip",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "En agosto nos vamos de viaje a Portugal.",
+        "en": "In August we’re going on a trip to Portugal."
+      },
+      "gap": "vamos de viaje"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Por fin en Santiago! ¿Qué tal estás?",
+      "en": "In Santiago at last! How are you?",
+      "reply": {
+        "es": "Muy {g:contento|contenta}. Y eso que me duelen mucho los pies.",
+        "en": "Very happy. Even though my feet really hurt."
+      },
+      "wrong": [
+        {
+          "es": "Sí, me he comprado unas chanclas.",
+          "en": "Yes, I’ve bought some flip-flops."
+        },
+        {
+          "es": "No, el tren sale a las cinco.",
+          "en": "No, the train leaves at five."
+        }
+      ]
+    },
+    {
+      "es": "¿Te vas mañana? ¡Quédate unos días más!",
+      "en": "Are you leaving tomorrow? Stay a few more days!",
+      "reply": {
+        "es": "Me encantaría. El caso es que el lunes trabajo.",
+        "en": "I’d love to. The thing is I work on Monday."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el museo está a la izquierda.",
+          "en": "Yes, the museum is on the left."
+        },
+        {
+          "es": "Un café con leche, por favor.",
+          "en": "A white coffee, please."
+        }
+      ]
+    },
+    {
+      "es": "¡Qué pena! Bueno, por lo menos hoy cenamos juntos.",
+      "en": "What a shame! Well, at least we’re having dinner together tonight.",
+      "reply": {
+        "es": "Sí, y pago yo, te lo juro.",
+        "en": "Yes, and I’m paying, I swear."
+      },
+      "wrong": [
+        {
+          "es": "No, prefiero la habitación de arriba.",
+          "en": "No, I’d rather have the room upstairs."
+        },
+        {
+          "es": "Sí, hay un charco en la calle.",
+          "en": "Yes, there’s a puddle in the street."
+        }
+      ]
+    },
+    {
+      "es": "¿Y el año que viene? ¿Volvemos a caminar juntos?",
+      "en": "And next year? Shall we walk together again?",
+      "reply": {
+        "es": "¡Claro! A ver si hacemos el Camino del Norte.",
+        "en": "Of course! Let’s hope we do the Northern Way."
+      },
+      "wrong": [
+        {
+          "es": "No, el autobús no para aquí.",
+          "en": "No, the bus doesn’t stop here."
+        },
+        {
+          "es": "Sí, tengo el móvil apagado.",
+          "en": "Yes, my phone is switched off."
+        }
+      ]
+    }
+  ]
+}

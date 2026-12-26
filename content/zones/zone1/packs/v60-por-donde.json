@@ -1,0 +1,240 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v60-por-donde",
+  "title": {
+    "es": "¿Por dónde se va?",
+    "en": "Which way is it?"
+  },
+  "place": "plaza",
+  "speaker": "pilar",
+  "after": "z1.q6-reloj",
+  "words": [
+    {
+      "slug": "girar",
+      "es": "girar",
+      "en": "to turn",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Gira a la derecha en la plaza.",
+        "en": "Turn right at the plaza."
+      },
+      "gap": "Gira"
+    },
+    {
+      "slug": "cruzar",
+      "es": "cruzar",
+      "en": "to cross",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Cruza la calle con cuidado.",
+        "en": "Cross the street carefully."
+      },
+      "gap": "Cruza"
+    },
+    {
+      "slug": "cerca-de-aqui",
+      "es": "cerca de aquí",
+      "en": "near here",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Hay una farmacia cerca de aquí?",
+        "en": "Is there a chemist’s near here?"
+      }
+    },
+    {
+      "slug": "a-cinco-minutos",
+      "es": "a cinco minutos",
+      "en": "five minutes away",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "La playa está a cinco minutos.",
+        "en": "The beach is five minutes away."
+      }
+    },
+    {
+      "slug": "esta-lejos",
+      "es": "¿está lejos?",
+      "en": "is it far?",
+      "partOfSpeech": "chunk",
+      "alternatives": ["está lejos"],
+      "example": {
+        "es": "Perdona, ¿el museo está lejos?",
+        "en": "Excuse me, is the museum far?"
+      },
+      "gap": "está lejos"
+    },
+    {
+      "slug": "por-donde-se-va",
+      "es": "¿por dónde se va a...?",
+      "en": "which way is it to...?",
+      "partOfSpeech": "chunk",
+      "alternatives": ["por dónde se va a", "por dónde se va"],
+      "example": {
+        "es": "¿Por dónde se va a la estación?",
+        "en": "Which way is it to the station?"
+      },
+      "gap": "Por dónde se va a"
+    },
+    {
+      "slug": "la-primera-calle",
+      "es": "la primera calle",
+      "en": "the first street",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Coge la primera calle a la izquierda.",
+        "en": "Take the first street on the left."
+      }
+    },
+    {
+      "slug": "el-plano",
+      "es": "el plano",
+      "en": "street map",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Tienes un plano del pueblo?",
+        "en": "Have you got a map of the village?"
+      }
+    },
+    {
+      "slug": "el-banco",
+      "es": "el banco",
+      "en": "bank (for money)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El banco cierra a las dos.",
+        "en": "The bank closes at two."
+      }
+    },
+    {
+      "slug": "andando",
+      "es": "andando",
+      "en": "walking (on foot)",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Vamos andando, está cerca.",
+        "en": "Let’s walk, it’s close."
+      }
+    },
+    {
+      "slug": "coger-el-autobus",
+      "es": "coger el autobús",
+      "en": "to take the bus",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Cojo el autobús a las ocho.",
+        "en": "I take the bus at eight."
+      },
+      "gap": "Cojo el autobús"
+    },
+    {
+      "slug": "ir-en-coche",
+      "es": "ir en coche",
+      "en": "to go by car",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mis padres van en coche.",
+        "en": "My parents are going by car."
+      },
+      "gap": "van en coche"
+    },
+    {
+      "slug": "la-estacion-de-tren",
+      "es": "la estación de tren",
+      "en": "train station",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La estación de tren está en el centro.",
+        "en": "The train station is in the centre."
+      }
+    },
+    {
+      "slug": "me-puedes-ayudar",
+      "es": "¿me puedes ayudar?",
+      "en": "can you help me? (puedes)",
+      "partOfSpeech": "chunk",
+      "alternatives": ["me puedes ayudar"],
+      "example": {
+        "es": "Perdona, ¿me puedes ayudar?",
+        "en": "Excuse me, can you help me?"
+      },
+      "gap": "me puedes ayudar"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Hola! ¿Buscas algo?",
+      "en": "Hi! Are you looking for something?",
+      "reply": {
+        "es": "Sí. ¿Por dónde se va a la estación de tren?",
+        "en": "Yes. Which way is it to the train station?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, quiero un café con leche y una tostada.",
+          "en": "Yes, I’d like a white coffee and some toast."
+        },
+        {
+          "es": "Sí, mañana es el cumpleaños de mi madre.",
+          "en": "Yes, tomorrow is my mother’s birthday."
+        }
+      ]
+    },
+    {
+      "es": "Es fácil. Cruza la plaza y gira a la izquierda.",
+      "en": "It’s easy. Cross the plaza and turn left.",
+      "reply": {
+        "es": "Vale. ¿Está lejos?",
+        "en": "OK. Is it far?"
+      },
+      "wrong": [
+        {
+          "es": "Vale. ¿Tienes hermanos?",
+          "en": "OK. Have you got any brothers or sisters?"
+        },
+        {
+          "es": "Vale. ¿Te gusta el queso?",
+          "en": "OK. Do you like cheese?"
+        }
+      ]
+    },
+    {
+      "es": "No, está a cinco minutos andando.",
+      "en": "No, it’s five minutes’ walk.",
+      "reply": {
+        "es": "¡Genial! Muchas gracias.",
+        "en": "Great! Thanks a lot."
+      },
+      "wrong": [
+        {
+          "es": "Sí, hace mucho calor hoy.",
+          "en": "Yes, it’s very hot today."
+        },
+        {
+          "es": "No, mi hermano es profesor.",
+          "en": "No, my brother is a teacher."
+        }
+      ]
+    },
+    {
+      "es": "De nada. ¿Tienes un mapa?",
+      "en": "You’re welcome. Have you got a map?",
+      "reply": {
+        "es": "Sí, tengo un plano en el móvil.",
+        "en": "Yes, I’ve got a map on my phone."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la tienda abre a las diez.",
+          "en": "Yes, the shop opens at ten."
+        },
+        {
+          "es": "No, prefiero el vino blanco.",
+          "en": "No, I prefer white wine."
+        }
+      ]
+    }
+  ]
+}

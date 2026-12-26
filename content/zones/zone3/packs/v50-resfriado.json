@@ -1,0 +1,197 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v50-resfriado",
+  "title": {
+    "es": "Resfriados y golpes",
+    "en": "Colds and bumps"
+  },
+  "place": "juderia",
+  "speaker": "sara",
+  "after": "z3.q3-gente",
+  "words": [
+    {
+      "slug": "el-estornudo",
+      "es": "el estornudo",
+      "en": "sneeze",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con cada estornudo me duele la cabeza.",
+        "en": "Every time I sneeze my head hurts."
+      }
+    },
+    {
+      "slug": "los-mocos",
+      "es": "los mocos",
+      "en": "snot (runny nose)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El niño tiene mocos y un poco de tos.",
+        "en": "The boy has a runny nose and a bit of a cough."
+      }
+    },
+    {
+      "slug": "escocer",
+      "es": "escocer",
+      "en": "to sting",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Este jabón me escuece en los ojos.",
+        "en": "This soap stings my eyes."
+      },
+      "gap": "escuece"
+    },
+    {
+      "slug": "el-moraton",
+      "es": "el moratón",
+      "en": "bruise",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me di un golpe y tengo un moratón en la pierna.",
+        "en": "I bumped myself and I’ve got a bruise on my leg."
+      }
+    },
+    {
+      "slug": "tener-decimas",
+      "es": "tener décimas",
+      "en": "to have a slight temperature",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El niño tiene décimas, pero no es fiebre.",
+        "en": "The boy has a slight temperature, but it’s not a fever."
+      },
+      "gap": "tiene décimas"
+    },
+    {
+      "slug": "el-chichon",
+      "es": "el chichón",
+      "en": "bump (on the head)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El niño se cayó y tiene un chichón en la frente.",
+        "en": "The boy fell and has a bump on his forehead."
+      }
+    },
+    {
+      "slug": "hincharse",
+      "es": "hincharse",
+      "en": "to swell up",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se me ha hinchado el tobillo.",
+        "en": "My ankle has swollen up."
+      },
+      "gap": "hinchado"
+    },
+    {
+      "slug": "el-esparadrapo",
+      "es": "el esparadrapo",
+      "en": "sticking plaster (tape)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Sujeta la venda con un poco de esparadrapo.",
+        "en": "Hold the bandage with a bit of tape."
+      }
+    },
+    {
+      "slug": "recuperarse",
+      "es": "recuperarse",
+      "en": "to recover",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Ya me he recuperado de la gripe.",
+        "en": "I’ve recovered from the flu now."
+      },
+      "gap": "recuperado"
+    },
+    {
+      "slug": "empeorar",
+      "es": "empeorar",
+      "en": "to get worse",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Si la tos empeora, vete al médico.",
+        "en": "If the cough gets worse, go to the doctor."
+      },
+      "gap": "empeora"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Ay, qué mala cara tienes. ¿Te has resfriado?",
+      "en": "Oh, you look awful. Have you caught a cold?",
+      "reply": {
+        "es": "Sí, tengo mocos y creo que tengo décimas.",
+        "en": "Yes, I’ve got a runny nose and I think I’ve got a slight temperature."
+      },
+      "wrong": [
+        {
+          "es": "Sí, tengo hambre y creo que voy a comer.",
+          "en": "Yes, I’m hungry and I think I’ll eat."
+        },
+        {
+          "es": "Sí, tengo prisa y creo que voy a correr.",
+          "en": "Yes, I’m in a hurry and I think I’ll run."
+        }
+      ]
+    },
+    {
+      "es": "¿Y ese moratón en el brazo?",
+      "en": "And that bruise on your arm?",
+      "reply": {
+        "es": "Ayer me resbalé en la escalera. Mira, se me ha hinchado.",
+        "en": "I slipped on the stairs yesterday. Look, it’s swollen."
+      },
+      "wrong": [
+        {
+          "es": "Ayer me compré un abrigo. Mira, es de lana.",
+          "en": "I bought a coat yesterday. Look, it’s wool."
+        },
+        {
+          "es": "Ayer me corté el pelo. Mira, está más corto.",
+          "en": "I got a haircut yesterday. Look, it’s shorter."
+        }
+      ]
+    },
+    {
+      "es": "Ponte hielo y esta pomada. ¿Qué tal?",
+      "en": "Put ice and this ointment on it. How is it?",
+      "reply": {
+        "es": "Un poco, pero ya me escuece menos.",
+        "en": "A bit, but it stings less already."
+      },
+      "wrong": [
+        {
+          "es": "Un poco, pero ya me gusta más.",
+          "en": "A bit, but I like it more now."
+        },
+        {
+          "es": "Un poco, pero ya llueve menos.",
+          "en": "A bit, but it’s raining less now."
+        }
+      ]
+    },
+    {
+      "es": "Descansa, ¿eh? Y si te pones peor, vamos al médico.",
+      "en": "Rest, OK? And if you get worse, we’ll go to the doctor.",
+      "reply": {
+        "es": "Vale, Sara. Seguro que mañana me he recuperado.",
+        "en": "OK, Sara. I’m sure I’ll have recovered by tomorrow."
+      },
+      "wrong": [
+        {
+          "es": "Vale, Sara. Seguro que mañana hace calor en la playa.",
+          "en": "OK, Sara. I’m sure it’ll be hot at the beach tomorrow."
+        },
+        {
+          "es": "Vale, Sara. Seguro que mañana el bar está cerrado.",
+          "en": "OK, Sara. I’m sure the bar will be closed tomorrow."
+        }
+      ]
+    }
+  ]
+}

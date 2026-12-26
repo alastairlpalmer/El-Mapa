@@ -1,0 +1,243 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v59-notas-y-titulos",
+  "title": {
+    "es": "Notas y títulos",
+    "en": "Marks and degrees"
+  },
+  "place": "colegio",
+  "speaker": "diego",
+  "after": "z4.q2-tlatelolco",
+  "words": [
+    {
+      "slug": "el-sobresaliente",
+      "es": "el sobresaliente",
+      "en": "top mark (A)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Saqué un sobresaliente en Historia.",
+        "en": "I got an A in History."
+      }
+    },
+    {
+      "slug": "el-notable",
+      "es": "el notable",
+      "en": "good mark (B)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con un notable estoy muy contento.",
+        "en": "I’m very happy with a B."
+      }
+    },
+    {
+      "slug": "la-evaluacion",
+      "es": "la evaluación",
+      "en": "term (school)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "Also assessment.",
+      "example": {
+        "es": "En la primera evaluación suspendí dos asignaturas.",
+        "en": "In the first term I failed two subjects."
+      }
+    },
+    {
+      "slug": "repetir-curso",
+      "es": "repetir curso",
+      "en": "to repeat a year",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Si suspendes tres, repites curso.",
+        "en": "If you fail three, you repeat the year."
+      },
+      "gap": "repites curso"
+    },
+    {
+      "slug": "la-asignatura-pendiente",
+      "es": "la asignatura pendiente",
+      "en": "subject still to pass",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me queda una asignatura pendiente de primero.",
+        "en": "I still have one subject to pass from first year."
+      }
+    },
+    {
+      "slug": "la-nota-de-corte",
+      "es": "la nota de corte",
+      "en": "entry grade (university)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La nota de corte de Medicina es altísima.",
+        "en": "The entry grade for Medicine is really high."
+      }
+    },
+    {
+      "slug": "presentarse-a-un-examen",
+      "es": "presentarse a un examen",
+      "en": "to sit an exam",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mañana me presento a un examen de inglés.",
+        "en": "Tomorrow I’m sitting an English exam."
+      },
+      "gap": "me presento a un examen"
+    },
+    {
+      "slug": "la-convocatoria",
+      "es": "la convocatoria",
+      "en": "exam session",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Aprobé en la convocatoria de septiembre.",
+        "en": "I passed in the September exam session."
+      }
+    },
+    {
+      "slug": "licenciarse",
+      "es": "licenciarse",
+      "en": "to graduate (degree)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me licencié en Derecho en 2015.",
+        "en": "I graduated in Law in 2015."
+      },
+      "gap": "licencié"
+    },
+    {
+      "slug": "el-trabajo-de-fin-de-grado",
+      "es": "el trabajo de fin de grado",
+      "en": "final-year dissertation",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["el TFG"],
+      "example": {
+        "es": "Estoy escribiendo el trabajo de fin de grado.",
+        "en": "I’m writing my final-year dissertation."
+      }
+    },
+    {
+      "slug": "el-titulo-universitario",
+      "es": "el título universitario",
+      "en": "university degree (certificate)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo el título universitario colgado en la pared.",
+        "en": "I have my degree certificate on the wall."
+      }
+    },
+    {
+      "slug": "saltarse-una-clase",
+      "es": "saltarse una clase",
+      "en": "to skip a class",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Nunca se salta una clase, es muy responsable.",
+        "en": "He never skips a class, he’s very responsible."
+      },
+      "gap": "se salta una clase"
+    },
+    {
+      "slug": "la-graduacion",
+      "es": "la graduación",
+      "en": "graduation",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mis padres vinieron a mi graduación.",
+        "en": "My parents came to my graduation."
+      }
+    },
+    {
+      "slug": "el-intercambio",
+      "es": "el intercambio",
+      "en": "exchange (student)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hice un intercambio con un chico francés.",
+        "en": "I did an exchange with a French boy."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Qué tal te fue en la escuela de tu país?",
+      "en": "How did you do at school in your country?",
+      "reply": {
+        "es": "Bastante bien. Saqué algún sobresaliente en idiomas.",
+        "en": "Pretty well. I got the odd A in languages."
+      },
+      "wrong": [
+        {
+          "es": "Bastante bien. Comí algún bocadillo en el patio.",
+          "en": "Pretty well. I ate the odd sandwich in the playground."
+        },
+        {
+          "es": "Bastante bien. Vi alguna película en el cine.",
+          "en": "Pretty well. I saw the odd film at the cinema."
+        }
+      ]
+    },
+    {
+      "es": "¿Y fuiste a la universidad?",
+      "en": "And did you go to university?",
+      "reply": {
+        "es": "Sí, y también hice un intercambio en otra ciudad.",
+        "en": "Yes, and I also did an exchange in another city."
+      },
+      "wrong": [
+        {
+          "es": "Sí, y también hice una tortilla en otra cocina.",
+          "en": "Yes, and I also made a tortilla in another kitchen."
+        },
+        {
+          "es": "Sí, y también hice la cama en otra habitación.",
+          "en": "Yes, and I also made the bed in another room."
+        }
+      ]
+    },
+    {
+      "es": "Aquí, en el colegio, los alumnos estudian de sol a sol.",
+      "en": "Here, at the college, the students study from dawn to dusk.",
+      "reply": {
+        "es": "¡Qué disciplina! Así nadie se salta una clase.",
+        "en": "What discipline! That way nobody skips a class."
+      },
+      "wrong": [
+        {
+          "es": "¡Qué disciplina! Así nadie se come una manzana.",
+          "en": "What discipline! That way nobody eats an apple."
+        },
+        {
+          "es": "¡Qué disciplina! Así nadie se pone un abrigo.",
+          "en": "What discipline! That way nobody puts on a coat."
+        }
+      ]
+    },
+    {
+      "es": "Ja, ja. Algunos sí. Pero al final casi todos aprueban con notable.",
+      "en": "Ha ha. Some do. But in the end almost all pass with a B.",
+      "reply": {
+        "es": "Seguro que su graduación es una gran fiesta.",
+        "en": "I bet their graduation is a big party."
+      },
+      "wrong": [
+        {
+          "es": "Seguro que su ventana es una gran puerta.",
+          "en": "I bet their window is a big door."
+        },
+        {
+          "es": "Seguro que su perro es un gran gato.",
+          "en": "I bet their dog is a big cat."
+        }
+      ]
+    }
+  ]
+}

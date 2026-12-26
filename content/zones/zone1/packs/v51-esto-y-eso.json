@@ -1,0 +1,233 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v51-esto-y-eso",
+  "title": {
+    "es": "Esto y eso",
+    "en": "This and that"
+  },
+  "place": "plaza",
+  "speaker": "tomas",
+  "after": "z1.q1-plaza",
+  "words": [
+    {
+      "slug": "ellos",
+      "es": "ellos",
+      "en": "they (men or mixed)",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Ellos son mis vecinos.",
+        "en": "They are my neighbours."
+      }
+    },
+    {
+      "slug": "usted",
+      "es": "usted",
+      "en": "you (polite)",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "¿Usted vive aquí?",
+        "en": "Do you live here? (polite)"
+      }
+    },
+    {
+      "slug": "ustedes",
+      "es": "ustedes",
+      "en": "you all (polite)",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "¿Ustedes quieren un café?",
+        "en": "Would you like a coffee? (to a group, polite)"
+      }
+    },
+    {
+      "slug": "ese",
+      "es": "ese",
+      "en": "that (near you)",
+      "partOfSpeech": "other",
+      "alternatives": ["esa"],
+      "example": {
+        "es": "¿Cuánto cuesta ese libro?",
+        "en": "How much is that book?"
+      }
+    },
+    {
+      "slug": "aquel",
+      "es": "aquel",
+      "en": "that (over there)",
+      "partOfSpeech": "other",
+      "alternatives": ["aquella"],
+      "example": {
+        "es": "Aquel edificio es el ayuntamiento.",
+        "en": "That building over there is the town hall."
+      }
+    },
+    {
+      "slug": "esto",
+      "es": "esto",
+      "en": "this (thing)",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "¿Qué es esto?",
+        "en": "What is this?"
+      }
+    },
+    {
+      "slug": "eso",
+      "es": "eso",
+      "en": "that (thing)",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Eso no es verdad.",
+        "en": "That isn’t true."
+      }
+    },
+    {
+      "slug": "aquello",
+      "es": "aquello",
+      "en": "that (thing over there)",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "¿Qué es aquello, en la torre?",
+        "en": "What is that, up on the tower?"
+      }
+    },
+    {
+      "slug": "mio",
+      "es": "mío",
+      "en": "mine",
+      "partOfSpeech": "other",
+      "alternatives": ["mía"],
+      "example": {
+        "es": "Este abrigo es mío.",
+        "en": "This coat is mine."
+      }
+    },
+    {
+      "slug": "tuyo",
+      "es": "tuyo",
+      "en": "yours (tú)",
+      "partOfSpeech": "other",
+      "alternatives": ["tuya"],
+      "example": {
+        "es": "¿Es tuyo este paraguas?",
+        "en": "Is this umbrella yours?"
+      }
+    },
+    {
+      "slug": "su",
+      "es": "su",
+      "en": "his, her, their",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Carmen y su hija viven aquí.",
+        "en": "Carmen and her daughter live here."
+      }
+    },
+    {
+      "slug": "tu",
+      "es": "tu",
+      "en": "your (tú)",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "¿Cómo se llama tu perro?",
+        "en": "What’s your dog called?"
+      }
+    },
+    {
+      "slug": "nuestro",
+      "es": "nuestro",
+      "en": "our",
+      "partOfSpeech": "other",
+      "alternatives": ["nuestra"],
+      "example": {
+        "es": "Nuestro pueblo es pequeño.",
+        "en": "Our village is small."
+      }
+    },
+    {
+      "slug": "vuestro",
+      "es": "vuestro",
+      "en": "your (vosotros)",
+      "partOfSpeech": "other",
+      "alternatives": ["vuestra"],
+      "example": {
+        "es": "¿Dónde está vuestro coche?",
+        "en": "Where is your car? (to you all)"
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Oye! ¿Esto es tuyo?",
+      "en": "Hey! Is this yours?",
+      "reply": {
+        "es": "Sí, es mío. ¡Gracias!",
+        "en": "Yes, it’s mine. Thanks!"
+      },
+      "wrong": [
+        {
+          "es": "No, hoy es lunes.",
+          "en": "No, today is Monday."
+        },
+        {
+          "es": "Sí, hace buen tiempo.",
+          "en": "Yes, the weather is nice."
+        }
+      ]
+    },
+    {
+      "es": "¿Y aquel perro? ¿Es de Carmen?",
+      "en": "And that dog over there? Is it Carmen’s?",
+      "reply": {
+        "es": "No, es de Lucía. Es su perro.",
+        "en": "No, it’s Lucía’s. It’s her dog."
+      },
+      "wrong": [
+        {
+          "es": "No, gracias, no tengo sed.",
+          "en": "No thanks, I’m not thirsty."
+        },
+        {
+          "es": "Sí, a las ocho y media.",
+          "en": "Yes, at half past eight."
+        }
+      ]
+    },
+    {
+      "es": "Mira, ellos son mis nietos. ¿Los conoces?",
+      "en": "Look, those are my grandchildren. Do you know them?",
+      "reply": {
+        "es": "Todavía no. ¿Cómo se llaman?",
+        "en": "Not yet. What are their names?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, dos kilos, por favor.",
+          "en": "Yes, two kilos, please."
+        },
+        {
+          "es": "No, mi casa es azul.",
+          "en": "No, my house is blue."
+        }
+      ]
+    },
+    {
+      "es": "¿Y te gusta nuestro pueblo?",
+      "en": "And do you like our village?",
+      "reply": {
+        "es": "Sí, vuestro pueblo es precioso.",
+        "en": "Yes, your village is lovely."
+      },
+      "wrong": [
+        {
+          "es": "No, mi tren sale a las ocho.",
+          "en": "No, my train leaves at eight."
+        },
+        {
+          "es": "Sí, tengo dos hermanos.",
+          "en": "Yes, I have two brothers."
+        }
+      ]
+    }
+  ]
+}

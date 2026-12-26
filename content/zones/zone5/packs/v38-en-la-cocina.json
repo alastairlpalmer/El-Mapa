@@ -1,0 +1,227 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v38-en-la-cocina",
+  "title": {
+    "es": "En la cocina",
+    "en": "In the kitchen"
+  },
+  "place": "tormes",
+  "speaker": "lazaro",
+  "after": "z5.q3-lazarillo",
+  "words": [
+    {
+      "slug": "sofreir",
+      "es": "sofreír",
+      "en": "to sauté",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Primero sofríe la cebolla con un poco de aceite.",
+        "en": "First sauté the onion with a little oil."
+      },
+      "gap": "sofríe"
+    },
+    {
+      "slug": "a-fuego-lento",
+      "es": "a fuego lento",
+      "en": "on a low heat",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Deja el guiso a fuego lento una hora.",
+        "en": "Leave the stew on a low heat for an hour."
+      }
+    },
+    {
+      "slug": "rebozar",
+      "es": "rebozar",
+      "en": "to coat in batter",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi madre reboza el pescado con harina y huevo.",
+        "en": "My mother coats the fish in flour and egg."
+      },
+      "gap": "reboza"
+    },
+    {
+      "slug": "escurrir",
+      "es": "escurrir",
+      "en": "to drain",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Escurre bien la pasta antes de servirla.",
+        "en": "Drain the pasta well before serving it."
+      },
+      "gap": "Escurre"
+    },
+    {
+      "slug": "gratinar",
+      "es": "gratinar",
+      "en": "to brown under the grill",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Gratina la lasaña cinco minutos.",
+        "en": "Brown the lasagne under the grill for five minutes."
+      },
+      "gap": "Gratina"
+    },
+    {
+      "slug": "salpimentar",
+      "es": "salpimentar",
+      "en": "to season with salt and pepper",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Salpimenta la carne antes de hacerla.",
+        "en": "Season the meat with salt and pepper before cooking it."
+      },
+      "gap": "Salpimenta"
+    },
+    {
+      "slug": "dorar",
+      "es": "dorar",
+      "en": "to brown",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Dora el ajo, pero que no se queme.",
+        "en": "Brown the garlic, but don't let it burn."
+      },
+      "gap": "Dora"
+    },
+    {
+      "slug": "pochar",
+      "es": "pochar",
+      "en": "to soften slowly (in oil)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Pocha la cebolla a fuego suave.",
+        "en": "Soften the onion slowly over a gentle heat."
+      },
+      "gap": "Pocha"
+    },
+    {
+      "slug": "chorrito",
+      "es": "el chorrito",
+      "en": "dash (of liquid)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Échale un chorrito de aceite.",
+        "en": "Add a dash of oil."
+      }
+    },
+    {
+      "slug": "adobo",
+      "es": "el adobo",
+      "en": "marinade",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Deja la carne en adobo toda la noche.",
+        "en": "Leave the meat in the marinade overnight."
+      }
+    },
+    {
+      "slug": "estar-en-su-punto",
+      "es": "estar en su punto",
+      "en": "to be just right",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "La paella está en su punto.",
+        "en": "The paella is just right."
+      },
+      "gap": "está en su punto"
+    },
+    {
+      "slug": "a-ojo",
+      "es": "a ojo",
+      "en": "roughly (by eye)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi abuela nunca pesa nada, lo echa todo a ojo.",
+        "en": "My grandmother never weighs anything; she adds it all by eye."
+      }
+    },
+    {
+      "slug": "chuparse-los-dedos",
+      "es": "chuparse los dedos",
+      "en": "to be finger-licking good",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Esta tortilla está para chuparse los dedos.",
+        "en": "This tortilla is finger-licking good."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Tengo un hambre... ¿Qué estás cocinando?",
+      "en": "I'm so hungry... What are you cooking?",
+      "reply": {
+        "es": "Un guiso. Lo tengo a fuego lento desde las diez.",
+        "en": "A stew. It's been on a low heat since ten."
+      },
+      "wrong": [
+        {
+          "es": "Una carta. La escribo para mi abuela.",
+          "en": "A letter. I'm writing it to my grandmother."
+        },
+        {
+          "es": "En el segundo piso, al lado del ascensor.",
+          "en": "On the second floor, next to the lift."
+        }
+      ]
+    },
+    {
+      "es": "¿Y le has echado sal? ¿Cómo sabes cuánta?",
+      "en": "And have you added salt? How do you know how much?",
+      "reply": {
+        "es": "No la peso. La echo a ojo, como mi abuela.",
+        "en": "I don't weigh it. I add it by eye, like my grandma."
+      },
+      "wrong": [
+        {
+          "es": "No lo sé. Mi hermano vive en Bilbao.",
+          "en": "I don't know. My brother lives in Bilbao."
+        },
+        {
+          "es": "Sí, el museo cierra a las ocho.",
+          "en": "Yes, the museum closes at eight."
+        }
+      ]
+    },
+    {
+      "es": "¡Huele de maravilla! ¿Puedo probarlo ya?",
+      "en": "It smells wonderful! Can I try it now?",
+      "reply": {
+        "es": "Espera, que todavía no está en su punto.",
+        "en": "Wait, it isn't quite ready yet."
+      },
+      "wrong": [
+        {
+          "es": "Espera, que todavía no ha llegado el autobús.",
+          "en": "Wait, the bus hasn't arrived yet."
+        },
+        {
+          "es": "Sí, el lunes tengo un examen de inglés.",
+          "en": "Yes, I have an English exam on Monday."
+        }
+      ]
+    },
+    {
+      "es": "¿Y qué le falta? ¿Hay que gratinar algo?",
+      "en": "And what's still missing? Does anything need grilling?",
+      "reply": {
+        "es": "No, solo un chorrito de aceite y listo.",
+        "en": "No, just a dash of oil and it's done."
+      },
+      "wrong": [
+        {
+          "es": "No, solo diez minutos andando desde aquí.",
+          "en": "No, just a ten-minute walk from here."
+        },
+        {
+          "es": "No, solo los martes y los jueves.",
+          "en": "No, only on Tuesdays and Thursdays."
+        }
+      ]
+    }
+  ]
+}

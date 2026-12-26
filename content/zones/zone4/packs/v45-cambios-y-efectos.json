@@ -1,0 +1,221 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v45-cambios-y-efectos",
+  "title": {
+    "es": "Causas y efectos",
+    "en": "Causes and effects"
+  },
+  "place": "andes",
+  "speaker": "kusi",
+  "after": "z4.q5-andes",
+  "words": [
+    {
+      "slug": "aumentar",
+      "es": "aumentar",
+      "en": "to increase",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Ha aumentado mucho el precio del pan.",
+        "en": "The price of bread has gone up a lot."
+      },
+      "gap": "aumentado"
+    },
+    {
+      "slug": "disminuir",
+      "es": "disminuir",
+      "en": "to decrease",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El paro ha disminuido este año.",
+        "en": "Unemployment has gone down this year."
+      },
+      "gap": "disminuido"
+    },
+    {
+      "slug": "transformar",
+      "es": "transformar",
+      "en": "to transform",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El turismo ha transformado el pueblo.",
+        "en": "Tourism has transformed the village."
+      },
+      "gap": "transformado"
+    },
+    {
+      "slug": "llegar-a-ser",
+      "es": "llegar a ser",
+      "en": "to become (in the end)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llegó a ser directora de la empresa.",
+        "en": "She became director of the company."
+      },
+      "gap": "Llegó a ser"
+    },
+    {
+      "slug": "continuar",
+      "es": "continuar",
+      "en": "to continue",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Si el dolor continúa, ve al médico.",
+        "en": "If the pain continues, go to the doctor."
+      },
+      "gap": "continúa"
+    },
+    {
+      "slug": "detenerse",
+      "es": "detenerse",
+      "en": "to stop (come to a halt)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El tren se detuvo en mitad del campo.",
+        "en": "The train stopped in the middle of the countryside."
+      },
+      "gap": "detuvo"
+    },
+    {
+      "slug": "el-impacto",
+      "es": "el impacto",
+      "en": "impact",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El turismo tiene un gran impacto en la ciudad.",
+        "en": "Tourism has a big impact on the city."
+      }
+    },
+    {
+      "slug": "afectar",
+      "es": "afectar",
+      "en": "to affect",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "La sequía afecta a todo el campo.",
+        "en": "The drought affects the whole countryside."
+      },
+      "gap": "afecta"
+    },
+    {
+      "slug": "influir",
+      "es": "influir",
+      "en": "to influence",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Sus padres influyen mucho en sus decisiones.",
+        "en": "Her parents greatly influence her decisions."
+      },
+      "gap": "influyen"
+    },
+    {
+      "slug": "la-influencia",
+      "es": "la influencia",
+      "en": "influence",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi abuela tuvo mucha influencia en mí.",
+        "en": "My gran had a big influence on me."
+      }
+    },
+    {
+      "slug": "la-consecuencia",
+      "es": "la consecuencia",
+      "en": "consequence",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "alternatives": ["las consecuencias"],
+      "example": {
+        "es": "Eso tendrá consecuencias, ya verás.",
+        "en": "That will have consequences, you’ll see."
+      },
+      "gap": "consecuencias"
+    },
+    {
+      "slug": "el-efecto",
+      "es": "el efecto",
+      "en": "effect",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La pastilla no me ha hecho efecto.",
+        "en": "The pill hasn’t had any effect on me."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Antes este valle era muy verde. Ahora mira.",
+      "en": "This valley used to be very green. Look at it now.",
+      "reply": {
+        "es": "¡Qué pena! ¿Qué lo ha transformado tanto?",
+        "en": "What a shame! What has changed it so much?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué rico! ¿Qué lo ha cocinado tanto?",
+          "en": "Delicious! What has cooked it so much?"
+        },
+        {
+          "es": "¡Qué caro! ¿Qué lo ha comprado tanto?",
+          "en": "So expensive! What has bought it so much?"
+        }
+      ]
+    },
+    {
+      "es": "La sequía. Llueve menos y el calor ha aumentado.",
+      "en": "The drought. It rains less and the heat has gone up.",
+      "reply": {
+        "es": "¿Y eso afecta mucho a los animales?",
+        "en": "And does that affect the animals a lot?"
+      },
+      "wrong": [
+        {
+          "es": "¿Y eso abre mucho a los domingos?",
+          "en": "And does that open a lot on Sundays?"
+        },
+        {
+          "es": "¿Y eso cuesta mucho en el mercado?",
+          "en": "And does that cost a lot at the market?"
+        }
+      ]
+    },
+    {
+      "es": "Muchísimo. Cada año hay menos llamas.",
+      "en": "Hugely. Every year there are fewer llamas.",
+      "reply": {
+        "es": "Es una consecuencia muy triste del cambio climático.",
+        "en": "It’s a very sad consequence of climate change."
+      },
+      "wrong": [
+        {
+          "es": "Es una película muy triste del cine español.",
+          "en": "It’s a very sad film from Spanish cinema."
+        },
+        {
+          "es": "Es una canción muy triste de mi abuela.",
+          "en": "It’s a very sad song of my gran’s."
+        }
+      ]
+    },
+    {
+      "es": "Sí. Pero si cuidamos el agua, el valle puede continuar vivo.",
+      "en": "Yes. But if we look after the water, the valley can stay alive.",
+      "reply": {
+        "es": "Ojalá. Cada pequeño gesto tiene un efecto.",
+        "en": "I hope so. Every small gesture has an effect."
+      },
+      "wrong": [
+        {
+          "es": "Ojalá. Cada pequeño perro tiene un collar.",
+          "en": "I hope so. Every small dog has a collar."
+        },
+        {
+          "es": "Ojalá. Cada pequeño pueblo tiene una fiesta.",
+          "en": "I hope so. Every small village has a fiesta."
+        }
+      ]
+    }
+  ]
+}

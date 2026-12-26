@@ -1,0 +1,238 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v78-por-donde-se-va",
+  "title": {
+    "es": "¿Por dónde se va?",
+    "en": "Which way is it?"
+  },
+  "place": "santiago",
+  "speaker": "ines",
+  "after": "z2.q6-ayer",
+  "words": [
+    {
+      "slug": "por-donde-se-va",
+      "es": "¿por dónde se va?",
+      "en": "which way is it?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Perdona, ¿por dónde se va a la catedral?",
+        "en": "Excuse me, which way is it to the cathedral?"
+      },
+      "gap": "por dónde se va"
+    },
+    {
+      "slug": "estar-perdido",
+      "es": "estar perdido",
+      "en": "to be lost",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Creo que estamos perdidos. ¿Miramos el mapa?",
+        "en": "I think we’re lost. Shall we look at the map?"
+      },
+      "gap": "estamos perdidos"
+    },
+    {
+      "slug": "seguir-todo-recto",
+      "es": "seguir todo recto",
+      "en": "to keep going straight",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Sigue todo recto hasta la plaza.",
+        "en": "Keep going straight until the square."
+      },
+      "gap": "Sigue todo recto"
+    },
+    {
+      "slug": "el-paso-de-peatones",
+      "es": "el paso de peatones",
+      "en": "pedestrian crossing",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay un paso de peatones delante del colegio.",
+        "en": "There’s a pedestrian crossing in front of the school."
+      }
+    },
+    {
+      "slug": "el-billete-sencillo",
+      "es": "el billete sencillo",
+      "en": "single ticket",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Un billete sencillo a Lugo, por favor.",
+        "en": "A single ticket to Lugo, please."
+      }
+    },
+    {
+      "slug": "la-oficina-de-correos",
+      "es": "la oficina de correos",
+      "en": "post office",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Voy a la oficina de correos a mandar una postal.",
+        "en": "I’m going to the post office to send a postcard."
+      }
+    },
+    {
+      "slug": "coger-un-taxi",
+      "es": "coger un taxi",
+      "en": "to take a taxi",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Es tarde, vamos a coger un taxi.",
+        "en": "It’s late, let’s take a taxi."
+      }
+    },
+    {
+      "slug": "de-camino",
+      "es": "de camino",
+      "en": "on the way",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Te compro el pan de camino a casa.",
+        "en": "I’ll buy you the bread on the way home."
+      }
+    },
+    {
+      "slug": "la-proxima-parada",
+      "es": "la próxima parada",
+      "en": "the next stop",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Nos bajamos en la próxima parada.",
+        "en": "We get off at the next stop."
+      }
+    },
+    {
+      "slug": "pasarse-de-parada",
+      "es": "pasarse de parada",
+      "en": "to miss your stop",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me dormí en el autobús y me pasé de parada.",
+        "en": "I fell asleep on the bus and missed my stop."
+      },
+      "gap": "me pasé de parada"
+    },
+    {
+      "slug": "la-hora-punta",
+      "es": "la hora punta",
+      "en": "rush hour",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En hora punta el metro va lleno.",
+        "en": "At rush hour the metro is packed."
+      }
+    },
+    {
+      "slug": "el-taxista",
+      "es": "el taxista",
+      "en": "taxi driver",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El taxista nos dejó en la puerta del hotel.",
+        "en": "The taxi driver dropped us at the hotel door."
+      }
+    },
+    {
+      "slug": "en-bici",
+      "es": "en bici",
+      "en": "by bike",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Voy a la universidad en bici.",
+        "en": "I go to university by bike."
+      }
+    },
+    {
+      "slug": "el-patinete",
+      "es": "el patinete",
+      "en": "scooter",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mucha gente va al trabajo en patinete.",
+        "en": "Lots of people go to work on a scooter."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Bienvenidos a Santiago! ¿Estás bien? Pareces un poco {g:perdido|perdida}.",
+      "en": "Welcome to Santiago! Are you OK? You look a bit lost.",
+      "reply": {
+        "es": "Sí. ¿Por dónde se va a la catedral?",
+        "en": "Yes. Which way is it to the cathedral?"
+      },
+      "wrong": [
+        {
+          "es": "No, gracias, ya he cenado.",
+          "en": "No thanks, I’ve already had dinner."
+        },
+        {
+          "es": "Sí, salgo a correr por las mañanas.",
+          "en": "Yes, I go for a run in the mornings."
+        }
+      ]
+    },
+    {
+      "es": "Sigue todo recto por esta calle y luego gira a la derecha.",
+      "en": "Keep going straight down this street and then turn right.",
+      "reply": {
+        "es": "¿Y está lejos? Me duelen los pies.",
+        "en": "And is it far? My feet hurt."
+      },
+      "wrong": [
+        {
+          "es": "No, me gusta más la de rayas.",
+          "en": "No, I like the striped one better."
+        },
+        {
+          "es": "Sí, mi madre trabaja en un banco.",
+          "en": "Yes, my mother works in a bank."
+        }
+      ]
+    },
+    {
+      "es": "No, a diez minutos andando. Pero cuidado al cruzar, hay muchos coches.",
+      "en": "No, ten minutes on foot. But be careful crossing, there are lots of cars.",
+      "reply": {
+        "es": "Vale, cruzo por el paso de peatones.",
+        "en": "OK, I’ll cross at the pedestrian crossing."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el cordero está muy rico.",
+          "en": "Yes, the lamb is very tasty."
+        },
+        {
+          "es": "No, ayer estuvo despejado todo el día.",
+          "en": "No, it was clear all day yesterday."
+        }
+      ]
+    },
+    {
+      "es": "Y para volver al albergue, ¿vas a ir andando?",
+      "en": "And to get back to the hostel, are you going to walk?",
+      "reply": {
+        "es": "No, estoy muy {g:cansado|cansada}. Voy a coger un taxi.",
+        "en": "No, I’m really tired. I’m going to take a taxi."
+      },
+      "wrong": [
+        {
+          "es": "Sí, empiezo el trabajo en mayo.",
+          "en": "Yes, I start the job in May."
+        },
+        {
+          "es": "No, me cuesta pronunciar la jota.",
+          "en": "No, I find it hard to say the “j”."
+        }
+      ]
+    }
+  ]
+}

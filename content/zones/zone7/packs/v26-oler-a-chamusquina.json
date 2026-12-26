@@ -1,0 +1,227 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v26-oler-a-chamusquina",
+  "title": {
+    "es": "Oler a chamusquina",
+    "en": "Smelling a rat"
+  },
+  "place": "cafe",
+  "speaker": "candela",
+  "after": "z7.q4-torre",
+  "words": [
+    {
+      "slug": "barruntar",
+      "es": "barruntar",
+      "en": "to sense (something coming)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Barrunto que va a haber tormenta.",
+        "en": "I sense there's going to be a storm."
+      },
+      "gap": "Barrunto"
+    },
+    {
+      "slug": "me-da-en-la-nariz",
+      "es": "me da en la nariz",
+      "en": "I've got a feeling",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me da en la nariz que no va a venir.",
+        "en": "I've got a feeling he isn't going to come."
+      }
+    },
+    {
+      "slug": "no-dar-credito",
+      "es": "no dar crédito",
+      "en": "to not believe one's eyes (ears)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No daba crédito a lo que veía.",
+        "en": "I couldn't believe what I was seeing."
+      },
+      "gap": "No daba crédito"
+    },
+    {
+      "slug": "estar-al-cabo-de-la-calle",
+      "es": "estar al cabo de la calle",
+      "en": "to be fully in the picture",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tranquila, ya estoy al cabo de la calle.",
+        "en": "Don't worry, I'm fully in the picture."
+      },
+      "gap": "estoy al cabo de la calle"
+    },
+    {
+      "slug": "a-ciencia-cierta",
+      "es": "a ciencia cierta",
+      "en": "for certain",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No lo sé a ciencia cierta.",
+        "en": "I don't know for certain."
+      }
+    },
+    {
+      "slug": "ver-venir",
+      "es": "ver venir",
+      "en": "to see (it) coming",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Te veía venir.",
+        "en": "I saw you coming."
+      },
+      "gap": "veía venir"
+    },
+    {
+      "slug": "oler-a-chamusquina",
+      "es": "oler a chamusquina",
+      "en": "to smell fishy",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Este negocio me huele a chamusquina.",
+        "en": "This business smells fishy to me."
+      },
+      "gap": "huele a chamusquina"
+    },
+    {
+      "slug": "precipitarse",
+      "es": "precipitarse",
+      "en": "to jump the gun",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No te precipites, piénsalo bien.",
+        "en": "Don't jump the gun; think it over."
+      },
+      "gap": "precipites"
+    },
+    {
+      "slug": "estar-en-lo-cierto",
+      "es": "estar en lo cierto",
+      "en": "to be right on the money",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Estabas en lo cierto: era él.",
+        "en": "You were right on the money: it was him."
+      },
+      "gap": "Estabas en lo cierto"
+    },
+    {
+      "slug": "no-tenerlas-todas-consigo",
+      "es": "no tenerlas todas consigo",
+      "en": "to have one's doubts",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No las tengo todas conmigo.",
+        "en": "I have my doubts."
+      },
+      "gap": "No las tengo todas conmigo"
+    },
+    {
+      "slug": "sacar-en-claro",
+      "es": "sacar en claro",
+      "en": "to make sense of",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "De la reunión no he sacado nada en claro.",
+        "en": "I couldn't make any sense of the meeting."
+      },
+      "gap": "sacado nada en claro"
+    },
+    {
+      "slug": "ir-con-pies-de-plomo",
+      "es": "ir con pies de plomo",
+      "en": "to tread carefully",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Con este cliente hay que ir con pies de plomo.",
+        "en": "With this client you have to tread carefully."
+      }
+    },
+    {
+      "slug": "pillar-por-sorpresa",
+      "es": "pillar por sorpresa",
+      "en": "to catch off guard",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "La noticia me pilló por sorpresa.",
+        "en": "The news caught me off guard."
+      },
+      "gap": "pilló por sorpresa"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Ese forastero viene todos los días y pregunta por los barcos.",
+      "en": "That stranger comes every day and asks about the ships.",
+      "reply": {
+        "es": "Mmm... eso me huele a chamusquina.",
+        "en": "Hmm... that smells fishy to me."
+      },
+      "wrong": [
+        {
+          "es": "Mmm... eso me huele a pan recién hecho.",
+          "en": "Mmm... that smells of freshly baked bread."
+        },
+        {
+          "es": "Mmm... el café de hoy está buenísimo.",
+          "en": "Mmm... today's coffee is delicious."
+        }
+      ]
+    },
+    {
+      "es": "A mí me da en la nariz que es un espía.",
+      "en": "I've got a feeling he's a spy.",
+      "reply": {
+        "es": "Puede ser, pero no te precipites.",
+        "en": "Could be, but don't jump the gun."
+      },
+      "wrong": [
+        {
+          "es": "Puede ser, pero el pescado es de ayer.",
+          "en": "Could be, but the fish is from yesterday."
+        },
+        {
+          "es": "Puede ser, pero hoy cierro a las ocho.",
+          "en": "Could be, but I'm closing at eight today."
+        }
+      ]
+    },
+    {
+      "es": "¿Y si se lo digo al capitán Hale?",
+      "en": "And what if I tell Captain Hale?",
+      "reply": {
+        "es": "Primero hay que saberlo a ciencia cierta.",
+        "en": "First we need to know for certain."
+      },
+      "wrong": [
+        {
+          "es": "Primero hay que comprar harina y huevos.",
+          "en": "First we need to buy flour and eggs."
+        },
+        {
+          "es": "Primero hay que barrer el suelo del café.",
+          "en": "First we need to sweep the café floor."
+        }
+      ]
+    },
+    {
+      "es": "Tienes razón. Le vigilaré con discreción.",
+      "en": "You're right. I'll keep a discreet eye on him.",
+      "reply": {
+        "es": "Bien. Con este hombre hay que ir con pies de plomo.",
+        "en": "Good. With this man we must tread carefully."
+      },
+      "wrong": [
+        {
+          "es": "Bien. Con este calor hay que beber mucha agua.",
+          "en": "Good. In this heat you have to drink lots of water."
+        },
+        {
+          "es": "Bien. Con esta harina hacemos un bizcocho.",
+          "en": "Good. With this flour we'll make a sponge cake."
+        }
+      ]
+    }
+  ]
+}

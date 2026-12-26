@@ -1,0 +1,209 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v57-de-canas",
+  "title": {
+    "es": "De cañas y de copas",
+    "en": "Out for drinks"
+  },
+  "place": "molino",
+  "speaker": "raquel",
+  "after": "z3.q6-noche",
+  "words": [
+    {
+      "slug": "ir-de-canas",
+      "es": "ir de cañas",
+      "en": "to go for a few beers",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Vamos de cañas después del trabajo?",
+        "en": "Shall we go for a few beers after work?"
+      },
+      "gap": "Vamos de cañas"
+    },
+    {
+      "slug": "salir-de-copas",
+      "es": "salir de copas",
+      "en": "to go out drinking (at night)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Anoche salimos de copas y volví a las tres.",
+        "en": "Last night we went out drinking and I got back at three."
+      },
+      "gap": "salimos de copas"
+    },
+    {
+      "slug": "el-tinto-de-verano",
+      "es": "el tinto de verano",
+      "en": "red wine with lemonade",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "A summer drink: red wine with lemon soda.",
+      "example": {
+        "es": "En verano pido siempre un tinto de verano.",
+        "en": "In summer I always order a tinto de verano."
+      }
+    },
+    {
+      "slug": "el-chupito",
+      "es": "el chupito",
+      "en": "shot (of a drink)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Al final de la cena nos invitaron a un chupito.",
+        "en": "At the end of dinner they gave us a free shot."
+      }
+    },
+    {
+      "slug": "el-botellin",
+      "es": "el botellín",
+      "en": "small bottle of beer",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["los botellines"],
+      "example": {
+        "es": "Dos botellines bien fríos, por favor.",
+        "en": "Two nice cold small beers, please."
+      },
+      "gap": "botellines"
+    },
+    {
+      "slug": "tomar-la-ultima",
+      "es": "tomar la última",
+      "en": "to have one last drink",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Venga, vamos a tomar la última y a casa.",
+        "en": "Come on, let’s have one last drink and go home."
+      }
+    },
+    {
+      "slug": "la-resaca",
+      "es": "la resaca",
+      "en": "hangover",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo una resaca horrible, no vuelvo a beber.",
+        "en": "I’ve got a horrible hangover, I’m never drinking again."
+      }
+    },
+    {
+      "slug": "el-festival",
+      "es": "el festival",
+      "en": "music festival",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este verano vamos a un festival en Benicàssim.",
+        "en": "This summer we’re going to a festival in Benicàssim."
+      }
+    },
+    {
+      "slug": "invitar-a-una-ronda",
+      "es": "invitar a una ronda",
+      "en": "to buy a round",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hoy es mi cumpleaños, os invito a una ronda.",
+        "en": "It’s my birthday today, I’ll buy you all a round."
+      },
+      "gap": "invito a una ronda"
+    },
+    {
+      "slug": "el-picoteo",
+      "es": "el picoteo",
+      "en": "nibbles (shared food)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No hace falta cenar, con el picoteo tenemos bastante.",
+        "en": "No need for dinner, the nibbles are enough."
+      }
+    },
+    {
+      "slug": "a-la-salud-de",
+      "es": "a la salud de",
+      "en": "to (in a toast)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡A la salud de la abuela!",
+        "en": "To Grandma’s health!"
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Qué plan tienes esta noche?",
+      "en": "What are you up to tonight?",
+      "reply": {
+        "es": "Ninguno. ¿Vamos de cañas por el centro?",
+        "en": "Nothing. Shall we go for a few beers in the centre?"
+      },
+      "wrong": [
+        {
+          "es": "Ninguno. ¿Vamos a pintar la cocina?",
+          "en": "Nothing. Shall we paint the kitchen?"
+        },
+        {
+          "es": "Ninguno. ¿Vamos al dentista a las seis?",
+          "en": "Nothing. Shall we go to the dentist at six?"
+        }
+      ]
+    },
+    {
+      "es": "¡Venga! Y como hoy cobro, os invito a una ronda.",
+      "en": "Come on! And as I get paid today, I’ll buy you all a round.",
+      "reply": {
+        "es": "Perfecto. Yo quiero un tinto de verano bien frío.",
+        "en": "Perfect. I want a nice cold tinto de verano."
+      },
+      "wrong": [
+        {
+          "es": "Perfecto. Yo quiero un abrigo bien grande.",
+          "en": "Perfect. I want a really big coat."
+        },
+        {
+          "es": "Perfecto. Yo quiero un perro bien pequeño.",
+          "en": "Perfect. I want a really small dog."
+        }
+      ]
+    },
+    {
+      "es": "Luego podemos salir de copas, si no estás {g:cansado|cansada}.",
+      "en": "Then we can go out for drinks, if you’re not tired.",
+      "reply": {
+        "es": "Mejor no, que mañana no quiero tener resaca.",
+        "en": "Better not, I don’t want a hangover tomorrow."
+      },
+      "wrong": [
+        {
+          "es": "Mejor no, que mañana no quiero tener frío.",
+          "en": "Better not, I don’t want to be cold tomorrow."
+        },
+        {
+          "es": "Mejor no, que mañana no quiero tener clase.",
+          "en": "Better not, I don’t want to have class tomorrow."
+        }
+      ]
+    },
+    {
+      "es": "Vale, vale. Pero un chupito sí, ¿no?",
+      "en": "OK, OK. But a shot, yes?",
+      "reply": {
+        "es": "Bueno, venga. Vamos a tomar la última y a casa.",
+        "en": "Well, go on. Let’s have one last drink and go home."
+      },
+      "wrong": [
+        {
+          "es": "Bueno, venga. Vamos a lavar la ropa y a casa.",
+          "en": "Well, go on. Let’s do the washing and go home."
+        },
+        {
+          "es": "Bueno, venga. Vamos a estudiar inglés y a casa.",
+          "en": "Well, go on. Let’s study English and go home."
+        }
+      ]
+    }
+  ]
+}

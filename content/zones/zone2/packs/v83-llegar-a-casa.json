@@ -1,0 +1,216 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v83-llegar-a-casa",
+  "title": {
+    "es": "Llegar a casa",
+    "en": "Getting home"
+  },
+  "place": "roncesvalles",
+  "speaker": "maite",
+  "after": "z2.q2-flechas",
+  "words": [
+    {
+      "slug": "llegar-a-casa",
+      "es": "llegar a casa",
+      "en": "to get home",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Te llamo cuando llegue a casa.",
+        "en": "I’ll call you when I get home."
+      },
+      "gap": "llegue a casa"
+    },
+    {
+      "slug": "salir-de-casa",
+      "es": "salir de casa",
+      "en": "to leave the house",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Salgo de casa a las siete y media.",
+        "en": "I leave the house at half past seven."
+      },
+      "gap": "Salgo de casa"
+    },
+    {
+      "slug": "volver-tarde",
+      "es": "volver tarde",
+      "en": "to come back late",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Los sábados mi hijo vuelve tarde.",
+        "en": "On Saturdays my son comes back late."
+      },
+      "gap": "vuelve tarde"
+    },
+    {
+      "slug": "levantarse-tarde",
+      "es": "levantarse tarde",
+      "en": "to get up late",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Los domingos me levanto tarde.",
+        "en": "On Sundays I get up late."
+      },
+      "gap": "levanto tarde"
+    },
+    {
+      "slug": "estar-fuera",
+      "es": "estar fuera",
+      "en": "to be away",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Esta semana estoy fuera, en Madrid.",
+        "en": "This week I’m away, in Madrid."
+      },
+      "gap": "estoy fuera"
+    },
+    {
+      "slug": "esperar-fuera",
+      "es": "esperar fuera",
+      "en": "to wait outside",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El perro no puede entrar. Tiene que esperar fuera.",
+        "en": "The dog can’t come in. He has to wait outside."
+      }
+    },
+    {
+      "slug": "estar-sentado",
+      "es": "estar sentado",
+      "en": "to be sitting",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El abuelo está sentado en el banco.",
+        "en": "Grandad is sitting on the bench."
+      },
+      "gap": "está sentado"
+    },
+    {
+      "slug": "abrir-la-puerta",
+      "es": "abrir la puerta",
+      "en": "to open the door",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Puedes abrir la puerta? Tengo las manos ocupadas.",
+        "en": "Can you open the door? My hands are full."
+      }
+    },
+    {
+      "slug": "llamar-al-timbre",
+      "es": "llamar al timbre",
+      "en": "to ring the bell",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Llama al timbre, que la puerta está cerrada.",
+        "en": "Ring the bell, the door is shut."
+      },
+      "gap": "Llama al timbre"
+    },
+    {
+      "slug": "el-vecino-de-arriba",
+      "es": "el vecino de arriba",
+      "en": "upstairs neighbour",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El vecino de arriba hace mucho ruido.",
+        "en": "The upstairs neighbour makes a lot of noise."
+      }
+    },
+    {
+      "slug": "ir-a-buscar",
+      "es": "ir a buscar",
+      "en": "to go and get, to fetch",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Voy a buscar a los niños al colegio.",
+        "en": "I’m going to pick the kids up from school."
+      },
+      "gap": "Voy a buscar"
+    },
+    {
+      "slug": "deshacer-la-maleta",
+      "es": "deshacer la maleta",
+      "en": "to unpack",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Llego cansada y no quiero deshacer la maleta.",
+        "en": "I get in tired and I don’t want to unpack."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Hola! Llegas tarde. ¿Has llamado al timbre?",
+      "en": "Hi! You’re late. Did you ring the bell?",
+      "reply": {
+        "es": "Sí, pero nadie abre. Prefiero esperar fuera.",
+        "en": "Yes, but nobody’s answering. I’d rather wait outside."
+      },
+      "wrong": [
+        {
+          "es": "No, prefiero la talla pequeña.",
+          "en": "No, I prefer the small size."
+        },
+        {
+          "es": "Sí, el lunes que viene, a las diez.",
+          "en": "Yes, next Monday, at ten."
+        }
+      ]
+    },
+    {
+      "es": "Lo siento. Esta tarde tenía que estar fuera, en el pueblo.",
+      "en": "Sorry. I had to be out this afternoon, in the village.",
+      "reply": {
+        "es": "No pasa nada. ¿Puedo dejar aquí la mochila?",
+        "en": "No problem. Can I leave my rucksack here?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, el cine es muy barato.",
+          "en": "Yes, the cinema is very cheap."
+        },
+        {
+          "es": "No, me duele mucho la garganta.",
+          "en": "No, my throat really hurts."
+        }
+      ]
+    },
+    {
+      "es": "Claro. Ahora voy a buscar tu sábana. ¿A qué hora sales mañana?",
+      "en": "Of course. I’ll go and get your sheet now. What time do you leave tomorrow?",
+      "reply": {
+        "es": "Temprano, a las seis. No me gusta levantarme tarde.",
+        "en": "Early, at six. I don’t like getting up late."
+      },
+      "wrong": [
+        {
+          "es": "Sí, me he apuntado a un curso.",
+          "en": "Yes, I’ve signed up for a course."
+        },
+        {
+          "es": "No, el partido es el domingo.",
+          "en": "No, the match is on Sunday."
+        }
+      ]
+    },
+    {
+      "es": "¿Y cuándo vuelves a tu casa?",
+      "en": "And when are you going back home?",
+      "reply": {
+        "es": "En dos semanas. ¡Qué ganas de llegar a casa!",
+        "en": "In two weeks. I can’t wait to get home!"
+      },
+      "wrong": [
+        {
+          "es": "Por lo menos, tres veces al día.",
+          "en": "At least three times a day."
+        },
+        {
+          "es": "Con el dueño del bar de la plaza.",
+          "en": "With the owner of the bar on the square."
+        }
+      ]
+    }
+  ]
+}

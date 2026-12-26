@@ -1,0 +1,227 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v23-de-chiripa",
+  "title": {
+    "es": "De chiripa",
+    "en": "By a fluke"
+  },
+  "place": "imprenta",
+  "speaker": "pepa",
+  "after": "z7.q3-imprenta",
+  "words": [
+    {
+      "slug": "a-la-chita-callando",
+      "es": "a la chita callando",
+      "en": "on the quiet",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A la chita callando, se ha comprado tres pisos.",
+        "en": "On the quiet, he's bought three flats."
+      }
+    },
+    {
+      "slug": "de-higos-a-brevas",
+      "es": "de higos a brevas",
+      "en": "once in a blue moon",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi hermano me llama de higos a brevas.",
+        "en": "My brother calls me once in a blue moon."
+      }
+    },
+    {
+      "slug": "en-un-abrir-y-cerrar-de-ojos",
+      "es": "en un abrir y cerrar de ojos",
+      "en": "in the blink of an eye",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Se comió el bocadillo en un abrir y cerrar de ojos.",
+        "en": "He ate the sandwich in the blink of an eye."
+      }
+    },
+    {
+      "slug": "a-pie-juntillas",
+      "es": "a pie juntillas",
+      "en": "implicitly (believe)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Se cree a pie juntillas todo lo que lee.",
+        "en": "He believes everything he reads implicitly."
+      }
+    },
+    {
+      "slug": "al-pie-de-la-letra",
+      "es": "al pie de la letra",
+      "en": "to the letter",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Sigue la receta al pie de la letra.",
+        "en": "Follow the recipe to the letter."
+      }
+    },
+    {
+      "slug": "de-rebote",
+      "es": "de rebote",
+      "en": "indirectly (by chance)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me enteré de rebote, por una amiga.",
+        "en": "I found out indirectly, through a friend."
+      }
+    },
+    {
+      "slug": "de-chiripa",
+      "es": "de chiripa",
+      "en": "by a fluke",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Aprobé de chiripa.",
+        "en": "I passed by a fluke."
+      }
+    },
+    {
+      "slug": "de-carrerilla",
+      "es": "de carrerilla",
+      "en": "off pat (rattling off)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Se sabe la lista de los reyes de carrerilla.",
+        "en": "He knows the list of kings off pat."
+      }
+    },
+    {
+      "slug": "a-bote-pronto",
+      "es": "a bote pronto",
+      "en": "off the top of my head",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A bote pronto, diría que unas cien personas.",
+        "en": "Off the top of my head, I'd say about a hundred people."
+      }
+    },
+    {
+      "slug": "a-la-buena-de-dios",
+      "es": "a la buena de Dios",
+      "en": "any old how (haphazardly)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hizo la maleta a la buena de Dios.",
+        "en": "He packed his suitcase any old how."
+      }
+    },
+    {
+      "slug": "por-enesima-vez",
+      "es": "por enésima vez",
+      "en": "for the umpteenth time",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Te lo digo por enésima vez: cierra la puerta.",
+        "en": "I'm telling you for the umpteenth time: close the door."
+      }
+    },
+    {
+      "slug": "a-ojo-de-buen-cubero",
+      "es": "a ojo de buen cubero",
+      "en": "at a rough guess",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A ojo de buen cubero, habrá unos veinte kilos.",
+        "en": "At a rough guess, there must be about twenty kilos."
+      }
+    },
+    {
+      "slug": "sin-ton-ni-son",
+      "es": "sin ton ni son",
+      "en": "without rhyme or reason",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Habla sin ton ni son.",
+        "en": "He talks without rhyme or reason."
+      }
+    },
+    {
+      "slug": "a-destiempo",
+      "es": "a destiempo",
+      "en": "at the wrong moment",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Siempre hace los comentarios a destiempo.",
+        "en": "He always makes his comments at the wrong moment."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Sabes que ayer encontré la errata del titular de chiripa?",
+      "en": "Did you know I found the typo in the headline by a fluke yesterday?",
+      "reply": {
+        "es": "¡Qué suerte! ¿Y tu padre se enteró?",
+        "en": "Lucky! And did your father find out?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué pena! ¿Y el entierro es mañana?",
+          "en": "How sad! And is the funeral tomorrow?"
+        },
+        {
+          "es": "¡Qué frío! ¿Cierras la puerta?",
+          "en": "It's so cold! Will you shut the door?"
+        }
+      ]
+    },
+    {
+      "es": "No. La corregí a la chita callando, antes de imprimir.",
+      "en": "No. I fixed it on the quiet, before printing.",
+      "reply": {
+        "es": "Muy bien hecho. Él sigue las normas al pie de la letra.",
+        "en": "Well done. He follows the rules to the letter."
+      },
+      "wrong": [
+        {
+          "es": "Muy bien hecho. El barco sale a las cinco.",
+          "en": "Well done. The ship leaves at five."
+        },
+        {
+          "es": "Muy bien hecho. Mañana hace sol en Cádiz.",
+          "en": "Well done. It's sunny in Cádiz tomorrow."
+        }
+      ]
+    },
+    {
+      "es": "Y me ha repetido por enésima vez que lo lea todo dos veces.",
+      "en": "And he's told me for the umpteenth time to read everything twice.",
+      "reply": {
+        "es": "Tiene razón. Leer a la buena de Dios no sirve.",
+        "en": "He's right. Reading any old how is no use."
+      },
+      "wrong": [
+        {
+          "es": "Tiene razón. El pescado aquí es muy fresco.",
+          "en": "He's right. The fish here is very fresh."
+        },
+        {
+          "es": "Tiene razón. Hoy hace mucho viento.",
+          "en": "He's right. It's very windy today."
+        }
+      ]
+    },
+    {
+      "es": "¿Cuántas erratas crees que hay en el periódico de hoy?",
+      "en": "How many typos do you think there are in today's paper?",
+      "reply": {
+        "es": "A bote pronto, diría que ninguna.",
+        "en": "Off the top of my head, I'd say none."
+      },
+      "wrong": [
+        {
+          "es": "En el muelle, al lado del barco.",
+          "en": "On the quay, next to the ship."
+        },
+        {
+          "es": "Con leche y un poco de azúcar.",
+          "en": "With milk and a little sugar."
+        }
+      ]
+    }
+  ]
+}

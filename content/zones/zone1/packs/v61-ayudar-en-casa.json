@@ -1,0 +1,206 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v61-ayudar-en-casa",
+  "title": {
+    "es": "Ayudar en casa",
+    "en": "Helping at home"
+  },
+  "place": "casa-carmen",
+  "speaker": "carmen",
+  "after": "z1.q4-familia",
+  "words": [
+    {
+      "slug": "lavar",
+      "es": "lavar",
+      "en": "to wash (something)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Lavo la ropa los domingos.",
+        "en": "I wash the clothes on Sundays."
+      },
+      "gap": "Lavo"
+    },
+    {
+      "slug": "romper",
+      "es": "romper",
+      "en": "to break (something)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¡Cuidado, vas a romper el vaso!",
+        "en": "Careful, you’re going to break the glass!"
+      }
+    },
+    {
+      "slug": "mover",
+      "es": "mover",
+      "en": "to move (something)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Me ayudas a mover la mesa?",
+        "en": "Will you help me move the table?"
+      }
+    },
+    {
+      "slug": "poner-la-mesa",
+      "es": "poner la mesa",
+      "en": "to set the table",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lucía, pon la mesa, por favor.",
+        "en": "Lucía, set the table, please."
+      },
+      "gap": "pon la mesa"
+    },
+    {
+      "slug": "recoger-la-mesa",
+      "es": "recoger la mesa",
+      "en": "to clear away (the table)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Después de cenar, recojo la mesa.",
+        "en": "After dinner, I clear the table."
+      },
+      "gap": "recojo la mesa"
+    },
+    {
+      "slug": "ordenado",
+      "es": "ordenado",
+      "en": "tidy",
+      "partOfSpeech": "adj",
+      "alternatives": ["ordenada"],
+      "example": {
+        "es": "Tu cuarto está muy ordenado.",
+        "en": "Your room is very tidy."
+      }
+    },
+    {
+      "slug": "la-copa",
+      "es": "la copa",
+      "en": "wine glass",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Una copa de vino, por favor.",
+        "en": "A glass of wine, please."
+      }
+    },
+    {
+      "slug": "la-jarra",
+      "es": "la jarra",
+      "en": "jug",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Me pasas la jarra de agua?",
+        "en": "Can you pass me the water jug?"
+      }
+    },
+    {
+      "slug": "el-bol",
+      "es": "el bol",
+      "en": "bowl",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Desayuno un bol de leche con cereales.",
+        "en": "For breakfast I have a bowl of milk and cereal."
+      }
+    },
+    {
+      "slug": "sacar-al-perro",
+      "es": "sacar al perro",
+      "en": "to walk the dog",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lucía saca al perro por la tarde.",
+        "en": "Lucía walks the dog in the afternoon."
+      },
+      "gap": "saca al perro"
+    },
+    {
+      "slug": "dar-de-comer",
+      "es": "dar de comer",
+      "en": "to feed",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Quién da de comer al gato?",
+        "en": "Who feeds the cat?"
+      },
+      "gap": "da de comer"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Hola! Pasa, pasa. Hoy todo está muy ordenado.",
+      "en": "Hi! Come in, come in. Everything’s very tidy today.",
+      "reply": {
+        "es": "¿Te ayudo a poner la mesa?",
+        "en": "Shall I help you set the table?"
+      },
+      "wrong": [
+        {
+          "es": "No, gracias, ya he desayunado.",
+          "en": "No thanks, I’ve already had breakfast."
+        },
+        {
+          "es": "Sí, mi tren sale a las seis.",
+          "en": "Yes, my train leaves at six."
+        }
+      ]
+    },
+    {
+      "es": "¡Gracias! El mantel está en el cajón.",
+      "en": "Thanks! The tablecloth is in the drawer.",
+      "reply": {
+        "es": "Vale. ¿Pongo también la jarra de agua?",
+        "en": "OK. Shall I put the water jug out too?"
+      },
+      "wrong": [
+        {
+          "es": "Vale. ¿A qué hora sale el autobús?",
+          "en": "OK. What time does the bus leave?"
+        },
+        {
+          "es": "Vale. ¿Cuántos años tiene Lucía?",
+          "en": "OK. How old is Lucía?"
+        }
+      ]
+    },
+    {
+      "es": "Sí. Y luego Lucía tiene que sacar al perro.",
+      "en": "Yes. And then Lucía has to walk the dog.",
+      "reply": {
+        "es": "¡Yo voy con ella!",
+        "en": "I’ll go with her!"
+      },
+      "wrong": [
+        {
+          "es": "¡Es mi color favorito!",
+          "en": "It’s my favourite colour!"
+        },
+        {
+          "es": "¡No, en Londres no!",
+          "en": "No, not in London!"
+        }
+      ]
+    },
+    {
+      "es": "Muy bien. ¿Y quién friega los platos después?",
+      "en": "Great. And who’s washing up afterwards?",
+      "reply": {
+        "es": "¡Yo! Yo lavo los platos.",
+        "en": "Me! I’ll wash the dishes."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el museo está lejos.",
+          "en": "Yes, the museum is far."
+        },
+        {
+          "es": "No, hoy no llueve.",
+          "en": "No, it isn’t raining today."
+        }
+      ]
+    }
+  ]
+}

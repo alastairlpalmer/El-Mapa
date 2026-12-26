@@ -1,0 +1,219 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v53-cultura-y-respeto",
+  "title": {
+    "es": "Culturas y tópicos",
+    "en": "Cultures and clichés"
+  },
+  "place": "galeria",
+  "speaker": "ines",
+  "after": "z4.q5-andes",
+  "words": [
+    {
+      "slug": "el-habito",
+      "es": "el hábito",
+      "en": "habit",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Leer antes de dormir es un buen hábito.",
+        "en": "Reading before bed is a good habit."
+      }
+    },
+    {
+      "slug": "la-cultura",
+      "es": "la cultura",
+      "en": "culture",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me encanta la cultura mexicana.",
+        "en": "I love Mexican culture."
+      }
+    },
+    {
+      "slug": "los-valores",
+      "es": "los valores",
+      "en": "values",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mis padres me enseñaron buenos valores.",
+        "en": "My parents taught me good values."
+      }
+    },
+    {
+      "slug": "el-respeto",
+      "es": "el respeto",
+      "en": "respect",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay que tratar a todos con respeto.",
+        "en": "You have to treat everyone with respect."
+      }
+    },
+    {
+      "slug": "respetar",
+      "es": "respetar",
+      "en": "to respect",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Hay que respetar las costumbres de cada país.",
+        "en": "You have to respect each country’s customs."
+      }
+    },
+    {
+      "slug": "la-tolerancia",
+      "es": "la tolerancia",
+      "en": "tolerance",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La tolerancia es la base de la convivencia.",
+        "en": "Tolerance is the basis for living together."
+      }
+    },
+    {
+      "slug": "el-prejuicio",
+      "es": "el prejuicio",
+      "en": "prejudice",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tenemos que luchar contra los prejuicios.",
+        "en": "We have to fight against prejudice."
+      },
+      "gap": "prejuicios"
+    },
+    {
+      "slug": "el-topico",
+      "es": "el tópico",
+      "en": "cliché",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Es un tópico que todos los españoles bailan flamenco.",
+        "en": "It’s a cliché that all Spaniards dance flamenco."
+      }
+    },
+    {
+      "slug": "el-estereotipo",
+      "es": "el estereotipo",
+      "en": "stereotype",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ese anuncio está lleno de estereotipos.",
+        "en": "That advert is full of stereotypes."
+      },
+      "gap": "estereotipos"
+    },
+    {
+      "slug": "la-diferencia",
+      "es": "la diferencia",
+      "en": "difference",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Cuál es la diferencia entre estos dos cuadros?",
+        "en": "What’s the difference between these two paintings?"
+      }
+    },
+    {
+      "slug": "la-semejanza",
+      "es": "la semejanza",
+      "en": "similarity",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay mucha semejanza entre las dos lenguas.",
+        "en": "There’s a lot of similarity between the two languages."
+      }
+    },
+    {
+      "slug": "similar",
+      "es": "similar",
+      "en": "similar (alike)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Tu bolso es muy similar al mío.",
+        "en": "Your bag is very similar to mine."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Qué te parece esta sala de arte de los Andes?",
+      "en": "What do you think of this room of Andean art?",
+      "reply": {
+        "es": "Me encanta. No conocía nada de esta cultura.",
+        "en": "I love it. I didn’t know anything about this culture."
+      },
+      "wrong": [
+        {
+          "es": "Me encanta. No conocía nada de este hotel.",
+          "en": "I love it. I didn’t know anything about this hotel."
+        },
+        {
+          "es": "Me encanta. No conocía nada de este pescado.",
+          "en": "I love it. I didn’t know anything about this fish."
+        }
+      ]
+    },
+    {
+      "es": "Mucha gente viene con un tópico: que todo era oro y sangre.",
+      "en": "Many people come with a cliché: that it was all gold and blood.",
+      "reply": {
+        "es": "Sí, los estereotipos no ayudan a entender nada.",
+        "en": "Yes, stereotypes don’t help you understand anything."
+      },
+      "wrong": [
+        {
+          "es": "Sí, los zapatos no ayudan a correr nada.",
+          "en": "Yes, shoes don’t help you run at all."
+        },
+        {
+          "es": "Sí, los paraguas no ayudan a cocinar nada.",
+          "en": "Yes, umbrellas don’t help you cook at all."
+        }
+      ]
+    },
+    {
+      "es": "Fíjate en estos dos tejidos. ¿Ves alguna semejanza?",
+      "en": "Look at these two fabrics. Do you see any similarity?",
+      "reply": {
+        "es": "Sí, el color es muy similar, pero el dibujo no.",
+        "en": "Yes, the colour is very similar, but the pattern isn’t."
+      },
+      "wrong": [
+        {
+          "es": "Sí, los vecinos son muy simpáticos, pero el perro no.",
+          "en": "Yes, the neighbours are very nice, but the dog isn’t."
+        },
+        {
+          "es": "Sí, los tomates son muy baratos, pero el pan no.",
+          "en": "Yes, the tomatoes are very cheap, but the bread isn’t."
+        }
+      ]
+    },
+    {
+      "es": "Muy bien visto. Al final, todas las culturas se parecen bastante.",
+      "en": "Well spotted. In the end, all cultures are quite alike.",
+      "reply": {
+        "es": "Sí. Lo importante es el respeto por las otras.",
+        "en": "Yes. The important thing is respect for the others."
+      },
+      "wrong": [
+        {
+          "es": "Sí. Lo importante es el horario del tren.",
+          "en": "Yes. The important thing is the train timetable."
+        },
+        {
+          "es": "Sí. Lo importante es el precio del aceite.",
+          "en": "Yes. The important thing is the price of oil."
+        }
+      ]
+    }
+  ]
+}
