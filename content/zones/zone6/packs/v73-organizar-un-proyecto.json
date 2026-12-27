@@ -1,0 +1,212 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v73-organizar-un-proyecto",
+  "title": {
+    "es": "Organizar un proyecto",
+    "en": "Organising a project"
+  },
+  "place": "estudio",
+  "speaker": "sofia",
+  "after": "z6.q5-debate",
+  "words": [
+    {
+      "slug": "la-organizacion",
+      "es": "la organización",
+      "en": "organisation",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La organización del festival es un caos.",
+        "en": "The organisation of the festival is chaos."
+      }
+    },
+    {
+      "slug": "la-planificacion",
+      "es": "la planificación",
+      "en": "planning",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con buena planificación, todo sale mejor.",
+        "en": "With good planning, everything turns out better."
+      }
+    },
+    {
+      "slug": "la-coordinacion",
+      "es": "la coordinación",
+      "en": "coordination",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Falta coordinación entre los equipos.",
+        "en": "There’s a lack of coordination between the teams."
+      }
+    },
+    {
+      "slug": "la-estrategia",
+      "es": "la estrategia",
+      "en": "strategy",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Cuál es nuestra estrategia para el debate?",
+        "en": "What’s our strategy for the debate?"
+      }
+    },
+    {
+      "slug": "la-iniciativa",
+      "es": "la iniciativa",
+      "en": "initiative",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me gusta la gente con iniciativa.",
+        "en": "I like people with initiative."
+      }
+    },
+    {
+      "slug": "la-mision",
+      "es": "la misión",
+      "en": "mission",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Nuestra misión es informar con rigor.",
+        "en": "Our mission is to report accurately."
+      }
+    },
+    {
+      "slug": "la-prioridad",
+      "es": "la prioridad",
+      "en": "priority",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ahora mismo, la prioridad es terminar a tiempo.",
+        "en": "Right now, the priority is to finish on time."
+      }
+    },
+    {
+      "slug": "la-colaboracion",
+      "es": "la colaboración",
+      "en": "collaboration",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este programa se hace en colaboración con la universidad.",
+        "en": "This programme is made in collaboration with the university."
+      }
+    },
+    {
+      "slug": "la-cooperacion",
+      "es": "la cooperación",
+      "en": "cooperation",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Gracias a la cooperación de todos, lo logramos.",
+        "en": "Thanks to everyone’s cooperation, we did it."
+      }
+    },
+    {
+      "slug": "la-participacion",
+      "es": "la participación",
+      "en": "participation",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La participación de los oyentes es fundamental.",
+        "en": "Listener participation is essential."
+      }
+    },
+    {
+      "slug": "la-asistencia",
+      "es": "la asistencia",
+      "en": "attendance (help)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La asistencia a las reuniones es obligatoria.",
+        "en": "Attendance at the meetings is compulsory."
+      }
+    },
+    {
+      "slug": "la-preparacion",
+      "es": "la preparación",
+      "en": "preparation",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La preparación del programa lleva horas.",
+        "en": "Preparing the programme takes hours."
+      }
+    },
+    {
+      "slug": "la-elaboracion",
+      "es": "la elaboración",
+      "en": "making (production)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Explica la elaboración del queso paso a paso.",
+        "en": "He explains how the cheese is made step by step."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Tenemos una semana para preparar el debate. ¿Por dónde empezamos?",
+      "en": "We have a week to prepare the debate. Where do we start?",
+      "reply": {
+        "es": "Primero, una buena planificación.",
+        "en": "First, good planning."
+      },
+      "wrong": [
+        {
+          "es": "Primero, un café con leche.",
+          "en": "First, a white coffee."
+        },
+        {
+          "es": "Primero, me ducho.",
+          "en": "First, I’ll have a shower."
+        }
+      ]
+    },
+    {
+      "es": "Vale. ¿Y cuál es la prioridad ahora?",
+      "en": "OK. And what’s the priority now?",
+      "reply": {
+        "es": "Definir la estrategia y repartir el trabajo.",
+        "en": "Define the strategy and share out the work."
+      },
+      "wrong": [
+        {
+          "es": "Comprar fruta y limpiar la cocina.",
+          "en": "Buy fruit and clean the kitchen."
+        },
+        {
+          "es": "Ver una película y dormir.",
+          "en": "Watch a film and sleep."
+        }
+      ]
+    },
+    {
+      "es": "Perfecto. Yo hablo con los invitados. ¿Tú qué haces?",
+      "en": "Perfect. I’ll talk to the guests. What will you do?",
+      "reply": {
+        "es": "Yo me encargo de la coordinación con el equipo.",
+        "en": "I’ll take care of coordinating with the team."
+      },
+      "wrong": [
+        {
+          "es": "Yo me encargo de mi perro, que está solo.",
+          "en": "I’ll look after my dog, he’s on his own."
+        },
+        {
+          "es": "Yo me encargo de las vacaciones de verano.",
+          "en": "I’ll sort out the summer holidays."
+        }
+      ]
+    }
+  ]
+}

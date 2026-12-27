@@ -1,0 +1,212 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v71-sucesos",
+  "title": {
+    "es": "Sucesos",
+    "en": "Incidents in the news"
+  },
+  "place": "emisora",
+  "speaker": "leo",
+  "after": "z6.q3-noticias",
+  "words": [
+    {
+      "slug": "el-incidente",
+      "es": "el incidente",
+      "en": "incident",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No hubo heridos en el incidente.",
+        "en": "Nobody was hurt in the incident."
+      }
+    },
+    {
+      "slug": "la-explosion",
+      "es": "la explosión",
+      "en": "explosion",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Una explosión de gas despertó al barrio.",
+        "en": "A gas explosion woke up the neighbourhood."
+      }
+    },
+    {
+      "slug": "el-atentado",
+      "es": "el atentado",
+      "en": "attack (terrorist)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El atentado ocurrió de madrugada.",
+        "en": "The attack happened in the early hours."
+      }
+    },
+    {
+      "slug": "el-terrorismo",
+      "es": "el terrorismo",
+      "en": "terrorism",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Toda la sociedad rechaza el terrorismo.",
+        "en": "The whole of society rejects terrorism."
+      }
+    },
+    {
+      "slug": "el-asalto",
+      "es": "el asalto",
+      "en": "assault (raid)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hubo un asalto a un banco del centro.",
+        "en": "There was a raid on a bank in the centre."
+      }
+    },
+    {
+      "slug": "la-agresion",
+      "es": "la agresión",
+      "en": "assault (on a person)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Denunció una agresión en la calle.",
+        "en": "She reported an assault in the street."
+      }
+    },
+    {
+      "slug": "la-desaparicion",
+      "es": "la desaparición",
+      "en": "disappearance",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La policía investiga la desaparición de un joven.",
+        "en": "The police are investigating the disappearance of a young man."
+      }
+    },
+    {
+      "slug": "el-acontecimiento",
+      "es": "el acontecimiento",
+      "en": "event (happening)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La boda fue todo un acontecimiento en el pueblo.",
+        "en": "The wedding was quite an event in the village."
+      }
+    },
+    {
+      "slug": "la-destruccion",
+      "es": "la destrucción",
+      "en": "destruction",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El incendio causó mucha destrucción.",
+        "en": "The fire caused a lot of destruction."
+      }
+    },
+    {
+      "slug": "la-alerta",
+      "es": "la alerta",
+      "en": "alert",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay alerta roja por lluvias en la costa.",
+        "en": "There’s a red alert for rain on the coast."
+      }
+    },
+    {
+      "slug": "la-alarma",
+      "es": "la alarma",
+      "en": "alarm",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La alarma sonó a las tres de la mañana.",
+        "en": "The alarm went off at three in the morning."
+      }
+    },
+    {
+      "slug": "la-invasion",
+      "es": "la invasión",
+      "en": "invasion",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este verano hay una invasión de mosquitos.",
+        "en": "This summer there’s an invasion of mosquitoes."
+      }
+    },
+    {
+      "slug": "la-escasez",
+      "es": "la escasez",
+      "en": "shortage",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay escasez de agua en el sur.",
+        "en": "There’s a water shortage in the south."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Última hora: una explosión en un edificio del centro.",
+      "en": "Breaking news: an explosion in a building in the centre.",
+      "reply": {
+        "es": "¿Hay heridos? ¿Fue un atentado?",
+        "en": "Is anyone hurt? Was it an attack?"
+      },
+      "wrong": [
+        {
+          "es": "¿Hay pan? ¿Fue al mercado?",
+          "en": "Is there bread? Did he go to the market?"
+        },
+        {
+          "es": "¿Hay sitio? ¿Fue a la playa?",
+          "en": "Is there room? Did she go to the beach?"
+        }
+      ]
+    },
+    {
+      "es": "No, parece una fuga de gas. Saltó la alarma a tiempo.",
+      "en": "No, it looks like a gas leak. The alarm went off in time.",
+      "reply": {
+        "es": "Menos mal. ¿Y hay mucha destrucción?",
+        "en": "Thank goodness. And is there much destruction?"
+      },
+      "wrong": [
+        {
+          "es": "Menos mal. ¿Y te gusta el chocolate?",
+          "en": "Thank goodness. And do you like chocolate?"
+        },
+        {
+          "es": "Menos mal. ¿Y cuántos idiomas hablas?",
+          "en": "Thank goodness. And how many languages do you speak?"
+        }
+      ]
+    },
+    {
+      "es": "Solo en dos pisos. Los bomberos lo tienen controlado.",
+      "en": "Only on two floors. The firefighters have it under control.",
+      "reply": {
+        "es": "Bien. Voy a contarlo como incidente, sin dramas.",
+        "en": "Good. I’ll report it as an incident, without drama."
+      },
+      "wrong": [
+        {
+          "es": "Bien. Voy a cenar con unos amigos.",
+          "en": "Good. I’m going to have dinner with some friends."
+        },
+        {
+          "es": "Bien. Voy a comprarme un abrigo.",
+          "en": "Good. I’m going to buy myself a coat."
+        }
+      ]
+    }
+  ]
+}

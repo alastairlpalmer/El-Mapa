@@ -1,0 +1,213 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v96-comprar-y-vender",
+  "title": {
+    "es": "Comprar y vender",
+    "en": "Buying and selling"
+  },
+  "place": "tlatelolco",
+  "speaker": "yaotl",
+  "after": "z4.q2-tlatelolco",
+  "words": [
+    {
+      "slug": "la-venta",
+      "es": "la venta",
+      "en": "sale (selling)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La venta de fruta empieza al amanecer.",
+        "en": "The sale of fruit starts at dawn."
+      }
+    },
+    {
+      "slug": "el-producto",
+      "es": "el producto",
+      "en": "product",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Aquí todos los productos son de la zona.",
+        "en": "All the products here are local."
+      },
+      "gap": "productos"
+    },
+    {
+      "slug": "el-coste",
+      "es": "el coste",
+      "en": "cost",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El coste del transporte es muy alto.",
+        "en": "The cost of transport is very high."
+      }
+    },
+    {
+      "slug": "la-ganancia",
+      "es": "la ganancia",
+      "en": "profit (gain)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este mes la ganancia ha sido pequeña.",
+        "en": "This month the profit has been small."
+      }
+    },
+    {
+      "slug": "el-pago",
+      "es": "el pago",
+      "en": "payment",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Aceptas el pago con tarjeta?",
+        "en": "Do you accept payment by card?"
+      }
+    },
+    {
+      "slug": "el-importe",
+      "es": "el importe",
+      "en": "amount (to pay)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El importe total son cuarenta euros.",
+        "en": "The total amount is forty euros."
+      }
+    },
+    {
+      "slug": "el-consumidor",
+      "es": "el consumidor",
+      "en": "consumer",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El consumidor quiere calidad y buen precio.",
+        "en": "The consumer wants quality and a good price."
+      }
+    },
+    {
+      "slug": "el-credito",
+      "es": "el crédito",
+      "en": "credit",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Compró la casa a crédito.",
+        "en": "He bought the house on credit."
+      }
+    },
+    {
+      "slug": "financiero",
+      "es": "financiero",
+      "en": "financial",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Tiene problemas financieros desde el verano.",
+        "en": "He’s had financial problems since the summer."
+      },
+      "gap": "financieros"
+    },
+    {
+      "slug": "la-compania",
+      "es": "la compañía",
+      "en": "company (firm)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Trabaja en una compañía de seguros.",
+        "en": "She works for an insurance company."
+      }
+    },
+    {
+      "slug": "el-sector",
+      "es": "el sector",
+      "en": "sector",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El turismo es un sector muy importante.",
+        "en": "Tourism is a very important sector."
+      }
+    },
+    {
+      "slug": "la-industria",
+      "es": "la industria",
+      "en": "industry",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La industria del cacao da mucho trabajo.",
+        "en": "The cocoa industry provides a lot of work."
+      }
+    },
+    {
+      "slug": "el-catalogo",
+      "es": "el catálogo",
+      "en": "catalogue",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mira el catálogo y elige lo que quieras.",
+        "en": "Look at the catalogue and choose what you like."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Bienvenido al mercado! Aquí todo es de la zona.",
+      "en": "Welcome to the market! Everything here is local.",
+      "reply": {
+        "es": "¡Qué bien! ¿Qué productos me recomiendas?",
+        "en": "Great! What products do you recommend?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué bien! ¿Cuántos años tienes?",
+          "en": "Great! How old are you?"
+        },
+        {
+          "es": "¡Qué bien! ¿A qué hora te levantas?",
+          "en": "Great! What time do you get up?"
+        }
+      ]
+    },
+    {
+      "es": "El cacao. Es caro por el coste del transporte.",
+      "en": "The cocoa. It’s expensive because of the cost of transport.",
+      "reply": {
+        "es": "Lo entiendo. ¿Cuál es el importe de una bolsa?",
+        "en": "I understand. What’s the amount for one bag?"
+      },
+      "wrong": [
+        {
+          "es": "Lo entiendo. ¿Dónde vive tu hermano?",
+          "en": "I understand. Where does your brother live?"
+        },
+        {
+          "es": "Lo entiendo. ¿Te gusta bailar?",
+          "en": "I understand. Do you like dancing?"
+        }
+      ]
+    },
+    {
+      "es": "Diez monedas. ¿Pagas ahora o después?",
+      "en": "Ten coins. Are you paying now or later?",
+      "reply": {
+        "es": "Ahora. ¿Aceptas el pago con estas monedas?",
+        "en": "Now. Do you accept payment with these coins?"
+      },
+      "wrong": [
+        {
+          "es": "Ahora. ¿Has visto mi paraguas?",
+          "en": "Now. Have you seen my umbrella?"
+        },
+        {
+          "es": "Ahora. ¿Vas a la fiesta?",
+          "en": "Now. Are you going to the party?"
+        }
+      ]
+    }
+  ]
+}

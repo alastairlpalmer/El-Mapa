@@ -1,0 +1,212 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v62-ideas-grandes",
+  "title": {
+    "es": "Ideas grandes",
+    "en": "Big ideas"
+  },
+  "place": "torre",
+  "speaker": "anselmo",
+  "after": "z7.q6-venia",
+  "words": [
+    {
+      "slug": "la-civilizacion",
+      "es": "la civilización",
+      "en": "civilisation",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Cada civilización deja su huella.",
+        "en": "Every civilisation leaves its mark."
+      }
+    },
+    {
+      "slug": "la-existencia",
+      "es": "la existencia",
+      "en": "existence",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Nadie conocía la existencia de esta carta.",
+        "en": "Nobody knew of this letter’s existence."
+      }
+    },
+    {
+      "slug": "la-transformacion",
+      "es": "la transformación",
+      "en": "transformation",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La ciudad vive una transformación profunda.",
+        "en": "The city is undergoing a deep transformation."
+      }
+    },
+    {
+      "slug": "el-progreso",
+      "es": "el progreso",
+      "en": "progress",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El progreso no siempre trae felicidad.",
+        "en": "Progress doesn’t always bring happiness."
+      }
+    },
+    {
+      "slug": "el-potencial",
+      "es": "el potencial",
+      "en": "potential",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este chico tiene mucho potencial.",
+        "en": "This lad has a lot of potential."
+      }
+    },
+    {
+      "slug": "el-obstaculo",
+      "es": "el obstáculo",
+      "en": "obstacle",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El mayor obstáculo es el miedo.",
+        "en": "The biggest obstacle is fear."
+      }
+    },
+    {
+      "slug": "la-dificultad",
+      "es": "la dificultad",
+      "en": "difficulty",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Habla con dificultad desde el accidente.",
+        "en": "He’s spoken with difficulty since the accident."
+      }
+    },
+    {
+      "slug": "la-novedad",
+      "es": "la novedad",
+      "en": "novelty (latest news)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Alguna novedad sobre el viaje?",
+        "en": "Any news about the trip?"
+      }
+    },
+    {
+      "slug": "la-perfeccion",
+      "es": "la perfección",
+      "en": "perfection",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La perfección no existe.",
+        "en": "Perfection doesn’t exist."
+      }
+    },
+    {
+      "slug": "la-totalidad",
+      "es": "la totalidad",
+      "en": "whole (entirety)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La totalidad de los vecinos firmó la carta.",
+        "en": "All of the neighbours signed the letter."
+      }
+    },
+    {
+      "slug": "el-nucleo",
+      "es": "el núcleo",
+      "en": "core (nucleus)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El núcleo del problema es la falta de dinero.",
+        "en": "The core of the problem is the lack of money."
+      }
+    },
+    {
+      "slug": "el-azar",
+      "es": "el azar",
+      "en": "chance (randomness)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Nos conocimos por puro azar.",
+        "en": "We met by pure chance."
+      }
+    },
+    {
+      "slug": "la-ausencia",
+      "es": "la ausencia",
+      "en": "absence",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Su ausencia se nota en la casa.",
+        "en": "His absence is felt in the house."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Desde esta torre se ve toda la ciudad. Ha cambiado mucho.",
+      "en": "From this tower you can see the whole city. It’s changed a lot.",
+      "reply": {
+        "es": "Sí, es una transformación enorme.",
+        "en": "Yes, it’s a huge transformation."
+      },
+      "wrong": [
+        {
+          "es": "Sí, es una sopa muy caliente.",
+          "en": "Yes, it’s a very hot soup."
+        },
+        {
+          "es": "Sí, es una camisa muy bonita.",
+          "en": "Yes, it’s a very nice shirt."
+        }
+      ]
+    },
+    {
+      "es": "¿Y tú crees que todo este progreso nos hace más felices?",
+      "en": "And do you think all this progress makes us happier?",
+      "reply": {
+        "es": "No siempre. A veces solo cambia el obstáculo.",
+        "en": "Not always. Sometimes only the obstacle changes."
+      },
+      "wrong": [
+        {
+          "es": "No siempre. A veces cierro la ventana.",
+          "en": "Not always. Sometimes I close the window."
+        },
+        {
+          "es": "No siempre. A veces como en casa.",
+          "en": "Not always. Sometimes I eat at home."
+        }
+      ]
+    },
+    {
+      "es": "Bien dicho. ¿Y cómo llegaste tú a Cádiz?",
+      "en": "Well said. And how did you come to Cádiz?",
+      "reply": {
+        "es": "Por puro azar, como casi todo en la vida.",
+        "en": "By pure chance, like almost everything in life."
+      },
+      "wrong": [
+        {
+          "es": "Por la mañana, con un café y una tostada.",
+          "en": "In the morning, with a coffee and some toast."
+        },
+        {
+          "es": "Por la ventana, porque la puerta estaba rota.",
+          "en": "Through the window, because the door was broken."
+        }
+      ]
+    }
+  ]
+}

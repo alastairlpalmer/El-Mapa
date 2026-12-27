@@ -1,0 +1,211 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v98-ideas-y-razones",
+  "title": {
+    "es": "Ideas y razones",
+    "en": "Ideas and reasons"
+  },
+  "place": "escuela",
+  "speaker": "pedro",
+  "after": "z3.q2-zocodover",
+  "words": [
+    {
+      "slug": "la-razon",
+      "es": "la razón",
+      "en": "reason",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No entiendo la razón de su enfado.",
+        "en": "I don’t understand the reason for his anger."
+      }
+    },
+    {
+      "slug": "el-pensamiento",
+      "es": "el pensamiento",
+      "en": "thought",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ese pensamiento no me deja dormir.",
+        "en": "That thought won’t let me sleep."
+      }
+    },
+    {
+      "slug": "el-concepto",
+      "es": "el concepto",
+      "en": "concept",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Es un concepto difícil, pero muy útil.",
+        "en": "It’s a difficult concept, but very useful."
+      }
+    },
+    {
+      "slug": "la-intencion",
+      "es": "la intención",
+      "en": "intention",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No era mi intención molestarte.",
+        "en": "It wasn’t my intention to bother you."
+      }
+    },
+    {
+      "slug": "la-alternativa",
+      "es": "la alternativa",
+      "en": "alternative",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Si no hay tren, la alternativa es el autobús.",
+        "en": "If there’s no train, the alternative is the bus."
+      }
+    },
+    {
+      "slug": "la-regla",
+      "es": "la regla",
+      "en": "rule",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La regla es fácil: primero escuchas, luego hablas.",
+        "en": "The rule is easy: first you listen, then you speak."
+      }
+    },
+    {
+      "slug": "la-excepcion",
+      "es": "la excepción",
+      "en": "exception",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Todos los verbos siguen la regla, con una excepción.",
+        "en": "All the verbs follow the rule, with one exception."
+      },
+      "gap": "excepción"
+    },
+    {
+      "slug": "el-metodo",
+      "es": "el método",
+      "en": "method",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Cada profesor tiene su propio método.",
+        "en": "Every teacher has his own method."
+      }
+    },
+    {
+      "slug": "la-logica",
+      "es": "la lógica",
+      "en": "logic",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este juego no tiene ninguna lógica.",
+        "en": "This game has no logic at all."
+      }
+    },
+    {
+      "slug": "la-definicion",
+      "es": "la definición",
+      "en": "definition",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Busca la definición en el diccionario.",
+        "en": "Look up the definition in the dictionary."
+      }
+    },
+    {
+      "slug": "el-criterio",
+      "es": "el criterio",
+      "en": "criterion (judgement)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Con qué criterio eliges los libros?",
+        "en": "On what basis do you choose the books?"
+      }
+    },
+    {
+      "slug": "comprender",
+      "es": "comprender",
+      "en": "to comprehend",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Ahora empiezo a comprender el problema.",
+        "en": "Now I’m beginning to comprehend the problem."
+      }
+    },
+    {
+      "slug": "imaginar",
+      "es": "imaginar",
+      "en": "to imagine",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No puedo imaginar mi vida sin libros.",
+        "en": "I can’t imagine my life without books."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Hoy vemos un concepto nuevo: el subjuntivo.",
+      "en": "Today we’re looking at a new concept: the subjunctive.",
+      "reply": {
+        "es": "¡Uf! ¿Tiene alguna regla fácil?",
+        "en": "Phew! Has it got an easy rule?"
+      },
+      "wrong": [
+        {
+          "es": "¡Uf! Mi abuela vive en un pueblo.",
+          "en": "Phew! My grandmother lives in a village."
+        },
+        {
+          "es": "¡Uf! El mercado cierra a las dos.",
+          "en": "Phew! The market closes at two."
+        }
+      ]
+    },
+    {
+      "es": "Hay una regla, pero también alguna excepción.",
+      "en": "There’s a rule, but there are some exceptions too.",
+      "reply": {
+        "es": "Vale. ¿Y cuál es la lógica?",
+        "en": "OK. And what’s the logic?"
+      },
+      "wrong": [
+        {
+          "es": "Vale. ¿Y dónde está la estación?",
+          "en": "OK. And where’s the station?"
+        },
+        {
+          "es": "Vale. ¿Y cuánto cuesta el pan?",
+          "en": "OK. And how much is the bread?"
+        }
+      ]
+    },
+    {
+      "es": "Usamos el subjuntivo para deseos y dudas. ¿Lo ves?",
+      "en": "We use the subjunctive for wishes and doubts. Do you see?",
+      "reply": {
+        "es": "Sí, ahora empiezo a comprender la idea.",
+        "en": "Yes, now I’m starting to comprehend the idea."
+      },
+      "wrong": [
+        {
+          "es": "Sí, ahora tengo un perro muy grande.",
+          "en": "Yes, now I’ve got a very big dog."
+        },
+        {
+          "es": "Sí, ahora vivo cerca del río.",
+          "en": "Yes, now I live near the river."
+        }
+      ]
+    }
+  ]
+}

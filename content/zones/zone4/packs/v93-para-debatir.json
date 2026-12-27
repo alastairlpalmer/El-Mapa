@@ -1,0 +1,210 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v93-para-debatir",
+  "title": {
+    "es": "Para debatir",
+    "en": "For a debate"
+  },
+  "place": "colegio",
+  "speaker": "citlali",
+  "after": "z4.q3-opinion",
+  "words": [
+    {
+      "slug": "el-dialogo",
+      "es": "el diálogo",
+      "en": "dialogue",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Sin diálogo no hay solución posible.",
+        "en": "Without dialogue there’s no possible solution."
+      }
+    },
+    {
+      "slug": "la-conversacion",
+      "es": "la conversación",
+      "en": "conversation",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tuvimos una conversación muy larga anoche.",
+        "en": "We had a very long conversation last night."
+      }
+    },
+    {
+      "slug": "el-acuerdo",
+      "es": "el acuerdo",
+      "en": "agreement",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Después de dos horas, llegamos a un acuerdo.",
+        "en": "After two hours, we reached an agreement."
+      }
+    },
+    {
+      "slug": "la-comparacion",
+      "es": "la comparación",
+      "en": "comparison",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La comparación entre los dos libros es injusta.",
+        "en": "The comparison between the two books is unfair."
+      }
+    },
+    {
+      "slug": "el-contraste",
+      "es": "el contraste",
+      "en": "contrast",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me gusta el contraste entre lo viejo y lo nuevo.",
+        "en": "I like the contrast between old and new."
+      }
+    },
+    {
+      "slug": "la-afirmacion",
+      "es": "la afirmación",
+      "en": "statement (claim)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esa afirmación no es del todo cierta.",
+        "en": "That statement isn’t entirely true."
+      }
+    },
+    {
+      "slug": "la-reflexion",
+      "es": "la reflexión",
+      "en": "reflection (thought)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Te propongo una reflexión antes de votar.",
+        "en": "I suggest a moment of reflection before we vote."
+      }
+    },
+    {
+      "slug": "la-interpretacion",
+      "es": "la interpretación",
+      "en": "interpretation",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Cada uno tiene su interpretación del poema.",
+        "en": "Everyone has their own interpretation of the poem."
+      }
+    },
+    {
+      "slug": "la-percepcion",
+      "es": "la percepción",
+      "en": "perception",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La percepción del tiempo cambia con la edad.",
+        "en": "The perception of time changes with age."
+      }
+    },
+    {
+      "slug": "la-creencia",
+      "es": "la creencia",
+      "en": "belief",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Es una creencia muy antigua de este pueblo.",
+        "en": "It’s a very old belief of this people."
+      }
+    },
+    {
+      "slug": "la-actitud",
+      "es": "la actitud",
+      "en": "attitude",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me gusta tu actitud: siempre positiva.",
+        "en": "I like your attitude: always positive."
+      }
+    },
+    {
+      "slug": "absurdo",
+      "es": "absurdo",
+      "en": "absurd",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Me parece absurdo discutir por eso.",
+        "en": "I think it’s absurd to argue about that."
+      }
+    },
+    {
+      "slug": "sinceramente",
+      "es": "sinceramente",
+      "en": "honestly (sincerely)",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Sinceramente, no estoy de acuerdo contigo.",
+        "en": "Honestly, I don’t agree with you."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Hoy hablamos de las redes sociales. ¿Qué opinas?",
+      "en": "Today we’re talking about social media. What do you think?",
+      "reply": {
+        "es": "Sinceramente, creo que nos quitan mucho tiempo.",
+        "en": "Honestly, I think they take up a lot of our time."
+      },
+      "wrong": [
+        {
+          "es": "Sinceramente, mi bici es roja.",
+          "en": "Honestly, my bike is red."
+        },
+        {
+          "es": "Sinceramente, el mercado abre a las nueve.",
+          "en": "Honestly, the market opens at nine."
+        }
+      ]
+    },
+    {
+      "es": "Pues yo creo que ayudan. Mira a los jóvenes de ahora.",
+      "en": "Well, I think they help. Look at young people today.",
+      "reply": {
+        "es": "Es otra interpretación. ¿Buscamos un acuerdo?",
+        "en": "That’s another interpretation. Shall we look for an agreement?"
+      },
+      "wrong": [
+        {
+          "es": "Es mi hermano. Tiene veinte años.",
+          "en": "That’s my brother. He’s twenty."
+        },
+        {
+          "es": "Es tarde. Me voy a la cama.",
+          "en": "It’s late. I’m off to bed."
+        }
+      ]
+    },
+    {
+      "es": "Vale. Las redes ayudan, pero con límites. ¿Te parece?",
+      "en": "OK. Social media helps, but with limits. Does that work for you?",
+      "reply": {
+        "es": "Me parece bien. Ha sido una buena conversación.",
+        "en": "Sounds good. It’s been a good conversation."
+      },
+      "wrong": [
+        {
+          "es": "Me parece bien. Mañana compro pan.",
+          "en": "Sounds good. Tomorrow I’ll buy bread."
+        },
+        {
+          "es": "Me parece bien. Mi gato duerme mucho.",
+          "en": "Sounds good. My cat sleeps a lot."
+        }
+      ]
+    }
+  ]
+}

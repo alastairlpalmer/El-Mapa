@@ -1,0 +1,213 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v58-la-imprenta",
+  "title": {
+    "es": "En la imprenta",
+    "en": "At the printing press"
+  },
+  "place": "imprenta",
+  "speaker": "fermin",
+  "after": "z7.q3-imprenta",
+  "words": [
+    {
+      "slug": "la-composicion",
+      "es": "la composición",
+      "en": "composition (layout)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La composición de esta página es preciosa.",
+        "en": "The layout of this page is beautiful."
+      }
+    },
+    {
+      "slug": "la-difusion",
+      "es": "la difusión",
+      "en": "circulation (spread)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El periódico tiene una difusión enorme.",
+        "en": "The newspaper has a huge circulation."
+      }
+    },
+    {
+      "slug": "la-propaganda",
+      "es": "la propaganda",
+      "en": "propaganda (leaflets)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esos papeles son pura propaganda.",
+        "en": "Those papers are pure propaganda."
+      }
+    },
+    {
+      "slug": "el-manifiesto",
+      "es": "el manifiesto",
+      "en": "manifesto",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Imprimimos el manifiesto esta noche.",
+        "en": "We’re printing the manifesto tonight."
+      }
+    },
+    {
+      "slug": "la-etiqueta",
+      "es": "la etiqueta",
+      "en": "label (tag)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pon una etiqueta en cada caja.",
+        "en": "Put a label on every box."
+      }
+    },
+    {
+      "slug": "la-tonelada",
+      "es": "la tonelada",
+      "en": "tonne",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La máquina pesa casi una tonelada.",
+        "en": "The machine weighs almost a tonne."
+      }
+    },
+    {
+      "slug": "el-tejido",
+      "es": "el tejido",
+      "en": "fabric (tissue)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este tejido es muy resistente.",
+        "en": "This fabric is very strong."
+      }
+    },
+    {
+      "slug": "la-formula",
+      "es": "la fórmula",
+      "en": "formula",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La fórmula de esta tinta es secreta.",
+        "en": "The formula of this ink is secret."
+      }
+    },
+    {
+      "slug": "el-eje",
+      "es": "el eje",
+      "en": "axle (axis)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay que engrasar el eje de la rueda.",
+        "en": "The wheel’s axle needs greasing."
+      }
+    },
+    {
+      "slug": "el-soporte",
+      "es": "el soporte",
+      "en": "support (stand)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El papel es el soporte de la palabra.",
+        "en": "Paper is the medium of the word."
+      }
+    },
+    {
+      "slug": "el-componente",
+      "es": "el componente",
+      "en": "component",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Falta un componente para arreglar la prensa.",
+        "en": "A component is missing to fix the press."
+      }
+    },
+    {
+      "slug": "la-longitud",
+      "es": "la longitud",
+      "en": "length",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mide la longitud de cada línea.",
+        "en": "Measure the length of each line."
+      }
+    },
+    {
+      "slug": "la-unidad",
+      "es": "la unidad",
+      "en": "unit",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Vendemos el papel por unidades.",
+        "en": "We sell the paper by the unit."
+      },
+      "gap": "unidades"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Esta noche imprimimos el manifiesto. ¿Me ayudas?",
+      "en": "Tonight we’re printing the manifesto. Will you help me?",
+      "reply": {
+        "es": "Claro. ¿Ya está lista la composición?",
+        "en": "Sure. Is the layout ready yet?"
+      },
+      "wrong": [
+        {
+          "es": "Claro. ¿Ya ha llegado el verano?",
+          "en": "Sure. Has summer arrived yet?"
+        },
+        {
+          "es": "Claro. ¿Ya has visto la película?",
+          "en": "Sure. Have you seen the film yet?"
+        }
+      ]
+    },
+    {
+      "es": "Casi. Pero la prensa hace un ruido raro.",
+      "en": "Almost. But the press is making a strange noise.",
+      "reply": {
+        "es": "Será el eje. Le falta aceite.",
+        "en": "It’ll be the axle. It needs oil."
+      },
+      "wrong": [
+        {
+          "es": "Será mi tía. Siempre canta.",
+          "en": "It’ll be my aunt. She’s always singing."
+        },
+        {
+          "es": "Será el mar. Hoy hay olas.",
+          "en": "It’ll be the sea. There are waves today."
+        }
+      ]
+    },
+    {
+      "es": "¿Y si nos descubren? Esto es peligroso.",
+      "en": "And what if they find us? This is dangerous.",
+      "reply": {
+        "es": "Por eso trabajamos de noche: para que llegue su difusión.",
+        "en": "That’s why we work at night: so it gets into circulation."
+      },
+      "wrong": [
+        {
+          "es": "Por eso compramos fruta: está en oferta.",
+          "en": "That’s why we buy fruit: it’s on offer."
+        },
+        {
+          "es": "Por eso vamos en tren: es más cómodo.",
+          "en": "That’s why we go by train: it’s more comfortable."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v82-ley-y-justicia",
+  "title": {
+    "es": "Ley y justicia",
+    "en": "Law and justice"
+  },
+  "place": "tormes",
+  "speaker": "lazaro",
+  "after": "z5.q3-lazarillo",
+  "words": [
+    {
+      "slug": "la-prision",
+      "es": "la prisión",
+      "en": "prison (formal)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pasó tres años en prisión.",
+        "en": "He spent three years in prison."
+      }
+    },
+    {
+      "slug": "el-preso",
+      "es": "el preso",
+      "en": "prisoner",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los presos salen al patio una hora.",
+        "en": "The prisoners go out into the yard for an hour."
+      },
+      "gap": "presos"
+    },
+    {
+      "slug": "el-delincuente",
+      "es": "el delincuente",
+      "en": "criminal (offender)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La policía busca al delincuente.",
+        "en": "The police are looking for the criminal."
+      }
+    },
+    {
+      "slug": "el-fraude",
+      "es": "el fraude",
+      "en": "fraud",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ese negocio es un fraude.",
+        "en": "That business is a fraud."
+      }
+    },
+    {
+      "slug": "la-condena",
+      "es": "la condena",
+      "en": "sentence (in court)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La condena fue de dos años.",
+        "en": "The sentence was two years."
+      }
+    },
+    {
+      "slug": "la-sancion",
+      "es": "la sanción",
+      "en": "penalty (sanction)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Si no pagas, hay una sanción.",
+        "en": "If you don’t pay, there’s a penalty."
+      }
+    },
+    {
+      "slug": "la-denuncia",
+      "es": "la denuncia",
+      "en": "report (to the police)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Fui a la comisaría a poner una denuncia.",
+        "en": "I went to the police station to report it."
+      }
+    },
+    {
+      "slug": "ilegal",
+      "es": "ilegal",
+      "en": "illegal",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Aparcar aquí es ilegal.",
+        "en": "Parking here is illegal."
+      }
+    },
+    {
+      "slug": "legalmente",
+      "es": "legalmente",
+      "en": "legally",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Legalmente, la casa es de su hermano.",
+        "en": "Legally, the house belongs to his brother."
+      }
+    },
+    {
+      "slug": "la-prohibicion",
+      "es": "la prohibición",
+      "en": "ban (prohibition)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay una prohibición de fumar en el bar.",
+        "en": "There’s a ban on smoking in the bar."
+      }
+    },
+    {
+      "slug": "el-secuestro",
+      "es": "el secuestro",
+      "en": "kidnapping",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La película trata de un secuestro.",
+        "en": "The film is about a kidnapping."
+      }
+    },
+    {
+      "slug": "la-vigilancia",
+      "es": "la vigilancia",
+      "en": "surveillance",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay vigilancia en la puerta día y noche.",
+        "en": "There’s surveillance at the door day and night."
+      }
+    },
+    {
+      "slug": "el-guardia",
+      "es": "el guardia",
+      "en": "guard",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El guardia no nos deja pasar.",
+        "en": "The guard won’t let us through."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Me han robado el pan. ¡Qué vida esta!",
+      "en": "Someone’s stolen my bread. What a life!",
+      "reply": {
+        "es": "¿Por qué no pones una denuncia?",
+        "en": "Why don’t you report it?"
+      },
+      "wrong": [
+        {
+          "es": "¿Por qué no te cortas el pelo?",
+          "en": "Why don’t you get your hair cut?"
+        },
+        {
+          "es": "¿Por qué no aprendes a nadar?",
+          "en": "Why don’t you learn to swim?"
+        }
+      ]
+    },
+    {
+      "es": "¿Una denuncia? El guardia no escucha a los pobres.",
+      "en": "Report it? The guard doesn’t listen to the poor.",
+      "reply": {
+        "es": "Pero robar es ilegal, también para los ricos.",
+        "en": "But stealing is illegal, for the rich too."
+      },
+      "wrong": [
+        {
+          "es": "Pero mi hermana vive en Madrid.",
+          "en": "But my sister lives in Madrid."
+        },
+        {
+          "es": "Pero el agua está muy fría.",
+          "en": "But the water is very cold."
+        }
+      ]
+    },
+    {
+      "es": "Tienes razón. ¿Y si el ladrón acaba en la cárcel?",
+      "en": "You’re right. And what if the thief ends up in jail?",
+      "reply": {
+        "es": "Pues pasará un tiempo en prisión.",
+        "en": "Well, he’ll spend some time in prison."
+      },
+      "wrong": [
+        {
+          "es": "Pues pasará un tiempo en la playa.",
+          "en": "Well, he’ll spend some time at the beach."
+        },
+        {
+          "es": "Pues pasará un tiempo en el gimnasio.",
+          "en": "Well, he’ll spend some time at the gym."
+        }
+      ]
+    }
+  ]
+}

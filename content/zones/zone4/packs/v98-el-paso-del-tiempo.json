@@ -1,0 +1,213 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v98-el-paso-del-tiempo",
+  "title": {
+    "es": "El paso del tiempo",
+    "en": "The passing of time"
+  },
+  "place": "tenochtitlan",
+  "speaker": "citlali",
+  "after": "z4.q6-voces",
+  "words": [
+    {
+      "slug": "la-decada",
+      "es": "la década",
+      "en": "decade",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En la última década la ciudad ha cambiado mucho.",
+        "en": "In the last decade the city has changed a lot."
+      }
+    },
+    {
+      "slug": "la-generacion",
+      "es": "la generación",
+      "en": "generation",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi generación creció sin móviles.",
+        "en": "My generation grew up without mobiles."
+      }
+    },
+    {
+      "slug": "la-juventud",
+      "es": "la juventud",
+      "en": "youth",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En mi juventud viajaba mucho.",
+        "en": "In my youth I travelled a lot."
+      }
+    },
+    {
+      "slug": "la-antiguedad",
+      "es": "la antigüedad",
+      "en": "antiquity (old age of things)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esta piedra tiene una antigüedad de mil años.",
+        "en": "This stone is a thousand years old."
+      }
+    },
+    {
+      "slug": "el-instante",
+      "es": "el instante",
+      "en": "instant",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En un instante, todo cambió.",
+        "en": "In an instant, everything changed."
+      }
+    },
+    {
+      "slug": "la-ocasion",
+      "es": "la ocasión",
+      "en": "occasion",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me pongo este vestido en ocasiones especiales.",
+        "en": "I wear this dress on special occasions."
+      },
+      "gap": "ocasiones"
+    },
+    {
+      "slug": "la-fase",
+      "es": "la fase",
+      "en": "phase",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El proyecto está en la primera fase.",
+        "en": "The project is in the first phase."
+      }
+    },
+    {
+      "slug": "el-ciclo",
+      "es": "el ciclo",
+      "en": "cycle",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El ciclo del agua es muy importante.",
+        "en": "The water cycle is very important."
+      }
+    },
+    {
+      "slug": "la-duracion",
+      "es": "la duración",
+      "en": "duration (length of time)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Cuál es la duración del viaje?",
+        "en": "How long is the journey?"
+      }
+    },
+    {
+      "slug": "la-evolucion",
+      "es": "la evolución",
+      "en": "evolution",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Estudiamos la evolución de la lengua.",
+        "en": "We study the evolution of the language."
+      }
+    },
+    {
+      "slug": "el-inicio",
+      "es": "el inicio",
+      "en": "start (beginning)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Al inicio no entendía nada.",
+        "en": "At the start I didn’t understand anything."
+      }
+    },
+    {
+      "slug": "el-regreso",
+      "es": "el regreso",
+      "en": "return (coming back)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El regreso fue más rápido que la ida.",
+        "en": "The return was quicker than the outward journey."
+      }
+    },
+    {
+      "slug": "el-retorno",
+      "es": "el retorno",
+      "en": "return (formal)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esperan el retorno de los viajeros.",
+        "en": "They are awaiting the travellers’ return."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Esta ciudad tiene siglos de historia. ¿Lo notas?",
+      "en": "This city has centuries of history. Can you feel it?",
+      "reply": {
+        "es": "Sí. Esta piedra tiene una antigüedad enorme.",
+        "en": "Yes. This stone is incredibly old."
+      },
+      "wrong": [
+        {
+          "es": "Sí. Este jersey es de mi padre.",
+          "en": "Yes. This jumper is my father’s."
+        },
+        {
+          "es": "Sí. Mañana tengo examen.",
+          "en": "Yes. I’ve got an exam tomorrow."
+        }
+      ]
+    },
+    {
+      "es": "Cada generación deja algo aquí. Mi abuela también.",
+      "en": "Every generation leaves something here. My grandmother too.",
+      "reply": {
+        "es": "¿Y cómo era la ciudad en su juventud?",
+        "en": "And what was the city like in her youth?"
+      },
+      "wrong": [
+        {
+          "es": "¿Y cuánto cuesta el billete de ida?",
+          "en": "And how much is the single ticket?"
+        },
+        {
+          "es": "¿Y dónde está el baño?",
+          "en": "And where’s the toilet?"
+        }
+      ]
+    },
+    {
+      "es": "Muy diferente. En unas décadas todo cambió. ¿Cuándo vuelves a casa?",
+      "en": "Very different. In a few decades everything changed. When are you going home?",
+      "reply": {
+        "es": "Mi regreso es el lunes, pero volveré.",
+        "en": "I go back on Monday, but I’ll return."
+      },
+      "wrong": [
+        {
+          "es": "Mi perro es blanco, pero está sucio.",
+          "en": "My dog is white, but he’s dirty."
+        },
+        {
+          "es": "Mi casa es pequeña, pero bonita.",
+          "en": "My house is small, but pretty."
+        }
+      ]
+    }
+  ]
+}

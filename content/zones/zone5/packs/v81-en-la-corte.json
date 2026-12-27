@@ -1,0 +1,210 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v81-en-la-corte",
+  "title": {
+    "es": "En la corte",
+    "en": "At court"
+  },
+  "place": "palacio",
+  "speaker": "princesa",
+  "after": "z5.q5-princesa",
+  "words": [
+    {
+      "slug": "la-ceremonia",
+      "es": "la ceremonia",
+      "en": "ceremony",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La ceremonia empieza a mediodía.",
+        "en": "The ceremony starts at midday."
+      }
+    },
+    {
+      "slug": "el-homenaje",
+      "es": "el homenaje",
+      "en": "tribute",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hoy hacemos un homenaje al viejo poeta.",
+        "en": "Today we’re paying tribute to the old poet."
+      }
+    },
+    {
+      "slug": "sagrado",
+      "es": "sagrado",
+      "en": "sacred",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Este lugar es sagrado para mi familia.",
+        "en": "This place is sacred to my family."
+      }
+    },
+    {
+      "slug": "la-oracion",
+      "es": "la oración",
+      "en": "prayer (sentence)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "Also \"sentence\" in grammar.",
+      "example": {
+        "es": "Cada noche dice una oración antes de dormir.",
+        "en": "Every night she says a prayer before sleeping."
+      }
+    },
+    {
+      "slug": "el-sacerdote",
+      "es": "el sacerdote",
+      "en": "priest",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El sacerdote bendice a los novios.",
+        "en": "The priest blesses the bride and groom."
+      }
+    },
+    {
+      "slug": "el-convento",
+      "es": "el convento",
+      "en": "convent",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Las monjas del convento hacen dulces.",
+        "en": "The nuns in the convent make sweets."
+      }
+    },
+    {
+      "slug": "la-caridad",
+      "es": "la caridad",
+      "en": "charity",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Da dinero a la caridad cada mes.",
+        "en": "She gives money to charity every month."
+      }
+    },
+    {
+      "slug": "el-paraiso",
+      "es": "el paraíso",
+      "en": "paradise",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este jardín es un paraíso.",
+        "en": "This garden is a paradise."
+      }
+    },
+    {
+      "slug": "eterno",
+      "es": "eterno",
+      "en": "eternal",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Le juró amor eterno.",
+        "en": "He swore eternal love to her."
+      }
+    },
+    {
+      "slug": "espiritual",
+      "es": "espiritual",
+      "en": "spiritual",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Para ella, el viaje fue muy espiritual.",
+        "en": "For her, the journey was very spiritual."
+      }
+    },
+    {
+      "slug": "la-reputacion",
+      "es": "la reputación",
+      "en": "reputation",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tiene muy buena reputación en la corte.",
+        "en": "He has a very good reputation at court."
+      }
+    },
+    {
+      "slug": "la-popularidad",
+      "es": "la popularidad",
+      "en": "popularity",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Su popularidad crece cada día.",
+        "en": "Her popularity grows every day."
+      }
+    },
+    {
+      "slug": "el-merito",
+      "es": "el mérito",
+      "en": "merit (credit)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Todo el mérito es tuyo.",
+        "en": "All the credit is yours."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Mañana es la gran ceremonia. ¿Estarás conmigo?",
+      "en": "Tomorrow is the great ceremony. Will you be with me?",
+      "reply": {
+        "es": "Claro, Alteza. Es un homenaje muy importante.",
+        "en": "Of course, Your Highness. It’s a very important tribute."
+      },
+      "wrong": [
+        {
+          "es": "Claro, Alteza. Mi gato está enfermo.",
+          "en": "Of course, Your Highness. My cat is ill."
+        },
+        {
+          "es": "Claro, Alteza. El tren no para aquí.",
+          "en": "Of course, Your Highness. The train doesn’t stop here."
+        }
+      ]
+    },
+    {
+      "es": "Tengo miedo. Todos hablan de mi reputación.",
+      "en": "I’m scared. Everyone talks about my reputation.",
+      "reply": {
+        "es": "No haga caso. Su popularidad es enorme.",
+        "en": "Pay no attention. Your popularity is huge."
+      },
+      "wrong": [
+        {
+          "es": "No haga caso. Mi casa es pequeña.",
+          "en": "Pay no attention. My house is small."
+        },
+        {
+          "es": "No haga caso. Hoy cenamos pescado.",
+          "en": "Pay no attention. We’re having fish tonight."
+        }
+      ]
+    },
+    {
+      "es": "Gracias. Sin tu ayuda no lo habría conseguido.",
+      "en": "Thank you. Without your help I wouldn’t have managed it.",
+      "reply": {
+        "es": "No, Alteza. Todo el mérito es suyo.",
+        "en": "No, Your Highness. All the credit is yours."
+      },
+      "wrong": [
+        {
+          "es": "No, Alteza. Todo el pan es de ayer.",
+          "en": "No, Your Highness. All the bread is from yesterday."
+        },
+        {
+          "es": "No, Alteza. Todo el museo está cerrado.",
+          "en": "No, Your Highness. The whole museum is closed."
+        }
+      ]
+    }
+  ]
+}

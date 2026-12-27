@@ -1,0 +1,212 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v99-cosas-de-casa",
+  "title": {
+    "es": "Cosas de casa",
+    "en": "Things at home"
+  },
+  "place": "toledo",
+  "speaker": "leonor",
+  "after": "z3.q3-gente",
+  "words": [
+    {
+      "slug": "el-hogar",
+      "es": "el hogar",
+      "en": "home (place of family life)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Para mí, el hogar es la gente, no la casa.",
+        "en": "For me, home is the people, not the house."
+      }
+    },
+    {
+      "slug": "la-limpieza",
+      "es": "la limpieza",
+      "en": "cleaning",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los sábados hacemos la limpieza de la casa.",
+        "en": "On Saturdays we do the cleaning of the house."
+      }
+    },
+    {
+      "slug": "el-mantenimiento",
+      "es": "el mantenimiento",
+      "en": "maintenance",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El ascensor está parado por mantenimiento.",
+        "en": "The lift is out of service for maintenance."
+      }
+    },
+    {
+      "slug": "el-muro",
+      "es": "el muro",
+      "en": "wall (outside, thick)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Detrás del muro hay un jardín precioso.",
+        "en": "Behind the wall there’s a lovely garden."
+      }
+    },
+    {
+      "slug": "la-sala",
+      "es": "la sala",
+      "en": "hall (large room)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La reunión es en la sala grande.",
+        "en": "The meeting is in the big hall."
+      }
+    },
+    {
+      "slug": "el-aparato",
+      "es": "el aparato",
+      "en": "appliance",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este aparato hace un ruido muy raro.",
+        "en": "This appliance makes a very strange noise."
+      }
+    },
+    {
+      "slug": "el-tubo",
+      "es": "el tubo",
+      "en": "pipe (tube)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay agua en el suelo: se ha roto un tubo.",
+        "en": "There’s water on the floor: a pipe has burst."
+      }
+    },
+    {
+      "slug": "el-vapor",
+      "es": "el vapor",
+      "en": "steam",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El baño está lleno de vapor.",
+        "en": "The bathroom is full of steam."
+      }
+    },
+    {
+      "slug": "la-placa",
+      "es": "la placa",
+      "en": "hob (cooker top)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No toques la placa, que todavía quema.",
+        "en": "Don’t touch the hob, it’s still hot."
+      }
+    },
+    {
+      "slug": "el-escritorio",
+      "es": "el escritorio",
+      "en": "desk",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Trabajo en el escritorio, junto a la ventana.",
+        "en": "I work at the desk, next to the window."
+      }
+    },
+    {
+      "slug": "la-herramienta",
+      "es": "la herramienta",
+      "en": "tool",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Tienes alguna herramienta para abrir esto?",
+        "en": "Have you got a tool to open this?"
+      }
+    },
+    {
+      "slug": "el-material",
+      "es": "el material",
+      "en": "material",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿De qué material es esta mesa?",
+        "en": "What material is this table made of?"
+      }
+    },
+    {
+      "slug": "la-superficie",
+      "es": "la superficie",
+      "en": "surface",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Limpia bien la superficie antes de pintar.",
+        "en": "Clean the surface well before painting."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Qué desastre! Hay agua debajo del fregadero.",
+      "en": "What a mess! There’s water under the sink.",
+      "reply": {
+        "es": "Seguro que se ha roto un tubo.",
+        "en": "I bet a pipe has burst."
+      },
+      "wrong": [
+        {
+          "es": "Seguro que mañana hace sol.",
+          "en": "I bet it’ll be sunny tomorrow."
+        },
+        {
+          "es": "Seguro que el museo es gratis.",
+          "en": "I bet the museum is free."
+        }
+      ]
+    },
+    {
+      "es": "Mi marido no está. ¿Tú sabes arreglarlo?",
+      "en": "My husband isn’t here. Do you know how to fix it?",
+      "reply": {
+        "es": "Puedo mirarlo. ¿Tienes alguna herramienta?",
+        "en": "I can look at it. Have you got a tool?"
+      },
+      "wrong": [
+        {
+          "es": "Puedo mirarlo. ¿Tienes hermanos?",
+          "en": "I can look at it. Have you got brothers or sisters?"
+        },
+        {
+          "es": "Puedo mirarlo. ¿Te gusta el cine?",
+          "en": "I can look at it. Do you like the cinema?"
+        }
+      ]
+    },
+    {
+      "es": "Sí, en el cajón del escritorio. ¡Muchas gracias!",
+      "en": "Yes, in the desk drawer. Thank you so much!",
+      "reply": {
+        "es": "De nada. Luego te ayudo con la limpieza.",
+        "en": "You’re welcome. I’ll help you with the cleaning afterwards."
+      },
+      "wrong": [
+        {
+          "es": "De nada. Luego voy a la playa con mi tío.",
+          "en": "You’re welcome. Then I’m going to the beach with my uncle."
+        },
+        {
+          "es": "De nada. Luego me compro unos zapatos.",
+          "en": "You’re welcome. Then I’m buying some shoes."
+        }
+      ]
+    }
+  ]
+}

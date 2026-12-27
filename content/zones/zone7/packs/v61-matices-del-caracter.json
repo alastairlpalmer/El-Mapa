@@ -1,0 +1,201 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v61-matices-del-caracter",
+  "title": {
+    "es": "Matices del carácter",
+    "en": "Shades of character"
+  },
+  "place": "san-felipe",
+  "speaker": "pepa",
+  "after": "z7.q2-como-si",
+  "words": [
+    {
+      "slug": "consciente",
+      "es": "consciente",
+      "en": "aware (conscious)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Soy consciente del problema, créeme.",
+        "en": "I’m aware of the problem, believe me."
+      }
+    },
+    {
+      "slug": "dispuesto",
+      "es": "dispuesto",
+      "en": "willing",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Mi hermano está dispuesto a ayudarte en lo que sea.",
+        "en": "My brother is willing to help you with anything."
+      }
+    },
+    {
+      "slug": "interesado",
+      "es": "interesado",
+      "en": "self-seeking (interested)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "No te fíes: es una persona muy interesada.",
+        "en": "Don’t trust her: she’s very self-seeking."
+      },
+      "gap": "interesada"
+    },
+    {
+      "slug": "solitario",
+      "es": "solitario",
+      "en": "solitary (lonely)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Es un hombre solitario, pero amable.",
+        "en": "He’s a solitary man, but kind."
+      }
+    },
+    {
+      "slug": "violento",
+      "es": "violento",
+      "en": "violent (awkward)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Fue un momento muy violento para todos.",
+        "en": "It was a very awkward moment for everyone."
+      }
+    },
+    {
+      "slug": "discreto",
+      "es": "discreto",
+      "en": "discreet",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Puedes contárselo: es muy discreto.",
+        "en": "You can tell him: he’s very discreet."
+      }
+    },
+    {
+      "slug": "atractivo",
+      "es": "atractivo",
+      "en": "attractive",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "La oferta es muy atractiva.",
+        "en": "The offer is very attractive."
+      },
+      "gap": "atractiva"
+    },
+    {
+      "slug": "conveniente",
+      "es": "conveniente",
+      "en": "advisable (convenient)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "No es conveniente salir con esta tormenta.",
+        "en": "It isn’t advisable to go out in this storm."
+      }
+    },
+    {
+      "slug": "inevitable",
+      "es": "inevitable",
+      "en": "inevitable",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "El cambio es inevitable.",
+        "en": "Change is inevitable."
+      }
+    },
+    {
+      "slug": "lamentable",
+      "es": "lamentable",
+      "en": "deplorable",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "El estado de la calle es lamentable.",
+        "en": "The state of the street is deplorable."
+      }
+    },
+    {
+      "slug": "considerable",
+      "es": "considerable",
+      "en": "considerable",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Ha ganado una cantidad considerable.",
+        "en": "She’s won a considerable amount."
+      }
+    },
+    {
+      "slug": "espectacular",
+      "es": "espectacular",
+      "en": "spectacular",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Desde la muralla, la vista es espectacular.",
+        "en": "From the city wall, the view is spectacular."
+      }
+    },
+    {
+      "slug": "significativo",
+      "es": "significativo",
+      "en": "significant",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Hay un cambio significativo en su actitud.",
+        "en": "There’s a significant change in her attitude."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Viste la discusión de anoche en la tertulia?",
+      "en": "Did you see the argument last night at the gathering?",
+      "reply": {
+        "es": "Sí, fue un momento muy violento.",
+        "en": "Yes, it was a very awkward moment."
+      },
+      "wrong": [
+        {
+          "es": "Sí, fue una tarta muy rica.",
+          "en": "Yes, it was a very tasty cake."
+        },
+        {
+          "es": "Sí, fue un viaje muy largo.",
+          "en": "Yes, it was a very long journey."
+        }
+      ]
+    },
+    {
+      "es": "El diputado no se dio cuenta del daño que hacía.",
+      "en": "The deputy didn’t realise the harm he was doing.",
+      "reply": {
+        "es": "O sí era consciente y no le importaba.",
+        "en": "Or he was aware and didn’t care."
+      },
+      "wrong": [
+        {
+          "es": "O sí tenía hambre y no comía.",
+          "en": "Or he was hungry and didn’t eat."
+        },
+        {
+          "es": "O sí llovía y no tenía paraguas.",
+          "en": "Or it was raining and he had no umbrella."
+        }
+      ]
+    },
+    {
+      "es": "Puede ser. ¿Crees que pedirá perdón?",
+      "en": "Could be. Do you think he’ll apologise?",
+      "reply": {
+        "es": "Lo dudo, pero sería un gesto significativo.",
+        "en": "I doubt it, but it would be a significant gesture."
+      },
+      "wrong": [
+        {
+          "es": "Lo dudo, pero sería un pastel delicioso.",
+          "en": "I doubt it, but it would be a delicious pastry."
+        },
+        {
+          "es": "Lo dudo, pero sería un coche rápido.",
+          "en": "I doubt it, but it would be a fast car."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v102-hacer-y-actuar",
+  "title": {
+    "es": "Hacer y actuar",
+    "en": "Doing and acting"
+  },
+  "place": "molino",
+  "speaker": "yusuf",
+  "after": "z3.q5-futuro",
+  "words": [
+    {
+      "slug": "existir",
+      "es": "existir",
+      "en": "to exist",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Crees que existen los fantasmas?",
+        "en": "Do you think ghosts exist?"
+      },
+      "gap": "existen"
+    },
+    {
+      "slug": "obtener",
+      "es": "obtener",
+      "en": "to obtain",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Para obtener el permiso, hay que pagar.",
+        "en": "To obtain the permit, you have to pay."
+      }
+    },
+    {
+      "slug": "considerar",
+      "es": "considerar",
+      "en": "to consider",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Voy a considerar tu propuesta.",
+        "en": "I’m going to consider your proposal."
+      }
+    },
+    {
+      "slug": "representar",
+      "es": "representar",
+      "en": "to represent",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Este dibujo representa el río Tajo.",
+        "en": "This drawing represents the river Tagus."
+      },
+      "gap": "representa"
+    },
+    {
+      "slug": "formar",
+      "es": "formar",
+      "en": "to form",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Los niños forman una fila en la puerta.",
+        "en": "The children form a queue at the door."
+      },
+      "gap": "forman"
+    },
+    {
+      "slug": "contener",
+      "es": "contener",
+      "en": "to contain",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Esta caja contiene cartas antiguas.",
+        "en": "This box contains old letters."
+      },
+      "gap": "contiene"
+    },
+    {
+      "slug": "actuar",
+      "es": "actuar",
+      "en": "to act",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Hay que actuar rápido, antes de la lluvia.",
+        "en": "We have to act fast, before the rain."
+      }
+    },
+    {
+      "slug": "establecer",
+      "es": "establecer",
+      "en": "to establish",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Quieren establecer una escuela en el barrio.",
+        "en": "They want to establish a school in the neighbourhood."
+      }
+    },
+    {
+      "slug": "aplicar",
+      "es": "aplicar",
+      "en": "to apply (put into use)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Ahora aplica la regla en estas frases.",
+        "en": "Now apply the rule in these sentences."
+      },
+      "gap": "aplica"
+    },
+    {
+      "slug": "ocupar",
+      "es": "ocupar",
+      "en": "to take up (space)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Este mueble ocupa demasiado sitio.",
+        "en": "This piece of furniture takes up too much space."
+      },
+      "gap": "ocupa"
+    },
+    {
+      "slug": "observar",
+      "es": "observar",
+      "en": "to observe",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me gusta observar a la gente en la plaza.",
+        "en": "I like to observe people in the square."
+      }
+    },
+    {
+      "slug": "destruir",
+      "es": "destruir",
+      "en": "to destroy",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El fuego destruyó parte del molino.",
+        "en": "The fire destroyed part of the mill."
+      },
+      "gap": "destruyó"
+    },
+    {
+      "slug": "reunir",
+      "es": "reunir",
+      "en": "to gather (bring together)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Quiero reunir a toda la familia en Navidad.",
+        "en": "I want to gather the whole family at Christmas."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Este molino tiene más de quinientos años.",
+      "en": "This mill is more than five hundred years old.",
+      "reply": {
+        "es": "¡Increíble! ¿Y qué contiene ahora?",
+        "en": "Incredible! And what does it hold now?"
+      },
+      "wrong": [
+        {
+          "es": "¡Increíble! ¿Y dónde compras la fruta?",
+          "en": "Incredible! And where do you buy fruit?"
+        },
+        {
+          "es": "¡Increíble! ¿Y a qué hora cenas?",
+          "en": "Incredible! And what time do you have dinner?"
+        }
+      ]
+    },
+    {
+      "es": "Herramientas viejas. Una tormenta destruyó el techo.",
+      "en": "Old tools. A storm destroyed the roof.",
+      "reply": {
+        "es": "¡Qué pena! ¿Hay que actuar pronto?",
+        "en": "What a shame! Do we need to act soon?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué pena! Mi hermano es médico.",
+          "en": "What a shame! My brother is a doctor."
+        },
+        {
+          "es": "¡Qué pena! Me gusta el chocolate.",
+          "en": "What a shame! I like chocolate."
+        }
+      ]
+    },
+    {
+      "es": "Sí. Queremos reunir dinero para arreglarlo.",
+      "en": "Yes. We want to raise money to repair it.",
+      "reply": {
+        "es": "Buena idea. Voy a considerar cómo ayudar.",
+        "en": "Good idea. I’ll consider how to help."
+      },
+      "wrong": [
+        {
+          "es": "Buena idea. Voy a la piscina.",
+          "en": "Good idea. I’m going to the pool."
+        },
+        {
+          "es": "Buena idea. Voy a cortarme el pelo.",
+          "en": "Good idea. I’m going to get my hair cut."
+        }
+      ]
+    }
+  ]
+}

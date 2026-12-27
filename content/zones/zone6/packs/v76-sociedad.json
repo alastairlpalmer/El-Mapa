@@ -1,0 +1,212 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v76-sociedad",
+  "title": {
+    "es": "Sociedad",
+    "en": "Society"
+  },
+  "place": "archivo",
+  "speaker": "marta",
+  "after": "z6.q6-caribe",
+  "words": [
+    {
+      "slug": "la-diversidad",
+      "es": "la diversidad",
+      "en": "diversity",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La diversidad de este barrio es su riqueza.",
+        "en": "The diversity of this neighbourhood is its wealth."
+      }
+    },
+    {
+      "slug": "la-inclusion",
+      "es": "la inclusión",
+      "en": "inclusion",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La escuela trabaja por la inclusión de todos.",
+        "en": "The school works for the inclusion of everyone."
+      }
+    },
+    {
+      "slug": "la-integracion",
+      "es": "la integración",
+      "en": "integration",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La integración de los recién llegados lleva tiempo.",
+        "en": "The integration of newcomers takes time."
+      }
+    },
+    {
+      "slug": "el-colectivo",
+      "es": "el colectivo",
+      "en": "group (collective)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Es un colectivo de artistas del barrio.",
+        "en": "It’s a collective of local artists."
+      }
+    },
+    {
+      "slug": "la-ideologia",
+      "es": "la ideología",
+      "en": "ideology",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No importa su ideología: es buena persona.",
+        "en": "His ideology doesn’t matter: he’s a good person."
+      }
+    },
+    {
+      "slug": "la-responsabilidad",
+      "es": "la responsabilidad",
+      "en": "responsibility",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Cuidar el planeta es responsabilidad de todos.",
+        "en": "Looking after the planet is everyone’s responsibility."
+      }
+    },
+    {
+      "slug": "el-consentimiento",
+      "es": "el consentimiento",
+      "en": "consent",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No se puede publicar sin su consentimiento.",
+        "en": "It can’t be published without her consent."
+      }
+    },
+    {
+      "slug": "la-aceptacion",
+      "es": "la aceptación",
+      "en": "acceptance",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La aceptación de uno mismo es el primer paso.",
+        "en": "Accepting yourself is the first step."
+      }
+    },
+    {
+      "slug": "la-dependencia",
+      "es": "la dependencia",
+      "en": "dependence",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me preocupa la dependencia del móvil.",
+        "en": "I’m worried about dependence on mobiles."
+      }
+    },
+    {
+      "slug": "la-adaptacion",
+      "es": "la adaptación",
+      "en": "adaptation",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La adaptación a un país nuevo es difícil.",
+        "en": "Adapting to a new country is hard."
+      }
+    },
+    {
+      "slug": "el-reconocimiento",
+      "es": "el reconocimiento",
+      "en": "recognition",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Por fin recibe el reconocimiento que merece.",
+        "en": "At last she receives the recognition she deserves."
+      }
+    },
+    {
+      "slug": "el-movimiento",
+      "es": "el movimiento",
+      "en": "movement",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El movimiento feminista es muy fuerte en España.",
+        "en": "The feminist movement is very strong in Spain."
+      }
+    },
+    {
+      "slug": "la-presencia",
+      "es": "la presencia",
+      "en": "presence",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Gracias por tu presencia en el programa.",
+        "en": "Thank you for being on the programme."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Hoy hablamos con un colectivo de migrantes del Caribe.",
+      "en": "Today we’re talking with a group of migrants from the Caribbean.",
+      "reply": {
+        "es": "Qué interesante. ¿Cómo ha sido su adaptación?",
+        "en": "How interesting. How has their adaptation been?"
+      },
+      "wrong": [
+        {
+          "es": "Qué interesante. ¿Cómo se hace la tortilla?",
+          "en": "How interesting. How do you make a Spanish omelette?"
+        },
+        {
+          "es": "Qué interesante. ¿Cómo se llama tu gato?",
+          "en": "How interesting. What’s your cat called?"
+        }
+      ]
+    },
+    {
+      "es": "Dicen que al principio fue duro, pero ahora se sienten en casa.",
+      "en": "They say it was hard at first, but now they feel at home.",
+      "reply": {
+        "es": "Eso es integración de verdad. Me alegro mucho.",
+        "en": "That’s real integration. I’m really glad."
+      },
+      "wrong": [
+        {
+          "es": "Eso es una tienda de ropa. Abre a las diez.",
+          "en": "That’s a clothes shop. It opens at ten."
+        },
+        {
+          "es": "Eso es un bocadillo de jamón. Está rico.",
+          "en": "That’s a ham sandwich. It’s tasty."
+        }
+      ]
+    },
+    {
+      "es": "Quieren contar sus historias. ¿Podemos grabarlos?",
+      "en": "They want to tell their stories. Can we record them?",
+      "reply": {
+        "es": "Sí, pero primero necesitamos su consentimiento.",
+        "en": "Yes, but first we need their consent."
+      },
+      "wrong": [
+        {
+          "es": "Sí, pero primero necesitamos un taxi.",
+          "en": "Yes, but first we need a taxi."
+        },
+        {
+          "es": "Sí, pero primero necesitamos más leche.",
+          "en": "Yes, but first we need more milk."
+        }
+      ]
+    }
+  ]
+}
