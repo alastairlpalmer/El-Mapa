@@ -65,6 +65,14 @@ describe('voiceBlob', () => {
     expect(await bytes(await voiceBlob('audio/voice/a.mp3'))).toEqual([9]);
   });
 
+  it('reads the single file when the bundle is not there (the test build)', async () => {
+    server({
+      'audio/voice-index.json': () => json(INDEX),
+      'audio/voice/b.mp3': () => bin(new Uint8Array([7]), 'audio/mpeg'),
+    });
+    expect(await bytes(await voiceBlob('audio/voice/b.mp3'))).toEqual([7]);
+  });
+
   it('gives null when the bundle does not load, and tries again later', async () => {
     let up = false;
     server({

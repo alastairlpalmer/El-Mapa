@@ -1,94 +1,54 @@
 /**
- * Runs after "vite build" (vite.config.ts). Packs dist/audio/voice into bundles,
- * writes dist/audio/voice-index.json and removes the single files. See docs/voices.md.
- * Usage: tsx scripts/voices/bundle.ts <dist folder>
+ * Runs after "vite build" (vite.config.ts). The voice bundles live in the R2 bucket of
+ * the live game (scripts/voices/upload.ts), so the build only:
+ *
+ * - writes dist/audio/voice-index.json from src/content/voiceIndex.json;
+ * - removes the single voice files from dist (the game reads the bundles), except in the
+ *   "e2e" build: there no Worker serves the bundles, so the game reads the single files;
+ * - lists the bundles for "Download all files";
+ * - checks the Cloudflare file limit.
+ *
+ * Usage: tsx scripts/voices/bundle.ts <dist folder> [mode]
  */
-import { createHash } from 'node:crypto';
-import {
-  existsSync,
-  mkdirSync,
-  readdirSync,
-  readFileSync,
-  rmSync,
-  statSync,
-  writeFileSync,
-} from 'node:fs';
-import { join, relative, sep } from 'node:path';
-import { loadContent } from '../../src/content/load';
-import voiceFilesJson from '../../src/content/voiceFiles.json';
-import { findVoiceFile, type VoiceFiles } from '../../src/content/voiceKey';
-import { collectVoiceLines } from '../../src/content/voiceLines';
-import { planBundles, type VoiceIndex } from './bundlePlan';
+import { existsSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import type { VoiceIndex } from './bundlePlan';
 
 /** Cloudflare Workers Free: 20,000 files in one version. Keep room for new art. */
 const MAX_DEPLOYED_FILES = 18_000;
+const FILE = /^audio\/voice\/.+\.mp3$/;
 
 const dist = process.argv[2] ?? 'dist';
-const voiceDir = join(dist, 'audio', 'voice');
-const bundleDir = join(dist, 'audio', 'vb');
-const FILE = /^audio\/voice\/(.+)\.mp3$/;
+const mode = process.argv[3] ?? 'production';
+const index = JSON.parse(readFileSync('src/content/voiceIndex.json', 'utf8')) as VoiceIndex;
 
-if (!existsSync(voiceDir)) {
-  console.log('voice bundles: no voice files in the build.');
-  process.exit(0);
-}
-
-/** File -> group of the first line that uses it, in content order. */
-const groupOf = new Map<string, string>();
-for (const line of collectVoiceLines(loadContent({ checkAssets: false }).bundle)) {
-  const path = findVoiceFile(voiceFilesJson as VoiceFiles, line.text, line.speaker);
-  const file = path ? FILE.exec(path)?.[1] : undefined;
-  if (file && !groupOf.has(file)) groupOf.set(file, line.group);
-}
-
-const files = readdirSync(voiceDir)
-  .filter((name) => name.endsWith('.mp3'))
-  .map((name) => ({ file: name.slice(0, -4), bytes: statSync(join(voiceDir, name)).size }));
-const plan = planBundles(files, groupOf);
-
-mkdirSync(bundleDir, { recursive: true });
-const index: VoiceIndex = { bundles: [], files: {} };
-for (const bundle of plan) {
-  const parts = bundle.files.map(({ file }) => readFileSync(join(voiceDir, `${file}.mp3`)));
-  const data = Buffer.concat(parts);
-  // The content hash: a new index never reads an old bundle from a browser's cache.
-  const hash = createHash('sha256').update(data).digest('hex').slice(0, 10);
-  const path = `audio/vb/${bundle.name}-${hash}.bin`;
-  writeFileSync(join(dist, path), data);
-  let offset = 0;
-  bundle.files.forEach(({ file }, i) => {
-    const length = parts[i]?.length ?? 0;
-    index.files[file] = [index.bundles.length, offset, length];
-    offset += length;
-  });
-  index.bundles.push(path);
-}
 writeFileSync(join(dist, 'audio', 'voice-index.json'), JSON.stringify(index));
-rmSync(voiceDir, { recursive: true });
+const voiceDir = join(dist, 'audio', 'voice');
+if (mode !== 'e2e' && existsSync(voiceDir)) rmSync(voiceDir, { recursive: true });
 
-// "Download all files" (src/app/offlineFiles.ts) now gets the bundles.
+// "Download all files" (src/app/offlineFiles.ts) gets the bundles and the index.
 const offlinePath = join(dist, 'offline-files.json');
 if (existsSync(offlinePath)) {
   const offline = JSON.parse(readFileSync(offlinePath, 'utf8')) as { files: string[] };
-  const list = [
-    ...offline.files.filter((file) => !FILE.test(file)),
-    ...index.bundles,
-    'audio/voice-index.json',
-  ].sort();
-  const bytes = list.reduce((sum, file) => sum + statSync(join(dist, file)).size, 0);
+  const others = offline.files.filter((file) => !FILE.test(file));
+  const list = [...others, ...index.bundles, 'audio/voice-index.json'].sort();
+  const bytes =
+    others.reduce(
+      (sum, file) => sum + (existsSync(join(dist, file)) ? statSync(join(dist, file)).size : 0),
+      0,
+    ) +
+    index.bytes.reduce((sum, n) => sum + n, 0) +
+    statSync(join(dist, 'audio', 'voice-index.json')).size;
   writeFileSync(offlinePath, JSON.stringify({ bytes, files: list }));
 }
 
 const deployed = readdirSync(dist, { recursive: true, withFileTypes: true }).filter((e) =>
   e.isFile(),
 ).length;
-const mb = (
-  plan.reduce((sum, b) => sum + b.files.reduce((s, f) => s + f.bytes, 0), 0) / 1e6
-).toFixed(0);
 console.log(
-  `voice bundles: ${files.length} voice files in ${plan.length} bundles (${mb} MB). ${deployed} files in ${relative('.', dist).split(sep).join('/') || '.'}.`,
+  `voice bundles: ${Object.keys(index.files).length} voice files in ${index.bundles.length} bundles (in R2). ${deployed} files in the build.`,
 );
-if (deployed > MAX_DEPLOYED_FILES) {
+if (mode !== 'e2e' && deployed > MAX_DEPLOYED_FILES) {
   console.error(`The build has more than ${MAX_DEPLOYED_FILES} files. Cloudflare allows 20,000.`);
   process.exit(1);
 }

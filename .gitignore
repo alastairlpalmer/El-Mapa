@@ -12,3 +12,7 @@ supabase/.temp/
 .DS_Store
 *.tsbuildinfo
 __pycache__/
+
+# New voice files live in the R2 bucket, not in Git (docs/voices.md, "Storage").
+# The files that were in Git before stay there.
+assets/audio/voice/*

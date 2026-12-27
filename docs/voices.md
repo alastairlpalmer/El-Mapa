@@ -10,7 +10,10 @@ Every Spanish line has a sound file. The files play in every browser and offline
 4. Read the list "files to check by ear". Listen to each one. If a file is bad, make it again
    with 25 new tries: `npm run voices -- --again ojo "el quipu"`.
 5. To listen to all files again with the speech-to-text model, run `npm run voices -- --check`.
-6. Run `npm run check`. Commit `assets/audio/voice/` and `src/content/voiceFiles.json`.
+6. Run `npm run voices:upload` (see "Storage"). It copies the new files to the R2 bucket and
+   writes `src/content/voiceIndex.json`.
+7. Run `npm run check`. Commit `src/content/voiceFiles.json` and `src/content/voiceIndex.json`.
+   Do not commit new mp3 files: Git ignores them.
 
 One line takes about 2 to 4 seconds on 4 processors. You can stop the command and start it
 again: it keeps the finished files.
@@ -74,26 +77,39 @@ A line with the player's name plays with no name. The name is not known when the
 | Parakeet TDT 0.6b v3 (check)                       | CC BY 4.0  | Used only to check the files. It is not in the game      |
 | sherpa-onnx (tool)                                 | Apache-2.0 | Not in the game                                          |
 
-## Limits
+## Storage
 
-The live server (Cloudflare Workers Free) holds 20,000 files in one version. So the build puts
-the voice files in bundles:
+The sound is not in Git any more (it was 400 MB). It is in the Cloudflare R2 bucket
+`el-mapa-voices`.
 
-| Step         | What happens                                                                                                      |
-| ------------ | ----------------------------------------------------------------------------------------------------------------- |
-| Git          | One mp3 file for each line, in `assets/audio/voice/` (as before).                                                 |
-| `vite build` | `scripts/voices/bundle.ts` packs `dist/audio/voice/` into `dist/audio/vb/*.bin` and removes the single files.     |
-| Groups       | The files of one quest go together (a word goes with the quest that teaches it). At most 400 KB in one bundle.    |
-| Names        | Each bundle name has a hash of its content. The order is fixed, so a new pack changes only its own bundles.       |
-| Index        | `dist/audio/voice-index.json`: file name to bundle, first byte and length.                                        |
-| Game         | `src/services/voiceBundles.ts` reads the whole bundle (the server sends no parts of files) and cuts out the line. |
-| Development  | No index: the game reads the single files.                                                                        |
+| Part          | What it is                                                                                                        |
+| ------------- | ----------------------------------------------------------------------------------------------------------------- |
+| `voice/*.mp3` | In R2: one mp3 file for each line. The source of the bundles.                                                     |
+| `vb/*.bin`    | In R2: the bundles. The files of one quest go together. At most 400 KB in one bundle.                             |
+| Names         | Each bundle name has a hash of its content. The order is fixed, so a new pack changes only its own bundles.       |
+| Index         | `src/content/voiceIndex.json` (in Git): file name to bundle, first byte and length.                               |
+| Worker        | `worker/index.ts` serves `/audio/vb/*` from R2. Cloudflare serves all other files from `dist/`.                   |
+| `vite build`  | `scripts/voices/bundle.ts` writes `dist/audio/voice-index.json` and removes `dist/audio/voice/`.                  |
+| Game          | `src/services/voiceBundles.ts` reads the whole bundle (the server sends no parts of files) and cuts out the line. |
+| Development   | No index: the game reads the single files in `assets/audio/voice/`.                                               |
+| Tests (e2e)   | No Worker: the game reads the single files, which the e2e build keeps.                                            |
 
-After an update, the old sound files are not on the server any more. So a page of the old version
-must change to the new version (`src/app/outdated.ts`). It loads again by itself, or shows a note
-with a button if the player has already started. If a line makes no sound, the game says so.
+`npm run voices:upload` does these steps:
 
-The build fails if `dist/` has more than 18,000 files. A test checks the same limit.
+1. It copies the local mp3 files that R2 does not have.
+2. It downloads the files that only R2 has (to `node_modules/.cache/el-mapa-voices`).
+3. It makes the bundles and copies the new ones to R2.
+4. It writes `src/content/voiceIndex.json`.
+
+It needs a Cloudflare API token with "Workers R2 Storage: Edit" in `CLOUDFLARE_API_TOKEN`
+(or as a network secret for `api.cloudflare.com`). `--local` writes the index from the local
+files only and copies nothing.
+
+The bundles in R2 stay after an update, so an old page can still play its sound. A page of the
+old version still changes to the new version (`src/app/outdated.ts`).
+
+The live server (Cloudflare Workers Free) holds 20,000 files in one version. The voices are not
+among them. The build fails if `dist/` has more than 18,000 files. A test checks the same limit.
 
 The tool measures the "z" at the start of a line. If it sounds like "s", the tool tries again.
 

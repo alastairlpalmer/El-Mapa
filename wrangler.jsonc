@@ -1,5 +1,6 @@
-// Cloudflare Workers settings: the game is a static site (no server code).
-// Cloudflare runs "npm run build", then serves the dist folder.
+// Cloudflare Workers settings: the game is a static site. Cloudflare runs "npm run build",
+// then serves the dist folder. A small Worker (worker/index.ts) serves the voice bundles
+// from the R2 bucket "el-mapa-voices".
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "el-mapa",
@@ -7,8 +8,13 @@
   "build": {
     "command": "npm run build",
   },
+  // The Worker runs only for the voice bundles (docs/voices.md, "Storage").
+  "main": "worker/index.ts",
   "assets": {
     "directory": "./dist",
+    "binding": "ASSETS",
     "not_found_handling": "404-page",
+    "run_worker_first": ["/audio/vb/*"],
   },
+  "r2_buckets": [{ "binding": "VOICES", "bucket_name": "el-mapa-voices" }],
 }
