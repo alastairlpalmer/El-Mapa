@@ -15,6 +15,9 @@
  *
  * After the words come up to `REVIEW_SENTENCES` sentences from finished quests. Words
  * have their own dates, but verb forms do not: without this they get no more practice.
+ * The round ends with up to `REVIEW_CHATS` lines from finished talks and pack chats: the
+ * line plays again, and the player builds the reply from word tiles. Conversation is the
+ * goal of the game, so it comes back too.
  *
  * - "Weak" = no rating yet, or a stability of less than `WEAK_BELOW_DAYS`.
  * - The form changes with the number of ratings, so a word is not learned in one form only.
@@ -25,7 +28,7 @@
  */
 import type { ListenChooseTask, Quest, Step, Word, WordId } from '@/content/schema';
 import type { WordProgress } from '@/engine/contracts';
-import { seededShuffle } from '@/engine/tasks';
+import { replyTiles, seededShuffle } from '@/engine/tasks';
 import { foldAccents, normalizeAnswer, stripArticle } from '@/services/answerChecker';
 import { holds } from './recall';
 import { lastSeen, reviewCount, SAME_SITTING_HOURS } from './srs';
@@ -40,6 +43,8 @@ export const REVIEW_MAX_UNMET = 3;
 export const WEAK_BELOW_DAYS = 2;
 /** Whole sentences in one round, for the verb forms and the word order. */
 export const REVIEW_SENTENCES = 3;
+/** Lines of finished talks and chats in one round: the player answers each one. */
+export const REVIEW_CHATS = 2;
 /** Options in a "choose the meaning" task. */
 export const CHOICES = 4;
 /** The character who speaks the listening tasks: the old radio in the hall. */
@@ -53,6 +58,7 @@ export const REVIEW_TEXT = {
   recall: 'Say or write this in Spanish.',
   gap: (en: string) => `Write the missing word: “${en}”`,
   build: (en: string) => `Build this in Spanish: “${en}”`,
+  reply: (en: string) => `Answer. Build your reply: “${en}”`,
   summary: 'Your words are bright again. Come back tomorrow.',
   summaryMore: (left: number) =>
     `Good round. ${left} more ${left === 1 ? 'word waits' : 'words wait'}. Do one more round, or stop here.`,
@@ -222,6 +228,67 @@ function grammarSentences(finished: readonly Quest[], used: ReadonlySet<string>,
     .map((step) => asReviewTask(step, []));
 }
 
+interface Exchange {
+  id: string;
+  prompt: NonNullable<Extract<Step, { type: 'build_sentence' }>['prompt']>;
+  reply: { es: string; en: string };
+  others: string[];
+}
+
+/** The exchanges of a quest: a line, the right reply, and the wrong replies. */
+function exchangesOf(quest: Quest): Exchange[] {
+  const out: Exchange[] = [];
+  for (const step of quest.steps) {
+    if (step.kind !== 'task' || !step.prompt) continue;
+    if (step.type === 'dialogue_choice') {
+      const right = step.options.find((o) => o.correct);
+      if (!right?.es || !right.en) continue;
+      const others = step.options.flatMap((o) => (o.correct || !o.es ? [] : [o.es]));
+      out.push({ id: step.id, prompt: step.prompt, reply: { es: right.es, en: right.en }, others });
+    } else if (step.type === 'build_sentence' && step.answer[0]) {
+      const answer = step.answer[0];
+      const words = new Set(answer.split(/\s+/));
+      const others = [step.tiles.filter((t) => !words.has(t)).join(' ')];
+      out.push({ id: step.id, prompt: step.prompt, reply: { es: answer, en: step.en }, others });
+    }
+  }
+  // A placeholder ({playerName}, {g:…}) has no fixed tiles. One word is no conversation.
+  return out.filter(
+    (e) =>
+      !/[{}]/.test(`${e.prompt.es}${e.prompt.en ?? ''}${e.reply.es}${e.reply.en}`) &&
+      e.reply.es.trim().includes(' ') &&
+      e.prompt.audioOnly !== true &&
+      !holds(fold(e.prompt.es), fold(e.reply.es)),
+  );
+}
+
+/** Lines of finished talks, from different quests; the first from one of the newest. */
+function chatReplays(finished: readonly Quest[], used: ReadonlySet<string>, key: string) {
+  const pools = finished
+    .map((quest) => exchangesOf(quest).filter((e) => !used.has(e.id)))
+    .filter((pool) => pool.length > 0);
+  const newest = pools.slice(-2);
+  const first = seededShuffle(newest, `${key}:new`).slice(0, 1);
+  const rest = seededShuffle(
+    pools.filter((pool) => !first.includes(pool)),
+    `${key}:old`,
+  );
+  return [...first, ...rest]
+    .slice(0, REVIEW_CHATS)
+    .flatMap((pool) => seededShuffle(pool, key).slice(0, 1))
+    .map((e): Draft => ({
+      kind: 'task',
+      type: 'build_sentence',
+      instruction: REVIEW_TEXT.reply(e.reply.en),
+      prompt: { ...e.prompt },
+      tiles: replyTiles(e.reply.es, e.others, `${key}:${e.id}`),
+      answer: [e.reply.es],
+      en: e.reply.en,
+      // A wrong word order does not mean that the player forgot a word.
+      words: [],
+    }));
+}
+
 /** Hear the word, choose its meaning. null when there are not enough other words. */
 function chooseMeaning(
   word: Word,
@@ -357,6 +424,10 @@ export function buildReviewQuest(input: ReviewInput): Quest | null {
     ...hard,
     ...grammarSentences(finished, used, `review:${seed}:sentences`),
   ];
+  const sentenceIds = new Set(
+    drafts.flatMap((d) => ('id' in d && typeof d.id === 'string' ? [d.id] : [])),
+  );
+  drafts.push(...chatReplays(finished, new Set([...used, ...sentenceIds]), `review:${seed}:chats`));
   const steps = drafts.map((draft, i) => ({
     ...draft,
     id: `z1.review.s${i + 1}`,

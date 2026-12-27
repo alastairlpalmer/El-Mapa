@@ -10,6 +10,7 @@ import {
   practiceWordIds,
   REVIEW_MAX_WORDS,
   REVIEW_QUEST_ID,
+  REVIEW_CHATS,
   REVIEW_SENTENCES,
   type ReviewInput,
   reviewSize,
@@ -250,6 +251,55 @@ describe('whole sentences at the end of a round', () => {
 
   it('sentences alone make no review', () => {
     expect(build({ progress: [], finished: many })).toBeNull();
+  });
+});
+
+describe('lines of finished talks and chats', () => {
+  const talk = (n: number, reply = `Sí, claro ${n}.`): Quest => ({
+    ...finished([
+      {
+        kind: 'task',
+        type: 'dialogue_choice',
+        id: `z1.q${n}.s1`,
+        instruction: 'Answer.',
+        prompt: { speaker: 'carmen', es: `¿Quieres ${n}?`, en: `Do you want ${n}?` },
+        options: [
+          { es: reply, en: `Yes, sure ${n}.`, correct: true },
+          { es: 'Me llamo Ana.', en: 'My name is Ana.', correct: false },
+        ],
+        words: [],
+      },
+    ]),
+    id: `z1.q${n}-talk`,
+  });
+  const replays = (quest: Quest | null) =>
+    tasks(quest).filter((t) => t.type === 'build_sentence' && t.prompt !== undefined);
+
+  it('end the round: the line plays again, and the player builds the reply', () => {
+    const quest = build({ progress: [strong('z1.a')], finished: [1, 2, 3, 4].map((n) => talk(n)) });
+    const found = replays(quest);
+    expect(found).toHaveLength(REVIEW_CHATS);
+    const last = tasks(quest).at(-1);
+    expect(last).toBe(found.at(-1));
+    for (const task of found) {
+      if (task.type !== 'build_sentence') throw new Error('no build');
+      expect(task.words).toEqual([]);
+      expect(task.prompt?.speaker).toBe('carmen');
+      const tiles = task.answer[0]!.split(' ');
+      expect(task.tiles.slice(0, tiles.length)).toEqual(tiles);
+      // Distractors from the wrong reply.
+      expect(task.tiles.length).toBe(tiles.length + 2);
+      expect(task.instruction).toContain(task.en);
+    }
+    expect(new Set(found.map((t) => ('en' in t ? t.en : ''))).size).toBe(REVIEW_CHATS);
+  });
+
+  it('leave out replies with a placeholder, and one-word replies', () => {
+    const quest = build({
+      progress: [strong('z1.a')],
+      finished: [talk(1, '{g:Listo|Lista}, gracias.'), talk(2, 'Vale.')],
+    });
+    expect(replays(quest)).toEqual([]);
   });
 });
 

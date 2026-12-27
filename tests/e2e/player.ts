@@ -105,9 +105,14 @@ async function reviewStep(page: Page, type: string): Promise<Step | undefined> {
   }
   const instruction = (await page.locator('.task__instruction').textContent()) ?? '';
   const en = /“(.*)”/.exec(instruction)?.[1];
-  return en === undefined
-    ? undefined
-    : [...steps.values()].find((s) => s.type === type && s.en === en);
+  if (en === undefined) return undefined;
+  const same = [...steps.values()].find((s) => s.type === type && s.en === en);
+  if (same || type !== 'build_sentence') return same;
+  // The review replays a line of a talk: the player builds the reply that was a choice.
+  const reply = [...steps.values()]
+    .flatMap((s) => s.options ?? [])
+    .find((o) => o.correct && o.en === en && o.es);
+  return reply ? { id: '', kind: 'task', type, answer: [reply.es ?? ''] } : undefined;
 }
 
 /**
