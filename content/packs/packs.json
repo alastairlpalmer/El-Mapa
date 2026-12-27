@@ -25,6 +25,10 @@
       "en": "Answer. Tap it or say it.",
       "es": "Contesta. Tócalo o dilo."
     },
+    "chatBuild": {
+      "en": "Build your answer:",
+      "es": "Construye tu respuesta."
+    },
     "chatGap": {
       "en": "Finish your answer:",
       "es": "Termina tu respuesta."

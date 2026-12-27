@@ -18,8 +18,9 @@
  * | say           | say (or type) two example sentences aloud: for conversation  |
  * | recall        | write each word from its English meaning                   |
  *
- * Then, if the pack has a `chat`: a short talk with the speaker. The player chooses each
- * answer (tap or say it), and for the last line writes a pack word of the answer.
+ * Then, if the pack has a `chat`: a short talk with the speaker. The player chooses the
+ * first answer (tap or say it), builds every second answer from word tiles, and for the
+ * last line writes a pack word of the answer.
  *
  * - A word is met (card) before any task tests it.
  * - The wrong meanings come from other words of the same pack.
@@ -27,6 +28,7 @@
  *   check reports it (`packIssues`).
  * - The pack words are not core words: the zone rule (80% Known) does not count them.
  */
+import { replyTiles } from '@/engine/tasks';
 import type {
   PackChatTurn,
   PackFile,
@@ -281,6 +283,27 @@ export function expandPack(pack: PackFile, text: PacksText): ExpandedPack {
           text: `${gap.before}___${gap.after}`,
           en: turn.reply.en,
           answer: [gap.form],
+        });
+        continue;
+      }
+      // Every second turn the player builds the answer from tiles: production, not choice.
+      // Tiles hold no placeholders ({g:…}), so such an answer stays a choice.
+      if (t % 2 === 1 && !/[{}]/.test(turn.reply.es)) {
+        steps.push({
+          kind: 'task',
+          type: 'build_sentence',
+          id: stepId(),
+          words: wordsIn(pack, `${turn.es} ${turn.reply.es}`).map((i) => ids[i]!),
+          instruction: `${instructions.chatBuild.en} “${turn.reply.en}”`,
+          instructionEs: instructions.chatBuild.es,
+          prompt,
+          tiles: replyTiles(
+            turn.reply.es,
+            turn.wrong.map((o) => o.es),
+            `${pack.id}:chat:${t}`,
+          ),
+          answer: [turn.reply.es],
+          en: turn.reply.en,
         });
         continue;
       }

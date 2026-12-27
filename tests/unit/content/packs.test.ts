@@ -14,6 +14,7 @@ const TEXT: PacksText = {
     build: { en: 'Build:', es: 'Ordena.' },
     say: { en: 'Say it.', es: 'Dilo.' },
     chat: { en: 'Answer.', es: 'Contesta.' },
+    chatBuild: { en: 'Build:', es: 'Construye.' },
     chatGap: { en: 'Finish:', es: 'Termina.' },
   },
   chatIntro: 'A chat.',
@@ -153,7 +154,7 @@ describe('the chat at the end of a pack', () => {
 
   it('moves the right answer, so its place gives nothing away', () => {
     const turn = CHAT.chat![0]!;
-    const { quest } = expandPack({ ...CHAT, chat: [turn, turn, CHAT.chat![1]!] }, TEXT);
+    const { quest } = expandPack({ ...CHAT, chat: [turn, turn, turn, turn, CHAT.chat![1]!] }, TEXT);
     const places = quest.steps
       .filter((s) => s.kind === 'task' && s.type === 'dialogue_choice')
       .map((s) =>
@@ -161,7 +162,31 @@ describe('the chat at the end of a pack', () => {
           ? s.options.findIndex((o) => o.correct)
           : -1,
       );
-    expect(places).toEqual([0, 1]);
+    expect(places).toEqual([0, 0]);
+  });
+
+  it('makes the player build every second answer from word tiles', () => {
+    const turn = CHAT.chat![0]!;
+    const { quest } = expandPack({ ...CHAT, chat: [turn, turn, CHAT.chat![1]!] }, TEXT);
+    expect(QuestSchema.safeParse(quest).success).toBe(true);
+    const types = quest.steps.slice(-4).map((s) => (s.kind === 'task' ? s.type : s.kind));
+    expect(types).toEqual(['dialogue_choice', 'build_sentence', 'fill_gap', 'summary']);
+    const build = quest.steps.at(-3);
+    if (build?.kind !== 'task' || build.type !== 'build_sentence') throw new Error('no build');
+    expect(build.prompt?.es).toBe('¿Quieres pan?');
+    expect(build.answer).toEqual(['Sí, y un zumo.']);
+    // The words of the answer, then distractors from the wrong answer, with no punctuation.
+    expect(build.tiles.slice(0, 4)).toEqual(['Sí,', 'y', 'un', 'zumo.']);
+    expect(build.tiles.slice(4).every((t) => ['me', 'llamo', 'Ana'].includes(t))).toBe(true);
+    expect(build.tiles).toHaveLength(6);
+  });
+
+  it('keeps an answer with a placeholder as a choice: tiles hold none', () => {
+    const turn = CHAT.chat![0]!;
+    const g = { ...turn, reply: { es: 'Sí, {g:listo|lista} y un zumo.', en: 'Yes, ready.' } };
+    const { quest } = expandPack({ ...CHAT, chat: [turn, g, CHAT.chat![1]!] }, TEXT);
+    const types = quest.steps.slice(-4).map((s) => (s.kind === 'task' ? s.type : s.kind));
+    expect(types).toEqual(['dialogue_choice', 'dialogue_choice', 'fill_gap', 'summary']);
   });
 
   it('reports a chat with no pack word in the last answer, or in a turn', () => {

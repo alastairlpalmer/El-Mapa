@@ -808,6 +808,8 @@ export const PacksTextSchema = z.strictObject({
     say: z.strictObject({ en: EnglishTextSchema.max(120), es: SpanishTextSchema.max(120) }),
     /** A chat turn: choose the answer. */
     chat: z.strictObject({ en: EnglishTextSchema.max(120), es: SpanishTextSchema.max(120) }),
+    /** Every second chat turn: build the answer from word tiles. */
+    chatBuild: z.strictObject({ en: EnglishTextSchema.max(30), es: SpanishTextSchema.max(120) }),
     /** The last chat turn: write the missing word of your answer. */
     chatGap: z.strictObject({ en: EnglishTextSchema.max(30), es: SpanishTextSchema.max(120) }),
   }),

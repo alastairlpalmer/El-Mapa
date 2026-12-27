@@ -464,3 +464,32 @@ export function matchRating(
 function unique<T>(items: readonly T[]): T[] {
   return [...new Set(items)];
 }
+
+const tileKey = (tile: string): string => tile.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
+const bareTile = (tile: string): string => tile.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, '');
+
+/**
+ * Word tiles for a reply in a conversation: the words of the reply, then `extra` words
+ * from the other sentences as distractors. A distractor has no punctuation, and the first
+ * word of its sentence starts with a small letter, so its form gives nothing away.
+ */
+export function replyTiles(
+  reply: string,
+  others: readonly string[],
+  seedKey: string,
+  extra = 2,
+): string[] {
+  const tiles = reply.split(/\s+/).filter((tile) => tile !== '');
+  const used = new Set(tiles.map(tileKey));
+  const pool = new Map<string, string>();
+  for (const sentence of others) {
+    for (const [i, word] of sentence.split(/\s+/).entries()) {
+      const bare = bareTile(word);
+      const tile = i === 0 ? bare.charAt(0).toLowerCase() + bare.slice(1) : bare;
+      if (tile !== '' && !used.has(tileKey(tile)) && !pool.has(tileKey(tile))) {
+        pool.set(tileKey(tile), tile);
+      }
+    }
+  }
+  return [...tiles, ...seededShuffle([...pool.values()], seedKey).slice(0, extra)];
+}
