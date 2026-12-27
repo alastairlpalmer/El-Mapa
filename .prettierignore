@@ -4,3 +4,4 @@ package-lock.json
 src/types/database.ts
 design/PLAN.md
 supabase/.temp
+src/content/voiceIndex.json

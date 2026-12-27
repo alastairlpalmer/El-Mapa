@@ -70,8 +70,13 @@ async function readVoice(path: string): Promise<Blob | null> {
   const bundle = place && found?.bundles[place[0]];
   if (!place || !bundle) return found ? null : await singleFile(path);
   const [, start, length] = place;
-  const data = await loadBundle(bundle);
-  return new Blob([data.slice(start, start + length)], { type: 'audio/mpeg' });
+  const data = await loadBundle(bundle).catch(() => null);
+  if (data) return new Blob([data.slice(start, start + length)], { type: 'audio/mpeg' });
+  // No bundle. The test build has no Worker for the bundles, but it has the single file.
+  // Else the game was updated: voiceBlob reads the index again.
+  const single = await singleFile(path).catch(() => null);
+  if (single) return single;
+  throw new Error(`No voice bundle: ${bundle}`);
 }
 
 /** The sound of a voice file ("audio/voice/<name>.mp3"), or null when it cannot load. */

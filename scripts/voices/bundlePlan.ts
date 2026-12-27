@@ -68,8 +68,13 @@ export function planBundles(
 
 /** The index that the game reads (src/services/voiceBundles.ts). */
 export interface VoiceIndex {
-  /** Bundle paths below the public folder. */
+  /** Bundle paths below the public folder: "audio/vb/<name>-<hash>.bin". */
   bundles: string[];
+  /** The size of each bundle in bytes, for "Download all files". */
+  bytes: number[];
   /** File name -> [bundle number, first byte, length]. */
   files: Record<string, [number, number, number]>;
 }
+
+/** The R2 key of a bundle path: "audio/vb/x.bin" -> "vb/x.bin". */
+export const bundleKey = (path: string): string => path.replace(/^audio\//, '');

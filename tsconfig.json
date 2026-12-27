@@ -24,6 +24,7 @@
     "supabase/functions/_shared",
     "tests",
     "scripts",
+    "worker",
     "vite.config.ts",
     "vitest.db.config.ts",
     "playwright.config.ts"
