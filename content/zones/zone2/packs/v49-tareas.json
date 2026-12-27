@@ -129,5 +129,61 @@
         "en": "There’s no washing powder left for the machine."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Tienes ropa sucia? Voy a poner la lavadora.",
+      "en": "Have you got dirty clothes? I’m going to put a wash on.",
+      "reply": {
+        "es": "Sí, mucha. ¿Tienes detergente?",
+        "en": "Yes, loads. Have you got washing powder?"
+      },
+      "wrong": [
+        {
+          "es": "No, mi hermano es más joven.",
+          "en": "No, my brother is younger."
+        },
+        {
+          "es": "Sí, mañana llego a Pamplona.",
+          "en": "Yes, tomorrow I get to Pamplona."
+        }
+      ]
+    },
+    {
+      "es": "Sí, aquí está. Luego la tendemos fuera.",
+      "en": "Yes, here it is. Then we’ll hang it outside.",
+      "reply": {
+        "es": "Vale. ¿Dónde están las pinzas?",
+        "en": "OK. Where are the clothes pegs?"
+      },
+      "wrong": [
+        {
+          "es": "No, prefiero el vino blanco.",
+          "en": "No, I prefer white wine."
+        },
+        {
+          "es": "Sí, tengo dos entradas.",
+          "en": "Yes, I’ve got two tickets."
+        }
+      ]
+    },
+    {
+      "es": "En la cesta. ¿Y después me ayudas a quitar la mesa?",
+      "en": "In the basket. And afterwards will you help me clear the table?",
+      "reply": {
+        "es": "Claro. Y luego te ayudo a doblar la ropa.",
+        "en": "Of course. And then I’ll help you fold the clothes."
+      },
+      "wrong": [
+        {
+          "es": "No, el museo abre a las diez.",
+          "en": "No, the museum opens at ten."
+        },
+        {
+          "es": "Sí, mi gato es negro y muy grande.",
+          "en": "Yes, my cat is black and very big."
+        }
+      ]
+    }
   ]
 }

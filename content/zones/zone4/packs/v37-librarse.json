@@ -140,5 +140,61 @@
       },
       "gap": "Vamos tirando"
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Hola! ¿Cómo va todo?",
+      "en": "Hi! How’s everything going?",
+      "reply": {
+        "es": "Vamos tirando. Mucho trabajo, como siempre.",
+        "en": "Getting by. Lots of work, as always."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi hermana tiene dos hijos.",
+          "en": "Yes, my sister has two children."
+        },
+        {
+          "es": "No, el restaurante está cerrado.",
+          "en": "No, the restaurant is closed."
+        }
+      ]
+    },
+    {
+      "es": "Ya. Yo estoy limpiando el piso. Quiero deshacerme de muchas cosas.",
+      "en": "I know. I’m clearing the flat. I want to get rid of lots of things.",
+      "reply": {
+        "es": "Buena idea. Yo me harté de tener tantos trastos.",
+        "en": "Good idea. I got fed up with having so much junk."
+      },
+      "wrong": [
+        {
+          "es": "Buena idea. El concierto empieza a las diez.",
+          "en": "Good idea. The concert starts at ten."
+        },
+        {
+          "es": "Buena idea. Me gusta más el pescado.",
+          "en": "Good idea. I prefer fish."
+        }
+      ]
+    },
+    {
+      "es": "¿Y qué hiciste con todo?",
+      "en": "And what did you do with it all?",
+      "reply": {
+        "es": "Lo vendí por internet. Hay que sacar partido de todo.",
+        "en": "I sold it online. You have to make the most of everything."
+      },
+      "wrong": [
+        {
+          "es": "Lo compré en una tienda del centro.",
+          "en": "I bought it in a shop in the centre."
+        },
+        {
+          "es": "Lo vi ayer en la tele, es muy bueno.",
+          "en": "I saw it on TV yesterday, it’s very good."
+        }
+      ]
+    }
   ]
 }

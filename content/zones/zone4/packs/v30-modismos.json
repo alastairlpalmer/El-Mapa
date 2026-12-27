@@ -151,5 +151,61 @@
       },
       "gap": "crack"
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Qué tal el examen de matemáticas?",
+      "en": "How was the maths exam?",
+      "reply": {
+        "es": "¡Pan comido! Me salió de miedo.",
+        "en": "A piece of cake! It went brilliantly."
+      },
+      "wrong": [
+        {
+          "es": "En el segundo piso, a la derecha.",
+          "en": "On the second floor, on the right."
+        },
+        {
+          "es": "Con mi prima, que vive en Cuzco.",
+          "en": "With my cousin, who lives in Cuzco."
+        }
+      ]
+    },
+    {
+      "es": "¡Eres un crack! ¿Lo celebramos? El bar de la plaza está a tope.",
+      "en": "You’re an ace! Shall we celebrate? The bar in the square is packed.",
+      "reply": {
+        "es": "Vale, pero antes echo una cabezada, que no he dormido.",
+        "en": "OK, but first I’ll have a snooze, I haven’t slept."
+      },
+      "wrong": [
+        {
+          "es": "Vale, pero mi hermana es mayor que yo.",
+          "en": "OK, but my sister is older than me."
+        },
+        {
+          "es": "Vale, pero el arroz lleva gambas.",
+          "en": "OK, but the rice has prawns in it."
+        }
+      ]
+    },
+    {
+      "es": "Bueno. ¿Y luego cenamos en el restaurante de mi tío?",
+      "en": "OK. And then shall we have dinner at my uncle’s restaurant?",
+      "reply": {
+        "es": "¡Sí! La última vez nos pusimos morados.",
+        "en": "Yes! Last time we pigged out."
+      },
+      "wrong": [
+        {
+          "es": "¡Sí! Mi coche está en el taller.",
+          "en": "Yes! My car is at the garage."
+        },
+        {
+          "es": "¡Sí! Mañana empiezo las clases.",
+          "en": "Yes! I start classes tomorrow."
+        }
+      ]
+    }
   ]
 }

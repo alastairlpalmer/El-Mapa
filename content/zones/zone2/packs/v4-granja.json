@@ -169,5 +169,61 @@
         "en": "In August there’s a lot of work with the harvest."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Hola! Esta es mi granja. ¿Te gustan los animales?",
+      "en": "Hi! This is my farm. Do you like animals?",
+      "reply": {
+        "es": "Sí, mucho. ¿Tienes vacas?",
+        "en": "Yes, a lot. Have you got cows?"
+      },
+      "wrong": [
+        {
+          "es": "No, el autobús sale a las tres.",
+          "en": "No, the bus leaves at three."
+        },
+        {
+          "es": "Sí, mi hermana vive en Roma.",
+          "en": "Yes, my sister lives in Rome."
+        }
+      ]
+    },
+    {
+      "es": "No, solo ovejas y gallinas. Y un gato muy perezoso.",
+      "en": "No, just sheep and hens. And a very lazy cat.",
+      "reply": {
+        "es": "¿Y qué hay en ese campo tan grande?",
+        "en": "And what’s in that big field?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, la catedral es muy antigua.",
+          "en": "Yes, the cathedral is very old."
+        },
+        {
+          "es": "No, hoy no tengo hambre.",
+          "en": "No, I’m not hungry today."
+        }
+      ]
+    },
+    {
+      "es": "Es trigo. En julio hacemos la cosecha.",
+      "en": "It’s wheat. We bring in the harvest in July.",
+      "reply": {
+        "es": "¡Qué trabajo! Ser agricultor es duro.",
+        "en": "What hard work! Being a farmer is tough."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la tienda está cerrada.",
+          "en": "Yes, the shop is closed."
+        },
+        {
+          "es": "No, prefiero el té con un poco de leche.",
+          "en": "No, I prefer tea with a little milk."
+        }
+      ]
+    }
   ]
 }

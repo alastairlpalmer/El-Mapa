@@ -1,0 +1,198 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v40-como-te-iba-diciendo",
+  "title": {
+    "es": "Como te iba diciendo",
+    "en": "As I was saying"
+  },
+  "place": "cafe",
+  "speaker": "rosa",
+  "after": "z7.q2-como-si",
+  "words": [
+    {
+      "slug": "no-me-enrollo",
+      "es": "no me enrollo",
+      "en": "I won't go on",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No me enrollo más, que tienes prisa.",
+        "en": "I won't go on any more, you're in a hurry."
+      }
+    },
+    {
+      "slug": "como-te-iba-diciendo",
+      "es": "como te iba diciendo",
+      "en": "as I was telling you",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Como te iba diciendo, el piso tiene mucha luz.",
+        "en": "As I was telling you, the flat gets a lot of light."
+      }
+    },
+    {
+      "slug": "como-te-diria",
+      "es": "¿cómo te diría?",
+      "en": "how can I put this?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Es un chico, ¿cómo te diría?, un poco especial.",
+        "en": "He's a lad who is, how shall I put it?, a bit special."
+      }
+    },
+    {
+      "slug": "poner-al-dia",
+      "es": "poner al día",
+      "en": "to bring up to date",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Siéntate, que te pongo al día de los cotilleos.",
+        "en": "Sit down and I will bring you up to date on the gossip."
+      },
+      "gap": "pongo al día"
+    },
+    {
+      "slug": "a-que-viene-eso",
+      "es": "¿a qué viene eso?",
+      "en": "what brought that on?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Que soy egoísta? ¿A qué viene eso?",
+        "en": "I'm selfish? What brought that on?"
+      }
+    },
+    {
+      "slug": "no-viene-al-caso",
+      "es": "no viene al caso",
+      "en": "that's beside the point",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo que hiciste el año pasado no viene al caso.",
+        "en": "What you did last year is beside the point."
+      }
+    },
+    {
+      "slug": "retomando",
+      "es": "retomando",
+      "en": "picking up again",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Retomando lo de antes, ¿cuándo empiezas?",
+        "en": "Picking up on what we said before, when do you start?"
+      }
+    },
+    {
+      "slug": "si-me-permites",
+      "es": "si me permites",
+      "en": "if you will allow me",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Si me permites, te doy un consejo.",
+        "en": "If you will allow me, I will give you some advice."
+      }
+    },
+    {
+      "slug": "dicho-sin-acritud",
+      "es": "dicho sin acritud",
+      "en": "no offence meant",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Dicho sin acritud, la sopa está fría.",
+        "en": "No offence meant, but the soup is cold."
+      }
+    },
+    {
+      "slug": "me-atreveria-a-decir",
+      "es": "me atrevería a decir",
+      "en": "I'd go as far as to say",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me atrevería a decir que es su mejor novela.",
+        "en": "I'd go as far as to say it's her best novel."
+      }
+    },
+    {
+      "slug": "francamente",
+      "es": "francamente",
+      "en": "frankly",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Francamente, no me esperaba eso de ti.",
+        "en": "Frankly, I didn't expect that from you."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Perdona, me he despistado. ¿Qué te decía?",
+      "en": "Sorry, I lost track. What was I telling you?",
+      "reply": {
+        "es": "Retomando: me hablabas de la familia.",
+        "en": "Picking up again: you were telling me about the family."
+      },
+      "wrong": [
+        {
+          "es": "Tranquila: el barco sale a las ocho.",
+          "en": "Don't worry: the boat leaves at eight."
+        },
+        {
+          "es": "Gracias: la sopa estaba buenísima.",
+          "en": "Thanks: the soup was delicious."
+        }
+      ]
+    },
+    {
+      "es": "¡Ah, sí! Como te iba diciendo, tu primo se ha casado.",
+      "en": "Ah, yes! As I was telling you, your cousin has got married.",
+      "reply": {
+        "es": "¿Con quién? ¿Con la chica, cómo te diría, tan rara?",
+        "en": "Who to? To that, how shall I put it, very odd girl?"
+      },
+      "wrong": [
+        {
+          "es": "¿Con quién? ¿Con el autobús de las ocho y media?",
+          "en": "Who to? To the half past eight bus?"
+        },
+        {
+          "es": "¿Con quién? ¿Con la tortilla que sobró ayer?",
+          "en": "Who to? To the omelette left over yesterday?"
+        }
+      ]
+    },
+    {
+      "es": "¡Esa misma! Y dicho sin acritud, no me cae muy bien.",
+      "en": "That's the one! And no offence meant, I don't like her much.",
+      "reply": {
+        "es": "Bueno, eso no viene al caso. ¿Fue bonita la boda?",
+        "en": "Well, that is beside the point. Was the wedding nice?"
+      },
+      "wrong": [
+        {
+          "es": "Bueno, eso no cabe en la maleta. ¿La dejamos?",
+          "en": "Well, that won't fit in the suitcase. Shall we leave it?"
+        },
+        {
+          "es": "Bueno, eso no sale en el mapa. ¿Lo buscamos?",
+          "en": "Well, that isn't on the map. Shall we look for it?"
+        }
+      ]
+    },
+    {
+      "es": "Preciosa, en la playa. Bueno, no me enrollo más, que se enfría el café.",
+      "en": "Lovely, on the beach. Well, I won't go on, the coffee is getting cold.",
+      "reply": {
+        "es": "Pues, francamente, me encantan tus historias.",
+        "en": "Well, frankly, I love your stories."
+      },
+      "wrong": [
+        {
+          "es": "Pues, en verano, me encanta ir en bici.",
+          "en": "Well, in summer, I love going by bike."
+        },
+        {
+          "es": "Pues, por la mañana, me encanta el zumo.",
+          "en": "Well, in the morning, I love juice."
+        }
+      ]
+    }
+  ]
+}

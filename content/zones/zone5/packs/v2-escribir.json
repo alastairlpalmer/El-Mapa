@@ -149,5 +149,61 @@
         "en": "Your spelling has improved a lot this year."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Has empezado a redactar la carta para tu tía?",
+      "en": "Have you started writing up the letter to your aunt?",
+      "reply": {
+        "es": "Sí, primero he hecho un esquema.",
+        "en": "Yes, first I’ve made an outline."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el tren de Madrid llega tarde.",
+          "en": "Yes, the Madrid train is late."
+        },
+        {
+          "es": "No, ya he comido, gracias.",
+          "en": "No, I’ve already eaten, thanks."
+        }
+      ]
+    },
+    {
+      "es": "Muy bien. ¿Quieres que te ayude a corregir la ortografía?",
+      "en": "Good. Do you want me to help you correct the spelling?",
+      "reply": {
+        "es": "Sí, por favor. Siempre olvido alguna tilde.",
+        "en": "Yes, please. I always forget a written accent."
+      },
+      "wrong": [
+        {
+          "es": "No, mi perro come dos veces al día.",
+          "en": "No, my dog eats twice a day."
+        },
+        {
+          "es": "Mañana voy al mercado con mi madre.",
+          "en": "Tomorrow I’m going to the market with my mum."
+        }
+      ]
+    },
+    {
+      "es": "Y luego, ¿la escribes en el ordenador?",
+      "en": "And then, will you type it on the computer?",
+      "reply": {
+        "es": "No, prefiero escribirla a mano.",
+        "en": "No, I prefer to write it by hand."
+      },
+      "wrong": [
+        {
+          "es": "No, mi hermana vive en el campo.",
+          "en": "No, my sister lives in the country."
+        },
+        {
+          "es": "Sí, hace mucho calor en agosto.",
+          "en": "Yes, it’s very hot in August."
+        }
+      ]
+    }
   ]
 }

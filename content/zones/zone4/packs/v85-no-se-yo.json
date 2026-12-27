@@ -1,0 +1,188 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v85-no-se-yo",
+  "title": {
+    "es": "No sé yo",
+    "en": "Not so sure"
+  },
+  "place": "colegio",
+  "speaker": "diego",
+  "after": "z4.q3-opinion",
+  "words": [
+    {
+      "slug": "no-me-suena",
+      "es": "no me suena",
+      "en": "it doesn’t ring a bell",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Lorenzo? No me suena de nada.",
+        "en": "Lorenzo? It doesn’t ring a bell at all."
+      }
+    },
+    {
+      "slug": "me-huele-que",
+      "es": "me huele que",
+      "en": "I suspect that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me huele que va a llegar tarde otra vez.",
+        "en": "I have a feeling he’s going to be late again."
+      }
+    },
+    {
+      "slug": "segun-dicen",
+      "es": "según dicen",
+      "en": "so they say",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Según dicen, el restaurante es muy bueno.",
+        "en": "So they say, the restaurant is very good."
+      }
+    },
+    {
+      "slug": "es-obvio",
+      "es": "es obvio",
+      "en": "it’s plain (that)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Es obvio que no quiere venir.",
+        "en": "It’s obvious he doesn’t want to come."
+      }
+    },
+    {
+      "slug": "y-tanto",
+      "es": "y tanto",
+      "en": "you bet",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Te gustó la película? —¡Y tanto!",
+        "en": "Did you like the film? —You bet!"
+      }
+    },
+    {
+      "slug": "no-lo-tengo-claro",
+      "es": "no lo tengo claro",
+      "en": "I’m not sure about it",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo del viaje todavía no lo tengo claro.",
+        "en": "I’m still not sure about the trip."
+      }
+    },
+    {
+      "slug": "a-ver-que-pasa",
+      "es": "a ver qué pasa",
+      "en": "let’s see what happens",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "He mandado el currículum. A ver qué pasa.",
+        "en": "I’ve sent my CV. Let’s see what happens."
+      }
+    },
+    {
+      "slug": "quitar-la-razon",
+      "es": "quitar la razón",
+      "en": "to say someone is wrong",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No te quito la razón, pero hay otra forma.",
+        "en": "I’m not saying you’re wrong, but there’s another way."
+      },
+      "gap": "quito la razón"
+    },
+    {
+      "slug": "me-es-igual",
+      "es": "me es igual",
+      "en": "I don’t mind either way",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Pizza o pasta? Me es igual.",
+        "en": "Pizza or pasta? It’s all the same to me."
+      }
+    },
+    {
+      "slug": "me-importa-un-pepino",
+      "es": "me importa un pepino",
+      "en": "I couldn’t care less",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo que digan los vecinos me importa un pepino.",
+        "en": "I couldn’t care less what the neighbours say."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Dicen que en tu tiempo hay máquinas que vuelan. ¿Es verdad?",
+      "en": "They say in your time there are machines that fly. Is it true?",
+      "reply": {
+        "es": "¡Y tanto! Yo he viajado en avión muchas veces.",
+        "en": "You bet! I’ve flown many times."
+      },
+      "wrong": [
+        {
+          "es": "¡Y tanto! Yo he comido paella muchas veces.",
+          "en": "You bet! I’ve eaten paella many times."
+        },
+        {
+          "es": "¡Y tanto! Yo he perdido las llaves muchas veces.",
+          "en": "You bet! I’ve lost my keys many times."
+        }
+      ]
+    },
+    {
+      "es": "Increíble. ¿Y conoces a un tal Bernardino de Sahagún?",
+      "en": "Incredible. And do you know a certain Bernardino de Sahagún?",
+      "reply": {
+        "es": "No me suena de nada. ¿Quién es?",
+        "en": "It doesn’t ring a bell at all. Who is he?"
+      },
+      "wrong": [
+        {
+          "es": "No me duele nada. ¿Por qué?",
+          "en": "Nothing hurts. Why?"
+        },
+        {
+          "es": "No tengo hambre. ¿Comemos luego?",
+          "en": "I’m not hungry. Shall we eat later?"
+        }
+      ]
+    },
+    {
+      "es": "Es mi maestro. Quiere escribir la historia de este pueblo. ¿Lo leerá alguien?",
+      "en": "He’s my teacher. He wants to write this people’s history. Will anyone read it?",
+      "reply": {
+        "es": "Seguro que sí. Es obvio que es muy importante.",
+        "en": "Surely. It’s obvious that it’s very important."
+      },
+      "wrong": [
+        {
+          "es": "Seguro que sí. Es lunes y hace mucho frío.",
+          "en": "Surely. It’s Monday and it’s very cold."
+        },
+        {
+          "es": "Seguro que sí. Es tarde y tengo hambre.",
+          "en": "Surely. It’s late and I’m hungry."
+        }
+      ]
+    },
+    {
+      "es": "Ojalá. Pero hay gente aquí que no quiere que lo termine.",
+      "en": "I hope so. But some people here don’t want him to finish it.",
+      "reply": {
+        "es": "Pues él que siga. A ver qué pasa.",
+        "en": "Well, he should carry on. Let’s see what happens."
+      },
+      "wrong": [
+        {
+          "es": "Pues él que pague. A ver la cuenta.",
+          "en": "Well, he should pay. Let’s see the bill."
+        },
+        {
+          "es": "Pues él que cocine. A ver la receta.",
+          "en": "Well, he should cook. Let’s see the recipe."
+        }
+      ]
+    }
+  ]
+}

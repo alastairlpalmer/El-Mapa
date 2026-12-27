@@ -141,5 +141,61 @@
       },
       "gap": "vives"
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Hola! ¿Eres de la familia de Rosa?",
+      "en": "Hello! Are you part of Rosa’s family?",
+      "reply": {
+        "es": "Sí, Rosa es mi tía abuela.",
+        "en": "Yes, Rosa is my great-aunt."
+      },
+      "wrong": [
+        {
+          "es": "Me gusta el café sin azúcar.",
+          "en": "I like coffee without sugar."
+        },
+        {
+          "es": "Mañana trabajo por la tarde.",
+          "en": "Tomorrow I work in the afternoon."
+        }
+      ]
+    },
+    {
+      "es": "¿Y qué haces aquí en Villaluz?",
+      "en": "And what are you doing here in Villaluz?",
+      "reply": {
+        "es": "Busco a mi tía. ¿Sabes algo de ella?",
+        "en": "I’m looking for my aunt. Do you know anything about her?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, hace mucho calor hoy.",
+          "en": "Yes, it’s very hot today."
+        },
+        {
+          "es": "No, gracias, no tengo hambre.",
+          "en": "No, thanks, I’m not hungry."
+        }
+      ]
+    },
+    {
+      "es": "No sé nada, lo siento. ¿Vienes al bar conmigo?",
+      "en": "I don’t know anything, sorry. Are you coming to the bar with me?",
+      "reply": {
+        "es": "Sí, voy ahora mismo.",
+        "en": "Yes, I’m coming right now."
+      },
+      "wrong": [
+        {
+          "es": "No, mi tía no está aquí.",
+          "en": "No, my aunt isn’t here."
+        },
+        {
+          "es": "Sí, el reloj está roto.",
+          "en": "Yes, the clock is broken."
+        }
+      ]
+    }
   ]
 }

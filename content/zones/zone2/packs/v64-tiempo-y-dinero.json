@@ -146,5 +146,61 @@
         "en": "I’ll pay you back tomorrow without fail."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Mira este mercado. ¡Todo está a buen precio!",
+      "en": "Look at this market. Everything’s at a good price!",
+      "reply": {
+        "es": "Sí. ¿Cuánto vale ese queso?",
+        "en": "Yes. How much is that cheese?"
+      },
+      "wrong": [
+        {
+          "es": "No, mi tren sale de León.",
+          "en": "No, my train leaves from León."
+        },
+        {
+          "es": "Sí, ayer nadé en el río.",
+          "en": "Yes, I swam in the river yesterday."
+        }
+      ]
+    },
+    {
+      "es": "Dos euros. ¡Está tirado!",
+      "en": "Two euros. It’s dirt cheap!",
+      "reply": {
+        "es": "¡Qué barato! Pero no tengo dinero suelto.",
+        "en": "How cheap! But I haven’t got any change."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la catedral abre a las diez.",
+          "en": "Yes, the cathedral opens at ten."
+        },
+        {
+          "es": "No, prefiero dormir en el hotel.",
+          "en": "No, I’d rather sleep at the hotel."
+        }
+      ]
+    },
+    {
+      "es": "No pasa nada, pago yo.",
+      "en": "Don’t worry, I’ll pay.",
+      "reply": {
+        "es": "Gracias. Te lo devuelvo sin falta.",
+        "en": "Thanks. I’ll pay you back without fail."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el museo está cerrado.",
+          "en": "Yes, the museum is closed."
+        },
+        {
+          "es": "No, el pan es de ayer.",
+          "en": "No, the bread is from yesterday."
+        }
+      ]
+    }
   ]
 }

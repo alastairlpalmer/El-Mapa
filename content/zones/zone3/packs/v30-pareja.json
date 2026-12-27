@@ -142,5 +142,61 @@
       },
       "gap": "Hacéis muy buena pareja"
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Sabes que mi nieto sale con una chica de Madrid?",
+      "en": "Did you know my grandson is going out with a girl from Madrid?",
+      "reply": {
+        "es": "¡No me digas! ¿Desde cuándo?",
+        "en": "No way! Since when?"
+      },
+      "wrong": [
+        {
+          "es": "No, la tienda cierra a las dos.",
+          "en": "No, the shop closes at two."
+        },
+        {
+          "es": "Sí, me encanta el chocolate.",
+          "en": "Yes, I love chocolate."
+        }
+      ]
+    },
+    {
+      "es": "Desde el verano. Está enamorado, se le nota mucho.",
+      "en": "Since the summer. He’s in love, you can really tell.",
+      "reply": {
+        "es": "¡Qué bonito! ¿Y cómo fue la primera cita?",
+        "en": "How lovely! And how did the first date go?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué bonito! ¿Cuánto cuesta el billete?",
+          "en": "How lovely! How much is the ticket?"
+        },
+        {
+          "es": "¡Qué bien! ¿Dónde está la estación?",
+          "en": "Great! Where’s the station?"
+        }
+      ]
+    },
+    {
+      "es": "Fueron al cine y luego a cenar. Ella es muy maja.",
+      "en": "They went to the cinema and then to dinner. She’s really nice.",
+      "reply": {
+        "es": "Me alegro. Seguro que hacen buena pareja.",
+        "en": "I’m glad. I bet they make a good couple."
+      },
+      "wrong": [
+        {
+          "es": "Me alegro. El hotel tiene piscina.",
+          "en": "I’m glad. The hotel has a pool."
+        },
+        {
+          "es": "Me alegro. Mañana empiezo el curso.",
+          "en": "I’m glad. I start the course tomorrow."
+        }
+      ]
+    }
   ]
 }

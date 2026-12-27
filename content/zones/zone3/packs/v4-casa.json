@@ -174,5 +174,61 @@
         "en": "Pass me the mop, the water has spilt."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Perdona el desorden, el piso está hecho un desastre.",
+      "en": "Sorry about the mess, the flat is a total disaster.",
+      "reply": {
+        "es": "No pasa nada. ¿Te ayudo a recoger?",
+        "en": "No problem. Shall I help you tidy up?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi hermano trabaja en Madrid.",
+          "en": "Yes, my brother works in Madrid."
+        },
+        {
+          "es": "No, el bocadillo es de queso.",
+          "en": "No, the sandwich is cheese."
+        }
+      ]
+    },
+    {
+      "es": "Vale, gracias. ¿Puedes pasar la aspiradora por el salón?",
+      "en": "OK, thanks. Can you vacuum the living room?",
+      "reply": {
+        "es": "Claro. ¿Dónde está el enchufe?",
+        "en": "Sure. Where’s the socket?"
+      },
+      "wrong": [
+        {
+          "es": "Claro. Mi cumpleaños es en mayo.",
+          "en": "Sure. My birthday is in May."
+        },
+        {
+          "es": "Claro. El museo cierra los lunes.",
+          "en": "Sure. The museum closes on Mondays."
+        }
+      ]
+    },
+    {
+      "es": "Detrás del sofá. Yo mientras pongo las sábanas limpias.",
+      "en": "Behind the sofa. Meanwhile I’ll put on the clean sheets.",
+      "reply": {
+        "es": "Perfecto. Luego te ayudo con la fregona.",
+        "en": "Perfect. Then I’ll help you with the mop."
+      },
+      "wrong": [
+        {
+          "es": "Perfecto. Mi coche es de segunda mano.",
+          "en": "Perfect. My car is second-hand."
+        },
+        {
+          "es": "Perfecto. La sopa lleva mucho ajo.",
+          "en": "Perfect. The soup has lots of garlic."
+        }
+      ]
+    }
   ]
 }

@@ -143,5 +143,61 @@
         "en": "I hardly ever watch TV."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Mira el reloj de la torre. ¿Qué hora es?",
+      "en": "Look at the tower clock. What time is it?",
+      "reply": {
+        "es": "Son las diez y cuarto.",
+        "en": "It’s quarter past ten."
+      },
+      "wrong": [
+        {
+          "es": "Es de mi tía, es muy viejo.",
+          "en": "It’s my aunt’s, it’s very old."
+        },
+        {
+          "es": "No, el pan es de ayer.",
+          "en": "No, the bread is from yesterday."
+        }
+      ]
+    },
+    {
+      "es": "Este reloj se paró hace un año, cuando se fue Rosa.",
+      "en": "This clock stopped a year ago, when Rosa left.",
+      "reply": {
+        "es": "¿De verdad? ¡Qué raro!",
+        "en": "Really? How strange!"
+      },
+      "wrong": [
+        {
+          "es": "Sí, dos kilos de peras.",
+          "en": "Yes, two kilos of pears."
+        },
+        {
+          "es": "No, mi tío vive en Burgos.",
+          "en": "No, my uncle lives in Burgos."
+        }
+      ]
+    },
+    {
+      "es": "Yo vengo aquí todos los días. ¿Vienes mañana?",
+      "en": "I come here every day. Will you come tomorrow?",
+      "reply": {
+        "es": "Sí, vengo a mediodía.",
+        "en": "Yes, I’ll come at midday."
+      },
+      "wrong": [
+        {
+          "es": "Es la hermana de mi madre.",
+          "en": "She’s my mother’s sister."
+        },
+        {
+          "es": "No, no me gusta la leche.",
+          "en": "No, I don’t like milk."
+        }
+      ]
+    }
   ]
 }

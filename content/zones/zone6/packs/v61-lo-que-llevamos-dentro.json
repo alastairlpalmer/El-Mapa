@@ -1,0 +1,229 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v61-lo-que-llevamos-dentro",
+  "title": {
+    "es": "Lo que llevamos dentro",
+    "en": "What we carry inside"
+  },
+  "place": "archivo",
+  "speaker": "rosa",
+  "after": "z6.q4-si",
+  "words": [
+    {
+      "slug": "envidia-sana",
+      "es": "la envidia sana",
+      "en": "good-natured envy",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me das envidia sana con ese viaje.",
+        "en": "I'm green with envy, in a nice way, about that trip."
+      },
+      "gap": "envidia sana"
+    },
+    {
+      "slug": "resentimiento",
+      "es": "el resentimiento",
+      "en": "resentment",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No guardo ningún resentimiento hacia él.",
+        "en": "I bear him no resentment."
+      }
+    },
+    {
+      "slug": "desagradecido",
+      "es": "desagradecido",
+      "en": "ungrateful",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "No seas desagradecido, que te ha ayudado mucho.",
+        "en": "Don't be ungrateful, he has helped you a lot."
+      }
+    },
+    {
+      "slug": "desprecio",
+      "es": "el desprecio",
+      "en": "contempt",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me miró con desprecio y se fue.",
+        "en": "He looked at me with contempt and left."
+      }
+    },
+    {
+      "slug": "despreciar",
+      "es": "despreciar",
+      "en": "to look down on",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Desprecia a todo el que no tiene dinero.",
+        "en": "He looks down on anyone who has no money."
+      },
+      "gap": "desprecia"
+    },
+    {
+      "slug": "compasion",
+      "es": "la compasión",
+      "en": "compassion",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay que tratar a los demás con compasión.",
+        "en": "You have to treat others with compassion."
+      }
+    },
+    {
+      "slug": "compadecerse",
+      "es": "compadecerse",
+      "en": "to feel sorry for",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me compadezco de los que trabajan en agosto.",
+        "en": "I feel sorry for people who work in August."
+      },
+      "gap": "compadezco"
+    },
+    {
+      "slug": "empatia",
+      "es": "la empatía",
+      "en": "empathy",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Para ser médico, hace falta mucha empatía.",
+        "en": "To be a doctor, you need lots of empathy."
+      }
+    },
+    {
+      "slug": "empatizar",
+      "es": "empatizar",
+      "en": "to empathise",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me cuesta empatizar con gente tan fría.",
+        "en": "I find it hard to empathise with such cold people."
+      }
+    },
+    {
+      "slug": "enternecerse",
+      "es": "enternecerse",
+      "en": "to be touched (soften)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi padre se enternece con los nietos.",
+        "en": "My father goes soft with his grandchildren."
+      },
+      "gap": "enternece"
+    },
+    {
+      "slug": "desenganarse",
+      "es": "desengañarse",
+      "en": "to see the truth (lose illusions)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Al final me desengañé: no era tan buen amigo.",
+        "en": "In the end I saw the truth: he wasn't such a good friend."
+      },
+      "gap": "desengañé"
+    },
+    {
+      "slug": "frustrarse",
+      "es": "frustrarse",
+      "en": "to get frustrated",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Si no te sale a la primera, no te frustres.",
+        "en": "If you don't get it right first time, don't get frustrated."
+      },
+      "gap": "frustres"
+    },
+    {
+      "slug": "anhelar",
+      "es": "anhelar",
+      "en": "to long for",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Anhela volver a su tierra algún día.",
+        "en": "She longs to go back to her homeland one day."
+      },
+      "gap": "anhela"
+    }
+  ],
+  "chat": [
+    {
+      "es": "He encontrado las cartas de mi hermana. Hace treinta años que no nos hablamos.",
+      "en": "I've found my sister's letters. We haven't spoken for thirty years.",
+      "reply": {
+        "es": "¿Todavía sientes resentimiento por lo que pasó?",
+        "en": "Do you still feel resentment over what happened?"
+      },
+      "wrong": [
+        {
+          "es": "¿Todavía tienes el coche rojo de antes?",
+          "en": "Do you still have the old red car?"
+        },
+        {
+          "es": "¿Todavía vives en la calle Mayor?",
+          "en": "Do you still live on the high street?"
+        }
+      ]
+    },
+    {
+      "es": "Un poco. Pero leyéndolas, me compadezco de ella. Lo pasó muy mal.",
+      "en": "A bit. But reading them, I feel sorry for her. She had a very hard time.",
+      "reply": {
+        "es": "Eso es empatía. Es un buen comienzo.",
+        "en": "That's empathy. It's a good start."
+      },
+      "wrong": [
+        {
+          "es": "Eso es pescado. Está en el congelador.",
+          "en": "That's fish. It's in the freezer."
+        },
+        {
+          "es": "Eso es un autobús. Sale a las seis.",
+          "en": "That's a bus. It leaves at six."
+        }
+      ]
+    },
+    {
+      "es": "Ella me ayudó mucho de joven, y yo fui una desagradecida.",
+      "en": "She helped me a lot when I was young, and I was ungrateful.",
+      "reply": {
+        "es": "No te frustres. Todavía estás a tiempo de llamarla.",
+        "en": "Don't get frustrated. There's still time to call her."
+      },
+      "wrong": [
+        {
+          "es": "No te preocupes. Todavía quedan entradas para el cine.",
+          "en": "Don't worry. There are still cinema tickets left."
+        },
+        {
+          "es": "No te olvides. Todavía tienes que comprar el pan.",
+          "en": "Don't forget. You still have to buy the bread."
+        }
+      ]
+    },
+    {
+      "es": "¿Tú crees? Lo anhelo tanto como lo temo.",
+      "en": "Do you think so? I long for it as much as I fear it.",
+      "reply": {
+        "es": "Llámala. Seguro que ella también lo anhela.",
+        "en": "Call her. I'm sure she longs for it too."
+      },
+      "wrong": [
+        {
+          "es": "Llámala. Seguro que ella también lo compra.",
+          "en": "Call her. I'm sure she buys it too."
+        },
+        {
+          "es": "Llámala. Seguro que ella también lo pinta.",
+          "en": "Call her. I'm sure she paints it too."
+        }
+      ]
+    }
+  ]
+}

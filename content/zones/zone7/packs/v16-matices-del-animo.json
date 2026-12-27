@@ -162,5 +162,61 @@
         "en": "Watching him sing made me cringe for him."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Perdona. Esta noche siento mucha morriña de Inglaterra.",
+      "en": "Forgive me. Tonight I feel very homesick for England.",
+      "reply": {
+        "es": "Es normal. ¿Hace mucho que no vas a casa?",
+        "en": "That’s normal. Is it long since you went home?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, el pescado de hoy está fresquísimo.",
+          "en": "Yes, today’s fish is really fresh."
+        },
+        {
+          "es": "No, la torre cierra a las nueve.",
+          "en": "No, the tower closes at nine."
+        }
+      ]
+    },
+    {
+      "es": "Dos años. Y hoy, en la cena, pasé un mal trago: no entendí un chiste.",
+      "en": "Two years. And at dinner tonight I had a hard time: I didn’t get a joke.",
+      "reply": {
+        "es": "No pasa nada. A todos nos pasa al principio.",
+        "en": "Don’t worry. It happens to all of us at first."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la marea baja a las cinco y media.",
+          "en": "Yes, the tide goes out at half past five."
+        },
+        {
+          "es": "Prefiero el vino tinto al blanco.",
+          "en": "I prefer red wine to white."
+        }
+      ]
+    },
+    {
+      "es": "Gracias. Contigo puedo hablar sin pudor.",
+      "en": "Thank you. With you I can talk without embarrassment.",
+      "reply": {
+        "es": "Me alegro. A veces hablar sirve para quedarse a gusto.",
+        "en": "I’m glad. Sometimes talking helps you get it off your chest."
+      },
+      "wrong": [
+        {
+          "es": "No, el barco de Gibraltar llega el lunes.",
+          "en": "No, the Gibraltar ship arrives on Monday."
+        },
+        {
+          "es": "Sí, desde aquí se ve muy bien el faro del puerto.",
+          "en": "Yes, you can see the harbour lighthouse well from here."
+        }
+      ]
+    }
   ]
 }

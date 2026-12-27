@@ -162,5 +162,61 @@
       },
       "gap": "des coba"
     }
+  ],
+  "chat": [
+    {
+      "es": "Dulcinea no da señales de vida. Le escribí hace un mes.",
+      "en": "Dulcinea shows no sign of life. I wrote to her a month ago.",
+      "reply": {
+        "es": "Quizás la carta se perdió. ¿Le escribes otra vez?",
+        "en": "Maybe the letter got lost. Will you write again?"
+      },
+      "wrong": [
+        {
+          "es": "Quizás mañana haga sol en la playa.",
+          "en": "Maybe it’ll be sunny on the beach tomorrow."
+        },
+        {
+          "es": "Sí, me gusta mucho el queso manchego.",
+          "en": "Yes, I really like Manchego cheese."
+        }
+      ]
+    },
+    {
+      "es": "No sé… Este silencio me da mala espina.",
+      "en": "I don’t know… This silence gives me a bad feeling.",
+      "reply": {
+        "es": "Tranquilo. Seguro que está bien.",
+        "en": "Don’t worry. I’m sure she’s fine."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el mercado abre los sábados.",
+          "en": "Yes, the market opens on Saturdays."
+        },
+        {
+          "es": "No, mi primo no tiene coche.",
+          "en": "No, my cousin hasn’t got a car."
+        }
+      ]
+    },
+    {
+      "es": "Tienes razón. ¡Pero no me doy por vencido!",
+      "en": "You’re right. But I won’t admit defeat!",
+      "reply": {
+        "es": "Muy bien. Y si sabes algo, dame un toque.",
+        "en": "Good. And if you hear anything, give me a shout."
+      },
+      "wrong": [
+        {
+          "es": "No, el vestido rojo es de mi hermana.",
+          "en": "No, the red dress is my sister’s."
+        },
+        {
+          "es": "Sí, ayer cené pescado en el puerto.",
+          "en": "Yes, I had fish at the port last night."
+        }
+      ]
+    }
   ]
 }

@@ -153,5 +153,61 @@
         "en": "By the way, where’s Pedro?"
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Por lo visto, van a cerrar la cafetería del colegio.",
+      "en": "Apparently they’re going to close the college café.",
+      "reply": {
+        "es": "¿Y eso? Siempre está llena.",
+        "en": "How come? It’s always full."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el viernes tengo examen.",
+          "en": "Yes, I’ve got an exam on Friday."
+        },
+        {
+          "es": "No, mi madre es de Lima.",
+          "en": "No, my mum is from Lima."
+        }
+      ]
+    },
+    {
+      "es": "El dueño se jubila. Se llama Luis Pardo.",
+      "en": "The owner is retiring. His name is Luis Pardo.",
+      "reply": {
+        "es": "Me suena, pero no sé quién es.",
+        "en": "It rings a bell, but I don’t know who he is."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el autobús sale a las tres.",
+          "en": "Yes, the bus leaves at three."
+        },
+        {
+          "es": "No, prefiero el zumo de naranja.",
+          "en": "No, I prefer orange juice."
+        }
+      ]
+    },
+    {
+      "es": "Es mayor, tiene setenta años. ¡Y trabaja todos los días!",
+      "en": "He’s old, he’s seventy. And he works every day!",
+      "reply": {
+        "es": "¡No me extraña que quiera descansar!",
+        "en": "No wonder he wants a rest!"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué rico está este pastel!",
+          "en": "This cake is so tasty!"
+        },
+        {
+          "es": "¡Mañana me voy a la playa!",
+          "en": "I’m off to the beach tomorrow!"
+        }
+      ]
+    }
   ]
 }

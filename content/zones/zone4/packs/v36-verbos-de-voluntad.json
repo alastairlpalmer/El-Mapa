@@ -140,5 +140,61 @@
         "en": "You have to fight for what you want."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Sabes que Pablo renunció a su trabajo en el banco?",
+      "en": "Did you know Pablo gave up his job at the bank?",
+      "reply": {
+        "es": "¡No me digas! ¿Y qué va a hacer ahora?",
+        "en": "No way! And what’s he going to do now?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, el banco está al lado del parque.",
+          "en": "Yes, the bank is next to the park."
+        },
+        {
+          "es": "No, gracias, prefiero agua.",
+          "en": "No, thanks, I prefer water."
+        }
+      ]
+    },
+    {
+      "es": "Quiere abrir un restaurante. Sus padres se oponen a la idea.",
+      "en": "He wants to open a restaurant. His parents are against the idea.",
+      "reply": {
+        "es": "Pues yo lo entiendo. El año pasado me animé a cambiar de vida.",
+        "en": "Well, I get it. Last year I decided to change my life."
+      },
+      "wrong": [
+        {
+          "es": "Pues yo prefiero la carne poco hecha y con un poco de sal.",
+          "en": "Well, I prefer my meat rare and with a little salt."
+        },
+        {
+          "es": "Pues mi abuela tiene noventa años y todavía cocina para todos.",
+          "en": "Well, my grandma is ninety and still cooks for everyone."
+        }
+      ]
+    },
+    {
+      "es": "Es verdad. ¿Y tú qué harías en su lugar?",
+      "en": "True. And what would you do in his place?",
+      "reply": {
+        "es": "Yo lo haría. Hay que luchar por tus sueños.",
+        "en": "I’d do it. You have to fight for your dreams."
+      },
+      "wrong": [
+        {
+          "es": "Yo vivo en el centro, cerca de la plaza.",
+          "en": "I live in the centre, near the square."
+        },
+        {
+          "es": "Yo me levanto a las siete cada día.",
+          "en": "I get up at seven every day."
+        }
+      ]
+    }
   ]
 }

@@ -132,5 +132,61 @@
         "en": "Pamplona’s old town is beautiful."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Vamos al casco antiguo a pie?",
+      "en": "Shall we walk to the old town?",
+      "reply": {
+        "es": "Sí, son diez minutos por la avenida.",
+        "en": "Yes, it’s ten minutes along the avenue."
+      },
+      "wrong": [
+        {
+          "es": "No, gracias, no tengo hambre.",
+          "en": "No, thanks, I’m not hungry."
+        },
+        {
+          "es": "Sí, mi hermano es piloto.",
+          "en": "Yes, my brother is a pilot."
+        }
+      ]
+    },
+    {
+      "es": "Cuidado, cruzamos por el paso de cebra.",
+      "en": "Careful, let’s cross at the zebra crossing.",
+      "reply": {
+        "es": "Vale. ¡Cuántas obras hay aquí!",
+        "en": "OK. There’s so much roadwork here!"
+      },
+      "wrong": [
+        {
+          "es": "Sí, me gusta el queso de oveja.",
+          "en": "Yes, I like sheep’s cheese."
+        },
+        {
+          "es": "No, la habitación es doble.",
+          "en": "No, the room is a double."
+        }
+      ]
+    },
+    {
+      "es": "Sí. Mira, esa es la calle Estafeta.",
+      "en": "Yes. Look, that’s Calle Estafeta.",
+      "reply": {
+        "es": "¡Qué bien, una calle peatonal!",
+        "en": "Great, a pedestrian street!"
+      },
+      "wrong": [
+        {
+          "es": "No, el tren sale mañana.",
+          "en": "No, the train leaves tomorrow."
+        },
+        {
+          "es": "Sí, tengo tres gatos.",
+          "en": "Yes, I’ve got three cats."
+        }
+      ]
+    }
   ]
 }

@@ -150,5 +150,61 @@
         "en": "We need to change the lock."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Y dónde vives ahora? ¿Con tu familia?",
+      "en": "And where do you live now? With your family?",
+      "reply": {
+        "es": "No, comparto piso con dos amigos.",
+        "en": "No, I share a flat with two friends."
+      },
+      "wrong": [
+        {
+          "es": "No, me gusta más el té.",
+          "en": "No, I like tea better."
+        },
+        {
+          "es": "No, el banco abre a las ocho.",
+          "en": "No, the bank opens at eight."
+        }
+      ]
+    },
+    {
+      "es": "¿Y qué tal el piso? ¿Te gusta?",
+      "en": "And how’s the flat? Do you like it?",
+      "reply": {
+        "es": "Sí, es muy luminoso, pero la caldera es vieja.",
+        "en": "Yes, it’s very bright, but the boiler is old."
+      },
+      "wrong": [
+        {
+          "es": "Sí, es muy alto y tiene los ojos verdes.",
+          "en": "Yes, he’s very tall and has green eyes."
+        },
+        {
+          "es": "Sí, es de chocolate y está muy rico.",
+          "en": "Yes, it’s chocolate and it’s delicious."
+        }
+      ]
+    },
+    {
+      "es": "¡Uf! ¿Y cuánto pagáis al mes?",
+      "en": "Ugh! And how much do you pay a month?",
+      "reply": {
+        "es": "Seiscientos euros, con los gastos incluidos.",
+        "en": "Six hundred euros, bills included."
+      },
+      "wrong": [
+        {
+          "es": "Seis años, desde que vine aquí.",
+          "en": "Six years, since I came here."
+        },
+        {
+          "es": "Seis personas, con mis primos.",
+          "en": "Six people, with my cousins."
+        }
+      ]
+    }
   ]
 }

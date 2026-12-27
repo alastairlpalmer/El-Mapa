@@ -119,5 +119,61 @@
       },
       "gap": "tengo tiempo"
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Buenos días! ¿A qué hora te levantas?",
+      "en": "Good morning! What time do you get up?",
+      "reply": {
+        "es": "Me despierto a las siete.",
+        "en": "I wake up at seven."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el café está muy caliente.",
+          "en": "Yes, the coffee is very hot."
+        },
+        {
+          "es": "No, mi tía no vive aquí.",
+          "en": "No, my aunt doesn’t live here."
+        }
+      ]
+    },
+    {
+      "es": "Mi madre se levanta a las cinco. ¡Es panadera!",
+      "en": "My mum gets up at five. She’s a baker!",
+      "reply": {
+        "es": "¡Qué pronto! A mí no me gusta madrugar.",
+        "en": "So early! I don’t like getting up early."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el museo está en la plaza.",
+          "en": "Yes, the museum is in the plaza."
+        },
+        {
+          "es": "No, tengo dos hermanos.",
+          "en": "No, I have two brothers."
+        }
+      ]
+    },
+    {
+      "es": "¿Desayunas conmigo?",
+      "en": "Will you have breakfast with me?",
+      "reply": {
+        "es": "Vale, pero primero me ducho.",
+        "en": "OK, but first I’ll have a shower."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el autobús es azul.",
+          "en": "Yes, the bus is blue."
+        },
+        {
+          "es": "No, mi perro come mucho.",
+          "en": "No, my dog eats a lot."
+        }
+      ]
+    }
   ]
 }

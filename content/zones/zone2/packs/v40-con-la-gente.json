@@ -140,5 +140,61 @@
         "en": "Tonight I have a blind date."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Qué tal con el chico italiano del albergue?",
+      "en": "How are things with the Italian guy at the hostel?",
+      "reply": {
+        "es": "Bien, me cae bien. Es muy simpático.",
+        "en": "Good, I like him. He’s really nice."
+      },
+      "wrong": [
+        {
+          "es": "Sí, a las siete en la puerta.",
+          "en": "Yes, at seven at the door."
+        },
+        {
+          "es": "No, mi mochila es roja.",
+          "en": "No, my rucksack is red."
+        }
+      ]
+    },
+    {
+      "es": "¿Y cómo os conocisteis? ¿En una cita a ciegas?",
+      "en": "And how did you meet? On a blind date?",
+      "reply": {
+        "es": "¡No! Nos conocimos en Roncesvalles.",
+        "en": "No! We met in Roncesvalles."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi padre es de Italia.",
+          "en": "Yes, my father is from Italy."
+        },
+        {
+          "es": "No, prefiero el vino tinto.",
+          "en": "No, I prefer red wine."
+        }
+      ]
+    },
+    {
+      "es": "¿Y ya sois amigos?",
+      "en": "And are you friends now?",
+      "reply": {
+        "es": "Sí, nos hicimos amigos enseguida.",
+        "en": "Yes, we became friends right away."
+      },
+      "wrong": [
+        {
+          "es": "No, el bar cierra a las doce.",
+          "en": "No, the bar closes at twelve."
+        },
+        {
+          "es": "Sí, mañana voy a Estella.",
+          "en": "Yes, tomorrow I’m going to Estella."
+        }
+      ]
+    }
   ]
 }

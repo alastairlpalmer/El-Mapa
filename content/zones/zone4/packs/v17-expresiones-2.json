@@ -161,5 +161,61 @@
         "en": "Are you joking?"
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Qué tal el examen de conducir?",
+      "en": "How did the driving test go?",
+      "reply": {
+        "es": "Fatal. Me quedé en blanco con las preguntas.",
+        "en": "Awful. My mind went blank on the questions."
+      },
+      "wrong": [
+        {
+          "es": "Genial. Me encanta la comida india.",
+          "en": "Great. I love Indian food."
+        },
+        {
+          "es": "Rojo, con las ruedas negras.",
+          "en": "Red, with black wheels."
+        }
+      ]
+    },
+    {
+      "es": "Vaya. ¿Y vas a intentarlo otra vez?",
+      "en": "Oh dear. And are you going to try again?",
+      "reply": {
+        "es": "Sí, pero tengo que ponerme las pilas.",
+        "en": "Yes, but I need to get my act together."
+      },
+      "wrong": [
+        {
+          "es": "Sí, pero el pan está un poco duro.",
+          "en": "Yes, but the bread is a bit stale."
+        },
+        {
+          "es": "Sí, pero mi gato no come pescado.",
+          "en": "Yes, but my cat doesn’t eat fish."
+        }
+      ]
+    },
+    {
+      "es": "Ánimo. A mí la primera vez tampoco me salió bien.",
+      "en": "Cheer up. It didn’t go well for me the first time either.",
+      "reply": {
+        "es": "Ya. Es que me cuesta trabajo concentrarme.",
+        "en": "I know. I just find it hard to concentrate."
+      },
+      "wrong": [
+        {
+          "es": "Ya. Es que me encanta el chocolate.",
+          "en": "I know. It’s just that I love chocolate."
+        },
+        {
+          "es": "Ya. Es que mi hermano es muy alto.",
+          "en": "I know. It’s just that my brother is very tall."
+        }
+      ]
+    }
   ]
 }

@@ -1,0 +1,217 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v51-el-pedido",
+  "title": {
+    "es": "El pedido",
+    "en": "The order"
+  },
+  "place": "estudio",
+  "speaker": "mateo",
+  "after": "z6.q3-noticias",
+  "words": [
+    {
+      "slug": "garantia",
+      "es": "la garantía",
+      "en": "guarantee",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La lavadora todavía está en garantía.",
+        "en": "The washing machine is still under guarantee."
+      }
+    },
+    {
+      "slug": "de-segunda-mano",
+      "es": "de segunda mano",
+      "en": "second-hand",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me he comprado una bici de segunda mano.",
+        "en": "I've bought myself a second-hand bike."
+      }
+    },
+    {
+      "slug": "plazo-de-devolucion",
+      "es": "el plazo de devolución",
+      "en": "return period",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El plazo de devolución es de treinta días.",
+        "en": "The return period is thirty days."
+      }
+    },
+    {
+      "slug": "defecto-de-fabrica",
+      "es": "el defecto de fábrica",
+      "en": "manufacturing fault",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La cremallera tiene un defecto de fábrica.",
+        "en": "The zip has a manufacturing fault."
+      }
+    },
+    {
+      "slug": "pedido",
+      "es": "el pedido",
+      "en": "order (purchase)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi pedido lleva una semana de retraso.",
+        "en": "My order is a week late."
+      }
+    },
+    {
+      "slug": "repartidor",
+      "es": "el repartidor",
+      "en": "delivery driver",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El repartidor ha dejado el paquete en el bar.",
+        "en": "The delivery driver left the parcel at the bar."
+      }
+    },
+    {
+      "slug": "hacer-un-pedido",
+      "es": "hacer un pedido",
+      "en": "to place an order",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Anoche hice un pedido de libros por internet.",
+        "en": "Last night I placed an order for books online."
+      },
+      "gap": "hice un pedido"
+    },
+    {
+      "slug": "hoja-de-reclamaciones",
+      "es": "la hoja de reclamaciones",
+      "en": "complaints form",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Si no me devuelven el dinero, pido la hoja de reclamaciones.",
+        "en": "If they don't refund me, I'll ask for the complaints form."
+      }
+    },
+    {
+      "slug": "atencion-al-cliente",
+      "es": "atención al cliente",
+      "en": "customer service",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llevo media hora esperando a atención al cliente.",
+        "en": "I've been waiting half an hour for customer service."
+      }
+    },
+    {
+      "slug": "punto-de-recogida",
+      "es": "el punto de recogida",
+      "en": "pick-up point",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Recojo el paquete en el punto de recogida del barrio.",
+        "en": "I collect the parcel at the local pick-up point."
+      }
+    },
+    {
+      "slug": "envio-gratis",
+      "es": "el envío gratis",
+      "en": "free delivery",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Si gastas cincuenta euros, el envío gratis está incluido.",
+        "en": "If you spend fifty euros, free delivery is included."
+      }
+    },
+    {
+      "slug": "venir-roto",
+      "es": "venir roto",
+      "en": "to arrive broken",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El jarrón vino roto, así que lo devolví.",
+        "en": "The vase arrived broken, so I sent it back."
+      },
+      "gap": "vino roto"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Pedí unos cascos por internet y todavía no han llegado.",
+      "en": "I ordered some headphones online and they still haven't arrived.",
+      "reply": {
+        "es": "¿Has mirado dónde está el pedido en la web?",
+        "en": "Have you checked where the order is on the website?"
+      },
+      "wrong": [
+        {
+          "es": "¿Has mirado si quedan entradas para el concierto?",
+          "en": "Have you checked if there are tickets left for the gig?"
+        },
+        {
+          "es": "¿Has probado la tarta de queso de mi madre?",
+          "en": "Have you tried my mother's cheesecake?"
+        }
+      ]
+    },
+    {
+      "es": "Sí, dice que el repartidor vino ayer, pero no había nadie.",
+      "en": "Yes, it says the delivery driver came yesterday, but nobody was in.",
+      "reply": {
+        "es": "Entonces estará en el punto de recogida.",
+        "en": "Then it'll be at the pick-up point."
+      },
+      "wrong": [
+        {
+          "es": "Entonces estará en la playa con sus amigos.",
+          "en": "Then he'll be at the beach with his friends."
+        },
+        {
+          "es": "Entonces estará muy cansado del viaje.",
+          "en": "Then he'll be very tired from the journey."
+        }
+      ]
+    },
+    {
+      "es": "¿Y si me llegan rotos? Son bastante caros.",
+      "en": "And what if they arrive broken? They're quite expensive.",
+      "reply": {
+        "es": "No pasa nada, tienen garantía de dos años.",
+        "en": "It's fine, they have a two-year guarantee."
+      },
+      "wrong": [
+        {
+          "es": "No pasa nada, mi primo vive en Cádiz.",
+          "en": "It's fine, my cousin lives in Cádiz."
+        },
+        {
+          "es": "No pasa nada, la clase empieza a las diez.",
+          "en": "It's fine, the class starts at ten."
+        }
+      ]
+    },
+    {
+      "es": "Vale. ¿Y si no me hacen caso?",
+      "en": "OK. And what if they don't listen to me?",
+      "reply": {
+        "es": "Pues llamas a atención al cliente y te quejas.",
+        "en": "Then you call customer service and complain."
+      },
+      "wrong": [
+        {
+          "es": "Pues llamas a tu abuela y la felicitas.",
+          "en": "Then you call your grandmother and wish her happy birthday."
+        },
+        {
+          "es": "Pues vas a la piscina y te bañas.",
+          "en": "Then you go to the pool and have a swim."
+        }
+      ]
+    }
+  ]
+}

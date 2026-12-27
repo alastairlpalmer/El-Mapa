@@ -163,5 +163,61 @@
         "en": "The town hall’s neglect is incredible."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Me sorprende la convivencia en Cádiz: gente de toda España, bajo las bombas francesas.",
+      "en": "I’m amazed at how people live together here, from all over Spain, under shells.",
+      "reply": {
+        "es": "Sí, aunque la incertidumbre se nota en la calle.",
+        "en": "Yes, although you can feel the uncertainty in the streets."
+      },
+      "wrong": [
+        {
+          "es": "Sí, aunque el café de hoy está algo frío.",
+          "en": "Yes, although today’s coffee is a bit cold."
+        },
+        {
+          "es": "No, mi primo trabaja en una tienda de telas.",
+          "en": "No, my cousin works in a fabric shop."
+        }
+      ]
+    },
+    {
+      "es": "Es verdad. Nadie sabe qué pasará mañana. ¿Y tú cómo lo ves?",
+      "en": "True. No one knows what will happen tomorrow. And how do you see it?",
+      "reply": {
+        "es": "Desde mi perspectiva, esta ciudad es muy valiente.",
+        "en": "From my perspective, this city is very brave."
+      },
+      "wrong": [
+        {
+          "es": "Con dos cucharadas de azúcar, por favor.",
+          "en": "With two spoonfuls of sugar, please."
+        },
+        {
+          "es": "Sí, la imprenta de Fermín está aquí al lado.",
+          "en": "Yes, Fermín’s print shop is right next door."
+        }
+      ]
+    },
+    {
+      "es": "Valiente y testaruda. Es parte de su idiosincrasia.",
+      "en": "Brave and stubborn. It’s part of its character.",
+      "reply": {
+        "es": "Y también tiene mucho afán por aprender.",
+        "en": "And it’s very eager to learn as well."
+      },
+      "wrong": [
+        {
+          "es": "No, el barco de Londres llega mañana.",
+          "en": "No, the London ship arrives tomorrow."
+        },
+        {
+          "es": "Sí, mi abuela vivía en una casa con patio.",
+          "en": "Yes, my grandmother lived in a house with a patio."
+        }
+      ]
+    }
   ]
 }

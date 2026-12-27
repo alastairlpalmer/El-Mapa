@@ -128,5 +128,61 @@
         "en": "A parcel has arrived for you."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Hay rebajas en el centro comercial. ¿Vamos?",
+      "en": "There are sales at the shopping centre. Shall we go?",
+      "reply": {
+        "es": "Sí, necesito unas botas nuevas.",
+        "en": "Yes, I need some new boots."
+      },
+      "wrong": [
+        {
+          "es": "No, ayer llovió mucho.",
+          "en": "No, it rained a lot yesterday."
+        },
+        {
+          "es": "Sí, mi hermano es médico.",
+          "en": "Yes, my brother is a doctor."
+        }
+      ]
+    },
+    {
+      "es": "Mira estas. ¿Te las quieres probar?",
+      "en": "Look at these. Do you want to try them on?",
+      "reply": {
+        "es": "Sí. ¿Dónde están los probadores?",
+        "en": "Yes. Where are the fitting rooms?"
+      },
+      "wrong": [
+        {
+          "es": "No, la cena es a las nueve.",
+          "en": "No, dinner is at nine."
+        },
+        {
+          "es": "Sí, el museo está cerrado.",
+          "en": "Yes, the museum is closed."
+        }
+      ]
+    },
+    {
+      "es": "Te quedan muy bien. ¿Cómo pagas?",
+      "en": "They really suit you. How are you paying?",
+      "reply": {
+        "es": "Quiero pagar con tarjeta.",
+        "en": "I want to pay by card."
+      },
+      "wrong": [
+        {
+          "es": "Un poco, pero no mucho.",
+          "en": "A bit, but not much."
+        },
+        {
+          "es": "En el hotel, con mi amiga.",
+          "en": "At the hotel, with my friend."
+        }
+      ]
+    }
   ]
 }

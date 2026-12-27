@@ -159,5 +159,61 @@
       },
       "gap": "emprendedora"
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Sabes? En la posada buscan gente. Hay una vacante.",
+      "en": "You know what? The inn is looking for people. There’s a vacancy.",
+      "reply": {
+        "es": "¡Genial! ¿Dónde llevo el currículum?",
+        "en": "Great! Where do I take my CV?"
+      },
+      "wrong": [
+        {
+          "es": "No, mi gato duerme mucho.",
+          "en": "No, my cat sleeps a lot."
+        },
+        {
+          "es": "Sí, ayer comí lentejas con mi madre.",
+          "en": "Yes, I had lentils with my mum yesterday."
+        }
+      ]
+    },
+    {
+      "es": "Al dueño. Pero el turno es de noche.",
+      "en": "To the owner. But the shift is at night.",
+      "reply": {
+        "es": "No me importa. Necesito el trabajo.",
+        "en": "I don’t mind. I need the job."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la playa está muy limpia.",
+          "en": "Yes, the beach is very clean."
+        },
+        {
+          "es": "El sábado, con mis amigos del colegio.",
+          "en": "On Saturday, with my school friends."
+        }
+      ]
+    },
+    {
+      "es": "Bueno, el sueldo no es muy alto, ¿eh?",
+      "en": "Well, the pay isn’t very high, you know.",
+      "reply": {
+        "es": "Ya, pero más tarde pediré un aumento de sueldo.",
+        "en": "Yes, but later I’ll ask for a pay rise."
+      },
+      "wrong": [
+        {
+          "es": "No, el autobús para en la plaza mayor.",
+          "en": "No, the bus stops in the main square."
+        },
+        {
+          "es": "Sí, me gustan mucho las películas de miedo.",
+          "en": "Yes, I really like horror films."
+        }
+      ]
+    }
   ]
 }

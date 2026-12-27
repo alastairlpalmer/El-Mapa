@@ -151,5 +151,61 @@
         "en": "There has been a theft in the flat upstairs."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Un ladrón me ha quitado la bolsa! Hay que denunciar el robo.",
+      "en": "A thief has taken my bag! We must report the theft.",
+      "reply": {
+        "es": "Sí, vamos a la policía ahora mismo.",
+        "en": "Yes, let’s go to the police right now."
+      },
+      "wrong": [
+        {
+          "es": "Sí, me encanta la música de guitarra.",
+          "en": "Yes, I love guitar music."
+        },
+        {
+          "es": "No, mi tío vive en Valencia.",
+          "en": "No, my uncle lives in Valencia."
+        }
+      ]
+    },
+    {
+      "es": "¿Crees que lo meterán en la cárcel?",
+      "en": "Do you think they’ll put him in prison?",
+      "reply": {
+        "es": "No sé. Primero habrá un juicio.",
+        "en": "I don’t know. First there’ll be a trial."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la cena está lista a las nueve.",
+          "en": "Yes, dinner is ready at nine."
+        },
+        {
+          "es": "No, el agua del río está fría.",
+          "en": "No, the river water is cold."
+        }
+      ]
+    },
+    {
+      "es": "¿Y si dice que es inocente?",
+      "en": "And what if he says he’s innocent?",
+      "reply": {
+        "es": "Entonces el juez decidirá.",
+        "en": "Then the judge will decide."
+      },
+      "wrong": [
+        {
+          "es": "Pues mañana compro pan.",
+          "en": "Well, I’ll buy bread tomorrow."
+        },
+        {
+          "es": "Sí, el museo abre los domingos.",
+          "en": "Yes, the museum opens on Sundays."
+        }
+      ]
+    }
   ]
 }

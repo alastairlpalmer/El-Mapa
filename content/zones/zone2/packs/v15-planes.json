@@ -143,5 +143,61 @@
       },
       "gap": "qué hacemos"
     }
+  ],
+  "chat": [
+    {
+      "es": "Bueno, ¿qué hacemos esta tarde?",
+      "en": "So, what shall we do this afternoon?",
+      "reply": {
+        "es": "Me apetece ver la catedral.",
+        "en": "I feel like seeing the cathedral."
+      },
+      "wrong": [
+        {
+          "es": "Ayer, con unos amigos de León.",
+          "en": "Yesterday, with some friends from León."
+        },
+        {
+          "es": "Sí, es muy alto y simpático.",
+          "en": "Yes, he’s very tall and nice."
+        }
+      ]
+    },
+    {
+      "es": "Vale. ¿Y mañana por la mañana salimos temprano?",
+      "en": "OK. And tomorrow morning shall we leave early?",
+      "reply": {
+        "es": "Sí, hay que salir antes de las siete.",
+        "en": "Yes, we have to leave before seven."
+      },
+      "wrong": [
+        {
+          "es": "No, la cuenta, por favor.",
+          "en": "No, the bill, please."
+        },
+        {
+          "es": "Sí, mi casa tiene jardín.",
+          "en": "Yes, my house has a garden."
+        }
+      ]
+    },
+    {
+      "es": "Pues entonces nos vemos a las seis y media.",
+      "en": "Then see you at half past six.",
+      "reply": {
+        "es": "De acuerdo. ¡Hasta mañana!",
+        "en": "Agreed. See you tomorrow!"
+      },
+      "wrong": [
+        {
+          "es": "Gracias, pero no fumo.",
+          "en": "Thanks, but I don’t smoke."
+        },
+        {
+          "es": "Es de Bilbao, como yo.",
+          "en": "He’s from Bilbao, like me."
+        }
+      ]
+    }
   ]
 }

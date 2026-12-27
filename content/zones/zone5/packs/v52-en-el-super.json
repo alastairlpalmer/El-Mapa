@@ -1,0 +1,173 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v52-en-el-super",
+  "title": {
+    "es": "En el súper",
+    "en": "At the supermarket"
+  },
+  "place": "galeria",
+  "speaker": "ines",
+  "after": "z5.q2-mancha",
+  "words": [
+    {
+      "slug": "marca-blanca",
+      "es": "la marca blanca",
+      "en": "own brand",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Compro marca blanca, que es igual y más barata.",
+        "en": "I buy own brand; it's just as good and cheaper."
+      }
+    },
+    {
+      "slug": "a-granel",
+      "es": "a granel",
+      "en": "loose (not packaged)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En esta tienda venden las lentejas a granel.",
+        "en": "In this shop they sell lentils loose."
+      }
+    },
+    {
+      "slug": "carton-de-leche",
+      "es": "el cartón de leche",
+      "en": "carton of milk",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tráete un cartón de leche, que no queda.",
+        "en": "Bring a carton of milk, we've run out."
+      }
+    },
+    {
+      "slug": "barra-de-pan",
+      "es": "la barra de pan",
+      "en": "baguette (stick of bread)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Compra una barra de pan al volver.",
+        "en": "Buy a baguette on your way back."
+      }
+    },
+    {
+      "slug": "cuarto-y-mitad",
+      "es": "cuarto y mitad",
+      "en": "375 grams (a quarter and a half)",
+      "partOfSpeech": "chunk",
+      "note": "A quarter kilo plus half of that. You hear it at market stalls.",
+      "example": {
+        "es": "Póngame cuarto y mitad de jamón, por favor.",
+        "en": "Give me 375 grams of ham, please."
+      }
+    },
+    {
+      "slug": "poner-bote",
+      "es": "poner bote",
+      "en": "to chip into a kitty",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ponemos bote de diez euros para las bebidas.",
+        "en": "We'll each put ten euros in a kitty for drinks."
+      },
+      "gap": "Ponemos bote"
+    },
+    {
+      "slug": "a-escote",
+      "es": "a escote",
+      "en": "split between everyone",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "La cena la pagamos a escote.",
+        "en": "We'll split the cost of the dinner."
+      }
+    },
+    {
+      "slug": "estafa",
+      "es": "la estafa",
+      "en": "scam",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esa oferta es una estafa, no piques.",
+        "en": "That offer is a scam, don't fall for it."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Después del museo voy al súper. ¿Necesitas algo?",
+      "en": "After the museum I'm going to the supermarket. Do you need anything?",
+      "reply": {
+        "es": "Sí, un cartón de leche y una barra de pan.",
+        "en": "Yes, a carton of milk and a baguette."
+      },
+      "wrong": [
+        {
+          "es": "Sí, un poco de suerte y mucho cariño.",
+          "en": "Yes, a bit of luck and lots of love."
+        },
+        {
+          "es": "Sí, un viaje a la playa en agosto.",
+          "en": "Yes, a trip to the beach in August."
+        }
+      ]
+    },
+    {
+      "es": "¿Compro el café caro o el de marca blanca?",
+      "en": "Shall I buy the expensive coffee or the own brand one?",
+      "reply": {
+        "es": "Ese, que es igual de bueno y más barato.",
+        "en": "That one, it's just as good and cheaper."
+      },
+      "wrong": [
+        {
+          "es": "El de mi hermano, que vive en Cádiz.",
+          "en": "My brother's, he lives in Cádiz."
+        },
+        {
+          "es": "El del cine, que empieza a las diez.",
+          "en": "The cinema one, it starts at ten."
+        }
+      ]
+    },
+    {
+      "es": "Mira, aquí venden el arroz a granel.",
+      "en": "Look, they sell rice loose here.",
+      "reply": {
+        "es": "¡Genial! Así compro solo lo que necesito.",
+        "en": "Great! That way I only buy what I need."
+      },
+      "wrong": [
+        {
+          "es": "¡Genial! Mañana tengo médico a las diez.",
+          "en": "Great! I've got the doctor tomorrow at ten."
+        },
+        {
+          "es": "¡Genial! Mi perro se llama Rayo.",
+          "en": "Great! My dog is called Rayo."
+        }
+      ]
+    },
+    {
+      "es": "Al final, entre lo tuyo y lo mío, son cuarenta euros.",
+      "en": "In the end, your things and mine come to forty euros.",
+      "reply": {
+        "es": "Pues lo pagamos a escote: veinte cada uno.",
+        "en": "Then we split it: twenty each."
+      },
+      "wrong": [
+        {
+          "es": "Pues lo vemos mañana: a las ocho.",
+          "en": "Then we'll see it tomorrow: at eight."
+        },
+        {
+          "es": "Pues lo leemos juntos: es muy corto.",
+          "en": "Then we'll read it together: it's very short."
+        }
+      ]
+    }
+  ]
+}

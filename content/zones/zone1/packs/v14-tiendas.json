@@ -129,5 +129,61 @@
       },
       "gap": "me pone"
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Hola! ¿Qué te pongo hoy?",
+      "en": "Hi! What can I get you today?",
+      "reply": {
+        "es": "¿Me pone un kilo de tomates?",
+        "en": "Could I have a kilo of tomatoes?"
+      },
+      "wrong": [
+        {
+          "es": "Vivo en la calle Mayor, al lado.",
+          "en": "I live on Calle Mayor, next door."
+        },
+        {
+          "es": "Mi madre es profesora de inglés.",
+          "en": "My mother is an English teacher."
+        }
+      ]
+    },
+    {
+      "es": "Toma. Son los mejores de la tienda. ¿Algo más?",
+      "en": "Here. They’re the best in the shop. Anything else?",
+      "reply": {
+        "es": "No, gracias. ¿Cuánto es?",
+        "en": "No, thanks. How much is it?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, mañana hace buen tiempo.",
+          "en": "Yes, the weather is nice tomorrow."
+        },
+        {
+          "es": "Es mi primo, se llama Luis.",
+          "en": "He’s my cousin, his name is Luis."
+        }
+      ]
+    },
+    {
+      "es": "Son dos euros con cincuenta céntimos.",
+      "en": "That’s two euros fifty cents.",
+      "reply": {
+        "es": "Vale. ¿Aceptas tarjeta?",
+        "en": "OK. Do you take cards?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi casa está muy cerca.",
+          "en": "Yes, my house is very close."
+        },
+        {
+          "es": "No, hoy no trabajo, gracias.",
+          "en": "No, I’m not working today, thanks."
+        }
+      ]
+    }
   ]
 }

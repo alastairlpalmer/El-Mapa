@@ -133,5 +133,61 @@
         "en": "I don’t like cold coffee at all."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Mañana empiezan los Sanfermines. ¿Qué te apetece ver?",
+      "en": "San Fermín starts tomorrow. What do you fancy seeing?",
+      "reply": {
+        "es": "El chupinazo. ¡Me hace ilusión!",
+        "en": "The opening rocket. I’m really looking forward to it!"
+      },
+      "wrong": [
+        {
+          "es": "Ayer, con mi prima en el bar.",
+          "en": "Yesterday, with my cousin in the bar."
+        },
+        {
+          "es": "Sí, tengo frío en los pies.",
+          "en": "Yes, my feet are cold."
+        }
+      ]
+    },
+    {
+      "es": "¿Y el encierro?",
+      "en": "And the bull run?",
+      "reply": {
+        "es": "No me gusta nada, la verdad.",
+        "en": "I don’t like it at all, honestly."
+      },
+      "wrong": [
+        {
+          "es": "Sí, a las diez y media.",
+          "en": "Yes, at half past ten."
+        },
+        {
+          "es": "No, mi casa es pequeña.",
+          "en": "No, my house is small."
+        }
+      ]
+    },
+    {
+      "es": "A mí tampoco. ¿Y la música en la calle?",
+      "en": "Me neither. And the music in the street?",
+      "reply": {
+        "es": "¡Me chifla! Es lo mejor de la fiesta.",
+        "en": "I’m crazy about it! It’s the best part of the fiesta."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el hotel está completo.",
+          "en": "Yes, the hotel is full."
+        },
+        {
+          "es": "No, mañana llego en tren.",
+          "en": "No, tomorrow I arrive by train."
+        }
+      ]
+    }
   ]
 }

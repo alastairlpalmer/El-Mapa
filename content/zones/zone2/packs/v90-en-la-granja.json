@@ -1,0 +1,197 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v90-en-la-granja",
+  "title": {
+    "es": "En la granja",
+    "en": "Farm life"
+  },
+  "place": "meseta",
+  "speaker": "andres",
+  "after": "z2.q3-tiempo",
+  "words": [
+    {
+      "slug": "granero",
+      "es": "el granero",
+      "en": "barn",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Guardamos el trigo en el granero.",
+        "en": "We keep the wheat in the barn."
+      }
+    },
+    {
+      "slug": "establo",
+      "es": "el establo",
+      "en": "stable (cowshed)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Las vacas duermen en el establo.",
+        "en": "The cows sleep in the cowshed."
+      }
+    },
+    {
+      "slug": "gallinero",
+      "es": "el gallinero",
+      "en": "henhouse",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Cierra bien el gallinero por la noche.",
+        "en": "Shut the henhouse properly at night."
+      }
+    },
+    {
+      "slug": "poner-huevos",
+      "es": "poner huevos",
+      "en": "to lay eggs",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Las gallinas ponen huevos todos los días.",
+        "en": "The hens lay eggs every day."
+      },
+      "gap": "ponen huevos"
+    },
+    {
+      "slug": "ternero",
+      "es": "el ternero",
+      "en": "calf",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esta mañana ha nacido un ternero.",
+        "en": "A calf was born this morning."
+      }
+    },
+    {
+      "slug": "paja",
+      "es": "la paja",
+      "en": "straw",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Echa paja nueva para los caballos.",
+        "en": "Put down fresh straw for the horses."
+      }
+    },
+    {
+      "slug": "valla",
+      "es": "la valla",
+      "en": "fence",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El perro ha saltado la valla.",
+        "en": "The dog has jumped over the fence."
+      }
+    },
+    {
+      "slug": "pala",
+      "es": "la pala",
+      "en": "spade (shovel)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Coge la pala y limpia el establo.",
+        "en": "Take the shovel and clean out the cowshed."
+      }
+    },
+    {
+      "slug": "manguera",
+      "es": "la manguera",
+      "en": "hosepipe",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Riego el huerto con la manguera.",
+        "en": "I water the vegetable patch with the hose."
+      }
+    },
+    {
+      "slug": "carretilla",
+      "es": "la carretilla",
+      "en": "wheelbarrow",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lleva las piedras en la carretilla.",
+        "en": "Carry the stones in the wheelbarrow."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Has oído a las gallinas del gallinero esta mañana?",
+      "en": "Did you hear the hens in the henhouse this morning?",
+      "reply": {
+        "es": "Sí, a las seis. ¡Qué pronto!",
+        "en": "Yes, at six. So early!"
+      },
+      "wrong": [
+        {
+          "es": "Sí, en la sala tres.",
+          "en": "Yes, in room three."
+        },
+        {
+          "es": "Sí, con leche y azúcar.",
+          "en": "Yes, with milk and sugar."
+        }
+      ]
+    },
+    {
+      "es": "Aquí empezamos pronto. ¿Me ayudas con las gallinas?",
+      "en": "We start early here. Will you help me with the hens?",
+      "reply": {
+        "es": "Vale. ¿Ponen huevos todos los días?",
+        "en": "OK. Do they lay eggs every day?"
+      },
+      "wrong": [
+        {
+          "es": "Vale. ¿Tienes cobertura aquí?",
+          "en": "OK. Do you get a signal here?"
+        },
+        {
+          "es": "Vale. ¿Cuánto cuesta la entrada?",
+          "en": "OK. How much is the ticket?"
+        }
+      ]
+    },
+    {
+      "es": "Sí, una docena al día. Y luego vamos al establo: ha nacido un ternero.",
+      "en": "A dozen a day. Then we go to the cowshed: a calf has been born.",
+      "reply": {
+        "es": "¡Qué ilusión! ¿Llevo la paja en la carretilla?",
+        "en": "How exciting! Shall I take the straw in the wheelbarrow?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué pena! ¿Te has caído?",
+          "en": "What a shame! Did you fall over?"
+        },
+        {
+          "es": "¡Qué susto! ¿Hay mucho tráfico?",
+          "en": "What a fright! Is there a lot of traffic?"
+        }
+      ]
+    },
+    {
+      "es": "Sí, por favor. ¿Te gustaría vivir en una granja?",
+      "en": "Yes, please. Would you like to live on a farm?",
+      "reply": {
+        "es": "Sí, pero sin limpiar el establo.",
+        "en": "Yes, but without cleaning out the cowshed."
+      },
+      "wrong": [
+        {
+          "es": "Sí, pero mañana tengo un examen.",
+          "en": "Yes, but I’ve got an exam tomorrow."
+        },
+        {
+          "es": "Sí, pero el tren llega tarde.",
+          "en": "Yes, but the train is late."
+        }
+      ]
+    }
+  ]
+}

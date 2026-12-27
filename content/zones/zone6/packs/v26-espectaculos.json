@@ -163,5 +163,61 @@
       },
       "gap": "hace de"
     }
+  ],
+  "chat": [
+    {
+      "es": "Anoche fui al teatro. ¡Qué espectáculo tan bonito!",
+      "en": "Last night I went to the theatre. What a beautiful show!",
+      "reply": {
+        "es": "¡Qué suerte! Yo quería ir, pero se agotaron las entradas.",
+        "en": "Lucky you! I wanted to go, but the tickets sold out."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el laboratorio está en la segunda planta.",
+          "en": "Yes, the lab is on the second floor."
+        },
+        {
+          "es": "No, mañana no puedo, tengo que trabajar.",
+          "en": "No, I can’t tomorrow, I have to work."
+        }
+      ]
+    },
+    {
+      "es": "Normal. La puesta en escena era increíble.",
+      "en": "No wonder. The staging was incredible.",
+      "reply": {
+        "es": "¿Y quién hace de protagonista?",
+        "en": "And who plays the lead?"
+      },
+      "wrong": [
+        {
+          "es": "¿Y quién paga la cena esta noche?",
+          "en": "And who’s paying for dinner tonight?"
+        },
+        {
+          "es": "Sí, mi abuela cocina muy bien.",
+          "en": "Yes, my grandmother cooks very well."
+        }
+      ]
+    },
+    {
+      "es": "Una actriz joven. Al final, todo el público se puso de pie.",
+      "en": "A young actress. At the end, the whole audience stood up.",
+      "reply": {
+        "es": "¡Vaya! Entonces fue una ovación.",
+        "en": "Wow! So it was a standing ovation."
+      },
+      "wrong": [
+        {
+          "es": "¡Vaya! El autobús siempre llega tarde.",
+          "en": "Oh! The bus is always late."
+        },
+        {
+          "es": "No, el museo abre a las diez.",
+          "en": "No, the museum opens at ten."
+        }
+      ]
+    }
   ]
 }

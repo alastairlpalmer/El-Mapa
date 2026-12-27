@@ -152,5 +152,61 @@
       },
       "gap": "dirijo a"
     }
+  ],
+  "chat": [
+    {
+      "es": "El periódico dice que el viejo Ramón «falleció». Aquí decimos que estiró la pata.",
+      "en": "The paper says old Ramón “passed away”. Here we say he kicked the bucket.",
+      "reply": {
+        "es": "¡Candela, qué poco respeto!",
+        "en": "Candela, how disrespectful!"
+      },
+      "wrong": [
+        {
+          "es": "Sí, el café de hoy está muy cargado.",
+          "en": "Yes, today’s coffee is very strong."
+        },
+        {
+          "es": "No, el barco de Londres llega mañana.",
+          "en": "No, the London ship arrives tomorrow."
+        }
+      ]
+    },
+    {
+      "es": "¡Ay, perdona! Él mismo lo decía así. ¿Y quién vive ahora en su casa?",
+      "en": "Oh, sorry! He used to say it like that himself. And who lives in his house now?",
+      "reply": {
+        "es": "Según el aviso, su sobrino reside allí desde ayer.",
+        "en": "According to the notice, his nephew has lived there since yesterday."
+      },
+      "wrong": [
+        {
+          "es": "Con un poco de leche y dos terrones de azúcar.",
+          "en": "With a little milk and two sugar lumps."
+        },
+        {
+          "es": "Prefiero las sardinas asadas a las fritas.",
+          "en": "I prefer grilled sardines to fried ones."
+        }
+      ]
+    },
+    {
+      "es": "¿Y crees que el sobrino me pagará lo que me debía su tío?",
+      "en": "And do you think the nephew will pay me what his uncle owed me?",
+      "reply": {
+        "es": "Seguro que sí. Tiene que abonar todas sus deudas.",
+        "en": "I’m sure he will. He has to pay all his debts."
+      },
+      "wrong": [
+        {
+          "es": "No, la imprenta de Fermín cierra a las ocho.",
+          "en": "No, Fermín’s print shop closes at eight."
+        },
+        {
+          "es": "Sí, la playa de la Caleta está preciosa hoy.",
+          "en": "Yes, La Caleta beach looks lovely today."
+        }
+      ]
+    }
   ]
 }

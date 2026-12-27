@@ -174,5 +174,61 @@
         "en": "The film was a disappointment."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Ayer en la cena dije que estaba muy «embarazado». Todos se rieron.",
+      "en": "At dinner yesterday I said I was very “embarazado”. Everyone laughed.",
+      "reply": {
+        "es": "¡Normal! «Embarazada» significa que vas a tener un bebé.",
+        "en": "No wonder! “Embarazada” means you’re going to have a baby."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el faro se enciende a las ocho en punto.",
+          "en": "Yes, the lighthouse comes on at eight o’clock sharp."
+        },
+        {
+          "es": "No, mi hermano trabaja en el puerto de Rota.",
+          "en": "No, my brother works at the port in Rota."
+        }
+      ]
+    },
+    {
+      "es": "¡Qué vergüenza! Y hoy creo que estoy constipado. Tengo la nariz roja.",
+      "en": "How embarrassing! And today I think I’m “constipado”. My nose is red.",
+      "reply": {
+        "es": "Eso sí está bien dicho: es un resfriado.",
+        "en": "That one is right: it means a cold."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la marea sube a las cinco.",
+          "en": "Yes, the tide comes in at five."
+        },
+        {
+          "es": "No, prefiero el té con leche.",
+          "en": "No, I prefer tea with milk."
+        }
+      ]
+    },
+    {
+      "es": "Menos mal. No quiero otra discusión con el idioma.",
+      "en": "Thank goodness. I don’t want another argument with the language.",
+      "reply": {
+        "es": "Tranquilo. Eres muy sensible, pero hablas bien.",
+        "en": "Don’t worry. You’re very sensitive, but you speak well."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el barco de Gibraltar llega mañana.",
+          "en": "Yes, the Gibraltar ship arrives tomorrow."
+        },
+        {
+          "es": "No, el café de Candela cierra pronto.",
+          "en": "No, Candela’s café closes early."
+        }
+      ]
+    }
   ]
 }

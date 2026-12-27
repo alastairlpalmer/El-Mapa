@@ -145,5 +145,61 @@
         "en": "My piano teacher is very demanding."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Los oyentes están indignados con el nuevo horario del programa.",
+      "en": "The listeners are outraged at the show’s new time slot.",
+      "reply": {
+        "es": "Normal. Lo han cambiado sin avisar a nadie.",
+        "en": "No wonder. They changed it without telling anyone."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mañana voy a la peluquería.",
+          "en": "Yes, I’m going to the hairdresser’s tomorrow."
+        },
+        {
+          "es": "No, prefiero el zumo de naranja.",
+          "en": "No, I prefer orange juice."
+        }
+      ]
+    },
+    {
+      "es": "El nuevo director es muy prepotente. No escucha a nadie.",
+      "en": "The new director is very arrogant. He doesn’t listen to anyone.",
+      "reply": {
+        "es": "Y además es muy exigente con el equipo, ¿no?",
+        "en": "And he’s very demanding with the team too, isn’t he?"
+      },
+      "wrong": [
+        {
+          "es": "No, el ascensor está al fondo a la izquierda.",
+          "en": "No, the lift is at the end on the left."
+        },
+        {
+          "es": "Sí, he comprado entradas para el concierto.",
+          "en": "Yes, I’ve bought tickets for the concert."
+        }
+      ]
+    },
+    {
+      "es": "Muchísimo. Y encima es un creído. ¿Crees que cambiará?",
+      "en": "Hugely. And he’s big-headed too. Do you think he’ll change?",
+      "reply": {
+        "es": "Quizás. Pero con alguien tan prepotente, lo dudo.",
+        "en": "Maybe. But with someone so arrogant, I doubt it."
+      },
+      "wrong": [
+        {
+          "es": "En la emisora de al lado, en la planta baja.",
+          "en": "At the station next door, on the ground floor."
+        },
+        {
+          "es": "Porque el autobús llegó con retraso.",
+          "en": "Because the bus was late."
+        }
+      ]
+    }
   ]
 }

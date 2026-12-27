@@ -152,5 +152,61 @@
         "en": "The cost of living in Madrid is very high."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "El coste de la vida sube cada mes. ¿Lo notas?",
+      "en": "The cost of living goes up every month. Do you notice it?",
+      "reply": {
+        "es": "Sí, la compra se ha encarecido muchísimo.",
+        "en": "Yes, the shopping has got much more expensive."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi primo vive en Rosario.",
+          "en": "Yes, my cousin lives in Rosario."
+        },
+        {
+          "es": "No, el estudio está en el segundo piso.",
+          "en": "No, the studio is on the second floor."
+        }
+      ]
+    },
+    {
+      "es": "Es la inflación. Y los sueldos no suben igual.",
+      "en": "It’s inflation. And wages don’t go up as much.",
+      "reply": {
+        "es": "¿Crees que vamos hacia una recesión?",
+        "en": "Do you think we’re heading for a recession?"
+      },
+      "wrong": [
+        {
+          "es": "¿Crees que va a llover esta tarde?",
+          "en": "Do you think it’ll rain this afternoon?"
+        },
+        {
+          "es": "Sí, el café de aquí es muy bueno.",
+          "en": "Yes, the coffee here is very good."
+        }
+      ]
+    },
+    {
+      "es": "No creo, pero el crecimiento será lento.",
+      "en": "I don’t think so, but growth will be slow.",
+      "reply": {
+        "es": "Entonces no es buen momento para invertir.",
+        "en": "Then it’s not a good time to invest."
+      },
+      "wrong": [
+        {
+          "es": "Entonces vamos a la playa el sábado.",
+          "en": "Then let’s go to the beach on Saturday."
+        },
+        {
+          "es": "No, mi hermana no sabe conducir.",
+          "en": "No, my sister can’t drive."
+        }
+      ]
+    }
   ]
 }

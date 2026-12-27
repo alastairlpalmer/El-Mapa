@@ -130,5 +130,61 @@
       },
       "gap": "cambiado de"
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Llegas tardísimo! ¿Qué ha pasado?",
+      "en": "You’re really late! What happened?",
+      "reply": {
+        "es": "Perdona, el coche se ha quedado sin gasolina.",
+        "en": "Sorry, the car ran out of petrol."
+      },
+      "wrong": [
+        {
+          "es": "Perdona, ¿esta silla está libre?",
+          "en": "Sorry, is this chair free?"
+        },
+        {
+          "es": "Perdona, ¿sabes dónde está el baño?",
+          "en": "Sorry, do you know where the toilet is?"
+        }
+      ]
+    },
+    {
+      "es": "Bueno, ya estás aquí. Mira, este libro ya lo he leído. Quédate con él.",
+      "en": "Well, you’re here now. Look, I’ve read this book. Keep it.",
+      "reply": {
+        "es": "¡Gracias! Me pongo a leerlo esta noche.",
+        "en": "Thanks! I’ll start reading it tonight."
+      },
+      "wrong": [
+        {
+          "es": "¡Gracias! Mi hermana se casa en junio.",
+          "en": "Thanks! My sister is getting married in June."
+        },
+        {
+          "es": "¡Gracias! El tren sale a las cinco.",
+          "en": "Thanks! The train leaves at five."
+        }
+      ]
+    },
+    {
+      "es": "Yo me voy ya, que es tarde. ¿Y tú?",
+      "en": "I’m off now, it’s late. And you?",
+      "reply": {
+        "es": "Yo también me marcho, estoy muy {g:cansado|cansada}.",
+        "en": "I’m leaving too, I’m very tired."
+      },
+      "wrong": [
+        {
+          "es": "Yo también tengo dos hermanos mayores.",
+          "en": "I’ve got two older brothers too."
+        },
+        {
+          "es": "Yo prefiero la carne poco hecha.",
+          "en": "I prefer my meat rare."
+        }
+      ]
+    }
   ]
 }

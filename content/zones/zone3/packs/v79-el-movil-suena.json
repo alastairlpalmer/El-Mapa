@@ -1,0 +1,226 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v79-el-movil-suena",
+  "title": {
+    "es": "Suena el móvil",
+    "en": "The phone is ringing"
+  },
+  "place": "toledo",
+  "speaker": "raquel",
+  "after": "z3.q3-gente",
+  "words": [
+    {
+      "slug": "la-funda",
+      "es": "la funda",
+      "en": "phone case",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Se me cayó el móvil, pero la funda lo salvó.",
+        "en": "I dropped my phone, but the case saved it."
+      }
+    },
+    {
+      "slug": "los-cascos",
+      "es": "los cascos",
+      "en": "headphones (big)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ponte los cascos, que no se oye nada.",
+        "en": "Put your headphones on, you can’t hear a thing."
+      }
+    },
+    {
+      "slug": "vibrar",
+      "es": "vibrar",
+      "en": "to vibrate",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Te está vibrando el móvil.",
+        "en": "Your phone is vibrating."
+      },
+      "gap": "vibrando"
+    },
+    {
+      "slug": "el-tono",
+      "es": "el tono",
+      "en": "tone (of a phone)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Qué tono tienes? Suena como el mío.",
+        "en": "What ringtone have you got? It sounds like mine."
+      }
+    },
+    {
+      "slug": "los-ajustes",
+      "es": "los ajustes",
+      "en": "settings",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lo cambias en los ajustes del móvil.",
+        "en": "You change it in the phone settings."
+      }
+    },
+    {
+      "slug": "en-silencio",
+      "es": "en silencio",
+      "en": "on silent",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Pon el móvil en silencio en el cine.",
+        "en": "Put your phone on silent in the cinema."
+      }
+    },
+    {
+      "slug": "hacerse-un-selfi",
+      "es": "hacerse un selfi",
+      "en": "to take a selfie",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Nos hacemos un selfi con la catedral?",
+        "en": "Shall we take a selfie with the cathedral?"
+      },
+      "gap": "hacemos un selfi"
+    },
+    {
+      "slug": "no-cuelgues",
+      "es": "no cuelgues",
+      "en": "don’t hang up",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No cuelgues, que te paso a mi hermana.",
+        "en": "Don’t hang up, I’ll put my sister on."
+      }
+    },
+    {
+      "slug": "te-paso-con",
+      "es": "te paso con",
+      "en": "I’ll put you through to",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Un momento, te paso con mi padre.",
+        "en": "One moment, I’ll put you through to my father."
+      }
+    },
+    {
+      "slug": "digame",
+      "es": "dígame",
+      "en": "hello? (formal, on the phone)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—¿Dígame? —Hola, soy Raquel.",
+        "en": "“Hello?” “Hi, it’s Raquel.”"
+      },
+      "gap": "Dígame"
+    },
+    {
+      "slug": "se-oye-fatal",
+      "es": "se oye fatal",
+      "en": "the line is awful",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Te llamo luego, que se oye fatal.",
+        "en": "I’ll call you later, the line is awful."
+      }
+    },
+    {
+      "slug": "estar-en-espera",
+      "es": "estar en espera",
+      "en": "to be on hold",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llevo diez minutos en espera.",
+        "en": "I’ve been on hold for ten minutes."
+      },
+      "gap": "en espera"
+    },
+    {
+      "slug": "la-tarifa-plana",
+      "es": "la tarifa plana",
+      "en": "flat rate",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con la tarifa plana llamo gratis a todo el mundo.",
+        "en": "With the flat rate I call everyone for free."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Oye, te está vibrando el móvil.",
+      "en": "Hey, your phone is vibrating.",
+      "reply": {
+        "es": "Ah, sí. Lo tenía en silencio.",
+        "en": "Oh, yes. I had it on silent."
+      },
+      "wrong": [
+        {
+          "es": "Ah, sí. Lo tenía en el horno.",
+          "en": "Oh, yes. I had it in the oven."
+        },
+        {
+          "es": "Ah, sí. Lo tenía muy salado.",
+          "en": "Oh, yes. I had it very salty."
+        }
+      ]
+    },
+    {
+      "es": "¿No descuelgas?",
+      "en": "Aren’t you going to answer?",
+      "reply": {
+        "es": "Es mi madre. ¿Dígame? Mamá, se oye fatal.",
+        "en": "It’s my mum. Hello? Mum, the line is awful."
+      },
+      "wrong": [
+        {
+          "es": "Es mi madre. Mamá, la sopa está fría.",
+          "en": "It’s my mum. Mum, the soup is cold."
+        },
+        {
+          "es": "Es mi madre. Mamá, el tren sale ya.",
+          "en": "It’s my mum. Mum, the train is leaving now."
+        }
+      ]
+    },
+    {
+      "es": "Bueno, cuando termines, ¿nos hacemos un selfi?",
+      "en": "Well, when you finish, shall we take a selfie?",
+      "reply": {
+        "es": "Vale, pero espera, no cuelgues, mamá…",
+        "en": "OK, but wait, don’t hang up, Mum…"
+      },
+      "wrong": [
+        {
+          "es": "Vale, pero espera, no comas, mamá…",
+          "en": "OK, but wait, don’t eat, Mum…"
+        },
+        {
+          "es": "Vale, pero espera, no corras, mamá…",
+          "en": "OK, but wait, don’t run, Mum…"
+        }
+      ]
+    },
+    {
+      "es": "¿Quiere hablar conmigo?",
+      "en": "Does she want to talk to me?",
+      "reply": {
+        "es": "Sí. Mamá, te paso con mi amiga.",
+        "en": "Yes. Mum, I’ll put you through to my friend."
+      },
+      "wrong": [
+        {
+          "es": "Sí. Mamá, te llamo desde el tren.",
+          "en": "Yes. Mum, I’ll call you from the train."
+        },
+        {
+          "es": "Sí. Mamá, te veo el domingo.",
+          "en": "Yes. Mum, I’ll see you on Sunday."
+        }
+      ]
+    }
+  ]
+}

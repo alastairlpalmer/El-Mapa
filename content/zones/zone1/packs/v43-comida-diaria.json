@@ -153,5 +153,61 @@
         "en": "Gazpacho has cucumber in it."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Buenos días! Hoy tengo melocotones muy dulces.",
+      "en": "Good morning! I’ve got very sweet peaches today.",
+      "reply": {
+        "es": "¡Qué bien! Medio kilo, por favor.",
+        "en": "Great! Half a kilo, please."
+      },
+      "wrong": [
+        {
+          "es": "No, mi hermano está en Madrid.",
+          "en": "No, my brother is in Madrid."
+        },
+        {
+          "es": "Sí, el reloj de la torre.",
+          "en": "Yes, the tower clock."
+        }
+      ]
+    },
+    {
+      "es": "¿Y verdura? Tengo pepino y tomate para ensalada.",
+      "en": "And vegetables? I’ve got cucumber and tomato for a salad.",
+      "reply": {
+        "es": "Vale, dos tomates, por favor.",
+        "en": "OK, two tomatoes, please."
+      },
+      "wrong": [
+        {
+          "es": "No, vivo con mi hermana.",
+          "en": "No, I live with my sister."
+        },
+        {
+          "es": "Sí, a las diez de la noche.",
+          "en": "Yes, at ten at night."
+        }
+      ]
+    },
+    {
+      "es": "Hace calor. ¿Te llevas también una sandía?",
+      "en": "It’s hot. Will you take a watermelon too?",
+      "reply": {
+        "es": "No, gracias. Prefiero un melón.",
+        "en": "No, thanks. I’d rather have a melon."
+      },
+      "wrong": [
+        {
+          "es": "Sí, vivo en la casa azul.",
+          "en": "Yes, I live in the blue house."
+        },
+        {
+          "es": "No, mi tía no tiene coche.",
+          "en": "No, my aunt doesn’t have a car."
+        }
+      ]
+    }
   ]
 }

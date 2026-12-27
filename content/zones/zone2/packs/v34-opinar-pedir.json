@@ -156,5 +156,61 @@
         "en": "I’m looking forward to seeing you."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Me pasas la sal, por favor?",
+      "en": "Can you pass me the salt, please?",
+      "reply": {
+        "es": "Por supuesto. Toma.",
+        "en": "Of course. Here you are."
+      },
+      "wrong": [
+        {
+          "es": "Sí, ayer vi la catedral.",
+          "en": "Yes, I saw the cathedral yesterday."
+        },
+        {
+          "es": "No, vivo en el tercero.",
+          "en": "No, I live on the third floor."
+        }
+      ]
+    },
+    {
+      "es": "Gracias. ¿Qué te parece el cocido de aquí?",
+      "en": "Thanks. What do you think of the stew here?",
+      "reply": {
+        "es": "Para mí, es el mejor del Camino.",
+        "en": "For me, it’s the best on the Camino."
+      },
+      "wrong": [
+        {
+          "es": "A las ocho, en la estación.",
+          "en": "At eight, at the station."
+        },
+        {
+          "es": "Con mi hermano y su mujer.",
+          "en": "With my brother and his wife."
+        }
+      ]
+    },
+    {
+      "es": "Algún día quiero volver a Astorga en invierno.",
+      "en": "Some day I want to come back to Astorga in winter.",
+      "reply": {
+        "es": "¡Yo también! Me encantaría.",
+        "en": "Me too! I’d love to."
+      },
+      "wrong": [
+        {
+          "es": "No, gracias, no bebo vino.",
+          "en": "No, thanks, I don’t drink wine."
+        },
+        {
+          "es": "Sí, la llave está aquí.",
+          "en": "Yes, the key is here."
+        }
+      ]
+    }
   ]
 }

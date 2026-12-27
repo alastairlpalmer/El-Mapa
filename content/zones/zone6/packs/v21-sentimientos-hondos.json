@@ -163,5 +163,61 @@
       },
       "gap": "Tengo mala conciencia"
     }
+  ],
+  "chat": [
+    {
+      "es": "Cuando me fui del mapa, sentí mucha añoranza de todos vosotros.",
+      "en": "When I left the map, I felt a deep longing for all of you.",
+      "reply": {
+        "es": "Nosotros también te echamos de menos.",
+        "en": "We missed you too."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el archivo cierra a las siete.",
+          "en": "Yes, the archive closes at seven."
+        },
+        {
+          "es": "No, el tren de Sevilla va lleno.",
+          "en": "No, the Seville train is full."
+        }
+      ]
+    },
+    {
+      "es": "Y tengo mala conciencia por no avisarte.",
+      "en": "And I have a guilty conscience for not telling you.",
+      "reply": {
+        "es": "Tranquila. Al principio fue un desconcierto, pero ya pasó.",
+        "en": "Don’t worry. At first it was bewildering, but it’s over now."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el autobús pasa cada diez minutos por aquí.",
+          "en": "Yes, the bus comes by every ten minutes here."
+        },
+        {
+          "es": "No, mi hermano no sabe nadar todavía.",
+          "en": "No, my brother can’t swim yet."
+        }
+      ]
+    },
+    {
+      "es": "Gracias. Ahora que estás aquí, me siento arropada.",
+      "en": "Thanks. Now that you’re here, I feel supported.",
+      "reply": {
+        "es": "Me alegro. Siempre hemos tenido mucha complicidad.",
+        "en": "I’m glad. We’ve always had a great rapport."
+      },
+      "wrong": [
+        {
+          "es": "No, mi piso tiene dos dormitorios.",
+          "en": "No, my flat has two bedrooms."
+        },
+        {
+          "es": "Sí, la biblioteca abre los sábados.",
+          "en": "Yes, the library opens on Saturdays."
+        }
+      ]
+    }
   ]
 }

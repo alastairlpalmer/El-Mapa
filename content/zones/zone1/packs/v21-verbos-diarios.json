@@ -139,5 +139,61 @@
         "en": "Can I use your pen?"
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Hola! ¿Qué libro es ese?",
+      "en": "Hi! What book is that?",
+      "reply": {
+        "es": "Uno en español. Leo un poco cada día.",
+        "en": "One in Spanish. I read a bit every day."
+      },
+      "wrong": [
+        {
+          "es": "No, mi perro se llama Toby.",
+          "en": "No, my dog is called Toby."
+        },
+        {
+          "es": "Sí, la tienda abre a las diez.",
+          "en": "Yes, the shop opens at ten."
+        }
+      ]
+    },
+    {
+      "es": "¡Qué bien! Yo aprendo inglés en el cole. ¿Me ayudas?",
+      "en": "Great! I’m learning English at school. Will you help me?",
+      "reply": {
+        "es": "¡Claro! ¿Qué quieres saber?",
+        "en": "Of course! What do you want to know?"
+      },
+      "wrong": [
+        {
+          "es": "No, gracias, ya he comido.",
+          "en": "No, thanks, I’ve already eaten."
+        },
+        {
+          "es": "Sí, hace mucho frío fuera.",
+          "en": "Yes, it’s very cold outside."
+        }
+      ]
+    },
+    {
+      "es": "¿Estudiamos mañana? Tú traes el libro.",
+      "en": "Shall we study tomorrow? You bring the book.",
+      "reply": {
+        "es": "Vale, pero no olvides tu cuaderno.",
+        "en": "OK, but don’t forget your notebook."
+      },
+      "wrong": [
+        {
+          "es": "No, mi tía vive en Valencia.",
+          "en": "No, my aunt lives in Valencia."
+        },
+        {
+          "es": "Sí, el pan está muy rico.",
+          "en": "Yes, the bread is very tasty."
+        }
+      ]
+    }
   ]
 }

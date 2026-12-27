@@ -163,5 +163,61 @@
       },
       "gap": "pasajeros"
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Cómo has llegado a Roncesvalles? ¿En tren?",
+      "en": "How did you get to Roncesvalles? By train?",
+      "reply": {
+        "es": "No, en autobús desde Pamplona.",
+        "en": "No, by bus from Pamplona."
+      },
+      "wrong": [
+        {
+          "es": "Sí, tengo dos hermanos mayores.",
+          "en": "Yes, I’ve got two older brothers."
+        },
+        {
+          "es": "No, hoy hace mucho frío fuera.",
+          "en": "No, it’s very cold outside today."
+        }
+      ]
+    },
+    {
+      "es": "El conductor conduce muy rápido por esta carretera, ¿verdad?",
+      "en": "The driver drives very fast on this road, doesn’t he?",
+      "reply": {
+        "es": "Sí, un poco. Yo prefiero ir a pie.",
+        "en": "Yes, a bit. I prefer going on foot."
+      },
+      "wrong": [
+        {
+          "es": "No, mi habitación está arriba.",
+          "en": "No, my room is upstairs."
+        },
+        {
+          "es": "Sí, la cena es a las ocho.",
+          "en": "Yes, dinner is at eight."
+        }
+      ]
+    },
+    {
+      "es": "Mañana, si llueve, ¿cogemos un taxi?",
+      "en": "Tomorrow, if it rains, shall we take a taxi?",
+      "reply": {
+        "es": "No, gracias. Mejor el autobús.",
+        "en": "No, thanks. Better the bus."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la tienda abre a las diez.",
+          "en": "Yes, the shop opens at ten."
+        },
+        {
+          "es": "No, ya he comido, gracias.",
+          "en": "No, I’ve already eaten, thanks."
+        }
+      ]
+    }
   ]
 }

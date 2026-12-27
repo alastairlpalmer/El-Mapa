@@ -1,0 +1,227 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v46-tronchante",
+  "title": {
+    "es": "¡Qué tronchante!",
+    "en": "Hilarious!"
+  },
+  "place": "cafe",
+  "speaker": "pepa",
+  "after": "z7.q2-como-si",
+  "words": [
+    {
+      "slug": "desternillarse",
+      "es": "desternillarse",
+      "en": "to be in stitches",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Nos desternillamos con sus historias de la mili.",
+        "en": "We were in stitches at his army stories."
+      },
+      "gap": "desternillamos"
+    },
+    {
+      "slug": "quedarse-con-alguien",
+      "es": "quedarse con alguien",
+      "en": "to pull (someone) leg",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Me estás tomando en serio o te estás quedando conmigo?",
+        "en": "Are you serious or are you pulling my leg?"
+      },
+      "gap": "quedando conmigo"
+    },
+    {
+      "slug": "chascarrillo",
+      "es": "el chascarrillo",
+      "en": "little joke (quip)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi abuelo siempre tenía un chascarrillo para cada ocasión.",
+        "en": "My grandfather always had a quip for every occasion."
+      }
+    },
+    {
+      "slug": "carcajada",
+      "es": "la carcajada",
+      "en": "guffaw (loud laugh)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Soltó una carcajada que se oyó en toda la calle.",
+        "en": "He let out a guffaw that could be heard all down the street."
+      }
+    },
+    {
+      "slug": "picardia",
+      "es": "la picardía",
+      "en": "mischief (cheeky wit)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lo dijo con mucha picardía, guiñando un ojo.",
+        "en": "She said it with lots of mischief, winking."
+      }
+    },
+    {
+      "slug": "hacer-el-ganso",
+      "es": "hacer el ganso",
+      "en": "to fool about",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Deja de hacer el ganso y ponte a trabajar.",
+        "en": "Stop clowning around and get to work."
+      }
+    },
+    {
+      "slug": "ingenio",
+      "es": "el ingenio",
+      "en": "wit",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tiene un ingenio rapidísimo para contestar.",
+        "en": "She has a very quick wit with her answers."
+      }
+    },
+    {
+      "slug": "ingenioso",
+      "es": "ingenioso",
+      "en": "witty",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Fue un comentario muy ingenioso.",
+        "en": "It was a very witty comment."
+      }
+    },
+    {
+      "slug": "tronchante",
+      "es": "tronchante",
+      "en": "hilarious",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "La película es tronchante, lloré de risa.",
+        "en": "The film is hilarious, I cried laughing."
+      }
+    },
+    {
+      "slug": "payasada",
+      "es": "la payasada",
+      "en": "silly antic",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ya estoy harta de tus payasadas.",
+        "en": "I'm sick of your silly antics."
+      },
+      "gap": "payasadas"
+    },
+    {
+      "slug": "humorista",
+      "es": "el humorista",
+      "en": "comedian",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ese humorista llena los teatros cada noche.",
+        "en": "That comedian fills theatres every night."
+      }
+    },
+    {
+      "slug": "monologo",
+      "es": "el monólogo",
+      "en": "stand-up routine",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Vimos un monólogo buenísimo en un bar de Madrid.",
+        "en": "We saw a brilliant stand-up routine in a bar in Madrid."
+      }
+    },
+    {
+      "slug": "reirse-de-uno-mismo",
+      "es": "reírse de uno mismo",
+      "en": "to laugh at yourself",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Hay que saber reírse de uno mismo.",
+        "en": "You have to know how to laugh at yourself."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Sabes qué ha hecho mi padre? ¡Ha impreso el periódico al revés!",
+      "en": "Do you know what my father did? He printed the paper upside down!",
+      "reply": {
+        "es": "¿En serio? ¿O te estás quedando conmigo?",
+        "en": "Seriously? Or are you pulling my leg?"
+      },
+      "wrong": [
+        {
+          "es": "¿En serio? ¿O te estás comiendo la tarta?",
+          "en": "Seriously? Or are you eating the cake?"
+        },
+        {
+          "es": "¿En serio? ¿O te estás duchando ahora?",
+          "en": "Seriously? Or are you having a shower now?"
+        }
+      ]
+    },
+    {
+      "es": "¡Que no! Toda la imprenta se desternillaba de risa.",
+      "en": "Honestly! The whole press was in stitches.",
+      "reply": {
+        "es": "¡Qué tronchante! ¿Y él qué dijo?",
+        "en": "How hilarious! And what did he say?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué temprano! ¿Y a qué hora sale?",
+          "en": "How early! And what time does it leave?"
+        },
+        {
+          "es": "¡Qué barato! ¿Y dónde lo compraste?",
+          "en": "How cheap! And where did you buy it?"
+        }
+      ]
+    },
+    {
+      "es": "Soltó una carcajada y dijo: «Así se lee mejor desde Inglaterra».",
+      "en": "He burst out laughing and said: \"That way it reads better from England.\"",
+      "reply": {
+        "es": "Tu padre tiene mucho ingenio, aunque parezca serio.",
+        "en": "Your father has lots of wit, even if he seems serious."
+      },
+      "wrong": [
+        {
+          "es": "Tu padre tiene mucho trabajo, aunque sea domingo.",
+          "en": "Your father has lots of work, even though it is Sunday."
+        },
+        {
+          "es": "Tu padre tiene mucho frío, aunque lleve abrigo.",
+          "en": "Your father is very cold, even though he has a coat on."
+        }
+      ]
+    },
+    {
+      "es": "Es verdad. Y lo mejor es que no se enfadó nada.",
+      "en": "That's true. And the best thing is he didn't get angry at all.",
+      "reply": {
+        "es": "Eso es sano: saber reírse de uno mismo.",
+        "en": "That's healthy: knowing how to laugh at yourself."
+      },
+      "wrong": [
+        {
+          "es": "Eso es caro: saber comprar en el centro.",
+          "en": "That's expensive: knowing how to shop in the centre."
+        },
+        {
+          "es": "Eso es lejos: saber llegar al puerto.",
+          "en": "That's far: knowing how to get to the port."
+        }
+      ]
+    }
+  ]
+}

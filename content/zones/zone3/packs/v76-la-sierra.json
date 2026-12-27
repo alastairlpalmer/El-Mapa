@@ -1,0 +1,198 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v76-la-sierra",
+  "title": {
+    "es": "Un día en la sierra",
+    "en": "A day in the hills"
+  },
+  "place": "toledo",
+  "speaker": "raquel",
+  "after": "z3.q5-futuro",
+  "words": [
+    {
+      "slug": "la-cima",
+      "es": "la cima",
+      "en": "summit",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Desde la cima se ve Madrid.",
+        "en": "From the summit you can see Madrid."
+      }
+    },
+    {
+      "slug": "la-cascada",
+      "es": "la cascada",
+      "en": "waterfall",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay una cascada preciosa al final del camino.",
+        "en": "There’s a lovely waterfall at the end of the path."
+      }
+    },
+    {
+      "slug": "la-ladera",
+      "es": "la ladera",
+      "en": "hillside",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El pueblo está en la ladera de la montaña.",
+        "en": "The village is on the mountainside."
+      }
+    },
+    {
+      "slug": "la-llanura",
+      "es": "la llanura",
+      "en": "plain (flat land)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Desde aquí solo se ve la llanura de La Mancha.",
+        "en": "From here you only see the plain of La Mancha."
+      }
+    },
+    {
+      "slug": "el-arroyo",
+      "es": "el arroyo",
+      "en": "stream",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Cruzamos el arroyo saltando por las piedras.",
+        "en": "We crossed the stream jumping on the stones."
+      }
+    },
+    {
+      "slug": "el-barranco",
+      "es": "el barranco",
+      "en": "ravine",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No te acerques al borde del barranco.",
+        "en": "Don’t go near the edge of the ravine."
+      }
+    },
+    {
+      "slug": "el-refugio",
+      "es": "el refugio",
+      "en": "mountain hut",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Dormimos en un refugio cerca de la cima.",
+        "en": "We slept in a mountain hut near the summit."
+      }
+    },
+    {
+      "slug": "la-brujula",
+      "es": "la brújula",
+      "en": "compass",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Sin cobertura, mejor llevar una brújula.",
+        "en": "Without signal, better to take a compass."
+      }
+    },
+    {
+      "slug": "la-hoguera",
+      "es": "la hoguera",
+      "en": "bonfire",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Por la noche hicimos una hoguera.",
+        "en": "At night we made a bonfire."
+      }
+    },
+    {
+      "slug": "la-cerilla",
+      "es": "la cerilla",
+      "en": "match (to light)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Las cerillas están mojadas, no encienden.",
+        "en": "The matches are wet, they won’t light."
+      },
+      "gap": "cerillas"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Te vienes el domingo a la sierra?",
+      "en": "Are you coming to the mountains on Sunday?",
+      "reply": {
+        "es": "¡Claro! ¿Vamos a subir hasta la cima?",
+        "en": "Of course! Are we going to climb to the summit?"
+      },
+      "wrong": [
+        {
+          "es": "¡Claro! ¿Vamos a ver la tele toda la tarde?",
+          "en": "Of course! Are we going to watch TV all afternoon?"
+        },
+        {
+          "es": "¡Claro! ¿Vamos a comprar ropa en el centro?",
+          "en": "Of course! Are we going to buy clothes in town?"
+        }
+      ]
+    },
+    {
+      "es": "Sí, y de camino vemos la cascada.",
+      "en": "Yes, and on the way we’ll see the waterfall.",
+      "reply": {
+        "es": "¡Qué bien! ¿Y dónde dormimos?",
+        "en": "Great! And where do we sleep?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué bien! ¿Y qué hora es?",
+          "en": "Great! And what time is it?"
+        },
+        {
+          "es": "¡Qué bien! ¿Y cuánto cuesta?",
+          "en": "Great! And how much is it?"
+        }
+      ]
+    },
+    {
+      "es": "En un refugio. Por la noche hacemos una hoguera.",
+      "en": "In a mountain hut. At night we’ll make a bonfire.",
+      "reply": {
+        "es": "Vale, yo llevo las cerillas.",
+        "en": "OK, I’ll bring the matches."
+      },
+      "wrong": [
+        {
+          "es": "Vale, yo llevo el bañador.",
+          "en": "OK, I’ll bring my swimsuit."
+        },
+        {
+          "es": "Vale, yo llevo la plancha.",
+          "en": "OK, I’ll bring the iron."
+        }
+      ]
+    },
+    {
+      "es": "Perfecto. ¿Y si nos perdemos? Allí no hay cobertura.",
+      "en": "Perfect. And what if we get lost? There’s no signal there.",
+      "reply": {
+        "es": "Tranquila, tengo una brújula.",
+        "en": "Don’t worry, I’ve got a compass."
+      },
+      "wrong": [
+        {
+          "es": "Tranquila, tengo una cita.",
+          "en": "Don’t worry, I’ve got an appointment."
+        },
+        {
+          "es": "Tranquila, tengo una hermana.",
+          "en": "Don’t worry, I’ve got a sister."
+        }
+      ]
+    }
+  ]
+}

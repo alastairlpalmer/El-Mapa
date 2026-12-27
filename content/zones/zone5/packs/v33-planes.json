@@ -138,5 +138,61 @@
         "en": "He cancelled the trip at the last minute."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "El jueves es fiesta y hacemos puente. ¿Has hecho planes?",
+      "en": "Thursday is a holiday and we’re taking a long weekend. Made plans?",
+      "reply": {
+        "es": "No, solo quiero tirarme en el sofá.",
+        "en": "No, I just want to flop on the sofa."
+      },
+      "wrong": [
+        {
+          "es": "No, mi tía no tiene hijos.",
+          "en": "No, my aunt has no children."
+        },
+        {
+          "es": "Sí, el café está muy caliente.",
+          "en": "Yes, the coffee is very hot."
+        }
+      ]
+    },
+    {
+      "es": "¡Qué aburrido! Vamos a hacer una escapada a Cádiz. ¿Te vienes?",
+      "en": "How boring! Let’s have a getaway to Cádiz. Are you coming?",
+      "reply": {
+        "es": "Vale, me apunto. ¿Cuándo salimos?",
+        "en": "OK, count me in. When do we leave?"
+      },
+      "wrong": [
+        {
+          "es": "Lo siento, no tengo hermanos.",
+          "en": "Sorry, I haven’t got any brothers or sisters."
+        },
+        {
+          "es": "Sí, ayer llovió mucho en el norte.",
+          "en": "Yes, it rained a lot in the north yesterday."
+        }
+      ]
+    },
+    {
+      "es": "El miércoles por la noche, después del trabajo.",
+      "en": "On Wednesday night, after work.",
+      "reply": {
+        "es": "Perfecto. Pero si llueve, necesitamos un plan B.",
+        "en": "Perfect. But if it rains, we need a backup plan."
+      },
+      "wrong": [
+        {
+          "es": "No, el banco no abre por la tarde.",
+          "en": "No, the bank doesn’t open in the afternoon."
+        },
+        {
+          "es": "Sí, la camisa me queda pequeña.",
+          "en": "Yes, the shirt is too small for me."
+        }
+      ]
+    }
   ]
 }

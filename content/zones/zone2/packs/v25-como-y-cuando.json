@@ -149,5 +149,61 @@
         "en": "The hostel is so far away!"
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Caminas muy despacio hoy. ¿Estás bien?",
+      "en": "You’re walking very slowly today. Are you OK?",
+      "reply": {
+        "es": "Sí, me duelen los pies, nada más.",
+        "en": "Yes, my feet hurt, that’s all."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el bar abre a las ocho.",
+          "en": "Yes, the bar opens at eight."
+        },
+        {
+          "es": "No, ayer comí paella.",
+          "en": "No, I had paella yesterday."
+        }
+      ]
+    },
+    {
+      "es": "No pasa nada. Vamos poco a poco, sin prisa.",
+      "en": "No problem. Let’s go little by little, no rush.",
+      "reply": {
+        "es": "Gracias. ¿Llegamos a tiempo para comer?",
+        "en": "Thanks. Will we get there in time for lunch?"
+      },
+      "wrong": [
+        {
+          "es": "No, mi camiseta es roja.",
+          "en": "No, my T-shirt is red."
+        },
+        {
+          "es": "Sí, la llave es de la habitación.",
+          "en": "Yes, the key is for the room."
+        }
+      ]
+    },
+    {
+      "es": "Sí, ya casi estamos. ¿Caminas así a menudo?",
+      "en": "Yes, we’re almost there. Do you walk like this often?",
+      "reply": {
+        "es": "Normalmente camino una hora al día.",
+        "en": "I usually walk for an hour a day."
+      },
+      "wrong": [
+        {
+          "es": "Sí, las patatas están muy ricas.",
+          "en": "Yes, the potatoes are really tasty."
+        },
+        {
+          "es": "No, la catedral está cerrada.",
+          "en": "No, the cathedral is closed."
+        }
+      ]
+    }
   ]
 }

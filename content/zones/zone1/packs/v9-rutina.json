@@ -119,5 +119,61 @@
       },
       "gap": "hago la compra"
     }
+  ],
+  "chat": [
+    {
+      "es": "¿A qué hora sales de casa por la mañana?",
+      "en": "What time do you leave home in the morning?",
+      "reply": {
+        "es": "Salgo a las nueve.",
+        "en": "I leave at nine."
+      },
+      "wrong": [
+        {
+          "es": "Sí, tengo dos gatos.",
+          "en": "Yes, I have two cats."
+        },
+        {
+          "es": "No, el pan está caliente.",
+          "en": "No, the bread is hot."
+        }
+      ]
+    },
+    {
+      "es": "Yo termino de trabajar a las tres. Luego descanso.",
+      "en": "I finish work at three. Then I rest.",
+      "reply": {
+        "es": "¡Qué bien! Yo trabajo hasta las seis.",
+        "en": "Lucky you! I work until six."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi prima es de Madrid.",
+          "en": "Yes, my cousin is from Madrid."
+        },
+        {
+          "es": "No, me gusta más el té.",
+          "en": "No, I prefer tea."
+        }
+      ]
+    },
+    {
+      "es": "¿Cenamos esta noche en mi casa? Lucía quiere verte.",
+      "en": "Shall we have dinner at my house tonight? Lucía wants to see you.",
+      "reply": {
+        "es": "Vale. Pero antes hago la compra.",
+        "en": "OK. But first I’ll do the shopping."
+      },
+      "wrong": [
+        {
+          "es": "No, mi abuelo vive en Soria.",
+          "en": "No, my grandfather lives in Soria."
+        },
+        {
+          "es": "Sí, la casa es muy vieja.",
+          "en": "Yes, the house is very old."
+        }
+      ]
+    }
   ]
 }

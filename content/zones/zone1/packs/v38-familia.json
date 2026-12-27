@@ -153,5 +153,61 @@
         "en": "He’s a relative of Rosa’s."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Mira, esta es mi prima Ana. Tiene once años.",
+      "en": "Look, this is my cousin Ana. She’s eleven.",
+      "reply": {
+        "es": "¡Hola, Ana! ¿Vives en el pueblo?",
+        "en": "Hi, Ana! Do you live in the village?"
+      },
+      "wrong": [
+        {
+          "es": "No, gracias, ya he comido.",
+          "en": "No, thanks, I’ve already eaten."
+        },
+        {
+          "es": "Sí, el museo está cerca.",
+          "en": "Yes, the museum is close."
+        }
+      ]
+    },
+    {
+      "es": "No, en Burgos. Mis abuelos tienen cinco nietos.",
+      "en": "No, in Burgos. My grandparents have five grandchildren.",
+      "reply": {
+        "es": "¡Cinco! ¡Qué familia tan grande!",
+        "en": "Five! What a big family!"
+      },
+      "wrong": [
+        {
+          "es": "Sí, tengo una bici azul.",
+          "en": "Yes, I have a blue bike."
+        },
+        {
+          "es": "No, el pan está muy duro.",
+          "en": "No, the bread is very hard."
+        }
+      ]
+    },
+    {
+      "es": "Sí. ¿Y tú tienes sobrinos?",
+      "en": "Yes. And do you have nephews and nieces?",
+      "reply": {
+        "es": "Sí, una sobrina de tres años.",
+        "en": "Yes, a three-year-old niece."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la tienda abre a las nueve.",
+          "en": "Yes, the shop opens at nine."
+        },
+        {
+          "es": "No, mi casa no tiene jardín.",
+          "en": "No, my house has no garden."
+        }
+      ]
+    }
   ]
 }

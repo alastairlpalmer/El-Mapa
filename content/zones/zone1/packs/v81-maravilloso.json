@@ -1,0 +1,217 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v81-maravilloso",
+  "title": {
+    "es": "Un sitio maravilloso",
+    "en": "A wonderful place"
+  },
+  "place": "torre-reloj",
+  "speaker": "tomas",
+  "after": "z1.q6-reloj",
+  "words": [
+    {
+      "slug": "la-aguja",
+      "es": "la aguja",
+      "en": "hand (of a clock)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Las agujas del reloj son negras.",
+        "en": "The hands of the clock are black."
+      },
+      "gap": "agujas"
+    },
+    {
+      "slug": "desde-aqui",
+      "es": "desde aquí",
+      "en": "from here",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Desde aquí veo mi casa.",
+        "en": "I can see my house from here."
+      }
+    },
+    {
+      "slug": "a-lo-lejos",
+      "es": "a lo lejos",
+      "en": "in the distance",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A lo lejos está el mar.",
+        "en": "The sea is in the distance."
+      }
+    },
+    {
+      "slug": "bajito",
+      "es": "bajito",
+      "en": "shortish (person)",
+      "partOfSpeech": "adj",
+      "alternatives": ["bajita"],
+      "example": {
+        "es": "Mi abuelo es bajito y muy simpático.",
+        "en": "My grandad is shortish and very nice."
+      }
+    },
+    {
+      "slug": "brillante",
+      "es": "brillante",
+      "en": "shiny; bright",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Hoy el sol está muy brillante.",
+        "en": "The sun is very bright today."
+      }
+    },
+    {
+      "slug": "pequenito",
+      "es": "pequeñito",
+      "en": "tiny (little)",
+      "partOfSpeech": "adj",
+      "alternatives": ["pequeñita"],
+      "example": {
+        "es": "El pueblo es pequeñito, pero precioso.",
+        "en": "The village is tiny, but lovely."
+      }
+    },
+    {
+      "slug": "el-sitio",
+      "es": "el sitio",
+      "en": "place; spot",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este es mi sitio en la plaza.",
+        "en": "This is my spot in the plaza."
+      }
+    },
+    {
+      "slug": "el-lugar",
+      "es": "el lugar",
+      "en": "place (location)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La plaza es un lugar muy bonito.",
+        "en": "The plaza is a very nice place."
+      }
+    },
+    {
+      "slug": "la-parte",
+      "es": "la parte",
+      "en": "part",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La parte de arriba es muy antigua.",
+        "en": "The top part is very old."
+      }
+    },
+    {
+      "slug": "favorito",
+      "es": "favorito",
+      "en": "favourite",
+      "partOfSpeech": "adj",
+      "alternatives": ["favorita"],
+      "example": {
+        "es": "Mi color favorito es el azul.",
+        "en": "My favourite colour is blue."
+      }
+    },
+    {
+      "slug": "la-campana",
+      "es": "la campana",
+      "en": "bell",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La campana suena a las doce.",
+        "en": "The bell rings at twelve."
+      }
+    },
+    {
+      "slug": "las-vistas",
+      "es": "las vistas",
+      "en": "view (from a high place)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Desde la torre hay unas vistas preciosas.",
+        "en": "There’s a lovely view from the tower."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Ya estamos arriba. ¿Qué te parecen las vistas?",
+      "en": "We’re at the top. What do you think of the view?",
+      "reply": {
+        "es": "¡Qué bonito! Desde aquí se ve todo.",
+        "en": "How lovely! You can see everything from here."
+      },
+      "wrong": [
+        {
+          "es": "Son las seis y cuarto.",
+          "en": "It’s quarter past six."
+        },
+        {
+          "es": "Tengo dos primos en Madrid.",
+          "en": "I’ve got two cousins in Madrid."
+        }
+      ]
+    },
+    {
+      "es": "Este es mi lugar favorito del pueblo.",
+      "en": "This is my favourite place in the village.",
+      "reply": {
+        "es": "¿Por qué es tan especial para ti?",
+        "en": "Why is it so special to you?"
+      },
+      "wrong": [
+        {
+          "es": "¿Por qué no comes más pan?",
+          "en": "Why don’t you eat more bread?"
+        },
+        {
+          "es": "¿Por qué llevas el paraguas?",
+          "en": "Why are you carrying the umbrella?"
+        }
+      ]
+    },
+    {
+      "es": "Aquí vengo todos los días. ¿Ves la campana?",
+      "en": "I come here every day. Can you see the bell?",
+      "reply": {
+        "es": "Sí, es muy grande y brillante.",
+        "en": "Yes, it’s very big and shiny."
+      },
+      "wrong": [
+        {
+          "es": "Sí, es muy simpática y alta.",
+          "en": "Yes, she’s very nice and tall."
+        },
+        {
+          "es": "Sí, son tres euros el kilo.",
+          "en": "Yes, it’s three euros a kilo."
+        }
+      ]
+    },
+    {
+      "es": "Suena a las doce. ¿Y a ti? ¿Qué te gusta más del pueblo?",
+      "en": "It rings at twelve. And you? What do you like best in the village?",
+      "reply": {
+        "es": "Ahora, esta torre es mi sitio favorito.",
+        "en": "Now, this tower is my favourite spot."
+      },
+      "wrong": [
+        {
+          "es": "Ahora, tengo que comprar leche fresca.",
+          "en": "Now, I have to buy fresh milk."
+        },
+        {
+          "es": "Ahora, la tienda del pueblo está cerrada.",
+          "en": "Now, the village shop is closed."
+        }
+      ]
+    }
+  ]
+}

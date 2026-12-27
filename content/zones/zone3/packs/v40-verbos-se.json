@@ -141,5 +141,61 @@
       },
       "gap": "acercó a"
     }
+  ],
+  "chat": [
+    {
+      "es": "Ayer me encontré con Pablo en el mercado.",
+      "en": "Yesterday I bumped into Pablo at the market.",
+      "reply": {
+        "es": "¡Qué casualidad! ¿Y qué tal está?",
+        "en": "What a coincidence! And how is he?"
+      },
+      "wrong": [
+        {
+          "es": "No, el piso está en el centro.",
+          "en": "No, the flat is in the centre."
+        },
+        {
+          "es": "Sí, me gusta mucho bailar.",
+          "en": "Yes, I really like dancing."
+        }
+      ]
+    },
+    {
+      "es": "Muy bien, me alegro de verlo. Por cierto, ¿tú a qué te dedicas?",
+      "en": "Very well, I was glad to see him. By the way, what do you do for a living?",
+      "reply": {
+        "es": "Trabajo en una tienda de ropa.",
+        "en": "I work in a clothes shop."
+      },
+      "wrong": [
+        {
+          "es": "A las ocho, en la plaza.",
+          "en": "At eight, in the square."
+        },
+        {
+          "es": "Bien, gracias. ¿Y tu madre?",
+          "en": "Fine, thanks. And your mum?"
+        }
+      ]
+    },
+    {
+      "es": "Oye, ¿no tenías que llamar a tu madre hoy?",
+      "en": "Hey, weren’t you supposed to call your mum today?",
+      "reply": {
+        "es": "¡Ay, es verdad! Me olvidé de llamarla.",
+        "en": "Oh, that’s right! I forgot to call her."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el autobús pasa cada diez minutos.",
+          "en": "Yes, the bus comes every ten minutes."
+        },
+        {
+          "es": "Sí, me compré una chaqueta nueva.",
+          "en": "Yes, I bought myself a new jacket."
+        }
+      ]
+    }
   ]
 }

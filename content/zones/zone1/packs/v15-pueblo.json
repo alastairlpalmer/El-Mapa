@@ -142,5 +142,61 @@
         "en": "The clock tower is very tall."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Hola! ¿Te gusta Villaluz?",
+      "en": "Hello! Do you like Villaluz?",
+      "reply": {
+        "es": "Sí, mucho. El castillo es precioso.",
+        "en": "Yes, a lot. The castle is lovely."
+      },
+      "wrong": [
+        {
+          "es": "No, tengo dos hijos pequeños.",
+          "en": "No, I have two young children."
+        },
+        {
+          "es": "Sí, a las tres y media.",
+          "en": "Yes, at half past three."
+        }
+      ]
+    },
+    {
+      "es": "Yo trabajo en el ayuntamiento. ¿Sabes dónde está?",
+      "en": "I work at the town hall. Do you know where it is?",
+      "reply": {
+        "es": "Sí, al lado del bar, ¿no?",
+        "en": "Yes, next to the bar, isn’t it?"
+      },
+      "wrong": [
+        {
+          "es": "No, gracias, no bebo café.",
+          "en": "No, thanks, I don’t drink coffee."
+        },
+        {
+          "es": "Sí, me llamo como mi abuela.",
+          "en": "Yes, I’m named after my grandmother."
+        }
+      ]
+    },
+    {
+      "es": "Hoy hace calor. ¿Qué haces esta tarde?",
+      "en": "It’s hot today. What are you doing this afternoon?",
+      "reply": {
+        "es": "Voy a la piscina con Lucía.",
+        "en": "I’m going to the pool with Lucía."
+      },
+      "wrong": [
+        {
+          "es": "Es el hermano de mi madre.",
+          "en": "He’s my mother’s brother."
+        },
+        {
+          "es": "No, el pan de ayer está duro.",
+          "en": "No, yesterday’s bread is hard."
+        }
+      ]
+    }
   ]
 }

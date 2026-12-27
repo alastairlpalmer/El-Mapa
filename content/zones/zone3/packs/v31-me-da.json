@@ -144,5 +144,61 @@
       },
       "gap": "saca de quicio"
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Vienes al gimnasio conmigo esta tarde?",
+      "en": "Coming to the gym with me this afternoon?",
+      "reply": {
+        "es": "Hoy no, me da palo. Estoy muy {g:cansado|cansada}.",
+        "en": "Not today, I can’t be bothered. I’m very tired."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi hermana es médica en el hospital de aquí.",
+          "en": "Yes, my sister is a doctor at the hospital here."
+        },
+        {
+          "es": "No, el piso tiene dos baños y una terraza.",
+          "en": "No, the flat has two bathrooms and a terrace."
+        }
+      ]
+    },
+    {
+      "es": "Vale. Me da que estás de bajón. ¿Cenamos en casa o fuera?",
+      "en": "OK. I have a feeling you’re down. Dinner in or out?",
+      "reply": {
+        "es": "Me da lo mismo. Decide tú.",
+        "en": "I don’t mind. You decide."
+      },
+      "wrong": [
+        {
+          "es": "Me encanta. Lo compré en Madrid el año pasado.",
+          "en": "I love it. I bought it in Madrid last year."
+        },
+        {
+          "es": "Son las nueve. Llegas pronto, como siempre.",
+          "en": "It’s nine o’clock. You’re early, as always."
+        }
+      ]
+    },
+    {
+      "es": "Pues vamos al bar de Luis. ¿Qué te parece Luis?",
+      "en": "Then let’s go to Luis’s bar. What do you think of Luis?",
+      "reply": {
+        "es": "Me cae muy bien. Es muy simpático.",
+        "en": "I really like him. He’s very nice."
+      },
+      "wrong": [
+        {
+          "es": "Está muy lejos. Mejor en taxi.",
+          "en": "It’s very far. Better by taxi."
+        },
+        {
+          "es": "Es de algodón. Se lava fácil.",
+          "en": "It’s cotton. It washes easily."
+        }
+      ]
+    }
   ]
 }

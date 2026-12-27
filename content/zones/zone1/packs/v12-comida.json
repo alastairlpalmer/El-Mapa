@@ -141,5 +141,61 @@
         "en": "A tea with lemon, please."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Buenos días! ¿Qué vas a hacer hoy de comida?",
+      "en": "Good morning! What are you making for lunch today?",
+      "reply": {
+        "es": "Una ensalada. ¿Tienes lechuga?",
+        "en": "A salad. Do you have lettuce?"
+      },
+      "wrong": [
+        {
+          "es": "Mi casa está cerca de la plaza.",
+          "en": "My house is near the plaza."
+        },
+        {
+          "es": "Sí, tengo un hermano mayor.",
+          "en": "Yes, I have an older brother."
+        }
+      ]
+    },
+    {
+      "es": "Claro, muy fresca. ¿Algo más para la ensalada?",
+      "en": "Sure, very fresh. Anything else for the salad?",
+      "reply": {
+        "es": "Sí, un pimiento rojo, por favor.",
+        "en": "Yes, a red pepper, please."
+      },
+      "wrong": [
+        {
+          "es": "No, hoy no tengo clase.",
+          "en": "No, I don’t have class today."
+        },
+        {
+          "es": "Sí, a las nueve de la noche.",
+          "en": "Yes, at nine in the evening."
+        }
+      ]
+    },
+    {
+      "es": "¿Y fruta? Las peras están muy ricas hoy.",
+      "en": "And fruit? The pears are very good today.",
+      "reply": {
+        "es": "Pues un kilo. Y un limón, por favor.",
+        "en": "A kilo, then. And a lemon, please."
+      },
+      "wrong": [
+        {
+          "es": "No, mi padre trabaja en Madrid.",
+          "en": "No, my father works in Madrid."
+        },
+        {
+          "es": "Sí, el autobús llega a las diez.",
+          "en": "Yes, the bus arrives at ten."
+        }
+      ]
+    }
   ]
 }

@@ -119,5 +119,61 @@
         "en": "I make gazpacho with the blender."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Voy a hacer gazpacho. ¿Me pasas la batidora?",
+      "en": "I’m going to make gazpacho. Can you pass me the blender?",
+      "reply": {
+        "es": "Toma. ¿Necesitas algo más?",
+        "en": "Here you are. Do you need anything else?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi padre es de Toledo.",
+          "en": "Yes, my dad is from Toledo."
+        },
+        {
+          "es": "No, mañana tengo clase.",
+          "en": "No, I’ve got class tomorrow."
+        }
+      ]
+    },
+    {
+      "es": "Sí, un trapo para limpiar la mesa.",
+      "en": "Yes, a cloth to wipe the table.",
+      "reply": {
+        "es": "Aquí tienes. ¿Y estas cáscaras, dónde las tiro?",
+        "en": "Here you are. And where do I throw these peels?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, me encanta la música clásica.",
+          "en": "Yes, I love classical music."
+        },
+        {
+          "es": "No, el piso no tiene ascensor.",
+          "en": "No, the building has no lift."
+        }
+      ]
+    },
+    {
+      "es": "En el cubo de la basura, debajo del fregadero.",
+      "en": "In the rubbish bin, under the sink.",
+      "reply": {
+        "es": "Vale. Y después pongo los platos en el lavavajillas.",
+        "en": "OK. And then I’ll put the plates in the dishwasher."
+      },
+      "wrong": [
+        {
+          "es": "Vale. Y después me compro unos zapatos.",
+          "en": "OK. And then I’ll buy myself some shoes."
+        },
+        {
+          "es": "Vale. Y después vamos a la piscina.",
+          "en": "OK. And then we’ll go to the pool."
+        }
+      ]
+    }
   ]
 }

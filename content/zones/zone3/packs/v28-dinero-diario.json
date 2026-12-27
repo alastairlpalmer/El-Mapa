@@ -156,5 +156,61 @@
         "en": "Keep the receipt in case you want to change it."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Vienes a cenar al centro esta noche?",
+      "en": "Coming for dinner in the centre tonight?",
+      "reply": {
+        "es": "Uf, no puedo. Este mes voy justo de dinero.",
+        "en": "Ugh, I can’t. I’m short of money this month."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el libro está encima de la mesa.",
+          "en": "Yes, the book is on the table."
+        },
+        {
+          "es": "No, mi casa está al lado del río.",
+          "en": "No, my house is next to the river."
+        }
+      ]
+    },
+    {
+      "es": "Vaya. ¿Por la factura de la luz?",
+      "en": "Oh dear. Because of the electricity bill?",
+      "reply": {
+        "es": "Sí, y además estoy ahorrando para un viaje.",
+        "en": "Yes, and I’m also saving for a trip."
+      },
+      "wrong": [
+        {
+          "es": "Sí, y el perro tiene tres años.",
+          "en": "Yes, and the dog is three."
+        },
+        {
+          "es": "Sí, y mi hermano juega al tenis.",
+          "en": "Yes, and my brother plays tennis."
+        }
+      ]
+    },
+    {
+      "es": "Pues ven a mi casa. ¿Traes tú el postre?",
+      "en": "Then come to mine. Will you bring dessert?",
+      "reply": {
+        "es": "Vale, paso por el cajero y compro algo.",
+        "en": "OK, I’ll stop at the cash machine and buy something."
+      },
+      "wrong": [
+        {
+          "es": "Vale, mañana tengo clase de yoga.",
+          "en": "OK, I’ve got a yoga class tomorrow."
+        },
+        {
+          "es": "Vale, mi prima es de Salamanca.",
+          "en": "OK, my cousin is from Salamanca."
+        }
+      ]
+    }
   ]
 }

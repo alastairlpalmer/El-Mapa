@@ -76,5 +76,61 @@
         "en": "My cousin was on TV."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Sabes que mi primo salió en la tele ayer?",
+      "en": "Did you know my cousin was on TV yesterday?",
+      "reply": {
+        "es": "¡Qué bien! ¿Es actor?",
+        "en": "Great! Is he an actor?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué pena! ¿Está enfermo?",
+          "en": "What a pity! Is he ill?"
+        },
+        {
+          "es": "No, gracias, no tomo azúcar.",
+          "en": "No, thanks, I don’t take sugar."
+        }
+      ]
+    },
+    {
+      "es": "No, hizo un anuncio de yogures.",
+      "en": "No, he did a yoghurt advert.",
+      "reply": {
+        "es": "¿En serio? Odio la publicidad en la tele.",
+        "en": "Seriously? I hate TV advertising."
+      },
+      "wrong": [
+        {
+          "es": "¿En serio? Mi casa no tiene ascensor.",
+          "en": "Seriously? My building has no lift."
+        },
+        {
+          "es": "¿En serio? Mañana va a llover.",
+          "en": "Seriously? It’s going to rain tomorrow."
+        }
+      ]
+    },
+    {
+      "es": "Pues ahora le ha llamado un programa de cocina.",
+      "en": "Well, now a cooking show has called him.",
+      "reply": {
+        "es": "¡Genial! A lo mejor acaba de presentador.",
+        "en": "Great! Maybe he’ll end up as a presenter."
+      },
+      "wrong": [
+        {
+          "es": "¡Genial! Mi hermana toca el piano.",
+          "en": "Great! My sister plays the piano."
+        },
+        {
+          "es": "¡Genial! El autobús ya ha llegado.",
+          "en": "Great! The bus has already arrived."
+        }
+      ]
+    }
   ]
 }

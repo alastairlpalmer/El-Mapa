@@ -1,0 +1,243 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v74-de-viaje",
+  "title": {
+    "es": "De viaje",
+    "en": "Travelling"
+  },
+  "place": "toledo",
+  "speaker": "raquel",
+  "after": "z3.q1-ciudad",
+  "words": [
+    {
+      "slug": "la-pension-completa",
+      "es": "la pensión completa",
+      "en": "full board",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con pensión completa no tienes que salir a comer.",
+        "en": "With full board you don’t have to go out to eat."
+      }
+    },
+    {
+      "slug": "la-travesia",
+      "es": "la travesía",
+      "en": "sea crossing",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La travesía en barco a Mallorca dura siete horas.",
+        "en": "The boat crossing to Majorca takes seven hours."
+      }
+    },
+    {
+      "slug": "la-ida",
+      "es": "la ida",
+      "en": "outward journey",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La ida en tren y la vuelta en autobús.",
+        "en": "Out by train and back by bus."
+      }
+    },
+    {
+      "slug": "el-viajero",
+      "es": "el viajero",
+      "en": "traveller",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los viajeros del tren a Madrid, al andén dos.",
+        "en": "Travellers for the Madrid train, to platform two."
+      },
+      "gap": "viajeros"
+    },
+    {
+      "slug": "el-puerto",
+      "es": "el puerto",
+      "en": "port",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El barco sale del puerto a las ocho.",
+        "en": "The boat leaves the port at eight."
+      }
+    },
+    {
+      "slug": "la-agencia-de-viajes",
+      "es": "la agencia de viajes",
+      "en": "travel agency",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lo reservamos todo en una agencia de viajes.",
+        "en": "We booked it all at a travel agency."
+      }
+    },
+    {
+      "slug": "el-viaje-organizado",
+      "es": "el viaje organizado",
+      "en": "package tour",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No me gustan los viajes organizados, prefiero ir a mi aire.",
+        "en": "I don’t like package tours, I prefer to do my own thing."
+      },
+      "gap": "viajes organizados"
+    },
+    {
+      "slug": "la-media-pension",
+      "es": "la media pensión",
+      "en": "half board",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El hotel tiene media pensión: desayuno y cena.",
+        "en": "The hotel has half board: breakfast and dinner."
+      }
+    },
+    {
+      "slug": "el-recepcionista",
+      "es": "el recepcionista",
+      "en": "receptionist",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la recepcionista"],
+      "example": {
+        "es": "El recepcionista nos dio un plano de la ciudad.",
+        "en": "The receptionist gave us a city map."
+      }
+    },
+    {
+      "slug": "hacer-una-escapada",
+      "es": "hacer una escapada",
+      "en": "to take a short trip",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Hacemos una escapada a la sierra este finde?",
+        "en": "Shall we take a short trip to the mountains this weekend?"
+      },
+      "gap": "Hacemos una escapada"
+    },
+    {
+      "slug": "la-visita-guiada",
+      "es": "la visita guiada",
+      "en": "guided tour",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La visita guiada empieza a las once.",
+        "en": "The guided tour starts at eleven."
+      }
+    },
+    {
+      "slug": "el-folleto",
+      "es": "el folleto",
+      "en": "leaflet",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Coge un folleto, que viene el horario.",
+        "en": "Take a leaflet, it has the opening times."
+      }
+    },
+    {
+      "slug": "el-recorrido",
+      "es": "el recorrido",
+      "en": "route (of a tour)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El recorrido dura dos horas.",
+        "en": "The route takes two hours."
+      }
+    },
+    {
+      "slug": "turistico",
+      "es": "turístico",
+      "en": "touristy",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "El centro es muy turístico en verano.",
+        "en": "The centre is very touristy in summer."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Qué tal la ida? ¿Mucha gente en el tren?",
+      "en": "How was the journey here? Lots of people on the train?",
+      "reply": {
+        "es": "Sí, muchos viajeros, pero fue rápido.",
+        "en": "Yes, lots of travellers, but it was quick."
+      },
+      "wrong": [
+        {
+          "es": "Sí, muchos tomates, pero fue barato.",
+          "en": "Yes, lots of tomatoes, but it was cheap."
+        },
+        {
+          "es": "Sí, muchos deberes, pero fue fácil.",
+          "en": "Yes, lots of homework, but it was easy."
+        }
+      ]
+    },
+    {
+      "es": "¿Y la maleta? El recepcionista del hotel te la guarda.",
+      "en": "And your suitcase? The hotel receptionist will keep it for you.",
+      "reply": {
+        "es": "Genial, así no la llevo a cuestas.",
+        "en": "Great, so I don’t have to lug it around."
+      },
+      "wrong": [
+        {
+          "es": "Genial, así no me quemo con el sol.",
+          "en": "Great, so I don’t get sunburnt."
+        },
+        {
+          "es": "Genial, así no pago la cena.",
+          "en": "Great, so I don’t pay for dinner."
+        }
+      ]
+    },
+    {
+      "es": "Hoy hay una visita guiada por la judería. ¿Vienes?",
+      "en": "There’s a guided tour of the Jewish quarter today. Coming?",
+      "reply": {
+        "es": "Sí. ¿Cuánto dura el recorrido?",
+        "en": "Yes. How long does the route take?"
+      },
+      "wrong": [
+        {
+          "es": "Sí. ¿Cuánto cuesta el kilo?",
+          "en": "Yes. How much is a kilo?"
+        },
+        {
+          "es": "Sí. ¿Cuántos años tienes?",
+          "en": "Yes. How old are you?"
+        }
+      ]
+    },
+    {
+      "es": "Dos horas. Toma, en este folleto está todo.",
+      "en": "Two hours. Here, it’s all in this leaflet.",
+      "reply": {
+        "es": "Gracias. Y mañana hacemos una escapada al campo.",
+        "en": "Thanks. And tomorrow we’ll take a trip to the countryside."
+      },
+      "wrong": [
+        {
+          "es": "Perdona, pero yo no hablo inglés.",
+          "en": "Sorry, but I don’t speak English."
+        },
+        {
+          "es": "Lo siento, hoy no tengo hambre.",
+          "en": "Sorry, I’m not hungry today."
+        }
+      ]
+    }
+  ]
+}

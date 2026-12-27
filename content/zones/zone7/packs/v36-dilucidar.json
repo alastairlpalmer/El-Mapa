@@ -1,0 +1,210 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v36-dilucidar",
+  "title": {
+    "es": "Dilucidar el asunto",
+    "en": "Getting to the bottom of it"
+  },
+  "place": "torre",
+  "speaker": "rosa",
+  "after": "z7.q4-torre",
+  "words": [
+    {
+      "slug": "discernir",
+      "es": "discernir",
+      "en": "to tell apart (discern)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "A veces cuesta discernir lo verdadero de lo falso.",
+        "en": "Sometimes it is hard to tell true from false."
+      }
+    },
+    {
+      "slug": "dilucidar",
+      "es": "dilucidar",
+      "en": "to elucidate (clear up)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El juez tendrá que dilucidar quién miente.",
+        "en": "The judge will have to clear up who is lying."
+      }
+    },
+    {
+      "slug": "ponderar",
+      "es": "ponderar",
+      "en": "to weigh up (carefully)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Hay que ponderar los pros y los contras.",
+        "en": "You have to weigh up the pros and cons."
+      }
+    },
+    {
+      "slug": "constatar",
+      "es": "constatar",
+      "en": "to confirm (see for oneself)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Pude constatar que la puerta estaba forzada.",
+        "en": "I was able to confirm that the door had been forced."
+      }
+    },
+    {
+      "slug": "corroborar",
+      "es": "corroborar",
+      "en": "to corroborate",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Su vecino corrobora su versión.",
+        "en": "His neighbour corroborates his version."
+      },
+      "gap": "corrobora"
+    },
+    {
+      "slug": "refutar",
+      "es": "refutar",
+      "en": "to disprove",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Nadie ha conseguido refutar su teoría.",
+        "en": "Nobody has managed to refute his theory."
+      }
+    },
+    {
+      "slug": "desentranar",
+      "es": "desentrañar",
+      "en": "to unravel",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Tardaron años en desentrañar el misterio.",
+        "en": "It took them years to unravel the mystery."
+      }
+    },
+    {
+      "slug": "esclarecer",
+      "es": "esclarecer",
+      "en": "to shed light on",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "La policía intenta esclarecer los hechos.",
+        "en": "The police are trying to shed light on the facts."
+      }
+    },
+    {
+      "slug": "cavilar",
+      "es": "cavilar",
+      "en": "to mull over",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me pasé la noche cavilando sobre lo que dijiste.",
+        "en": "I spent the night mulling over what you said."
+      },
+      "gap": "cavilando"
+    },
+    {
+      "slug": "rumiar",
+      "es": "rumiar",
+      "en": "to brood over",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Lleva días rumiando su venganza.",
+        "en": "He's been brooding over his revenge for days."
+      },
+      "gap": "rumiando"
+    },
+    {
+      "slug": "elucubrar",
+      "es": "elucubrar",
+      "en": "to speculate (wildly)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Deja de elucubrar y pregúntaselo directamente.",
+        "en": "Stop speculating and ask him directly."
+      }
+    },
+    {
+      "slug": "colegir",
+      "es": "colegir",
+      "en": "to gather (conclude)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "De sus palabras se puede colegir que está enfadado.",
+        "en": "From his words you can gather that he is angry."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Alguien ha movido el mapa de la torre. ¿Quién habrá sido?",
+      "en": "Someone has moved the map in the tower. Who can it have been?",
+      "reply": {
+        "es": "No lo sé. Habrá que esclarecer qué pasó anoche.",
+        "en": "I don't know. We'll have to shed light on what happened last night."
+      },
+      "wrong": [
+        {
+          "es": "No lo sé. Habrá que comprar más leche mañana.",
+          "en": "I don't know. We'll have to buy more milk tomorrow."
+        },
+        {
+          "es": "No lo sé. Habrá que regar las plantas del patio.",
+          "en": "I don't know. We'll have to water the plants in the courtyard."
+        }
+      ]
+    },
+    {
+      "es": "Yo llevo toda la mañana cavilando y no lo entiendo.",
+      "en": "I've spent all morning mulling it over and I don't get it.",
+      "reply": {
+        "es": "Pues deja de elucubrar. Miremos las pistas.",
+        "en": "Well, stop speculating. Let's look at the clues."
+      },
+      "wrong": [
+        {
+          "es": "Pues no cocines más. Ya hay mucha comida.",
+          "en": "Well, don't cook any more. There's lots of food already."
+        },
+        {
+          "es": "Pues no camines más. Te van a doler los pies.",
+          "en": "Well, don't walk any more. Your feet will hurt."
+        }
+      ]
+    },
+    {
+      "es": "Hale dice que vio luz en la torre a medianoche.",
+      "en": "Hale says he saw a light in the tower at midnight.",
+      "reply": {
+        "es": "Si Pepa lo corrobora, ya tenemos una pista.",
+        "en": "If Pepa corroborates it, we have a clue."
+      },
+      "wrong": [
+        {
+          "es": "Si Pepa lo cocina, ya tenemos una cena.",
+          "en": "If Pepa cooks it, we have a dinner."
+        },
+        {
+          "es": "Si Pepa lo compra, ya tenemos un vestido.",
+          "en": "If Pepa buys it, we have a dress."
+        }
+      ]
+    },
+    {
+      "es": "¿Y tú qué crees? ¿Lo resolveremos?",
+      "en": "And what do you think? Will we solve it?",
+      "reply": {
+        "es": "Seguro. Entre las dos vamos a desentrañar el misterio.",
+        "en": "Sure. Between the two of us we'll unravel the mystery."
+      },
+      "wrong": [
+        {
+          "es": "Seguro. Entre las dos vamos a pintar la cocina.",
+          "en": "Sure. Between the two of us we'll paint the kitchen."
+        },
+        {
+          "es": "Seguro. Entre las dos vamos a hacer la cena.",
+          "en": "Sure. Between the two of us we'll make dinner."
+        }
+      ]
+    }
+  ]
+}

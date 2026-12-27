@@ -160,5 +160,61 @@
         "en": "The climate in Galicia is very damp."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Dónde tiro esta botella de vidrio?",
+      "en": "Where do I throw this glass bottle?",
+      "reply": {
+        "es": "En el contenedor verde, al lado de la puerta.",
+        "en": "In the green bin, next to the door."
+      },
+      "wrong": [
+        {
+          "es": "En verano, cuando hace calor.",
+          "en": "In summer, when it’s hot."
+        },
+        {
+          "es": "Con mi hermana, el domingo.",
+          "en": "With my sister, on Sunday."
+        }
+      ]
+    },
+    {
+      "es": "Gracias. Aquí en el pueblo todos intentan reciclar.",
+      "en": "Thanks. Here in the village everyone tries to recycle.",
+      "reply": {
+        "es": "Normal. Hay que reducir la basura.",
+        "en": "Of course. We have to reduce rubbish."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el tren tarda tres horas.",
+          "en": "Yes, the train takes three hours."
+        },
+        {
+          "es": "No, prefiero la sopa caliente.",
+          "en": "No, I prefer hot soup."
+        }
+      ]
+    },
+    {
+      "es": "Sí. Y en la montaña hay animales en peligro.",
+      "en": "Yes. And in the mountains there are animals in danger.",
+      "reply": {
+        "es": "Lo sé. Tenemos que proteger su hábitat.",
+        "en": "I know. We have to protect their habitat."
+      },
+      "wrong": [
+        {
+          "es": "Lo sé. Tenemos que comprar más pan.",
+          "en": "I know. We have to buy more bread."
+        },
+        {
+          "es": "Lo sé. Tenemos que pintar la cocina.",
+          "en": "I know. We have to paint the kitchen."
+        }
+      ]
+    }
   ]
 }

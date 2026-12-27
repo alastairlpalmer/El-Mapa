@@ -122,5 +122,61 @@
       },
       "gap": "Estoy en contra"
     }
+  ],
+  "chat": [
+    {
+      "es": "Quieren cerrar el centro a los coches. ¿Qué opinas?",
+      "en": "They want to close the centre to cars. What do you think?",
+      "reply": {
+        "es": "Estoy a favor. Habrá menos ruido.",
+        "en": "I’m in favour. There’ll be less noise."
+      },
+      "wrong": [
+        {
+          "es": "Tengo veinte años y soy de Lugo.",
+          "en": "I’m twenty and I’m from Lugo."
+        },
+        {
+          "es": "Llego a las seis, más o menos.",
+          "en": "I’ll arrive at six, more or less."
+        }
+      ]
+    },
+    {
+      "es": "Pues a mí me preocupa el aparcamiento.",
+      "en": "Well, I’m worried about parking.",
+      "reply": {
+        "es": "Ya, pero hay buenos autobuses. A mi parecer, es suficiente.",
+        "en": "I know, but there are good buses. In my view, that’s enough."
+      },
+      "wrong": [
+        {
+          "es": "Ya, pero mi hermana es vegetariana desde hace años.",
+          "en": "I know, but my sister has been vegetarian for years."
+        },
+        {
+          "es": "Ya, pero el examen es el martes por la mañana.",
+          "en": "I know, but the exam is on Tuesday morning."
+        }
+      ]
+    },
+    {
+      "es": "Bueno. De todas formas, ya lo han decidido.",
+      "en": "Well. Anyway, they’ve already decided.",
+      "reply": {
+        "es": "Pues es lo que hay, no podemos hacer nada.",
+        "en": "Well, it is what it is, we can’t do anything."
+      },
+      "wrong": [
+        {
+          "es": "Pues el agua está muy fría hoy.",
+          "en": "Well, the water is very cold today."
+        },
+        {
+          "es": "Pues mi coche es rojo y pequeño.",
+          "en": "Well, my car is red and small."
+        }
+      ]
+    }
   ]
 }

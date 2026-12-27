@@ -159,5 +159,61 @@
         "en": "Turn off the tap, please."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Me ayudas? Hay que barrer el pasillo.",
+      "en": "Can you help me? The corridor needs sweeping.",
+      "reply": {
+        "es": "Claro. ¿Dónde está la escoba?",
+        "en": "Of course. Where’s the broom?"
+      },
+      "wrong": [
+        {
+          "es": "No, ayer fui a Pamplona.",
+          "en": "No, I went to Pamplona yesterday."
+        },
+        {
+          "es": "Sí, tengo dos gatos.",
+          "en": "Yes, I’ve got two cats."
+        }
+      ]
+    },
+    {
+      "es": "En la cocina, al lado del microondas.",
+      "en": "In the kitchen, next to the microwave.",
+      "reply": {
+        "es": "Vale. ¡Qué frío hace aquí dentro!",
+        "en": "OK. It’s so cold in here!"
+      },
+      "wrong": [
+        {
+          "es": "Sí, me encanta el queso.",
+          "en": "Yes, I love cheese."
+        },
+        {
+          "es": "No, mi tren sale tarde.",
+          "en": "No, my train leaves late."
+        }
+      ]
+    },
+    {
+      "es": "Sí, la calefacción no funciona. ¿Qué necesitas?",
+      "en": "Yes, the heating doesn’t work. What do you need?",
+      "reply": {
+        "es": "Una manta, por favor.",
+        "en": "A blanket, please."
+      },
+      "wrong": [
+        {
+          "es": "El martes, a las diez.",
+          "en": "On Tuesday, at ten."
+        },
+        {
+          "es": "Con mi prima Ana.",
+          "en": "With my cousin Ana."
+        }
+      ]
+    }
   ]
 }

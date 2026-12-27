@@ -141,5 +141,61 @@
         "en": "My mother's omelette or the bar's? There's no comparison."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Casi pierdes el avión esta mañana, ¿no?",
+      "en": "You nearly missed the plane this morning, didn’t you?",
+      "reply": {
+        "es": "Sí, lo cogí por los pelos.",
+        "en": "Yes, I caught it by a whisker."
+      },
+      "wrong": [
+        {
+          "es": "Sí, me encanta la playa de noche.",
+          "en": "Yes, I love the beach at night."
+        },
+        {
+          "es": "No, el estudio está libre ahora.",
+          "en": "No, the studio is free now."
+        }
+      ]
+    },
+    {
+      "es": "¡Ya decía yo! Siempre vas con prisas.",
+      "en": "I thought as much! You’re always in a rush.",
+      "reply": {
+        "es": "Lo típico: el despertador no sonó.",
+        "en": "The usual: the alarm didn’t go off."
+      },
+      "wrong": [
+        {
+          "es": "Un zumo de piña, por favor.",
+          "en": "A pineapple juice, please."
+        },
+        {
+          "es": "En la calle de la emisora.",
+          "en": "In the street where the station is."
+        }
+      ]
+    },
+    {
+      "es": "¿Y el vuelo, qué tal?",
+      "en": "And the flight, how was it?",
+      "reply": {
+        "es": "Muy bien. Dormí del tirón hasta San Juan.",
+        "en": "Very good. I slept straight through to San Juan."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el pan de aquí es buenísimo.",
+          "en": "Yes, the bread here is excellent."
+        },
+        {
+          "es": "No, mi madre no tiene coche.",
+          "en": "No, my mum hasn’t got a car."
+        }
+      ]
+    }
   ]
 }

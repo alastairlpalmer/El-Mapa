@@ -156,5 +156,61 @@
         "en": "The worst thing about the trip was the rain."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Sabes qué? Ayer mismo vi a un peregrino con un burro.",
+      "en": "Guess what? Only yesterday I saw a pilgrim with a donkey.",
+      "reply": {
+        "es": "¿En serio? ¿Con un burro?",
+        "en": "Really? With a donkey?"
+      },
+      "wrong": [
+        {
+          "es": "No, gracias, prefiero el té.",
+          "en": "No, thanks, I prefer tea."
+        },
+        {
+          "es": "Sí, mi casa está lejos.",
+          "en": "Yes, my house is far away."
+        }
+      ]
+    },
+    {
+      "es": "¡Sí! Y el burro se comió su bocadillo. ¿Te imaginas?",
+      "en": "Yes! And the donkey ate his sandwich. Can you imagine?",
+      "reply": {
+        "es": "¡Ya me imagino su cara!",
+        "en": "I can just imagine his face!"
+      },
+      "wrong": [
+        {
+          "es": "Sí, la ducha está libre.",
+          "en": "Yes, the shower is free."
+        },
+        {
+          "es": "No, el tren sale tarde.",
+          "en": "No, the train leaves late."
+        }
+      ]
+    },
+    {
+      "es": "Pero no sabes lo mejor: el burro no era suyo.",
+      "en": "But you don’t know the best part: the donkey wasn’t his.",
+      "reply": {
+        "es": "¿Qué? ¿Era una broma?",
+        "en": "What? Was it a joke?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, mañana voy a Sarria.",
+          "en": "Yes, tomorrow I’m going to Sarria."
+        },
+        {
+          "es": "No, mi abuela vive aquí.",
+          "en": "No, my grandma lives here."
+        }
+      ]
+    }
   ]
 }

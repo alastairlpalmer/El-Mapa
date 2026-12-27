@@ -155,5 +155,61 @@
         "en": "I’m going to ask my boss for a raise."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Mañana tengo una entrevista de trabajo!",
+      "en": "I’ve got a job interview tomorrow!",
+      "reply": {
+        "es": "¡Qué bien! ¿En qué empresa?",
+        "en": "Great! Which company?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué bien! Yo prefiero el té.",
+          "en": "Great! I prefer tea."
+        },
+        {
+          "es": "¡Qué pena! Llueve mucho hoy.",
+          "en": "What a pity! It’s raining a lot today."
+        }
+      ]
+    },
+    {
+      "es": "En una de informática. Me ofrecen un contrato de un año.",
+      "en": "An IT one. They’re offering me a one-year contract.",
+      "reply": {
+        "es": "Pues pregunta si tienen jornada intensiva en verano.",
+        "en": "Well, ask if they do summer hours."
+      },
+      "wrong": [
+        {
+          "es": "Pues mi abuela vive en el pueblo.",
+          "en": "Well, my grandma lives in the village."
+        },
+        {
+          "es": "Pues el pescado está muy caro.",
+          "en": "Well, fish is very expensive."
+        }
+      ]
+    },
+    {
+      "es": "Buena idea. ¿Y tú qué tal en tu trabajo?",
+      "en": "Good idea. And how’s your job going?",
+      "reply": {
+        "es": "Bien. Este viernes tengo el día libre.",
+        "en": "Fine. I’ve got the day off this Friday."
+      },
+      "wrong": [
+        {
+          "es": "Bien. Mi hermano juega al fútbol.",
+          "en": "Fine. My brother plays football."
+        },
+        {
+          "es": "Bien. El tren llega a las nueve.",
+          "en": "Fine. The train arrives at nine."
+        }
+      ]
+    }
   ]
 }

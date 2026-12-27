@@ -167,5 +167,61 @@
         "en": "Shall we watch a film tonight?"
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Has visto la cartelera? Hay una peli española nueva.",
+      "en": "Have you seen what’s on? There’s a new Spanish film.",
+      "reply": {
+        "es": "Sí, vi el tráiler ayer. Parece muy buena.",
+        "en": "Yes, I saw the trailer yesterday. It looks very good."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi primo trabaja en un hospital.",
+          "en": "Yes, my cousin works in a hospital."
+        },
+        {
+          "es": "No, nunca bebo café por la tarde.",
+          "en": "No, I never drink coffee in the afternoon."
+        }
+      ]
+    },
+    {
+      "es": "¿La vemos doblada o en versión original?",
+      "en": "Shall we see it dubbed or in the original version?",
+      "reply": {
+        "es": "Sin doblar, con subtítulos en español.",
+        "en": "Not dubbed, with Spanish subtitles."
+      },
+      "wrong": [
+        {
+          "es": "En la playa, al lado del puerto.",
+          "en": "On the beach, next to the port."
+        },
+        {
+          "es": "Con mi madre, el domingo pasado.",
+          "en": "With my mum, last Sunday."
+        }
+      ]
+    },
+    {
+      "es": "Dicen que la música es preciosa.",
+      "en": "They say the music is beautiful.",
+      "reply": {
+        "es": "Sí, quiero comprar la banda sonora.",
+        "en": "Yes, I want to buy the soundtrack."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mañana tengo médico a las diez.",
+          "en": "Yes, I’ve got the doctor at ten tomorrow."
+        },
+        {
+          "es": "No, mi gato duerme en el sofá.",
+          "en": "No, my cat sleeps on the sofa."
+        }
+      ]
+    }
   ]
 }

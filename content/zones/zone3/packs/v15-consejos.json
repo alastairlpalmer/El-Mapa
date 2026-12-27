@@ -132,5 +132,61 @@
         "en": "You’d better take an umbrella."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Estoy fatal. Duermo muy poco y estoy siempre cansada.",
+      "en": "I feel awful. I sleep very little and I’m always tired.",
+      "reply": {
+        "es": "Deberías dejar el café por la tarde.",
+        "en": "You should stop drinking coffee in the afternoon."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el tren sale a las nueve.",
+          "en": "Yes, the train leaves at nine."
+        },
+        {
+          "es": "No, mi casa está lejos de aquí.",
+          "en": "No, my house is far from here."
+        }
+      ]
+    },
+    {
+      "es": "¿Tú crees? ¿Y si hago yoga? Dicen que vale la pena.",
+      "en": "You think? What if I do yoga? They say it’s worth it.",
+      "reply": {
+        "es": "Sí, te recomiendo probarlo. A mí me ayuda mucho.",
+        "en": "Yes, I recommend trying it. It helps me a lot."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la sopa está muy caliente todavía.",
+          "en": "Yes, the soup is still very hot."
+        },
+        {
+          "es": "No, mi hermano no tiene coche ahora.",
+          "en": "No, my brother doesn’t have a car now."
+        }
+      ]
+    },
+    {
+      "es": "Vale, te haré caso. ¿Algo más?",
+      "en": "OK, I’ll take your advice. Anything else?",
+      "reply": {
+        "es": "Apaga el móvil una hora antes. Ya verás.",
+        "en": "Switch off your phone an hour before. You’ll see."
+      },
+      "wrong": [
+        {
+          "es": "Coge el autobús, es más barato.",
+          "en": "Take the bus, it’s cheaper."
+        },
+        {
+          "es": "Pide la tortilla, está muy rica.",
+          "en": "Order the tortilla, it’s very tasty."
+        }
+      ]
+    }
   ]
 }

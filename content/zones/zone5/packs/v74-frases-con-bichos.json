@@ -1,0 +1,212 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v74-frases-con-bichos",
+  "title": {
+    "es": "Frases con bichos",
+    "en": "Animal sayings"
+  },
+  "place": "mancha",
+  "speaker": "sancho",
+  "after": "z5.q3-lazarillo",
+  "words": [
+    {
+      "slug": "ser-un-gallina",
+      "es": "ser un gallina",
+      "en": "to be a chicken (coward)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo reconozco: soy un gallina, me dan miedo las arañas.",
+        "en": "I admit it: I'm a chicken, spiders scare me."
+      },
+      "gap": "soy un gallina"
+    },
+    {
+      "slug": "ser-la-oveja-negra",
+      "es": "ser la oveja negra",
+      "en": "to be the black sheep",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi prima es la oveja negra de la familia.",
+        "en": "My cousin is the black sheep of the family."
+      },
+      "gap": "es la oveja negra"
+    },
+    {
+      "slug": "un-pez-gordo",
+      "es": "un pez gordo",
+      "en": "a big shot",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Su padre es un pez gordo de un banco.",
+        "en": "Her father is a big shot at a bank."
+      }
+    },
+    {
+      "slug": "matar-dos-pajaros-de-un-tiro",
+      "es": "matar dos pájaros de un tiro",
+      "en": "to kill two birds with one stone",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Voy al centro y así mato dos pájaros de un tiro.",
+        "en": "I'll go into town and kill two birds with one stone."
+      },
+      "gap": "mato dos pájaros de un tiro"
+    },
+    {
+      "slug": "cuatro-gatos",
+      "es": "cuatro gatos",
+      "en": "hardly anyone",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En el concierto había cuatro gatos.",
+        "en": "There was hardly anyone at the concert."
+      }
+    },
+    {
+      "slug": "hay-gato-encerrado",
+      "es": "hay gato encerrado",
+      "en": "something fishy is going on",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tan barato... aquí hay gato encerrado.",
+        "en": "So cheap... something fishy is going on here."
+      }
+    },
+    {
+      "slug": "del-ano-de-la-pera",
+      "es": "del año de la pera",
+      "en": "ancient (really old)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ese móvil es del año de la pera.",
+        "en": "That phone is ancient."
+      }
+    },
+    {
+      "slug": "pedir-peras-al-olmo",
+      "es": "pedir peras al olmo",
+      "en": "to ask for the impossible",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Pedirle puntualidad es pedir peras al olmo.",
+        "en": "Asking him to be on time is asking for the impossible."
+      }
+    },
+    {
+      "slug": "tener-buena-mano",
+      "es": "tener buena mano",
+      "en": "to have a knack",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mi abuela tiene buena mano con las plantas.",
+        "en": "My grandma has a way with plants."
+      },
+      "gap": "tiene buena mano"
+    },
+    {
+      "slug": "como-sardinas-en-lata",
+      "es": "como sardinas en lata",
+      "en": "packed like sardines",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En el metro íbamos como sardinas en lata.",
+        "en": "On the metro we were packed like sardines."
+      }
+    },
+    {
+      "slug": "a-paso-de-tortuga",
+      "es": "a paso de tortuga",
+      "en": "at a snail's pace",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El tráfico va a paso de tortuga.",
+        "en": "The traffic is moving at a snail's pace."
+      }
+    },
+    {
+      "slug": "ponerse-gallito",
+      "es": "ponerse gallito",
+      "en": "to get cocky",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No te pongas gallito conmigo.",
+        "en": "Don't get cocky with me."
+      },
+      "gap": "pongas gallito"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Mi amo dice que soy un gallina porque no lucho con él.",
+      "en": "My master says I'm a chicken because I won't fight alongside him.",
+      "reply": {
+        "es": "Pues no le hagas caso, tú eres muy sensato.",
+        "en": "Well, don't listen to him, you're very sensible."
+      },
+      "wrong": [
+        {
+          "es": "Pues no le compres pan, que hay en casa.",
+          "en": "Well, don't buy him bread, there's some at home."
+        },
+        {
+          "es": "Pues no le pongas sal, que es malo.",
+          "en": "Well, don't put salt on it, it's bad for him."
+        }
+      ]
+    },
+    {
+      "es": "Quiere luchar en una feria donde no hay ni cuatro gatos.",
+      "en": "He wants to fight at a fair where there's hardly anyone.",
+      "reply": {
+        "es": "¿Una feria vacía? Aquí hay gato encerrado.",
+        "en": "An empty fair? Something fishy is going on."
+      },
+      "wrong": [
+        {
+          "es": "¿Una feria vacía? Aquí hay pan del bueno.",
+          "en": "An empty fair? There's good bread here."
+        },
+        {
+          "es": "¿Una feria vacía? Aquí hay mucho tráfico.",
+          "en": "An empty fair? There's a lot of traffic here."
+        }
+      ]
+    },
+    {
+      "es": "¿Tú crees? Además, su armadura es del año de la pera.",
+      "en": "You think so? And his armour is ancient.",
+      "reply": {
+        "es": "Pues que se compre otra en la feria.",
+        "en": "Then he should buy another one at the fair."
+      },
+      "wrong": [
+        {
+          "es": "Pues que se case con su novia pronto.",
+          "en": "Then he should marry his girlfriend soon."
+        },
+        {
+          "es": "Pues que se duche con agua fría.",
+          "en": "Then he should have a cold shower."
+        }
+      ]
+    },
+    {
+      "es": "¿Y si le pido a mi amo que se quede en casa tranquilo?",
+      "en": "And what if I ask my master to stay at home quietly?",
+      "reply": {
+        "es": "Uf, eso es pedir peras al olmo.",
+        "en": "Phew, that's asking for the impossible."
+      },
+      "wrong": [
+        {
+          "es": "Uf, eso es comer con las manos.",
+          "en": "Phew, that's eating with your hands."
+        },
+        {
+          "es": "Uf, eso es salir de casa pronto.",
+          "en": "Phew, that's leaving home early."
+        }
+      ]
+    }
+  ]
+}

@@ -148,5 +148,61 @@
         "en": "This jumper is too small for me."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Hola! ¿Qué te pongo?",
+      "en": "Hi! What can I get you?",
+      "reply": {
+        "es": "Póngame un paquete de mantecadas, por favor.",
+        "en": "A packet of mantecadas, please."
+      },
+      "wrong": [
+        {
+          "es": "Sí, vengo de León a pie con mi amiga.",
+          "en": "Yes, I’ve walked from León with my friend."
+        },
+        {
+          "es": "No, mi hermano no viene hoy.",
+          "en": "No, my brother isn’t coming today."
+        }
+      ]
+    },
+    {
+      "es": "Aquí tienes. Hoy están de oferta. ¿Algo más?",
+      "en": "Here you are. They’re on offer today. Anything else?",
+      "reply": {
+        "es": "No, eso es todo. ¿Cuánto es?",
+        "en": "No, that’s all. How much is it?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, hace mucho calor hoy.",
+          "en": "Yes, it’s very hot today."
+        },
+        {
+          "es": "No, el hotel está cerca.",
+          "en": "No, the hotel is close."
+        }
+      ]
+    },
+    {
+      "es": "Seis euros. ¿Te lo envuelvo para regalo?",
+      "en": "Six euros. Shall I gift-wrap it for you?",
+      "reply": {
+        "es": "No, gracias. Me lo llevo así.",
+        "en": "No, thanks. I’ll take it as it is."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi tren sale a las tres.",
+          "en": "Yes, my train leaves at three."
+        },
+        {
+          "es": "No, vivo en el segundo piso.",
+          "en": "No, I live on the second floor."
+        }
+      ]
+    }
   ]
 }

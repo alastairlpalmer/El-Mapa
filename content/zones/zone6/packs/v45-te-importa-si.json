@@ -1,0 +1,210 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v45-te-importa-si",
+  "title": {
+    "es": "¿Te importa si...?",
+    "en": "Do you mind if...?"
+  },
+  "place": "archivo",
+  "speaker": "rosa",
+  "after": "z6.q1-radio",
+  "words": [
+    {
+      "slug": "te-importa-si",
+      "es": "¿te importa si...?",
+      "en": "do you mind if...?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Te importa si abro un poco la ventana?",
+        "en": "Do you mind if I open the window a bit?"
+      },
+      "gap": "te importa si"
+    },
+    {
+      "slug": "cuando-puedas",
+      "es": "cuando puedas",
+      "en": "whenever you can",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mándame las fotos cuando puedas, no hay prisa.",
+        "en": "Send me the photos whenever you can, there is no rush."
+      }
+    },
+    {
+      "slug": "te-pillo-en-mal-momento",
+      "es": "¿te pillo en mal momento?",
+      "en": "is this a bad time?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hola, Ana, ¿te pillo en mal momento?",
+        "en": "Hi, Ana, is this a bad time?"
+      }
+    },
+    {
+      "slug": "me-sabe-mal",
+      "es": "me sabe mal",
+      "en": "I feel bad (about it)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me sabe mal pedirte otro favor.",
+        "en": "I feel bad asking you for another favour."
+      }
+    },
+    {
+      "slug": "me-echas-una-mano",
+      "es": "¿me echas una mano?",
+      "en": "can you give me a hand?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Esta caja pesa mucho, ¿me echas una mano?",
+        "en": "This box is really heavy, can you give me a hand?"
+      }
+    },
+    {
+      "slug": "si-no-es-mucho-pedir",
+      "es": "si no es mucho pedir",
+      "en": "if it's not too much to ask",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llámame mañana, si no es mucho pedir.",
+        "en": "Call me tomorrow, if it's not too much to ask."
+      }
+    },
+    {
+      "slug": "te-lo-agradezco-mucho",
+      "es": "te lo agradezco mucho",
+      "en": "I really appreciate it",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Gracias por venir a ayudarme, te lo agradezco mucho.",
+        "en": "Thanks for coming to help me, I really appreciate it."
+      }
+    },
+    {
+      "slug": "no-tenias-por-que",
+      "es": "no tenías por qué",
+      "en": "you didn't have to",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Flores para mí? ¡No tenías por qué!",
+        "en": "Flowers for me? You didn't have to!"
+      }
+    },
+    {
+      "slug": "hacer-un-feo",
+      "es": "hacer un feo",
+      "en": "to snub (someone)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Si no vas a su boda, le haces un feo.",
+        "en": "If you don't go to her wedding, you're snubbing her."
+      },
+      "gap": "haces un feo"
+    },
+    {
+      "slug": "quedar-mal",
+      "es": "quedar mal",
+      "en": "to make a bad impression",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No quiero quedar mal con mis suegros.",
+        "en": "I don't want to make a bad impression on my in-laws."
+      }
+    },
+    {
+      "slug": "que-diran",
+      "es": "el qué dirán",
+      "en": "what people will say",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "A mi madre solo le preocupa el qué dirán.",
+        "en": "My mother only worries about what people will say."
+      }
+    },
+    {
+      "slug": "si-te-parece-bien",
+      "es": "si te parece bien",
+      "en": "if that suits you",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Quedamos a las siete, si te parece bien.",
+        "en": "Let's meet at seven, if that suits you."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Me mudo el sábado y tengo mil cajas. ¿Me echas una mano?",
+      "en": "I'm moving on Saturday and I've got loads of boxes. Can you give me a hand?",
+      "reply": {
+        "es": "Claro, cuenta conmigo. Dime la hora cuando puedas.",
+        "en": "Sure, count on me. Tell me the time whenever you can."
+      },
+      "wrong": [
+        {
+          "es": "Claro, me encanta. ¿Lo quieres con leche o solo?",
+          "en": "Sure, I love it. Do you want it white or black?"
+        },
+        {
+          "es": "No, gracias, ya he comido bastante por hoy.",
+          "en": "No thanks, I've already eaten enough today."
+        }
+      ]
+    },
+    {
+      "es": "A las nueve. Me sabe mal, porque es muy temprano.",
+      "en": "At nine. I feel bad, because it is very early.",
+      "reply": {
+        "es": "No te preocupes, no me importa madrugar.",
+        "en": "Don't worry, I don't mind getting up early."
+      },
+      "wrong": [
+        {
+          "es": "No te preocupes, el tren sale a las diez.",
+          "en": "Don't worry, the train leaves at ten."
+        },
+        {
+          "es": "Qué bien, me encanta la playa en invierno.",
+          "en": "Great, I love the beach in winter."
+        }
+      ]
+    },
+    {
+      "es": "Después te invito a comer. ¿Te importa si viene también mi vecino?",
+      "en": "I'll treat you to lunch after. Do you mind if my neighbour comes too?",
+      "reply": {
+        "es": "Para nada, cuantos más, mejor.",
+        "en": "Not at all, the more the merrier."
+      },
+      "wrong": [
+        {
+          "es": "Para nada, nunca he estado en Roma.",
+          "en": "Not at all, I've never been to Rome."
+        },
+        {
+          "es": "Sí, la camisa es de mi hermano.",
+          "en": "Yes, the shirt is my brother's."
+        }
+      ]
+    },
+    {
+      "es": "Y te he comprado un regalito para darte las gracias.",
+      "en": "And I've bought you a little present to say thank you.",
+      "reply": {
+        "es": "¡Ay, Rosa, no tenías por qué!",
+        "en": "Oh, Rosa, you didn't have to!"
+      },
+      "wrong": [
+        {
+          "es": "¡Ay, Rosa, la tienda está cerrada!",
+          "en": "Oh, Rosa, the shop is closed!"
+        },
+        {
+          "es": "¡Ay, Rosa, hoy no tengo hambre!",
+          "en": "Oh, Rosa, I'm not hungry today!"
+        }
+      ]
+    }
+  ]
+}

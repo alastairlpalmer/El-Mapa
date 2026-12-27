@@ -140,5 +140,61 @@
       },
       "gap": "echa la siesta"
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Ya es tarde! ¿A qué hora te acuestas tú?",
+      "en": "It’s late! What time do you go to bed?",
+      "reply": {
+        "es": "Normalmente me acuesto a las once.",
+        "en": "I usually go to bed at eleven."
+      },
+      "wrong": [
+        {
+          "es": "Sí, es mi prima de Madrid.",
+          "en": "Yes, she’s my cousin from Madrid."
+        },
+        {
+          "es": "No, el pan está en la mesa.",
+          "en": "No, the bread is on the table."
+        }
+      ]
+    },
+    {
+      "es": "¡Bostezas mucho! ¿Tienes sueño?",
+      "en": "You’re yawning a lot! Are you sleepy?",
+      "reply": {
+        "es": "Sí, mucho. Me voy a la cama.",
+        "en": "Yes, very. I’m going to bed."
+      },
+      "wrong": [
+        {
+          "es": "No, el museo cierra a las dos.",
+          "en": "No, the museum closes at two."
+        },
+        {
+          "es": "Sí, hay dos kilos de pan.",
+          "en": "Yes, there are two kilos of bread."
+        }
+      ]
+    },
+    {
+      "es": "Pues me voy a casa. ¡Buenas noches!",
+      "en": "I’m off home, then. Good night!",
+      "reply": {
+        "es": "Buenas noches, Lucía. ¡Que duermas bien!",
+        "en": "Good night, Lucía. Sleep well!"
+      },
+      "wrong": [
+        {
+          "es": "Sí, el sofá es muy cómodo.",
+          "en": "Yes, the sofa is very comfortable."
+        },
+        {
+          "es": "No, mi abuela no tiene gato.",
+          "en": "No, my grandmother doesn’t have a cat."
+        }
+      ]
+    }
   ]
 }

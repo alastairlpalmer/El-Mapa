@@ -1,0 +1,197 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v104-ya-te-contare",
+  "title": {
+    "es": "Ya te contaré",
+    "en": "I’ll let you know"
+  },
+  "place": "santiago",
+  "speaker": "iker",
+  "after": "z2.q6-ayer",
+  "words": [
+    {
+      "slug": "ya-te-contare",
+      "es": "ya te contaré",
+      "en": "I’ll tell you how it goes",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mañana tengo la entrevista. Ya te contaré.",
+        "en": "I’ve got the interview tomorrow. I’ll tell you how it goes."
+      }
+    },
+    {
+      "slug": "te-cuento",
+      "es": "te cuento",
+      "en": "let me tell you",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Siéntate, que te cuento lo de ayer.",
+        "en": "Sit down and let me tell you about yesterday."
+      }
+    },
+    {
+      "slug": "te-aviso",
+      "es": "te aviso",
+      "en": "I’ll let you know",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Cuando llegue a casa, te aviso.",
+        "en": "When I get home, I’ll let you know."
+      }
+    },
+    {
+      "slug": "avisame",
+      "es": "avísame",
+      "en": "let me know",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Si necesitas algo, avísame.",
+        "en": "If you need anything, let me know."
+      }
+    },
+    {
+      "slug": "mandame-la-ubicacion",
+      "es": "mándame la ubicación",
+      "en": "send me your location",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No encuentro el bar. Mándame la ubicación.",
+        "en": "I can’t find the bar. Send me your location."
+      }
+    },
+    {
+      "slug": "ya-te-dire",
+      "es": "ya te diré",
+      "en": "I’ll let you know (later)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿El sábado? No lo sé. Ya te diré.",
+        "en": "Saturday? I don’t know. I’ll let you know."
+      }
+    },
+    {
+      "slug": "no-me-puedo-quejar",
+      "es": "no me puedo quejar",
+      "en": "I can’t complain",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Qué tal todo? Bien, no me puedo quejar.",
+        "en": "How’s everything? Fine, I can’t complain."
+      }
+    },
+    {
+      "slug": "mejor-que-nunca",
+      "es": "mejor que nunca",
+      "en": "better than ever",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Después de las vacaciones estoy mejor que nunca.",
+        "en": "After the holidays I’m better than ever."
+      }
+    },
+    {
+      "slug": "perder-el-contacto",
+      "es": "perder el contacto",
+      "en": "to lose touch",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No quiero perder el contacto contigo.",
+        "en": "I don’t want to lose touch with you."
+      }
+    },
+    {
+      "slug": "hablamos-pronto",
+      "es": "hablamos pronto",
+      "en": "speak soon",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me tengo que ir. Hablamos pronto, ¿vale?",
+        "en": "I’ve got to go. Speak soon, OK?"
+      }
+    },
+    {
+      "slug": "bastante-bien",
+      "es": "bastante bien",
+      "en": "pretty well",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Qué tal el examen? Bastante bien, creo.",
+        "en": "How was the exam? Pretty well, I think."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Bueno, ya estamos en Santiago. ¡Qué pena! ¿Qué tal estás?",
+      "en": "Well, we’re in Santiago now. What a shame! How are you?",
+      "reply": {
+        "es": "{g:Cansado|Cansada}, pero mejor que nunca.",
+        "en": "Tired, but better than ever."
+      },
+      "wrong": [
+        {
+          "es": "{g:Cansado|Cansada}, pero el autobús es caro.",
+          "en": "Tired, but the bus is expensive."
+        },
+        {
+          "es": "{g:Cansado|Cansada}, pero la sopa está fría.",
+          "en": "Tired, but the soup is cold."
+        }
+      ]
+    },
+    {
+      "es": "Yo también. Mañana vuelvo a Bilbao. No quiero perder el contacto contigo.",
+      "en": "Me too. I go back to Bilbao tomorrow. I don’t want to lose touch with you.",
+      "reply": {
+        "es": "Ni yo. Escríbeme cuando llegues.",
+        "en": "Nor me. Drop me a line when you get there."
+      },
+      "wrong": [
+        {
+          "es": "Ni yo. Cierra la ventana, por favor.",
+          "en": "Nor me. Close the window, please."
+        },
+        {
+          "es": "Ni yo. Pásame la sal, por favor.",
+          "en": "Nor me. Pass me the salt, please."
+        }
+      ]
+    },
+    {
+      "es": "Claro. Y tú, ¿qué vas a hacer ahora?",
+      "en": "Of course. And what are you going to do now?",
+      "reply": {
+        "es": "No lo sé todavía. Ya te diré.",
+        "en": "I don’t know yet. I’ll let you know."
+      },
+      "wrong": [
+        {
+          "es": "No lo sé todavía. Está en la mesa.",
+          "en": "I don’t know yet. It’s on the table."
+        },
+        {
+          "es": "No lo sé todavía. Es de algodón.",
+          "en": "I don’t know yet. It’s cotton."
+        }
+      ]
+    },
+    {
+      "es": "Vale. Y si vienes al norte, avísame. Te enseño Bilbao.",
+      "en": "OK. And if you come up north, let me know. I’ll show you Bilbao.",
+      "reply": {
+        "es": "¡Genial! Cuando tenga fechas, te aviso.",
+        "en": "Great! When I’ve got dates, I’ll let you know."
+      },
+      "wrong": [
+        {
+          "es": "¡Genial! Cuando tenga hambre, me ducho.",
+          "en": "Great! When I’m hungry, I’ll have a shower."
+        },
+        {
+          "es": "¡Genial! Cuando tenga frío, me baño.",
+          "en": "Great! When I’m cold, I’ll go for a swim."
+        }
+      ]
+    }
+  ]
+}

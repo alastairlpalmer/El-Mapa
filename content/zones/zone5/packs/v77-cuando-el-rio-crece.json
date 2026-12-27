@@ -1,0 +1,186 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v77-cuando-el-rio-crece",
+  "title": {
+    "es": "Cuando el río crece",
+    "en": "When the river rises"
+  },
+  "place": "sevilla",
+  "speaker": "poeta",
+  "after": "z5.q5-princesa",
+  "words": [
+    {
+      "slug": "riada",
+      "es": "la riada",
+      "en": "flood (of a river)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La riada se llevó los coches de la calle.",
+        "en": "The flood swept away the cars in the street."
+      }
+    },
+    {
+      "slug": "gota-fria",
+      "es": "la gota fría",
+      "en": "cold drop (autumn storm)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "A storm system typical of eastern Spain. Now often called «DANA».",
+      "example": {
+        "es": "En otoño, la gota fría trae lluvias muy fuertes al Levante.",
+        "en": "In autumn, the cold drop brings very heavy rain to the east coast."
+      }
+    },
+    {
+      "slug": "inundaciones",
+      "es": "las inundaciones",
+      "en": "floods (flooding)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Las inundaciones han dejado a muchas familias sin casa.",
+        "en": "The flooding has left many families homeless."
+      }
+    },
+    {
+      "slug": "desbordarse",
+      "es": "desbordarse",
+      "en": "to burst its banks",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Con tanta lluvia, el río se ha desbordado.",
+        "en": "With so much rain, the river has burst its banks."
+      },
+      "gap": "desbordado"
+    },
+    {
+      "slug": "vertedero",
+      "es": "el vertedero",
+      "en": "rubbish tip (landfill)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Llevamos el sofá viejo al vertedero.",
+        "en": "We took the old sofa to the tip."
+      }
+    },
+    {
+      "slug": "embalse",
+      "es": "el embalse",
+      "en": "reservoir",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con la sequía, el embalse está casi vacío.",
+        "en": "With the drought, the reservoir is almost empty."
+      }
+    },
+    {
+      "slug": "pinar",
+      "es": "el pinar",
+      "en": "pine wood",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Comimos en el pinar, debajo de los árboles.",
+        "en": "We ate in the pine wood, under the trees."
+      }
+    },
+    {
+      "slug": "granjero",
+      "es": "el granjero",
+      "en": "farmer (with animals)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El granjero nos vendió huevos frescos.",
+        "en": "The farmer sold us fresh eggs."
+      }
+    },
+    {
+      "slug": "fresquito",
+      "es": "fresquito",
+      "en": "nice and cool",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Por la noche se está fresquito en la terraza.",
+        "en": "At night it's nice and cool on the terrace."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Qué manera de llover! El Guadalquivir puede desbordarse.",
+      "en": "What rain! The Guadalquivir could burst its banks.",
+      "reply": {
+        "es": "Ojalá que no. Las inundaciones son terribles.",
+        "en": "I hope not. Floods are terrible."
+      },
+      "wrong": [
+        {
+          "es": "Ojalá que no. Los lunes son terribles.",
+          "en": "I hope not. Mondays are terrible."
+        },
+        {
+          "es": "Ojalá que no. Las rebajas son terribles.",
+          "en": "I hope not. The sales are terrible."
+        }
+      ]
+    },
+    {
+      "es": "En mi época hubo una riada enorme. Se perdieron las cosechas.",
+      "en": "In my day there was a huge flood. The harvests were lost.",
+      "reply": {
+        "es": "¡Pobres granjeros! ¿Y qué hicieron?",
+        "en": "Poor farmers! And what did they do?"
+      },
+      "wrong": [
+        {
+          "es": "¡Pobres turistas! ¿Y qué compraron?",
+          "en": "Poor tourists! And what did they buy?"
+        },
+        {
+          "es": "¡Pobres actores! ¿Y qué cantaron?",
+          "en": "Poor actors! And what did they sing?"
+        }
+      ]
+    },
+    {
+      "es": "Pues esperar. Al menos ahora, con tanta agua, el embalse estará lleno.",
+      "en": "Wait, of course. At least now, with so much water, the reservoir will be full.",
+      "reply": {
+        "es": "Sí, este verano no habrá problemas de agua.",
+        "en": "Yes, there won't be water problems this summer."
+      },
+      "wrong": [
+        {
+          "es": "Sí, este verano no habrá partidos de fútbol.",
+          "en": "Yes, there won't be football matches this summer."
+        },
+        {
+          "es": "Sí, este verano no habrá rebajas en las tiendas.",
+          "en": "Yes, there won't be sales in the shops this summer."
+        }
+      ]
+    },
+    {
+      "es": "Ya para de llover. ¿Salimos a pasear junto al río?",
+      "en": "It's stopped raining now. Shall we go for a walk by the river?",
+      "reply": {
+        "es": "Vale, ahora se está fresquito.",
+        "en": "OK, it's nice and cool now."
+      },
+      "wrong": [
+        {
+          "es": "Vale, ahora se está cocinando.",
+          "en": "OK, it's cooking now."
+        },
+        {
+          "es": "Vale, ahora se está duchando.",
+          "en": "OK, he's in the shower now."
+        }
+      ]
+    }
+  ]
+}

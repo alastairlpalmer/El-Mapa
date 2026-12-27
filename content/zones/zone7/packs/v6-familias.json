@@ -175,5 +175,61 @@
       },
       "gap": "ensucies"
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Cuidado con la tinta! No te ensucies la camisa.",
+      "en": "Careful with the ink! Don’t get your shirt dirty.",
+      "reply": {
+        "es": "Tranquila, llevo el delantal.",
+        "en": "Don’t worry, I’ve got the apron on."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el mar está muy bravo hoy.",
+          "en": "Yes, the sea is very rough today."
+        },
+        {
+          "es": "No, el café de Candela abre a las siete.",
+          "en": "No, Candela’s café opens at seven."
+        }
+      ]
+    },
+    {
+      "es": "Tenemos que acortar este artículo. Es demasiado largo.",
+      "en": "We need to shorten this article. It’s too long.",
+      "reply": {
+        "es": "Vale. Quito el último párrafo.",
+        "en": "OK. I’ll cut the last paragraph."
+      },
+      "wrong": [
+        {
+          "es": "Vale. Mañana compro pan para todos.",
+          "en": "OK. Tomorrow I’ll buy bread for everyone."
+        },
+        {
+          "es": "Sí, mi tío vive en Jerez.",
+          "en": "Yes, my uncle lives in Jerez."
+        }
+      ]
+    },
+    {
+      "es": "Perfecto. Mi padre dice que leer enriquece el alma.",
+      "en": "Perfect. My father says reading enriches the soul.",
+      "reply": {
+        "es": "Y trabajar con él fortalece la paciencia.",
+        "en": "And working with him strengthens your patience."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el barco de Londres llega con retraso.",
+          "en": "Yes, the London ship is arriving late."
+        },
+        {
+          "es": "No, mi hermana prefiere el pescado frito.",
+          "en": "No, my sister prefers fried fish."
+        }
+      ]
+    }
   ]
 }

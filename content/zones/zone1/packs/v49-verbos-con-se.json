@@ -141,5 +141,61 @@
       },
       "gap": "encuentras"
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Uf, qué calor! Acércate. ¿Nos sentamos a la sombra?",
+      "en": "Phew, it’s hot! Come closer. Shall we sit in the shade?",
+      "reply": {
+        "es": "Sí, buena idea. Aquí mismo.",
+        "en": "Yes, good idea. Right here."
+      },
+      "wrong": [
+        {
+          "es": "No, el sobre es de Madrid.",
+          "en": "No, the envelope is from Madrid."
+        },
+        {
+          "es": "Sí, tengo dos hermanas.",
+          "en": "Yes, I have two sisters."
+        }
+      ]
+    },
+    {
+      "es": "¿Qué te pasa? ¿No te encuentras bien?",
+      "en": "What’s wrong? Don’t you feel well?",
+      "reply": {
+        "es": "No mucho. Me duele la cabeza.",
+        "en": "Not really. I’ve got a headache."
+      },
+      "wrong": [
+        {
+          "es": "Sí, vivo con mis padres.",
+          "en": "Yes, I live with my parents."
+        },
+        {
+          "es": "No, el bar cierra pronto.",
+          "en": "No, the bar closes early."
+        }
+      ]
+    },
+    {
+      "es": "Toma un poco de agua. ¿Quieres descansar?",
+      "en": "Have a little water. Do you want to rest?",
+      "reply": {
+        "es": "Sí, me tumbo aquí un rato.",
+        "en": "Yes, I’ll lie down here for a bit."
+      },
+      "wrong": [
+        {
+          "es": "No, el paquete es muy grande.",
+          "en": "No, the parcel is very big."
+        },
+        {
+          "es": "Sí, mi tía vive aquí.",
+          "en": "Yes, my aunt lives here."
+        }
+      ]
+    }
   ]
 }

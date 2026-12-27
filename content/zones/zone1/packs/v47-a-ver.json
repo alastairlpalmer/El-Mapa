@@ -110,5 +110,61 @@
         "en": "“Tea or coffee?” “I don’t mind.”"
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "A ver... ¿Dónde están mis gafas?",
+      "en": "Let’s see... Where are my glasses?",
+      "reply": {
+        "es": "Las tienes en la cabeza, don Tomás.",
+        "en": "They’re on your head, Don Tomás."
+      },
+      "wrong": [
+        {
+          "es": "Sí, son dos kilos de pan.",
+          "en": "Yes, that’s two kilos of bread."
+        },
+        {
+          "es": "No, mi tía vive en Burgos.",
+          "en": "No, my aunt lives in Burgos."
+        }
+      ]
+    },
+    {
+      "es": "¡Ay, es verdad! ¿Damos un paseo? ¿Al río o al parque?",
+      "en": "Oh, that’s true! Shall we go for a walk? The river or the park?",
+      "reply": {
+        "es": "Me da igual. Tú eliges.",
+        "en": "I don’t mind. You choose."
+      },
+      "wrong": [
+        {
+          "es": "Sí, tengo veinte años.",
+          "en": "Yes, I’m twenty."
+        },
+        {
+          "es": "No, el café está frío.",
+          "en": "No, the coffee is cold."
+        }
+      ]
+    },
+    {
+      "es": "Venga, al río. ¿Nos vamos ya?",
+      "en": "Come on, the river. Shall we go now?",
+      "reply": {
+        "es": "Un momento, es que busco mi chaqueta.",
+        "en": "Just a moment, it’s just I’m looking for my jacket."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la tienda abre a las diez.",
+          "en": "Yes, the shop opens at ten."
+        },
+        {
+          "es": "No, mi primo es muy alto.",
+          "en": "No, my cousin is very tall."
+        }
+      ]
+    }
   ]
 }

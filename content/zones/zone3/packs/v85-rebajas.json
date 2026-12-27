@@ -1,0 +1,216 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v85-rebajas",
+  "title": {
+    "es": "Gangas y rebajas",
+    "en": "Bargains and sales"
+  },
+  "place": "zocodover",
+  "speaker": "leonor",
+  "after": "z3.q2-zocodover",
+  "words": [
+    {
+      "slug": "rebajado",
+      "es": "rebajado",
+      "en": "reduced (in price)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Este abrigo está rebajado a la mitad.",
+        "en": "This coat is reduced by half."
+      }
+    },
+    {
+      "slug": "baratisimo",
+      "es": "baratísimo",
+      "en": "super cheap",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "En el mercadillo todo es baratísimo.",
+        "en": "At the street market everything is dirt cheap."
+      }
+    },
+    {
+      "slug": "un-paston",
+      "es": "un pastón",
+      "en": "a fortune (money)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ese móvil cuesta un pastón.",
+        "en": "That phone costs a fortune."
+      }
+    },
+    {
+      "slug": "descambiar",
+      "es": "descambiar",
+      "en": "to exchange (in a shop)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me queda pequeño, lo voy a descambiar.",
+        "en": "It’s too small for me, I’m going to exchange it."
+      }
+    },
+    {
+      "slug": "el-tique-regalo",
+      "es": "el tique regalo",
+      "en": "gift receipt",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["el ticket regalo"],
+      "example": {
+        "es": "¿Me da un tique regalo, por favor?",
+        "en": "Can you give me a gift receipt, please?"
+      }
+    },
+    {
+      "slug": "la-talla-unica",
+      "es": "la talla única",
+      "en": "one size",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esta chaqueta es de talla única.",
+        "en": "This jacket is one size."
+      }
+    },
+    {
+      "slug": "el-dos-por-uno",
+      "es": "el dos por uno",
+      "en": "two for one",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay un dos por uno en camisetas.",
+        "en": "There’s a two-for-one on T-shirts."
+      }
+    },
+    {
+      "slug": "los-gastos-de-envio",
+      "es": "los gastos de envío",
+      "en": "delivery charges",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Si compras más de treinta euros, no pagas gastos de envío.",
+        "en": "If you spend over thirty euros, you don’t pay delivery charges."
+      }
+    },
+    {
+      "slug": "comprar-por-internet",
+      "es": "comprar por internet",
+      "en": "to shop online",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ahora compro casi todo por internet.",
+        "en": "Now I buy almost everything online."
+      },
+      "gap": "compro casi todo por internet"
+    },
+    {
+      "slug": "el-seguimiento",
+      "es": "el seguimiento",
+      "en": "tracking (of a parcel)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con el número de seguimiento sabes dónde está el paquete.",
+        "en": "With the tracking number you know where the parcel is."
+      }
+    },
+    {
+      "slug": "mirar-escaparates",
+      "es": "mirar escaparates",
+      "en": "to go window-shopping",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No compro nada, solo miro escaparates.",
+        "en": "I’m not buying anything, I’m just window-shopping."
+      },
+      "gap": "miro escaparates"
+    },
+    {
+      "slug": "hacer-descuento",
+      "es": "hacer descuento",
+      "en": "to give a discount",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Si te llevas dos, te hago descuento.",
+        "en": "If you take two, I’ll give you a discount."
+      },
+      "gap": "hago descuento"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Mira, este pañuelo está rebajado! Antes costaba un pastón.",
+      "en": "Look, this scarf is reduced! It used to cost a fortune.",
+      "reply": {
+        "es": "¿Y ahora cuánto cuesta?",
+        "en": "And how much is it now?"
+      },
+      "wrong": [
+        {
+          "es": "¿Y ahora qué hora es?",
+          "en": "And what time is it now?"
+        },
+        {
+          "es": "¿Y ahora dónde vives?",
+          "en": "And where do you live now?"
+        }
+      ]
+    },
+    {
+      "es": "Diez euros. Y si te llevas dos, te hago descuento.",
+      "en": "Ten euros. And if you take two, I’ll give you a discount.",
+      "reply": {
+        "es": "Vale, me llevo dos: uno es para regalar.",
+        "en": "OK, I’ll take two: one is a present."
+      },
+      "wrong": [
+        {
+          "es": "Vale, me voy dos días a la playa.",
+          "en": "OK, I’m going to the beach for two days."
+        },
+        {
+          "es": "Vale, tengo dos hermanos mayores.",
+          "en": "OK, I have two older brothers."
+        }
+      ]
+    },
+    {
+      "es": "Te pongo un tique regalo, por si lo quiere descambiar.",
+      "en": "I’ll give you a gift receipt, in case she wants to exchange it.",
+      "reply": {
+        "es": "Gracias. ¿Y vendes también por internet?",
+        "en": "Thanks. And do you also sell online?"
+      },
+      "wrong": [
+        {
+          "es": "Gracias. ¿Y cocinas también con aceite?",
+          "en": "Thanks. And do you also cook with oil?"
+        },
+        {
+          "es": "Gracias. ¿Y vives también en Toledo?",
+          "en": "Thanks. And do you also live in Toledo?"
+        }
+      ]
+    },
+    {
+      "es": "Sí, pero cobro gastos de envío.",
+      "en": "Yes, but I charge for delivery.",
+      "reply": {
+        "es": "Pues prefiero venir aquí y mirar escaparates.",
+        "en": "Then I prefer coming here and window-shopping."
+      },
+      "wrong": [
+        {
+          "es": "Pues prefiero dormir la siesta en el sofá.",
+          "en": "Then I prefer having a nap on the sofa."
+        },
+        {
+          "es": "Pues prefiero el café con leche y azúcar.",
+          "en": "Then I prefer coffee with milk and sugar."
+        }
+      ]
+    }
+  ]
+}

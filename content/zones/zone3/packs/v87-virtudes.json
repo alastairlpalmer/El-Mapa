@@ -1,0 +1,219 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v87-virtudes",
+  "title": {
+    "es": "Virtudes y defectos",
+    "en": "Virtues and faults"
+  },
+  "place": "escuela",
+  "speaker": "yusuf",
+  "after": "z3.boss-manuscrito",
+  "words": [
+    {
+      "slug": "la-honestidad",
+      "es": "la honestidad",
+      "en": "honesty",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Valoro mucho su honestidad.",
+        "en": "I really value her honesty."
+      }
+    },
+    {
+      "slug": "la-sinceridad",
+      "es": "la sinceridad",
+      "en": "sincerity",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Te lo digo con toda sinceridad.",
+        "en": "I’m telling you in all sincerity."
+      }
+    },
+    {
+      "slug": "la-generosidad",
+      "es": "la generosidad",
+      "en": "generosity",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Gracias por tu generosidad.",
+        "en": "Thanks for your generosity."
+      }
+    },
+    {
+      "slug": "la-educacion",
+      "es": "la educación",
+      "en": "good manners",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Saludar es una cuestión de educación.",
+        "en": "Saying hello is a matter of good manners."
+      }
+    },
+    {
+      "slug": "la-bondad",
+      "es": "la bondad",
+      "en": "kindness",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Su bondad no tiene límites.",
+        "en": "Her kindness knows no limits."
+      }
+    },
+    {
+      "slug": "la-valentia",
+      "es": "la valentía",
+      "en": "bravery",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hace falta valentía para decir la verdad.",
+        "en": "It takes bravery to tell the truth."
+      }
+    },
+    {
+      "slug": "la-madurez",
+      "es": "la madurez",
+      "en": "maturity",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Para su edad, tiene mucha madurez.",
+        "en": "For her age, she’s very mature."
+      }
+    },
+    {
+      "slug": "la-fuerza-de-voluntad",
+      "es": "la fuerza de voluntad",
+      "en": "willpower",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Para dejar de fumar hace falta fuerza de voluntad.",
+        "en": "To give up smoking you need willpower."
+      }
+    },
+    {
+      "slug": "la-pereza",
+      "es": "la pereza",
+      "en": "laziness",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¡Qué pereza levantarme hoy!",
+        "en": "I really can’t be bothered to get up today!"
+      }
+    },
+    {
+      "slug": "la-timidez",
+      "es": "la timidez",
+      "en": "shyness",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con la timidez, no habla en clase.",
+        "en": "Because of her shyness, she doesn’t speak in class."
+      }
+    },
+    {
+      "slug": "el-egoismo",
+      "es": "el egoísmo",
+      "en": "selfishness",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Su egoísmo no le deja ver a los demás.",
+        "en": "His selfishness doesn’t let him see other people."
+      }
+    },
+    {
+      "slug": "la-vanidad",
+      "es": "la vanidad",
+      "en": "vanity",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Se mira al espejo por pura vanidad.",
+        "en": "He looks in the mirror out of pure vanity."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Gonzalo ha devuelto el dinero que encontró. ¿Qué te parece?",
+      "en": "Gonzalo has returned the money he found. What do you think?",
+      "reply": {
+        "es": "Me parece un ejemplo de honestidad.",
+        "en": "I think it’s an example of honesty."
+      },
+      "wrong": [
+        {
+          "es": "Me parece un ejemplo de gramática.",
+          "en": "I think it’s an example of grammar."
+        },
+        {
+          "es": "Me parece un ejemplo de tortilla.",
+          "en": "I think it’s an example of an omelette."
+        }
+      ]
+    },
+    {
+      "es": "Sí. Y ayudó a Raquel sin pedir nada. ¡Qué bondad!",
+      "en": "Yes. And he helped Raquel without asking for anything. Such kindness!",
+      "reply": {
+        "es": "Es verdad. Para ser tan joven, tiene mucha madurez.",
+        "en": "True. For someone so young, he’s very mature."
+      },
+      "wrong": [
+        {
+          "es": "Es verdad. Para ser tan tarde, hay mucho tráfico.",
+          "en": "True. For this late, there’s a lot of traffic."
+        },
+        {
+          "es": "Es verdad. Para ser tan caro, sabe muy mal.",
+          "en": "True. For being so expensive, it tastes awful."
+        }
+      ]
+    },
+    {
+      "es": "Pero a veces le puede la pereza.",
+      "en": "But sometimes laziness gets the better of him.",
+      "reply": {
+        "es": "Bueno, todos tenemos defectos. Yo tengo mucha timidez.",
+        "en": "Well, we all have faults. I’m very shy."
+      },
+      "wrong": [
+        {
+          "es": "Bueno, todos tenemos hambre. Yo quiero mucha sopa.",
+          "en": "Well, we’re all hungry. I want lots of soup."
+        },
+        {
+          "es": "Bueno, todos tenemos coche. Yo tengo uno muy viejo.",
+          "en": "Well, we all have cars. Mine is very old."
+        }
+      ]
+    },
+    {
+      "es": "La timidez se cura hablando. ¿Qué valoras más en un amigo?",
+      "en": "Shyness is cured by talking. What do you value most in a friend?",
+      "reply": {
+        "es": "La sinceridad, sin duda.",
+        "en": "Sincerity, without a doubt."
+      },
+      "wrong": [
+        {
+          "es": "La tortilla, sin cebolla.",
+          "en": "Tortilla, without onion."
+        },
+        {
+          "es": "El autobús, sin prisa.",
+          "en": "The bus, without hurry."
+        }
+      ]
+    }
+  ]
+}

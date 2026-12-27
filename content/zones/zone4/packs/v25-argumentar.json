@@ -152,5 +152,61 @@
         "en": "I’m looking for one book in particular."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Crees que deberían ampliar el horario de la biblioteca?",
+      "en": "Do you think they should extend the library’s opening hours?",
+      "reply": {
+        "es": "Sí. Para empezar, muchos estudiantes trabajan por el día.",
+        "en": "Yes. To begin with, many students work during the day."
+      },
+      "wrong": [
+        {
+          "es": "Sí. Mi hermana vive en Valencia.",
+          "en": "Yes. My sister lives in Valencia."
+        },
+        {
+          "es": "No. El arroz está un poco salado.",
+          "en": "No. The rice is a bit salty."
+        }
+      ]
+    },
+    {
+      "es": "Ya, pero costaría mucho dinero. ¿No es un buen argumento?",
+      "en": "I know, but it would cost a lot of money. Isn’t that a good argument?",
+      "reply": {
+        "es": "Sí, pero al fin y al cabo, es un servicio público.",
+        "en": "Yes, but at the end of the day, it’s a public service."
+      },
+      "wrong": [
+        {
+          "es": "Sí, pero mi perro duerme en el jardín.",
+          "en": "Yes, but my dog sleeps in the garden."
+        },
+        {
+          "es": "Sí, pero el tren llega muy tarde hoy.",
+          "en": "Yes, but the train is arriving very late today."
+        }
+      ]
+    },
+    {
+      "es": "Vale. ¿Y tú pagarías algo más por eso?",
+      "en": "OK. And would you pay a bit more for it?",
+      "reply": {
+        "es": "Sí, siempre que sea poco dinero.",
+        "en": "Yes, provided it’s not much money."
+      },
+      "wrong": [
+        {
+          "es": "Sí, me encanta la música de los ochenta.",
+          "en": "Yes, I love eighties music."
+        },
+        {
+          "es": "Sí, mi piso tiene una terraza grande.",
+          "en": "Yes, my flat has a big terrace."
+        }
+      ]
+    }
   ]
 }

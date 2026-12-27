@@ -1,0 +1,185 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v76-tramites-en-internet",
+  "title": {
+    "es": "Trámites en internet",
+    "en": "Online paperwork"
+  },
+  "place": "biblioteca",
+  "speaker": "aurora",
+  "after": "z5.q6-tinta",
+  "words": [
+    {
+      "slug": "recurrir-una-multa",
+      "es": "recurrir una multa",
+      "en": "to appeal a fine",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Voy a recurrir la multa, porque no era mi coche.",
+        "en": "I'm going to appeal the fine, because it wasn't my car."
+      },
+      "gap": "recurrir la multa"
+    },
+    {
+      "slug": "vencer-el-plazo",
+      "es": "vencer el plazo",
+      "en": "to run out (a deadline)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mañana vence el plazo para presentar la solicitud.",
+        "en": "The deadline for the application runs out tomorrow."
+      },
+      "gap": "vence el plazo"
+    },
+    {
+      "slug": "certificado-digital",
+      "es": "el certificado digital",
+      "en": "digital certificate",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con el certificado digital haces los trámites desde casa.",
+        "en": "With a digital certificate you can do the paperwork from home."
+      }
+    },
+    {
+      "slug": "formatear",
+      "es": "formatear",
+      "en": "to wipe (a computer)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Tuve que formatear el ordenador por un virus.",
+        "en": "I had to wipe the computer because of a virus."
+      }
+    },
+    {
+      "slug": "pirata-informatico",
+      "es": "el pirata informático",
+      "en": "hacker",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Un pirata informático entró en la web del ayuntamiento.",
+        "en": "A hacker got into the council's website."
+      }
+    },
+    {
+      "slug": "ventana-emergente",
+      "es": "la ventana emergente",
+      "en": "pop-up (window)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No pinches en esa ventana emergente, puede ser un virus.",
+        "en": "Don't click on that pop-up, it might be a virus."
+      }
+    },
+    {
+      "slug": "buscador",
+      "es": "el buscador",
+      "en": "search engine",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lo busqué en el buscador y no salía nada.",
+        "en": "I looked it up on the search engine and nothing came up."
+      }
+    },
+    {
+      "slug": "copiar-y-pegar",
+      "es": "copiar y pegar",
+      "en": "to copy and paste",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No copies y pegues el trabajo de internet.",
+        "en": "Don't copy and paste your essay from the internet."
+      },
+      "gap": "copies y pegues"
+    },
+    {
+      "slug": "teclear",
+      "es": "teclear",
+      "en": "to type (on a keyboard)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi abuelo teclea con un dedo.",
+        "en": "My grandad types with one finger."
+      },
+      "gap": "teclea"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Me han puesto una multa, pero ese día yo no salí de casa.",
+      "en": "I've been given a fine, but that day I didn't leave the house.",
+      "reply": {
+        "es": "Pues tienes que recurrir la multa.",
+        "en": "Then you have to appeal the fine."
+      },
+      "wrong": [
+        {
+          "es": "Pues tienes que regar las plantas.",
+          "en": "Then you have to water the plants."
+        },
+        {
+          "es": "Pues tienes que cortar el pelo.",
+          "en": "Then you have to cut your hair."
+        }
+      ]
+    },
+    {
+      "es": "¿Y se puede hacer por internet? Yo de ordenadores no sé nada.",
+      "en": "And can it be done online? I know nothing about computers.",
+      "reply": {
+        "es": "Sí, con el certificado digital es muy fácil.",
+        "en": "Yes, with a digital certificate it's very easy."
+      },
+      "wrong": [
+        {
+          "es": "Sí, con el abrigo azul es muy bonito.",
+          "en": "Yes, with the blue coat it's very nice."
+        },
+        {
+          "es": "Sí, con la tortilla es muy rico.",
+          "en": "Yes, with the omelette it's very tasty."
+        }
+      ]
+    },
+    {
+      "es": "Uy, ahora sale una ventana emergente que dice que he ganado un premio.",
+      "en": "Oh, now a pop-up says I've won a prize.",
+      "reply": {
+        "es": "¡No pinches! Seguro que es un pirata informático.",
+        "en": "Don't click! It's surely a hacker."
+      },
+      "wrong": [
+        {
+          "es": "¡No pinches! Seguro que es un plato combinado.",
+          "en": "Don't click! It's surely a combo plate."
+        },
+        {
+          "es": "¡No pinches! Seguro que es tu cumpleaños.",
+          "en": "Don't click! It's surely your birthday."
+        }
+      ]
+    },
+    {
+      "es": "Vale. ¿Y cuándo hay que enviarlo?",
+      "en": "OK. And when does it have to be sent?",
+      "reply": {
+        "es": "Hoy, que mañana vence el plazo.",
+        "en": "Today, the deadline runs out tomorrow."
+      },
+      "wrong": [
+        {
+          "es": "Hoy, que mañana cierra el museo.",
+          "en": "Today, the museum closes tomorrow."
+        },
+        {
+          "es": "Hoy, que mañana llueve mucho.",
+          "en": "Today, it's going to rain a lot tomorrow."
+        }
+      ]
+    }
+  ]
+}

@@ -141,5 +141,61 @@
         "en": "Wow, what a big house!"
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Cuánto tiempo llevas en Puerto Rico?",
+      "en": "How long have you been in Puerto Rico?",
+      "reply": {
+        "es": "Dos semanas o así.",
+        "en": "Two weeks or so."
+      },
+      "wrong": [
+        {
+          "es": "En el coche de mi primo.",
+          "en": "In my cousin’s car."
+        },
+        {
+          "es": "Con leche, pero sin azúcar.",
+          "en": "With milk, but no sugar."
+        }
+      ]
+    },
+    {
+      "es": "¿Y qué tal el tiempo?",
+      "en": "And how’s the weather?",
+      "reply": {
+        "es": "¡Hala, qué calor! Y encima no hay aire acondicionado.",
+        "en": "Wow, it’s hot! And on top of that there’s no air conditioning."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi madre es profesora de inglés en un colegio.",
+          "en": "Yes, my mum is an English teacher at a school."
+        },
+        {
+          "es": "No, el estudio está cerrado los domingos por la tarde.",
+          "en": "No, the studio is closed on Sunday afternoons."
+        }
+      ]
+    },
+    {
+      "es": "Uy, lo siento. Mañana te dejo un ventilador.",
+      "en": "Oh, sorry. Tomorrow I’ll lend you a fan.",
+      "reply": {
+        "es": "Gracias. En fin, ya me acostumbraré.",
+        "en": "Thanks. Oh well, I’ll get used to it."
+      },
+      "wrong": [
+        {
+          "es": "No, prefiero la sopa de pescado.",
+          "en": "No, I prefer fish soup."
+        },
+        {
+          "es": "Sí, la emisora tiene dos estudios.",
+          "en": "Yes, the station has two studios."
+        }
+      ]
+    }
   ]
 }

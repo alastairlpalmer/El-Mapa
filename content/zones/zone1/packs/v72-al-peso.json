@@ -1,0 +1,220 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v72-al-peso",
+  "title": {
+    "es": "Por kilos",
+    "en": "By the kilo"
+  },
+  "place": "mercado",
+  "speaker": "paco",
+  "after": "z1.q5-mercado",
+  "words": [
+    {
+      "slug": "el-kilo",
+      "es": "el kilo",
+      "en": "kilo",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Las fresas están a tres euros el kilo.",
+        "en": "Strawberries are three euros a kilo."
+      }
+    },
+    {
+      "slug": "medio-litro",
+      "es": "medio litro",
+      "en": "half a litre",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Póngame medio litro de aceite.",
+        "en": "Give me half a litre of oil."
+      }
+    },
+    {
+      "slug": "la-docena",
+      "es": "la docena",
+      "en": "dozen",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Una docena de huevos, por favor.",
+        "en": "A dozen eggs, please."
+      }
+    },
+    {
+      "slug": "cuanto-es-todo",
+      "es": "¿cuánto es todo?",
+      "en": "how much is it all?",
+      "partOfSpeech": "chunk",
+      "alternatives": ["cuánto es todo"],
+      "example": {
+        "es": "Vale, nada más. ¿Cuánto es todo?",
+        "en": "OK, nothing else. How much is it all?"
+      },
+      "gap": "cuánto es todo"
+    },
+    {
+      "slug": "el-trozo",
+      "es": "el trozo",
+      "en": "piece (bit)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Quieres un trozo de tarta?",
+        "en": "Do you want a piece of cake?"
+      }
+    },
+    {
+      "slug": "la-pieza",
+      "es": "la pieza",
+      "en": "piece (each, in prices)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Las piñas están a dos euros la pieza.",
+        "en": "Pineapples are two euros each."
+      }
+    },
+    {
+      "slug": "la-rebanada",
+      "es": "la rebanada",
+      "en": "slice (of bread)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Desayuno una rebanada de pan con tomate.",
+        "en": "I have a slice of bread with tomato for breakfast."
+      }
+    },
+    {
+      "slug": "la-bolsa-de-plastico",
+      "es": "la bolsa de plástico",
+      "en": "plastic bag",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No necesito bolsa de plástico, gracias.",
+        "en": "I don’t need a plastic bag, thanks."
+      }
+    },
+    {
+      "slug": "el-manojo",
+      "es": "el manojo",
+      "en": "bunch (of herbs, asparagus)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Un manojo de perejil, por favor.",
+        "en": "A bunch of parsley, please."
+      }
+    },
+    {
+      "slug": "la-malla",
+      "es": "la malla",
+      "en": "net bag (of oranges, onions)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Una malla de naranjas cuesta tres euros.",
+        "en": "A net bag of oranges costs three euros."
+      }
+    },
+    {
+      "slug": "la-bascula",
+      "es": "la báscula",
+      "en": "scales (for weighing)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pon las naranjas en la báscula.",
+        "en": "Put the oranges on the scales."
+      }
+    },
+    {
+      "slug": "a-cuanto-estan",
+      "es": "¿a cuánto están?",
+      "en": "how much are they (a kilo)?",
+      "partOfSpeech": "chunk",
+      "alternatives": ["a cuánto están", "a cuánto está"],
+      "example": {
+        "es": "¿A cuánto están las cerezas hoy?",
+        "en": "How much are the cherries today?"
+      },
+      "gap": "A cuánto están"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Buenos días! Hoy los tomates están muy frescos.",
+      "en": "Good morning! The tomatoes are very fresh today.",
+      "reply": {
+        "es": "¡Qué bien! ¿A cuánto están?",
+        "en": "Great! How much are they?"
+      },
+      "wrong": [
+        {
+          "es": "No, gracias, mañana no puedo.",
+          "en": "No thanks, I can’t tomorrow."
+        },
+        {
+          "es": "Sí, vivo en la casa de Rosa.",
+          "en": "Yes, I live in Rosa’s house."
+        }
+      ]
+    },
+    {
+      "es": "A dos euros el kilo. ¿Cuántos quieres?",
+      "en": "Two euros a kilo. How many do you want?",
+      "reply": {
+        "es": "Dos kilos, por favor.",
+        "en": "Two kilos, please."
+      },
+      "wrong": [
+        {
+          "es": "Tengo veinte años.",
+          "en": "I’m twenty."
+        },
+        {
+          "es": "Son las dos y diez.",
+          "en": "It’s ten past two."
+        }
+      ]
+    },
+    {
+      "es": "Los pongo en la báscula... Un kilo justo. ¿Algo más?",
+      "en": "I’ll put them on the scales... Exactly a kilo. Anything else?",
+      "reply": {
+        "es": "Sí, una docena de huevos.",
+        "en": "Yes, a dozen eggs."
+      },
+      "wrong": [
+        {
+          "es": "Sí, hoy hace mucho calor.",
+          "en": "Yes, it’s very hot today."
+        },
+        {
+          "es": "Sí, mi madre es médica.",
+          "en": "Yes, my mother is a doctor."
+        }
+      ]
+    },
+    {
+      "es": "Aquí tienes. Son nueve euros. ¿Quieres probar el melón?",
+      "en": "Here you go. Nine euros. Do you want to try the melon?",
+      "reply": {
+        "es": "Sí, gracias. Un trozo pequeño.",
+        "en": "Yes, thanks. A small piece."
+      },
+      "wrong": [
+        {
+          "es": "Sí, gracias. Las dos en punto.",
+          "en": "Yes, thanks. Two o’clock sharp."
+        },
+        {
+          "es": "Sí, gracias. Mi casa es azul.",
+          "en": "Yes, thanks. My house is blue."
+        }
+      ]
+    }
+  ]
+}

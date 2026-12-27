@@ -155,5 +155,61 @@
       },
       "gap": "metomentodo"
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Ves a ese señor de la mesa del fondo? Es un pelmazo.",
+      "en": "See that man at the back table? He’s a crashing bore.",
+      "reply": {
+        "es": "¿Por qué lo dices? ¿Qué hace?",
+        "en": "Why do you say that? What does he do?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, el café de hoy está buenísimo.",
+          "en": "Yes, today’s coffee is excellent."
+        },
+        {
+          "es": "No, la imprenta cierra a las siete.",
+          "en": "No, the print shop closes at seven."
+        }
+      ]
+    },
+    {
+      "es": "Habla tres horas de sí mismo. Y encima es un bocazas: lo cuenta todo.",
+      "en": "He talks about himself for three hours. And he’s a bigmouth: he tells everything.",
+      "reply": {
+        "es": "¡Qué horror! Y seguro que también es un metomentodo.",
+        "en": "How awful! And I bet he’s a busybody too."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi abuelo era carpintero en Jerez.",
+          "en": "Yes, my grandfather was a carpenter in Jerez."
+        },
+        {
+          "es": "No, el barco inglés salió anoche del puerto.",
+          "en": "No, the English ship left port last night."
+        }
+      ]
+    },
+    {
+      "es": "¡Exacto! Y siempre se va sin pagar.",
+      "en": "Exactly! And he always leaves without paying.",
+      "reply": {
+        "es": "Entonces es un vividor de cuidado.",
+        "en": "Then he’s a real freeloader."
+      },
+      "wrong": [
+        {
+          "es": "Entonces vamos al muelle a pasear.",
+          "en": "Then let’s go for a walk on the quay."
+        },
+        {
+          "es": "Sí, la tinta nueva viene de Londres.",
+          "en": "Yes, the new ink comes from London."
+        }
+      ]
+    }
   ]
 }

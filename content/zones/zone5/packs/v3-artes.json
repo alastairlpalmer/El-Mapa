@@ -164,5 +164,61 @@
       },
       "gap": "merece la pena"
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Has visto la nueva exposición de Goya?",
+      "en": "Have you seen the new Goya exhibition?",
+      "reply": {
+        "es": "Todavía no. ¿Merece la pena?",
+        "en": "Not yet. Is it worth it?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, vivo con dos compañeros.",
+          "en": "Yes, I live with two flatmates."
+        },
+        {
+          "es": "No, el cordero no me gusta.",
+          "en": "No, I don’t like lamb."
+        }
+      ]
+    },
+    {
+      "es": "¡Sí! Hay un boceto que nadie había visto antes.",
+      "en": "Yes! There’s a sketch no one had seen before.",
+      "reply": {
+        "es": "¡Qué interesante! ¿Se puede ver hoy?",
+        "en": "How interesting! Can I see it today?"
+      },
+      "wrong": [
+        {
+          "es": "Mañana hace sol, según la radio.",
+          "en": "It’ll be sunny tomorrow, says the radio."
+        },
+        {
+          "es": "Sí, tengo dos hermanos mayores.",
+          "en": "Yes, I’ve got two older brothers."
+        }
+      ]
+    },
+    {
+      "es": "Claro. Las entradas se compran abajo, junto a la puerta.",
+      "en": "Of course. You buy tickets downstairs, by the door.",
+      "reply": {
+        "es": "¡Genial! Voy ahora mismo a la taquilla.",
+        "en": "Great! I’m going to the box office right now."
+      },
+      "wrong": [
+        {
+          "es": "No, gracias, ya he cenado en casa.",
+          "en": "No, thanks, I’ve already had dinner at home."
+        },
+        {
+          "es": "Sí, mi abuelo era pescador en Vigo.",
+          "en": "Yes, my grandfather was a fisherman in Vigo."
+        }
+      ]
+    }
   ]
 }

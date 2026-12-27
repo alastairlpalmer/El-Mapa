@@ -154,5 +154,61 @@
       },
       "gap": "tercer"
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Hola! ¿Qué quieres hoy?",
+      "en": "Hi! What would you like today?",
+      "reply": {
+        "es": "Medio kilo de fresas, por favor.",
+        "en": "Half a kilo of strawberries, please."
+      },
+      "wrong": [
+        {
+          "es": "Vivo aquí desde el lunes pasado.",
+          "en": "I’ve lived here since last Monday."
+        },
+        {
+          "es": "Mañana voy a Madrid en tren.",
+          "en": "Tomorrow I’m going to Madrid by train."
+        }
+      ]
+    },
+    {
+      "es": "¿Y huevos? Están muy frescos.",
+      "en": "And eggs? They’re very fresh.",
+      "reply": {
+        "es": "Sí, una docena de huevos.",
+        "en": "Yes, a dozen eggs."
+      },
+      "wrong": [
+        {
+          "es": "No, mi hermano no está aquí.",
+          "en": "No, my brother isn’t here."
+        },
+        {
+          "es": "Sí, el parque es muy bonito.",
+          "en": "Yes, the park is very nice."
+        }
+      ]
+    },
+    {
+      "es": "¿Quieres un trozo de queso también?",
+      "en": "Would you like a piece of cheese too?",
+      "reply": {
+        "es": "Vale, pero solo un poco.",
+        "en": "OK, but just a little."
+      },
+      "wrong": [
+        {
+          "es": "No, el tren sale a las ocho.",
+          "en": "No, the train leaves at eight."
+        },
+        {
+          "es": "Sí, mi tía vive en Toledo.",
+          "en": "Yes, my aunt lives in Toledo."
+        }
+      ]
+    }
   ]
 }

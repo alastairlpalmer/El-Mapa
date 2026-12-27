@@ -130,5 +130,61 @@
         "en": "The club has sent out a press release."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Alguien filtró el informe del ministerio a un periódico.",
+      "en": "Someone leaked the ministry report to a newspaper.",
+      "reply": {
+        "es": "¿Y qué dice? ¿Hay alguna cifra nueva?",
+        "en": "And what does it say? Is there any new figure?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi hermana trabaja en un hotel.",
+          "en": "Yes, my sister works in a hotel."
+        },
+        {
+          "es": "No, la cafetería está en la planta baja.",
+          "en": "No, the café is on the ground floor."
+        }
+      ]
+    },
+    {
+      "es": "Sí, pero ojo: hay mucha desinformación circulando.",
+      "en": "Yes, but careful: there’s a lot of disinformation going round.",
+      "reply": {
+        "es": "Entonces hay que contrastar los datos antes de publicar.",
+        "en": "Then we must cross-check the data before publishing."
+      },
+      "wrong": [
+        {
+          "es": "Entonces vamos a comer al mexicano de enfrente.",
+          "en": "Then let’s go and eat at the Mexican place opposite."
+        },
+        {
+          "es": "Sí, mañana viene el técnico del aire acondicionado.",
+          "en": "Yes, the air conditioning repairman is coming tomorrow."
+        }
+      ]
+    },
+    {
+      "es": "Exacto. Y si lo confirmamos, tendremos la primicia.",
+      "en": "Exactly. And if we confirm it, we’ll have the first report.",
+      "reply": {
+        "es": "¡Genial! Yo escribo la crónica.",
+        "en": "Great! I’ll write the report."
+      },
+      "wrong": [
+        {
+          "es": "Gracias, me encanta tu reloj.",
+          "en": "Thanks, I love your watch."
+        },
+        {
+          "es": "No, el metro no para aquí.",
+          "en": "No, the metro doesn’t stop here."
+        }
+      ]
+    }
   ]
 }

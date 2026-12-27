@@ -105,5 +105,61 @@
         "en": "Hi, mate, what’s up?"
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Hola! Oye, en inglés, ¿cómo se dice «perro»?",
+      "en": "Hi! Hey, how do you say ‘perro’ in English?",
+      "reply": {
+        "es": "Se dice «dog». Es fácil.",
+        "en": "You say ‘dog’. It’s easy."
+      },
+      "wrong": [
+        {
+          "es": "Tengo dos gatos en casa.",
+          "en": "I have two cats at home."
+        },
+        {
+          "es": "A las seis de la tarde.",
+          "en": "At six in the evening."
+        }
+      ]
+    },
+    {
+      "es": "¡Dog! ¿Y qué significa «brown»?",
+      "en": "Dog! And what does ‘brown’ mean?",
+      "reply": {
+        "es": "Significa «marrón». Es una palabra fácil.",
+        "en": "It means ‘marrón’. It’s an easy word."
+      },
+      "wrong": [
+        {
+          "es": "Sí, vivo en la casa azul.",
+          "en": "Yes, I live in the blue house."
+        },
+        {
+          "es": "No, mi madre no está aquí.",
+          "en": "No, my mother isn’t here."
+        }
+      ]
+    },
+    {
+      "es": "Mi profe de inglés habla muy rápido. ¿Qué le digo?",
+      "en": "My English teacher speaks very fast. What do I tell her?",
+      "reply": {
+        "es": "Dile: «Más despacio, por favor».",
+        "en": "Tell her: ‘More slowly, please.’"
+      },
+      "wrong": [
+        {
+          "es": "Tiene diez años, como tú.",
+          "en": "She’s ten, like you."
+        },
+        {
+          "es": "Sí, el colegio está cerca.",
+          "en": "Yes, the school is close."
+        }
+      ]
+    }
   ]
 }

@@ -157,5 +157,61 @@
         "en": "Luckily, nobody got hurt."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Cuánto tardas en subir hasta aquí?",
+      "en": "How long does it take you to climb up here?",
+      "reply": {
+        "es": "Unas cuatro horas, aunque paro mucho.",
+        "en": "About four hours, though I stop a lot."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el pan está muy rico.",
+          "en": "Yes, the bread is lovely."
+        },
+        {
+          "es": "No, mi padre es de Cádiz.",
+          "en": "No, my father is from Cádiz."
+        }
+      ]
+    },
+    {
+      "es": "¿Y ya has decidido dónde duermes hoy?",
+      "en": "And have you decided where you’re sleeping tonight?",
+      "reply": {
+        "es": "Sí, en el albergue. Por suerte, hay sitio.",
+        "en": "Yes, at the hostel. Luckily there’s room."
+      },
+      "wrong": [
+        {
+          "es": "Sí, me gusta mucho el fútbol.",
+          "en": "Yes, I really like football."
+        },
+        {
+          "es": "No, hoy es martes y mañana es fiesta.",
+          "en": "No, today is Tuesday and tomorrow is a holiday."
+        }
+      ]
+    },
+    {
+      "es": "¿Te acuerdas de la niebla de ayer?",
+      "en": "Do you remember yesterday’s fog?",
+      "reply": {
+        "es": "¡Sí! Y de pronto salió el sol.",
+        "en": "Yes! And all of a sudden the sun came out."
+      },
+      "wrong": [
+        {
+          "es": "No, prefiero la habitación doble.",
+          "en": "No, I prefer the double room."
+        },
+        {
+          "es": "Sí, tengo veinte euros.",
+          "en": "Yes, I’ve got twenty euros."
+        }
+      ]
+    }
   ]
 }

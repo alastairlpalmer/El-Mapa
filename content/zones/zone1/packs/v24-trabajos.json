@@ -132,5 +132,61 @@
         "en": "I have an appointment with the dentist."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿A qué te dedicas?",
+      "en": "What do you do for a living?",
+      "reply": {
+        "es": "Trabajo en una oficina.",
+        "en": "I work in an office."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el parque está muy cerca.",
+          "en": "Yes, the park is very close."
+        },
+        {
+          "es": "No, gracias, no tengo frío.",
+          "en": "No, thanks, I’m not cold."
+        }
+      ]
+    },
+    {
+      "es": "Mi hija es enfermera. Trabaja en el hospital de Burgos.",
+      "en": "My daughter is a nurse. She works at the hospital in Burgos.",
+      "reply": {
+        "es": "¡Qué bien! Es un trabajo muy duro.",
+        "en": "How nice! It’s a very hard job."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi abuelo tiene un perro.",
+          "en": "Yes, my grandfather has a dog."
+        },
+        {
+          "es": "No, hoy no hay mercado.",
+          "en": "No, there’s no market today."
+        }
+      ]
+    },
+    {
+      "es": "¿Y tu familia? ¿A qué se dedica?",
+      "en": "And your family? What do they do?",
+      "reply": {
+        "es": "Mi padre es camarero en un bar.",
+        "en": "My father is a waiter in a bar."
+      },
+      "wrong": [
+        {
+          "es": "Mañana voy al mercado temprano.",
+          "en": "Tomorrow I’m going to the market early."
+        },
+        {
+          "es": "No me gusta nada la leche fría.",
+          "en": "I don’t like cold milk at all."
+        }
+      ]
+    }
   ]
 }

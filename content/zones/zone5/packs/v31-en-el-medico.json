@@ -154,5 +154,61 @@
         "en": "My company pays for my health insurance."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Te veo cojeando. ¿Qué te ha pasado?",
+      "en": "I see you’re limping. What happened?",
+      "reply": {
+        "es": "Me caí en la escalera. Creo que es un esguince.",
+        "en": "I fell on the stairs. I think it’s a sprain."
+      },
+      "wrong": [
+        {
+          "es": "Mañana voy a la playa con mis primos.",
+          "en": "Tomorrow I’m going to the beach with my cousins."
+        },
+        {
+          "es": "No, ya he comido, muchas gracias.",
+          "en": "No, I’ve already eaten, thanks a lot."
+        }
+      ]
+    },
+    {
+      "es": "Deberías ir al ambulatorio hoy mismo.",
+      "en": "You should go to the clinic today.",
+      "reply": {
+        "es": "Ya he pedido hora para esta tarde.",
+        "en": "I’ve already booked a slot for this afternoon."
+      },
+      "wrong": [
+        {
+          "es": "Ya he comprado pan para la cena.",
+          "en": "I’ve already bought bread for dinner."
+        },
+        {
+          "es": "Mi hermana trabaja en un banco.",
+          "en": "My sister works in a bank."
+        }
+      ]
+    },
+    {
+      "es": "Bien. Y si te duele mucho, pide ver a un especialista.",
+      "en": "Good. And if it hurts a lot, ask to see a specialist.",
+      "reply": {
+        "es": "Vale. Por suerte tengo seguro médico.",
+        "en": "OK. Luckily I’ve got health insurance."
+      },
+      "wrong": [
+        {
+          "es": "No, el museo está cerrado hoy.",
+          "en": "No, the museum is closed today."
+        },
+        {
+          "es": "Sí, el gato duerme en la cocina.",
+          "en": "Yes, the cat sleeps in the kitchen."
+        }
+      ]
+    }
   ]
 }

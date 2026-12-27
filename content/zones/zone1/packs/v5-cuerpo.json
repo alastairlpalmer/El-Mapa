@@ -131,5 +131,61 @@
         "en": "The baby looks at its belly button."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Mira! ¡Se me mueve un diente!",
+      "en": "Look! I’ve got a wobbly tooth!",
+      "reply": {
+        "es": "¡Ya eres mayor! ¿Te duele?",
+        "en": "You’re growing up! Does it hurt?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, el pan es de ayer.",
+          "en": "Yes, the bread is from yesterday."
+        },
+        {
+          "es": "No, mi tío es médico.",
+          "en": "No, my uncle is a doctor."
+        }
+      ]
+    },
+    {
+      "es": "No. Pero me duele la barriga. Comí mucho chocolate.",
+      "en": "No. But my tummy hurts. I ate a lot of chocolate.",
+      "reply": {
+        "es": "¡Normal! Bebe un poco de agua.",
+        "en": "No wonder! Drink some water."
+      },
+      "wrong": [
+        {
+          "es": "Sí, tengo una casa en el pueblo.",
+          "en": "Yes, I have a house in the village."
+        },
+        {
+          "es": "No, el tren sale a las ocho.",
+          "en": "No, the train leaves at eight."
+        }
+      ]
+    },
+    {
+      "es": "En clase estudiamos el cuerpo. ¿Qué es lo más importante?",
+      "en": "We’re studying the body at school. What’s the most important part?",
+      "reply": {
+        "es": "Yo creo que el cerebro.",
+        "en": "I think it’s the brain."
+      },
+      "wrong": [
+        {
+          "es": "En la plaza, a las cinco.",
+          "en": "In the plaza, at five."
+        },
+        {
+          "es": "Sí, mi madre es panadera.",
+          "en": "Yes, my mother is a baker."
+        }
+      ]
+    }
   ]
 }

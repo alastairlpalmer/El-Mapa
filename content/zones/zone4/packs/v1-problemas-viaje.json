@@ -84,5 +84,61 @@
         "en": "We got through security very quickly."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Has visto el panel? Nuestro tren lleva una hora de retraso.",
+      "en": "Have you seen the board? Our train is an hour late.",
+      "reply": {
+        "es": "¡Qué rollo! ¿Y han dicho por qué?",
+        "en": "What a drag! And have they said why?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, he dormido muy bien esta noche.",
+          "en": "Yes, I slept very well last night."
+        },
+        {
+          "es": "No, prefiero la habitación con balcón.",
+          "en": "No, I prefer the room with a balcony."
+        }
+      ]
+    },
+    {
+      "es": "Por lo visto, hay obras en la vía. Y el de las doce lo han cancelado.",
+      "en": "Apparently there’s work on the line. And they’ve cancelled the twelve o’clock.",
+      "reply": {
+        "es": "Entonces vamos a tener que hacer transbordo en Madrid.",
+        "en": "So we’ll have to change trains in Madrid."
+      },
+      "wrong": [
+        {
+          "es": "Entonces voy a pedir una ensalada mixta.",
+          "en": "Then I’m going to order a mixed salad."
+        },
+        {
+          "es": "Entonces mi hermana llega el domingo.",
+          "en": "So my sister arrives on Sunday."
+        }
+      ]
+    },
+    {
+      "es": "Vale. Pregunto en información de qué andén sale.",
+      "en": "OK. I’ll ask at the information desk which platform it leaves from.",
+      "reply": {
+        "es": "Perfecto. Yo cambio la reserva por internet.",
+        "en": "Perfect. I’ll change the booking online."
+      },
+      "wrong": [
+        {
+          "es": "Perfecto. Yo me pido un helado de fresa.",
+          "en": "Perfect. I’ll have a strawberry ice cream."
+        },
+        {
+          "es": "Perfecto. Yo me compro unas botas nuevas.",
+          "en": "Perfect. I’ll buy myself some new boots."
+        }
+      ]
+    }
   ]
 }

@@ -1,0 +1,191 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v103-pasa-pasa",
+  "title": {
+    "es": "Pasa, pasa",
+    "en": "Come in, come in"
+  },
+  "place": "roncesvalles",
+  "speaker": "maite",
+  "after": "z2.q2-flechas",
+  "words": [
+    {
+      "slug": "te-pongo-algo",
+      "es": "¿te pongo algo?",
+      "en": "can I get you something?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Te pongo algo? ¿Un café, un zumo?",
+        "en": "Can I get you something? A coffee, a juice?"
+      },
+      "gap": "te pongo algo"
+    },
+    {
+      "slug": "deja-deja",
+      "es": "deja, deja",
+      "en": "leave it (I’ll do it)",
+      "partOfSpeech": "chunk",
+      "alternatives": ["deja deja"],
+      "example": {
+        "es": "Deja, deja, ya friego yo.",
+        "en": "Leave it, I’ll wash up."
+      }
+    },
+    {
+      "slug": "no-hacia-falta",
+      "es": "no hacía falta",
+      "en": "you shouldn’t have",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Flores? ¡Qué bonitas! No hacía falta.",
+        "en": "Flowers? How lovely! You shouldn’t have."
+      }
+    },
+    {
+      "slug": "gracias-por-venir",
+      "es": "gracias por venir",
+      "en": "thanks for coming",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ha sido una fiesta genial. Gracias por venir.",
+        "en": "It was a great party. Thanks for coming."
+      }
+    },
+    {
+      "slug": "ha-sido-un-placer",
+      "es": "ha sido un placer",
+      "en": "it’s been a pleasure",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Adiós, Maite. Ha sido un placer.",
+        "en": "Goodbye, Maite. It’s been a pleasure."
+      }
+    },
+    {
+      "slug": "placer-es-mio",
+      "es": "el placer es mío",
+      "en": "the pleasure is mine",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Gracias a ti. El placer es mío.",
+        "en": "Thank you. The pleasure is mine."
+      }
+    },
+    {
+      "slug": "para-lo-que-necesites",
+      "es": "para lo que necesites",
+      "en": "if you need anything",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llámame para lo que necesites.",
+        "en": "Call me if you need anything."
+      }
+    },
+    {
+      "slug": "te-quedas-a-cenar",
+      "es": "¿te quedas a cenar?",
+      "en": "will you stay for dinner?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Es tarde. ¿Te quedas a cenar?",
+        "en": "It’s late. Will you stay for dinner?"
+      },
+      "gap": "te quedas a cenar"
+    },
+    {
+      "slug": "gracias-por-invitarme",
+      "es": "gracias por invitarme",
+      "en": "thanks for having me",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "La cena estaba riquísima. Gracias por invitarme.",
+        "en": "Dinner was delicious. Thanks for having me."
+      }
+    },
+    {
+      "slug": "quieres-mas",
+      "es": "¿quieres más?",
+      "en": "would you like some more?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Queda mucha paella. ¿Quieres más?",
+        "en": "There’s lots of paella left. Would you like some more?"
+      },
+      "gap": "quieres más"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Hola! Pasa, pasa. Deja la mochila aquí.",
+      "en": "Hi! Come in, come in. Leave your rucksack here.",
+      "reply": {
+        "es": "Gracias por invitarme. Toma, unos bombones.",
+        "en": "Thanks for having me. Here, some chocolates."
+      },
+      "wrong": [
+        {
+          "es": "Gracias a ti. Mañana llueve mucho.",
+          "en": "Thank you. It’s raining hard tomorrow."
+        },
+        {
+          "es": "Gracias a ti. Mi tren sale a las tres.",
+          "en": "Thank you. My train leaves at three."
+        }
+      ]
+    },
+    {
+      "es": "¡Ay, qué detalle! No hacía falta. Siéntate, estás en tu casa. ¿Te pongo algo?",
+      "en": "How thoughtful! You shouldn’t have. Make yourself at home. Can I get you anything?",
+      "reply": {
+        "es": "Un vaso de agua, por favor.",
+        "en": "A glass of water, please."
+      },
+      "wrong": [
+        {
+          "es": "Una talla más, por favor.",
+          "en": "One size up, please."
+        },
+        {
+          "es": "Un billete de ida, por favor.",
+          "en": "A single ticket, please."
+        }
+      ]
+    },
+    {
+      "es": "Aquí tienes. ¿Quieres más agua? Hay mucha.",
+      "en": "Here you are. Would you like some more water? There’s lots.",
+      "reply": {
+        "es": "Gracias. Te ayudo con los platos.",
+        "en": "Thanks. I’ll help you with the plates."
+      },
+      "wrong": [
+        {
+          "es": "Gracias. Te espero en la estación.",
+          "en": "Thanks. I’ll wait for you at the station."
+        },
+        {
+          "es": "Gracias. Te llamo desde el hospital.",
+          "en": "Thanks. I’ll call you from the hospital."
+        }
+      ]
+    },
+    {
+      "es": "No, deja, deja. Hoy no friegas tú. Bueno, ¿te quedas a cenar?",
+      "en": "No, leave it. You’re not washing up today. So, will you stay for dinner?",
+      "reply": {
+        "es": "Me encantaría. Gracias, ha sido un placer.",
+        "en": "I’d love to. Thanks, it’s been a pleasure."
+      },
+      "wrong": [
+        {
+          "es": "Me encantaría. Pero no tengo cobertura.",
+          "en": "I’d love to. But I’ve got no signal."
+        },
+        {
+          "es": "Me encantaría. Pero el museo está cerrado.",
+          "en": "I’d love to. But the museum is closed."
+        }
+      ]
+    }
+  ]
+}

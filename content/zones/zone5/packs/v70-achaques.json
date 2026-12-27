@@ -1,0 +1,208 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v70-achaques",
+  "title": {
+    "es": "Achaques de caballero",
+    "en": "A knight's aches and pains"
+  },
+  "place": "mancha",
+  "speaker": "quijote",
+  "after": "z5.q3-lazarillo",
+  "words": [
+    {
+      "slug": "pulmones",
+      "es": "los pulmones",
+      "en": "lungs",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Desde que dejó de fumar, sus pulmones están mejor.",
+        "en": "Since he stopped smoking, his lungs are better."
+      }
+    },
+    {
+      "slug": "vena",
+      "es": "la vena",
+      "en": "vein",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La enfermera no me encontraba la vena.",
+        "en": "The nurse couldn't find my vein."
+      }
+    },
+    {
+      "slug": "recetar",
+      "es": "recetar",
+      "en": "to prescribe",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El médico me ha recetado unas pastillas para dormir.",
+        "en": "The doctor has prescribed me some sleeping pills."
+      },
+      "gap": "recetado"
+    },
+    {
+      "slug": "anestesia",
+      "es": "la anestesia",
+      "en": "anaesthetic",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con la anestesia no vas a sentir nada.",
+        "en": "With the anaesthetic you won't feel a thing."
+      }
+    },
+    {
+      "slug": "polen",
+      "es": "el polen",
+      "en": "pollen",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En primavera el polen me hace estornudar.",
+        "en": "In spring pollen makes me sneeze."
+      }
+    },
+    {
+      "slug": "agravarse",
+      "es": "agravarse",
+      "en": "to get worse (an illness)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Si se agrava la tos, vuelve al médico.",
+        "en": "If the cough gets worse, go back to the doctor."
+      },
+      "gap": "agrava"
+    },
+    {
+      "slug": "vendar",
+      "es": "vendar",
+      "en": "to bandage",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "La enfermera me ha vendado el tobillo.",
+        "en": "The nurse has bandaged my ankle."
+      },
+      "gap": "vendado"
+    },
+    {
+      "slug": "escayolar",
+      "es": "escayolar",
+      "en": "to put in a plaster cast",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me han escayolado el brazo para un mes.",
+        "en": "They've put my arm in a cast for a month."
+      },
+      "gap": "escayolado"
+    },
+    {
+      "slug": "jaqueca",
+      "es": "la jaqueca",
+      "en": "splitting headache",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con este ruido me va a dar jaqueca.",
+        "en": "This noise is going to give me a splitting headache."
+      }
+    },
+    {
+      "slug": "lumbago",
+      "es": "el lumbago",
+      "en": "lumbago (low back pain)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi padre no puede agacharse por el lumbago.",
+        "en": "My dad can't bend down because of his lumbago."
+      }
+    },
+    {
+      "slug": "torticolis",
+      "es": "la tortícolis",
+      "en": "stiff neck",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "He dormido mal y tengo tortícolis.",
+        "en": "I slept badly and I've got a stiff neck."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Ayer luché contra un gigante y hoy tengo tortícolis.",
+      "en": "Yesterday I fought a giant and today I've got a stiff neck.",
+      "reply": {
+        "es": "¡Madre mía! ¿Y tienes jaqueca también?",
+        "en": "Goodness! And have you got a splitting headache too?"
+      },
+      "wrong": [
+        {
+          "es": "¡Madre mía! ¿Y tienes entradas también?",
+          "en": "Goodness! And have you got tickets too?"
+        },
+        {
+          "es": "¡Madre mía! ¿Y tienes coche también?",
+          "en": "Goodness! And have you got a car too?"
+        }
+      ]
+    },
+    {
+      "es": "Y además estornudo todo el rato. ¿Será el polen?",
+      "en": "And I keep sneezing too. Could it be the pollen?",
+      "reply": {
+        "es": "Puede ser. En primavera hay mucha alergia.",
+        "en": "Maybe. There's a lot of allergy in spring."
+      },
+      "wrong": [
+        {
+          "es": "Puede ser. En el cine ponen una película nueva.",
+          "en": "Maybe. There's a new film on at the cinema."
+        },
+        {
+          "es": "Puede ser. Mi hermana trabaja en un banco.",
+          "en": "Maybe. My sister works in a bank."
+        }
+      ]
+    },
+    {
+      "es": "Sancho me ha vendado el brazo, pero me sigue doliendo.",
+      "en": "Sancho has bandaged my arm, but it still hurts.",
+      "reply": {
+        "es": "Pues ve al médico, no vaya a ser que se agrave.",
+        "en": "Then see a doctor, in case it gets worse."
+      },
+      "wrong": [
+        {
+          "es": "Pues ve al cine, que ponen una comedia.",
+          "en": "Then go to the cinema, there's a comedy on."
+        },
+        {
+          "es": "Pues ve a la playa, que hace buen día.",
+          "en": "Then go to the beach, it's a nice day."
+        }
+      ]
+    },
+    {
+      "es": "¿Al médico? ¡Me da miedo! Siempre quieren sacarme sangre.",
+      "en": "The doctor? I'm scared! They always want to take my blood.",
+      "reply": {
+        "es": "Tranquilo, solo es un pinchazo en la vena.",
+        "en": "Relax, it's just a little prick in the vein."
+      },
+      "wrong": [
+        {
+          "es": "Tranquilo, solo es un concierto de jazz.",
+          "en": "Relax, it's just a jazz concert."
+        },
+        {
+          "es": "Tranquilo, solo es una película de miedo.",
+          "en": "Relax, it's just a horror film."
+        }
+      ]
+    }
+  ]
+}

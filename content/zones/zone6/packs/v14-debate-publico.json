@@ -154,5 +154,61 @@
         "en": "The public is asking for more transparency."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "El tema del debate de hoy es la vivienda. ¿Qué opinas?",
+      "en": "Today’s debate topic is housing. What do you think?",
+      "reply": {
+        "es": "Que los alquileres están por las nubes.",
+        "en": "That rents are sky-high."
+      },
+      "wrong": [
+        {
+          "es": "Que mañana va a llover toda la tarde.",
+          "en": "That it’s going to rain all afternoon tomorrow."
+        },
+        {
+          "es": "Que mi hermano se casa en abril.",
+          "en": "That my brother is getting married in April."
+        }
+      ]
+    },
+    {
+      "es": "¿Y qué medidas propones?",
+      "en": "And what measures do you propose?",
+      "reply": {
+        "es": "Más pisos públicos, sobre todo para jóvenes.",
+        "en": "More public flats, especially for young people."
+      },
+      "wrong": [
+        {
+          "es": "Un café con leche y un cruasán.",
+          "en": "A white coffee and a croissant."
+        },
+        {
+          "es": "En la tercera calle a la derecha.",
+          "en": "The third street on the right."
+        }
+      ]
+    },
+    {
+      "es": "¿Crees que el Gobierno y la oposición se pondrán de acuerdo?",
+      "en": "Do you think the government and the opposition will agree?",
+      "reply": {
+        "es": "Lo dudo. Es muy difícil llegar a un consenso.",
+        "en": "I doubt it. It’s very hard to reach a consensus."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el programa empieza a las nueve.",
+          "en": "Yes, the show starts at nine."
+        },
+        {
+          "es": "No, mi abuela vive en Guadalajara.",
+          "en": "No, my grandmother lives in Guadalajara."
+        }
+      ]
+    }
   ]
 }

@@ -1,0 +1,215 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v87-deberes-de-lucia",
+  "title": {
+    "es": "Los deberes de Lucía",
+    "en": "Lucía’s homework"
+  },
+  "place": "casa-carmen",
+  "speaker": "lucia",
+  "after": "z1.q5-mercado",
+  "words": [
+    {
+      "slug": "los-lapices-de-colores",
+      "es": "los lápices de colores",
+      "en": "coloured pencils",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pinto el mapa con lápices de colores.",
+        "en": "I colour the map with coloured pencils."
+      }
+    },
+    {
+      "slug": "la-cartulina",
+      "es": "la cartulina",
+      "en": "card (thick paper)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pega la foto en una cartulina roja.",
+        "en": "Stick the photo on a piece of red card."
+      }
+    },
+    {
+      "slug": "no-me-sale",
+      "es": "no me sale",
+      "en": "I can’t get it right",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Este ejercicio no me sale. ¿Me ayudas?",
+        "en": "I can’t get this exercise right. Will you help me?"
+      }
+    },
+    {
+      "slug": "como-se-hace",
+      "es": "¿cómo se hace?",
+      "en": "how do you do it?",
+      "partOfSpeech": "chunk",
+      "alternatives": ["cómo se hace"],
+      "example": {
+        "es": "No entiendo. ¿Cómo se hace?",
+        "en": "I don’t understand. How do you do it?"
+      },
+      "gap": "cómo se hace"
+    },
+    {
+      "slug": "esta-mal",
+      "es": "está mal",
+      "en": "it’s wrong",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo siento, esta respuesta está mal.",
+        "en": "Sorry, this answer is wrong."
+      }
+    },
+    {
+      "slug": "el-rotulador",
+      "es": "el rotulador",
+      "en": "felt-tip pen",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pinto el sol con un rotulador amarillo.",
+        "en": "I colour the sun with a yellow felt-tip."
+      }
+    },
+    {
+      "slug": "las-ceras",
+      "es": "las ceras",
+      "en": "crayons",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los niños pintan con ceras de colores.",
+        "en": "The children paint with coloured crayons."
+      }
+    },
+    {
+      "slug": "puedo-ir-al-bano",
+      "es": "¿puedo ir al baño?",
+      "en": "can I go to the toilet?",
+      "partOfSpeech": "chunk",
+      "alternatives": ["puedo ir al baño"],
+      "example": {
+        "es": "Perdona, profe, ¿puedo ir al baño?",
+        "en": "Excuse me, miss, can I go to the toilet?"
+      },
+      "gap": "puedo ir al baño"
+    },
+    {
+      "slug": "he-terminado",
+      "es": "he terminado",
+      "en": "I’ve finished",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Ya he terminado los deberes!",
+        "en": "I’ve finished my homework!"
+      }
+    },
+    {
+      "slug": "colorear",
+      "es": "colorear",
+      "en": "to colour in",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Lucía tiene que colorear un mapa.",
+        "en": "Lucía has to colour in a map."
+      }
+    },
+    {
+      "slug": "recortar",
+      "es": "recortar",
+      "en": "to cut out",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Hay que recortar las fotos con tijeras.",
+        "en": "You have to cut out the photos with scissors."
+      }
+    },
+    {
+      "slug": "pegar",
+      "es": "pegar",
+      "en": "to stick (glue)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Ahora vamos a pegar las fotos en el cuaderno.",
+        "en": "Now we’re going to stick the photos in the notebook."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Me ayudas? Tengo que colorear un mapa de España.",
+      "en": "Will you help me? I have to colour in a map of Spain.",
+      "reply": {
+        "es": "Claro. ¿Tienes ceras?",
+        "en": "Sure. Have you got crayons?"
+      },
+      "wrong": [
+        {
+          "es": "Claro. ¿Tienes hambre o sed?",
+          "en": "Sure. Are you hungry or thirsty?"
+        },
+        {
+          "es": "Claro. ¿Vamos a la playa?",
+          "en": "Sure. Shall we go to the beach?"
+        }
+      ]
+    },
+    {
+      "es": "Tengo ceras. Pero antes hay que recortar el mapa.",
+      "en": "I’ve got crayons. But first we have to cut out the map.",
+      "reply": {
+        "es": "Vale. ¿Dónde están las tijeras?",
+        "en": "OK. Where are the scissors?"
+      },
+      "wrong": [
+        {
+          "es": "Vale. ¿Dónde está el banco?",
+          "en": "OK. Where is the bank?"
+        },
+        {
+          "es": "Vale. ¿Cuánto cuesta el melón?",
+          "en": "OK. How much is the melon?"
+        }
+      ]
+    },
+    {
+      "es": "Aquí. Y ahora hay que pegar el mapa en el cuaderno.",
+      "en": "Here. And now we have to stick the map in the notebook.",
+      "reply": {
+        "es": "Vale, con un poco de pegamento.",
+        "en": "OK, with a bit of glue."
+      },
+      "wrong": [
+        {
+          "es": "Vale, con un poco de azúcar.",
+          "en": "OK, with a bit of sugar."
+        },
+        {
+          "es": "Vale, mañana por la mañana.",
+          "en": "OK, tomorrow morning."
+        }
+      ]
+    },
+    {
+      "es": "¡Ya está! Ahora, el título. ¿Con qué lo escribo?",
+      "en": "Done! Now the title. What shall I write it with?",
+      "reply": {
+        "es": "Con los lápices de colores.",
+        "en": "With the coloured pencils."
+      },
+      "wrong": [
+        {
+          "es": "Con mi padre y mi tía.",
+          "en": "With my father and my aunt."
+        },
+        {
+          "es": "A las cinco y media.",
+          "en": "At half past five."
+        }
+      ]
+    }
+  ]
+}

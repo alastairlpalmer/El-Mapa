@@ -1,0 +1,198 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v112-coche-y-avion",
+  "title": {
+    "es": "En coche y en avión",
+    "en": "By car and by plane"
+  },
+  "place": "leon",
+  "speaker": "iker",
+  "after": "z2.q5-plan",
+  "words": [
+    {
+      "slug": "tocar-el-claxon",
+      "es": "tocar el claxon",
+      "en": "to honk (the horn)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No toques el claxon, que es de noche.",
+        "en": "Don’t honk, it’s night-time."
+      },
+      "gap": "toques el claxon"
+    },
+    {
+      "slug": "semaforo-en-rojo",
+      "es": "el semáforo en rojo",
+      "en": "red light",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Se ha saltado un semáforo en rojo.",
+        "en": "He’s gone through a red light."
+      }
+    },
+    {
+      "slug": "sirena",
+      "es": "la sirena",
+      "en": "siren",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Se oye la sirena de una ambulancia.",
+        "en": "You can hear an ambulance siren."
+      }
+    },
+    {
+      "slug": "llegar-con-retraso",
+      "es": "llegar con retraso",
+      "en": "to arrive late (delayed)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El tren de Madrid siempre llega con retraso.",
+        "en": "The Madrid train always arrives late."
+      },
+      "gap": "llega con retraso"
+    },
+    {
+      "slug": "tarjeta-de-transporte",
+      "es": "la tarjeta de transporte",
+      "en": "travel card",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Recarga la tarjeta de transporte en el metro.",
+        "en": "Top up your travel card at the underground."
+      }
+    },
+    {
+      "slug": "colarse",
+      "es": "colarse",
+      "en": "to jump the queue",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Ese señor se ha colado en la cola.",
+        "en": "That man has jumped the queue."
+      },
+      "gap": "se ha colado"
+    },
+    {
+      "slug": "billete-de-avion",
+      "es": "el billete de avión",
+      "en": "plane ticket",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El billete de avión a Londres es baratísimo.",
+        "en": "The plane ticket to London is really cheap."
+      }
+    },
+    {
+      "slug": "asiento-de-ventanilla",
+      "es": "el asiento de ventanilla",
+      "en": "window seat",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Prefiero el asiento de ventanilla.",
+        "en": "I prefer the window seat."
+      }
+    },
+    {
+      "slug": "piloto",
+      "es": "el piloto",
+      "en": "pilot",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El piloto dice que vamos a aterrizar.",
+        "en": "The pilot says we’re going to land."
+      }
+    },
+    {
+      "slug": "llegadas",
+      "es": "las llegadas",
+      "en": "arrivals (airport)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Te espero en llegadas.",
+        "en": "I’ll wait for you in arrivals."
+      },
+      "gap": "llegadas"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Mi primo nos lleva a Bilbao en coche. ¡Uy, está tocando el claxon!",
+      "en": "My cousin is driving us to Bilbao. Oops, he’s honking!",
+      "reply": {
+        "es": "Ya voy. Dile que no hace falta tocar el claxon.",
+        "en": "Coming. Tell him there’s no need to honk."
+      },
+      "wrong": [
+        {
+          "es": "Ya voy. Dile que la tienda está cerrada.",
+          "en": "Coming. Tell him the shop is closed."
+        },
+        {
+          "es": "Ya voy. Dile que el bebé tiene hambre.",
+          "en": "Coming. Tell him the baby is hungry."
+        }
+      ]
+    },
+    {
+      "es": "Porque tiene prisa. ¡Uy, una sirena! ¿Es la policía?",
+      "en": "Because he’s in a hurry. Oops, a siren! Is it the police?",
+      "reply": {
+        "es": "No, es una ambulancia. Déjala pasar.",
+        "en": "No, it’s an ambulance. Let it through."
+      },
+      "wrong": [
+        {
+          "es": "No, es una tortilla. Está muy rica.",
+          "en": "No, it’s an omelette. It’s very tasty."
+        },
+        {
+          "es": "No, es una camiseta. Es de algodón.",
+          "en": "No, it’s a T-shirt. It’s cotton."
+        }
+      ]
+    },
+    {
+      "es": "¿Y cómo vuelves a casa? El tren aquí siempre llega con retraso.",
+      "en": "And how are you getting home? The train here is always late.",
+      "reply": {
+        "es": "En avión. Ya tengo el billete de avión.",
+        "en": "By plane. I’ve already got my plane ticket."
+      },
+      "wrong": [
+        {
+          "es": "En la cama. Ya tengo mucho sueño.",
+          "en": "In bed. I’m already very sleepy."
+        },
+        {
+          "es": "En la cocina. Ya tengo la cena.",
+          "en": "In the kitchen. I’ve already got dinner."
+        }
+      ]
+    },
+    {
+      "es": "¡Qué bien! ¿Ventanilla o pasillo?",
+      "en": "Great! Window or aisle?",
+      "reply": {
+        "es": "Siempre pido el asiento de ventanilla.",
+        "en": "I always ask for the window seat."
+      },
+      "wrong": [
+        {
+          "es": "Siempre pido la carne poco hecha.",
+          "en": "I always order my meat rare."
+        },
+        {
+          "es": "Siempre pido la cuenta al final.",
+          "en": "I always ask for the bill at the end."
+        }
+      ]
+    }
+  ]
+}

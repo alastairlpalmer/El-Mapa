@@ -1,0 +1,221 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v64-mascotas",
+  "title": {
+    "es": "Mascotas",
+    "en": "Pets"
+  },
+  "place": "tenochtitlan",
+  "speaker": "citlali",
+  "after": "z4.q2-tlatelolco",
+  "words": [
+    {
+      "slug": "el-cachorro",
+      "es": "el cachorro",
+      "en": "puppy",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El cachorro se pasa el día durmiendo.",
+        "en": "The puppy spends all day sleeping."
+      }
+    },
+    {
+      "slug": "recoger-la-caca",
+      "es": "recoger la caca",
+      "en": "to pick up the poo",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hay que recoger la caca del perro siempre.",
+        "en": "You always have to pick up the dog’s poo."
+      }
+    },
+    {
+      "slug": "abandonar",
+      "es": "abandonar",
+      "en": "to abandon",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "En verano mucha gente abandona a sus perros.",
+        "en": "In summer a lot of people abandon their dogs."
+      },
+      "gap": "abandona"
+    },
+    {
+      "slug": "vacunar",
+      "es": "vacunar",
+      "en": "to vaccinate",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Este mes tengo que vacunar a la perra.",
+        "en": "This month I have to get the dog vaccinated."
+      }
+    },
+    {
+      "slug": "ronronear",
+      "es": "ronronear",
+      "en": "to purr",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El gato ronronea cuando lo acaricias.",
+        "en": "The cat purrs when you stroke it."
+      },
+      "gap": "ronronea"
+    },
+    {
+      "slug": "la-pecera",
+      "es": "la pecera",
+      "en": "fish tank",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay que limpiar la pecera cada semana.",
+        "en": "You have to clean the fish tank every week."
+      }
+    },
+    {
+      "slug": "el-chip",
+      "es": "el chip",
+      "en": "microchip (pet)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Todos los perros deben llevar chip.",
+        "en": "All dogs must have a microchip."
+      }
+    },
+    {
+      "slug": "castrar",
+      "es": "castrar",
+      "en": "to neuter",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Hemos castrado al gato.",
+        "en": "We’ve had the cat neutered."
+      },
+      "gap": "castrado"
+    },
+    {
+      "slug": "el-arenero",
+      "es": "el arenero",
+      "en": "litter tray",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Te toca limpiar el arenero del gato.",
+        "en": "It’s your turn to clean the cat’s litter tray."
+      }
+    },
+    {
+      "slug": "el-comedero",
+      "es": "el comedero",
+      "en": "food bowl (pet)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Llena el comedero del perro, por favor.",
+        "en": "Fill the dog’s bowl, please."
+      }
+    },
+    {
+      "slug": "la-raza",
+      "es": "la raza",
+      "en": "breed",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿De qué raza es tu perro?",
+        "en": "What breed is your dog?"
+      }
+    },
+    {
+      "slug": "el-perro-callejero",
+      "es": "el perro callejero",
+      "en": "stray dog",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Adoptamos un perro callejero hace dos años.",
+        "en": "We adopted a stray dog two years ago."
+      }
+    },
+    {
+      "slug": "la-garrapata",
+      "es": "la garrapata",
+      "en": "tick (insect)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Al volver del campo, el perro tenía una garrapata.",
+        "en": "When we got back from the country, the dog had a tick."
+      }
+    },
+    {
+      "slug": "soltar-pelo",
+      "es": "soltar pelo",
+      "en": "to shed hair",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En primavera el gato suelta pelo por todas partes.",
+        "en": "In spring the cat sheds hair everywhere."
+      },
+      "gap": "suelta pelo"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Mira ese perrito tan pequeño. ¿Es un cachorro?",
+      "en": "Look at that tiny dog. Is it a puppy?",
+      "reply": {
+        "es": "Sí, tendrá tres meses como mucho.",
+        "en": "Yes, it must be three months old at most."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el tren sale a las tres.",
+          "en": "Yes, the train leaves at three."
+        },
+        {
+          "es": "Sí, mi casa tiene tres balcones.",
+          "en": "Yes, my house has three balconies."
+        }
+      ]
+    },
+    {
+      "es": "¿Tú tienes mascotas en casa?",
+      "en": "Do you have pets at home?",
+      "reply": {
+        "es": "Sí, un perro callejero que adopté hace un año.",
+        "en": "Yes, a stray dog I adopted a year ago."
+      },
+      "wrong": [
+        {
+          "es": "Sí, un piso pequeño que alquilé hace un año.",
+          "en": "Yes, a small flat I rented a year ago."
+        },
+        {
+          "es": "Sí, un coche viejo que compré hace un año.",
+          "en": "Yes, an old car I bought a year ago."
+        }
+      ]
+    },
+    {
+      "es": "¿Y de qué raza es?",
+      "en": "And what breed is it?",
+      "reply": {
+        "es": "De ninguna, pero suelta pelo por toda la casa.",
+        "en": "None, but it sheds hair all over the house."
+      },
+      "wrong": [
+        {
+          "es": "De ninguna, pero cierra a las ocho.",
+          "en": "None, but it closes at eight."
+        },
+        {
+          "es": "De ninguna, pero llueve mucho allí.",
+          "en": "None, but it rains a lot there."
+        }
+      ]
+    }
+  ]
+}

@@ -141,5 +141,61 @@
         "en": "They’ve X-rayed my foot."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Qué te pasa? Tienes mala cara.",
+      "en": "What’s wrong? You don’t look well.",
+      "reply": {
+        "es": "Tengo dolor de garganta y un poco de fiebre.",
+        "en": "I’ve got a sore throat and a bit of a temperature."
+      },
+      "wrong": [
+        {
+          "es": "Tengo dos hermanos y una hermana.",
+          "en": "I’ve got two brothers and a sister."
+        },
+        {
+          "es": "Tengo clase de inglés a las cinco.",
+          "en": "I’ve got an English class at five."
+        }
+      ]
+    },
+    {
+      "es": "¿Has tomado algo? Yo tengo paracetamol en el bolso.",
+      "en": "Have you taken anything? I’ve got paracetamol in my bag.",
+      "reply": {
+        "es": "Gracias, ya me he tomado un ibuprofeno.",
+        "en": "Thanks, I’ve already taken an ibuprofen."
+      },
+      "wrong": [
+        {
+          "es": "Gracias, ya he comprado las entradas.",
+          "en": "Thanks, I’ve already bought the tickets."
+        },
+        {
+          "es": "Gracias, ya he visto esa película.",
+          "en": "Thanks, I’ve already seen that film."
+        }
+      ]
+    },
+    {
+      "es": "Si mañana sigues igual, deberías ir al médico.",
+      "en": "If you’re the same tomorrow, you should see the doctor.",
+      "reply": {
+        "es": "Sí, voy a llamar para pedir cita.",
+        "en": "Yes, I’m going to call to ask for an appointment."
+      },
+      "wrong": [
+        {
+          "es": "Sí, voy a comprar una camisa nueva.",
+          "en": "Yes, I’m going to buy a new shirt."
+        },
+        {
+          "es": "Sí, voy a ver el partido en casa.",
+          "en": "Yes, I’m going to watch the match at home."
+        }
+      ]
+    }
   ]
 }

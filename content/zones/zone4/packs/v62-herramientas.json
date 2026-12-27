@@ -1,0 +1,199 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v62-herramientas",
+  "title": {
+    "es": "Herramientas",
+    "en": "Tools and DIY"
+  },
+  "place": "tlatelolco",
+  "speaker": "yaotl",
+  "after": "z4.q3-opinion",
+  "words": [
+    {
+      "slug": "la-llave-inglesa",
+      "es": "la llave inglesa",
+      "en": "spanner",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con la llave inglesa arreglé el grifo.",
+        "en": "I fixed the tap with the spanner."
+      }
+    },
+    {
+      "slug": "atornillar",
+      "es": "atornillar",
+      "en": "to screw in",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Atornilla bien la estantería a la pared.",
+        "en": "Screw the shelf firmly to the wall."
+      },
+      "gap": "Atornilla"
+    },
+    {
+      "slug": "el-bricolaje",
+      "es": "el bricolaje",
+      "en": "DIY",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "A mi padre le encanta el bricolaje.",
+        "en": "My dad loves DIY."
+      }
+    },
+    {
+      "slug": "montar-un-mueble",
+      "es": "montar un mueble",
+      "en": "to assemble furniture",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tardé tres horas en montar un mueble pequeño.",
+        "en": "It took me three hours to assemble a small piece of furniture."
+      }
+    },
+    {
+      "slug": "clavar",
+      "es": "clavar",
+      "en": "to nail (in)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Clava el clavo justo en el centro.",
+        "en": "Hammer the nail right in the middle."
+      },
+      "gap": "Clava"
+    },
+    {
+      "slug": "la-sierra",
+      "es": "la sierra",
+      "en": "saw (tool)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Corta la madera con la sierra.",
+        "en": "Cut the wood with the saw."
+      }
+    },
+    {
+      "slug": "los-alicates",
+      "es": "los alicates",
+      "en": "pliers",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con los alicates quité el clavo.",
+        "en": "I pulled the nail out with the pliers."
+      }
+    },
+    {
+      "slug": "la-tuerca",
+      "es": "la tuerca",
+      "en": "nut (for a bolt)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Aprieta bien la tuerca, que se mueve.",
+        "en": "Tighten the nut well, it’s loose."
+      }
+    },
+    {
+      "slug": "la-lija",
+      "es": "la lija",
+      "en": "sandpaper",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pasa la lija antes de pintar.",
+        "en": "Sand it before you paint."
+      }
+    },
+    {
+      "slug": "barnizar",
+      "es": "barnizar",
+      "en": "to varnish",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Este fin de semana barnizo la puerta.",
+        "en": "This weekend I’m varnishing the door."
+      },
+      "gap": "barnizo"
+    },
+    {
+      "slug": "la-escalera-de-mano",
+      "es": "la escalera de mano",
+      "en": "stepladder",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Súbete a la escalera de mano con cuidado.",
+        "en": "Get up on the stepladder carefully."
+      }
+    },
+    {
+      "slug": "hacer-un-agujero",
+      "es": "hacer un agujero",
+      "en": "to make a hole",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hay que hacer un agujero en la pared.",
+        "en": "We need to make a hole in the wall."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Se me ha roto la mesa del puesto. ¿Sabes de bricolaje?",
+      "en": "My stall table has broken. Do you know about DIY?",
+      "reply": {
+        "es": "Un poco. ¿Tienes una sierra?",
+        "en": "A bit. Have you got a saw?"
+      },
+      "wrong": [
+        {
+          "es": "Un poco. ¿Tienes una hermana?",
+          "en": "A bit. Have you got a sister?"
+        },
+        {
+          "es": "Un poco. ¿Tienes hambre?",
+          "en": "A bit. Are you hungry?"
+        }
+      ]
+    },
+    {
+      "es": "Tengo una de piedra. Y la puerta de casa está muy vieja.",
+      "en": "I have a stone one. And the door at home is very old.",
+      "reply": {
+        "es": "Eso es fácil. Primero la lijo y luego la barnizo.",
+        "en": "That’s easy. First I sand it and then I varnish it."
+      },
+      "wrong": [
+        {
+          "es": "Eso es fácil. Primero la cocino y luego la pruebo.",
+          "en": "That’s easy. First I cook it and then I taste it."
+        },
+        {
+          "es": "Eso es fácil. Primero la llamo y luego la invito.",
+          "en": "That’s easy. First I call her and then I invite her."
+        }
+      ]
+    },
+    {
+      "es": "¿Y la mesa? ¿Qué hacemos con la madera?",
+      "en": "And the table? What do we do with the wood?",
+      "reply": {
+        "es": "Primero hay que pasarle la lija.",
+        "en": "First we need to sand it."
+      },
+      "wrong": [
+        {
+          "es": "Primero hay que pagarle la cuenta.",
+          "en": "First we need to pay him the bill."
+        },
+        {
+          "es": "Primero hay que llamarle por teléfono.",
+          "en": "First we need to phone him."
+        }
+      ]
+    }
+  ]
+}

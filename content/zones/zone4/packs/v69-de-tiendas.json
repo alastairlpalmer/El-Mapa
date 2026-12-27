@@ -1,0 +1,198 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v69-de-tiendas",
+  "title": {
+    "es": "De tiendas",
+    "en": "Out shopping"
+  },
+  "place": "tlatelolco",
+  "speaker": "yaotl",
+  "after": "z4.q1-lago",
+  "words": [
+    {
+      "slug": "el-super",
+      "es": "el súper",
+      "en": "supermarket (short)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Bajo un momento al súper a por leche.",
+        "en": "I’m popping down to the supermarket for milk."
+      }
+    },
+    {
+      "slug": "el-mercadillo",
+      "es": "el mercadillo",
+      "en": "street market",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los sábados hay mercadillo en la plaza.",
+        "en": "On Saturdays there’s a street market in the square."
+      }
+    },
+    {
+      "slug": "la-floristeria",
+      "es": "la floristería",
+      "en": "florist’s",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Compré las rosas en la floristería de la esquina.",
+        "en": "I bought the roses at the florist’s on the corner."
+      }
+    },
+    {
+      "slug": "la-perfumeria",
+      "es": "la perfumería",
+      "en": "perfume shop",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En la perfumería me regalaron una muestra.",
+        "en": "At the perfume shop they gave me a free sample."
+      }
+    },
+    {
+      "slug": "calzar",
+      "es": "calzar",
+      "en": "to take (shoe size)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Qué número calza usted?",
+        "en": "What shoe size do you take?"
+      },
+      "gap": "calza"
+    },
+    {
+      "slug": "quedar-estrecho",
+      "es": "quedar estrecho",
+      "en": "to be too narrow (clothes)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Esta falda me queda estrecha.",
+        "en": "This skirt is too tight on me."
+      },
+      "gap": "queda estrecha"
+    },
+    {
+      "slug": "envolver-para-regalo",
+      "es": "envolver para regalo",
+      "en": "to gift-wrap",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Me lo puede envolver para regalo?",
+        "en": "Can you gift-wrap it for me?"
+      }
+    },
+    {
+      "slug": "la-jugueteria",
+      "es": "la juguetería",
+      "en": "toy shop",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Compré el regalo en la juguetería del barrio.",
+        "en": "I bought the present at the local toy shop."
+      }
+    },
+    {
+      "slug": "la-tienda-de-segunda-mano",
+      "es": "la tienda de segunda mano",
+      "en": "second-hand shop",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esta chaqueta es de una tienda de segunda mano.",
+        "en": "This jacket is from a second-hand shop."
+      }
+    },
+    {
+      "slug": "la-tarjeta-regalo",
+      "es": "la tarjeta regalo",
+      "en": "gift card",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Le regalé una tarjeta regalo de una librería.",
+        "en": "I gave her a bookshop gift card."
+      }
+    },
+    {
+      "slug": "hacer-un-cambio",
+      "es": "hacer un cambio",
+      "en": "to exchange (an item)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Vengo a hacer un cambio, me queda grande.",
+        "en": "I’ve come to exchange this, it’s too big for me."
+      }
+    },
+    {
+      "slug": "de-marca",
+      "es": "de marca",
+      "en": "designer (brand-name)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Solo compra ropa de marca.",
+        "en": "He only buys designer clothes."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Buenas! Tengo sandalias de piel. ¿Qué número calza?",
+      "en": "Hello! I have leather sandals. What size do you take?",
+      "reply": {
+        "es": "Un treinta y ocho. Pero estas me quedan pequeñas.",
+        "en": "A thirty-eight. But these are too small for me."
+      },
+      "wrong": [
+        {
+          "es": "Un treinta y ocho. Pero mi abuela vive sola.",
+          "en": "A thirty-eight. But my grandmother lives alone."
+        },
+        {
+          "es": "Un treinta y ocho. Pero hoy no hace sol.",
+          "en": "A thirty-eight. But it’s not sunny today."
+        }
+      ]
+    },
+    {
+      "es": "Pruebe estas otras. Son para un regalo, ¿verdad?",
+      "en": "Try these others. They’re a present, aren’t they?",
+      "reply": {
+        "es": "Sí. ¿Me las puede envolver para regalo?",
+        "en": "Yes. Can you gift-wrap them for me?"
+      },
+      "wrong": [
+        {
+          "es": "Sí. ¿Me puede decir qué hora es?",
+          "en": "Yes. Can you tell me what time it is?"
+        },
+        {
+          "es": "Sí. ¿Me puede llamar un taxi?",
+          "en": "Yes. Can you call me a taxi?"
+        }
+      ]
+    },
+    {
+      "es": "Claro. ¿Y si a su amiga no le gustan?",
+      "en": "Of course. And what if your friend doesn’t like them?",
+      "reply": {
+        "es": "¿Puede venir otro día a hacer un cambio?",
+        "en": "Can she come another day to exchange them?"
+      },
+      "wrong": [
+        {
+          "es": "¿Puede venir otro día a cenar a casa?",
+          "en": "Can she come another day for dinner?"
+        },
+        {
+          "es": "¿Puede venir otro día a ver la tele?",
+          "en": "Can she come another day to watch TV?"
+        }
+      ]
+    }
+  ]
+}

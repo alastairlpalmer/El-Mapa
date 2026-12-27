@@ -1,0 +1,214 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v35-recalcar",
+  "title": {
+    "es": "Quiero recalcar...",
+    "en": "I want to stress..."
+  },
+  "place": "san-felipe",
+  "speaker": "arguelles",
+  "after": "z7.q6-venia",
+  "words": [
+    {
+      "slug": "recalcar",
+      "es": "recalcar",
+      "en": "to stress (insist on)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Quiero recalcar que nadie está por encima de la ley.",
+        "en": "I want to stress that nobody is above the law."
+      }
+    },
+    {
+      "slug": "puntualizar",
+      "es": "puntualizar",
+      "en": "to clarify a detail",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Permítame puntualizar una cosa antes de seguir.",
+        "en": "Allow me to clarify one detail before going on."
+      }
+    },
+    {
+      "slug": "sacar-a-colacion",
+      "es": "sacar a colación",
+      "en": "to bring up (a topic)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Siempre saca a colación lo de su herencia.",
+        "en": "He always brings up the business of his inheritance."
+      },
+      "gap": "saca a colación"
+    },
+    {
+      "slug": "aludir",
+      "es": "aludir",
+      "en": "to allude to",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No dijo nombres, pero aludió claramente a su rival.",
+        "en": "He named no names, but he clearly alluded to his rival."
+      },
+      "gap": "aludió"
+    },
+    {
+      "slug": "objetar",
+      "es": "objetar",
+      "en": "to object",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Alguien tiene algo que objetar?",
+        "en": "Does anyone have any objection?"
+      }
+    },
+    {
+      "slug": "replicar",
+      "es": "replicar",
+      "en": "to retort",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "—Eso no es asunto tuyo —replicó ella.",
+        "en": "\"That's none of your business,\" she retorted."
+      },
+      "gap": "replicó"
+    },
+    {
+      "slug": "alegar",
+      "es": "alegar",
+      "en": "to claim (as an excuse)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Alegó que estaba enfermo para no ir al juicio.",
+        "en": "He claimed he was ill so as not to go to the trial."
+      },
+      "gap": "alegó"
+    },
+    {
+      "slug": "apostillar",
+      "es": "apostillar",
+      "en": "to add (a remark)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "—Y sin cobrar un duro —apostilló su mujer.",
+        "en": "\"And without being paid a penny,\" his wife added."
+      },
+      "gap": "apostilló"
+    },
+    {
+      "slug": "retractarse",
+      "es": "retractarse",
+      "en": "to retract (take back)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El periódico tuvo que retractarse de la noticia.",
+        "en": "The newspaper had to retract the story."
+      }
+    },
+    {
+      "slug": "desdecirse",
+      "es": "desdecirse",
+      "en": "to go back on your word",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Prometió ayudarnos y ahora se desdice.",
+        "en": "He promised to help us and now he is going back on his word."
+      },
+      "gap": "desdice"
+    },
+    {
+      "slug": "reiterar",
+      "es": "reiterar",
+      "en": "to reiterate",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Le reitero mi agradecimiento por su ayuda.",
+        "en": "I reiterate my thanks for your help."
+      },
+      "gap": "reitero"
+    },
+    {
+      "slug": "rectificar",
+      "es": "rectificar",
+      "en": "to correct oneself",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Rectificar es de sabios.",
+        "en": "Correcting yourself is what wise people do."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Mañana hablo en las Cortes. ¿Qué punto debo recalcar?",
+      "en": "Tomorrow I speak in the Cortes. Which point should I stress?",
+      "reply": {
+        "es": "Yo recalcaría que la ley debe ser igual para todos.",
+        "en": "I would stress that the law must be the same for everyone."
+      },
+      "wrong": [
+        {
+          "es": "Yo pediría que la sopa estuviera más caliente.",
+          "en": "I would ask for the soup to be hotter."
+        },
+        {
+          "es": "Yo diría que mañana va a hacer mucho viento.",
+          "en": "I would say it is going to be very windy tomorrow."
+        }
+      ]
+    },
+    {
+      "es": "Don Anselmo siempre saca a colación las costumbres antiguas.",
+      "en": "Don Anselmo always brings up the old customs.",
+      "reply": {
+        "es": "Pues usted puede replicar con ejemplos concretos.",
+        "en": "Then you can retort with specific examples."
+      },
+      "wrong": [
+        {
+          "es": "Pues usted puede pintar la puerta de verde.",
+          "en": "Then you can paint the door green."
+        },
+        {
+          "es": "Pues usted puede comprar pan en el mercado.",
+          "en": "Then you can buy bread at the market."
+        }
+      ]
+    },
+    {
+      "es": "¿Y si me equivoco con algún dato delante de todos?",
+      "en": "And what if I get a fact wrong in front of everyone?",
+      "reply": {
+        "es": "No pasa nada. Rectificar a tiempo es de sabios.",
+        "en": "No problem. Correcting yourself in time is wise."
+      },
+      "wrong": [
+        {
+          "es": "No pasa nada. Comer a tiempo es muy sano.",
+          "en": "No problem. Eating on time is very healthy."
+        },
+        {
+          "es": "No pasa nada. Llegar a tiempo al puerto es fácil.",
+          "en": "No problem. Getting to the port on time is easy."
+        }
+      ]
+    },
+    {
+      "es": "Y si me acusan de cambiar de opinión, ¿qué digo?",
+      "en": "And if they accuse me of changing my mind, what do I say?",
+      "reply": {
+        "es": "Que usted nunca se desdice de lo que promete.",
+        "en": "That you never go back on what you promise."
+      },
+      "wrong": [
+        {
+          "es": "Que usted nunca se ducha con agua fría.",
+          "en": "That you never shower in cold water."
+        },
+        {
+          "es": "Que usted nunca se levanta antes de las siete.",
+          "en": "That you never get up before seven."
+        }
+      ]
+    }
+  ]
+}

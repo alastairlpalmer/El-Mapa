@@ -1,0 +1,216 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v86-a-la-cama",
+  "title": {
+    "es": "¡A la cama!",
+    "en": "Off to bed!"
+  },
+  "place": "casa-carmen",
+  "speaker": "carmen",
+  "after": "z1.q3-llave",
+  "words": [
+    {
+      "slug": "la-colcha",
+      "es": "la colcha",
+      "en": "bedspread",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La colcha de mi cama es azul.",
+        "en": "The bedspread on my bed is blue."
+      }
+    },
+    {
+      "slug": "el-osito",
+      "es": "el osito",
+      "en": "teddy bear",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lucía duerme con su osito.",
+        "en": "Lucía sleeps with her teddy bear."
+      }
+    },
+    {
+      "slug": "suena-el-despertador",
+      "es": "suena el despertador",
+      "en": "the alarm clock goes off",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Todos los días suena el despertador a las ocho.",
+        "en": "Every day the alarm clock goes off at eight."
+      }
+    },
+    {
+      "slug": "a-la-cama",
+      "es": "¡a la cama!",
+      "en": "off to bed!",
+      "partOfSpeech": "chunk",
+      "alternatives": ["a la cama"],
+      "example": {
+        "es": "¡Son las diez, Lucía! ¡A la cama!",
+        "en": "It’s ten o’clock, Lucía! Off to bed!"
+      },
+      "gap": "a la cama"
+    },
+    {
+      "slug": "dormir-bien",
+      "es": "dormir bien",
+      "en": "to sleep well",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Con este frío no puedo dormir bien.",
+        "en": "I can’t sleep well in this cold."
+      }
+    },
+    {
+      "slug": "dormir-mal",
+      "es": "dormir mal",
+      "en": "to sleep badly",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "En una cama nueva siempre duermo mal.",
+        "en": "I always sleep badly in a new bed."
+      },
+      "gap": "duermo mal"
+    },
+    {
+      "slug": "cinco-minutos-mas",
+      "es": "cinco minutos más",
+      "en": "five more minutes",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ay, mamá, cinco minutos más, por favor.",
+        "en": "Oh, Mum, five more minutes, please."
+      }
+    },
+    {
+      "slug": "que-suenes-con-los-angelitos",
+      "es": "que sueñes con los angelitos",
+      "en": "sweet dreams (sleep tight)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Buenas noches, Lucía. Que sueñes con los angelitos.",
+        "en": "Good night, Lucía. Sweet dreams."
+      }
+    },
+    {
+      "slug": "taparse",
+      "es": "taparse",
+      "en": "to cover yourself up (in bed)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Tápate bien, que hace frío.",
+        "en": "Cover yourself up well, it’s cold."
+      },
+      "gap": "Tápate"
+    },
+    {
+      "slug": "despertar",
+      "es": "despertar",
+      "en": "to wake (someone) up",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Me despiertas a las ocho, por favor?",
+        "en": "Will you wake me up at eight, please?"
+      },
+      "gap": "despiertas"
+    },
+    {
+      "slug": "has-dormido-bien",
+      "es": "¿has dormido bien?",
+      "en": "did you sleep well?",
+      "partOfSpeech": "chunk",
+      "alternatives": ["has dormido bien"],
+      "example": {
+        "es": "Buenos días. ¿Has dormido bien?",
+        "en": "Good morning. Did you sleep well?"
+      },
+      "gap": "has dormido bien"
+    },
+    {
+      "slug": "me-voy-a-dormir",
+      "es": "me voy a dormir",
+      "en": "I’m off to sleep",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Buenas noches. Me voy a dormir.",
+        "en": "Good night. I’m off to sleep."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Uf, son las once. Lucía ya está en la cama con su osito.",
+      "en": "Phew, it’s eleven. Lucía is in bed with her teddy bear.",
+      "reply": {
+        "es": "Yo también me voy a dormir pronto.",
+        "en": "I’m off to sleep soon too."
+      },
+      "wrong": [
+        {
+          "es": "Yo también quiero un helado.",
+          "en": "I want an ice cream too."
+        },
+        {
+          "es": "Yo también trabajo en Madrid.",
+          "en": "I work in Madrid too."
+        }
+      ]
+    },
+    {
+      "es": "¿Puedes dormir bien en la casa de Rosa?",
+      "en": "Can you sleep well in Rosa’s house?",
+      "reply": {
+        "es": "Sí, pero por la noche hace frío.",
+        "en": "Yes, but it’s cold at night."
+      },
+      "wrong": [
+        {
+          "es": "Sí, pero a veces voy en bici.",
+          "en": "Yes, but sometimes I go by bike."
+        },
+        {
+          "es": "Sí, pero el pan está caro.",
+          "en": "Yes, but the bread is expensive."
+        }
+      ]
+    },
+    {
+      "es": "Pues mañana hay mercado. ¡A la cama!",
+      "en": "Well, there’s a market tomorrow. Off to bed!",
+      "reply": {
+        "es": "¡Vale! ¿Me despiertas a las siete?",
+        "en": "OK! Will you wake me at seven?"
+      },
+      "wrong": [
+        {
+          "es": "¡Vale! ¿Me das un kilo de peras?",
+          "en": "OK! Will you give me a kilo of pears?"
+        },
+        {
+          "es": "¡Vale! ¿Tu prima se llama Ana?",
+          "en": "OK! Is your cousin called Ana?"
+        }
+      ]
+    },
+    {
+      "es": "Buenos días. ¿Has dormido bien?",
+      "en": "Good morning. Did you sleep well?",
+      "reply": {
+        "es": "No mucho. En una cama nueva duermo mal.",
+        "en": "Not really. I sleep badly in a new bed."
+      },
+      "wrong": [
+        {
+          "es": "No mucho. En verano voy a la playa.",
+          "en": "Not really. In summer I go to the beach."
+        },
+        {
+          "es": "No mucho. Mi tío es muy alto.",
+          "en": "Not really. My uncle is very tall."
+        }
+      ]
+    }
+  ]
+}

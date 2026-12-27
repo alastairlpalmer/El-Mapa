@@ -151,5 +151,61 @@
       },
       "gap": "mira"
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Hola! Tengo una carta para ti. Mira, es de Rosa.",
+      "en": "Hi! I’ve got a letter for you. Look, it’s from Rosa.",
+      "reply": {
+        "es": "¿De Rosa? ¡Qué sorpresa!",
+        "en": "From Rosa? What a surprise!"
+      },
+      "wrong": [
+        {
+          "es": "No, prefiero el té con leche.",
+          "en": "No, I prefer tea with milk."
+        },
+        {
+          "es": "Sí, el bar está en la plaza.",
+          "en": "Yes, the bar is in the plaza."
+        }
+      ]
+    },
+    {
+      "es": "Está en español. ¿Lo entiendes todo?",
+      "en": "It’s in Spanish. Do you understand it all?",
+      "reply": {
+        "es": "No todo. ¿Me ayudas a leerla?",
+        "en": "Not all of it. Will you help me read it?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, son las once menos cuarto.",
+          "en": "Yes, it’s quarter to eleven."
+        },
+        {
+          "es": "No, mi hermana vive en Toledo.",
+          "en": "No, my sister lives in Toledo."
+        }
+      ]
+    },
+    {
+      "es": "Ahora no puedo. ¿Tomamos un café a las cinco?",
+      "en": "I can’t now. Shall we have a coffee at five?",
+      "reply": {
+        "es": "Vale, te espero en el bar.",
+        "en": "OK, I’ll wait for you at the bar."
+      },
+      "wrong": [
+        {
+          "es": "No, el sobre es azul.",
+          "en": "No, the envelope is blue."
+        },
+        {
+          "es": "Sí, mi padre es muy alto.",
+          "en": "Yes, my father is very tall."
+        }
+      ]
+    }
   ]
 }

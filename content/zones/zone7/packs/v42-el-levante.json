@@ -1,0 +1,224 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v42-el-levante",
+  "title": {
+    "es": "Sopla levante",
+    "en": "The east wind is blowing"
+  },
+  "place": "muelle",
+  "speaker": "candela",
+  "after": "z7.q1-reverso",
+  "words": [
+    {
+      "slug": "levante",
+      "es": "el levante",
+      "en": "east wind (levante)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con levante, en la playa no se puede estar.",
+        "en": "With the east wind, you can't stay on the beach."
+      },
+      "gap": "levante"
+    },
+    {
+      "slug": "poniente",
+      "es": "el poniente",
+      "en": "west wind (poniente)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con poniente, el agua está más fresquita.",
+        "en": "With the west wind, the water is cooler."
+      },
+      "gap": "poniente"
+    },
+    {
+      "slug": "bajamar",
+      "es": "la bajamar",
+      "en": "low tide",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En bajamar se puede llegar andando al castillo.",
+        "en": "At low tide you can walk to the castle."
+      },
+      "gap": "bajamar"
+    },
+    {
+      "slug": "pleamar",
+      "es": "la pleamar",
+      "en": "high tide",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La pleamar es a las seis de la tarde.",
+        "en": "High tide is at six in the evening."
+      }
+    },
+    {
+      "slug": "oleaje",
+      "es": "el oleaje",
+      "en": "swell (waves)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hoy hay mucho oleaje, mejor no bañarse.",
+        "en": "There's a big swell today, better not swim."
+      }
+    },
+    {
+      "slug": "amarrar",
+      "es": "amarrar",
+      "en": "to moor (tie up)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Amarraron el barco en el muelle.",
+        "en": "They moored the boat at the quay."
+      },
+      "gap": "amarraron"
+    },
+    {
+      "slug": "zarpar",
+      "es": "zarpar",
+      "en": "to set sail",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El barco zarpa al amanecer.",
+        "en": "The ship sets sail at dawn."
+      },
+      "gap": "zarpa"
+    },
+    {
+      "slug": "faro",
+      "es": "el faro",
+      "en": "lighthouse",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Desde el faro se ve toda la bahía.",
+        "en": "From the lighthouse you can see the whole bay."
+      }
+    },
+    {
+      "slug": "calima",
+      "es": "la calima",
+      "en": "haze (dust in the air)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con esta calima, el cielo está amarillo.",
+        "en": "With this haze, the sky is yellow."
+      }
+    },
+    {
+      "slug": "marejada",
+      "es": "la marejada",
+      "en": "rough sea",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay marejada y han suspendido el ferry.",
+        "en": "There's a rough sea and they've cancelled the ferry."
+      },
+      "gap": "marejada"
+    },
+    {
+      "slug": "caleta",
+      "es": "la caleta",
+      "en": "small rocky cove",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Nos bañamos en una caleta preciosa.",
+        "en": "We swam in a lovely cove."
+      }
+    },
+    {
+      "slug": "mar-picada",
+      "es": "la mar picada",
+      "en": "choppy sea",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con la mar picada, me mareo en el barco.",
+        "en": "With a choppy sea, I get seasick on the boat."
+      },
+      "gap": "mar picada"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Madre mía, qué levante! Se me vuela todo.",
+      "en": "Goodness, what an east wind! Everything is blowing away.",
+      "reply": {
+        "es": "¿Saldrán hoy los barcos con este viento?",
+        "en": "Will the boats go out today in this wind?"
+      },
+      "wrong": [
+        {
+          "es": "¿Abrirán hoy las tiendas con esta música?",
+          "en": "Will the shops open today with this music?"
+        },
+        {
+          "es": "¿Comerán hoy los niños con esta cuchara?",
+          "en": "Will the children eat today with this spoon?"
+        }
+      ]
+    },
+    {
+      "es": "No creo. Hay marejada y mucho oleaje.",
+      "en": "I don't think so. There's a rough sea and a big swell.",
+      "reply": {
+        "es": "Entonces el barco del capitán no zarpa hasta mañana.",
+        "en": "Then the captain's ship won't set sail until tomorrow."
+      },
+      "wrong": [
+        {
+          "es": "Entonces el pan de la tienda no llega hasta mañana.",
+          "en": "Then the bread from the shop won't arrive until tomorrow."
+        },
+        {
+          "es": "Entonces la boda de tu prima no es hasta mañana.",
+          "en": "Then your cousin's wedding isn't until tomorrow."
+        }
+      ]
+    },
+    {
+      "es": "Eso es. Lo tienen bien amarrado en el muelle.",
+      "en": "That's right. They've got it well tied up at the quay.",
+      "reply": {
+        "es": "¿Y cuándo cambia el viento? Prefiero el poniente.",
+        "en": "And when does the wind change? I prefer the west wind."
+      },
+      "wrong": [
+        {
+          "es": "¿Y cuándo cambia la hora? Prefiero el invierno.",
+          "en": "And when do the clocks change? I prefer winter."
+        },
+        {
+          "es": "¿Y cuándo cambia el menú? Prefiero el pescado.",
+          "en": "And when does the menu change? I prefer fish."
+        }
+      ]
+    },
+    {
+      "es": "Dicen que el jueves. Y con bajamar podemos ir andando al castillo.",
+      "en": "They say Thursday. And at low tide we can walk to the castle.",
+      "reply": {
+        "es": "¡Qué bien! Así vemos el faro de cerca.",
+        "en": "Great! That way we can see the lighthouse up close."
+      },
+      "wrong": [
+        {
+          "es": "¡Qué bien! Así comemos el arroz caliente.",
+          "en": "Great! That way we eat the rice hot."
+        },
+        {
+          "es": "¡Qué bien! Así compramos el pan temprano.",
+          "en": "Great! That way we buy the bread early."
+        }
+      ]
+    }
+  ]
+}

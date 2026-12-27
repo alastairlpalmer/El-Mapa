@@ -1,0 +1,185 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v73-sentir-a-lo-grande",
+  "title": {
+    "es": "Sentir a lo grande",
+    "en": "Big feelings"
+  },
+  "place": "sevilla",
+  "speaker": "poeta",
+  "after": "z5.q6-tinta",
+  "words": [
+    {
+      "slug": "estar-como-un-flan",
+      "es": "estar como un flan",
+      "en": "to be a bag of nerves",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Antes de un examen, estoy como un flan.",
+        "en": "Before an exam, I'm a bag of nerves."
+      },
+      "gap": "estoy como un flan"
+    },
+    {
+      "slug": "estar-en-el-septimo-cielo",
+      "es": "estar en el séptimo cielo",
+      "en": "to be on cloud nine",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Desde que la conociste, estás en el séptimo cielo.",
+        "en": "Since you met her, you've been on cloud nine."
+      },
+      "gap": "estás en el séptimo cielo"
+    },
+    {
+      "slug": "perder-los-papeles",
+      "es": "perder los papeles",
+      "en": "to lose your cool",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En la discusión perdió los papeles y empezó a gritar.",
+        "en": "In the argument he lost his cool and started shouting."
+      },
+      "gap": "perdió los papeles"
+    },
+    {
+      "slug": "llevarse-una-alegria",
+      "es": "llevarse una alegría",
+      "en": "to be delighted (a nice surprise)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me he llevado una alegría al verte.",
+        "en": "I was so pleased to see you."
+      },
+      "gap": "llevado una alegría"
+    },
+    {
+      "slug": "estar-hasta-el-cuello",
+      "es": "estar hasta el cuello",
+      "en": "to be up to your neck",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Estoy hasta el cuello de trabajo.",
+        "en": "I'm up to my neck in work."
+      },
+      "gap": "Estoy hasta el cuello"
+    },
+    {
+      "slug": "cruzar-los-dedos",
+      "es": "cruzar los dedos",
+      "en": "to keep your fingers crossed",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Cruzo los dedos para que te den el trabajo.",
+        "en": "I'm keeping my fingers crossed you get the job."
+      },
+      "gap": "Cruzo los dedos"
+    },
+    {
+      "slug": "ponerse-en-la-piel-de",
+      "es": "ponerse en la piel de",
+      "en": "to put yourself in someone's shoes",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Intenta ponerte en la piel de tu hermano.",
+        "en": "Try to put yourself in your brother's shoes."
+      },
+      "gap": "ponerte en la piel de"
+    },
+    {
+      "slug": "estar-en-su-salsa",
+      "es": "estar en su salsa",
+      "en": "to be in your element",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En la cocina, mi padre está en su salsa.",
+        "en": "In the kitchen, my dad is in his element."
+      },
+      "gap": "está en su salsa"
+    },
+    {
+      "slug": "mas-fresco-que-una-lechuga",
+      "es": "más fresco que una lechuga",
+      "en": "fresh as a daisy",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Durmió diez horas y se levantó más fresco que una lechuga.",
+        "en": "He slept ten hours and got up as fresh as a daisy."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Mañana leo mis rimas en público y estoy como un flan.",
+      "en": "Tomorrow I read my rhymes in public and I'm a bag of nerves.",
+      "reply": {
+        "es": "Tranquilo, cruzo los dedos por ti.",
+        "en": "Relax, I'll keep my fingers crossed for you."
+      },
+      "wrong": [
+        {
+          "es": "Tranquilo, el pan está en la mesa.",
+          "en": "Relax, the bread is on the table."
+        },
+        {
+          "es": "Tranquilo, el museo abre a las diez.",
+          "en": "Relax, the museum opens at ten."
+        }
+      ]
+    },
+    {
+      "es": "¿Y si me olvido de un verso? No quiero perder los papeles.",
+      "en": "What if I forget a line? I don't want to lose my cool.",
+      "reply": {
+        "es": "No te preocupes, todos te van a querer.",
+        "en": "Don't worry, everyone will love you."
+      },
+      "wrong": [
+        {
+          "es": "No te preocupes, el tren sale tarde.",
+          "en": "Don't worry, the train leaves late."
+        },
+        {
+          "es": "No te preocupes, la sopa está caliente.",
+          "en": "Don't worry, the soup is hot."
+        }
+      ]
+    },
+    {
+      "es": "¡Ha salido genial! El público aplaudía sin parar.",
+      "en": "It went brilliantly! The audience wouldn't stop clapping.",
+      "reply": {
+        "es": "¡Qué bien! Me he llevado una alegría.",
+        "en": "Great! I'm so pleased."
+      },
+      "wrong": [
+        {
+          "es": "¡Qué bien! Me he comprado una chaqueta.",
+          "en": "Great! I've bought a jacket."
+        },
+        {
+          "es": "¡Qué bien! Me he cortado el pelo.",
+          "en": "Great! I've had my hair cut."
+        }
+      ]
+    },
+    {
+      "es": "Y ahora estoy feliz, como si flotara en una nube.",
+      "en": "And now I'm happy, as if I were floating on a cloud.",
+      "reply": {
+        "es": "Normal, estás en el séptimo cielo.",
+        "en": "Of course, you're on cloud nine."
+      },
+      "wrong": [
+        {
+          "es": "Normal, estás en el segundo piso.",
+          "en": "Of course, you're on the second floor."
+        },
+        {
+          "es": "Normal, estás en la estación de tren.",
+          "en": "Of course, you're at the train station."
+        }
+      ]
+    }
+  ]
+}

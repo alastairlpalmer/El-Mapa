@@ -1,0 +1,197 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v79-ir-y-venir",
+  "title": {
+    "es": "Ir y venir",
+    "en": "Coming and going"
+  },
+  "place": "andes",
+  "speaker": "sayri",
+  "after": "z4.q5-andes",
+  "words": [
+    {
+      "slug": "recorrer",
+      "es": "recorrer",
+      "en": "to travel around",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Quiero recorrer el norte de España en coche.",
+        "en": "I want to travel round the north of Spain by car."
+      }
+    },
+    {
+      "slug": "atravesar",
+      "es": "atravesar",
+      "en": "to go through (cross)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Para llegar hay que atravesar el bosque.",
+        "en": "To get there you have to go through the forest."
+      }
+    },
+    {
+      "slug": "ponerse-en-marcha",
+      "es": "ponerse en marcha",
+      "en": "to set off",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Nos ponemos en marcha a las seis.",
+        "en": "We’re setting off at six."
+      },
+      "gap": "ponemos en marcha"
+    },
+    {
+      "slug": "regresar",
+      "es": "regresar",
+      "en": "to return (go back)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Regresamos a casa muy tarde.",
+        "en": "We got back home very late."
+      },
+      "gap": "Regresamos"
+    },
+    {
+      "slug": "trasladarse",
+      "es": "trasladarse",
+      "en": "to relocate",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "La empresa se traslada a Valencia el año que viene.",
+        "en": "The company is relocating to Valencia next year."
+      },
+      "gap": "traslada"
+    },
+    {
+      "slug": "instalarse",
+      "es": "instalarse",
+      "en": "to settle in",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Ya nos hemos instalado en el piso nuevo.",
+        "en": "We’ve settled into the new flat now."
+      },
+      "gap": "instalado"
+    },
+    {
+      "slug": "alojarse",
+      "es": "alojarse",
+      "en": "to stay (at a hotel)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Nos alojamos en un hotel cerca de la playa.",
+        "en": "We stayed in a hotel near the beach."
+      },
+      "gap": "alojamos"
+    },
+    {
+      "slug": "adelantarse",
+      "es": "adelantarse",
+      "en": "to go on ahead",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Adelántate tú, que yo voy ahora.",
+        "en": "You go on ahead, I’m coming now."
+      },
+      "gap": "Adelántate"
+    },
+    {
+      "slug": "apresurarse",
+      "es": "apresurarse",
+      "en": "to hurry",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No hace falta apresurarse, tenemos tiempo.",
+        "en": "There’s no need to hurry, we have time."
+      }
+    },
+    {
+      "slug": "correr-prisa",
+      "es": "correr prisa",
+      "en": "to be urgent",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tranquilo, esto no corre prisa.",
+        "en": "Relax, this isn’t urgent."
+      },
+      "gap": "corre prisa"
+    },
+    {
+      "slug": "localizar",
+      "es": "localizar",
+      "en": "to get hold of (someone)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No consigo localizar a mi hermano.",
+        "en": "I can’t get hold of my brother."
+      }
+    },
+    {
+      "slug": "dar-media-vuelta",
+      "es": "dar media vuelta",
+      "en": "to turn back",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llovía tanto que dimos media vuelta.",
+        "en": "It was raining so hard that we turned back."
+      },
+      "gap": "dimos media vuelta"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Llevo el mensaje a Cusco. ¿Te vienes conmigo?",
+      "en": "I’m taking the message to Cusco. Are you coming with me?",
+      "reply": {
+        "es": "Sí. ¿A qué hora nos ponemos en marcha?",
+        "en": "Yes. What time are we setting off?"
+      },
+      "wrong": [
+        {
+          "es": "Sí. ¿A qué hora cierra el banco?",
+          "en": "Yes. What time does the bank close?"
+        },
+        {
+          "es": "Sí. ¿A qué hora empieza la película?",
+          "en": "Yes. What time does the film start?"
+        }
+      ]
+    },
+    {
+      "es": "Al amanecer. Hay que atravesar dos montañas.",
+      "en": "At dawn. We have to go through two mountains.",
+      "reply": {
+        "es": "¿Y dónde nos alojamos por la noche?",
+        "en": "And where do we stay at night?"
+      },
+      "wrong": [
+        {
+          "es": "¿Y dónde compramos el pan mañana?",
+          "en": "And where do we buy bread tomorrow?"
+        },
+        {
+          "es": "¿Y dónde aparcamos el coche?",
+          "en": "And where do we park the car?"
+        }
+      ]
+    },
+    {
+      "es": "En las casas del camino. ¿Y si te cansas?",
+      "en": "In the houses along the road. And if you get tired?",
+      "reply": {
+        "es": "Pues sigue tú, que el mensaje corre prisa.",
+        "en": "Then you go on, the message is urgent."
+      },
+      "wrong": [
+        {
+          "es": "Pues sigue tú, que la cena está lista.",
+          "en": "Then you go on, dinner is ready."
+        },
+        {
+          "es": "Pues sigue tú, que mi madre está en casa.",
+          "en": "Then you go on, my mum is at home."
+        }
+      ]
+    }
+  ]
+}

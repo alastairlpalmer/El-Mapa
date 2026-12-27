@@ -1,0 +1,222 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v90-el-arte",
+  "title": {
+    "es": "En el museo",
+    "en": "At the museum"
+  },
+  "place": "galeria",
+  "speaker": "ines",
+  "after": "z3.q4-recuerdo",
+  "words": [
+    {
+      "slug": "el-pincel",
+      "es": "el pincel",
+      "en": "paintbrush",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El Greco pintaba con pinceles muy finos.",
+        "en": "El Greco painted with very fine brushes."
+      },
+      "gap": "pinceles"
+    },
+    {
+      "slug": "el-marco",
+      "es": "el marco",
+      "en": "picture frame",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El marco es casi más bonito que el cuadro.",
+        "en": "The frame is almost prettier than the painting."
+      }
+    },
+    {
+      "slug": "la-acuarela",
+      "es": "la acuarela",
+      "en": "watercolour",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi tía pinta acuarelas de paisajes.",
+        "en": "My aunt paints watercolours of landscapes."
+      },
+      "gap": "acuarelas"
+    },
+    {
+      "slug": "el-oleo",
+      "es": "el óleo",
+      "en": "oil painting",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Es un óleo del siglo dieciséis.",
+        "en": "It’s an oil painting from the sixteenth century."
+      }
+    },
+    {
+      "slug": "restaurar",
+      "es": "restaurar",
+      "en": "to restore",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Están restaurando la fachada de la iglesia.",
+        "en": "They’re restoring the church front."
+      },
+      "gap": "restaurando"
+    },
+    {
+      "slug": "la-restauracion",
+      "es": "la restauración",
+      "en": "restoration",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La sala está cerrada por restauración.",
+        "en": "The room is closed for restoration."
+      }
+    },
+    {
+      "slug": "el-original",
+      "es": "el original",
+      "en": "the original",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esto es una copia; el original está en el Prado.",
+        "en": "This is a copy; the original is in the Prado."
+      }
+    },
+    {
+      "slug": "autentico",
+      "es": "auténtico",
+      "en": "genuine",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "¿Es un Greco auténtico?",
+        "en": "Is it a genuine El Greco?"
+      }
+    },
+    {
+      "slug": "la-obra-de-arte",
+      "es": "la obra de arte",
+      "en": "work of art",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esta catedral es una obra de arte.",
+        "en": "This cathedral is a work of art."
+      }
+    },
+    {
+      "slug": "el-escultor",
+      "es": "el escultor",
+      "en": "sculptor",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la escultora"],
+      "example": {
+        "es": "El escultor tardó diez años en hacer la estatua.",
+        "en": "The sculptor took ten years to make the statue."
+      }
+    },
+    {
+      "slug": "el-artista",
+      "es": "el artista",
+      "en": "artist",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "alternatives": ["la artista"],
+      "example": {
+        "es": "Mi hijo quiere ser artista.",
+        "en": "My son wants to be an artist."
+      }
+    },
+    {
+      "slug": "el-horario-de-apertura",
+      "es": "el horario de apertura",
+      "en": "opening hours",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mira el horario de apertura antes de venir.",
+        "en": "Check the opening hours before you come."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Bienvenido al museo. Este cuadro es un óleo del Greco.",
+      "en": "Welcome to the museum. This picture is an El Greco oil painting.",
+      "reply": {
+        "es": "¿Es el original o una copia?",
+        "en": "Is it the original or a copy?"
+      },
+      "wrong": [
+        {
+          "es": "¿Es el autobús o el tren?",
+          "en": "Is it the bus or the train?"
+        },
+        {
+          "es": "¿Es la sopa o el segundo?",
+          "en": "Is it the soup or the main course?"
+        }
+      ]
+    },
+    {
+      "es": "Es auténtico. Lo restauraron el año pasado.",
+      "en": "It’s genuine. They restored it last year.",
+      "reply": {
+        "es": "Se nota. Los colores están muy vivos tras la restauración.",
+        "en": "You can tell. The colours are very bright after the restoration."
+      },
+      "wrong": [
+        {
+          "es": "Se nota. El tráfico está muy mal tras la lluvia.",
+          "en": "You can tell. The traffic is very bad after the rain."
+        },
+        {
+          "es": "Se nota. La tortilla está muy rica tras la siesta.",
+          "en": "You can tell. The tortilla is very tasty after the nap."
+        }
+      ]
+    },
+    {
+      "es": "Fíjate también en el marco: es de madera dorada.",
+      "en": "Look at the frame too: it’s gilded wood.",
+      "reply": {
+        "es": "¡Qué bonito! Es una verdadera obra de arte.",
+        "en": "How lovely! It’s a real work of art."
+      },
+      "wrong": [
+        {
+          "es": "¡Qué bonito! Es una verdadera ganga de oferta.",
+          "en": "How lovely! It’s a real bargain on offer."
+        },
+        {
+          "es": "¡Qué bonito! Es un verdadero atasco de coches.",
+          "en": "How lovely! It’s a real traffic jam."
+        }
+      ]
+    },
+    {
+      "es": "¿Te gustaría volver otro día?",
+      "en": "Would you like to come back another day?",
+      "reply": {
+        "es": "Sí. ¿Cuál es el horario de apertura?",
+        "en": "Yes. What are the opening hours?"
+      },
+      "wrong": [
+        {
+          "es": "Sí. ¿Cuál es tu plato favorito?",
+          "en": "Yes. What’s your favourite dish?"
+        },
+        {
+          "es": "Sí. ¿Cuál es tu número de pie?",
+          "en": "Yes. What’s your shoe size?"
+        }
+      ]
+    }
+  ]
+}

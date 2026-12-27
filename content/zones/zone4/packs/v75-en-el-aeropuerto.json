@@ -1,0 +1,247 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v75-en-el-aeropuerto",
+  "title": {
+    "es": "Nos vamos de vacaciones",
+    "en": "Off on holiday"
+  },
+  "place": "calzada",
+  "speaker": "sayri",
+  "after": "z4.q4-deseo",
+  "words": [
+    {
+      "slug": "pesar-la-maleta",
+      "es": "pesar la maleta",
+      "en": "to weigh your suitcase",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Antes de salir, peso la maleta en casa.",
+        "en": "Before leaving, I weigh my suitcase at home."
+      },
+      "gap": "peso la maleta"
+    },
+    {
+      "slug": "el-exceso-de-equipaje",
+      "es": "el exceso de equipaje",
+      "en": "excess baggage",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pagué cincuenta euros por exceso de equipaje.",
+        "en": "I paid fifty euros for excess baggage."
+      }
+    },
+    {
+      "slug": "embarcar",
+      "es": "embarcar",
+      "en": "to board",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Estamos embarcando por la puerta doce.",
+        "en": "We’re boarding at gate twelve."
+      },
+      "gap": "embarcando"
+    },
+    {
+      "slug": "el-vuelo-directo",
+      "es": "el vuelo directo",
+      "en": "direct flight",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No hay vuelo directo, hay que hacer escala.",
+        "en": "There’s no direct flight, you have to change."
+      }
+    },
+    {
+      "slug": "el-asiento-de-pasillo",
+      "es": "el asiento de pasillo",
+      "en": "aisle seat",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Prefiero el asiento de pasillo para estirar las piernas.",
+        "en": "I prefer the aisle seat to stretch my legs."
+      }
+    },
+    {
+      "slug": "abrocharse-el-cinturon",
+      "es": "abrocharse el cinturón",
+      "en": "to fasten your seat belt",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Por favor, abróchense el cinturón.",
+        "en": "Please fasten your seat belts."
+      },
+      "gap": "abróchense el cinturón"
+    },
+    {
+      "slug": "el-despegue",
+      "es": "el despegue",
+      "en": "take-off",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me pongo nervioso en el despegue.",
+        "en": "I get nervous at take-off."
+      }
+    },
+    {
+      "slug": "el-aterrizaje",
+      "es": "el aterrizaje",
+      "en": "landing (of a plane)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El aterrizaje fue muy suave.",
+        "en": "The landing was very smooth."
+      }
+    },
+    {
+      "slug": "la-turbulencia",
+      "es": "la turbulencia",
+      "en": "turbulence",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hubo muchas turbulencias sobre el mar.",
+        "en": "There was a lot of turbulence over the sea."
+      },
+      "gap": "turbulencias"
+    },
+    {
+      "slug": "la-azafata",
+      "es": "la azafata",
+      "en": "flight attendant",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "note": "A man: el auxiliar de vuelo.",
+      "example": {
+        "es": "La azafata nos trajo agua.",
+        "en": "The flight attendant brought us water."
+      }
+    },
+    {
+      "slug": "la-recogida-de-equipajes",
+      "es": "la recogida de equipajes",
+      "en": "baggage reclaim",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Te espero en la recogida de equipajes.",
+        "en": "I’ll wait for you at baggage reclaim."
+      }
+    },
+    {
+      "slug": "el-jet-lag",
+      "es": "el jet lag",
+      "en": "jet lag",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con el jet lag me despierto a las cuatro.",
+        "en": "With jet lag I wake up at four."
+      }
+    },
+    {
+      "slug": "la-cala",
+      "es": "la cala",
+      "en": "cove",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Encontramos una cala preciosa sin nadie.",
+        "en": "We found a beautiful cove with nobody there."
+      }
+    },
+    {
+      "slug": "el-paseo-maritimo",
+      "es": "el paseo marítimo",
+      "en": "seafront promenade",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Por la noche damos una vuelta por el paseo marítimo.",
+        "en": "At night we stroll along the seafront."
+      }
+    },
+    {
+      "slug": "la-hamaca",
+      "es": "la hamaca",
+      "en": "hammock",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me eché la siesta en la hamaca.",
+        "en": "I had a nap in the hammock."
+      }
+    },
+    {
+      "slug": "darse-un-chapuzon",
+      "es": "darse un chapuzón",
+      "en": "to take a dip",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Nos damos un chapuzón antes de comer?",
+        "en": "Shall we take a dip before lunch?"
+      },
+      "gap": "damos un chapuzón"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Dicen que en tu tiempo la gente viaja por el aire. ¿Es verdad?",
+      "en": "They say in your time people travel by air. Is it true?",
+      "reply": {
+        "es": "Sí, en avión. Lo peor para mí es el despegue.",
+        "en": "Yes, by plane. The worst part for me is take-off."
+      },
+      "wrong": [
+        {
+          "es": "Sí, en avión. Lo peor para mí es el queso.",
+          "en": "Yes, by plane. The worst part for me is cheese."
+        },
+        {
+          "es": "Sí, en avión. Lo peor para mí es el lunes.",
+          "en": "Yes, by plane. The worst part for me is Monday."
+        }
+      ]
+    },
+    {
+      "es": "¿Y puedes llevar todo lo que quieras?",
+      "en": "And can you take everything you want?",
+      "reply": {
+        "es": "No, si llevas mucho pagas exceso de equipaje.",
+        "en": "No, if you take a lot you pay excess baggage."
+      },
+      "wrong": [
+        {
+          "es": "No, si llevas mucho tiempo sin ver a tu madre.",
+          "en": "No, if you haven’t seen your mother for a long time."
+        },
+        {
+          "es": "No, si llevas mucha prisa por la mañana.",
+          "en": "No, if you’re in a big hurry in the morning."
+        }
+      ]
+    },
+    {
+      "es": "Yo cruzo los Andes corriendo en diez días. ¿El avión tarda menos?",
+      "en": "I cross the Andes running in ten days. Is the plane faster?",
+      "reply": {
+        "es": "Mucho menos. Pero luego tienes jet lag.",
+        "en": "Much faster. But then you get jet lag."
+      },
+      "wrong": [
+        {
+          "es": "Mucho menos. Pero luego tienes deberes.",
+          "en": "Much faster. But then you have homework."
+        },
+        {
+          "es": "Mucho menos. Pero luego tienes hermanos.",
+          "en": "Much faster. But then you have brothers."
+        }
+      ]
+    }
+  ]
+}

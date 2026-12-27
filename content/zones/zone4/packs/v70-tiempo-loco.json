@@ -1,0 +1,199 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v70-tiempo-loco",
+  "title": {
+    "es": "Tiempo loco",
+    "en": "Wild weather"
+  },
+  "place": "andes",
+  "speaker": "sayri",
+  "after": "z4.q5-andes",
+  "words": [
+    {
+      "slug": "granizar",
+      "es": "granizar",
+      "en": "to hail",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Ayer granizó y se rompieron dos cristales.",
+        "en": "Yesterday it hailed and two windows broke."
+      },
+      "gap": "granizó"
+    },
+    {
+      "slug": "el-aguacero",
+      "es": "el aguacero",
+      "en": "downpour",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Nos pilló un aguacero de camino a casa.",
+        "en": "We got caught in a downpour on the way home."
+      }
+    },
+    {
+      "slug": "caer-chuzos-de-punta",
+      "es": "caer chuzos de punta",
+      "en": "to bucket down",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No salgas ahora, que están cayendo chuzos de punta.",
+        "en": "Don’t go out now, it’s pouring down."
+      },
+      "gap": "cayendo chuzos de punta"
+    },
+    {
+      "slug": "el-diluvio",
+      "es": "el diluvio",
+      "en": "deluge",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esto no es lluvia, es un diluvio.",
+        "en": "This isn’t rain, it’s a deluge."
+      }
+    },
+    {
+      "slug": "la-nevada",
+      "es": "la nevada",
+      "en": "snowfall",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con la nevada cerraron la carretera del puerto.",
+        "en": "With the snowfall they closed the mountain pass road."
+      }
+    },
+    {
+      "slug": "un-sol-de-justicia",
+      "es": "un sol de justicia",
+      "en": "blazing sun",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A mediodía hace un sol de justicia.",
+        "en": "At midday the sun is blazing."
+      }
+    },
+    {
+      "slug": "achicharrarse",
+      "es": "achicharrarse",
+      "en": "to roast (in the heat)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "En agosto te achicharras en Sevilla.",
+        "en": "In August you roast in Seville."
+      },
+      "gap": "achicharras"
+    },
+    {
+      "slug": "la-brisa",
+      "es": "la brisa",
+      "en": "breeze",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Por la tarde sopla una brisa muy agradable.",
+        "en": "In the afternoon a lovely breeze blows."
+      }
+    },
+    {
+      "slug": "la-prevision",
+      "es": "la previsión",
+      "en": "weather outlook",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La previsión dice que lloverá el fin de semana.",
+        "en": "The outlook says it’ll rain at the weekend."
+      }
+    },
+    {
+      "slug": "el-vendaval",
+      "es": "el vendaval",
+      "en": "gale",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El vendaval tiró dos árboles en la plaza.",
+        "en": "The gale blew down two trees in the square."
+      }
+    },
+    {
+      "slug": "la-ventisca",
+      "es": "la ventisca",
+      "en": "blizzard",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Nos pilló una ventisca en la sierra.",
+        "en": "We got caught in a blizzard in the mountains."
+      }
+    },
+    {
+      "slug": "hace-un-dia-de-perros",
+      "es": "hace un día de perros",
+      "en": "the weather is foul",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No salgas, hace un día de perros.",
+        "en": "Don’t go out, the weather is foul."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Corre, ponte a cubierto! Va a granizar.",
+      "en": "Run, take cover! It’s going to hail.",
+      "reply": {
+        "es": "¡Uf! Y esta mañana hacía un sol de justicia.",
+        "en": "Phew! And this morning the sun was blazing."
+      },
+      "wrong": [
+        {
+          "es": "¡Uf! Y esta mañana me he dejado las llaves.",
+          "en": "Phew! And this morning I left my keys behind."
+        },
+        {
+          "es": "¡Uf! Y esta mañana he comido muy poco.",
+          "en": "Phew! And this morning I ate very little."
+        }
+      ]
+    },
+    {
+      "es": "En la montaña el tiempo cambia en un momento.",
+      "en": "In the mountains the weather changes in a moment.",
+      "reply": {
+        "es": "Ya veo. Y la previsión decía cielo despejado.",
+        "en": "I can see. And the outlook said clear skies."
+      },
+      "wrong": [
+        {
+          "es": "Ya veo. Y el museo cierra los lunes.",
+          "en": "I can see. And the museum is shut on Mondays."
+        },
+        {
+          "es": "Ya veo. Y mi hermana se casa en junio.",
+          "en": "I can see. And my sister gets married in June."
+        }
+      ]
+    },
+    {
+      "es": "¿Llevas ropa de abrigo? Arriba hay una nevada enorme.",
+      "en": "Have you got warm clothes? There’s huge snowfall up there.",
+      "reply": {
+        "es": "No mucha. ¡Y mira, están cayendo chuzos de punta!",
+        "en": "Not much. And look, it’s bucketing down!"
+      },
+      "wrong": [
+        {
+          "es": "No mucha. ¡Y mira, están poniendo una película!",
+          "en": "Not much. And look, they’re showing a film!"
+        },
+        {
+          "es": "No mucha. ¡Y mira, están vendiendo fruta barata!",
+          "en": "Not much. And look, they’re selling cheap fruit!"
+        }
+      ]
+    }
+  ]
+}

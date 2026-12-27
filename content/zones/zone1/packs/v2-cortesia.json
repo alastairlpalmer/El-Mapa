@@ -143,5 +143,61 @@
       },
       "gap": "qué amable"
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Buenos días! ¿Cómo estás?",
+      "en": "Good morning! How are you?",
+      "reply": {
+        "es": "Muy bien, gracias. ¿Y tú?",
+        "en": "Very well, thanks. And you?"
+      },
+      "wrong": [
+        {
+          "es": "Son las tres y diez.",
+          "en": "It’s ten past three."
+        },
+        {
+          "es": "Es la casa de mi tía.",
+          "en": "It’s my aunt’s house."
+        }
+      ]
+    },
+    {
+      "es": "Bien, gracias. Toma, unas naranjas de mi árbol.",
+      "en": "Fine, thanks. Here, some oranges from my tree.",
+      "reply": {
+        "es": "¡Qué amable! Muchas gracias.",
+        "en": "How kind! Thank you very much."
+      },
+      "wrong": [
+        {
+          "es": "No, el lunes no trabajo.",
+          "en": "No, I don’t work on Monday."
+        },
+        {
+          "es": "Sí, vivo cerca del río.",
+          "en": "Yes, I live near the river."
+        }
+      ]
+    },
+    {
+      "es": "De nada. Bueno, me voy a casa. ¡Hasta luego!",
+      "en": "You’re welcome. Well, I’m off home. See you later!",
+      "reply": {
+        "es": "Adiós, don Tomás. ¡Nos vemos!",
+        "en": "Bye, Don Tomás. See you!"
+      },
+      "wrong": [
+        {
+          "es": "Sí, dos kilos, por favor.",
+          "en": "Yes, two kilos, please."
+        },
+        {
+          "es": "No, mi hermano es mayor.",
+          "en": "No, my brother is older."
+        }
+      ]
+    }
   ]
 }

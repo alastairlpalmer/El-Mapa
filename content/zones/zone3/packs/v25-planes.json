@@ -131,5 +131,61 @@
         "en": "Come round whenever you like."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Quedamos esta noche en la plaza?",
+      "en": "Shall we meet in the square tonight?",
+      "reply": {
+        "es": "Vale. ¿A qué hora te viene bien?",
+        "en": "OK. What time suits you?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, el libro me gustó mucho.",
+          "en": "Yes, I really liked the book."
+        },
+        {
+          "es": "No, mi madre es de Cuenca.",
+          "en": "No, my mum is from Cuenca."
+        }
+      ]
+    },
+    {
+      "es": "A las diez. Conozco un garito nuevo con música en directo.",
+      "en": "At ten. I know a new bar with live music.",
+      "reply": {
+        "es": "¡Genial! Y esta vez me toca pagar a mí.",
+        "en": "Great! And this time it’s my turn to pay."
+      },
+      "wrong": [
+        {
+          "es": "¡Genial! Mi piso tiene terraza.",
+          "en": "Great! My flat has a terrace."
+        },
+        {
+          "es": "¡Genial! Mi perro ya tiene un año.",
+          "en": "Great! My dog is already one."
+        }
+      ]
+    },
+    {
+      "es": "Vale. Pero no llegues tarde como la última vez.",
+      "en": "OK. But don’t be late like last time.",
+      "reply": {
+        "es": "No te preocupes, esta vez llegamos a tiempo.",
+        "en": "Don’t worry, this time we’ll get there on time."
+      },
+      "wrong": [
+        {
+          "es": "No te preocupes, ya he comido algo.",
+          "en": "Don’t worry, I’ve already eaten something."
+        },
+        {
+          "es": "No te preocupes, el perro no muerde.",
+          "en": "Don’t worry, the dog doesn’t bite."
+        }
+      ]
+    }
   ]
 }

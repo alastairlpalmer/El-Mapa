@@ -1,0 +1,185 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v67-apanarselas",
+  "title": {
+    "es": "Apañárselas",
+    "en": "Getting by"
+  },
+  "place": "tormes",
+  "speaker": "lazaro",
+  "after": "z5.q4-golondrinas",
+  "words": [
+    {
+      "slug": "aclararse",
+      "es": "aclararse",
+      "en": "to get your head around it",
+      "partOfSpeech": "verb",
+      "note": "Colloquial: «no me aclaro».",
+      "example": {
+        "es": "Con tantas instrucciones no me aclaro.",
+        "en": "With so many instructions, I can't figure it out."
+      },
+      "gap": "aclaro"
+    },
+    {
+      "slug": "apurar",
+      "es": "apurar",
+      "en": "to drink up (finish off)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Apura el café, que nos vamos.",
+        "en": "Drink up your coffee, we're leaving."
+      },
+      "gap": "Apura"
+    },
+    {
+      "slug": "abusar-de",
+      "es": "abusar de",
+      "en": "to take liberties with",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No abuses de su paciencia.",
+        "en": "Don't push your luck with his patience."
+      },
+      "gap": "abuses de"
+    },
+    {
+      "slug": "cundir",
+      "es": "cundir",
+      "en": "to be productive (go a long way)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Hoy me ha cundido mucho el día.",
+        "en": "I've got loads done today."
+      },
+      "gap": "cundido"
+    },
+    {
+      "slug": "compaginar",
+      "es": "compaginar",
+      "en": "to combine (two things)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Es difícil compaginar el trabajo y los estudios.",
+        "en": "It's hard to combine work and studies."
+      }
+    },
+    {
+      "slug": "desentonar",
+      "es": "desentonar",
+      "en": "to look out of place (clash)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Ese sofá desentona con el resto del salón.",
+        "en": "That sofa clashes with the rest of the living room."
+      },
+      "gap": "desentona"
+    },
+    {
+      "slug": "alardear",
+      "es": "alardear",
+      "en": "to brag",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Siempre está alardeando de su coche nuevo.",
+        "en": "He's always bragging about his new car."
+      },
+      "gap": "alardeando"
+    },
+    {
+      "slug": "ganarse-el-pan",
+      "es": "ganarse el pan",
+      "en": "to earn your daily bread",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Se gana el pan tocando la guitarra en la calle.",
+        "en": "He earns his living playing the guitar in the street."
+      },
+      "gap": "gana el pan"
+    },
+    {
+      "slug": "sacar-partido",
+      "es": "sacar partido",
+      "en": "to get the most out of",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hay que sacar partido de las vacaciones.",
+        "en": "You have to make the most of the holidays."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Ahora sirvo al ciego y a la vez busco comida. No es fácil compaginar las dos cosas.",
+      "en": "I serve the blind man and look for food too. It's hard to combine the two.",
+      "reply": {
+        "es": "Ya, pero tú no abuses de su paciencia.",
+        "en": "Yes, but don't push his patience too far."
+      },
+      "wrong": [
+        {
+          "es": "Ya, pero tú no compres ese coche.",
+          "en": "Yes, but don't buy that car."
+        },
+        {
+          "es": "Ya, pero tú no cantes en la ducha.",
+          "en": "Yes, but don't sing in the shower."
+        }
+      ]
+    },
+    {
+      "es": "Hoy he encontrado pan, queso y hasta una salchicha.",
+      "en": "Today I found bread, cheese and even a sausage.",
+      "reply": {
+        "es": "¡Vaya! Hoy te ha cundido mucho el día.",
+        "en": "Wow! You've got loads done today."
+      },
+      "wrong": [
+        {
+          "es": "¡Vaya! Hoy te ha tocado la lotería.",
+          "en": "Wow! You've won the lottery today."
+        },
+        {
+          "es": "¡Vaya! Hoy te has cortado el pelo.",
+          "en": "Wow! You've had your hair cut today."
+        }
+      ]
+    },
+    {
+      "es": "El ciego me ha dado vino, pero me lo tengo que beber antes de que vuelva.",
+      "en": "The blind man gave me wine, but I must drink it before he's back.",
+      "reply": {
+        "es": "Pues apura el vaso, que ya viene.",
+        "en": "Then drink up, he's coming."
+      },
+      "wrong": [
+        {
+          "es": "Pues apaga la luz, que hay fútbol.",
+          "en": "Then turn off the light, the football's on."
+        },
+        {
+          "es": "Pues abre la ventana, que hace sol.",
+          "en": "Then open the window, it's sunny."
+        }
+      ]
+    },
+    {
+      "es": "Los otros chicos siempre presumen de sus amos ricos.",
+      "en": "The other boys always show off about their rich masters.",
+      "reply": {
+        "es": "Déjalos, les encanta alardear.",
+        "en": "Leave them, they love to brag."
+      },
+      "wrong": [
+        {
+          "es": "Déjalos, les encanta el chocolate.",
+          "en": "Leave them, they love chocolate."
+        },
+        {
+          "es": "Déjalos, les encanta nadar.",
+          "en": "Leave them, they love swimming."
+        }
+      ]
+    }
+  ]
+}

@@ -118,5 +118,61 @@
         "en": "Enjoy the trip!"
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Qué ruido hay hoy en el centro!",
+      "en": "There’s so much noise in the centre today!",
+      "reply": {
+        "es": "Sí, y mucho tráfico también.",
+        "en": "Yes, and lots of traffic too."
+      },
+      "wrong": [
+        {
+          "es": "No, gracias, ya he cenado.",
+          "en": "No, thanks, I’ve had dinner."
+        },
+        {
+          "es": "Sí, mi hija tiene diez años.",
+          "en": "Yes, my daughter is ten."
+        }
+      ]
+    },
+    {
+      "es": "Por eso no traigo el coche. Aquí no se puede aparcar.",
+      "en": "That’s why I don’t bring the car. You can’t park here.",
+      "reply": {
+        "es": "Yo prefiero ir a pie por la ciudad.",
+        "en": "I prefer to walk around the city."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la cama es muy cómoda.",
+          "en": "Yes, the bed is very comfortable."
+        },
+        {
+          "es": "No, el pescado no me gusta.",
+          "en": "No, I don’t like fish."
+        }
+      ]
+    },
+    {
+      "es": "¿Vamos a la catedral? Siempre hay mucha gente.",
+      "en": "Shall we go to the cathedral? It’s always busy.",
+      "reply": {
+        "es": "No importa, la cola va rápido.",
+        "en": "Never mind, the queue moves fast."
+      },
+      "wrong": [
+        {
+          "es": "Sí, los zapatos son nuevos.",
+          "en": "Yes, the shoes are new."
+        },
+        {
+          "es": "No, mi tren sale de Madrid.",
+          "en": "No, my train leaves from Madrid."
+        }
+      ]
+    }
   ]
 }

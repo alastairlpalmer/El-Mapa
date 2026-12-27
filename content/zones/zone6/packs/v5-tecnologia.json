@@ -153,5 +153,61 @@
         "en": "I tried a virtual reality headset at the fair."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¡El ordenador del estudio no funciona! Se está actualizando.",
+      "en": "The studio computer isn’t working! It’s updating.",
+      "reply": {
+        "es": "¿Otra vez? ¿Cuánto tarda?",
+        "en": "Again? How long does it take?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, me encanta esa canción.",
+          "en": "Yes, I love that song."
+        },
+        {
+          "es": "No, mi tía vive en Gijón.",
+          "en": "No, my aunt lives in Gijón."
+        }
+      ]
+    },
+    {
+      "es": "Ni idea. Y encima ayer hubo un ciberataque al servidor.",
+      "en": "No idea. And on top of that there was a cyberattack on the server yesterday.",
+      "reply": {
+        "es": "¡Qué miedo! ¿Tenemos copia de seguridad?",
+        "en": "Scary! Have we got a backup?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué bien! Mañana es festivo.",
+          "en": "Great! Tomorrow is a holiday."
+        },
+        {
+          "es": "Sí, el bar de abajo cierra a las doce.",
+          "en": "Yes, the bar downstairs closes at twelve."
+        }
+      ]
+    },
+    {
+      "es": "Sí, menos mal. Pero hay que cambiar todas las contraseñas.",
+      "en": "Yes, thank goodness. But we must change all the passwords.",
+      "reply": {
+        "es": "Vale, y también hay que cuidar más la privacidad.",
+        "en": "OK, and we also need to protect privacy better."
+      },
+      "wrong": [
+        {
+          "es": "No, el tren de Bilbao va lleno.",
+          "en": "No, the Bilbao train is full."
+        },
+        {
+          "es": "Sí, mi hermano juega al baloncesto.",
+          "en": "Yes, my brother plays basketball."
+        }
+      ]
+    }
   ]
 }

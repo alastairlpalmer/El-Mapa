@@ -154,5 +154,61 @@
       },
       "gap": "friega"
     }
+  ],
+  "chat": [
+    {
+      "es": "Tengo hambre. ¿Qué hay en la nevera?",
+      "en": "I’m hungry. What’s in the fridge?",
+      "reply": {
+        "es": "Hay leche, huevos y una botella de agua.",
+        "en": "There’s milk, eggs and a bottle of water."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi madre es de Bilbao.",
+          "en": "Yes, my mother is from Bilbao."
+        },
+        {
+          "es": "No, el tren sale a las ocho.",
+          "en": "No, the train leaves at eight."
+        }
+      ]
+    },
+    {
+      "es": "Hago un bizcocho. ¿Enciendes el horno?",
+      "en": "I’ll make a sponge cake. Will you turn on the oven?",
+      "reply": {
+        "es": "Claro. ¿A cuántos grados?",
+        "en": "Sure. At how many degrees?"
+      },
+      "wrong": [
+        {
+          "es": "No, mi perro se llama Toby.",
+          "en": "No, my dog is called Toby."
+        },
+        {
+          "es": "Sí, el museo abre hoy.",
+          "en": "Yes, the museum opens today."
+        }
+      ]
+    },
+    {
+      "es": "Luego hay que limpiar. ¿Tú friegas los platos?",
+      "en": "Afterwards we must clean up. Will you wash the dishes?",
+      "reply": {
+        "es": "Vale, y tú sacas la basura.",
+        "en": "OK, and you take out the rubbish."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi abuela tiene un gato.",
+          "en": "Yes, my grandmother has a cat."
+        },
+        {
+          "es": "No, el bar está cerrado hoy.",
+          "en": "No, the bar is closed today."
+        }
+      ]
+    }
   ]
 }

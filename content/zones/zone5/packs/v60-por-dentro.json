@@ -1,0 +1,221 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v60-por-dentro",
+  "title": {
+    "es": "Lo que llevas dentro",
+    "en": "What you feel inside"
+  },
+  "place": "sevilla",
+  "speaker": "poeta",
+  "after": "z5.q6-tinta",
+  "words": [
+    {
+      "slug": "arrebato",
+      "es": "el arrebato",
+      "en": "sudden impulse",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En un arrebato, lo dejó todo y se fue a vivir a Cádiz.",
+        "en": "On a sudden impulse, she left everything and moved to Cádiz."
+      }
+    },
+    {
+      "slug": "estresarse",
+      "es": "estresarse",
+      "en": "to get stressed",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No te estreses, que hay tiempo.",
+        "en": "Don't get stressed, there's time."
+      },
+      "gap": "estreses"
+    },
+    {
+      "slug": "antojo",
+      "es": "el antojo",
+      "en": "craving",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo antojo de chocolate.",
+        "en": "I've got a craving for chocolate."
+      }
+    },
+    {
+      "slug": "bobada",
+      "es": "la bobada",
+      "en": "silly thing",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No digas bobadas.",
+        "en": "Don't talk nonsense."
+      },
+      "gap": "bobadas"
+    },
+    {
+      "slug": "levantar-el-animo",
+      "es": "levantar el ánimo",
+      "en": "to cheer up (someone)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Esta canción siempre me levanta el ánimo.",
+        "en": "This song always cheers me up."
+      },
+      "gap": "levanta el ánimo"
+    },
+    {
+      "slug": "euforia",
+      "es": "la euforia",
+      "en": "euphoria",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Cuando ganó España, la euforia en la calle era increíble.",
+        "en": "When Spain won, the euphoria in the streets was incredible."
+      }
+    },
+    {
+      "slug": "desahogo",
+      "es": "el desahogo",
+      "en": "emotional release",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Llorar un rato fue un desahogo.",
+        "en": "Having a little cry was a real release."
+      }
+    },
+    {
+      "slug": "apego",
+      "es": "el apego",
+      "en": "attachment (emotional)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Le tengo mucho apego a esta casa.",
+        "en": "I'm very attached to this house."
+      }
+    },
+    {
+      "slug": "inseguridad",
+      "es": "la inseguridad",
+      "en": "insecurity",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Sus celos vienen de su inseguridad.",
+        "en": "His jealousy comes from his insecurity."
+      }
+    },
+    {
+      "slug": "desconfianza",
+      "es": "la desconfianza",
+      "en": "distrust",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me mira siempre con desconfianza.",
+        "en": "She always looks at me with distrust."
+      }
+    },
+    {
+      "slug": "remordimiento",
+      "es": "el remordimiento",
+      "en": "remorse",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo remordimientos por no haberla llamado.",
+        "en": "I feel remorse for not having called her."
+      },
+      "gap": "remordimientos"
+    },
+    {
+      "slug": "avergonzarse",
+      "es": "avergonzarse",
+      "en": "to be ashamed",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No te avergüences de tus orígenes.",
+        "en": "Don't be ashamed of where you come from."
+      },
+      "gap": "avergüences"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Ella no me quiere. Me mira con desconfianza.",
+      "en": "She doesn't love me. She looks at me with distrust.",
+      "reply": {
+        "es": "Quizá es que no te conoce. Dale tiempo.",
+        "en": "Maybe she doesn't know you yet. Give her time."
+      },
+      "wrong": [
+        {
+          "es": "Quizá es solo el tráfico. Sal antes.",
+          "en": "Maybe it's just the traffic. Leave earlier."
+        },
+        {
+          "es": "Quizá es solo la sal. Ponle menos.",
+          "en": "Maybe it's just the salt. Put in less."
+        }
+      ]
+    },
+    {
+      "es": "Le escribí una rima y no me contestó. Me da vergüenza.",
+      "en": "I wrote her a rhyme and she didn't answer. I feel ashamed.",
+      "reply": {
+        "es": "No te avergüences de lo que sientes.",
+        "en": "Don't be ashamed of what you feel."
+      },
+      "wrong": [
+        {
+          "es": "No te olvides de comprar leche.",
+          "en": "Don't forget to buy milk."
+        },
+        {
+          "es": "No te pongas esa corbata hoy.",
+          "en": "Don't wear that tie today."
+        }
+      ]
+    },
+    {
+      "es": "Tengo remordimientos. Quizá fui demasiado intenso.",
+      "en": "I feel remorse. Maybe I was too intense.",
+      "reply": {
+        "es": "Bueno, eso es por tu inseguridad.",
+        "en": "Well, that's because of your insecurity."
+      },
+      "wrong": [
+        {
+          "es": "Bueno, eso es por la autopista.",
+          "en": "Well, that's along the motorway."
+        },
+        {
+          "es": "Bueno, eso es para el jueves.",
+          "en": "Well, that's for Thursday."
+        }
+      ]
+    },
+    {
+      "es": "¿Y si me olvido de ella y me voy de Sevilla?",
+      "en": "What if I forget her and leave Seville?",
+      "reply": {
+        "es": "¿Tú? Le tienes demasiado apego a esta ciudad.",
+        "en": "You? You're far too attached to this city."
+      },
+      "wrong": [
+        {
+          "es": "¿Tú? Le tienes demasiado miedo a los perros.",
+          "en": "You? You're far too scared of dogs."
+        },
+        {
+          "es": "¿Tú? Le pones demasiada sal a la comida.",
+          "en": "You? You put far too much salt in your food."
+        }
+      ]
+    }
+  ]
+}

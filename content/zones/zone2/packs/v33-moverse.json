@@ -117,5 +117,61 @@
         "en": "In autumn the leaves fall from the trees."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "En casa, ¿vas al gimnasio?",
+      "en": "At home, do you go to the gym?",
+      "reply": {
+        "es": "No, prefiero hacer ejercicio fuera.",
+        "en": "No, I prefer exercising outdoors."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi casa tiene tres pisos.",
+          "en": "Yes, my house has three floors."
+        },
+        {
+          "es": "No, el pan es de ayer.",
+          "en": "No, the bread is from yesterday."
+        }
+      ]
+    },
+    {
+      "es": "Yo también. Aquí en la meseta no hay ni un bosque.",
+      "en": "Me too. Here on the meseta there isn’t a single forest.",
+      "reply": {
+        "es": "Es verdad, pero el cielo es precioso.",
+        "en": "True, but the sky is beautiful."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la cuenta, por favor.",
+          "en": "Yes, the bill, please."
+        },
+        {
+          "es": "No, mañana tengo clase.",
+          "en": "No, I’ve got a class tomorrow."
+        }
+      ]
+    },
+    {
+      "es": "¿Quieres un cigarro?",
+      "en": "Do you want a cigarette?",
+      "reply": {
+        "es": "No, gracias, no me gusta fumar.",
+        "en": "No, thanks, I don’t like smoking."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el albergue está lleno.",
+          "en": "Yes, the hostel is full."
+        },
+        {
+          "es": "No, mi hermana es mayor.",
+          "en": "No, my sister is older."
+        }
+      ]
+    }
   ]
 }

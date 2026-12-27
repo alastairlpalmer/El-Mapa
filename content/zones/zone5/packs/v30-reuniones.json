@@ -139,5 +139,61 @@
         "en": "The cut-off date for sending the report is Friday."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "He convocado una reunión para mañana. ¿Puedes venir?",
+      "en": "I’ve called a meeting for tomorrow. Can you come?",
+      "reply": {
+        "es": "Sí, claro. ¿Cuál es el orden del día?",
+        "en": "Yes, of course. What’s the agenda?"
+      },
+      "wrong": [
+        {
+          "es": "No, mi bici está en el garaje.",
+          "en": "No, my bike is in the garage."
+        },
+        {
+          "es": "Sí, mi madre cocina muy bien.",
+          "en": "Yes, my mum cooks very well."
+        }
+      ]
+    },
+    {
+      "es": "Primero, una lluvia de ideas para la fiesta del palacio.",
+      "en": "First, a brainstorm for the palace party.",
+      "reply": {
+        "es": "¡Qué bien! Yo puedo escribir el acta.",
+        "en": "Great! I can write the minutes."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el hotel está cerca de la playa.",
+          "en": "Yes, the hotel is near the beach."
+        },
+        {
+          "es": "Ayer compré unos zapatos negros.",
+          "en": "I bought some black shoes yesterday."
+        }
+      ]
+    },
+    {
+      "es": "Gracias. La fecha tope para las ideas es el viernes.",
+      "en": "Thanks. The cut-off date for ideas is Friday.",
+      "reply": {
+        "es": "De acuerdo. Tomo nota.",
+        "en": "All right. I’ll take note."
+      },
+      "wrong": [
+        {
+          "es": "No, gracias, no fumo.",
+          "en": "No, thanks, I don’t smoke."
+        },
+        {
+          "es": "Me gusta el té verde.",
+          "en": "I like green tea."
+        }
+      ]
+    }
   ]
 }

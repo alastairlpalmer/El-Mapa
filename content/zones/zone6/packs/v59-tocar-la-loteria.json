@@ -1,0 +1,231 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v59-tocar-la-loteria",
+  "title": {
+    "es": "Si me toca la lotería",
+    "en": "If I win the lottery"
+  },
+  "place": "estudio",
+  "speaker": "mateo",
+  "after": "z6.q6-caribe",
+  "words": [
+    {
+      "slug": "apuesta",
+      "es": "la apuesta",
+      "en": "bet",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hicimos una apuesta y la perdí.",
+        "en": "We made a bet and I lost it."
+      }
+    },
+    {
+      "slug": "apostar",
+      "es": "apostar",
+      "en": "to bet",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi tío apuesta cada domingo a los caballos.",
+        "en": "My uncle bets on the horses every Sunday."
+      },
+      "gap": "apuesta"
+    },
+    {
+      "slug": "sorteo",
+      "es": "el sorteo",
+      "en": "draw (lottery)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El sorteo es mañana a las doce.",
+        "en": "The draw is tomorrow at twelve."
+      }
+    },
+    {
+      "slug": "loteria-de-navidad",
+      "es": "la lotería de Navidad",
+      "en": "Christmas lottery",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En la oficina compramos juntos la lotería de Navidad.",
+        "en": "At the office we buy the Christmas lottery together."
+      }
+    },
+    {
+      "slug": "decimo",
+      "es": "el décimo",
+      "en": "lottery ticket (tenth share)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me he comprado un décimo en Doña Manolita.",
+        "en": "I've bought a lottery ticket at Doña Manolita."
+      }
+    },
+    {
+      "slug": "tocar-la-loteria",
+      "es": "tocar la lotería",
+      "en": "to win the lottery",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Si me toca la lotería, dejo el trabajo.",
+        "en": "If I win the lottery, I am quitting my job."
+      },
+      "gap": "toca la lotería"
+    },
+    {
+      "slug": "reintegro",
+      "es": "el reintegro",
+      "en": "money back (lottery)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No ganamos nada, solo el reintegro.",
+        "en": "We won nothing, just our money back."
+      }
+    },
+    {
+      "slug": "quiniela",
+      "es": "la quiniela",
+      "en": "football pools",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi padre rellena la quiniela todas las semanas.",
+        "en": "My father fills in the football pools every week."
+      }
+    },
+    {
+      "slug": "rasca",
+      "es": "el rasca",
+      "en": "scratch card",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Compré un rasca y gané cinco euros.",
+        "en": "I bought a scratch card and won five euros."
+      }
+    },
+    {
+      "slug": "tocar-madera",
+      "es": "tocar madera",
+      "en": "to touch wood",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Este año no me he puesto malo, toco madera.",
+        "en": "I haven't been ill this year, touch wood."
+      },
+      "gap": "toco madera"
+    },
+    {
+      "slug": "potra",
+      "es": "la potra",
+      "en": "sheer luck",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¡Qué potra tienes! Siempre te toca algo.",
+        "en": "What sheer luck you have! You always win something."
+      }
+    },
+    {
+      "slug": "suerte-de-principiante",
+      "es": "la suerte de principiante",
+      "en": "beginner's luck",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Gané la primera partida: suerte de principiante.",
+        "en": "I won the first game: beginner's luck."
+      },
+      "gap": "suerte de principiante"
+    },
+    {
+      "slug": "forrarse",
+      "es": "forrarse",
+      "en": "to make a fortune",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se forró vendiendo pisos en los noventa.",
+        "en": "He made a fortune selling flats in the nineties."
+      },
+      "gap": "forró"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Has comprado ya la lotería de Navidad?",
+      "en": "Have you bought the Christmas lottery yet?",
+      "reply": {
+        "es": "Sí, tengo un décimo con los compañeros de trabajo.",
+        "en": "Yes, I have a ticket with my workmates."
+      },
+      "wrong": [
+        {
+          "es": "Sí, tengo un hermano que vive en Lima.",
+          "en": "Yes, I have a brother who lives in Lima."
+        },
+        {
+          "es": "Sí, tengo una cita con el dentista mañana.",
+          "en": "Yes, I have a dentist appointment tomorrow."
+        }
+      ]
+    },
+    {
+      "es": "Yo nunca gano nada. Como mucho, el reintegro.",
+      "en": "I never win anything. At most, my money back.",
+      "reply": {
+        "es": "Pues mi prima tiene una potra increíble con el rasca.",
+        "en": "Well, my cousin has incredible luck with scratch cards."
+      },
+      "wrong": [
+        {
+          "es": "Pues mi prima tiene una casa preciosa en la sierra.",
+          "en": "Well, my cousin has a lovely house in the mountains."
+        },
+        {
+          "es": "Pues mi prima tiene un gato que se llama Nube.",
+          "en": "Well, my cousin has a cat called Cloud."
+        }
+      ]
+    },
+    {
+      "es": "¿Y tú qué harías si te toca la lotería?",
+      "en": "And what would you do if you won the lottery?",
+      "reply": {
+        "es": "Viajar por todo el mundo y ayudar a mi familia.",
+        "en": "Travel all over the world and help my family."
+      },
+      "wrong": [
+        {
+          "es": "Lavar el coche y cambiar las sábanas.",
+          "en": "Wash the car and change the sheets."
+        },
+        {
+          "es": "Ponerme el jersey y cerrar la ventana.",
+          "en": "Put my jumper on and shut the window."
+        }
+      ]
+    },
+    {
+      "es": "Yo dejaría la radio y me iría a vivir a la playa. Ojalá...",
+      "en": "I'd leave radio and go and live on the beach. If only...",
+      "reply": {
+        "es": "Bueno, este año nos toca, ya verás. Toco madera.",
+        "en": "Well, this year we'll win, you'll see. Touch wood."
+      },
+      "wrong": [
+        {
+          "es": "Bueno, este año nos mudamos, ya verás. Hay sitio.",
+          "en": "Well, this year we're moving, you'll see. There's room."
+        },
+        {
+          "es": "Bueno, este año nos casamos, ya verás. En mayo.",
+          "en": "Well, this year we're getting married, you'll see. In May."
+        }
+      ]
+    }
+  ]
+}

@@ -150,5 +150,61 @@
       },
       "gap": "sienta bien"
     }
+  ],
+  "chat": [
+    {
+      "es": "Tienes cara de sueño. ¿Trasnochas mucho?",
+      "en": "You look sleepy. Do you stay up late a lot?",
+      "reply": {
+        "es": "Sí, últimamente tengo insomnio.",
+        "en": "Yes, I’ve had insomnia lately."
+      },
+      "wrong": [
+        {
+          "es": "No, prefiero la playa a la montaña.",
+          "en": "No, I prefer the beach to the mountains."
+        },
+        {
+          "es": "Sí, vivo en el tercer piso.",
+          "en": "Yes, I live on the third floor."
+        }
+      ]
+    },
+    {
+      "es": "Yo escribo de noche, pero luego paseo por el río. ¿Y tú qué haces?",
+      "en": "I write at night, but then I walk by the river. And what do you do?",
+      "reply": {
+        "es": "Leo un rato. Me ayuda a desconectar.",
+        "en": "I read for a while. It helps me switch off."
+      },
+      "wrong": [
+        {
+          "es": "El martes que viene, a las cinco.",
+          "en": "Next Tuesday, at five."
+        },
+        {
+          "es": "Con mi primo y sus dos hijos.",
+          "en": "With my cousin and his two children."
+        }
+      ]
+    },
+    {
+      "es": "Muy bien. Hay que cuidar la salud mental.",
+      "en": "Good. You have to look after your mental health.",
+      "reply": {
+        "es": "Tienes razón. Busco un poco más de equilibrio.",
+        "en": "You’re right. I’m looking for a bit more balance."
+      },
+      "wrong": [
+        {
+          "es": "Lo siento, hoy no llevo nada de cambio.",
+          "en": "Sorry, I haven’t got any change today."
+        },
+        {
+          "es": "El autobús para delante del museo.",
+          "en": "The bus stops in front of the museum."
+        }
+      ]
+    }
   ]
 }

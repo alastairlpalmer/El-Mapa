@@ -1,0 +1,178 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v77-con-las-manos",
+  "title": {
+    "es": "Con las manos",
+    "en": "With your hands"
+  },
+  "place": "tlatelolco",
+  "speaker": "yaotl",
+  "after": "z4.q1-lago",
+  "words": [
+    {
+      "slug": "agarrar",
+      "es": "agarrar",
+      "en": "to grab",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Agárrate fuerte, que el autobús frena mucho.",
+        "en": "Hold on tight, the bus brakes hard."
+      },
+      "gap": "Agárrate"
+    },
+    {
+      "slug": "sujetar",
+      "es": "sujetar",
+      "en": "to hold (steady)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Sujeta la escalera mientras subo.",
+        "en": "Hold the ladder steady while I go up."
+      },
+      "gap": "Sujeta"
+    },
+    {
+      "slug": "arrastrar",
+      "es": "arrastrar",
+      "en": "to drag",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No arrastres la silla, que haces ruido.",
+        "en": "Don’t drag the chair, you’re making noise."
+      },
+      "gap": "arrastres"
+    },
+    {
+      "slug": "destapar",
+      "es": "destapar",
+      "en": "to take the lid off",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No destapes el regalo hasta mañana.",
+        "en": "Don’t uncover the present until tomorrow."
+      },
+      "gap": "destapes"
+    },
+    {
+      "slug": "desatar",
+      "es": "desatar",
+      "en": "to untie",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No puedo desatar este nudo.",
+        "en": "I can’t untie this knot."
+      }
+    },
+    {
+      "slug": "aflojar",
+      "es": "aflojar",
+      "en": "to loosen",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Afloja un poco el tornillo, está muy duro.",
+        "en": "Loosen the screw a bit, it’s very tight."
+      },
+      "gap": "Afloja"
+    },
+    {
+      "slug": "frotar",
+      "es": "frotar",
+      "en": "to rub",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Frótate las manos, que tienes frío.",
+        "en": "Rub your hands, you’re cold."
+      },
+      "gap": "Frótate"
+    },
+    {
+      "slug": "rascar",
+      "es": "rascar",
+      "en": "to scratch (an itch)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Me rascas la espalda? Me pica mucho.",
+        "en": "Can you scratch my back? It’s really itchy."
+      },
+      "gap": "rascas"
+    },
+    {
+      "slug": "sacudir",
+      "es": "sacudir",
+      "en": "to shake out",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Sacude la toalla antes de entrar en casa.",
+        "en": "Shake out the towel before coming in."
+      },
+      "gap": "Sacude"
+    },
+    {
+      "slug": "pellizcar",
+      "es": "pellizcar",
+      "en": "to pinch",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi abuela siempre me pellizcaba la mejilla.",
+        "en": "My grandma always used to pinch my cheek."
+      },
+      "gap": "pellizcaba"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Ayúdame a sujetar este saco de cacao, que pesa mucho.",
+      "en": "Help me hold this sack of cacao, it’s very heavy.",
+      "reply": {
+        "es": "Vale, yo lo sujeto y tú lo atas.",
+        "en": "OK, I’ll hold it and you tie it."
+      },
+      "wrong": [
+        {
+          "es": "Vale, yo lo cocino y tú lo comes.",
+          "en": "OK, I’ll cook it and you eat it."
+        },
+        {
+          "es": "Vale, yo lo leo y tú lo escribes.",
+          "en": "OK, I’ll read it and you write it."
+        }
+      ]
+    },
+    {
+      "es": "¡Cuidado! No lo arrastres por el suelo, que se rompe.",
+      "en": "Careful! Don’t drag it along the floor, it’ll tear.",
+      "reply": {
+        "es": "Perdona. Mejor lo levantamos entre los dos.",
+        "en": "Sorry. We’d better lift it together."
+      },
+      "wrong": [
+        {
+          "es": "Perdona. Mejor lo vendemos en el mercado.",
+          "en": "Sorry. We’d better sell it at the market."
+        },
+        {
+          "es": "Perdona. Mejor lo pintamos de color azul.",
+          "en": "Sorry. We’d better paint it blue."
+        }
+      ]
+    },
+    {
+      "es": "Ahora tápalo con esta manta, que va a llover.",
+      "en": "Now cover it with this blanket, it’s going to rain.",
+      "reply": {
+        "es": "Ya está. Y no te preocupes, no lo voy a destapar.",
+        "en": "Done. And don’t worry, I won’t uncover it."
+      },
+      "wrong": [
+        {
+          "es": "Ya está. Y no te preocupes, no lo voy a comer.",
+          "en": "Done. And don’t worry, I won’t eat it."
+        },
+        {
+          "es": "Ya está. Y no te preocupes, no lo voy a contar.",
+          "en": "Done. And don’t worry, I won’t tell."
+        }
+      ]
+    }
+  ]
+}

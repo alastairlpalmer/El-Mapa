@@ -164,5 +164,61 @@
         "en": "Tomorrow is the investiture vote."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Dime, ¿en tu época todavía hay rey en España?",
+      "en": "Tell me, in your time is there still a king in Spain?",
+      "reply": {
+        "es": "Sí, pero es una monarquía parlamentaria.",
+        "en": "Yes, but it’s a parliamentary monarchy."
+      },
+      "wrong": [
+        {
+          "es": "Sí, pero el café de aquí es mejor.",
+          "en": "Yes, but the coffee here is better."
+        },
+        {
+          "es": "No, el barco no sale hasta mañana.",
+          "en": "No, the ship doesn’t leave until tomorrow."
+        }
+      ]
+    },
+    {
+      "es": "¿Y quién hace las leyes?",
+      "en": "And who makes the laws?",
+      "reply": {
+        "es": "Las Cortes: el Congreso y el Senado.",
+        "en": "The Cortes: Congress and the Senate."
+      },
+      "wrong": [
+        {
+          "es": "Con un poco de aceite y sal.",
+          "en": "With a little oil and salt."
+        },
+        {
+          "es": "En la plaza, al lado de la iglesia.",
+          "en": "In the square, next to the church."
+        }
+      ]
+    },
+    {
+      "es": "¿Y si el gobierno lo hace mal?",
+      "en": "And if the government does badly?",
+      "reply": {
+        "es": "Se puede presentar una moción de censura.",
+        "en": "A motion of no confidence can be tabled."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi abuela vive en una casa blanca.",
+          "en": "Yes, my grandmother lives in a white house."
+        },
+        {
+          "es": "No, el periódico de Fermín sale los lunes.",
+          "en": "No, Fermín’s paper comes out on Mondays."
+        }
+      ]
+    }
   ]
 }

@@ -1,0 +1,187 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v75-presiones-y-escandalos",
+  "title": {
+    "es": "Presiones y escándalos",
+    "en": "Pressure and scandal"
+  },
+  "place": "mancha",
+  "speaker": "quijote",
+  "after": "z5.boss-capitulo",
+  "words": [
+    {
+      "slug": "filtracion",
+      "es": "la filtración",
+      "en": "leak (of information)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Una filtración ha sacado a la luz los correos del ministro.",
+        "en": "A leak has brought the minister's emails to light."
+      }
+    },
+    {
+      "slug": "destituir",
+      "es": "destituir",
+      "en": "to remove from office",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Han destituido al director del hospital.",
+        "en": "The hospital director has been removed from his post."
+      },
+      "gap": "destituido"
+    },
+    {
+      "slug": "sondeos",
+      "es": "los sondeos",
+      "en": "opinion polls",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Según los sondeos, las elecciones están muy reñidas.",
+        "en": "According to the polls, the election is very close."
+      }
+    },
+    {
+      "slug": "sobornar",
+      "es": "sobornar",
+      "en": "to bribe",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Intentó sobornar al policía con cien euros.",
+        "en": "He tried to bribe the police officer with a hundred euros."
+      }
+    },
+    {
+      "slug": "chantajear",
+      "es": "chantajear",
+      "en": "to blackmail",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Le chantajeaban con unas fotos.",
+        "en": "They were blackmailing him with some photos."
+      },
+      "gap": "chantajeaban"
+    },
+    {
+      "slug": "presionar",
+      "es": "presionar",
+      "en": "to put pressure on",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No me presiones, que necesito pensarlo.",
+        "en": "Don't pressure me, I need to think about it."
+      },
+      "gap": "presiones"
+    },
+    {
+      "slug": "engatusar",
+      "es": "engatusar",
+      "en": "to coax (wheedle)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me engatusó y al final le presté el coche.",
+        "en": "He sweet-talked me and in the end I lent him the car."
+      },
+      "gap": "engatusó"
+    },
+    {
+      "slug": "comer-el-coco",
+      "es": "comer el coco",
+      "en": "to brainwash (talk round)",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Su novia le ha comido el coco.",
+        "en": "His girlfriend has got inside his head."
+      },
+      "gap": "comido el coco"
+    },
+    {
+      "slug": "dar-la-vara",
+      "es": "dar la vara",
+      "en": "to pester (go on at)",
+      "partOfSpeech": "chunk",
+      "note": "Colloquial.",
+      "example": {
+        "es": "Mi hijo me está dando la vara con el móvil nuevo.",
+        "en": "My son keeps pestering me about a new phone."
+      },
+      "gap": "dando la vara"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Sancho! Dicen que un caballero ha sobornado al juez del torneo.",
+      "en": "Sancho! They say a knight has bribed the tournament judge.",
+      "reply": {
+        "es": "¿En serio? ¿Quién ha hecho la filtración?",
+        "en": "Really? Who leaked it?"
+      },
+      "wrong": [
+        {
+          "es": "¿En serio? ¿Quién ha hecho la tortilla?",
+          "en": "Really? Who made the omelette?"
+        },
+        {
+          "es": "¿En serio? ¿Quién ha pintado la casa?",
+          "en": "Really? Who painted the house?"
+        }
+      ]
+    },
+    {
+      "es": "Un escudero. Dicen que el caballero lo quería chantajear.",
+      "en": "A squire. They say the knight wanted to blackmail him.",
+      "reply": {
+        "es": "¡Qué vergüenza! Lo tienen que destituir.",
+        "en": "How shameful! They must remove him."
+      },
+      "wrong": [
+        {
+          "es": "¡Qué bonito! Lo tienen que pintar.",
+          "en": "How lovely! They must paint it."
+        },
+        {
+          "es": "¡Qué rico! Lo tienen que probar.",
+          "en": "How tasty! They must try it."
+        }
+      ]
+    },
+    {
+      "es": "¡Yo pienso luchar contra él! ¿Vienes conmigo?",
+      "en": "I intend to fight him! Are you coming with me?",
+      "reply": {
+        "es": "No me presiones, que tengo que pensarlo.",
+        "en": "Don't pressure me, I need to think about it."
+      },
+      "wrong": [
+        {
+          "es": "No me esperes, que tengo cita en el dentista.",
+          "en": "Don't wait for me, I've got a dentist appointment."
+        },
+        {
+          "es": "No me llames, que no tengo batería.",
+          "en": "Don't call me, my battery's dead."
+        }
+      ]
+    },
+    {
+      "es": "Venga, por favor... Te invito a comer después.",
+      "en": "Come on, please... I'll treat you to lunch afterwards.",
+      "reply": {
+        "es": "Vale, pero deja ya de dar la vara.",
+        "en": "OK, but stop going on at me now."
+      },
+      "wrong": [
+        {
+          "es": "Vale, pero deja ya de regar las plantas.",
+          "en": "OK, but stop watering the plants now."
+        },
+        {
+          "es": "Vale, pero deja ya de ver la tele.",
+          "en": "OK, but stop watching TV now."
+        }
+      ]
+    }
+  ]
+}

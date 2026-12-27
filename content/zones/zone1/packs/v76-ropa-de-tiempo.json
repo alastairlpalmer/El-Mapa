@@ -1,0 +1,218 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v76-ropa-de-tiempo",
+  "title": {
+    "es": "Ropa para el tiempo",
+    "en": "Clothes for the weather"
+  },
+  "place": "casa",
+  "speaker": "carmen",
+  "after": "z1.q7-carta",
+  "words": [
+    {
+      "slug": "la-ropa-de-verano",
+      "es": "la ropa de verano",
+      "en": "summer clothes",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En mayo saco la ropa de verano.",
+        "en": "In May I get out my summer clothes."
+      }
+    },
+    {
+      "slug": "la-rebeca",
+      "es": "la rebeca",
+      "en": "cardigan",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Por la noche me pongo una rebeca.",
+        "en": "At night I put on a cardigan."
+      }
+    },
+    {
+      "slug": "el-impermeable",
+      "es": "el impermeable",
+      "en": "raincoat",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Llueve mucho. Coge el impermeable.",
+        "en": "It’s raining a lot. Take your raincoat."
+      }
+    },
+    {
+      "slug": "las-medias",
+      "es": "las medias",
+      "en": "tights",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con la falda llevo medias negras.",
+        "en": "I wear black tights with the skirt."
+      }
+    },
+    {
+      "slug": "la-camiseta-de-tirantes",
+      "es": "la camiseta de tirantes",
+      "en": "vest top (sleeveless)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hace calor. Me pongo la camiseta de tirantes.",
+        "en": "It’s hot. I’ll put on my vest top."
+      }
+    },
+    {
+      "slug": "la-bata",
+      "es": "la bata",
+      "en": "dressing gown",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Por la mañana desayuno en bata.",
+        "en": "In the morning I have breakfast in my dressing gown."
+      }
+    },
+    {
+      "slug": "las-botas-de-agua",
+      "es": "las botas de agua",
+      "en": "wellies (rain boots)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Para el campo, ponte las botas de agua.",
+        "en": "For the countryside, put your wellies on."
+      }
+    },
+    {
+      "slug": "la-ropa-de-invierno",
+      "es": "la ropa de invierno",
+      "en": "winter clothes",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La ropa de invierno está en el armario.",
+        "en": "The winter clothes are in the wardrobe."
+      }
+    },
+    {
+      "slug": "el-forro-polar",
+      "es": "el forro polar",
+      "en": "fleece (jacket)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Para la montaña llevo un forro polar.",
+        "en": "I take a fleece for the mountains."
+      }
+    },
+    {
+      "slug": "las-mallas",
+      "es": "las mallas",
+      "en": "leggings",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Para correr me pongo las mallas.",
+        "en": "I put my leggings on to go running."
+      }
+    },
+    {
+      "slug": "la-camiseta-interior",
+      "es": "la camiseta interior",
+      "en": "undershirt (thermal vest)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En invierno llevo camiseta interior.",
+        "en": "In winter I wear an undershirt."
+      }
+    },
+    {
+      "slug": "te-sienta-bien",
+      "es": "te sienta bien",
+      "en": "it suits you",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ese color te sienta bien.",
+        "en": "That colour suits you."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Qué frío hace hoy! ¿Vas a salir?",
+      "en": "It’s so cold today! Are you going out?",
+      "reply": {
+        "es": "Sí, pero con ropa de invierno.",
+        "en": "Yes, but in winter clothes."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el pan está en la mesa.",
+          "en": "Yes, the bread is on the table."
+        },
+        {
+          "es": "No, mi prima es de Valencia.",
+          "en": "No, my cousin is from Valencia."
+        }
+      ]
+    },
+    {
+      "es": "Muy bien. Y abrígate, que va a llover.",
+      "en": "Good. And wrap up, it’s going to rain.",
+      "reply": {
+        "es": "Vale, llevo el impermeable.",
+        "en": "OK, I’ll take my raincoat."
+      },
+      "wrong": [
+        {
+          "es": "Vale, tengo veinte años.",
+          "en": "OK, I’m twenty."
+        },
+        {
+          "es": "Vale, la sopa está caliente.",
+          "en": "OK, the soup is hot."
+        }
+      ]
+    },
+    {
+      "es": "¿Y en los pies? ¿Zapatos?",
+      "en": "And on your feet? Shoes?",
+      "reply": {
+        "es": "¡No! Las botas de agua.",
+        "en": "No! My wellies."
+      },
+      "wrong": [
+        {
+          "es": "¡No! El tren de las cinco.",
+          "en": "No! The five o’clock train."
+        },
+        {
+          "es": "¡No! Mi hermano mayor.",
+          "en": "No! My older brother."
+        }
+      ]
+    },
+    {
+      "es": "Bien. Y esta noche, en casa, ¡a descansar!",
+      "en": "Good. And tonight, at home, time to rest!",
+      "reply": {
+        "es": "¡Sí! Con la bata y una manta.",
+        "en": "Yes! With my dressing gown and a blanket."
+      },
+      "wrong": [
+        {
+          "es": "¡Sí! Con leche y azúcar.",
+          "en": "Yes! With milk and sugar."
+        },
+        {
+          "es": "¡Sí! Con mi padre y mi tía.",
+          "en": "Yes! With my father and my aunt."
+        }
+      ]
+    }
+  ]
+}

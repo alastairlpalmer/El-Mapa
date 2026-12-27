@@ -147,5 +147,61 @@
         "en": "My coat is wet from the rain."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Qué día! Hoy hace buen tiempo, ¿verdad?",
+      "en": "What a day! The weather is nice today, isn’t it?",
+      "reply": {
+        "es": "Sí, hace sol y no hay ni una nube.",
+        "en": "Yes, it’s sunny and there isn’t a single cloud."
+      },
+      "wrong": [
+        {
+          "es": "No, mi hermana vive en Sevilla.",
+          "en": "No, my sister lives in Seville."
+        },
+        {
+          "es": "Sí, el museo abre a las diez.",
+          "en": "Yes, the museum opens at ten."
+        }
+      ]
+    },
+    {
+      "es": "Pero mañana va a llover. ¿Tienes paraguas?",
+      "en": "But it’s going to rain tomorrow. Do you have an umbrella?",
+      "reply": {
+        "es": "No, pero Carmen tiene uno.",
+        "en": "No, but Carmen has one."
+      },
+      "wrong": [
+        {
+          "es": "Sí, son dos euros con cincuenta.",
+          "en": "Yes, that’s two euros fifty."
+        },
+        {
+          "es": "Sí, está al lado del bar.",
+          "en": "Yes, it’s next to the bar."
+        }
+      ]
+    },
+    {
+      "es": "¿Y en tu ciudad hace frío en invierno?",
+      "en": "And is it cold in your city in winter?",
+      "reply": {
+        "es": "Sí, mucho. A veces nieva.",
+        "en": "Yes, very. Sometimes it snows."
+      },
+      "wrong": [
+        {
+          "es": "No, trabajo en una oficina.",
+          "en": "No, I work in an office."
+        },
+        {
+          "es": "Sí, el pan está muy rico.",
+          "en": "Yes, the bread is very tasty."
+        }
+      ]
+    }
   ]
 }

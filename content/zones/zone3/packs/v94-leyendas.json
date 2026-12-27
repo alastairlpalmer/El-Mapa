@@ -1,0 +1,208 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v94-leyendas",
+  "title": {
+    "es": "Espadas y leyendas",
+    "en": "Swords and legends"
+  },
+  "place": "toledo",
+  "speaker": "pedro",
+  "after": "z3.q5-futuro",
+  "words": [
+    {
+      "slug": "el-tesoro",
+      "es": "el tesoro",
+      "en": "treasure",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Dicen que hay un tesoro escondido en la cueva.",
+        "en": "They say there’s treasure hidden in the cave."
+      }
+    },
+    {
+      "slug": "la-espada",
+      "es": "la espada",
+      "en": "sword",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esta espada la hice yo con mis manos.",
+        "en": "I made this sword with my own hands."
+      }
+    },
+    {
+      "slug": "el-escudo",
+      "es": "el escudo",
+      "en": "shield",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El caballero llevaba un escudo de hierro.",
+        "en": "The knight carried an iron shield."
+      }
+    },
+    {
+      "slug": "la-reina",
+      "es": "la reina",
+      "en": "queen",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La reina vivió en este palacio.",
+        "en": "The queen lived in this palace."
+      }
+    },
+    {
+      "slug": "la-corona",
+      "es": "la corona",
+      "en": "crown",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La corona del rey está en el museo.",
+        "en": "The king’s crown is in the museum."
+      }
+    },
+    {
+      "slug": "la-batalla",
+      "es": "la batalla",
+      "en": "battle",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Aquí hubo una gran batalla hace siglos.",
+        "en": "There was a great battle here centuries ago."
+      }
+    },
+    {
+      "slug": "el-ejercito",
+      "es": "el ejército",
+      "en": "army",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El ejército entró en la ciudad por el puente.",
+        "en": "The army entered the city over the bridge."
+      }
+    },
+    {
+      "slug": "el-soldado",
+      "es": "el soldado",
+      "en": "soldier",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi abuelo fue soldado en la mili.",
+        "en": "My grandfather was a soldier in military service."
+      }
+    },
+    {
+      "slug": "conquistar",
+      "es": "conquistar",
+      "en": "to conquer",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Alfonso VI conquistó Toledo en 1085.",
+        "en": "Alfonso VI conquered Toledo in 1085."
+      },
+      "gap": "conquistó"
+    },
+    {
+      "slug": "el-imperio",
+      "es": "el imperio",
+      "en": "empire",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Roma fue un imperio enorme.",
+        "en": "Rome was a huge empire."
+      }
+    },
+    {
+      "slug": "la-bruja",
+      "es": "la bruja",
+      "en": "witch",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En el cuento, la bruja vive en el bosque.",
+        "en": "In the story, the witch lives in the forest."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Sabías que las espadas de Toledo eran famosas en todo el imperio?",
+      "en": "Did you know Toledo swords were famous all over the empire?",
+      "reply": {
+        "es": "No lo sabía. ¿Las usaban en las batallas?",
+        "en": "I didn’t know. Did they use them in battles?"
+      },
+      "wrong": [
+        {
+          "es": "No lo sabía. ¿Las vendían en las farmacias?",
+          "en": "I didn’t know. Did they sell them in chemists?"
+        },
+        {
+          "es": "No lo sabía. ¿Las comían en las fiestas?",
+          "en": "I didn’t know. Did they eat them at fiestas?"
+        }
+      ]
+    },
+    {
+      "es": "Claro. Todo el ejército llevaba espada y escudo.",
+      "en": "Of course. The whole army carried a sword and shield.",
+      "reply": {
+        "es": "¿Y los soldados tenían miedo?",
+        "en": "And were the soldiers scared?"
+      },
+      "wrong": [
+        {
+          "es": "¿Y los tomates estaban maduros?",
+          "en": "And were the tomatoes ripe?"
+        },
+        {
+          "es": "¿Y los trenes llegaban tarde?",
+          "en": "And were the trains late?"
+        }
+      ]
+    },
+    {
+      "es": "Seguro que sí. Oye, hay una leyenda sobre un tesoro escondido en la ciudad.",
+      "en": "I’m sure they were. Hey, there’s a legend about a treasure hidden in the city.",
+      "reply": {
+        "es": "¿En serio? ¿Y dónde está?",
+        "en": "Really? And where is it?"
+      },
+      "wrong": [
+        {
+          "es": "¿En serio? ¿Y qué tomas?",
+          "en": "Really? And what are you taking?"
+        },
+        {
+          "es": "¿En serio? ¿Y cuándo es?",
+          "en": "Really? And when is it?"
+        }
+      ]
+    },
+    {
+      "es": "Nadie lo sabe. Dicen que lo escondió una reina.",
+      "en": "Nobody knows. They say a queen hid it.",
+      "reply": {
+        "es": "Pues vamos a buscar el tesoro de la reina.",
+        "en": "Then let’s go and look for the queen’s treasure."
+      },
+      "wrong": [
+        {
+          "es": "Pues vamos a buscar el autobús de las diez.",
+          "en": "Then let’s go and look for the ten o’clock bus."
+        },
+        {
+          "es": "Pues vamos a buscar las llaves del coche.",
+          "en": "Then let’s go and look for the car keys."
+        }
+      ]
+    }
+  ]
+}

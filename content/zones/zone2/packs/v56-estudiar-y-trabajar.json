@@ -155,5 +155,61 @@
         "en": "Can you print the ticket?"
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Estudias español en una escuela?",
+      "en": "Do you study Spanish at a school?",
+      "reply": {
+        "es": "No, tengo clases particulares en casa.",
+        "en": "No, I have private lessons at home."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la playa está cerca.",
+          "en": "Yes, the beach is close."
+        },
+        {
+          "es": "No, mi coche es rojo y muy pequeño.",
+          "en": "No, my car is red and very small."
+        }
+      ]
+    },
+    {
+      "es": "¡Qué bien! ¿Y cometes muchos errores?",
+      "en": "Great! And do you make lots of mistakes?",
+      "reply": {
+        "es": "Sí, y muchas faltas al escribir.",
+        "en": "Yes, and lots of spelling mistakes when I write."
+      },
+      "wrong": [
+        {
+          "es": "No, mañana vuelvo a casa.",
+          "en": "No, tomorrow I’m going back home."
+        },
+        {
+          "es": "Sí, el pulpo está muy rico.",
+          "en": "Yes, the octopus is delicious."
+        }
+      ]
+    },
+    {
+      "es": "No pasa nada. ¿Cómo estudias las palabras?",
+      "en": "Don’t worry. How do you study the words?",
+      "reply": {
+        "es": "Las aprendo de memoria, cada día.",
+        "en": "I learn them by heart, every day."
+      },
+      "wrong": [
+        {
+          "es": "En el norte, cerca del mar.",
+          "en": "In the north, near the sea."
+        },
+        {
+          "es": "Sí, a las nueve en punto.",
+          "en": "Yes, at nine on the dot."
+        }
+      ]
+    }
   ]
 }

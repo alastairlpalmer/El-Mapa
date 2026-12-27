@@ -139,5 +139,61 @@
         "en": "Today I got up at five."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Buenos días! ¿Qué tal has dormido?",
+      "en": "Morning! How did you sleep?",
+      "reply": {
+        "es": "Dormí poco. Me levanté a las seis.",
+        "en": "I didn’t sleep much. I got up at six."
+      },
+      "wrong": [
+        {
+          "es": "Voy a la tienda a por pan.",
+          "en": "I’m going to the shop for bread."
+        },
+        {
+          "es": "Me gusta más el té verde.",
+          "en": "I like green tea better."
+        }
+      ]
+    },
+    {
+      "es": "¿Y anoche qué hiciste?",
+      "en": "And what did you do last night?",
+      "reply": {
+        "es": "Salí a cenar y hablé con unos peregrinos.",
+        "en": "I went out for dinner and talked to some pilgrims."
+      },
+      "wrong": [
+        {
+          "es": "Mañana voy a Sarria a pie.",
+          "en": "Tomorrow I’m walking to Sarria."
+        },
+        {
+          "es": "Tengo dos hermanas y un perro.",
+          "en": "I’ve got two sisters and a dog."
+        }
+      ]
+    },
+    {
+      "es": "¿Y a qué hora volviste al albergue?",
+      "en": "And what time did you get back to the hostel?",
+      "reply": {
+        "es": "Volví a las diez y media.",
+        "en": "I got back at half past ten."
+      },
+      "wrong": [
+        {
+          "es": "En tren, desde Ponferrada.",
+          "en": "By train, from Ponferrada."
+        },
+        {
+          "es": "Con sal y un poco de aceite.",
+          "en": "With salt and a little oil."
+        }
+      ]
+    }
   ]
 }

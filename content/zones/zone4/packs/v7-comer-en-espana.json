@@ -74,5 +74,61 @@
         "en": "The afternoon snack is at six."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Comemos juntos? Hay un bar con un buen menú del día.",
+      "en": "Shall we have lunch together? There’s a bar with a good set menu.",
+      "reply": {
+        "es": "¡Vale! ¿Tomamos antes el aperitivo?",
+        "en": "OK! Shall we have a drink and a snack first?"
+      },
+      "wrong": [
+        {
+          "es": "No, el autobús ya ha salido.",
+          "en": "No, the bus has already left."
+        },
+        {
+          "es": "Sí, mi hermana vive en Toledo.",
+          "en": "Yes, my sister lives in Toledo."
+        }
+      ]
+    },
+    {
+      "es": "Claro. Y hoy, jueves, ponen cocido.",
+      "en": "Sure. And today, Thursday, they’re serving chickpea stew.",
+      "reply": {
+        "es": "¡Qué rico! Es perfecto para el frío.",
+        "en": "Yummy! It’s perfect for the cold."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el museo abre a las diez.",
+          "en": "Yes, the museum opens at ten."
+        },
+        {
+          "es": "No, mi primo es de Granada.",
+          "en": "No, my cousin is from Granada."
+        }
+      ]
+    },
+    {
+      "es": "Y después, café y una buena charla.",
+      "en": "And after that, coffee and a good chat.",
+      "reply": {
+        "es": "Claro, en España la sobremesa es sagrada.",
+        "en": "Of course, in Spain the after-lunch chat is sacred."
+      },
+      "wrong": [
+        {
+          "es": "Claro, en España el tren es muy rápido.",
+          "en": "Of course, in Spain the train is very fast."
+        },
+        {
+          "es": "Claro, en España hace calor en verano.",
+          "en": "Of course, in Spain it’s hot in summer."
+        }
+      ]
+    }
   ]
 }

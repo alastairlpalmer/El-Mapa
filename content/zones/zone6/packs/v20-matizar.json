@@ -149,5 +149,61 @@
         "en": "As far as possible, try to arrive early."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Qué tal tu primera semana en la emisora?",
+      "en": "How was your first week at the station?",
+      "reply": {
+        "es": "Dentro de lo que cabe, bastante bien.",
+        "en": "All things considered, pretty good."
+      },
+      "wrong": [
+        {
+          "es": "En el bar de enfrente, a las dos.",
+          "en": "In the bar opposite, at two."
+        },
+        {
+          "es": "No, el micro no está encendido.",
+          "en": "No, the mic isn’t on."
+        }
+      ]
+    },
+    {
+      "es": "¿Solo bien? ¿Algo difícil?",
+      "en": "Just good? Anything hard?",
+      "reply": {
+        "es": "A la hora de hablar en directo, me cuesta un poco.",
+        "en": "When it comes to speaking live, I find it a bit hard."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mañana viene mi madre a verme.",
+          "en": "Yes, my mum is coming to see me tomorrow."
+        },
+        {
+          "es": "No, prefiero las patatas fritas.",
+          "en": "No, I prefer chips."
+        }
+      ]
+    },
+    {
+      "es": "Normal, es tu primera semana; en cierto modo es lógico. ¿Qué necesitas?",
+      "en": "Normal, it’s your first week; in a way it makes sense. What do you need?",
+      "reply": {
+        "es": "Por lo pronto, practicar más con el micro.",
+        "en": "For now, to practise more with the mic."
+      },
+      "wrong": [
+        {
+          "es": "Porque el autobús llegó tarde otra vez.",
+          "en": "Because the bus was late again."
+        },
+        {
+          "es": "Sí, mi hermano vive en Valencia.",
+          "en": "Yes, my brother lives in Valencia."
+        }
+      ]
+    }
   ]
 }

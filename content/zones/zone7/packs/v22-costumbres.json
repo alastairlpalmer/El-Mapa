@@ -163,5 +163,61 @@
         "en": "This year an actress gives the festival opening speech."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Cuéntame, ¿cómo se divierte la gente en tu época? ¿Hay fiestas patronales?",
+      "en": "Tell me, how do people have fun in your time? Are there patron saint festivals?",
+      "reply": {
+        "es": "Sí, y además salimos de tapeo con los amigos.",
+        "en": "Yes, and we also go round tapas bars with friends."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el barco sale mañana al amanecer.",
+          "en": "Yes, the ship leaves at dawn tomorrow."
+        },
+        {
+          "es": "No, la imprenta no abre los lunes.",
+          "en": "No, the print shop doesn’t open on Mondays."
+        }
+      ]
+    },
+    {
+      "es": "¡Como aquí! ¿Y en verano?",
+      "en": "Just like here! And in summer?",
+      "reply": {
+        "es": "En verano vamos a la playa y tomamos algo en un chiringuito.",
+        "en": "In summer we go to the beach and have a drink at a beach bar."
+      },
+      "wrong": [
+        {
+          "es": "Con dos terrones de azúcar, por favor.",
+          "en": "With two sugar lumps, please."
+        },
+        {
+          "es": "Sí, mi abuelo era pescador en Barbate.",
+          "en": "Yes, my grandfather was a fisherman in Barbate."
+        }
+      ]
+    },
+    {
+      "es": "¡Qué maravilla! ¿Y antes de comer?",
+      "en": "How wonderful! And before lunch?",
+      "reply": {
+        "es": "Antes de comer, un vermú con aceitunas.",
+        "en": "Before lunch, a vermouth with olives."
+      },
+      "wrong": [
+        {
+          "es": "En la calle de la imprenta, al fondo.",
+          "en": "In the print shop street, at the end."
+        },
+        {
+          "es": "Porque el capitán Hale no sabe bailar.",
+          "en": "Because Captain Hale can’t dance."
+        }
+      ]
+    }
   ]
 }

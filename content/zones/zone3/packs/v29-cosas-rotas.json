@@ -141,5 +141,61 @@
       },
       "gap": "hacen mucho ruido"
     }
+  ],
+  "chat": [
+    {
+      "es": "Llamé al timbre tres veces. ¿No funciona?",
+      "en": "I rang the doorbell three times. Isn’t it working?",
+      "reply": {
+        "es": "No, está roto desde el lunes. Perdona.",
+        "en": "No, it’s been broken since Monday. Sorry."
+      },
+      "wrong": [
+        {
+          "es": "No, la panadería abre a las ocho.",
+          "en": "No, the bakery opens at eight."
+        },
+        {
+          "es": "No, mi prima vive en Sevilla.",
+          "en": "No, my cousin lives in Seville."
+        }
+      ]
+    },
+    {
+      "es": "No pasa nada. ¿Y qué es esa mancha en el techo?",
+      "en": "No problem. And what’s that stain on the ceiling?",
+      "reply": {
+        "es": "Es una gotera. Cuando llueve, gotea en el salón.",
+        "en": "It’s a leak. When it rains, it drips in the living room."
+      },
+      "wrong": [
+        {
+          "es": "Es mi primo. Trabaja en un hotel.",
+          "en": "It’s my cousin. He works in a hotel."
+        },
+        {
+          "es": "Es el martes. Tengo el día libre.",
+          "en": "It’s Tuesday. I’ve got the day off."
+        }
+      ]
+    },
+    {
+      "es": "¡Uf! ¿Y no has llamado a nadie?",
+      "en": "Ugh! And haven’t you called anyone?",
+      "reply": {
+        "es": "Sí, el técnico viene mañana por la mañana.",
+        "en": "Yes, the repair man is coming tomorrow morning."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la película empieza a las nueve.",
+          "en": "Yes, the film starts at nine."
+        },
+        {
+          "es": "Sí, el pescado está en la nevera.",
+          "en": "Yes, the fish is in the fridge."
+        }
+      ]
+    }
   ]
 }

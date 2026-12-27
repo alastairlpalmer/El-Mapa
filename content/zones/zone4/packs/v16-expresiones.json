@@ -118,5 +118,61 @@
         "en": "I want to thank you for everything."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "La fiesta del barrio tendrá lugar el sábado en la plaza.",
+      "en": "The neighbourhood party will take place on Saturday in the square.",
+      "reply": {
+        "es": "¡Genial! ¿Hace falta llevar algo?",
+        "en": "Great! Do we need to bring anything?"
+      },
+      "wrong": [
+        {
+          "es": "¡Genial! Mi primo se llama Jorge.",
+          "en": "Great! My cousin is called Jorge."
+        },
+        {
+          "es": "¡Genial! El tren es muy rápido.",
+          "en": "Great! The train is very fast."
+        }
+      ]
+    },
+    {
+      "es": "No, pero si quieres, puedes ayudarme a decorar.",
+      "en": "No, but if you like, you can help me decorate.",
+      "reply": {
+        "es": "Vale. Mañana voy a echar un vistazo a la plaza.",
+        "en": "OK. Tomorrow I’ll have a look at the square."
+      },
+      "wrong": [
+        {
+          "es": "Vale. Mi piso tiene tres habitaciones.",
+          "en": "OK. My flat has three bedrooms."
+        },
+        {
+          "es": "Vale. El pescado está en la nevera.",
+          "en": "OK. The fish is in the fridge."
+        }
+      ]
+    },
+    {
+      "es": "¡Gracias! Eres un sol.",
+      "en": "Thanks! You’re a star.",
+      "reply": {
+        "es": "De nada. Tengo que darte las gracias por invitarme.",
+        "en": "No problem. I should thank you for inviting me."
+      },
+      "wrong": [
+        {
+          "es": "De nada. Tengo que llevar el coche al taller.",
+          "en": "No problem. I have to take the car to the garage."
+        },
+        {
+          "es": "De nada. Tengo que comprar leche para mañana.",
+          "en": "No problem. I have to buy milk for tomorrow."
+        }
+      ]
+    }
   ]
 }

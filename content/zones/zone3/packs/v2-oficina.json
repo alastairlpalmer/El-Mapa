@@ -118,5 +118,61 @@
         "en": "I’ll write it in my diary."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Qué mañana! La impresora no funciona otra vez.",
+      "en": "What a morning! The printer isn’t working again.",
+      "reply": {
+        "es": "Vaya. Puedes usar la de la segunda planta.",
+        "en": "Oh no. You can use the one on the second floor."
+      },
+      "wrong": [
+        {
+          "es": "Vaya. Mi gato duerme todo el día.",
+          "en": "Oh dear. My cat sleeps all day."
+        },
+        {
+          "es": "Sí, el gazpacho se toma frío.",
+          "en": "Yes, gazpacho is served cold."
+        }
+      ]
+    },
+    {
+      "es": "Gracias. Tengo que imprimir el proyecto para el equipo.",
+      "en": "Thanks. I have to print the project for the team.",
+      "reply": {
+        "es": "¿Te ayudo a organizar los papeles?",
+        "en": "Shall I help you organise the papers?"
+      },
+      "wrong": [
+        {
+          "es": "¿Prefieres la playa o la montaña?",
+          "en": "Do you prefer the beach or the mountains?"
+        },
+        {
+          "es": "¿Te gusta el jamón ibérico?",
+          "en": "Do you like Iberian ham?"
+        }
+      ]
+    },
+    {
+      "es": "Sí, por favor. ¿Dónde los guardamos?",
+      "en": "Yes, please. Where shall we keep them?",
+      "reply": {
+        "es": "En esta carpeta azul, así no se pierden.",
+        "en": "In this blue folder, so they don’t get lost."
+      },
+      "wrong": [
+        {
+          "es": "En el tren de las ocho, si puedes.",
+          "en": "On the eight o’clock train, if you can."
+        },
+        {
+          "es": "En verano, cuando hace calor.",
+          "en": "In summer, when it’s hot."
+        }
+      ]
+    }
   ]
 }

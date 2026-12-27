@@ -129,5 +129,61 @@
         "en": "You won? I can’t believe it!"
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¡No me lo puedo creer! ¡Me han dado el trabajo en Madrid!",
+      "en": "I can’t believe it! I’ve got the job in Madrid!",
+      "reply": {
+        "es": "¡Qué ilusión! ¡Enhorabuena!",
+        "en": "How exciting! Congratulations!"
+      },
+      "wrong": [
+        {
+          "es": "Vale, pues mañana te llamo.",
+          "en": "OK, I’ll call you tomorrow then."
+        },
+        {
+          "es": "No, gracias, ya he comido.",
+          "en": "No, thanks, I’ve already eaten."
+        }
+      ]
+    },
+    {
+      "es": "Pero empiezo el lunes y tengo que mudarme este fin de semana.",
+      "en": "But I start on Monday and I have to move this weekend.",
+      "reply": {
+        "es": "¡Qué rollo! ¿Te ayudo con las cajas?",
+        "en": "What a drag! Shall I help you with the boxes?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, el museo es muy bonito.",
+          "en": "Yes, the museum is very nice."
+        },
+        {
+          "es": "No, mi hermano es más alto.",
+          "en": "No, my brother is taller."
+        }
+      ]
+    },
+    {
+      "es": "¡Gracias! Mi nuevo piso está en la calle Mayor.",
+      "en": "Thanks! My new flat is on Calle Mayor.",
+      "reply": {
+        "es": "¡Qué casualidad! Mi prima vive allí.",
+        "en": "What a coincidence! My cousin lives there."
+      },
+      "wrong": [
+        {
+          "es": "¡Qué pena! Ya no quedan entradas.",
+          "en": "What a pity! There are no tickets left."
+        },
+        {
+          "es": "Pues yo prefiero el pescado.",
+          "en": "Well, I prefer fish."
+        }
+      ]
+    }
   ]
 }

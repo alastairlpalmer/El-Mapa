@@ -152,5 +152,61 @@
         "en": "The warming of the planet affects us all."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "En mi casa separamos todo: plástico, vidrio, cartón...",
+      "en": "At home we separate everything: plastic, glass, cardboard...",
+      "reply": {
+        "es": "Muy bien. Yo también, y reutilizo las bolsas.",
+        "en": "Great. Me too, and I reuse the bags."
+      },
+      "wrong": [
+        {
+          "es": "Muy bien. Mi tren sale a las once.",
+          "en": "Great. My train leaves at eleven."
+        },
+        {
+          "es": "Muy bien. Mi prima vive en Lima.",
+          "en": "Great. My cousin lives in Lima."
+        }
+      ]
+    },
+    {
+      "es": "¿Y cómo vienes al trabajo? ¿En coche?",
+      "en": "And how do you get to work? By car?",
+      "reply": {
+        "es": "No, vengo en bici. Hay un carril bici nuevo.",
+        "en": "No, I come by bike. There’s a new cycle lane."
+      },
+      "wrong": [
+        {
+          "es": "No, vivo con mis padres y mi hermano.",
+          "en": "No, I live with my parents and my brother."
+        },
+        {
+          "es": "No, me gustan más las películas de miedo.",
+          "en": "No, I prefer horror films."
+        }
+      ]
+    },
+    {
+      "es": "¡Genial! Así no gastas en gasolina.",
+      "en": "Great! That way you don’t spend on petrol.",
+      "reply": {
+        "es": "Exacto. No me gusta malgastar energía.",
+        "en": "Exactly. I don’t like wasting energy."
+      },
+      "wrong": [
+        {
+          "es": "Exacto. No me gusta el café sin azúcar.",
+          "en": "Exactly. I don’t like coffee without sugar."
+        },
+        {
+          "es": "Exacto. Mi madre cocina muy bien.",
+          "en": "Exactly. My mum cooks very well."
+        }
+      ]
+    }
   ]
 }

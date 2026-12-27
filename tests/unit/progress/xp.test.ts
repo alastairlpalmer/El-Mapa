@@ -97,6 +97,7 @@ describe('levels', () => {
     const rows = [...kinds.keys()].map((id) => quest(id, { bestAccuracy: 0.95 }));
     const { level } = levelView(questsXp(rows, kinds) + sessionsXp(rows.map(() => session())));
     expect(level).toBeGreaterThan(20);
-    expect(level).toBeLessThan(80);
+    // About 660 quests, most of them word packs (30 XP each, short and optional).
+    expect(level).toBeLessThan(100);
   });
 });

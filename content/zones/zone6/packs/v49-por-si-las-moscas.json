@@ -1,0 +1,197 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v49-por-si-las-moscas",
+  "title": {
+    "es": "Por si las moscas",
+    "en": "Just in case"
+  },
+  "place": "archivo",
+  "speaker": "mateo",
+  "after": "z6.q4-si",
+  "words": [
+    {
+      "slug": "en-el-caso-de-que",
+      "es": "en el caso de que",
+      "en": "in the event that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En el caso de que llueva, la fiesta será dentro.",
+        "en": "In the event that it rains, the party will be inside."
+      }
+    },
+    {
+      "slug": "por-si-las-moscas",
+      "es": "por si las moscas",
+      "en": "just to be on the safe side",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llévate el paraguas, por si las moscas.",
+        "en": "Take your umbrella, just to be on the safe side."
+      }
+    },
+    {
+      "slug": "de-no-ser-por",
+      "es": "de no ser por",
+      "en": "if it were not for",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "De no ser por ti, habría perdido el tren.",
+        "en": "If it were not for you, I would have missed the train."
+      }
+    },
+    {
+      "slug": "salvo-que",
+      "es": "salvo que",
+      "en": "unless",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Nos vemos a las ocho, salvo que me digas lo contrario.",
+        "en": "See you at eight, unless you tell me otherwise."
+      }
+    },
+    {
+      "slug": "a-condicion-de-que",
+      "es": "a condición de que",
+      "en": "on condition that",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Te lo presto a condición de que me lo devuelvas mañana.",
+        "en": "I will lend it to you on condition that you give it back tomorrow."
+      }
+    },
+    {
+      "slug": "ni-aunque",
+      "es": "ni aunque",
+      "en": "not even if",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No vuelvo a ese hotel ni aunque me paguen.",
+        "en": "I'm not going back to that hotel, not even if they pay me."
+      }
+    },
+    {
+      "slug": "en-caso-contrario",
+      "es": "en caso contrario",
+      "en": "otherwise (if not)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Confirma antes del lunes; en caso contrario, perderás la plaza.",
+        "en": "Confirm before Monday; if not, you'll lose your place."
+      }
+    },
+    {
+      "slug": "ya-que-estamos",
+      "es": "ya que estamos",
+      "en": "while we are at it",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ya que estamos, limpiamos también la cocina.",
+        "en": "While we're at it, let's clean the kitchen too."
+      }
+    },
+    {
+      "slug": "a-fin-de-cuentas",
+      "es": "a fin de cuentas",
+      "en": "in the final analysis",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "A fin de cuentas, es tu decisión.",
+        "en": "When all is said and done, it's your decision."
+      }
+    },
+    {
+      "slug": "no-deja-de-ser",
+      "es": "no deja de ser",
+      "en": "it is still (after all)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No deja de ser tu hermano, aunque estéis enfadados.",
+        "en": "He's still your brother, even if you're angry with each other."
+      }
+    },
+    {
+      "slug": "como-sea",
+      "es": "como sea",
+      "en": "one way or another",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Tenemos que terminarlo hoy como sea.",
+        "en": "We have to finish it today one way or another."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Mañana viajo a Madrid para una entrevista. ¿Llevo paraguas?",
+      "en": "Tomorrow I'm travelling to Madrid for an interview. Shall I take an umbrella?",
+      "reply": {
+        "es": "Sí, por si las moscas. Nunca se sabe.",
+        "en": "Yes, just to be on the safe side. You never know."
+      },
+      "wrong": [
+        {
+          "es": "Sí, por la tarde. El museo está cerrado.",
+          "en": "Yes, in the afternoon. The museum is closed."
+        },
+        {
+          "es": "Sí, con mantequilla. Está más rico.",
+          "en": "Yes, with butter. It tastes better."
+        }
+      ]
+    },
+    {
+      "es": "¿Y si el tren llega tarde y no llego a tiempo?",
+      "en": "And what if the train is late and I don't get there in time?",
+      "reply": {
+        "es": "En el caso de que pase eso, llama y avisa.",
+        "en": "In the event that happens, call and let them know."
+      },
+      "wrong": [
+        {
+          "es": "En el caso de mi abuela, prefiere el pescado.",
+          "en": "In my grandmother's case, she prefers fish."
+        },
+        {
+          "es": "En el centro hay muchas tiendas de ropa.",
+          "en": "There are lots of clothes shops in the centre."
+        }
+      ]
+    },
+    {
+      "es": "Ya que estamos, ¿me ayudas a preparar las preguntas?",
+      "en": "While we're at it, will you help me prepare the questions?",
+      "reply": {
+        "es": "Claro, salvo que prefieras hacerlo solo.",
+        "en": "Sure, unless you prefer to do it on your own."
+      },
+      "wrong": [
+        {
+          "es": "Claro, el perro se llama Toby.",
+          "en": "Sure, the dog's called Toby."
+        },
+        {
+          "es": "Claro, mi hermano juega al tenis.",
+          "en": "Sure, my brother plays tennis."
+        }
+      ]
+    },
+    {
+      "es": "Gracias. Si no me dan el puesto, me voy a llevar un disgusto.",
+      "en": "Thanks. If I don't get the job, I'm going to be really upset.",
+      "reply": {
+        "es": "Tranquilo, a fin de cuentas, es solo un trabajo.",
+        "en": "Relax, when all is said and done, it's only a job."
+      },
+      "wrong": [
+        {
+          "es": "Tranquilo, la paella lleva arroz y marisco.",
+          "en": "Relax, paella has rice and seafood."
+        },
+        {
+          "es": "Tranquilo, mi coche es rojo y muy pequeño.",
+          "en": "Relax, my car is red and very small."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v73-en-forma",
+  "title": {
+    "es": "Deporte y gimnasio",
+    "en": "Sport and the gym"
+  },
+  "place": "andes",
+  "speaker": "sayri",
+  "after": "z4.q5-andes",
+  "words": [
+    {
+      "slug": "la-cuota-del-gimnasio",
+      "es": "la cuota del gimnasio",
+      "en": "gym fee",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La cuota del gimnasio ha subido otra vez.",
+        "en": "The gym fee has gone up again."
+      }
+    },
+    {
+      "slug": "hacer-flexiones",
+      "es": "hacer flexiones",
+      "en": "to do press-ups",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Cada mañana hago veinte flexiones.",
+        "en": "Every morning I do twenty press-ups."
+      },
+      "gap": "hago veinte flexiones"
+    },
+    {
+      "slug": "el-abdominal",
+      "es": "el abdominal",
+      "en": "sit-up",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Después de cien abdominales no me podía mover.",
+        "en": "After a hundred sit-ups I couldn’t move."
+      },
+      "gap": "abdominales"
+    },
+    {
+      "slug": "la-esterilla",
+      "es": "la esterilla",
+      "en": "exercise mat",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Trae tu esterilla a la clase de yoga.",
+        "en": "Bring your mat to the yoga class."
+      }
+    },
+    {
+      "slug": "las-mancuernas",
+      "es": "las mancuernas",
+      "en": "dumbbells",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tengo unas mancuernas en casa, pero no las uso.",
+        "en": "I have some dumbbells at home, but I don’t use them."
+      }
+    },
+    {
+      "slug": "las-zapatillas-de-deporte",
+      "es": "las zapatillas de deporte",
+      "en": "trainers",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me he comprado unas zapatillas de deporte para correr.",
+        "en": "I’ve bought some trainers for running."
+      }
+    },
+    {
+      "slug": "hacer-largos",
+      "es": "hacer largos",
+      "en": "to swim lengths",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Voy a la piscina a hacer largos.",
+        "en": "I go to the pool to swim lengths."
+      }
+    },
+    {
+      "slug": "el-gorro-de-piscina",
+      "es": "el gorro de piscina",
+      "en": "swimming cap",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Sin gorro de piscina no te dejan entrar.",
+        "en": "They won’t let you in without a swimming cap."
+      }
+    },
+    {
+      "slug": "las-gafas-de-natacion",
+      "es": "las gafas de natación",
+      "en": "swimming goggles",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Se me han roto las gafas de natación.",
+        "en": "My swimming goggles have broken."
+      }
+    },
+    {
+      "slug": "estar-oxidado",
+      "es": "estar oxidado",
+      "en": "to be out of practice",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hace años que no juego, estoy oxidado.",
+        "en": "I haven’t played for years, I’m out of practice."
+      },
+      "gap": "estoy oxidado"
+    },
+    {
+      "slug": "coger-el-ritmo",
+      "es": "coger el ritmo",
+      "en": "to get into the swing",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Al principio cuesta, pero luego coges el ritmo.",
+        "en": "It’s hard at first, but then you get into the swing."
+      },
+      "gap": "coges el ritmo"
+    },
+    {
+      "slug": "sudar-la-camiseta",
+      "es": "sudar la camiseta",
+      "en": "to work really hard",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En el partido de ayer sudamos la camiseta.",
+        "en": "In yesterday’s match we really gave it our all."
+      },
+      "gap": "sudamos la camiseta"
+    },
+    {
+      "slug": "el-torneo",
+      "es": "el torneo",
+      "en": "tournament",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El torneo de pádel empieza el sábado.",
+        "en": "The padel tournament starts on Saturday."
+      }
+    },
+    {
+      "slug": "la-raqueta",
+      "es": "la raqueta",
+      "en": "racket",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me he dejado la raqueta en casa.",
+        "en": "I’ve left my racket at home."
+      }
+    },
+    {
+      "slug": "el-balonmano",
+      "es": "el balonmano",
+      "en": "handball",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En el colegio jugaba al balonmano.",
+        "en": "At school I used to play handball."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Yo corro por la montaña todos los días. ¿Y tú haces deporte?",
+      "en": "I run in the mountains every day. Do you do sport?",
+      "reply": {
+        "es": "Algo. Juego al pádel y tengo una raqueta nueva.",
+        "en": "A bit. I play padel and I’ve got a new racket."
+      },
+      "wrong": [
+        {
+          "es": "Algo. Vivo en el centro y tengo un piso nuevo.",
+          "en": "A bit. I live in the centre and I’ve got a new flat."
+        },
+        {
+          "es": "Algo. Trabajo en un banco y tengo un jefe nuevo.",
+          "en": "A bit. I work in a bank and I’ve got a new boss."
+        }
+      ]
+    },
+    {
+      "es": "¿Y qué haces allí? ¿Corres?",
+      "en": "And what do you do there? Do you run?",
+      "reply": {
+        "es": "No mucho. Sobre todo voy a la piscina a hacer largos.",
+        "en": "Not much. Mostly I go to the pool to swim lengths."
+      },
+      "wrong": [
+        {
+          "es": "No mucho. Sobre todo voy al mercado a hacer la compra.",
+          "en": "Not much. Mostly I go to the market to do the shopping."
+        },
+        {
+          "es": "No mucho. Sobre todo voy al cine a ver películas.",
+          "en": "Not much. Mostly I go to the cinema to see films."
+        }
+      ]
+    },
+    {
+      "es": "Ven conmigo mañana. Subimos hasta el paso.",
+      "en": "Come with me tomorrow. We’ll go up to the pass.",
+      "reply": {
+        "es": "Vale, pero al principio me cuesta coger el ritmo.",
+        "en": "OK, but at first I find it hard to get into the swing."
+      },
+      "wrong": [
+        {
+          "es": "Vale, pero al principio me cuesta abrir la puerta.",
+          "en": "OK, but at first I find it hard to open the door."
+        },
+        {
+          "es": "Vale, pero al principio me cuesta pagar el alquiler.",
+          "en": "OK, but at first I find it hard to pay the rent."
+        }
+      ]
+    }
+  ]
+}

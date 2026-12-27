@@ -1,0 +1,189 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v71-en-el-banco",
+  "title": {
+    "es": "En el banco",
+    "en": "Banking and paying"
+  },
+  "place": "tlatelolco",
+  "speaker": "yaotl",
+  "after": "z4.q4-deseo",
+  "words": [
+    {
+      "slug": "el-numero-de-cuenta",
+      "es": "el número de cuenta",
+      "en": "account number",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Pásame tu número de cuenta y te lo envío.",
+        "en": "Send me your account number and I’ll transfer it."
+      }
+    },
+    {
+      "slug": "ingresar-dinero",
+      "es": "ingresar dinero",
+      "en": "to pay money in",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Mañana tengo que ingresar dinero en la cuenta.",
+        "en": "Tomorrow I have to pay money into the account."
+      }
+    },
+    {
+      "slug": "hacer-una-transferencia",
+      "es": "hacer una transferencia",
+      "en": "to make a bank transfer",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Te hago una transferencia esta noche.",
+        "en": "I’ll make you a transfer tonight."
+      },
+      "gap": "hago una transferencia"
+    },
+    {
+      "slug": "hacer-un-bizum",
+      "es": "hacer un bizum",
+      "en": "to send money by Bizum",
+      "partOfSpeech": "chunk",
+      "note": "Bizum: a phone payment app used all over Spain.",
+      "example": {
+        "es": "Te hago un bizum con mi parte de la cena.",
+        "en": "I’ll Bizum you my share of dinner."
+      },
+      "gap": "hago un bizum"
+    },
+    {
+      "slug": "pagar-con-el-movil",
+      "es": "pagar con el móvil",
+      "en": "to pay by phone",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ya casi siempre pago con el móvil.",
+        "en": "I nearly always pay by phone now."
+      },
+      "gap": "pago con el móvil"
+    },
+    {
+      "slug": "el-extracto",
+      "es": "el extracto",
+      "en": "bank statement",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mira el extracto, hay un cargo muy raro.",
+        "en": "Look at the statement, there’s a very odd charge."
+      }
+    },
+    {
+      "slug": "pagar-a-plazos",
+      "es": "pagar a plazos",
+      "en": "to pay in instalments",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me compré el sofá y lo pago a plazos.",
+        "en": "I bought the sofa and I’m paying in instalments."
+      },
+      "gap": "pago a plazos"
+    },
+    {
+      "slug": "ir-a-pachas",
+      "es": "ir a pachas",
+      "en": "to go halves",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Vamos a pachas con el regalo de Ana?",
+        "en": "Shall we go halves on Ana’s present?"
+      },
+      "gap": "Vamos a pachas"
+    },
+    {
+      "slug": "tener-suelto",
+      "es": "tener suelto",
+      "en": "to have change (coins)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Tienes suelto para el aparcamiento?",
+        "en": "Have you got change for the car park?"
+      },
+      "gap": "Tienes suelto"
+    },
+    {
+      "slug": "estar-sin-un-duro",
+      "es": "estar sin un duro",
+      "en": "to be penniless",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Hasta el día uno estoy sin un duro.",
+        "en": "I’m broke until the first of the month."
+      },
+      "gap": "estoy sin un duro"
+    },
+    {
+      "slug": "ahorrador",
+      "es": "ahorrador",
+      "en": "thrifty",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Mi hermano es muy ahorrador, nunca gasta nada.",
+        "en": "My brother is very thrifty, he never spends anything."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Me pagas las telas hoy? Son treinta.",
+      "en": "Will you pay me for the cloth today? It’s thirty.",
+      "reply": {
+        "es": "Lo siento, hoy no tengo suelto. ¿Te hago un bizum?",
+        "en": "Sorry, I haven’t got change today. Shall I Bizum you?"
+      },
+      "wrong": [
+        {
+          "es": "Lo siento, hoy no tengo hambre. ¿Te hago un café?",
+          "en": "Sorry, I’m not hungry today. Shall I make you a coffee?"
+        },
+        {
+          "es": "Lo siento, hoy no tengo clase. ¿Te hago una visita?",
+          "en": "Sorry, I haven’t got class today. Shall I visit you?"
+        }
+      ]
+    },
+    {
+      "es": "¿Un qué? Aquí se paga con cacao o con mantas.",
+      "en": "A what? Here you pay with cacao or blankets.",
+      "reply": {
+        "es": "Perdona, en mi tiempo se suele pagar con el móvil.",
+        "en": "Sorry, in my time people usually pay by phone."
+      },
+      "wrong": [
+        {
+          "es": "Perdona, en mi tiempo se suele comer a las dos.",
+          "en": "Sorry, in my time people usually have lunch at two."
+        },
+        {
+          "es": "Perdona, en mi tiempo se suele llover en abril.",
+          "en": "Sorry, in my time it usually rains in April."
+        }
+      ]
+    },
+    {
+      "es": "Qué raro. Bueno, ¿puedes pagar la mitad hoy y la mitad mañana?",
+      "en": "How odd. Well, can you pay half today and half tomorrow?",
+      "reply": {
+        "es": "Vale, a plazos. Es que ahora estoy sin un duro.",
+        "en": "OK, in instalments. I’m just broke right now."
+      },
+      "wrong": [
+        {
+          "es": "Vale, a plazos. Es que ahora estoy de vacaciones.",
+          "en": "OK, in instalments. I’m just on holiday right now."
+        },
+        {
+          "es": "Vale, a plazos. Es que ahora estoy en el tren.",
+          "en": "OK, in instalments. I’m just on the train right now."
+        }
+      ]
+    }
+  ]
+}

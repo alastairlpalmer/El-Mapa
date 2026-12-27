@@ -140,5 +140,61 @@
         "en": "He says he’ll stop smoking, but that’s easier said than done."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Llegas tarde. Aquí empezamos a las seis. A quien madruga, Dios le ayuda.",
+      "en": "You’re late. We start at six here. The early bird catches the worm.",
+      "reply": {
+        "es": "Lo siento, no volverá a pasar.",
+        "en": "Sorry, it won’t happen again."
+      },
+      "wrong": [
+        {
+          "es": "Gracias, el café está riquísimo.",
+          "en": "Thanks, the coffee is delicious."
+        },
+        {
+          "es": "No, mi hermano no vive en Cádiz.",
+          "en": "No, my brother doesn’t live in Cádiz."
+        }
+      ]
+    },
+    {
+      "es": "Eso dicen todos. Del dicho al hecho hay mucho trecho.",
+      "en": "That’s what they all say. Easier said than done.",
+      "reply": {
+        "es": "Ya verás que sí. ¿Qué hay que imprimir hoy?",
+        "en": "You’ll see. What needs printing today?"
+      },
+      "wrong": [
+        {
+          "es": "Mañana vamos a la playa de la Caleta.",
+          "en": "Tomorrow we’re going to La Caleta beach."
+        },
+        {
+          "es": "Sí, el capitán Hale es muy simpático.",
+          "en": "Yes, Captain Hale is very nice."
+        }
+      ]
+    },
+    {
+      "es": "Un artículo contra un diputado corrupto. Donde las dan, las toman.",
+      "en": "An article against a corrupt deputy. What goes around comes around.",
+      "reply": {
+        "es": "Me parece bien. Al pan, pan y al vino, vino.",
+        "en": "Fine by me. Call a spade a spade."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la tinta nueva llegó ayer en barco.",
+          "en": "Yes, the new ink came by ship yesterday."
+        },
+        {
+          "es": "No, prefiero el café solo, gracias.",
+          "en": "No, I prefer black coffee, thanks."
+        }
+      ]
+    }
   ]
 }

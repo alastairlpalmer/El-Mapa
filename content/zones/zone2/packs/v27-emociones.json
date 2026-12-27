@@ -105,5 +105,61 @@
         "en": "Be careful with the motorbike."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Mañana subimos el puerto. ¿Te preocupa?",
+      "en": "Tomorrow we climb the pass. Does it worry you?",
+      "reply": {
+        "es": "Un poco. Me siento {g:cansado|cansada}.",
+        "en": "A bit. I feel tired."
+      },
+      "wrong": [
+        {
+          "es": "Sí, me gusta con leche y azúcar.",
+          "en": "Yes, I like it with milk and sugar."
+        },
+        {
+          "es": "No, mi abuelo es de Soria.",
+          "en": "No, my grandad is from Soria."
+        }
+      ]
+    },
+    {
+      "es": "No te preocupes. Vamos despacio y paramos mucho.",
+      "en": "Don’t worry. We’ll go slowly and stop a lot.",
+      "reply": {
+        "es": "Gracias. Contigo estoy más {g:relajado|relajada}.",
+        "en": "Thanks. I’m more relaxed with you."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la tienda cierra a las dos.",
+          "en": "Yes, the shop closes at two."
+        },
+        {
+          "es": "No, el lunes no trabajo en la tienda.",
+          "en": "No, I don’t work in the shop on Mondays."
+        }
+      ]
+    },
+    {
+      "es": "Y arriba te espera algo especial.",
+      "en": "And something special is waiting for you at the top.",
+      "reply": {
+        "es": "¿Una sorpresa? ¡Qué ilusión!",
+        "en": "A surprise? How exciting!"
+      },
+      "wrong": [
+        {
+          "es": "Sí, tengo dos en la mochila.",
+          "en": "Yes, I’ve got two in my rucksack."
+        },
+        {
+          "es": "No, ayer llegué en autobús.",
+          "en": "No, I arrived by bus yesterday."
+        }
+      ]
+    }
   ]
 }

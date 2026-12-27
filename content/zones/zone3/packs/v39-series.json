@@ -120,5 +120,61 @@
         "en": "That actress is from Málaga."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Has visto la nueva temporada de esa serie?",
+      "en": "Have you seen the new season of that series?",
+      "reply": {
+        "es": "Todavía no. ¡No me destripes el final!",
+        "en": "Not yet. Don’t spoil the ending for me!"
+      },
+      "wrong": [
+        {
+          "es": "Todavía no. Mi madre llega el martes.",
+          "en": "Not yet. My mum arrives on Tuesday."
+        },
+        {
+          "es": "Sí, la compré en una tienda del centro.",
+          "en": "Yes, I bought it in a shop in the centre."
+        }
+      ]
+    },
+    {
+      "es": "Vale, no digo nada. ¿La ves en versión original?",
+      "en": "OK, I won’t say a thing. Do you watch it in the original language?",
+      "reply": {
+        "es": "Sí, pero con subtítulos en español.",
+        "en": "Yes, but with Spanish subtitles."
+      },
+      "wrong": [
+        {
+          "es": "Sí, pero el pan está duro.",
+          "en": "Yes, but the bread is stale."
+        },
+        {
+          "es": "Sí, pero mi piso es muy pequeño.",
+          "en": "Yes, but my flat is very small."
+        }
+      ]
+    },
+    {
+      "es": "Yo igual. ¿Y qué otra serie me recomiendas?",
+      "en": "Me too. And what other series do you recommend?",
+      "reply": {
+        "es": "Una de detectives. La actriz es buenísima.",
+        "en": "A detective one. The actress is brilliant."
+      },
+      "wrong": [
+        {
+          "es": "Una de chocolate y otra de fresa.",
+          "en": "One chocolate and one strawberry."
+        },
+        {
+          "es": "Una en la calle Mayor, cerca de aquí.",
+          "en": "One on Calle Mayor, near here."
+        }
+      ]
+    }
   ]
 }

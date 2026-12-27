@@ -152,5 +152,61 @@
         "en": "In winter I wear black boots."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Mira, aquí venden ropa barata. ¿Necesitas algo?",
+      "en": "Look, they sell cheap clothes here. Do you need anything?",
+      "reply": {
+        "es": "Sí, un jersey. Hace frío.",
+        "en": "Yes, a jumper. It’s cold."
+      },
+      "wrong": [
+        {
+          "es": "Sí, a las ocho de la tarde.",
+          "en": "Yes, at eight in the evening."
+        },
+        {
+          "es": "No, mi primo vive en Soria.",
+          "en": "No, my cousin lives in Soria."
+        }
+      ]
+    },
+    {
+      "es": "¿Te gusta este azul?",
+      "en": "Do you like this blue one?",
+      "reply": {
+        "es": "Sí, y también esa bufanda.",
+        "en": "Yes, and that scarf too."
+      },
+      "wrong": [
+        {
+          "es": "No, mi hermano no tiene coche.",
+          "en": "No, my brother doesn’t have a car."
+        },
+        {
+          "es": "Sí, tu pan está muy rico.",
+          "en": "Yes, your bread is very tasty."
+        }
+      ]
+    },
+    {
+      "es": "En invierno aquí hace mucho frío. ¿Tienes abrigo?",
+      "en": "It’s very cold here in winter. Do you have a coat?",
+      "reply": {
+        "es": "No, solo tengo una chaqueta.",
+        "en": "No, I’ve only got a jacket."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi tía vive aquí.",
+          "en": "Yes, my aunt lives here."
+        },
+        {
+          "es": "No, el tren sale a las diez.",
+          "en": "No, the train leaves at ten."
+        }
+      ]
+    }
   ]
 }

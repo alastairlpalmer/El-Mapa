@@ -161,5 +161,61 @@
         "en": "We need a solution, please."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Buenas tardes. ¿En qué puedo ayudarte?",
+      "en": "Good afternoon. How can I help you?",
+      "reply": {
+        "es": "Hola. En mi habitación el aire acondicionado no funciona.",
+        "en": "Hi. The air conditioning in my room doesn’t work."
+      },
+      "wrong": [
+        {
+          "es": "Hola. Mi hermano estudia en Madrid.",
+          "en": "Hi. My brother studies in Madrid."
+        },
+        {
+          "es": "Hola. Me encanta el gazpacho frío.",
+          "en": "Hi. I love cold gazpacho."
+        }
+      ]
+    },
+    {
+      "es": "Lo siento mucho. Mañana viene el técnico.",
+      "en": "I’m very sorry. The technician is coming tomorrow.",
+      "reply": {
+        "es": "Pero hace mucho calor y no puedo dormir. No es justo.",
+        "en": "But it’s very hot and I can’t sleep. It’s not fair."
+      },
+      "wrong": [
+        {
+          "es": "Pero mi perro no come carne, solo pienso.",
+          "en": "But my dog doesn’t eat meat, only dog food."
+        },
+        {
+          "es": "Pero el museo abre los lunes por la mañana.",
+          "en": "But the museum opens on Monday mornings."
+        }
+      ]
+    },
+    {
+      "es": "Lo entiendo. Soy el encargado. ¿Qué quieres que haga?",
+      "en": "I understand. I’m the manager. What do you want me to do?",
+      "reply": {
+        "es": "Quiero otra habitación o un reembolso.",
+        "en": "I want another room or a refund."
+      },
+      "wrong": [
+        {
+          "es": "Quiero un bocadillo de jamón.",
+          "en": "I want a ham sandwich."
+        },
+        {
+          "es": "Quiero ir a la playa mañana.",
+          "en": "I want to go to the beach tomorrow."
+        }
+      ]
+    }
   ]
 }

@@ -1,0 +1,209 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v78-futbol-y-piscolabis",
+  "title": {
+    "es": "Fútbol y piscolabis",
+    "en": "Football and nibbles"
+  },
+  "place": "mancha",
+  "speaker": "sancho",
+  "after": "z5.q5-princesa",
+  "words": [
+    {
+      "slug": "ser-de-buen-comer",
+      "es": "ser de buen comer",
+      "en": "to be a hearty eater",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Yo soy de buen comer: siempre repito.",
+        "en": "I'm a hearty eater: I always have seconds."
+      },
+      "gap": "soy de buen comer"
+    },
+    {
+      "slug": "tentempie",
+      "es": "el tentempié",
+      "en": "snack (to keep you going)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Llévate un tentempié para el viaje.",
+        "en": "Take a snack for the journey."
+      }
+    },
+    {
+      "slug": "piscolabis",
+      "es": "el piscolabis",
+      "en": "nibbles (light bite)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Después de la reunión hay un piscolabis.",
+        "en": "After the meeting there's a light bite."
+      }
+    },
+    {
+      "slug": "hacer-sobremesa",
+      "es": "hacer sobremesa",
+      "en": "to linger at the table (chatting)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Los domingos hacemos sobremesa hasta las seis.",
+        "en": "On Sundays we sit chatting at the table until six."
+      },
+      "gap": "hacemos sobremesa"
+    },
+    {
+      "slug": "tarjeta-roja",
+      "es": "la tarjeta roja",
+      "en": "red card",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El árbitro le sacó la tarjeta roja.",
+        "en": "The referee showed him the red card."
+      }
+    },
+    {
+      "slug": "defensa",
+      "es": "el defensa",
+      "en": "defender (football)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El defensa paró el balón con la mano.",
+        "en": "The defender stopped the ball with his hand."
+      }
+    },
+    {
+      "slug": "hincha",
+      "es": "el hincha",
+      "en": "die-hard supporter",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los hinchas del Betis cantaban en la calle.",
+        "en": "The Betis fans were singing in the street."
+      },
+      "gap": "hinchas"
+    },
+    {
+      "slug": "descender",
+      "es": "descender",
+      "en": "to be relegated",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Si pierde hoy, el equipo desciende a Segunda.",
+        "en": "If it loses today, the team goes down to the second division."
+      },
+      "gap": "desciende"
+    },
+    {
+      "slug": "gol-en-propia-puerta",
+      "es": "el gol en propia puerta",
+      "en": "own goal",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Perdimos por un gol en propia puerta.",
+        "en": "We lost to an own goal."
+      }
+    },
+    {
+      "slug": "golazo",
+      "es": "el golazo",
+      "en": "screamer (great goal)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¡Qué golazo ha metido el nueve!",
+        "en": "What a screamer the number nine has scored!"
+      }
+    },
+    {
+      "slug": "saque-de-esquina",
+      "es": "el saque de esquina",
+      "en": "corner kick",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El gol llegó después de un saque de esquina.",
+        "en": "The goal came after a corner kick."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Esta noche juega el equipo del pueblo. ¿Lo vemos en el bar?",
+      "en": "The village team plays tonight. Shall we watch it at the bar?",
+      "reply": {
+        "es": "¡Vale! Y pedimos un piscolabis.",
+        "en": "OK! And we'll order some nibbles."
+      },
+      "wrong": [
+        {
+          "es": "¡Vale! Y pedimos un taxi a Madrid.",
+          "en": "OK! And we'll order a taxi to Madrid."
+        },
+        {
+          "es": "¡Vale! Y pedimos una hipoteca.",
+          "en": "OK! And we'll apply for a mortgage."
+        }
+      ]
+    },
+    {
+      "es": "Mi amo no come mucho, pero yo soy de buen comer.",
+      "en": "My master doesn't eat much, but I'm a hearty eater.",
+      "reply": {
+        "es": "Ya se nota, Sancho, ya se nota.",
+        "en": "It shows, Sancho, it shows."
+      },
+      "wrong": [
+        {
+          "es": "Ya lo sé, Sancho, mañana llueve.",
+          "en": "I know, Sancho, it'll rain tomorrow."
+        },
+        {
+          "es": "Ya voy, Sancho, que tengo prisa.",
+          "en": "I'm coming, Sancho, I'm in a hurry."
+        }
+      ]
+    },
+    {
+      "es": "¡Penalti! ¡Y el árbitro le saca la tarjeta roja al defensa!",
+      "en": "Penalty! And the referee shows the defender the red card!",
+      "reply": {
+        "es": "¡Qué injusto! Los hinchas están furiosos.",
+        "en": "How unfair! The fans are furious."
+      },
+      "wrong": [
+        {
+          "es": "¡Qué bonito! Las flores están preciosas.",
+          "en": "How lovely! The flowers are beautiful."
+        },
+        {
+          "es": "¡Qué rico! Las gambas están frescas.",
+          "en": "How tasty! The prawns are fresh."
+        }
+      ]
+    },
+    {
+      "es": "Hemos perdido. Si perdemos el domingo, nos vamos a Tercera.",
+      "en": "We've lost. If we lose on Sunday, we go down to the third division.",
+      "reply": {
+        "es": "¡No! El equipo no puede descender.",
+        "en": "No! The team can't go down."
+      },
+      "wrong": [
+        {
+          "es": "¡No! El equipo no puede nadar.",
+          "en": "No! The team can't swim."
+        },
+        {
+          "es": "¡No! El equipo no puede cocinar.",
+          "en": "No! The team can't cook."
+        }
+      ]
+    }
+  ]
+}

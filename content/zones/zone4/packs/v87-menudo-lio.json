@@ -1,0 +1,189 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v87-menudo-lio",
+  "title": {
+    "es": "¡Menudo lío!",
+    "en": "What a mess!"
+  },
+  "place": "tenochtitlan",
+  "speaker": "citlali",
+  "after": "z4.q4-deseo",
+  "words": [
+    {
+      "slug": "menudo-lio",
+      "es": "menudo lío",
+      "en": "what a mess",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Se han equivocado con las reservas. ¡Menudo lío!",
+        "en": "They’ve mixed up the bookings. What a mess!"
+      }
+    },
+    {
+      "slug": "que-mala-pata",
+      "es": "qué mala pata",
+      "en": "what rotten luck",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Te rompiste la pierna en las vacaciones. ¡Qué mala pata!",
+        "en": "You broke your leg on holiday. What bad luck!"
+      }
+    },
+    {
+      "slug": "menuda-suerte",
+      "es": "menuda suerte",
+      "en": "what luck",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Te ha tocado la lotería? ¡Menuda suerte!",
+        "en": "You won the lottery? What luck!"
+      }
+    },
+    {
+      "slug": "figurate",
+      "es": "figúrate",
+      "en": "just imagine",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Figúrate, tres horas esperando en el aeropuerto.",
+        "en": "Just imagine, three hours waiting at the airport."
+      }
+    },
+    {
+      "slug": "dios-mio",
+      "es": "dios mío",
+      "en": "my God",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Dios mío, qué susto me has dado!",
+        "en": "My God, what a fright you gave me!"
+      }
+    },
+    {
+      "slug": "que-mal",
+      "es": "qué mal",
+      "en": "that’s terrible",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Os han robado la cartera? ¡Qué mal!",
+        "en": "Your wallet got stolen? How awful!"
+      }
+    },
+    {
+      "slug": "de-verdad-que-si",
+      "es": "de verdad que sí",
+      "en": "I really mean it",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me encanta tu regalo, de verdad que sí.",
+        "en": "I love your present, I really mean it."
+      }
+    },
+    {
+      "slug": "que-desastre",
+      "es": "qué desastre",
+      "en": "what a disaster",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Se nos ha quemado la cena. ¡Qué desastre!",
+        "en": "Our dinner has burnt. What a disaster!"
+      }
+    },
+    {
+      "slug": "que-apuro",
+      "es": "qué apuro",
+      "en": "how awkward",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me olvidé de su nombre. ¡Qué apuro!",
+        "en": "I forgot his name. How awkward!"
+      }
+    },
+    {
+      "slug": "jolin",
+      "es": "jolín",
+      "en": "oh, come on (mild)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Jolín, otra vez lloviendo!",
+        "en": "Oh, come on, raining again!"
+      }
+    },
+    {
+      "slug": "que-injusto",
+      "es": "qué injusto",
+      "en": "that’s so unfair",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo castigaron a él solo. ¡Qué injusto!",
+        "en": "They only punished him. That’s so unfair!"
+      }
+    },
+    {
+      "slug": "pobrecito",
+      "es": "pobrecito",
+      "en": "poor little thing",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Se ha caído el niño. ¡Pobrecito!",
+        "en": "The little boy has fallen. Poor little thing!"
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Mi hermano ha perdido las mantas del mercado en el lago!",
+      "en": "My brother has lost the market blankets in the lake!",
+      "reply": {
+        "es": "¡No! ¡Menudo lío! ¿Y qué va a hacer?",
+        "en": "No! What a mess! And what’s he going to do?"
+      },
+      "wrong": [
+        {
+          "es": "¡No! ¡Qué hambre! ¿Y qué vamos a cenar?",
+          "en": "No! I’m starving! And what are we having for dinner?"
+        },
+        {
+          "es": "¡No! ¡Qué calor! ¿Y dónde está el sol?",
+          "en": "No! How hot! And where’s the sun?"
+        }
+      ]
+    },
+    {
+      "es": "Ja, ja. Es broma. Las tiene en la canoa.",
+      "en": "Ha ha. Just kidding. He has them in the canoe.",
+      "reply": {
+        "es": "¡Jolín, qué susto me has dado!",
+        "en": "Oh, come on, what a fright you gave me!"
+      },
+      "wrong": [
+        {
+          "es": "¡Jolín, qué bien cocinas!",
+          "en": "Wow, what a good cook you are!"
+        },
+        {
+          "es": "¡Jolín, qué barato es esto!",
+          "en": "Wow, this is so cheap!"
+        }
+      ]
+    },
+    {
+      "es": "Perdona. No lo hago más, te lo prometo.",
+      "en": "Sorry. I won’t do it again, I promise you.",
+      "reply": {
+        "es": "Vale, vale. Pero menuda suerte tiene tu hermano.",
+        "en": "OK, OK. But your brother is lucky."
+      },
+      "wrong": [
+        {
+          "es": "Vale, vale. Pero menudo coche tiene tu hermano.",
+          "en": "OK, OK. But what a car your brother has."
+        },
+        {
+          "es": "Vale, vale. Pero menuda casa tiene tu hermano.",
+          "en": "OK, OK. But what a house your brother has."
+        }
+      ]
+    }
+  ]
+}

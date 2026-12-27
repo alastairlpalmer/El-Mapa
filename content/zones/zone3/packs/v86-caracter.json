@@ -1,0 +1,201 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v86-caracter",
+  "title": {
+    "es": "¿Qué carácter tiene?",
+    "en": "What is she like?"
+  },
+  "place": "toledo",
+  "speaker": "raquel",
+  "after": "z3.q3-gente",
+  "words": [
+    {
+      "slug": "perezoso",
+      "es": "perezoso",
+      "en": "idle (lazy)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Mi prima es muy perezosa, duerme todo el día.",
+        "en": "My cousin is very idle, she sleeps all day."
+      },
+      "gap": "perezosa"
+    },
+    {
+      "slug": "creativo",
+      "es": "creativo",
+      "en": "creative",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Mi hermana es muy creativa, pinta y escribe.",
+        "en": "My sister is very creative, she paints and writes."
+      },
+      "gap": "creativa"
+    },
+    {
+      "slug": "insoportable",
+      "es": "insoportable",
+      "en": "unbearable",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Cuando pierde al fútbol, está insoportable.",
+        "en": "When his team loses, he’s unbearable."
+      }
+    },
+    {
+      "slug": "charlatan",
+      "es": "charlatán",
+      "en": "chatterbox",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Su hija es muy charlatana, no para de hablar.",
+        "en": "Her daughter is a real chatterbox, she never stops talking."
+      },
+      "gap": "charlatana"
+    },
+    {
+      "slug": "positivo",
+      "es": "positivo",
+      "en": "positive",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Intenta ser positivo, todo va a salir bien.",
+        "en": "Try to be positive, everything will turn out fine."
+      }
+    },
+    {
+      "slug": "negativo",
+      "es": "negativo",
+      "en": "negative",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "No seas tan negativa, que no es para tanto.",
+        "en": "Don’t be so negative, it’s not that bad."
+      },
+      "gap": "negativa"
+    },
+    {
+      "slug": "injusto",
+      "es": "injusto",
+      "en": "unfair",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Me parece injusto que pague solo él.",
+        "en": "I think it’s unfair that only he pays."
+      }
+    },
+    {
+      "slug": "fiel",
+      "es": "fiel",
+      "en": "faithful",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Mi perro es muy fiel, me sigue a todas partes.",
+        "en": "My dog is very faithful, he follows me everywhere."
+      }
+    },
+    {
+      "slug": "infiel",
+      "es": "infiel",
+      "en": "unfaithful",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "En la serie, el marido es infiel.",
+        "en": "In the series, the husband is unfaithful."
+      }
+    },
+    {
+      "slug": "impaciente",
+      "es": "impaciente",
+      "en": "impatient",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "No seas impaciente, ya casi llegamos.",
+        "en": "Don’t be impatient, we’re almost there."
+      }
+    },
+    {
+      "slug": "vengativo",
+      "es": "vengativo",
+      "en": "vindictive",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Es un poco vengativo: no olvida nada.",
+        "en": "He’s a bit vindictive: he never forgets anything."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Qué tal tu nueva compañera de piso?",
+      "en": "How’s your new flatmate?",
+      "reply": {
+        "es": "Muy maja, pero es un poco charlatana.",
+        "en": "Very nice, but she’s a bit of a chatterbox."
+      },
+      "wrong": [
+        {
+          "es": "Muy maja, pero el piso es un poco caro.",
+          "en": "Very nice, but the flat is a bit expensive."
+        },
+        {
+          "es": "Muy maja, pero hoy hace un poco de frío.",
+          "en": "Very nice, but it’s a bit cold today."
+        }
+      ]
+    },
+    {
+      "es": "Bueno, eso no es tan malo. ¿Y qué más?",
+      "en": "Well, that’s not so bad. What else?",
+      "reply": {
+        "es": "Es muy creativa: pinta, canta, escribe…",
+        "en": "She’s very creative: she paints, sings, writes…"
+      },
+      "wrong": [
+        {
+          "es": "Es muy cara: cuesta cien euros…",
+          "en": "It’s very expensive: it costs a hundred euros…"
+        },
+        {
+          "es": "Es muy tarde: son las doce…",
+          "en": "It’s very late: it’s twelve o’clock…"
+        }
+      ]
+    },
+    {
+      "es": "¡Qué bien! ¿Y limpia la casa?",
+      "en": "Great! And does she clean the house?",
+      "reply": {
+        "es": "Poco. Es bastante perezosa, la verdad.",
+        "en": "Not much. She’s quite lazy, to be honest."
+      },
+      "wrong": [
+        {
+          "es": "Poco. Es bastante temprano, la verdad.",
+          "en": "Not much. It’s quite early, to be honest."
+        },
+        {
+          "es": "Poco. Es bastante lejos, la verdad.",
+          "en": "Not much. It’s quite far, to be honest."
+        }
+      ]
+    },
+    {
+      "es": "Bueno, nadie es perfecto. Hay que ser positivo.",
+      "en": "Well, nobody’s perfect. You have to be positive.",
+      "reply": {
+        "es": "Tienes razón. No quiero ser injusto con ella.",
+        "en": "You’re right. I don’t want to be unfair to her."
+      },
+      "wrong": [
+        {
+          "es": "Tienes razón. No quiero ser alto como ella.",
+          "en": "You’re right. I don’t want to be tall like her."
+        },
+        {
+          "es": "Tienes razón. No quiero ser rubio como ella.",
+          "en": "You’re right. I don’t want to be blond like her."
+        }
+      ]
+    }
+  ]
+}

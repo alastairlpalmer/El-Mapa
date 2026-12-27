@@ -146,5 +146,61 @@
       },
       "gap": "rehízo su vida"
     }
+  ],
+  "chat": [
+    {
+      "es": "Oye, ¿tienes pareja?",
+      "en": "Hey, are you seeing anyone?",
+      "reply": {
+        "es": "Sí, pero vive en Lima. Es una relación a distancia.",
+        "en": "Yes, but they live in Lima. It’s a long-distance relationship."
+      },
+      "wrong": [
+        {
+          "es": "No, el pan lo compro en el mercado.",
+          "en": "No, I buy bread at the market."
+        },
+        {
+          "es": "Sí, tengo dos perros y un gato.",
+          "en": "Yes, I’ve got two dogs and a cat."
+        }
+      ]
+    },
+    {
+      "es": "¡Uf! ¿Y no es difícil? Mi expareja vivía lejos y no funcionó.",
+      "en": "Phew! Isn’t it hard? My ex lived far away and it didn’t work.",
+      "reply": {
+        "es": "Un poco, pero en verano vamos a vivir juntos.",
+        "en": "A bit, but in summer we’re going to live together."
+      },
+      "wrong": [
+        {
+          "es": "Un poco, pero me gusta el picante.",
+          "en": "A bit, but I like spicy food."
+        },
+        {
+          "es": "Un poco, pero el examen fue fácil.",
+          "en": "A bit, but the exam was easy."
+        }
+      ]
+    },
+    {
+      "es": "¡Qué bien! ¿Y dónde vais a vivir?",
+      "en": "Great! And where are you going to live?",
+      "reply": {
+        "es": "Aquí. Ya estamos buscando piso para convivir.",
+        "en": "Here. We’re already looking for a flat to live in together."
+      },
+      "wrong": [
+        {
+          "es": "En verano, cuando terminen las clases.",
+          "en": "In summer, when classes finish."
+        },
+        {
+          "es": "Con leche y sin azúcar, por favor.",
+          "en": "With milk and no sugar, please."
+        }
+      ]
+    }
   ]
 }

@@ -1,0 +1,217 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v66-no-saques-punta",
+  "title": {
+    "es": "No le saques punta",
+    "en": "Do not read too much into it"
+  },
+  "place": "estudio",
+  "speaker": "mateo",
+  "after": "z6.q5-debate",
+  "words": [
+    {
+      "slug": "tergiversar",
+      "es": "tergiversar",
+      "en": "to twist (words, facts)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Los periódicos tergiversaron todo lo que dije.",
+        "en": "The papers twisted everything I said."
+      },
+      "gap": "tergiversaron"
+    },
+    {
+      "slug": "sacar-de-contexto",
+      "es": "sacar de contexto",
+      "en": "to take out of context",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Han sacado de contexto una frase mía.",
+        "en": "They have taken a sentence of mine out of context."
+      },
+      "gap": "sacado de contexto"
+    },
+    {
+      "slug": "generalizar",
+      "es": "generalizar",
+      "en": "to generalise",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No hay que generalizar: no todos los políticos son iguales.",
+        "en": "You mustn't generalise: not all politicians are the same."
+      }
+    },
+    {
+      "slug": "restar-importancia",
+      "es": "restar importancia",
+      "en": "to downplay",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Siempre resta importancia a sus problemas.",
+        "en": "She always downplays her problems."
+      },
+      "gap": "resta importancia"
+    },
+    {
+      "slug": "dar-por-sentado",
+      "es": "dar por sentado",
+      "en": "to assume (as a given)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Di por sentado que venías a cenar.",
+        "en": "I took it for granted that you were coming for dinner."
+      },
+      "gap": "di por sentado"
+    },
+    {
+      "slug": "poner-en-tela-de-juicio",
+      "es": "poner en tela de juicio",
+      "en": "to cast doubt on",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Nadie pone en tela de juicio su honradez.",
+        "en": "Nobody calls his honesty into question."
+      },
+      "gap": "pone en tela de juicio"
+    },
+    {
+      "slug": "hacer-una-montana-de-un-grano-de-arena",
+      "es": "hacer una montaña de un grano de arena",
+      "en": "to make a mountain out of a molehill",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No hagas una montaña de un grano de arena, solo es un rasguño.",
+        "en": "Don't make a mountain out of a molehill, it's only a scratch."
+      },
+      "gap": "hagas una montaña de un grano de arena"
+    },
+    {
+      "slug": "sacar-punta",
+      "es": "sacar punta",
+      "en": "to read too much into",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No le saques punta a todo lo que digo.",
+        "en": "Don't read too much into everything I say."
+      },
+      "gap": "saques punta"
+    },
+    {
+      "slug": "buscarle-las-cosquillas",
+      "es": "buscarle las cosquillas",
+      "en": "to try to wind (someone) up",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Deja de buscarle las cosquillas a tu hermano.",
+        "en": "Stop trying to wind your brother up."
+      }
+    },
+    {
+      "slug": "meter-cizana",
+      "es": "meter cizaña",
+      "en": "to stir up trouble",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Su suegra siempre está metiendo cizaña.",
+        "en": "His mother-in-law is always stirring up trouble."
+      },
+      "gap": "metiendo cizaña"
+    },
+    {
+      "slug": "lanzar-una-indirecta",
+      "es": "lanzar una indirecta",
+      "en": "to drop a hint (a dig)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Me lanzó una indirecta sobre mi peso.",
+        "en": "She made a dig about my weight."
+      },
+      "gap": "lanzó una indirecta"
+    },
+    {
+      "slug": "sacar-las-cosas-de-quicio",
+      "es": "sacar las cosas de quicio",
+      "en": "to blow things out of proportion",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No saques las cosas de quicio, solo fue un comentario.",
+        "en": "Don't blow things out of proportion, it was just a comment."
+      },
+      "gap": "saques las cosas de quicio"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Has visto el titular? Dicen que yo quiero cerrar los bancos.",
+      "en": "Have you seen the headline? They say I want to close the banks.",
+      "reply": {
+        "es": "Lo he visto. Han sacado de contexto tus palabras.",
+        "en": "I've seen it. They've taken your words out of context."
+      },
+      "wrong": [
+        {
+          "es": "Lo he visto. Han pintado de verde la fachada.",
+          "en": "I've seen it. They've painted the front green."
+        },
+        {
+          "es": "Lo he visto. Han cerrado temprano la piscina.",
+          "en": "I've seen it. They've closed the pool early."
+        }
+      ]
+    },
+    {
+      "es": "Exacto. Lo tergiversan todo para vender más.",
+      "en": "Exactly. They twist everything to sell more.",
+      "reply": {
+        "es": "Bueno, no hay que generalizar. Hay buenos periodistas.",
+        "en": "Well, you mustn't generalise. There are good journalists."
+      },
+      "wrong": [
+        {
+          "es": "Bueno, no hay que madrugar. El tren sale a las once.",
+          "en": "Well, there's no need to get up early. The train leaves at eleven."
+        },
+        {
+          "es": "Bueno, no hay que comprar más. Hay leche en la nevera.",
+          "en": "Well, there's no need to buy more. There's milk in the fridge."
+        }
+      ]
+    },
+    {
+      "es": "Ya, pero ahora todo el mundo pone en tela de juicio mi trabajo.",
+      "en": "Yes, but now everyone is calling my work into question.",
+      "reply": {
+        "es": "Tranquilo, no hagas una montaña de un grano de arena.",
+        "en": "Relax, don't make a mountain out of a molehill."
+      },
+      "wrong": [
+        {
+          "es": "Tranquilo, no te pongas la chaqueta, que hace calor.",
+          "en": "Relax, don't put your jacket on, it's hot."
+        },
+        {
+          "es": "Tranquilo, no te olvides el paraguas en el bar.",
+          "en": "Relax, don't forget your umbrella at the bar."
+        }
+      ]
+    },
+    {
+      "es": "¿Tú crees que mañana ya nadie se acordará?",
+      "en": "Do you think that by tomorrow nobody will remember?",
+      "reply": {
+        "es": "Seguro. No le saques punta a todo.",
+        "en": "I'm sure. Don't read too much into everything."
+      },
+      "wrong": [
+        {
+          "es": "Seguro. No le pongas azúcar al café.",
+          "en": "Of course. Don't put sugar in the coffee."
+        },
+        {
+          "es": "Seguro. No le des de comer al gato.",
+          "en": "Of course. Don't feed the cat."
+        }
+      ]
+    }
+  ]
+}

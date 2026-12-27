@@ -1,0 +1,187 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v69-de-cualquier-manera",
+  "title": {
+    "es": "De una manera u otra",
+    "en": "One way or another"
+  },
+  "place": "biblioteca",
+  "speaker": "aurora",
+  "after": "z5.boss-capitulo",
+  "words": [
+    {
+      "slug": "a-la-fuerza",
+      "es": "a la fuerza",
+      "en": "by force (against your will)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me llevaron al dentista a la fuerza.",
+        "en": "They took me to the dentist against my will."
+      }
+    },
+    {
+      "slug": "a-gusto",
+      "es": "a gusto",
+      "en": "at ease (comfortable)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "En esta biblioteca se está muy a gusto.",
+        "en": "It's really comfortable in this library."
+      }
+    },
+    {
+      "slug": "en-voz-baja",
+      "es": "en voz baja",
+      "en": "quietly (in a low voice)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Habla en voz baja, que estamos en una biblioteca.",
+        "en": "Speak quietly, we're in a library."
+      }
+    },
+    {
+      "slug": "a-oscuras",
+      "es": "a oscuras",
+      "en": "in the dark",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Se ha ido la luz y estamos a oscuras.",
+        "en": "There's a power cut and we're in the dark."
+      }
+    },
+    {
+      "slug": "sin-rechistar",
+      "es": "sin rechistar",
+      "en": "without a word of complaint",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Los niños se fueron a la cama sin rechistar.",
+        "en": "The children went to bed without a word of complaint."
+      }
+    },
+    {
+      "slug": "como-si-tal-cosa",
+      "es": "como si tal cosa",
+      "en": "as if nothing had happened",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llegó dos horas tarde, como si tal cosa.",
+        "en": "He turned up two hours late, as if nothing had happened."
+      }
+    },
+    {
+      "slug": "que-digamos",
+      "es": "que digamos",
+      "en": "not exactly (ironic)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No es muy simpático, que digamos.",
+        "en": "He's not exactly friendly."
+      }
+    },
+    {
+      "slug": "de-puntillas",
+      "es": "de puntillas",
+      "en": "on tiptoe",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Entré de puntillas para no despertar al niño.",
+        "en": "I went in on tiptoe so as not to wake the baby."
+      }
+    },
+    {
+      "slug": "de-memoria",
+      "es": "de memoria",
+      "en": "by heart",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me sé el poema de memoria.",
+        "en": "I know the poem by heart."
+      }
+    },
+    {
+      "slug": "de-pasada",
+      "es": "de pasada",
+      "en": "in passing",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo mencionó de pasada en la reunión.",
+        "en": "She mentioned it in passing at the meeting."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Entra, entra. Pero habla en voz baja, por favor.",
+      "en": "Come in, come in. But please speak quietly.",
+      "reply": {
+        "es": "Perdón. ¿Hay gente leyendo?",
+        "en": "Sorry. Are there people reading?"
+      },
+      "wrong": [
+        {
+          "es": "Perdón. ¿Tienes una tirita?",
+          "en": "Sorry. Have you got a plaster?"
+        },
+        {
+          "es": "Perdón. ¿A qué hora es la boda?",
+          "en": "Sorry. What time is the wedding?"
+        }
+      ]
+    },
+    {
+      "es": "Anoche se fue la luz y leímos a oscuras.",
+      "en": "Last night the power went and we read in the dark.",
+      "reply": {
+        "es": "¿A oscuras? ¡Eso no es fácil, que digamos!",
+        "en": "In the dark? That's not exactly easy!"
+      },
+      "wrong": [
+        {
+          "es": "¿A las once? ¡Eso es muy pronto!",
+          "en": "At eleven? That's very early!"
+        },
+        {
+          "es": "¿En Madrid? ¡Eso está muy lejos!",
+          "en": "In Madrid? That's very far away!"
+        }
+      ]
+    },
+    {
+      "es": "Los niños del pueblo se quedaron toda la noche sin rechistar.",
+      "en": "The village children stayed all night without a word of complaint.",
+      "reply": {
+        "es": "Será porque aquí se está muy a gusto.",
+        "en": "It must be because it's so comfortable here."
+      },
+      "wrong": [
+        {
+          "es": "Será porque el pan está muy caro.",
+          "en": "It must be because bread is very expensive."
+        },
+        {
+          "es": "Será porque mi tía vive en Cuenca.",
+          "en": "It must be because my aunt lives in Cuenca."
+        }
+      ]
+    },
+    {
+      "es": "Y esta mañana volvió la luz y siguieron leyendo.",
+      "en": "And this morning the power came back and they kept on reading.",
+      "reply": {
+        "es": "¿Siguieron leyendo como si tal cosa?",
+        "en": "They kept reading as if nothing had happened?"
+      },
+      "wrong": [
+        {
+          "es": "¿Siguieron comiendo hasta las tres?",
+          "en": "They kept eating until three?"
+        },
+        {
+          "es": "¿Siguieron viajando por Italia?",
+          "en": "They kept travelling around Italy?"
+        }
+      ]
+    }
+  ]
+}

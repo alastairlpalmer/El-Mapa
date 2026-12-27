@@ -140,5 +140,61 @@
         "en": "OK, OK, whatever you say."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Quiero ir a Toledo mañana. ¿Me acompañas?",
+      "en": "I want to go to Toledo tomorrow. Will you come with me?",
+      "reply": {
+        "es": "En principio sí, pero tengo que mirar el horario.",
+        "en": "In principle yes, but I need to check the timetable."
+      },
+      "wrong": [
+        {
+          "es": "Porque el pescado estaba muy caro.",
+          "en": "Because the fish was very expensive."
+        },
+        {
+          "es": "Me gustan las camisas de colores.",
+          "en": "I like colourful shirts."
+        }
+      ]
+    },
+    {
+      "es": "Lo bueno es que hay un tren temprano.",
+      "en": "The good thing is there’s an early train.",
+      "reply": {
+        "es": "Lo malo es que sale a las seis de la mañana.",
+        "en": "The trouble is it leaves at six in the morning."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi primo tiene una tienda de ropa.",
+          "en": "Yes, my cousin has a clothes shop."
+        },
+        {
+          "es": "No, el café de aquí no está bueno.",
+          "en": "No, the coffee here isn’t good."
+        }
+      ]
+    },
+    {
+      "es": "¿Y qué? Un buen viajero madruga.",
+      "en": "So what? A good traveller gets up early.",
+      "reply": {
+        "es": "Vale, lo que tú digas. Pero tú pagas el café.",
+        "en": "OK, whatever you say. But you pay for the coffee."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi abuela tiene noventa años ya.",
+          "en": "Yes, my grandmother is ninety now."
+        },
+        {
+          "es": "No, la biblioteca está cerrada los lunes.",
+          "en": "No, the library is closed on Mondays."
+        }
+      ]
+    }
   ]
 }

@@ -130,5 +130,61 @@
       },
       "gap": "Tengo claro"
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Me recuerdas? Nos vimos en Sarria.",
+      "en": "Do you remember me? We met in Sarria.",
+      "reply": {
+        "es": "¡Sí! Te reconocí por el sombrero.",
+        "en": "Yes! I recognised you by your hat."
+      },
+      "wrong": [
+        {
+          "es": "No, gracias, no tengo frío.",
+          "en": "No, thanks, I’m not cold."
+        },
+        {
+          "es": "Sí, el autobús es el doce.",
+          "en": "Yes, the bus is the number twelve."
+        }
+      ]
+    },
+    {
+      "es": "¿Y ahora qué vas a hacer? ¿Sigues hasta Finisterre?",
+      "en": "And what will you do now? Going on to Finisterre?",
+      "reply": {
+        "es": "No lo sé. Tengo que pensar.",
+        "en": "I don’t know. I need to think."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el queso es de aquí.",
+          "en": "Yes, the cheese is from here."
+        },
+        {
+          "es": "No, mi casa tiene dos pisos.",
+          "en": "No, my house has two floors."
+        }
+      ]
+    },
+    {
+      "es": "Yo voy mañana. ¡Ven conmigo!",
+      "en": "I’m going tomorrow. Come with me!",
+      "reply": {
+        "es": "Vale, he cambiado de idea. ¡Voy contigo!",
+        "en": "OK, I’ve changed my mind. I’m coming with you!"
+      },
+      "wrong": [
+        {
+          "es": "No, la farmacia abre a las nueve.",
+          "en": "No, the pharmacy opens at nine."
+        },
+        {
+          "es": "Sí, me gusta el café solo y caliente.",
+          "en": "Yes, I like my coffee black and hot."
+        }
+      ]
+    }
   ]
 }

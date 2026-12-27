@@ -101,5 +101,61 @@
         "en": "I’ve lost my keys."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Yo no tomo café por la noche. ¿Y tú?",
+      "en": "I don’t have coffee at night. And you?",
+      "reply": {
+        "es": "Yo tampoco. No puedo dormir.",
+        "en": "Me neither. I can’t sleep."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi casa tiene dos pisos.",
+          "en": "Yes, my house has two floors."
+        },
+        {
+          "es": "No, el tren llega a las diez.",
+          "en": "No, the train arrives at ten."
+        }
+      ]
+    },
+    {
+      "es": "¿Prefieres un té, entonces?",
+      "en": "Would you rather have a tea, then?",
+      "reply": {
+        "es": "Sí, un té con limón, por favor.",
+        "en": "Yes, a tea with lemon, please."
+      },
+      "wrong": [
+        {
+          "es": "No, mi tío vive en Madrid.",
+          "en": "No, my uncle lives in Madrid."
+        },
+        {
+          "es": "Sí, el museo cierra los lunes.",
+          "en": "Yes, the museum closes on Mondays."
+        }
+      ]
+    },
+    {
+      "es": "¿Damos un paseo antes de cenar?",
+      "en": "Shall we go for a walk before dinner?",
+      "reply": {
+        "es": "Ahora no puedo. Mejor más tarde.",
+        "en": "I can’t now. Later on is better."
+      },
+      "wrong": [
+        {
+          "es": "Es de mi abuela, es muy viejo.",
+          "en": "It’s my grandmother’s, it’s very old."
+        },
+        {
+          "es": "Sí, me gusta mucho el queso.",
+          "en": "Yes, I really like cheese."
+        }
+      ]
+    }
   ]
 }

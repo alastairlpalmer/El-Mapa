@@ -1,0 +1,209 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v46-lo-siento-en-el-alma",
+  "title": {
+    "es": "Lo siento en el alma",
+    "en": "I'm terribly sorry"
+  },
+  "place": "emisora",
+  "speaker": "leo",
+  "after": "z6.q2-registro",
+  "words": [
+    {
+      "slug": "lo-siento-en-el-alma",
+      "es": "lo siento en el alma",
+      "en": "I'm terribly sorry",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Lo siento en el alma, no pude llegar a tiempo.",
+        "en": "I'm terribly sorry, I couldn't get there in time."
+      }
+    },
+    {
+      "slug": "ha-sido-culpa-mia",
+      "es": "ha sido culpa mía",
+      "en": "it was my fault",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No le eches la bronca a ella, ha sido culpa mía.",
+        "en": "Don't tell her off, it was my fault."
+      }
+    },
+    {
+      "slug": "te-pido-disculpas",
+      "es": "te pido disculpas",
+      "en": "I apologise to you",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Te pido disculpas por lo que te dije ayer.",
+        "en": "I apologise for what I said to you yesterday."
+      }
+    },
+    {
+      "slug": "se-me-ha-ido-el-santo-al-cielo",
+      "es": "se me ha ido el santo al cielo",
+      "en": "it went clean out of my head",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Perdona, se me ha ido el santo al cielo y no te he llamado.",
+        "en": "Sorry, it went clean out of my head and I didn't call you."
+      }
+    },
+    {
+      "slug": "se-me-ha-pasado",
+      "es": "se me ha pasado",
+      "en": "I forgot (it slipped by)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Era tu cumpleaños y se me ha pasado, ¡qué vergüenza!",
+        "en": "It was your birthday and I forgot, how embarrassing!"
+      }
+    },
+    {
+      "slug": "tengo-un-compromiso",
+      "es": "tengo un compromiso",
+      "en": "I have a prior engagement",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El viernes no puedo, tengo un compromiso familiar.",
+        "en": "I can't on Friday, I have a family engagement."
+      }
+    },
+    {
+      "slug": "me-he-liado",
+      "es": "me he liado",
+      "en": "I got caught up",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llego tarde porque me he liado en el trabajo.",
+        "en": "I'm late because I got caught up at work."
+      }
+    },
+    {
+      "slug": "malinterpretar",
+      "es": "malinterpretar",
+      "en": "to misinterpret",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Creo que has malinterpretado mis palabras.",
+        "en": "I think you have misinterpreted my words."
+      },
+      "gap": "malinterpretado"
+    },
+    {
+      "slug": "ofenderse",
+      "es": "ofenderse",
+      "en": "to get offended",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No te ofendas, solo era una broma.",
+        "en": "Don't take offence, it was only a joke."
+      },
+      "gap": "ofendas"
+    },
+    {
+      "slug": "defraudar",
+      "es": "defraudar",
+      "en": "to fail (someone's trust)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No quiero defraudar a mis padres.",
+        "en": "I don't want to let my parents down."
+      }
+    },
+    {
+      "slug": "quitar-hierro",
+      "es": "quitar hierro",
+      "en": "to play (something) down",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Intentó quitar hierro al asunto con un chiste.",
+        "en": "He tried to play the matter down with a joke."
+      }
+    },
+    {
+      "slug": "no-lo-decia-con-mala-intencion",
+      "es": "no lo decía con mala intención",
+      "en": "I didn't mean any harm",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Perdona, no lo decía con mala intención.",
+        "en": "Sorry, I didn't mean any harm."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Por fin llegas! El programa empezaba a las seis.",
+      "en": "You're here at last! The show started at six.",
+      "reply": {
+        "es": "Lo siento en el alma, había un atasco horrible.",
+        "en": "I'm terribly sorry, there was a horrible traffic jam."
+      },
+      "wrong": [
+        {
+          "es": "Me alegro mucho, el pastel está riquísimo.",
+          "en": "I'm very glad, the cake is delicious."
+        },
+        {
+          "es": "Vale, pues mañana vamos juntos al cine.",
+          "en": "OK, then tomorrow we'll go to the cinema together."
+        }
+      ]
+    },
+    {
+      "es": "Ya, y además no me contestaste el mensaje de ayer.",
+      "en": "Right, and you didn't answer my message yesterday either.",
+      "reply": {
+        "es": "Es verdad, se me ha pasado. Me he liado con la mudanza.",
+        "en": "That's true, I forgot. I got caught up with the move."
+      },
+      "wrong": [
+        {
+          "es": "Es verdad, el mensaje era muy bonito.",
+          "en": "True, the message was very nice."
+        },
+        {
+          "es": "Es verdad, mi hermana vive en Valencia desde junio.",
+          "en": "True, my sister has lived in Valencia since June."
+        }
+      ]
+    },
+    {
+      "es": "Bueno, no te lo tomes a mal, ¿eh? No estoy enfadado.",
+      "en": "Well, don't take it the wrong way, eh? I'm not angry.",
+      "reply": {
+        "es": "Tranquilo, no me ofendo. Ha sido culpa mía.",
+        "en": "Don't worry, I'm not offended. It was my fault."
+      },
+      "wrong": [
+        {
+          "es": "Tranquilo, el tren sale dentro de una hora.",
+          "en": "Relax, the train leaves in an hour."
+        },
+        {
+          "es": "Tranquilo, me gusta más el café con hielo.",
+          "en": "Relax, I prefer iced coffee."
+        }
+      ]
+    },
+    {
+      "es": "Venga, ¿y qué te parece si mañana llegas antes?",
+      "en": "Come on, how about you get here earlier tomorrow?",
+      "reply": {
+        "es": "Hecho. No te voy a defraudar.",
+        "en": "Done. I won't let you down."
+      },
+      "wrong": [
+        {
+          "es": "Hecho. Me pido la tortilla con cebolla.",
+          "en": "Done. I'll have the omelette with onion."
+        },
+        {
+          "es": "Hecho. El vestido rojo es el mío.",
+          "en": "Done. The red dress is mine."
+        }
+      ]
+    }
+  ]
+}

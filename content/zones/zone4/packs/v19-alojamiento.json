@@ -107,5 +107,61 @@
         "en": "Arrival is expected at ten."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Ya tienes alojamiento para el viaje?",
+      "en": "Have you got somewhere to stay for the trip?",
+      "reply": {
+        "es": "Sí, una pensión pequeña en el centro.",
+        "en": "Yes, a small guesthouse in the centre."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi primo se casa en mayo.",
+          "en": "Yes, my cousin is getting married in May."
+        },
+        {
+          "es": "No, ya he comido, gracias.",
+          "en": "No, I’ve already eaten, thanks."
+        }
+      ]
+    },
+    {
+      "es": "¡Qué bien! ¿Y es cara? Es temporada alta.",
+      "en": "Great! And is it expensive? It’s high season.",
+      "reply": {
+        "es": "Un poco, pero tiene habitaciones con vistas al mar.",
+        "en": "A bit, but it has rooms with a sea view."
+      },
+      "wrong": [
+        {
+          "es": "Un poco, pero mi hermana es más alta.",
+          "en": "A bit, but my sister is taller."
+        },
+        {
+          "es": "Un poco, pero el examen fue fácil.",
+          "en": "A bit, but the exam was easy."
+        }
+      ]
+    },
+    {
+      "es": "¡Qué envidia! ¿Y a qué hora llegas?",
+      "en": "I’m so jealous! And what time do you arrive?",
+      "reply": {
+        "es": "Tarde. Por eso he avisado a la recepción.",
+        "en": "Late. That’s why I’ve told reception."
+      },
+      "wrong": [
+        {
+          "es": "Tarde. Por eso me gusta el café solo.",
+          "en": "Late. That’s why I like black coffee."
+        },
+        {
+          "es": "Tarde. Por eso tengo dos perros.",
+          "en": "Late. That’s why I have two dogs."
+        }
+      ]
+    }
   ]
 }

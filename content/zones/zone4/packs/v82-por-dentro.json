@@ -1,0 +1,205 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v82-por-dentro",
+  "title": {
+    "es": "Lo que sentimos",
+    "en": "What we feel inside"
+  },
+  "place": "tenochtitlan",
+  "speaker": "citlali",
+  "after": "z4.q4-deseo",
+  "words": [
+    {
+      "slug": "ilusionado",
+      "es": "ilusionado",
+      "en": "excited (and hopeful)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Está muy ilusionado con el viaje.",
+        "en": "He’s really excited about the trip."
+      }
+    },
+    {
+      "slug": "hundido",
+      "es": "hundido",
+      "en": "devastated",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Desde que lo dejó con su novia, está hundido.",
+        "en": "Since he broke up with his girlfriend, he’s devastated."
+      }
+    },
+    {
+      "slug": "arrepentido",
+      "es": "arrepentido",
+      "en": "sorry (regretful)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Está muy arrepentido de lo que dijo.",
+        "en": "He really regrets what he said."
+      }
+    },
+    {
+      "slug": "la-desilusion",
+      "es": "la desilusión",
+      "en": "letdown",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Suspender fue una desilusión enorme.",
+        "en": "Failing was a huge disappointment."
+      }
+    },
+    {
+      "slug": "anorar",
+      "es": "añorar",
+      "en": "to yearn for",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Añoro los veranos en el pueblo.",
+        "en": "I yearn for the summers in the village."
+      },
+      "gap": "Añoro"
+    },
+    {
+      "slug": "lamentar",
+      "es": "lamentar",
+      "en": "to be sorry about",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Lamento mucho lo de tu padre.",
+        "en": "I’m very sorry about your father."
+      },
+      "gap": "Lamento"
+    },
+    {
+      "slug": "entristecerse",
+      "es": "entristecerse",
+      "en": "to grow sad",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se entristece cuando llega el invierno.",
+        "en": "He gets sad when winter comes."
+      },
+      "gap": "entristece"
+    },
+    {
+      "slug": "sentar-fatal",
+      "es": "sentar fatal",
+      "en": "to really upset (someone)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me sentó fatal que no me llamara.",
+        "en": "It really upset me that he didn’t call."
+      },
+      "gap": "sentó fatal"
+    },
+    {
+      "slug": "hacer-dano",
+      "es": "hacer daño",
+      "en": "to hurt (someone)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "No quería hacerte daño.",
+        "en": "I didn’t want to hurt you."
+      },
+      "gap": "hacerte daño"
+    },
+    {
+      "slug": "los-sentimientos",
+      "es": "los sentimientos",
+      "en": "feelings",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No habla nunca de sus sentimientos.",
+        "en": "He never talks about his feelings."
+      }
+    },
+    {
+      "slug": "hacer-compania",
+      "es": "hacer compañía",
+      "en": "to keep company",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me quedo un rato para hacerte compañía.",
+        "en": "I’ll stay a while to keep you company."
+      },
+      "gap": "hacerte compañía"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Mañana me voy con mi hermano a otra ciudad. Él está muy ilusionado.",
+      "en": "Tomorrow I’m going to another city with my brother. He’s really excited.",
+      "reply": {
+        "es": "¡Qué bien! ¿Y vais mucho tiempo?",
+        "en": "How nice! And are you going for long?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué bien! ¿Y has dormido mal?",
+          "en": "How nice! And did you sleep badly?"
+        },
+        {
+          "es": "¡Qué bien! ¿Y te duele la muela?",
+          "en": "How nice! And does your tooth hurt?"
+        }
+      ]
+    },
+    {
+      "es": "Un mes. Pero voy a añorar el lago.",
+      "en": "A month. But I’m going to miss the lake.",
+      "reply": {
+        "es": "Normal. Yo también añoro mi ciudad a veces.",
+        "en": "Of course. I miss my city sometimes too."
+      },
+      "wrong": [
+        {
+          "es": "Normal. Yo también como pescado a veces.",
+          "en": "Of course. I eat fish sometimes too."
+        },
+        {
+          "es": "Normal. Yo también llego tarde a veces.",
+          "en": "Of course. I’m late sometimes too."
+        }
+      ]
+    },
+    {
+      "es": "Mi madre se queda sola. Sé que le va a sentar fatal.",
+      "en": "My mother stays on her own. I know it’ll really upset her.",
+      "reply": {
+        "es": "Si quieres, voy a verla para hacerle compañía.",
+        "en": "If you like, I’ll go and see her to keep her company."
+      },
+      "wrong": [
+        {
+          "es": "Si quieres, voy a verla para pedirle dinero.",
+          "en": "If you like, I’ll go and see her to ask her for money."
+        },
+        {
+          "es": "Si quieres, voy a verla para venderle un coche.",
+          "en": "If you like, I’ll go and see her to sell her a car."
+        }
+      ]
+    },
+    {
+      "es": "¿Harías eso? ¡Qué detalle!",
+      "en": "Would you do that? How thoughtful!",
+      "reply": {
+        "es": "Claro. Así no se entristece tanto.",
+        "en": "Of course. That way she won’t get so sad."
+      },
+      "wrong": [
+        {
+          "es": "Claro. Así no se moja tanto.",
+          "en": "Of course. That way she won’t get so wet."
+        },
+        {
+          "es": "Claro. Así no se pierde tanto.",
+          "en": "Of course. That way she won’t get lost so much."
+        }
+      ]
+    }
+  ]
+}

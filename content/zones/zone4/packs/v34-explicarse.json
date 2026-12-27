@@ -148,5 +148,61 @@
       },
       "gap": "Es como"
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Qué es un botijo? No lo conozco.",
+      "en": "What’s a botijo? I don’t know it.",
+      "reply": {
+        "es": "Es como una jarra de barro para el agua fresca.",
+        "en": "It’s like a clay jug for cool water."
+      },
+      "wrong": [
+        {
+          "es": "Es mi primo, el que vive en Toledo.",
+          "en": "It’s my cousin, the one who lives in Toledo."
+        },
+        {
+          "es": "Es el martes, a las cinco y media.",
+          "en": "It’s on Tuesday, at half past five."
+        }
+      ]
+    },
+    {
+      "es": "¿Una jarra? No te entiendo bien.",
+      "en": "A jug? I don’t quite understand you.",
+      "reply": {
+        "es": "A ver, déjame pensar... Es una botella con un pico, ¿me sigues?",
+        "en": "Let’s see, let me think... It’s a bottle with a spout, are you with me?"
+      },
+      "wrong": [
+        {
+          "es": "A ver, mi coche es rojo y pequeño, ¿vale?",
+          "en": "Let’s see, my car is red and small, OK?"
+        },
+        {
+          "es": "A ver, prefiero el té verde con limón.",
+          "en": "Let’s see, I prefer green tea with lemon."
+        }
+      ]
+    },
+    {
+      "es": "¡Ah, ya sé cuál es! Lo he visto en casa de mi abuela.",
+      "en": "Ah, I know which one! I’ve seen one at my grandma’s.",
+      "reply": {
+        "es": "¡Por fin! Creo que me he explicado bien.",
+        "en": "At last! I think I’ve made myself clear."
+      },
+      "wrong": [
+        {
+          "es": "Vale, pues mañana te llamo.",
+          "en": "OK, I’ll call you tomorrow then."
+        },
+        {
+          "es": "No, gracias, ya he cenado.",
+          "en": "No, thanks, I’ve already had dinner."
+        }
+      ]
+    }
   ]
 }

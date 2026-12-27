@@ -143,5 +143,61 @@
         "en": "OK, she was late, but don't go overboard."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Creo que los museos deberían ser gratis para todos.",
+      "en": "I think museums should be free for everyone.",
+      "reply": {
+        "es": "No digo que no, pero ¿quién los paga?",
+        "en": "I’m not saying no, but who pays for them?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi hermana vive en Londres.",
+          "en": "Yes, my sister lives in London."
+        },
+        {
+          "es": "El martes por la tarde, creo.",
+          "en": "On Tuesday afternoon, I think."
+        }
+      ]
+    },
+    {
+      "es": "Los impuestos. Además, la cultura hace mejor a la gente.",
+      "en": "Taxes. And culture makes people better.",
+      "reply": {
+        "es": "Visto así, tiene sentido.",
+        "en": "Put like that, it makes sense."
+      },
+      "wrong": [
+        {
+          "es": "Mañana voy al dentista.",
+          "en": "I’m going to the dentist tomorrow."
+        },
+        {
+          "es": "Me gusta el pan con tomate.",
+          "en": "I like bread with tomato."
+        }
+      ]
+    },
+    {
+      "es": "Siempre hay alguien que lleva la contraria. ¿Estás de acuerdo o no?",
+      "en": "There’s always someone who disagrees. Do you agree or not?",
+      "reply": {
+        "es": "Vale, vale. Esta vez te lo compro.",
+        "en": "OK, OK. This time I’ll buy that."
+      },
+      "wrong": [
+        {
+          "es": "No, mi casa está en el centro.",
+          "en": "No, my house is in the centre."
+        },
+        {
+          "es": "Sí, el gato es de mi vecina.",
+          "en": "Yes, the cat is my neighbour’s."
+        }
+      ]
+    }
   ]
 }

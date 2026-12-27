@@ -151,5 +151,61 @@
       },
       "gap": "socorro"
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Cuidado, no te alejes del camino! Hay niebla.",
+      "en": "Careful, don’t stray from the path! It’s foggy.",
+      "reply": {
+        "es": "Tranquilo, voy detrás de ti.",
+        "en": "Don’t worry, I’m right behind you."
+      },
+      "wrong": [
+        {
+          "es": "Sí, me encanta el chocolate.",
+          "en": "Yes, I love chocolate."
+        },
+        {
+          "es": "No, el lunes trabajo.",
+          "en": "No, I work on Monday."
+        }
+      ]
+    },
+    {
+      "es": "Y ojo, las piedras están mojadas. Es fácil resbalar.",
+      "en": "And watch out, the stones are wet. It’s easy to slip.",
+      "reply": {
+        "es": "Ya lo sé. Ayer tropecé dos veces.",
+        "en": "I know. Yesterday I tripped twice."
+      },
+      "wrong": [
+        {
+          "es": "No, la cena es a las ocho.",
+          "en": "No, dinner is at eight."
+        },
+        {
+          "es": "Sí, mi hermano es alto.",
+          "en": "Yes, my brother is tall."
+        }
+      ]
+    },
+    {
+      "es": "¿Y el chubasquero? ¿Lo llevas?",
+      "en": "And the rain jacket? Have you got it?",
+      "reply": {
+        "es": "No, me olvidé de cogerlo.",
+        "en": "No, I forgot to bring it."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el pulpo está buenísimo.",
+          "en": "Yes, the octopus is really good."
+        },
+        {
+          "es": "No, prefiero la bici.",
+          "en": "No, I prefer the bike."
+        }
+      ]
+    }
   ]
 }

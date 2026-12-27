@@ -152,5 +152,61 @@
         "en": "The wifi isn’t working."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Socorro! El ordenador no va.",
+      "en": "Help! The computer’s not working.",
+      "reply": {
+        "es": "Tranquilo. Reinicia el ordenador y espera.",
+        "en": "Calm down. Restart the computer and wait."
+      },
+      "wrong": [
+        {
+          "es": "Tranquilo. El restaurante está aquí cerca.",
+          "en": "Calm down. The restaurant is close by."
+        },
+        {
+          "es": "Tranquilo. Mañana hace buen tiempo.",
+          "en": "Calm down. The weather’s nice tomorrow."
+        }
+      ]
+    },
+    {
+      "es": "Vale... ¡Uf! Ahora pide una actualización.",
+      "en": "OK... Ugh! Now it’s asking for an update.",
+      "reply": {
+        "es": "Pues déjalo, tarda unos minutos.",
+        "en": "Then leave it, it takes a few minutes."
+      },
+      "wrong": [
+        {
+          "es": "Pues ponte el abrigo, hace frío.",
+          "en": "Then put your coat on, it’s cold."
+        },
+        {
+          "es": "Pues pide la cuenta, ya es tarde.",
+          "en": "Then ask for the bill, it’s late."
+        }
+      ]
+    },
+    {
+      "es": "Ya está. ¿Y mi trabajo? ¿Lo he perdido todo?",
+      "en": "Done. And my work? Have I lost it all?",
+      "reply": {
+        "es": "No. Te lo mandé por correo electrónico ayer.",
+        "en": "No. I emailed it to you yesterday."
+      },
+      "wrong": [
+        {
+          "es": "No. Mi hermana vive en Granada.",
+          "en": "No. My sister lives in Granada."
+        },
+        {
+          "es": "No. El autobús pasa cada hora.",
+          "en": "No. The bus comes every hour."
+        }
+      ]
+    }
   ]
 }

@@ -168,5 +168,61 @@
         "en": "At break we play football."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "En el colegio hay clases de español para adultos.",
+      "en": "There are Spanish lessons for adults at the school.",
+      "reply": {
+        "es": "¡Qué bien! ¿Quién es el profesor?",
+        "en": "Great! Who’s the teacher?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi casa tiene dos pisos.",
+          "en": "Yes, my house has two floors."
+        },
+        {
+          "es": "No, el pan está duro.",
+          "en": "No, the bread is hard."
+        }
+      ]
+    },
+    {
+      "es": "Es Luis, un hombre muy simpático. ¿Quieres ir?",
+      "en": "It’s Luis, a very nice man. Do you want to go?",
+      "reply": {
+        "es": "Sí. ¿Necesito un cuaderno?",
+        "en": "Yes. Do I need a notebook?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, son tres euros.",
+          "en": "Yes, it’s three euros."
+        },
+        {
+          "es": "No, mi tía no está.",
+          "en": "No, my aunt isn’t here."
+        }
+      ]
+    },
+    {
+      "es": "Sí, y un bolígrafo. ¿Te parece bien?",
+      "en": "Yes, and a pen. Is that OK with you?",
+      "reply": {
+        "es": "Sí, ¡es una idea muy buena!",
+        "en": "Yes, it’s a really good idea!"
+      },
+      "wrong": [
+        {
+          "es": "Sí, el bar está en la esquina.",
+          "en": "Yes, the bar is on the corner."
+        },
+        {
+          "es": "No, hoy no hace frío.",
+          "en": "No, it isn’t cold today."
+        }
+      ]
+    }
   ]
 }

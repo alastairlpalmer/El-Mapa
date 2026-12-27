@@ -1,0 +1,219 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v68-un-encanto",
+  "title": {
+    "es": "Es un encanto",
+    "en": "He is a sweetheart"
+  },
+  "place": "emisora",
+  "speaker": "yolanda",
+  "after": "z6.q2-registro",
+  "words": [
+    {
+      "slug": "atento",
+      "es": "atento",
+      "en": "thoughtful (considerate)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Es muy atento: siempre se acuerda de mi cumpleaños.",
+        "en": "He is very thoughtful: he always remembers my birthday."
+      }
+    },
+    {
+      "slug": "espontaneo",
+      "es": "espontáneo",
+      "en": "spontaneous",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Me gusta la gente espontánea, sin tanto plan.",
+        "en": "I like spontaneous people, without so much planning."
+      },
+      "gap": "espontánea"
+    },
+    {
+      "slug": "majete",
+      "es": "majete",
+      "en": "nice (likeable)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Tu primo es muy majete, me cayó genial.",
+        "en": "Your cousin is really nice, I liked him a lot."
+      }
+    },
+    {
+      "slug": "tozudo",
+      "es": "tozudo",
+      "en": "stubborn (mule-headed)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Es más tozudo que una mula.",
+        "en": "He's as stubborn as a mule."
+      }
+    },
+    {
+      "slug": "desenfadado",
+      "es": "desenfadado",
+      "en": "easy-going (relaxed)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Tiene un estilo desenfadado y alegre.",
+        "en": "She has a relaxed, cheerful style."
+      }
+    },
+    {
+      "slug": "entranable",
+      "es": "entrañable",
+      "en": "dear (endearing)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Fue una cena muy entrañable con toda la familia.",
+        "en": "It was a very warm dinner with the whole family."
+      }
+    },
+    {
+      "slug": "afable",
+      "es": "afable",
+      "en": "genial (kind and friendly)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Es un señor muy afable que saluda a todo el mundo.",
+        "en": "He is a very genial man who says hello to everyone."
+      }
+    },
+    {
+      "slug": "hurano",
+      "es": "huraño",
+      "en": "unsociable",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Desde que se jubiló, se ha vuelto muy huraño.",
+        "en": "Since he retired, he has become very unsociable."
+      }
+    },
+    {
+      "slug": "atolondrado",
+      "es": "atolondrado",
+      "en": "scatterbrained",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Es un poco atolondrado, siempre pierde las llaves.",
+        "en": "He's a bit scatterbrained, he's always losing his keys."
+      }
+    },
+    {
+      "slug": "candido",
+      "es": "cándido",
+      "en": "naive (innocent)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "No seas tan cándido, te están engañando.",
+        "en": "Don't be so naive, they're tricking you."
+      }
+    },
+    {
+      "slug": "sosainas",
+      "es": "sosainas",
+      "en": "dull person (bore)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "No seas sosainas y ven a bailar.",
+        "en": "Don't be a bore and come and dance."
+      }
+    },
+    {
+      "slug": "rancio",
+      "es": "rancio",
+      "en": "old-fashioned (stuffy)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Mi tío tiene unas ideas muy rancias.",
+        "en": "My uncle has very stuffy ideas."
+      },
+      "gap": "rancias"
+    },
+    {
+      "slug": "engreido",
+      "es": "engreído",
+      "en": "conceited",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Desde que ganó el premio, está muy engreído.",
+        "en": "Since he won the prize, he has been very conceited."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Ya conoces a Leo, el técnico? ¿Qué te parece?",
+      "en": "Have you met Leo, the technician yet? What do you think of him?",
+      "reply": {
+        "es": "Es muy majete. Y muy atento conmigo.",
+        "en": "He's really nice. And very thoughtful with me."
+      },
+      "wrong": [
+        {
+          "es": "Es muy caro. Y muy lejos del centro.",
+          "en": "It's very expensive. And very far from the centre."
+        },
+        {
+          "es": "Es muy tarde. Y mañana madrugo.",
+          "en": "It's very late. And I'm getting up early tomorrow."
+        }
+      ]
+    },
+    {
+      "es": "Sí, aunque a veces es un poco atolondrado.",
+      "en": "Yes, although sometimes he's a bit scatterbrained.",
+      "reply": {
+        "es": "Bueno, pero es espontáneo y divertido.",
+        "en": "Well, but he's spontaneous and fun."
+      },
+      "wrong": [
+        {
+          "es": "Bueno, pero es de cuero y muy caro.",
+          "en": "Well, but it's leather and very expensive."
+        },
+        {
+          "es": "Bueno, pero es domingo y está cerrado.",
+          "en": "Well, but it's Sunday and it's closed."
+        }
+      ]
+    },
+    {
+      "es": "¿Y Marta? Al principio parece un poco seria.",
+      "en": "And Marta? At first she seems a bit serious.",
+      "reply": {
+        "es": "Al principio sí, pero luego es muy afable.",
+        "en": "At first yes, but then she is very genial."
+      },
+      "wrong": [
+        {
+          "es": "Al principio sí, pero luego llueve mucho.",
+          "en": "At first yes, but then it rains a lot."
+        },
+        {
+          "es": "Al principio sí, pero luego cierra a las diez.",
+          "en": "At first yes, but then it closes at ten."
+        }
+      ]
+    },
+    {
+      "es": "¿Y el director de antes? Dicen que era insoportable.",
+      "en": "And the previous director? They say he was unbearable.",
+      "reply": {
+        "es": "Eso dicen: un señor muy engreído y nada simpático.",
+        "en": "So they say: a very conceited and not at all friendly man."
+      },
+      "wrong": [
+        {
+          "es": "Eso dicen: un piso muy luminoso y nada caro.",
+          "en": "So they say: a very bright flat and not at all expensive."
+        },
+        {
+          "es": "Eso dicen: un pueblo muy bonito y nada turístico.",
+          "en": "So they say: a very pretty village and not touristy at all."
+        }
+      ]
+    }
+  ]
+}

@@ -154,5 +154,61 @@
       },
       "gap": "pinos"
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Mira! Un arco iris sobre el prado.",
+      "en": "Look! A rainbow over the meadow.",
+      "reply": {
+        "es": "¡Qué bonito! Me encanta la naturaleza.",
+        "en": "How lovely! I love nature."
+      },
+      "wrong": [
+        {
+          "es": "No, el autobús sale a las tres.",
+          "en": "No, the bus leaves at three."
+        },
+        {
+          "es": "Sí, tengo dos euros en la mochila.",
+          "en": "Yes, I’ve got two euros in my rucksack."
+        }
+      ]
+    },
+    {
+      "es": "Y escucha... ¡qué silencio!",
+      "en": "And listen... such silence!",
+      "reply": {
+        "es": "Sí, y el aire es muy limpio.",
+        "en": "Yes, and the air is very clean."
+      },
+      "wrong": [
+        {
+          "es": "No, mi madre es de Sevilla.",
+          "en": "No, my mother is from Seville."
+        },
+        {
+          "es": "Sí, la sopa lleva fideos.",
+          "en": "Yes, the soup has noodles in it."
+        }
+      ]
+    },
+    {
+      "es": "¿Hacia dónde vamos mañana?",
+      "en": "Which way are we going tomorrow?",
+      "reply": {
+        "es": "Hacia el oeste, hasta Santiago.",
+        "en": "West, all the way to Santiago."
+      },
+      "wrong": [
+        {
+          "es": "Con leche y dos azúcares.",
+          "en": "With milk and two sugars."
+        },
+        {
+          "es": "A las once, después de comer.",
+          "en": "At eleven, after eating."
+        }
+      ]
+    }
   ]
 }

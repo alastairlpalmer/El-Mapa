@@ -1,0 +1,211 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v65-el-barrio",
+  "title": {
+    "es": "Mi barrio ya no es mi barrio",
+    "en": "My area is not my area any more"
+  },
+  "place": "estudio",
+  "speaker": "valentina",
+  "after": "z6.q6-caribe",
+  "words": [
+    {
+      "slug": "gentrificacion",
+      "es": "la gentrificación",
+      "en": "gentrification",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La gentrificación ha echado a los vecinos de siempre.",
+        "en": "Gentrification has pushed out the long-time residents."
+      }
+    },
+    {
+      "slug": "turismo-masivo",
+      "es": "el turismo masivo",
+      "en": "mass tourism",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El turismo masivo está cambiando el centro de Barcelona.",
+        "en": "Mass tourism is changing the centre of Barcelona."
+      }
+    },
+    {
+      "slug": "especulacion",
+      "es": "la especulación",
+      "en": "property speculation",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La especulación ha disparado los precios.",
+        "en": "Speculation has sent prices soaring."
+      }
+    },
+    {
+      "slug": "piso-turistico",
+      "es": "el piso turístico",
+      "en": "holiday flat (short let)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En mi edificio ya hay cinco pisos turísticos.",
+        "en": "There are already five holiday flats in my building."
+      },
+      "gap": "pisos turísticos"
+    },
+    {
+      "slug": "okupa",
+      "es": "el okupa",
+      "en": "squatter",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Dicen que en el bajo vive un okupa.",
+        "en": "They say a squatter lives on the ground floor."
+      }
+    },
+    {
+      "slug": "vecindario",
+      "es": "el vecindario",
+      "en": "neighbourhood (community)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Todo el vecindario se unió para salvar el parque.",
+        "en": "The whole neighbourhood came together to save the park."
+      }
+    },
+    {
+      "slug": "peatonalizacion",
+      "es": "la peatonalización",
+      "en": "pedestrianisation",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con la peatonalización, la calle está mucho más tranquila.",
+        "en": "With pedestrianisation, the street is much quieter."
+      }
+    },
+    {
+      "slug": "desahuciar",
+      "es": "desahuciar",
+      "en": "to evict",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Han desahuciado a una familia del cuarto.",
+        "en": "They have evicted a family from the fourth floor."
+      },
+      "gap": "desahuciado"
+    },
+    {
+      "slug": "barrio-de-toda-la-vida",
+      "es": "el barrio de toda la vida",
+      "en": "old familiar neighbourhood",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Echo de menos mi barrio de toda la vida.",
+        "en": "I miss my old familiar neighbourhood."
+      },
+      "gap": "barrio de toda la vida"
+    },
+    {
+      "slug": "comidilla",
+      "es": "la comidilla",
+      "en": "talk of the town",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La boda del frutero es la comidilla del barrio.",
+        "en": "The greengrocer's wedding is the talk of the neighbourhood."
+      }
+    },
+    {
+      "slug": "pequeno-comercio",
+      "es": "el pequeño comercio",
+      "en": "small local shops",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay que apoyar al pequeño comercio del barrio.",
+        "en": "We have to support small local shops."
+      },
+      "gap": "pequeño comercio"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Volví a mi barrio de toda la vida y casi no lo reconozco.",
+      "en": "I went back to my old neighbourhood and hardly recognised it.",
+      "reply": {
+        "es": "Es la gentrificación. Pasa en todas las ciudades.",
+        "en": "It's gentrification. It happens in every city."
+      },
+      "wrong": [
+        {
+          "es": "Es la lavadora. Hace un ruido muy raro.",
+          "en": "It's the washing machine. It makes a weird noise."
+        },
+        {
+          "es": "Es la sopa. Está demasiado salada.",
+          "en": "It's the soup. It's too salty."
+        }
+      ]
+    },
+    {
+      "es": "Sí. Donde estaba la panadería, ahora hay pisos turísticos.",
+      "en": "Yes. Where the bakery was, now there are holiday flats.",
+      "reply": {
+        "es": "Claro, con el turismo masivo los alquileres suben muchísimo.",
+        "en": "Of course, with mass tourism rents go up a lot."
+      },
+      "wrong": [
+        {
+          "es": "Claro, con el abrigo nuevo no tienes nada de frío.",
+          "en": "Of course, with the new coat you won't be cold at all."
+        },
+        {
+          "es": "Claro, con la bici nueva llegas antes al trabajo.",
+          "en": "Of course, with the new bike you get to work sooner."
+        }
+      ]
+    },
+    {
+      "es": "Y a mi antigua vecina la desahuciaron el mes pasado.",
+      "en": "And my old neighbour was evicted last month.",
+      "reply": {
+        "es": "¡Qué horror! ¿Y el vecindario no hizo nada?",
+        "en": "How awful! And did the neighbourhood do nothing?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué bonito! ¿Y el vestido era de seda?",
+          "en": "How lovely! And was the dress silk?"
+        },
+        {
+          "es": "¡Qué rico! ¿Y el pastel era de limón?",
+          "en": "Delicious! And was the cake lemon?"
+        }
+      ]
+    },
+    {
+      "es": "Hubo una protesta enorme. Salió hasta en la tele.",
+      "en": "There was a huge protest. It was even on TV.",
+      "reply": {
+        "es": "Normal. Seguro que fue la comidilla de la ciudad.",
+        "en": "Of course. I'm sure it was the talk of the town."
+      },
+      "wrong": [
+        {
+          "es": "Normal. Seguro que fue la tarta de cumpleaños.",
+          "en": "Of course. I am sure it was the birthday cake."
+        },
+        {
+          "es": "Normal. Seguro que fue la gata del vecino.",
+          "en": "Of course. I am sure it was the neighbour's cat."
+        }
+      ]
+    }
+  ]
+}

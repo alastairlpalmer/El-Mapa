@@ -1,0 +1,211 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v55-petulante",
+  "title": {
+    "es": "Un petulante",
+    "en": "A smug one"
+  },
+  "place": "cafe",
+  "speaker": "candela",
+  "after": "z7.q6-venia",
+  "words": [
+    {
+      "slug": "altivo",
+      "es": "altivo",
+      "en": "haughty",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Entró en el café con aire altivo, sin saludar.",
+        "en": "He came into the café with a haughty air, without saying hello."
+      }
+    },
+    {
+      "slug": "socarron",
+      "es": "socarrón",
+      "en": "wry (slyly mocking)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Me lo dijo con una sonrisa socarrona.",
+        "en": "He told me with a wry smile."
+      },
+      "gap": "socarrona"
+    },
+    {
+      "slug": "mordaz",
+      "es": "mordaz",
+      "en": "scathing",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Escribe críticas muy mordaces en el periódico.",
+        "en": "He writes very scathing reviews in the paper."
+      },
+      "gap": "mordaces"
+    },
+    {
+      "slug": "desabrido",
+      "es": "desabrido",
+      "en": "surly",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "El camarero fue muy desabrido con nosotros.",
+        "en": "The waiter was very surly with us."
+      }
+    },
+    {
+      "slug": "petulante",
+      "es": "petulante",
+      "en": "smug",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Es un chico listo, pero muy petulante.",
+        "en": "He's a clever lad, but very smug."
+      }
+    },
+    {
+      "slug": "chabacano",
+      "es": "chabacano",
+      "en": "tacky (vulgar)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Ese programa de la tele es muy chabacano.",
+        "en": "That TV show is very tacky."
+      }
+    },
+    {
+      "slug": "sibarita",
+      "es": "sibarita",
+      "en": "connoisseur (lover of luxury)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Mi tío es un sibarita: solo bebe vino caro.",
+        "en": "My uncle is a connoisseur: he only drinks expensive wine."
+      }
+    },
+    {
+      "slug": "cicatero",
+      "es": "cicatero",
+      "en": "penny-pinching",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "No seas cicatero y deja una buena propina.",
+        "en": "Don't be stingy and leave a good tip."
+      }
+    },
+    {
+      "slug": "panfilo",
+      "es": "pánfilo",
+      "en": "dopey (slow and gullible)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "No seas pánfilo, que te están tomando el pelo.",
+        "en": "Don't be dopey, they're having you on."
+      }
+    },
+    {
+      "slug": "criticon",
+      "es": "el criticón",
+      "en": "nitpicker (fault-finder)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi suegro es un criticón: nada le parece bien.",
+        "en": "My father-in-law is a fault-finder: nothing seems right to him."
+      },
+      "gap": "criticón"
+    },
+    {
+      "slug": "remilgado",
+      "es": "remilgado",
+      "en": "prissy (fussy)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Es muy remilgado con la comida.",
+        "en": "He is very fussy about food."
+      }
+    },
+    {
+      "slug": "fanfarron",
+      "es": "fanfarrón",
+      "en": "braggart (show-off)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "No le hagas caso, es un fanfarrón.",
+        "en": "Don't pay attention to him, he's a braggart."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Has visto al caballero de la mesa del fondo? No ha dado ni los buenos días.",
+      "en": "Have you seen the gentleman at the back table? He didn't even say good morning.",
+      "reply": {
+        "es": "Sí, tiene un aire muy altivo.",
+        "en": "Yes, he has a very haughty air."
+      },
+      "wrong": [
+        {
+          "es": "Sí, tiene un perro muy bonito.",
+          "en": "Yes, he has a very pretty dog."
+        },
+        {
+          "es": "Sí, tiene un barco muy grande.",
+          "en": "Yes, he has a very big boat."
+        }
+      ]
+    },
+    {
+      "es": "Y encima le ha dicho a Pepa que el café es de pueblo. ¡Qué desabrido!",
+      "en": "And he told Pepa the coffee is from the sticks. How surly!",
+      "reply": {
+        "es": "Será un sibarita de esos que lo critican todo.",
+        "en": "He must be one of those connoisseurs who criticise everything."
+      },
+      "wrong": [
+        {
+          "es": "Será un médico de esos que trabajan de noche.",
+          "en": "He must be one of those doctors who work nights."
+        },
+        {
+          "es": "Será un marinero de esos que vuelven en mayo.",
+          "en": "He must be one of those sailors who come back in May."
+        }
+      ]
+    },
+    {
+      "es": "Y no ha dejado ni un céntimo de propina.",
+      "en": "And he didn't leave a single cent as a tip.",
+      "reply": {
+        "es": "Además de criticón, cicatero.",
+        "en": "A fault-finder, and stingy too."
+      },
+      "wrong": [
+        {
+          "es": "Además de rubio, muy alto.",
+          "en": "Blond, and very tall too."
+        },
+        {
+          "es": "Además de lunes, festivo.",
+          "en": "Monday, and a holiday too."
+        }
+      ]
+    },
+    {
+      "es": "Mira, ahora se ríe solo. ¿Qué le pasará?",
+      "en": "Look, now he's laughing to himself. What's up with him?",
+      "reply": {
+        "es": "No sé, pero tiene una sonrisa bastante petulante.",
+        "en": "I don't know, but he has a rather smug smile."
+      },
+      "wrong": [
+        {
+          "es": "No sé, pero tiene una chaqueta bastante nueva.",
+          "en": "I don't know, but he has a fairly new jacket."
+        },
+        {
+          "es": "No sé, pero tiene una casa bastante cerca.",
+          "en": "I don't know, but he has a house fairly near."
+        }
+      ]
+    }
+  ]
+}

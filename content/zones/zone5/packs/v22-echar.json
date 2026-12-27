@@ -152,5 +152,61 @@
       },
       "gap": "echaba chispas"
     }
+  ],
+  "chat": [
+    {
+      "es": "Mi señor echaba humo esta mañana.",
+      "en": "My master was fuming this morning.",
+      "reply": {
+        "es": "¿Por qué? ¿Qué ha pasado?",
+        "en": "Why? What happened?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, mañana es mi cumpleaños.",
+          "en": "Yes, tomorrow is my birthday."
+        },
+        {
+          "es": "No, el pan de ayer está duro.",
+          "en": "No, yesterday’s bread is hard."
+        }
+      ]
+    },
+    {
+      "es": "La lluvia echó a perder toda la comida del viaje.",
+      "en": "The rain ruined all the food for the trip.",
+      "reply": {
+        "es": "¡Qué faena! ¿Te echo un cable con la compra?",
+        "en": "What a pain! Shall I help you with the shopping?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué alto es tu hermano mayor!",
+          "en": "How tall your older brother is!"
+        },
+        {
+          "es": "Sí, mi abuelo nació en Toledo.",
+          "en": "Yes, my grandfather was born in Toledo."
+        }
+      ]
+    },
+    {
+      "es": "Sí, gracias. ¿Y tenemos dinero para todo?",
+      "en": "Yes, thanks. And have we got money for everything?",
+      "reply": {
+        "es": "No lo sé. Echa cuentas antes de ir.",
+        "en": "I don’t know. Do the sums before we go."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el castillo está en la colina.",
+          "en": "Yes, the castle is on the hill."
+        },
+        {
+          "es": "No, prefiero la camisa azul.",
+          "en": "No, I prefer the blue shirt."
+        }
+      ]
+    }
   ]
 }

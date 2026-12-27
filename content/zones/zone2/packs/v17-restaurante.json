@@ -161,5 +161,61 @@
       },
       "gap": "está buenísimo"
     }
+  ],
+  "chat": [
+    {
+      "es": "Este restaurante es muy bueno. ¿Qué pides de primer plato?",
+      "en": "This restaurant is very good. What are you having to start?",
+      "reply": {
+        "es": "Una ensalada. Soy {g:vegetariano|vegetariana}.",
+        "en": "A salad. I’m vegetarian."
+      },
+      "wrong": [
+        {
+          "es": "En autobús, desde la estación.",
+          "en": "By bus, from the station."
+        },
+        {
+          "es": "A las ocho, en la plaza del Castillo.",
+          "en": "At eight, in the Plaza del Castillo."
+        }
+      ]
+    },
+    {
+      "es": "Pues de segundo plato hay verduras a la plancha.",
+      "en": "Well, for the main course there are grilled vegetables.",
+      "reply": {
+        "es": "¡Perfecto! Me encantan las verduras.",
+        "en": "Perfect! I love vegetables."
+      },
+      "wrong": [
+        {
+          "es": "No, mi tren sale a las tres.",
+          "en": "No, my train leaves at three."
+        },
+        {
+          "es": "Sí, vivo aquí desde enero.",
+          "en": "Yes, I’ve lived here since January."
+        }
+      ]
+    },
+    {
+      "es": "¿Qué tal tu plato?",
+      "en": "How’s your dish?",
+      "reply": {
+        "es": "¡Está buenísimo, de verdad!",
+        "en": "It’s really good, honestly!"
+      },
+      "wrong": [
+        {
+          "es": "Somos dos, una mesa para dos.",
+          "en": "There are two of us, a table for two."
+        },
+        {
+          "es": "De Pamplona, pero vivo en Madrid.",
+          "en": "From Pamplona, but I live in Madrid."
+        }
+      ]
+    }
   ]
 }

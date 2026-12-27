@@ -70,5 +70,61 @@
         "en": "I’m going to be honest with you."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Mi hermano tiene un carácter muy difícil, ¿sabes?",
+      "en": "My brother has a very difficult personality, you know?",
+      "reply": {
+        "es": "¿Por qué? ¿Es muy cabezota?",
+        "en": "Why? Is he very stubborn?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, mañana voy a la playa.",
+          "en": "Yes, I’m going to the beach tomorrow."
+        },
+        {
+          "es": "No, la tienda cierra a las ocho.",
+          "en": "No, the shop closes at eight."
+        }
+      ]
+    },
+    {
+      "es": "Sí, y además es un vago. No hace nada en casa.",
+      "en": "Yes, and he’s lazy too. He does nothing at home.",
+      "reply": {
+        "es": "Vaya, y supongo que tampoco ayuda a tus padres.",
+        "en": "Oh dear, and I guess he doesn’t help your parents either."
+      },
+      "wrong": [
+        {
+          "es": "Vaya, a mí me encanta la comida picante.",
+          "en": "Well, I love spicy food."
+        },
+        {
+          "es": "Claro, el museo abre todos los domingos.",
+          "en": "Sure, the museum opens every Sunday."
+        }
+      ]
+    },
+    {
+      "es": "Y ayer fue muy maleducado con mi madre. ¿Tú qué harías?",
+      "en": "And yesterday he was very rude to my mum. What would you do?",
+      "reply": {
+        "es": "Yo hablaría con él. Hay que ser sincero.",
+        "en": "I’d talk to him. You have to be honest."
+      },
+      "wrong": [
+        {
+          "es": "Yo pediría una pizza de cuatro quesos.",
+          "en": "I’d order a four-cheese pizza."
+        },
+        {
+          "es": "Yo iría en metro, es más rápido.",
+          "en": "I’d go by metro, it’s quicker."
+        }
+      ]
+    }
   ]
 }

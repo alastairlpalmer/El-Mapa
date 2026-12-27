@@ -152,5 +152,61 @@
         "en": "He’s been in the operating theatre for two hours."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Por qué andas así? ¿Te has hecho daño?",
+      "en": "Why are you walking like that? Have you hurt yourself?",
+      "reply": {
+        "es": "No, es que tengo agujetas. Ayer fui al gimnasio.",
+        "en": "No, I’m just stiff. I went to the gym yesterday."
+      },
+      "wrong": [
+        {
+          "es": "No, es que tengo un hermano gemelo.",
+          "en": "No, it’s just that I have a twin brother."
+        },
+        {
+          "es": "No, es que hoy es mi cumpleaños.",
+          "en": "No, it’s just that today is my birthday."
+        }
+      ]
+    },
+    {
+      "es": "¡Ja! ¿Desde cuándo vas al gimnasio?",
+      "en": "Ha! Since when do you go to the gym?",
+      "reply": {
+        "es": "Desde esta semana. Quiero ponerme en forma.",
+        "en": "Since this week. I want to get fit."
+      },
+      "wrong": [
+        {
+          "es": "Desde el balcón se ve el río.",
+          "en": "You can see the river from the balcony."
+        },
+        {
+          "es": "Desde la estación, en taxi.",
+          "en": "From the station, by taxi."
+        }
+      ]
+    },
+    {
+      "es": "Muy bien. Pero cuidado, mi hermano se lesionó por hacer demasiado.",
+      "en": "Good. But careful, my brother got injured by overdoing it.",
+      "reply": {
+        "es": "No te preocupes, voy poco a poco. No quiero una lesión.",
+        "en": "Don’t worry, I’m taking it slowly. I don’t want an injury."
+      },
+      "wrong": [
+        {
+          "es": "No te preocupes, ya he pagado la cena.",
+          "en": "Don’t worry, I’ve already paid for dinner."
+        },
+        {
+          "es": "No te preocupes, mi tren sale más tarde.",
+          "en": "Don’t worry, my train leaves later."
+        }
+      ]
+    }
   ]
 }

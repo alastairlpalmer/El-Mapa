@@ -142,5 +142,61 @@
         "en": "As far as prices are concerned, there will be no changes."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Vamos a ensayar. «A continuación, las noticias del día». ¿Qué tal suena?",
+      "en": "Let’s rehearse. “Next, the day’s news.” How does it sound?",
+      "reply": {
+        "es": "Muy bien, muy profesional.",
+        "en": "Very good, very professional."
+      },
+      "wrong": [
+        {
+          "es": "Muy bien, gracias. ¿Y tu familia?",
+          "en": "Fine, thanks. And your family?"
+        },
+        {
+          "es": "En la plaza, al lado del metro.",
+          "en": "In the square, next to the metro."
+        }
+      ]
+    },
+    {
+      "es": "Ahora tú. Lee una frase en tono formal.",
+      "en": "Now you. Read a sentence in a formal tone.",
+      "reply": {
+        "es": "«Con motivo de las fiestas, el metro abrirá toda la noche».",
+        "en": "“On the occasion of the festivities, the metro will run all night.”"
+      },
+      "wrong": [
+        {
+          "es": "No, gracias, ya he desayunado en casa con mi madre.",
+          "en": "No, thanks, I’ve already had breakfast at home with my mum."
+        },
+        {
+          "es": "Sí, mi hermano vive en el centro, cerca del Retiro.",
+          "en": "Yes, my brother lives in the centre, near the Retiro."
+        }
+      ]
+    },
+    {
+      "es": "Perfecto. Cabe destacar tu buena voz. ¿Y una noticia sobre el tiempo?",
+      "en": "Perfect. Your good voice is worth noting. And a weather item?",
+      "reply": {
+        "es": "«En lo que respecta a la lluvia, mañana habrá tormentas».",
+        "en": "“As far as rain is concerned, there will be storms tomorrow.”"
+      },
+      "wrong": [
+        {
+          "es": "En la estación de Atocha, a las nueve.",
+          "en": "At Atocha station, at nine."
+        },
+        {
+          "es": "Porque me gusta más la radio que la tele.",
+          "en": "Because I like radio more than TV."
+        }
+      ]
+    }
   ]
 }

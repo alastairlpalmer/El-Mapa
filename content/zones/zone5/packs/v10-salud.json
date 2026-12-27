@@ -154,5 +154,61 @@
         "en": "I’m having a blood test tomorrow."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Tienes la voz rara. ¿Qué síntomas tienes?",
+      "en": "Your voice sounds odd. What symptoms have you got?",
+      "reply": {
+        "es": "Me duele la garganta y tengo un poco de fiebre.",
+        "en": "My throat hurts and I’ve got a bit of a temperature."
+      },
+      "wrong": [
+        {
+          "es": "Tengo dos hermanos y una prima en Toledo.",
+          "en": "I’ve got two brothers and a cousin in Toledo."
+        },
+        {
+          "es": "Me gusta mucho el pan con aceite y sal.",
+          "en": "I really like bread with oil and salt."
+        }
+      ]
+    },
+    {
+      "es": "Pues ve a la consulta del médico de cabecera.",
+      "en": "Then go to the GP’s surgery.",
+      "reply": {
+        "es": "Ya fui ayer. Me dio un antibiótico.",
+        "en": "I went yesterday. He gave me an antibiotic."
+      },
+      "wrong": [
+        {
+          "es": "No, prefiero el tren de las nueve.",
+          "en": "No, I prefer the nine o’clock train."
+        },
+        {
+          "es": "Sí, la plaza está muy bonita hoy.",
+          "en": "Yes, the square looks lovely today."
+        }
+      ]
+    },
+    {
+      "es": "¿Y te dijo cuánto dura el tratamiento?",
+      "en": "And did he tell you how long the treatment lasts?",
+      "reply": {
+        "es": "Una semana. Y me ha pedido un análisis de sangre.",
+        "en": "A week. And he’s asked for a blood test."
+      },
+      "wrong": [
+        {
+          "es": "En el bolsillo de mi chaqueta azul, creo.",
+          "en": "In the pocket of my blue jacket, I think."
+        },
+        {
+          "es": "Porque mi madre cumple años mañana.",
+          "en": "Because it’s my mum’s birthday tomorrow."
+        }
+      ]
+    }
   ]
 }

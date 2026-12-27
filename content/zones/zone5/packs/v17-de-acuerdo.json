@@ -150,5 +150,61 @@
         "en": "Him, arrive on time? I really doubt it."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Esos molinos son gigantes, sin duda. ¿No estás de acuerdo?",
+      "en": "Those windmills are giants, no doubt. Don’t you agree?",
+      "reply": {
+        "es": "Yo no lo veo así. Son molinos de viento.",
+        "en": "I don’t see it that way. They’re windmills."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el desayuno es a las ocho.",
+          "en": "Yes, breakfast is at eight."
+        },
+        {
+          "es": "No, ayer no fui a la playa.",
+          "en": "No, I didn’t go to the beach yesterday."
+        }
+      ]
+    },
+    {
+      "es": "¿Molinos? ¿Y crees que pronto veremos un gigante de verdad?",
+      "en": "Windmills? And do you think we’ll see a real giant soon?",
+      "reply": {
+        "es": "Lo dudo, la verdad.",
+        "en": "I doubt it, to be honest."
+      },
+      "wrong": [
+        {
+          "es": "Sí, tengo dos hermanas.",
+          "en": "Yes, I’ve got two sisters."
+        },
+        {
+          "es": "No, el museo está cerrado.",
+          "en": "No, the museum is closed."
+        }
+      ]
+    },
+    {
+      "es": "Entonces, ¿mi aventura no tiene sentido?",
+      "en": "So my adventure makes no sense?",
+      "reply": {
+        "es": "Tampoco es eso. Pero no luches contra molinos.",
+        "en": "That’s not quite it. But don’t fight windmills."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el autobús pasa cada media hora.",
+          "en": "Yes, the bus comes every half hour."
+        },
+        {
+          "es": "No, mi casa tiene tres habitaciones.",
+          "en": "No, my house has three bedrooms."
+        }
+      ]
+    }
   ]
 }

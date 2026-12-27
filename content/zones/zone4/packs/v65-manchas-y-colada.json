@@ -1,0 +1,221 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v65-manchas-y-colada",
+  "title": {
+    "es": "Manchas y colada",
+    "en": "Stains and washing"
+  },
+  "place": "tenochtitlan",
+  "speaker": "citlali",
+  "after": "z4.q3-opinion",
+  "words": [
+    {
+      "slug": "manchar",
+      "es": "manchar",
+      "en": "to stain",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Cuidado con el tomate, que mancha mucho.",
+        "en": "Careful with the tomato, it stains a lot."
+      },
+      "gap": "mancha"
+    },
+    {
+      "slug": "quitar-una-mancha",
+      "es": "quitar una mancha",
+      "en": "to remove a stain",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Cómo se puede quitar una mancha de vino?",
+        "en": "How can you get a wine stain out?"
+      }
+    },
+    {
+      "slug": "el-quitamanchas",
+      "es": "el quitamanchas",
+      "en": "stain remover",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ponle un poco de quitamanchas antes de lavarla.",
+        "en": "Put a bit of stain remover on it before washing it."
+      }
+    },
+    {
+      "slug": "la-lejia",
+      "es": "la lejía",
+      "en": "bleach",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No mezcles nunca la lejía con otros productos.",
+        "en": "Never mix bleach with other products."
+      }
+    },
+    {
+      "slug": "lavar-a-mano",
+      "es": "lavar a mano",
+      "en": "to hand-wash",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Este jersey hay que lavarlo a mano.",
+        "en": "This jumper has to be washed by hand."
+      },
+      "gap": "lavarlo a mano"
+    },
+    {
+      "slug": "encoger",
+      "es": "encoger",
+      "en": "to shrink",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "La camiseta ha encogido en la lavadora.",
+        "en": "The T-shirt has shrunk in the washing machine."
+      },
+      "gap": "encogido"
+    },
+    {
+      "slug": "destenir",
+      "es": "desteñir",
+      "en": "to run (colours)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Esta camiseta roja destiñe, lávala sola.",
+        "en": "This red T-shirt runs, wash it on its own."
+      },
+      "gap": "destiñe"
+    },
+    {
+      "slug": "arrugado",
+      "es": "arrugado",
+      "en": "creased",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Llevas la camisa muy arrugada.",
+        "en": "Your shirt is really creased."
+      },
+      "gap": "arrugada"
+    },
+    {
+      "slug": "del-reves",
+      "es": "del revés",
+      "en": "inside out",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Llevas el jersey del revés.",
+        "en": "You’re wearing your jumper inside out."
+      }
+    },
+    {
+      "slug": "el-cesto-de-la-ropa-sucia",
+      "es": "el cesto de la ropa sucia",
+      "en": "laundry basket",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Deja los calcetines en el cesto de la ropa sucia.",
+        "en": "Leave your socks in the laundry basket."
+      }
+    },
+    {
+      "slug": "poner-el-lavavajillas",
+      "es": "poner el lavavajillas",
+      "en": "to run the dishwasher",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Esta noche me toca poner el lavavajillas.",
+        "en": "Tonight it’s my turn to run the dishwasher."
+      }
+    },
+    {
+      "slug": "la-bolsa-de-basura",
+      "es": "la bolsa de basura",
+      "en": "bin bag",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Se han acabado las bolsas de basura.",
+        "en": "The bin bags have run out."
+      },
+      "gap": "bolsas de basura"
+    },
+    {
+      "slug": "el-cubo-de-basura",
+      "es": "el cubo de basura",
+      "en": "bin",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tira las cáscaras al cubo de basura.",
+        "en": "Throw the peel in the bin."
+      }
+    },
+    {
+      "slug": "el-recogedor",
+      "es": "el recogedor",
+      "en": "dustpan",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Trae la escoba y el recogedor, que se ha roto un vaso.",
+        "en": "Bring the brush and dustpan, a glass has broken."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Ay! Te has manchado la camisa de chocolate.",
+      "en": "Oh! You’ve got chocolate on your shirt.",
+      "reply": {
+        "es": "¡Qué rabia! ¿Sabes cómo quitar una mancha así?",
+        "en": "How annoying! Do you know how to remove a stain like that?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué rabia! ¿Sabes cómo llegar a la estación?",
+          "en": "How annoying! Do you know how to get to the station?"
+        },
+        {
+          "es": "¡Qué rabia! ¿Sabes cómo se dice en inglés?",
+          "en": "How annoying! Do you know how to say it in English?"
+        }
+      ]
+    },
+    {
+      "es": "Con agua fría y jabón. Y no la mezcles con ropa de color.",
+      "en": "With cold water and soap. And don’t mix it with coloured clothes.",
+      "reply": {
+        "es": "Claro, que luego todo destiñe y sale rosa.",
+        "en": "Of course, then everything runs and comes out pink."
+      },
+      "wrong": [
+        {
+          "es": "Claro, que luego el tren sale muy tarde.",
+          "en": "Of course, then the train leaves very late."
+        },
+        {
+          "es": "Claro, que luego mi madre cumple años.",
+          "en": "Of course, then it’s my mum’s birthday."
+        }
+      ]
+    },
+    {
+      "es": "Y otra cosa... llevas la camisa del revés.",
+      "en": "And another thing... you’re wearing your shirt inside out.",
+      "reply": {
+        "es": "¡No me digas! Y encima está arrugada.",
+        "en": "You’re kidding! And on top of that it’s creased."
+      },
+      "wrong": [
+        {
+          "es": "¡No me digas! Y encima está nublado.",
+          "en": "You’re kidding! And on top of that it’s cloudy."
+        },
+        {
+          "es": "¡No me digas! Y encima es domingo.",
+          "en": "You’re kidding! And on top of that it’s Sunday."
+        }
+      ]
+    }
+  ]
+}

@@ -165,5 +165,61 @@
         "en": "My father-in-law makes a great paella."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Mi mejor amiga se enamoró de un príncipe y ya no me habla.",
+      "en": "My best friend fell in love with a prince and doesn’t talk to me now.",
+      "reply": {
+        "es": "¡Qué pena! ¿Crees que son celos?",
+        "en": "What a shame! Do you think it’s jealousy?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué bien! Yo también quiero un helado.",
+          "en": "Great! I want an ice cream too."
+        },
+        {
+          "es": "Sí, el palacio tiene cien ventanas.",
+          "en": "Yes, the palace has a hundred windows."
+        }
+      ]
+    },
+    {
+      "es": "No lo sé. Pero me siento muy sola.",
+      "en": "I don’t know. But I feel very lonely.",
+      "reply": {
+        "es": "Lo entiendo. Una amistad así es muy importante.",
+        "en": "I understand. A friendship like that really matters."
+      },
+      "wrong": [
+        {
+          "es": "Vale, pues mañana compramos pan.",
+          "en": "OK, then we’ll buy bread tomorrow."
+        },
+        {
+          "es": "No, el jardín cierra a las seis.",
+          "en": "No, the garden closes at six."
+        }
+      ]
+    },
+    {
+      "es": "¿Qué debo hacer?",
+      "en": "What should I do?",
+      "reply": {
+        "es": "Habla con ella. Necesitáis recuperar la confianza.",
+        "en": "Talk to her. You both need to win back trust."
+      },
+      "wrong": [
+        {
+          "es": "Tengo dos gatos y un perro pequeño.",
+          "en": "I’ve got two cats and a small dog."
+        },
+        {
+          "es": "Ayer llovió mucho en la ciudad.",
+          "en": "It rained a lot in the city yesterday."
+        }
+      ]
+    }
   ]
 }

@@ -1,0 +1,241 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v89-la-caja-de-herramientas",
+  "title": {
+    "es": "Arreglos en casa",
+    "en": "Little jobs at home"
+  },
+  "place": "meseta",
+  "speaker": "andres",
+  "after": "z2.q4-pie",
+  "words": [
+    {
+      "slug": "clavo",
+      "es": "el clavo",
+      "en": "nail (metal)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Este clavo está torcido.",
+        "en": "This nail is bent."
+      }
+    },
+    {
+      "slug": "colgar-un-cuadro",
+      "es": "colgar un cuadro",
+      "en": "to hang a picture",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mañana cuelgo el cuadro en el salón.",
+        "en": "Tomorrow I’ll hang the picture in the living room."
+      },
+      "gap": "cuelgo el cuadro"
+    },
+    {
+      "slug": "medir",
+      "es": "medir",
+      "en": "to measure",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Cuánto mide la mesa?",
+        "en": "How long is the table?"
+      },
+      "gap": "mide"
+    },
+    {
+      "slug": "cinta-metrica",
+      "es": "la cinta métrica",
+      "en": "tape measure",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Usa la cinta métrica para medir la pared.",
+        "en": "Use the tape measure to measure the wall."
+      }
+    },
+    {
+      "slug": "celo",
+      "es": "el celo",
+      "en": "Sellotape",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "Spain. Elsewhere: cinta adhesiva.",
+      "example": {
+        "es": "Cierra la caja con celo.",
+        "en": "Close the box with sticky tape."
+      }
+    },
+    {
+      "slug": "pila",
+      "es": "la pila",
+      "en": "battery (AA)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El mando no funciona. Necesita pilas nuevas.",
+        "en": "The remote isn’t working. It needs new batteries."
+      },
+      "gap": "pilas"
+    },
+    {
+      "slug": "levantar",
+      "es": "levantar",
+      "en": "to lift",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No puedo levantar esta caja, pesa mucho.",
+        "en": "I can’t lift this box, it’s very heavy."
+      }
+    },
+    {
+      "slug": "quitar",
+      "es": "quitar",
+      "en": "to take off (remove)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Quita los clavos viejos de la pared.",
+        "en": "Take the old nails out of the wall."
+      },
+      "gap": "quita"
+    },
+    {
+      "slug": "cubrir",
+      "es": "cubrir",
+      "en": "to cover (protect)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Cubre el sofá antes de pintar.",
+        "en": "Cover the sofa before you paint."
+      },
+      "gap": "cubre"
+    },
+    {
+      "slug": "colocar",
+      "es": "colocar",
+      "en": "to put in place (arrange)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Coloca los libros en la estantería.",
+        "en": "Put the books on the shelf."
+      },
+      "gap": "coloca"
+    },
+    {
+      "slug": "brocha",
+      "es": "la brocha",
+      "en": "paintbrush (for walls)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Limpia la brocha con agua.",
+        "en": "Clean the paintbrush with water."
+      }
+    },
+    {
+      "slug": "rodillo",
+      "es": "el rodillo",
+      "en": "paint roller",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Con el rodillo acabas antes.",
+        "en": "With the roller you finish sooner."
+      }
+    },
+    {
+      "slug": "pintar-la-pared",
+      "es": "pintar la pared",
+      "en": "to paint the wall",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Este fin de semana pintamos la pared del salón.",
+        "en": "This weekend we’re painting the living-room wall."
+      },
+      "gap": "pintamos la pared"
+    },
+    {
+      "slug": "cambiar-la-bombilla",
+      "es": "cambiar la bombilla",
+      "en": "to change the light bulb",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No hay luz en el baño. Hay que cambiar la bombilla.",
+        "en": "There’s no light in the bathroom. We need to change the bulb."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Hoy quiero pintar el salón. ¿Me echas una mano?",
+      "en": "Today I want to paint the living room. Will you give me a hand?",
+      "reply": {
+        "es": "Claro. Primero hay que cubrir los muebles.",
+        "en": "Sure. First we need to cover the furniture."
+      },
+      "wrong": [
+        {
+          "es": "Claro. Primero hay que comprar los billetes.",
+          "en": "Sure. First we need to buy the tickets."
+        },
+        {
+          "es": "Claro. Primero hay que llamar al médico.",
+          "en": "Sure. First we need to call the doctor."
+        }
+      ]
+    },
+    {
+      "es": "Sí. Y quita los cuadros, que yo no llego.",
+      "en": "Yes. And take the pictures down, I can’t reach.",
+      "reply": {
+        "es": "Vale. ¿Dónde coloco los cuadros?",
+        "en": "OK. Where shall I put the pictures?"
+      },
+      "wrong": [
+        {
+          "es": "Vale. ¿Dónde está la farmacia?",
+          "en": "OK. Where’s the chemist’s?"
+        },
+        {
+          "es": "Vale. ¿A qué hora es el partido?",
+          "en": "OK. What time is the match?"
+        }
+      ]
+    },
+    {
+      "es": "Encima de la mesa. Toma, tú con el rodillo y yo con la brocha.",
+      "en": "On the table. Here, you take the roller and I’ll take the brush.",
+      "reply": {
+        "es": "Perfecto. Así acabamos antes.",
+        "en": "Perfect. That way we’ll finish sooner."
+      },
+      "wrong": [
+        {
+          "es": "Perfecto. Así llegamos antes a casa.",
+          "en": "Perfect. That way we get home sooner."
+        },
+        {
+          "es": "Perfecto. Así no pago el billete.",
+          "en": "Perfect. That way I don’t pay for the ticket."
+        }
+      ]
+    },
+    {
+      "es": "¡Qué bien ha quedado! ¿Y ahora qué falta?",
+      "en": "It looks great! And now what’s left?",
+      "reply": {
+        "es": "Falta cambiar la bombilla de la lámpara.",
+        "en": "We still need to change the light bulb in the lamp."
+      },
+      "wrong": [
+        {
+          "es": "Falta un kilo de tomates para la ensalada.",
+          "en": "We still need a kilo of tomatoes for the salad."
+        },
+        {
+          "es": "Falta una hora para el tren de Madrid.",
+          "en": "There’s an hour to go before the Madrid train."
+        }
+      ]
+    }
+  ]
+}

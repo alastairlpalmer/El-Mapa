@@ -163,5 +163,61 @@
       },
       "gap": "puse en lo peor"
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Cuánto tiempo! Siéntate, tenemos que ponernos al día.",
+      "en": "Long time no see! Sit down, we need to catch up.",
+      "reply": {
+        "es": "¡Sí! Tengo muchas cosas que contarte.",
+        "en": "Yes! I’ve got lots to tell you."
+      },
+      "wrong": [
+        {
+          "es": "¡Sí! El autobús es muy caro.",
+          "en": "Yes! The bus is very expensive."
+        },
+        {
+          "es": "No, mi casa no tiene jardín.",
+          "en": "No, my house has no garden."
+        }
+      ]
+    },
+    {
+      "es": "Empieza tú. ¿Qué tal el viaje? Me puse en lo peor con la tormenta.",
+      "en": "You start. How was the trip? I feared the worst with the storm.",
+      "reply": {
+        "es": "Regular. Tuvimos mala pata con el tiempo.",
+        "en": "So-so. We had rotten luck with the weather."
+      },
+      "wrong": [
+        {
+          "es": "Tres euros con cincuenta, creo.",
+          "en": "Three euros fifty, I think."
+        },
+        {
+          "es": "Sí, me gusta la música clásica.",
+          "en": "Yes, I like classical music."
+        }
+      ]
+    },
+    {
+      "es": "¡Vaya! Bueno, mira esta tortilla de Sancho.",
+      "en": "Oh dear! Well, look at Sancho’s omelette.",
+      "reply": {
+        "es": "¡Mmm! Tiene buena pinta.",
+        "en": "Mmm! It looks good."
+      },
+      "wrong": [
+        {
+          "es": "No, el banco cierra a las dos.",
+          "en": "No, the bank closes at two."
+        },
+        {
+          "es": "Sí, ayer fui al dentista.",
+          "en": "Yes, I went to the dentist yesterday."
+        }
+      ]
+    }
   ]
 }

@@ -148,5 +148,61 @@
         "en": "We’re going to renovate the kitchen."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Estoy buscando piso. ¿Conoces alguna inmobiliaria buena?",
+      "en": "I’m looking for a flat. Do you know a good estate agency?",
+      "reply": {
+        "es": "Sí, hay una al lado de la plaza.",
+        "en": "Yes, there’s one next to the square."
+      },
+      "wrong": [
+        {
+          "es": "Sí, me gustan mucho los gatos.",
+          "en": "Yes, I really like cats."
+        },
+        {
+          "es": "No, ya he cenado, gracias.",
+          "en": "No, I’ve already had dinner, thanks."
+        }
+      ]
+    },
+    {
+      "es": "Gracias. Quiero algo céntrico, pero no muy caro.",
+      "en": "Thanks. I want something central, but not too expensive.",
+      "reply": {
+        "es": "Pues mira en mi barrio. Está bien comunicado.",
+        "en": "Well, look in my neighbourhood. It has good transport links."
+      },
+      "wrong": [
+        {
+          "es": "Pues mi madre cocina muy bien.",
+          "en": "Well, my mum cooks very well."
+        },
+        {
+          "es": "Pues el tren llega a las dos.",
+          "en": "Well, the train arrives at two."
+        }
+      ]
+    },
+    {
+      "es": "¿Ah, sí? ¿Y hay mucho ruido?",
+      "en": "Oh really? And is it noisy?",
+      "reply": {
+        "es": "No, por la noche es muy tranquilo.",
+        "en": "No, it’s very quiet at night."
+      },
+      "wrong": [
+        {
+          "es": "No, el museo abre a las diez.",
+          "en": "No, the museum opens at ten."
+        },
+        {
+          "es": "No, prefiero el té con limón.",
+          "en": "No, I prefer tea with lemon."
+        }
+      ]
+    }
   ]
 }

@@ -142,5 +142,61 @@
       },
       "gap": "Tira de la cadena"
     }
+  ],
+  "chat": [
+    {
+      "es": "Oye, en tu baño no hay papel higiénico.",
+      "en": "Hey, there’s no toilet paper in your bathroom.",
+      "reply": {
+        "es": "¡Ay, perdona! Hay más en el armario.",
+        "en": "Oh, sorry! There’s more in the cupboard."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi hermano tiene doce años.",
+          "en": "Yes, my brother is twelve."
+        },
+        {
+          "es": "No, el pan es de ayer.",
+          "en": "No, the bread is from yesterday."
+        }
+      ]
+    },
+    {
+      "es": "Y quiero lavarme el pelo. ¿Tienes champú?",
+      "en": "And I want to wash my hair. Have you got shampoo?",
+      "reply": {
+        "es": "Sí, está al lado del gel.",
+        "en": "Yes, it’s next to the shower gel."
+      },
+      "wrong": [
+        {
+          "es": "No, hoy no hay clase.",
+          "en": "No, there’s no class today."
+        },
+        {
+          "es": "Sí, me gusta mucho el fútbol.",
+          "en": "Yes, I really like football."
+        }
+      ]
+    },
+    {
+      "es": "Ahora tengo el pelo mojado. ¿Qué uso?",
+      "en": "Now my hair is wet. What do I use?",
+      "reply": {
+        "es": "Usa el secador de mi tía.",
+        "en": "Use my aunt’s hair dryer."
+      },
+      "wrong": [
+        {
+          "es": "En la plaza, a las cinco.",
+          "en": "In the plaza, at five."
+        },
+        {
+          "es": "Es un perro muy simpático.",
+          "en": "He’s a very friendly dog."
+        }
+      ]
+    }
   ]
 }

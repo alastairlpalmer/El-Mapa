@@ -119,5 +119,61 @@
       },
       "gap": "quedo con hambre"
     }
+  ],
+  "chat": [
+    {
+      "es": "Hace mucho calor. ¿Nos damos un baño en el río?",
+      "en": "It’s very hot. Shall we have a swim in the river?",
+      "reply": {
+        "es": "¡Sí! Sudo muchísimo con este sol.",
+        "en": "Yes! I’m sweating loads in this sun."
+      },
+      "wrong": [
+        {
+          "es": "No, la tienda está cerrada.",
+          "en": "No, the shop is closed."
+        },
+        {
+          "es": "Sí, mi hermano es abogado.",
+          "en": "Yes, my brother is a lawyer."
+        }
+      ]
+    },
+    {
+      "es": "Después, tómate algo fresco. ¿Ya has comido?",
+      "en": "Afterwards, have something cold. Have you eaten yet?",
+      "reply": {
+        "es": "Sí, pero siempre me quedo con hambre.",
+        "en": "Yes, but I’m always still hungry."
+      },
+      "wrong": [
+        {
+          "es": "No, el tren va a Burgos.",
+          "en": "No, the train goes to Burgos."
+        },
+        {
+          "es": "Sí, tengo veinte euros.",
+          "en": "Yes, I’ve got twenty euros."
+        }
+      ]
+    },
+    {
+      "es": "Es por el ejercicio. Caminas mucho cada día.",
+      "en": "It’s the exercise. You walk a lot every day.",
+      "reply": {
+        "es": "Sí, y en casa hago yoga también.",
+        "en": "Yes, and at home I do yoga too."
+      },
+      "wrong": [
+        {
+          "es": "No, la cama es muy pequeña.",
+          "en": "No, the bed is very small."
+        },
+        {
+          "es": "Sí, la plaza está a la izquierda.",
+          "en": "Yes, the square is on the left."
+        }
+      ]
+    }
   ]
 }

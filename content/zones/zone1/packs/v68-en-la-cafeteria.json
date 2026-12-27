@@ -1,0 +1,218 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v68-en-la-cafeteria",
+  "title": {
+    "es": "En la cafetería",
+    "en": "At the café"
+  },
+  "place": "panaderia",
+  "speaker": "carmen",
+  "after": "z1.q2-panaderia",
+  "words": [
+    {
+      "slug": "la-cafeteria",
+      "es": "la cafetería",
+      "en": "café (place)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La cafetería abre a las ocho.",
+        "en": "The café opens at eight."
+      }
+    },
+    {
+      "slug": "para-llevar",
+      "es": "para llevar",
+      "en": "to take away (food or drink)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Un café con leche para llevar, por favor.",
+        "en": "A white coffee to take away, please."
+      }
+    },
+    {
+      "slug": "para-tomar-aqui",
+      "es": "para tomar aquí",
+      "en": "to have here (not take away)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Dos cafés para tomar aquí, por favor.",
+        "en": "Two coffees to have here, please."
+      }
+    },
+    {
+      "slug": "que-vas-a-tomar",
+      "es": "¿qué vas a tomar?",
+      "en": "what are you having?",
+      "partOfSpeech": "chunk",
+      "alternatives": ["qué vas a tomar"],
+      "example": {
+        "es": "Buenos días. ¿Qué vas a tomar?",
+        "en": "Good morning. What are you having?"
+      },
+      "gap": "qué vas a tomar"
+    },
+    {
+      "slug": "ponme",
+      "es": "ponme",
+      "en": "give me (in a bar, to a friend)",
+      "partOfSpeech": "chunk",
+      "note": "Very common in bars. Polite form: póngame.",
+      "example": {
+        "es": "Ponme un cortado, por favor.",
+        "en": "Give me a cortado, please."
+      }
+    },
+    {
+      "slug": "con-hielo",
+      "es": "con hielo",
+      "en": "with ice",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Un refresco con hielo, por favor.",
+        "en": "A soft drink with ice, please."
+      }
+    },
+    {
+      "slug": "la-pajita",
+      "es": "la pajita",
+      "en": "drinking straw",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "¿Me das una pajita para el zumo?",
+        "en": "Can I have a straw for the juice?"
+      }
+    },
+    {
+      "slug": "la-napolitana",
+      "es": "la napolitana",
+      "en": "napolitana (chocolate pastry)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me encanta la napolitana de chocolate.",
+        "en": "I love the chocolate napolitana."
+      }
+    },
+    {
+      "slug": "la-ensaimada",
+      "es": "la ensaimada",
+      "en": "ensaimada (spiral pastry)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La ensaimada es un dulce de Mallorca.",
+        "en": "The ensaimada is a sweet from Majorca."
+      }
+    },
+    {
+      "slug": "la-porra",
+      "es": "la porra",
+      "en": "porra (thick churro)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Quiero chocolate con una porra.",
+        "en": "I want hot chocolate with a porra."
+      }
+    },
+    {
+      "slug": "el-cafe-solo",
+      "es": "el café solo",
+      "en": "black coffee (espresso)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Por la mañana tomo un café solo.",
+        "en": "In the morning I have a black coffee."
+      },
+      "gap": "café solo"
+    },
+    {
+      "slug": "la-manzanilla",
+      "es": "la manzanilla",
+      "en": "camomile tea",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Una manzanilla, que me duele la barriga.",
+        "en": "A camomile tea, my tummy hurts."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Buenos días! ¿Qué vas a tomar?",
+      "en": "Good morning! What are you having?",
+      "reply": {
+        "es": "Ponme un café solo, por favor.",
+        "en": "A black coffee, please."
+      },
+      "wrong": [
+        {
+          "es": "Vivo cerca de la plaza, gracias.",
+          "en": "I live near the plaza, thanks."
+        },
+        {
+          "es": "Mi hermano tiene doce años.",
+          "en": "My brother is twelve."
+        }
+      ]
+    },
+    {
+      "es": "¿Es para tomar aquí o para llevar?",
+      "en": "Is it to have here or to take away?",
+      "reply": {
+        "es": "Para tomar aquí, que hoy no tengo prisa.",
+        "en": "To have here, I’m in no hurry today."
+      },
+      "wrong": [
+        {
+          "es": "Mañana voy al mercado con Paco.",
+          "en": "Tomorrow I’m going to the market with Paco."
+        },
+        {
+          "es": "No, en invierno hace mucho frío.",
+          "en": "No, in winter it’s very cold."
+        }
+      ]
+    },
+    {
+      "es": "¿Quieres algo de comer? Hay napolitanas y ensaimadas.",
+      "en": "Do you want something to eat? There are napolitanas and ensaimadas.",
+      "reply": {
+        "es": "Sí, una napolitana de chocolate.",
+        "en": "Yes, a chocolate napolitana."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la estación está a la derecha.",
+          "en": "Yes, the station is on the right."
+        },
+        {
+          "es": "No, mi casa no tiene jardín.",
+          "en": "No, my house hasn’t got a garden."
+        }
+      ]
+    },
+    {
+      "es": "Aquí tienes. ¿Y para Lucía? Quiere un zumo.",
+      "en": "Here you go. And for Lucía? She wants a juice.",
+      "reply": {
+        "es": "Vale. Y una pajita para el zumo.",
+        "en": "OK. And a straw for the juice."
+      },
+      "wrong": [
+        {
+          "es": "Vale. Y el lunes voy a Madrid.",
+          "en": "OK. And on Monday I’m going to Madrid."
+        },
+        {
+          "es": "Vale. Y mi tía es muy alta.",
+          "en": "OK. And my aunt is very tall."
+        }
+      ]
+    }
+  ]
+}

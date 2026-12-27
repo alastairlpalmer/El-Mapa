@@ -153,5 +153,61 @@
         "en": "Now it costs twice as much."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Quieres algo de beber?",
+      "en": "Would you like something to drink?",
+      "reply": {
+        "es": "Sí, un café solo, por favor.",
+        "en": "Yes, a black coffee, please."
+      },
+      "wrong": [
+        {
+          "es": "En la plaza, al lado del bar.",
+          "en": "In the plaza, next to the bar."
+        },
+        {
+          "es": "Tiene ochenta años, como yo.",
+          "en": "He’s eighty, like me."
+        }
+      ]
+    },
+    {
+      "es": "Aquí tienes. ¿Sabes algo de Rosa?",
+      "en": "Here you are. Do you know anything about Rosa?",
+      "reply": {
+        "es": "Todavía no. Nadie sabe nada.",
+        "en": "Not yet. Nobody knows anything."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el café está muy caliente.",
+          "en": "Yes, the coffee is very hot."
+        },
+        {
+          "es": "No, prefiero el pan blanco.",
+          "en": "No, I prefer white bread."
+        }
+      ]
+    },
+    {
+      "es": "Yo la echo mucho de menos. ¿Y tú?",
+      "en": "I miss her a lot. And you?",
+      "reply": {
+        "es": "Yo también. Pienso en ella todo el tiempo.",
+        "en": "Me too. I think about her all the time."
+      },
+      "wrong": [
+        {
+          "es": "No, gracias, no tengo sed.",
+          "en": "No, thanks, I’m not thirsty."
+        },
+        {
+          "es": "Sí, el bar abre a las nueve.",
+          "en": "Yes, the bar opens at nine."
+        }
+      ]
+    }
   ]
 }

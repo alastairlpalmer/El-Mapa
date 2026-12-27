@@ -1,0 +1,217 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v43-el-despilfarro",
+  "title": {
+    "es": "El despilfarro",
+    "en": "Throwing money away"
+  },
+  "place": "imprenta",
+  "speaker": "fermin",
+  "after": "z7.q3-imprenta",
+  "words": [
+    {
+      "slug": "despilfarro",
+      "es": "el despilfarro",
+      "en": "squandering",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Gastar tanto en una boda es un despilfarro.",
+        "en": "Spending so much on a wedding is squandering money."
+      }
+    },
+    {
+      "slug": "derroche",
+      "es": "el derroche",
+      "en": "waste (of money, energy)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Dejar las luces encendidas es un derroche.",
+        "en": "Leaving the lights on is a waste."
+      }
+    },
+    {
+      "slug": "manirroto",
+      "es": "manirroto",
+      "en": "spendthrift",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Mi hermano es un manirroto, no ahorra nada.",
+        "en": "My brother is a spendthrift, he doesn't save anything."
+      }
+    },
+    {
+      "slug": "salir-por-un-ojo-de-la-cara",
+      "es": "salir por un ojo de la cara",
+      "en": "to cost a fortune",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El arreglo del coche me salió por un ojo de la cara.",
+        "en": "Fixing the car cost me an arm and a leg."
+      },
+      "gap": "salió por un ojo de la cara"
+    },
+    {
+      "slug": "ir-a-medias",
+      "es": "ir a medias",
+      "en": "to split it fifty-fifty",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Vamos a medias con el regalo de tu madre?",
+        "en": "Shall we go halves on your mother's present?"
+      },
+      "gap": "vamos a medias"
+    },
+    {
+      "slug": "a-fondo-perdido",
+      "es": "a fondo perdido",
+      "en": "non-refundable (grant)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "El ayuntamiento da ayudas a fondo perdido.",
+        "en": "The town hall gives non-refundable grants."
+      }
+    },
+    {
+      "slug": "vivir-por-encima-de-sus-posibilidades",
+      "es": "vivir por encima de sus posibilidades",
+      "en": "to live beyond your means",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mucha gente vive por encima de sus posibilidades.",
+        "en": "Lots of people live beyond their means."
+      },
+      "gap": "vive por encima de sus posibilidades"
+    },
+    {
+      "slug": "ruina",
+      "es": "la ruina",
+      "en": "financial ruin",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ese negocio fue su ruina.",
+        "en": "That business was his ruin."
+      }
+    },
+    {
+      "slug": "arruinarse",
+      "es": "arruinarse",
+      "en": "to go broke",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Se arruinó en el casino en una sola noche.",
+        "en": "He went broke at the casino in a single night."
+      },
+      "gap": "arruinó"
+    },
+    {
+      "slug": "nuevo-rico",
+      "es": "el nuevo rico",
+      "en": "nouveau riche",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Se compró tres coches, como buen nuevo rico.",
+        "en": "He bought three cars, like a true nouveau riche."
+      },
+      "gap": "nuevo rico"
+    },
+    {
+      "slug": "cuesta-de-enero",
+      "es": "la cuesta de enero",
+      "en": "January money squeeze",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Después de Navidad llega la cuesta de enero.",
+        "en": "After Christmas comes the January money squeeze."
+      }
+    },
+    {
+      "slug": "tener-un-colchon",
+      "es": "tener un colchón",
+      "en": "to have a nest egg",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Es importante tener un colchón para imprevistos.",
+        "en": "It is important to have a nest egg for emergencies."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Has visto el traje nuevo del alcalde? ¡Qué despilfarro!",
+      "en": "Have you seen the mayor's new suit? What squandering!",
+      "reply": {
+        "es": "Sí, le habrá salido por un ojo de la cara.",
+        "en": "Yes, it must have cost him an arm and a leg."
+      },
+      "wrong": [
+        {
+          "es": "Sí, le habrá salido el sol en la cara.",
+          "en": "Yes, the sun must have shone on his face."
+        },
+        {
+          "es": "Sí, le habrá dolido mucho la cabeza.",
+          "en": "Yes, his head must have hurt a lot."
+        }
+      ]
+    },
+    {
+      "es": "Y mientras tanto, la imprenta camino de la ruina.",
+      "en": "And meanwhile, the press is heading for ruin.",
+      "reply": {
+        "es": "Usted no es manirroto. Seguro que tiene un colchón.",
+        "en": "You're no spendthrift. I'm sure you have a nest egg."
+      },
+      "wrong": [
+        {
+          "es": "Usted no es muy alto. Seguro que juega al fútbol.",
+          "en": "You're not very tall. I'm sure you play football."
+        },
+        {
+          "es": "Usted no es de aquí. Seguro que vive en Madrid.",
+          "en": "You're not from here. I'm sure you live in Madrid."
+        }
+      ]
+    },
+    {
+      "es": "Un colchón pequeño. Y con este asedio, se gasta rápido.",
+      "en": "A small one. And with this siege, it goes fast.",
+      "reply": {
+        "es": "Si quiere, compramos el papel y vamos a medias.",
+        "en": "If you like, we'll buy the paper and go halves."
+      },
+      "wrong": [
+        {
+          "es": "Si quiere, compramos sardinas y las asamos.",
+          "en": "If you like, we'll buy sardines and grill them."
+        },
+        {
+          "es": "Si quiere, compramos flores y las regamos.",
+          "en": "If you like, we'll buy flowers and water them."
+        }
+      ]
+    },
+    {
+      "es": "No hace falta. Pero gracias. ¡No como esos que viven de fiesta en fiesta!",
+      "en": "No need. But thanks. Not like those who go from party to party!",
+      "reply": {
+        "es": "Esa gente vive por encima de sus posibilidades.",
+        "en": "Those people live beyond their means."
+      },
+      "wrong": [
+        {
+          "es": "Esa gente vive en la casa de la esquina, al lado del bar.",
+          "en": "Those people live in the house on the corner, by the bar."
+        },
+        {
+          "es": "Esa gente vive con su abuela en el centro, cerca del puerto.",
+          "en": "Those people live with their grandmother in the centre, near the port."
+        }
+      ]
+    }
+  ]
+}

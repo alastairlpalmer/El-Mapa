@@ -114,5 +114,61 @@
         "en": "—Are you OK? —Yes, it’s nothing."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Hola! ¿Qué tal todo?",
+      "en": "Hi! How’s everything?",
+      "reply": {
+        "es": "Bien, aunque la mochila pesa mucho.",
+        "en": "Fine, though my rucksack is very heavy."
+      },
+      "wrong": [
+        {
+          "es": "No, mi coche es blanco.",
+          "en": "No, my car is white."
+        },
+        {
+          "es": "A las nueve, en el bar.",
+          "en": "At nine, in the bar."
+        }
+      ]
+    },
+    {
+      "es": "¿Te ayudo con ella?",
+      "en": "Shall I help you with it?",
+      "reply": {
+        "es": "No, gracias, no es nada.",
+        "en": "No, thanks, it’s nothing."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la tortilla está muy rica.",
+          "en": "Yes, the omelette is delicious."
+        },
+        {
+          "es": "No, mañana voy en tren.",
+          "en": "No, tomorrow I’m going by train."
+        }
+      ]
+    },
+    {
+      "es": "Vale. Por cierto, ¿sabes dónde cenamos hoy?",
+      "en": "OK. By the way, do you know where we’re having dinner?",
+      "reply": {
+        "es": "En realidad, no. ¿En el albergue?",
+        "en": "Actually, no. At the hostel?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, tengo tres hermanos.",
+          "en": "Yes, I’ve got three brothers."
+        },
+        {
+          "es": "No, prefiero el verano.",
+          "en": "No, I prefer summer."
+        }
+      ]
+    }
   ]
 }

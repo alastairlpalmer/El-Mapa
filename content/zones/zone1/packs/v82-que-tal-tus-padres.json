@@ -1,0 +1,225 @@
+{
+  "review": "not_reviewed",
+  "id": "z1.v82-que-tal-tus-padres",
+  "title": {
+    "es": "¿Qué tal tus padres?",
+    "en": "How are your parents?"
+  },
+  "place": "plaza",
+  "speaker": "pilar",
+  "after": "z1.q1-plaza",
+  "words": [
+    {
+      "slug": "como-esta-usted",
+      "es": "¿cómo está usted?",
+      "en": "how are you? (formal)",
+      "partOfSpeech": "chunk",
+      "alternatives": ["cómo está usted"],
+      "example": {
+        "es": "Buenos días, Doña Pilar. ¿Cómo está usted?",
+        "en": "Good morning, Doña Pilar. How are you?"
+      },
+      "gap": "cómo está usted"
+    },
+    {
+      "slug": "que-tal-la-familia",
+      "es": "¿qué tal la familia?",
+      "en": "how’s the family?",
+      "partOfSpeech": "chunk",
+      "alternatives": ["qué tal la familia"],
+      "example": {
+        "es": "Hola, Paco. ¿Qué tal la familia?",
+        "en": "Hi, Paco. How’s the family?"
+      },
+      "gap": "qué tal la familia"
+    },
+    {
+      "slug": "que-tal-el-trabajo",
+      "es": "¿qué tal el trabajo?",
+      "en": "how’s work?",
+      "partOfSpeech": "chunk",
+      "alternatives": ["qué tal el trabajo"],
+      "example": {
+        "es": "¿Qué tal el trabajo en la oficina?",
+        "en": "How’s work at the office?"
+      },
+      "gap": "Qué tal el trabajo"
+    },
+    {
+      "slug": "que-tal-tus-padres",
+      "es": "¿qué tal tus padres?",
+      "en": "how are your parents?",
+      "partOfSpeech": "chunk",
+      "alternatives": ["qué tal tus padres"],
+      "example": {
+        "es": "Hola, Javi. ¿Qué tal tus padres?",
+        "en": "Hi, Javi. How are your parents?"
+      },
+      "gap": "qué tal tus padres"
+    },
+    {
+      "slug": "nada-nuevo",
+      "es": "nada nuevo",
+      "en": "nothing new",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "—¿Qué tal? —Bien, nada nuevo.",
+        "en": "—How are things? —Fine, nothing new."
+      }
+    },
+    {
+      "slug": "estas-igual",
+      "es": "¡estás igual!",
+      "en": "you haven’t changed!",
+      "partOfSpeech": "chunk",
+      "alternatives": ["estás igual"],
+      "example": {
+        "es": "¡Cuánto tiempo sin verte! Estás igual.",
+        "en": "Long time no see! You haven’t changed."
+      },
+      "gap": "estás igual"
+    },
+    {
+      "slug": "como-estais",
+      "es": "¿cómo estáis?",
+      "en": "how are you all? (vosotros)",
+      "partOfSpeech": "chunk",
+      "alternatives": ["cómo estáis"],
+      "example": {
+        "es": "Hola, chicos. ¿Cómo estáis hoy?",
+        "en": "Hi, guys. How are you all today?"
+      },
+      "gap": "Cómo estáis"
+    },
+    {
+      "slug": "y-que-tal",
+      "es": "¿y qué tal?",
+      "en": "and how’s it going?",
+      "partOfSpeech": "chunk",
+      "alternatives": ["y qué tal"],
+      "example": {
+        "es": "—Mi hijo vive en Madrid. —¿Y qué tal?",
+        "en": "—My son lives in Madrid. —And how’s it going?"
+      },
+      "gap": "y qué tal"
+    },
+    {
+      "slug": "muchas-veces",
+      "es": "muchas veces",
+      "en": "lots of times; often",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Voy muchas veces a la playa.",
+        "en": "I go to the beach lots of times."
+      }
+    },
+    {
+      "slug": "ahora-no",
+      "es": "ahora no",
+      "en": "not now",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ahora no, estoy muy ocupada.",
+        "en": "Not now, I’m very busy."
+      }
+    },
+    {
+      "slug": "que-es-esto",
+      "es": "¿qué es esto?",
+      "en": "what is this?",
+      "partOfSpeech": "chunk",
+      "alternatives": ["qué es esto"],
+      "example": {
+        "es": "¿Qué es esto? ¿Es una carta?",
+        "en": "What is this? Is it a letter?"
+      },
+      "gap": "Qué es esto"
+    },
+    {
+      "slug": "que-mas",
+      "es": "¿qué más?",
+      "en": "what else?",
+      "partOfSpeech": "chunk",
+      "alternatives": ["qué más"],
+      "example": {
+        "es": "Tengo pan y leche. ¿Qué más?",
+        "en": "I’ve got bread and milk. What else?"
+      },
+      "gap": "qué más"
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Hola! ¿Qué tal todo? ¿Algo nuevo?",
+      "en": "Hi! How’s everything? Anything new?",
+      "reply": {
+        "es": "Pues nada nuevo, la verdad.",
+        "en": "Well, nothing new, to be honest."
+      },
+      "wrong": [
+        {
+          "es": "Pues un kilo de naranjas.",
+          "en": "Well, a kilo of oranges."
+        },
+        {
+          "es": "Pues a las ocho y media.",
+          "en": "Well, at half past eight."
+        }
+      ]
+    },
+    {
+      "es": "¿Y qué tal la casa de Rosa?",
+      "en": "And how’s Rosa’s house?",
+      "reply": {
+        "es": "Muy bien. Es grande y bonita.",
+        "en": "Very good. It’s big and pretty."
+      },
+      "wrong": [
+        {
+          "es": "Muy bien. Mi padre es médico.",
+          "en": "Very good. My father is a doctor."
+        },
+        {
+          "es": "Muy bien. Hoy no tengo hambre.",
+          "en": "Very good. I’m not hungry today."
+        }
+      ]
+    },
+    {
+      "es": "¿Vienes mucho a la plaza?",
+      "en": "Do you come to the plaza a lot?",
+      "reply": {
+        "es": "Sí, vengo muchas veces.",
+        "en": "Yes, I come lots of times."
+      },
+      "wrong": [
+        {
+          "es": "Sí, tengo dos hermanos.",
+          "en": "Yes, I’ve got two brothers."
+        },
+        {
+          "es": "Sí, me gusta el queso.",
+          "en": "Yes, I like cheese."
+        }
+      ]
+    },
+    {
+      "es": "Mira, ahí está Don Tomás. ¿Le saludas?",
+      "en": "Look, there’s Don Tomás. Will you say hello?",
+      "reply": {
+        "es": "Sí. Don Tomás, ¿cómo está usted?",
+        "en": "Yes. Don Tomás, how are you?"
+      },
+      "wrong": [
+        {
+          "es": "Sí. Don Tomás, ¿qué hora es?",
+          "en": "Yes. Don Tomás, what time is it?"
+        },
+        {
+          "es": "Sí. Don Tomás, ¿dónde vive usted?",
+          "en": "Yes. Don Tomás, where do you live?"
+        }
+      ]
+    }
+  ]
+}

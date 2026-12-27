@@ -151,5 +151,61 @@
       },
       "gap": "Sospecho"
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Te has enterado? Mi señor rechazó la cena del duque.",
+      "en": "Have you heard? My master turned down the duke’s dinner.",
+      "reply": {
+        "es": "¿En serio? Sospecho que está enfadado con él.",
+        "en": "Really? I suspect he’s angry with him."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el pan está en la mesa de la cocina.",
+          "en": "Yes, the bread’s on the kitchen table."
+        },
+        {
+          "es": "No, mañana no trabajo, es fiesta.",
+          "en": "No, I’m not working tomorrow, it’s a holiday."
+        }
+      ]
+    },
+    {
+      "es": "Eso creo. El duque se disculpó, pero él no quiso escucharlo.",
+      "en": "I think so. The duke apologised, but he wouldn’t listen.",
+      "reply": {
+        "es": "Vaya. ¿Y qué vas a hacer tú?",
+        "en": "Wow. And what are you going to do?"
+      },
+      "wrong": [
+        {
+          "es": "Vaya. Pues yo prefiero el vino tinto.",
+          "en": "Oh. Well, I prefer red wine."
+        },
+        {
+          "es": "Me encanta tu sombrero nuevo.",
+          "en": "I love your new hat."
+        }
+      ]
+    },
+    {
+      "es": "Hablaré con el duque. ¿Me acompañas?",
+      "en": "I’ll talk to the duke. Will you come with me?",
+      "reply": {
+        "es": "Claro. Te agradezco que me lo pidas.",
+        "en": "Of course. Thank you for asking me."
+      },
+      "wrong": [
+        {
+          "es": "No, el museo cierra los lunes.",
+          "en": "No, the museum is closed on Mondays."
+        },
+        {
+          "es": "Sí, hace mucho frío esta mañana.",
+          "en": "Yes, it’s very cold this morning."
+        }
+      ]
+    }
   ]
 }

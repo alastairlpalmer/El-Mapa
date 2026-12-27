@@ -140,5 +140,61 @@
         "en": "To cut a long story short, we had an awful time."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Quiero cambiar el horario. Abriremos a las once y…",
+      "en": "I want to change the hours. We’ll open at eleven and…",
+      "reply": {
+        "es": "Perdona que te interrumpa, pero ¿a las once? Es tarde.",
+        "en": "Sorry to interrupt, but at eleven? That’s late."
+      },
+      "wrong": [
+        {
+          "es": "Gracias, el regalo me ha encantado.",
+          "en": "Thanks, I loved the present."
+        },
+        {
+          "es": "Mi tren sale de la estación norte.",
+          "en": "My train leaves from the north station."
+        }
+      ]
+    },
+    {
+      "es": "Déjame terminar. Abriremos a las once, pero cerraremos a las diez de la noche.",
+      "en": "Let me finish. We’ll open at eleven, but we’ll close at ten at night.",
+      "reply": {
+        "es": "Ah, eso cambia las cosas. Me parece bien.",
+        "en": "Ah, that changes things. Sounds good."
+      },
+      "wrong": [
+        {
+          "es": "No, prefiero la sopa de verduras.",
+          "en": "No, I prefer vegetable soup."
+        },
+        {
+          "es": "Sí, mi abuela nació en Burgos.",
+          "en": "Yes, my grandmother was born in Burgos."
+        }
+      ]
+    },
+    {
+      "es": "Y para la gente que trabaja, ¿cómo lo ves?",
+      "en": "And for people who work, how do you see it?",
+      "reply": {
+        "es": "Muy bien. En resumidas cuentas: ¡me encanta!",
+        "en": "Very good. To cut a long story short: I love it!"
+      },
+      "wrong": [
+        {
+          "es": "En el segundo cajón, debajo de los mapas.",
+          "en": "In the second drawer, under the maps."
+        },
+        {
+          "es": "Porque mi hermana tiene un perro nuevo.",
+          "en": "Because my sister has a new dog."
+        }
+      ]
+    }
   ]
 }

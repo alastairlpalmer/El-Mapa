@@ -170,5 +170,61 @@
         "en": "What’s your postcode?"
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Hola, ¿te puedo ayudar en algo?",
+      "en": "Hello, can I help you with anything?",
+      "reply": {
+        "es": "No, gracias, solo estoy mirando.",
+        "en": "No, thanks, I’m just looking."
+      },
+      "wrong": [
+        {
+          "es": "No, gracias, ya he comido.",
+          "en": "No, thanks, I’ve already eaten."
+        },
+        {
+          "es": "Sí, vivo en el segundo piso.",
+          "en": "Yes, I live on the second floor."
+        }
+      ]
+    },
+    {
+      "es": "Vale. Hoy tenemos un descuento en las chaquetas.",
+      "en": "OK. Today there’s a discount on jackets.",
+      "reply": {
+        "es": "¿Ah, sí? ¿Puedo probarme la del escaparate?",
+        "en": "Oh really? Can I try on the one in the window?"
+      },
+      "wrong": [
+        {
+          "es": "¿Ah, sí? Mi tren sale a las nueve.",
+          "en": "Oh really? My train leaves at nine."
+        },
+        {
+          "es": "¿Ah, sí? Yo prefiero el pescado.",
+          "en": "Oh really? I prefer fish."
+        }
+      ]
+    },
+    {
+      "es": "Claro. ¿Qué tal? ¿Cómo te queda?",
+      "en": "Sure. Well? How does it fit?",
+      "reply": {
+        "es": "Me queda bien. Me la llevo.",
+        "en": "It fits me well. I’ll take it."
+      },
+      "wrong": [
+        {
+          "es": "Está en la calle de al lado.",
+          "en": "It’s in the next street."
+        },
+        {
+          "es": "Son las tres y media, creo.",
+          "en": "It’s half past three, I think."
+        }
+      ]
+    }
   ]
 }

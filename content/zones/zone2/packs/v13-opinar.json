@@ -141,5 +141,61 @@
         "en": "I don’t mind sleeping on the floor."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Mira el palacio de Gaudí. ¡Qué bonito!, ¿verdad?",
+      "en": "Look at Gaudí’s palace. How lovely, isn’t it?",
+      "reply": {
+        "es": "Sí, me interesa mucho la arquitectura.",
+        "en": "Yes, I’m very interested in architecture."
+      },
+      "wrong": [
+        {
+          "es": "No, gracias, no tengo hambre.",
+          "en": "No, thanks, I’m not hungry."
+        },
+        {
+          "es": "Sí, llego mañana a las nueve.",
+          "en": "Yes, I arrive tomorrow at nine."
+        }
+      ]
+    },
+    {
+      "es": "¿Entramos ahora o comemos primero?",
+      "en": "Shall we go in now or eat first?",
+      "reply": {
+        "es": "Depende. ¿A qué hora cierra?",
+        "en": "It depends. What time does it close?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, es de mi hermana mayor.",
+          "en": "Yes, it’s my older sister’s."
+        },
+        {
+          "es": "No, vivo cerca de la plaza.",
+          "en": "No, I live near the square."
+        }
+      ]
+    },
+    {
+      "es": "Cierra a las dos. ¿Comemos después? Aquí el cocido es muy bueno.",
+      "en": "It closes at two. Shall we eat after? The stew here is great.",
+      "reply": {
+        "es": "Vale, me parece bien.",
+        "en": "OK, sounds good to me."
+      },
+      "wrong": [
+        {
+          "es": "No, el autobús es más barato.",
+          "en": "No, the bus is cheaper."
+        },
+        {
+          "es": "Sí, mi habitación tiene baño.",
+          "en": "Yes, my room has a bathroom."
+        }
+      ]
+    }
   ]
 }

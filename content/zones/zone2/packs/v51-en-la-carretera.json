@@ -161,5 +161,61 @@
       },
       "gap": "puso una multa"
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Vamos en coche a Astorga?",
+      "en": "Shall we drive to Astorga?",
+      "reply": {
+        "es": "Vale, pero yo no tengo carné de conducir.",
+        "en": "OK, but I haven’t got a driving licence."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la paella está muy rica.",
+          "en": "Yes, the paella is delicious."
+        },
+        {
+          "es": "No, mi casa tiene jardín.",
+          "en": "No, my house has a garden."
+        }
+      ]
+    },
+    {
+      "es": "No pasa nada, conduzco yo. Por la autopista es media hora.",
+      "en": "No problem, I’ll drive. It’s half an hour on the motorway.",
+      "reply": {
+        "es": "Genial. ¿Hay que echar gasolina?",
+        "en": "Great. Do we need to fill up?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, el martes es mi cumpleaños.",
+          "en": "Yes, Tuesday is my birthday."
+        },
+        {
+          "es": "No, prefiero el té verde.",
+          "en": "No, I prefer green tea."
+        }
+      ]
+    },
+    {
+      "es": "Sí, y mira esta rueda. Creo que tiene un pinchazo.",
+      "en": "Yes, and look at this tyre. I think it’s got a puncture.",
+      "reply": {
+        "es": "¡Vaya! ¿Cambiamos la rueda?",
+        "en": "Oh no! Shall we change the wheel?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, me encanta la música.",
+          "en": "Yes, I love music."
+        },
+        {
+          "es": "No, mi padre es de León.",
+          "en": "No, my father is from León."
+        }
+      ]
+    }
   ]
 }

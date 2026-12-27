@@ -151,5 +151,61 @@
         "en": "You’re late, but better late than never."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Por fin llegas! Mi señor está de mala uva.",
+      "en": "At last you’re here! My master is in a foul mood.",
+      "reply": {
+        "es": "Lo siento, es que llueve a cántaros.",
+        "en": "Sorry, it’s pouring with rain."
+      },
+      "wrong": [
+        {
+          "es": "Gracias, me encanta tu casa nueva.",
+          "en": "Thanks, I love your new house."
+        },
+        {
+          "es": "Vale, el lunes te llamo por teléfono.",
+          "en": "OK, I’ll phone you on Monday."
+        }
+      ]
+    },
+    {
+      "es": "Bueno, más vale tarde que nunca. ¿Has comprado la cebada?",
+      "en": "Well, better late than never. Did you buy the barley?",
+      "reply": {
+        "es": "No, cuesta un ojo de la cara este año.",
+        "en": "No, it costs an arm and a leg this year."
+      },
+      "wrong": [
+        {
+          "es": "No, mi primo vive en Valencia.",
+          "en": "No, my cousin lives in Valencia."
+        },
+        {
+          "es": "Sí, ayer fui al cine con Ana.",
+          "en": "Yes, I went to the cinema with Ana yesterday."
+        }
+      ]
+    },
+    {
+      "es": "Vaya. ¿Y hay otro mercado cerca?",
+      "en": "Oh. And is there another market nearby?",
+      "reply": {
+        "es": "Sí, está a la vuelta de la esquina.",
+        "en": "Yes, it’s just around the corner."
+      },
+      "wrong": [
+        {
+          "es": "Sí, me levanto a las siete.",
+          "en": "Yes, I get up at seven."
+        },
+        {
+          "es": "No, prefiero ir en bici al trabajo.",
+          "en": "No, I prefer cycling to work."
+        }
+      ]
+    }
   ]
 }

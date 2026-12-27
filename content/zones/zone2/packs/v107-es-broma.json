@@ -1,0 +1,210 @@
+{
+  "review": "not_reviewed",
+  "id": "z2.v107-es-broma",
+  "title": {
+    "es": "¡Es broma!",
+    "en": "Just kidding!"
+  },
+  "place": "galeria",
+  "speaker": "ines",
+  "after": "z2.q5-plan",
+  "words": [
+    {
+      "slug": "es-mentira",
+      "es": "es mentira",
+      "en": "that’s not true (it’s a lie)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Que yo he dicho eso? ¡Es mentira!",
+        "en": "I said that? That’s not true!"
+      }
+    },
+    {
+      "slug": "no-me-lo-creo",
+      "es": "no me lo creo",
+      "en": "I can’t believe it",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Te ha tocado la lotería? ¡No me lo creo!",
+        "en": "You’ve won the lottery? I can’t believe it!"
+      }
+    },
+    {
+      "slug": "esta-claro",
+      "es": "está claro",
+      "en": "it’s clear (obvious)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Está claro que no le gusta el plan.",
+        "en": "It’s obvious he doesn’t like the plan."
+      }
+    },
+    {
+      "slug": "lo-digo-en-serio",
+      "es": "lo digo en serio",
+      "en": "I mean it",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Me voy a vivir a Cádiz. Lo digo en serio.",
+        "en": "I’m going to live in Cádiz. I mean it."
+      }
+    },
+    {
+      "slug": "seguro-que-si",
+      "es": "seguro que sí",
+      "en": "I’m sure it is",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Crees que está abierto? Seguro que sí.",
+        "en": "Do you think it’s open? I’m sure it is."
+      }
+    },
+    {
+      "slug": "supongo-que-si",
+      "es": "supongo que sí",
+      "en": "I suppose so",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Vienes mañana? Supongo que sí.",
+        "en": "Are you coming tomorrow? I suppose so."
+      }
+    },
+    {
+      "slug": "como-dices",
+      "es": "¿cómo dices?",
+      "en": "sorry? (pardon)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Cómo dices? No te he oído bien.",
+        "en": "Sorry? I didn’t hear you properly."
+      },
+      "gap": "cómo dices"
+    },
+    {
+      "slug": "que-has-dicho",
+      "es": "¿qué has dicho?",
+      "en": "what did you say?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Perdona, ¿qué has dicho? Había mucho ruido.",
+        "en": "Sorry, what did you say? It was very noisy."
+      },
+      "gap": "qué has dicho"
+    },
+    {
+      "slug": "se-me-ha-olvidado",
+      "es": "se me ha olvidado",
+      "en": "I’ve forgotten",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¡Ay, el regalo! Se me ha olvidado en casa.",
+        "en": "Oh, the present! I’ve left it at home."
+      }
+    },
+    {
+      "slug": "de-que-te-ries",
+      "es": "¿de qué te ríes?",
+      "en": "what are you laughing at?",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿De qué te ríes? ¿Tengo algo en la cara?",
+        "en": "What are you laughing at? Have I got something on my face?"
+      },
+      "gap": "de qué te ríes"
+    },
+    {
+      "slug": "a-lo-mejor-si",
+      "es": "a lo mejor sí",
+      "en": "maybe so",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "¿Vienes a la fiesta? A lo mejor sí.",
+        "en": "Are you coming to the party? Maybe so."
+      }
+    },
+    {
+      "slug": "no-tiene-gracia",
+      "es": "no tiene gracia",
+      "en": "it’s not funny",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Para ya, no tiene gracia.",
+        "en": "Stop it, it’s not funny."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Oye, ¿sabes que este cuadro es falso?",
+      "en": "Hey, did you know this painting is a fake?",
+      "reply": {
+        "es": "¿Cómo dices? ¡No me lo creo!",
+        "en": "Sorry? I can’t believe it!"
+      },
+      "wrong": [
+        {
+          "es": "¿Cómo dices? ¡Qué rica está!",
+          "en": "Sorry? It’s delicious!"
+        },
+        {
+          "es": "¿Cómo dices? ¡Qué frío hace!",
+          "en": "Sorry? It’s so cold!"
+        }
+      ]
+    },
+    {
+      "es": "Jaja, que no. Es de Goya, el original.",
+      "en": "Haha, no it isn’t. It’s by Goya, the original.",
+      "reply": {
+        "es": "¡Pues no tiene gracia! ¿Seguro?",
+        "en": "Well, that’s not funny! Are you sure?"
+      },
+      "wrong": [
+        {
+          "es": "¡Pues qué hambre! ¿Pedimos pizza?",
+          "en": "Well, I’m starving! Shall we order pizza?"
+        },
+        {
+          "es": "¡Pues qué sueño! ¿Me voy a la cama?",
+          "en": "Well, I’m so sleepy! Shall I go to bed?"
+        }
+      ]
+    },
+    {
+      "es": "Segurísimo. Mira la firma.",
+      "en": "Positive. Look at the signature.",
+      "reply": {
+        "es": "Ah, sí, está claro. ¡Pone Goya!",
+        "en": "Oh yes, it’s obvious. It says Goya!"
+      },
+      "wrong": [
+        {
+          "es": "Ah, sí, ahora vuelvo. ¡Voy al baño!",
+          "en": "Oh yes, I’ll be right back. I’m going to the loo!"
+        },
+        {
+          "es": "Ah, sí, ahora pago. ¡Con tarjeta!",
+          "en": "Oh yes, I’ll pay now. By card!"
+        }
+      ]
+    },
+    {
+      "es": "¿Vienes mañana a la visita del Picasso?",
+      "en": "Are you coming to the Picasso tour tomorrow?",
+      "reply": {
+        "es": "No lo sé, pero supongo que sí.",
+        "en": "I don’t know, but I suppose so."
+      },
+      "wrong": [
+        {
+          "es": "No lo sé, pero es de cuero.",
+          "en": "I don’t know, but it’s leather."
+        },
+        {
+          "es": "No lo sé, pero tengo dos hermanos.",
+          "en": "I don’t know, but I’ve got two brothers."
+        }
+      ]
+    }
+  ]
+}

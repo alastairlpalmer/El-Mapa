@@ -119,5 +119,61 @@
         "en": "Stop channel-hopping, it’s making me dizzy."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Has leído el periódico hoy? Sale Toledo en la portada.",
+      "en": "Have you read the paper today? Toledo’s on the front page.",
+      "reply": {
+        "es": "No, ¿por qué? ¿Qué ha pasado?",
+        "en": "No, why? What’s happened?"
+      },
+      "wrong": [
+        {
+          "es": "No, gracias, ya he desayunado.",
+          "en": "No, thanks, I’ve already had breakfast."
+        },
+        {
+          "es": "Sí, mi hermano es muy alto.",
+          "en": "Yes, my brother is very tall."
+        }
+      ]
+    },
+    {
+      "es": "Hay un artículo sobre el festival de música.",
+      "en": "There’s an article about the music festival.",
+      "reply": {
+        "es": "¡Qué bien! ¿Y lo emiten en la tele?",
+        "en": "Great! And are they showing it on TV?"
+      },
+      "wrong": [
+        {
+          "es": "¡Qué bien! ¿Y tu coche es nuevo?",
+          "en": "Great! And is your car new?"
+        },
+        {
+          "es": "¡Qué bien! ¿Y cuánto cuesta el kilo?",
+          "en": "Great! And how much is it a kilo?"
+        }
+      ]
+    },
+    {
+      "es": "Sí, el sábado a las diez. Tú siempre lo sabes todo, ¿eh?",
+      "en": "Yes, Saturday at ten. You always know everything, eh?",
+      "reply": {
+        "es": "Bueno, me gusta estar al día.",
+        "en": "Well, I like to be up to date."
+      },
+      "wrong": [
+        {
+          "es": "Bueno, me gusta la paella de marisco.",
+          "en": "Well, I like seafood paella."
+        },
+        {
+          "es": "Bueno, me gusta dormir la siesta.",
+          "en": "Well, I like having a nap."
+        }
+      ]
+    }
   ]
 }

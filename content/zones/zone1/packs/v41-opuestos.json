@@ -154,5 +154,61 @@
         "en": "Entry is free."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Qué casa tan antigua! ¿Es de tu tía?",
+      "en": "What an old house! Is it your aunt’s?",
+      "reply": {
+        "es": "Sí, es de Rosa. Tiene cien años.",
+        "en": "Yes, it’s Rosa’s. It’s a hundred years old."
+      },
+      "wrong": [
+        {
+          "es": "No, el tren no para aquí.",
+          "en": "No, the train doesn’t stop here."
+        },
+        {
+          "es": "Sí, me gusta el té frío.",
+          "en": "Yes, I like cold tea."
+        }
+      ]
+    },
+    {
+      "es": "Y esa silla parece incómoda.",
+      "en": "And that chair looks uncomfortable.",
+      "reply": {
+        "es": "Sí, pero no es necesario cambiarla.",
+        "en": "Yes, but there’s no need to change it."
+      },
+      "wrong": [
+        {
+          "es": "No, hoy no hay cartas.",
+          "en": "No, there are no letters today."
+        },
+        {
+          "es": "Sí, vivo aquí desde abril.",
+          "en": "Yes, I’ve lived here since April."
+        }
+      ]
+    },
+    {
+      "es": "Oye, el sábado hay un concierto en la plaza. ¿Vienes?",
+      "en": "Hey, there’s a concert in the plaza on Saturday. Coming?",
+      "reply": {
+        "es": "¡Claro! ¿Es gratis?",
+        "en": "Of course! Is it free?"
+      },
+      "wrong": [
+        {
+          "es": "No, la casa es de mi tía.",
+          "en": "No, the house is my aunt’s."
+        },
+        {
+          "es": "Sí, dos cafés con leche.",
+          "en": "Yes, two white coffees."
+        }
+      ]
+    }
   ]
 }

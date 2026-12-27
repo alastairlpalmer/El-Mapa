@@ -86,5 +86,61 @@
         "en": "The police station is on this street."
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Perdona el retraso! Había un atasco enorme.",
+      "en": "Sorry I’m late! There was a huge traffic jam.",
+      "reply": {
+        "es": "No pasa nada. ¿Has encontrado aparcamiento?",
+        "en": "No problem. Did you find a car park?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi abuela es de Toledo.",
+          "en": "Yes, my grandma is from Toledo."
+        },
+        {
+          "es": "No, el examen es el jueves.",
+          "en": "No, the exam is on Thursday."
+        }
+      ]
+    },
+    {
+      "es": "Sí, al final. ¿Damos un paseo por el centro?",
+      "en": "Yes, in the end. Shall we take a walk round the centre?",
+      "reply": {
+        "es": "Vale. La zona peatonal es muy tranquila.",
+        "en": "OK. The pedestrian area is very quiet."
+      },
+      "wrong": [
+        {
+          "es": "Vale. Mi hermano estudia medicina.",
+          "en": "OK. My brother studies medicine."
+        },
+        {
+          "es": "No, el pollo ya está frío.",
+          "en": "No, the chicken is already cold."
+        }
+      ]
+    },
+    {
+      "es": "Esta noche hay mucha gente. ¿Te gusta este barrio?",
+      "en": "There are lots of people tonight. Do you like this area?",
+      "reply": {
+        "es": "Sí, me encanta el ambiente de aquí.",
+        "en": "Yes, I love the atmosphere here."
+      },
+      "wrong": [
+        {
+          "es": "Sí, me duele un poco la cabeza.",
+          "en": "Yes, I’ve got a bit of a headache."
+        },
+        {
+          "es": "Sí, la factura llega cada mes.",
+          "en": "Yes, the bill comes every month."
+        }
+      ]
+    }
   ]
 }

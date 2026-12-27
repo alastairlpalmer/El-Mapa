@@ -150,5 +150,61 @@
         "en": "So much paperwork for nothing!"
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¿Qué haces aquí tan temprano?",
+      "en": "What are you doing here so early?",
+      "reply": {
+        "es": "Tengo que renovar el DNI. Lo tengo caducado.",
+        "en": "I have to renew my ID card. Mine has expired."
+      },
+      "wrong": [
+        {
+          "es": "Es de cuero y me costó muy poco.",
+          "en": "It’s leather and it cost me very little."
+        },
+        {
+          "es": "Mi hermano juega mañana a las seis.",
+          "en": "My brother plays tomorrow at six."
+        }
+      ]
+    },
+    {
+      "es": "¿Y has pedido cita previa? Sin ella no te atienden.",
+      "en": "And did you book an appointment? They won’t see you without one.",
+      "reply": {
+        "es": "Sí, la pedí por internet la semana pasada.",
+        "en": "Yes, I booked it online last week."
+      },
+      "wrong": [
+        {
+          "es": "Sí, la tortilla lleva cebolla, claro.",
+          "en": "Yes, the tortilla has onion, of course."
+        },
+        {
+          "es": "No, prefiero el asiento de la ventana.",
+          "en": "No, I prefer the window seat."
+        }
+      ]
+    },
+    {
+      "es": "Muy bien. Te va a tocar en la ventanilla tres.",
+      "en": "Great. You’ll be seen at counter three.",
+      "reply": {
+        "es": "Genial. Espero que no haya mucho papeleo.",
+        "en": "Great. I hope there isn’t much paperwork."
+      },
+      "wrong": [
+        {
+          "es": "Genial. Espero que el hotel tenga piscina.",
+          "en": "Great. I hope the hotel has a pool."
+        },
+        {
+          "es": "Genial. Espero que gane mi equipo.",
+          "en": "Great. I hope my team wins."
+        }
+      ]
+    }
   ]
 }

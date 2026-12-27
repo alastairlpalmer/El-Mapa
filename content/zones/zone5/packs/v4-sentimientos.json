@@ -155,5 +155,61 @@
         "en": "Why are you in a bad mood?"
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Mi señor está de mal humor porque no encuentra a su caballo.",
+      "en": "My master is in a bad mood because he can’t find his horse.",
+      "reply": {
+        "es": "¡Vaya! Por eso está tan molesto.",
+        "en": "Oh! That’s why he’s so annoyed."
+      },
+      "wrong": [
+        {
+          "es": "No, prefiero el pescado frito.",
+          "en": "No, I prefer fried fish."
+        },
+        {
+          "es": "Sí, mi hermano tiene un coche nuevo.",
+          "en": "Yes, my brother has a new car."
+        }
+      ]
+    },
+    {
+      "es": "Sí. Lo buscamos desde ayer. Estoy hasta las narices.",
+      "en": "Yes. We’ve been looking since yesterday. I’m sick and tired of it.",
+      "reply": {
+        "es": "Tranquilo, te ayudo. Seguro que está cerca.",
+        "en": "Don’t worry, I’ll help you. I’m sure it’s nearby."
+      },
+      "wrong": [
+        {
+          "es": "No, hoy no tengo clase de piano.",
+          "en": "No, I’ve got no piano lesson today."
+        },
+        {
+          "es": "Sí, el vino de aquí es muy bueno.",
+          "en": "Yes, the wine here is very good."
+        }
+      ]
+    },
+    {
+      "es": "¡Mira! ¡Allí está Rocinante, comiendo hierba!",
+      "en": "Look! There’s Rocinante, eating grass!",
+      "reply": {
+        "es": "¡Qué bien! Tu señor va a estar muy aliviado.",
+        "en": "Great! Your master will be very relieved."
+      },
+      "wrong": [
+        {
+          "es": "¡Qué pena! El museo cierra hoy.",
+          "en": "What a shame! The museum is closed today."
+        },
+        {
+          "es": "No, mi abuela vive en el centro.",
+          "en": "No, my grandmother lives in the centre."
+        }
+      ]
+    }
   ]
 }

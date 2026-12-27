@@ -152,5 +152,61 @@
       },
       "gap": "magdalenas"
     }
+  ],
+  "chat": [
+    {
+      "es": "Hola, ¿tienes hambre? Hay magdalenas recién hechas.",
+      "en": "Hi, are you hungry? There are freshly made magdalenas.",
+      "reply": {
+        "es": "Sí, mucha. Dame dos, por favor.",
+        "en": "Yes, very. Give me two, please."
+      },
+      "wrong": [
+        {
+          "es": "No, mi abuela vive en el pueblo.",
+          "en": "No, my grandmother lives in the village."
+        },
+        {
+          "es": "Sí, el museo está cerrado hoy.",
+          "en": "Yes, the museum is closed today."
+        }
+      ]
+    },
+    {
+      "es": "¿Y para beber? ¿Agua o un zumo?",
+      "en": "And to drink? Water or a juice?",
+      "reply": {
+        "es": "Agua, por favor. Tengo sed.",
+        "en": "Water, please. I’m thirsty."
+      },
+      "wrong": [
+        {
+          "es": "Mañana, después de clase.",
+          "en": "Tomorrow, after class."
+        },
+        {
+          "es": "Mi hermano, se llama Pablo.",
+          "en": "My brother, his name is Pablo."
+        }
+      ]
+    },
+    {
+      "es": "Esta noche hay fiesta en mi casa. ¿Vienes?",
+      "en": "There’s a party at my house tonight. Are you coming?",
+      "reply": {
+        "es": "¡Claro! ¿A qué hora es la cena?",
+        "en": "Of course! What time is dinner?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, la tienda está en la esquina.",
+          "en": "Yes, the shop is on the corner."
+        },
+        {
+          "es": "Tengo dos gatos y un perro.",
+          "en": "I have two cats and a dog."
+        }
+      ]
+    }
   ]
 }

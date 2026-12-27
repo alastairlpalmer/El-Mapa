@@ -141,5 +141,61 @@
         "en": "“Are you going on holiday?” “I wish!”"
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "¡Por fin han arreglado el aire acondicionado del estudio!",
+      "en": "They’ve finally fixed the studio air conditioning!",
+      "reply": {
+        "es": "¡Ya era hora! Llevamos un mes pasando calor.",
+        "en": "About time! We’ve been too hot for a month."
+      },
+      "wrong": [
+        {
+          "es": "No, mi hermano vive en Ponce.",
+          "en": "No, my brother lives in Ponce."
+        },
+        {
+          "es": "Sí, el programa dura una hora.",
+          "en": "Yes, the show lasts an hour."
+        }
+      ]
+    },
+    {
+      "es": "Pero hay una mala noticia: hoy trabajamos hasta las diez.",
+      "en": "But there’s bad news: today we’re working until ten.",
+      "reply": {
+        "es": "¡Menuda faena! Tenía entradas para el cine.",
+        "en": "What a pain! I had cinema tickets."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el autobús es gratis los domingos.",
+          "en": "Yes, the bus is free on Sundays."
+        },
+        {
+          "es": "Gracias, el regalo es precioso.",
+          "en": "Thanks, the present is lovely."
+        }
+      ]
+    },
+    {
+      "es": "Lo siento mucho, ¡no hay derecho! ¿Te importa quedarte?",
+      "en": "I’m really sorry, it’s not fair! Do you mind staying?",
+      "reply": {
+        "es": "Bueno, ¡qué le vamos a hacer! Me quedo.",
+        "en": "Well, what can you do! I’ll stay."
+      },
+      "wrong": [
+        {
+          "es": "Bueno, la tienda está a la derecha.",
+          "en": "Well, the shop is on the right."
+        },
+        {
+          "es": "No, el café de aquí es buenísimo.",
+          "en": "No, the coffee here is excellent."
+        }
+      ]
+    }
   ]
 }

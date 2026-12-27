@@ -119,5 +119,61 @@
         "en": "This flat is a bargain!"
       }
     }
+  ],
+  "chat": [
+    {
+      "es": "Mira esta chaqueta: ciento cincuenta euros.",
+      "en": "Look at this jacket: a hundred and fifty euros.",
+      "reply": {
+        "es": "¡Es un robo! En el mercado las hay más baratas.",
+        "en": "It’s a rip-off! There are cheaper ones at the market."
+      },
+      "wrong": [
+        {
+          "es": "Sí, mi hermano es profesor en un instituto.",
+          "en": "Yes, my brother teaches at a secondary school."
+        },
+        {
+          "es": "No, ya he cenado, pero gracias por invitarme.",
+          "en": "No, I’ve already had dinner, but thanks for inviting me."
+        }
+      ]
+    },
+    {
+      "es": "Ya. Además, este mes no llego a fin de mes.",
+      "en": "I know. Besides, this month I can’t make ends meet.",
+      "reply": {
+        "es": "Te entiendo. Con la subida de la luz, yo tampoco.",
+        "en": "I get you. With electricity going up, me neither."
+      },
+      "wrong": [
+        {
+          "es": "Te entiendo. Mi perro también es muy grande.",
+          "en": "I get you. My dog is very big too."
+        },
+        {
+          "es": "Te entiendo. El examen es el viernes.",
+          "en": "I get you. The exam is on Friday."
+        }
+      ]
+    },
+    {
+      "es": "Bueno, ¿comemos algo? Invito yo.",
+      "en": "Well, shall we eat something? My treat.",
+      "reply": {
+        "es": "No, no. Pagamos a medias, como siempre.",
+        "en": "No, no. We’ll split it, as always."
+      },
+      "wrong": [
+        {
+          "es": "No, no. Vivimos en el tercer piso.",
+          "en": "No, no. We live on the third floor."
+        },
+        {
+          "es": "No, no. El tren sale mañana.",
+          "en": "No, no. The train leaves tomorrow."
+        }
+      ]
+    }
   ]
 }

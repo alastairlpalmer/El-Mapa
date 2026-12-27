@@ -1,0 +1,206 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v75-pasar-y-aparecer",
+  "title": {
+    "es": "Aparecer y desaparecer",
+    "en": "Turning up and vanishing"
+  },
+  "place": "toledo",
+  "speaker": "raquel",
+  "after": "z3.boss-manuscrito",
+  "words": [
+    {
+      "slug": "aparecer",
+      "es": "aparecer",
+      "en": "to turn up",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Las llaves aparecieron debajo del sofá.",
+        "en": "The keys turned up under the sofa."
+      },
+      "gap": "aparecieron"
+    },
+    {
+      "slug": "desaparecer",
+      "es": "desaparecer",
+      "en": "to disappear",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El libro ha desaparecido de la mesa.",
+        "en": "The book has disappeared from the table."
+      },
+      "gap": "desaparecido"
+    },
+    {
+      "slug": "provocar",
+      "es": "provocar",
+      "en": "to cause (trigger)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "La lluvia provocó un accidente en la autovía.",
+        "en": "The rain caused an accident on the motorway."
+      },
+      "gap": "provocó"
+    },
+    {
+      "slug": "causar",
+      "es": "causar",
+      "en": "to cause",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El viento causó muchos daños.",
+        "en": "The wind caused a lot of damage."
+      },
+      "gap": "causó"
+    },
+    {
+      "slug": "surgir",
+      "es": "surgir",
+      "en": "to come up (arise)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Si surge algún problema, llámame.",
+        "en": "If any problem comes up, call me."
+      },
+      "gap": "surge"
+    },
+    {
+      "slug": "merecer",
+      "es": "merecer",
+      "en": "to deserve",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi madre se merece unas vacaciones.",
+        "en": "My mother deserves a holiday."
+      },
+      "gap": "merece"
+    },
+    {
+      "slug": "caber",
+      "es": "caber",
+      "en": "to fit",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No cabe nada más en la maleta.",
+        "en": "Nothing else fits in the suitcase."
+      },
+      "gap": "cabe"
+    },
+    {
+      "slug": "sufrir",
+      "es": "sufrir",
+      "en": "to suffer",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Mi abuela sufre mucho con el calor.",
+        "en": "My grandmother suffers a lot in the heat."
+      },
+      "gap": "sufre"
+    },
+    {
+      "slug": "figurarse",
+      "es": "figurarse",
+      "en": "to imagine (suppose)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Ya me lo figuraba.",
+        "en": "I thought as much."
+      },
+      "gap": "figuraba"
+    },
+    {
+      "slug": "indicar",
+      "es": "indicar",
+      "en": "to point out (show)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Me puede indicar dónde está la catedral?",
+        "en": "Could you show me where the cathedral is?"
+      }
+    },
+    {
+      "slug": "montar",
+      "es": "montar",
+      "en": "to put together (assemble)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Tardamos tres horas en montar el armario.",
+        "en": "It took us three hours to put the wardrobe together."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡El manuscrito ha desaparecido otra vez!",
+      "en": "The manuscript has disappeared again!",
+      "reply": {
+        "es": "Ya me lo figuraba. ¿Dónde lo viste por última vez?",
+        "en": "I thought as much. Where did you last see it?"
+      },
+      "wrong": [
+        {
+          "es": "Ya me lo comía. ¿Dónde está el pan?",
+          "en": "I was already eating it. Where’s the bread?"
+        },
+        {
+          "es": "Ya me lo ponía. ¿Dónde está el abrigo?",
+          "en": "I was already putting it on. Where’s the coat?"
+        }
+      ]
+    },
+    {
+      "es": "En la escuela. Pero allí no cabe nadie más, está llena.",
+      "en": "At the school. But nobody else fits in there, it’s full.",
+      "reply": {
+        "es": "Pues habrá que buscar. Seguro que aparece.",
+        "en": "Well, we’ll have to look. I’m sure it’ll turn up."
+      },
+      "wrong": [
+        {
+          "es": "Pues habrá que cocinar. Seguro que está rico.",
+          "en": "Well, we’ll have to cook. I’m sure it’s tasty."
+        },
+        {
+          "es": "Pues habrá que nadar. Seguro que hace calor.",
+          "en": "Well, we’ll have to swim. I’m sure it’s hot."
+        }
+      ]
+    },
+    {
+      "es": "¿Y si alguien lo ha robado? Yusuf va a sufrir mucho.",
+      "en": "And what if someone has stolen it? Yusuf is going to suffer a lot.",
+      "reply": {
+        "es": "No pienses eso. Él no merece pasar por esto.",
+        "en": "Don’t think that. He doesn’t deserve to go through this."
+      },
+      "wrong": [
+        {
+          "es": "No pienses eso. Él no quiere pasar por la playa.",
+          "en": "Don’t think that. He doesn’t want to go by the beach."
+        },
+        {
+          "es": "No pienses eso. Él no sabe pasar la aspiradora.",
+          "en": "Don’t think that. He doesn’t know how to hoover."
+        }
+      ]
+    },
+    {
+      "es": "Tienes razón. Si me entero de algo, te llamo.",
+      "en": "You’re right. If I hear anything, I’ll call you.",
+      "reply": {
+        "es": "Vale. Y si surge algo, yo vengo corriendo.",
+        "en": "OK. And if anything comes up, I’ll come running."
+      },
+      "wrong": [
+        {
+          "es": "Vale. Y si llueve, me pongo las botas.",
+          "en": "OK. And if it rains, I’ll put my boots on."
+        },
+        {
+          "es": "Vale. Y si tengo hambre, me como un bocadillo.",
+          "en": "OK. And if I’m hungry, I’ll eat a sandwich."
+        }
+      ]
+    }
+  ]
+}
