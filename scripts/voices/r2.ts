@@ -88,17 +88,23 @@ export class R2 {
         body: new Uint8Array(data),
       });
       if (response.ok) return;
-      if (attempt >= 4)
+      if (attempt >= 8)
         throw new Error(`R2 put ${key}: ${response.status} ${await response.text()}`);
-      await new Promise((done) => setTimeout(done, 1000 * attempt));
+      // 429: too many requests. Wait as the server says, else longer each time.
+      const wait = Number(response.headers.get('retry-after')) || 2 ** attempt;
+      await new Promise((done) => setTimeout(done, 1000 * Math.min(wait, 120)));
     }
   }
 
   async get(key: string): Promise<Buffer | null> {
-    const response = await fetch(this.objectUrl(key), { headers: R2.headers() });
-    if (response.status === 404) return null;
-    if (!response.ok) throw new Error(`R2 get ${key}: ${response.status}`);
-    return Buffer.from(await response.arrayBuffer());
+    for (let attempt = 1; ; attempt += 1) {
+      const response = await fetch(this.objectUrl(key), { headers: R2.headers() });
+      if (response.status === 404) return null;
+      if (response.ok) return Buffer.from(await response.arrayBuffer());
+      if (attempt >= 8) throw new Error(`R2 get ${key}: ${response.status}`);
+      const wait = Number(response.headers.get('retry-after')) || 2 ** attempt;
+      await new Promise((done) => setTimeout(done, 1000 * Math.min(wait, 120)));
+    }
   }
 }
 

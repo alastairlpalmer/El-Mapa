@@ -82,24 +82,25 @@ A line with the player's name plays with no name. The name is not known when the
 The sound is not in Git any more (it was 400 MB). It is in the Cloudflare R2 bucket
 `el-mapa-voices`.
 
-| Part          | What it is                                                                                                        |
-| ------------- | ----------------------------------------------------------------------------------------------------------------- |
-| `voice/*.mp3` | In R2: one mp3 file for each line. The source of the bundles.                                                     |
-| `vb/*.bin`    | In R2: the bundles. The files of one quest go together. At most 400 KB in one bundle.                             |
-| Names         | Each bundle name has a hash of its content. The order is fixed, so a new pack changes only its own bundles.       |
-| Index         | `src/content/voiceIndex.json` (in Git): file name to bundle, first byte and length.                               |
-| Worker        | `worker/index.ts` serves `/audio/vb/*` from R2. Cloudflare serves all other files from `dist/`.                   |
-| `vite build`  | `scripts/voices/bundle.ts` writes `dist/audio/voice-index.json` and removes `dist/audio/voice/`.                  |
-| Game          | `src/services/voiceBundles.ts` reads the whole bundle (the server sends no parts of files) and cuts out the line. |
-| Development   | No index: the game reads the single files in `assets/audio/voice/`.                                               |
-| Tests (e2e)   | No Worker: the game reads the single files, which the e2e build keeps.                                            |
+| Part         | What it is                                                                                                        |
+| ------------ | ----------------------------------------------------------------------------------------------------------------- |
+| `vb/*.bin`   | In R2: the bundles. The files of one quest go together. At most 400 KB in one bundle.                             |
+| Names        | Each bundle name has a hash of its content. The order is fixed, so a new pack changes only its own bundles.       |
+| Index        | `src/content/voiceIndex.json` (in Git): file name to bundle, first byte and length.                               |
+| Worker       | `worker/index.ts` serves `/audio/vb/*` from R2. Cloudflare serves all other files from `dist/`.                   |
+| `vite build` | `scripts/voices/bundle.ts` writes `dist/audio/voice-index.json` and removes `dist/audio/voice/`.                  |
+| Game         | `src/services/voiceBundles.ts` reads the whole bundle (the server sends no parts of files) and cuts out the line. |
+| Development  | No index: the game reads the single files in `assets/audio/voice/`.                                               |
+| Tests (e2e)  | No Worker: the game reads the single files, which the e2e build keeps.                                            |
 
 `npm run voices:upload` does these steps:
 
-1. It copies the local mp3 files that R2 does not have.
-2. It downloads the files that only R2 has (to `node_modules/.cache/el-mapa-voices`).
-3. It makes the bundles and copies the new ones to R2.
-4. It writes `src/content/voiceIndex.json`.
+1. A voice file that is not on your computer: it cuts it out of its bundle in R2 (the last
+   index says where) into `node_modules/.cache/el-mapa-voices`.
+2. It makes the bundles and copies the new ones to R2. Old bundles stay.
+3. It writes `src/content/voiceIndex.json`.
+
+The Cloudflare API allows about 4 requests a second, so the script sends bundles only.
 
 It needs a Cloudflare API token with "Workers R2 Storage: Edit" in `CLOUDFLARE_API_TOKEN`
 (or as a network secret for `api.cloudflare.com`). `--local` writes the index from the local
