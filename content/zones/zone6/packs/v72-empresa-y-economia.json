@@ -1,0 +1,213 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v72-empresa-y-economia",
+  "title": {
+    "es": "Empresa y economía",
+    "en": "Business and the economy"
+  },
+  "place": "estudio",
+  "speaker": "mateo",
+  "after": "z6.q2-registro",
+  "words": [
+    {
+      "slug": "la-produccion",
+      "es": "la producción",
+      "en": "production",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La producción de aceite ha bajado este año.",
+        "en": "Olive oil production has fallen this year."
+      }
+    },
+    {
+      "slug": "la-distribucion",
+      "es": "la distribución",
+      "en": "distribution",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Se ocupa de la distribución de los libros.",
+        "en": "He handles the distribution of the books."
+      }
+    },
+    {
+      "slug": "el-suministro",
+      "es": "el suministro",
+      "en": "supply",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Han cortado el suministro de agua.",
+        "en": "They’ve cut off the water supply."
+      }
+    },
+    {
+      "slug": "la-fabricacion",
+      "es": "la fabricación",
+      "en": "manufacture",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La fabricación de coches da mucho empleo.",
+        "en": "Car manufacturing provides a lot of jobs."
+      }
+    },
+    {
+      "slug": "la-infraestructura",
+      "es": "la infraestructura",
+      "en": "infrastructure",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hace falta invertir en infraestructura.",
+        "en": "We need to invest in infrastructure."
+      }
+    },
+    {
+      "slug": "la-tecnologia",
+      "es": "la tecnología",
+      "en": "technology",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La tecnología avanza muy rápido.",
+        "en": "Technology moves very fast."
+      }
+    },
+    {
+      "slug": "la-innovacion",
+      "es": "la innovación",
+      "en": "innovation",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Sin innovación, la empresa no crece.",
+        "en": "Without innovation, the company doesn’t grow."
+      }
+    },
+    {
+      "slug": "el-lanzamiento",
+      "es": "el lanzamiento",
+      "en": "launch",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El lanzamiento del producto es en marzo.",
+        "en": "The product launch is in March."
+      }
+    },
+    {
+      "slug": "el-rendimiento",
+      "es": "el rendimiento",
+      "en": "performance (output)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Su rendimiento ha mejorado mucho.",
+        "en": "His performance has improved a lot."
+      }
+    },
+    {
+      "slug": "la-eficiencia",
+      "es": "la eficiencia",
+      "en": "efficiency",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Queremos más eficiencia con menos gastos.",
+        "en": "We want more efficiency with lower costs."
+      }
+    },
+    {
+      "slug": "el-incremento",
+      "es": "el incremento",
+      "en": "increase (rise)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay un incremento de los precios del alquiler.",
+        "en": "There’s an increase in rental prices."
+      }
+    },
+    {
+      "slug": "la-reduccion",
+      "es": "la reducción",
+      "en": "reduction (cut)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Anuncian una reducción de la jornada.",
+        "en": "They’re announcing a reduction in working hours."
+      }
+    },
+    {
+      "slug": "el-beneficio",
+      "es": "el beneficio",
+      "en": "profit (benefit)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La empresa tuvo beneficios este año.",
+        "en": "The company made a profit this year."
+      },
+      "gap": "beneficios"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Hoy en el programa: la nueva fábrica de baterías.",
+      "en": "Today on the show: the new battery factory.",
+      "reply": {
+        "es": "¿Cuándo empieza la producción?",
+        "en": "When does production start?"
+      },
+      "wrong": [
+        {
+          "es": "¿Cuándo empieza el verano?",
+          "en": "When does summer start?"
+        },
+        {
+          "es": "¿Cuándo empieza tu clase de yoga?",
+          "en": "When does your yoga class start?"
+        }
+      ]
+    },
+    {
+      "es": "En otoño. Dicen que traerá mucha tecnología.",
+      "en": "In autumn. They say it will bring a lot of technology.",
+      "reply": {
+        "es": "Y empleo. Es una buena noticia para la infraestructura de la zona.",
+        "en": "And jobs. It’s good news for the infrastructure of the area."
+      },
+      "wrong": [
+        {
+          "es": "Y paella. Es un plato típico de Valencia.",
+          "en": "And paella. It’s a typical dish from Valencia."
+        },
+        {
+          "es": "Y gatos. Tengo tres en casa.",
+          "en": "And cats. I’ve got three at home."
+        }
+      ]
+    },
+    {
+      "es": "¿Y crees que subirán los precios de la luz?",
+      "en": "And do you think electricity prices will rise?",
+      "reply": {
+        "es": "No lo sé. Prometen una reducción de la factura.",
+        "en": "I don’t know. They’re promising a cut in the bill."
+      },
+      "wrong": [
+        {
+          "es": "No lo sé. Prometen un concierto en la playa.",
+          "en": "I don’t know. They’re promising a concert on the beach."
+        },
+        {
+          "es": "No lo sé. Prometen nieve en Navidad.",
+          "en": "I don’t know. They’re promising snow at Christmas."
+        }
+      ]
+    }
+  ]
+}

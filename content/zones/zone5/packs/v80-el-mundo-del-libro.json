@@ -1,0 +1,212 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v80-el-mundo-del-libro",
+  "title": {
+    "es": "El mundo del libro",
+    "en": "The world of books"
+  },
+  "place": "biblioteca",
+  "speaker": "aurora",
+  "after": "z5.q1-biblioteca",
+  "words": [
+    {
+      "slug": "la-ficcion",
+      "es": "la ficción",
+      "en": "fiction",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me gusta más la ficción que la historia.",
+        "en": "I like fiction more than history."
+      }
+    },
+    {
+      "slug": "la-fantasia",
+      "es": "la fantasía",
+      "en": "fantasy",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Es un libro de fantasía, con dragones.",
+        "en": "It’s a fantasy book, with dragons."
+      }
+    },
+    {
+      "slug": "la-coleccion",
+      "es": "la colección",
+      "en": "collection",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La biblioteca tiene una colección de mapas antiguos.",
+        "en": "The library has a collection of old maps."
+      }
+    },
+    {
+      "slug": "el-editor",
+      "es": "el editor",
+      "en": "editor (publisher)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El editor quiere cambiar el final.",
+        "en": "The editor wants to change the ending."
+      }
+    },
+    {
+      "slug": "el-creador",
+      "es": "el creador",
+      "en": "creator",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El creador de este personaje es Cervantes.",
+        "en": "The creator of this character is Cervantes."
+      }
+    },
+    {
+      "slug": "la-inspiracion",
+      "es": "la inspiración",
+      "en": "inspiration",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El mar es su gran inspiración.",
+        "en": "The sea is her great inspiration."
+      }
+    },
+    {
+      "slug": "la-mencion",
+      "es": "la mención",
+      "en": "mention",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No hay ninguna mención a ese pueblo.",
+        "en": "There’s no mention of that village."
+      }
+    },
+    {
+      "slug": "la-referencia",
+      "es": "la referencia",
+      "en": "reference",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay una referencia a Lope en la página diez.",
+        "en": "There’s a reference to Lope on page ten."
+      }
+    },
+    {
+      "slug": "la-figura",
+      "es": "la figura",
+      "en": "figure",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Sancho es una figura muy querida.",
+        "en": "Sancho is a much-loved figure."
+      }
+    },
+    {
+      "slug": "el-espiritu",
+      "es": "el espíritu",
+      "en": "spirit",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El espíritu del libro es la libertad.",
+        "en": "The spirit of the book is freedom."
+      }
+    },
+    {
+      "slug": "la-belleza",
+      "es": "la belleza",
+      "en": "beauty",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me sorprende la belleza de estas palabras.",
+        "en": "The beauty of these words surprises me."
+      }
+    },
+    {
+      "slug": "la-estetica",
+      "es": "la estética",
+      "en": "aesthetics (look)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me encanta la estética de estos libros antiguos.",
+        "en": "I love the look of these old books."
+      }
+    },
+    {
+      "slug": "la-esencia",
+      "es": "la esencia",
+      "en": "essence",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La esencia de la historia es muy sencilla.",
+        "en": "The essence of the story is very simple."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Bienvenido a la biblioteca. ¿Buscas algo en especial?",
+      "en": "Welcome to the library. Are you looking for anything in particular?",
+      "reply": {
+        "es": "Sí, algo de ficción. ¿Qué me recomiendas?",
+        "en": "Yes, some fiction. What do you recommend?"
+      },
+      "wrong": [
+        {
+          "es": "Sí, unas botas. Las mías están rotas.",
+          "en": "Yes, some boots. Mine are worn out."
+        },
+        {
+          "es": "Sí, mi móvil. Lo he perdido.",
+          "en": "Yes, my mobile. I’ve lost it."
+        }
+      ]
+    },
+    {
+      "es": "Tenemos una colección nueva de novelas de fantasía.",
+      "en": "We have a new collection of fantasy novels.",
+      "reply": {
+        "es": "¡Perfecto! Me encanta la fantasía.",
+        "en": "Perfect! I love fantasy."
+      },
+      "wrong": [
+        {
+          "es": "¡Perfecto! Me encanta el fútbol.",
+          "en": "Perfect! I love football."
+        },
+        {
+          "es": "¡Perfecto! Me encanta la paella.",
+          "en": "Perfect! I love paella."
+        }
+      ]
+    },
+    {
+      "es": "Esta es preciosa. El autor escribía junto al mar.",
+      "en": "This one is lovely. The author wrote by the sea.",
+      "reply": {
+        "es": "Se nota. El mar es su inspiración.",
+        "en": "You can tell. The sea is his inspiration."
+      },
+      "wrong": [
+        {
+          "es": "Se nota. Mi coche es nuevo.",
+          "en": "You can tell. My car is new."
+        },
+        {
+          "es": "Se nota. Hoy hace calor.",
+          "en": "You can tell. It’s hot today."
+        }
+      ]
+    }
+  ]
+}

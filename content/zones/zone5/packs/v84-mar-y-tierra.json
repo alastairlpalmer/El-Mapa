@@ -1,0 +1,210 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v84-mar-y-tierra",
+  "title": {
+    "es": "Mar y tierra",
+    "en": "Sea and land"
+  },
+  "place": "sevilla",
+  "speaker": "poeta",
+  "after": "z5.q6-tinta",
+  "words": [
+    {
+      "slug": "el-oceano",
+      "es": "el océano",
+      "en": "ocean",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Desde aquí los barcos salen al océano.",
+        "en": "From here the ships sail out to the ocean."
+      }
+    },
+    {
+      "slug": "la-selva",
+      "es": "la selva",
+      "en": "jungle",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Sueña con viajar a la selva.",
+        "en": "He dreams of travelling to the jungle."
+      }
+    },
+    {
+      "slug": "la-peninsula",
+      "es": "la península",
+      "en": "peninsula",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "España está en la península ibérica.",
+        "en": "Spain is on the Iberian Peninsula."
+      }
+    },
+    {
+      "slug": "la-atmosfera",
+      "es": "la atmósfera",
+      "en": "atmosphere",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En la plaza hay una atmósfera mágica.",
+        "en": "There’s a magical atmosphere in the square."
+      }
+    },
+    {
+      "slug": "la-onda",
+      "es": "la onda",
+      "en": "wave (in physics)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El sonido viaja en ondas.",
+        "en": "Sound travels in waves."
+      },
+      "gap": "ondas"
+    },
+    {
+      "slug": "la-corriente",
+      "es": "la corriente",
+      "en": "current (of water or air)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La corriente del río es muy fuerte.",
+        "en": "The river’s current is very strong."
+      }
+    },
+    {
+      "slug": "el-cultivo",
+      "es": "el cultivo",
+      "en": "crop (growing)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El cultivo de naranjas es típico de aquí.",
+        "en": "Growing oranges is typical here."
+      }
+    },
+    {
+      "slug": "agricola",
+      "es": "agrícola",
+      "en": "agricultural",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Es una zona agrícola muy rica.",
+        "en": "It’s a very rich agricultural area."
+      }
+    },
+    {
+      "slug": "natural",
+      "es": "natural",
+      "en": "natural",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Prefiero la luz natural para escribir.",
+        "en": "I prefer natural light for writing."
+      }
+    },
+    {
+      "slug": "ambiental",
+      "es": "ambiental",
+      "en": "environmental",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "La contaminación es un problema ambiental.",
+        "en": "Pollution is an environmental problem."
+      }
+    },
+    {
+      "slug": "la-conservacion",
+      "es": "la conservación",
+      "en": "conservation",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Trabaja en la conservación del río.",
+        "en": "She works on the conservation of the river."
+      }
+    },
+    {
+      "slug": "la-caza",
+      "es": "la caza",
+      "en": "hunting",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La caza está prohibida en este parque.",
+        "en": "Hunting is banned in this park."
+      }
+    },
+    {
+      "slug": "el-liquido",
+      "es": "el líquido",
+      "en": "liquid",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No se puede llevar líquido en el avión.",
+        "en": "You can’t take liquid on the plane."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Mira el río. Lleva el agua hasta el océano.",
+      "en": "Look at the river. It carries the water to the ocean.",
+      "reply": {
+        "es": "¡Qué bonito! Pero la corriente es muy fuerte.",
+        "en": "How beautiful! But the current is very strong."
+      },
+      "wrong": [
+        {
+          "es": "¡Qué bonito! Pero mi tío no está.",
+          "en": "How beautiful! But my uncle isn’t here."
+        },
+        {
+          "es": "¡Qué bonito! Pero hoy es martes.",
+          "en": "How beautiful! But today is Tuesday."
+        }
+      ]
+    },
+    {
+      "es": "Y alrededor, campos de naranjos. Huele a azahar.",
+      "en": "And all around, orange groves. It smells of orange blossom.",
+      "reply": {
+        "es": "Es una zona agrícola preciosa.",
+        "en": "It’s a beautiful agricultural area."
+      },
+      "wrong": [
+        {
+          "es": "Es una tienda de ropa muy cara.",
+          "en": "It’s a very expensive clothes shop."
+        },
+        {
+          "es": "Es un hospital muy moderno.",
+          "en": "It’s a very modern hospital."
+        }
+      ]
+    },
+    {
+      "es": "Escribo un poema sobre esto. ¿Qué título le pongo?",
+      "en": "I’m writing a poem about this. What title shall I give it?",
+      "reply": {
+        "es": "Algo sencillo, como «La atmósfera del sur».",
+        "en": "Something simple, like “The Atmosphere of the South”."
+      },
+      "wrong": [
+        {
+          "es": "Algo rápido, como un bocadillo de queso.",
+          "en": "Something quick, like a cheese sandwich."
+        },
+        {
+          "es": "Algo barato, como un billete de metro.",
+          "en": "Something cheap, like an underground ticket."
+        }
+      ]
+    }
+  ]
+}

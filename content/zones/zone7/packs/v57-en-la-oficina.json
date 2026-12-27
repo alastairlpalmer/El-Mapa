@@ -1,0 +1,212 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v57-en-la-oficina",
+  "title": {
+    "es": "En la oficina",
+    "en": "At the office"
+  },
+  "place": "oficina",
+  "speaker": "arguelles",
+  "after": "z7.q5-despacho",
+  "words": [
+    {
+      "slug": "el-empleado",
+      "es": "el empleado",
+      "en": "employee",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Cada empleado tiene su propio despacho.",
+        "en": "Each employee has their own office."
+      }
+    },
+    {
+      "slug": "el-empleo",
+      "es": "el empleo",
+      "en": "employment (job)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Busca empleo desde hace seis meses.",
+        "en": "He’s been looking for work for six months."
+      }
+    },
+    {
+      "slug": "el-gerente",
+      "es": "el gerente",
+      "en": "manager (of a business)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El gerente quiere vernos a las nueve.",
+        "en": "The manager wants to see us at nine."
+      }
+    },
+    {
+      "slug": "el-asesor",
+      "es": "el asesor",
+      "en": "adviser",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi asesor me ayuda con los impuestos.",
+        "en": "My adviser helps me with my taxes."
+      }
+    },
+    {
+      "slug": "el-socio",
+      "es": "el socio",
+      "en": "partner (business)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi socio y yo abrimos la empresa juntos.",
+        "en": "My partner and I set up the company together."
+      }
+    },
+    {
+      "slug": "la-directiva",
+      "es": "la directiva",
+      "en": "board (of directors)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La directiva se reúne cada lunes.",
+        "en": "The board meets every Monday."
+      }
+    },
+    {
+      "slug": "la-agencia",
+      "es": "la agencia",
+      "en": "agency",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Trabaja en una agencia de viajes.",
+        "en": "She works at a travel agency."
+      }
+    },
+    {
+      "slug": "la-documentacion",
+      "es": "la documentación",
+      "en": "documents (paperwork)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Traiga toda la documentación el viernes.",
+        "en": "Bring all the paperwork on Friday."
+      }
+    },
+    {
+      "slug": "el-formato",
+      "es": "el formato",
+      "en": "format",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Envíame el texto en otro formato.",
+        "en": "Send me the text in another format."
+      }
+    },
+    {
+      "slug": "el-historial",
+      "es": "el historial",
+      "en": "record (history)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tiene un historial laboral impecable.",
+        "en": "She has an impeccable work record."
+      }
+    },
+    {
+      "slug": "la-inscripcion",
+      "es": "la inscripción",
+      "en": "registration (enrolment)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La inscripción se cierra mañana.",
+        "en": "Registration closes tomorrow."
+      }
+    },
+    {
+      "slug": "el-ingreso",
+      "es": "el ingreso",
+      "en": "deposit (income)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "He hecho un ingreso en tu cuenta.",
+        "en": "I’ve made a deposit into your account."
+      }
+    },
+    {
+      "slug": "laboral",
+      "es": "laboral",
+      "en": "work-related",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Las condiciones laborales han mejorado.",
+        "en": "Working conditions have improved."
+      },
+      "gap": "laborales"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Buenos días. Vengo por la plaza de redactor. ¿Trae su historial?",
+      "en": "Good morning. I’m here about the editor job. Have you brought your record?",
+      "reply": {
+        "es": "Sí, aquí tiene toda la documentación.",
+        "en": "Yes, here’s all the paperwork."
+      },
+      "wrong": [
+        {
+          "es": "Sí, aquí tiene un paraguas viejo.",
+          "en": "Yes, here’s an old umbrella."
+        },
+        {
+          "es": "Sí, aquí tiene la receta de la tarta.",
+          "en": "Yes, here’s the cake recipe."
+        }
+      ]
+    },
+    {
+      "es": "Bien. El gerente le recibirá en diez minutos.",
+      "en": "Good. The manager will see you in ten minutes.",
+      "reply": {
+        "es": "Perfecto. ¿Es el socio de don Fermín?",
+        "en": "Perfect. Is he Don Fermín’s partner?"
+      },
+      "wrong": [
+        {
+          "es": "Perfecto. ¿Es la playa más bonita?",
+          "en": "Perfect. Is it the most beautiful beach?"
+        },
+        {
+          "es": "Perfecto. ¿Es un perro o un gato?",
+          "en": "Perfect. Is it a dog or a cat?"
+        }
+      ]
+    },
+    {
+      "es": "Sí. ¿Tiene preguntas sobre las condiciones?",
+      "en": "Yes. Have you any questions about the conditions?",
+      "reply": {
+        "es": "Solo una: ¿cuál es el horario laboral?",
+        "en": "Just one: what are the working hours?"
+      },
+      "wrong": [
+        {
+          "es": "Solo una: ¿dónde venden castañas?",
+          "en": "Just one: where do they sell chestnuts?"
+        },
+        {
+          "es": "Solo una: ¿cuándo es tu cumpleaños?",
+          "en": "Just one: when is your birthday?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v60-puerto-y-mundo",
+  "title": {
+    "es": "Puerto y mundo",
+    "en": "Port and world"
+  },
+  "place": "muelle",
+  "speaker": "hale",
+  "after": "z7.q4-torre",
+  "words": [
+    {
+      "slug": "a-bordo",
+      "es": "a bordo",
+      "en": "on board",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Ya hay doscientos pasajeros a bordo.",
+        "en": "There are already two hundred passengers on board."
+      }
+    },
+    {
+      "slug": "la-nave",
+      "es": "la nave",
+      "en": "ship (vessel)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La nave sale del puerto al amanecer.",
+        "en": "The ship leaves port at dawn."
+      }
+    },
+    {
+      "slug": "el-pasaje",
+      "es": "el pasaje",
+      "en": "passage (ticket)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Compré el pasaje a América con mis ahorros.",
+        "en": "I bought the passage to America with my savings."
+      }
+    },
+    {
+      "slug": "el-traslado",
+      "es": "el traslado",
+      "en": "transfer (move)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El traslado al hotel está incluido.",
+        "en": "The transfer to the hotel is included."
+      }
+    },
+    {
+      "slug": "la-expansion",
+      "es": "la expansión",
+      "en": "expansion",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El puerto vive una gran expansión.",
+        "en": "The port is going through a big expansion."
+      }
+    },
+    {
+      "slug": "la-terminal",
+      "es": "la terminal",
+      "en": "terminal",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El barco sale de la terminal dos.",
+        "en": "The boat leaves from terminal two."
+      }
+    },
+    {
+      "slug": "el-rumbo",
+      "es": "el rumbo",
+      "en": "course (direction)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El barco cambia de rumbo hacia el sur.",
+        "en": "The ship changes course to the south."
+      }
+    },
+    {
+      "slug": "el-flujo",
+      "es": "el flujo",
+      "en": "flow",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El flujo de turistas no para en verano.",
+        "en": "The flow of tourists doesn’t stop in summer."
+      }
+    },
+    {
+      "slug": "la-circulacion",
+      "es": "la circulación",
+      "en": "traffic (circulation)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay mucha circulación en la avenida.",
+        "en": "There’s a lot of traffic on the avenue."
+      }
+    },
+    {
+      "slug": "el-continente",
+      "es": "el continente",
+      "en": "continent",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ha visitado todos los continentes.",
+        "en": "He’s visited every continent."
+      },
+      "gap": "continentes"
+    },
+    {
+      "slug": "la-exportacion",
+      "es": "la exportación",
+      "en": "export",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El vino es la principal exportación de la zona.",
+        "en": "Wine is the area’s main export."
+      }
+    },
+    {
+      "slug": "la-adquisicion",
+      "es": "la adquisición",
+      "en": "acquisition",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La compra del barco fue una gran adquisición.",
+        "en": "Buying the boat was a great acquisition."
+      }
+    },
+    {
+      "slug": "el-abandono",
+      "es": "el abandono",
+      "en": "abandonment (neglect)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El viejo almacén está en estado de abandono.",
+        "en": "The old warehouse is in a state of neglect."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Bienvenido a bordo! Salimos en una hora.",
+      "en": "Welcome aboard! We leave in an hour.",
+      "reply": {
+        "es": "Gracias. ¿Qué rumbo lleva la nave?",
+        "en": "Thanks. What course is the ship on?"
+      },
+      "wrong": [
+        {
+          "es": "Gracias. ¿Qué día es tu santo?",
+          "en": "Thanks. What day is your saint’s day?"
+        },
+        {
+          "es": "Gracias. ¿Qué tal está tu madre?",
+          "en": "Thanks. How’s your mother?"
+        }
+      ]
+    },
+    {
+      "es": "Hacia América. ¿Es tu primer viaje a otro continente?",
+      "en": "Towards America. Is it your first trip to another continent?",
+      "reply": {
+        "es": "Sí. He gastado todo en el pasaje.",
+        "en": "Yes. I’ve spent everything on the passage."
+      },
+      "wrong": [
+        {
+          "es": "Sí. He comprado un sombrero rojo.",
+          "en": "Yes. I’ve bought a red hat."
+        },
+        {
+          "es": "Sí. He perdido las llaves del coche.",
+          "en": "Yes. I’ve lost the car keys."
+        }
+      ]
+    },
+    {
+      "es": "Valiente. ¿Y qué esperas encontrar allí?",
+      "en": "Brave. And what do you hope to find there?",
+      "reply": {
+        "es": "Trabajo. Dicen que allí hay una gran expansión.",
+        "en": "Work. They say there’s a big expansion there."
+      },
+      "wrong": [
+        {
+          "es": "Patatas. Dicen que allí son más baratas.",
+          "en": "Potatoes. They say they’re cheaper there."
+        },
+        {
+          "es": "Nieve. Dicen que allí hace mucho frío.",
+          "en": "Snow. They say it’s very cold there."
+        }
+      ]
+    }
+  ]
+}

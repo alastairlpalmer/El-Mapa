@@ -1,0 +1,214 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v70-politica",
+  "title": {
+    "es": "Noticias de política",
+    "en": "Political news"
+  },
+  "place": "emisora",
+  "speaker": "marta",
+  "after": "z6.q3-noticias",
+  "words": [
+    {
+      "slug": "la-eleccion",
+      "es": "la elección",
+      "en": "election (choice)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La elección es el domingo que viene.",
+        "en": "The election is next Sunday."
+      }
+    },
+    {
+      "slug": "el-candidato",
+      "es": "el candidato",
+      "en": "candidate",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El candidato habla esta noche en la radio.",
+        "en": "The candidate speaks on the radio tonight."
+      }
+    },
+    {
+      "slug": "el-votante",
+      "es": "el votante",
+      "en": "voter",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Muchos votantes todavía no han decidido.",
+        "en": "Many voters still haven’t decided."
+      },
+      "gap": "votantes"
+    },
+    {
+      "slug": "el-lider",
+      "es": "el líder",
+      "en": "leader",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El líder del partido ha dimitido.",
+        "en": "The party leader has resigned."
+      }
+    },
+    {
+      "slug": "las-autoridades",
+      "es": "las autoridades",
+      "en": "the authorities",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Las autoridades piden calma a la población.",
+        "en": "The authorities are asking the public for calm."
+      },
+      "gap": "autoridades"
+    },
+    {
+      "slug": "la-administracion",
+      "es": "la administración",
+      "en": "administration (government)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La administración tarda meses en contestar.",
+        "en": "The administration takes months to reply."
+      }
+    },
+    {
+      "slug": "la-gestion",
+      "es": "la gestión",
+      "en": "management (handling)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Critican la gestión de la crisis.",
+        "en": "They criticise the handling of the crisis."
+      }
+    },
+    {
+      "slug": "la-institucion",
+      "es": "la institución",
+      "en": "institution",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El Parlamento es una institución clave.",
+        "en": "Parliament is a key institution."
+      }
+    },
+    {
+      "slug": "la-alianza",
+      "es": "la alianza",
+      "en": "alliance",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los dos partidos firman una alianza.",
+        "en": "The two parties sign an alliance."
+      }
+    },
+    {
+      "slug": "el-embajador",
+      "es": "el embajador",
+      "en": "ambassador",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El embajador llega mañana a Madrid.",
+        "en": "The ambassador arrives in Madrid tomorrow."
+      }
+    },
+    {
+      "slug": "la-delegacion",
+      "es": "la delegación",
+      "en": "delegation",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Una delegación europea visita la ciudad.",
+        "en": "A European delegation is visiting the city."
+      }
+    },
+    {
+      "slug": "la-autonomia",
+      "es": "la autonomía",
+      "en": "autonomy (self-government)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Cada comunidad tiene su propia autonomía.",
+        "en": "Each region has its own autonomy."
+      }
+    },
+    {
+      "slug": "la-independencia",
+      "es": "la independencia",
+      "en": "independence",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Para mí, la independencia económica es clave.",
+        "en": "For me, financial independence is key."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Buenas noches. Hoy, última semana antes de la elección.",
+      "en": "Good evening. Tonight, the last week before the election.",
+      "reply": {
+        "es": "¿Y qué dicen las encuestas sobre los candidatos?",
+        "en": "And what do the polls say about the candidates?"
+      },
+      "wrong": [
+        {
+          "es": "¿Y qué tal el partido de ayer?",
+          "en": "And how was yesterday’s match?"
+        },
+        {
+          "es": "¿Y dónde has comprado esos zapatos?",
+          "en": "And where did you buy those shoes?"
+        }
+      ]
+    },
+    {
+      "es": "Están muy igualados. Hay muchos votantes indecisos.",
+      "en": "They’re neck and neck. There are many undecided voters.",
+      "reply": {
+        "es": "Normal. Nadie confía en la gestión de los últimos años.",
+        "en": "Not surprising. Nobody trusts the way things have been run recently."
+      },
+      "wrong": [
+        {
+          "es": "Normal. El pan de esta panadería es buenísimo.",
+          "en": "Not surprising. The bread at this bakery is great."
+        },
+        {
+          "es": "Normal. Mi hermano se casa en mayo.",
+          "en": "Not surprising. My brother gets married in May."
+        }
+      ]
+    },
+    {
+      "es": "¿Crees que habrá un pacto después?",
+      "en": "Do you think there’ll be a pact afterwards?",
+      "reply": {
+        "es": "Seguramente. Sin una alianza no gobierna nadie.",
+        "en": "Most likely. Without an alliance nobody can govern."
+      },
+      "wrong": [
+        {
+          "es": "Seguramente. Sin paraguas me mojo.",
+          "en": "Most likely. Without an umbrella I get wet."
+        },
+        {
+          "es": "Seguramente. Sin sal la sopa no sabe a nada.",
+          "en": "Most likely. Without salt the soup tastes of nothing."
+        }
+      ]
+    }
+  ]
+}

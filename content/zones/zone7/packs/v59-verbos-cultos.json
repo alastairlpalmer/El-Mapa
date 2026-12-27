@@ -1,0 +1,209 @@
+{
+  "review": "not_reviewed",
+  "id": "z7.v59-verbos-cultos",
+  "title": {
+    "es": "Verbos cultos",
+    "en": "Formal verbs"
+  },
+  "place": "cafe",
+  "speaker": "candela",
+  "after": "z7.q1-reverso",
+  "words": [
+    {
+      "slug": "requerir",
+      "es": "requerir",
+      "en": "to require",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Este trabajo requiere mucha paciencia.",
+        "en": "This job requires a lot of patience."
+      },
+      "gap": "requiere"
+    },
+    {
+      "slug": "constituir",
+      "es": "constituir",
+      "en": "to constitute",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "La lectura constituye su mayor placer.",
+        "en": "Reading constitutes her greatest pleasure."
+      },
+      "gap": "constituye"
+    },
+    {
+      "slug": "corresponder",
+      "es": "corresponder",
+      "en": "to be due (correspond)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Esta parte de la herencia te corresponde a ti.",
+        "en": "This part of the inheritance is due to you."
+      },
+      "gap": "corresponde"
+    },
+    {
+      "slug": "ejercer",
+      "es": "ejercer",
+      "en": "to practise (a profession)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Es abogada, pero no ejerce.",
+        "en": "She’s a lawyer, but she doesn’t practise."
+      },
+      "gap": "ejerce"
+    },
+    {
+      "slug": "generar",
+      "es": "generar",
+      "en": "to generate",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "La noticia ha generado mucha polémica.",
+        "en": "The news has generated a lot of controversy."
+      },
+      "gap": "generado"
+    },
+    {
+      "slug": "promover",
+      "es": "promover",
+      "en": "to promote",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El ayuntamiento quiere promover la lectura.",
+        "en": "The council wants to promote reading."
+      }
+    },
+    {
+      "slug": "proporcionar",
+      "es": "proporcionar",
+      "en": "to provide",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El hotel proporciona toallas a los clientes.",
+        "en": "The hotel provides towels for guests."
+      },
+      "gap": "proporciona"
+    },
+    {
+      "slug": "facilitar",
+      "es": "facilitar",
+      "en": "to make easier",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Esta aplicación te facilita mucho la vida.",
+        "en": "This app makes your life much easier."
+      },
+      "gap": "facilita"
+    },
+    {
+      "slug": "contribuir",
+      "es": "contribuir",
+      "en": "to contribute (help towards)",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Todos podemos contribuir con algo.",
+        "en": "We can all contribute something."
+      }
+    },
+    {
+      "slug": "imponer",
+      "es": "imponer",
+      "en": "to impose",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No me gusta que me impongan nada.",
+        "en": "I don’t like having things imposed on me."
+      },
+      "gap": "impongan"
+    },
+    {
+      "slug": "justificar",
+      "es": "justificar",
+      "en": "to justify",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No intentes justificar lo injustificable.",
+        "en": "Don’t try to justify the unjustifiable."
+      }
+    },
+    {
+      "slug": "reflejar",
+      "es": "reflejar",
+      "en": "to reflect",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "El lago refleja las montañas.",
+        "en": "The lake reflects the mountains."
+      },
+      "gap": "refleja"
+    },
+    {
+      "slug": "permanecer",
+      "es": "permanecer",
+      "en": "to remain",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Por favor, permanezcan sentados.",
+        "en": "Please remain seated."
+      },
+      "gap": "permanezcan"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Has leído la columna de hoy, ¿verdad? Ha generado un escándalo.",
+      "en": "You’ve read today’s column, haven’t you? It’s caused a scandal.",
+      "reply": {
+        "es": "Sí. Nadie puede justificar esas palabras.",
+        "en": "Yes. Nobody can justify those words."
+      },
+      "wrong": [
+        {
+          "es": "Sí. Nadie puede comer tanto pan.",
+          "en": "Yes. Nobody can eat that much bread."
+        },
+        {
+          "es": "Sí. Nadie puede nadar en este río.",
+          "en": "Yes. Nobody can swim in this river."
+        }
+      ]
+    },
+    {
+      "es": "Pues el autor dice que solo refleja la realidad.",
+      "en": "Well, the author says he only reflects reality.",
+      "reply": {
+        "es": "Una cosa es reflejar y otra imponer una opinión.",
+        "en": "Reflecting is one thing, imposing an opinion is another."
+      },
+      "wrong": [
+        {
+          "es": "Una cosa es el té y otra el café.",
+          "en": "Tea is one thing, coffee is another."
+        },
+        {
+          "es": "Una cosa es el lunes y otra el martes.",
+          "en": "Monday is one thing, Tuesday is another."
+        }
+      ]
+    },
+    {
+      "es": "¿Y tú qué harías? ¿Escribir una respuesta?",
+      "en": "And what would you do? Write a reply?",
+      "reply": {
+        "es": "Sí, quiero contribuir al debate con calma.",
+        "en": "Yes, I want to contribute calmly to the debate."
+      },
+      "wrong": [
+        {
+          "es": "Sí, quiero comprar un sofá más grande.",
+          "en": "Yes, I want to buy a bigger sofa."
+        },
+        {
+          "es": "Sí, quiero ir al médico mañana.",
+          "en": "Yes, I want to go to the doctor tomorrow."
+        }
+      ]
+    }
+  ]
+}

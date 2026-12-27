@@ -1,0 +1,211 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v101-sentimientos-fuertes",
+  "title": {
+    "es": "Sentimientos fuertes",
+    "en": "Strong feelings"
+  },
+  "place": "juderia",
+  "speaker": "raquel",
+  "after": "z3.q4-recuerdo",
+  "words": [
+    {
+      "slug": "la-felicidad",
+      "es": "la felicidad",
+      "en": "happiness",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Para mí, la felicidad está en las cosas pequeñas.",
+        "en": "For me, happiness is in the little things."
+      }
+    },
+    {
+      "slug": "la-pasion",
+      "es": "la pasión",
+      "en": "passion",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Habla de música con mucha pasión.",
+        "en": "He talks about music with great passion."
+      }
+    },
+    {
+      "slug": "el-temor",
+      "es": "el temor",
+      "en": "fear (formal)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tenía el temor de no volver nunca.",
+        "en": "She had the fear of never returning."
+      }
+    },
+    {
+      "slug": "el-terror",
+      "es": "el terror",
+      "en": "terror",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Me dan terror las películas de miedo.",
+        "en": "Horror films terrify me."
+      }
+    },
+    {
+      "slug": "el-panico",
+      "es": "el pánico",
+      "en": "panic",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Cuando se apagó la luz, sentí pánico.",
+        "en": "When the light went out, I felt panic."
+      }
+    },
+    {
+      "slug": "el-sufrimiento",
+      "es": "el sufrimiento",
+      "en": "suffering",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La guerra trae mucho sufrimiento.",
+        "en": "War brings a lot of suffering."
+      }
+    },
+    {
+      "slug": "la-piedad",
+      "es": "la piedad",
+      "en": "mercy (pity)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Ten piedad, que estoy muy cansado.",
+        "en": "Have mercy, I’m very tired."
+      }
+    },
+    {
+      "slug": "el-entusiasmo",
+      "es": "el entusiasmo",
+      "en": "enthusiasm",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los niños empiezan el curso con entusiasmo.",
+        "en": "The children start the school year with enthusiasm."
+      }
+    },
+    {
+      "slug": "el-coraje",
+      "es": "el coraje",
+      "en": "courage",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hace falta coraje para decir la verdad.",
+        "en": "It takes courage to tell the truth."
+      }
+    },
+    {
+      "slug": "la-curiosidad",
+      "es": "la curiosidad",
+      "en": "curiosity",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lo abro por curiosidad, nada más.",
+        "en": "I’m opening it out of curiosity, nothing more."
+      }
+    },
+    {
+      "slug": "la-satisfaccion",
+      "es": "la satisfacción",
+      "en": "satisfaction",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Terminar un libro me da mucha satisfacción.",
+        "en": "Finishing a book gives me great satisfaction."
+      }
+    },
+    {
+      "slug": "emocional",
+      "es": "emocional",
+      "en": "emotional",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Fue un momento muy emocional para todos.",
+        "en": "It was a very emotional moment for everyone."
+      }
+    },
+    {
+      "slug": "la-sensibilidad",
+      "es": "la sensibilidad",
+      "en": "sensitivity",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tu hermana tiene mucha sensibilidad para el arte.",
+        "en": "Your sister has a real feel for art."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Esta llave es de mi abuela. Ella vivió aquí.",
+      "en": "This key is my grandmother’s. She lived here.",
+      "reply": {
+        "es": "¡Qué bonito! Me da mucha curiosidad su historia.",
+        "en": "How lovely! I’m very curious about her story."
+      },
+      "wrong": [
+        {
+          "es": "¡Qué bonito! El autobús es azul.",
+          "en": "How lovely! The bus is blue."
+        },
+        {
+          "es": "¡Qué bonito! Mañana voy al dentista.",
+          "en": "How lovely! Tomorrow I’m going to the dentist."
+        }
+      ]
+    },
+    {
+      "es": "Tuvo que irse con temor y mucho sufrimiento.",
+      "en": "She had to leave in fear and with a lot of suffering.",
+      "reply": {
+        "es": "Qué triste. Hace falta mucho coraje para eso.",
+        "en": "How sad. That takes a lot of courage."
+      },
+      "wrong": [
+        {
+          "es": "Qué triste. Prefiero el café con leche.",
+          "en": "How sad. I prefer white coffee."
+        },
+        {
+          "es": "Qué triste. Mi móvil no tiene batería.",
+          "en": "How sad. My mobile has no battery."
+        }
+      ]
+    },
+    {
+      "es": "Pero ahora la familia vuelve. ¿Qué sientes tú?",
+      "en": "But now the family is coming back. What do you feel?",
+      "reply": {
+        "es": "Siento una mezcla de tristeza y felicidad.",
+        "en": "I feel a mix of sadness and happiness."
+      },
+      "wrong": [
+        {
+          "es": "Siento que el tren llega tarde hoy.",
+          "en": "I feel the train is late today."
+        },
+        {
+          "es": "Siento que hay demasiada sal aquí.",
+          "en": "I feel there’s too much salt here."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v99-saber-y-aprender",
+  "title": {
+    "es": "Saber y aprender",
+    "en": "Knowing and learning"
+  },
+  "place": "colegio",
+  "speaker": "diego",
+  "after": "z4.boss-relatos",
+  "words": [
+    {
+      "slug": "el-conocimiento",
+      "es": "el conocimiento",
+      "en": "knowledge",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El conocimiento no ocupa lugar.",
+        "en": "Knowledge takes up no space."
+      }
+    },
+    {
+      "slug": "el-aprendizaje",
+      "es": "el aprendizaje",
+      "en": "learning (process)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El aprendizaje de una lengua lleva tiempo.",
+        "en": "Learning a language takes time."
+      }
+    },
+    {
+      "slug": "la-habilidad",
+      "es": "la habilidad",
+      "en": "skill",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tiene una gran habilidad para los idiomas.",
+        "en": "She has a great skill for languages."
+      }
+    },
+    {
+      "slug": "la-capacidad",
+      "es": "la capacidad",
+      "en": "capacity (ability)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Todos tenemos capacidad para aprender.",
+        "en": "We all have the capacity to learn."
+      }
+    },
+    {
+      "slug": "la-sabiduria",
+      "es": "la sabiduría",
+      "en": "wisdom",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Mi abuelo hablaba con mucha sabiduría.",
+        "en": "My grandfather spoke with great wisdom."
+      }
+    },
+    {
+      "slug": "la-leccion",
+      "es": "la lección",
+      "en": "lesson",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hoy he aprendido una lección importante.",
+        "en": "Today I’ve learned an important lesson."
+      }
+    },
+    {
+      "slug": "la-tecnica",
+      "es": "la técnica",
+      "en": "technique",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tienes que mejorar tu técnica.",
+        "en": "You need to improve your technique."
+      }
+    },
+    {
+      "slug": "el-manual",
+      "es": "el manual",
+      "en": "manual (handbook)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lee el manual antes de usar la máquina.",
+        "en": "Read the manual before using the machine."
+      }
+    },
+    {
+      "slug": "la-busqueda",
+      "es": "la búsqueda",
+      "en": "search",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La búsqueda del tesoro duró días.",
+        "en": "The search for the treasure lasted days."
+      }
+    },
+    {
+      "slug": "la-psicologia",
+      "es": "la psicología",
+      "en": "psychology",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Estudia psicología en la universidad.",
+        "en": "She’s studying psychology at university."
+      }
+    },
+    {
+      "slug": "la-filosofia",
+      "es": "la filosofía",
+      "en": "philosophy",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La filosofía hace preguntas difíciles.",
+        "en": "Philosophy asks difficult questions."
+      }
+    },
+    {
+      "slug": "academico",
+      "es": "académico",
+      "en": "academic",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Este año el nivel académico es alto.",
+        "en": "This year the academic standard is high."
+      }
+    },
+    {
+      "slug": "intelectual",
+      "es": "intelectual",
+      "en": "intellectual",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Le gustan los retos intelectuales.",
+        "en": "He likes intellectual challenges."
+      },
+      "gap": "intelectuales"
+    }
+  ],
+  "chat": [
+    {
+      "es": "Al final del curso, ¿qué te llevas?",
+      "en": "At the end of the course, what are you taking away?",
+      "reply": {
+        "es": "Mucho conocimiento y alguna lección importante.",
+        "en": "A lot of knowledge and an important lesson or two."
+      },
+      "wrong": [
+        {
+          "es": "Mucha fruta y una botella de agua.",
+          "en": "A lot of fruit and a bottle of water."
+        },
+        {
+          "es": "Mucho frío y un poco de lluvia.",
+          "en": "A lot of cold and a bit of rain."
+        }
+      ]
+    },
+    {
+      "es": "¿Y qué ha sido lo más difícil del aprendizaje?",
+      "en": "And what’s been the hardest part of the learning?",
+      "reply": {
+        "es": "Hablar rápido. Necesito más técnica.",
+        "en": "Speaking fast. I need more technique."
+      },
+      "wrong": [
+        {
+          "es": "Mi primo. Vive en Sevilla.",
+          "en": "My cousin. He lives in Seville."
+        },
+        {
+          "es": "El sábado. Hay mucha gente.",
+          "en": "Saturday. There are lots of people."
+        }
+      ]
+    },
+    {
+      "es": "Lo harás bien. Tienes mucha capacidad.",
+      "en": "You’ll do well. You’ve got a lot of ability.",
+      "reply": {
+        "es": "Gracias. Ahora quiero estudiar filosofía.",
+        "en": "Thanks. Now I want to study philosophy."
+      },
+      "wrong": [
+        {
+          "es": "Gracias. Ahora quiero un bocadillo.",
+          "en": "Thanks. Now I want a sandwich."
+        },
+        {
+          "es": "Gracias. Ahora quiero ver la tele.",
+          "en": "Thanks. Now I want to watch TV."
+        }
+      ]
+    }
+  ]
+}

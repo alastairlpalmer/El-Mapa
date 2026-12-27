@@ -1,0 +1,212 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v97-salud-y-cuerpo",
+  "title": {
+    "es": "Salud y cuerpo",
+    "en": "Health and body"
+  },
+  "place": "andes",
+  "speaker": "kusi",
+  "after": "z4.q5-andes",
+  "words": [
+    {
+      "slug": "el-cabello",
+      "es": "el cabello",
+      "en": "hair (formal)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tiene el cabello largo y negro.",
+        "en": "She has long black hair."
+      }
+    },
+    {
+      "slug": "el-rostro",
+      "es": "el rostro",
+      "en": "face (formal)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En su rostro se ve el cansancio.",
+        "en": "You can see the tiredness on her face."
+      }
+    },
+    {
+      "slug": "la-cirugia",
+      "es": "la cirugía",
+      "en": "surgery",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Necesita una pequeña cirugía en la rodilla.",
+        "en": "He needs a small operation on his knee."
+      }
+    },
+    {
+      "slug": "la-clinica",
+      "es": "la clínica",
+      "en": "clinic",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay una clínica en el pueblo de abajo.",
+        "en": "There’s a clinic in the village below."
+      }
+    },
+    {
+      "slug": "el-medicamento",
+      "es": "el medicamento",
+      "en": "medicine (drug)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Toma este medicamento después de comer.",
+        "en": "Take this medicine after eating."
+      }
+    },
+    {
+      "slug": "la-dosis",
+      "es": "la dosis",
+      "en": "dose",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No tomes más de la dosis normal.",
+        "en": "Don’t take more than the normal dose."
+      }
+    },
+    {
+      "slug": "la-alimentacion",
+      "es": "la alimentación",
+      "en": "diet (nutrition)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Una buena alimentación es muy importante.",
+        "en": "A good diet is very important."
+      }
+    },
+    {
+      "slug": "saludable",
+      "es": "saludable",
+      "en": "healthy (good for you)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Caminar todos los días es muy saludable.",
+        "en": "Walking every day is very healthy."
+      }
+    },
+    {
+      "slug": "la-prevencion",
+      "es": "la prevención",
+      "en": "prevention",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La prevención es mejor que la cura.",
+        "en": "Prevention is better than cure."
+      }
+    },
+    {
+      "slug": "la-emergencia",
+      "es": "la emergencia",
+      "en": "emergency",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En caso de emergencia, llama a este número.",
+        "en": "In an emergency, call this number."
+      }
+    },
+    {
+      "slug": "la-urgencia",
+      "es": "la urgencia",
+      "en": "urgency",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Lo necesito con urgencia, por favor.",
+        "en": "I need it urgently, please."
+      }
+    },
+    {
+      "slug": "el-alma",
+      "es": "el alma",
+      "en": "soul",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "Feminine, but takes \"el\": el alma, las almas.",
+      "example": {
+        "es": "Esta música me llega al alma.",
+        "en": "This music touches my soul."
+      }
+    },
+    {
+      "slug": "la-debilidad",
+      "es": "la debilidad",
+      "en": "weakness",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Después de la fiebre siento mucha debilidad.",
+        "en": "After the fever I feel very weak."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Tienes mala cara. ¿Te duele la cabeza?",
+      "en": "You don’t look well. Have you got a headache?",
+      "reply": {
+        "es": "Un poco. Y siento debilidad en las piernas.",
+        "en": "A bit. And my legs feel weak."
+      },
+      "wrong": [
+        {
+          "es": "Un poco. Y mi hermana es profesora.",
+          "en": "A bit. And my sister is a teacher."
+        },
+        {
+          "es": "Un poco. Y el museo está cerrado.",
+          "en": "A bit. And the museum is closed."
+        }
+      ]
+    },
+    {
+      "es": "Es la altura. Toma este medicamento y bebe agua.",
+      "en": "It’s the altitude. Take this medicine and drink water.",
+      "reply": {
+        "es": "Gracias. ¿Cuál es la dosis?",
+        "en": "Thanks. What’s the dose?"
+      },
+      "wrong": [
+        {
+          "es": "Gracias. ¿Cuál es tu color favorito?",
+          "en": "Thanks. What’s your favourite colour?"
+        },
+        {
+          "es": "Gracias. ¿Cuál es la capital?",
+          "en": "Thanks. What’s the capital?"
+        }
+      ]
+    },
+    {
+      "es": "Una pastilla cada ocho horas. Y si empeoras, vamos al médico.",
+      "en": "One tablet every eight hours. And if you get worse, we’ll go to the doctor.",
+      "reply": {
+        "es": "Vale. Prefiero no ir a la clínica.",
+        "en": "OK. I’d rather not go to the clinic."
+      },
+      "wrong": [
+        {
+          "es": "Vale. Prefiero el té sin azúcar.",
+          "en": "OK. I prefer tea without sugar."
+        },
+        {
+          "es": "Vale. Prefiero vivir en la ciudad.",
+          "en": "OK. I prefer living in the city."
+        }
+      ]
+    }
+  ]
+}

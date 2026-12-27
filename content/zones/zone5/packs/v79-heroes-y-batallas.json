@@ -1,0 +1,212 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v79-heroes-y-batallas",
+  "title": {
+    "es": "Héroes y batallas",
+    "en": "Heroes and battles"
+  },
+  "place": "mancha",
+  "speaker": "quijote",
+  "after": "z5.q2-mancha",
+  "words": [
+    {
+      "slug": "el-heroe",
+      "es": "el héroe",
+      "en": "hero",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Todo niño quiere ser el héroe de su historia.",
+        "en": "Every child wants to be the hero of his own story."
+      }
+    },
+    {
+      "slug": "el-enemigo",
+      "es": "el enemigo",
+      "en": "enemy",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esos molinos no son tu enemigo.",
+        "en": "Those windmills aren’t your enemy."
+      }
+    },
+    {
+      "slug": "la-victima",
+      "es": "la víctima",
+      "en": "victim",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La víctima del robo era un pobre campesino.",
+        "en": "The victim of the robbery was a poor farmer."
+      }
+    },
+    {
+      "slug": "la-lucha",
+      "es": "la lucha",
+      "en": "struggle (fight)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La lucha por la justicia nunca termina.",
+        "en": "The fight for justice never ends."
+      }
+    },
+    {
+      "slug": "la-conquista",
+      "es": "la conquista",
+      "en": "conquest",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Habla de la conquista de un reino lejano.",
+        "en": "He talks of the conquest of a distant kingdom."
+      }
+    },
+    {
+      "slug": "la-derrota",
+      "es": "la derrota",
+      "en": "defeat",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Después de la derrota, volvió a casa triste.",
+        "en": "After the defeat, he went home sad."
+      }
+    },
+    {
+      "slug": "el-triunfo",
+      "es": "el triunfo",
+      "en": "triumph",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Celebraron el triunfo con una gran fiesta.",
+        "en": "They celebrated the triumph with a big party."
+      }
+    },
+    {
+      "slug": "el-ataque",
+      "es": "el ataque",
+      "en": "attack",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El ataque empezó al amanecer.",
+        "en": "The attack began at dawn."
+      }
+    },
+    {
+      "slug": "la-fortaleza",
+      "es": "la fortaleza",
+      "en": "fortress (strength)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La fortaleza está en lo alto del monte.",
+        "en": "The fortress is at the top of the hill."
+      }
+    },
+    {
+      "slug": "la-lealtad",
+      "es": "la lealtad",
+      "en": "loyalty",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Tu lealtad vale más que el oro.",
+        "en": "Your loyalty is worth more than gold."
+      }
+    },
+    {
+      "slug": "la-tragedia",
+      "es": "la tragedia",
+      "en": "tragedy",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Esa batalla fue una auténtica tragedia.",
+        "en": "That battle was a real tragedy."
+      }
+    },
+    {
+      "slug": "la-fortuna",
+      "es": "la fortuna",
+      "en": "fortune (luck)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "La fortuna no siempre ayuda a los valientes.",
+        "en": "Fortune doesn’t always favour the brave."
+      }
+    },
+    {
+      "slug": "el-legado",
+      "es": "el legado",
+      "en": "legacy",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Su legado son sus libros.",
+        "en": "His legacy is his books."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Mira, amigo! ¡Allí espera el enemigo!",
+      "en": "Look, my friend! There waits the enemy!",
+      "reply": {
+        "es": "Son molinos, señor. No es ningún ataque.",
+        "en": "They’re windmills, sir. It’s no attack."
+      },
+      "wrong": [
+        {
+          "es": "Son las tres, señor. Tengo hambre.",
+          "en": "It’s three o’clock, sir. I’m hungry."
+        },
+        {
+          "es": "Es mi tía, señor. Vive en Toledo.",
+          "en": "It’s my aunt, sir. She lives in Toledo."
+        }
+      ]
+    },
+    {
+      "es": "Un héroe no tiene miedo. ¿Vienes conmigo a la lucha?",
+      "en": "A hero has no fear. Are you coming with me to the fight?",
+      "reply": {
+        "es": "Voy, pero esto puede terminar en tragedia.",
+        "en": "I’ll come, but this could end in tragedy."
+      },
+      "wrong": [
+        {
+          "es": "Voy, pero primero compro el pan.",
+          "en": "I’ll come, but first I’ll buy the bread."
+        },
+        {
+          "es": "Voy, pero no tengo bañador.",
+          "en": "I’ll come, but I haven’t got a swimsuit."
+        }
+      ]
+    },
+    {
+      "es": "Gracias por tu fe en mí. Eres un buen compañero.",
+      "en": "Thank you for your faith in me. You’re a good companion.",
+      "reply": {
+        "es": "Siempre, señor. Mi lealtad es para usted.",
+        "en": "Always, sir. My loyalty is yours."
+      },
+      "wrong": [
+        {
+          "es": "Siempre, señor. El autobús llega tarde.",
+          "en": "Always, sir. The bus is late."
+        },
+        {
+          "es": "Siempre, señor. Me encanta el helado.",
+          "en": "Always, sir. I love ice cream."
+        }
+      ]
+    }
+  ]
+}

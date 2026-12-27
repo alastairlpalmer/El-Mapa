@@ -1,0 +1,201 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v95-cualidades",
+  "title": {
+    "es": "Cualidades",
+    "en": "Qualities"
+  },
+  "place": "andes",
+  "speaker": "sayri",
+  "after": "z4.q4-deseo",
+  "words": [
+    {
+      "slug": "capaz",
+      "es": "capaz",
+      "en": "capable",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Eres capaz de mucho más de lo que crees.",
+        "en": "You’re capable of much more than you think."
+      }
+    },
+    {
+      "slug": "complejo",
+      "es": "complejo",
+      "en": "complex",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Es un problema complejo, sin solución fácil.",
+        "en": "It’s a complex problem, with no easy solution."
+      }
+    },
+    {
+      "slug": "extremo",
+      "es": "extremo",
+      "en": "extreme",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "En los Andes el frío es extremo.",
+        "en": "In the Andes the cold is extreme."
+      }
+    },
+    {
+      "slug": "profundo",
+      "es": "profundo",
+      "en": "deep",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "El lago es muy profundo en el centro.",
+        "en": "The lake is very deep in the middle."
+      }
+    },
+    {
+      "slug": "eficaz",
+      "es": "eficaz",
+      "en": "effective",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Este remedio es muy eficaz contra el frío.",
+        "en": "This remedy is very effective against the cold."
+      }
+    },
+    {
+      "slug": "eficiente",
+      "es": "eficiente",
+      "en": "efficient",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Es un sistema rápido y eficiente.",
+        "en": "It’s a fast and efficient system."
+      }
+    },
+    {
+      "slug": "digno",
+      "es": "digno",
+      "en": "dignified (worthy)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Quieren una vida digna para sus hijos.",
+        "en": "They want a decent life for their children."
+      },
+      "gap": "digna"
+    },
+    {
+      "slug": "noble",
+      "es": "noble",
+      "en": "noble",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Ayudar a los demás es algo muy noble.",
+        "en": "Helping others is something very noble."
+      }
+    },
+    {
+      "slug": "cruel",
+      "es": "cruel",
+      "en": "cruel",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "No seas cruel con el pobre animal.",
+        "en": "Don’t be cruel to the poor animal."
+      }
+    },
+    {
+      "slug": "brutal",
+      "es": "brutal",
+      "en": "brutal",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "El cambio de temperatura es brutal.",
+        "en": "The change in temperature is brutal."
+      }
+    },
+    {
+      "slug": "intenso",
+      "es": "intenso",
+      "en": "intense",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Hoy ha sido un día muy intenso.",
+        "en": "Today has been a very intense day."
+      }
+    },
+    {
+      "slug": "extraordinario",
+      "es": "extraordinario",
+      "en": "extraordinary",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Desde aquí la vista es extraordinaria.",
+        "en": "From here the view is extraordinary."
+      },
+      "gap": "extraordinaria"
+    },
+    {
+      "slug": "sorprendente",
+      "es": "sorprendente",
+      "en": "surprising",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Es sorprendente lo rápido que aprendes.",
+        "en": "It’s surprising how fast you learn."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Por fin arriba! ¿Qué te parece la vista?",
+      "en": "At the top at last! What do you think of the view?",
+      "reply": {
+        "es": "¡Es extraordinaria! Nunca he visto nada igual.",
+        "en": "It’s extraordinary! I’ve never seen anything like it."
+      },
+      "wrong": [
+        {
+          "es": "¡Es mi prima! Vive en Lima.",
+          "en": "She’s my cousin! She lives in Lima."
+        },
+        {
+          "es": "¡Es caro! No tengo dinero.",
+          "en": "It’s expensive! I haven’t got any money."
+        }
+      ]
+    },
+    {
+      "es": "Pero el frío aquí arriba es extremo. ¿Estás bien?",
+      "en": "But the cold up here is extreme. Are you OK?",
+      "reply": {
+        "es": "Sí, aunque ha sido un día muy intenso.",
+        "en": "Yes, though it’s been a very intense day."
+      },
+      "wrong": [
+        {
+          "es": "Sí, aunque no me gusta el pescado.",
+          "en": "Yes, though I don’t like fish."
+        },
+        {
+          "es": "Sí, aunque mi ordenador es viejo.",
+          "en": "Yes, though my computer is old."
+        }
+      ]
+    },
+    {
+      "es": "Has subido muy bien. ¡Yo no lo esperaba!",
+      "en": "You’ve climbed really well. I didn’t expect it!",
+      "reply": {
+        "es": "Gracias. No sabía que era capaz de esto.",
+        "en": "Thanks. I didn’t know I was capable of this."
+      },
+      "wrong": [
+        {
+          "es": "Gracias. No sabía que hoy era lunes.",
+          "en": "Thanks. I didn’t know today was Monday."
+        },
+        {
+          "es": "Gracias. No sabía que había metro.",
+          "en": "Thanks. I didn’t know there was an underground."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v100-la-ciudad-y-su-gente",
+  "title": {
+    "es": "La ciudad y su gente",
+    "en": "The city and its people"
+  },
+  "place": "zocodover",
+  "speaker": "gonzalo",
+  "after": "z3.q3-gente",
+  "words": [
+    {
+      "slug": "el-habitante",
+      "es": "el habitante",
+      "en": "inhabitant",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Toledo tiene unos ochenta mil habitantes.",
+        "en": "Toledo has about eighty thousand inhabitants."
+      },
+      "gap": "habitantes"
+    },
+    {
+      "slug": "la-localidad",
+      "es": "la localidad",
+      "en": "town (locality)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Es una localidad pequeña cerca de Madrid.",
+        "en": "It’s a small town near Madrid."
+      }
+    },
+    {
+      "slug": "urbano",
+      "es": "urbano",
+      "en": "urban",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "El autobús urbano para en la plaza.",
+        "en": "The city bus stops in the square."
+      }
+    },
+    {
+      "slug": "rural",
+      "es": "rural",
+      "en": "rural",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Me encanta la vida rural, sin ruido.",
+        "en": "I love rural life, without noise."
+      }
+    },
+    {
+      "slug": "el-vehiculo",
+      "es": "el vehículo",
+      "en": "vehicle",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No pueden entrar vehículos en el casco antiguo.",
+        "en": "Vehicles can’t enter the old town."
+      },
+      "gap": "vehículos"
+    },
+    {
+      "slug": "el-area",
+      "es": "el área",
+      "en": "area (of land or study)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "note": "Feminine, but takes \"el\": el área, las áreas.",
+      "example": {
+        "es": "En esta área no se puede aparcar.",
+        "en": "You can’t park in this area."
+      }
+    },
+    {
+      "slug": "el-territorio",
+      "es": "el territorio",
+      "en": "territory",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El territorio de Castilla es enorme.",
+        "en": "The territory of Castile is huge."
+      }
+    },
+    {
+      "slug": "la-multitud",
+      "es": "la multitud",
+      "en": "crowd",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Una multitud espera en la plaza.",
+        "en": "A crowd is waiting in the square."
+      }
+    },
+    {
+      "slug": "los-alrededores",
+      "es": "los alrededores",
+      "en": "surroundings",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los alrededores de Toledo son preciosos.",
+        "en": "The surroundings of Toledo are lovely."
+      }
+    },
+    {
+      "slug": "comun",
+      "es": "común",
+      "en": "common",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Es un nombre muy común en España.",
+        "en": "It’s a very common name in Spain."
+      }
+    },
+    {
+      "slug": "popular",
+      "es": "popular",
+      "en": "popular",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Este bar es muy popular entre los jóvenes.",
+        "en": "This bar is very popular with young people."
+      }
+    },
+    {
+      "slug": "tradicional",
+      "es": "tradicional",
+      "en": "traditional",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "Comemos un plato tradicional de la zona.",
+        "en": "We’re eating a traditional dish from the area."
+      }
+    },
+    {
+      "slug": "la-bandera",
+      "es": "la bandera",
+      "en": "flag",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "En el ayuntamiento hay una bandera enorme.",
+        "en": "There’s a huge flag on the town hall."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Mira cuánta gente! Hoy es fiesta en Toledo.",
+      "en": "Look how many people! It’s a holiday in Toledo today.",
+      "reply": {
+        "es": "¡Qué multitud! No cabe nadie más.",
+        "en": "What a crowd! There’s no room for anyone else."
+      },
+      "wrong": [
+        {
+          "es": "¡Qué frío! Necesito un abrigo nuevo.",
+          "en": "How cold! I need a new coat."
+        },
+        {
+          "es": "¡Qué hambre! No he desayunado.",
+          "en": "I’m so hungry! I haven’t had breakfast."
+        }
+      ]
+    },
+    {
+      "es": "Vienen de todos los alrededores, también de los pueblos.",
+      "en": "They come from all the surrounding area, the villages too.",
+      "reply": {
+        "es": "Claro, en las zonas rurales es una fiesta importante.",
+        "en": "Of course, in rural areas it’s an important festival."
+      },
+      "wrong": [
+        {
+          "es": "Claro, mi ordenador es nuevo.",
+          "en": "Of course, my computer is new."
+        },
+        {
+          "es": "Claro, el examen es el martes.",
+          "en": "Of course, the exam is on Tuesday."
+        }
+      ]
+    },
+    {
+      "es": "Luego hay música y comida. ¿Te quedas?",
+      "en": "Later there’s music and food. Are you staying?",
+      "reply": {
+        "es": "¡Sí! Quiero probar un plato tradicional.",
+        "en": "Yes! I want to try a traditional dish."
+      },
+      "wrong": [
+        {
+          "es": "¡Sí! Quiero cambiar de trabajo.",
+          "en": "Yes! I want to change jobs."
+        },
+        {
+          "es": "¡Sí! Quiero aprender a nadar.",
+          "en": "Yes! I want to learn to swim."
+        }
+      ]
+    }
+  ]
+}

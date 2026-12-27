@@ -1,0 +1,199 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v75-grados-de-certeza",
+  "title": {
+    "es": "Grados de certeza",
+    "en": "Degrees of certainty"
+  },
+  "place": "emisora",
+  "speaker": "yolanda",
+  "after": "z6.q4-si",
+  "words": [
+    {
+      "slug": "aparentemente",
+      "es": "aparentemente",
+      "en": "apparently",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Aparentemente, todo está en orden.",
+        "en": "Apparently, everything is in order."
+      }
+    },
+    {
+      "slug": "supuestamente",
+      "es": "supuestamente",
+      "en": "supposedly",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Supuestamente, el tren llega a las diez.",
+        "en": "Supposedly, the train arrives at ten."
+      }
+    },
+    {
+      "slug": "evidentemente",
+      "es": "evidentemente",
+      "en": "evidently",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Evidentemente, nadie quiere pagar más.",
+        "en": "Evidently, nobody wants to pay more."
+      }
+    },
+    {
+      "slug": "definitivamente",
+      "es": "definitivamente",
+      "en": "definitely (for good)",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Se fue del pueblo definitivamente.",
+        "en": "He left the village for good."
+      }
+    },
+    {
+      "slug": "ciertamente",
+      "es": "ciertamente",
+      "en": "certainly (formal)",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Ciertamente, es un tema complicado.",
+        "en": "Certainly, it’s a complicated subject."
+      }
+    },
+    {
+      "slug": "verdaderamente",
+      "es": "verdaderamente",
+      "en": "truly",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Fue un concierto verdaderamente especial.",
+        "en": "It was a truly special concert."
+      }
+    },
+    {
+      "slug": "literalmente",
+      "es": "literalmente",
+      "en": "literally",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Estoy literalmente muerto de cansancio.",
+        "en": "I’m literally dead tired."
+      }
+    },
+    {
+      "slug": "basicamente",
+      "es": "básicamente",
+      "en": "basically",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Básicamente, tenemos que empezar de nuevo.",
+        "en": "Basically, we have to start again."
+      }
+    },
+    {
+      "slug": "justamente",
+      "es": "justamente",
+      "en": "precisely (just)",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Justamente de eso quería hablarte.",
+        "en": "That’s precisely what I wanted to talk to you about."
+      }
+    },
+    {
+      "slug": "precisamente",
+      "es": "precisamente",
+      "en": "exactly (precisely)",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Llegas precisamente cuando te necesito.",
+        "en": "You arrive exactly when I need you."
+      }
+    },
+    {
+      "slug": "relativamente",
+      "es": "relativamente",
+      "en": "relatively",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "El examen fue relativamente fácil.",
+        "en": "The exam was relatively easy."
+      }
+    },
+    {
+      "slug": "unicamente",
+      "es": "únicamente",
+      "en": "solely",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Este carril es únicamente para autobuses.",
+        "en": "This lane is solely for buses."
+      }
+    },
+    {
+      "slug": "extremadamente",
+      "es": "extremadamente",
+      "en": "extremely",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "El camino es extremadamente peligroso.",
+        "en": "The road is extremely dangerous."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Dicen que el alcalde va a dimitir. ¿Es verdad?",
+      "en": "They say the mayor is going to resign. Is it true?",
+      "reply": {
+        "es": "Supuestamente sí, pero no hay nada oficial.",
+        "en": "Supposedly yes, but there’s nothing official."
+      },
+      "wrong": [
+        {
+          "es": "Supuestamente sí, mi hermana es rubia.",
+          "en": "Supposedly yes, my sister is blonde."
+        },
+        {
+          "es": "Supuestamente sí, el café está frío.",
+          "en": "Supposedly yes, the coffee is cold."
+        }
+      ]
+    },
+    {
+      "es": "Si es verdad, es una noticia enorme.",
+      "en": "If it’s true, it’s huge news.",
+      "reply": {
+        "es": "Evidentemente. Hay que confirmarlo antes de emitir.",
+        "en": "Evidently. We need to confirm it before broadcasting."
+      },
+      "wrong": [
+        {
+          "es": "Evidentemente. Me encanta la playa en invierno.",
+          "en": "Evidently. I love the beach in winter."
+        },
+        {
+          "es": "Evidentemente. Mi perro come mucho.",
+          "en": "Evidently. My dog eats a lot."
+        }
+      ]
+    },
+    {
+      "es": "Tienes razón. ¿Y cómo lo contamos, entonces?",
+      "en": "You’re right. So how do we report it?",
+      "reply": {
+        "es": "Con cuidado. Únicamente con datos confirmados.",
+        "en": "Carefully. Solely with confirmed facts."
+      },
+      "wrong": [
+        {
+          "es": "Con cuidado. Con un poco de azúcar.",
+          "en": "Carefully. With a bit of sugar."
+        },
+        {
+          "es": "Con cuidado. En el coche de mi padre.",
+          "en": "Carefully. In my father’s car."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "review": "not_reviewed",
+  "id": "z4.v94-conectores-formales",
+  "title": {
+    "es": "Conectores formales",
+    "en": "Formal linking words"
+  },
+  "place": "colegio",
+  "speaker": "diego",
+  "after": "z4.q3-opinion",
+  "words": [
+    {
+      "slug": "acerca-de",
+      "es": "acerca de",
+      "en": "about (concerning)",
+      "partOfSpeech": "chunk",
+      "example": {
+        "es": "Escribo un trabajo acerca de los aztecas.",
+        "en": "I’m writing an essay about the Aztecs."
+      }
+    },
+    {
+      "slug": "mediante",
+      "es": "mediante",
+      "en": "by means of",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Se comunicaban mediante señales de humo.",
+        "en": "They communicated by means of smoke signals."
+      }
+    },
+    {
+      "slug": "excepto",
+      "es": "excepto",
+      "en": "except",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Abre todos los días excepto el lunes.",
+        "en": "It opens every day except Monday."
+      }
+    },
+    {
+      "slug": "conforme",
+      "es": "conforme",
+      "en": "as (gradually as)",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Conforme pasan los días, hace más frío.",
+        "en": "As the days go by, it gets colder."
+      }
+    },
+    {
+      "slug": "ambos",
+      "es": "ambos",
+      "en": "both",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Ambos hermanos estudian en este colegio.",
+        "en": "Both brothers study at this school."
+      }
+    },
+    {
+      "slug": "tal",
+      "es": "tal",
+      "en": "such (a)",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Nunca he visto tal cosa en mi vida.",
+        "en": "I’ve never seen such a thing in my life."
+      }
+    },
+    {
+      "slug": "semejante",
+      "es": "semejante",
+      "en": "similar (such)",
+      "partOfSpeech": "adj",
+      "example": {
+        "es": "No digas semejante tontería.",
+        "en": "Don’t say such a silly thing."
+      }
+    },
+    {
+      "slug": "respectivamente",
+      "es": "respectivamente",
+      "en": "respectively",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Ana y Luis tienen diez y doce años, respectivamente.",
+        "en": "Ana and Luis are ten and twelve, respectively."
+      }
+    },
+    {
+      "slug": "independientemente",
+      "es": "independientemente",
+      "en": "regardless",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Iremos, independientemente del tiempo.",
+        "en": "We’ll go, regardless of the weather."
+      }
+    },
+    {
+      "slug": "necesariamente",
+      "es": "necesariamente",
+      "en": "necessarily",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Lo caro no es necesariamente lo mejor.",
+        "en": "The expensive thing isn’t necessarily the best."
+      }
+    },
+    {
+      "slug": "anteriormente",
+      "es": "anteriormente",
+      "en": "previously",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Como dije anteriormente, la clase empieza a las nueve.",
+        "en": "As I said previously, the class starts at nine."
+      }
+    },
+    {
+      "slug": "posteriormente",
+      "es": "posteriormente",
+      "en": "subsequently",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Primero llegaron a la costa y posteriormente al lago.",
+        "en": "First they reached the coast and subsequently the lake."
+      }
+    },
+    {
+      "slug": "recientemente",
+      "es": "recientemente",
+      "en": "recently",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Han abierto recientemente un museo nuevo.",
+        "en": "They’ve recently opened a new museum."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Has leído el libro acerca de Tenochtitlan?",
+      "en": "Have you read the book about Tenochtitlan?",
+      "reply": {
+        "es": "Sí, lo he terminado recientemente.",
+        "en": "Yes, I finished it recently."
+      },
+      "wrong": [
+        {
+          "es": "Sí, el agua está muy fría hoy.",
+          "en": "Yes, the water is very cold today."
+        },
+        {
+          "es": "Sí, mañana tengo una cita.",
+          "en": "Yes, I’ve got an appointment tomorrow."
+        }
+      ]
+    },
+    {
+      "es": "¿Y qué te parece? A mí me gustan todos los capítulos excepto el final.",
+      "en": "And what do you think? I like all the chapters except the ending.",
+      "reply": {
+        "es": "A mí también. Ambos finales son un poco tristes.",
+        "en": "Me too. Both endings are a bit sad."
+      },
+      "wrong": [
+        {
+          "es": "A mí también. Mi madre cocina muy bien.",
+          "en": "Me too. My mother cooks very well."
+        },
+        {
+          "es": "A mí también. El tren sale a las tres.",
+          "en": "Me too. The train leaves at three."
+        }
+      ]
+    },
+    {
+      "es": "¿Escribimos el trabajo juntos?",
+      "en": "Shall we write the essay together?",
+      "reply": {
+        "es": "Claro, independientemente de la nota.",
+        "en": "Sure, regardless of the mark."
+      },
+      "wrong": [
+        {
+          "es": "Claro, mi casa tiene tres pisos.",
+          "en": "Sure, my house has three floors."
+        },
+        {
+          "es": "Claro, me encanta la playa.",
+          "en": "Sure, I love the beach."
+        }
+      ]
+    }
+  ]
+}

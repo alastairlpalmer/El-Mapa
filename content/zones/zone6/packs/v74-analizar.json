@@ -1,0 +1,209 @@
+{
+  "review": "not_reviewed",
+  "id": "z6.v74-analizar",
+  "title": {
+    "es": "Analizar",
+    "en": "Analysing"
+  },
+  "place": "archivo",
+  "speaker": "valentina",
+  "after": "z6.q4-si",
+  "words": [
+    {
+      "slug": "analizar",
+      "es": "analizar",
+      "en": "to analyse",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Hay que analizar bien los datos.",
+        "en": "We need to analyse the data carefully."
+      }
+    },
+    {
+      "slug": "determinar",
+      "es": "determinar",
+      "en": "to determine",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "Es difícil determinar la causa.",
+        "en": "It’s hard to determine the cause."
+      }
+    },
+    {
+      "slug": "identificar",
+      "es": "identificar",
+      "en": "to identify",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "No pudieron identificar al hombre de la foto.",
+        "en": "They couldn’t identify the man in the photo."
+      }
+    },
+    {
+      "slug": "definir",
+      "es": "definir",
+      "en": "to define",
+      "partOfSpeech": "verb",
+      "example": {
+        "es": "¿Cómo definirías tu estilo?",
+        "en": "How would you define your style?"
+      },
+      "gap": "definirías"
+    },
+    {
+      "slug": "el-factor",
+      "es": "el factor",
+      "en": "factor",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El precio es un factor importante.",
+        "en": "Price is an important factor."
+      }
+    },
+    {
+      "slug": "el-fenomeno",
+      "es": "el fenómeno",
+      "en": "phenomenon",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Es un fenómeno muy curioso.",
+        "en": "It’s a very curious phenomenon."
+      }
+    },
+    {
+      "slug": "el-mecanismo",
+      "es": "el mecanismo",
+      "en": "mechanism",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El mecanismo del reloj es muy delicado.",
+        "en": "The clock’s mechanism is very delicate."
+      }
+    },
+    {
+      "slug": "el-funcionamiento",
+      "es": "el funcionamiento",
+      "en": "working (how it works)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "No entiendo el funcionamiento de esta máquina.",
+        "en": "I don’t understand how this machine works."
+      }
+    },
+    {
+      "slug": "la-dimension",
+      "es": "la dimensión",
+      "en": "dimension (scale)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Nadie sabía la dimensión del problema.",
+        "en": "Nobody knew the scale of the problem."
+      }
+    },
+    {
+      "slug": "la-magnitud",
+      "es": "la magnitud",
+      "en": "magnitude",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Un terremoto de magnitud cinco.",
+        "en": "An earthquake of magnitude five."
+      }
+    },
+    {
+      "slug": "el-panorama",
+      "es": "el panorama",
+      "en": "outlook (panorama)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El panorama económico no es muy bueno.",
+        "en": "The economic outlook isn’t very good."
+      }
+    },
+    {
+      "slug": "el-ambito",
+      "es": "el ámbito",
+      "en": "field (sphere)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Es experta en el ámbito de la salud.",
+        "en": "She’s an expert in the field of health."
+      }
+    },
+    {
+      "slug": "el-entorno",
+      "es": "el entorno",
+      "en": "environment (setting)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Los niños necesitan un entorno tranquilo.",
+        "en": "Children need a calm environment."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "Mira estas cartas antiguas. ¿Puedes identificar la letra?",
+      "en": "Look at these old letters. Can you identify the handwriting?",
+      "reply": {
+        "es": "Creo que sí. Parece la de la misma persona.",
+        "en": "I think so. It looks like the same person’s."
+      },
+      "wrong": [
+        {
+          "es": "Creo que sí. Mañana llueve.",
+          "en": "I think so. It’ll rain tomorrow."
+        },
+        {
+          "es": "Creo que sí. Me gusta el jazz.",
+          "en": "I think so. I like jazz."
+        }
+      ]
+    },
+    {
+      "es": "Tenemos que analizar las fechas. Hay algo raro.",
+      "en": "We need to analyse the dates. Something’s odd.",
+      "reply": {
+        "es": "Puede ser un factor clave para la historia.",
+        "en": "It could be a key factor for the story."
+      },
+      "wrong": [
+        {
+          "es": "Puede ser un regalo para mi madre.",
+          "en": "It could be a present for my mother."
+        },
+        {
+          "es": "Puede ser un buen sitio para cenar.",
+          "en": "It could be a good place for dinner."
+        }
+      ]
+    },
+    {
+      "es": "Exacto. ¿Y cómo explicamos todo esto en la radio?",
+      "en": "Exactly. And how do we explain all this on the radio?",
+      "reply": {
+        "es": "Primero damos el panorama general, luego los detalles.",
+        "en": "First we give the general outlook, then the details."
+      },
+      "wrong": [
+        {
+          "es": "Primero compramos pan, luego leche.",
+          "en": "First we buy bread, then milk."
+        },
+        {
+          "es": "Primero me visto, luego desayuno.",
+          "en": "First I get dressed, then I have breakfast."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "review": "not_reviewed",
+  "id": "z5.v83-gobernar-la-isla",
+  "title": {
+    "es": "Gobernar la ínsula",
+    "en": "Governing the island"
+  },
+  "place": "mancha",
+  "speaker": "sancho",
+  "after": "z5.q4-golondrinas",
+  "words": [
+    {
+      "slug": "el-caos",
+      "es": "el caos",
+      "en": "chaos",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Sin reglas, esto es el caos.",
+        "en": "Without rules, this is chaos."
+      }
+    },
+    {
+      "slug": "la-estabilidad",
+      "es": "la estabilidad",
+      "en": "stability",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El pueblo necesita paz y estabilidad.",
+        "en": "The people need peace and stability."
+      }
+    },
+    {
+      "slug": "el-control",
+      "es": "el control",
+      "en": "control",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Todo está bajo control, no te preocupes.",
+        "en": "Everything’s under control, don’t worry."
+      }
+    },
+    {
+      "slug": "la-norma",
+      "es": "la norma",
+      "en": "rule (norm)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Es una norma de la casa: nada de gritos.",
+        "en": "It’s a house rule: no shouting."
+      }
+    },
+    {
+      "slug": "el-reglamento",
+      "es": "el reglamento",
+      "en": "regulations (rulebook)",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Según el reglamento, no se puede entrar.",
+        "en": "According to the regulations, you can’t go in."
+      }
+    },
+    {
+      "slug": "la-regulacion",
+      "es": "la regulación",
+      "en": "regulation (control)",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El mercado necesita más regulación.",
+        "en": "The market needs more regulation."
+      }
+    },
+    {
+      "slug": "la-autorizacion",
+      "es": "la autorización",
+      "en": "authorisation",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Necesitas una autorización para pasar.",
+        "en": "You need authorisation to go through."
+      }
+    },
+    {
+      "slug": "el-requisito",
+      "es": "el requisito",
+      "en": "requirement",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hablar español es un requisito.",
+        "en": "Speaking Spanish is a requirement."
+      }
+    },
+    {
+      "slug": "el-procedimiento",
+      "es": "el procedimiento",
+      "en": "procedure",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "El procedimiento es largo, pero sencillo.",
+        "en": "The procedure is long, but simple."
+      }
+    },
+    {
+      "slug": "el-protocolo",
+      "es": "el protocolo",
+      "en": "protocol",
+      "gender": "m",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Hay que seguir el protocolo de la corte.",
+        "en": "You have to follow court protocol."
+      }
+    },
+    {
+      "slug": "la-continuidad",
+      "es": "la continuidad",
+      "en": "continuity",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Quiero dar continuidad a su trabajo.",
+        "en": "I want to give continuity to his work."
+      }
+    },
+    {
+      "slug": "la-precision",
+      "es": "la precisión",
+      "en": "precision",
+      "gender": "f",
+      "partOfSpeech": "noun",
+      "example": {
+        "es": "Corta el papel con precisión.",
+        "en": "Cut the paper precisely."
+      }
+    },
+    {
+      "slug": "correctamente",
+      "es": "correctamente",
+      "en": "correctly",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Rellena el papel correctamente, por favor.",
+        "en": "Fill in the form correctly, please."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¡Ay! ¡Ser gobernador es muy difícil! Hay mil normas.",
+      "en": "Oh! Being governor is very hard! There are a thousand rules.",
+      "reply": {
+        "es": "Tranquilo, Sancho. Todo está bajo control.",
+        "en": "Don’t worry, Sancho. Everything’s under control."
+      },
+      "wrong": [
+        {
+          "es": "Tranquilo, Sancho. Mi abuelo tiene noventa años.",
+          "en": "Don’t worry, Sancho. My grandfather is ninety."
+        },
+        {
+          "es": "Tranquilo, Sancho. Hoy hace mucho viento.",
+          "en": "Don’t worry, Sancho. It’s very windy today."
+        }
+      ]
+    },
+    {
+      "es": "Un hombre quiere abrir una tienda. ¿Qué le digo?",
+      "en": "A man wants to open a shop. What do I tell him?",
+      "reply": {
+        "es": "Que pida una autorización en el ayuntamiento.",
+        "en": "To ask for authorisation at the town hall."
+      },
+      "wrong": [
+        {
+          "es": "Que compre zapatos nuevos para la boda.",
+          "en": "To buy new shoes for the wedding."
+        },
+        {
+          "es": "Que vaya a la playa en agosto.",
+          "en": "To go to the beach in August."
+        }
+      ]
+    },
+    {
+      "es": "¿Y si no tiene dinero para pagar?",
+      "en": "And what if he hasn’t got money to pay?",
+      "reply": {
+        "es": "Entonces no cumple el requisito.",
+        "en": "Then he doesn’t meet the requirement."
+      },
+      "wrong": [
+        {
+          "es": "Entonces no le gusta el queso.",
+          "en": "Then he doesn’t like cheese."
+        },
+        {
+          "es": "Entonces no sabe conducir.",
+          "en": "Then he can’t drive."
+        }
+      ]
+    }
+  ]
+}

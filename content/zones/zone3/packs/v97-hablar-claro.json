@@ -1,0 +1,199 @@
+{
+  "review": "not_reviewed",
+  "id": "z3.v97-hablar-claro",
+  "title": {
+    "es": "Hablar claro",
+    "en": "Speaking plainly"
+  },
+  "place": "escuela",
+  "speaker": "sara",
+  "after": "z3.q1-ciudad",
+  "words": [
+    {
+      "slug": "realmente",
+      "es": "realmente",
+      "en": "really (truly)",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "¿Realmente quieres venir mañana?",
+        "en": "Do you really want to come tomorrow?"
+      }
+    },
+    {
+      "slug": "simplemente",
+      "es": "simplemente",
+      "en": "simply",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Simplemente no me apetece salir hoy.",
+        "en": "I simply don’t feel like going out today."
+      }
+    },
+    {
+      "slug": "especialmente",
+      "es": "especialmente",
+      "en": "especially",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Me gusta Toledo, especialmente de noche.",
+        "en": "I like Toledo, especially at night."
+      }
+    },
+    {
+      "slug": "completamente",
+      "es": "completamente",
+      "en": "completely",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Tienes razón, se me ha olvidado completamente.",
+        "en": "You’re right, I completely forgot."
+      }
+    },
+    {
+      "slug": "principalmente",
+      "es": "principalmente",
+      "en": "mainly",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Vengo aquí principalmente por el café.",
+        "en": "I come here mainly for the coffee."
+      }
+    },
+    {
+      "slug": "rapidamente",
+      "es": "rápidamente",
+      "en": "quickly",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "El agua sube rápidamente con la lluvia.",
+        "en": "The water rises quickly with the rain."
+      }
+    },
+    {
+      "slug": "inmediatamente",
+      "es": "inmediatamente",
+      "en": "immediately",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Llámame inmediatamente si pasa algo.",
+        "en": "Call me immediately if anything happens."
+      }
+    },
+    {
+      "slug": "perfectamente",
+      "es": "perfectamente",
+      "en": "perfectly",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Te entiendo perfectamente, no te preocupes.",
+        "en": "I understand you perfectly, don’t worry."
+      }
+    },
+    {
+      "slug": "practicamente",
+      "es": "prácticamente",
+      "en": "practically",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Ya he terminado prácticamente todo el trabajo.",
+        "en": "I’ve practically finished all the work."
+      }
+    },
+    {
+      "slug": "absolutamente",
+      "es": "absolutamente",
+      "en": "absolutely",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "No sé absolutamente nada de ese tema.",
+        "en": "I know absolutely nothing about that subject."
+      }
+    },
+    {
+      "slug": "obviamente",
+      "es": "obviamente",
+      "en": "obviously",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Obviamente, no voy a salir con esta lluvia.",
+        "en": "Obviously I’m not going out in this rain."
+      }
+    },
+    {
+      "slug": "posiblemente",
+      "es": "posiblemente",
+      "en": "possibly",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "Posiblemente llegue un poco tarde.",
+        "en": "I’ll possibly arrive a bit late."
+      }
+    },
+    {
+      "slug": "lentamente",
+      "es": "lentamente",
+      "en": "slowly (gradually)",
+      "partOfSpeech": "other",
+      "example": {
+        "es": "El río pasa lentamente bajo el puente.",
+        "en": "The river flows slowly under the bridge."
+      }
+    }
+  ],
+  "chat": [
+    {
+      "es": "¿Has hecho los ejercicios de ayer?",
+      "en": "Have you done yesterday’s exercises?",
+      "reply": {
+        "es": "Sí, prácticamente todos. Me falta uno.",
+        "en": "Yes, practically all of them. I’ve got one left."
+      },
+      "wrong": [
+        {
+          "es": "No, mi casa está al otro lado del río.",
+          "en": "No, my house is on the other side of the river."
+        },
+        {
+          "es": "Sí, el pan de aquí es muy bueno.",
+          "en": "Yes, the bread here is very good."
+        }
+      ]
+    },
+    {
+      "es": "¿Y entiendes bien el subjuntivo, realmente?",
+      "en": "And do you really understand the subjunctive well?",
+      "reply": {
+        "es": "Más o menos. Lo uso, pero lentamente.",
+        "en": "More or less. I use it, but slowly."
+      },
+      "wrong": [
+        {
+          "es": "No, el autobús sale a las ocho.",
+          "en": "No, the bus leaves at eight."
+        },
+        {
+          "es": "Sí, mis padres viven en el campo.",
+          "en": "Yes, my parents live in the country."
+        }
+      ]
+    },
+    {
+      "es": "Tranquilo, se aprende con el tiempo. ¿Te gusta la clase?",
+      "en": "Don’t worry, it comes with time. Do you like the class?",
+      "reply": {
+        "es": "Me encanta, especialmente cuando hablamos.",
+        "en": "I love it, especially when we talk."
+      },
+      "wrong": [
+        {
+          "es": "Me encanta, pero hoy no tengo hambre.",
+          "en": "I love it, but I’m not hungry today."
+        },
+        {
+          "es": "Me encanta, el tren llega a tiempo.",
+          "en": "I love it, the train arrives on time."
+        }
+      ]
+    }
+  ]
+}
