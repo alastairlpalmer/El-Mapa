@@ -194,7 +194,6 @@ export async function beat(page: Page): Promise<boolean> {
   const stepId = (await task.getAttribute('data-step')) ?? '';
   const type = (await task.getAttribute('data-task-type')) ?? '';
   const phase = await task.getAttribute('data-phase');
-  const step = steps.get(stepId) ?? (await reviewStep(page, type));
 
   if (phase === 'feedback') {
     await page.locator('.task__continue').click();
@@ -213,6 +212,8 @@ export async function beat(page: Page): Promise<boolean> {
   }
   await screenshot(page, type);
 
+  // Only now: a new word in the review has no question yet.
+  const step = steps.get(stepId) ?? (await reviewStep(page, type));
   const answerBox = page.getByLabel('Your answer');
   switch (type) {
     case 'name_object': {

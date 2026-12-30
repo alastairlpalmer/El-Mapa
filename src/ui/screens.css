@@ -470,6 +470,7 @@ html:not([data-motion='reduced']) .gear:hover {
   max-height: 66dvh;
   margin: 0 auto;
   overflow-y: auto;
+  scrollbar-width: thin;
   background: var(--color-surface);
   border: 1px solid var(--color-border-soft);
   border-bottom: 0;
@@ -529,6 +530,7 @@ html:not([data-motion='reduced']) .gear:hover {
   display: flex;
   flex: 1;
   align-items: center;
+  min-width: 0;
 }
 
 .ink-path__stop:first-child {
@@ -557,6 +559,26 @@ html:not([data-motion='reduced']) .gear:hover {
   transition:
     background-color var(--motion-slow) var(--ease-out),
     border-color var(--motion-slow) var(--ease-out);
+}
+
+/* A long quest on a phone: small stops, so that the path is not wider than the panel. */
+@media (max-width: 40rem) {
+  .ink-path:has(> :nth-child(14)) .ink-path__line {
+    margin: 0;
+  }
+
+  .ink-path:has(> :nth-child(14)) .ink-path__dot {
+    flex: 0 1 var(--space-2);
+    min-width: 0;
+    height: var(--space-2);
+  }
+
+  .ink-path:has(> :nth-child(14))
+    :is(.ink-path__stop--current, .ink-path__stop--reward)
+    > .ink-path__dot {
+    flex: none;
+    height: var(--size-ink-stop-now);
+  }
 }
 
 .ink-path__stop--done .ink-path__dot {
@@ -770,20 +792,10 @@ html:not([data-motion='reduced']) .gear:hover {
   gap: var(--space-2);
 }
 
-/* The feedback is directly below the answer. The word cards come after it. */
-.task > .task__cards {
-  order: 1;
-}
-
-.task > .task__support {
-  order: 2;
-}
-
 /* The first look at a word: a large picture, then the word below it. */
 .task > .task__cards.task__cards--teach {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(9rem, 46%), 1fr));
-  order: 0;
 }
 
 .task > .task__cards--teach .word-card {
@@ -2958,10 +2970,16 @@ button.chip {
   cursor: pointer;
 }
 
-/* ---- Phones: everything of a task in view ----------------------------------
-   The help and "Continue" stay at the lower edge of the panel. Above them the content fades,
-   so the player sees that there is more to scroll. */
-.task__support:not(:empty) {
+/* ---- Everything of a task in view -------------------------------------------
+   The feedback, the help and "Continue" stay at the lower edge of the panel. Above them the
+   content fades, so the player sees that there is more to scroll. */
+.task__foot {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.task__foot:has(> :not(:empty)),
+.step > .task__support:not(:empty) {
   position: sticky;
   bottom: 0;
   z-index: 1;
@@ -2970,13 +2988,19 @@ button.chip {
   background: var(--color-surface);
 }
 
-.task__support:not(:empty)::before {
+.task__foot:has(> :not(:empty))::before,
+.step > .task__support:not(:empty)::before {
   position: absolute;
   inset: auto 0 100%;
   height: var(--space-4);
   content: '';
   background: linear-gradient(to top, var(--color-surface), transparent);
   pointer-events: none;
+}
+
+/* The panel grows for the feedback, so most tasks do not scroll after an answer. */
+.dock:has(.banner) {
+  max-height: 80dvh;
 }
 
 @media (max-width: 30rem) {
