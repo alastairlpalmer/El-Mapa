@@ -104,7 +104,7 @@ html:not([data-motion='reduced']) .loading__compass::before {
   padding: var(--space-6);
   text-align: center;
   background: var(--color-diary);
-  border: var(--space-2) solid var(--color-leather);
+  border: var(--border-cover) solid var(--color-leather);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-page), var(--shadow-lg);
 }
@@ -182,7 +182,7 @@ html:not([data-motion='reduced']) .loading__compass::before {
   font-size: var(--text-lg);
   color: var(--color-text);
   background: var(--color-surface);
-  border: var(--border-width) solid var(--color-border);
+  border: 1px solid var(--color-border-soft);
   border-radius: var(--radius-pill);
   box-shadow: var(--shadow-md);
   cursor: pointer;
@@ -290,7 +290,7 @@ html:not([data-motion='reduced']) .gear:hover {
   padding: 0 12% 1%;
   font-family: var(--font-title);
   font-size: var(--text-title);
-  font-weight: var(--weight-bold);
+  font-weight: var(--weight-title);
   line-height: var(--leading-tight);
   text-align: center;
   text-wrap: balance;
@@ -332,7 +332,7 @@ html:not([data-motion='reduced']) .gear:hover {
 .door-note__head {
   font-family: var(--font-title);
   font-size: var(--text-lg);
-  font-weight: var(--weight-bold);
+  font-weight: var(--weight-title);
   line-height: var(--leading-snug);
 }
 
@@ -521,9 +521,8 @@ html:not([data-motion='reduced']) .gear:hover {
   display: flex;
   align-items: center;
   height: var(--size-ink-strip);
-  padding: 0 var(--space-4);
-  background: var(--color-surface-sunken);
-  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+  margin-top: var(--space-1);
+  padding: 0 var(--space-5);
 }
 
 .ink-path__stop {
@@ -667,10 +666,8 @@ html:not([data-motion='reduced']) .gear:hover {
 }
 
 .prompt__speaker {
-  font-size: var(--text-sm);
-  font-weight: var(--weight-bold);
-  letter-spacing: var(--tracking-wide);
-  text-transform: uppercase;
+  font-size: var(--text-md);
+  font-weight: var(--weight-semibold);
   color: var(--color-text-muted);
 }
 
@@ -1053,8 +1050,7 @@ html:not([data-motion='reduced']) .gear:hover {
 
 .bubble__who {
   font-size: var(--text-sm);
-  font-weight: var(--weight-bold);
-  text-transform: uppercase;
+  font-weight: var(--weight-semibold);
   color: var(--color-text-muted);
 }
 
@@ -1134,10 +1130,10 @@ html:not([data-motion='reduced']) .gear:hover {
   align-items: center;
   gap: var(--space-2) var(--space-4);
   padding: var(--space-3) var(--space-4);
-  background: var(--color-letter);
-  border: 1px solid var(--color-sepia-300);
+  background: var(--color-surface-raised);
+  border: 1px solid var(--color-border-soft);
   border-radius: var(--radius-md);
-  box-shadow: var(--shadow-page), var(--shadow-sm);
+  box-shadow: var(--shadow-sm);
   animation: rise-in var(--motion-base) var(--ease-out) both;
 }
 
@@ -1150,9 +1146,8 @@ html:not([data-motion='reduced']) .gear:hover {
   height: var(--size-card-picture);
   object-fit: contain;
   padding: var(--space-1);
-  background: var(--color-surface);
+  background: var(--color-diary);
   border-radius: var(--radius-sm);
-  box-shadow: var(--shadow-sm);
 }
 
 .word-card__text p {
@@ -1165,7 +1160,7 @@ html:not([data-motion='reduced']) .gear:hover {
   gap: var(--space-1);
   font-family: var(--font-title);
   font-size: var(--text-xl);
-  font-weight: var(--weight-bold);
+  font-weight: var(--weight-title);
 }
 
 .word-card__en {
@@ -1183,7 +1178,7 @@ html:not([data-motion='reduced']) .gear:hover {
   font-size: var(--text-sm);
   color: var(--color-accent);
   background: transparent;
-  border: 1px dashed var(--color-border);
+  border: 1px solid var(--color-border-soft);
   border-radius: var(--radius-md);
   cursor: pointer;
 }
@@ -1450,9 +1445,9 @@ html:not([data-motion='reduced']) .gear:hover {
   position: relative;
   width: min(100%, var(--paper-max-width));
   padding: var(--space-5) var(--space-6);
-  background: var(--color-letter);
+  background: var(--color-surface);
   border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-page), var(--shadow-lg);
+  box-shadow: var(--shadow-lg);
   animation: rise-in var(--motion-slow) var(--ease-out) both;
 }
 
@@ -1490,8 +1485,42 @@ html:not([data-motion='reduced']) .gear:hover {
   line-height: var(--leading-tight);
 }
 
-/* The gear is over the corner of the card on a small screen. */
+/* The way on is always in view. The news of the day scrolls above it. */
+.summary__actions {
+  position: sticky;
+  /* Down to the edge of the window, over the space around the card. */
+  bottom: calc(var(--space-4) * -1);
+  z-index: 1;
+  margin: 0 calc(var(--space-2) * -1) calc(var(--space-5) * -1);
+  padding: var(--space-3) var(--space-2) var(--space-5);
+  background: var(--color-surface);
+  border-top: 1px solid var(--color-border-soft);
+  border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+}
+
+/* On a phone the card is the page, so the gear stands on it and not across its corner. */
 @media (max-width: 40rem) {
+  .screen--centre:has(> .summary) {
+    justify-content: flex-start;
+    padding: 0;
+  }
+
+  .summary {
+    display: flex;
+    flex-direction: column;
+    flex: 1 0 auto;
+    width: 100%;
+    padding: max(var(--space-5), env(safe-area-inset-top)) var(--space-5) var(--space-5);
+    border-radius: 0;
+  }
+
+  .summary__actions {
+    bottom: 0;
+    margin-top: auto;
+    padding-bottom: max(var(--space-4), env(safe-area-inset-bottom));
+    border-radius: 0;
+  }
+
   .summary__title {
     padding-right: var(--touch-min);
   }
@@ -1715,7 +1744,7 @@ button.chip {
   padding-inline: var(--space-4);
   font-family: var(--font-title);
   font-size: var(--text-2xl);
-  font-weight: var(--weight-bold);
+  font-weight: var(--weight-title);
   line-height: var(--leading-tight);
 }
 
@@ -1746,7 +1775,7 @@ button.chip {
   overflow-y: auto;
   overscroll-behavior: contain;
   background: var(--color-diary);
-  border-left: var(--space-2) solid var(--color-leather);
+  border-left: var(--border-cover) solid var(--color-leather);
   box-shadow: var(--shadow-lg);
 }
 
@@ -1829,7 +1858,6 @@ button.chip {
   gap: var(--size-hairline-gap);
   padding: var(--size-hairline-gap);
   background: var(--color-surface-sunken);
-  border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
 }
 
@@ -1858,9 +1886,20 @@ button.chip {
 
 .segmented__item[aria-pressed='true'] {
   font-weight: var(--weight-bold);
+  color: var(--color-accent);
+  background: var(--color-surface-raised);
+  box-shadow:
+    inset 0 0 0 var(--border-width) var(--color-accent),
+    var(--shadow-sm);
+}
+
+[data-contrast='high'] .segmented {
+  border: 1px solid var(--color-border);
+}
+
+[data-contrast='high'] .segmented__item[aria-pressed='true'] {
   color: var(--color-on-accent);
   background: var(--color-accent);
-  box-shadow: var(--shadow-sm);
 }
 
 .stepper {
@@ -1874,7 +1913,7 @@ button.chip {
   text-align: center;
   font-family: var(--font-title);
   font-size: var(--text-lg);
-  font-weight: var(--weight-bold);
+  font-weight: var(--weight-title);
 }
 
 .icon-button:disabled {
@@ -2209,7 +2248,7 @@ button.chip {
   font-size: var(--text-base);
   color: var(--color-text);
   background: var(--color-surface-raised);
-  border: var(--border-width-strong) solid var(--color-border);
+  border: var(--border-width) solid var(--color-border);
   border-radius: var(--radius-md);
   cursor: pointer;
   box-shadow: var(--shadow-key);
@@ -2302,12 +2341,13 @@ button.chip {
 /* ---- Rosa's book: map, museum, journal, stats (Phase 3) ------------------ */
 .home__book {
   display: grid;
-  /* Each name has its own width, so long names do not touch. */
-  grid-template-columns: repeat(7, auto);
-  justify-content: space-between;
-  gap: var(--space-1);
-  padding-top: var(--space-2);
+  /* Equal columns, up to the edge of the panel: a quiet bar below the actions. */
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  margin: var(--space-2) calc(var(--space-5) * -1) calc(var(--space-4) * -1);
+  padding: var(--space-1) var(--space-3) var(--space-2);
+  background: var(--color-diary);
   border-top: 1px solid var(--color-border-soft);
+  border-radius: 0 0 var(--radius-lg) var(--radius-lg);
 }
 
 /* One page of the book: the icon, and its name below. All seven are in one row. */
@@ -2380,7 +2420,7 @@ button.chip {
   padding: var(--space-4) var(--space-5) 0;
   background: var(--color-diary);
   /* The leather cover of the notebook, around the pages. */
-  border: var(--space-2) solid var(--color-leather);
+  border: var(--border-cover) solid var(--color-leather);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-page), var(--shadow-lg);
   animation: rise-in var(--motion-slow) var(--ease-out) both;
@@ -2388,21 +2428,24 @@ button.chip {
 
 .book__tabs {
   display: flex;
-  flex-wrap: wrap;
-  gap: var(--touch-gap);
+  border-bottom: 1px solid var(--color-border-soft);
 }
 
 .book__tab {
   display: inline-flex;
   align-items: center;
   gap: var(--space-1);
+  flex: 1 0 auto;
+  justify-content: center;
   min-height: var(--touch-min);
-  padding: 0 var(--space-3);
+  margin-bottom: -1px;
+  padding: 0 var(--space-2);
   font: inherit;
-  color: var(--color-text);
-  background: var(--color-surface);
-  border: var(--border-width) solid var(--color-border-soft);
-  border-radius: var(--radius-pill);
+  color: var(--color-text-muted);
+  background: none;
+  border: 0;
+  border-bottom: var(--border-width-strong) solid transparent;
+  border-radius: var(--radius-sm) var(--radius-sm) 0 0;
   cursor: pointer;
   transition:
     background-color var(--motion-fast) var(--ease-out),
@@ -2410,12 +2453,12 @@ button.chip {
 }
 
 .book__tab:hover {
-  border-color: var(--color-accent);
+  background: var(--color-accent-bg);
 }
 
 .book__tab[aria-selected='true'] {
-  background: var(--color-accent-bg);
-  border-color: var(--color-accent);
+  color: var(--color-accent);
+  border-bottom-color: var(--color-accent);
   font-weight: var(--weight-bold);
 }
 
@@ -2427,6 +2470,10 @@ button.chip {
   overscroll-behavior: contain;
   /* The page fades at the lower edge: there is more to read. */
   mask-image: linear-gradient(to top, transparent, var(--color-night) var(--space-6));
+}
+
+.book__page > .book__help:first-child {
+  margin-top: var(--space-1);
 }
 
 .book__help,
@@ -2506,7 +2553,7 @@ button.chip {
   padding: 0 var(--space-2);
   font-family: var(--font-title);
   font-size: var(--text-sm);
-  font-weight: var(--weight-bold);
+  font-weight: var(--weight-title);
   white-space: nowrap;
   color: var(--color-ink);
   background: var(--color-letter);
@@ -2566,7 +2613,7 @@ button.chip {
     display: grid;
     /* Each name has its own width, so six names fit in one row. */
     grid-template-columns: repeat(6, auto);
-    gap: var(--space-1);
+    gap: 0;
   }
 
   .book__tab {
@@ -2575,7 +2622,6 @@ button.chip {
     min-height: calc(var(--touch-min) + var(--space-3));
     padding: var(--space-1) 0;
     font-size: var(--text-xs);
-    border-radius: var(--radius-md);
   }
 }
 
@@ -2667,10 +2713,9 @@ button.chip {
   gap: var(--space-3);
   min-height: var(--touch-min);
   padding: var(--space-2) var(--space-3);
-  background: var(--color-surface);
-  border: var(--border-width) solid var(--color-border-soft);
+  background: var(--color-surface-raised);
+  border: 1px solid var(--color-border-soft);
   border-radius: var(--radius-md);
-  box-shadow: var(--shadow-sm);
 }
 
 .map-stop[data-status='open'] {
@@ -2682,7 +2727,6 @@ button.chip {
   background: transparent;
   box-shadow: none;
   color: var(--color-text-muted);
-  border-style: dashed;
 }
 
 .map-stop__title > [lang='es'] {
@@ -2880,7 +2924,7 @@ button.chip {
 .postcard__title {
   font-family: var(--font-title);
   font-size: var(--text-es);
-  font-weight: var(--weight-bold);
+  font-weight: var(--weight-title);
 }
 
 .tool-card__examples {
@@ -2949,7 +2993,7 @@ button.chip {
   font-family: var(--font-title);
   margin: 0;
   font-size: var(--text-xl);
-  font-weight: var(--weight-bold);
+  font-weight: var(--weight-title);
 }
 
 /* The fluency tracker: the answer first, then the two choices that change it. */
@@ -2968,7 +3012,7 @@ button.chip {
 .fluency__headline {
   font-family: var(--font-title);
   font-size: var(--text-2xl);
-  font-weight: var(--weight-bold);
+  font-weight: var(--weight-title);
   line-height: 1.15;
 }
 
@@ -3030,10 +3074,17 @@ button.chip {
   cursor: pointer;
 }
 
+/* The same open choice as in the settings. */
 .fluency__choice label:has(:checked) {
+  font-weight: var(--weight-bold);
+  color: var(--color-accent);
+  background: var(--color-accent-bg);
+  border-color: var(--color-accent);
+}
+
+[data-contrast='high'] .fluency__choice label:has(:checked) {
   color: var(--color-on-accent);
   background: var(--color-accent);
-  border-color: var(--color-accent);
 }
 
 .fluency__choice label:has(:focus-visible) {
@@ -3298,7 +3349,7 @@ button.chip {
   padding: var(--space-1) var(--space-4);
   font-family: var(--font-title);
   font-size: var(--text-2xl);
-  font-weight: var(--weight-bold);
+  font-weight: var(--weight-title);
   line-height: var(--leading-snug);
   white-space: nowrap;
   color: var(--color-gold);
@@ -3383,23 +3434,16 @@ button.chip {
   margin-top: var(--space-5);
 }
 
-/* ---- El Pozo de los Ecos button (in the row of free games) ---------------- */
-.button.echo-button {
-  color: var(--color-surface-raised);
-  background: var(--color-villaluz-shadow-deep);
-  border-color: var(--color-villaluz-shadow);
-}
-
-.button.echo-button:hover:not(:disabled) {
-  background: var(--color-villaluz-indigo);
-}
-
 /* Desafío: the actions of a finished quest and the stars of its best challenge. */
 .map-stop__actions {
   display: flex;
   flex-wrap: wrap;
   justify-content: flex-end;
-  gap: var(--space-2);
+  gap: var(--space-1);
+}
+
+.map-stop__actions .button {
+  padding-inline: var(--space-2);
 }
 
 .button.challenge-button {
@@ -3410,7 +3454,7 @@ button.chip {
 
 .challenge-stars {
   display: inline-flex;
-  gap: var(--space-1);
+  gap: 1px;
 }
 
 .challenge-stars .star {
@@ -3431,5 +3475,53 @@ button.chip {
 
   .map-stop__actions {
     grid-column: 1 / -1;
+    justify-content: space-between;
+    margin: 0 calc(var(--space-1) * -1) calc(var(--space-1) * -1);
+    padding-top: var(--space-1);
+    border-top: 1px solid var(--color-border-soft);
+  }
+}
+
+/* A phone: seven names in one row need the small size, and each its own width. */
+@media (max-width: 30rem) {
+  .home__book {
+    padding-inline: var(--space-3);
+  }
+
+  :root:not([data-text-size='large']) .home__book {
+    grid-template-columns: repeat(7, auto);
+    justify-content: space-between;
+  }
+
+  .home__tab {
+    font-size: var(--text-xs);
+  }
+}
+
+@media (max-width: 23rem) {
+  :root:not([data-text-size='large']) .home__book {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+/* Large text on a phone: the actions have the full row, below the title. */
+@media (max-width: 40rem) {
+  :root[data-text-size='large'] .map-stop > .map-stop__actions {
+    grid-column: 1 / -1;
+    justify-self: stretch;
+  }
+}
+
+/* The first small action starts on the same line as the text above it. */
+html:not([data-contrast='high'])
+  .task__support
+  > .button--ghost:first-child:not([aria-pressed='true']) {
+  margin-left: calc(var(--space-3) * -1);
+}
+
+/* A very small phone: "Hide English" and "Continue" share one row. */
+@media (max-width: 22rem) {
+  .task__continue {
+    min-width: 0;
   }
 }

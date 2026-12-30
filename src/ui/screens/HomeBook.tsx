@@ -286,7 +286,7 @@ function DoneActions({ questId, onPlay }: { questId: string; onPlay: () => void 
       <VisitButton questId={questId} onVisit={onPlay} />
       <button
         type="button"
-        className="button button--small button--quiet"
+        className="button button--small button--ghost"
         onClick={() => {
           onPlay();
           void startQuest(questId);
@@ -297,7 +297,7 @@ function DoneActions({ questId, onPlay }: { questId: string; onPlay: () => void 
       {info && (
         <button
           type="button"
-          className="button button--small button--quiet challenge-button"
+          className="button button--small button--ghost challenge-button"
           data-testid={`challenge-${questId}`}
           data-stars={stars}
           title={info.help}

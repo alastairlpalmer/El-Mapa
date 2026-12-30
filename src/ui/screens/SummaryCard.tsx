@@ -137,30 +137,32 @@ export function SummaryCard({
           )}
         </ul>
         <p className="summary__closing">{view.en}</p>
-        <button
-          type="button"
-          className="button summary__done"
-          onClick={() => dispatch({ type: 'continue' })}
-        >
-          {COPY.summary.done}
-        </button>
-        {next && nextQuestId && (
+        {local && <p className="muted">{COPY.summary.saveLocal}</p>}
+        <div className="summary__actions">
           <button
             type="button"
-            className="button button--quiet summary__next"
-            onClick={() => {
-              dispatch({ type: 'continue' });
-              void startQuest(nextQuestId);
-            }}
+            className="button summary__done"
+            onClick={() => dispatch({ type: 'continue' })}
           >
-            <span>
-              {COPY.summary.next('')}
-              <span lang="es">{next.es}</span>
-            </span>
-            <Icon name="arrow" />
+            {COPY.summary.done}
           </button>
-        )}
-        {local && <p className="muted">{COPY.summary.saveLocal}</p>}
+          {next && nextQuestId && (
+            <button
+              type="button"
+              className="button button--quiet summary__next"
+              onClick={() => {
+                dispatch({ type: 'continue' });
+                void startQuest(nextQuestId);
+              }}
+            >
+              <span>
+                {COPY.summary.next('')}
+                <span lang="es">{next.es}</span>
+              </span>
+              <Icon name="arrow" />
+            </button>
+          )}
+        </div>
       </section>
     </>
   );

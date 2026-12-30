@@ -21,16 +21,6 @@
   display: none;
 }
 
-.button.messages-button {
-  color: var(--color-gold-deep);
-  background: var(--color-gold-bg);
-  border-color: var(--color-gold);
-}
-
-.button.messages-button:hover:not(:disabled) {
-  background: var(--color-villaluz-sun-pale);
-}
-
 .messages-purse {
   display: flex;
   flex-wrap: wrap;

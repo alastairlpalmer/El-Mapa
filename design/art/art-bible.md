@@ -313,8 +313,8 @@ Method: WCAG relative luminance. The numbers below are the output of `node desig
 | Captions on the dark scrim                      | `--color-on-night` #FFFDF8   | `--color-night` #1B2440          | 15.05:1 | 7:1     | Pass   |
 | Handwriting on letter paper                     | `--color-ink` #2B2A4A        | `--color-letter` #F4E9D0         | 11.36:1 | 7:1     | Pass   |
 | Clean-font letter text                          | `--color-text` #2A2420       | `--color-letter` #F4E9D0         | 12.69:1 | 7:1     | Pass   |
-| Notebook page text                              | `--color-text` #2A2420       | `--color-diary` #F7EFDC          | 13.37:1 | 7:1     | Pass   |
-| Label on the notebook cover                     | `--color-diary` #F7EFDC      | `--color-leather` #6B4226        | 7.54:1  | 7:1     | Pass   |
+| Notebook page text                              | `--color-text` #2A2420       | `--color-diary` #FAF5EA          | 14.08:1 | 7:1     | Pass   |
+| Label on the notebook cover                     | `--color-diary` #FAF5EA      | `--color-leather` #6B4226        | 7.94:1  | 7:1     | Pass   |
 | Ink on a sepia still (decorative captions only) | `--color-sepia-600` #4E4233  | `--color-sepia-100` #F1E6D2      | 7.90:1  | 7:1     | Pass   |
 
 **Standard theme: icons, borders and focus (non-text, minimum 3:1)**
@@ -361,7 +361,7 @@ Switch: `data-contrast="high"` on `<html>`. Token block: `[data-contrast="high"]
 | `--color-wrong` / bg / mark                               | `#803800` / `#FFEED8` / `#C46508` | `#6B2E00` / `#FFF6E8` / `#8F3F00` |
 | `--color-focus`                                           | `#1D4FD8`                         | `#0033CC`                         |
 | `--color-night`                                           | `#1B2440`                         | `#0B1226`                         |
-| `--color-letter`, `--color-diary`                         | `#F4E9D0`, `#F7EFDC`              | `#FFFDF5` (both)                  |
+| `--color-letter`, `--color-diary`                         | `#F4E9D0`, `#FAF5EA`              | `#FFFDF5` (both)                  |
 | `--color-ink`                                             | `#2B2A4A`                         | `#14132B`                         |
 | `--color-leather`                                         | `#6B4226`                         | `#4A2C17`                         |
 | Border width                                              | 2 px                              | 3 px                              |
@@ -901,18 +901,29 @@ Pillar 4: the world is the interface. Each tool is an object in the world. But a
 
 ### 10.1 Base rules
 
-| Rule                        | Value                                                                                                                                   |
-| --------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Minimum touch target        | 44 × 44 px (`--touch-min`). Minimum gap between targets: 8 px.                                                                          |
-| Spanish lines               | 18 px or larger (`--text-es`), in `--font-ui`, colour `--color-text`                                                                    |
-| Instructions                | Maximum 3 short lines on one screen                                                                                                     |
-| Spacing                     | 4 px base (`--space-1` to `--space-8`)                                                                                                  |
-| Corners                     | `--radius-sm` 6 px (inputs, chips), `--radius-md` 12 px (buttons, cards), `--radius-lg` 20 px (panels), `--radius-pill` (round buttons) |
-| Outlines                    | 2 px `--color-border` on every control                                                                                                  |
-| Shadows                     | Cool blue, soft (`--shadow-sm`, `-md`, `-lg`)                                                                                           |
-| Fixed icons on screen       | One: the gear. Everything else belongs to a panel or an object.                                                                         |
-| Keyboard                    | Every control has a visible focus ring (`--focus-ring`). The whole game works with the keyboard only.                                   |
-| State is never colour alone | Selected, correct, wrong, disabled: each also has an icon, a border change or text.                                                     |
+| Rule                        | Value                                                                                                                                                                                          |
+| --------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Minimum touch target        | 44 × 44 px (`--touch-min`). Minimum gap between targets: 8 px.                                                                                                                                 |
+| Spanish lines               | 18 px or larger (`--text-es`), in `--font-ui`, colour `--color-text`                                                                                                                           |
+| Instructions                | Maximum 3 short lines on one screen                                                                                                                                                            |
+| Spacing                     | 4 px base (`--space-1` to `--space-8`)                                                                                                                                                         |
+| Corners                     | `--radius-sm` 6 px (inputs, chips), `--radius-md` 12 px (buttons, cards), `--radius-lg` 20 px (panels), `--radius-pill` (round buttons)                                                        |
+| Outlines                    | `--border-width` (1.5 px) `--color-border` on main and answer controls. Cards: 1 px `--color-border-soft`. Small extra actions: no outline (10.3, Ghost). High contrast: 3 px on every control |
+| Shadows                     | Cool blue, soft (`--shadow-sm`, `-md`, `-lg`)                                                                                                                                                  |
+| Fixed icons on screen       | One: the gear. Everything else belongs to a panel or an object.                                                                                                                                |
+| Keyboard                    | Every control has a visible focus ring (`--focus-ring`). The whole game works with the keyboard only.                                                                                          |
+| State is never colour alone | Selected, correct, wrong, disabled: each also has an icon, a border change or text.                                                                                                            |
+
+**Calm interface rules (added 2026-12-30, the owner asked for a cleaner look)**
+
+| Rule                | Value                                                                                                                       |
+| ------------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| One strong button   | One filled button in a view. All other actions are Secondary or Ghost.                                                      |
+| Same job, same look | All free games on the home screen have the same card. The colour of a game is in its icon only.                             |
+| Tabs                | The same in all books: a name, and a line below the open tab. No boxes.                                                     |
+| Leather edge        | `--border-cover` (4 px) on the book, the games and the character screen                                                     |
+| Pressed buttons     | A soft shadow, not a thick lower edge                                                                                       |
+| Locked things       | A flat card with no shadow. No dashed outline. A dashed outline is only for an empty place where the player puts something. |
 
 ### 10.2 Panels
 
@@ -933,21 +944,22 @@ Pillar 4: the world is the interface. Each tool is an object in the world. But a
 
 ### 10.3 Buttons
 
-| Type                                     | Look                                                                                                  | States                                                                                                                                                   |
-| ---------------------------------------- | ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Primary                                  | Fill `--color-accent`, label `--color-on-accent`, radius 12 px, height 48 px, `--text-lg`, weight 700 | Hover and pressed: `--color-accent-hover`. Pressed: moves down 1 px. Disabled: `--color-surface-sunken` fill, `--color-text-muted` label, dashed border. |
-| Secondary                                | Fill `--color-surface-raised`, 2 px `--color-border`, label `--color-accent`                          | Hover: `--color-accent-bg`                                                                                                                               |
-| Choice (dialogue option, picture option) | Card: `--color-surface-raised`, 2 px border, radius 12 px, minimum height 56 px                       | Selected: `--color-accent-bg`, 3 px `--color-accent` border, a check mark at the corner. Correct and wrong: feedback colours + icon.                     |
-| Word tile                                | `--color-surface-raised`, 2 px border, radius 6 px, minimum 44 px high, `--text-es`                   | Dragged: `--shadow-md`, 2° tilt. Placed: sits in a `--color-surface-sunken` slot.                                                                        |
-| Icon button                              | 44 × 44 px circle, icon 24 px, always with a text label or an accessible name                         | Same states as Secondary                                                                                                                                 |
-| Audio button                             | Icon button with a speaker icon. A second button with a tortoise icon for slow speed (0.75×).         | While audio plays: the icon shows 3 static sound bars. No animated loop next to text.                                                                    |
+| Type                                                          | Look                                                                                                  | States                                                                                                                                    |
+| ------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| Primary                                                       | Fill `--color-accent`, label `--color-on-accent`, radius 12 px, height 48 px, `--text-lg`, weight 600 | Hover and pressed: `--color-accent-hover`. Pressed: moves down 1 px. Disabled: `--color-surface-sunken` fill, `--color-text-muted` label. |
+| Secondary                                                     | Fill `--color-surface-raised`, 1.5 px `--color-border`, label `--color-text`                          | Hover: `--color-accent-bg`                                                                                                                |
+| Ghost (small extra actions: Hint, English, Visit, Play again) | No fill and no outline, label `--color-accent`, height 44 px                                          | Hover and on: `--color-accent-bg`. High contrast: with an outline.                                                                        |
+| Choice (dialogue option, picture option)                      | Card: `--color-surface-raised`, 2 px border, radius 12 px, minimum height 56 px                       | Selected: `--color-accent-bg`, 3 px `--color-accent` border, a check mark at the corner. Correct and wrong: feedback colours + icon.      |
+| Word tile                                                     | `--color-surface-raised`, 2 px border, radius 6 px, minimum 44 px high, `--text-es`                   | Dragged: `--shadow-md`, 2° tilt. Placed: sits in a `--color-surface-sunken` slot.                                                         |
+| Icon button                                                   | 44 × 44 px circle, icon 24 px, always with a text label or an accessible name                         | Same states as Secondary                                                                                                                  |
+| Audio button                                                  | Icon button with a speaker icon. A second button with a tortoise icon for slow speed (0.75×).         | While audio plays: the icon shows 3 static sound bars. No animated loop next to text.                                                     |
 
 ### 10.4 El diario (Rosa's leather notebook)
 
 | Part      | Specification                                                                                                                                                                                                                                |
 | --------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Cover     | Leather `--color-leather` (`#6B4226`), worn edges `--color-leather-dark`. An elastic band. Rosa's initials "R" pressed into the leather. A red ribbon marker (`--color-seal`).                                                               |
-| Pages     | `--color-diary` (`#F7EFDC`). Very faint ruled lines (`--color-border-soft`).                                                                                                                                                                 |
+| Pages     | `--color-diary` (`#FAF5EA`). Very faint ruled lines (`--color-border-soft`).                                                                                                                                                                 |
 | Text      | Word lists and tool cards: `--font-ui`, `--color-text`. Rosa's margin notes: `--font-hand`, `--color-ink`, never smaller than `--text-hand`. Margin notes are decoration or English-level hints. Required text is never only in handwriting. |
 | Sketches  | A small ink-and-watercolour sketch next to each word. The sketch follows the word's mastery state (5.2): grey pencil → pale wash → full colour → gold mark.                                                                                  |
 | Tabs      | Leather or paper tabs at the side: Words, Tool cards, Writing. Each tab is 44 px or more, with a text label.                                                                                                                                 |
