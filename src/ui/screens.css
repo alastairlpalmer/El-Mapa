@@ -3012,7 +3012,7 @@ button.chip {
 .fluency__headline {
   font-family: var(--font-title);
   font-size: var(--text-2xl);
-  font-weight: var(--weight-bold);
+  font-weight: var(--weight-title);
   line-height: 1.15;
 }
 
@@ -3074,10 +3074,17 @@ button.chip {
   cursor: pointer;
 }
 
+/* The same open choice as in the settings. */
 .fluency__choice label:has(:checked) {
+  font-weight: var(--weight-bold);
+  color: var(--color-accent);
+  background: var(--color-accent-bg);
+  border-color: var(--color-accent);
+}
+
+[data-contrast='high'] .fluency__choice label:has(:checked) {
   color: var(--color-on-accent);
   background: var(--color-accent);
-  border-color: var(--color-accent);
 }
 
 .fluency__choice label:has(:focus-visible) {
