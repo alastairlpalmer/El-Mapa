@@ -21,6 +21,7 @@
 | El taller de palabras        | Word rules game (English word to Spanish word, then sentences). Built and tested. See `docs/workshop.md`. Spanish not checked: `native-check/workshop.md`. |
 | The player's character       | Built and playable. See `docs/character.md`.                                                                                                               |
 | XP, levels and rewards       | Built and playable. See `docs/levels.md`. Spanish not checked: see `native-check/levels.md`.                                                               |
+| Stats and fluency tracker    | Built and tested. Learning time, effort for each word, levels, date of the goal. See `docs/stats.md`.                                                      |
 
 Next action: the owner plays Zone 1 and Zone 2 (`gate-checks/phase-2.md`, `phase-3.md`, `phase-5.md`). Phase 4 needs a Claude API key (`docs/ai-feedback.md`).
 

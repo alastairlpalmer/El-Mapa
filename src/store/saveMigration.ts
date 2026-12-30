@@ -124,6 +124,12 @@ export const PLAYER_CONTENT_SETTINGS = {
     )
     .optional(),
   levels: z.object({ seen: count, hidden: z.array(lookId).max(100) }).optional(),
+  fluency: z
+    .object({
+      goal: z.enum(['B1', 'B2', 'C1', 'C2']),
+      minutesADay: z.number().int().min(1).max(600),
+    })
+    .optional(),
   seals: z.array(z.string().max(100)).max(1000).optional(),
   // The ids are not checked: another version of the game can have more choices (src/player/look.ts).
   character: z

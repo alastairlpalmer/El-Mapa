@@ -208,7 +208,7 @@ export const COPY = {
     save: 'Save the page',
     saved: 'Saved.',
     // Stats
-    words: 'Words',
+    words: 'Your words',
     states: {
       unseen: 'Not met yet',
       new: 'New',
@@ -222,6 +222,53 @@ export const COPY = {
       pct === null
         ? 'Correct on the first try: no answers yet'
         : `Correct on the first try: ${pct}%`,
+    fluency: {
+      title: 'Time until you are fluent',
+      goal: 'Your goal',
+      goals: {
+        B1: 'B1 · Everyday talk',
+        B2: 'B2 · Fluent',
+        C1: 'C1 · Advanced',
+        C2: 'C2 · Near-native',
+      },
+      minutes: 'Minutes a day',
+      headline: (time: string) => `About ${time}`,
+      when: (goal: string, minutes: number, date: string) =>
+        `You reach ${goal} in ${date}, with ${minutes} minutes every day.`,
+      reached: (goal: string) => `You have the words and the hours for ${goal}.`,
+      realPace: (minutes: string, date: string) =>
+        `At your real speed (${minutes} a day in the last 2 weeks): ${date}.`,
+      noPace: 'Play a little, and this page shows the date at your real speed too.',
+      byWords: 'This date comes from your own speed with new words.',
+      byHours: 'This date comes from the study hours that the level needs.',
+      wordsMeter: 'Words you know',
+      hoursMeter: 'Hours of study',
+      of: (now: string, need: string) => `${now} of ${need}`,
+      levels: 'Words and hours for each level',
+      level: 'Level',
+      words: 'Words you know',
+      hours: 'Hours from zero',
+      upTo: (n: string) => `up to ${n}`,
+      from: (n: string) => `${n}+`,
+      here: 'You are here',
+      note: 'These numbers are estimates from studies of language learners. The game counts only its own time. Real talk with people also counts.',
+    },
+    time: {
+      title: 'Time spent learning',
+      total: 'All time',
+      today: 'Today',
+      week: 'Last 7 days',
+      chart: 'Minutes on each of the last 7 days',
+      help: 'If the game stays open with no answers, a visit counts 20 minutes at most.',
+    },
+    effort: {
+      title: 'For each word you learned',
+      minutes: 'Minutes',
+      attempts: 'Answers',
+      learnt: 'Words learned',
+      none: 'No learned words yet. A word is learned when you still remember it after some days.',
+      help: 'Minutes: all your time, divided by your learned words. Answers: how many times you answered each one.',
+    },
     noStreak: 'A missed day changes nothing. Faded words come back with one review.',
   },
   summary: {
