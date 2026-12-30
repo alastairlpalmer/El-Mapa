@@ -33,6 +33,7 @@ function inInput(target: EventTarget | null): boolean {
 /** The task in the dock: prompt, instruction, response, feedback, support (task-components 1). */
 export function TaskPanel({ view, dispatch, openCard, setOpenCard }: TaskPanelProps) {
   const continueRef = useRef<HTMLButtonElement>(null);
+  const footRef = useRef<HTMLDivElement>(null);
   const isVowelRound = view.response.mode === 'options' && view.response.options.length === 5;
 
   // Keys: R, S audio; H hint; T English; 1–9 options (task-components 5; layout 5.2).
@@ -67,7 +68,19 @@ export function TaskPanel({ view, dispatch, openCard, setOpenCard }: TaskPanelPr
 
   // "Continue" has focus after the answer (task-components 1.6).
   useEffect(() => {
-    if (view.canContinue) continueRef.current?.focus();
+    if (view.canContinue) continueRef.current?.focus({ preventScroll: true });
+  }, [view.canContinue]);
+
+  // The foot can cover the right answer when the panel scrolls: move the answer above it.
+  useEffect(() => {
+    if (!view.canContinue) return;
+    const foot = footRef.current;
+    const dock = foot?.closest('.dock');
+    const right = dock?.querySelector('.option[data-state="correct"]');
+    if (!foot || !dock || !right) return;
+    const covered = right.getBoundingClientRect().bottom - foot.getBoundingClientRect().top;
+    const fade = parseFloat(getComputedStyle(foot, '::before').height) || 0;
+    if (covered + fade > 0) dock.scrollBy({ top: covered + fade });
   }, [view.canContinue]);
 
   const meetCards = view.phase === 'meet' ? view.newWords : [];
@@ -152,45 +165,47 @@ export function TaskPanel({ view, dispatch, openCard, setOpenCard }: TaskPanelPr
         </div>
       )}
 
-      {view.phase !== 'meet' && <FeedbackBanner view={view} />}
-
-      <div className="task__support">
-        {view.hint.next && (
-          <button
-            type="button"
-            className="button button--quiet button--small"
-            data-hint=""
-            onClick={() =>
-              dispatch({ type: view.hint.next === 'hint' ? 'request_hint' : 'show_answer' })
-            }
-          >
-            <Icon name="hint" />
-            {view.hint.next === 'hint' ? COPY.dock.hint : COPY.dock.showAnswer}
-          </button>
-        )}
-        {view.prompt && !view.prompt.textHidden && view.phase !== 'meet' && (
-          <button
-            type="button"
-            className="button button--quiet button--small"
-            aria-pressed={view.english.visible}
-            onClick={() => dispatch({ type: 'toggle_english' })}
-          >
-            <span className="lang-mark" aria-hidden="true">
-              EN
-            </span>
-            {view.english.visible ? COPY.dock.hideEnglish : COPY.dock.english}
-          </button>
-        )}
-        {view.canContinue && (
-          <button
-            ref={continueRef}
-            type="button"
-            className="button task__continue"
-            onClick={() => dispatch({ type: 'continue' })}
-          >
-            {isVowelRound ? COPY.dock.nextSound : COPY.dock.continue}
-          </button>
-        )}
+      {/* The feedback and the buttons stay in view when the panel scrolls. */}
+      <div ref={footRef} className="task__foot">
+        {view.phase !== 'meet' && <FeedbackBanner view={view} />}
+        <div className="task__support">
+          {view.hint.next && (
+            <button
+              type="button"
+              className="button button--quiet button--small"
+              data-hint=""
+              onClick={() =>
+                dispatch({ type: view.hint.next === 'hint' ? 'request_hint' : 'show_answer' })
+              }
+            >
+              <Icon name="hint" />
+              {view.hint.next === 'hint' ? COPY.dock.hint : COPY.dock.showAnswer}
+            </button>
+          )}
+          {view.prompt && !view.prompt.textHidden && view.phase !== 'meet' && (
+            <button
+              type="button"
+              className="button button--quiet button--small"
+              aria-pressed={view.english.visible}
+              onClick={() => dispatch({ type: 'toggle_english' })}
+            >
+              <span className="lang-mark" aria-hidden="true">
+                EN
+              </span>
+              {view.english.visible ? COPY.dock.hideEnglish : COPY.dock.english}
+            </button>
+          )}
+          {view.canContinue && (
+            <button
+              ref={continueRef}
+              type="button"
+              className="button task__continue"
+              onClick={() => dispatch({ type: 'continue' })}
+            >
+              {isVowelRound ? COPY.dock.nextSound : COPY.dock.continue}
+            </button>
+          )}
+        </div>
       </div>
     </div>
   );
