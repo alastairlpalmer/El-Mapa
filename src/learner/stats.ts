@@ -24,7 +24,7 @@ export function wordsByState(
 }
 
 /** The local calendar date (YYYY-MM-DD) of an ISO time, in the given time zone offset. */
-function localDate(iso: string, offsetMinutes: number): string {
+export function localDate(iso: string, offsetMinutes: number): string {
   const time = new Date(iso).getTime() - offsetMinutes * 60_000;
   return new Date(time).toISOString().slice(0, 10);
 }

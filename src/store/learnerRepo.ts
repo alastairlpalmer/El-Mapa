@@ -113,6 +113,10 @@ export function createLearnerRepo(db: MapaDb, options: LearnerRepoOptions = {}):
       notifyOutboxChanged(db);
     },
 
+    getReviews(): Promise<ReviewLogEntry[]> {
+      return db.reviewLog.toArray();
+    },
+
     getAllQuestProgress(): Promise<QuestProgress[]> {
       return db.questProgress.toArray();
     },
