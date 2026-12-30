@@ -161,7 +161,7 @@ export function LinePanel({ view, dispatch }: { view: LineStepView; dispatch: Di
         {!view.line.textHidden && (
           <button
             type="button"
-            className="button button--quiet button--small"
+            className="button button--ghost button--small"
             aria-pressed={view.english.visible}
             onClick={() => dispatch({ type: 'toggle_english' })}
           >
@@ -190,7 +190,7 @@ export function LetterStepPanel({ view, dispatch }: { view: LetterStepView; disp
       <div className="task__support">
         <button
           type="button"
-          className="button button--quiet button--small"
+          className="button button--ghost button--small"
           aria-pressed={view.english.visible}
           onClick={() => dispatch({ type: 'toggle_english' })}
         >

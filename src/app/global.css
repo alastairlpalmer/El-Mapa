@@ -32,6 +32,12 @@ body {
   outline: none;
 }
 
+h1,
+h2,
+h3 {
+  font-weight: var(--weight-title);
+}
+
 button,
 input,
 select {
@@ -109,7 +115,7 @@ select {
   min-height: var(--touch-min);
   padding: var(--space-2) var(--space-3);
   background: var(--color-surface-raised, #fff);
-  border: 2px solid var(--color-border);
+  border: var(--border-width) solid var(--color-border);
   border-radius: var(--radius-md);
 }
 
@@ -136,10 +142,10 @@ fieldset.field {
 .button {
   min-height: var(--touch-min);
   padding: var(--space-2) var(--space-4);
-  font-weight: 700;
+  font-weight: var(--weight-semibold);
   color: var(--color-on-accent, #fff);
   background: var(--color-accent);
-  border: 2px solid transparent;
+  border: var(--border-width) solid transparent;
   border-radius: var(--radius-md);
   box-shadow: var(--shadow-key-accent);
   cursor: pointer;
@@ -160,7 +166,9 @@ fieldset.field {
 }
 
 .button:disabled {
-  opacity: 0.6;
+  color: var(--color-text-muted);
+  background: var(--color-surface-sunken);
+  border-color: var(--color-border-soft);
   box-shadow: none;
   cursor: default;
 }
@@ -189,13 +197,35 @@ fieldset.field {
   border-color: var(--color-accent);
 }
 
+.button--quiet:disabled {
+  background: transparent;
+}
+
+/* A small extra action: no box, so the main action stands out. */
+.button--ghost {
+  color: var(--color-accent);
+  background: transparent;
+  border-color: transparent;
+  box-shadow: none;
+}
+
+.button--ghost:hover:not(:disabled),
+.button--ghost[aria-pressed='true'] {
+  background: var(--color-accent-bg);
+}
+
+/* High contrast: every control keeps its outline. */
+[data-contrast='high'] .button--ghost {
+  border-color: var(--color-border);
+}
+
 .notice {
   display: flex;
   gap: var(--space-2);
   padding: var(--space-3);
   margin-bottom: var(--space-4);
   border-radius: var(--radius-md);
-  border: 2px solid var(--color-border);
+  border: var(--border-width) solid var(--color-border);
 }
 
 .notice--ok {

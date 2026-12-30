@@ -64,7 +64,7 @@
   --color-letter: #f4e9d0; /* letter paper */
   --color-ink: #2b2a4a; /* Rosa's blue-black ink */
   --color-seal: #b32a35; /* wax seal */
-  --color-diary: #f7efdc; /* notebook page */
+  --color-diary: #faf5ea; /* notebook page */
   --color-leather: #6b4226; /* notebook cover */
   --color-leather-dark: #4a2c17;
   --color-coin-gold: #d9a520; /* 10, 20, 50 cent coins; centre of 2 euro, ring of 1 euro */
@@ -162,6 +162,8 @@
 
   --weight-regular: 400;
   --weight-medium: 500;
+  --weight-semibold: 600; /* button labels */
+  --weight-title: 600; /* everything in --font-title */
   --weight-bold: 700;
 
   --tracking-normal: 0;
@@ -183,18 +185,19 @@
   --radius-md: 12px;
   --radius-lg: 20px;
   --radius-pill: 999px;
-  --border-width: 2px;
-  --border-width-strong: 3px;
+  --border-width: 1.5px;
+  --border-width-strong: 2.5px;
+  --border-cover: 4px; /* the leather edge of the book, the games and the character screen */
   --focus-ring: 0 0 0 2px var(--color-focus-inner), 0 0 0 5px var(--color-focus);
 
   /* ---- Shadows: cool blue, never grey or black (art bible 6.1) ---------- */
   --shadow-sm: 0 1px 2px rgba(58, 74, 120, 0.18);
   --shadow-md: 0 4px 12px rgba(58, 74, 120, 0.2);
   --shadow-lg: 0 12px 32px rgba(58, 74, 120, 0.28);
-  --shadow-key: 0 3px 0 rgba(58, 74, 120, 0.22); /* the lower edge of a card or tile you can press */
-  --shadow-key-accent: 0 3px 0 var(--color-accent-hover); /* the same for the main button */
+  --shadow-key: 0 1px 3px rgba(58, 74, 120, 0.16); /* a card or tile you can press */
+  --shadow-key-accent: 0 2px 6px rgba(27, 94, 102, 0.3); /* the same for the main button */
   --shadow-dock: 0 -10px 32px rgba(58, 74, 120, 0.26); /* the panel on the ground of the scene */
-  --shadow-page: inset 0 0 40px rgba(185, 139, 90, 0.2); /* the aged edge of paper */
+  --shadow-page: inset 0 0 40px rgba(185, 139, 90, 0.08); /* the aged edge of paper */
   --shadow-glow-gold: 0 0 16px rgba(255, 224, 138, 0.8);
 
   /* ---- Motion (art bible 12). Nothing is faster than 150 ms. ------------ */
@@ -206,7 +209,7 @@
   --motion-fade: 150ms; /* the simple fade used by reduced motion */
   --motion-stagger: 45ms; /* time between two cards that appear in a row */
   --motion-reward: 2000ms; /* the restored word: show, fly, spread (5.6) */
-  --motion-press: 3px; /* a pressed button goes down by this */
+  --motion-press: 1px; /* a pressed button goes down by this */
   --motion-distance: 12px; /* maximum travel of an interface element */
   --ease-out: cubic-bezier(0.22, 0.8, 0.36, 1);
   --ease-in-out: cubic-bezier(0.45, 0, 0.25, 1);
@@ -231,6 +234,7 @@
   --size-portrait: 68px; /* the face of the speaker in the panel */
   --size-player-face: 44px; /* the player beside their own words */
   --size-player-figure: clamp(150px, 34vh, 380px); /* the player in the character screen */
+  --size-mode-icon: 36px; /* the icon of a free game on the home screen */
   --size-icon: 1.35em; /* interface icons follow the text beside them */
   --size-coin: 48px; /* coin and note pictures in the wallet */
   --size-seal: 28px;

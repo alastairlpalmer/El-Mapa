@@ -1,15 +1,4 @@
 /* Rosa's lantern: the night game. All values come from tokens.css. */
-.button.lantern-button {
-  color: var(--color-on-night);
-  background: var(--color-night);
-  border-color: var(--color-gold);
-}
-
-.button.lantern-button:hover:not(:disabled) {
-  background: var(--color-villaluz-sky-night-horizon);
-}
-
-.lantern-button > .icon,
 .lantern-lights .icon,
 .night__score .icon {
   color: var(--color-gold);

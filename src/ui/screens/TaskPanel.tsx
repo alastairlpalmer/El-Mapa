@@ -172,7 +172,7 @@ export function TaskPanel({ view, dispatch, openCard, setOpenCard }: TaskPanelPr
           {view.hint.next && (
             <button
               type="button"
-              className="button button--quiet button--small"
+              className="button button--ghost button--small"
               data-hint=""
               onClick={() =>
                 dispatch({ type: view.hint.next === 'hint' ? 'request_hint' : 'show_answer' })
@@ -185,7 +185,7 @@ export function TaskPanel({ view, dispatch, openCard, setOpenCard }: TaskPanelPr
           {view.prompt && !view.prompt.textHidden && view.phase !== 'meet' && (
             <button
               type="button"
-              className="button button--quiet button--small"
+              className="button button--ghost button--small"
               aria-pressed={view.english.visible}
               onClick={() => dispatch({ type: 'toggle_english' })}
             >

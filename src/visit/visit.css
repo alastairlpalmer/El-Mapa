@@ -166,22 +166,3 @@
 .visit__left .icon {
   transform: scaleX(-1);
 }
-
-/* ---- "Visit" beside "Play again" on the map ---- */
-.map-stop__actions {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: flex-end;
-  gap: var(--space-2);
-}
-
-@media (max-width: 26rem) {
-  .map-stop:has(> .map-stop__actions) {
-    grid-template-columns: auto minmax(0, 1fr);
-  }
-
-  .map-stop > .map-stop__actions {
-    grid-column: 2;
-    justify-content: flex-start;
-  }
-}

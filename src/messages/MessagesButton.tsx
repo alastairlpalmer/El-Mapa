@@ -19,7 +19,7 @@ export function MessagesButton() {
   return (
     <button
       type="button"
-      className="button door__go messages-button"
+      className="button button--quiet door__go messages-button"
       data-testid="open-messages"
       onClick={() => enter('messages')}
     >

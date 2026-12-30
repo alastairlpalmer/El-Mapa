@@ -7,7 +7,7 @@
   aspect-ratio: 1;
   font-family: var(--font-title);
   font-size: var(--text-lg);
-  font-weight: var(--weight-bold);
+  font-weight: var(--weight-title);
   color: var(--color-gold-deep);
   background: var(--color-gold-bg);
   border: var(--border-width-strong) solid var(--color-gold);
@@ -225,7 +225,7 @@
 .level-page__name {
   font-family: var(--font-title);
   font-size: var(--text-xl);
-  font-weight: var(--weight-bold);
+  font-weight: var(--weight-title);
 }
 
 .level-page small {

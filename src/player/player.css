@@ -53,7 +53,7 @@
   padding: var(--space-4) var(--space-5);
   text-align: left;
   background: var(--color-diary);
-  border: var(--space-2) solid var(--color-leather);
+  border: var(--border-cover) solid var(--color-leather);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-lg);
   cursor: default;
@@ -135,7 +135,7 @@
   display: flex;
   gap: var(--space-1);
   overflow-x: auto;
-  border-bottom: var(--border-width) solid var(--color-border-soft);
+  border-bottom: 1px solid var(--color-border-soft);
 }
 
 .character__tab {
@@ -420,8 +420,8 @@
 }
 
 .home__tab .avatar--round {
-  width: calc(var(--space-6) + var(--space-1));
-  margin: calc(var(--space-1) * -1) 0;
+  width: var(--size-seal);
+  margin: calc(var(--border-width) * -1) 0;
 }
 
 /* The player stands on the map, above the pin of the region. */

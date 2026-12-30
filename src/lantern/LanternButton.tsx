@@ -27,7 +27,7 @@ export function LanternButton() {
   return (
     <button
       type="button"
-      className="button door__go lantern-button"
+      className="button button--quiet door__go lantern-button"
       data-testid="open-lantern"
       onClick={() => enter('lantern')}
     >

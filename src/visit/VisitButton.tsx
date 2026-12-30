@@ -12,7 +12,7 @@ export function VisitButton({ questId, onVisit }: { questId: string; onVisit: ()
   return (
     <button
       type="button"
-      className="button button--small button--quiet"
+      className="button button--small button--ghost"
       data-testid="visit"
       aria-label={C.visitLabel(questTitle(questId)?.es ?? '')}
       onClick={() => {
