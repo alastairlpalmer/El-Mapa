@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { JOURNAL_AFTER } from '@/app/home';
 import type { JournalPrompt } from '@/content/schema';
-import type { SessionRecord } from '@/engine/contracts';
 import type { QuestProgress } from '@/engine/contracts';
 import {
   canOpenNextZone,
@@ -11,7 +10,6 @@ import {
   type SideQuestView,
 } from '@/engine/unlocks';
 import { zoneMapView } from '@/engine/zoneMap';
-import { daysPlayed, overallAccuracy, wordsByState, type WordCounts } from '@/learner/stats';
 import { useGameStore } from '@/store/gameStore';
 import { MuseumPage } from '@/story/MuseumPage';
 import { StoryPage } from '@/story/StoryPage';
@@ -22,6 +20,7 @@ import { COPY } from '@/ui/copy';
 import { Icon, type IconName } from '@/ui/icons';
 import { PaintedMap, RegionPieces } from '@/ui/screens/BookMap';
 import { JournalFeedback, LettersSection } from '@/ui/screens/WritingFeedback';
+import { StatsPage } from '@/ui/screens/StatsPage';
 import { ZoneTravel } from '@/ui/screens/ZoneTravel';
 import { useModal } from '@/ui/useModal';
 import { VisitButton } from '@/visit/VisitButton';
@@ -538,57 +537,5 @@ function JournalEntryForm({
       </div>
       <JournalFeedback pageId={page.id} task={page.en} text={text} />
     </form>
-  );
-}
-
-const STATE_ORDER: (keyof WordCounts)[] = [
-  'mastered',
-  'known',
-  'learning',
-  'fading',
-  'new',
-  'unseen',
-];
-
-function StatsPage() {
-  const progress = useGameStore((s) => s.progress);
-  const loadSessions = useGameStore((s) => s.loadSessions);
-  const openZones = useGameStore((s) => s.openZones);
-  const wordIds = [...bookContent().words.values()]
-    .filter((w) => openZones.includes(w.zone))
-    .map((w) => w.id);
-  const [sessions, setSessions] = useState<SessionRecord[] | null>(null);
-  useEffect(() => {
-    void loadSessions().then(setSessions);
-  }, [loadSessions]);
-  const counts = wordsByState(wordIds, progress, new Date());
-  const accuracy = sessions ? overallAccuracy(sessions) : null;
-
-  return (
-    <>
-      <h3 className="book__subhead">{C.words}</h3>
-      <div className="stats-bar" aria-hidden="true">
-        {STATE_ORDER.filter((state) => counts[state] > 0).map((state) => (
-          <span key={state} data-state={state} style={{ flexGrow: counts[state] }} />
-        ))}
-      </div>
-      <dl className="stats">
-        {STATE_ORDER.map((state) => (
-          <div key={state} className="stats__row" data-state={state}>
-            <dt>{C.states[state]}</dt>
-            <dd>{counts[state]}</dd>
-          </div>
-        ))}
-      </dl>
-      {sessions && (
-        <>
-          <p className="book__strong" data-testid="days-played">
-            {C.days(daysPlayed(sessions, new Date().getTimezoneOffset()))}
-          </p>
-          <p>{C.accuracy(accuracy === null ? null : percent(accuracy))}</p>
-        </>
-      )}
-      <p className="book__help">{C.noStreak}</p>
-    </>
   );
 }

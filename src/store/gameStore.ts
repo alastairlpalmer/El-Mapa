@@ -18,6 +18,7 @@ import type {
   SavedFeedback,
   QuestProgress,
   Rating,
+  ReviewLogEntry,
   SessionRecord,
   WordProgress,
 } from '@/engine/contracts';
@@ -169,6 +170,8 @@ export interface GameState {
   saveLetter(letterId: string, text: string, feedback?: SavedFeedback): Promise<void>;
   /** All sessions on this device, oldest first (for the stats screen). */
   loadSessions(): Promise<SessionRecord[]>;
+  /** All answers on this device (for the stats screen). */
+  loadReviews(): Promise<ReviewLogEntry[]>;
   takeSignals(): GameSignal[];
   masteryOf(wordId: WordId): MasteryState;
   villageColour(): number;
@@ -825,6 +828,10 @@ export const useGameStore = create<GameState>((set, get) => {
 
     loadSessions() {
       return runtime().deps.repo.getSessions();
+    },
+
+    loadReviews() {
+      return runtime().deps.repo.getReviews();
     },
 
     async saveSettings(patch) {

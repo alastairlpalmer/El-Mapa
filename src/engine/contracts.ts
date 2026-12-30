@@ -102,8 +102,15 @@ export interface PlayerSettings {
   levels?: LevelsSave;
   /** Quests that the player finished with no mistakes: the gold seals. */
   seals?: string[];
+  /** The goal and the minutes a day of the fluency tracker (stats page). */
+  fluency?: FluencySave;
   /** The look of the player's character. Missing = the player did not make one yet. */
   character?: CharacterLook;
+}
+
+export interface FluencySave {
+  goal: 'B1' | 'B2' | 'C1' | 'C2';
+  minutesADay: number;
 }
 
 export interface LevelsSave {
@@ -232,6 +239,7 @@ export interface LearnerRepo {
   getWordProgress(wordId: WordId): Promise<WordProgress | undefined>;
   putWordProgress(progress: WordProgress): Promise<void>;
   addReview(entry: ReviewLogEntry): Promise<void>;
+  getReviews(): Promise<ReviewLogEntry[]>;
   getAllQuestProgress(): Promise<QuestProgress[]>;
   putQuestProgress(progress: QuestProgress): Promise<void>;
   getCollectibles(): Promise<Collectible[]>;

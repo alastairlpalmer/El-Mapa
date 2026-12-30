@@ -2996,6 +2996,190 @@ button.chip {
   font-weight: var(--weight-title);
 }
 
+/* The fluency tracker: the answer first, then the two choices that change it. */
+.fluency {
+  display: grid;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+}
+
+.fluency p {
+  margin: 0;
+}
+
+.fluency__headline {
+  font-family: var(--font-title);
+  font-size: var(--text-2xl);
+  font-weight: var(--weight-bold);
+  line-height: 1.15;
+}
+
+.fluency__choice {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.fluency__choice[data-name='fluency-minutes'] label {
+  flex: 1 1 0;
+  max-width: calc(var(--touch-min) * 2);
+  padding: 0;
+}
+
+/* All six numbers stay in one row on a phone. */
+@media (max-width: 40rem) {
+  .fluency {
+    padding: var(--space-3);
+  }
+
+  .fluency__choice[data-name='fluency-minutes'] {
+    gap: var(--space-1);
+  }
+
+  .stats--time dd {
+    font-size: var(--text-lg);
+  }
+}
+
+.fluency__choice legend {
+  margin-bottom: var(--space-1);
+  padding: 0;
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+}
+
+.fluency__choice label {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-width: var(--touch-min);
+  min-height: var(--touch-min);
+  padding: 0 var(--space-3);
+  background: var(--color-surface-raised);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+}
+
+.fluency__choice input {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.fluency__choice label:has(:checked) {
+  color: var(--color-on-accent);
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+.fluency__choice label:has(:focus-visible) {
+  box-shadow: var(--focus-ring);
+}
+
+.fluency__meter > div {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-3);
+  font-size: var(--text-sm);
+}
+
+.fluency__meter progress {
+  display: block;
+  width: 100%;
+  height: var(--space-3);
+  overflow: hidden;
+  appearance: none;
+  background: var(--color-surface-sunken);
+  border: 0;
+  border-radius: var(--radius-pill);
+}
+
+.fluency__meter progress::-webkit-progress-bar {
+  background: var(--color-surface-sunken);
+}
+
+.fluency__meter progress::-webkit-progress-value {
+  background: var(--color-accent);
+  border-radius: var(--radius-pill);
+}
+
+.fluency__meter progress::-moz-progress-bar {
+  background: var(--color-accent);
+  border-radius: var(--radius-pill);
+}
+
+.level-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.level-table :is(th, td) {
+  padding: var(--space-2);
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--color-border-soft);
+}
+
+.level-table thead th {
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+  font-weight: inherit;
+}
+
+.level-table tr[aria-current] {
+  background: var(--color-accent-bg);
+}
+
+.level-table__here {
+  display: block;
+  color: var(--color-accent);
+  font-size: var(--text-sm);
+}
+
+/* Minutes on each of the last 7 days. The number is on each bar, so there is no axis. */
+.day-bars {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: var(--space-2);
+  height: calc(var(--space-8) * 2);
+  margin: var(--space-3) 0;
+  padding: 0;
+  list-style: none;
+}
+
+.day-bars li {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  gap: var(--space-1);
+  text-align: center;
+  font-size: var(--text-sm);
+}
+
+.day-bars__plot {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  border-bottom: 1px solid var(--color-border-soft);
+}
+
+.day-bars__bar {
+  width: 100%;
+  max-width: var(--space-5);
+  /* The number above the tallest bar needs one line. */
+  height: calc((100% - var(--space-5)) * var(--share));
+  background: var(--color-accent);
+  border-radius: var(--space-1) var(--space-1) 0 0;
+}
+
 .save-file {
   display: flex;
   flex-wrap: wrap;
