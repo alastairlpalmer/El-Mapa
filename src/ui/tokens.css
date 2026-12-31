@@ -55,6 +55,10 @@
   --color-scrim: rgba(27, 36, 64, 0.25); /* focus mode dim over the scene */
   --color-scrim-strong: rgba(27, 36, 64, 0.6); /* behind modal objects (letter, notebook) */
 
+  /* The village map: the warm light of the morning (multiply), and the signs with the names */
+  --color-tint-morning: #fff3dc;
+  --color-sign: rgba(255, 253, 248, 0.88);
+
   /* Rosa's lantern: the night game */
   --color-lantern-dark: rgba(13, 18, 40, 0.94); /* outside the light */
   --color-lantern-dusk: rgba(13, 18, 40, 0.45); /* the edge of the light */
@@ -198,6 +202,7 @@
   --shadow-key-accent: 0 2px 6px rgba(27, 94, 102, 0.3); /* the same for the main button */
   --shadow-dock: 0 -10px 32px rgba(58, 74, 120, 0.26); /* the panel on the ground of the scene */
   --shadow-page: inset 0 0 40px rgba(185, 139, 90, 0.08); /* the aged edge of paper */
+  --shadow-picture: drop-shadow(0 3px 5px rgba(58, 74, 120, 0.3)); /* a picture you can press */
   --shadow-glow-gold: 0 0 16px rgba(255, 224, 138, 0.8);
 
   /* ---- Motion (art bible 12). Nothing is faster than 150 ms. ------------ */
@@ -209,6 +214,9 @@
   --motion-fade: 150ms; /* the simple fade used by reduced motion */
   --motion-stagger: 45ms; /* time between two cards that appear in a row */
   --motion-reward: 2000ms; /* the restored word: show, fly, spread (5.6) */
+  --motion-sails: 14s; /* the sails of the windmill turn one time */
+  --motion-smoke: 5s; /* smoke goes up from a chimney */
+  --motion-marker: 1400ms; /* the gold marker goes up and down */
   --motion-press: 1px; /* a pressed button goes down by this */
   --motion-distance: 12px; /* maximum travel of an interface element */
   --ease-out: cubic-bezier(0.22, 0.8, 0.36, 1);
@@ -234,7 +242,6 @@
   --size-portrait: 68px; /* the face of the speaker in the panel */
   --size-player-face: 44px; /* the player beside their own words */
   --size-player-figure: clamp(150px, 34vh, 380px); /* the player in the character screen */
-  --size-mode-icon: 36px; /* the icon of a free game on the home screen */
   --size-icon: 1.35em; /* interface icons follow the text beside them */
   --size-coin: 48px; /* coin and note pictures in the wallet */
   --size-seal: 28px;

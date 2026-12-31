@@ -25,8 +25,9 @@ test('the first quest gives XP, level 2 and the lights', async ({ page }) => {
   const level = page.getByTestId('open-level');
   await expect(level).toHaveAttribute('data-level', '2');
   await expect(level).toContainText('New');
-  await expect(page.locator('[data-object-id="home.lights"]')).toBeAttached();
   await screenshot(page, 'xp-home');
+  await page.getByTestId('open-hall').click();
+  await expect(page.locator('[data-object-id="home.lights"]')).toBeAttached();
   expect(errors).toEqual([]);
 });
 
@@ -86,6 +87,7 @@ test('a save from before the levels keeps its progress and gets its rewards', as
   // 4 quests with a star: 500 XP is level 4, with the cat and the cap.
   const open = page.getByTestId('open-level');
   await expect(open).toHaveAttribute('data-level', '4');
+  await page.getByTestId('open-hall').click();
   const cat = page.locator('[data-object-id="home.cat"]');
   await expect(cat).toBeAttached();
   await page.waitForTimeout(1000);
@@ -110,8 +112,9 @@ test('a save from before the levels keeps its progress and gets its rewards', as
   await waitForSavedSetting(page, 'character', { hat: 'cap', outfit: 'dress', hair: 'curly' });
   await page.reload();
   await expect(open).toHaveAttribute('data-level', '4');
+  await page.getByTestId('open-hall').click();
   await expect(page.locator('[data-object-id="home.lights"]')).toBeAttached();
   await expect(cat).toBeHidden();
-  await page.getByTestId('open-character').click();
+  await page.getByTestId('hall-character').click();
   await expect(page.locator('.character__stage')).toHaveAttribute('data-look', /\.cap\./);
 });

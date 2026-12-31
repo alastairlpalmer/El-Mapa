@@ -1,26 +1,4 @@
 /* Los recados: the messenger game. All values come from tokens.css. */
-.door__modes {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--space-2);
-  width: 100%;
-}
-
-.door__modes > * {
-  flex: 1 1 5.5rem;
-}
-
-/* A very small phone: one game in each row, so the names fit. */
-@media (max-width: 23rem) {
-  .door__modes {
-    grid-template-columns: 1fr;
-  }
-}
-
-.door__modes:empty {
-  display: none;
-}
-
 .messages-purse {
   display: flex;
   flex-wrap: wrap;

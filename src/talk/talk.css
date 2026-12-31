@@ -1,9 +1,4 @@
 /* Conversations with the people of a region. All values come from tokens.css. */
-.door__modes > .talk-button > .icon {
-  color: var(--color-correct);
-  background: var(--color-correct-bg);
-}
-
 .talk {
   position: absolute;
   inset: 0;

@@ -126,7 +126,6 @@ export const COPY = {
     title: 'La Casa',
     review: (n: number) => `Daily review: ${n} ${n === 1 ? 'word' : 'words'}`,
     reviewRound: (n: number, total: number) => `Daily review: ${n} of ${total} words`,
-    practise: 'Practice',
     startQuest: 'Start the next quest',
     goalDone: (n: number) =>
       `${n} new words today: your daily goal is done. You can stop here, or play more.`,
@@ -137,15 +136,11 @@ export const COPY = {
     welcome: 'Welcome home.',
     nextQuest: (quest: string) => `Next quest: ${quest}`,
     kitchenOpen: 'The kitchen is open.',
-    echoHelp: 'Write what you hear',
-    practiseHelp: 'Words you know',
-    modes: 'Practise more, if you want',
     questLine: (en: string, minutes: number | null) =>
       minutes ? `${en} · about ${minutes} minutes` : en,
     openMap: 'Open the map',
     nextRegion: (now: number, need: number) =>
       `The next region opens when you know ${need}% of the words here. Now you know ${now}%. The daily review helps most.`,
-    extras: 'to play',
   },
   chapter: {
     label: (region: string, n: number, all: number) => `${region} · Chapter ${n} of ${all}`,

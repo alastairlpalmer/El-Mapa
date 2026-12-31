@@ -7,7 +7,7 @@ The player makes their own character. Each choice is a Spanish sentence that the
 | Place           | What it shows                                              |
 | --------------- | ---------------------------------------------------------- |
 | First start     | The character screen, one time, after the ticket questions |
-| Home            | The character in the hall, and the "You" button            |
+| Home            | The character on the village map (tap it), and in the hall |
 | Settings        | Face, name, and a button to the screen                     |
 | Quests          | The face next to the player's own words. The mouth moves   |
 | Map             | The face on the region where the player is                 |

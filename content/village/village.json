@@ -1,0 +1,25 @@
+{
+  "review": "not_reviewed",
+  "places": {
+    "plaza": "la plaza",
+    "fountain": "la fuente",
+    "garden": "el jardín",
+    "home": "la casa",
+    "post": "el correo",
+    "workshop": "el taller",
+    "well": "el pozo",
+    "lamp": "el farol",
+    "painting": "el cuadro",
+    "museum": "el museo",
+    "library": "la biblioteca",
+    "school": "la escuela",
+    "tower": "la torre",
+    "world": "el mundo"
+  },
+  "residents": {
+    "donkey": "el burro",
+    "sheep": "la oveja",
+    "cat": "el gato",
+    "mill": "el molino"
+  }
+}

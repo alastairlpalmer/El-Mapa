@@ -1,7 +1,5 @@
 /** English interface text of the word workshop. All Spanish comes from content/. */
 export const WORKSHOP_COPY = {
-  button: 'Word rules',
-  buttonHelp: 'English to Spanish',
   intro: 'You know many Spanish words already. Learn a rule, change English words, and use them.',
   choose: 'Choose a rule',
   rules: (n: number, total: number) => `${n} of ${total} rules learned`,

@@ -76,7 +76,9 @@ test('touch a thing at home, and visit the plaza', async ({ page }, info) => {
   await loadSave(page, info.outputPath('save.json'));
   await expect(page.locator('.game-canvas')).toHaveAttribute('data-scene', 'casa.hall');
 
-  // Home: the word, then the English. A thing that the player has not met says nothing.
+  // Home: the hall of the house on the map.
+  await page.getByTestId('open-hall').click();
+  // The word, then the English. A thing that the player has not met says nothing.
   const word = wordOf('z1.la-puerta');
   const door = page.locator('[data-object-id="hall.puerta"]');
   await expect(door).toHaveText(word.es);
@@ -90,6 +92,8 @@ test('touch a thing at home, and visit the plaza', async ({ page }, info) => {
   await screenshot(page, 'home-things');
   await page.keyboard.press('Escape');
   await expect(label).toHaveCount(0);
+
+  await page.getByTestId('leave-hall').click();
 
   // The map: a finished stop has "Visit".
   await page.getByTestId('book-map').click();
@@ -120,5 +124,5 @@ test('touch a thing at home, and visit the plaza', async ({ page }, info) => {
   await page.getByTestId('visit-back').click();
   await expect(page.locator('.map-stops').first()).toBeVisible();
   await page.keyboard.press('Escape');
-  await expect(page.getByTestId('touch-things')).toBeVisible();
+  await expect(page.getByTestId('village')).toBeVisible();
 });

@@ -1,6 +1,5 @@
 /** English interface text of the character screen. The Spanish is in content/player/player.json. */
 export const PLAYER_COPY = {
-  nav: 'You',
   title: 'Your character',
   firstTitle: 'Who is on this journey?',
   firstHelp: 'Make your character. You can change it at any time.',

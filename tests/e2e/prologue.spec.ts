@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { expect, test } from '@playwright/test';
 import type { Page } from '@playwright/test';
-import { skipArrival } from './player';
+import { questSaved, skipArrival } from './player';
 
 /**
  * Plays the Prologue from the front door to the summary, like a player.
@@ -150,7 +150,7 @@ test('the Prologue plays to the end, and a reload keeps the place', async ({ pag
 
   // Home: La Casa offers the next quest. The progress stays after a reload.
   await expect(page.locator('.door-note')).toContainText('En la plaza');
-  await page.waitForTimeout(500);
+  await questSaved(page);
   await page.reload();
   await expect(page.locator('.door-note')).toContainText('En la plaza');
   expect(errors).toEqual([]);

@@ -1,0 +1,550 @@
+/* The village map: the home page. All values come from src/ui/tokens.css. See docs/village.md. */
+
+/* ---- The page: the map above, the card below ------------------------------------- */
+.screen.screen--village {
+  justify-content: flex-end;
+  padding: 0;
+  overflow: hidden;
+  background: var(--color-villaluz-olive);
+}
+
+.screen--village > .village {
+  position: relative;
+  flex: 1 1 0;
+  width: 100%;
+  min-height: 0;
+  /* The names and the marker have their own layers. The card is above all of them. */
+  isolation: isolate;
+}
+
+/* The map is larger than the screen of a small phone: only the map scrolls. */
+.village__view {
+  position: absolute;
+  inset: 0;
+  overflow: hidden auto;
+  scrollbar-width: none;
+  overscroll-behavior: contain;
+  container: village-view / size;
+}
+
+.screen--village > .door-note {
+  z-index: 1;
+  width: 100%;
+  max-height: 60%;
+  margin: 0;
+  padding: var(--space-3) var(--space-4) max(var(--space-4), env(safe-area-inset-bottom));
+  overflow-y: auto;
+  border-width: 1px 0 0;
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+  box-shadow: var(--shadow-dock);
+}
+
+/* The map says the rest, so the card is short: it leaves the room to the map. */
+@media (orientation: portrait) and (max-width: 40rem) {
+  .screen--village > .door-note {
+    gap: var(--space-1);
+  }
+
+  .screen--village .door-note__head {
+    font-size: var(--text-base);
+  }
+
+  .screen--village .door__go.button--quiet {
+    min-height: var(--touch-min);
+    padding-block: 0;
+    font-size: var(--text-base);
+    background: none;
+    border-color: transparent;
+    box-shadow: none;
+  }
+}
+
+.screen--hall > .door-note {
+  width: min(100%, 26rem);
+}
+
+/* The painting goes on past the map, but it does not make the page longer. */
+.village__field {
+  display: flow-root;
+  min-height: 100%;
+  overflow: clip;
+  background: var(--color-villaluz-olive);
+  /* The names of the last row stay above the card. */
+  padding-bottom: var(--space-6);
+}
+
+/* ---- The map ----------------------------------------------------------------- */
+.village__map {
+  position: relative;
+  /* All of the width of a phone. On a tablet, as large as the height allows. */
+  width: max(min(100cqw, 27rem), min(100cqw, 100cqh * var(--map-width) / var(--map-height)));
+  aspect-ratio: var(--map-width) / var(--map-height);
+  margin: max(0px, (100cqh - 100cqw * var(--map-height) / var(--map-width)) / 2) auto 0;
+  container: village-map / size;
+}
+
+/* The painting goes on past the edges of the map. */
+.village__ground {
+  position: absolute;
+  top: calc(var(--bleed-y) * -100%);
+  left: calc(var(--bleed-x) * -100%);
+  width: calc((1 + 2 * var(--bleed-x)) * 100%);
+  max-width: none;
+  height: calc((1 + 2 * var(--bleed-y)) * 100%);
+  /* The colour comes back with the words that the player knows. */
+  filter: saturate(calc(0.8 + 0.35 * var(--village-colour)));
+  pointer-events: none;
+  user-select: none;
+}
+
+/* The first light. The evening and the night have their own pictures. */
+.village__dawn {
+  position: absolute;
+  inset: -40%;
+  z-index: var(--z-scrim);
+  background: var(--color-tint-morning);
+  mix-blend-mode: multiply;
+  pointer-events: none;
+}
+
+/* ---- A place ------------------------------------------------------------------- */
+.place,
+.resident,
+.walker {
+  position: absolute;
+  margin: 0;
+  padding: 0;
+  font: inherit;
+  color: var(--color-text);
+  background: none;
+  border: 0;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* The foot of the building is at 90% of its picture. The name hangs below the foot. */
+.place {
+  --size: calc(var(--place-size) * 100cqw);
+  top: calc(var(--y) * 100% - var(--size) * 0.9);
+  /* No transform here: the names of a row stand above the roofs of the next row. */
+  left: calc(var(--x) * 100% - var(--size) / 2);
+  display: grid;
+  /* A long name goes past both sides of its picture. It does not move the picture. */
+  grid-template-columns: 100%;
+  justify-items: center;
+  width: var(--size);
+  border-radius: var(--radius-md);
+}
+
+.place__picture {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+}
+
+/* The outline of the building. The big picture shows through it, at the same place. */
+.place__cut {
+  position: absolute;
+  z-index: var(--depth);
+  top: calc(90% + var(--cut-y) * 100cqw);
+  left: calc(50% + var(--cut-x) * 100cqw);
+  width: calc(var(--cut-width) * 100cqw);
+  height: calc(var(--cut-height) * 100cqw);
+  background-image: var(--ground);
+  background-position: calc(var(--ground-x) * -100cqw) calc(var(--ground-y) * -100cqw);
+  background-size: calc((1 + 2 * var(--bleed-x)) * 100cqw) calc((1 + 2 * var(--bleed-y)) * 100cqh);
+  mask: var(--cut) 0 0 / 100% 100% no-repeat;
+  filter: saturate(calc(0.8 + 0.35 * var(--village-colour)));
+  transition: filter var(--motion-base) var(--ease-out);
+}
+
+.village[data-time='evening'] .resident img {
+  filter: brightness(0.86) sepia(0.12) saturate(1.15);
+}
+
+.village[data-time='night'] .resident img {
+  filter: brightness(0.5) saturate(0.8) hue-rotate(-8deg);
+}
+
+.place__label {
+  position: relative;
+  z-index: var(--z-scrim);
+  display: grid;
+  justify-items: center;
+  width: max-content;
+  margin-top: -3%;
+  padding: 0 var(--space-3) var(--space-1);
+  line-height: var(--leading-tight);
+  background: var(--color-sign);
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  transition: background-color var(--motion-fast) var(--ease-out);
+}
+
+.place__es {
+  font-size: var(--text-es);
+  font-weight: var(--weight-bold);
+}
+
+.place__en {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.place__mark {
+  position: absolute;
+  top: 0;
+  right: 0;
+  min-width: var(--space-5);
+  padding: 0 var(--space-1);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-bold);
+  line-height: var(--space-5);
+  text-align: center;
+  color: var(--color-gold-deep);
+  background: var(--color-gold-bg);
+  border: 1px solid var(--color-gold);
+  border-radius: var(--radius-pill);
+  translate: 40% -55%;
+}
+
+.place:hover .place__label,
+.place[data-target] .place__label {
+  background: var(--color-accent-bg);
+}
+
+.place:focus-visible,
+.resident:focus-visible,
+.walker:focus-visible {
+  outline: none;
+}
+
+.place:focus-visible .place__label,
+.resident:focus-visible .resident__picture,
+.walker:focus-visible .walker__turn {
+  border-radius: var(--radius-md);
+  box-shadow: var(--focus-ring);
+}
+
+/* A closed place is grey, like a word that the player does not know yet. It also has a lock. */
+.place[aria-disabled='true'] .place__cut {
+  filter: grayscale(0.92) contrast(0.8) brightness(1.08);
+}
+
+.village[data-time='night'] .place[aria-disabled='true'] .place__cut {
+  filter: grayscale(0.92) contrast(0.8) brightness(0.75);
+}
+
+.place[aria-disabled='true'] .place__label {
+  background: var(--color-surface-sunken);
+  box-shadow: none;
+}
+
+.place:not([aria-disabled='true']):hover .place__cut,
+.place[data-target] .place__cut {
+  filter: saturate(1.15) brightness(1.18);
+}
+
+/* The best next step: a gold star above the roof, and a gold edge on the name. */
+.place__next {
+  position: absolute;
+  z-index: var(--z-panel);
+  top: calc(var(--size) * 0.9 + var(--cut-y) * 100cqw);
+  display: grid;
+  place-items: center;
+  width: calc(var(--space-6) + var(--space-2));
+  height: calc(var(--space-6) + var(--space-2));
+  font-size: var(--text-lg);
+  color: var(--color-gold-deep);
+  background: var(--color-gold);
+  border: var(--border-width-strong) solid var(--color-surface);
+  /* A round pin with its point down. */
+  border-radius: var(--radius-pill) var(--radius-pill) 0;
+  box-shadow: var(--shadow-md);
+  translate: 0 -25%;
+  rotate: 45deg;
+  animation: village-marker var(--motion-marker) var(--ease-in-out) infinite alternate;
+}
+
+.place__next .icon {
+  rotate: -45deg;
+}
+
+.place[data-next] .place__label {
+  border: var(--border-width-strong) solid var(--color-gold);
+}
+
+/* The rows are close on a phone: the star stays off the name above it. */
+.village[data-shape='tall'] .place__next {
+  margin-top: calc(var(--size) * 0.16);
+}
+
+@keyframes village-marker {
+  to {
+    translate: 0 -45%;
+  }
+}
+
+/* ---- Things that move ------------------------------------------------------------ */
+.place__smoke {
+  position: absolute;
+  z-index: var(--depth);
+  top: calc(90% + var(--smoke-y) * 100cqw);
+  left: calc(50% + var(--smoke-x) * 100cqw);
+}
+
+.place__smoke i {
+  position: absolute;
+  bottom: 0;
+  width: calc(var(--size) * 0.08);
+  aspect-ratio: 1;
+  background: radial-gradient(closest-side, var(--color-surface), transparent);
+  border-radius: var(--radius-pill);
+  opacity: 0;
+  animation: village-smoke var(--motion-smoke) var(--ease-linear) infinite;
+}
+
+.place__smoke i:nth-child(2) {
+  animation-delay: calc(var(--motion-smoke) / -3);
+}
+
+.place__smoke i:nth-child(3) {
+  animation-delay: calc(var(--motion-smoke) / -1.5);
+}
+
+.place[aria-disabled='true'] .place__smoke {
+  display: none;
+}
+
+@keyframes village-smoke {
+  0% {
+    transform: translate(-50%, 0) scale(0.5);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.75;
+  }
+  100% {
+    transform: translate(60%, -420%) scale(1.8);
+    opacity: 0;
+  }
+}
+
+/* ---- The donkey, the sheep, the cat and the mill ----------------------------------- */
+.resident {
+  --share: 0.5;
+  top: calc(var(--y) * 100%);
+  left: calc(var(--x) * 100%);
+  display: grid;
+  place-items: end center;
+  width: max(var(--touch-min), var(--place-size) * var(--share) * 100cqw);
+  min-height: var(--touch-min);
+  translate: -50% -100%;
+}
+
+.resident[data-resident='sheep'] {
+  --share: 0.42;
+}
+
+.resident[data-resident='cat'] {
+  --share: 0.27;
+}
+
+.resident[data-resident='mill'] {
+  --share: 0.4;
+}
+
+.resident__picture {
+  position: relative;
+  display: block;
+  width: calc(var(--place-size) * var(--share) * 100cqw);
+}
+
+.resident__picture > img:first-child {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* The mill itself is in the big picture. Only its sails turn. They stand up, and the player looks
+   down on them, so the circle is a little flat. */
+.resident[data-resident='mill'] .resident__picture {
+  aspect-ratio: 1;
+  transform: translateY(8%) scaleY(0.8);
+}
+
+.resident__sails {
+  display: block;
+  width: 100%;
+  height: auto;
+  animation: village-sails var(--motion-sails) var(--ease-linear) infinite;
+}
+
+@keyframes village-sails {
+  to {
+    rotate: 360deg;
+  }
+}
+
+html:not([data-motion='reduced']) .resident__picture[data-hop] {
+  animation: village-hop var(--motion-slow) var(--ease-out) 2;
+}
+
+@keyframes village-hop {
+  40% {
+    transform: translateY(-22%) rotate(-4deg);
+  }
+}
+
+/* ---- The player ------------------------------------------------------------------ */
+.walker {
+  --size-player-figure: calc(var(--place-size) * 46cqw);
+  top: 0;
+  left: 0;
+  display: grid;
+  place-items: end center;
+  min-width: var(--touch-min);
+  /* At rest the player stands beside the door, so the building and its name stay clear. */
+  translate: calc(-50% - var(--place-size) * 38cqw) calc(-100% - var(--place-size) * 4cqw);
+  transition: translate var(--motion-base) var(--ease-out);
+}
+
+.walker[data-walks] {
+  translate: -50% -100%;
+}
+
+.walker__turn {
+  display: grid;
+}
+
+.walker__turn[data-turned] {
+  scale: -1 1;
+}
+
+.walker .avatar {
+  filter: var(--shadow-picture);
+}
+
+html:not([data-motion='reduced']) .walker[data-walks] .avatar {
+  transform-origin: 50% 100%;
+  animation: village-step var(--motion-base) var(--ease-in-out) infinite alternate;
+}
+
+@keyframes village-step {
+  from {
+    transform: rotate(-4deg);
+  }
+  to {
+    transform: translateY(-6%) rotate(4deg);
+  }
+}
+
+/* ---- A short message on the map ---------------------------------------------------- */
+.village__says {
+  position: absolute;
+  z-index: var(--z-sticky);
+  top: calc(var(--y) * 100% - var(--space-6));
+  left: clamp(7rem, var(--x) * 100%, 100% - 7rem);
+  width: max-content;
+  max-width: 13rem;
+  margin: 0;
+  padding: var(--space-2) var(--space-3);
+  text-align: center;
+  background: var(--color-surface);
+  border: var(--border-width) solid var(--color-accent);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  translate: -50% -100%;
+  pointer-events: none;
+  animation: rise-in var(--motion-base) var(--ease-out) both;
+}
+
+.village__says strong {
+  display: block;
+  font-size: var(--text-lg);
+}
+
+.village__says small {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+/* ---- A wide screen: the card stands on the field at the lower left -------------------- */
+@media (orientation: landscape) and (min-height: 40.01rem) {
+  .screen--village > .door-note {
+    position: absolute;
+    bottom: var(--space-4);
+    left: var(--space-4);
+    width: 25rem;
+    max-height: calc(100% - var(--space-6));
+    padding: var(--space-4);
+    border-width: 1px;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+  }
+
+  .village__map {
+    width: max(44rem, min(100cqw, 100cqh * var(--map-width) / var(--map-height)));
+  }
+}
+
+/* A phone on its side, or a low window: the card stands beside the tall map. */
+@media (orientation: landscape) and (max-height: 40rem) {
+  .screen.screen--village {
+    flex-direction: row-reverse;
+    align-items: stretch;
+  }
+
+  .screen--village > .door-note {
+    position: relative;
+    inset: auto;
+    flex: none;
+    align-content: center;
+    width: 17rem;
+    max-height: none;
+    border-radius: 0;
+  }
+}
+
+/* On a narrow phone the small line gives its room to the Spanish name. */
+@media (max-width: 26rem) {
+  .place__label {
+    padding: 0 var(--space-2) var(--space-1);
+  }
+
+  .place__en {
+    font-size: var(--text-xs);
+  }
+}
+
+/* Large text: the name of the place is the most important. The rest is in the message. */
+@media (max-width: 40rem) {
+  :root[data-text-size='large'] .place__en {
+    display: none;
+  }
+
+  :root[data-text-size='large'] .place__es {
+    font-size: var(--text-md);
+  }
+}
+
+/* ---- Less motion, more contrast ------------------------------------------------------ */
+[data-motion='reduced'] :is(.place__smoke i, .resident__sails, .place__next) {
+  animation: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root:not([data-motion='full'])
+    :is(.place__smoke i, .resident__sails, .place__next, .resident__picture, .avatar) {
+    animation: none;
+  }
+}
+
+[data-contrast='high'] .place__label {
+  border: var(--border-width) solid var(--color-border);
+}
