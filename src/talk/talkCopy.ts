@@ -1,7 +1,7 @@
 /** English interface text of the conversations. All Spanish comes from content/. */
 export const TALK_COPY = {
   button: 'Talk to people',
-  buttonHelp: 'Meet someone and reply',
+  buttonHelp: 'Meet and reply',
   intro: 'You meet someone by chance. Your reply changes what they say next.',
   choose: 'Where do you want to go?',
   people: (n: number) => `${n} ${n === 1 ? 'person' : 'people'}`,
