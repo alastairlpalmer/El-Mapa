@@ -8,6 +8,7 @@ import {
   tilesCanFormAnswer,
   validateContent,
 } from '../../src/content/validate';
+import { PLACE_IDS, RESIDENT_IDS } from '../../src/village/plan';
 import {
   QUEST_FILE,
   WORDS_FILE,
@@ -790,6 +791,21 @@ describe('story/recaps.json', () => {
   it('refuses an id that is not a quest id, and a placeholder', () => {
     expect(recaps('the-plaza').issues[0]?.rule).toBe('schema');
     expect(recaps('z1.q1-plaza', 'Hello {playerName}.').issues[0]?.rule).toBe('schema');
+  });
+});
+
+describe('village/village.json', () => {
+  it('needs a name for each place, and each name must be a word of the game', () => {
+    const places = Object.fromEntries(PLACE_IDS.map((id) => [id, 'la casa']));
+    const residents = Object.fromEntries(RESIDENT_IDS.map((id) => [id, 'el gato']));
+    const village = (data: object) =>
+      parseContentFiles({ 'village/village.json': { review: 'not_reviewed', ...data } });
+    const { bundle, issues } = village({ places, residents });
+    expect(issues).toEqual([]);
+    expect(validateContent(bundle).filter((i) => i.rule === 'unknown-word')).toHaveLength(
+      PLACE_IDS.length + RESIDENT_IDS.length,
+    );
+    expect(village({ places: { plaza: 'la plaza' }, residents }).issues[0]?.rule).toBe('schema');
   });
 });
 

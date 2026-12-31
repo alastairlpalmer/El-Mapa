@@ -1,17 +1,12 @@
 import { useCallback, useEffect, useRef, useState, type CSSProperties } from 'react';
 import { HOME_AFTER, KITCHEN_QUEST, KITCHEN_ROOM } from '@/app/home';
-import { EchoButton } from '@/ui/components/EchoButton';
-import { LanternButton } from '@/lantern/LanternButton';
-import { MessagesButton } from '@/messages/MessagesButton';
-import { WorkshopButton } from '@/workshop/WorkshopButton';
 import { SceneHotspots } from '@/scenes/SceneHotspots';
 import { PLAYER_OBJECT } from '@/scenes/types';
-import { canOpenNextZone, openExtras } from '@/engine/unlocks';
+import { canOpenNextZone } from '@/engine/unlocks';
 import { REVIEW_MAX_WORDS } from '@/learner/review';
 import { CharacterScreen } from '@/player/CharacterScreen';
 import { PLAYER_COPY } from '@/player/playerCopy';
 import { useModeStore } from '@/modes/modeStore';
-import { PlayerFaceIcon } from '@/player/PlayerFaceIcon';
 import { HomeThings } from '@/progress/HomeThings';
 import { LevelButton } from '@/progress/LevelButton';
 import { LevelScreen } from '@/progress/LevelScreen';
@@ -22,10 +17,12 @@ import { assetUrl } from '@/ui/asset';
 import { DoorWelcome } from '@/ui/components/DoorWelcome';
 import { bookContent, questMinutes, questTitle } from '@/ui/contentLookup';
 import { COPY } from '@/ui/copy';
-import { ModeButtonText } from '@/ui/components/ModeButtonText';
-import { Icon } from '@/ui/icons';
-import { BOOK_ICONS, HomeBook, type BookTab } from '@/ui/screens/HomeBook';
+import { HomeBook, type BookTab } from '@/ui/screens/HomeBook';
 import { ZONE_COPY } from '@/ui/zoneCopy';
+import type { PlaceId } from '@/village/plan';
+import { usePlaces } from '@/village/usePlaces';
+import { Village } from '@/village/Village';
+import { VILLAGE_COPY } from '@/village/villageCopy';
 import { HomeThings as HallWords } from '@/visit/HomeThings';
 
 /** The scene object of the front door. The door hotspot does the same as the button. */
@@ -38,7 +35,20 @@ const TITLE_STYLE = {
   '--title-scroll': `url("${assetUrl('art/book/title.webp')}")`,
 } as CSSProperties;
 
-/** The front door: the start screen (screens.md S2a). */
+/** The page of Rosa's book that a place on the village map opens. */
+const BOOK_PLACES: Partial<Record<PlaceId, BookTab>> = {
+  world: 'map',
+  library: 'story',
+  painting: 'gallery',
+  museum: 'museum',
+  school: 'journal',
+  tower: 'stats',
+};
+
+/**
+ * The front door: the start screen (screens.md S2a). After the Prologue it is the home page:
+ * the village map, or the hall of La Casa (docs/village.md).
+ */
 export function DoorScreen() {
   const authStatus = useAuthStore((s) => s.status);
   const playLocal = useAuthStore((s) => s.playLocal);
@@ -48,20 +58,22 @@ export function DoorScreen() {
   const resumeId = useGameStore((s) => s.profile?.settings.resume?.questId ?? null);
   const startQuest = useGameStore((s) => s.startQuest);
   const startReview = useGameStore((s) => s.startReview);
+  const startEcho = useGameStore((s) => s.startEcho);
+  const enter = useModeStore((s) => s.enter);
+  const places = usePlaces();
   const collectibles = useGameStore((s) => s.collectibles);
   const newZone = useGameStore((s) => s.newZone);
   const zone = useGameStore((s) => s.zone);
-  const openZones = useGameStore((s) => s.openZones);
   const progress = useGameStore((s) => s.progress);
   const newZoneName = bookContent().zones.find((z) => z.zone === newZone)?.name.es ?? null;
   // Recounted on every store change (a sync or a finished session).
   const due = useGameStore((s) => s.dueCount());
-  const canPractise = useGameStore((s) => s.canPractise());
   const hasVoice = useGameStore((s) => s.hasVoice);
   const newWordsToday = useGameStore((s) => s.newWordsToday);
   const goal = useGameStore((s) => s.profile?.settings.newWordsPerDay ?? Infinity);
   const buttonRef = useRef<HTMLButtonElement>(null);
   const [character, setCharacter] = useState(false);
+  const [hall, setHall] = useState(false);
   const [levelOpen, setLevelOpen] = useState(false);
   const closeLevel = useCallback(() => setLevelOpen(false), []);
   const [book, setBook] = useState<BookTab | null>(() =>
@@ -96,7 +108,7 @@ export function DoorScreen() {
 
   const offerReview = home && !canResume && due > 0;
   if (offerReview) {
-    note = [COPY.home.welcome, COPY.home.reviewHelp];
+    note = [COPY.home.reviewHelp];
     if (nextQuestId) label = COPY.home.startQuest;
   } else if (home && nextQuestId && title && !canResume) {
     note = [
@@ -125,18 +137,6 @@ export function DoorScreen() {
     }
   }
   if (toNewRegion) label = COPY.home.openMap;
-  const extras = {
-    map: home && zoneFile ? openExtras('side', [zoneFile], questProgress) : 0,
-    gallery: home
-      ? openExtras(
-          'culture',
-          bookContent().zones.filter((z) => openZones.includes(z.zone)),
-          questProgress,
-        )
-      : 0,
-  };
-  const practise = home && !offerReview && !canResume && canPractise;
-
   const goalDone = home && !offerReview && nextQuestId !== null && newWordsToday >= goal;
 
   const go = () => {
@@ -147,14 +147,29 @@ export function DoorScreen() {
     }
   };
 
+  const inVillage = home && !needsLogin && !hall;
+  const inHall = home && !needsLogin && hall;
+  const nextPlace: PlaceId = offerReview ? 'garden' : toNewRegion ? 'world' : 'plaza';
+  const openPlace = (place: PlaceId) => {
+    const tab = BOOK_PLACES[place];
+    if (tab) setBook(tab);
+    else if (place === 'plaza') go();
+    else if (place === 'garden') void startReview(due > 0 ? undefined : 'extra');
+    else if (place === 'home') setHall(true);
+    else if (place === 'post') enter('messages');
+    else if (place === 'workshop') enter('workshop');
+    else if (place === 'lamp') enter('lantern');
+    else if (place === 'well') void startEcho();
+  };
+
   return (
     <>
       {!needsLogin && !home && (
         <SceneHotspots hotspots={[{ id: DOOR_OBJECT, label: label }]} onSelect={go} />
       )}
-      {!needsLogin && home && !character && !book && <HallWords />}
-      {!needsLogin && home && !character && !book && (
+      {inHall && !character && (
         <>
+          <HallWords />
           <HomeThings />
           <SceneHotspots
             hotspots={[{ id: PLAYER_OBJECT, label: PLAYER_COPY.tapFigure }]}
@@ -162,11 +177,37 @@ export function DoorScreen() {
           />
         </>
       )}
-      <div className="screen screen--door">
+      <div
+        className={`screen screen--door ${inVillage ? 'screen--village' : ''} ${inHall ? 'screen--hall' : ''}`}
+      >
+        {inVillage && (
+          <Village
+            colour={useGameStore.getState().villageColour()}
+            places={places}
+            next={nextPlace}
+            testIds={{
+              plaza: 'place-plaza',
+              garden: due > 0 ? 'place-garden' : 'start-practice',
+              home: 'open-hall',
+              post: 'open-messages',
+              workshop: 'open-workshop',
+              lamp: 'open-lantern',
+              well: 'start-echo',
+              world: 'book-map',
+              library: 'book-story',
+              painting: 'book-gallery',
+              museum: 'book-museum',
+              school: 'book-journal',
+              tower: 'book-stats',
+            }}
+            onOpen={openPlace}
+            onSelf={() => setCharacter(true)}
+          />
+        )}
         <h1 className={firstRun ? 'door__title' : 'visually-hidden'} style={TITLE_STYLE}>
           {COPY.gameTitle}
         </h1>
-        <section className="door-note" aria-label="Front door">
+        <section className="door-note" aria-label={inHall ? VILLAGE_COPY.hall.label : 'Front door'}>
           {needsLogin ? (
             <DoorWelcome
               ready={questId !== null}
@@ -176,6 +217,28 @@ export function DoorScreen() {
                 if (firstRun) go();
               }}
             />
+          ) : inHall ? (
+            <>
+              <LevelButton onOpen={() => setLevelOpen(true)} />
+              <p>{VILLAGE_COPY.hall.help}</p>
+              <button
+                type="button"
+                className="button door__go"
+                data-testid="leave-hall"
+                autoFocus
+                onClick={() => setHall(false)}
+              >
+                {VILLAGE_COPY.hall.back}
+              </button>
+              <button
+                type="button"
+                className="button button--quiet"
+                data-testid="hall-character"
+                onClick={() => setCharacter(true)}
+              >
+                {VILLAGE_COPY.hall.character}
+              </button>
+            </>
           ) : (
             <>
               {home && <LevelButton onOpen={() => setLevelOpen(true)} />}
@@ -224,63 +287,6 @@ export function DoorScreen() {
               >
                 {label}
               </button>
-              {home && (
-                <>
-                  <p className="home__line">{COPY.home.modes}</p>
-                  <div className="door__modes" role="group" aria-label={COPY.home.modes}>
-                    {practise && (
-                      <button
-                        type="button"
-                        className="button button--quiet door__go practice-button"
-                        data-testid="start-practice"
-                        onClick={() => void startReview('extra')}
-                      >
-                        <Icon name="again" />
-                        <ModeButtonText help={COPY.home.practiseHelp}>
-                          {COPY.home.practise}
-                        </ModeButtonText>
-                      </button>
-                    )}
-                    <MessagesButton />
-                    <WorkshopButton />
-                    <LanternButton />
-                    {!canResume && <EchoButton />}
-                  </div>
-                </>
-              )}
-              {home && (
-                <nav className="home__book" aria-label={COPY.book.open}>
-                  <button
-                    type="button"
-                    className="home__tab"
-                    data-testid="open-character"
-                    onClick={() => setCharacter(true)}
-                  >
-                    <PlayerFaceIcon />
-                    {PLAYER_COPY.nav}
-                  </button>
-                  {(['map', 'story', 'gallery', 'museum', 'journal', 'stats'] as const).map(
-                    (tab) => (
-                      <button
-                        key={tab}
-                        type="button"
-                        className="home__tab"
-                        data-testid={`book-${tab}`}
-                        onClick={() => setBook(tab)}
-                      >
-                        <Icon name={BOOK_ICONS[tab]} />
-                        {COPY.book.tabs[tab]}
-                        {(tab === 'map' || tab === 'gallery') && extras[tab] > 0 && (
-                          <span className="home__new">
-                            {extras[tab]}
-                            <span className="visually-hidden"> {COPY.home.extras}</span>
-                          </span>
-                        )}
-                      </button>
-                    ),
-                  )}
-                </nav>
-              )}
             </>
           )}
         </section>

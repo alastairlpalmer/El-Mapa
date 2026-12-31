@@ -19,6 +19,7 @@ import type {
   Postcard,
   Quest,
   OpeningFile,
+  VillageFile,
   RecapsFile,
   Step,
   Task,
@@ -83,6 +84,7 @@ export interface ContentBundle {
   echo?: Sourced<EchoFile>;
   recaps?: Sourced<RecapsFile>;
   opening?: Sourced<OpeningFile>;
+  village?: Sourced<VillageFile>;
   challenge?: Sourced<ChallengeFile>;
   /** content/packs/packs.json: the shared words of the pack rounds. */
   packText?: Sourced<PacksText>;
@@ -343,6 +345,24 @@ function openingIssues(bundle: ContentBundle): ContentIssue[] {
   );
 }
 
+/** The names on the village map are real words of the game, so they have a voice and a meaning. */
+function villageIssues(bundle: ContentBundle): ContentIssue[] {
+  const village = bundle.village;
+  if (!village || bundle.zones.some((z) => z.broken?.includes('words'))) return [];
+  const known = new Set(bundle.zones.flatMap((z) => z.words?.data.words.map((w) => w.es) ?? []));
+  return (['places', 'residents'] as const).flatMap((part) =>
+    Object.entries(village.data[part])
+      .filter(([, word]) => !known.has(word))
+      .map(([id, word]) => ({
+        severity: 'error' as const,
+        file: village.file,
+        path: `${part}.${id}`,
+        rule: 'unknown-word',
+        message: `no word "${word}" in the game`,
+      })),
+  );
+}
+
 // ---------------------------------------------------------------------------
 // Main entry
 // ---------------------------------------------------------------------------
@@ -357,6 +377,7 @@ export function validateContent(
     ...workshopIssues(bundle),
     ...recapIssues(bundle),
     ...openingIssues(bundle),
+    ...villageIssues(bundle),
   ];
   const add = (severity: Severity, file: string, path: string, rule: string, message: string) => {
     issues.push({ severity, file, path, rule, message });
@@ -1290,6 +1311,7 @@ export function summarizeContent(bundle: ContentBundle): ContentSummary {
   if (bundle.echo) countReview(bundle.echo.data.review);
   if (bundle.recaps) countReview(bundle.recaps.data.review);
   if (bundle.opening) countReview(bundle.opening.data.review);
+  if (bundle.village) countReview(bundle.village.data.review);
   if (bundle.challenge) countReview(bundle.challenge.data.review);
   if (bundle.packText) countReview(bundle.packText.data.review);
   for (const zone of bundle.zones) {

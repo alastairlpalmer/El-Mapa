@@ -23,7 +23,8 @@
 | XP, levels and rewards       | Built and playable. See `docs/levels.md`. Spanish not checked: see `native-check/levels.md`.                                                               |
 | Stats and fluency tracker    | Built and tested. Learning time, effort for each word, levels, date of the goal. See `docs/stats.md`.                                                      |
 | Opening film                 | A globe tells the story each time the game opens. Built and tested. See `docs/opening.md`.                                                                 |
+| Village map (home page)      | The home page is a map of Villaluz with 13 places. Built and tested. See `docs/village.md`. Spanish not checked: `native-check/village.md`.                |
 
 Next action: the owner plays Zone 1 and Zone 2 (`gate-checks/phase-2.md`, `phase-3.md`, `phase-5.md`). Phase 4 needs a Claude API key (`docs/ai-feedback.md`).
 
-Note: the name and the form of address are on the "Your character" screen (home, "You").
+Note: the name and the form of address are on the "Your character" screen (tap your character on the map).

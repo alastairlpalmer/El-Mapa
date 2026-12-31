@@ -419,11 +419,6 @@
   grid-column: 1 / -1;
 }
 
-.home__tab .avatar--round {
-  width: var(--size-seal);
-  margin: calc(var(--border-width) * -1) 0;
-}
-
 /* The player stands on the map, above the pin of the region. */
 .book-map__pin .avatar--round {
   position: absolute;

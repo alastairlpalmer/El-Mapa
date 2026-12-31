@@ -50,6 +50,7 @@ Spanish is the controls. Every task is an action in the game world, not a quiz s
 | `src/progress` | XP, levels, rewards                               |
 | `src/services` | Supabase, auth, speech, answer checker            |
 | `src/store`    | Zustand stores                                    |
+| `src/village`  | The home page: the village map and its places     |
 | `src/ui`       | Shared components and `tokens.css`                |
 | `src/content`  | Zod schemas, validation, content loader           |
 | `assets/`      | Art and audio (served as the public folder)       |

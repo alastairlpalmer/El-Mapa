@@ -6,6 +6,7 @@
  * `validate.ts`. The guide for content authors is `docs/content-schema.md`.
  */
 import { z } from 'zod';
+import { PLACE_IDS, RESIDENT_IDS } from '../village/plan';
 import { templateErrors } from './template';
 
 // ---------------------------------------------------------------------------
@@ -745,6 +746,17 @@ export const OpeningFileSchema = z.strictObject({
 });
 
 // ---------------------------------------------------------------------------
+// The village map (the home page)
+// ---------------------------------------------------------------------------
+
+/** The Spanish names on the village map. Each one must be a word of the game, with its article. */
+export const VillageFileSchema = z.strictObject({
+  review: ReviewStatusSchema,
+  places: z.record(z.enum(PLACE_IDS), SpanishTextSchema.max(16)),
+  residents: z.record(z.enum(RESIDENT_IDS), SpanishTextSchema.max(16)),
+});
+
+// ---------------------------------------------------------------------------
 // Word packs
 // ---------------------------------------------------------------------------
 
@@ -1094,6 +1106,7 @@ export type LanternFile = z.infer<typeof LanternFileSchema>;
 export type EchoFile = z.infer<typeof EchoFileSchema>;
 export type RecapsFile = z.infer<typeof RecapsFileSchema>;
 export type OpeningFile = z.infer<typeof OpeningFileSchema>;
+export type VillageFile = z.infer<typeof VillageFileSchema>;
 export type ChallengeFile = z.infer<typeof ChallengeFileSchema>;
 export type PackFile = z.infer<typeof PackFileSchema>;
 export type PackWord = z.infer<typeof PackWordSchema>;

@@ -919,7 +919,7 @@ Pillar 4: the world is the interface. Each tool is an object in the world. But a
 | Rule                | Value                                                                                                                       |
 | ------------------- | --------------------------------------------------------------------------------------------------------------------------- |
 | One strong button   | One filled button in a view. All other actions are Secondary or Ghost.                                                      |
-| Same job, same look | All free games on the home screen have the same card. The colour of a game is in its icon only.                             |
+| Same job, same look | All places on the village map have the same label. The painting shows which place it is (`docs/village.md`).                |
 | Tabs                | The same in all books: a name, and a line below the open tab. No boxes.                                                     |
 | Leather edge        | `--border-cover` (4 px) on the book, the games and the character screen                                                     |
 | Pressed buttons     | A soft shadow, not a thick lower edge                                                                                       |

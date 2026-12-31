@@ -20,6 +20,7 @@ import {
   PostcardSchema,
   QuestSchema,
   OpeningFileSchema,
+  VillageFileSchema,
   RecapsFileSchema,
   WordsFileSchema,
   ZoneFileSchema,
@@ -115,6 +116,12 @@ export function parseContentFiles(files: RawContentFiles, rootLabel = 'content')
     if (relPath === 'story/opening.json') {
       const data = parse(file, OpeningFileSchema, raw);
       if (data) bundle.opening = { file, data };
+      continue;
+    }
+
+    if (relPath === 'village/village.json') {
+      const data = parse(file, VillageFileSchema, raw);
+      if (data) bundle.village = { file, data };
       continue;
     }
 

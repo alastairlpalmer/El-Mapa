@@ -166,6 +166,10 @@ Laptop: the door is in the centre. The note panel is at the bottom centre (maxim
 
 **Accessibility:** One `h1` (the title, visually hidden on return visits). The primary button has focus at load. The note is normal text, not an image.
 
+### S2a-1. The village map (home page after the Prologue)
+
+The owner asked for a home page that is more fun than a control panel (2026-12-31). The home page is now a painted map. See `docs/village.md`.
+
 ### S2a-2. Ticket card (first-run questions)
 
 A card in the style of a bus ticket to Villaluz. Two parts, one question each.
