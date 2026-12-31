@@ -792,3 +792,15 @@ describe('story/recaps.json', () => {
     expect(recaps('z1.q1-plaza', 'Hello {playerName}.').issues[0]?.rule).toBe('schema');
   });
 });
+
+describe('story/opening.json', () => {
+  const opening = (words: string[]) =>
+    parseContentFiles({ 'story/opening.json': { review: 'not_reviewed', words } });
+
+  it('takes three words, and each one must be a word of the game', () => {
+    const { bundle, issues } = opening(['hola', 'la casa', 'el sol']);
+    expect(issues).toEqual([]);
+    expect(validateContent(bundle).filter((i) => i.rule === 'unknown-word')).toHaveLength(3);
+    expect(opening(['hola']).issues[0]?.rule).toBe('schema');
+  });
+});

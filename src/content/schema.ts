@@ -734,6 +734,17 @@ export const RecapsFileSchema = z.strictObject({
 });
 
 // ---------------------------------------------------------------------------
+// The opening film
+// ---------------------------------------------------------------------------
+
+/** The Spanish words that fly to the globe and bring back its colour. */
+export const OpeningFileSchema = z.strictObject({
+  review: ReviewStatusSchema,
+  /** Each one must be a word of the game. */
+  words: z.array(SpanishTextSchema.max(14)).length(3),
+});
+
+// ---------------------------------------------------------------------------
 // Word packs
 // ---------------------------------------------------------------------------
 
@@ -1082,6 +1093,7 @@ export type LanternSecret = z.infer<typeof LanternSecretSchema>;
 export type LanternFile = z.infer<typeof LanternFileSchema>;
 export type EchoFile = z.infer<typeof EchoFileSchema>;
 export type RecapsFile = z.infer<typeof RecapsFileSchema>;
+export type OpeningFile = z.infer<typeof OpeningFileSchema>;
 export type ChallengeFile = z.infer<typeof ChallengeFileSchema>;
 export type PackFile = z.infer<typeof PackFileSchema>;
 export type PackWord = z.infer<typeof PackWordSchema>;

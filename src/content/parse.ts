@@ -19,6 +19,7 @@ import {
   ProgressFileSchema,
   PostcardSchema,
   QuestSchema,
+  OpeningFileSchema,
   RecapsFileSchema,
   WordsFileSchema,
   ZoneFileSchema,
@@ -108,6 +109,12 @@ export function parseContentFiles(files: RawContentFiles, rootLabel = 'content')
     if (relPath === 'story/recaps.json') {
       const data = parse(file, RecapsFileSchema, raw);
       if (data) bundle.recaps = { file, data };
+      continue;
+    }
+
+    if (relPath === 'story/opening.json') {
+      const data = parse(file, OpeningFileSchema, raw);
+      if (data) bundle.opening = { file, data };
       continue;
     }
 

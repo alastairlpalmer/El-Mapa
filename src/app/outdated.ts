@@ -1,4 +1,5 @@
 import { create } from 'zustand';
+import { skipOpeningAfterReload } from '@/opening/openingStore';
 
 const KEY = 'elmapa.reloadedAt';
 const AGAIN_AFTER_MS = 60_000;
@@ -19,6 +20,7 @@ export function reloadWhenOutdated(): void {
     }
     if (Date.now() - last < AGAIN_AFTER_MS) return;
     event.preventDefault();
+    skipOpeningAfterReload();
     window.location.reload();
   });
 }
@@ -47,7 +49,10 @@ export function watchForNewVersion(reload = () => window.location.reload()): voi
   worker.addEventListener('controllerchange', () => {
     if (!hadVersion) hadVersion = true;
     else if (touched) useNewVersion.setState({ ready: true });
-    else reload();
+    else {
+      skipOpeningAfterReload();
+      reload();
+    }
   });
 
   // A page can stay open for days: ask for a new version from time to time.

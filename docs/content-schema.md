@@ -27,6 +27,7 @@ An **error** gives exit code 1 and stops `npm run build`. A **warning** is only 
 content/
   grammar/powers.json              grammar powers and tool cards
   story/recaps.json                the story so far, for the book
+  story/opening.json               the Spanish words of the opening film
   player/player.json               names and lines for the player's character
   zones/zone1/
     zone.json                      zone data, characters, quest order, unlock rule
@@ -517,6 +518,17 @@ The Story page in Rosa's book shows one short recap for each finished main quest
 - A quest with no recap is not on the page. This is not an error. Culture lessons are never on the page.
 - An id with no quest is an error (`unknown-quest`).
 - Letters come from the `letter` steps of the quest. Do not copy them here.
+
+## story/opening.json
+
+The opening film (`docs/opening.md`) shows three Spanish words that fly to the globe.
+
+```json
+{ "review": "not_reviewed", "words": ["hola", "la casa", "el sol"] }
+```
+
+- Three words, 14 characters or less.
+- Each one must be a word of the game, spelled the same (`unknown-word`).
 
 ## challenge/challenge.json
 

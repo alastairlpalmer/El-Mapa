@@ -43,6 +43,7 @@ Spanish is the controls. Every task is an action in the game world, not a quiz s
 | `content/`     | Words, quests, letters, postcards, grammar (JSON) |
 | `src/app`      | App shell, layout, settings                       |
 | `src/scenes`   | Phaser scenes and the React mount                 |
+| `src/opening`  | The opening film with the globe                   |
 | `src/engine`   | Quest runner, dialogue, tasks, unlocks            |
 | `src/learner`  | SRS wrapper, mastery, stats                       |
 | `src/player`   | The player's character: look, screen, faces       |
