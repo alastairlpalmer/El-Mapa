@@ -13,6 +13,7 @@ from mathutils import noise as mnoise
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
+import future  # noqa: E402
 import materials  # noqa: E402
 import places  # noqa: E402
 from kit import Mat, Mesh, cloud_mesh, leaves_at, lin  # noqa: E402
@@ -35,6 +36,7 @@ PITCH = math.radians(41)
 S, C = math.sin(PITCH), math.cos(PITCH)
 bx, by = plan['bleed']
 W, H = plan['width'], plan['height']
+LAMPS = ('#FFB45E', '#6FE7F5', '#C78BFF')  # the lights of the night, in turn
 HORIZON = 84 if A.shape == 'wide' else 74
 
 
@@ -183,7 +185,7 @@ band = np.stack([river + nor * o for o in np.linspace(-34, 34, 7)], 1)
 sheet('river', band[..., 0], band[..., 1], np.full(band.shape[:2], -0.105), k['water'])
 
 # Hills behind the village, one behind the other.
-haze = {'day': '#BFD3E6', 'evening': '#E8B49A', 'night': '#27325C'}[A.time]
+haze = {'day': '#BFD3E6', 'evening': '#E8B49A', 'night': '#3A2F78'}[A.time]
 for i, (crest, amount, tone, wave) in enumerate(((HORIZON - 34, 0.2, '#7F9150', 13), (HORIZON - 52, 0.5, '#6F8A5A', 18), (HORIZON - 72, 0.8, '#6E86A0', 26))):
     m = materials.far(f'far{i}', tone, haze, amount)
     xs = np.arange(X0, X1 + 16, 16)
@@ -472,6 +474,7 @@ x, y = plan['residents']['mill']
 m = places.Site('mill', k, spot(x, y, 0.0), 0.0, 30, 0.62)
 places.mill(m)
 m.finish()
+future.extras(plan, A.shape, spot, k)
 
 # ---- Light ------------------------------------------------------------------------------
 world = bpy.data.worlds.new('sky')
@@ -504,7 +507,7 @@ else:
 if night or evening:
     for i, (x, y, z, size) in enumerate(warm):
         p = bpy.data.lights.new(f'lamp{i}', 'POINT')
-        p.color, p.shadow_soft_size = lin('#FFB45E')[:3], size * 0.9
+        p.color, p.shadow_soft_size = lin(LAMPS[i % 3] if night else '#FFB45E')[:3], size * 0.9
         p.energy = (2.2 if size < 0.06 else 4.5 if size < 0.1 else 15) * (1 if night else 0.4)
         ob = bpy.data.objects.new(p.name, p)
         ob.location = (x, y - 0.02 - size * 1.3, z - size * 0.8)

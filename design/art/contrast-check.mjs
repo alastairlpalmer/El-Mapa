@@ -62,7 +62,8 @@ const text = [
   ['--color-ink', '--color-letter', 7, 'Handwriting on letter paper'],
   ['--color-text', '--color-letter', 7, 'Clean-font letter text'],
   ['--color-text', '--color-diary', 7, 'Notebook page text'],
-  ['--color-diary', '--color-leather', 7, 'Label on the notebook cover'],
+  ['--color-diary', '--color-cover', 7, 'Label on the notebook cover'],
+  ['--color-lettering', '--color-lettering-edge', 7, 'Names that are written on the village map'],
   ['--color-sepia-600', '--color-sepia-100', 7, 'Ink on a sepia still (decorative captions only)'],
 ];
 const nonText = [

@@ -1,5 +1,6 @@
 """The materials of the village: plaster, clay, stone, wood, plants, water."""
 
+import future
 from kit import Mat, lin
 
 NIGHT = {'on': False, 'power': 1.0}
@@ -165,6 +166,7 @@ def ground(mask_path, size, corner):
     m.link(p, v.inputs['Vector'])
     pebbles = m.math('MULTIPLY', m.step(v.outputs['Distance'], 0.1, 0.4, 1, 0), way)
     m.bump(m.math('ADD', m.math('MULTIPLY', fine, 1.0), m.math('ADD', m.math('MULTIPLY', pebbles, 0.5), m.math('ADD', m.math('MULTIPLY', ruts, -0.7), m.math('MULTIPLY', m.math('MULTIPLY', pave, joint), 1.1)))), 0.025, 0.7)
+    future.road_light(m, road, img.outputs['Alpha'])
     return m.m
 
 
@@ -214,16 +216,17 @@ def make():
         'hair': plain('hair', '#33231B', 0.8, change=0.05),
         'paper': plain('paper', '#F5EBD2', 0.9, change=0.12),
         'board': plain('board', '#2F4A3C', 0.9),
+        'frame_light': plain('frame_light', '#F3EAD6', 0.5, change=0.05),
         'postbox': plain('postbox', '#E8AE22', 0.35, change=0.1),
         'soil': plain('soil', '#6B4A2E', 1),
-        'window': lit('window', '#26364D', '#FFB347', 3.2),
+        'window': lit('window', '#4F8FA8', '#FFB347', 3, 0.25),
         'inside': lit('inside', '#8A5A30', '#FFB04A', 2.4, 0.25),
         'lamp': lit('lamp', '#FFE9BC', '#FFC466', 14, 0.9),
         'water': water(),
         'foam': plain('foam', '#F3FBFF', 0.3, change=0.0),
-        'olive_leaf': leaf('olive_leaf', '#4F6234', '#9CAA72'),
-        'oak_leaf': leaf('oak_leaf', '#39562A', '#7E9A45'),
-        'cypress_leaf': leaf('cypress_leaf', '#233F28', '#4B6A3A', 0.2),
+        'olive_leaf': leaf('olive_leaf', '#5F7A3F', '#B3C07A'),
+        'oak_leaf': leaf('oak_leaf', '#4A6D35', '#93AE55'),
+        'cypress_leaf': leaf('cypress_leaf', '#37573A', '#63844B', 0.2),
         'vine_leaf': leaf('vine_leaf', '#3F6A2C', '#8FB04C'),
         'grass': leaf('grass', '#5F7630', '#BDB766', 0.45),
         'wheat': leaf('wheat', '#B98C3C', '#EBCB79', 0.4),
@@ -237,4 +240,5 @@ def make():
         'rock': plain('rock', '#A99B82', 1),
         'bronze': plain('bronze', '#6E5A3C', 0.45, 0.6),
     }
+    k.update(future.materials(NIGHT['on']))
     return k

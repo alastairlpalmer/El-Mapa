@@ -2,6 +2,8 @@
 
 **Status: APPROVED by the owner on 2026-12-23 (v0.1). The warmer sepia that the owner asked for is in 5.4.**
 
+**Change on 2026-12-31: the owner asked for a more futuristic look in the whole game, and chose it from pictures. See 1.1.**
+
 | Item                   | Value                                                                             |
 | ---------------------- | --------------------------------------------------------------------------------- |
 | Owner of this document | Art director                                                                      |
@@ -70,6 +72,25 @@
 - [ ] Does text stay easy to read?
 - [ ] Is the screen still calm during a task?
 - [ ] Does it run at the performance budget (60 fps laptop, 30 fps phone)?
+
+### 1.1 The futuristic layer
+
+The owner approved this layer on 2026-12-31. It is a warm Spain some years from now: the old village is still there, and new things are built into it.
+
+**Short description:** the painted, sunny village stays. Thin lines of light, solar roofs, glass and small drones are added.
+
+| Part            | Rule                                                                                                                                                |
+| --------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Base            | The painted style of section 3 does not change: warm sun, white walls, clay roofs, visible brush strokes.                                           |
+| Light lines     | Thin aqua lines (`--color-glow`) on edges: roads, squares, panels. A little amber (`--color-gold-glow`) beside them. Never a neon sign.             |
+| Built in        | A new thing stands on the ground or is part of a building. It has the same sun, the same shadow and the same brush. It never floats on top.         |
+| Village map     | Solar roofs, light rings, a glass house on the garden, post drones, a gate of light at the river, a city far away behind the hills.                 |
+| Names on a map  | Letters on the ground with a cream outline. No white boxes.                                                                                         |
+| Panels          | Cream, with a thin lit edge and a line of light at the top (10.2).                                                                                  |
+| Amount          | The light is decoration. If it makes text harder to read or a task less calm, remove it.                                                            |
+| Painted scenes  | The places of the present day: Zone 1, Zone 2 (not O Cebreiro, which is in the past) and Zone 6. The parts are in `scripts/art/sources/future.mjs`. |
+| Historical eras | Pillar 3 stays: Zone 3, 5 and 7 keep the look of their time. No solar panels in the past.                                                           |
+| High contrast   | No light, no glow, no glass.                                                                                                                        |
 
 ---
 
@@ -242,32 +263,38 @@ The faded world is warm, like an old photo. It is not sad and not dark.
 
 ### 4.4 Interface palette
 
-| Name               | Hex                   | Token                    | Use                                                                    |
-| ------------------ | --------------------- | ------------------------ | ---------------------------------------------------------------------- |
-| Background         | `#FBF6EC`             | `--color-bg`             | Page background, behind the scene while it loads                       |
-| Panel              | `#FFFDF8`             | `--color-surface`        | Dialogue, task and summary panels                                      |
-| Raised             | `#FFFFFF`             | `--color-surface-raised` | Cards, word tiles, inputs                                              |
-| Sunken             | `#F3EBDC`             | `--color-surface-sunken` | Wells, the tray of the accent bar                                      |
-| Text               | `#2A2420`             | `--color-text`           | Body text and every Spanish line                                       |
-| Muted text         | `#574D44`             | `--color-text-muted`     | English hints, captions, labels                                        |
-| Border             | `#85766A`             | `--color-border`         | Outlines of panels, inputs, buttons                                    |
-| Soft border        | `#D9CDBB`             | `--color-border-soft`    | Decorative dividers only (not for meaning)                             |
-| Accent             | `#1B5E66`             | `--color-accent`         | Primary button, links, selected state. Related to Rosa's door.         |
-| Accent hover       | `#154B52`             | `--color-accent-hover`   | Hover and pressed                                                      |
-| Accent background  | `#E2F1F1`             | `--color-accent-bg`      | Selected option                                                        |
-| On accent          | `#FFFFFF`             | `--color-on-accent`      | Label on a primary button                                              |
-| Correct text       | `#135730`             | `--color-correct`        | "Correct" text                                                         |
-| Correct background | `#E3F4E7`             | `--color-correct-bg`     | Correct feedback panel                                                 |
-| Correct mark       | `#288F50`             | `--color-correct-mark`   | Tick icon, border                                                      |
-| Wrong text         | `#803800`             | `--color-wrong`          | Hint text after a wrong answer                                         |
-| Wrong background   | `#FFEED8`             | `--color-wrong-bg`       | Wrong feedback panel                                                   |
-| Wrong mark         | `#C46508`             | `--color-wrong-mark`     | Hint icon, border. **Orange, not red.**                                |
-| Focus (outer ring) | `#1D4FD8`             | `--color-focus`          | Keyboard focus                                                         |
-| Focus (inner ring) | `#FFFFFF`             | `--color-focus-inner`    | Separates the ring from any background                                 |
-| Night              | `#1B2440`             | `--color-night`          | Solid dark panel for captions over cinematics, and behind gold letters |
-| On night           | `#FFFDF8`             | `--color-on-night`       | Text on the night panel                                                |
-| Scrim              | `rgba(27,36,64,0.25)` | `--color-scrim`          | Focus-mode dim over the scene                                          |
-| Strong scrim       | `rgba(27,36,64,0.6)`  | `--color-scrim-strong`   | Behind the letter, the notebook, settings                              |
+| Name                 | Hex                      | Token                    | Use                                                                          |
+| -------------------- | ------------------------ | ------------------------ | ---------------------------------------------------------------------------- |
+| Background           | `#FBF6EC`                | `--color-bg`             | Page background, behind the scene while it loads                             |
+| Panel                | `#FFFDF8`                | `--color-surface`        | Dialogue, task and summary panels                                            |
+| Raised               | `#FFFFFF`                | `--color-surface-raised` | Cards, word tiles, inputs                                                    |
+| Sunken               | `#F3EBDC`                | `--color-surface-sunken` | Wells, the tray of the accent bar                                            |
+| Text                 | `#2A2420`                | `--color-text`           | Body text and every Spanish line                                             |
+| Muted text           | `#574D44`                | `--color-text-muted`     | English hints, captions, labels                                              |
+| Border               | `#3F7C82`                | `--color-border`         | Outlines of panels, inputs, buttons                                          |
+| Soft border          | `#CFD9D0`                | `--color-border-soft`    | Decorative dividers only (not for meaning)                                   |
+| Lit edge             | `#2FC9C6`                | `--color-edge`           | The thin bright edge of panels, round buttons and portraits. Decoration only |
+| Light                | `#4FE6E0`                | `--color-glow`           | Light lines and glows. Decoration only                                       |
+| Glass                | `rgba(255,253,248,0.94)` | `--color-glass`          | A panel that stands over the scene                                           |
+| Map letters          | `#33240F`                | `--color-lettering`      | Names on the village map                                                     |
+| Map letters, outline | `#FFF6DC`                | `--color-lettering-edge` | The outline around these names                                               |
+| Cover                | `#18565E`                | `--color-cover`          | The cover of the notebook, the phone of the messages                         |
+| Accent               | `#1B5E66`                | `--color-accent`         | Primary button, links, selected state. Related to Rosa's door.               |
+| Accent hover         | `#154B52`                | `--color-accent-hover`   | Hover and pressed                                                            |
+| Accent background    | `#E2F1F1`                | `--color-accent-bg`      | Selected option                                                              |
+| On accent            | `#FFFFFF`                | `--color-on-accent`      | Label on a primary button                                                    |
+| Correct text         | `#135730`                | `--color-correct`        | "Correct" text                                                               |
+| Correct background   | `#E3F4E7`                | `--color-correct-bg`     | Correct feedback panel                                                       |
+| Correct mark         | `#288F50`                | `--color-correct-mark`   | Tick icon, border                                                            |
+| Wrong text           | `#803800`                | `--color-wrong`          | Hint text after a wrong answer                                               |
+| Wrong background     | `#FFEED8`                | `--color-wrong-bg`       | Wrong feedback panel                                                         |
+| Wrong mark           | `#C46508`                | `--color-wrong-mark`     | Hint icon, border. **Orange, not red.**                                      |
+| Focus (outer ring)   | `#1D4FD8`                | `--color-focus`          | Keyboard focus                                                               |
+| Focus (inner ring)   | `#FFFFFF`                | `--color-focus-inner`    | Separates the ring from any background                                       |
+| Night                | `#1B2440`                | `--color-night`          | Solid dark panel for captions over cinematics, and behind gold letters       |
+| On night             | `#FFFDF8`                | `--color-on-night`       | Text on the night panel                                                      |
+| Scrim                | `rgba(27,36,64,0.25)`    | `--color-scrim`          | Focus-mode dim over the scene                                                |
+| Strong scrim         | `rgba(27,36,64,0.6)`     | `--color-scrim-strong`   | Behind the letter, the notebook, settings                                    |
 
 **Feedback rules**
 
@@ -314,17 +341,18 @@ Method: WCAG relative luminance. The numbers below are the output of `node desig
 | Handwriting on letter paper                     | `--color-ink` #2B2A4A        | `--color-letter` #F4E9D0         | 11.36:1 | 7:1     | Pass   |
 | Clean-font letter text                          | `--color-text` #2A2420       | `--color-letter` #F4E9D0         | 12.69:1 | 7:1     | Pass   |
 | Notebook page text                              | `--color-text` #2A2420       | `--color-diary` #FAF5EA          | 14.08:1 | 7:1     | Pass   |
-| Label on the notebook cover                     | `--color-diary` #FAF5EA      | `--color-leather` #6B4226        | 7.94:1  | 7:1     | Pass   |
+| Label on the notebook cover                     | `--color-diary` #FAF5EA      | `--color-cover` #18565E          | 7.63:1  | 7:1     | Pass   |
+| Names that are written on the village map       | `--color-lettering` #33240F  | `--color-lettering-edge` #FFF6DC | 13.91:1 | 7:1     | Pass   |
 | Ink on a sepia still (decorative captions only) | `--color-sepia-600` #4E4233  | `--color-sepia-100` #F1E6D2      | 7.90:1  | 7:1     | Pass   |
 
 **Standard theme: icons, borders and focus (non-text, minimum 3:1)**
 
 | Use                                       | Foreground                     | Background                       | Ratio  | Minimum | Result |
 | ----------------------------------------- | ------------------------------ | -------------------------------- | ------ | ------- | ------ |
-| Panel, input and button outlines          | `--color-border` #85766A       | `--color-surface` #FFFDF8        | 4.31:1 | 3:1     | Pass   |
-| Card outlines                             | `--color-border` #85766A       | `--color-surface-raised` #FFFFFF | 4.38:1 | 3:1     | Pass   |
-| Outlines on the page background           | `--color-border` #85766A       | `--color-bg` #FBF6EC             | 4.06:1 | 3:1     | Pass   |
-| Key outlines in the accent bar            | `--color-border` #85766A       | `--color-surface-sunken` #F3EBDC | 3.70:1 | 3:1     | Pass   |
+| Panel, input and button outlines          | `--color-border` #3F7C82       | `--color-surface` #FFFDF8        | 4.68:1 | 3:1     | Pass   |
+| Card outlines                             | `--color-border` #3F7C82       | `--color-surface-raised` #FFFFFF | 4.75:1 | 3:1     | Pass   |
+| Outlines on the page background           | `--color-border` #3F7C82       | `--color-bg` #FBF6EC             | 4.41:1 | 3:1     | Pass   |
+| Key outlines in the accent bar            | `--color-border` #3F7C82       | `--color-surface-sunken` #F3EBDC | 4.01:1 | 3:1     | Pass   |
 | Tick icon and correct border              | `--color-correct-mark` #288F50 | `--color-correct-bg` #E3F4E7     | 3.58:1 | 3:1     | Pass   |
 | Tick icon on a panel                      | `--color-correct-mark` #288F50 | `--color-surface` #FFFDF8        | 4.02:1 | 3:1     | Pass   |
 | Hint icon and wrong border                | `--color-wrong-mark` #C46508   | `--color-wrong-bg` #FFEED8       | 3.54:1 | 3:1     | Pass   |
@@ -335,12 +363,12 @@ Method: WCAG relative luminance. The numbers below are the output of `node desig
 
 **Pairs that are not allowed**
 
-| Pair                                                   | Ratio          | Reason                                                                          |
-| ------------------------------------------------------ | -------------- | ------------------------------------------------------------------------------- |
-| `--color-gold` text on `--color-surface`               | 2.16:1         | Fails. Use `--color-gold-deep` for gold-coloured text.                          |
-| `--color-correct-mark` or `--color-wrong-mark` as text | 3.5–4.0:1      | For icons and borders only. Use `--color-correct` and `--color-wrong` for text. |
-| `--color-border-soft` as the only edge of a control    | below 3:1      | Decorative only.                                                                |
-| Any text directly on scene art                         | not controlled | Text is always on a panel (10.2).                                               |
+| Pair                                                   | Ratio          | Reason                                                                                                                                              |
+| ------------------------------------------------------ | -------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `--color-gold` text on `--color-surface`               | 2.16:1         | Fails. Use `--color-gold-deep` for gold-coloured text.                                                                                              |
+| `--color-correct-mark` or `--color-wrong-mark` as text | 3.5–4.0:1      | For icons and borders only. Use `--color-correct` and `--color-wrong` for text.                                                                     |
+| `--color-border-soft` as the only edge of a control    | below 3:1      | Decorative only.                                                                                                                                    |
+| Any text directly on scene art                         | not controlled | Text is always on a panel (10.2). Exception: names on the village map, with a cream outline and a soft light behind them (13.9:1 with the outline). |
 
 ### 4.6 High-contrast variant
 
@@ -352,8 +380,8 @@ Switch: `data-contrast="high"` on `<html>`. Token block: `[data-contrast="high"]
 | `--color-surface-sunken`                                  | `#F3EBDC`                         | `#F2F2F2`                         |
 | `--color-text`                                            | `#2A2420`                         | `#000000`                         |
 | `--color-text-muted`                                      | `#574D44`                         | `#2B2B2B`                         |
-| `--color-border`                                          | `#85766A`                         | `#000000`                         |
-| `--color-border-soft`                                     | `#D9CDBB`                         | `#4D4D4D`                         |
+| `--color-border`                                          | `#3F7C82`                         | `#000000`                         |
+| `--color-border-soft`                                     | `#CFD9D0`                         | `#4D4D4D`                         |
 | `--color-accent` / hover                                  | `#1B5E66` / `#154B52`             | `#003A42` / `#00262C`             |
 | `--color-accent-bg`                                       | `#E2F1F1`                         | `#E6F7F9`                         |
 | `--color-gold` / deep / bg                                | `#E8B33A` / `#6B4700` / `#FFF4D6` | `#FFD34D` / `#5C3D00` / `#FFF8E1` |
@@ -363,7 +391,8 @@ Switch: `data-contrast="high"` on `<html>`. Token block: `[data-contrast="high"]
 | `--color-night`                                           | `#1B2440`                         | `#0B1226`                         |
 | `--color-letter`, `--color-diary`                         | `#F4E9D0`, `#FAF5EA`              | `#FFFDF5` (both)                  |
 | `--color-ink`                                             | `#2B2A4A`                         | `#14132B`                         |
-| `--color-leather`                                         | `#6B4226`                         | `#4A2C17`                         |
+| `--color-cover`                                           | `#18565E`                         | `#00262C`                         |
+| `--color-edge`, `--line-light`, glows                     | Aqua light                        | Black edge, no light              |
 | Border width                                              | 2 px                              | 3 px                              |
 | Focus ring                                                | 2 px + 3 px                       | 3 px + 4 px                       |
 | Shadows                                                   | Soft blue shadows                 | Solid black outlines              |
@@ -922,7 +951,7 @@ Pillar 4: the world is the interface. Each tool is an object in the world. But a
 | Same job, same look | All places on the village map have the same label. The building shows which place it is (`docs/village.md`).                |
 | Tabs                | The same in all books: a name, and a line below the open tab. No boxes.                                                     |
 | Village map         | The owner asked for a more realistic look here (2026-12-31): one 3D model with real light. The other scenes stay painted.   |
-| Leather edge        | `--border-cover` (4 px) on the book, the games and the character screen                                                     |
+| Lit edge            | `--border-cover` (2.5 px) `--color-edge` on the book, the games and the character screen                                    |
 | Pressed buttons     | A soft shadow, not a thick lower edge                                                                                       |
 | Locked things       | A flat card with no shadow. No dashed outline. A dashed outline is only for an empty place where the player puts something. |
 
@@ -939,31 +968,33 @@ Pillar 4: the world is the interface. Each tool is an object in the world. But a
 
 **Panel rules**
 
-- Panels have no paper grain, no transparency and no texture under text.
+- Panels have no paper grain and no texture under text.
+- A panel over the scene is `--color-glass`: 94% solid, so the text ratio stays the same. All other panels are fully solid.
+- The lit look: a thin `--color-edge` border, the soft glow in `--shadow-lg`, and `--line-light` at the top edge.
 - A very light decoration is allowed on the panel edge only (for example a thin painted line). It never touches the text area.
 - Maximum text width: 60 characters (`--measure`).
 
 ### 10.3 Buttons
 
-| Type                                                          | Look                                                                                                  | States                                                                                                                                    |
-| ------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
-| Primary                                                       | Fill `--color-accent`, label `--color-on-accent`, radius 12 px, height 48 px, `--text-lg`, weight 600 | Hover and pressed: `--color-accent-hover`. Pressed: moves down 1 px. Disabled: `--color-surface-sunken` fill, `--color-text-muted` label. |
-| Secondary                                                     | Fill `--color-surface-raised`, 1.5 px `--color-border`, label `--color-text`                          | Hover: `--color-accent-bg`                                                                                                                |
-| Ghost (small extra actions: Hint, English, Visit, Play again) | No fill and no outline, label `--color-accent`, height 44 px                                          | Hover and on: `--color-accent-bg`. High contrast: with an outline.                                                                        |
-| Choice (dialogue option, picture option)                      | Card: `--color-surface-raised`, 2 px border, radius 12 px, minimum height 56 px                       | Selected: `--color-accent-bg`, 3 px `--color-accent` border, a check mark at the corner. Correct and wrong: feedback colours + icon.      |
-| Word tile                                                     | `--color-surface-raised`, 2 px border, radius 6 px, minimum 44 px high, `--text-es`                   | Dragged: `--shadow-md`, 2° tilt. Placed: sits in a `--color-surface-sunken` slot.                                                         |
-| Icon button                                                   | 44 × 44 px circle, icon 24 px, always with a text label or an accessible name                         | Same states as Secondary                                                                                                                  |
-| Audio button                                                  | Icon button with a speaker icon. A second button with a tortoise icon for slow speed (0.75×).         | While audio plays: the icon shows 3 static sound bars. No animated loop next to text.                                                     |
+| Type                                                          | Look                                                                                                                                                                      | States                                                                                                                                    |
+| ------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| Primary                                                       | Fill `--fill-accent` (`--color-accent` with a soft change from dark to light), a lit edge, label `--color-on-accent`, radius 12 px, height 48 px, `--text-lg`, weight 600 | Hover and pressed: `--color-accent-hover`. Pressed: moves down 1 px. Disabled: `--color-surface-sunken` fill, `--color-text-muted` label. |
+| Secondary                                                     | Fill `--color-surface-raised`, 1.5 px `--color-border`, label `--color-text`                                                                                              | Hover: `--color-accent-bg`                                                                                                                |
+| Ghost (small extra actions: Hint, English, Visit, Play again) | No fill and no outline, label `--color-accent`, height 44 px                                                                                                              | Hover and on: `--color-accent-bg`. High contrast: with an outline.                                                                        |
+| Choice (dialogue option, picture option)                      | Card: `--color-surface-raised`, 2 px border, radius 12 px, minimum height 56 px                                                                                           | Selected: `--color-accent-bg`, 3 px `--color-accent` border, a check mark at the corner. Correct and wrong: feedback colours + icon.      |
+| Word tile                                                     | `--color-surface-raised`, 2 px border, radius 6 px, minimum 44 px high, `--text-es`                                                                                       | Dragged: `--shadow-md`, 2° tilt. Placed: sits in a `--color-surface-sunken` slot.                                                         |
+| Icon button                                                   | 44 × 44 px circle, icon 24 px, always with a text label or an accessible name                                                                                             | Same states as Secondary                                                                                                                  |
+| Audio button                                                  | Icon button with a speaker icon. A second button with a tortoise icon for slow speed (0.75×).                                                                             | While audio plays: the icon shows 3 static sound bars. No animated loop next to text.                                                     |
 
 ### 10.4 El diario (Rosa's leather notebook)
 
 | Part      | Specification                                                                                                                                                                                                                                |
 | --------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Cover     | Leather `--color-leather` (`#6B4226`), worn edges `--color-leather-dark`. An elastic band. Rosa's initials "R" pressed into the leather. A red ribbon marker (`--color-seal`).                                                               |
+| Cover     | A lit edge `--color-edge`. On screen, the cover is only this edge. A red ribbon marker (`--color-seal`).                                                                                                                                     |
 | Pages     | `--color-diary` (`#FAF5EA`). Very faint ruled lines (`--color-border-soft`).                                                                                                                                                                 |
 | Text      | Word lists and tool cards: `--font-ui`, `--color-text`. Rosa's margin notes: `--font-hand`, `--color-ink`, never smaller than `--text-hand`. Margin notes are decoration or English-level hints. Required text is never only in handwriting. |
 | Sketches  | A small ink-and-watercolour sketch next to each word. The sketch follows the word's mastery state (5.2): grey pencil → pale wash → full colour → gold mark.                                                                                  |
-| Tabs      | Leather or paper tabs at the side: Words, Tool cards, Writing. Each tab is 44 px or more, with a text label.                                                                                                                                 |
+| Tabs      | Paper tabs at the side: Words, Tool cards, Writing. Each tab is 44 px or more, with a text label.                                                                                                                                            |
 | Opening   | The notebook rises from the bottom of the screen and opens (400 ms). Behind it: `--color-scrim-strong`. Reduced motion: 150 ms fade.                                                                                                         |
 | Tool card | One page, one pattern, 3 examples. A title in `--font-title`. Looks like a card that Rosa taped onto the page.                                                                                                                               |
 
@@ -1033,21 +1064,23 @@ Pillar 4: the world is the interface. Each tool is an object in the world. But a
 
 ### 11.1 Fonts
 
-All three fonts have a free licence (SIL Open Font Licence 1.1) and are on Fontsource as npm packages. All three include á é í ó ú ñ ü ¿ ¡ and the capitals Á É Í Ó Ú Ñ Ü (Latin subset).
+All four fonts have a free licence (SIL Open Font Licence 1.1) and are on Fontsource as npm packages. All four include á é í ó ú ñ ü ¿ ¡ and the capitals Á É Í Ó Ú Ñ Ü (Latin subset).
 
 | Role                                         | Font                       | npm package                                       | CSS family name                         | Token          |
 | -------------------------------------------- | -------------------------- | ------------------------------------------------- | --------------------------------------- | -------------- |
 | Interface (all task text, all Spanish lines) | Atkinson Hyperlegible Next | `@fontsource-variable/atkinson-hyperlegible-next` | `"Atkinson Hyperlegible Next Variable"` | `--font-ui`    |
 | Handwriting (Rosa)                           | Caveat                     | `@fontsource-variable/caveat`                     | `"Caveat Variable"`                     | `--font-hand`  |
 | Titles                                       | Fraunces                   | `@fontsource-variable/fraunces`                   | `"Fraunces Variable"`                   | `--font-title` |
+| Small English labels, level numbers          | Oxanium                    | `@fontsource-variable/oxanium`                    | `"Oxanium Variable"`                    | `--font-label` |
 
 Packages were checked with `npm view` on 21 December 2026: all three exist at version 5.3.x with licence OFL-1.1. Static versions also exist (`@fontsource/atkinson-hyperlegible-next`, `@fontsource/caveat`, `@fontsource/fraunces`) if a variable font is not wanted.
 
-| Font                       | Why                                                                                                                | Rules                                                                                                                                                        |
-| -------------------------- | ------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Atkinson Hyperlegible Next | Made for easy reading. Letters that look alike (I, l, 1; O, 0) are clearly different. Accents are large and clear. | Weights 400, 500, 700. No italics for Spanish lines. No text in all capitals longer than 2 words.                                                            |
-| Caveat                     | Natural, fast handwriting, like a person who writes many letters. Accents and ñ are clear.                         | Only for Rosa's letters and margin notes. Never smaller than 26 px. Never for tasks, buttons or hints. Always with the clean-font toggle (10.5). Weight 500. |
-| Fraunces                   | A warm, soft serif with an old-book feeling. It fits a map and a painted world.                                    | Only for titles: game title, zone names, quest titles, the gold restored word, tool-card titles. Weight 600. Never for body text. Never smaller than 24 px.  |
+| Font                       | Why                                                                                                                | Rules                                                                                                                                                                                                                         |
+| -------------------------- | ------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Atkinson Hyperlegible Next | Made for easy reading. Letters that look alike (I, l, 1; O, 0) are clearly different. Accents are large and clear. | Weights 400, 500, 700. No italics for Spanish lines. No text in all capitals longer than 2 words.                                                                                                                             |
+| Caveat                     | Natural, fast handwriting, like a person who writes many letters. Accents and ñ are clear.                         | Only for Rosa's letters and margin notes. Never smaller than 26 px. Never for tasks, buttons or hints. Always with the clean-font toggle (10.5). Weight 500.                                                                  |
+| Fraunces                   | A warm, soft serif with an old-book feeling. It fits a map and a painted world.                                    | Only for titles: game title, zone names, quest titles, the gold restored word, tool-card titles. Weight 600. Never for body text. Never smaller than 24 px. Exception: the names on the village map (20 px, with an outline). |
+| Oxanium                    | A clear, technical letter. It gives the futuristic layer a voice.                                                  | Only for one or two English words under a name, and for level numbers. Never for Spanish, tasks or body text.                                                                                                                 |
 
 ### 11.2 Type scale
 

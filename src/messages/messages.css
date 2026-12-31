@@ -87,7 +87,7 @@
   margin: 0;
   padding: var(--space-1) var(--space-2);
   list-style: none;
-  background: var(--color-leather);
+  background: var(--color-cover);
   border-radius: var(--radius-pill);
   box-shadow: var(--shadow-md);
 }

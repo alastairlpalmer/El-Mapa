@@ -34,7 +34,7 @@
   margin: 0;
   padding: var(--space-3) var(--space-4) max(var(--space-4), env(safe-area-inset-bottom));
   overflow-y: auto;
-  border-width: 1px 0 0;
+  border-width: var(--border-width) 0 0;
   border-radius: var(--radius-lg) var(--radius-lg) 0 0;
   box-shadow: var(--shadow-dock);
 }
@@ -168,23 +168,39 @@
 }
 
 .place__label {
+  --label-light: var(--color-lettering-edge);
+
   position: relative;
   z-index: var(--z-scrim);
   display: grid;
   justify-items: center;
   width: max-content;
-  margin-top: -3%;
-  padding: 0 var(--space-3) var(--space-1);
+  margin-top: -1%;
+  padding: 0 var(--space-2);
   line-height: var(--leading-tight);
-  background: var(--color-sign);
-  border: 1px solid transparent;
+  color: var(--color-lettering);
+  text-shadow: var(--shadow-lettering);
   border-radius: var(--radius-md);
-  box-shadow: var(--shadow-sm);
-  transition: background-color var(--motion-fast) var(--ease-out);
+}
+
+/* A soft light on the ground behind the name, so the letters are clear on each picture. */
+.place__label::before {
+  position: absolute;
+  z-index: -1;
+  inset: calc(var(--space-1) * -1) calc(var(--space-3) * -1);
+  content: '';
+  background: radial-gradient(
+    closest-side,
+    color-mix(in srgb, var(--label-light) 80%, transparent),
+    color-mix(in srgb, var(--label-light) 55%, transparent) 55%,
+    transparent
+  );
+  border-radius: var(--radius-pill);
 }
 
 .place__es {
-  font-size: var(--text-es);
+  font-family: var(--font-title);
+  font-size: var(--text-lg);
   font-weight: var(--weight-bold);
 }
 
@@ -192,8 +208,9 @@
   display: inline-flex;
   align-items: center;
   gap: var(--space-1);
+  font-family: var(--font-label);
   font-size: var(--text-sm);
-  color: var(--color-text-muted);
+  font-weight: var(--weight-semibold);
 }
 
 .place__mark {
@@ -207,6 +224,7 @@
   line-height: var(--space-5);
   text-align: center;
   color: var(--color-gold-deep);
+  text-shadow: none;
   background: var(--color-gold-bg);
   border: 1px solid var(--color-gold);
   border-radius: var(--radius-pill);
@@ -215,7 +233,7 @@
 
 .place:hover .place__label,
 .place[data-target] .place__label {
-  background: var(--color-accent-bg);
+  --label-light: var(--color-glow);
 }
 
 .place:focus-visible,
@@ -241,8 +259,7 @@
 }
 
 .place[aria-disabled='true'] .place__label {
-  background: var(--color-surface-sunken);
-  box-shadow: none;
+  color: var(--color-text-muted);
 }
 
 .place:not([aria-disabled='true']):hover .place__cut,
@@ -250,7 +267,7 @@
   filter: saturate(1.15) brightness(1.18);
 }
 
-/* The best next step: a gold star above the roof, and a gold edge on the name. */
+/* The best next step: a gold star above the roof, and a gold light behind the name. */
 .place__next {
   position: absolute;
   z-index: var(--z-panel);
@@ -276,6 +293,20 @@
 }
 
 .place[data-next] .place__label {
+  --label-light: var(--color-gold);
+}
+
+/* High contrast: each name has a solid sign with an outline. */
+[data-contrast='high'] .place__label {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+}
+
+[data-contrast='high'] .place__label::before {
+  display: none;
+}
+
+[data-contrast='high'] .place[data-next] .place__label {
   border: var(--border-width-strong) solid var(--color-gold);
 }
 
@@ -456,7 +487,7 @@ html:not([data-motion='reduced']) .walker[data-walks] .avatar {
   padding: var(--space-2) var(--space-3);
   text-align: center;
   background: var(--color-surface);
-  border: var(--border-width) solid var(--color-accent);
+  border: var(--border-width) solid var(--color-edge);
   border-radius: var(--radius-md);
   box-shadow: var(--shadow-lg);
   translate: -50% -100%;
@@ -483,7 +514,7 @@ html:not([data-motion='reduced']) .walker[data-walks] .avatar {
     width: 25rem;
     max-height: calc(100% - var(--space-6));
     padding: var(--space-4);
-    border-width: 1px;
+    border-width: var(--border-width);
     border-radius: var(--radius-lg);
     box-shadow: var(--shadow-lg);
   }
@@ -515,6 +546,11 @@ html:not([data-motion='reduced']) .walker[data-walks] .avatar {
 @media (max-width: 26rem) {
   .place__label {
     padding: 0 var(--space-2) var(--space-1);
+  }
+
+  /* A long name must not go past the edge of the screen. */
+  .place__es {
+    font-size: var(--text-es);
   }
 
   .place__en {

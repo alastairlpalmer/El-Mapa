@@ -29,6 +29,7 @@ import {
   wood,
 } from '../lib.mjs';
 import { full, sky } from './casa.mjs';
+import { AMBER, drone, glow, ring, solarRoof } from './future.mjs';
 import { Z2, scallop } from './zone2-people.mjs';
 
 const L = -320;
@@ -219,8 +220,8 @@ export function grass(r, y0, colour = Z2.moss, { tint = '#A9C26A', blooms = 60 }
   return out;
 }
 
-/** The path of the Camino. far: [x, y, width]. near: [x, y, width]. bend: sideways curve. */
-export function way(r, far, near, bend, colour = '#CFB283') {
+/** The path of the Camino. far: [x, y, width]. near: [x, y, width]. bend: sideways curve. lit: light on its edges. */
+export function way(r, far, near, bend, colour = '#CFB283', { lit = false } = {}) {
   const [x0, y0, w0] = far;
   const [x1, y1, w1] = near;
   const m = (y0 + y1) / 2;
@@ -247,7 +248,8 @@ export function way(r, far, near, bend, colour = '#CFB283') {
     d +
     path(shape, dark(Z2.moss, 0.25), 'opacity="0.5" transform="translate(-6 3)"') +
     path(shape, f) +
-    clip(path(shape, '#000'), inside)
+    clip(path(shape, '#000'), inside) +
+    (lit ? glow(shape.replace(/H[^C]*C/, `M${x1 + w1 / 2} ${y1}C`).replace('Z', ''), 5) : '')
   );
 }
 
@@ -532,7 +534,9 @@ const albergue = () => {
   out += contact(690, 706, 640, 16, 0.5);
   out +=
     stone(r, 150, 330, 880, 374, '#B9B2A5', { size: 27 }) +
-    gable(r, 150, 118, 880, 212, { slope: 96, size: 20 });
+    gable(r, 150, 118, 880, 212, { slope: 96, size: 20 }) +
+    solarRoof(206, 126, 768, 70, { over: 0, slope: 34, edge: 0 }) +
+    glow('M134 339H1046', 4.5);
   for (const x of [330, 590, 850]) {
     out +=
       gable(r, x - 44, 196, 88, 44, { over: 12, slope: 34, size: 12 }) +
@@ -593,7 +597,7 @@ const albergue = () => {
         circle(lx + 0.6, ly - 0.6, 5.4, 'none', 'stroke="#A87C50" stroke-width="1.8"');
     }
   out += ground(698, 70, 0.32);
-  out += way(r, [590, 702, 150], [900, 1262, 900], 70);
+  out += way(r, [590, 702, 150], [900, 1262, 900], 70, undefined, { lit: true });
   out += waymark(r, 1236, 742, 0.86);
   out += mist(r, 640, 16, 0.4, 7);
   for (const x of [430, 700]) out += geranium(r, x, 706, 42);
@@ -607,7 +611,7 @@ export function tallHouse(
   w,
   top,
   colour,
-  { floors = 3, shut = C.olive, glow = 0.2, ground: g0 = 640 } = {},
+  { floors = 3, shut = C.olive, lamps = 0.2, ground: g0 = 640 } = {},
 ) {
   const h = g0 - top;
   const [d, f] = lin(
@@ -639,7 +643,7 @@ export function tallHouse(
       const ww = w * 0.17;
       out += windowBox(r, cx - ww / 2, y, ww, fh * 0.62, {
         shutters: k === floors - 1 ? null : shut,
-        glow: r() < 0.3 ? 0.75 : glow,
+        glow: r() < 0.3 ? 0.75 : lamps,
         sill: false,
       });
       const by = y + fh * 0.62;
@@ -666,7 +670,8 @@ export function tallHouse(
       `M${n(x + 2 + i * 15)} ${top - 14}V${top - 42}q5 -5 10 0V${top - 14}q-5 6 -10 0Z`,
       mix(C.terra, r.pick(['#D68A5A', '#A9502F']), r()),
     );
-  return out;
+  out += solarRoof(x, top - 46, w, 34, { over: 12, slope: 8, wide: 150, edge: 3.5 });
+  return out + glow(`M${x} ${g0 + 1}H${x + w}`, 3.5);
 }
 
 const pamplona = () => {
@@ -814,6 +819,7 @@ const pamplona = () => {
   out += ground(704, 70, 0.34);
   // Arrow on the ground.
   out += g(arrow(0, 0, 60), 'transform="translate(960 842) scale(1.25 0.5)"');
+  out += ring(960, 842, 150, 30, { w: 4.5 }) + drone(560, 150, 1.1);
   return full(out + vignette(0.32) + floorFade('#8E867C'));
 };
 
@@ -902,7 +908,7 @@ const meseta = () => {
     [1, '#A97A2E'],
   ]);
   out += dg + path(`M${L} 640Q300 622 900 638T${R} 630V1262H${L}Z`, fg);
-  out += way(r, [1010, 560, 16], [900, 1262, 980], -150, '#D9BC8A');
+  out += way(r, [1010, 560, 16], [900, 1262, 980], -150, '#D9BC8A', { lit: true });
   const onPath = (x, y) => {
     const t = (y - 560) / 702;
     const cx = 1010 - 110 * t - 150 * 0.75 * 4 * t * (1 - t) * 0.62;
@@ -944,6 +950,7 @@ const meseta = () => {
     contact(1770, 706, 240, 22, 0.5) +
     tree(r, 1770, 710, 420, { base: '#66803E', trunk: '#6B5238' });
   out += waymark(r, 1130, 716, 0.8);
+  out += ring(1130, 716, 62, 11, { part: 'near' }) + drone(640, 330, 1.1);
   return full(out + vignette(0.26) + floorFade('#B48F52'));
 };
 
@@ -1143,6 +1150,7 @@ const leon = () => {
         716,
         path('M-26 -48H26L20 0H-20Z', '#A9543A') + rect(-30, -56, 60, 12, '#C4704E', 'rx="3"'),
       );
+  out += drone(520, 80, 1.1);
   return full(out + vignette(0.3) + floorFade('#968C80'));
 };
 
@@ -1329,6 +1337,8 @@ const astorga = () => {
     rect(1696, 470, 9, 240, C.iron) +
     path('M1684 710h32l-6 -26h-20Z', C.iron) +
     lantern(1700, 420, 60);
+  for (const x of [715, 1204]) out += ring(x, 150, 74, 14, { part: 'near' });
+  out += drone(530, 230, 1.1);
   return full(out + vignette(0.3) + floorFade('#968C80'));
 };
 
@@ -1818,6 +1828,8 @@ const santiago = () => {
         line('M-14 -46L-19 0', C.wood, 2.6),
       k,
     );
+  out += ring(960, 888, 150, 42, { w: 4.5 }) + ring(960, 888, 190, 54, { w: 2.4, colour: AMBER });
+  out += glow('M-320 360H718M1206 360H2240', 4) + drone(130, 130, 1.1);
   return full(out + vignette(0.28) + floorFade('#8C857A'));
 };
 
