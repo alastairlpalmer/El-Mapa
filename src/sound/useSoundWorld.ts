@@ -5,6 +5,7 @@
 import { useEffect } from 'react';
 import { useModeStore } from '@/modes/modeStore';
 import { useSceneStore } from '@/scenes/sceneStore';
+import { useOpening } from '@/opening/openingStore';
 import { useListening } from '@/services/speech';
 import { sharedAudio, suspendAudio } from '@/sound/context';
 import { SoundEngine } from '@/sound/engine';
@@ -19,8 +20,10 @@ import { useVoice } from '@/ui/audio';
 /** Shorter than the look-ahead of the engine, so a slow frame makes no gap. */
 const TICK_MS = 600;
 
-/** The game is open: not the loading screen, not an error, not the login. */
+/** The game is open: not the opening film, not the loading screen, not an error, not the login. */
 function gameOpen(): boolean {
+  const { stage } = useOpening.getState();
+  if (stage === 'film' || stage === 'title') return false;
   const { phase } = useGameStore.getState();
   if (phase !== 'door' && phase !== 'quest') return false;
   const auth = useAuthStore.getState().status;
@@ -99,6 +102,7 @@ function startSoundWorld(): () => void {
       if (now.sceneId !== before.sceneId) update();
     }),
     useModeStore.subscribe(update),
+    useOpening.subscribe(update),
     useAuthStore.subscribe(update),
     useVolumeStore.subscribe(update),
     useVoice.subscribe(update),

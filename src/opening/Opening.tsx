@@ -1,7 +1,8 @@
 /**
  * The opening film: a globe turns, Rosa's route goes through the years, Spanish words bring back
  * the colour of the world, and the title opens. About 13 seconds, on every load of the page.
- * A touch, Escape, Enter or "Skip" goes to the game. With reduced motion, or with no WebGL,
+ * "Skip", Escape or Enter goes to the game. A touch turns the sound on, if the browser waits for
+ * one; if not, it also goes to the game. With reduced motion, or with no WebGL,
  * it is one still picture with a button.
  */
 import { useEffect, useRef, useState, type CSSProperties } from 'react';
@@ -22,9 +23,13 @@ import { createGlobe, type Globe, type Rgb } from '@/opening/globe';
 import { OPENING_COPY as C } from '@/opening/openingCopy';
 import { useOpening, wantsStill } from '@/opening/openingStore';
 import { drawOverlay } from '@/opening/overlay';
+import { FilmSound, renderFilmSound } from '@/opening/sound';
+import { askForAudio } from '@/sound/context';
 import { assetUrl } from '@/ui/asset';
 import { regionPicture } from '@/ui/bookArt';
 import { COPY } from '@/ui/copy';
+import { Icon } from '@/ui/icons';
+import { useSoundStore } from '@/ui/sfx';
 import { useModal } from '@/ui/useModal';
 import './opening.css';
 
@@ -39,6 +44,10 @@ const GLOBE_HEIGHT = 0.4;
 /** Slower than this (about 28 pictures a second): draw fewer pixels. */
 const SLOW_FRAME_MS = 36;
 const TEST_FRAMES = 12;
+/** The browser needs a moment to say that sound is allowed. */
+const ASK_MS = 300;
+/** A second touch, right after the one for the sound, does not end the film. */
+const DOUBLE_TOUCH_MS = 600;
 
 const TITLE_STYLE = {
   '--title-scroll': `url("${assetUrl('art/book/title.webp')}")`,
@@ -62,6 +71,10 @@ export function Opening() {
   const [ready, setReady] = useState(false);
   const [still, setStill] = useState(wantsStill);
   const [line, setLine] = useState(0);
+  /** The browser waits for a touch before it plays sound. */
+  const [silent, setSilent] = useState(false);
+  const sound = useRef<FilmSound | null>(null);
+  const soundAt = useRef(-Infinity);
   const root = useRef<HTMLDivElement>(null);
   const space = useRef<HTMLDivElement>(null);
   const globeCanvas = useRef<HTMLCanvasElement>(null);
@@ -76,12 +89,48 @@ export function Opening() {
     root.current?.focus({ preventScroll: true });
     const onKey = (event: KeyboardEvent) => {
       if (!['Escape', 'Enter', ' '].includes(event.key)) return;
+      // Enter on a button presses that button.
+      if (event.key !== 'Escape' && event.target instanceof HTMLButtonElement) return;
       event.preventDefault();
       leave.current();
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
   }, []);
+
+  // The sound is made while the film starts. It plays when the browser lets it.
+  useEffect(() => {
+    if (wantsStill() || !useSoundStore.getState().on) return;
+    const audio = askForAudio();
+    if (!audio) return;
+    let over = false;
+    renderFilmSound().then(
+      (buffer) => {
+        if (!over) sound.current = new FilmSound(audio, buffer);
+      },
+      (error: unknown) => console.error(error), // The film also works with no sound.
+    );
+    const check = () => setSilent(audio.state !== 'running');
+    const asked = setTimeout(check, ASK_MS);
+    const onShow = () => {
+      if (!document.hidden) askForAudio();
+    };
+    audio.addEventListener('statechange', check);
+    document.addEventListener('visibilitychange', onShow);
+    return () => {
+      over = true;
+      clearTimeout(asked);
+      audio.removeEventListener('statechange', check);
+      document.removeEventListener('visibilitychange', onShow);
+      sound.current?.close(true);
+      sound.current = null;
+    };
+  }, []);
+  const turnSoundOn = () => {
+    soundAt.current = performance.now();
+    setSilent(false);
+    askForAudio();
+  };
 
   useEffect(() => {
     let over = false;
@@ -177,6 +226,7 @@ export function Opening() {
         }
         if (left < 0) {
           time += passed;
+          sound.current?.follow(time);
           setLine(captionAt(time));
           if (time >= BEATS.title && useOpening.getState().stage === 'film') setStage('title');
           if (time >= BEATS.end) leave.current();
@@ -190,6 +240,7 @@ export function Opening() {
       leave.current = () => {
         if (left >= 0) return;
         left = 0;
+        sound.current?.close(time < BEATS.end);
         setStage('leaving');
         if (!isStill) return;
         // The still picture only fades.
@@ -229,7 +280,10 @@ export function Opening() {
       data-ready={ready}
       data-still={still}
       style={{ '--leave': `${LEAVE_MS}ms` } as CSSProperties}
-      onClick={() => leave.current()}
+      onClick={() => {
+        if (silent && !still) turnSoundOn();
+        else if (performance.now() - soundAt.current > DOUBLE_TOUCH_MS) leave.current();
+      }}
     >
       <canvas ref={globeCanvas} className="opening__canvas" aria-hidden="true" />
       <canvas ref={overCanvas} className="opening__canvas" aria-hidden="true" />
@@ -272,8 +326,25 @@ export function Opening() {
             {still ? C.still : C.lines[line]}
           </p>
         )}
+        {silent && !still && (
+          <button
+            type="button"
+            className="button button--small button--quiet opening__sound"
+            onClick={(event) => {
+              event.stopPropagation();
+              turnSoundOn();
+            }}
+          >
+            <Icon name="play" />
+            {C.sound}
+          </button>
+        )}
         <button
           type="button"
+          onClick={(event) => {
+            event.stopPropagation();
+            leave.current();
+          }}
           className={`button button--small${still ? '' : ' button--quiet'} opening__skip`}
         >
           {still ? C.go : C.skip}

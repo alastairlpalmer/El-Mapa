@@ -147,8 +147,15 @@
   animation: opening-in var(--motion-slow) var(--ease-out) both;
 }
 
+.opening__sound {
+  grid-column: 1;
+  grid-row: 1;
+  justify-self: start;
+}
+
 .opening__skip {
   grid-column: 3;
+  grid-row: 1;
   justify-self: end;
 }
 
@@ -175,8 +182,10 @@
     min-height: calc(var(--text-xl) * var(--leading-snug) * 3);
   }
 
+  .opening__sound,
   .opening__skip {
     grid-column: 1;
+    grid-row: 2;
   }
 
   .opening__title {

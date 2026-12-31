@@ -2,6 +2,7 @@
 export const OPENING_COPY = {
   label: 'The story of the game',
   skip: 'Skip',
+  sound: 'Sound on',
   /** With reduced motion: one still picture, and the player goes on. */
   go: 'Continue',
   lines: [

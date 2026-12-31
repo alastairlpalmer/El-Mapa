@@ -16,11 +16,10 @@ test('the opening film plays, and goes to the front door by itself', async ({ pa
   expect(errors).toEqual([]);
 });
 
-test('"Skip", a touch and Escape go to the game at once', async ({ page }) => {
+test('"Skip" and Escape go to the game at once', async ({ page }) => {
   const film = page.getByTestId('opening');
   const actions = [
     () => page.getByRole('button', { name: 'Skip' }).click(),
-    () => film.click({ position: { x: 20, y: 20 } }),
     () => page.keyboard.press('Escape'),
   ];
   for (const action of actions) {
@@ -49,4 +48,32 @@ test('with no picture of the world, the game opens without the film', async ({ p
   await page.goto(FILM);
   await expect(page.getByRole('button', { name: 'Start' }).last()).toBeVisible();
   await expect(page.getByTestId('opening')).toHaveCount(0);
+});
+
+test('a touch turns the sound on when the browser waits for one, and the film goes on', async ({
+  page,
+}) => {
+  // A browser that plays no sound before a touch.
+  await page.addInitScript(() => {
+    let touched = false;
+    window.addEventListener('pointerdown', () => (touched = true), true);
+    const { resume } = AudioContext.prototype;
+    Object.defineProperty(AudioContext.prototype, 'state', {
+      get: () => (touched ? 'running' : 'suspended'),
+    });
+    AudioContext.prototype.resume = function () {
+      return touched ? resume.call(this) : Promise.reject(new Error('no touch'));
+    };
+  });
+  await page.goto(FILM);
+  const film = page.getByTestId('opening');
+  const button = page.getByRole('button', { name: 'Sound on' });
+  await expect(button).toBeVisible();
+  await film.click({ position: { x: 20, y: 20 } });
+  await expect(button).toHaveCount(0);
+  await expect(film).toHaveAttribute('data-stage', 'film');
+  // Now a touch goes to the game.
+  await page.waitForTimeout(700);
+  await film.click({ position: { x: 20, y: 20 } });
+  await expect(film).toHaveCount(0);
 });
