@@ -69,6 +69,8 @@
   min-height: 100%;
   overflow: clip;
   background: var(--color-villaluz-olive);
+  /* The names of the last row stay above the card. */
+  padding-bottom: var(--space-6);
 }
 
 /* ---- The map ----------------------------------------------------------------- */
