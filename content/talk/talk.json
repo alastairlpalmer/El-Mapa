@@ -1,0 +1,3340 @@
+{
+  "review": "not_reviewed",
+  "title": {
+    "es": "La gente del pueblo",
+    "en": "The people of the village"
+  },
+  "puzzled": [
+    {
+      "es": "¿Cómo?",
+      "en": "Sorry?"
+    },
+    {
+      "es": "¿Qué? No, no.",
+      "en": "What? No, no."
+    }
+  ],
+  "chats": [
+    {
+      "id": "z1-tomas-1",
+      "after": "z1.q1-plaza",
+      "who": "tomas",
+      "turns": [
+        {
+          "id": "start",
+          "says": {
+            "es": "¡Hola! ¿Qué tal?",
+            "en": "Hello! How are you?"
+          },
+          "replies": [
+            {
+              "es": "Muy bien, gracias. ¿Y usted?",
+              "en": "Very well, thank you. And you?",
+              "to": "bien"
+            },
+            {
+              "es": "Mal.",
+              "en": "Bad.",
+              "to": "mal"
+            },
+            {
+              "es": "Soy de Londres.",
+              "en": "I am from London.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "bien",
+          "says": {
+            "es": "Bien, gracias. ¿De dónde eres?",
+            "en": "Well, thank you. Where are you from?"
+          },
+          "replies": [
+            {
+              "es": "Soy de Inglaterra.",
+              "en": "I am from England.",
+              "to": "ing"
+            },
+            {
+              "es": "Soy de España.",
+              "en": "I am from Spain.",
+              "to": "esp"
+            },
+            {
+              "es": "Buenas noches.",
+              "en": "Good night.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "mal",
+          "says": {
+            "es": "¿Mal? ¡No, no! Mira la plaza. Muy bien, ¿no?",
+            "en": "Bad? No, no! Look at the plaza. Very nice, isn’t it?"
+          },
+          "replies": [
+            {
+              "es": "Sí, muy bien.",
+              "en": "Yes, very nice.",
+              "to": "bien2"
+            },
+            {
+              "es": "No.",
+              "en": "No.",
+              "to": "adios"
+            }
+          ]
+        },
+        {
+          "id": "bien2",
+          "says": {
+            "es": "¡Bien! ¿De dónde eres?",
+            "en": "Good! Where are you from?"
+          },
+          "replies": [
+            {
+              "es": "Soy de Inglaterra.",
+              "en": "I am from England.",
+              "to": "ing"
+            },
+            {
+              "es": "Soy de España.",
+              "en": "I am from Spain.",
+              "to": "esp"
+            },
+            {
+              "es": "Mal.",
+              "en": "Bad.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "ing",
+          "says": {
+            "es": "¡Inglaterra! ¿De Londres?",
+            "en": "England! From London?"
+          },
+          "replies": [
+            {
+              "es": "Sí, de Londres.",
+              "en": "Yes, from London.",
+              "to": "adios"
+            },
+            {
+              "es": "No.",
+              "en": "No.",
+              "to": "adios"
+            }
+          ]
+        },
+        {
+          "id": "esp",
+          "says": {
+            "es": "¿De España? ¡Yo soy de España!",
+            "en": "From Spain? I am from Spain!"
+          },
+          "replies": [
+            {
+              "es": "¡Mucho gusto!",
+              "en": "Nice to meet you!",
+              "to": "adios"
+            },
+            {
+              "es": "Muy bien.",
+              "en": "Very good.",
+              "to": "adios"
+            }
+          ]
+        },
+        {
+          "id": "adios",
+          "says": {
+            "es": "Muy bien. ¡Hasta luego!",
+            "en": "Very well. See you later!"
+          },
+          "replies": [
+            {
+              "es": "¡Hasta luego!",
+              "en": "See you later!"
+            },
+            {
+              "es": "¡Adiós!",
+              "en": "Goodbye!"
+            },
+            {
+              "es": "¡Buenos días!",
+              "en": "Good morning!",
+              "odd": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "z1-javi-1",
+      "after": "z1.q1-plaza",
+      "who": "javi",
+      "turns": [
+        {
+          "id": "start",
+          "says": {
+            "es": "¡Buenos días! Una carta para ti.",
+            "en": "Good morning! A letter for you."
+          },
+          "replies": [
+            {
+              "es": "¡Gracias, Javi!",
+              "en": "Thank you, Javi!",
+              "to": "si"
+            },
+            {
+              "es": "No, gracias.",
+              "en": "No, thank you.",
+              "to": "no"
+            },
+            {
+              "es": "¡Buenas noches!",
+              "en": "Good night!",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "si",
+          "says": {
+            "es": "¡La carta es de Rosa! ¿Qué tal?",
+            "en": "The letter is from Rosa! How are you?"
+          },
+          "replies": [
+            {
+              "es": "Bien, gracias. ¿Y tú?",
+              "en": "Well, thank you. And you?",
+              "to": "yo"
+            },
+            {
+              "es": "Mal.",
+              "en": "Bad.",
+              "to": "mal"
+            },
+            {
+              "es": "Soy el cartero.",
+              "en": "I am the postman.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "no",
+          "says": {
+            "es": "¿No? Mira: ¡es de Rosa!",
+            "en": "No? Look: it is from Rosa!"
+          },
+          "replies": [
+            {
+              "es": "¿De Rosa? ¡Gracias!",
+              "en": "From Rosa? Thank you!",
+              "to": "si2"
+            },
+            {
+              "es": "¡Sí, sí! ¡Gracias!",
+              "en": "Yes, yes! Thank you!",
+              "to": "si2"
+            }
+          ]
+        },
+        {
+          "id": "si2",
+          "says": {
+            "es": "¡Bien! ¿Qué tal?",
+            "en": "Good! How are you?"
+          },
+          "replies": [
+            {
+              "es": "Bien, gracias. ¿Y tú?",
+              "en": "Well, thank you. And you?",
+              "to": "yo"
+            },
+            {
+              "es": "Mal.",
+              "en": "Bad.",
+              "to": "mal"
+            }
+          ]
+        },
+        {
+          "id": "yo",
+          "says": {
+            "es": "Muy bien, gracias. ¡Adiós!",
+            "en": "Very well, thank you. Goodbye!"
+          },
+          "replies": [
+            {
+              "es": "¡Adiós!",
+              "en": "Goodbye!"
+            },
+            {
+              "es": "¡Hasta luego, Javi!",
+              "en": "See you later, Javi!"
+            }
+          ]
+        },
+        {
+          "id": "mal",
+          "says": {
+            "es": "¿Mal? Mira la carta. ¡Hasta luego!",
+            "en": "Bad? Look at the letter. See you later!"
+          },
+          "replies": [
+            {
+              "es": "Gracias. ¡Adiós!",
+              "en": "Thank you. Goodbye!"
+            },
+            {
+              "es": "¡Hasta luego!",
+              "en": "See you later!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "z1-carmen-1",
+      "after": "z1.q2-panaderia",
+      "who": "carmen",
+      "turns": [
+        {
+          "id": "start",
+          "says": {
+            "es": "¡Buenos días! ¿Qué te pongo?",
+            "en": "Good morning! What can I get you?"
+          },
+          "replies": [
+            {
+              "es": "Quiero pan, por favor.",
+              "en": "I want bread, please.",
+              "to": "pan"
+            },
+            {
+              "es": "Quiero queso, por favor.",
+              "en": "I want cheese, please.",
+              "to": "queso"
+            },
+            {
+              "es": "Cuesta tres euros.",
+              "en": "It costs three euros.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "pan",
+          "says": {
+            "es": "El pan, un euro. ¿Algo más?",
+            "en": "The bread, one euro. Anything else?"
+          },
+          "replies": [
+            {
+              "es": "¿Cuánto cuesta la leche?",
+              "en": "How much is the milk?",
+              "to": "precio"
+            },
+            {
+              "es": "No, gracias.",
+              "en": "No, thank you.",
+              "to": "adios"
+            },
+            {
+              "es": "¿Cómo te llamas?",
+              "en": "What is your name?",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "queso",
+          "says": {
+            "es": "El queso, cinco euros. ¿Algo más?",
+            "en": "The cheese, five euros. Anything else?"
+          },
+          "replies": [
+            {
+              "es": "¿Cuánto cuesta la leche?",
+              "en": "How much is the milk?",
+              "to": "precio"
+            },
+            {
+              "es": "No, gracias.",
+              "en": "No, thank you.",
+              "to": "adios"
+            },
+            {
+              "es": "¿Cómo te llamas?",
+              "en": "What is your name?",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "precio",
+          "says": {
+            "es": "Dos euros. ¿Quieres leche?",
+            "en": "Two euros. Do you want milk?"
+          },
+          "replies": [
+            {
+              "es": "Sí, por favor.",
+              "en": "Yes, please.",
+              "to": "leche"
+            },
+            {
+              "es": "No, gracias.",
+              "en": "No, thank you.",
+              "to": "adios"
+            }
+          ]
+        },
+        {
+          "id": "leche",
+          "says": {
+            "es": "Muy bien. La leche para ti. ¡Hasta mañana!",
+            "en": "Very good. The milk for you. See you tomorrow!"
+          },
+          "replies": [
+            {
+              "es": "Gracias. ¡Hasta mañana!",
+              "en": "Thank you. See you tomorrow!"
+            },
+            {
+              "es": "¡Adiós, Carmen!",
+              "en": "Goodbye, Carmen!"
+            }
+          ]
+        },
+        {
+          "id": "adios",
+          "says": {
+            "es": "Muy bien. ¡Gracias! ¡Hasta mañana!",
+            "en": "Very good. Thank you! See you tomorrow!"
+          },
+          "replies": [
+            {
+              "es": "¡Hasta mañana!",
+              "en": "See you tomorrow!"
+            },
+            {
+              "es": "¡Adiós, Carmen!",
+              "en": "Goodbye, Carmen!"
+            },
+            {
+              "es": "¡Buenos días!",
+              "en": "Good morning!",
+              "odd": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "z1-tomas-2",
+      "after": "z1.q2-panaderia",
+      "who": "tomas",
+      "turns": [
+        {
+          "id": "start",
+          "says": {
+            "es": "Buenos días. ¿Quieres pan?",
+            "en": "Good morning. Do you want bread?"
+          },
+          "replies": [
+            {
+              "es": "Sí, por favor.",
+              "en": "Yes, please.",
+              "to": "si"
+            },
+            {
+              "es": "No, gracias.",
+              "en": "No, thank you.",
+              "to": "no"
+            },
+            {
+              "es": "Me llamo Tomás.",
+              "en": "My name is Tomás.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "si",
+          "says": {
+            "es": "Es el pan de Carmen. ¡Un euro! ¿Y queso?",
+            "en": "It is Carmen’s bread. One euro! And cheese?"
+          },
+          "replies": [
+            {
+              "es": "Sí. ¿Cuánto cuesta el queso?",
+              "en": "Yes. How much is the cheese?",
+              "to": "precio"
+            },
+            {
+              "es": "No, gracias.",
+              "en": "No, thank you.",
+              "to": "adios"
+            }
+          ]
+        },
+        {
+          "id": "no",
+          "says": {
+            "es": "¿No? ¿Y queso?",
+            "en": "No? And cheese?"
+          },
+          "replies": [
+            {
+              "es": "Sí, quiero queso.",
+              "en": "Yes, I want cheese.",
+              "to": "precio"
+            },
+            {
+              "es": "No, gracias.",
+              "en": "No, thank you.",
+              "to": "adios"
+            },
+            {
+              "es": "¡Buenas noches!",
+              "en": "Good night!",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "precio",
+          "says": {
+            "es": "El queso cuesta cinco euros.",
+            "en": "The cheese costs five euros."
+          },
+          "replies": [
+            {
+              "es": "Muy bien. ¡Gracias!",
+              "en": "Very good. Thank you!",
+              "to": "adios"
+            },
+            {
+              "es": "¿Cinco? ¡No, gracias!",
+              "en": "Five? No, thank you!",
+              "to": "cuatro"
+            }
+          ]
+        },
+        {
+          "id": "cuatro",
+          "says": {
+            "es": "¡Cuatro euros para ti!",
+            "en": "Four euros for you!"
+          },
+          "replies": [
+            {
+              "es": "Muy bien. ¡Gracias!",
+              "en": "Very good. Thank you!",
+              "to": "adios"
+            },
+            {
+              "es": "No, gracias.",
+              "en": "No, thank you.",
+              "to": "adios"
+            }
+          ]
+        },
+        {
+          "id": "adios",
+          "says": {
+            "es": "Muy bien. ¡Hasta luego!",
+            "en": "Very well. See you later!"
+          },
+          "replies": [
+            {
+              "es": "¡Hasta luego!",
+              "en": "See you later!"
+            },
+            {
+              "es": "¡Hasta mañana!",
+              "en": "See you tomorrow!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "z1-javi-2",
+      "after": "z1.q3-llave",
+      "who": "javi",
+      "turns": [
+        {
+          "id": "start",
+          "says": {
+            "es": "¡Hola! Una carta para Carmen. ¿Dónde está Carmen?",
+            "en": "Hello! A letter for Carmen. Where is Carmen?"
+          },
+          "replies": [
+            {
+              "es": "Está en la panadería.",
+              "en": "She is in the bakery.",
+              "to": "pan"
+            },
+            {
+              "es": "Está en la plaza.",
+              "en": "She is in the plaza.",
+              "to": "plaza"
+            },
+            {
+              "es": "Hay una mesa.",
+              "en": "There is a table.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "pan",
+          "says": {
+            "es": "¡Gracias! ¿Y dónde está Tomás?",
+            "en": "Thank you! And where is Tomás?"
+          },
+          "replies": [
+            {
+              "es": "Está en la plaza.",
+              "en": "He is in the plaza.",
+              "to": "bien"
+            },
+            {
+              "es": "Está en la casa.",
+              "en": "He is in the house.",
+              "to": "casa"
+            },
+            {
+              "es": "Está debajo de la mesa.",
+              "en": "He is under the table.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "plaza",
+          "says": {
+            "es": "¿En la plaza? No, en la plaza está Tomás.",
+            "en": "In the plaza? No, Tomás is in the plaza."
+          },
+          "replies": [
+            {
+              "es": "¡Sí! Carmen está en la panadería.",
+              "en": "Yes! Carmen is in the bakery.",
+              "to": "bien"
+            },
+            {
+              "es": "¿Está en la cocina?",
+              "en": "Is she in the kitchen?",
+              "to": "cocina"
+            }
+          ]
+        },
+        {
+          "id": "casa",
+          "says": {
+            "es": "¿En la casa de Rosa? ¿En la cocina?",
+            "en": "In Rosa’s house? In the kitchen?"
+          },
+          "replies": [
+            {
+              "es": "Sí, en la cocina.",
+              "en": "Yes, in the kitchen.",
+              "to": "bien"
+            },
+            {
+              "es": "No, en el estudio.",
+              "en": "No, in the study.",
+              "to": "bien"
+            }
+          ]
+        },
+        {
+          "id": "cocina",
+          "says": {
+            "es": "¡Sí! En la cocina de la panadería. ¡Muy bien!",
+            "en": "Yes! In the kitchen of the bakery. Very good!"
+          },
+          "replies": [
+            {
+              "es": "¡Hasta luego, Javi!",
+              "en": "See you later, Javi!"
+            },
+            {
+              "es": "¡Adiós!",
+              "en": "Goodbye!"
+            }
+          ]
+        },
+        {
+          "id": "bien",
+          "says": {
+            "es": "¡Muy bien! ¡Gracias! ¡Hasta luego!",
+            "en": "Very good! Thank you! See you later!"
+          },
+          "replies": [
+            {
+              "es": "¡Hasta luego!",
+              "en": "See you later!"
+            },
+            {
+              "es": "¡Adiós, Javi!",
+              "en": "Goodbye, Javi!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "z1-lucia-1",
+      "after": "z1.q4-familia",
+      "who": "lucia",
+      "turns": [
+        {
+          "id": "start",
+          "says": {
+            "es": "¡Hola! Tengo un hermano. ¿Y tú?",
+            "en": "Hello! I have a brother. And you?"
+          },
+          "replies": [
+            {
+              "es": "Tengo una hermana.",
+              "en": "I have a sister.",
+              "to": "hermana"
+            },
+            {
+              "es": "Tengo un hermano.",
+              "en": "I have a brother.",
+              "to": "hermano"
+            },
+            {
+              "es": "No tengo hermanos.",
+              "en": "I have no brothers or sisters.",
+              "to": "no"
+            }
+          ]
+        },
+        {
+          "id": "hermana",
+          "says": {
+            "es": "¿Cómo es tu hermana?",
+            "en": "What is your sister like?"
+          },
+          "replies": [
+            {
+              "es": "Mi hermana es alta.",
+              "en": "My sister is tall.",
+              "also": ["Es alta."],
+              "to": "alto"
+            },
+            {
+              "es": "Mi hermana es pequeña.",
+              "en": "My sister is small.",
+              "also": ["Es pequeña."],
+              "to": "pequeno"
+            },
+            {
+              "es": "Mi hermana es una silla.",
+              "en": "My sister is a chair.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "hermano",
+          "says": {
+            "es": "¿Cómo es tu hermano?",
+            "en": "What is your brother like?"
+          },
+          "replies": [
+            {
+              "es": "Mi hermano es alto.",
+              "en": "My brother is tall.",
+              "also": ["Es alto."],
+              "to": "alto"
+            },
+            {
+              "es": "Mi hermano es pequeño.",
+              "en": "My brother is small.",
+              "also": ["Es pequeño."],
+              "to": "pequeno"
+            },
+            {
+              "es": "Mi hermano es una silla.",
+              "en": "My brother is a chair.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "no",
+          "says": {
+            "es": "¿No? ¿Quieres mi hermano?",
+            "en": "No? Do you want my brother?"
+          },
+          "replies": [
+            {
+              "es": "¡No, gracias!",
+              "en": "No, thank you!",
+              "to": "casa"
+            },
+            {
+              "es": "¡Sí, por favor!",
+              "en": "Yes, please!",
+              "to": "risa"
+            }
+          ]
+        },
+        {
+          "id": "risa",
+          "says": {
+            "es": "¡No, no! ¡Es mi hermano! ¿Tu casa es azul?",
+            "en": "No, no! He is my brother! Is your house blue?"
+          },
+          "replies": [
+            {
+              "es": "Sí, es azul.",
+              "en": "Yes, it is blue.",
+              "to": "azul"
+            },
+            {
+              "es": "No, es blanca.",
+              "en": "No, it is white.",
+              "to": "blanca"
+            }
+          ]
+        },
+        {
+          "id": "alto",
+          "says": {
+            "es": "¡Mi padre es alto! ¿Tu casa es azul?",
+            "en": "My father is tall! Is your house blue?"
+          },
+          "replies": [
+            {
+              "es": "Sí, es azul.",
+              "en": "Yes, it is blue.",
+              "to": "azul"
+            },
+            {
+              "es": "No, es blanca.",
+              "en": "No, it is white.",
+              "to": "blanca"
+            },
+            {
+              "es": "Sí, tengo leche.",
+              "en": "Yes, I have milk.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "pequeno",
+          "says": {
+            "es": "¡Mi hermano es pequeño! ¿Tu casa es azul?",
+            "en": "My brother is small! Is your house blue?"
+          },
+          "replies": [
+            {
+              "es": "Sí, es azul.",
+              "en": "Yes, it is blue.",
+              "to": "azul"
+            },
+            {
+              "es": "No, es blanca.",
+              "en": "No, it is white.",
+              "to": "blanca"
+            },
+            {
+              "es": "Sí, tengo leche.",
+              "en": "Yes, I have milk.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "casa",
+          "says": {
+            "es": "Está bien. ¿Tu casa es azul?",
+            "en": "All right. Is your house blue?"
+          },
+          "replies": [
+            {
+              "es": "Sí, es azul.",
+              "en": "Yes, it is blue.",
+              "to": "azul"
+            },
+            {
+              "es": "No, es blanca.",
+              "en": "No, it is white.",
+              "to": "blanca"
+            }
+          ]
+        },
+        {
+          "id": "azul",
+          "says": {
+            "es": "¡Azul! ¡Bien! ¡Hasta luego!",
+            "en": "Blue! Good! See you later!"
+          },
+          "replies": [
+            {
+              "es": "¡Hasta luego, Lucía!",
+              "en": "See you later, Lucía!"
+            },
+            {
+              "es": "¡Adiós!",
+              "en": "Goodbye!"
+            }
+          ]
+        },
+        {
+          "id": "blanca",
+          "says": {
+            "es": "¡Mi casa es blanca! ¡Hasta luego!",
+            "en": "My house is white! See you later!"
+          },
+          "replies": [
+            {
+              "es": "¡Hasta luego, Lucía!",
+              "en": "See you later, Lucía!"
+            },
+            {
+              "es": "¡Adiós!",
+              "en": "Goodbye!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "z1-carmen-2",
+      "after": "z1.q4-familia",
+      "who": "carmen",
+      "turns": [
+        {
+          "id": "start",
+          "says": {
+            "es": "¡Buenas tardes! ¿Qué tal tu familia?",
+            "en": "Good afternoon! How is your family?"
+          },
+          "replies": [
+            {
+              "es": "Muy bien, gracias. ¿Y tu familia?",
+              "en": "Very well, thank you. And your family?",
+              "to": "mia"
+            },
+            {
+              "es": "Mi madre está mal.",
+              "en": "My mother is not well.",
+              "to": "mal"
+            },
+            {
+              "es": "Dos euros, por favor.",
+              "en": "Two euros, please.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "mia",
+          "says": {
+            "es": "Bien, gracias. ¿Dónde está tu familia?",
+            "en": "Well, thank you. Where is your family?"
+          },
+          "replies": [
+            {
+              "es": "Mi familia está en Inglaterra.",
+              "en": "My family is in England.",
+              "also": ["Está en Inglaterra."],
+              "to": "lejos"
+            },
+            {
+              "es": "Mi familia está en España.",
+              "en": "My family is in Spain.",
+              "also": ["Está en España."],
+              "to": "aqui"
+            },
+            {
+              "es": "Mi familia está en la caja.",
+              "en": "My family is in the box.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "mal",
+          "says": {
+            "es": "¿Mal? Mira: pan y leche para tu madre.",
+            "en": "Not well? Look: bread and milk for your mother."
+          },
+          "replies": [
+            {
+              "es": "¡Gracias, Carmen!",
+              "en": "Thank you, Carmen!",
+              "to": "adios"
+            },
+            {
+              "es": "¿Cuánto cuesta?",
+              "en": "How much is it?",
+              "to": "nada"
+            }
+          ]
+        },
+        {
+          "id": "lejos",
+          "says": {
+            "es": "¡En Inglaterra! ¿Tienes hermanos?",
+            "en": "In England! Do you have brothers or sisters?"
+          },
+          "replies": [
+            {
+              "es": "Sí, tengo un hermano.",
+              "en": "Yes, I have a brother.",
+              "to": "adios"
+            },
+            {
+              "es": "Sí, tengo una hermana.",
+              "en": "Yes, I have a sister.",
+              "to": "adios"
+            },
+            {
+              "es": "No, no tengo hermanos.",
+              "en": "No, I have no brothers or sisters.",
+              "to": "adios"
+            }
+          ]
+        },
+        {
+          "id": "aqui",
+          "says": {
+            "es": "¡En España! ¡Muy bien! ¿Tienes hermanos?",
+            "en": "In Spain! Very good! Do you have brothers or sisters?"
+          },
+          "replies": [
+            {
+              "es": "Sí, tengo un hermano.",
+              "en": "Yes, I have a brother.",
+              "to": "adios"
+            },
+            {
+              "es": "Sí, tengo una hermana.",
+              "en": "Yes, I have a sister.",
+              "to": "adios"
+            },
+            {
+              "es": "No, no tengo hermanos.",
+              "en": "No, I have no brothers or sisters.",
+              "to": "adios"
+            }
+          ]
+        },
+        {
+          "id": "nada",
+          "says": {
+            "es": "¡No, no! Es para ti y tu familia.",
+            "en": "No, no! It is for you and your family."
+          },
+          "replies": [
+            {
+              "es": "¡Gracias, Carmen!",
+              "en": "Thank you, Carmen!",
+              "to": "adios"
+            },
+            {
+              "es": "¡Muy bien! ¡Gracias!",
+              "en": "Very good! Thank you!",
+              "to": "adios"
+            }
+          ]
+        },
+        {
+          "id": "adios",
+          "says": {
+            "es": "Muy bien. ¡Hasta mañana!",
+            "en": "Very well. See you tomorrow!"
+          },
+          "replies": [
+            {
+              "es": "¡Hasta mañana!",
+              "en": "See you tomorrow!"
+            },
+            {
+              "es": "¡Adiós, Carmen!",
+              "en": "Goodbye, Carmen!"
+            },
+            {
+              "es": "¡Buenas tardes!",
+              "en": "Good afternoon!",
+              "odd": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "z1-paco-1",
+      "after": "z1.q5-mercado",
+      "who": "paco",
+      "turns": [
+        {
+          "id": "start",
+          "says": {
+            "es": "¡Fruta, fruta! ¿Qué quieres?",
+            "en": "Fruit, fruit! What do you want?"
+          },
+          "replies": [
+            {
+              "es": "Un kilo de naranjas, por favor.",
+              "en": "A kilo of oranges, please.",
+              "to": "naranjas"
+            },
+            {
+              "es": "Dos kilos de tomates, por favor.",
+              "en": "Two kilos of tomatoes, please.",
+              "to": "tomates"
+            },
+            {
+              "es": "Tengo un hermano.",
+              "en": "I have a brother.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "naranjas",
+          "says": {
+            "es": "Un euro cincuenta. ¿Algo más?",
+            "en": "One euro fifty. Anything else?"
+          },
+          "replies": [
+            {
+              "es": "¿Cuánto cuesta un kilo de patatas?",
+              "en": "How much is a kilo of potatoes?",
+              "to": "patatas"
+            },
+            {
+              "es": "No, gracias.",
+              "en": "No, thank you.",
+              "to": "adios"
+            },
+            {
+              "es": "Es mi abuelo.",
+              "en": "He is my grandfather.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "tomates",
+          "says": {
+            "es": "Tres euros ochenta. ¿Algo más?",
+            "en": "Three euros eighty. Anything else?"
+          },
+          "replies": [
+            {
+              "es": "¿Cuánto cuesta un kilo de patatas?",
+              "en": "How much is a kilo of potatoes?",
+              "to": "patatas"
+            },
+            {
+              "es": "No, gracias.",
+              "en": "No, thank you.",
+              "to": "adios"
+            },
+            {
+              "es": "Es mi abuelo.",
+              "en": "He is my grandfather.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "patatas",
+          "says": {
+            "es": "Un euro treinta. ¿Quieres un kilo?",
+            "en": "One euro thirty. Do you want a kilo?"
+          },
+          "replies": [
+            {
+              "es": "Sí, un kilo, por favor.",
+              "en": "Yes, a kilo, please.",
+              "to": "adios"
+            },
+            {
+              "es": "No, gracias.",
+              "en": "No, thank you.",
+              "to": "manzana"
+            }
+          ]
+        },
+        {
+          "id": "manzana",
+          "says": {
+            "es": "Está bien. Una manzana para ti.",
+            "en": "All right. An apple for you."
+          },
+          "replies": [
+            {
+              "es": "¡Gracias, Paco!",
+              "en": "Thank you, Paco!",
+              "to": "adios"
+            },
+            {
+              "es": "No, gracias. No quiero fruta.",
+              "en": "No, thank you. I do not want fruit.",
+              "to": "adios"
+            }
+          ]
+        },
+        {
+          "id": "adios",
+          "says": {
+            "es": "¡Gracias! ¡Hasta el sábado!",
+            "en": "Thank you! See you on Saturday!"
+          },
+          "replies": [
+            {
+              "es": "¡Hasta el sábado!",
+              "en": "See you on Saturday!"
+            },
+            {
+              "es": "¡Adiós, Paco!",
+              "en": "Goodbye, Paco!"
+            },
+            {
+              "es": "¡Bienvenido!",
+              "en": "Welcome!",
+              "odd": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "z1-lucia-2",
+      "after": "z1.q5-mercado",
+      "who": "lucia",
+      "turns": [
+        {
+          "id": "start",
+          "says": {
+            "es": "¡Mira! Tengo una manzana roja. ¿Quieres?",
+            "en": "Look! I have a red apple. Do you want it?"
+          },
+          "replies": [
+            {
+              "es": "Sí, por favor.",
+              "en": "Yes, please.",
+              "to": "si"
+            },
+            {
+              "es": "No, gracias. Quiero un plátano.",
+              "en": "No, thank you. I want a banana.",
+              "to": "no"
+            },
+            {
+              "es": "Cuesta noventa euros.",
+              "en": "It costs ninety euros.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "si",
+          "says": {
+            "es": "¿Es para tu madre?",
+            "en": "Is it for your mother?"
+          },
+          "replies": [
+            {
+              "es": "Sí, es para mi madre.",
+              "en": "Yes, it is for my mother.",
+              "to": "bien"
+            },
+            {
+              "es": "No, es para mi abuelo.",
+              "en": "No, it is for my grandfather.",
+              "to": "bien"
+            },
+            {
+              "es": "No, es para la lámpara.",
+              "en": "No, it is for the lamp.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "no",
+          "says": {
+            "es": "No tengo plátanos. Hay plátanos en el mercado.",
+            "en": "I have no bananas. There are bananas in the market."
+          },
+          "replies": [
+            {
+              "es": "¿Dónde está el mercado?",
+              "en": "Where is the market?",
+              "to": "donde"
+            },
+            {
+              "es": "Muy bien, gracias.",
+              "en": "Very good, thank you.",
+              "to": "adios"
+            }
+          ]
+        },
+        {
+          "id": "donde",
+          "says": {
+            "es": "En la plaza. ¿Tienes una lista?",
+            "en": "In the plaza. Do you have a list?"
+          },
+          "replies": [
+            {
+              "es": "Sí, tengo una lista.",
+              "en": "Yes, I have a list.",
+              "to": "adios"
+            },
+            {
+              "es": "No, no tengo lista.",
+              "en": "No, I do not have a list.",
+              "to": "adios"
+            },
+            {
+              "es": "Sí, tengo una puerta.",
+              "en": "Yes, I have a door.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "bien",
+          "says": {
+            "es": "¡Muy bien! ¡Tengo dos manzanas para ti!",
+            "en": "Very good! I have two apples for you!"
+          },
+          "replies": [
+            {
+              "es": "¡Gracias, Lucía!",
+              "en": "Thank you, Lucía!",
+              "to": "adios"
+            },
+            {
+              "es": "¡Dos! ¡Muy bien!",
+              "en": "Two! Very good!",
+              "to": "adios"
+            }
+          ]
+        },
+        {
+          "id": "adios",
+          "says": {
+            "es": "¡Hasta luego!",
+            "en": "See you later!"
+          },
+          "replies": [
+            {
+              "es": "¡Hasta luego!",
+              "en": "See you later!"
+            },
+            {
+              "es": "¡Adiós, Lucía!",
+              "en": "Goodbye, Lucía!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "z1-pilar-1",
+      "after": "z1.q6-reloj",
+      "who": "pilar",
+      "turns": [
+        {
+          "id": "start",
+          "says": {
+            "es": "¡Hola! El reloj está mal. ¿Qué hora es?",
+            "en": "Hello! The clock is wrong. What time is it?"
+          },
+          "replies": [
+            {
+              "es": "Son las cinco y media.",
+              "en": "It is half past five.",
+              "to": "cinco"
+            },
+            {
+              "es": "Es la una.",
+              "en": "It is one o’clock.",
+              "to": "una"
+            },
+            {
+              "es": "Hoy es lunes.",
+              "en": "Today is Monday.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "cinco",
+          "says": {
+            "es": "¡Las cinco y media! ¿Hoy es viernes?",
+            "en": "Half past five! Is today Friday?"
+          },
+          "replies": [
+            {
+              "es": "Sí, hoy es viernes.",
+              "en": "Yes, today is Friday.",
+              "to": "viernes"
+            },
+            {
+              "es": "No, hoy es sábado.",
+              "en": "No, today is Saturday.",
+              "to": "sabado"
+            },
+            {
+              "es": "No, son las tres.",
+              "en": "No, it is three o’clock.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "una",
+          "says": {
+            "es": "¡La una! Gracias. ¿Hoy es viernes?",
+            "en": "One o’clock! Thank you. Is today Friday?"
+          },
+          "replies": [
+            {
+              "es": "Sí, hoy es viernes.",
+              "en": "Yes, today is Friday.",
+              "to": "viernes"
+            },
+            {
+              "es": "No, hoy es sábado.",
+              "en": "No, today is Saturday.",
+              "to": "sabado"
+            },
+            {
+              "es": "No, son las tres.",
+              "en": "No, it is three o’clock.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "viernes",
+          "says": {
+            "es": "¡Viernes! ¿Hablas con Tomás los viernes?",
+            "en": "Friday! Do you talk with Tomás on Fridays?"
+          },
+          "replies": [
+            {
+              "es": "Sí, hablo con Tomás.",
+              "en": "Yes, I talk with Tomás.",
+              "to": "adios"
+            },
+            {
+              "es": "No, hablo con Carmen.",
+              "en": "No, I talk with Carmen.",
+              "to": "adios"
+            },
+            {
+              "es": "Sí, como a Tomás.",
+              "en": "Yes, I eat Tomás.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "sabado",
+          "says": {
+            "es": "¡Sábado! Hay mercado en la plaza. ¿Qué quieres?",
+            "en": "Saturday! There is a market in the plaza. What do you want?"
+          },
+          "replies": [
+            {
+              "es": "Quiero tomates y cebollas.",
+              "en": "I want tomatoes and onions.",
+              "to": "adios"
+            },
+            {
+              "es": "Quiero fruta.",
+              "en": "I want fruit.",
+              "to": "adios"
+            },
+            {
+              "es": "Son las ocho y media.",
+              "en": "It is half past eight.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "adios",
+          "says": {
+            "es": "¡Muy bien! Gracias. ¡Hasta luego!",
+            "en": "Very good! Thank you. See you later!"
+          },
+          "replies": [
+            {
+              "es": "¡Hasta luego!",
+              "en": "See you later!"
+            },
+            {
+              "es": "¡Hasta mañana, Pilar!",
+              "en": "See you tomorrow, Pilar!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "z1-tomas-3",
+      "after": "z1.q6-reloj",
+      "who": "tomas",
+      "turns": [
+        {
+          "id": "start",
+          "says": {
+            "es": "Buenas tardes. Vivo en la plaza. ¿Dónde vives?",
+            "en": "Good afternoon. I live in the plaza. Where do you live?"
+          },
+          "replies": [
+            {
+              "es": "Vivo en la casa de Rosa.",
+              "en": "I live in Rosa’s house.",
+              "to": "rosa"
+            },
+            {
+              "es": "Vivo en Londres.",
+              "en": "I live in London.",
+              "to": "londres"
+            },
+            {
+              "es": "Son las dos.",
+              "en": "It is two o’clock.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "rosa",
+          "says": {
+            "es": "¡Rosa! Soy amigo de Rosa. ¿Hablas con Javi?",
+            "en": "Rosa! I am a friend of Rosa. Do you talk with Javi?"
+          },
+          "replies": [
+            {
+              "es": "Sí, hablo con Javi.",
+              "en": "Yes, I talk with Javi.",
+              "to": "comer"
+            },
+            {
+              "es": "No, no hablo con Javi.",
+              "en": "No, I do not talk with Javi.",
+              "to": "comer"
+            },
+            {
+              "es": "Sí, soy Javi.",
+              "en": "Yes, I am Javi.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "londres",
+          "says": {
+            "es": "¿En Londres? ¿Hablas con tu familia?",
+            "en": "In London? Do you talk with your family?"
+          },
+          "replies": [
+            {
+              "es": "Sí, hablo con mi madre.",
+              "en": "Yes, I talk with my mother.",
+              "to": "comer"
+            },
+            {
+              "es": "Sí, el domingo.",
+              "en": "Yes, on Sunday.",
+              "to": "comer"
+            },
+            {
+              "es": "No, no hablo con mi familia.",
+              "en": "No, I do not talk with my family.",
+              "to": "comer"
+            }
+          ]
+        },
+        {
+          "id": "comer",
+          "says": {
+            "es": "Muy bien. ¿Y qué comes hoy?",
+            "en": "Very well. And what do you eat today?"
+          },
+          "replies": [
+            {
+              "es": "Como pan y queso.",
+              "en": "I eat bread and cheese.",
+              "to": "queso"
+            },
+            {
+              "es": "Como fruta.",
+              "en": "I eat fruit.",
+              "to": "fruta"
+            },
+            {
+              "es": "Como una silla.",
+              "en": "I eat a chair.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "queso",
+          "says": {
+            "es": "¡Pan y queso! ¡Muy bien! ¡Hasta luego!",
+            "en": "Bread and cheese! Very good! See you later!"
+          },
+          "replies": [
+            {
+              "es": "¡Hasta luego, Tomás!",
+              "en": "See you later, Tomás!"
+            },
+            {
+              "es": "¡Hasta mañana!",
+              "en": "See you tomorrow!"
+            }
+          ]
+        },
+        {
+          "id": "fruta",
+          "says": {
+            "es": "¡La fruta de Paco! ¡Muy bien! ¡Hasta luego!",
+            "en": "Paco’s fruit! Very good! See you later!"
+          },
+          "replies": [
+            {
+              "es": "¡Hasta luego, Tomás!",
+              "en": "See you later, Tomás!"
+            },
+            {
+              "es": "¡Hasta mañana!",
+              "en": "See you tomorrow!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "z1-javi-3",
+      "after": "z1.q7-carta",
+      "who": "javi",
+      "turns": [
+        {
+          "id": "start",
+          "says": {
+            "es": "¡Hola! ¿Te gusta el pueblo?",
+            "en": "Hello! Do you like the village?"
+          },
+          "replies": [
+            {
+              "es": "Sí, me gusta. Es bonito.",
+              "en": "Yes, I like it. It is pretty.",
+              "to": "si"
+            },
+            {
+              "es": "No, no me gusta.",
+              "en": "No, I do not like it.",
+              "to": "no"
+            },
+            {
+              "es": "Sí, son las tres.",
+              "en": "Yes, it is three o’clock.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "si",
+          "says": {
+            "es": "¡Bien! ¿Qué te gusta?",
+            "en": "Good! What do you like?"
+          },
+          "replies": [
+            {
+              "es": "Me gusta la plaza.",
+              "en": "I like the plaza.",
+              "to": "plaza"
+            },
+            {
+              "es": "Me gusta el pan de Carmen.",
+              "en": "I like Carmen’s bread.",
+              "to": "pan"
+            },
+            {
+              "es": "Diecisiete euros.",
+              "en": "Seventeen euros.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "no",
+          "says": {
+            "es": "¿No? ¿Te gusta Londres?",
+            "en": "No? Do you like London?"
+          },
+          "replies": [
+            {
+              "es": "Sí, me gusta mucho.",
+              "en": "Yes, I like it a lot.",
+              "to": "carta"
+            },
+            {
+              "es": "No, no me gusta.",
+              "en": "No, I do not like it.",
+              "to": "carta"
+            }
+          ]
+        },
+        {
+          "id": "plaza",
+          "says": {
+            "es": "El reloj es bonito. ¿Escribes una carta para Rosa?",
+            "en": "The clock is pretty. Are you writing a letter for Rosa?"
+          },
+          "replies": [
+            {
+              "es": "Sí, escribo una carta.",
+              "en": "Yes, I am writing a letter.",
+              "to": "adios"
+            },
+            {
+              "es": "No, no escribo.",
+              "en": "No, I am not writing.",
+              "to": "adios"
+            },
+            {
+              "es": "Sí, como una carta.",
+              "en": "Yes, I am eating a letter.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "pan",
+          "says": {
+            "es": "¡Me gusta el pan de Carmen! ¿Escribes una carta para Rosa?",
+            "en": "I like Carmen’s bread! Are you writing a letter for Rosa?"
+          },
+          "replies": [
+            {
+              "es": "Sí, escribo una carta.",
+              "en": "Yes, I am writing a letter.",
+              "to": "adios"
+            },
+            {
+              "es": "No, no escribo.",
+              "en": "No, I am not writing.",
+              "to": "adios"
+            },
+            {
+              "es": "Sí, como una carta.",
+              "en": "Yes, I am eating a letter.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "carta",
+          "says": {
+            "es": "Está bien. ¿Escribes una carta para tu familia?",
+            "en": "All right. Are you writing a letter for your family?"
+          },
+          "replies": [
+            {
+              "es": "Sí, para mi madre.",
+              "en": "Yes, for my mother.",
+              "to": "adios"
+            },
+            {
+              "es": "No, no escribo cartas.",
+              "en": "No, I do not write letters.",
+              "to": "adios"
+            }
+          ]
+        },
+        {
+          "id": "adios",
+          "says": {
+            "es": "Muy bien. ¡Un abrazo!",
+            "en": "Very well. A hug!"
+          },
+          "replies": [
+            {
+              "es": "¡Un abrazo, Javi!",
+              "en": "A hug, Javi!"
+            },
+            {
+              "es": "¡Hasta luego!",
+              "en": "See you later!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "z1-carmen-3",
+      "after": "z1.q7-carta",
+      "who": "carmen",
+      "turns": [
+        {
+          "id": "start",
+          "says": {
+            "es": "¡Buenos días! ¿Te gusta el queso?",
+            "en": "Good morning! Do you like cheese?"
+          },
+          "replies": [
+            {
+              "es": "Sí, me gusta el queso.",
+              "en": "Yes, I like cheese.",
+              "to": "si"
+            },
+            {
+              "es": "No, no me gusta el queso.",
+              "en": "No, I do not like cheese.",
+              "to": "no"
+            },
+            {
+              "es": "No, no me gusta Carmen.",
+              "en": "No, I do not like Carmen.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "si",
+          "says": {
+            "es": "¡Bien! Hoy tengo un queso bonito. ¿Quieres?",
+            "en": "Good! Today I have a nice cheese. Do you want it?"
+          },
+          "replies": [
+            {
+              "es": "Sí. ¿Cuánto cuesta?",
+              "en": "Yes. How much is it?",
+              "to": "precio"
+            },
+            {
+              "es": "No, hoy no. Gracias.",
+              "en": "No, not today. Thank you.",
+              "to": "adios"
+            }
+          ]
+        },
+        {
+          "id": "no",
+          "says": {
+            "es": "¿No? ¿Qué te gusta?",
+            "en": "No? What do you like?"
+          },
+          "replies": [
+            {
+              "es": "Me gusta el pan.",
+              "en": "I like bread.",
+              "to": "pan"
+            },
+            {
+              "es": "Me gusta la fruta.",
+              "en": "I like fruit.",
+              "to": "fruta"
+            },
+            {
+              "es": "Está en la mesa.",
+              "en": "It is on the table.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "precio",
+          "says": {
+            "es": "Cuesta trece euros.",
+            "en": "It costs thirteen euros."
+          },
+          "replies": [
+            {
+              "es": "Muy bien. Quiero el queso.",
+              "en": "Very good. I want the cheese.",
+              "to": "adios"
+            },
+            {
+              "es": "¿Trece? ¡No, gracias!",
+              "en": "Thirteen? No, thank you!",
+              "to": "adios"
+            }
+          ]
+        },
+        {
+          "id": "pan",
+          "says": {
+            "es": "¡Hoy hay pan! ¿Quieres una barra?",
+            "en": "Today there is bread! Do you want a loaf?"
+          },
+          "replies": [
+            {
+              "es": "Sí, una barra, por favor.",
+              "en": "Yes, a loaf, please.",
+              "to": "adios"
+            },
+            {
+              "es": "Quiero dos, por favor.",
+              "en": "I want two, please.",
+              "to": "adios"
+            },
+            {
+              "es": "Sí, es una silla.",
+              "en": "Yes, it is a chair.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "fruta",
+          "says": {
+            "es": "¡La fruta está en el mercado, con Paco!",
+            "en": "The fruit is in the market, with Paco!"
+          },
+          "replies": [
+            {
+              "es": "Muy bien. Gracias.",
+              "en": "Very good. Thank you.",
+              "to": "adios"
+            },
+            {
+              "es": "¿Hoy hay mercado?",
+              "en": "Is there a market today?",
+              "to": "sabado"
+            }
+          ]
+        },
+        {
+          "id": "sabado",
+          "says": {
+            "es": "No, hoy no. El sábado.",
+            "en": "No, not today. On Saturday."
+          },
+          "replies": [
+            {
+              "es": "¡Hasta el sábado!",
+              "en": "See you on Saturday!"
+            },
+            {
+              "es": "Muy bien. ¡Adiós!",
+              "en": "Very good. Goodbye!"
+            }
+          ]
+        },
+        {
+          "id": "adios",
+          "says": {
+            "es": "¡Muy bien! ¡Hasta mañana!",
+            "en": "Very good! See you tomorrow!"
+          },
+          "replies": [
+            {
+              "es": "¡Hasta mañana!",
+              "en": "See you tomorrow!"
+            },
+            {
+              "es": "¡Adiós, Carmen!",
+              "en": "Goodbye, Carmen!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "z1-lucia-3",
+      "after": "z1.boss-fiesta",
+      "who": "lucia",
+      "turns": [
+        {
+          "id": "start",
+          "says": {
+            "es": "¡Hola! ¿Te gusta la música?",
+            "en": "Hello! Do you like music?"
+          },
+          "replies": [
+            {
+              "es": "Sí, me gusta mucho.",
+              "en": "Yes, I like it a lot.",
+              "to": "si"
+            },
+            {
+              "es": "No, no me gusta.",
+              "en": "No, I do not like it.",
+              "to": "no"
+            },
+            {
+              "es": "Sí, es sábado.",
+              "en": "Yes, it is Saturday.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "si",
+          "says": {
+            "es": "¡Bien! ¿Bailas en la fiesta?",
+            "en": "Good! Do you dance at the party?"
+          },
+          "replies": [
+            {
+              "es": "Sí, bailo mucho.",
+              "en": "Yes, I dance a lot.",
+              "to": "bailo"
+            },
+            {
+              "es": "No, no bailo.",
+              "en": "No, I do not dance.",
+              "to": "nobailo"
+            },
+            {
+              "es": "Sí, soy una fiesta.",
+              "en": "Yes, I am a party.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "no",
+          "says": {
+            "es": "¿No? ¿Y la fiesta? ¿Te gusta?",
+            "en": "No? And the party? Do you like it?"
+          },
+          "replies": [
+            {
+              "es": "Sí, me gusta la fiesta.",
+              "en": "Yes, I like the party.",
+              "to": "nobailo"
+            },
+            {
+              "es": "No, no me gusta la fiesta.",
+              "en": "No, I do not like the party.",
+              "to": "adios"
+            }
+          ]
+        },
+        {
+          "id": "bailo",
+          "says": {
+            "es": "¡Bailo con mi abuelo! ¿Y tú?",
+            "en": "I dance with my grandfather! And you?"
+          },
+          "replies": [
+            {
+              "es": "Bailo con mi familia.",
+              "en": "I dance with my family.",
+              "to": "hora"
+            },
+            {
+              "es": "Bailo con Tomás.",
+              "en": "I dance with Tomás.",
+              "to": "tomas"
+            },
+            {
+              "es": "Bailo con una silla azul.",
+              "en": "I dance with a blue chair.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "nobailo",
+          "says": {
+            "es": "Está bien. ¡Hay pan y queso en la fiesta!",
+            "en": "All right. There is bread and cheese at the party!"
+          },
+          "replies": [
+            {
+              "es": "¡Muy bien! ¡Me gusta!",
+              "en": "Very good! I like it!",
+              "to": "hora"
+            },
+            {
+              "es": "¿Y hay fruta?",
+              "en": "And is there fruit?",
+              "to": "fruta"
+            }
+          ]
+        },
+        {
+          "id": "tomas",
+          "says": {
+            "es": "¿Con Tomás? ¡Tomás no baila!",
+            "en": "With Tomás? Tomás does not dance!"
+          },
+          "replies": [
+            {
+              "es": "¡Sí, baila!",
+              "en": "Yes, he dances!",
+              "to": "hora"
+            },
+            {
+              "es": "Está bien. Bailo con Carmen.",
+              "en": "All right. I dance with Carmen.",
+              "to": "hora"
+            }
+          ]
+        },
+        {
+          "id": "fruta",
+          "says": {
+            "es": "Sí, hay naranjas de Paco.",
+            "en": "Yes, there are Paco’s oranges."
+          },
+          "replies": [
+            {
+              "es": "¡Bien! Me gusta la fruta.",
+              "en": "Good! I like fruit.",
+              "to": "hora"
+            },
+            {
+              "es": "Gracias, Lucía.",
+              "en": "Thank you, Lucía.",
+              "to": "hora"
+            }
+          ]
+        },
+        {
+          "id": "hora",
+          "says": {
+            "es": "La fiesta es el sábado, a las ocho. ¿Sí?",
+            "en": "The party is on Saturday, at eight. Yes?"
+          },
+          "replies": [
+            {
+              "es": "¡Sí! ¡Hasta el sábado!",
+              "en": "Yes! See you on Saturday!"
+            },
+            {
+              "es": "No, el sábado no.",
+              "en": "No, not on Saturday.",
+              "to": "adios"
+            }
+          ]
+        },
+        {
+          "id": "adios",
+          "says": {
+            "es": "Está bien. ¡Hasta luego!",
+            "en": "All right. See you later!"
+          },
+          "replies": [
+            {
+              "es": "¡Hasta luego!",
+              "en": "See you later!"
+            },
+            {
+              "es": "¡Adiós, Lucía!",
+              "en": "Goodbye, Lucía!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "z1-pilar-2",
+      "after": "z1.boss-fiesta",
+      "who": "pilar",
+      "turns": [
+        {
+          "id": "start",
+          "says": {
+            "es": "Buenas tardes. ¿Te gusta Villaluz?",
+            "en": "Good afternoon. Do you like Villaluz?"
+          },
+          "replies": [
+            {
+              "es": "Sí, el pueblo es bonito.",
+              "en": "Yes, the village is pretty.",
+              "to": "si"
+            },
+            {
+              "es": "Me gusta la familia de Carmen.",
+              "en": "I like Carmen’s family.",
+              "to": "gente"
+            },
+            {
+              "es": "Sí, son las diez.",
+              "en": "Yes, it is ten o’clock.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "si",
+          "says": {
+            "es": "¡Gracias! ¿Qué te gusta? ¿El reloj?",
+            "en": "Thank you! What do you like? The clock?"
+          },
+          "replies": [
+            {
+              "es": "Sí, me gusta el reloj.",
+              "en": "Yes, I like the clock.",
+              "to": "reloj"
+            },
+            {
+              "es": "No, me gusta la panadería.",
+              "en": "No, I like the bakery.",
+              "to": "pan"
+            }
+          ]
+        },
+        {
+          "id": "gente",
+          "says": {
+            "es": "¡Muy bien! ¿Hablas con Carmen?",
+            "en": "Very good! Do you talk with Carmen?"
+          },
+          "replies": [
+            {
+              "es": "Sí, hablo con Carmen.",
+              "en": "Yes, I talk with Carmen.",
+              "to": "pan"
+            },
+            {
+              "es": "No, hablo con Tomás.",
+              "en": "No, I talk with Tomás.",
+              "to": "reloj"
+            },
+            {
+              "es": "Sí, como con el reloj.",
+              "en": "Yes, I eat with the clock.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "reloj",
+          "says": {
+            "es": "El reloj está en la plaza. ¿Qué hora es?",
+            "en": "The clock is in the plaza. What time is it?"
+          },
+          "replies": [
+            {
+              "es": "Son las siete.",
+              "en": "It is seven o’clock.",
+              "to": "adios"
+            },
+            {
+              "es": "Son las siete y media.",
+              "en": "It is half past seven.",
+              "to": "adios"
+            },
+            {
+              "es": "Es una puerta verde.",
+              "en": "It is a green door.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "pan",
+          "says": {
+            "es": "Carmen tiene pan hoy. ¿Quieres pan?",
+            "en": "Carmen has bread today. Do you want bread?"
+          },
+          "replies": [
+            {
+              "es": "Sí, me gusta el pan.",
+              "en": "Yes, I like bread.",
+              "to": "adios"
+            },
+            {
+              "es": "No, gracias. Tengo pan.",
+              "en": "No, thank you. I have bread.",
+              "to": "adios"
+            },
+            {
+              "es": "Sí, vivo en el pan.",
+              "en": "Yes, I live in the bread.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "adios",
+          "says": {
+            "es": "Muy bien. ¡Hasta luego, {playerName}!",
+            "en": "Very well. See you later, {playerName}!"
+          },
+          "replies": [
+            {
+              "es": "¡Hasta luego, Pilar!",
+              "en": "See you later, Pilar!"
+            },
+            {
+              "es": "¡Hasta mañana!",
+              "en": "See you tomorrow!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "z1-pilar-3",
+      "after": "z2.q2-flechas",
+      "who": "pilar",
+      "turns": [
+        {
+          "id": "start",
+          "says": {
+            "es": "¡Hola! ¿Dónde está el río?",
+            "en": "Hello! Where is the river?"
+          },
+          "replies": [
+            {
+              "es": "Sigue todo recto.",
+              "en": "Go straight on.",
+              "to": "recto"
+            },
+            {
+              "es": "Gira a la derecha.",
+              "en": "Turn right.",
+              "to": "derecha"
+            },
+            {
+              "es": "El río es mi hermano.",
+              "en": "The river is my brother.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "recto",
+          "says": {
+            "es": "¿Todo recto? ¿Y el puente?",
+            "en": "Straight on? And the bridge?"
+          },
+          "replies": [
+            {
+              "es": "El puente está a la izquierda.",
+              "en": "The bridge is on the left.",
+              "to": "puente"
+            },
+            {
+              "es": "El puente está a la derecha.",
+              "en": "The bridge is on the right.",
+              "to": "puente"
+            },
+            {
+              "es": "El puente está en la mochila.",
+              "en": "The bridge is in the backpack.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "derecha",
+          "says": {
+            "es": "A la derecha, muy bien. ¿Y ahora?",
+            "en": "To the right, very good. And now?"
+          },
+          "replies": [
+            {
+              "es": "Cruza la calle.",
+              "en": "Cross the street.",
+              "to": "calle"
+            },
+            {
+              "es": "Sigue la flecha amarilla.",
+              "en": "Follow the yellow arrow.",
+              "to": "puente"
+            },
+            {
+              "es": "Gira la mochila.",
+              "en": "Turn the backpack.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "calle",
+          "says": {
+            "es": "La calle, muy bien. ¿Y ahora?",
+            "en": "The street, very good. And now?"
+          },
+          "replies": [
+            {
+              "es": "Sigue todo recto.",
+              "en": "Go straight on.",
+              "to": "puente"
+            },
+            {
+              "es": "Gira a la izquierda.",
+              "en": "Turn left.",
+              "to": "puente"
+            }
+          ]
+        },
+        {
+          "id": "puente",
+          "says": {
+            "es": "¡Muy bien! ¡Ven conmigo al río!",
+            "en": "Very good! Come with me to the river!"
+          },
+          "replies": [
+            {
+              "es": "¡Sí! ¡Espera, por favor!",
+              "en": "Yes! Wait, please!",
+              "to": "adios"
+            },
+            {
+              "es": "No, gracias. Voy a casa.",
+              "en": "No, thank you. I am going home.",
+              "to": "adios"
+            }
+          ]
+        },
+        {
+          "id": "adios",
+          "says": {
+            "es": "Está bien. ¡Gracias! ¡Hasta luego!",
+            "en": "All right. Thank you! See you later!"
+          },
+          "replies": [
+            {
+              "es": "¡Hasta luego, Pilar!",
+              "en": "See you later, Pilar!"
+            },
+            {
+              "es": "¡Adiós!",
+              "en": "Goodbye!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "z1-javi-4",
+      "after": "z2.q3-tiempo",
+      "who": "javi",
+      "turns": [
+        {
+          "id": "start",
+          "says": {
+            "es": "¡Buenos días! ¿Qué tiempo hace hoy?",
+            "en": "Good morning! What is the weather like today?"
+          },
+          "replies": [
+            {
+              "es": "Hace sol.",
+              "en": "It is sunny.",
+              "to": "sol"
+            },
+            {
+              "es": "Llueve.",
+              "en": "It is raining.",
+              "to": "llueve"
+            },
+            {
+              "es": "Hace mucho frío.",
+              "en": "It is very cold.",
+              "to": "frio"
+            }
+          ]
+        },
+        {
+          "id": "sol",
+          "says": {
+            "es": "¡Bien! Me gusta el sol. ¿Hace calor?",
+            "en": "Good! I like the sun. Is it hot?"
+          },
+          "replies": [
+            {
+              "es": "Sí, hace mucho calor.",
+              "en": "Yes, it is very hot.",
+              "to": "calor"
+            },
+            {
+              "es": "No, hace viento.",
+              "en": "No, it is windy.",
+              "to": "viento"
+            },
+            {
+              "es": "Sí, llueve mucho.",
+              "en": "Yes, it is raining a lot.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "llueve",
+          "says": {
+            "es": "¡No! ¡Las cartas! ¿Y hace frío?",
+            "en": "No! The letters! And is it cold?"
+          },
+          "replies": [
+            {
+              "es": "Sí, hace frío.",
+              "en": "Yes, it is cold.",
+              "to": "frio"
+            },
+            {
+              "es": "No, hace calor.",
+              "en": "No, it is hot.",
+              "to": "calor"
+            }
+          ]
+        },
+        {
+          "id": "frio",
+          "says": {
+            "es": "¿Frío? No me gusta el frío. ¿Te gusta el frío?",
+            "en": "Cold? I do not like the cold. Do you like the cold?"
+          },
+          "replies": [
+            {
+              "es": "Sí, me gusta el frío.",
+              "en": "Yes, I like the cold.",
+              "to": "adios"
+            },
+            {
+              "es": "No, me gusta el sol.",
+              "en": "No, I like the sun.",
+              "to": "adios"
+            },
+            {
+              "es": "Sí, es una carta.",
+              "en": "Yes, it is a letter.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "calor",
+          "says": {
+            "es": "¿Dónde está mi sombrero?",
+            "en": "Where is my hat?"
+          },
+          "replies": [
+            {
+              "es": "Está en la mochila.",
+              "en": "It is in the backpack.",
+              "to": "adios"
+            },
+            {
+              "es": "Está en la mesa.",
+              "en": "It is on the table.",
+              "to": "adios"
+            },
+            {
+              "es": "Está nublado.",
+              "en": "It is cloudy.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "viento",
+          "says": {
+            "es": "¡Mi sombrero! ¡Espera!",
+            "en": "My hat! Wait!"
+          },
+          "replies": [
+            {
+              "es": "¡Está en el río!",
+              "en": "It is in the river!",
+              "to": "adios"
+            },
+            {
+              "es": "¡Está debajo de la mesa!",
+              "en": "It is under the table!",
+              "to": "adios"
+            }
+          ]
+        },
+        {
+          "id": "adios",
+          "says": {
+            "es": "¡Muy bien! ¡Gracias! ¡Hasta mañana!",
+            "en": "Very good! Thank you! See you tomorrow!"
+          },
+          "replies": [
+            {
+              "es": "¡Hasta mañana, Javi!",
+              "en": "See you tomorrow, Javi!"
+            },
+            {
+              "es": "¡Hasta luego!",
+              "en": "See you later!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "z1-tomas-4",
+      "after": "z2.q4-pie",
+      "who": "tomas",
+      "turns": [
+        {
+          "id": "start",
+          "says": {
+            "es": "¡Ay! Hola, {playerName}. No estoy bien.",
+            "en": "Ow! Hello, {playerName}. I am not well."
+          },
+          "replies": [
+            {
+              "es": "¿Qué le duele?",
+              "en": "What hurts?",
+              "to": "duele"
+            },
+            {
+              "es": "¿Está cansado?",
+              "en": "Are you tired?",
+              "to": "cansado"
+            },
+            {
+              "es": "¡Bienvenido!",
+              "en": "Welcome!",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "duele",
+          "says": {
+            "es": "Me duele la pierna.",
+            "en": "My leg hurts."
+          },
+          "replies": [
+            {
+              "es": "Hay una farmacia en la calle.",
+              "en": "There is a pharmacy on the street.",
+              "to": "farmacia"
+            },
+            {
+              "es": "¡Descanse, por favor!",
+              "en": "Rest, please!",
+              "also": ["Descansa, por favor."],
+              "to": "descansa"
+            },
+            {
+              "es": "Me gusta la pierna.",
+              "en": "I like the leg.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "cansado",
+          "says": {
+            "es": "Sí, estoy cansado. Y me duele la espalda.",
+            "en": "Yes, I am tired. And my back hurts."
+          },
+          "replies": [
+            {
+              "es": "¿Y la cabeza?",
+              "en": "And your head?",
+              "to": "cabeza"
+            },
+            {
+              "es": "¡Descanse, por favor!",
+              "en": "Rest, please!",
+              "also": ["Descansa, por favor."],
+              "to": "descansa"
+            }
+          ]
+        },
+        {
+          "id": "cabeza",
+          "says": {
+            "es": "La cabeza está bien, gracias. ¿Y tú? ¿Qué te duele?",
+            "en": "My head is fine, thank you. And you? What hurts?"
+          },
+          "replies": [
+            {
+              "es": "Me duele el pie.",
+              "en": "My foot hurts.",
+              "to": "descansa2"
+            },
+            {
+              "es": "Estoy bien, gracias.",
+              "en": "I am well, thank you.",
+              "to": "adios"
+            },
+            {
+              "es": "Me duele el pan.",
+              "en": "My bread hurts.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "farmacia",
+          "says": {
+            "es": "¿Está cerca?",
+            "en": "Is it near?"
+          },
+          "replies": [
+            {
+              "es": "Sí, está cerca.",
+              "en": "Yes, it is near.",
+              "to": "adios"
+            },
+            {
+              "es": "No, está lejos.",
+              "en": "No, it is far.",
+              "to": "lejos"
+            }
+          ]
+        },
+        {
+          "id": "lejos",
+          "says": {
+            "es": "¿Lejos? ¡Ay, mi pierna!",
+            "en": "Far? Ow, my leg!"
+          },
+          "replies": [
+            {
+              "es": "¡Voy a la farmacia!",
+              "en": "I am going to the pharmacy!",
+              "to": "adios"
+            },
+            {
+              "es": "¡Descanse, por favor!",
+              "en": "Rest, please!",
+              "also": ["Descansa, por favor."],
+              "to": "descansa"
+            }
+          ]
+        },
+        {
+          "id": "descansa",
+          "says": {
+            "es": "Sí, voy a casa. ¿Tú estás bien?",
+            "en": "Yes, I am going home. Are you well?"
+          },
+          "replies": [
+            {
+              "es": "Sí, estoy muy bien.",
+              "en": "Yes, I am very well.",
+              "to": "adios"
+            },
+            {
+              "es": "Estoy {g:cansado|cansada}.",
+              "en": "I am tired.",
+              "to": "descansa2"
+            }
+          ]
+        },
+        {
+          "id": "descansa2",
+          "says": {
+            "es": "¡Descansa hoy! Y agua.",
+            "en": "Rest today! And water."
+          },
+          "replies": [
+            {
+              "es": "Gracias, Tomás.",
+              "en": "Thank you, Tomás.",
+              "to": "adios"
+            },
+            {
+              "es": "Sí, muy bien.",
+              "en": "Yes, very good.",
+              "to": "adios"
+            }
+          ]
+        },
+        {
+          "id": "adios",
+          "says": {
+            "es": "Gracias, {playerName}. ¡Hasta mañana!",
+            "en": "Thank you, {playerName}. See you tomorrow!"
+          },
+          "replies": [
+            {
+              "es": "¡Hasta mañana, Tomás!",
+              "en": "See you tomorrow, Tomás!"
+            },
+            {
+              "es": "¡Hasta luego!",
+              "en": "See you later!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "z1-carmen-4",
+      "after": "z2.q5-plan",
+      "who": "carmen",
+      "turns": [
+        {
+          "id": "start",
+          "says": {
+            "es": "¡Hola! ¿Qué vas a hacer mañana?",
+            "en": "Hello! What are you going to do tomorrow?"
+          },
+          "replies": [
+            {
+              "es": "Mañana voy a caminar.",
+              "en": "Tomorrow I am going to walk.",
+              "also": ["Voy a caminar."],
+              "to": "caminar"
+            },
+            {
+              "es": "Mañana voy a dormir.",
+              "en": "Tomorrow I am going to sleep.",
+              "also": ["Voy a dormir."],
+              "to": "dormir"
+            },
+            {
+              "es": "Hace mucho calor.",
+              "en": "It is very hot.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "caminar",
+          "says": {
+            "es": "¡Bien! ¿Vas a caminar lejos?",
+            "en": "Good! Are you going to walk far?"
+          },
+          "replies": [
+            {
+              "es": "Sí, voy a llegar a la montaña.",
+              "en": "Yes, I am going to reach the mountain.",
+              "to": "montana"
+            },
+            {
+              "es": "No, voy a caminar cerca.",
+              "en": "No, I am going to walk nearby.",
+              "to": "cerca"
+            },
+            {
+              "es": "Sí, vas a caminar.",
+              "en": "Yes, you are going to walk.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "dormir",
+          "says": {
+            "es": "¿Dormir? ¿Estás {g:cansado|cansada}?",
+            "en": "Sleep? Are you tired?"
+          },
+          "replies": [
+            {
+              "es": "Sí, estoy muy {g:cansado|cansada}.",
+              "en": "Yes, I am very tired.",
+              "to": "comer"
+            },
+            {
+              "es": "No. Me gusta dormir.",
+              "en": "No. I like to sleep.",
+              "to": "comer"
+            }
+          ]
+        },
+        {
+          "id": "montana",
+          "says": {
+            "es": "¡La montaña! ¿Qué vas a comer?",
+            "en": "The mountain! What are you going to eat?"
+          },
+          "replies": [
+            {
+              "es": "Voy a comer pan y queso.",
+              "en": "I am going to eat bread and cheese.",
+              "to": "adios"
+            },
+            {
+              "es": "Voy a comer chocolate.",
+              "en": "I am going to eat chocolate.",
+              "to": "choco"
+            },
+            {
+              "es": "Voy a comer mi mochila.",
+              "en": "I am going to eat my backpack.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "cerca",
+          "says": {
+            "es": "Muy bien. Hay un río bonito. ¿Vas a caminar con Tomás?",
+            "en": "Very good. There is a pretty river. Are you going to walk with Tomás?"
+          },
+          "replies": [
+            {
+              "es": "Sí, voy a caminar con Tomás.",
+              "en": "Yes, I am going to walk with Tomás.",
+              "to": "adios"
+            },
+            {
+              "es": "No, voy a caminar con Lucía.",
+              "en": "No, I am going to walk with Lucía.",
+              "to": "adios"
+            },
+            {
+              "es": "Sí, voy a comer con mi pie.",
+              "en": "Yes, I am going to eat with my foot.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "comer",
+          "says": {
+            "es": "Está bien. ¿Y qué vas a comer?",
+            "en": "All right. And what are you going to eat?"
+          },
+          "replies": [
+            {
+              "es": "Voy a comer pan y queso.",
+              "en": "I am going to eat bread and cheese.",
+              "to": "adios"
+            },
+            {
+              "es": "Voy a comer chocolate.",
+              "en": "I am going to eat chocolate.",
+              "to": "choco"
+            }
+          ]
+        },
+        {
+          "id": "choco",
+          "says": {
+            "es": "¡Hay chocolate en la panadería! ¿Quieres?",
+            "en": "There is chocolate in the bakery! Do you want some?"
+          },
+          "replies": [
+            {
+              "es": "¡Sí! ¡Quiero chocolate!",
+              "en": "Yes! I want chocolate!",
+              "to": "precio"
+            },
+            {
+              "es": "¿Cuánto cuesta?",
+              "en": "How much is it?",
+              "to": "precio"
+            }
+          ]
+        },
+        {
+          "id": "precio",
+          "says": {
+            "es": "Dos euros. Para ti, uno.",
+            "en": "Two euros. For you, one."
+          },
+          "replies": [
+            {
+              "es": "¡Gracias, Carmen!",
+              "en": "Thank you, Carmen!",
+              "to": "adios"
+            },
+            {
+              "es": "¡Muy bien!",
+              "en": "Very good!",
+              "to": "adios"
+            }
+          ]
+        },
+        {
+          "id": "adios",
+          "says": {
+            "es": "¡Muy bien! ¡Hasta mañana!",
+            "en": "Very good! See you tomorrow!"
+          },
+          "replies": [
+            {
+              "es": "¡Hasta mañana!",
+              "en": "See you tomorrow!"
+            },
+            {
+              "es": "¡Adiós, Carmen!",
+              "en": "Goodbye, Carmen!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "z1-paco-2",
+      "after": "z2.q6-ayer",
+      "who": "paco",
+      "turns": [
+        {
+          "id": "start",
+          "says": {
+            "es": "¡Hola! ¿Qué comiste ayer?",
+            "en": "Hello! What did you eat yesterday?"
+          },
+          "replies": [
+            {
+              "es": "Ayer comí tomates.",
+              "en": "Yesterday I ate tomatoes.",
+              "also": ["Comí tomates."],
+              "to": "tomates"
+            },
+            {
+              "es": "Ayer comí pan.",
+              "en": "Yesterday I ate bread.",
+              "also": ["Comí pan."],
+              "to": "pan"
+            },
+            {
+              "es": "Mañana voy a comer.",
+              "en": "Tomorrow I am going to eat.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "tomates",
+          "says": {
+            "es": "¡Tomates! ¿Te gusta el tomate?",
+            "en": "Tomatoes! Do you like tomato?"
+          },
+          "replies": [
+            {
+              "es": "Sí, me gusta mucho.",
+              "en": "Yes, I like it a lot.",
+              "to": "viaje"
+            },
+            {
+              "es": "No, no me gusta.",
+              "en": "No, I do not like it.",
+              "to": "no"
+            }
+          ]
+        },
+        {
+          "id": "pan",
+          "says": {
+            "es": "¿Pan? ¿Y no comiste fruta?",
+            "en": "Bread? And you did not eat fruit?"
+          },
+          "replies": [
+            {
+              "es": "Sí, comí una naranja.",
+              "en": "Yes, I ate an orange.",
+              "to": "viaje"
+            },
+            {
+              "es": "No, no comí fruta.",
+              "en": "No, I did not eat fruit.",
+              "to": "no"
+            },
+            {
+              "es": "Sí, comí la calle.",
+              "en": "Yes, I ate the street.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "no",
+          "says": {
+            "es": "¡Ay! Hoy, una manzana para ti.",
+            "en": "Oh! Today, an apple for you."
+          },
+          "replies": [
+            {
+              "es": "¡Gracias, Paco!",
+              "en": "Thank you, Paco!",
+              "to": "viaje"
+            },
+            {
+              "es": "¿Cuánto cuesta?",
+              "en": "How much is it?",
+              "to": "gratis"
+            }
+          ]
+        },
+        {
+          "id": "gratis",
+          "says": {
+            "es": "¡Es para ti!",
+            "en": "It is for you!"
+          },
+          "replies": [
+            {
+              "es": "¡Gracias, Paco!",
+              "en": "Thank you, Paco!",
+              "to": "viaje"
+            },
+            {
+              "es": "¡Muy bien!",
+              "en": "Very good!",
+              "to": "viaje"
+            }
+          ]
+        },
+        {
+          "id": "viaje",
+          "says": {
+            "es": "¿Y caminaste mucho ayer?",
+            "en": "And did you walk a lot yesterday?"
+          },
+          "replies": [
+            {
+              "es": "Sí, caminé mucho.",
+              "en": "Yes, I walked a lot.",
+              "to": "si"
+            },
+            {
+              "es": "No, ayer no caminé.",
+              "en": "No, yesterday I did not walk.",
+              "to": "adios"
+            },
+            {
+              "es": "Sí, mañana voy a dormir.",
+              "en": "Yes, tomorrow I am going to sleep.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "si",
+          "says": {
+            "es": "¿Y qué viste?",
+            "en": "And what did you see?"
+          },
+          "replies": [
+            {
+              "es": "Vi una iglesia.",
+              "en": "I saw a church.",
+              "to": "adios"
+            },
+            {
+              "es": "Vi la montaña.",
+              "en": "I saw the mountain.",
+              "to": "adios"
+            },
+            {
+              "es": "Mañana voy a comer.",
+              "en": "Tomorrow I am going to eat.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "adios",
+          "says": {
+            "es": "¡Muy bien! ¡Hasta el sábado!",
+            "en": "Very good! See you on Saturday!"
+          },
+          "replies": [
+            {
+              "es": "¡Hasta el sábado!",
+              "en": "See you on Saturday!"
+            },
+            {
+              "es": "¡Hasta luego, Paco!",
+              "en": "See you later, Paco!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "z1-tomas-5",
+      "after": "z2.boss-santiago",
+      "who": "tomas",
+      "turns": [
+        {
+          "id": "start",
+          "says": {
+            "es": "¡{playerName}! ¡Por fin! ¿Llegaste a Santiago?",
+            "en": "{playerName}! At last! Did you reach Santiago?"
+          },
+          "replies": [
+            {
+              "es": "Sí, llegué a la catedral.",
+              "en": "Yes, I reached the cathedral.",
+              "to": "si"
+            },
+            {
+              "es": "Sí, y estoy {g:cansado|cansada}.",
+              "en": "Yes, and I am tired.",
+              "to": "cansado"
+            },
+            {
+              "es": "Sí, mañana voy a dormir.",
+              "en": "Yes, tomorrow I am going to sleep.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "si",
+          "says": {
+            "es": "¡La catedral! ¿Cómo fue el viaje?",
+            "en": "The cathedral! How was the journey?"
+          },
+          "replies": [
+            {
+              "es": "Fue un viaje bonito.",
+              "en": "It was a beautiful journey.",
+              "to": "bonito"
+            },
+            {
+              "es": "Caminé mucho.",
+              "en": "I walked a lot.",
+              "to": "largo"
+            },
+            {
+              "es": "Fue una mochila.",
+              "en": "It was a backpack.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "cansado",
+          "says": {
+            "es": "¿Caminaste mucho?",
+            "en": "Did you walk a lot?"
+          },
+          "replies": [
+            {
+              "es": "Sí, caminé mucho.",
+              "en": "Yes, I walked a lot.",
+              "to": "largo"
+            },
+            {
+              "es": "Sí, y me duele el pie.",
+              "en": "Yes, and my foot hurts.",
+              "to": "pie"
+            }
+          ]
+        },
+        {
+          "id": "pie",
+          "says": {
+            "es": "¡Ay! ¡Descansa! ¿Y qué viste en el camino?",
+            "en": "Oh! Rest! And what did you see on the way?"
+          },
+          "replies": [
+            {
+              "es": "Vi un puente y un río.",
+              "en": "I saw a bridge and a river.",
+              "to": "rosa"
+            },
+            {
+              "es": "Vi el palacio.",
+              "en": "I saw the palace.",
+              "to": "rosa"
+            },
+            {
+              "es": "Mañana voy a dormir.",
+              "en": "Tomorrow I am going to sleep.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "bonito",
+          "says": {
+            "es": "¿Qué viste en el camino?",
+            "en": "What did you see on the way?"
+          },
+          "replies": [
+            {
+              "es": "Vi un puente y un río.",
+              "en": "I saw a bridge and a river.",
+              "to": "rosa"
+            },
+            {
+              "es": "Vi el palacio.",
+              "en": "I saw the palace.",
+              "to": "rosa"
+            },
+            {
+              "es": "Mañana voy a comer.",
+              "en": "Tomorrow I am going to eat.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "largo",
+          "says": {
+            "es": "¿Y qué comiste?",
+            "en": "And what did you eat?"
+          },
+          "replies": [
+            {
+              "es": "Comí chocolate.",
+              "en": "I ate chocolate.",
+              "to": "rosa"
+            },
+            {
+              "es": "Comí pan y queso.",
+              "en": "I ate bread and cheese.",
+              "to": "rosa"
+            },
+            {
+              "es": "Comí la catedral.",
+              "en": "I ate the cathedral.",
+              "odd": true
+            }
+          ]
+        },
+        {
+          "id": "rosa",
+          "says": {
+            "es": "¡Muy bien! Es una historia bonita. ¿Estás {g:contento|contenta}?",
+            "en": "Very good! It is a beautiful story. Are you happy?"
+          },
+          "replies": [
+            {
+              "es": "Sí, estoy muy {g:contento|contenta}.",
+              "en": "Yes, I am very happy.",
+              "to": "adios"
+            },
+            {
+              "es": "Sí, y estoy {g:cansado|cansada}.",
+              "en": "Yes, and I am tired.",
+              "to": "adios"
+            }
+          ]
+        },
+        {
+          "id": "adios",
+          "says": {
+            "es": "{g:Bienvenido|Bienvenida} a casa. ¡Hasta mañana!",
+            "en": "Welcome home. See you tomorrow!"
+          },
+          "replies": [
+            {
+              "es": "¡Gracias, Tomás! ¡Hasta mañana!",
+              "en": "Thank you, Tomás! See you tomorrow!"
+            },
+            {
+              "es": "¡Un abrazo, Tomás!",
+              "en": "A hug, Tomás!"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

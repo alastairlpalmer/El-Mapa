@@ -1,7 +1,7 @@
 // @vitest-environment node
 import { describe, expect, it } from 'vitest';
 import { checkContentFiles, formatJsonPath, parseContentFiles } from '../../src/content/parse';
-import type { Quest, Step, Task } from '../../src/content/schema';
+import type { Quest, Step, TalkTurn, Task } from '../../src/content/schema';
 import {
   canPay,
   normalizeText,
@@ -802,5 +802,53 @@ describe('story/opening.json', () => {
     expect(issues).toEqual([]);
     expect(validateContent(bundle).filter((i) => i.rule === 'unknown-word')).toHaveLength(3);
     expect(opening(['hola']).issues[0]?.rule).toBe('schema');
+  });
+});
+
+describe('conversations', () => {
+  const talk = (change: (turns: TalkTurn[]) => void) => {
+    const turns: TalkTurn[] = [
+      {
+        id: 'start',
+        says: { es: 'Hola.', en: 'Hello.' },
+        replies: [
+          { es: 'Sí.', en: 'Yes.', to: 'next' },
+          { es: 'No.', en: 'No.' },
+        ],
+      },
+      {
+        id: 'next',
+        says: { es: '¿Sí?', en: 'Yes?' },
+        replies: [
+          { es: 'Sí.', en: 'Yes.' },
+          { es: 'No.', en: 'No.' },
+        ],
+      },
+    ];
+    change(turns);
+    const base = bundle();
+    const { id } = base.zones[0]!.quests[0]!.data;
+    const who = base.zones[0]!.zone!.data.characters[0]!.id;
+    const says = { es: '¿Cómo?', en: 'Sorry?' };
+    const chats = [{ id: 'z1-ana-1', after: id, who, turns }];
+    const data = { review: 'not_reviewed' as const, title: says, puzzled: [says], chats };
+    return validateContent({ ...base, talk: { file: 'talk.json', data } })
+      .filter((issue) => issue.file === 'talk.json')
+      .map((issue) => issue.rule);
+  };
+
+  it('takes a talk where every way has an end', () => {
+    expect(talk(() => {})).toEqual([]);
+  });
+
+  it('finds a lost turn, a circle, an unknown turn and a turn with no way on', () => {
+    expect(talk((t) => delete t[0]!.replies[0]!.to)).toEqual(['lost-turn']);
+    expect(talk((t) => (t[1]!.replies[0]!.to = 'start'))).toEqual(['turn-order']);
+    expect(talk((t) => (t[1]!.replies[0]!.to = 'away'))).toEqual(['unknown-turn']);
+    expect(talk((t) => t[1]!.replies.forEach((r) => (r.odd = true)))).toEqual(['no-way-on']);
+  });
+
+  it('finds two replies that are the same for the answer checker', () => {
+    expect(talk((t) => (t[1]!.replies[1]!.es = '¡sí!'))).toEqual(['duplicate-text']);
   });
 });

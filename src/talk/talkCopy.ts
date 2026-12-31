@@ -1,0 +1,33 @@
+/** English interface text of the conversations. All Spanish comes from content/. */
+export const TALK_COPY = {
+  button: 'Talk to people',
+  buttonHelp: 'Meet someone and reply',
+  intro: 'You meet someone by chance. Your reply changes what they say next.',
+  choose: 'Where do you want to go?',
+  people: (n: number) => `${n} ${n === 1 ? 'person' : 'people'}`,
+  talks: (done: number, all: number) => `${done} of ${all} talks`,
+  more: 'More people and talks open as you finish quests and word packs.',
+  home: 'Back to La Casa',
+  // The talk
+  label: 'Talk',
+  leave: 'Leave the talk',
+  you: 'You',
+  english: 'English',
+  words: 'Show the words',
+  choice: 'What do you say?',
+  memory: 'You know this talk. Reply in Spanish from memory. You can say:',
+  input: 'Your reply in Spanish',
+  type: 'Type it',
+  say: 'Reply',
+  show: 'Show the Spanish',
+  odd: 'That does not fit here. Listen again, and try another reply.',
+  almost: 'Almost. Look at each letter.',
+  missed: 'Not one of the replies. Try again.',
+  notCaught: 'I did not hear you. Try again, or type it.',
+  // The end
+  end: (name: string) => `You talked with ${name}`,
+  clean: (n: number, all: number) => `${n} of ${all} replies with no help`,
+  said: 'Your talk',
+  next: 'Meet another person',
+  back: 'Go to another place',
+} as const;
