@@ -52,8 +52,8 @@
   height: min(100%, 48rem);
   padding: var(--space-4) var(--space-5);
   text-align: left;
-  background: var(--color-diary);
-  border: var(--border-cover) solid var(--color-leather);
+  background: var(--line-light), var(--color-diary);
+  border: var(--border-cover) solid var(--color-edge);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-lg);
   cursor: default;

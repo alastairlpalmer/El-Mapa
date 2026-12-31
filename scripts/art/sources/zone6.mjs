@@ -20,6 +20,7 @@ import {
   svg,
 } from '../lib.mjs';
 import { full, sky } from './casa.mjs';
+import { drone, glow, ring } from './future.mjs';
 import { Z6 } from './zone6-people.mjs';
 
 const L = -320;
@@ -323,6 +324,12 @@ const emisora = () => {
           line(`M${x + q * 70} 716V664H${x + q * 40}V716M${x + q * 70} 664V608`, Z6.orange, 7),
         )
         .join('');
+  // Light on the roof and the kerb, and the post drones of the night.
+  out +=
+    glow('M672 -38H1290', 4) +
+    glow('M-320 794H1700', 4) +
+    drone(1560, 10, 1.15) +
+    drone(150, -60, 0.9);
   return full(out + floorShade('#1B2440'));
 };
 
@@ -506,6 +513,7 @@ const estudio = () => {
       pool(x, -4, 120, 90, '#FFE3A8', 0.55) +
       path(`M${x - 38} -16Q${x - 34} -54 ${x} -56Q${x + 34} -54 ${x + 38} -16Z`, Z6.yellow) +
       ell(x, -16, 38, 8, '#FFF9E6');
+  out += ring(960, 856, 776, 122, { part: 'near', w: 5 });
   return full(out + floorShade('#1B2440'));
 };
 
@@ -681,6 +689,7 @@ const archivo = () => {
         light(c, 0.25),
       ) +
       rect(x + w * 0.44, y + h * 0.36, w * 0.4, h * 0.3, '#FBF0DA');
+  out += ring(955, 832, 402, 54, { w: 4.5 });
   return full(out + floorShade('#1B2440'));
 };
 

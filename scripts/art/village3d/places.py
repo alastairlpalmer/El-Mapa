@@ -5,6 +5,7 @@ import math
 
 import numpy as np
 
+import future
 from kit import Mesh, cloud_mesh, leaves_at
 
 PI = math.pi
@@ -73,6 +74,7 @@ class Site:
                 f = [(j, j + 1, n + j + 1, n + j) if away > 0 else (j + 1, j, n + j, n + j + 1) for j in range(sides)]
                 f.append(tuple(range(n)))
                 m.add(v, f, k, smooth=False, seed=r.random())
+        future.solar_roof(self, x, y, z, w, run, rise, away)
 
     def gable(self, x, y, z, w, d, rise, over=0.09, end='white', mat='tiles'):
         """A roof with its ridge from left to right. (x, y) is the middle of the front wall."""

@@ -5,7 +5,7 @@
   place-items: center;
   width: var(--touch-min);
   aspect-ratio: 1;
-  font-family: var(--font-title);
+  font-family: var(--font-label);
   font-size: var(--text-lg);
   font-weight: var(--weight-title);
   color: var(--color-gold-deep);

@@ -26,10 +26,10 @@
 }
 
 /* ---- Choose a place, and the end ---- */
-/* The same paper and leather as Rosa's book. */
+/* The same paper and lit edge as Rosa's book. */
 .panel.mode-card {
-  background: var(--color-diary);
-  border: var(--border-cover) solid var(--color-leather);
+  background: var(--line-light), var(--color-diary);
+  border: var(--border-cover) solid var(--color-edge);
   box-shadow: var(--shadow-page), var(--shadow-lg);
   width: min(100%, calc(var(--paper-max-width) * 1.6));
   max-width: none;

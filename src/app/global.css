@@ -82,8 +82,8 @@ select {
 .panel {
   width: min(100%, 26rem);
   padding: var(--space-6);
-  background: var(--color-surface);
-  border: 1px solid var(--color-border);
+  background: var(--line-light), var(--color-surface);
+  border: var(--border-width) solid var(--color-edge);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-md, 0 4px 16px rgb(0 0 0 / 0.2));
 }
@@ -144,8 +144,8 @@ fieldset.field {
   padding: var(--space-2) var(--space-4);
   font-weight: var(--weight-semibold);
   color: var(--color-on-accent, #fff);
-  background: var(--color-accent);
-  border: var(--border-width) solid transparent;
+  background: var(--fill-accent);
+  border: var(--border-width) solid var(--color-edge);
   border-radius: var(--radius-md);
   box-shadow: var(--shadow-key-accent);
   cursor: pointer;

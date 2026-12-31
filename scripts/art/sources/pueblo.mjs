@@ -36,6 +36,7 @@ import {
   wood,
 } from '../lib.mjs';
 import { full, sky } from './casa.mjs';
+import { AMBER, drone, glow, ring, solarRoof } from './future.mjs';
 
 const vignette = (a = 0.35) => {
   const [d, f] = rad(
@@ -76,7 +77,7 @@ function arcade(
   r,
   x,
   w,
-  { top = 60, spring = 420, ground = 702, arches = 3, lit = 'right', glow = 0 } = {},
+  { top = 60, spring = 420, ground = 702, arches = 3, lit = 'right', lamps = 0 } = {},
 ) {
   let out = '';
   const shadeIn = mix('#6B5A6E', C.shadowDeep, 0.35);
@@ -93,7 +94,7 @@ function arcade(
         }) + rect(cx - 54, ground - 200, 108, 12, mix(C.stone, shadeIn, 0.45));
     else
       out +=
-        rect(cx - 56, ground - 190, 112, 110, mix(C.lamp, shadeIn, glow ? 0.15 : 0.5)) +
+        rect(cx - 56, ground - 190, 112, 110, mix(C.lamp, shadeIn, lamps ? 0.15 : 0.5)) +
         rect(
           cx - 56,
           ground - 190,
@@ -165,9 +166,14 @@ function arcade(
   }
   for (let i = 0; i < arches; i += 1) {
     const cx = x + aw * (i + 0.5);
-    out += balcony(r, cx - 40, top + 64, 80, 118, { glow, shutters: i % 2 ? null : C.olive });
+    out += balcony(r, cx - 40, top + 64, 80, 118, {
+      glow: lamps,
+      shutters: i % 2 ? null : C.olive,
+    });
   }
   out += roof(r, x, top - 74, w, 76, { over: 24, slope: 18, tile: 30, lit });
+  out += solarRoof(x, top - 74, w, 76, { over: 24, slope: 18 });
+  out += glow(`M${x} ${ground + 3}H${x + w}`, 4);
   return out;
 }
 
@@ -215,11 +221,15 @@ function church(r, x, ground, s = 1) {
     line('M-15 -522Q-14 -548 -2 -555', '#F4D77E', 2.4) +
     circle(0, -509, 4, '#6B4700') +
     rect(-34, -494, 68, 8, st);
-  // Slate spire.
+  // Slate spire, with two rings of light around it.
+  out += ring(0, -664, 112, 21, { part: 'far' });
   out +=
     path('M-72 -628L0 -742L72 -628Z', '#5D6A8C') +
     path('M0 -742L72 -628H14Z', '#8492B2') +
     line('M0 -742V-780M-11 -768H11', C.iron, 4);
+  out +=
+    ring(0, -664, 112, 21, { part: 'near' }) +
+    ring(0, -656, 142, 28, { part: 'near', w: 2.2, colour: AMBER });
   // Stork nest: common on church towers.
   out +=
     ell(44, -634, 30, 9, dark(C.wood, 0.1)) +
@@ -376,12 +386,14 @@ const plazaBase = () => {
   out +=
     wall(r, 976, 470, 250, 232, { band: 46 }) +
     roof(r, 970, 402, 262, 70, { over: 14, slope: 16, tile: 26 }) +
+    solarRoof(970, 402, 262, 70, { over: 14, slope: 16 }) +
     windowBox(r, 1010, 526, 62, 80, { reja: true, pots: 1 }) +
     wood(r, 1130, 560, 64, 142, C.olive, { vertical: true, boards: 4 }) +
     rect(1122, 550, 80, 12, C.stone);
   out +=
     wall(r, 556, 490, 118, 212, { band: 46 }) +
     roof(r, 550, 424, 130, 68, { over: 12, slope: 14, tile: 26 }) +
+    solarRoof(550, 424, 130, 68, { over: 12, slope: 14 }) +
     windowBox(r, 588, 540, 50, 70, { shutters: null, pots: 1 });
   out += arcade(r, -340, 880, { top: 100, arches: 4 });
   out += arcade(r, 1232, 1030, { top: 70, arches: 4 });
@@ -431,7 +443,10 @@ const plazaBase = () => {
     ell(300, 688, 98, 13, '#7A5A3C') +
     leaves(r, 300, 682, 90, 13, 60, 9, C.olive) +
     flowers(r, 300, 678, 88, 11, 12, 9);
+  out += ring(960, 716, 206, 30, { part: 'far' });
   out += at(960, 716, fountain(r));
+  out += ring(960, 716, 206, 30, { part: 'near', w: 4.6 });
+  out += drone(1120, 210, 1.15);
   out += at(1236, 606, plazaBench(r));
   // Pigeons.
   for (const [x, y, s] of [
@@ -633,7 +648,8 @@ const bakeryBase = () => {
     }
     out +=
       wood(r, 410, y, 1270, 20, '#9A6C46', { rx: 4 }) +
-      rect(412, y + 1, 1266, 4, light('#9A6C46', 0.5), 'opacity="0.7"');
+      rect(412, y + 1, 1266, 4, light('#9A6C46', 0.5), 'opacity="0.7"') +
+      glow(`M424 ${y + 25}H1666`, 5);
     for (const bx of [450, 1036, 1620])
       out += path(`M${bx} ${y + 20}h16v34q-12 -4 -16 -22Z`, C.iron);
   }
@@ -758,7 +774,8 @@ const carmenBase = () => {
     rect(-320, 540, 2560, 134, '#6F8FB4') +
     patches(r, -320, 540, 2560, 134, ['#8FAACB', '#53739B', '#A9BED6'], 90, [20, 60], [0.15, 0.4]) +
     rect(-320, 530, 2560, 14, '#F6EFE2') +
-    rect(-320, 544, 2560, 8, C.shadowDeep, 'opacity="0.25"');
+    rect(-320, 544, 2560, 8, C.shadowDeep, 'opacity="0.25"') +
+    glow('M-320 524H2240', 5);
   // Family photos: painted people, no text.
   const person = (x, y, s, skin, hair, top, old) =>
     at(
@@ -1109,6 +1126,7 @@ const marketBase = () => {
   out +=
     wall(r, 560, 420, 470, 284, { band: 50 }) +
     roof(r, 554, 350, 482, 72, { over: 14, slope: 16, tile: 28 }) +
+    solarRoof(554, 350, 482, 72, { over: 14, slope: 16 }) +
     rect(-320, 300, 2560, 404, '#FFE9C8', 'opacity="0.16"');
   // Small flags on lines over the market.
   for (const [y0, dip] of [
@@ -1154,6 +1172,7 @@ const marketBase = () => {
     path('M1306 700Q1296 776 1318 780H1346Q1330 740 1336 706Z', '#A98E62') +
     ell(1370, 700, 66, 14, '#E3CC9C') +
     [0, 1, 2, 3, 4].map((i) => fruit.patata(1326 + i * 22, 694 - (i % 2) * 8, 14)).join('');
+  out += drone(596, 330, 0.95);
   out += pool(960, 880, 1100, 220, '#FFF3D0', 0.3);
   return full(out);
 };
@@ -1225,6 +1244,7 @@ const clockBase = () => {
   out +=
     dc +
     circle(960, 176, 188, fc) +
+    ring(960, 176, 206, 206, { w: 5 }) +
     circle(960, 176, 176, 'none', `stroke="${C.indigo}" stroke-width="3.4"`) +
     circle(960, 176, 122, 'none', `stroke="${C.indigo}" stroke-width="2.4"`);
   for (let i = 0; i < 60; i += 1)
@@ -1363,15 +1383,17 @@ const fiestaBase = () => {
   let day = paving(r, -320, 692, 2560, 1262, { base: '#B48E70', warm: '#E3B98A' });
   day += church(r, 960, 702, 0.9);
   day +=
-    arcade(r, -340, 900, { top: 120, arches: 4, glow: 0.92 }) +
-    arcade(r, 1330, 930, { top: 110, arches: 4, glow: 0.92 });
+    arcade(r, -340, 900, { top: 120, arches: 4, lamps: 0.92 }) +
+    arcade(r, 1330, 930, { top: 110, arches: 4, lamps: 0.92 });
   day +=
     wall(r, 560, 470, 270, 234, { band: 46 }) +
     roof(r, 554, 402, 282, 70, { over: 12, slope: 14, tile: 26 }) +
+    solarRoof(554, 402, 282, 70, { over: 12, slope: 14 }) +
     windowBox(r, 640, 524, 70, 88, { glow: 0.95, pots: 1 });
   day +=
     wall(r, 1100, 470, 230, 234, { band: 46 }) +
     roof(r, 1094, 402, 242, 70, { over: 12, slope: 14, tile: 26 }) +
+    solarRoof(1094, 402, 242, 70, { over: 12, slope: 14 }) +
     windowBox(r, 1180, 524, 70, 88, { glow: 0.95, pots: 1 });
   // Night falls on everything; the lights come after.
   let out = `<filter id="nightfall" x="0" y="0" width="1" height="1" color-interpolation-filters="sRGB"><feColorMatrix values="0.5 0.06 0.02 0 0.01  0.05 0.52 0.04 0 0.02  0.06 0.12 0.62 0 0.07  0 0 0 1 0"/></filter>${g(day, 'filter="url(#nightfall)"')}`;
@@ -1379,6 +1401,15 @@ const fiestaBase = () => {
   for (const x of [600, 675, 1215]) out += pool(x, 568, 110, 100, C.sun, 0.5);
   for (const x of [-230, -10, 210, 430, 1446, 1678, 1910, 2142])
     out += pool(x, 240, 120, 120, C.sun, 0.34);
+  // The light lines shine at night.
+  out +=
+    glow('M-358 131H578', 4.5) +
+    glow('M1312 121H2278', 4.5) +
+    glow('M-340 705H560M1330 705H2260', 4) +
+    ring(960, 104, 101, 19, { part: 'near', w: 4 }) +
+    ring(960, 112, 128, 25, { part: 'near', w: 2.2, colour: AMBER }) +
+    drone(1190, 330, 1) +
+    drone(700, 350, 0.75);
   // Stage with the radio of Rosa.
   out +=
     contact(1650, 716, 340, 18, 0.6) +

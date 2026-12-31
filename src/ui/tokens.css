@@ -13,6 +13,7 @@
      @fontsource-variable/atkinson-hyperlegible-next
      @fontsource-variable/caveat
      @fontsource-variable/fraunces
+     @fontsource-variable/oxanium
    ========================================================================== */
 
 :root {
@@ -23,13 +24,21 @@
   --color-surface-sunken: #f3ebdc; /* wells, accent bar tray */
   --color-text: #2a2420; /* body text and all Spanish lines */
   --color-text-muted: #574d44; /* English hints, captions, labels */
-  --color-border: #85766a; /* outlines that carry meaning (3:1 or more) */
-  --color-border-soft: #d9cdbb; /* decorative dividers only */
+  --color-border: #3f7c82; /* outlines that carry meaning (3:1 or more) */
+  --color-border-soft: #cfd9d0; /* decorative dividers only */
   --color-accent: #1b5e66; /* primary action: the teal of Rosa's door */
   --color-accent-hover: #154b52; /* hover and pressed */
   --color-accent-bg: #e2f1f1; /* selected option background */
   --color-on-accent: #ffffff; /* label on a primary button */
   --color-link: #1b5e66;
+
+  /* Light: the futuristic layer (art bible 1.1). Decoration only, never the only sign of a state. */
+  --color-edge: #2fc9c6; /* the lit edge of a panel, a round button, a portrait */
+  --color-glow: #4fe6e0; /* light lines and the glow around them */
+  --color-glow-soft: rgba(79, 230, 224, 0.4);
+  --color-glass: rgba(255, 253, 248, 0.94); /* a panel that stands over the scene */
+  --color-lettering: #33240f; /* names that are written on the map */
+  --color-lettering-edge: #fff6dc; /* the outline around these names */
 
   /* Gold of restored words (art bible 4.3) */
   --color-gold: #e8b33a; /* gold letters, coins, mastered mark */
@@ -55,9 +64,8 @@
   --color-scrim: rgba(27, 36, 64, 0.25); /* focus mode dim over the scene */
   --color-scrim-strong: rgba(27, 36, 64, 0.6); /* behind modal objects (letter, notebook) */
 
-  /* The village map: the warm light of the morning (multiply), and the signs with the names */
+  /* The village map: the warm light of the morning (multiply) */
   --color-tint-morning: #fff3dc;
-  --color-sign: rgba(255, 253, 248, 0.88);
 
   /* Rosa's lantern: the night game */
   --color-lantern-dark: rgba(13, 18, 40, 0.94); /* outside the light */
@@ -69,8 +77,7 @@
   --color-ink: #2b2a4a; /* Rosa's blue-black ink */
   --color-seal: #b32a35; /* wax seal */
   --color-diary: #faf5ea; /* notebook page */
-  --color-leather: #6b4226; /* notebook cover */
-  --color-leather-dark: #4a2c17;
+  --color-cover: #18565e; /* the cover of the notebook and the phone of the messages */
   --color-coin-gold: #d9a520; /* 10, 20, 50 cent coins; centre of 2 euro, ring of 1 euro */
   --color-coin-silver: #c9ccd1; /* centre of 1 euro, ring of 2 euro */
   --color-coin-copper: #b5673c; /* 1, 2, 5 cent coins */
@@ -147,6 +154,8 @@
   --font-hand: 'Caveat Variable', 'Caveat', 'Segoe Print', 'Bradley Hand', cursive;
   --font-title: 'Fraunces Variable', 'Fraunces', Georgia, 'Times New Roman', serif;
 
+  --font-label: 'Oxanium Variable', 'Oxanium', var(--font-ui); /* small English labels, numbers */
+
   /* Type scale. 1rem = 16 px at the default text size. */
   --text-xs: 0.8125rem; /* 13 px: legal and meta text only */
   --text-sm: 0.875rem; /* 14 px: captions, labels */
@@ -191,19 +200,41 @@
   --radius-pill: 999px;
   --border-width: 1.5px;
   --border-width-strong: 2.5px;
-  --border-cover: 4px; /* the leather edge of the book, the games and the character screen */
+  --border-cover: 2.5px; /* the lit edge of the book, the games and the character screen */
   --focus-ring: 0 0 0 2px var(--color-focus-inner), 0 0 0 5px var(--color-focus);
 
   /* ---- Shadows: cool blue, never grey or black (art bible 6.1) ---------- */
   --shadow-sm: 0 1px 2px rgba(58, 74, 120, 0.18);
   --shadow-md: 0 4px 12px rgba(58, 74, 120, 0.2);
-  --shadow-lg: 0 12px 32px rgba(58, 74, 120, 0.28);
+  --shadow-lg: 0 0 26px var(--color-glow-soft), 0 12px 32px rgba(58, 74, 120, 0.28);
   --shadow-key: 0 1px 3px rgba(58, 74, 120, 0.16); /* a card or tile you can press */
-  --shadow-key-accent: 0 2px 6px rgba(27, 94, 102, 0.3); /* the same for the main button */
-  --shadow-dock: 0 -10px 32px rgba(58, 74, 120, 0.26); /* the panel on the ground of the scene */
+  --shadow-key-accent:
+    0 0 14px var(--color-glow-soft), inset 0 -3px 0 rgba(79, 230, 224, 0.45); /* the main button: lit from below */
+  --shadow-lit: 0 0 12px var(--color-glow-soft); /* a round button, a portrait */
+  --shadow-dock:
+    0 0 26px var(--color-glow-soft), 0 -10px 32px rgba(58, 74, 120, 0.26); /* the panel on the ground of the scene */
   --shadow-page: inset 0 0 40px rgba(185, 139, 90, 0.08); /* the aged edge of paper */
   --shadow-picture: drop-shadow(0 3px 5px rgba(58, 74, 120, 0.3)); /* a picture you can press */
   --shadow-glow-gold: 0 0 16px rgba(255, 224, 138, 0.8);
+  /* The outline of a name on the map. It is a shadow, so it never covers the letters. */
+  --shadow-lettering:
+    2px 0 1px var(--color-lettering-edge), -2px 0 1px var(--color-lettering-edge),
+    0 2px 1px var(--color-lettering-edge), 0 -2px 1px var(--color-lettering-edge),
+    1.5px 1.5px 1px var(--color-lettering-edge), -1.5px 1.5px 1px var(--color-lettering-edge),
+    1.5px -1.5px 1px var(--color-lettering-edge), -1.5px -1.5px 1px var(--color-lettering-edge),
+    0 0 8px var(--color-lettering-edge), 0 0 14px var(--color-lettering-edge);
+
+  /* ---- Light lines and lit surfaces ------------------------------------- */
+  /* Use it as the first layer: `background: var(--line-light), var(--color-surface)`. */
+  --line-light: linear-gradient(
+      90deg,
+      transparent,
+      var(--color-glow) 30%,
+      var(--color-gold-glow) 70%,
+      transparent
+    )
+    top center / 76% 3px no-repeat;
+  --fill-accent: linear-gradient(100deg, #174f57, var(--color-accent));
 
   /* ---- Motion (art bible 12). Nothing is faster than 150 ms. ------------ */
   --motion-fast: 150ms; /* hover, press, focus */
@@ -297,7 +328,14 @@
   --color-letter: #fffdf5;
   --color-ink: #14132b;
   --color-diary: #fffdf5;
-  --color-leather: #4a2c17;
+  --color-cover: #00262c;
+  --color-edge: #000000;
+  --color-glow-soft: transparent;
+  --color-glass: #ffffff;
+  --color-lettering: #000000;
+  --color-lettering-edge: #ffffff;
+  --line-light: linear-gradient(transparent, transparent);
+  --fill-accent: linear-gradient(#003a42, #003a42);
   --border-width: 3px;
   --border-width-strong: 4px;
   --focus-ring: 0 0 0 3px var(--color-focus-inner), 0 0 0 7px var(--color-focus);
@@ -308,6 +346,7 @@
   --shadow-key-accent: none;
   --shadow-dock: 0 0 0 3px #000000;
   --shadow-page: none;
+  --shadow-lit: none;
 }
 
 /* ==========================================================================
