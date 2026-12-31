@@ -32,7 +32,7 @@ STORED = ROOT / "src/content/voiceIndex.json"  # the files in the R2 bucket (upl
 CACHE = pathlib.Path.home() / ".cache/el-mapa-voices"
 RELEASES = "https://github.com/k2-fsa/sherpa-onnx/releases/download"
 CHECKER = "asr-models/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8"
-CHECKER_SHA = "a2bc508667e1016024d4a335627c1f3d866a0b9e70a2279fed299b18e756e3d1"
+CHECKER_SHA = "45894326b0394a80b928be7f80dad937e94275acd0ebbd8de356c95f4d539f9d"
 LINUX = sys.platform == "linux"
 MAX_MEMORY = 10e9  # bytes. The model library does not give all memory back
 MIN_PACE = 0.75  # compared with the usual pace of the set. A lower number is faster
