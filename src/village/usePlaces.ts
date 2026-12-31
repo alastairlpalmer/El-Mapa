@@ -17,6 +17,8 @@ export interface PlaceState {
   opens: string;
   /** Why the place is closed, or null when it is open. */
   closed: string | null;
+  /** Painted on the map, but not in the game yet. */
+  hidden?: true;
   /** Something new or to do here: a number or a short word, and the same as a full phrase. */
   mark?: { short: string; full: string };
 }
@@ -87,6 +89,8 @@ export function usePlaces(): Record<PlaceId, PlaceState> {
         closed: busy ?? (due > 0 || canPractise ? null : C.opensWithPractice),
         ...(busy ? {} : count(due, C.due)),
       },
+      // The conversations (PR 68) open here. Until then the fountain is only a part of the picture.
+      fountain: { ...open('fountain'), hidden: true },
       home: open('home'),
       post: {
         opens: C.opens.post,

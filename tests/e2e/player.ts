@@ -7,6 +7,29 @@ import { loadContent } from '../../src/content/load';
  * content files, never from the screen. Used by the Phase 2 and Phase 3 tests.
  */
 
+/**
+ * Waits until a finished quest is saved. The last write of a quest removes the place to continue.
+ * A fixed wait is too short on a slow machine: then a reload goes back into the quest.
+ */
+export async function questSaved(page: Page): Promise<void> {
+  const openRun = () =>
+    page.evaluate(async () => {
+      const db = await new Promise<IDBDatabase>((resolve, reject) => {
+        const request = indexedDB.open('el-mapa');
+        request.onsuccess = () => resolve(request.result);
+        request.onerror = () => reject(new Error('The save did not open'));
+      });
+      const rows = await new Promise<{ settings?: { resume?: unknown } }[]>((resolve, reject) => {
+        const request = db.transaction('profile').objectStore('profile').getAll();
+        request.onsuccess = () => resolve(request.result as { settings?: { resume?: unknown } }[]);
+        request.onerror = () => reject(new Error('The save did not load'));
+      });
+      db.close();
+      return rows.length !== 1 || Boolean(rows[0]?.settings?.resume);
+    });
+  await expect.poll(openRun).toBe(false);
+}
+
 interface Option {
   es?: string;
   en?: string;

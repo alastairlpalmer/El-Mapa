@@ -23,6 +23,7 @@
     "voices": "python3 scripts/voices/make.py",
     "voices:upload": "NODE_USE_ENV_PROXY=1 tsx scripts/voices/upload.ts",
     "art": "node scripts/art/bake.mjs",
+    "art:village": "node scripts/art/village3d/make.mjs",
     "art:brand": "node scripts/art/brand.mjs",
     "check": "npm run typecheck && npm run lint && npm run content:check && npm run test",
     "functions:check": "cd supabase/functions && npx -y deno@2.9.10 check --config deno.json ai-feedback/index.ts"

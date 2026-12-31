@@ -51,7 +51,9 @@ describe.each(['wide', 'tall'] as const)('the %s village map', (shape) => {
   });
 
   it('has a picture of everything', () => {
-    for (const name of [`ground-${shape}`, 'sails', ...PLACE_IDS, ...RESIDENT_IDS])
+    const animals = RESIDENT_IDS.filter((id) => id !== 'mill');
+    const parts = ['day', 'evening', 'night', ...PLACE_IDS].map((name) => `${shape}-${name}`);
+    for (const name of [...parts, ...animals, 'sails'])
       expect(existsSync(`assets/art/village/${name}.webp`), name).toBe(true);
   });
 });

@@ -23,17 +23,18 @@ Spanish is the controls. Every task is an action in the game world, not a quiz s
 
 ## Commands
 
-| Command                                      | Purpose                                                       |
-| -------------------------------------------- | ------------------------------------------------------------- |
-| `npm run dev`                                | Start the app at http://localhost:5173                        |
-| `npm run check`                              | Type check, lint, content check, unit tests                   |
-| `npm run art`                                | Paint the images in `assets/art/` from `scripts/art/sources/` |
-| `npm run content:check`                      | Validate all files in `content/`                              |
-| `npm run test`                               | Unit and content tests (Vitest)                               |
-| `npm run test:e2e`                           | End-to-end tests (Playwright; builds first)                   |
-| `npm run test:db`                            | RLS tests (needs local Supabase)                              |
-| `npm run build`                              | Content check, type check, production build                   |
-| `npm run db:start` / `db:reset` / `db:types` | Local Supabase (needs Docker)                                 |
+| Command                                      | Purpose                                                         |
+| -------------------------------------------- | --------------------------------------------------------------- |
+| `npm run dev`                                | Start the app at http://localhost:5173                          |
+| `npm run check`                              | Type check, lint, content check, unit tests                     |
+| `npm run art`                                | Paint the images in `assets/art/` from `scripts/art/sources/`   |
+| `npm run art:village`                        | Make the pictures of the village map from its 3D model (30 min) |
+| `npm run content:check`                      | Validate all files in `content/`                                |
+| `npm run test`                               | Unit and content tests (Vitest)                                 |
+| `npm run test:e2e`                           | End-to-end tests (Playwright; builds first)                     |
+| `npm run test:db`                            | RLS tests (needs local Supabase)                                |
+| `npm run build`                              | Content check, type check, production build                     |
+| `npm run db:start` / `db:reset` / `db:types` | Local Supabase (needs Docker)                                   |
 
 ## Layout
 

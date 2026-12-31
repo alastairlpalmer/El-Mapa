@@ -168,7 +168,7 @@ Laptop: the door is in the centre. The note panel is at the bottom centre (maxim
 
 ### S2a-1. The village map (home page after the Prologue)
 
-The owner asked for a home page that is more fun than a control panel (2026-12-31). The home page is now a painted map. See `docs/village.md`.
+The owner asked for a home page that is more fun than a control panel (2026-12-31). The home page is now a map of the village. On the same day the owner asked for a more realistic map, with buildings that are part of the land. So it is one picture of a 3D model. See `docs/village.md`.
 
 ### S2a-2. Ticket card (first-run questions)
 

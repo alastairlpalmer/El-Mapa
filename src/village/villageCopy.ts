@@ -6,6 +6,7 @@ export const VILLAGE_COPY = {
   /** What each place opens, in one or two words. */
   opens: {
     plaza: 'Next quest',
+    fountain: 'Talk to people',
     garden: 'Review',
     home: 'Your home',
     post: 'Messenger',

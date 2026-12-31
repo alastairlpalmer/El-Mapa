@@ -95,25 +95,14 @@
   user-select: none;
 }
 
-/* The hour of the day is a tint on the painting. The names stay clear above it. */
-.village__dusk {
+/* The first light. The evening and the night have their own pictures. */
+.village__dawn {
   position: absolute;
   inset: -40%;
-  background: transparent;
+  z-index: var(--z-scrim);
+  background: var(--color-tint-morning);
   mix-blend-mode: multiply;
   pointer-events: none;
-}
-
-.village[data-time='morning'] .village__dusk {
-  background: var(--color-tint-morning);
-}
-
-.village[data-time='evening'] .village__dusk {
-  background: var(--color-tint-evening);
-}
-
-.village[data-time='night'] .village__dusk {
-  background: var(--color-tint-night);
 }
 
 /* ---- A place ------------------------------------------------------------------- */
@@ -145,53 +134,35 @@
   border-radius: var(--radius-md);
 }
 
-.place[data-place='plaza'] {
-  --size: calc(var(--place-size) * 126cqw);
-}
-
 .place__picture {
   position: relative;
   display: block;
   width: 100%;
   aspect-ratio: 1;
-  transform-origin: 50% 90%;
-  transition:
-    transform var(--motion-base) var(--ease-out),
-    filter var(--motion-slow) var(--ease-out);
 }
 
-.place__picture > img {
-  display: block;
-  width: 100%;
-  height: 100%;
-}
-
-.village[data-time='evening'] :is(.place, .resident) img,
-.village[data-time='evening'] .place__globe {
-  filter: brightness(0.92) sepia(0.18);
-}
-
-.village[data-time='night'] :is(.place, .resident) img,
-.village[data-time='night'] .place__globe {
-  filter: brightness(0.66) saturate(0.85) hue-rotate(-6deg);
-}
-
-/* The lamps of the houses. */
-.place__glow {
+/* The outline of the building. The big picture shows through it, at the same place. */
+.place__cut {
   position: absolute;
-  inset: 30% 5% 5%;
-  opacity: 0;
-  background: radial-gradient(closest-side, var(--color-lamp-light), transparent);
-  mix-blend-mode: overlay;
-  pointer-events: none;
+  z-index: var(--depth);
+  top: calc(90% + var(--cut-y) * 100cqw);
+  left: calc(50% + var(--cut-x) * 100cqw);
+  width: calc(var(--cut-width) * 100cqw);
+  height: calc(var(--cut-height) * 100cqw);
+  background-image: var(--ground);
+  background-position: calc(var(--ground-x) * -100cqw) calc(var(--ground-y) * -100cqw);
+  background-size: calc((1 + 2 * var(--bleed-x)) * 100cqw) calc((1 + 2 * var(--bleed-y)) * 100cqh);
+  mask: var(--cut) 0 0 / 100% 100% no-repeat;
+  filter: saturate(calc(0.8 + 0.35 * var(--village-colour)));
+  transition: filter var(--motion-base) var(--ease-out);
 }
 
-.village[data-time='evening'] .place__glow {
-  opacity: 0.6;
+.village[data-time='evening'] .resident img {
+  filter: brightness(0.86) sepia(0.12) saturate(1.15);
 }
 
-.village[data-time='night'] .place__glow {
-  opacity: 1;
+.village[data-time='night'] .resident img {
+  filter: brightness(0.5) saturate(0.8) hue-rotate(-8deg);
 }
 
 .place__label {
@@ -203,10 +174,10 @@
   margin-top: -3%;
   padding: 0 var(--space-3) var(--space-1);
   line-height: var(--leading-tight);
-  background: var(--color-surface);
-  border: 1px solid var(--color-border-soft);
+  background: var(--color-sign);
+  border: 1px solid transparent;
   border-radius: var(--radius-md);
-  box-shadow: var(--shadow-md);
+  box-shadow: var(--shadow-sm);
   transition: background-color var(--motion-fast) var(--ease-out);
 }
 
@@ -258,9 +229,9 @@
   box-shadow: var(--focus-ring);
 }
 
-/* A closed place is faded, like a word that the player does not know yet. It also has a lock. */
-.place[aria-disabled='true'] .place__picture {
-  filter: grayscale(0.85) sepia(0.35) opacity(0.78);
+/* A closed place is grey, like a word that the player does not know yet. It also has a lock. */
+.place[aria-disabled='true'] .place__cut {
+  filter: grayscale(0.92) contrast(0.8) brightness(1.08);
 }
 
 .place[aria-disabled='true'] .place__label {
@@ -268,20 +239,16 @@
   box-shadow: none;
 }
 
-html:not([data-motion='reduced']) .place:not([aria-disabled='true']):hover .place__picture,
-html:not([data-motion='reduced']) .place[data-target] .place__picture {
-  transform: scale(1.07);
-}
-
-.place:not([aria-disabled='true']):active .place__picture {
-  transform: scaleY(0.96);
+.place:not([aria-disabled='true']):hover .place__cut,
+.place[data-target] .place__cut {
+  filter: saturate(1.15) brightness(1.18);
 }
 
 /* The best next step: a gold star above the roof, and a gold edge on the name. */
 .place__next {
   position: absolute;
   z-index: var(--z-panel);
-  top: 0;
+  top: calc(var(--size) * 0.9 + var(--cut-y) * 100cqw);
   display: grid;
   place-items: center;
   width: calc(var(--space-6) + var(--space-2));
@@ -308,7 +275,7 @@ html:not([data-motion='reduced']) .place[data-target] .place__picture {
 
 /* The rows are close on a phone: the star stays off the name above it. */
 .village[data-shape='tall'] .place__next {
-  top: 14%;
+  margin-top: calc(var(--size) * 0.16);
 }
 
 @keyframes village-marker {
@@ -318,60 +285,19 @@ html:not([data-motion='reduced']) .place[data-target] .place__picture {
 }
 
 /* ---- Things that move ------------------------------------------------------------ */
-/* The globe: the world of the opening film, on a ball that turns. */
-.place__globe {
-  position: absolute;
-  top: 12.7%;
-  left: 20.7%;
-  width: 58.6%;
-  aspect-ratio: 1;
-  overflow: hidden;
-  background: var(--world) 0 50% / 200% 100%;
-  border-radius: var(--radius-pill);
-  animation: village-turn var(--motion-turn) var(--ease-linear) infinite;
-}
-
-.place__globe::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  background: radial-gradient(
-    circle at 32% 28%,
-    var(--color-villaluz-sun-pale),
-    transparent 38%,
-    transparent 55%,
-    var(--color-villaluz-shadow-deep) 112%
-  );
-  opacity: 0.6;
-}
-
-@keyframes village-turn {
-  from {
-    background-position-x: 200%;
-  }
-  to {
-    background-position-x: 0;
-  }
-}
-
 .place__smoke {
   position: absolute;
-  top: 20%;
-  left: 73%;
-}
-
-.place[data-place='workshop'] .place__smoke {
-  top: 17%;
-  left: 27%;
+  z-index: var(--depth);
+  top: calc(90% + var(--smoke-y) * 100cqw);
+  left: calc(50% + var(--smoke-x) * 100cqw);
 }
 
 .place__smoke i {
   position: absolute;
   bottom: 0;
-  width: calc(var(--size) * 0.07);
+  width: calc(var(--size) * 0.08);
   aspect-ratio: 1;
-  background: var(--color-surface);
+  background: radial-gradient(closest-side, var(--color-surface), transparent);
   border-radius: var(--radius-pill);
   opacity: 0;
   animation: village-smoke var(--motion-smoke) var(--ease-linear) infinite;
@@ -424,7 +350,7 @@ html:not([data-motion='reduced']) .place[data-target] .place__picture {
 }
 
 .resident[data-resident='mill'] {
-  --share: 0.34;
+  --share: 0.4;
 }
 
 .resident__picture {
@@ -439,11 +365,16 @@ html:not([data-motion='reduced']) .place[data-target] .place__picture {
   height: auto;
 }
 
+/* The mill itself is in the big picture. Only its sails turn. They stand up, and the player looks
+   down on them, so the circle is a little flat. */
+.resident[data-resident='mill'] .resident__picture {
+  aspect-ratio: 1;
+  transform: translateY(8%) scaleY(0.8);
+}
+
 .resident__sails {
-  position: absolute;
-  top: -24%;
-  left: -10%;
-  width: 120%;
+  display: block;
+  width: 100%;
   height: auto;
   animation: village-sails var(--motion-sails) var(--ease-linear) infinite;
 }
@@ -466,11 +397,9 @@ html:not([data-motion='reduced']) .resident__picture[data-hop] {
 
 /* ---- The player ------------------------------------------------------------------ */
 .walker {
-  --size-player-figure: calc(var(--place-size) * 62cqw);
+  --size-player-figure: calc(var(--place-size) * 46cqw);
   top: 0;
   left: 0;
-  /* Above the buildings: the player always sees where they are. */
-  z-index: calc(var(--z-panel) + 1);
   width: 0;
   height: 0;
 }
@@ -603,20 +532,13 @@ html:not([data-motion='reduced']) .walker[data-walks] .avatar {
 }
 
 /* ---- Less motion, more contrast ------------------------------------------------------ */
-[data-motion='reduced'] :is(.place__globe, .place__smoke i, .resident__sails, .place__next) {
+[data-motion='reduced'] :is(.place__smoke i, .resident__sails, .place__next) {
   animation: none;
 }
 
 @media (prefers-reduced-motion: reduce) {
   :root:not([data-motion='full'])
-    :is(
-      .place__globe,
-      .place__smoke i,
-      .resident__sails,
-      .place__next,
-      .resident__picture,
-      .avatar
-    ) {
+    :is(.place__smoke i, .resident__sails, .place__next, .resident__picture, .avatar) {
     animation: none;
   }
 }

@@ -23,8 +23,10 @@ import {
   type PlaceId,
   type Point,
   type ResidentId,
+  type Shape,
   type VillagePlan,
 } from '@/village/plan';
+import cutouts from '@/village/cutouts.json';
 import type { PlaceState } from '@/village/usePlaces';
 import { useShape } from '@/village/useShape';
 import { VILLAGE_COPY as C } from '@/village/villageCopy';
@@ -50,6 +52,42 @@ const spot = (plan: VillagePlan, [x, y]: Point) =>
     '--x': x / plan.width,
     '--y': y / plan.height,
   }) as CSSProperties;
+/** The picture for the hour. The morning is the day with a warm tint. */
+const picture = (shape: Shape, time: string) =>
+  assetUrl(`${ART}${shape}-${time === 'evening' || time === 'night' ? time : 'day'}.webp`);
+
+/**
+ * A place is a part of the big picture, seen through its own outline. So a place can fade, light up
+ * or hide a character behind it, and it is still one picture with the ground.
+ */
+function outline(shape: Shape, id: PlaceId): CSSProperties {
+  const plan = PLANS[shape];
+  const [px, py] = plan.places[id];
+  const [x = 0, y = 0, width = 0, height = 0] = cutouts[shape][id];
+  const share = (n: number) => n / plan.width;
+  return {
+    '--cut-x': share(x - px),
+    '--cut-y': share(y - py),
+    '--cut-width': share(width),
+    '--cut-height': share(height),
+    '--ground-x': share(x + plan.bleed[0]),
+    '--ground-y': share(y + plan.bleed[1]),
+    '--cut': `url("${assetUrl(`${ART}${shape}-${id}.webp`)}")`,
+    '--depth': depth(py),
+  } as CSSProperties;
+}
+function smokeAt(shape: Shape, id: 'home' | 'workshop'): CSSProperties {
+  const plan = PLANS[shape];
+  const [x = 0, y = 0] = cutouts[shape].smoke[id];
+  const [px, py] = plan.places[id];
+  return {
+    '--smoke-x': (x - px) / plan.width,
+    '--smoke-y': (y - py) / plan.width,
+  } as CSSProperties;
+}
+/** What is nearer to the player stands in front. Under every name (--z-scrim). */
+const depth = (y: number) => Math.round(y / 20);
+
 /** The character moves with a transform. The units are shares of the map (container units). */
 const moved = (plan: VillagePlan, [x, y]: Point) =>
   `translate(${(x / plan.width) * 100}cqw, ${(y / plan.height) * 100}cqh)`;
@@ -72,8 +110,11 @@ export function Village({ colour, places, next, testIds, onOpen, onSelf }: Villa
   const plan = PLANS[shape];
   // From the far row to the near row: the order of the painting, and of the Tab key.
   const order = useMemo(
-    () => [...PLACE_IDS].sort((a, b) => plan.places[a][1] - plan.places[b][1]),
-    [plan],
+    () =>
+      PLACE_IDS.filter((id) => !places[id].hidden).sort(
+        (a, b) => plan.places[a][1] - plan.places[b][1],
+      ),
+    [plan, places],
   );
   const names = getContent().bundle.village?.data;
   const look = usePlayerLook();
@@ -140,7 +181,11 @@ export function Village({ colour, places, next, testIds, onOpen, onSelf }: Villa
     const animation = node.animate(
       points.map((point, i) => {
         if (i > 0) gone += walkLength([points[i - 1]!, point]);
-        return { transform: moved(plan, point), offset: Math.min(1, gone / length) };
+        return {
+          transform: moved(plan, point),
+          zIndex: depth(point[1]),
+          offset: Math.min(1, gone / length),
+        };
       }),
       { duration, easing: 'ease-in-out', fill: 'forwards' },
     );
@@ -184,16 +229,12 @@ export function Village({ colour, places, next, testIds, onOpen, onSelf }: Villa
                 '--bleed-y': plan.bleed[1] / plan.height,
                 '--place-size': plan.size / plan.width,
                 '--village-colour': colour,
+                '--ground': `url("${picture(shape, time)}")`,
               } as CSSProperties
             }
           >
-            <img
-              className="village__ground"
-              src={assetUrl(`${ART}ground-${shape}.webp`)}
-              alt=""
-              draggable={false}
-            />
-            <span className="village__dusk" aria-hidden="true" />
+            <img className="village__ground" src={picture(shape, time)} alt="" draggable={false} />
+            {time === 'morning' && <span className="village__dawn" aria-hidden="true" />}
             {order.map((id) => {
               const { opens, closed, mark } = places[id];
               const isNext = id === next && !closed;
@@ -208,29 +249,18 @@ export function Village({ colour, places, next, testIds, onOpen, onSelf }: Villa
                   data-next={isNext || undefined}
                   data-target={target === id || undefined}
                   aria-disabled={closed ? true : undefined}
-                  style={spot(plan, plan.places[id])}
+                  style={{ ...spot(plan, plan.places[id]), ...outline(shape, id) }}
                   onClick={() => goTo(id)}
                 >
                   <span className="place__picture" aria-hidden="true">
-                    <img src={assetUrl(`${ART}${id}.webp`)} alt="" draggable={false} />
-                    {id === 'world' && (
-                      <span
-                        className="place__globe"
-                        style={
-                          {
-                            '--world': `url("${assetUrl('art/opening/world.webp')}")`,
-                          } as CSSProperties
-                        }
-                      />
-                    )}
+                    <span className="place__cut" />
                     {(id === 'home' || id === 'workshop') && (
-                      <span className="place__smoke">
+                      <span className="place__smoke" style={smokeAt(shape, id)}>
                         <i />
                         <i />
                         <i />
                       </span>
                     )}
-                    <span className="place__glow" />
                   </span>
                   {isNext && (
                     <span className="place__next">
@@ -268,7 +298,7 @@ export function Village({ colour, places, next, testIds, onOpen, onSelf }: Villa
                 type="button"
                 className="resident"
                 data-resident={id}
-                style={spot(plan, plan.residents[id])}
+                style={{ ...spot(plan, plan.residents[id]), zIndex: depth(plan.residents[id][1]) }}
                 onClick={() => greet(id)}
               >
                 <span
@@ -276,8 +306,9 @@ export function Village({ colour, places, next, testIds, onOpen, onSelf }: Villa
                   className="resident__picture"
                   data-hop={hops[id] ? '' : undefined}
                 >
-                  <img src={assetUrl(`${ART}${id}.webp`)} alt="" draggable={false} />
-                  {id === 'mill' && (
+                  {id !== 'mill' ? (
+                    <img src={assetUrl(`${ART}${id}.webp`)} alt="" draggable={false} />
+                  ) : (
                     <img
                       className="resident__sails"
                       src={assetUrl(`${ART}sails.webp`)}
@@ -298,7 +329,10 @@ export function Village({ colour, places, next, testIds, onOpen, onSelf }: Villa
               data-testid="open-character"
               data-walks={target !== null || undefined}
               aria-label={PLAYER_COPY.tapFigure}
-              style={{ transform: moved(plan, stopPoint(plan, at)) }}
+              style={{
+                transform: moved(plan, stopPoint(plan, at)),
+                zIndex: depth(stopPoint(plan, at)[1]),
+              }}
               onClick={onSelf}
             >
               <span className="walker__turn" data-turned={turned || undefined}>

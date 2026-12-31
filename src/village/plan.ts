@@ -6,6 +6,7 @@
 
 export const PLACE_IDS = [
   'plaza',
+  'fountain',
   'garden',
   'home',
   'post',
@@ -41,6 +42,8 @@ export interface VillagePlan {
   residents: Readonly<Record<ResidentId, Point>>;
   /** Where roads meet. No building stands here. */
   corners: Readonly<Record<string, Point>>;
+  /** The river, from the hills to the edge of the painting. */
+  river: readonly Point[];
   roads: readonly Road[];
 }
 
@@ -60,20 +63,32 @@ export const PLANS: Readonly<Record<Shape, VillagePlan>> = {
       school: [1240, 298],
       lamp: [1462, 262],
       post: [312, 478],
-      plaza: [690, 565],
+      plaza: [690, 545],
+      fountain: [598, 775],
       painting: [1000, 530],
       workshop: [1268, 560],
       well: [1480, 520],
-      home: [790, 820],
-      garden: [1085, 800],
+      home: [822, 822],
+      garden: [1110, 800],
     },
     residents: {
       donkey: [1330, 775],
       sheep: [1490, 730],
-      cat: [935, 840],
-      mill: [1500, 95],
+      cat: [962, 850],
+      mill: [1172, 100],
     },
-    corners: { north: [850, 345], west: [505, 400], east: [1120, 410], south: [900, 660] },
+    corners: { north: [850, 345], west: [505, 400], east: [1120, 410], south: [910, 655] },
+    river: [
+      [1360, 96],
+      [1376, 200],
+      [1350, 310],
+      [1352, 430],
+      [1392, 540],
+      [1404, 680],
+      [1450, 830],
+      [1530, 980],
+      [1660, 1220],
+    ],
     roads: [
       ['world', 'west', -0.12],
       ['tower', 'west', 0.1],
@@ -89,6 +104,8 @@ export const PLANS: Readonly<Record<Shape, VillagePlan>> = {
       ['east', 'workshop', -0.1],
       ['workshop', 'well', 0.15],
       ['plaza', 'south', 0.12],
+      ['plaza', 'fountain', 0.1],
+      ['fountain', 'home', 0.12],
       ['painting', 'south', 0.12],
       ['south', 'home', -0.12],
       ['south', 'garden', 0.12],
@@ -113,10 +130,11 @@ export const PLANS: Readonly<Record<Shape, VillagePlan>> = {
       home: [450, 1168],
       well: [740, 1168],
       workshop: [160, 1470],
+      fountain: [455, 1462],
     },
     residents: {
-      donkey: [420, 1420],
-      sheep: [690, 1490],
+      donkey: [655, 1345],
+      sheep: [840, 1510],
       cat: [590, 1190],
       mill: [610, 85],
     },
@@ -129,6 +147,15 @@ export const PLANS: Readonly<Record<Shape, VillagePlan>> = {
       southeast: [604, 950],
       south: [310, 1240],
     },
+    river: [
+      [1250, 1290],
+      [1040, 1322],
+      [880, 1352],
+      [760, 1420],
+      [690, 1530],
+      [680, 1680],
+      [740, 1900],
+    ],
     roads: [
       ['tower', 'north', 0.14],
       ['museum', 'north', -0.1],
@@ -151,6 +178,7 @@ export const PLANS: Readonly<Record<Shape, VillagePlan>> = {
       ['post', 'south', 0.16],
       ['home', 'south', -0.1],
       ['south', 'workshop', 0.14],
+      ['south', 'fountain', -0.12],
     ],
   },
 };
