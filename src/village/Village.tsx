@@ -110,11 +110,8 @@ export function Village({ colour, places, next, testIds, onOpen, onSelf }: Villa
   const plan = PLANS[shape];
   // From the far row to the near row: the order of the painting, and of the Tab key.
   const order = useMemo(
-    () =>
-      PLACE_IDS.filter((id) => !places[id].hidden).sort(
-        (a, b) => plan.places[a][1] - plan.places[b][1],
-      ),
-    [plan, places],
+    () => [...PLACE_IDS].sort((a, b) => plan.places[a][1] - plan.places[b][1]),
+    [plan],
   );
   const names = getContent().bundle.village?.data;
   const look = usePlayerLook();

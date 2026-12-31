@@ -157,6 +157,7 @@ export function DoorScreen() {
     else if (place === 'garden') void startReview(due > 0 ? undefined : 'extra');
     else if (place === 'home') setHall(true);
     else if (place === 'post') enter('messages');
+    else if (place === 'fountain') enter('talk');
     else if (place === 'workshop') enter('workshop');
     else if (place === 'lamp') enter('lantern');
     else if (place === 'well') void startEcho();
@@ -190,6 +191,7 @@ export function DoorScreen() {
               garden: due > 0 ? 'place-garden' : 'start-practice',
               home: 'open-hall',
               post: 'open-messages',
+              fountain: 'open-talk',
               workshop: 'open-workshop',
               lamp: 'open-lantern',
               well: 'start-echo',

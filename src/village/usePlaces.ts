@@ -7,6 +7,7 @@ import { lanternWords, MIN_WORDS } from '@/lantern/round';
 import { messagesFile, openRegions, openStories } from '@/messages/messagesData';
 import { NO_STAMPS } from '@/messages/run';
 import { useGameStore } from '@/store/gameStore';
+import { talkRegions } from '@/talk/talkData';
 import { bookContent, questTitle } from '@/ui/contentLookup';
 import type { PlaceId } from '@/village/plan';
 import { VILLAGE_COPY as C } from '@/village/villageCopy';
@@ -17,8 +18,6 @@ export interface PlaceState {
   opens: string;
   /** Why the place is closed, or null when it is open. */
   closed: string | null;
-  /** Painted on the map, but not in the game yet. */
-  hidden?: true;
   /** Something new or to do here: a number or a short word, and the same as a full phrase. */
   mark?: { short: string; full: string };
 }
@@ -42,6 +41,10 @@ function games(questProgress: readonly QuestProgress[]) {
       messages && openRegions(messages, questProgress).length > 0
         ? null
         : waitsFor(messages?.messages[0]?.after),
+    fountain:
+      talkRegions(questProgress).length > 0
+        ? null
+        : waitsFor(getContent().bundle.talk?.data.chats[0]?.after),
     workshop:
       workshop && isWorkshopOpen(workshop, questProgress) ? null : waitsFor(workshop?.after),
   };
@@ -89,8 +92,7 @@ export function usePlaces(): Record<PlaceId, PlaceState> {
         closed: busy ?? (due > 0 || canPractise ? null : C.opensWithPractice),
         ...(busy ? {} : count(due, C.due)),
       },
-      // The conversations (PR 68) open here. Until then the fountain is only a part of the picture.
-      fountain: { ...open('fountain'), hidden: true },
+      fountain: { opens: C.opens.fountain, closed: game.fountain },
       home: open('home'),
       post: {
         opens: C.opens.post,

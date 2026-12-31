@@ -15,7 +15,7 @@ import type { Letter, Quest, Word } from './schema';
 
 export * from './schema';
 export * from './template';
-export type { ContentBundle, ContentIssue, Sourced, ZoneBundle } from './validate';
+export type { ContentBundle, ContentIssue, PackChat, Sourced, ZoneBundle } from './validate';
 export { normalizeText, practisedWords } from './validate';
 
 const CONTENT_ROOT = '../../content/';

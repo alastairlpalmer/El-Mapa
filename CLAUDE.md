@@ -48,6 +48,7 @@ Spanish is the controls. Every task is an action in the game world, not a quiz s
 | `src/engine`   | Quest runner, dialogue, tasks, unlocks            |
 | `src/learner`  | SRS wrapper, mastery, stats                       |
 | `src/player`   | The player's character: look, screen, faces       |
+| `src/talk`     | Conversations with random people                  |
 | `src/progress` | XP, levels, rewards                               |
 | `src/services` | Supabase, auth, speech, answer checker            |
 | `src/store`    | Zustand stores                                    |

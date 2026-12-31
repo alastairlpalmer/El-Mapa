@@ -94,6 +94,8 @@ export interface PlayerSettings {
   lantern?: LanternSave;
   /** Los recados, the messenger game. */
   messages?: MessagesSave;
+  /** Conversations with the people of a region. */
+  talk?: TalkSave;
   /** El taller de palabras, the word workshop. */
   workshop?: WorkshopSave;
   /** Best results of the challenge replays (Desafío), by the id of the written quest. */
@@ -118,6 +120,13 @@ export interface LevelsSave {
   seen: number;
   /** Things for the house that the player put away (ids of content/progress/progress.json). */
   hidden: string[];
+}
+
+export interface TalkSave {
+  /** Conversations that the player finished, counted every time. */
+  talks: number;
+  /** The ids of the finished conversations. The last one is at the end. */
+  done: string[];
 }
 
 export interface MessagesSave {

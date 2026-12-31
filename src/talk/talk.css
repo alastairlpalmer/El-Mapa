@@ -1,0 +1,158 @@
+/* Conversations with the people of a region. All values come from tokens.css. */
+.talk {
+  position: absolute;
+  inset: 0;
+  z-index: var(--z-panel);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  pointer-events: none;
+}
+
+.talk > .dock,
+.talk .icon-button {
+  pointer-events: auto;
+}
+
+.talk__bar {
+  padding: max(var(--space-3), env(safe-area-inset-top)) var(--space-3) 0;
+}
+
+.talk__line {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+}
+
+.talk__line > .portrait {
+  flex: none;
+}
+
+.talk__said {
+  display: grid;
+  flex: 1;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.talk__mine {
+  justify-self: end;
+  padding: var(--space-1) var(--space-3);
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  background: var(--color-surface-sunken);
+  border-radius: var(--radius-lg) var(--radius-lg) var(--radius-lg) var(--radius-sm);
+}
+
+.talk__es {
+  flex-basis: 100%;
+  font-weight: var(--weight-medium);
+}
+
+.talk__tools,
+.talk__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.talk__send {
+  margin-left: auto;
+}
+
+.talk__replies {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-2);
+}
+
+.talk__ask {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.talk__note {
+  color: var(--color-wrong);
+}
+
+.talk__input {
+  width: 100%;
+  margin-bottom: var(--space-2);
+}
+
+.talk__meanings {
+  display: grid;
+  gap: var(--space-1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.talk__meanings li {
+  padding-left: var(--space-3);
+  font-weight: var(--weight-medium);
+  border-left: var(--space-1) solid var(--color-gold);
+}
+
+.talk__meanings [lang='es'] {
+  display: block;
+  font-size: var(--text-es);
+}
+
+/* ---- The end ---- */
+.talk-end__head {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.talk-end__head .portrait {
+  flex: none;
+}
+
+.mode-card .talk-end__head p {
+  margin: 0;
+}
+
+.talk-end__actions {
+  margin-top: var(--space-3);
+}
+
+.talk-log {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.talk-log__line {
+  display: flex;
+  align-items: center;
+  justify-self: start;
+  gap: var(--space-2);
+  max-width: 90%;
+  padding: var(--space-1) var(--space-3);
+  background: var(--color-surface-raised);
+  border-radius: var(--radius-md);
+}
+
+.talk-log__line[data-by='player'] {
+  flex-direction: row-reverse;
+  justify-self: end;
+  background: var(--color-accent-bg);
+}
+
+.mode-card .talk-log__line p {
+  margin: 0;
+}
+
+.talk-log__line [lang='es'] {
+  font-size: var(--text-es);
+}
+
+.talk-log__line small {
+  display: block;
+  color: var(--color-text-muted);
+}

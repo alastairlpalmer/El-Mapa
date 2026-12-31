@@ -108,6 +108,16 @@ export function collectVoiceLines(bundle: ContentBundle): VoiceLine[] {
     add(message.to, messages?.thanks.es);
   }
   for (const stamp of messages?.stamps ?? []) add('rosa', stamp.rosa.es);
+  group = 'talk';
+  const talkers = new Set(bundle.packChats?.map((c) => c.speaker));
+  for (const chat of bundle.talk?.data.chats ?? []) {
+    talkers.add(chat.who);
+    for (const turn of chat.turns) {
+      add(chat.who, turn.says.es);
+      for (const reply of turn.replies) if (!reply.odd) add('', reply.es);
+    }
+  }
+  for (const who of talkers) for (const line of bundle.talk?.data.puzzled ?? []) add(who, line.es);
   group = 'workshop';
   for (const rule of bundle.workshop?.data.rules ?? []) {
     for (const word of [...rule.examples, ...rule.words, ...rule.watch.examples]) add('', word.es);

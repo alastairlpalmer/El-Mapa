@@ -12,6 +12,8 @@ import type {
   EchoFile,
   LanternFile,
   MessagesFile,
+  PackChatTurn,
+  TalkFile,
   WorkshopFile,
   PlayerFile,
   ProgressFile,
@@ -58,6 +60,15 @@ export interface Sourced<T> {
   data: T;
 }
 
+/** The talk of a word pack, as it is in the pack file. */
+export interface PackChat {
+  /** The id of the pack: its quest. */
+  id: string;
+  zone: number;
+  speaker: string;
+  chat: PackChatTurn[];
+}
+
 export interface ZoneBundle {
   /** Zone number from the folder name (zone1 -> 1). */
   dirZone: number;
@@ -78,6 +89,9 @@ export interface ContentBundle {
   grammar?: Sourced<GrammarFile>;
   lantern?: Sourced<LanternFile>;
   messages?: Sourced<MessagesFile>;
+  talk?: Sourced<TalkFile>;
+  /** The short talk at the end of each word pack, for the people of the region. */
+  packChats?: PackChat[];
   workshop?: Sourced<WorkshopFile>;
   player?: Sourced<PlayerFile>;
   progress?: Sourced<ProgressFile>;
@@ -273,6 +287,49 @@ function messageIssues(bundle: ContentBundle): ContentIssue[] {
   return issues;
 }
 
+/** The conversations: every way through a talk has an end, and every turn can be reached. */
+function talkIssues(bundle: ContentBundle): ContentIssue[] {
+  const talk = bundle.talk;
+  if (!talk) return [];
+  const issues: ContentIssue[] = [];
+  const error = (path: string, rule: string, message: string) =>
+    issues.push({ severity: 'error', file: talk.file, path, rule, message });
+  const quests = new Set(bundle.zones.flatMap((z) => z.quests.map((q) => q.data.id)));
+  const people = new Set(
+    bundle.zones.flatMap((z) => z.zone?.data.characters.map((c) => c.id) ?? []),
+  );
+  const ids = new Set<string>();
+  for (const [i, chat] of talk.data.chats.entries()) {
+    const at = `chats[${i}]`;
+    if (ids.has(chat.id)) error(`${at}.id`, 'duplicate-id', `"${chat.id}" is there twice`);
+    ids.add(chat.id);
+    if (!quests.has(chat.after)) error(`${at}.after`, 'unknown-quest', `no quest "${chat.after}"`);
+    if (!people.has(chat.who))
+      error(`${at}.who`, 'unknown-character', `no character "${chat.who}"`);
+    const place = new Map(chat.turns.map((turn, k) => [turn.id, k]));
+    if (place.size < chat.turns.length) error(at, 'duplicate-id', 'a turn id is there twice');
+    const reached = new Set([chat.turns[0]?.id]);
+    for (const [k, turn] of chat.turns.entries()) {
+      const here = `${at}.turns[${k}]`;
+      if (turn.replies.every((r) => r.odd)) error(here, 'no-way-on', 'no reply fits');
+      const texts = turn.replies.flatMap((r) => [r.es, ...(r.also ?? [])]).map(normalizeText);
+      if (new Set(texts).size < texts.length)
+        error(here, 'duplicate-text', 'two replies are the same');
+      for (const reply of turn.replies) {
+        if (reply.to === undefined) continue;
+        const next = place.get(reply.to);
+        // Only forward: a talk can never go round in a circle.
+        if (next === undefined) error(here, 'unknown-turn', `no turn "${reply.to}"`);
+        else if (next <= k)
+          error(here, 'turn-order', `"${reply.to}" must come after "${turn.id}" in the file`);
+        reached.add(reply.to);
+      }
+      if (!reached.has(turn.id)) error(here, 'lost-turn', `no reply goes to "${turn.id}"`);
+    }
+  }
+  return issues;
+}
+
 /** The word workshop: the words follow their rule, nothing is there twice, sentences grow. */
 function workshopIssues(bundle: ContentBundle): ContentIssue[] {
   const workshop = bundle.workshop;
@@ -374,6 +431,7 @@ export function validateContent(
   const issues: ContentIssue[] = [
     ...lanternIssues(bundle),
     ...messageIssues(bundle),
+    ...talkIssues(bundle),
     ...workshopIssues(bundle),
     ...recapIssues(bundle),
     ...openingIssues(bundle),
@@ -1305,6 +1363,7 @@ export function summarizeContent(bundle: ContentBundle): ContentSummary {
   if (bundle.grammar) countReview(bundle.grammar.data.review);
   if (bundle.lantern) countReview(bundle.lantern.data.review);
   if (bundle.messages) countReview(bundle.messages.data.review);
+  if (bundle.talk) countReview(bundle.talk.data.review);
   if (bundle.workshop) countReview(bundle.workshop.data.review);
   if (bundle.player) countReview(bundle.player.data.review);
   if (bundle.progress) countReview(bundle.progress.data.review);

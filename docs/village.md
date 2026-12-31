@@ -4,22 +4,22 @@ After the Prologue, the home page is a map of Villaluz. Each part of the game is
 
 ## The places
 
-| Place         | Opens                                 | Closed until                       |
-| ------------- | ------------------------------------- | ---------------------------------- |
-| La plaza      | The next quest, or the last one again |                                    |
-| El jardín     | Daily review, or practice             | The player knows some words        |
-| La casa       | The hall: the things of the player    |                                    |
-| El correo     | Los recados (Messenger)               | Its first quest is complete        |
-| El taller     | Word rules                            | Its quest is complete              |
-| El pozo       | Echo well                             | The player knows more words        |
-| El farol      | Night walk                            | The player knows 4 words to find   |
-| El cuadro     | Gallery                               |                                    |
-| El museo      | Museum                                |                                    |
-| La biblioteca | Story                                 |                                    |
-| La escuela    | Journal                               |                                    |
-| La torre      | Stats                                 |                                    |
-| El mundo      | The map of the regions, and travel    |                                    |
-| La fuente     | Conversations (not connected yet)     | Hidden: only a part of the picture |
+| Place         | Opens                                 | Closed until                     |
+| ------------- | ------------------------------------- | -------------------------------- |
+| La plaza      | The next quest, or the last one again |                                  |
+| El jardín     | Daily review, or practice             | The player knows some words      |
+| La casa       | The hall: the things of the player    |                                  |
+| El correo     | Los recados (Messenger)               | Its first quest is complete      |
+| El taller     | Word rules                            | Its quest is complete            |
+| El pozo       | Echo well                             | The player knows more words      |
+| El farol      | Night walk                            | The player knows 4 words to find |
+| El cuadro     | Gallery                               |                                  |
+| El museo      | Museum                                |                                  |
+| La biblioteca | Story                                 |                                  |
+| La escuela    | Journal                               |                                  |
+| La torre      | Stats                                 |                                  |
+| El mundo      | The map of the regions, and travel    |                                  |
+| La fuente     | Conversations (Talk to people)        | Its first quest is complete      |
 
 While a quest is open, the garden and the well are closed. They would take its place.
 

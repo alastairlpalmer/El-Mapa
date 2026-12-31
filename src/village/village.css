@@ -234,6 +234,10 @@
   filter: grayscale(0.92) contrast(0.8) brightness(1.08);
 }
 
+.village[data-time='night'] .place[aria-disabled='true'] .place__cut {
+  filter: grayscale(0.92) contrast(0.8) brightness(0.75);
+}
+
 .place[aria-disabled='true'] .place__label {
   background: var(--color-surface-sunken);
   box-shadow: none;

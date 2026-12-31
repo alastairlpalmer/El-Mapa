@@ -18,12 +18,13 @@
 | Desafío (challenges)         | Every finished quest can be played again, harder: typed sentences, dictation, no hints. Best result as stars.                                                          |
 | Rosa's lantern (night game)  | Built and playable. See `docs/lantern.md`.                                                                                                                             |
 | Los recados (messenger game) | Built and playable. See `docs/messages.md`.                                                                                                                            |
+| Conversations                | Meet a random person and reply. Built and tested. See `docs/talk.md`. New voice files not made yet. Spanish not checked: `native-check/talk.md`.                       |
 | El taller de palabras        | Word rules game (English word to Spanish word, then sentences). Built and tested. See `docs/workshop.md`. Spanish not checked: `native-check/workshop.md`.             |
 | The player's character       | Built and playable. See `docs/character.md`.                                                                                                                           |
 | XP, levels and rewards       | Built and playable. See `docs/levels.md`. Spanish not checked: see `native-check/levels.md`.                                                                           |
 | Stats and fluency tracker    | Built and tested. Learning time, effort for each word, levels, date of the goal. See `docs/stats.md`.                                                                  |
 | Opening film                 | A globe tells the story each time the game opens. Built and tested. See `docs/opening.md`.                                                                             |
-| Village map (home page)      | The home page is a map of Villaluz with 13 places, one picture of a 3D model. Built and tested. See `docs/village.md`. Spanish not checked: `native-check/village.md`. |
+| Village map (home page)      | The home page is a map of Villaluz with 14 places, one picture of a 3D model. Built and tested. See `docs/village.md`. Spanish not checked: `native-check/village.md`. |
 
 Next action: the owner plays Zone 1 and Zone 2 (`gate-checks/phase-2.md`, `phase-3.md`, `phase-5.md`). Phase 4 needs a Claude API key (`docs/ai-feedback.md`).
 
