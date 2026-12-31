@@ -34,6 +34,7 @@ import {
   windowBox,
   wood,
 } from '../lib.mjs';
+import { glow, solarRoof } from './future.mjs';
 
 export const FULL = '-320 -180 2560 1440';
 export const full = (body) => svg(2560, 1440, body, FULL);
@@ -94,6 +95,8 @@ function neighbour(r, x, y, w, windowX, { chimney } = {}) {
       rect(chimney, y - 128, 20, 90, C.shadow, 'opacity="0.3"');
   out += wall(r, x, y, w, 705 - y, { lit: 'right', band: 72, warm: 0.16 });
   out += roof(r, x, y - 78, w, 80, { over: 20, slope: 20, tile: 32 });
+  out += solarRoof(x, y - 78, w, 80, { over: 20, slope: 20 });
+  out += glow(`M${x} 708H${x + w}`, 4);
   out += windowBox(r, windowX, y + 96, 118, 150, { reja: true, pots: 2, glow: 0.65 });
   return out;
 }
@@ -142,7 +145,7 @@ const outsideBase = () => {
 };
 
 /** The front of Rosa's house. The door is a separate sprite: the hole is x 309–533, from y 160. */
-export function houseFront(seed = 'casa', glow = 0.72) {
+export function houseFront(seed = 'casa', lamp = 0.72) {
   const r = rng(seed);
   let out = '';
   // Chimney.
@@ -153,6 +156,7 @@ export function houseFront(seed = 'casa', glow = 0.72) {
     rect(624, 14, 54, 6, C.shadowDeep, 'opacity="0.4"');
   out += wall(r, 40, 112, 762, 496, { lit: 'right', band: 92, warm: 0.2, eave: 70 });
   out += roof(r, 34, 34, 774, 84, { over: 28, slope: 22, tile: 29 });
+  out += solarRoof(34, 34, 774, 84, { over: 28, slope: 22 });
   // Stone arch round the door.
   const [ds, fs] = lin(
     [
@@ -181,8 +185,8 @@ export function houseFront(seed = 'casa', glow = 0.72) {
     patches(r, 534, 134, 28, 474, [C.stoneDark, light(C.stone, 0.5)], 20, [6, 16], [0.25, 0.5]);
   out += path('M308 608V210Q308 160 358 160H484Q534 160 534 210V608Z', '#2A2F4C');
   // Windows.
-  out += windowBox(r, 96, 262, 118, 158, { shutters: C.olive, glow, pots: 2 });
-  out += windowBox(r, 628, 240, 128, 172, { reja: true, glow, pots: 3 });
+  out += windowBox(r, 96, 262, 118, 158, { shutters: C.olive, glow: lamp, pots: 2 });
+  out += windowBox(r, 628, 240, 128, 172, { reja: true, glow: lamp, pots: 3 });
   // Small round window, letter box, lamp on a bracket.
   out +=
     rect(226, 454, 48, 38, C.iron, 'rx="5"') +
@@ -454,7 +458,8 @@ const hallBase = () => {
   wallArt +=
     rect(-320, 538, 2560, 12, C.indigo) +
     rect(-320, 538, 2560, 4, '#8FA6D6') +
-    rect(-320, 550, 2560, 10, C.shadowDeep, 'opacity="0.18"');
+    rect(-320, 550, 2560, 10, C.shadowDeep, 'opacity="0.18"') +
+    glow('M-320 532H2240', 5);
   out += clip(`<path clip-rule="evenodd" d="M-320 -180H2240V670H-320Z${hole}"/>`, wallArt);
   // Beams.
   out += rect(-320, -180, 2560, 200, '#5A3A26');

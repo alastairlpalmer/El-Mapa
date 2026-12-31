@@ -1,13 +1,14 @@
 /**
  * Makes the pictures of the village map from the 3D model:  npm run art:village
- * Options: --fast (small and rough), --shape wide|tall, --time day|evening|night, --only animals|finish
- * Needs `uv` (it gets Blender as a Python package). A full run takes about 50 minutes.
+ * Options: --fast (small and rough), --shape wide|tall, --time day|evening|night, --only animals|paint, --render (no paint)
+ * Needs `uv` (it gets Blender as a Python package) and the Chromium of Playwright, for the brush strokes.
  */
 import { spawnSync } from 'node:child_process';
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { paintFiles } from './paint.mjs';
 import { PLANS } from '../../../src/village/plan.ts';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
@@ -42,13 +43,16 @@ if (!only) {
     for (const time of flag('time') ? [flag('time')] : ['day', 'evening', 'night']) {
       const args = ['--plan', plan, '--root', root, '--shape', shape, '--time', time];
       args.push('--out', path.join(out, `${shape}-${time}.png`));
-      args.push('--samples', fast ? '16' : '72');
+      args.push('--samples', fast ? '8' : '24');
       args.push('--scale', fast ? '0.6' : shape === 'wide' ? '1.25' : '1.3');
       if (time === 'day') args.push('--masks');
       python('render.py', ...args);
     }
   }
 }
+if (process.argv.includes('--render')) process.exit();
 if (!only || only === 'animals')
   python('animals.py', '--out', out, '--samples', fast ? '16' : '96');
-python('finish.py', out, root);
+python('finish.py', out, root, 'sky');
+await paintFiles(out);
+python('finish.py', out, root, 'files');

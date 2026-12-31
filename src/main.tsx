@@ -6,6 +6,7 @@ import { reloadWhenOutdated, watchForNewVersion } from '@/app/outdated';
 import '@fontsource-variable/atkinson-hyperlegible-next/wght.css';
 import '@fontsource-variable/caveat/wght.css';
 import '@fontsource-variable/fraunces/wght.css';
+import '@fontsource-variable/oxanium/wght.css';
 import '@/ui/tokens.css';
 import '@/app/global.css';
 
