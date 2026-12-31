@@ -1,7 +1,7 @@
 /**
  * Makes the pictures of the village map from the 3D model:  npm run art:village
  * Options: --fast (small and rough), --shape wide|tall, --time day|evening|night, --only animals|finish
- * Needs `uv` (it gets Blender as a Python package). A full run takes about half an hour.
+ * Needs `uv` (it gets Blender as a Python package). A full run takes about 50 minutes.
  */
 import { spawnSync } from 'node:child_process';
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';

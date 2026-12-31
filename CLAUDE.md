@@ -28,7 +28,7 @@ Spanish is the controls. Every task is an action in the game world, not a quiz s
 | `npm run dev`                                | Start the app at http://localhost:5173                          |
 | `npm run check`                              | Type check, lint, content check, unit tests                     |
 | `npm run art`                                | Paint the images in `assets/art/` from `scripts/art/sources/`   |
-| `npm run art:village`                        | Make the pictures of the village map from its 3D model (30 min) |
+| `npm run art:village`                        | Make the pictures of the village map from its 3D model (50 min) |
 | `npm run content:check`                      | Validate all files in `content/`                                |
 | `npm run test`                               | Unit and content tests (Vitest)                                 |
 | `npm run test:e2e`                           | End-to-end tests (Playwright; builds first)                     |

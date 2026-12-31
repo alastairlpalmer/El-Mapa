@@ -76,7 +76,7 @@ Do this after a change in `plan.ts` or in the model. If not, the character walks
 | Command                                            | Use                            |
 | -------------------------------------------------- | ------------------------------ |
 | `npm run art:village -- --fast`                    | A rough look, some minutes     |
-| `npm run art:village`                              | All pictures, about 30 minutes |
+| `npm run art:village`                              | All pictures, about 50 minutes |
 | `npm run art:village -- --shape tall --time night` | One picture                    |
 
 It needs [uv](https://docs.astral.sh/uv/). Blender comes as a Python package, so there is nothing else to install.
