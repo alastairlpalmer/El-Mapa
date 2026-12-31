@@ -13,6 +13,7 @@ import {
   EchoFileSchema,
   LanternFileSchema,
   MessagesFileSchema,
+  TalkFileSchema,
   WorkshopFileSchema,
   LetterSchema,
   PlayerFileSchema,
@@ -142,6 +143,12 @@ export function parseContentFiles(files: RawContentFiles, rootLabel = 'content')
       continue;
     }
 
+    if (relPath === 'talk/talk.json') {
+      const data = parse(file, TalkFileSchema, raw);
+      if (data) bundle.talk = { file, data };
+      continue;
+    }
+
     if (relPath === 'workshop/workshop.json') {
       const data = parse(file, WorkshopFileSchema, raw);
       if (data) bundle.workshop = { file, data };
@@ -227,6 +234,10 @@ export function parseContentFiles(files: RawContentFiles, rootLabel = 'content')
     }
     const { quest, words, entry } = expandPack(pack.data, bundle.packText.data);
     zone.quests.push({ file: pack.file, data: quest });
+    if (pack.data.chat) {
+      const { id, speaker, chat } = pack.data;
+      (bundle.packChats ??= []).push({ id, zone: pack.dirZone, speaker, chat });
+    }
     if (zone.words) zone.words.data.words.push(...words);
     if (zone.zone) zone.zone.data.quests.push(entry);
   }

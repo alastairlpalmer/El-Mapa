@@ -28,6 +28,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
 OUT = ROOT / "assets/audio/voice"
 INDEX = ROOT / "src/content/voiceFiles.json"
+STORED = ROOT / "src/content/voiceIndex.json"  # the files in the R2 bucket (upload.ts writes it)
 CACHE = pathlib.Path.home() / ".cache/el-mapa-voices"
 RELEASES = "https://github.com/k2-fsa/sherpa-onnx/releases/download"
 CHECKER = "asr-models/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8"
@@ -162,9 +163,19 @@ def check_all(lines, index):
     print(f"{bad} of {len(lines)} files to check by ear")
 
 
+def have(name, stored):
+    """A fresh copy of the repository does not have the newer files. They are in the bucket."""
+    return name in stored or (OUT / f"{name}.mp3").exists()
+
+
+def stored_names():
+    return set(json.loads(STORED.read_text())["files"]) if STORED.exists() else set()
+
+
 def save_index(index):
     """Writes the list of the files that exist, so a stopped run is also useful."""
-    ready = {key: name for key, name in sorted(index.items()) if (OUT / f"{name}.mp3").exists()}
+    stored = stored_names()
+    ready = {key: name for key, name in sorted(index.items()) if have(name, stored)}
     INDEX.write_text(json.dumps(ready, indent=2) + "\n")
     return len(index) - len(ready)
 
@@ -218,13 +229,13 @@ def main():
     # The live server holds 20,000 files. So a word that a character says alone (in a word
     # pack) gets no file of its own: the game plays the narrator's file.
     words = {line["text"] for line in lines if line["audioOnly"] and not line["speaker"]}
-    index, todo = {}, []
+    index, todo, stored = {}, [], stored_names()
     for line in lines:
         voice = voices["characters"].get(line["speaker"], voices["narrator"])
         # A new voice gives a new name, so no browser plays an old copy.
         tag = hashlib.sha256(json.dumps([voices["engine"], voice]).encode()).hexdigest()[:4]
         name = f"{line['key']}-{tag}"
-        ready = (OUT / f"{name}.mp3").exists()
+        ready = have(name, stored)
         if line["speaker"] and line["text"] in words and not ready:
             continue
         index[line["key"]] = name

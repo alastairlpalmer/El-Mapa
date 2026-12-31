@@ -950,6 +950,47 @@ export const MessagesFileSchema = z.strictObject({
 });
 
 // ---------------------------------------------------------------------------
+// La gente del pueblo (conversations with the people of a region)
+// ---------------------------------------------------------------------------
+
+/** Something that the player can say. It goes on to `to`, or ends the talk. */
+export const TalkReplySchema = z
+  .strictObject({
+    es: SpanishTextSchema,
+    en: EnglishTextSchema,
+    /** Other correct ways to say it, for a typed or spoken reply. */
+    also: z.array(SpanishTextSchema).min(1).optional(),
+    /** The turn that comes next. Missing = the talk ends. */
+    to: SlugSchema.optional(),
+    /** Correct Spanish that does not fit here. The person does not understand. */
+    odd: z.literal(true).optional(),
+  })
+  .refine((r) => !(r.odd && r.to), { message: 'a reply that does not fit goes nowhere' });
+
+export const TalkTurnSchema = z.strictObject({
+  id: SlugSchema,
+  says: LocalizedSchema,
+  replies: z.array(TalkReplySchema).min(2).max(4),
+});
+
+/** One conversation. The first turn starts it. The replies decide the way. */
+export const TalkChatSchema = z.strictObject({
+  id: z.string().regex(/^z\d+-[a-z]+-\d+$/, 'must look like "z1-carmen-3"'),
+  /** The talk is ready when this quest is complete. Its words and grammar are then known. */
+  after: QuestIdSchema,
+  who: SlugSchema,
+  turns: z.array(TalkTurnSchema).min(2),
+});
+
+export const TalkFileSchema = z.strictObject({
+  review: ReviewStatusSchema,
+  title: LocalizedSchema,
+  /** What a person says when a reply does not fit. */
+  puzzled: z.array(LocalizedSchema).min(1),
+  chats: z.array(TalkChatSchema).min(1),
+});
+
+// ---------------------------------------------------------------------------
 // El taller de palabras (the word workshop)
 // ---------------------------------------------------------------------------
 
@@ -1082,6 +1123,10 @@ export type MessagesFile = z.infer<typeof MessagesFileSchema>;
 export type WorkshopWord = z.infer<typeof WorkshopWordSchema>;
 export type WorkshopSentence = z.infer<typeof WorkshopSentenceSchema>;
 export type WorkshopRule = z.infer<typeof WorkshopRuleSchema>;
+export type TalkReply = z.infer<typeof TalkReplySchema>;
+export type TalkTurn = z.infer<typeof TalkTurnSchema>;
+export type TalkChat = z.infer<typeof TalkChatSchema>;
+export type TalkFile = z.infer<typeof TalkFileSchema>;
 export type WorkshopFile = z.infer<typeof WorkshopFileSchema>;
 export type LookOption = z.infer<typeof LookOptionSchema>;
 export type PlayerFile = z.infer<typeof PlayerFileSchema>;

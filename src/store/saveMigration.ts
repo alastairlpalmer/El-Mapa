@@ -107,6 +107,7 @@ export const PLAYER_CONTENT_SETTINGS = {
       storiesRead: count,
     })
     .optional(),
+  talk: z.object({ talks: count, done: z.array(z.string().max(60)).max(2000) }).optional(),
   workshop: z
     .object({
       rounds: count,

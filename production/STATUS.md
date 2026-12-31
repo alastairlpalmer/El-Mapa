@@ -18,6 +18,7 @@
 | Desafío (challenges)         | Every finished quest can be played again, harder: typed sentences, dictation, no hints. Best result as stars.                                              |
 | Rosa's lantern (night game)  | Built and playable. See `docs/lantern.md`.                                                                                                                 |
 | Los recados (messenger game) | Built and playable. See `docs/messages.md`.                                                                                                                |
+| Conversations                | Meet a random person and reply. Built and tested. See `docs/talk.md`. New voice files not made yet. Spanish not checked: `native-check/talk.md`.           |
 | El taller de palabras        | Word rules game (English word to Spanish word, then sentences). Built and tested. See `docs/workshop.md`. Spanish not checked: `native-check/workshop.md`. |
 | The player's character       | Built and playable. See `docs/character.md`.                                                                                                               |
 | XP, levels and rewards       | Built and playable. See `docs/levels.md`. Spanish not checked: see `native-check/levels.md`.                                                               |
