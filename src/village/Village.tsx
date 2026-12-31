@@ -3,6 +3,7 @@
  * hears its Spanish name, and their character walks there. Then the place opens.
  */
 import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
+import { flushSync } from 'react-dom';
 import { getContent } from '@/content';
 import { wantsStill } from '@/opening/openingStore';
 import { Avatar } from '@/player/Avatar';
@@ -147,7 +148,9 @@ export function Village({ colour, places, next, testIds, onOpen, onSelf }: Villa
     standsAt = place;
     setAt(place);
     setTarget(null);
-    if (opens) open.current(place);
+    // The page opens after an animation, not in the tap itself. `flushSync` makes it complete at
+    // once, so that an early Escape key closes it.
+    if (opens) flushSync(() => open.current(place));
   }, []);
 
   function goTo(place: PlaceId) {

@@ -406,24 +406,20 @@ html:not([data-motion='reduced']) .resident__picture[data-hop] {
   --size-player-figure: calc(var(--place-size) * 46cqw);
   top: 0;
   left: 0;
-  width: 0;
-  height: 0;
-}
-
-.walker__turn {
-  position: absolute;
-  bottom: 0;
-  left: 0;
   display: grid;
-  justify-items: center;
+  place-items: end center;
   min-width: var(--touch-min);
   /* At rest the player stands beside the door, so the building and its name stay clear. */
-  translate: calc(-50% - var(--place-size) * 38cqw) calc(var(--place-size) * -4cqw);
+  translate: calc(-50% - var(--place-size) * 38cqw) calc(-100% - var(--place-size) * 4cqw);
   transition: translate var(--motion-base) var(--ease-out);
 }
 
-.walker[data-walks] .walker__turn {
-  translate: -50% 0;
+.walker[data-walks] {
+  translate: -50% -100%;
+}
+
+.walker__turn {
+  display: grid;
 }
 
 .walker__turn[data-turned] {
