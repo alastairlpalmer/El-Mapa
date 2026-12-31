@@ -1,0 +1,229 @@
+/* The opening film. Values come from tokens.css. The globe moves; the text stands still. */
+.opening {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-cinematic);
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  overflow: hidden;
+  background: var(--color-villaluz-sky-night-top);
+  outline: none;
+  cursor: pointer;
+  user-select: none;
+}
+
+.opening[data-stage='leaving'] {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--leave) var(--ease-in-out);
+}
+
+.opening__canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* The middle of the globe is the zero point of everything that flies. */
+.opening__sprites {
+  position: absolute;
+  left: var(--globe-x);
+  top: var(--globe-y);
+}
+
+.opening__stop,
+.opening__word {
+  position: absolute;
+  margin: 0;
+  opacity: 0;
+  will-change: transform, opacity;
+}
+
+.opening__stop {
+  display: grid;
+  justify-items: center;
+}
+
+.opening__stop img {
+  width: calc(var(--globe-r) * 0.36);
+  aspect-ratio: 1;
+  object-fit: cover;
+  background: var(--color-sepia-200);
+  border: var(--border-width-strong) solid var(--color-gold);
+  border-radius: var(--radius-pill);
+  box-shadow: var(--shadow-glow-gold);
+}
+
+.opening__stop figcaption {
+  margin-top: calc(var(--space-3) * -1);
+  padding: 0 var(--space-2);
+  font-family: var(--font-title);
+  font-weight: var(--weight-title);
+  color: var(--color-gold-deep);
+  background: var(--color-gold-bg);
+  border: var(--border-width) solid var(--color-gold);
+  border-radius: var(--radius-pill);
+}
+
+.opening__word {
+  padding: var(--space-1) var(--space-4);
+  font-family: var(--font-title);
+  font-size: var(--text-2xl);
+  font-weight: var(--weight-title);
+  white-space: nowrap;
+  color: var(--color-gold);
+  background: var(--color-night);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-glow-gold);
+}
+
+.opening__space {
+  position: relative;
+  display: grid;
+  align-items: end;
+  justify-items: center;
+  z-index: 1;
+  padding: var(--space-3) var(--space-4);
+}
+
+/* The title of the front door, on the same scroll. It opens from the middle. */
+.opening__title {
+  display: grid;
+  place-items: center;
+  width: min(100%, 34rem);
+  aspect-ratio: 800 / 240;
+  margin: 0;
+  padding: 0 12% 1%;
+  font-family: var(--font-title);
+  font-size: var(--text-title);
+  font-weight: var(--weight-title);
+  line-height: var(--leading-tight);
+  text-align: center;
+  text-wrap: balance;
+  color: var(--color-ink);
+  background: var(--title-scroll) center / 100% 100% no-repeat;
+  animation: opening-scroll var(--motion-scene) var(--ease-out) both;
+}
+
+.opening__title span {
+  animation: opening-in var(--motion-slow) var(--ease-out) var(--motion-slow) both;
+}
+
+.opening__foot {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr minmax(0, auto) 1fr;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4)
+    max(var(--space-5), calc(env(safe-area-inset-bottom) + var(--space-3)));
+  color: var(--color-on-night);
+  /* No stars behind the text. */
+  background: var(--color-villaluz-sky-night-top);
+}
+
+.opening__foot::before {
+  position: absolute;
+  inset: auto 0 100%;
+  height: var(--space-7);
+  content: '';
+  background: linear-gradient(to top, var(--color-villaluz-sky-night-top), transparent);
+}
+
+.opening__line {
+  grid-column: 2;
+  display: grid;
+  align-items: center;
+  max-width: 30ch;
+  /* Always two lines high, so the globe and the button stay in one place. */
+  min-height: calc(var(--text-xl) * var(--leading-snug) * 2);
+  margin: 0;
+  font-family: var(--font-title);
+  font-size: var(--text-xl);
+  line-height: var(--leading-snug);
+  text-align: center;
+  text-wrap: balance;
+  animation: opening-in var(--motion-slow) var(--ease-out) both;
+}
+
+.opening__sound {
+  grid-column: 1;
+  grid-row: 1;
+  justify-self: start;
+}
+
+.opening__skip {
+  grid-column: 3;
+  grid-row: 1;
+  justify-self: end;
+}
+
+.opening__splash {
+  z-index: 2;
+  transition:
+    opacity var(--motion-scene) var(--ease-out),
+    visibility 0s var(--motion-scene);
+}
+
+.opening[data-ready='true'] .opening__splash {
+  visibility: hidden;
+  opacity: 0;
+}
+
+@media (max-width: 48rem) {
+  .opening__foot {
+    grid-template-columns: 1fr;
+  }
+
+  .opening__line {
+    grid-column: 1;
+    justify-self: center;
+    min-height: calc(var(--text-xl) * var(--leading-snug) * 3);
+  }
+
+  .opening__sound,
+  .opening__skip {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .opening__title {
+    font-size: var(--text-2xl);
+  }
+}
+
+/* A phone on its side: smaller text, more globe. */
+@media (max-height: 30rem) {
+  .opening__line {
+    max-width: 60ch;
+    min-height: calc(var(--text-lg) * var(--leading-snug));
+    font-size: var(--text-lg);
+  }
+
+  .opening__title {
+    width: min(100%, 20rem);
+    font-size: var(--text-lg);
+  }
+}
+
+@keyframes opening-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes opening-scroll {
+  from {
+    opacity: 0;
+    transform: scaleX(0.16);
+  }
+
+  25% {
+    opacity: 1;
+  }
+}
+
+.opening[data-still='true'] :is(.opening__title, .opening__title span) {
+  animation: opening-in var(--motion-fade) var(--ease-linear) both;
+}

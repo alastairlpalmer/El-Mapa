@@ -1,5 +1,7 @@
 import { useEffect, useRef, type ReactNode } from 'react';
 import type { PlayerSettings } from '@/engine/contracts';
+import { OPENING_COPY } from '@/opening/openingCopy';
+import { rememberReducedMotion, useOpening } from '@/opening/openingStore';
 import { PLAYER_COPY } from '@/player/playerCopy';
 import { PlayerCard } from '@/player/PlayerCard';
 import { useVolumeStore, VOLUMES } from '@/sound/settings';
@@ -91,6 +93,7 @@ export function SettingsPanel({
   const setSoundsOn = useSoundStore((s) => s.setOn);
   const volumes = useVolumeStore();
   const quick = useQuickPaceStore();
+  const opening = useOpening();
   const backRef = useRef<HTMLButtonElement>(null);
   const modalRef = useRef<HTMLDivElement>(null);
   useModal(modalRef);
@@ -143,6 +146,13 @@ export function SettingsPanel({
             options={ON_OFF}
             onChange={(v) => save({ reducedMotion: v })}
           />
+          <Segmented
+            label={OPENING_COPY.setting}
+            value={opening.on}
+            options={ON_OFF}
+            onChange={opening.setOn}
+          />
+          <p className="muted">{OPENING_COPY.settingHelp}</p>
           <Segmented
             label={C.highContrast}
             value={settings.highContrast}
@@ -271,5 +281,6 @@ export function useApplySettings(): void {
     else delete root.dataset.contrast;
     if (settings.reducedMotion) root.dataset.motion = 'reduced';
     else delete root.dataset.motion;
+    rememberReducedMotion(settings.reducedMotion);
   }, [settings]);
 }

@@ -10,6 +10,8 @@ import { WordReward } from '@/app/WordReward';
 import { LanternGame } from '@/lantern/LanternGame';
 import { MessagesGame } from '@/messages/MessagesGame';
 import { WorkshopGame } from '@/workshop/WorkshopGame';
+import { Opening } from '@/opening/Opening';
+import { useOpening } from '@/opening/openingStore';
 import { useModeStore } from '@/modes/modeStore';
 import { VisitScreen } from '@/visit/VisitScreen';
 import { GameCanvas } from '@/scenes/GameCanvas';
@@ -40,6 +42,7 @@ export function App() {
   const leaveQuest = useGameStore((s) => s.leaveQuest);
   const mode = useModeStore((s) => s.mode);
   const arriving = useArrival((s) => s.playing);
+  const opening = useOpening((s) => s.stage);
   const [settingsOpen, setSettingsOpen] = useState(false);
 
   useEffect(() => {
@@ -51,9 +54,22 @@ export function App() {
   useInputMode();
   useSoundWorld();
 
+  // The film has the page for itself: the painted scene starts when the title stands still, and
+  // the first screen comes when the film leaves, so the screen can take the focus as always.
+  const film = opening !== 'done' && <Opening />;
+  if (film && opening !== 'leaving') {
+    return (
+      <div className="app" data-phase={phase}>
+        {opening === 'title' && <GameCanvas renderer={RENDERER} />}
+        {film}
+      </div>
+    );
+  }
+
   return (
     <div className="app" data-phase={phase}>
       <GameCanvas renderer={RENDERER} />
+      {film}
       {phase === 'loading' && (
         <div className="screen screen--centre">
           <p className="loading" role="status">
