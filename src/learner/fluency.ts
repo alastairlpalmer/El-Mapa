@@ -44,6 +44,17 @@ export function goalNeeds(goal: FluencyGoal): { words: number; minutes: number }
   return { words: level.words, minutes: ((level.hours[0] + level.hours[1]) / 2) * 60 };
 }
 
+/** Minutes that are left, from the hours of the level and from the player's speed with words. */
+function studyLeft(goal: FluencyGoal, minutesDone: number, knownWords: number) {
+  const needs = goalNeeds(goal);
+  const wordsLeft = Math.max(0, needs.words - knownWords);
+  const hasPace = knownWords >= MIN_WORDS_FOR_PACE && minutesDone >= MIN_MINUTES_FOR_PACE;
+  return {
+    byHours: Math.max(0, needs.minutes - minutesDone),
+    byWords: hasPace ? (wordsLeft * minutesDone) / knownWords : 0,
+  };
+}
+
 export interface Projection {
   /** Study minutes that are left. 0 = the goal is reached. */
   minutesLeft: number;
@@ -62,11 +73,7 @@ export function projectFluency(input: {
   now: Date;
 }): Projection | null {
   const { goal, minutesDone, knownWords, minutesADay, now } = input;
-  const needs = goalNeeds(goal);
-  const byHours = Math.max(0, needs.minutes - minutesDone);
-  const wordsLeft = Math.max(0, needs.words - knownWords);
-  const hasPace = knownWords >= MIN_WORDS_FOR_PACE && minutesDone >= MIN_MINUTES_FOR_PACE;
-  const byWords = hasPace ? (wordsLeft * minutesDone) / knownWords : 0;
+  const { byHours, byWords } = studyLeft(goal, minutesDone, knownWords);
   const minutesLeft = Math.max(byHours, byWords);
   if (minutesLeft > 0 && !(minutesADay > 0)) return null;
   const days = minutesLeft === 0 ? 0 : Math.ceil(minutesLeft / minutesADay);
@@ -76,4 +83,72 @@ export function projectFluency(input: {
     date: new Date(now.getTime() + days * DAY_MS),
     slowest: byWords > byHours ? 'words' : 'hours',
   };
+}
+
+// --- The timeline: the player sets the date, the game gives the daily amount ----------
+
+export const DEFAULT_MONTHS = 8;
+export const MAX_MONTHS = 120;
+/** More than this each day is hard to keep. The page says so. */
+export const HARD_MINUTES_A_DAY = 120;
+
+const DAYS_IN_MONTH = 365.25 / 12;
+
+/** The calendar date `months` after the local day `today` (YYYY-MM-DD). 31 January + 1 = 28 February. */
+export function addMonths(today: string, months: number): string {
+  const [year = 0, month = 1, day = 1] = today.split('-').map(Number);
+  const lastDay = new Date(Date.UTC(year, month + months, 0)).getUTCDate();
+  return new Date(Date.UTC(year, month - 1 + months, Math.min(day, lastDay)))
+    .toISOString()
+    .slice(0, 10);
+}
+
+const daysBetween = (from: string, to: string) =>
+  Math.round((Date.parse(to) - Date.parse(from)) / DAY_MS);
+
+/** Whole months from `today` to the date, 1 or more. */
+export function monthsLeft(today: string, finishBy: string): number {
+  return Math.min(
+    MAX_MONTHS,
+    Math.max(1, Math.round(daysBetween(today, finishBy) / DAYS_IN_MONTH)),
+  );
+}
+
+export interface Timeline {
+  /** Days that are left, with today. */
+  days: number;
+  minutesADay: number;
+  newWordsADay: number;
+}
+
+/**
+ * The amount for each day, so that the player reaches the goal on `finishBy`.
+ * The numbers of work are those from BEFORE today: then the amount does not move while the
+ * player learns. Each new day shares what is left again, so a missed day is never a debt.
+ * null = the date is today or in the past.
+ */
+export function planTimeline(input: {
+  goal: FluencyGoal;
+  today: string;
+  finishBy: string;
+  minutesDone: number;
+  knownWords: number;
+  metWords: number;
+}): Timeline | null {
+  const { goal, today, finishBy, minutesDone, knownWords, metWords } = input;
+  const days = daysBetween(today, finishBy);
+  if (!(days > 0)) return null;
+  const minutes = studyLeft(goal, minutesDone, knownWords);
+  const words = Math.max(0, goalNeeds(goal).words - metWords);
+  return {
+    days,
+    minutesADay: Math.ceil(Math.max(minutes.byHours, minutes.byWords) / days),
+    newWordsADay: Math.ceil(words / days),
+  };
+}
+
+/** The level that the study hours give after `days` more days. null = not yet A1. Hours only. */
+export function levelByHours(minutesDone: number, minutesADay: number, days: number) {
+  const hours = (minutesDone + minutesADay * days) / 60;
+  return LEVELS.findLast((l) => hours >= (l.hours[0] + l.hours[1]) / 2)?.id ?? null;
 }

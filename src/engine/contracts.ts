@@ -113,6 +113,8 @@ export interface PlayerSettings {
 export interface FluencySave {
   goal: 'B1' | 'B2' | 'C1' | 'C2';
   minutesADay: number;
+  /** The date the player wants to reach the goal, YYYY-MM-DD. Missing = no timeline. */
+  finishBy?: string | undefined;
 }
 
 export interface LevelsSave {

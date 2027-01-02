@@ -6,7 +6,7 @@ export const LANTERN_COPY = {
   choose: 'Where do you want to walk?',
   more: (n: number) =>
     `${n} more ${n === 1 ? 'place opens' : 'places open'} as you play the story.`,
-  home: 'Back to La Casa',
+  home: 'Back to the village',
   notebook: 'Rosa’s night notebook',
   lights: (n: number) => `${n} ${n === 1 ? 'light' : 'lights'}`,
   nextPage: (n: number) => `${n} more ${n === 1 ? 'light opens' : 'lights open'} the next page.`,

@@ -189,8 +189,41 @@ html:not([data-motion='reduced']) .loading__compass::before {
   transition: transform var(--motion-base) var(--ease-out);
 }
 
+/* The way out of a quest: the same row as the gear, on the other side. */
+.exit {
+  position: absolute;
+  top: max(var(--space-3), env(safe-area-inset-top));
+  left: max(var(--space-3), env(safe-area-inset-left));
+  z-index: var(--z-gear);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--touch-min);
+  padding: 0 var(--space-4) 0 var(--space-3);
+  font-size: var(--text-sm);
+  color: var(--color-text);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-soft);
+  border-radius: var(--radius-pill);
+  box-shadow: var(--shadow-md);
+  cursor: pointer;
+}
+
+.exit:hover {
+  background: var(--color-accent-bg);
+}
+
+.exit .icon {
+  transform: scaleX(-1);
+}
+
+/* The small notes of this corner stand under it. */
+.app:has(.exit) .status-chips {
+  top: calc(max(var(--space-3), env(safe-area-inset-top)) + var(--touch-min) + var(--space-2));
+}
+
 /* A book or a dialog has its own close button in this corner. */
-.app:has(.modal-backdrop) .gear {
+.app:has(.modal-backdrop) :is(.gear, .exit) {
   visibility: hidden;
 }
 
@@ -1340,6 +1373,14 @@ html:not([data-motion='reduced']) .gear:hover {
   min-height: 0;
   overflow-y: auto;
   padding: var(--space-7) var(--space-4) var(--space-3);
+}
+
+/* No room beside the letter: it starts, and scrolls, below the way out and the gear. */
+@media (max-width: 60rem) {
+  .letter-wrap {
+    margin-top: calc(max(var(--space-3), env(safe-area-inset-top)) + var(--touch-min));
+    padding-top: var(--space-5);
+  }
 }
 
 .letter {
@@ -3022,6 +3063,35 @@ button.chip {
 
 .fluency__choice label:has(:focus-visible) {
   box-shadow: var(--focus-ring);
+}
+
+.fluency__stepper {
+  align-items: center;
+}
+
+.fluency__stepper .button {
+  min-width: var(--touch-min);
+  min-height: var(--touch-min);
+  font-size: var(--text-lg);
+}
+
+.fluency__stepper output {
+  min-width: calc(var(--space-7) * 2);
+  font-size: var(--text-lg);
+  font-weight: var(--weight-bold);
+  text-align: center;
+}
+
+.fluency__targets {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.fluency__hard {
+  padding: var(--space-2) var(--space-3);
+  color: var(--color-wrong);
+  background: var(--color-wrong-bg);
+  border-radius: var(--radius-md);
 }
 
 .fluency__meter > div {

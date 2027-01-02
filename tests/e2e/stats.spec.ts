@@ -102,6 +102,25 @@ test('the stats page shows time, effort and the way to fluent', async ({ page },
   await expect(fluency).toContainText('60 of 3,750');
   await waitForSavedSetting(page, 'fluency', { goal: 'C1', minutesADay: 30 });
 
+  // The timeline: 8 months to B2 gives an amount for each day and each week.
+  await fluency.getByRole('radio', { name: 'B2 · Fluent' }).check();
+  await fluency.getByRole('radio', { name: 'My finish date' }).check();
+  await expect(page.getByTestId('timeline-months')).toHaveText('8 months');
+  await expect(fluency.locator('.fluency__headline')).toHaveText(/^2h 1\dm a day$/);
+  await expect(fluency).toContainText('This is a lot');
+  const targets = page.getByTestId('timeline-targets');
+  await expect(targets).toContainText('Today: time0 min of 2h');
+  await expect(targets).toContainText('Last 7 days: new words60 of');
+  await page.locator('.book__page').evaluate((el) => {
+    el.scrollTop = 0;
+  });
+  await screenshot(page, 'stats-timeline');
+  for (let i = 0; i < 4; i += 1) {
+    await fluency.getByRole('button', { name: 'One month more' }).click();
+  }
+  await expect(page.getByTestId('timeline-months')).toHaveText('12 months');
+  await expect(fluency.locator('.fluency__headline')).toHaveText(/^1h 3\dm a day$/);
+
   // Nothing is wider than the page.
   const wide = await page.locator('.book__page').evaluate((el) => el.scrollWidth - el.clientWidth);
   expect(wide).toBeLessThanOrEqual(0);
@@ -113,6 +132,8 @@ test('the stats page shows time, effort and the way to fluent', async ({ page },
 
   await page.reload();
   await page.getByTestId('book-stats').click();
+  await expect(page.getByTestId('timeline-months')).toHaveText('12 months');
+  await fluency.getByRole('radio', { name: 'My minutes a day' }).check();
   await expect(fluency.getByRole('radio', { name: '30', exact: true })).toBeChecked();
   expect(errors).toEqual([]);
 });

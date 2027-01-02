@@ -134,7 +134,7 @@ test('meet people, reply, and say a known talk from memory', async ({ page }, te
   await finish(page, 'type');
 
   await waitForSavedSetting(page, 'talk', { talks: met.length + 1 });
-  await page.getByRole('button', { name: 'Back to La Casa' }).click();
+  await page.getByRole('button', { name: 'Back to the village' }).click();
   await expect(page.locator('.door-note')).toBeVisible();
   expect(errors).toEqual([]);
 });

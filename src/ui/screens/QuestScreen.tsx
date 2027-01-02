@@ -8,6 +8,7 @@ import { chapterOf } from '@/ui/chapter';
 import { ChapterCard } from '@/ui/screens/ChapterCard';
 import { useQuickPace } from '@/ui/quickPace';
 import { Dock } from '@/ui/components/Dock';
+import { ExitButton } from '@/ui/components/ExitButton';
 import { LetterPaper } from '@/ui/components/LetterPaper';
 import { COPY } from '@/ui/copy';
 import {
@@ -194,9 +195,12 @@ export function QuestScreen() {
 
   if (view.kind === 'setting') {
     return (
-      <div className="screen screen--centre screen--dim">
-        <TicketCard key={view.stepId} view={view} dispatch={dispatch} />
-      </div>
+      <>
+        <div className="screen screen--centre screen--dim">
+          <TicketCard key={view.stepId} view={view} dispatch={dispatch} />
+        </div>
+        <ExitButton />
+      </>
     );
   }
 
@@ -240,6 +244,7 @@ export function QuestScreen() {
           )}
         </Dock>
       </div>
+      <ExitButton />
     </>
   );
 }

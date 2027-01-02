@@ -23,6 +23,21 @@ The time is computed from saved visits and answers. So old play counts too. Ther
 
 The goal and the minutes a day are in `profile.settings.fluency`.
 
+## The timeline (the player sets the date)
+
+The player selects "My finish date" and a number of months. The game saves the date (`finishBy`), not the months, so the time left is always real.
+
+| Amount             | Rule                                                           |
+| ------------------ | -------------------------------------------------------------- |
+| Minutes a day      | The minutes left (the rule above) ÷ the days left              |
+| New words a day    | (Words of the level − words met) ÷ the days left               |
+| A week             | 7 × the day                                                    |
+| Level at that date | Hours in the game + the real speed × the days left. Hours only |
+
+- The work of today does not change the amount of today.
+- Each new day shares what is left again. So a missed day is not a debt.
+- More than 2 hours a day shows a warning.
+
 ## Levels
 
 "Fluent" is B2 by default. The player can choose B1, C1 or C2.

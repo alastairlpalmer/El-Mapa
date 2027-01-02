@@ -8,7 +8,7 @@ export const WORKSHOP_COPY = {
   next: 'Next rule',
   locked: 'Finish the rule before it',
   stars: (n: number) => `${n} of 3 stars`,
-  home: 'Back to La Casa',
+  home: 'Back to the village',
   // The round
   task: 'Word rules',
   leave: 'Stop this round',
