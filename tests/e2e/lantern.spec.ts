@@ -130,7 +130,7 @@ test('walk with the lantern, twice, and read the first page', async ({ page }, t
   await page.getByRole('button', { name: 'Help' }).click();
   await expect(page.locator('.night__row strong')).toBeVisible();
   await page.getByRole('button', { name: 'Leave the walk' }).click();
-  await page.getByRole('button', { name: 'Back to La Casa' }).click();
+  await page.getByRole('button', { name: 'Back to the village' }).click();
   await expect(page.locator('.door-note')).toBeVisible();
   expect(errors).toEqual([]);
 });

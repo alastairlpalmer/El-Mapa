@@ -107,7 +107,7 @@ test('a daily review ends with a score, and the stats page has the graph', async
   expect(value).toBeLessThanOrEqual(1000);
   await expect(page.getByTestId('round-record')).toHaveCount(value > 800 ? 1 : 0);
   await screenshot(page, 'score-end');
-  await page.getByRole('button', { name: 'Back to La Casa' }).click();
+  await page.getByRole('button', { name: 'Back to the village' }).click();
 
   await page.getByTestId('book-stats').click();
   const history = page.getByTestId('score-history');

@@ -117,7 +117,7 @@ test('learn two word rules, and get old words back', async ({ page }, testInfo) 
   await page.getByTestId('open-workshop').click();
   await expect(page.getByTestId('workshop-learned')).toContainText('2 of 8');
   await screenshot(page, 'workshop-lobby');
-  await page.getByRole('button', { name: 'Back to La Casa' }).click();
+  await page.getByRole('button', { name: 'Back to the village' }).click();
   await expect(page.locator('.door-note')).toBeVisible();
   expect(errors).toEqual([]);
 });
