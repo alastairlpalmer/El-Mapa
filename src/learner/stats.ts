@@ -47,6 +47,17 @@ export function newWordsOn(sessions: readonly SessionRecord[], now: Date): numbe
     .reduce((sum, s) => sum + s.newWords, 0);
 }
 
+/** New words of the sessions that started on the local day `firstDay` (YYYY-MM-DD) or later. */
+export function newWordsSince(
+  sessions: readonly SessionRecord[],
+  firstDay: string,
+  offsetMinutes = 0,
+): number {
+  return sessions
+    .filter((s) => localDate(s.startedAt, offsetMinutes) >= firstDay)
+    .reduce((sum, s) => sum + s.newWords, 0);
+}
+
 /**
  * Accuracy over all sessions with a result: each session counts by the number
  * of words in it (a session with no words counts as 1). null = no result yet.

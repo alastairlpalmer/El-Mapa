@@ -218,7 +218,7 @@ export const COPY = {
         ? 'Correct on the first try: no answers yet'
         : `Correct on the first try: ${pct}%`,
     fluency: {
-      title: 'Time until you are fluent',
+      title: 'Timeline to fluent',
       goal: 'Your goal',
       goals: {
         B1: 'B1 · Everyday talk',
@@ -227,6 +227,29 @@ export const COPY = {
         C2: 'C2 · Near-native',
       },
       minutes: 'Minutes a day',
+      choose: 'I want to set',
+      modes: { minutes: 'My minutes a day', date: 'My finish date' },
+      timeline: {
+        legend: 'I want to be there in',
+        months: (n: number) => `${n} ${n === 1 ? 'month' : 'months'}`,
+        less: 'One month less',
+        more: 'One month more',
+        headline: (time: string) => `${time} a day`,
+        week: (time: string, goal: string, date: string) =>
+          `That is ${time} a week, to reach ${goal} by ${date}.`,
+        words: (day: string, week: string) => `Meet ${day} new words a day (${week} a week).`,
+        hard: 'This is a lot for each day. A later date or a lower goal is easier to keep.',
+        pace: (minutes: string, level: string | null) =>
+          level === null
+            ? `At your real speed (${minutes} a day), you are still in A1 on that date.`
+            : `At your real speed (${minutes} a day), you reach ${level} by that date.`,
+        over: 'Your finish date is here. Set a new one.',
+        todayTime: 'Today: time',
+        todayWords: 'Today: new words',
+        weekTime: 'Last 7 days: time',
+        weekWords: 'Last 7 days: new words',
+        help: 'The amount changes a little each day. A missed day is shared over all the days that are left.',
+      },
       headline: (time: string) => `About ${time}`,
       when: (goal: string, minutes: number, date: string) =>
         `You reach ${goal} in ${date}, with ${minutes} minutes every day.`,
