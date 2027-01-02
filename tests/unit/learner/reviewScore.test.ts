@@ -50,6 +50,21 @@ describe('speed', () => {
     };
     expect(answerTimes(build).fastMs).toBe(2000 + 15 * 40 + 3 * 900);
   });
+
+  it('a choice of replies gets the time to read them', () => {
+    const choice: Task = {
+      kind: 'task',
+      type: 'dialogue_choice',
+      id: 'x.s3',
+      prompt: { speaker: 'rosa', es: '¿Qué tal?', en: 'How are you?' },
+      options: [
+        { es: 'Muy bien', en: 'Very well', correct: true },
+        { es: 'Es azul', en: 'It is blue', correct: false },
+      ],
+      words: [],
+    };
+    expect(answerTimes(choice).fastMs).toBe(2000 + 9 * 70 + 15 * 70);
+  });
 });
 
 describe('points of one answer', () => {

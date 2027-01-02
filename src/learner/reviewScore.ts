@@ -19,7 +19,7 @@ export const MIN_ANSWERS = 5;
 export const MAX_ROUNDS = 200;
 
 const BASE_MS = 2000;
-/** To hear or read one letter of Spanish. */
+/** To hear or read one letter of Spanish: the line, and the replies to choose from. */
 const PROMPT_LETTER_MS = 70;
 /** To read one letter of English. */
 const ENGLISH_LETTER_MS = 40;
@@ -41,6 +41,10 @@ type Task = Extract<Step, { kind: 'task' }>;
 
 export function answerTimes(task: Task): AnswerTimes {
   let fastMs = BASE_MS + (task.prompt?.es.length ?? 0) * PROMPT_LETTER_MS;
+  if ('options' in task) {
+    for (const o of task.options)
+      fastMs += ('es' in o ? (o.es?.length ?? 0) : 0) * PROMPT_LETTER_MS;
+  }
   const answer = 'answer' in task ? (task.answer[0] ?? '') : '';
   if ('en' in task && typeof task.en === 'string') fastMs += task.en.length * ENGLISH_LETTER_MS;
   fastMs += 'tiles' in task ? answer.split(/\s+/).length * TILE_MS : answer.length * TYPE_LETTER_MS;
