@@ -1,0 +1,278 @@
+/* The score of the daily review: the speed clock, the end of a round, and the graphs. */
+
+/* ---- The speed clock, above the task ---------------------------------------------- */
+.speed-clock {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  height: var(--size-ink-strip);
+  padding: 0 var(--space-5);
+  font-family: var(--font-label);
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.speed-clock__run {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.speed-clock__bar {
+  position: relative;
+  flex: 1;
+  height: var(--space-2);
+  overflow: hidden;
+  background: var(--color-surface-sunken);
+  border-radius: var(--radius-pill);
+}
+
+.speed-clock__bar::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--color-gold);
+  border-radius: var(--radius-pill);
+  transform: translateX(calc((var(--left) - 1) * 100%));
+}
+
+.speed-clock__bonus {
+  min-width: var(--space-6);
+  text-align: right;
+}
+
+.speed-clock__bonus,
+.speed-clock__points {
+  font-weight: var(--weight-bold);
+  font-variant-numeric: tabular-nums;
+  color: var(--color-gold-deep);
+}
+
+@media (max-width: 30rem) {
+  .speed-clock {
+    padding-inline: var(--space-4);
+  }
+}
+
+/* ---- The end of a round ------------------------------------------------------------- */
+.round-score p,
+.round-score dd {
+  margin: 0;
+}
+
+.round-score__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-1) var(--space-3);
+}
+
+.round-score__sum {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-2);
+  font-size: var(--text-md);
+}
+
+.round-score__sum strong {
+  font-family: var(--font-title);
+  font-size: var(--text-title);
+  font-weight: var(--weight-title);
+  line-height: var(--leading-tight);
+}
+
+.round-score__record {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: var(--space-1) var(--space-3);
+  font-size: var(--text-md);
+  font-weight: var(--weight-bold);
+  color: var(--color-gold-deep);
+  background: var(--color-gold-bg);
+  border: var(--border-width) solid var(--color-gold-deep);
+  border-radius: var(--radius-pill);
+  animation: stamp var(--motion-slow) var(--ease-out) var(--motion-scene) backwards;
+}
+
+.round-score__compare {
+  font-size: var(--text-md);
+  color: var(--color-text-muted);
+}
+
+.round-score__parts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-2);
+  margin: var(--space-3) 0;
+  font-size: var(--text-sm);
+}
+
+.round-score__parts > div {
+  padding: var(--space-2);
+  background: var(--color-surface-sunken);
+  border-radius: var(--radius-md);
+}
+
+.round-score__parts dt,
+.round-score__parts dd + dd {
+  color: var(--color-text-muted);
+}
+
+.round-score__parts dt + dd {
+  font-family: var(--font-title);
+  font-size: var(--text-xl);
+  font-weight: var(--weight-title);
+}
+
+/* ---- The graph ------------------------------------------------------------------------ */
+.line-chart {
+  --tone: var(--color-accent);
+
+  margin: var(--space-3) 0;
+  font-size: var(--text-sm);
+}
+
+.line-chart [data-tone='accuracy'] {
+  --tone: var(--color-chart-1);
+}
+
+.line-chart [data-tone='speed'] {
+  --tone: var(--color-chart-2);
+}
+
+.line-chart figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-1) var(--space-3);
+  margin-bottom: var(--space-2);
+  font-weight: var(--weight-bold);
+}
+
+.line-chart__legend {
+  display: flex;
+  gap: var(--space-3);
+  font-weight: var(--weight-regular);
+}
+
+/* The name has the colour of the text. The short line beside it has the colour of the data. */
+.line-chart__legend > span::before,
+.line-chart__tip [data-tone]::before {
+  content: '';
+  display: inline-block;
+  width: var(--space-4);
+  margin-right: var(--space-1);
+  vertical-align: middle;
+  border-top: var(--border-width-strong) solid var(--tone);
+}
+
+.line-chart__body {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: var(--space-1) var(--space-3);
+  color: var(--color-text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.line-chart__ticks {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin-block: -0.6em;
+  text-align: right;
+}
+
+.line-chart__plot {
+  position: relative;
+  height: calc(var(--space-8) * 2);
+  margin-right: var(--space-1);
+  background:
+    linear-gradient(var(--color-border-soft) 0 0) top / 100% 1px no-repeat,
+    linear-gradient(var(--color-border-soft) 0 0) center / 100% 1px no-repeat,
+    linear-gradient(var(--color-border-soft) 0 0) bottom / 100% 1px no-repeat;
+  touch-action: pan-y;
+}
+
+.line-chart__plot:focus-visible {
+  outline: none;
+  border-radius: var(--radius-sm);
+  box-shadow: var(--focus-ring);
+}
+
+.line-chart__plot svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.line-chart__plot polyline {
+  fill: none;
+  stroke: var(--tone);
+  stroke-width: 2px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+
+.line-chart__dot {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: var(--space-3);
+  height: var(--space-3);
+  background: var(--tone);
+  border: 2px solid var(--color-surface);
+  border-radius: var(--radius-pill);
+  transform: translate(-50%, -50%);
+}
+
+.line-chart__cross {
+  position: absolute;
+  inset-block: 0;
+  left: var(--x);
+  border-left: 1px solid var(--color-text-muted);
+}
+
+.line-chart__tip {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  left: var(--x);
+  display: grid;
+  padding: var(--space-2) var(--space-3);
+  white-space: nowrap;
+  color: var(--color-text);
+  background: var(--color-surface-raised);
+  border: 1px solid var(--color-border-soft);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-md);
+  transform: translateX(var(--space-3));
+  pointer-events: none;
+}
+
+.line-chart__tip[data-side='left'] {
+  transform: translateX(calc(-100% - var(--space-3)));
+}
+
+.line-chart__ends {
+  grid-column: 2;
+  display: flex;
+  justify-content: space-between;
+}
+
+.score-history__table summary {
+  min-height: var(--touch-min);
+  align-content: center;
+  color: var(--color-link);
+  cursor: pointer;
+}
+
+/* Five columns fit on a phone. */
+.score-history__table table {
+  font-size: var(--text-sm);
+}

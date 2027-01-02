@@ -34,6 +34,7 @@ import {
   wordEffort,
   type DayMinutes,
 } from '@/learner/studyTime';
+import { ScoreHistory } from '@/score/ScoreHistory';
 import { useGameStore } from '@/store/gameStore';
 import { bookContent } from '@/ui/contentLookup';
 import { COPY } from '@/ui/copy';
@@ -111,6 +112,8 @@ export function StatsPage() {
         pace={dailyPace(days, now)}
         now={now}
       />
+
+      <ScoreHistory />
 
       <h3 className="book__subhead">{C.time.title}</h3>
       <TimeSpent week={week} total={minutes} />

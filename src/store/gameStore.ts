@@ -34,6 +34,7 @@ import {
   type QuestEvent,
   type QuestRunState,
   type QuestView,
+  type SupportKind,
 } from '@/engine/questRunner';
 import { nextQuest } from '@/engine/unlocks';
 import { activeZone, newZone, openZones, type ZoneEntry } from '@/engine/zones';
@@ -50,10 +51,21 @@ import {
   isReviewQuest,
   practiceWordIds,
   reviewSize,
+  REVIEW_QUEST_ID,
   roundSentences,
   unmetWordIds,
 } from '@/learner/review';
 import { withRecall } from '@/learner/recall';
+import {
+  addRound,
+  answerTimes,
+  pointsOf,
+  scoreAnswer,
+  scoreRound,
+  type AnswerTimes,
+  type RoundResult,
+  type ScoredAnswer,
+} from '@/learner/reviewScore';
 import { newWordsOn } from '@/learner/stats';
 import { createProgress, recordLookup, reviewProgress } from '@/learner/srs';
 import {
@@ -69,6 +81,10 @@ import {
 import { checkAnswer } from '@/services/answerChecker';
 import { recentSentences, rememberSentences } from '@/store/recentSentences';
 
+/** Help that the player asked for. It takes the speed points away. Help from the game does not. */
+const askedForHelp = (support: readonly SupportKind[], given: readonly SupportKind[]): boolean =>
+  support.some((kind) => kind !== 'captioned' && !given.includes(kind));
+
 export type GamePhase = 'loading' | 'door' | 'quest' | 'error';
 
 /** A one-time signal for the screens (audio, scene effects). */
@@ -83,6 +99,12 @@ export interface XpGain {
   /** All XP before and after. */
   before: number;
   after: number;
+}
+
+/** The speed clock of the open task in a daily review. */
+export interface AnswerClock extends AnswerTimes {
+  stepId: string;
+  startedAt: number;
 }
 
 export interface PlayerPatch {
@@ -125,6 +147,12 @@ export interface GameState {
   /** The XP of all sessions. `xp()` adds the XP of the quests. */
   sessionXp: number;
   xpGain: XpGain | null;
+  /** Daily review: null when the open task has no speed points (any more). */
+  answerClock: AnswerClock | null;
+  /** Daily review: the points of the answer on screen. null = it has no points. */
+  answerPoints: number | null;
+  /** The score of the last finished daily review, for its end screen. */
+  roundResult: RoundResult | null;
 
   /** All XP of the player. It is worked out, not saved (src/progress/xp.ts). */
   xp(): number;
@@ -207,6 +235,10 @@ interface Runtime {
   ctx: QuestContext | null;
   sessionId: string | null;
   sessionStartedAt: string | null;
+  /** The answers of the open daily review, for its score. */
+  answers: ScoredAnswer[];
+  /** When the open task of a daily review first asked for an answer. */
+  asked: (AnswerClock & { given: readonly SupportKind[] }) | null;
   queue: Promise<void>;
   /** A resume write waits in the queue. It saves the newest run, so one is enough. */
   resumeQueued: boolean;
@@ -287,6 +319,58 @@ export const useGameStore = create<GameState>((set, get) => {
     }));
   }
 
+  /** The end of a daily review: its score goes to the end screen and into the graph. */
+  function saveRoundScore(at: string): void {
+    const round = scoreRound(runtime().answers, at);
+    if (!round) return;
+    const { save, result } = addRound(get().profile?.settings.reviewScores, round);
+    set({ roundResult: result });
+    void get().saveSettings({ reviewScores: save });
+  }
+
+  /**
+   * Times each answer of a daily review. `events` come from the action that just ran.
+   * A task that came back after a mistake, and the first meeting with a word, have no score.
+   */
+  function timeAnswers(events: readonly QuestEvent[]): void {
+    const r = runtime();
+    if (!r.run || !r.ctx || r.run.questId !== REVIEW_QUEST_ID) return;
+    const now = r.deps.now().getTime();
+    const done = events.find((e) => e.type === 'task_completed');
+    if (done && r.asked?.stepId === done.stepId) {
+      const answer = scoreAnswer({
+        right: done.firstTryCorrect,
+        helped: askedForHelp(done.supportUsed, r.asked.given),
+        ms: now - r.asked.startedAt,
+        times: r.asked,
+      });
+      r.answers.push(answer);
+      r.asked = null;
+      set({ answerClock: null, answerPoints: pointsOf(answer) });
+      return;
+    }
+    const { beat, plan, pos } = r.run;
+    const item = plan[pos];
+    const step = item && r.ctx.quest.steps[item.step];
+    const asks =
+      step?.kind === 'task' &&
+      item?.pass === 'first' &&
+      !step.introduces?.length &&
+      beat.kind === 'task' &&
+      beat.phase !== 'feedback';
+    if (!asks) {
+      r.asked = null;
+      if (beat.kind !== 'task' || beat.phase !== 'feedback') set({ answerPoints: null });
+      set({ answerClock: null });
+      return;
+    }
+    if (r.asked?.stepId !== step.id) {
+      r.asked = { stepId: step.id, startedAt: now, ...answerTimes(step), given: [...beat.support] };
+    }
+    const open = beat.wrongTries === 0 && !askedForHelp(beat.support, r.asked.given);
+    set({ answerClock: open ? r.asked : null, answerPoints: null });
+  }
+
   function completeQuest(event: Extract<QuestEvent, { type: 'quest_completed' }>): void {
     const r = runtime();
     const nowIso = r.deps.now().toISOString();
@@ -305,6 +389,7 @@ export const useGameStore = create<GameState>((set, get) => {
     if (isReviewQuest(event.questId)) {
       // A review is not a quest: no quest row, no rewards.
       recordSession(event);
+      if (event.questId === REVIEW_QUEST_ID) saveRoundScore(nowIso);
       // Reviews make words Known, so the next zone can open.
       set(zoneFields(get().profile, get().questProgress, get().progress));
       signal((id) => ({ id, type: 'quest_completed', questId: event.questId }));
@@ -483,7 +568,18 @@ export const useGameStore = create<GameState>((set, get) => {
     });
     r.run = started.state;
     apply(started.events);
-    set({ phase: 'quest', questId: quest.id, view: currentView(r.run, ctx), xpGain: null });
+    r.answers = [];
+    r.asked = null;
+    set({
+      phase: 'quest',
+      questId: quest.id,
+      view: currentView(r.run, ctx),
+      xpGain: null,
+      roundResult: null,
+      answerClock: null,
+      answerPoints: null,
+    });
+    timeAnswers([]);
   }
 
   /** The input of a round of El Pozo de los Ecos, or null when the game is not in the content. */
@@ -554,6 +650,9 @@ export const useGameStore = create<GameState>((set, get) => {
     newWordsToday: 0,
     sessionXp: 0,
     xpGain: null,
+    answerClock: null,
+    answerPoints: null,
+    roundResult: null,
 
     xp() {
       return rt ? get().sessionXp + questsXp(get().questProgress, rt.questKinds) : 0;
@@ -600,6 +699,8 @@ export const useGameStore = create<GameState>((set, get) => {
           ctx: null,
           sessionId: null,
           sessionStartedAt: null,
+          answers: [],
+          asked: null,
           queue: Promise.resolve(),
           resumeQueued: false,
           latestRun: null,
@@ -667,7 +768,13 @@ export const useGameStore = create<GameState>((set, get) => {
         }
       }
       saveResume();
-      set({ phase: 'quest', questId: quest.id, view: currentView(r.run, ctx), xpGain: null });
+      set({
+        phase: 'quest',
+        questId: quest.id,
+        view: currentView(r.run, ctx),
+        xpGain: null,
+        roundResult: null,
+      });
     },
 
     async startEcho() {
@@ -735,6 +842,7 @@ export const useGameStore = create<GameState>((set, get) => {
       if (result.ignored) return;
       r.run = result.state;
       apply(result.events);
+      timeAnswers(result.events);
       saveResume();
       if (result.state.finished) {
         r.run = null;
@@ -781,7 +889,7 @@ export const useGameStore = create<GameState>((set, get) => {
       // The run stays saved in the profile, so the player can continue later.
       r.run = null;
       r.ctx = null;
-      set({ phase: 'door', questId: null, view: null });
+      set({ phase: 'door', questId: null, view: null, answerClock: null, answerPoints: null });
     },
 
     async saveJournal(pageId, text) {
@@ -914,5 +1022,8 @@ export function resetGameStore(): void {
     newWordsToday: 0,
     sessionXp: 0,
     xpGain: null,
+    answerClock: null,
+    answerPoints: null,
+    roundResult: null,
   });
 }
