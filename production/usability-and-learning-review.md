@@ -65,14 +65,15 @@ All content is still `not_reviewed`.
 | Words that no quest asks the player to write or say | 90 of 163 | 48 of 97 | 56 of 105 |
 | Tasks of the type "hear it, choose the meaning"     | 31%       | 52%      | 57%       |
 
-| Problem                                                                           | Fix                                                                                                        |
-| --------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
-| The player recognises most new words, but never produces them in the quest.       | A round of up to 6 words "from memory" before the summary. It does not change the quest result.            |
-| Verb forms and word order got no more practice after their quest.                 | Each daily review ends with up to 3 whole sentences from finished quests, one of them from the newest two. |
-| After a correct written answer, the player did not hear it.                       | The game says each answer aloud.                                                                           |
-| In "write this in Spanish", the English word was the smallest text on the screen. | It is large.                                                                                               |
-| Some English meanings fitted two words, so a right answer was marked wrong.       | "Nice to meet you" takes both answers. "Happy", "the man" and "used to play" now have different meanings.  |
-| "Load a save file" took more than 60 seconds in a test with 260 words.            | All rows are written at once: 4 seconds in the same test.                                                  |
+| Problem                                                                                                                | Fix                                                                                                                                       |
+| ---------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| The player recognises most new words, but never produces them in the quest.                                            | A round of up to 6 words "from memory" before the summary. It does not change the quest result.                                           |
+| Verb forms and word order got no more practice after their quest.                                                      | Each daily review ends with up to 3 whole sentences from finished quests, one of them from the newest two.                                |
+| The end of the review was up to five sentence tasks of the same kind, and the same sentences came back. (January 2027) | Each sentence has another form: tiles or a gap, built from its sound, or from memory. The chats too. The next rounds use other sentences. |
+| After a correct written answer, the player did not hear it.                                                            | The game says each answer aloud.                                                                                                          |
+| In "write this in Spanish", the English word was the smallest text on the screen.                                      | It is large.                                                                                                                              |
+| Some English meanings fitted two words, so a right answer was marked wrong.                                            | "Nice to meet you" takes both answers. "Happy", "the man" and "used to play" now have different meanings.                                 |
+| "Load a save file" took more than 60 seconds in a test with 260 words.                                                 | All rows are written at once: 4 seconds in the same test.                                                                                 |
 
 The Prologue has no round: it is the first ten minutes, and it counts every task.
 

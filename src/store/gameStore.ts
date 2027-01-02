@@ -50,6 +50,7 @@ import {
   isReviewQuest,
   practiceWordIds,
   reviewSize,
+  roundSentences,
   unmetWordIds,
 } from '@/learner/review';
 import { withRecall } from '@/learner/recall';
@@ -66,6 +67,7 @@ import {
   type XpParts,
 } from '@/progress/xp';
 import { checkAnswer } from '@/services/answerChecker';
+import { recentSentences, rememberSentences } from '@/store/recentSentences';
 
 export type GamePhase = 'loading' | 'door' | 'quest' | 'error';
 
@@ -705,8 +707,10 @@ export const useGameStore = create<GameState>((set, get) => {
         voice: get().hasVoice,
         mode,
         seed: Math.floor(r.deps.random() * 2 ** 31),
+        recent: recentSentences(),
       });
       if (!quest) return;
+      rememberSentences(roundSentences(quest));
       startPractice(quest);
     },
 
