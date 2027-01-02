@@ -1,7 +1,14 @@
 import { describe, expect, it } from 'vitest';
 import type { SessionRecord, WordProgress } from '@/engine/contracts';
 import { createProgress } from '@/learner/srs';
-import { dailyPace, lastDays, minutesByDay, totalMinutes, wordEffort } from '@/learner/studyTime';
+import {
+  dailyPace,
+  kindsByDay,
+  lastDays,
+  minutesByDay,
+  totalMinutes,
+  wordEffort,
+} from '@/learner/studyTime';
 
 const at = (time: string) => `2026-12-01T${time}Z`;
 const session = (from: string, to: string | null): SessionRecord => ({
@@ -43,6 +50,44 @@ describe('minutesByDay', () => {
 
   it('gives nothing for no data', () => {
     expect(total([], [])).toBe(0);
+  });
+});
+
+describe('kindsByDay', () => {
+  const day = '2026-12-01';
+  const study = {
+    kinds: [
+      { id: '10:00:00', kind: 'listen' as const },
+      { id: '10:12:00', kind: 'speak' as const },
+    ],
+    outside: [],
+  };
+
+  it('gives each visit its own time, also when the answers go over two visits', () => {
+    const visits = [session('10:00:00', '10:10:00'), session('10:12:00', '10:20:00')];
+    const log = answers('10:01:00', '10:05:00', '10:09:00', '10:13:00', '10:17:00', '10:19:00');
+    const row = kindsByDay(visits, log, 0, study).get(day)!;
+    expect(row.speak).toBe(8);
+    // A short break between two visits belongs to the first one.
+    expect(row.listen).toBe(12);
+    expect(totalMinutes(minutesByDay(visits, log, 0, study))).toBe(20);
+  });
+
+  it('reads the kind of an old visit from its words', () => {
+    const old = { ...session('08:00:00', '08:05:00'), reviewedWords: 12 };
+    const quest = { ...session('09:00:00', '09:06:00'), newWords: 9, reviewedWords: 3 };
+    expect(kindsByDay([old, quest], []).get(day)).toEqual({
+      review: 5,
+      new: 6,
+      listen: 0,
+      speak: 0,
+    });
+  });
+
+  it('adds the time outside the app, also more than 20 minutes', () => {
+    const outside = [{ id: 'a', day, kind: 'listen' as const, minutes: 45 }];
+    const days = minutesByDay([session('10:00:00', '10:10:00')], [], 0, { kinds: [], outside });
+    expect(days.get(day)).toBe(55);
   });
 });
 

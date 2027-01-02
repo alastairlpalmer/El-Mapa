@@ -5,63 +5,120 @@
  * - Answers prove work. Answers that are close together count as time too. So a long session
  *   counts in full, and so does a quest that the player closed with no end time.
  * - Time that is in both is counted once.
+ * - Each minute has a kind: the kind of the visit that it belongs to (src/learner/studyKinds.ts).
+ * - Time outside the app is added by the player. It counts for the day, not for "minutes a word".
  *
  * The XP has its own, simpler rule (src/progress/xp.ts).
  */
 import type { WordId } from '@/content/schema';
-import type { ReviewLogEntry, SessionRecord, WordProgress } from '@/engine/contracts';
+import type {
+  OutsideEntry,
+  ReviewLogEntry,
+  SessionRecord,
+  StudyKind,
+  StudySave,
+  WordProgress,
+} from '@/engine/contracts';
 import { stabilityState } from '@/learner/mastery';
 import { localDate } from '@/learner/stats';
+import { KINDS, kindOf } from '@/learner/studyKinds';
 import { MAX_MINUTES } from '@/progress/xp';
 
 const MINUTE_MS = 60_000;
 /** Two answers with a longer break between them are not one piece of work. */
 export const MAX_BREAK_MINUTES = 5;
 
-type Span = { from: number; to: number };
+type Span = { from: number; to: number; kind: StudyKind };
 
-function sessionSpans(sessions: readonly SessionRecord[]): Span[] {
+function sessionSpans(sessions: readonly SessionRecord[], study: StudySave | undefined): Span[] {
+  const kind = kindOf(study);
   return sessions.flatMap((s) => {
     if (s.endedAt === null) return [];
     const from = Date.parse(s.startedAt);
     const to = Math.min(Date.parse(s.endedAt), from + MAX_MINUTES * MINUTE_MS);
-    return to > from ? [{ from, to }] : [];
+    return to > from ? [{ from, to, kind: kind(s) }] : [];
   });
 }
 
-function answerSpans(reviews: readonly Pick<ReviewLogEntry, 'reviewedAt'>[]): Span[] {
+/** The answers belong to the visit that started last before them. No visit = a quest with no end. */
+function answerSpans(
+  reviews: readonly Pick<ReviewLogEntry, 'reviewedAt'>[],
+  sessions: readonly SessionRecord[],
+  study: StudySave | undefined,
+): Span[] {
+  const kind = kindOf(study);
+  const visits = sessions
+    .filter((s) => s.endedAt !== null)
+    .map((s) => ({ from: Date.parse(s.startedAt), to: Date.parse(s.endedAt!), kind: kind(s) }))
+    .sort((a, b) => a.from - b.from);
+  const kindAt = (time: number): StudyKind => {
+    const visit = visits.findLast((v) => v.from <= time);
+    return visit && time <= visit.to ? visit.kind : 'new';
+  };
   const times = reviews
     .map((r) => Date.parse(r.reviewedAt))
     .filter(Number.isFinite)
     .sort((a, b) => a - b);
-  const spans: Span[] = [];
+  const spans: { from: number; to: number }[] = [];
   for (const time of times) {
     const last = spans.at(-1);
     if (last && time - last.to <= MAX_BREAK_MINUTES * MINUTE_MS) last.to = time;
     else spans.push({ from: time, to: time });
   }
-  return spans;
+  // One span can go over several visits: it is cut where a visit starts.
+  return spans.flatMap(({ from, to }) => {
+    const cuts = [from, ...visits.map((v) => v.from).filter((t) => t > from && t < to), to];
+    return cuts.slice(1).map((end, i) => ({ from: cuts[i]!, to: end, kind: kindAt(cuts[i]!) }));
+  });
 }
+
+export type KindMinutes = Record<StudyKind, number>;
+
+export const NO_MINUTES: Readonly<KindMinutes> = { review: 0, new: 0, listen: 0, speak: 0 };
+
+/** Minutes of each kind by local calendar day, with the time outside the app. */
+export function kindsByDay(
+  sessions: readonly SessionRecord[],
+  reviews: readonly Pick<ReviewLogEntry, 'reviewedAt'>[],
+  offsetMinutes = 0,
+  study?: StudySave,
+): Map<string, KindMinutes> {
+  const spans = [...sessionSpans(sessions, study), ...answerSpans(reviews, sessions, study)].sort(
+    (a, b) => a.from - b.from,
+  );
+  const days = new Map<string, KindMinutes>();
+  const add = (day: string, kind: StudyKind, minutes: number) => {
+    const row = days.get(day) ?? { ...NO_MINUTES };
+    row[kind] += minutes;
+    days.set(day, row);
+  };
+  let counted = -Infinity;
+  for (const { from, to, kind } of spans) {
+    const start = Math.max(from, counted);
+    if (to <= start) continue;
+    add(localDate(new Date(from).toISOString(), offsetMinutes), kind, (to - start) / MINUTE_MS);
+    counted = to;
+  }
+  for (const entry of study?.outside ?? []) add(entry.day, entry.kind, entry.minutes);
+  return days;
+}
+
+export const outsideMinutes = (outside: readonly OutsideEntry[] | undefined): number =>
+  (outside ?? []).reduce((sum, entry) => sum + entry.minutes, 0);
 
 /** Minutes of learning by local calendar day (YYYY-MM-DD). A span belongs to the day it starts. */
 export function minutesByDay(
   sessions: readonly SessionRecord[],
   reviews: readonly Pick<ReviewLogEntry, 'reviewedAt'>[],
   offsetMinutes = 0,
+  study?: StudySave,
 ): Map<string, number> {
-  const spans = [...sessionSpans(sessions), ...answerSpans(reviews)].sort(
-    (a, b) => a.from - b.from,
+  return new Map(
+    [...kindsByDay(sessions, reviews, offsetMinutes, study)].map(([day, row]) => [
+      day,
+      KINDS.reduce((sum, kind) => sum + row[kind], 0),
+    ]),
   );
-  const days = new Map<string, number>();
-  let counted = -Infinity;
-  for (const { from, to } of spans) {
-    const start = Math.max(from, counted);
-    if (to <= start) continue;
-    const day = localDate(new Date(from).toISOString(), offsetMinutes);
-    days.set(day, (days.get(day) ?? 0) + (to - start) / MINUTE_MS);
-    counted = to;
-  }
-  return days;
 }
 
 export interface DayMinutes {

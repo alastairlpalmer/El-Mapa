@@ -106,6 +106,8 @@ export interface PlayerSettings {
   seals?: string[];
   /** The goal and the minutes a day of the fluency tracker (stats page). */
   fluency?: FluencySave;
+  /** The kind of work of each visit, and the time outside the app (src/learner/studyKinds.ts). */
+  study?: StudySave;
   /** The scores of the daily review, for the graph. */
   reviewScores?: ReviewScoreSave;
   /** The look of the player's character. Missing = the player did not make one yet. */
@@ -119,6 +121,24 @@ export interface FluencySave {
   finishBy?: string | undefined;
   /** The day the player set the finish date, YYYY-MM-DD. The first week starts here. */
   from?: string | undefined;
+}
+
+/** The four blocks of a day of learning. */
+export type StudyKind = 'review' | 'new' | 'listen' | 'speak';
+
+/** Spanish outside the app: a podcast, a lesson, a talk. */
+export interface OutsideEntry {
+  id: string;
+  /** The day on the player's calendar, YYYY-MM-DD. */
+  day: string;
+  kind: StudyKind;
+  minutes: number;
+}
+
+export interface StudySave {
+  /** The kind of the last visits, by session id, oldest first. */
+  kinds: { id: string; kind: StudyKind }[];
+  outside: OutsideEntry[];
 }
 
 /** The result of one daily review (src/learner/reviewScore.ts). */

@@ -44,14 +44,22 @@ export function goalNeeds(goal: FluencyGoal): { words: number; minutes: number }
   return { words: level.words, minutes: ((level.hours[0] + level.hours[1]) / 2) * 60 };
 }
 
-/** Minutes that are left, from the hours of the level and from the player's speed with words. */
-function studyLeft(goal: FluencyGoal, minutesDone: number, knownWords: number) {
+/**
+ * Minutes that are left, from the hours of the level and from the player's speed with words.
+ * `appMinutes`: a podcast gives hours, but it does not make the player slower with words.
+ */
+function studyLeft(
+  goal: FluencyGoal,
+  minutesDone: number,
+  knownWords: number,
+  appMinutes = minutesDone,
+) {
   const needs = goalNeeds(goal);
   const wordsLeft = Math.max(0, needs.words - knownWords);
-  const hasPace = knownWords >= MIN_WORDS_FOR_PACE && minutesDone >= MIN_MINUTES_FOR_PACE;
+  const hasPace = knownWords >= MIN_WORDS_FOR_PACE && appMinutes >= MIN_MINUTES_FOR_PACE;
   return {
     byHours: Math.max(0, needs.minutes - minutesDone),
-    byWords: hasPace ? (wordsLeft * minutesDone) / knownWords : 0,
+    byWords: hasPace ? (wordsLeft * appMinutes) / knownWords : 0,
   };
 }
 
@@ -68,12 +76,13 @@ export interface Projection {
 export function projectFluency(input: {
   goal: FluencyGoal;
   minutesDone: number;
+  appMinutes?: number;
   knownWords: number;
   minutesADay: number;
   now: Date;
 }): Projection | null {
-  const { goal, minutesDone, knownWords, minutesADay, now } = input;
-  const { byHours, byWords } = studyLeft(goal, minutesDone, knownWords);
+  const { goal, minutesDone, appMinutes, knownWords, minutesADay, now } = input;
+  const { byHours, byWords } = studyLeft(goal, minutesDone, knownWords, appMinutes);
   const minutesLeft = Math.max(byHours, byWords);
   if (minutesLeft > 0 && !(minutesADay > 0)) return null;
   const days = minutesLeft === 0 ? 0 : Math.ceil(minutesLeft / minutesADay);
@@ -133,13 +142,15 @@ export function planTimeline(input: {
   today: string;
   finishBy: string;
   minutesDone: number;
+  /** The part of `minutesDone` in the app. Missing = all of it. */
+  appMinutes?: number;
   knownWords: number;
   metWords: number;
 }): Timeline | null {
-  const { goal, today, finishBy, minutesDone, knownWords, metWords } = input;
+  const { goal, today, finishBy, minutesDone, appMinutes, knownWords, metWords } = input;
   const days = daysBetween(today, finishBy);
   if (!(days > 0)) return null;
-  const minutes = studyLeft(goal, minutesDone, knownWords);
+  const minutes = studyLeft(goal, minutesDone, knownWords, appMinutes);
   const words = Math.max(0, goalNeeds(goal).words - metWords);
   return {
     days,

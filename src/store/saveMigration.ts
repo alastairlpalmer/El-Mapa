@@ -60,6 +60,7 @@ const isoDate = z.string().refine((value) => !Number.isNaN(Date.parse(value)), {
 const share = z.number().min(0).max(1);
 const count = z.number().int().min(0);
 const contentId = z.string().min(1).max(120);
+const studyKind = z.enum(['review', 'new', 'listen', 'speak']);
 const lookId = z.string().min(1).max(40);
 
 /** Writing feedback (Phase 4). Loose on purpose: the result was checked when it arrived. */
@@ -131,6 +132,21 @@ export const PLAYER_CONTENT_SETTINGS = {
       minutesADay: z.number().int().min(1).max(600),
       finishBy: z.iso.date().optional(),
       from: z.iso.date().optional(),
+    })
+    .optional(),
+  study: z
+    .object({
+      kinds: z.array(z.object({ id: z.string().max(60), kind: studyKind })).max(1000),
+      outside: z
+        .array(
+          z.object({
+            id: z.string().max(60),
+            day: z.iso.date(),
+            kind: studyKind,
+            minutes: z.number().int().min(1).max(600),
+          }),
+        )
+        .max(5000),
     })
     .optional(),
   reviewScores: z

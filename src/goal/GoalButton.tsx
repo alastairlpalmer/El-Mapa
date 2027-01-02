@@ -1,12 +1,10 @@
 import { GOAL_COPY as C } from '@/goal/goalCopy';
-import { useLearningLog, useWeekPlan } from '@/goal/useLearningLog';
+import type { WeekPlan } from '@/learner/weekPlan';
 import { formatMinutes } from '@/ui/duration';
 import '@/goal/goal.css';
 
 /** The time that is left today and this week, on the home screen. It opens the stats. */
-export function GoalButton({ onOpen }: { onOpen: () => void }) {
-  const plan = useWeekPlan(useLearningLog());
-  if (!plan || plan.minutes.week.need === 0) return null;
+export function GoalButton({ plan, onOpen }: { plan: WeekPlan; onOpen: () => void }) {
   const { today, week, ahead } = plan.minutes;
   // Less than one minute ahead is not news. When the week is done, "Done" says it all.
   const isAhead = week.left > 0 && ahead >= 1;

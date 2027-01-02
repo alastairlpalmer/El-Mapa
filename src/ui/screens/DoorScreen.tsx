@@ -2,9 +2,9 @@ import { useCallback, useEffect, useRef, useState, type CSSProperties } from 're
 import { HOME_AFTER, KITCHEN_QUEST, KITCHEN_ROOM } from '@/app/home';
 import { SceneHotspots } from '@/scenes/SceneHotspots';
 import { PLAYER_OBJECT } from '@/scenes/types';
-import { canOpenNextZone } from '@/engine/unlocks';
+import { canOpenNextZone, sideQuests } from '@/engine/unlocks';
 import { REVIEW_MAX_WORDS } from '@/learner/review';
-import { GoalButton } from '@/goal/GoalButton';
+import { DayCard, type StartBlock } from '@/goal/DayCard';
 import { CharacterScreen } from '@/player/CharacterScreen';
 import { PLAYER_COPY } from '@/player/playerCopy';
 import { useModeStore } from '@/modes/modeStore';
@@ -60,6 +60,8 @@ export function DoorScreen() {
   const startQuest = useGameStore((s) => s.startQuest);
   const startReview = useGameStore((s) => s.startReview);
   const startEcho = useGameStore((s) => s.startEcho);
+  const talks = useGameStore((s) => s.profile?.settings.talk?.talks ?? 0);
+  const errands = useGameStore((s) => s.profile?.settings.messages?.runs ?? 0);
   const enter = useModeStore((s) => s.enter);
   const places = usePlaces();
   const collectibles = useGameStore((s) => s.collectibles);
@@ -76,7 +78,7 @@ export function DoorScreen() {
   const [character, setCharacter] = useState(false);
   const [hall, setHall] = useState(false);
   const [levelOpen, setLevelOpen] = useState(false);
-  const closeLevel = useCallback(() => setLevelOpen(false), []);
+  const closeLevel = useCallback(() => setLevelOpen(false), [setLevelOpen]);
   const [book, setBook] = useState<BookTab | null>(() =>
     useModeStore.getState().backToMap ? 'map' : null,
   );
@@ -164,6 +166,68 @@ export function DoorScreen() {
     else if (place === 'well') void startEcho();
   };
 
+  // One button starts the next block of the day. A closed game gives null.
+  const isOpen = (place: PlaceId) => places[place].closed === null;
+  const talkOrPost = (['fountain', 'post'] as const).filter(isOpen);
+  const speakAt = talkOrPost.length === 2 && talks > errands ? 'post' : talkOrPost[0];
+  const pack =
+    zoneFile && sideQuests(zoneFile, questProgress, 'pack').find((q) => q.status === 'open');
+  const startBlock: StartBlock = {
+    review: isOpen('garden') ? () => openPlace('garden') : null,
+    listen: isOpen('well') ? () => openPlace('well') : null,
+    new: nextQuestId || toNewRegion ? go : pack ? () => void startQuest(pack.questId) : null,
+    speak: speakAt ? () => openPlace(speakAt) : null,
+  };
+  const usual = (
+    <>
+      {note.map((line, i) => (
+        <p key={i} className={i === 0 ? 'door-note__head' : undefined}>
+          {line}
+        </p>
+      ))}
+      {kitchenOpen && lastDone === KITCHEN_QUEST && (
+        <p className="home__line">{COPY.home.kitchenOpen}</p>
+      )}
+      {goalDone && (
+        <p className="home__line" data-testid="goal-done">
+          {COPY.home.goalDone(newWordsToday)}
+        </p>
+      )}
+      {!hasVoice && (
+        <p className="home__line" data-testid="no-voice">
+          {COPY.home.noVoice}
+        </p>
+      )}
+      {home && newZoneName && (
+        <p className="home__line" data-testid="new-region">
+          {ZONE_COPY.newRegion(newZoneName)}
+        </p>
+      )}
+      {offerReview && (
+        <button
+          ref={buttonRef}
+          type="button"
+          className="button door__go"
+          data-testid="start-review"
+          onClick={() => void startReview()}
+        >
+          {due > REVIEW_MAX_WORDS
+            ? COPY.home.reviewRound(REVIEW_MAX_WORDS, due)
+            : COPY.home.review(due)}
+        </button>
+      )}
+      <button
+        ref={offerReview ? undefined : buttonRef}
+        type="button"
+        className={offerReview ? 'button button--quiet door__go' : 'button door__go'}
+        onClick={go}
+        disabled={!questId || authStatus === 'loading'}
+      >
+        {label}
+      </button>
+    </>
+  );
+
   return (
     <>
       {!needsLogin && !home && (
@@ -245,52 +309,13 @@ export function DoorScreen() {
           ) : (
             <>
               {home && <LevelButton onOpen={() => setLevelOpen(true)} />}
-              {home && <GoalButton onOpen={() => setBook('stats')} />}
-              {note.map((line, i) => (
-                <p key={i} className={i === 0 ? 'door-note__head' : undefined}>
-                  {line}
-                </p>
-              ))}
-              {kitchenOpen && lastDone === KITCHEN_QUEST && (
-                <p className="home__line">{COPY.home.kitchenOpen}</p>
+              {home ? (
+                <DayCard start={startBlock} busy={canResume} onStats={() => setBook('stats')}>
+                  {usual}
+                </DayCard>
+              ) : (
+                usual
               )}
-              {goalDone && (
-                <p className="home__line" data-testid="goal-done">
-                  {COPY.home.goalDone(newWordsToday)}
-                </p>
-              )}
-              {!hasVoice && (
-                <p className="home__line" data-testid="no-voice">
-                  {COPY.home.noVoice}
-                </p>
-              )}
-              {home && newZoneName && (
-                <p className="home__line" data-testid="new-region">
-                  {ZONE_COPY.newRegion(newZoneName)}
-                </p>
-              )}
-              {offerReview && (
-                <button
-                  ref={buttonRef}
-                  type="button"
-                  className="button door__go"
-                  data-testid="start-review"
-                  onClick={() => void startReview()}
-                >
-                  {due > REVIEW_MAX_WORDS
-                    ? COPY.home.reviewRound(REVIEW_MAX_WORDS, due)
-                    : COPY.home.review(due)}
-                </button>
-              )}
-              <button
-                ref={offerReview ? undefined : buttonRef}
-                type="button"
-                className={offerReview ? 'button button--quiet door__go' : 'button door__go'}
-                onClick={go}
-                disabled={!questId || authStatus === 'loading'}
-              >
-                {label}
-              </button>
             </>
           )}
         </section>

@@ -8,10 +8,16 @@
  * - Behind: today never asks for more than one day's amount. The week shows all that is left.
  */
 import type { WordId } from '@/content/schema';
-import type { FluencySave, ReviewLogEntry, SessionRecord, WordProgress } from '@/engine/contracts';
+import type {
+  FluencySave,
+  ReviewLogEntry,
+  SessionRecord,
+  StudySave,
+  WordProgress,
+} from '@/engine/contracts';
 import { daysBetween, planTimeline, type Timeline } from '@/learner/fluency';
 import { localDate, newWordsSince } from '@/learner/stats';
-import { minutesByDay, totalMinutes, wordEffort } from '@/learner/studyTime';
+import { minutesByDay, outsideMinutes, totalMinutes, wordEffort } from '@/learner/studyTime';
 
 const DAY_MS = 24 * 60 * 60 * 1000;
 
@@ -69,9 +75,10 @@ export function weekPlan(input: {
   progress: Readonly<Record<WordId, WordProgress>>;
   sessions: readonly SessionRecord[];
   reviews: readonly ReviewLogEntry[];
+  study?: StudySave | undefined;
   now: Date;
 }): WeekPlan | null {
-  const { fluency, progress, sessions, reviews, now } = input;
+  const { fluency, progress, sessions, reviews, study, now } = input;
   if (fluency?.finishBy === undefined) return null;
   const { finishBy } = fluency;
   const offset = now.getTimezoneOffset();
@@ -82,17 +89,18 @@ export function weekPlan(input: {
   const monday = mondayOf(today);
   const from = fluency.from ?? monday;
   const start = from > today ? today : from > monday ? from : monday;
-  const days = minutesByDay(sessions, reviews, offset);
+  const days = minutesByDay(sessions, reviews, offset, study);
   const minutesThisWeek = totalMinutes(new Map([...days].filter(([day]) => day >= start)));
   const wordsThisWeek = newWordsSince(sessions, start, offset);
-  const minutes = totalMinutes(days);
+  const minutesBefore = totalMinutes(days) - minutesThisWeek;
 
   const rate = planTimeline({
     goal: fluency.goal,
     today: start,
     finishBy,
-    minutesDone: minutes - minutesThisWeek,
-    knownWords: wordEffort(progress, [], minutes).learnt,
+    minutesDone: minutesBefore,
+    appMinutes: minutesBefore - outsideMinutes(study?.outside.filter((e) => e.day < start)),
+    knownWords: wordEffort(progress, [], 0).learnt,
     metWords: Math.max(0, Object.keys(progress).length - wordsThisWeek),
   });
   if (rate === null || (rate.minutesADay === 0 && rate.newWordsADay === 0)) return null;

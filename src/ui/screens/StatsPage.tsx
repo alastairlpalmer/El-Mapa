@@ -23,6 +23,7 @@ import {
   dailyPace,
   lastDays,
   minutesByDay,
+  outsideMinutes,
   totalMinutes,
   wordEffort,
   type DayMinutes,
@@ -53,6 +54,7 @@ export function StatsPage() {
   const progress = useGameStore((s) => s.progress);
   const openZones = useGameStore((s) => s.openZones);
   const log = useLearningLog();
+  const study = useGameStore((s) => s.profile?.settings.study);
   const plan = useWeekPlan(log);
 
   const wordIds = [...bookContent().words.values()]
@@ -63,9 +65,10 @@ export function StatsPage() {
   const counts = wordsByState(wordIds, progress, now);
 
   const offset = now.getTimezoneOffset();
-  const days = minutesByDay(log.sessions, log.reviews, offset);
+  const days = minutesByDay(log.sessions, log.reviews, offset, study);
   const minutes = totalMinutes(days);
-  const effort = wordEffort(progress, log.reviews, minutes);
+  const appMinutes = minutes - outsideMinutes(study?.outside);
+  const effort = wordEffort(progress, log.reviews, appMinutes);
   const accuracy = overallAccuracy(log.sessions);
   const week = lastDays(days, 7, now);
 
@@ -74,6 +77,7 @@ export function StatsPage() {
       {plan && <GoalWeek plan={plan} />}
       <Fluency
         minutes={minutes}
+        appMinutes={appMinutes}
         known={effort.learnt}
         plan={plan}
         today={week.at(-1)!.day}
@@ -162,6 +166,7 @@ function TimeSpent({ week, total }: { week: DayMinutes[]; total: number }) {
 
 function Fluency({
   minutes,
+  appMinutes,
   known,
   plan: week,
   today,
@@ -169,6 +174,7 @@ function Fluency({
   now,
 }: {
   minutes: number;
+  appMinutes: number;
   known: number;
   plan: WeekPlan | null;
   /** YYYY-MM-DD */
@@ -185,7 +191,14 @@ function Fluency({
 
   const needs = goalNeeds(plan.goal);
   const at = (minutesADay: number) =>
-    projectFluency({ goal: plan.goal, minutesDone: minutes, knownWords: known, minutesADay, now });
+    projectFluency({
+      goal: plan.goal,
+      minutesDone: minutes,
+      appMinutes,
+      knownWords: known,
+      minutesADay,
+      now,
+    });
   const planned = at(plan.minutesADay);
   const real = at(pace);
   const here = levelByWords(known);

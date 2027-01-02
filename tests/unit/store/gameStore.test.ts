@@ -131,13 +131,17 @@ describe('XP', () => {
   }
 
   it('counts a game at once, and gives the same XP after a reload', async () => {
-    const { store, wait } = await open('xp-game');
+    const { repo, store, wait } = await open('xp-game');
     expect(store.xp()).toBe(0);
     wait(4);
-    store.recordPractice({ startedAt: at(0).toISOString(), words: 5, accuracy: 1 });
+    store.recordPractice({ kind: 'speak', startedAt: at(0).toISOString(), words: 5, accuracy: 1 });
     // 4 minutes, 5 words, the end, and all correct.
     expect(store.xp()).toBe(8 + 10 + 20);
     expect(useGameStore.getState().xpGain).toMatchObject({ before: 0, after: 38 });
+    // The plan of the day knows what kind of work it was.
+    await store.flush();
+    const { study } = (await repo.getProfile()).settings;
+    expect(study?.kinds.map((k) => k.kind)).toEqual(['speak']);
     await store.reload();
     expect(store.xp()).toBe(38);
   });

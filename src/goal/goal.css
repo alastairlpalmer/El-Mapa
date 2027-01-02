@@ -92,6 +92,107 @@
   line-height: 1.15;
 }
 
+/* The four blocks of today. */
+.day-blocks {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.day-blocks li {
+  display: grid;
+  padding: var(--space-1) var(--space-2);
+  font-size: var(--text-sm);
+  line-height: var(--leading-snug);
+  background: var(--color-surface);
+  border: var(--border-width) solid transparent;
+  border-radius: var(--radius-md);
+}
+
+.day-blocks li[data-next='true'] {
+  background: var(--color-accent-bg);
+  border-color: var(--color-accent);
+}
+
+.day-blocks li[data-state='done'] strong {
+  color: var(--color-correct);
+}
+
+.day-blocks progress {
+  width: 100%;
+  height: var(--space-1);
+  margin-top: var(--space-1);
+  overflow: hidden;
+  appearance: none;
+  background: var(--color-surface-sunken);
+  border: 0;
+  border-radius: var(--radius-pill);
+}
+
+.day-blocks progress::-webkit-progress-bar {
+  background: var(--color-surface-sunken);
+}
+
+.day-blocks progress::-webkit-progress-value {
+  background: var(--color-accent);
+}
+
+.day-blocks progress::-moz-progress-bar {
+  background: var(--color-accent);
+}
+
+.day-card__line {
+  font-size: var(--text-sm);
+  line-height: var(--leading-snug);
+}
+
+.day-card__go {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--space-2);
+}
+
+.day-card__go .button--quiet {
+  padding-inline: var(--space-3);
+  font-size: var(--text-sm);
+}
+
+.day-card__outside {
+  min-height: var(--touch-min);
+  padding-block: 0;
+  font-size: var(--text-sm);
+  background: none;
+  border-color: transparent;
+  box-shadow: none;
+}
+
+.settings.outside {
+  height: auto;
+  max-height: 100%;
+  border: var(--border-cover) solid var(--color-edge);
+  border-radius: var(--radius-lg);
+}
+
+.outside p {
+  margin: 0;
+}
+
+.outside__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.outside__list li {
+  display: flex;
+  gap: var(--space-3);
+  align-items: center;
+  justify-content: space-between;
+}
+
 /* On a laptop the card is in front of the map. It stays low, so no place name is behind it. */
 @media (orientation: landscape) and (min-height: 40.01rem) {
   .screen--village > .door-note:has(.goal-button) {

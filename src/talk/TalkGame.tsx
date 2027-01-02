@@ -66,7 +66,12 @@ export function TalkGame() {
 
   function finish(talk: Talk, zone: number, startedAt: string) {
     void saveSettings({ talk: saveAfter(savedTalks(), talk.chat.id) });
-    recordPractice({ startedAt, words: talk.turns, accuracy: talk.clean / talk.turns });
+    recordPractice({
+      kind: 'speak',
+      startedAt,
+      words: talk.turns,
+      accuracy: talk.clean / talk.turns,
+    });
     playSound('complete');
     setScreen({ kind: 'end', talk, zone });
   }

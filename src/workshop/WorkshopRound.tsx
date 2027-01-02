@@ -41,7 +41,12 @@ export function WorkshopRound({ first, onEnd, onLeave }: Props) {
   useEffect(() => {
     if (round.phase !== 'end' || ended.current) return;
     ended.current = true;
-    recordPractice({ startedAt, words: round.results.length, accuracy: cleanShare(round) });
+    recordPractice({
+      kind: 'new',
+      startedAt,
+      words: round.results.length,
+      accuracy: cleanShare(round),
+    });
     onEnd(round);
   }, [round, startedAt, recordPractice, onEnd]);
 
