@@ -9,6 +9,8 @@ import { useGameStore } from '@/store/gameStore';
 import { COPY } from '@/ui/copy';
 import { Icon, type IconName } from '@/ui/icons';
 import { playSound, useSoundStore } from '@/ui/sfx';
+import { useClockStore } from '@/score/clockStore';
+import { SCORE_COPY } from '@/score/scoreCopy';
 import { useQuickPaceStore } from '@/ui/quickPace';
 import { useModal } from '@/ui/useModal';
 
@@ -93,6 +95,7 @@ export function SettingsPanel({
   const setSoundsOn = useSoundStore((s) => s.setOn);
   const volumes = useVolumeStore();
   const quick = useQuickPaceStore();
+  const clock = useClockStore();
   const opening = useOpening();
   const backRef = useRef<HTMLButtonElement>(null);
   const modalRef = useRef<HTMLDivElement>(null);
@@ -217,6 +220,13 @@ export function SettingsPanel({
         <SettingsGroup icon="book" title={C.learning}>
           <Segmented label={C.quickPace} value={quick.on} options={ON_OFF} onChange={quick.setOn} />
           <p className="muted">{C.quickPaceHelp}</p>
+          <Segmented
+            label={SCORE_COPY.setting}
+            value={clock.on}
+            options={ON_OFF}
+            onChange={clock.setOn}
+          />
+          <p className="muted">{SCORE_COPY.settingHelp}</p>
           <div className="setting">
             <span className="setting__label" id="new-words-label">
               {C.newWordsPerDay}

@@ -2,6 +2,7 @@ import { useEffect, useRef, type CSSProperties } from 'react';
 import type { QuestAction, SummaryView, WordCardView } from '@/engine/questRunner';
 import { KeepsakeRow } from '@/player/KeepsakeRow';
 import { XpGained } from '@/progress/XpGained';
+import { RoundScore } from '@/score/RoundScore';
 import { assetUrl } from '@/ui/asset';
 import { playSpanish } from '@/ui/audio';
 import { COPY } from '@/ui/copy';
@@ -87,6 +88,7 @@ export function SummaryCard({
           </p>
         )}
         <ul className="summary__rows">
+          <RoundScore questId={questId} />
           <li className="summary__row" data-row="new">
             <Icon name="star" />
             {COPY.summary.newWords(view.newWords.length)}

@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from 'react';
 import type { QuestAction, QuestView } from '@/engine/questRunner';
 import { CharacterScreen } from '@/player/CharacterScreen';
+import { SpeedClock } from '@/score/SpeedClock';
 import { SceneHotspots, type SceneHotspotItem } from '@/scenes/SceneHotspots';
 import { useGameStore } from '@/store/gameStore';
 import { playSpanish, stopSpanish, type SpanishSound } from '@/ui/audio';
@@ -227,7 +228,7 @@ export function QuestScreen() {
             />
           </div>
         )}
-        <Dock progress={view.progress} label="Quest">
+        <Dock progress={view.progress} label="Quest" strip={<SpeedClock />}>
           {view.kind === 'narration' && <NarrationPanel view={view} dispatch={dispatch} />}
           {view.kind === 'line' && <LinePanel view={view} dispatch={dispatch} />}
           {view.kind === 'note' && <NotePanel view={view} dispatch={dispatch} />}

@@ -15,9 +15,21 @@
  *
  * After the words come up to `REVIEW_SENTENCES` sentences from finished quests. Words
  * have their own dates, but verb forms do not: without this they get no more practice.
- * The round ends with up to `REVIEW_CHATS` lines from finished talks and pack chats: the
- * line plays again, and the player builds the reply from word tiles. Conversation is the
- * goal of the game, so it comes back too.
+ * Between and after them come up to `REVIEW_CHATS` lines from finished talks and pack
+ * chats: the line plays again, and the player answers. Conversation is the goal of the
+ * game, so it comes back too.
+ *
+ * The end of the round does not repeat one kind of work. Each form comes once, in a
+ * seeded order, when a sentence fits it:
+ *
+ * | Form   | A sentence                            | A chat                           |
+ * | ------ | ------------------------------------- | -------------------------------- |
+ * | tiles  | the task of its quest (tiles or gap)  | build the reply from tiles       |
+ * | heard  | hear it, then build it: no English    | only hear the line, then choose  |
+ * | memory | short ones: say or write all of it    | short ones: say or write all     |
+ *
+ * `recent` holds the sentences of the last rounds. They come back only when there is
+ * nothing else.
  *
  * - "Weak" = no rating yet, or a stability of less than `WEAK_BELOW_DAYS`.
  * - The form changes with the number of ratings, so a word is not learned in one form only.
@@ -45,6 +57,12 @@ export const WEAK_BELOW_DAYS = 2;
 export const REVIEW_SENTENCES = 3;
 /** Lines of finished talks and chats in one round: the player answers each one. */
 export const REVIEW_CHATS = 2;
+/** Longest sentence (in words) to say or write from memory. */
+export const MEMORY_MAX_WORDS = 6;
+/** Longest sentence (in words) to build from its sound. */
+export const HEARD_MAX_WORDS = 9;
+/** Sentences that the game remembers, so that the next rounds use other ones. */
+export const REVIEW_RECENT = 20;
 /** Options in a "choose the meaning" task. */
 export const CHOICES = 4;
 /** The character who speaks the listening tasks: the old radio in the hall. */
@@ -59,6 +77,9 @@ export const REVIEW_TEXT = {
   gap: (en: string) => `Write the missing word: “${en}”`,
   build: (en: string) => `Build this in Spanish: “${en}”`,
   reply: (en: string) => `Answer. Build your reply: “${en}”`,
+  heard: 'Listen, then build what you hear. Some words do not belong.',
+  memory: 'From memory: say or write the whole sentence in Spanish.',
+  replyMemory: 'Answer from memory: say or write this in Spanish.',
   summary: 'Your words are bright again. Come back tomorrow.',
   summaryMore: (left: number) =>
     `Good round. ${left} more ${left === 1 ? 'word waits' : 'words wait'}. Do one more round, or stop here.`,
@@ -150,6 +171,8 @@ export interface ReviewInput {
   /** It changes the order. The same seed gives the same quest. */
   seed?: number;
   limit?: number;
+  /** Sentences of the last rounds, oldest first (`roundSentences`). */
+  recent?: readonly string[];
 }
 
 const fold = (text: string): string => foldAccents(normalizeAnswer(text));
@@ -196,36 +219,131 @@ function asReviewTask(step: SentenceTask, words: WordId[]): SentenceTask {
   };
 }
 
+type Form = 'tiles' | 'heard' | 'memory';
+const FORMS: readonly Form[] = ['tiles', 'heard', 'memory'];
+
+const wordCount = (text: string): number =>
+  text.split(/\s+/).filter((w) => /[\p{L}\p{N}]/u.test(w)).length;
+
+/** The whole Spanish sentence of a task. */
+function wholeSentence(step: SentenceTask): string {
+  const answer = step.answer[0] ?? '';
+  return step.type === 'fill_gap' ? step.text.replace('___', answer) : answer;
+}
+
+/** The sentences at the end of a round, for the `recent` list of the next rounds. */
+export function roundSentences(quest: Quest): string[] {
+  return quest.steps.flatMap((step) => {
+    // Only these tasks change no word dates.
+    if (step.kind !== 'task' || step.words.length > 0) return [];
+    if (step.type === 'fill_gap' || step.type === 'build_sentence') return [wholeSentence(step)];
+    if (step.type !== 'dialogue_choice') return [];
+    const right = step.options.find((option) => option.correct);
+    return right ? [right.es] : [];
+  });
+}
+
 /**
- * Sentences for grammar practice, from different quests when that is possible. The
- * first one is from one of the newest quests. They change no word dates (`words` is
- * empty): a wrong verb form does not mean that the player forgot the word.
+ * One item for each form, from different pools (one pool = one quest, oldest first).
+ * The first one is from one of the two newest quests. Items of the last rounds wait
+ * until there is nothing else; then the oldest of them comes first.
  */
-function grammarSentences(finished: readonly Quest[], used: ReadonlySet<string>, key: string) {
-  const pools = finished
-    .map((quest) =>
-      quest.steps.filter(
-        (step): step is SentenceTask =>
-          step.kind === 'task' &&
-          (step.type === 'fill_gap' || step.type === 'build_sentence') &&
-          !used.has(step.id) &&
-          !showsAnswer(step) &&
-          !/[{}]/.test(`${step.answer[0] ?? ''}${step.en}`) &&
-          // One word is vocabulary. The words have their own tasks.
-          fold(step.type === 'fill_gap' ? step.text : (step.answer[0] ?? '')).includes(' '),
-      ),
-    )
-    .filter((pool) => pool.length > 0);
-  const newest = pools.slice(-2);
+function pickItems<T>(
+  pools: readonly T[][],
+  forms: readonly Form[],
+  fits: (item: T, form: Form) => boolean,
+  textOf: (item: T) => string,
+  recent: readonly string[],
+  key: string,
+): { item: T; form: Form }[] {
+  const age = (item: T): number => recent.lastIndexOf(textOf(item));
+  const poolAge = (pool: readonly T[]): number => Math.min(...pool.map(age));
+  const full = pools.filter((pool) => pool.length > 0);
+  const newest = full.slice(-2).filter((pool) => poolAge(pool) < 0);
   const first = seededShuffle(newest, `${key}:new`).slice(0, 1);
   const rest = seededShuffle(
-    pools.filter((pool) => !first.includes(pool)),
+    full.filter((pool) => !first.includes(pool)),
     `${key}:old`,
+  ).sort((a, b) => poolAge(a) - poolAge(b));
+  const left = [...forms];
+  return [...first, ...rest].slice(0, forms.length).map((pool) => {
+    const oldest = poolAge(pool);
+    const items = seededShuffle(
+      pool.filter((item) => age(item) === oldest),
+      key,
+    );
+    for (const [i, form] of left.entries()) {
+      const item = items.find((candidate) => fits(candidate, form));
+      if (item === undefined) continue;
+      left.splice(i, 1);
+      return { item, form };
+    }
+    return { item: items[0] as T, form: 'tiles' };
+  });
+}
+
+/**
+ * Sentences for grammar practice, each in another form. They change no word dates
+ * (`words` is empty): a wrong verb form does not mean that the player forgot the word.
+ */
+function grammarSentences(input: ReviewInput, used: ReadonlySet<string>, key: string) {
+  const pools = (input.finished ?? []).map((quest) =>
+    quest.steps.filter(
+      (step): step is SentenceTask =>
+        step.kind === 'task' &&
+        (step.type === 'fill_gap' || step.type === 'build_sentence') &&
+        !used.has(step.id) &&
+        !showsAnswer(step) &&
+        !/[{}]/.test(`${wholeSentence(step)}${step.en}`) &&
+        // One word is vocabulary. The words have their own tasks.
+        fold(step.type === 'fill_gap' ? step.text : (step.answer[0] ?? '')).includes(' '),
+    ),
   );
-  return [...first, ...rest]
-    .slice(0, REVIEW_SENTENCES)
-    .flatMap((pool) => seededShuffle(pool, key).slice(0, 1))
-    .map((step) => asReviewTask(step, []));
+  const fits = (step: SentenceTask, form: Form): boolean => {
+    const length = wordCount(wholeSentence(step));
+    if (form === 'heard') return input.voice !== false && length <= HEARD_MAX_WORDS;
+    return form === 'tiles' || length <= MEMORY_MAX_WORDS;
+  };
+  const forms = seededShuffle(FORMS, `${key}:forms`).slice(0, REVIEW_SENTENCES);
+  const others = pools.flat().map(wholeSentence);
+  return pickItems(pools, forms, fits, wholeSentence, input.recent ?? [], key).map(
+    ({ item, form }): { id: string; draft: Draft } => ({
+      id: item.id,
+      draft: inForm(item, form, others, key),
+    }),
+  );
+}
+
+function inForm(step: SentenceTask, form: Form, others: readonly string[], key: string): Draft {
+  const es = wholeSentence(step);
+  if (form === 'heard') {
+    return {
+      kind: 'task',
+      type: 'build_sentence',
+      instruction: REVIEW_TEXT.heard,
+      prompt: { speaker: REVIEW_SPEAKER, es, en: step.en, audioOnly: true },
+      tiles: replyTiles(es, seededShuffle(others, `${key}:${step.id}`).slice(0, 3), key),
+      answer: [es],
+      en: step.en,
+      words: [],
+    };
+  }
+  if (form === 'memory') {
+    return {
+      kind: 'task',
+      type: 'fill_gap',
+      instruction: REVIEW_TEXT.memory,
+      ...(step.prompt ? { prompt: step.prompt } : {}),
+      text: '___',
+      en: step.en,
+      answer:
+        step.type === 'fill_gap'
+          ? step.answer.map((part) => step.text.replace('___', part))
+          : step.answer,
+      words: [],
+    };
+  }
+  return asReviewTask(step, []);
 }
 
 interface Exchange {
@@ -233,6 +351,8 @@ interface Exchange {
   prompt: NonNullable<Extract<Step, { type: 'build_sentence' }>['prompt']>;
   reply: { es: string; en: string };
   others: string[];
+  /** The choice of the quest, when the exchange was a choice. */
+  choice?: Extract<Step, { type: 'dialogue_choice' }>;
 }
 
 /** The exchanges of a quest: a line, the right reply, and the wrong replies. */
@@ -244,7 +364,13 @@ function exchangesOf(quest: Quest): Exchange[] {
       const right = step.options.find((o) => o.correct);
       if (!right?.es || !right.en) continue;
       const others = step.options.flatMap((o) => (o.correct || !o.es ? [] : [o.es]));
-      out.push({ id: step.id, prompt: step.prompt, reply: { es: right.es, en: right.en }, others });
+      out.push({
+        id: step.id,
+        prompt: step.prompt,
+        reply: { es: right.es, en: right.en },
+        others,
+        choice: step,
+      });
     } else if (step.type === 'build_sentence' && step.answer[0]) {
       const answer = step.answer[0];
       const words = new Set(answer.split(/\s+/));
@@ -262,31 +388,54 @@ function exchangesOf(quest: Quest): Exchange[] {
   );
 }
 
-/** Lines of finished talks, from different quests; the first from one of the newest. */
-function chatReplays(finished: readonly Quest[], used: ReadonlySet<string>, key: string) {
-  const pools = finished
-    .map((quest) => exchangesOf(quest).filter((e) => !used.has(e.id)))
-    .filter((pool) => pool.length > 0);
-  const newest = pools.slice(-2);
-  const first = seededShuffle(newest, `${key}:new`).slice(0, 1);
-  const rest = seededShuffle(
-    pools.filter((pool) => !first.includes(pool)),
-    `${key}:old`,
+/** Lines of finished talks. Each one gets another form of answer. */
+function chatReplays(input: ReviewInput, used: ReadonlySet<string>, key: string): Draft[] {
+  const pools = (input.finished ?? []).map((quest) =>
+    exchangesOf(quest).filter((e) => !used.has(e.id)),
   );
-  return [...first, ...rest]
-    .slice(0, REVIEW_CHATS)
-    .flatMap((pool) => seededShuffle(pool, key).slice(0, 1))
-    .map((e): Draft => ({
-      kind: 'task',
-      type: 'build_sentence',
-      instruction: REVIEW_TEXT.reply(e.reply.en),
-      prompt: { ...e.prompt },
-      tiles: replyTiles(e.reply.es, e.others, `${key}:${e.id}`),
-      answer: [e.reply.es],
-      en: e.reply.en,
-      // A wrong word order does not mean that the player forgot a word.
-      words: [],
-    }));
+  const fits = (e: Exchange, form: Form): boolean => {
+    if (form === 'heard') return input.voice !== false && e.choice !== undefined;
+    return form === 'tiles' || wordCount(e.reply.es) <= MEMORY_MAX_WORDS;
+  };
+  const forms = seededShuffle(FORMS, `${key}:forms`).slice(0, REVIEW_CHATS);
+  return pickItems(pools, forms, fits, (e) => e.reply.es, input.recent ?? [], key).map(
+    ({ item: e, form }): Draft => {
+      // A wrong answer does not mean that the player forgot a word: `words` is empty.
+      if (form === 'heard' && e.choice) {
+        return {
+          kind: 'task',
+          type: 'dialogue_choice',
+          instruction: e.choice.instruction,
+          instructionEs: e.choice.instructionEs,
+          prompt: { ...e.prompt, audioOnly: true },
+          options: e.choice.options,
+          words: [],
+        };
+      }
+      if (form === 'memory') {
+        return {
+          kind: 'task',
+          type: 'fill_gap',
+          instruction: REVIEW_TEXT.replyMemory,
+          prompt: { ...e.prompt },
+          text: '___',
+          en: e.reply.en,
+          answer: [e.reply.es],
+          words: [],
+        };
+      }
+      return {
+        kind: 'task',
+        type: 'build_sentence',
+        instruction: REVIEW_TEXT.reply(e.reply.en),
+        prompt: { ...e.prompt },
+        tiles: replyTiles(e.reply.es, e.others, `${key}:${e.id}`),
+        answer: [e.reply.es],
+        en: e.reply.en,
+        words: [],
+      };
+    },
+  );
 }
 
 /** Hear the word, choose its meaning. null when there are not enough other words. */
@@ -387,6 +536,9 @@ function produce(
   return recall;
 }
 
+const fromMemory = (draft: Draft): boolean =>
+  draft.kind === 'task' && draft.type === 'fill_gap' && draft.text === '___';
+
 /** Builds one round of the review, or null when there is nothing to practise. */
 export function buildReviewQuest(input: ReviewInput): Quest | null {
   const { progress, words, now, finished = [], mode = 'due', seed = 0 } = input;
@@ -419,15 +571,18 @@ export function buildReviewQuest(input: ReviewInput): Quest | null {
   }
 
   // The easy tasks come first, in the same order: many tasks are between the two of one word.
-  const drafts: Draft[] = [
-    ...easy,
-    ...hard,
-    ...grammarSentences(finished, used, `review:${seed}:sentences`),
-  ];
-  const sentenceIds = new Set(
-    drafts.flatMap((d) => ('id' in d && typeof d.id === 'string' ? [d.id] : [])),
-  );
-  drafts.push(...chatReplays(finished, new Set([...used, ...sentenceIds]), `review:${seed}:chats`));
+  const sentences = grammarSentences(input, used, `review:${seed}:sentences`);
+  for (const { id } of sentences) used.add(id);
+  const chats = chatReplays(input, used, `review:${seed}:chats`);
+  const last = sentences.map(({ draft }) => draft);
+  // Two sentences from memory are far apart: one is first, the other is last.
+  if (last.some(fromMemory) && chats.some(fromMemory)) {
+    last.sort((a, b) => Number(fromMemory(b)) - Number(fromMemory(a)));
+    chats.sort((a, b) => Number(fromMemory(a)) - Number(fromMemory(b)));
+  }
+  // A chat comes before the last sentence, and a chat ends the round.
+  if (chats.length > 1) last.splice(-1, 0, ...chats.splice(0, 1));
+  const drafts: Draft[] = [...easy, ...hard, ...last, ...chats];
   const steps = drafts.map((draft, i) => ({
     ...draft,
     id: `z1.review.s${i + 1}`,
