@@ -3024,6 +3024,35 @@ button.chip {
   box-shadow: var(--focus-ring);
 }
 
+.fluency__stepper {
+  align-items: center;
+}
+
+.fluency__stepper .button {
+  min-width: var(--touch-min);
+  min-height: var(--touch-min);
+  font-size: var(--text-lg);
+}
+
+.fluency__stepper output {
+  min-width: calc(var(--space-7) * 2);
+  font-size: var(--text-lg);
+  font-weight: var(--weight-bold);
+  text-align: center;
+}
+
+.fluency__targets {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.fluency__hard {
+  padding: var(--space-2) var(--space-3);
+  color: var(--color-wrong);
+  background: var(--color-wrong-bg);
+  border-radius: var(--radius-md);
+}
+
 .fluency__meter > div {
   display: flex;
   justify-content: space-between;
