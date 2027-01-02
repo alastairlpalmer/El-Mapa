@@ -271,10 +271,14 @@ export const COPY = {
     newWords: (n: number) => `${n} new ${n === 1 ? 'word' : 'words'}`,
     reviewed: (n: number) => `${n} ${n === 1 ? 'word' : 'words'} practised again`,
     onMap: (place: string) => `${place} is on the map`,
-    done: 'Back to La Casa',
+    done: 'Back to the village',
     seal: 'Gold seal: every answer right on the first try',
     next: (quest: string) => `Next chapter: ${quest}`,
     saveLocal: 'Saved on this device only.',
+  },
+  exit: {
+    village: 'Back to the village',
+    door: 'Back to the front door',
   },
   settings: {
     open: 'Settings',

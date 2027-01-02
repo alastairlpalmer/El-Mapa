@@ -5,7 +5,7 @@ export const TALK_COPY = {
   people: (n: number) => `${n} ${n === 1 ? 'person' : 'people'}`,
   talks: (done: number, all: number) => `${done} of ${all} talks`,
   more: 'More people and talks open as you finish quests and word packs.',
-  home: 'Back to La Casa',
+  home: 'Back to the village',
   // The talk
   label: 'Talk',
   leave: 'Leave the talk',

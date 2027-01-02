@@ -135,7 +135,7 @@ test('carry messages, open the first story, and say one from memory', async ({
   await page.getByRole('button', { name: 'Check' }).click();
   await expect(page.locator('[data-result="shown"]')).toContainText('+1 stamp');
   await page.getByRole('button', { name: 'Stop this round' }).click();
-  await page.getByRole('button', { name: 'Back to La Casa' }).click();
+  await page.getByRole('button', { name: 'Back to the village' }).click();
   await expect(page.locator('.door-note')).toBeVisible();
   expect(errors).toEqual([]);
 });

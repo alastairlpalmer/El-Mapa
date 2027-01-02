@@ -9,7 +9,7 @@ export const MESSAGES_COPY = {
   mix: 'Only messages that you know, from memory',
   complete: (zone: string) => `You know every message in ${zone}.`,
   more: 'More places open as you play the story.',
-  home: 'Back to La Casa',
+  home: 'Back to the village',
   album: 'Stamp album',
   stamps: (n: number) => `${n} ${n === 1 ? 'stamp' : 'stamps'}`,
   unit: (n: number) => (n === 1 ? 'stamp' : 'stamps'),
