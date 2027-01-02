@@ -77,7 +77,12 @@ export function Errand({ first, file, onEnd, onLeave }: Props) {
     if (run.phase !== 'end' || ended.current) return;
     ended.current = true;
     const said = run.results.filter((r) => r.result !== 'shown').length;
-    recordPractice({ startedAt, words: run.results.length, accuracy: said / run.results.length });
+    recordPractice({
+      kind: 'speak',
+      startedAt,
+      words: run.results.length,
+      accuracy: said / run.results.length,
+    });
     onEnd(run);
   }, [run, startedAt, recordPractice, onEnd]);
 

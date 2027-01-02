@@ -20,6 +20,7 @@ import type {
   Rating,
   ReviewLogEntry,
   SessionRecord,
+  StudyKind,
   WordProgress,
 } from '@/engine/contracts';
 import { RATING_VALUE } from '@/engine/contracts';
@@ -48,6 +49,7 @@ import {
 } from '@/engine/challenge';
 import {
   buildReviewQuest,
+  ECHO_QUEST_ID,
   isReviewQuest,
   practiceWordIds,
   reviewSize,
@@ -67,6 +69,7 @@ import {
   type ScoredAnswer,
 } from '@/learner/reviewScore';
 import { newWordsOn } from '@/learner/stats';
+import { withKind } from '@/learner/studyKinds';
 import { createProgress, recordLookup, reviewProgress } from '@/learner/srs';
 import {
   questsXp,
@@ -182,7 +185,12 @@ export interface GameState {
   /** One answer outside a quest (Rosa's lantern). It counts in the word progress like a quest answer. */
   practiseWord(wordId: WordId, rating: Rating, taskType: TaskType, correct: boolean): void;
   /** Records a finished game outside a quest, for the days played and the accuracy. */
-  recordPractice(session: { startedAt: string; words: number; accuracy: number }): void;
+  recordPractice(session: {
+    startedAt: string;
+    words: number;
+    accuracy: number;
+    kind: StudyKind;
+  }): void;
   leaveQuest(): void;
   saveSettings(patch: Partial<PlayerSettings>): Promise<void>;
   /**
@@ -234,6 +242,8 @@ interface Runtime {
   run: QuestRunState | null;
   ctx: QuestContext | null;
   sessionId: string | null;
+  /** The kind of work of the open visit, for the plan of the day. */
+  sessionKind: StudyKind;
   sessionStartedAt: string | null;
   /** The answers of the open daily review, for its score. */
   answers: ScoredAnswer[];
@@ -305,13 +315,15 @@ export const useGameStore = create<GameState>((set, get) => {
       accuracy: event.accuracy,
     };
     r.sessionId = null;
-    addSession(session);
+    addSession(session, r.sessionKind);
     set((s) => ({ newWordsToday: s.newWordsToday + session.newWords }));
   }
 
   /** Saves a session and counts its XP. `before` = all XP before the quest or the game ended. */
-  function addSession(session: SessionRecord, before = get().xp()): void {
+  function addSession(session: SessionRecord, kind: StudyKind, before = get().xp()): void {
     enqueue(() => runtime().deps.repo.putSession(session));
+    const study = get().profile?.settings.study;
+    void get().saveSettings({ study: withKind(study, session.id, kind) });
     const parts = sessionXp(session);
     set((s) => ({
       sessionXp: s.sessionXp + sumXp(parts),
@@ -558,6 +570,7 @@ export const useGameStore = create<GameState>((set, get) => {
     const r = runtime();
     const ctx = harder ? challengeContext(buildContext(quest)) : buildContext(quest);
     r.ctx = ctx;
+    r.sessionKind = harder ? 'speak' : quest.id === ECHO_QUEST_ID ? 'listen' : 'review';
     r.sessionId = r.deps.uuid();
     r.sessionStartedAt = r.deps.now().toISOString();
     const profile = get().profile;
@@ -698,6 +711,7 @@ export const useGameStore = create<GameState>((set, get) => {
           run: null,
           ctx: null,
           sessionId: null,
+          sessionKind: 'new',
           sessionStartedAt: null,
           answers: [],
           asked: null,
@@ -736,6 +750,10 @@ export const useGameStore = create<GameState>((set, get) => {
         if (again.ok) [ctx, resumed] = [plain, again];
       }
       r.ctx = ctx;
+      // A quest that is played again has no new words: it is a review.
+      r.sessionKind = get().questProgress.some((q) => q.questId === id && q.status === 'completed')
+        ? 'review'
+        : 'new';
       r.sessionId = r.deps.uuid();
       r.sessionStartedAt = r.deps.now().toISOString();
 
@@ -857,7 +875,7 @@ export const useGameStore = create<GameState>((set, get) => {
       if (runtime().content.words.has(wordId)) review(wordId, rating, taskType, correct);
     },
 
-    recordPractice({ startedAt, words, accuracy }) {
+    recordPractice({ startedAt, words, accuracy, kind }) {
       const r = runtime();
       const session: SessionRecord = {
         id: r.deps.uuid(),
@@ -867,7 +885,7 @@ export const useGameStore = create<GameState>((set, get) => {
         reviewedWords: words,
         accuracy,
       };
-      addSession(session);
+      addSession(session, kind);
       set(zoneFields(get().profile, get().questProgress, get().progress));
     },
 
@@ -884,7 +902,7 @@ export const useGameStore = create<GameState>((set, get) => {
           accuracy: null,
         };
         r.sessionId = null;
-        if (sessionMinutes(session) > 0) addSession(session);
+        if (sessionMinutes(session) > 0) addSession(session, r.sessionKind);
       }
       // The run stays saved in the profile, so the player can continue later.
       r.run = null;

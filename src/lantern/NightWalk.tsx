@@ -135,6 +135,7 @@ export function NightWalk({ first, clues, seed, sceneId, onEnd, onLeave }: Props
     ended.current = true;
     const good = round.results.filter((r) => r.rating !== 'again').length;
     recordPractice({
+      kind: 'review',
       startedAt,
       words: round.results.length,
       accuracy: good / Math.max(1, round.results.length),

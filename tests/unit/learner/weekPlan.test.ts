@@ -87,6 +87,20 @@ describe('weekPlan', () => {
     expect(plan([], '2026-12-01', '2027-01-08')).toMatchObject({ daysInWeek: 4, daysLeft: 2 });
   });
 
+  it('counts time outside the app for the day and the week', () => {
+    const outside = [{ id: 'a', day: '2027-01-06', kind: 'listen' as const, minutes: 45 }];
+    const result = weekPlan({
+      fluency: { goal: 'B2', minutesADay: 15, finishBy: '2028-07-04', from: '2026-12-01' },
+      progress: {},
+      sessions: [visit(6, 10)],
+      reviews: [],
+      study: { kinds: [], outside },
+      now,
+    });
+    expect(result?.minutes.today.done).toBe(55);
+    expect(result?.minutes.week.done).toBe(55);
+  });
+
   it('is empty with no date, or when the date is here', () => {
     expect(plan([], undefined, '2027-01-06')).toBeNull();
     expect(
