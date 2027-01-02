@@ -131,6 +131,24 @@ export const PLAYER_CONTENT_SETTINGS = {
       minutesADay: z.number().int().min(1).max(600),
     })
     .optional(),
+  reviewScores: z
+    .object({
+      best: z.number().int().min(0).max(1000),
+      rounds: z
+        .array(
+          z.object({
+            at: isoDate,
+            score: z.number().int().min(0).max(1000),
+            accuracy: share,
+            speed: share,
+            seconds: z.number().min(0).nullable(),
+            streak: count,
+            answers: count,
+          }),
+        )
+        .max(1000),
+    })
+    .optional(),
   seals: z.array(z.string().max(100)).max(1000).optional(),
   // The ids are not checked: another version of the game can have more choices (src/player/look.ts).
   character: z

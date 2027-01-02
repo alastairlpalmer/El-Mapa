@@ -5,6 +5,8 @@ import { sceneController } from '@/scenes/sceneStore';
 
 export interface DockProps {
   progress?: ProgressView | null;
+  /** A thin row between the ink path and the task. */
+  strip?: ReactNode;
   children: ReactNode;
   label: string;
   className?: string;
@@ -15,7 +17,7 @@ export interface DockProps {
  * It tells the scene how much room is left above it, so the scene
  * keeps its subject in view.
  */
-export function Dock({ progress, children, label, className }: DockProps) {
+export function Dock({ progress, strip, children, label, className }: DockProps) {
   const ref = useRef<HTMLElement>(null);
 
   useEffect(() => {
@@ -44,6 +46,7 @@ export function Dock({ progress, children, label, className }: DockProps) {
   return (
     <section ref={ref} className={`dock ${className ?? ''}`} aria-label={label}>
       {progress && <InkPath progress={progress} />}
+      {strip}
       <div className="dock__body">{children}</div>
     </section>
   );

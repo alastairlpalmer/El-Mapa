@@ -106,6 +106,8 @@ export interface PlayerSettings {
   seals?: string[];
   /** The goal and the minutes a day of the fluency tracker (stats page). */
   fluency?: FluencySave;
+  /** The scores of the daily review, for the graph. */
+  reviewScores?: ReviewScoreSave;
   /** The look of the player's character. Missing = the player did not make one yet. */
   character?: CharacterLook;
 }
@@ -113,6 +115,29 @@ export interface PlayerSettings {
 export interface FluencySave {
   goal: 'B1' | 'B2' | 'C1' | 'C2';
   minutesADay: number;
+}
+
+/** The result of one daily review (src/learner/reviewScore.ts). */
+export interface ReviewRound {
+  at: string;
+  /** 0 to 1,000. */
+  score: number;
+  /** Share of answers that were right on the first try, 0 to 1. */
+  accuracy: number;
+  /** Mean speed of the right answers, 0 to 1. Each task has its own times. */
+  speed: number;
+  /** Median time of a right answer. null = no right answer. */
+  seconds: number | null;
+  /** Most right answers in a row. */
+  streak: number;
+  answers: number;
+}
+
+export interface ReviewScoreSave {
+  /** The best score of all rounds, also of rounds that the list no longer has. */
+  best: number;
+  /** Oldest first. */
+  rounds: ReviewRound[];
 }
 
 export interface LevelsSave {

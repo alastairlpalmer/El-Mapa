@@ -27,6 +27,11 @@ export function formatMonth(date: Date): string {
   return date.toLocaleDateString('en-GB', { month: 'long', year: 'numeric' });
 }
 
+/** An ISO time -> "30 Dec", on the player's calendar. */
+export function formatDay(iso: string): string {
+  return new Date(iso).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' });
+}
+
 /** "2026-12-30" -> "Wed" */
 export function formatWeekday(day: string): string {
   return new Date(day).toLocaleDateString('en-GB', { weekday: 'short', timeZone: 'UTC' });

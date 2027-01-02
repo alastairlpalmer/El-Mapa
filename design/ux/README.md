@@ -33,23 +33,23 @@ Source: `design/PLAN.md`. If this folder and the plan disagree, the plan wins un
 
 Each principle comes from the plan. Each one has a test that a reviewer can apply to a screen.
 
-| #   | Principle                                                             | Test                                                                                                                              |
-| --- | --------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
-| 1   | **Spanish is the controls.** Each task is an action in the world.     | Ask: "Is this an action in the world?" Name the action in one verb: greet, pay, open, read, name. If you cannot, redesign.        |
-| 2   | **One thing to do.** Each screen has one main action.                 | One primary button or one input is the clear next step.                                                                           |
-| 3   | **Maximum 3 short lines of instruction on a screen.**                 | Count the English instruction lines. Spanish dialogue does not count.                                                             |
-| 4   | **Maximum 3 new words on a screen.**                                  | Count first-meeting words in each beat.                                                                                           |
-| 5   | **Feedback is immediate.**                                            | The result shows less than 200 ms after an answer. No "calculating" screens.                                                      |
-| 6   | **Progress is always visible.**                                       | The player can see the quest path, the colour of the world, or the map on each screen.                                            |
-| 7   | **Stop at any time.** The game saves after each task.                 | Close the tab in the middle of a task. Open again. Not more than one task is lost.                                                |
-| 8   | **No time pressure.**                                                 | No timers, no countdowns, no text that disappears, no auto-advance during tasks.                                                  |
-| 9   | **Mistakes are safe.** No lives, no game over, no red, no "failed".   | A wrong answer gives a kind hint and a new try. After 3 tries the game shows the answer.                                          |
-| 10  | **The world is the interface.** The gear is the only fixed icon.      | Menu = the front door. Level select = the map. Progress = colour. All other controls are in the dock or are objects in the scene. |
-| 11  | **Calm during tasks.**                                                | Focus mode is on: dim background, no camera movement, no particles behind text, quiet background sound.                           |
-| 12  | **Readability wins.**                                                 | All Spanish that the player must read is on a clean panel, in `--font-ui`, at `--text-es` (18 px or more). Never in sepia.        |
-| 13  | **Meaning first.** Picture, then sound, then text. English is a hint. | English is hidden until the player asks or answers.                                                                               |
-| 14  | **Colour is a reward, not the only signal.**                          | Each state has an icon or text too. Correct = green + tick + text. Wrong = orange + icon + hint text.                             |
-| 15  | **All input methods are equal.**                                      | Each action works with touch, mouse and keyboard. Each speaking task works with typing. Each drag has a tap alternative.          |
+| #   | Principle                                                             | Test                                                                                                                                                      |
+| --- | --------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1   | **Spanish is the controls.** Each task is an action in the world.     | Ask: "Is this an action in the world?" Name the action in one verb: greet, pay, open, read, name. If you cannot, redesign.                                |
+| 2   | **One thing to do.** Each screen has one main action.                 | One primary button or one input is the clear next step.                                                                                                   |
+| 3   | **Maximum 3 short lines of instruction on a screen.**                 | Count the English instruction lines. Spanish dialogue does not count.                                                                                     |
+| 4   | **Maximum 3 new words on a screen.**                                  | Count first-meeting words in each beat.                                                                                                                   |
+| 5   | **Feedback is immediate.**                                            | The result shows less than 200 ms after an answer. No "calculating" screens.                                                                              |
+| 6   | **Progress is always visible.**                                       | The player can see the quest path, the colour of the world, or the map on each screen.                                                                    |
+| 7   | **Stop at any time.** The game saves after each task.                 | Close the tab in the middle of a task. Open again. Not more than one task is lost.                                                                        |
+| 8   | **No time pressure.**                                                 | No timers, no countdowns, no text that disappears, no auto-advance during tasks. Exception: the speed bonus of the daily review (`docs/review-score.md`). |
+| 9   | **Mistakes are safe.** No lives, no game over, no red, no "failed".   | A wrong answer gives a kind hint and a new try. After 3 tries the game shows the answer.                                                                  |
+| 10  | **The world is the interface.** The gear is the only fixed icon.      | Menu = the front door. Level select = the map. Progress = colour. All other controls are in the dock or are objects in the scene.                         |
+| 11  | **Calm during tasks.**                                                | Focus mode is on: dim background, no camera movement, no particles behind text, quiet background sound.                                                   |
+| 12  | **Readability wins.**                                                 | All Spanish that the player must read is on a clean panel, in `--font-ui`, at `--text-es` (18 px or more). Never in sepia.                                |
+| 13  | **Meaning first.** Picture, then sound, then text. English is a hint. | English is hidden until the player asks or answers.                                                                                                       |
+| 14  | **Colour is a reward, not the only signal.**                          | Each state has an icon or text too. Correct = green + tick + text. Wrong = orange + icon + hint text.                                                     |
+| 15  | **All input methods are equal.**                                      | Each action works with touch, mouse and keyboard. Each speaking task works with typing. Each drag has a tap alternative.                                  |
 
 ## 4. The most important design decisions
 

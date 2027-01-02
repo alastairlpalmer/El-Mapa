@@ -54,6 +54,10 @@
   --color-wrong-bg: #ffeed8;
   --color-wrong-mark: #c46508; /* hint icon and border */
 
+  /* Graphs: two lines in one graph (checked for colour blindness) */
+  --color-chart-1: #3f5e9a;
+  --color-chart-2: #c4623a;
+
   /* Focus ring: 2 rings, so it is visible on every background (art bible 4.4) */
   --color-focus: #1d4fd8; /* outer ring */
   --color-focus-inner: #ffffff; /* inner ring */

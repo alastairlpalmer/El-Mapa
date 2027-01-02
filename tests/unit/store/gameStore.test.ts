@@ -171,3 +171,78 @@ describe('XP', () => {
     expect(store.xp()).toBe(125);
   });
 });
+
+describe('the score of the daily review', () => {
+  const DAY = 86_400_000;
+  async function openReview(name: string) {
+    let now = Date.UTC(2027, 0, 2, 10);
+    const repo = createLearnerRepo(freshDb(name));
+    const store = useGameStore.getState();
+    const words = requireContent()
+      .bundle.zones.flatMap((z) => z.words?.data.words ?? [])
+      .slice(0, 8);
+    for (const word of words) {
+      const seen = new Date(now - 3 * DAY).toISOString();
+      await repo.putWordProgress({
+        wordId: word.id,
+        fsrsState: { due: seen, reps: 3, state: 2, stability: 9, difficulty: 5, last_review: seen },
+        dueAt: seen,
+        stability: 9,
+        lookups: 0,
+        updatedAt: seen,
+      });
+    }
+    await store.init({ repo, now: () => new Date(now), random: () => 0.5 });
+    store.setVoice(false); // Every task is then "write this in Spanish".
+    await store.startReview();
+    const wait = (ms: number) => (now += ms);
+    /** Answers the open task. Wrong first = two tries. */
+    const play = (ms: number, wrongFirst = false) => {
+      const view = useGameStore.getState().view;
+      if (view?.kind !== 'task' || view.response.mode !== 'text') throw new Error('No task');
+      const meaning = view.response.meaning;
+      const word = words.find((w) => w.en === meaning)!;
+      wait(ms);
+      if (wrongFirst) store.dispatch({ type: 'submit', text: 'zzzz' });
+      store.dispatch({ type: 'submit', text: word.es });
+      const points = useGameStore.getState().answerPoints;
+      store.dispatch({ type: 'continue' });
+      return points;
+    };
+    return { repo, store, wait, play };
+  }
+
+  it('times each answer, and saves the score for the graph', async () => {
+    const { repo, store, play } = await openReview('score');
+    expect(useGameStore.getState().answerClock).not.toBeNull();
+    expect(play(1000)).toBe(100);
+    expect(play(120_000)).toBe(70);
+    expect(play(1000, true)).toBe(0);
+    for (let i = 0; i < 5; i += 1) play(1000);
+    // The missed word comes back before the end. It does not change the score.
+    while (useGameStore.getState().view?.kind === 'task') expect(play(1000)).toBeNull();
+
+    const { roundResult, view } = useGameStore.getState();
+    expect(view?.kind).toBe('summary');
+    expect(roundResult?.round).toMatchObject({ answers: 8, accuracy: 7 / 8, streak: 5 });
+    expect(roundResult?.round.score).toBe(838);
+    await store.flush();
+    const saved = (await repo.getProfile()).settings.reviewScores;
+    expect(saved).toEqual({ best: 838, rounds: [roundResult?.round] });
+  });
+
+  it('a hint or a wrong try stops the clock', async () => {
+    const { store } = await openReview('score-hint');
+    store.dispatch({ type: 'request_hint' });
+    expect(useGameStore.getState().answerClock).toBeNull();
+  });
+
+  it('a round that the player leaves has no score, and a quest has no clock', async () => {
+    const { store, play } = await openReview('score-leave');
+    play(1000);
+    store.leaveQuest();
+    await store.startQuest('z1.q1-plaza');
+    expect(useGameStore.getState()).toMatchObject({ roundResult: null, answerClock: null });
+    expect(useGameStore.getState().profile?.settings.reviewScores).toBeUndefined();
+  });
+});

@@ -905,7 +905,7 @@ Every phase must pass automatic tests and one real play session by the owner bef
 - The whole game can be played with the keyboard only.
 - Every audio line has captions that the player can turn on.
 - Settings for text size, audio speed and reduced motion.
-- No time pressure in any task, unless the player turns on a timed mode.
+- No time pressure in any task, unless the player turns on a timed mode. Exception (owner, January 2027): the daily review has a speed bonus. A slow answer loses only extra points, and the clock can be hidden.
 
 **Performance**
 
