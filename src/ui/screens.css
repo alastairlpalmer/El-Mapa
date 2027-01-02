@@ -3082,11 +3082,6 @@ button.chip {
   text-align: center;
 }
 
-.fluency__targets {
-  display: grid;
-  gap: var(--space-3);
-}
-
 .fluency__hard {
   padding: var(--space-2) var(--space-3);
   color: var(--color-wrong);

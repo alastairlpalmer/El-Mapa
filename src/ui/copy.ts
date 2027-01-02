@@ -244,11 +244,7 @@ export const COPY = {
             ? `At your real speed (${minutes} a day), you are still in A1 on that date.`
             : `At your real speed (${minutes} a day), you reach ${level} by that date.`,
         over: 'Your finish date is here. Set a new one.',
-        todayTime: 'Today: time',
-        todayWords: 'Today: new words',
-        weekTime: 'Last 7 days: time',
-        weekWords: 'Last 7 days: new words',
-        help: 'The amount changes a little each day. A missed day is shared over all the days that are left.',
+        help: 'The amount is set again each Monday. Work that is left is shared over all the weeks that are left.',
       },
       headline: (time: string) => `About ${time}`,
       when: (goal: string, minutes: number, date: string) =>

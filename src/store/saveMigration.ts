@@ -130,6 +130,7 @@ export const PLAYER_CONTENT_SETTINGS = {
       goal: z.enum(['B1', 'B2', 'C1', 'C2']),
       minutesADay: z.number().int().min(1).max(600),
       finishBy: z.iso.date().optional(),
+      from: z.iso.date().optional(),
     })
     .optional(),
   seals: z.array(z.string().max(100)).max(1000).optional(),

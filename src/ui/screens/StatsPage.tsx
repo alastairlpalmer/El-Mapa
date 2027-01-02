@@ -1,5 +1,5 @@
-import { useEffect, useState, type CSSProperties } from 'react';
-import type { FluencySave, ReviewLogEntry, SessionRecord } from '@/engine/contracts';
+import type { CSSProperties } from 'react';
+import type { FluencySave } from '@/engine/contracts';
 import {
   addMonths,
   DAILY_MINUTES,
@@ -14,18 +14,11 @@ import {
   levelByWords,
   MAX_MONTHS,
   monthsLeft,
-  planTimeline,
   projectFluency,
   type FluencyGoal,
   type Timeline,
 } from '@/learner/fluency';
-import {
-  daysPlayed,
-  newWordsSince,
-  overallAccuracy,
-  wordsByState,
-  type WordCounts,
-} from '@/learner/stats';
+import { daysPlayed, overallAccuracy, wordsByState, type WordCounts } from '@/learner/stats';
 import {
   dailyPace,
   lastDays,
@@ -34,6 +27,9 @@ import {
   wordEffort,
   type DayMinutes,
 } from '@/learner/studyTime';
+import { GoalWeek } from '@/goal/GoalWeek';
+import { useLearningLog, useWeekPlan } from '@/goal/useLearningLog';
+import type { WeekPlan } from '@/learner/weekPlan';
 import { useGameStore } from '@/store/gameStore';
 import { bookContent } from '@/ui/contentLookup';
 import { COPY } from '@/ui/copy';
@@ -51,40 +47,19 @@ const STATE_ORDER: (keyof WordCounts)[] = [
 const number = (n: number) => n.toLocaleString('en-GB');
 const oneDecimal = (n: number) => (n < 10 ? n.toFixed(1) : String(Math.round(n)));
 
-/** The work of today and of the last 7 days. */
-interface Recent {
-  /** Today, YYYY-MM-DD. */
-  day: string;
-  minutesToday: number;
-  minutesWeek: number;
-  wordsToday: number;
-  wordsWeek: number;
-}
-
-interface Log {
-  sessions: SessionRecord[];
-  reviews: ReviewLogEntry[];
-}
-
 /** The stats page of Rosa's book. The rules for the numbers are in docs/stats.md. */
 export function StatsPage() {
   const progress = useGameStore((s) => s.progress);
-  const loadSessions = useGameStore((s) => s.loadSessions);
-  const loadReviews = useGameStore((s) => s.loadReviews);
   const openZones = useGameStore((s) => s.openZones);
-  const [log, setLog] = useState<Log | null>(null);
-  const [now] = useState(() => new Date());
-  useEffect(() => {
-    void Promise.all([loadSessions(), loadReviews()]).then(([sessions, reviews]) =>
-      setLog({ sessions, reviews }),
-    );
-  }, [loadSessions, loadReviews]);
+  const log = useLearningLog();
+  const plan = useWeekPlan(log);
 
   const wordIds = [...bookContent().words.values()]
     .filter((w) => openZones.includes(w.zone))
     .map((w) => w.id);
-  const counts = wordsByState(wordIds, progress, now);
   if (!log) return null;
+  const { now } = log;
+  const counts = wordsByState(wordIds, progress, now);
 
   const offset = now.getTimezoneOffset();
   const days = minutesByDay(log.sessions, log.reviews, offset);
@@ -92,22 +67,15 @@ export function StatsPage() {
   const effort = wordEffort(progress, log.reviews, minutes);
   const accuracy = overallAccuracy(log.sessions);
   const week = lastDays(days, 7, now);
-  const today = week.at(-1)!;
-  const recent: Recent = {
-    day: today.day,
-    minutesToday: today.minutes,
-    minutesWeek: week.reduce((sum, d) => sum + d.minutes, 0),
-    wordsToday: newWordsSince(log.sessions, today.day, offset),
-    wordsWeek: newWordsSince(log.sessions, week[0]!.day, offset),
-  };
 
   return (
     <>
+      {plan && <GoalWeek plan={plan} />}
       <Fluency
         minutes={minutes}
         known={effort.learnt}
-        met={Object.keys(progress).length}
-        recent={recent}
+        plan={plan}
+        today={week.at(-1)!.day}
         pace={dailyPace(days, now)}
         now={now}
       />
@@ -192,15 +160,16 @@ function TimeSpent({ week, total }: { week: DayMinutes[]; total: number }) {
 function Fluency({
   minutes,
   known,
-  met,
-  recent,
+  plan: week,
+  today,
   pace,
   now,
 }: {
   minutes: number;
   known: number;
-  met: number;
-  recent: Recent;
+  plan: WeekPlan | null;
+  /** YYYY-MM-DD */
+  today: string;
   pace: number;
   now: Date;
 }) {
@@ -216,17 +185,6 @@ function Fluency({
     projectFluency({ goal: plan.goal, minutesDone: minutes, knownWords: known, minutesADay, now });
   const planned = at(plan.minutesADay);
   const real = at(pace);
-  const timeline =
-    plan.finishBy === undefined
-      ? null
-      : planTimeline({
-          goal: plan.goal,
-          today: recent.day,
-          finishBy: plan.finishBy,
-          minutesDone: minutes - recent.minutesToday,
-          knownWords: known,
-          metWords: Math.max(0, met - recent.wordsToday),
-        });
   const here = levelByWords(known);
   const goalName = F.goals[plan.goal];
   const { finishBy } = plan;
@@ -243,8 +201,8 @@ function Fluency({
             <TimelinePlan
               goal={plan.goal}
               finishBy={finishBy}
-              timeline={timeline}
-              level={levelByHours(minutes, pace, timeline?.days ?? 0)}
+              timeline={week?.rate ?? null}
+              level={levelByHours(minutes, pace, week?.daysLeft ?? 0)}
               pace={pace}
             />
           ) : (
@@ -269,7 +227,11 @@ function Fluency({
           ]}
           value={finishBy === undefined ? 'minutes' : 'date'}
           onChange={(mode) =>
-            save({ finishBy: mode === 'date' ? addMonths(recent.day, DEFAULT_MONTHS) : undefined })
+            save(
+              mode === 'date'
+                ? { finishBy: addMonths(today, DEFAULT_MONTHS), from: today }
+                : { finishBy: undefined, from: undefined },
+            )
           }
         />
         {finishBy === undefined ? (
@@ -282,8 +244,8 @@ function Fluency({
           />
         ) : (
           <MonthStepper
-            months={monthsLeft(recent.day, finishBy)}
-            onChange={(months) => save({ finishBy: addMonths(recent.day, months) })}
+            months={monthsLeft(today, finishBy)}
+            onChange={(months) => save({ finishBy: addMonths(today, months) })}
           />
         )}
         <Choice
@@ -293,9 +255,6 @@ function Fluency({
           value={plan.goal}
           onChange={(goal) => save({ goal })}
         />
-        {finishBy !== undefined && timeline && !reached && (
-          <TimelineMeters timeline={timeline} recent={recent} />
-        )}
         <Meter
           label={F.wordsMeter}
           value={known}
@@ -372,37 +331,8 @@ function TimelinePlan({
       <p className="book__small">
         {pace > 0 ? T.pace(formatMinutes(Math.max(1, pace)), level) : C.fluency.noPace}
       </p>
-    </>
-  );
-}
-
-function TimelineMeters({ timeline, recent }: { timeline: Timeline; recent: Recent }) {
-  const T = C.fluency.timeline;
-  const time = (label: string, done: number, need: number) => (
-    <Meter
-      label={label}
-      value={done}
-      max={need}
-      text={C.fluency.of(formatMinutes(done), formatMinutes(need))}
-    />
-  );
-  const words = (label: string, done: number, need: number) =>
-    need > 0 && (
-      <Meter
-        label={label}
-        value={done}
-        max={need}
-        text={C.fluency.of(number(done), number(need))}
-      />
-    );
-  return (
-    <div className="fluency__targets" data-testid="timeline-targets">
-      {time(T.todayTime, recent.minutesToday, timeline.minutesADay)}
-      {words(T.todayWords, recent.wordsToday, timeline.newWordsADay)}
-      {time(T.weekTime, recent.minutesWeek, timeline.minutesADay * 7)}
-      {words(T.weekWords, recent.wordsWeek, timeline.newWordsADay * 7)}
       <p className="book__small">{T.help}</p>
-    </div>
+    </>
   );
 }
 
