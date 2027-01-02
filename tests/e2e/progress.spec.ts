@@ -20,7 +20,7 @@ test('the first quest gives XP, level 2 and the lights', async ({ page }) => {
   await expect(gained).toHaveAttribute('data-level', '2');
   await expect(page.getByTestId('level-up')).toContainText('las luces');
   await screenshot(page, 'xp-summary');
-  await page.getByRole('button', { name: 'Back to La Casa' }).click();
+  await page.getByRole('button', { name: 'Back to the village' }).click();
 
   const level = page.getByTestId('open-level');
   await expect(level).toHaveAttribute('data-level', '2');

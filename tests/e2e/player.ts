@@ -206,7 +206,7 @@ export async function beat(page: Page): Promise<boolean> {
   if (await page.locator('.summary').isVisible()) {
     await screenshot(page, 'summary');
     counters.summaries += 1;
-    await page.getByRole('button', { name: 'Back to La Casa' }).click();
+    await page.getByRole('button', { name: 'Back to the village' }).click();
     return true;
   }
   const task = page.locator('.task');

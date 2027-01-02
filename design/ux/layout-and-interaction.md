@@ -59,6 +59,7 @@ The support row (audio, slow, hint, English) is in the dock, not in the scene. I
 └──────────────────────────────┘
 ```
 
+- The way out is at the top left, in the same row as the gear: "Back to the village". It is always in view in a quest, a review and the echo well. The run stays saved. Menus outside the story keep their way out in view at the bottom of the card.
 - Dock height: content height, maximum 55% of the visual viewport. If the content is higher, the response area scrolls inside the dock. The prompt stays in view.
 - Dock padding: `--space-4`, plus `env(safe-area-inset-bottom)`.
 - Thumb reach: all answer controls and "Continue" are in the bottom 45% of the screen. The gear is at the top because it is used rarely. Nothing that the task needs is at the top.
@@ -211,7 +212,8 @@ The whole game works with the keyboard. Focus is always visible: a 3 px ring in 
 
 1. The dock, top to bottom: audio, slow, response controls, primary button, hint, English.
 2. Hotspots in the scene, in reading order (left to right, top to bottom), or in the order that the quest gives.
-3. The gear (last).
+3. The way out of the quest ("Back to the village").
+4. The gear (last).
 
 When a task starts, focus goes to the first response control (the input, or the first choice). The player can answer at once.
 
