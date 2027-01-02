@@ -108,9 +108,11 @@ test('the stats page shows time, effort and the way to fluent', async ({ page },
   await expect(page.getByTestId('timeline-months')).toHaveText('8 months');
   await expect(fluency.locator('.fluency__headline')).toHaveText(/^2h 1\dm a day$/);
   await expect(fluency).toContainText('This is a lot');
-  const targets = page.getByTestId('timeline-targets');
-  await expect(targets).toContainText('Today: time0 min of 2h');
-  await expect(targets).toContainText('Last 7 days: new words60 of');
+  // The first week starts today, so the work of the days before it does not count.
+  const week = page.getByTestId('goal-week');
+  await expect(week).toContainText('Left today2h');
+  await expect(week).toContainText('Today: time0 min of 2h');
+  await expect(week).toContainText('Today: new words0 of');
   await page.locator('.book__page').evaluate((el) => {
     el.scrollTop = 0;
   });

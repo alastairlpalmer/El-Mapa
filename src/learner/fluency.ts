@@ -103,7 +103,8 @@ export function addMonths(today: string, months: number): string {
     .slice(0, 10);
 }
 
-const daysBetween = (from: string, to: string) =>
+/** Calendar days from one date (YYYY-MM-DD) to another. */
+export const daysBetween = (from: string, to: string) =>
   Math.round((Date.parse(to) - Date.parse(from)) / DAY_MS);
 
 /** Whole months from `today` to the date, 1 or more. */
@@ -123,9 +124,9 @@ export interface Timeline {
 
 /**
  * The amount for each day, so that the player reaches the goal on `finishBy`.
- * The numbers of work are those from BEFORE today: then the amount does not move while the
- * player learns. Each new day shares what is left again, so a missed day is never a debt.
- * null = the date is today or in the past.
+ * `today` is the first day of the plan, and the numbers of work are those from BEFORE it.
+ * src/learner/weekPlan.ts starts it each week: what is left is shared again over all the days.
+ * null = the date is `today` or in the past.
  */
 export function planTimeline(input: {
   goal: FluencyGoal;

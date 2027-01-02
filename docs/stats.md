@@ -34,24 +34,19 @@ The player selects "My finish date" and a number of months. The game saves the d
 | A week             | 7 × the day                                                    |
 | Level at that date | Hours in the game + the real speed × the days left. Hours only |
 
-- The work of today does not change the amount of today.
-- Each new day shares what is left again. So a missed day is not a debt.
 - More than 2 hours a day shows a warning.
 
-## Levels
+## Today and this week
 
-"Fluent" is B2 by default. The player can choose B1, C1 or C2.
+The home screen and the top of the Stats page show the time that is left. The home button opens the Stats page. Code: `src/learner/weekPlan.ts` and `src/goal/`.
 
-| Level | Known words | Hours from zero |
-| ----- | ----------- | --------------- |
-| A1    | up to 1,500 | 90–100          |
-| A2    | 1,500       | 180–200         |
-| B1    | 2,750       | 350–400         |
-| B2    | 3,250       | 500–600         |
-| C1    | 3,750       | 700–800         |
-| C2    | 4,500       | 1,000–1,200     |
-
-| Source                                                                                                                                    | Limit                                                                                                                                      |
-| ----------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| Words: [Milton and Alexiou](https://www.enl.auth.gr/gala/14th/Papers/English%20papers/Milton&Alexiou.pdf), X-Lex test                     | Learners of English, not Spanish. French learners had fewer words at each level. The test stops at 5,000 words, so C1 and C2 can need more |
-| Hours: [Cambridge English](https://support.cambridgeenglish.org/hc/en-gb/articles/202838506-Guided-learning-hours), guided learning hours | English lessons with a teacher. Game time can be worth more or less                                                                        |
+| Rule               | Detail                                                                  |
+| ------------------ | ----------------------------------------------------------------------- |
+| Week               | Monday to Sunday, on the player's clock                                 |
+| First week         | It starts on the day the player set the date (`from`), so it is shorter |
+| Amount for a day   | It is set on Monday and stays the same all week                         |
+| Left this week     | The amount for a day × the days of the week − the work of this week     |
+| Ahead              | The work of this week − the amount up to and with today                 |
+| Left today, ahead  | Less than one day's amount, or "Done"                                   |
+| Left today, behind | Never more than one day's amount. "Left this week" shows the rest       |
+| After Sunday       | Extra or missed work is shared over all the days that are left          |

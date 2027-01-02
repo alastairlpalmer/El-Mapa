@@ -117,6 +117,8 @@ export interface FluencySave {
   minutesADay: number;
   /** The date the player wants to reach the goal, YYYY-MM-DD. Missing = no timeline. */
   finishBy?: string | undefined;
+  /** The day the player set the finish date, YYYY-MM-DD. The first week starts here. */
+  from?: string | undefined;
 }
 
 /** The result of one daily review (src/learner/reviewScore.ts). */

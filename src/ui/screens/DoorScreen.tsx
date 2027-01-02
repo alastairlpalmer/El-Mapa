@@ -4,6 +4,7 @@ import { SceneHotspots } from '@/scenes/SceneHotspots';
 import { PLAYER_OBJECT } from '@/scenes/types';
 import { canOpenNextZone } from '@/engine/unlocks';
 import { REVIEW_MAX_WORDS } from '@/learner/review';
+import { GoalButton } from '@/goal/GoalButton';
 import { CharacterScreen } from '@/player/CharacterScreen';
 import { PLAYER_COPY } from '@/player/playerCopy';
 import { useModeStore } from '@/modes/modeStore';
@@ -244,6 +245,7 @@ export function DoorScreen() {
           ) : (
             <>
               {home && <LevelButton onOpen={() => setLevelOpen(true)} />}
+              {home && <GoalButton onOpen={() => setBook('stats')} />}
               {note.map((line, i) => (
                 <p key={i} className={i === 0 ? 'door-note__head' : undefined}>
                   {line}

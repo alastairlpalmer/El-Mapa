@@ -1,0 +1,121 @@
+/* The time that is left today and this week: the button on the home screen, the block in the stats. */
+.goal-button {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+  width: 100%;
+  min-height: var(--touch-min);
+  padding: var(--space-2);
+  font: inherit;
+  color: var(--color-text);
+  text-align: left;
+  background: transparent;
+  border: 0;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: background-color var(--motion-fast) var(--ease-out);
+}
+
+.goal-button:hover {
+  background: var(--color-accent-bg);
+}
+
+.goal-button__part {
+  display: grid;
+  align-content: start;
+  line-height: var(--leading-snug);
+}
+
+.goal-button__label {
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+}
+
+.goal-button__part[data-done='true'] strong {
+  color: var(--color-correct);
+}
+
+.goal-button progress {
+  width: 100%;
+  height: var(--space-2);
+  margin-top: var(--space-1);
+  overflow: hidden;
+  appearance: none;
+  background: var(--color-surface-sunken);
+  border: 0;
+  border-radius: var(--radius-pill);
+}
+
+.goal-button progress::-webkit-progress-bar {
+  background: var(--color-surface-sunken);
+}
+
+.goal-button progress::-webkit-progress-value {
+  background: var(--color-accent);
+  border-radius: var(--radius-pill);
+}
+
+.goal-button progress::-moz-progress-bar {
+  background: var(--color-accent);
+  border-radius: var(--radius-pill);
+}
+
+.goal-week {
+  display: grid;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+}
+
+.goal-week p {
+  margin: 0;
+}
+
+.goal-week__left {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-3);
+  margin: 0;
+}
+
+.goal-week__left dt {
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+}
+
+.goal-week__left dd {
+  margin: 0;
+  font-family: var(--font-title);
+  font-size: var(--text-2xl);
+  font-weight: var(--weight-bold);
+  line-height: 1.15;
+}
+
+/* On a laptop the card is in front of the map. It stays low, so no place name is behind it. */
+@media (orientation: landscape) and (min-height: 40.01rem) {
+  .screen--village > .door-note:has(.goal-button) {
+    gap: var(--space-1);
+    padding-block: var(--space-3);
+  }
+
+  .screen--village .goal-button {
+    padding-block: 0;
+  }
+
+  .screen--village .goal-button__part {
+    grid-template-columns: auto 1fr;
+    column-gap: var(--space-2);
+    align-items: baseline;
+  }
+
+  .screen--village .goal-button progress {
+    grid-column: 1 / -1;
+  }
+
+  .screen--village > .door-note:has(.goal-button) .door__go {
+    min-height: var(--touch-min);
+    padding-block: 0;
+    font-size: var(--text-base);
+  }
+}
