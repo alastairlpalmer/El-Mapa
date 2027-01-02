@@ -15,6 +15,7 @@ import {
   type ReviewInput,
   reviewSize,
   reviewWordIds,
+  roundSentences,
   unmetWordIds,
 } from '@/learner/review';
 import { createProgress, reviewProgress } from '@/learner/srs';
@@ -216,17 +217,18 @@ describe('sentences from finished quests', () => {
   });
 });
 
+const build4 = (id: string): Step =>
+  ({
+    kind: 'task',
+    id,
+    type: 'build_sentence',
+    en: `sentence ${id}`,
+    tiles: ['x', 'y', 'z'],
+    answer: [`x y z ${id}`],
+    words: ['z1.f'],
+  }) as unknown as Step;
+
 describe('whole sentences at the end of a round', () => {
-  const build4 = (id: string): Step =>
-    ({
-      kind: 'task',
-      id,
-      type: 'build_sentence',
-      en: `sentence ${id}`,
-      tiles: ['x', 'y', 'z'],
-      answer: [`x y z ${id}`],
-      words: ['z1.f'],
-    }) as unknown as Step;
   const many = ['1', '2', '3', '4', '5'].map((n) => finished([build4(`z1.q${n}.s1`)]));
   const sentences = (quest: Quest | null) => tasks(quest).filter((t) => t.words.length === 0);
 
@@ -236,6 +238,63 @@ describe('whole sentences at the end of a round', () => {
       expect(found).toHaveLength(REVIEW_SENTENCES);
       expect(new Set(found.map((t) => ('en' in t ? t.en : ''))).size).toBe(REVIEW_SENTENCES);
       expect(found[0]).toMatchObject({ en: expect.stringMatching(/q[45]\.s1/) as string });
+    }
+  });
+
+  it('each sentence has another form: tiles, from its sound, from memory', () => {
+    for (let seed = 0; seed < 10; seed += 1) {
+      const found = sentences(build({ progress: [strong('z1.a')], finished: many, seed }));
+      const forms = found.map((t) =>
+        t.type === 'fill_gap' ? 'memory' : t.prompt?.audioOnly ? 'heard' : 'tiles',
+      );
+      expect(forms.sort()).toEqual(['heard', 'memory', 'tiles']);
+      const heard = found.find((t) => t.prompt?.audioOnly);
+      // The English would give the answer away: it is not in the instruction.
+      expect(heard?.instruction).not.toContain('sentence');
+    }
+  });
+
+  it('a long sentence is never asked from memory or from its sound', () => {
+    const long = {
+      ...build4('z1.q1.s1'),
+      answer: ['one two three four five six seven eight nine ten'],
+    } as Step;
+    for (let seed = 0; seed < 10; seed += 1) {
+      const quest = build({ progress: [strong('z1.a')], finished: [finished([long])], seed });
+      expect(sentences(quest)).toMatchObject([{ type: 'build_sentence', tiles: ['x', 'y', 'z'] }]);
+    }
+  });
+
+  it('a gap becomes its whole sentence, with every accepted answer', () => {
+    const gap = {
+      ...build4('z1.q1.s1'),
+      type: 'fill_gap',
+      text: 'Yo ___ pan.',
+      answer: ['como', 'quiero'],
+    } as unknown as Step;
+    const texts = new Set<string>();
+    for (let seed = 0; seed < 20; seed += 1) {
+      const quest = build({ progress: [strong('z1.a')], finished: [finished([gap])], seed });
+      const [task] = sentences(quest);
+      expect(roundSentences(quest as Quest)).toEqual(['Yo como pan.']);
+      if (task?.type === 'fill_gap' && task.text === '___') {
+        expect(task.answer).toEqual(['Yo como pan.', 'Yo quiero pan.']);
+      }
+      if (task) texts.add(task.type === 'fill_gap' ? task.text : task.type);
+    }
+    expect(texts).toEqual(new Set(['Yo ___ pan.', '___', 'build_sentence']));
+  });
+
+  it('the next round uses other sentences, and old ones only when nothing else is left', () => {
+    const six = ['1', '2', '3', '4', '5', '6'].map((n) => finished([build4(`z1.q${n}.s1`)]));
+    let recent: string[] = [];
+    for (let round = 0; round < 4; round += 1) {
+      const quest = build({ progress: [strong('z1.a')], finished: six, seed: round, recent });
+      const now = roundSentences(quest as Quest);
+      // build4 sentences are talks with no line, so they are only in the sentence part.
+      expect(now).toHaveLength(REVIEW_SENTENCES);
+      expect(now.filter((text) => recent.slice(-REVIEW_SENTENCES).includes(text))).toEqual([]);
+      recent = [...recent, ...now];
     }
   });
 
@@ -272,26 +331,57 @@ describe('lines of finished talks and chats', () => {
     ]),
     id: `z1.q${n}-talk`,
   });
-  const replays = (quest: Quest | null) =>
-    tasks(quest).filter((t) => t.type === 'build_sentence' && t.prompt !== undefined);
+  const replays = (quest: Quest | null) => tasks(quest).filter((t) => t.words.length === 0);
+  const talks = [1, 2, 3, 4].map((n) => talk(n));
 
-  it('end the round: the line plays again, and the player builds the reply', () => {
-    const quest = build({ progress: [strong('z1.a')], finished: [1, 2, 3, 4].map((n) => talk(n)) });
-    const found = replays(quest);
-    expect(found).toHaveLength(REVIEW_CHATS);
-    const last = tasks(quest).at(-1);
-    expect(last).toBe(found.at(-1));
-    for (const task of found) {
-      if (task.type !== 'build_sentence') throw new Error('no build');
-      expect(task.words).toEqual([]);
-      expect(task.prompt?.speaker).toBe('carmen');
-      const tiles = task.answer[0]!.split(' ');
-      expect(task.tiles.slice(0, tiles.length)).toEqual(tiles);
-      // Distractors from the wrong reply.
-      expect(task.tiles.length).toBe(tiles.length + 2);
-      expect(task.instruction).toContain(task.en);
+  it('end the round: the line plays again, and each answer has another form', () => {
+    const seen = new Set<string>();
+    for (let seed = 0; seed < 12; seed += 1) {
+      const quest = build({ progress: [strong('z1.a')], finished: talks, seed });
+      const found = replays(quest);
+      expect(found).toHaveLength(REVIEW_CHATS);
+      expect(tasks(quest).at(-1)).toBe(found.at(-1));
+      expect(new Set(found.map((t) => t.type)).size).toBe(REVIEW_CHATS);
+      expect(new Set(roundSentences(quest as Quest)).size).toBe(REVIEW_CHATS);
+      for (const task of found) {
+        seen.add(task.type);
+        expect(task.prompt?.speaker).toBe('carmen');
+        if (task.type === 'build_sentence') {
+          const tiles = task.answer[0]!.split(' ');
+          expect(task.tiles.slice(0, tiles.length)).toEqual(tiles);
+          // Distractors from the wrong reply.
+          expect(task.tiles.length).toBe(tiles.length + 2);
+          expect(task.instruction).toContain(task.en);
+        } else if (task.type === 'dialogue_choice') {
+          // The player only hears the line. The instruction of the quest stays.
+          expect(task.prompt.audioOnly).toBe(true);
+          expect(task.instruction).toBe('Answer.');
+        } else {
+          expect(task).toMatchObject({ type: 'fill_gap', text: '___' });
+        }
+      }
     }
-    expect(new Set(found.map((t) => ('en' in t ? t.en : ''))).size).toBe(REVIEW_CHATS);
+    expect(seen).toEqual(new Set(['build_sentence', 'dialogue_choice', 'fill_gap']));
+  });
+
+  it('never asks two whole sentences from memory one after the other', () => {
+    const quests = talks.map((quest, i) => ({
+      ...quest,
+      steps: [...quest.steps, { ...build4(`z1.q${i}.s2`), answer: [`x y ${i}`] } as Step],
+    }));
+    for (let seed = 0; seed < 40; seed += 1) {
+      const found = replays(build({ progress: [strong('z1.a')], finished: quests, seed }));
+      expect(found).toHaveLength(REVIEW_SENTENCES + REVIEW_CHATS);
+      const memory = found.map((t) => t.type === 'fill_gap' && t.text === '___');
+      expect(memory.some((m, i) => m && memory[i + 1])).toBe(false);
+    }
+  });
+
+  it('with no Spanish voice, never only play the line', () => {
+    for (let seed = 0; seed < 12; seed += 1) {
+      const quest = build({ progress: [strong('z1.a')], finished: talks, seed, voice: false });
+      expect(replays(quest).some((t) => t.prompt?.audioOnly === true)).toBe(false);
+    }
   });
 
   it('leave out replies with a placeholder, and one-word replies', () => {
