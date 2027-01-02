@@ -52,6 +52,7 @@ import {
   practiceWordIds,
   reviewSize,
   REVIEW_QUEST_ID,
+  roundSentences,
   unmetWordIds,
 } from '@/learner/review';
 import { withRecall } from '@/learner/recall';
@@ -78,6 +79,7 @@ import {
   type XpParts,
 } from '@/progress/xp';
 import { checkAnswer } from '@/services/answerChecker';
+import { recentSentences, rememberSentences } from '@/store/recentSentences';
 
 /** Help that the player asked for. It takes the speed points away. Help from the game does not. */
 const askedForHelp = (support: readonly SupportKind[], given: readonly SupportKind[]): boolean =>
@@ -812,8 +814,10 @@ export const useGameStore = create<GameState>((set, get) => {
         voice: get().hasVoice,
         mode,
         seed: Math.floor(r.deps.random() * 2 ** 31),
+        recent: recentSentences(),
       });
       if (!quest) return;
+      rememberSentences(roundSentences(quest));
       startPractice(quest);
     },
 

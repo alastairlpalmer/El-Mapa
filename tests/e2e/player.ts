@@ -126,7 +126,26 @@ async function reviewStep(page: Page, type: string): Promise<Step | undefined> {
     const option = { en: word.en, correct: true, ...(pictures ? { image: word.image ?? '' } : {}) };
     return { id: '', kind: 'task', type, options: [option] };
   }
+  if (type === 'dialogue_choice') {
+    // A line of a talk plays again: the same options as in its quest.
+    const texts = await page.locator('.option__text').allTextContents();
+    return [...steps.values()].find(
+      (s) =>
+        s.type === type &&
+        s.options?.length === texts.length &&
+        s.options.every((o) => texts.includes(forPlayer(o.es ?? ''))),
+    );
+  }
   const instruction = (await page.locator('.task__instruction').textContent()) ?? '';
+  if (type === 'build_sentence' && instruction.startsWith('Listen')) {
+    // A sentence from its sound: the silent test voice keeps the text.
+    await page.locator('.dock .prompt [data-audio="normal"]').click();
+    await page.waitForTimeout(50);
+    const es = await page.evaluate(() =>
+      String((window as unknown as Record<string, unknown>).lastSpoken),
+    );
+    return { id: '', kind: 'task', type, answer: [es] };
+  }
   const en = /“(.*)”/.exec(instruction)?.[1];
   if (en === undefined) return undefined;
   const same = [...steps.values()].find((s) => s.type === type && s.en === en);
